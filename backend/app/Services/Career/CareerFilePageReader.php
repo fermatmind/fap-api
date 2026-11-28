@@ -89,6 +89,13 @@ final class CareerFilePageReader
         // idempotent link projection on hits without rewriting source or cache.
         $page = $this->pages->normalizeLinks($page);
 
+        // Publisher assets may express a single boundary as prose. The display
+        // component consumes a list; preserve the text and the cached source.
+        $boundary = $page['display']['components']['boundary_notice'] ?? null;
+        if (is_string($boundary) && trim($boundary) !== '') {
+            $page['display']['components']['boundary_notice'] = [$boundary];
+        }
+
         // Omit a salary component the file explicitly marks as unavailable.
         // Preserve the authority, cached projection and stable hero metric slots.
         if ($locale === 'en' && ($page['display']['components']['career_snapshot_primary_locale'] ?? null) === [

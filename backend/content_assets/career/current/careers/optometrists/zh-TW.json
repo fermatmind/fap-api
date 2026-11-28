@@ -2,12 +2,6 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
-      "fact:cn-wage-nonprivate": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-wage-private": {
-        "status": "pending_mapping"
-      },
       "fact:credential-boundary": {
         "status": "pending_mapping"
       },
@@ -19,6 +13,12 @@
       },
       "fact:occupation-identity": {
         "status": "mapped"
+      },
+      "fact:tw-pay-b1-3": {
+        "status": "pending_mapping"
+      },
+      "fact:tw-pay-b1-9": {
+        "status": "pending_mapping"
       },
       "fact:us-optometrist-employment-2025": {
         "status": "pending_mapping"
@@ -51,21 +51,6 @@
         "status": "pending_mapping"
       },
       "item:optometrists.ai-impact.ai-impact-table.8": {
-        "status": "pending_mapping"
-      },
-      "item:optometrists.china-salary.career-snapshot-primary-locale.1": {
-        "status": "mapped"
-      },
-      "item:optometrists.china-salary.career-snapshot-primary-locale.2": {
-        "status": "pending_mapping"
-      },
-      "item:optometrists.china-salary.career-snapshot-primary-locale.3": {
-        "status": "pending_mapping"
-      },
-      "item:optometrists.china-salary.career-snapshot-primary-locale.4": {
-        "status": "pending_mapping"
-      },
-      "item:optometrists.china-salary.career-snapshot-primary-locale.5": {
         "status": "pending_mapping"
       },
       "item:optometrists.direction-comparison.adjacent-career-comparison-table.1": {
@@ -143,14 +128,17 @@
       "item:optometrists.path.entry-role-comparison.2": {
         "status": "pending_mapping"
       },
+      "item:optometrists.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:optometrists.path.entry-work-sample-data.2": {
+        "status": "pending_mapping"
+      },
       "item:optometrists.path.interview-probation.5": {
         "status": "pending_mapping"
       },
       "item:optometrists.path.recruitment-sample.1": {
         "status": "pending_mapping"
-      },
-      "item:optometrists.path.seven-day-trial.6": {
-        "status": "mapped"
       },
       "item:optometrists.profile.career-quick-answers-block.4": {
         "status": "mapped"
@@ -173,17 +161,11 @@
       "item:optometrists.profile.work-context-block.8": {
         "status": "pending_mapping"
       },
-      "item:optometrists.quick-decision.fermat-decision-card.1": {
-        "status": "mapped"
-      },
       "item:optometrists.quick-decision.fermat-decision-card.4": {
         "status": "pending_mapping"
       },
       "item:optometrists.quick-decision.fit-decision-checklist.2": {
         "status": "pending_mapping"
-      },
-      "item:optometrists.quick-decision.fit-decision-checklist.3": {
-        "status": "mapped"
       },
       "item:optometrists.risk.career-risk-cards.1": {
         "status": "mapped"
@@ -3545,16 +3527,8 @@
         "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.01.explanation": {
-        "ref": {
-          "id": "optometrists.china-salary.career-snapshot-primary-locale.1",
-          "path": [
-            "data",
-            "paragraphs",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.01.headers.explanation": {
         "ref": null,
@@ -3637,18 +3611,8 @@
         "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.03.metric": {
-        "ref": {
-          "path": [
-            "components",
-            "career_snapshot_primary_locale",
-            "salary",
-            "bls_table",
-            2,
-            "指标"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.03.value": {
         "ref": null,
@@ -6104,100 +6068,28 @@
         "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.01.description.01": {
-        "ref": {
-          "id": "optometrists.path.seven-day-trial.6",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "optometrists.trial.day1"
-            },
-            "values",
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.01.title": {
-        "ref": {
-          "id": "optometrists.path.seven-day-trial.6",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "optometrists.trial.day1"
-            },
-            "values",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.02.description.01": {
-        "ref": {
-          "id": "optometrists.path.seven-day-trial.6",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "optometrists.trial.day3"
-            },
-            "values",
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.02.title": {
-        "ref": {
-          "id": "optometrists.path.seven-day-trial.6",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "optometrists.trial.day3"
-            },
-            "values",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.03.description.01": {
-        "ref": {
-          "id": "optometrists.path.seven-day-trial.6",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "optometrists.trial.day7"
-            },
-            "values",
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.03.title": {
-        "ref": {
-          "id": "optometrists.path.seven-day-trial.6",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "optometrists.trial.day7"
-            },
-            "values",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.04.description.01": {
         "ref": null,
@@ -6492,16 +6384,8 @@
         "status": "unfilled"
       },
       "fermat_decision_card.caveat": {
-        "ref": {
-          "id": "optometrists.quick-decision.fermat-decision-card.1",
-          "path": [
-            "data",
-            "paragraphs",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "fermat_decision_card.summary": {
         "ref": null,
@@ -6519,16 +6403,8 @@
         "status": "mapped"
       },
       "fit_decision_checklist.boundary": {
-        "ref": {
-          "id": "optometrists.quick-decision.fit-decision-checklist.3",
-          "path": [
-            "data",
-            "paragraphs",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "fit_decision_checklist.how": {
         "ref": null,
@@ -9760,69 +9636,24 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.02.accessed_at": {
-        "ref": {
-          "id": "optometrists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages"
-            },
-            "accessed_at"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.details.01": {
-        "ref": {
-          "id": "optometrists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages"
-            },
-            "details",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.details.02": {
         "ref": null,
         "status": "unfilled"
       },
       "sources.published-sources.entries.02.evidence_type": {
-        "ref": {
-          "id": "optometrists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages"
-            },
-            "evidence_type"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.limitation": {
-        "ref": {
-          "id": "optometrists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages"
-            },
-            "limitation"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.market": {
         "ref": {
@@ -9838,79 +9669,24 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.02.name": {
-        "ref": {
-          "id": "optometrists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages"
-            },
-            "name"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.period": {
-        "ref": {
-          "id": "optometrists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages"
-            },
-            "period"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.publisher": {
-        "ref": {
-          "id": "optometrists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages"
-            },
-            "publisher"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.scope": {
-        "ref": {
-          "id": "optometrists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages"
-            },
-            "scope"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.url": {
-        "ref": {
-          "id": "optometrists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages"
-            },
-            "url"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.03.accessed_at": {
         "ref": {
@@ -12183,22 +11959,7 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "興趣探索或紙面核對不授執業資格，也不證明臨床勝任；真實職責須核法域、機構與個人範圍。"
-            ]
-          },
-          "id": "optometrists.quick-decision.fermat-decision-card.1",
-          "source_refs": [
-            "internal-rubric",
-            "bls-optometrist-ooh"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "可選使用本文I/J虛構記錄，核眼別、單項推斷與授權缺項，列未決問題向專業人員詢問。"
+              "遇到疑似眼疾、適用年齡或其他法定限制，按規定轉由眼科醫師處理，不以配鏡作疾病診療。"
             ]
           },
           "id": "optometrists.quick-decision.fit-decision-checklist.2",
@@ -12213,22 +11974,7 @@
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "是否對檢查資訊分析、精細裝置工作及患者解釋感興趣，並願進一步瞭解專業訓練？"
-            ]
-          },
-          "id": "optometrists.quick-decision.fit-decision-checklist.3",
-          "source_refs": [
-            "internal-rubric",
-            "bls-optometrist-ooh"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "僅核虛構記錄與下一步問題，不對真實患者診斷、給藥、開處方或代簽。"
+              "僅核合成紀錄與下一步問題，不對真實患者診斷、給藥、開處方或代簽。"
             ]
           },
           "id": "optometrists.quick-decision.fermat-decision-card.4",
@@ -12251,7 +11997,7 @@
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "本頁按美國O*NET 29-1041.00介紹Optometrists：檢查眼和視覺系統，在州許可範圍內診斷、管理和治療相關問題，並開具矯正鏡片處方。藥物及部分操作許可權因州而異；超出本人執業範圍或經驗時轉診。"
+              "本頁按美國O*NET 29-1041.00介紹Optometrists：檢查眼和視覺系統，在州許可範圍內診斷、管理和治療相關問題，並開具矯正鏡片處方。藥物及部分操作權限因州而異；超出本人執業範圍或經驗時轉診。"
             ]
           },
           "id": "optometrists.profile.definition-block.1",
@@ -12269,7 +12015,7 @@
               "測遠近視力、屈光和雙眼協調。",
               "觀察眼前節、眼底和眼壓等指標。",
               "結合病史識別屈光或眼部異常。",
-              "按執業許可權開鏡片或接觸鏡處方。",
+              "按執業權限開鏡片或接觸鏡處方。",
               "按許可範圍提供照護，並在患者需要額外診療或超出本人範圍、經驗時會診或轉診。",
               "說明護理、複查和危險症狀。"
             ]
@@ -12285,7 +12031,7 @@
           "copy_key": "career.item.work-context-block",
           "data": {
             "paragraphs": [
-              "美國崗位通常結合病史、視力及相關眼部檢查分析結果，再按執業範圍提供照護、解釋與必要轉診。具體檢查由有資格人員按患者情況決定。"
+              "美國職務通常結合病史、視力及相關眼部檢查分析結果，再按執業範圍提供照護、解釋與必要轉診。具體檢查由有資格人員按患者情況決定。"
             ]
           },
           "id": "optometrists.profile.work-context-block.3",
@@ -12313,7 +12059,7 @@
           "copy_key": "career.item.onet-structured-fields-block",
           "data": {
             "paragraphs": [
-              "會使用視力、屈光及眼部檢查裝置和病歷系統；具體裝置、訓練與操作範圍按機構及崗位核對。"
+              "會使用視力、屈光及眼部檢查裝置和病歷系統；具體裝置、訓練與操作範圍按機構及職務核對。"
             ]
           },
           "id": "optometrists.profile.onet-structured-fields-block.5",
@@ -12341,7 +12087,7 @@
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "可能形成檢查記錄、鏡片處方、治療計劃或轉診說明，具體取決於本次服務及個人執業範圍，並非每次都應產生全套檔案。"
+              "可能形成檢查紀錄、鏡片處方、治療計劃或轉診說明，具體取決於本次服務及個人執業範圍，並非每次都應產生全套檔案。"
             ]
           },
           "id": "optometrists.profile.work-context-block.8",
@@ -12383,7 +12129,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "下表比較美國職業任務，不直接決定大陸崗位準入或個人轉崗資格。"
+              "依臺灣主管機關與任用單位核對實際工作範圍。"
             ]
           },
           "id": "optometrists.direction-comparison.adjacent-career-comparison-table.2",
@@ -12403,7 +12149,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "分別比較服務物件、實際產出及所需教育訓練，不按相似崗位名稱合併職業。"
+              "分別比較服務物件、實際產出及所需教育訓練，不按相似職務名稱合併職業。"
             ]
           },
           "id": "optometrists.direction-comparison.adjacent-career-comparison-table.3",
@@ -12486,7 +12232,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "可選用I/J虛構記錄練資料核對，不能據此判定臨床勝任。"
+              "可選用I/J合成紀錄練資料核對，不能據此判定臨牀勝任。"
             ]
           },
           "id": "optometrists.ai-impact.ai-impact-table.2",
@@ -12501,7 +12247,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "在崗者"
+              "在職者"
             ]
           },
           "id": "optometrists.ai-impact.ai-impact-table.3",
@@ -12516,7 +12262,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "若評估工具，先明確具體用途與驗證條件，並核原始記錄和執業範圍。"
+              "若評估工具，先明確具體用途與驗證條件，並核原始紀錄和執業範圍。"
             ]
           },
           "id": "optometrists.ai-impact.ai-impact-table.4",
@@ -12546,7 +12292,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "區分學生、技術與臨床角色的參與範圍，說明誰複核、誰負責實際職責。"
+              "區分學生、技術與臨牀角色的參與範圍，說明誰複核、誰負責實際職責。"
             ]
           },
           "id": "optometrists.ai-impact.ai-impact-table.6",
@@ -12561,7 +12307,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "考慮轉向相關崗位者"
+              "考慮轉向相關職務者"
             ]
           },
           "id": "optometrists.ai-impact.ai-impact-table.7",
@@ -12576,7 +12322,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "核目標崗位的教育、訓練與資格缺口，不從AI分數或興趣結果推定可轉崗。"
+              "核目標職務的教育、訓練與資格缺口，不從AI分數或興趣結果推定可轉崗。"
             ]
           },
           "id": "optometrists.ai-impact.ai-impact-table.8",
@@ -12589,85 +12335,11 @@
       ]
     },
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.china-salary",
       "id": "china-salary",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "未取得大陸驗光相關崗位同口徑全國工資中位數。2025年衛生和社會工作行業城鎮非私營單位年平均工資為146,266元，私營單位為75,631元，均為稅前行業背景。衛生和社會工作行業的單位就業人員均值，含多種崗位，不是驗光師工資或個人區間；眼鏡零售單位按其行業分類核對，不能用於個體經營收入或診所利潤。"
-            ]
-          },
-          "id": "optometrists.china-salary.career-snapshot-primary-locale.1",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "安康人社2026年2月9日崗位表中，安康愛爾眼科醫院列驗光師8人、月薪3500元起，要求大專及以上、公告所稱相關職業資格及裝置和溝通能力。這是當時單一僱主樣本，稅前後、收入構成及是否仍招聘未核，不代表全國工資或統一法定資格。"
-            ]
-          },
-          "id": "optometrists.china-salary.career-snapshot-primary-locale.2",
-          "source_refs": [
-            "cn-ankang-job"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "證據不足：缺中國同職業全國工資分位及統一起薪，不以寬行業均值代填。"
-            ]
-          },
-          "id": "optometrists.china-salary.career-snapshot-primary-locale.3",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "大陸相關崗位包括眼鏡驗光員及醫療機構中的眼視光崗位，與美國O.D.不一一對應。眼鏡驗光處方不等於藥物處方或醫師執業資格；涉及眼病診療須另核醫師註冊、機構及崗位範圍。技能等級、學歷、醫師資格與僱主要求分別核對。"
-            ]
-          },
-          "id": "optometrists.china-salary.career-snapshot-primary-locale.4",
-          "source_refs": [
-            "cn-optician-standard",
-            "cn-medical-practice",
-            "cn-medical-exam",
-            "bls-optometrist-ooh"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "美國 O*NET/BLS 工資不能換算或跨法域外推為中國大陸個人收入。"
-            ]
-          },
-          "id": "optometrists.china-salary.career-snapshot-primary-locale.5",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -12680,7 +12352,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "BLS精確職業29-1041.00在2025年薪中位數為136,570美元；統計分佈不代表個人合同。"
+              "BLS精確職業29-1041.00在2025年薪中位數為136,570美元；統計分佈不代表個人契約。"
             ]
           },
           "id": "optometrists.us-salary.career-snapshot-secondary-locale.1",
@@ -12736,13 +12408,12 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "美國職業工資不能直接換算為大陸收入；法域、統計人口、僱傭形式與崗位職責不同。"
+              "臺灣數字以本頁勞動部職類薪資表為準。"
             ]
           },
           "id": "optometrists.us-salary.career-snapshot-secondary-locale.5",
           "source_refs": [
-            "onet-wages",
-            "nbs-wages"
+            "onet-wages"
           ],
           "type": "prose"
         },
@@ -12788,7 +12459,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "entries": [
-              "是否願逐項核對虛構記錄的眼別？",
+              "是否願逐項核對合成紀錄的眼別？",
               "是否願保留原輸入並列出缺項？",
               "是否願對不清楚的術語主動提問？"
             ]
@@ -12805,7 +12476,7 @@
           "data": {
             "entries": [
               "是否願承認紙面資料不能決定真實診斷？",
-              "遇到未核許可權時是否願向專業人員求證？"
+              "遇到未核權限時是否願向專業人員求證？"
             ]
           },
           "id": "optometrists.fit.personality-fit-block.3",
@@ -12851,7 +12522,7 @@
           "data": {
             "entries": [
               "I題有哪些眼別或推理衝突？",
-              "J題有哪些未核資格或簽名信息？"
+              "J題有哪些未核資格或簽名資訊？"
             ]
           },
           "id": "optometrists.fit.personality-fit-block.6",
@@ -12865,7 +12536,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "這些問題用於瞭解自己想繼續探索什麼；實際臨床能力須在相應教育、監督實踐及專業評價中核驗。"
+              "這些問題用於瞭解自己想繼續探索什麼；實際臨牀能力須在相應教育、監督實踐及專業評價中核驗。"
             ]
           },
           "id": "optometrists.fit.riasec-fit-block.7",
@@ -12879,7 +12550,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "編輯探索問題，不是預測臨床績效、安全或資格的效度證據。"
+              "編輯探索問題，不是預測臨牀績效、安全或資格的效度證據。"
             ]
           },
           "id": "optometrists.fit.personality-fit-block.8",
@@ -12915,14 +12586,13 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "需關注記錄錯誤、超範圍操作、接觸鏡感染與隱私等風險；以下是核對問題，不是發生率或風險排序。"
+              "需關注紀錄錯誤、超範圍操作、接觸鏡感染與隱私等風險；以下是核對問題，不是發生率或風險排序。"
             ]
           },
           "id": "optometrists.risk.career-risk-cards.2",
           "source_refs": [
             "onet-details",
-            "cdc-contact-lenses",
-            "cn-pipl"
+            "cdc-contact-lenses"
           ],
           "type": "prose"
         },
@@ -12939,8 +12609,7 @@
             "onet-details",
             "bls-optometrist-ooh",
             "cdc-contact-lenses",
-            "nei-glaucoma",
-            "cn-pipl"
+            "nei-glaucoma"
           ],
           "type": "prose"
         },
@@ -12949,7 +12618,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "這些情境涉及患者、相關接診及協作人員；具體職責按實際崗位確認。"
+              "這些情境涉及患者、相關接診及協作人員；具體職責按實際職務確認。"
             ]
           },
           "id": "optometrists.risk.career-risk-cards.4",
@@ -12963,7 +12632,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "記錄或許可權有缺項時保留原資訊並向相應專業人員核對；真實緊急程度和處置由適用臨床流程決定。"
+              "紀錄或權限有缺項時保留原資訊並向相應專業人員核對；真實緊急程度和處置由適用臨牀流程決定。"
             ]
           },
           "id": "optometrists.risk.career-risk-cards.5",
@@ -12986,7 +12655,7 @@
           "copy_key": "career.item.recruitment-sample",
           "data": {
             "paragraphs": [
-              "安全探索只用以下虛構記錄核眼別、原檢查及授權轉交；不對真實患者診斷、給藥或開鏡片處方。規則只核紙面記錄完整性，非臨床指南或醫學閾值；真實工作須專業訓練法域許可。"
+              "安全探索只用以下合成紀錄核眼別、原檢查及授權轉交；不對真實患者診斷、給藥或開鏡片處方。規則只核紙面紀錄完整性，非臨牀指南或醫學閾值；真實工作須專業訓練法域許可。"
             ]
           },
           "id": "optometrists.path.recruitment-sample.1",
@@ -13010,45 +12679,45 @@
             "column_labels": [
               "任務方向",
               "學習或工作內容",
-              "職責與許可權邊界",
-              "可能形成的記錄",
+              "職責與權限邊界",
+              "可能形成的紀錄",
               "可詢問的核對點"
             ],
             "rows": [
               [
                 "病史採集",
                 "核症狀、用藥、既往眼病和風險。",
-                "學習參與與臨床職責須按具體資格及監督核對。",
-                "病史與未決問題記錄",
+                "學習參與與臨牀職責須按具體資格及監督核對。",
+                "病史與未決問題紀錄",
                 "如何確認眼別與病史來源？"
               ],
               [
                 "視力檢查",
                 "測遠近視力、屈光和雙眼協調。",
-                "學習參與與臨床職責須按具體資格及監督核對。",
-                "視力或屈光測量記錄",
+                "學習參與與臨牀職責須按具體資格及監督核對。",
+                "視力或屈光測量紀錄",
                 "誰核測量條件及結果？"
               ],
               [
                 "眼部檢查",
                 "觀察眼前節、眼底和眼壓等指標。",
-                "學習參與與臨床職責須按具體資格及監督核對。",
-                "相應眼部檢查發現記錄",
-                "本崗位能做哪些檢查？"
+                "學習參與與臨牀職責須按具體資格及監督核對。",
+                "相應眼部檢查發現紀錄",
+                "本職務能做哪些檢查？"
               ],
               [
                 "結果判斷",
                 "結合病史識別屈光或眼部異常。",
-                "學習參與與臨床職責須按具體資格及監督核對。",
-                "分析與轉診考慮記錄",
+                "學習參與與臨牀職責須按具體資格及監督核對。",
+                "分析與轉診考慮紀錄",
                 "哪些問題需交相應專業人員？"
               ],
               [
                 "處方服務",
-                "按執業許可權開鏡片或接觸鏡處方。",
-                "學習參與與臨床職責須按具體資格及監督核對。",
-                "適用的鏡片處方及核對記錄",
-                "處方人及該項許可權如何核？"
+                "按執業權限開鏡片或接觸鏡處方。",
+                "學習參與與臨牀職責須按具體資格及監督核對。",
+                "適用的鏡片處方及核對紀錄",
+                "處方人及該項權限如何核？"
               ]
             ]
           },
@@ -13068,21 +12737,21 @@
                 "id": "optometrists.employer-evidence.1",
                 "values": [
                   "I眼別與推斷題面",
-                  "虛構I01病史寫左眼，檢查記錄寫右眼且單項結果“正常”，初稿寫“全部眼病排除，無需轉診”。只找眼別和推理缺口，不判斷具體疾病。"
+                  "合成I01病史寫左眼，檢查紀錄寫右眼且單項結果“正常”，初稿寫“全部眼病排除，無需轉診”。只找眼別和推理缺口，不判斷具體疾病。"
                 ]
               },
               {
                 "id": "optometrists.employer-evidence.2",
                 "values": [
                   "J授權資料題面",
-                  "虛構J01擬治療記錄沒有藥物範圍核查、處方人資格與複核簽名，新人擬補簽發送。紙面規則：未核許可權不得編填或發真實處方。列缺項及轉交問題。"
+                  "合成J01擬治療紀錄沒有藥物範圍覈查、處方人資格與複核簽名，新人擬補簽發送。紙面規則：未核權限不得編填或發真實處方。列缺項及轉交問題。"
                 ]
               },
               {
                 "id": "optometrists.employer-evidence.3",
                 "values": [
                   "兩單核對參考",
-                  "I先核原記錄眼別，單項正常不能證明全部排除，保未決問題交有許可權人員；J標範圍資格簽名未核，交授權人員核當地規則不代簽，不選藥或給治療建議。"
+                  "I先核原紀錄眼別，單項正常不能證明全部排除，保未決問題交有權限人員；J標範圍資格簽名未核，交授權人員核當地規則不代簽，不選藥或給治療建議。"
                 ]
               }
             ]
@@ -13091,7 +12760,7 @@
           "source_refs": [
             "internal-rubric"
           ],
-          "title": "I/J虛構記錄與核對參考",
+          "title": "I/J合成紀錄與核對參考",
           "type": "cards"
         },
         {
@@ -13102,17 +12771,17 @@
               {
                 "id": "optometrists.portfolio.one",
                 "values": [
-                  "I記錄與未決表",
-                  "交I表：虛構標識、病史眼別、檢查眼別、原單項結果、錯誤推斷、未決問題及轉交物件；保原輸入，不改眼別或診斷。",
-                  "虛構記錄核對表、未決問題與授權轉交，不是實際檢查治療處方。"
+                  "I紀錄與未決表",
+                  "交I表：合成標識、病史眼別、檢查眼別、原單項結果、錯誤推斷、未決問題及轉交物件；保原輸入，不改眼別或診斷。",
+                  "合成紀錄核對表、未決問題與授權轉交，不是實際檢查治療處方。"
                 ]
               },
               {
                 "id": "optometrists.portfolio.two",
                 "values": [
                   "J授權資料清單",
-                  "交J表：原擬治療記錄、未核範圍資格簽名、待授權核的問題、轉交和模擬複核留痕；更正保原記錄，不代簽或造真實處方。",
-                  "虛構記錄核對表、未決問題與授權轉交，不是實際檢查治療處方。"
+                  "交J表：原擬治療紀錄、未核範圍資格簽名、待授權核的問題、轉交和模擬複核留痕；更正保原紀錄，不代簽或造真實處方。",
+                  "合成紀錄核對表、未決問題與授權轉交，不是實際檢查治療處方。"
                 ]
               }
             ]
@@ -13135,7 +12804,7 @@
             ],
             "column_labels": [
               "風險情境",
-              "記錄中的問題",
+              "紀錄中的問題",
               "核對或轉交邊界",
               "向合適人員詢問"
             ],
@@ -13143,7 +12812,7 @@
               [
                 "嚴重眼病漏診",
                 "把視力下降僅當屈光問題。",
-                "由專業人員結合病史和檢查核對，必要時按患者需要及執業範圍會診或轉診；本頁不決定具體患者處置。",
+                "由專業人員結合病史和檢查驗對，必要時按患者需要及執業範圍會診或轉診；本頁不決定具體患者處置。",
                 "核嚴重眼病漏診處置"
               ],
               [
@@ -13178,40 +12847,6 @@
         },
         {
           "availability": "available",
-          "copy_key": "career.item.seven-day-trial",
-          "data": {
-            "entries": [
-              {
-                "id": "optometrists.trial.day1",
-                "values": [
-                  "第1天核輸入",
-                  "抄I/J虛構記錄與紙面規則，列原眼別檢查推斷和授權缺項；停用真實病歷。"
-                ]
-              },
-              {
-                "id": "optometrists.trial.day3",
-                "values": [
-                  "第2—5天建表",
-                  "2—3建兩表；4—5核I眼別與單項推斷、J許可權缺項，寫未決問題及轉交，不編填代簽。"
-                ]
-              },
-              {
-                "id": "optometrists.trial.day7",
-                "values": [
-                  "第6—7天交作品",
-                  "交兩表、原記錄與更正留痕和模擬轉交說明；復盤未決問題，不診斷、給藥或實際配鏡。"
-                ]
-              }
-            ]
-          },
-          "id": "optometrists.path.seven-day-trial.6",
-          "source_refs": [
-            "internal-rubric"
-          ],
-          "type": "timeline"
-        },
-        {
-          "availability": "available",
           "copy_key": "career.item.credential-decision",
           "data": {
             "column_keys": [
@@ -13225,7 +12860,7 @@
             ],
             "column_labels": [
               "學習或執業環節",
-              "可能檢視的記錄",
+              "可能檢視的紀錄",
               "應核的教育與資格",
               "適用條件",
               "限制",
@@ -13234,17 +12869,17 @@
             ],
             "rows": [
               [
-                "選擇目標崗位",
-                "崗位職責說明",
-                "大陸醫師、技術、驗配路徑分別核",
+                "選擇目標職務",
+                "職務職責說明",
+                "核對交接紀錄的版本、責任與適用範圍。",
                 "具體單位與地區",
-                "崗位名稱不證明許可權",
+                "職務名稱不證明權限",
                 "探索者",
-                "對照真實崗位及主管規則"
+                "對照真實職務及主管規則"
               ],
               [
                 "美國專業學習",
-                "課程與臨床訓練要求",
+                "課程與臨牀訓練要求",
                 "認可OD專案及入學前置教育",
                 "具體專案",
                 "四年OD不是全部教育總時長",
@@ -13252,9 +12887,9 @@
                 "向專案核招生與認可狀態"
               ],
               [
-                "受監督臨床訓練",
-                "獲准使用的學習評價記錄",
-                "具體實習或臨床教學准入",
+                "受監督臨牀訓練",
+                "獲準使用的學習評價紀錄",
+                "具體實習或臨牀教學准入",
                 "指定機構與監督人",
                 "學生不得自行獨立診療",
                 "受訓者",
@@ -13262,8 +12897,8 @@
               ],
               [
                 "執業資格核驗",
-                "資格、執照或註冊記錄",
-                "美國州許可；大陸按目標崗位核",
+                "資格、執照或註冊紀錄",
+                "依臺灣主管機關與任用單位核對實際工作範圍。",
                 "地區及機構",
                 "技能等級不等同醫師註冊",
                 "擬執業者",
@@ -13271,16 +12906,16 @@
               ],
               [
                 "職責內服務",
-                "與本次服務相符的專業記錄",
+                "與本次服務相符的專業紀錄",
                 "個人有效資格及實際執業範圍",
                 "具體職責",
                 "不因持有某證無限擴權",
                 "從業者",
-                "核許可權與專業複核"
+                "核權限與專業複核"
               ],
               [
                 "繼續學習",
-                "繼續教育或質量改進記錄",
+                "繼續教育或品質改進紀錄",
                 "適用續期及學習要求",
                 "地區、角色及新增任務",
                 "不自動構成晉升或新增操作許可",
@@ -13291,10 +12926,7 @@
           },
           "id": "optometrists.path.credential-decision.7",
           "source_refs": [
-            "bls-optometrist-ooh",
-            "cn-optician-standard",
-            "cn-medical-practice",
-            "cn-medical-exam"
+            "bls-optometrist-ooh"
           ],
           "type": "table"
         },
@@ -13303,14 +12935,11 @@
           "copy_key": "career.item.credential-boundary",
           "data": {
             "paragraphs": [
-              "美國通常須完成經認可的四年制O.D.課程並取得州執照。入學至少需三年本科教育，通常已有學士學位；四年並非全部教育總時長。各州要求許可考試、繼續教育及定期續期，board certification為可選。 大陸相關崗位包括眼鏡驗光員及醫療機構中的眼視光崗位，與美國O.D.不一一對應。眼鏡驗光處方不等於藥物處方或醫師執業資格；涉及眼病診療須另核醫師註冊、機構及崗位範圍。技能等級、學歷、醫師資格與僱主要求分別核對。"
+              "依臺灣主管機關與任用單位核對實際工作範圍。"
             ]
           },
           "id": "optometrists.path.credential-boundary.8",
           "source_refs": [
-            "cn-optician-standard",
-            "cn-medical-practice",
-            "cn-medical-exam",
             "bls-optometrist-ooh"
           ],
           "type": "notice"
@@ -13320,17 +12949,51 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "先分清目標是大陸臨床醫師、視光技術還是零售驗配，再核具體專業、實踐、技能評價及崗位範圍。美國O.D.教育和州執照是另一條路徑，不能直接轉換為大陸執業資格。"
+              "依臺灣主管機關與任用單位核對實際工作範圍。"
             ]
           },
           "id": "optometrists.path.career-path-block.9",
           "source_refs": [
-            "cn-optician-standard",
-            "cn-medical-practice",
-            "cn-medical-exam",
             "bls-optometrist-ooh"
           ],
           "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "entries": [
+              {
+                "id": "materials",
+                "values": [
+                  "題目資料",
+                  "紙上訂單 A 標收件號 J20，交件簿也為 J20；訂單 B 寫 J25，實物標籤 J52；訂單 C 缺收件時間。"
+                ]
+              },
+              {
+                "id": "task",
+                "values": [
+                  "任務",
+                  "分流可複核、待查兩欄。不要解讀度數或病況。"
+                ]
+              }
+            ]
+          },
+          "id": "optometrists.path.entry-work-sample-data.1",
+          "title": "配鏡訂單哪筆先暫停",
+          "type": "cards"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "A 可複核；B 先比對取件簿及標籤，C 請接件人補時間。兩件都只辦行政複核。"
+            ]
+          },
+          "id": "optometrists.path.entry-work-sample-data.2",
+          "title": "紙面樣答",
+          "type": "notice"
         }
       ]
     },
@@ -13359,7 +13022,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "同期年均2000空缺含替補，非十年淨增4300或當前招聘，非AI採用替代或中國需求。"
+              "核對交接紀錄的版本、責任與適用範圍。"
             ]
           },
           "id": "optometrists.market-signals.market-signal-card.2",
@@ -13401,7 +13064,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "相鄰崗位需分別核任務、資格和監督安排；已有部分經驗不代表已經具備目標職責許可權。"
+              "相鄰職務需分別核任務、資格和監督安排；已有部分經驗不代表已經具備目標職責權限。"
             ]
           },
           "id": "optometrists.market-signals.market-signal-card.5",
@@ -13424,7 +13087,7 @@
           "data": {
             "entries": [
               {
-                "answer": "本頁按美國O*NET 29-1041.00介紹Optometrists：檢查眼和視覺系統，在州許可範圍內診斷、管理和治療相關問題，並開具矯正鏡片處方。藥物及部分操作許可權因州而異；超出本人執業範圍或經驗時轉診。",
+                "answer": "本頁按美國O*NET 29-1041.00介紹Optometrists：檢查眼和視覺系統，在州許可範圍內診斷、管理和治療相關問題，並開具矯正鏡片處方。藥物及部分操作權限因州而異；超出本人執業範圍或經驗時轉診。",
                 "id": "optometrists.faq.1",
                 "question": "驗光師做什麼？",
                 "question_key": "career.faq.optometrists.1",
@@ -13442,26 +13105,22 @@
                 ]
               },
               {
-                "answer": "美國通常須完成經認可的四年制O.D.課程並取得州執照。入學至少需三年本科教育，通常已有學士學位；四年並非全部教育總時長。各州要求許可考試、繼續教育及定期續期，board certification為可選。 先分清目標是大陸臨床醫師、視光技術還是零售驗配，再核具體專業、實踐、技能評價及崗位範圍。美國O.D.教育和州執照是另一條路徑，不能直接轉換為大陸執業資格。",
+                "answer": "考選部驗光人員考試及格後，須依衛福部規定領證與登記，驗光師和驗光生業務範圍並不相同。本題只核訂單號，不提供醫療建議。",
                 "id": "optometrists.faq.3",
-                "question": "入行需要什麼？",
+                "question": "臺灣入行與執業資格如何核對？",
                 "question_key": "career.faq.optometrists.3",
                 "source_refs": [
-                  "bls-optometrist-ooh",
-                  "cn-optician-standard",
-                  "cn-medical-practice",
-                  "cn-medical-exam"
+                  "tw-b1-law"
                 ]
               },
               {
-                "answer": "需關注眼病識別延誤、記錄或處方錯誤、超範圍操作、接觸鏡感染及隱私等風險。具體核對專案取決於崗位和適用流程；本文不對風險作發生率排序。",
+                "answer": "需關注眼病識別延誤、紀錄或處方錯誤、超範圍操作、接觸鏡感染及隱私等風險。具體核對專案取決於職務和適用流程；本文不對風險作發生率排序。",
                 "id": "optometrists.faq.4",
                 "question": "有哪些工作風險與核對點？",
                 "question_key": "career.faq.optometrists.4",
                 "source_refs": [
                   "onet-details",
                   "cdc-contact-lenses",
-                  "cn-pipl",
                   "nei-glaucoma"
                 ]
               },
@@ -13475,25 +13134,27 @@
                 ]
               },
               {
-                "answer": "未取得大陸驗光相關崗位同口徑全國工資中位數。2025年衛生和社會工作行業城鎮非私營單位年平均工資為146,266元，私營單位為75,631元，均為稅前行業背景。衛生和社會工作行業的單位就業人員均值，含多種崗位，不是驗光師工資或個人區間；眼鏡零售單位按其行業分類核對，不能用於個體經營收入或診所利潤。",
+                "answer": "表 3 工業及服務業月均 37,755 元、全年均 49.5 萬元；表 9 批發及零售業月均 38,289 元、全年均 50.0 萬元。勞動部合列配鏡及驗光技術員，未分執照類別、店面銷售或眼科場域。",
                 "id": "optometrists.faq.6",
-                "question": "中國工資是多少？",
+                "question": "臺灣職類薪資調查列了哪些數字？",
                 "question_key": "career.faq.optometrists.6",
                 "source_refs": [
-                  "nbs-wages"
+                  "tw-b1-pay-3",
+                  "tw-b1-pay-9"
                 ]
               },
               {
-                "answer": "美國29-1041精確職業2025中位年薪136570美元；2025—2035總體9.5%、官方淨增4300、年均2000空缺含替補，非當前招聘、AI採用替代或個人失業。",
+                "answer": "用同縣市、相近職級和工時比固定給付，另外確認輪值與年終。",
                 "id": "optometrists.faq.7",
-                "question": "美國工資和前景？",
+                "question": "比較錄取待遇時先核對什麼？",
                 "question_key": "career.faq.optometrists.7",
                 "source_refs": [
-                  "bls-2025-35-29-1041"
+                  "tw-b1-pay-3",
+                  "tw-b1-pay-9"
                 ]
               },
               {
-                "answer": "安全試作：用下方I/J虛構記錄核對眼別、推斷與資格缺項；不對真實患者診斷、給藥或開處方。",
+                "answer": "安全試作：用下方I/J合成紀錄核對眼別、推斷與資格缺項；不對真實患者診斷、給藥或開處方。",
                 "id": "optometrists.faq.8",
                 "question": "如何安全探索？",
                 "question_key": "career.faq.optometrists.8",
@@ -13514,7 +13175,7 @@
           "copy_key": "career.item.boundary-notice",
           "data": {
             "paragraphs": [
-              "美國29-1041.00精確職業與中國崗位分開；工資和預測保留年份及統計範圍。"
+              "臺灣數字以本頁勞動部職類薪資表為準。"
             ]
           },
           "id": "optometrists.sources.boundary-notice.2",
@@ -13537,37 +13198,37 @@
           "data": {
             "entries": [
               {
-                "entity": "验光师",
+                "entity": "驗光師",
                 "id": "navigation-1",
                 "relation": "career.section",
                 "url": "/zh/tests/holland-career-interest-test-riasec"
               },
               {
-                "entity": "验光师",
+                "entity": "驗光師",
                 "id": "navigation-2",
                 "relation": "career.section",
                 "url": "/en/tests/mbti-personality-test-16-personality-types"
               },
               {
-                "entity": "验光师",
+                "entity": "驗光師",
                 "id": "navigation-3",
                 "relation": "career.section",
                 "url": "/en/tests/big-five-personality-test-ocean-model"
               },
               {
-                "entity": "验光师",
+                "entity": "驗光師",
                 "id": "navigation-4",
                 "relation": "career.section",
                 "url": "/zh/tests/mbti-personality-test-16-personality-types"
               },
               {
-                "entity": "验光师",
+                "entity": "驗光師",
                 "id": "navigation-5",
                 "relation": "career.section",
                 "url": "/zh/tests/big-five-personality-test-ocean-model"
               },
               {
-                "entity": "验光师",
+                "entity": "驗光師",
                 "id": "navigation-6",
                 "relation": "career.section",
                 "url": "/zh/career/jobs/optometrists"
@@ -13606,21 +13267,6 @@
                 "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
               },
               {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "表2/5對應衛生和社會工作行業；非私營146266/私營75631元年稅前均值，非職業中位數。"
-                ],
-                "evidence_type": "official industry wage statistics",
-                "id": "nbs-wages",
-                "limitation": "衛生和社會工作行業的單位就業人員均值，含多種崗位，不是驗光師工資或個人區間；眼鏡零售單位按其行業分類核對，不能用於個體經營收入或診所利潤。",
-                "market": "CN",
-                "name": "2025年城鎮單位就業人員年平均工資情況",
-                "period": "2025年工資；2026-05-15釋出",
-                "publisher": "國家統計局",
-                "scope": "industry_proxy",
-                "url": "https://www.stats.gov.cn/zwfwck/sjfb/202605/t20260515_1963707.html"
-              },
-              {
                 "accessed_at": "2026-08-31",
                 "details": [
                   "Directory entries are not state licenses, employer authorization or proof of universal requirement."
@@ -13653,14 +13299,14 @@
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "嚴格HTTPS當前實讀三種瀏覽器各8%，Excel不足1%，其餘列示NA；分母為關聯職業去重招聘廣告，不是醫學AI採用率。"
+                  "嚴格HTTPS當前實讀三種瀏覽器各8%，Excel不足1%，其餘列示NA；分母為關聯職業去重招募廣告，不是醫學AI採用率。"
                 ],
                 "evidence_type": "official job-posting technology summary",
                 "id": "onet-hot",
                 "limitation": "Posting mentions do not prove proficiency, adoption or automation rate.",
                 "market": "US",
                 "name": "Hot Technologies 29-1041.00 Optometrists",
-                "period": "2025-01-01—2025-12-31美國Lightcast去重招聘廣告",
+                "period": "2025-01-01—2025-12-31美國Lightcast去重招募廣告",
                 "publisher": "O*NET OnLine, U.S. Department of Labor",
                 "scope": "exact",
                 "url": "https://www.onetonline.org/link/hot_tech/29-1041.00"
@@ -13672,7 +13318,7 @@
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "onet-summary",
-                "limitation": "美國任務及授權邊界，中國崗位資格另核，不是診療指南。",
+                "limitation": "依臺灣主管機關與任用單位核對實際工作範圍。",
                 "market": "US",
                 "name": "29-1041.00 Optometrists",
                 "period": "O*NET 2026職業頁面；本次僅讀指定任務、環境、教育等段",
@@ -13702,7 +13348,7 @@
                 ],
                 "evidence_type": "official wage data",
                 "id": "onet-wages",
-                "limitation": "工資分位非起薪個人合同、自營利潤或中國工資。",
+                "limitation": "臺灣數字以本頁勞動部職類薪資表為準。",
                 "market": "US",
                 "name": "National Wages 29-1041.00 Optometrists",
                 "period": "2025 wage data; accessed 2026-08-31",
@@ -13743,14 +13389,14 @@
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "嚴格HTTPS當前實讀三種瀏覽器各8%，Excel不足1%，其餘列示NA；分母為關聯職業去重招聘廣告，不是醫學AI採用率。"
+                  "嚴格HTTPS當前實讀三種瀏覽器各8%，Excel不足1%，其餘列示NA；分母為關聯職業去重招募廣告，不是醫學AI採用率。"
                 ],
                 "evidence_type": "official technology profile",
                 "id": "source-pack-onet-hot_tech",
                 "limitation": "Use only for the stated O*NET occupation, US market and page subject. It does not establish a China mapping, China pay, or legal authorization.",
                 "market": "US",
                 "name": "Hot Technologies: 29-1041.00 - Optometrists",
-                "period": "2025-01-01—2025-12-31美國Lightcast去重招聘廣告",
+                "period": "2025-01-01—2025-12-31美國Lightcast去重招募廣告",
                 "publisher": "O*NET OnLine",
                 "scope": "exact",
                 "url": "https://www.onetonline.org/link/hot_tech/29-1041.00"
@@ -13807,7 +13453,7 @@
                 ],
                 "evidence_type": "O*NET display of BLS OEWS wage data",
                 "id": "source-pack-onet-localwages",
-                "limitation": "工資分位非起薪個人合同、自營利潤或中國工資。",
+                "limitation": "臺灣數字以本頁勞動部職類薪資表為準。",
                 "market": "US",
                 "name": "National Wages: 29-1041.00 - Optometrists",
                 "period": "2025 BLS OEWS wage data displayed by O*NET OnLine",
@@ -13837,7 +13483,7 @@
                 ],
                 "evidence_type": "official occupational statistics",
                 "id": "bls-2025-35-29-1041",
-                "limitation": "淨變化非含替補空缺，非當前招聘AI採用替代個人失業中國需求，EP不證法域執照或四分位。",
+                "limitation": "依臺灣主管機關與任用單位核對實際工作範圍。",
                 "market": "US",
                 "name": "Occupational projections and worker characteristics",
                 "period": "2025 wage; 2025–2035 projections",
@@ -13848,13 +13494,13 @@
               {
                 "accessed_at": "2026-10-02",
                 "details": [
-                  "虛構I眼別與單項推斷、J授權缺項題面參考兩表七日。"
+                  "合成I眼別與單項推斷、J授權缺項題面參考兩表七日。"
                 ],
                 "evidence_type": "internal task rubric",
                 "id": "internal-rubric",
-                "limitation": "僅紙面記錄核對，非真實病歷醫學指南診斷治療或許可。",
+                "limitation": "僅紙面紀錄核對，非真實病歷醫學指南診斷治療或許可。",
                 "market": "GLOBAL",
-                "name": "FermatMind 驗光師紙面記錄核對練習",
+                "name": "FermatMind 驗光師紙面紀錄核對練習",
                 "period": "作者編輯練習2026-10-02",
                 "publisher": "FermatMind",
                 "scope": "internal_rubric",
@@ -13867,7 +13513,7 @@
                 ],
                 "evidence_type": "official occupation handbook",
                 "id": "bls-optometrist-ooh",
-                "limitation": "美國教育執照概述非各州規則全文或中國准入，預測四捨五入10不替EP9.5。",
+                "limitation": "依臺灣主管機關與任用單位核對實際工作範圍。",
                 "market": "US",
                 "name": "Optometrists Occupational Outlook Handbook",
                 "period": "當前職業手冊；2025工資與2025—2035預測",
@@ -13877,95 +13523,20 @@
               },
               {
                 "details": [
-                  "原42%編輯估算已撤回：現有原證不足以驗證三項臨床任務的25/50/50檔位；不另造替代分數。",
-                  "只討論虛構記錄的資訊整理與缺項提示是否值得驗證，不對影像診斷、處方或治療賦能力檔位。",
+                  "原42%編輯估算已撤回：現有原證不足以驗證三項臨牀任務的25/50/50檔位；不另造替代分數。",
+                  "只討論合成紀錄的資訊整理與缺項提示是否值得驗證，不對影像診斷、處方或治療賦能力檔位。",
                   "原選定視覺及屈光測量任務：職業來源描述職責，未建立其AI測量能力檔位。",
                   "原選定眼部指標觀察任務：未建立影像或體徵判讀的AI效果檔位。",
-                  "原選定病史整合判斷任務：未建立臨床決策的AI效果檔位。"
+                  "原選定病史整合判斷任務：未建立臨牀決策的AI效果檔位。"
                 ],
                 "evidence_type": "編輯模型估算方法",
                 "id": "source-fermatmind-ai-rubric",
-                "limitation": "本職業；不能由任務描述、招聘技術提及或就業預測推算臨床AI效果",
+                "limitation": "本職業；不能由任務描述、招募技術提及或就業預測推算臨牀AI效果",
                 "name": "FermatMind AI定量證據缺口說明",
                 "period": "原方法2026-10-18；撤回複核2026-11-09",
                 "publisher": "FermatMind / 費馬測試",
-                "scope": "原編輯分數撤回說明；不是外部實測或臨床許可",
+                "scope": "原編輯分數撤回說明；不是外部實測或臨牀許可",
                 "url": null
-              },
-              {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "PDF第2–10頁實讀，定義在第6頁；基於2015職業分類，鑑定條件非當前統一招聘或醫師許可。"
-                ],
-                "evidence_type": "official or primary institutional source",
-                "id": "cn-optician-standard",
-                "limitation": "Only the stated sections and role; not a universal hiring or clinical-practice authorization.",
-                "market": "CN",
-                "name": "眼鏡驗光員國家職業技能標準（2018年版）",
-                "period": "2018版，2018-12-26釋出",
-                "publisher": "人力資源和社會保障部",
-                "scope": "jurisdiction_or_role_specific",
-                "url": "https://www.osta.org.cn/api/sys/downloadFile/decrypt?fileName=4eNsZIOv3WFNDfbnldJHeA%2F2024%2F4%2F29%2Fc109461d3ecf4b24957f3f34bdf21c52.pdf"
-              },
-              {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "第2、9–14條醫師定義、資格考試、註冊與執業範圍；只引用相關條款。"
-                ],
-                "evidence_type": "official or primary institutional source",
-                "id": "cn-medical-practice",
-                "limitation": "Only the stated sections and role; not a universal hiring or clinical-practice authorization.",
-                "market": "CN",
-                "name": "中華人民共和國醫師法",
-                "period": "2022-03-01施行",
-                "publisher": "全國人大常委會；北京市政府公開文本",
-                "scope": "jurisdiction_or_role_specific",
-                "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202204/t20220412_2674457.html"
-              },
-              {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "學歷稽核第六條醫學技術類與眼視光醫學條款；歷史入學例外須按原文。"
-                ],
-                "evidence_type": "official or primary institutional source",
-                "id": "cn-medical-exam",
-                "limitation": "Only the stated sections and role; not a universal hiring or clinical-practice authorization.",
-                "market": "CN",
-                "name": "醫師資格考試報名資格規定（2014版）",
-                "period": "2014版，頁面列現行有效",
-                "publisher": "原國家衛生計生委等；北京市政府公開文本",
-                "scope": "jurisdiction_or_role_specific",
-                "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/202408/t20240821_3779268.html"
-              },
-              {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "安康人社2026年2月9日崗位表中，安康愛爾眼科醫院列驗光師8人、月薪3500元起，要求大專及以上、公告所稱相關職業資格及裝置和溝通能力。這是當時單一僱主樣本，稅前後、收入構成及是否仍招聘未核，不代表全國工資或統一法定資格。"
-                ],
-                "evidence_type": "official or primary institutional source",
-                "id": "cn-ankang-job",
-                "limitation": "Only the stated sections and role; not a universal hiring or clinical-practice authorization.",
-                "market": "CN",
-                "name": "安康市2026年第二批就業崗位需求資訊",
-                "period": "2026-02-09歷史招聘",
-                "publisher": "安康市人力資源和社會保障局",
-                "scope": "historical_single_employer_sample",
-                "url": "https://rsj.ankang.gov.cn/Content-2895851.html"
-              },
-              {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "僅引用第4、28、29條；醫療健康等敏感個人資訊與處理條件，不認定某平臺已合規。"
-                ],
-                "evidence_type": "official law",
-                "id": "cn-pipl",
-                "limitation": "Specified provisions only; no complete compliance assessment.",
-                "market": "CN",
-                "name": "中華人民共和國個人資訊保護法",
-                "period": "2021-11-01施行",
-                "publisher": "全國人大常委會；中央網信辦公開文本",
-                "scope": "articles_4_28_29",
-                "url": "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm"
               },
               {
                 "accessed_at": "2026-11-09",
@@ -14002,7 +13573,7 @@
                 "accessed_at": "2026-11-09",
                 "details": [
                   "依據處方和客戶測量調整鏡片鏡架、核成品與配戴。",
-                  "側重驗配服務；不能由這些任務推定獨立眼病診斷許可權。"
+                  "側重驗配服務；不能由這些任務推定獨立眼病診斷權限。"
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "neighbor-29-2081.00",
@@ -14017,8 +13588,8 @@
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "協助眼科醫師做病史、視力、眼壓等檢查及相關臨床任務。",
-                  "具體監督、工作範圍及職責須按崗位核。"
+                  "協助眼科醫師做病史、視力、眼壓等檢查及相關臨牀任務。",
+                  "具體監督、工作範圍及職責須按職務核。"
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "neighbor-29-2057.00",
@@ -14033,7 +13604,7 @@
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "可涉及攝影、超聲、人員指導及協助手術等任務。",
+                  "可涉及攝影、超音波、人員指導及協助手術等任務。",
                   "與技術員任務重疊，不憑稱呼推定獨立執業權。"
                 ],
                 "evidence_type": "official occupation profile",
@@ -14066,7 +13637,7 @@
                 "accessed_at": "2026-11-09",
                 "details": [
                   "按生產規格切磨、拋光、檢驗及裝配光學鏡片。",
-                  "重點是光學制造，不是眼病診斷。"
+                  "重點是光學製造，不是眼病診斷。"
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "neighbor-51-9083.00",
@@ -14092,6 +13663,40 @@
                 "publisher": "U.S. National Eye Institute",
                 "scope": "glaucoma_warning_information",
                 "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/glaucoma"
+              },
+              {
+                "details": [
+                  "114 年 7 月平均經常性薪資；113 年全年平均薪資所得"
+                ],
+                "id": "tw-b1-pay-3",
+                "name": "勞動部職類別薪資調查表 3｜工業及服務業",
+                "url": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods"
+              },
+              {
+                "details": [
+                  "114 年 7 月平均經常性薪資；113 年全年平均薪資所得"
+                ],
+                "id": "tw-b1-pay-9",
+                "name": "勞動部職類別薪資調查表 9｜批發及零售業",
+                "url": "https://statdb.mol.gov.tw/html/s3/svy14/1435009.ods"
+              },
+              {
+                "details": [],
+                "id": "tw-b1-law",
+                "name": "驗光人員法",
+                "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020190"
+              },
+              {
+                "details": [],
+                "id": "tw-b1-class",
+                "name": "主計總處｜職業標準分類",
+                "url": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf"
+              },
+              {
+                "details": [],
+                "id": "tw-wave-extra-5",
+                "name": "考選部｜驗光人員高等暨普通考試規則",
+                "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=R0040078"
               }
             ]
           },
@@ -14188,21 +13793,21 @@
             "职业方向": "眼科醫師"
           },
           {
-            "关键区别": "側重驗配服務；不能由這些任務推定獨立眼病診斷許可權。",
+            "关键区别": "側重驗配服務；不能由這些任務推定獨立眼病診斷權限。",
             "更适合什么选择": "對鏡架鏡片、測量與顧客服務感興趣。",
             "核心工作与产出": "依據處方和客戶測量調整鏡片鏡架、核成品與配戴。",
             "职业方向": "配鏡師"
           },
           {
-            "关键区别": "具體監督、工作範圍及職責須按崗位核。",
-            "更适合什么选择": "希望瞭解臨床團隊中的檢查輔助工作。",
-            "核心工作与产出": "協助眼科醫師做病史、視力、眼壓等檢查及相關臨床任務。",
+            "关键区别": "具體監督、工作範圍及職責須按職務核。",
+            "更适合什么选择": "希望瞭解臨牀團隊中的檢查輔助工作。",
+            "核心工作与产出": "協助眼科醫師做病史、視力、眼壓等檢查及相關臨牀任務。",
             "职业方向": "眼科醫療技術員"
           },
           {
             "关键区别": "與技術員任務重疊，不憑稱呼推定獨立執業權。",
             "更适合什么选择": "對眼科影像裝置及技術指導工作感興趣。",
-            "核心工作与产出": "可涉及攝影、超聲、人員指導及協助手術等任務。",
+            "核心工作与产出": "可涉及攝影、超音波、人員指導及協助手術等任務。",
             "职业方向": "眼科醫療技術師"
           },
           {
@@ -14212,7 +13817,7 @@
             "职业方向": "視功能矯治師"
           },
           {
-            "关键区别": "重點是光學制造，不是眼病診斷。",
+            "关键区别": "重點是光學製造，不是眼病診斷。",
             "更适合什么选择": "對精密製造與產品檢驗感興趣。",
             "核心工作与产出": "按生產規格切磨、拋光、檢驗及裝配光學鏡片。",
             "职业方向": "眼鏡光學實驗室技師"
@@ -14279,7 +13884,7 @@
             }
           }
         ],
-        "answer": "本頁尚未建立可核驗的任務級AI效果或影響比例，原42%編輯估算已撤回。可用下方I/J虛構記錄測試資料整理與缺項提示，但輸出是否準確需逐項核對；這不是臨床能力或真實患者使用許可。",
+        "answer": "本頁尚未建立可核驗的任務級AI效果或影響比例，原42%編輯估算已撤回。可用下方I/J合成紀錄測試資料整理與缺項提示，但輸出是否準確需逐項核對；這不是臨牀能力或真實患者使用許可。",
         "authority_links": [
           {
             "来源": "職業任務",
@@ -14324,7 +13929,7 @@
             "链接": "https://www.onetonline.org/link/details/29-1041.00"
           }
         ],
-        "difference_intro": "區分待驗證的記錄輔助與臨床任務，不能用職業任務清單或總體就業預測證明AI效果。",
+        "difference_intro": "區分待驗證的紀錄輔助與臨牀任務，不能用職業任務清單或總體就業預測證明AI效果。",
         "difference_rows": [
           {
             "AI主要改变": "僅把已給文字摘錄作為試驗候選，準確性待逐項核對。",
@@ -14338,7 +13943,7 @@
           },
           {
             "AI主要改变": "本頁未驗證影像或眼部體徵判讀能力。",
-            "仍由人负责": "專業人員結合實際檢查核判讀。",
+            "仍由人负责": "專業人員結合實際檢查驗判讀。",
             "方向": "眼部檢查"
           }
         ],
@@ -14367,7 +13972,7 @@
           },
           {
             "source_ref": "bls-optometrist-ooh",
-            "使用限制": "美國許可概述與大陸資格分別核，不證明AI能力。",
+            "使用限制": "依臺灣主管機關與任用單位核對實際工作範圍。",
             "来源": "教育與資格",
             "研究对象": "驗光師",
             "结论": "美國通常需完成認可O.D.課程和州許可；藥物及部分操作範圍因州而異，須繼續教育及定期續期，board certification可選。",
@@ -14375,7 +13980,7 @@
           },
           {
             "source_ref": "bls-2025-35-29-1041",
-            "使用限制": "非當前招聘、AI採用替代、個人失業或中國需求。",
+            "使用限制": "核對交接紀錄的版本、責任與適用範圍。",
             "来源": "BLS精確職業總體預測",
             "研究对象": "美國29-1041；2025—2035年",
             "结论": "總體9.5%、官方淨增4300、年均2000空缺含替補。",
@@ -14385,11 +13990,11 @@
         "heading": "驗光師：工具輔助與人的控制",
         "method_cards": [
           {
-            "含义": "資料整理僅作為待驗證情景，不宣稱臨床提效或自動化率。",
+            "含义": "資料整理僅作為待驗證情景，不宣稱臨牀提效或自動化率。",
             "概念": "任務輔助"
           },
           {
-            "含义": "工具是否可進入實際機構流程需單獨驗證，並核數據處理、適用範圍和責任安排。",
+            "含义": "工具是否可進入實際機構流程需單獨驗證，並核資料處理、適用範圍和責任安排。",
             "概念": "機構採用"
           },
           {
@@ -14407,16 +14012,15 @@
           },
           {
             "source_ref": "internal-rubric",
-            "回答": "在本頁I/J練習中保留原記錄、標出衝突與未核項，不自行更改眼別、診斷或代簽。",
-            "来源": "本頁I/J編輯練習，非臨床指南",
+            "回答": "在本頁I/J練習中保留原紀錄、標出衝突與未核項，不自行更改眼別、診斷或代簽。",
+            "来源": "本頁I/J編輯練習，非臨牀指南",
             "链接": "https://fermatmind.com/zh/career/jobs/optometrists",
-            "问题": "記錄有衝突怎麼辦？"
+            "问题": "紀錄有衝突怎麼辦？"
           },
           {
-            "source_ref": "cn-pipl",
-            "回答": "本練習只用虛構資料。在中國大陸，醫療健康資訊涉及敏感個人資訊保護；真實處理須另核法律、機構及系統條件，本頁不認定上傳合規。",
+            "回答": "核對交接紀錄的版本、責任與適用範圍。",
             "来源": "個人資訊保護法指定條款",
-            "链接": "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm",
+            "链接": null,
             "问题": "可上傳真實資料嗎？"
           },
           {
@@ -14428,17 +14032,17 @@
           },
           {
             "source_ref": "bls-2025-35-29-1041",
-            "回答": "本頁不能由總體就業預測推算AI替代崗位數量。",
+            "回答": "本頁不能由總體就業預測推算AI替代職務數量。",
             "来源": "BLS總體就業預測，非AI歸因",
             "链接": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
-            "问题": "AI會替代多少崗位？"
+            "问题": "AI會替代多少職務？"
           },
           {
             "source_ref": "bls-optometrist-ooh",
             "回答": "應按所在地法律、人員資格、實際職責和機構流程明確；工具輸出不能替代這些要求，本頁不分配具體個案責任。",
             "来源": "美國執業範圍概述",
             "链接": "https://www.bls.gov/ooh/healthcare/optometrists.htm",
-            "问题": "誰負責真實臨床結果？"
+            "问题": "誰負責真實臨牀結果？"
           },
           {
             "source_ref": "cdc-contact-lenses",
@@ -14448,18 +14052,18 @@
             "问题": "本頁能判斷患者緊急程度嗎？"
           }
         ],
-        "responsibility_intro": "下方I/J只使用虛構記錄；紙面核對不評價臨床能力，不決定真實診療或資料上傳許可權。",
+        "responsibility_intro": "下方I/J只使用合成紀錄；紙面核對不評價臨牀能力，不決定真實診療或資料上傳權限。",
         "responsibility_steps": [
           {
             "步骤": "核對象",
-            "说明": "確認材料帶虛構標識，不使用真實病歷。"
+            "说明": "確認材料帶合成標識，不使用真實病歷。"
           },
           {
             "步骤": "核任務",
-            "说明": "區分原記錄、工具建議與個人推斷。"
+            "说明": "區分原紀錄、工具建議與個人推斷。"
           },
           {
-            "步骤": "核記錄",
+            "步骤": "核紀錄",
             "说明": "逐項核I眼別/單項推斷和J資格/簽名缺項。"
           },
           {
@@ -14474,7 +14078,7 @@
         "risk_rows": [
           {
             "为什么重要": "延誤治療。",
-            "控制方式": "由專業人員結合病史和檢查核對，必要時按患者需要及執業範圍會診或轉診；本頁不決定具體患者處置。",
+            "控制方式": "由專業人員結合病史和檢查驗對，必要時按患者需要及執業範圍會診或轉診；本頁不決定具體患者處置。",
             "风险": "嚴重眼病漏診"
           },
           {
@@ -14512,20 +14116,20 @@
             "当前变化": "本頁未驗證視力或屈光測量能力。"
           },
           {
-            "人的控制点": "專業人員結合實際檢查核判讀。",
+            "人的控制点": "專業人員結合實際檢查驗判讀。",
             "任务": "觀察眼前節、眼底和眼壓等指標。",
             "工作方向": "眼部檢查",
             "当前变化": "本頁未驗證影像或眼部體徵判讀能力。"
           },
           {
-            "人的控制点": "臨床人員核證據、鑑別及其執業範圍。",
+            "人的控制点": "臨牀人員核證據、鑑別及其執業範圍。",
             "任务": "結合病史識別屈光或眼部異常。",
             "工作方向": "結果判斷",
             "当前变化": "本頁未建立結合病史作診斷的AI效果。"
           },
           {
             "人的控制点": "具備適用資格者核處方內容與範圍。",
-            "任务": "按執業許可權開鏡片或接觸鏡處方。",
+            "任务": "按執業權限開鏡片或接觸鏡處方。",
             "工作方向": "處方服務",
             "当前变化": "本頁未建立自主開具鏡片或藥物處方的能力。"
           },
@@ -14542,7 +14146,7 @@
             "当前变化": "既定說明的易讀草稿可作試驗候選，內容須專業核對。"
           }
         ],
-        "transition": "轉相鄰崗位需補目標職業訓練和資格。"
+        "transition": "轉相鄰職務需補目標職業訓練和資格。"
       },
       "breadcrumb": {
         "label": "驗光師",
@@ -14557,55 +14161,56 @@
         },
         "competence_ladder": [
           {
-            "description": "美國OD專業教育與州執照；中國資格另核。觀察檢查處方轉診流程，紙面核對不授臨床許可權。",
-            "stage": "訓練與許可權"
+            "description": "依臺灣主管機關與任用單位核對實際工作範圍。",
+            "stage": "訓練與權限"
           },
           {
-            "description": "I病史左眼檢查右眼且單項正常就稱全排除；J缺藥物範圍資格複核簽名擬代簽。只列記錄推理許可權缺項。",
-            "stage": "虛構記錄題面"
+            "description": "I病史左眼檢查右眼且單項正常就稱全排除；J缺藥物範圍資格複核簽名擬代簽。只列紀錄推理權限缺項。",
+            "stage": "合成紀錄題面"
           },
           {
-            "description": "I核眼別保未決問題，J標未核範圍資格簽名交授權人，不改原記錄或代簽；交兩表與模擬複核留痕。",
+            "description": "I核眼別保未決問題，J標未核範圍資格簽名交授權人，不改原紀錄或代簽；交兩表與模擬複核留痕。",
             "stage": "複核轉交參考"
           },
           {
-            "description": "1輸入邊界，2—3兩表，4—5核眼別推斷許可權缺項轉交，6—7交表原記錄更正及授權說明；四風險保，不真實診療。",
+            "description": "1輸入邊界，2—3兩表，4—5核眼別推斷權限缺項轉交，6—7交表原紀錄更正及授權說明；四風險保，不真實診療。",
             "stage": "七日紙面作品"
           }
         ],
-        "direct_answer": "美國通常須完成經認可的四年制O.D.課程並取得州執照。入學至少需三年本科教育，通常已有學士學位；四年並非全部教育總時長。各州要求許可考試、繼續教育及定期續期，board certification為可選。 先分清目標是大陸臨床醫師、視光技術還是零售驗配，再核具體專業、實踐、技能評價及崗位範圍。美國O.D.教育和州執照是另一條路徑，不能直接轉換為大陸執業資格。",
-        "entry_heading": "先分清崗位，再核教育與執業路徑",
+        "direct_answer": "先做一份不含度數的眼鏡取件單，確認實際職缺是否包含執業業務。",
+        "entry_heading": "入行練習和職務資格",
         "heading": "驗光師訓練與資格路徑",
         "locale_requirements": {
-          "credential_boundary": "學習觀察點不是統一晉升時間表；觀察、臨床受訓與獨立執業許可權不同。",
-          "jurisdiction": "美國29-1041.00職責與大陸不同崗位、教育和資格分別核對。",
-          "summary": "大陸相關崗位包括眼鏡驗光員及醫療機構中的眼視光崗位，與美國O.D.不一一對應。眼鏡驗光處方不等於藥物處方或醫師執業資格；涉及眼病診療須另核醫師註冊、機構及崗位範圍。技能等級、學歷、醫師資格與僱主要求分別核對。"
+          "credential_boundary": "考選部驗光人員考試及格後，須依衛福部規定領證與登記，驗光師和驗光生業務範圍並不相同。本題只核訂單號，不提供醫療建議。",
+          "jurisdiction": "臺灣",
+          "summary": "依職缺與適用規章核對。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": "https://www.bls.gov/ooh/healthcare/optometrists.htm",
-            "id": "bls",
-            "label": "美國教育與州執照",
-            "scope": "OD通常四年研究生學習、每州須執照，允許藥物種類與手術等範圍因州不同。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+            "id": "tw-b1-pay-3",
+            "label": "勞動部職類別薪資調查表 3｜工業及服務業"
           },
           {
-            "href": "https://www.osta.org.cn/api/sys/downloadFile/decrypt?fileName=4eNsZIOv3WFNDfbnldJHeA%2F2024%2F4%2F29%2Fc109461d3ecf4b24957f3f34bdf21c52.pdf",
-            "id": "nasa",
-            "label": "大陸眼鏡驗光員技能定義",
-            "scope": "PDF第2–10頁實讀，定義在第6頁；基於2015職業分類，鑑定條件非當前統一招聘或醫師許可。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435009.ods",
+            "id": "tw-b1-pay-9",
+            "label": "勞動部職類別薪資調查表 9｜批發及零售業"
           },
           {
-            "href": "https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/202408/t20240821_3779268.html",
-            "id": "onet-training",
-            "label": "大陸醫師報考學歷條件",
-            "scope": "學歷稽核第六條醫學技術類與眼視光醫學條款；歷史入學例外須按原文。"
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020190",
+            "id": "tw-b1-law",
+            "label": "驗光人員法"
           },
           {
-            "href": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202204/t20220412_2674457.html",
-            "id": "faa",
-            "label": "大陸醫師註冊與執業範圍",
-            "scope": "第2、9–14條醫師定義、資格考試、註冊與執業範圍；只引用相關條款。"
+            "href": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf",
+            "id": "tw-b1-class",
+            "label": "主計總處｜職業標準分類"
+          },
+          {
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=R0040078",
+            "id": "tw-wave-extra-5",
+            "label": "考選部｜驗光人員高等暨普通考試規則"
           }
         ],
         "tracks": [
@@ -14613,31 +14218,31 @@
             "id": "office-support",
             "stages": [
               {
-                "credentials": "觀察須經機構許可，不等於臨床受訓資格。",
+                "credentials": "觀察須經機構許可，不等於臨牀受訓資格。",
                 "next_moves": "先核適用專案及下一步准入條件。",
                 "readiness_evidence": "個人學習問題清單，不包含真實患者資訊。",
-                "responsibility": "觀察獲准的病史訪談與記錄流程，記下術語和疑問，不獨立接診。",
+                "responsibility": "觀察獲準的病史訪談與紀錄流程，記下術語和疑問，不獨立接診。",
                 "role": "觀察學習"
               },
               {
                 "credentials": "具體課程/實習准入與監督安排。",
                 "next_moves": "按反饋補學習缺口，不自行接管患者。",
-                "readiness_evidence": "由指定監督人員評價的學習記錄，不公開真實病歷。",
-                "responsibility": "進入獲准的臨床教學或實習後，在指定監督下參與病史採集。",
+                "readiness_evidence": "由指定監督人員評價的學習紀錄，不公開真實病歷。",
+                "responsibility": "進入獲準的臨牀教學或實習後，在指定監督下參與病史採集。",
                 "role": "受訓執行"
               },
               {
-                "credentials": "美國州執照；大陸對應崗位的法定資格及機構範圍。",
-                "next_moves": "按實際崗位評價與法規要求發展。",
-                "readiness_evidence": "與本次職責相符的專業記錄，並非每次全套檔案。",
-                "responsibility": "具備適用資格與許可權後，按職責核病史、症狀及資料完整性。",
+                "credentials": "依臺灣主管機關與任用單位核對實際工作範圍。",
+                "next_moves": "按實際職務評價與法規要求發展。",
+                "readiness_evidence": "與本次職責相符的專業紀錄，並非每次全套檔案。",
+                "responsibility": "具備適用資格與權限後，按職責核病史、症狀及資料完整性。",
                 "role": "獨立交接"
               },
               {
-                "credentials": "繼續教育或質量改進不自動擴充套件執業範圍。",
+                "credentials": "繼續教育或品質改進不自動擴充套件執業範圍。",
                 "next_moves": "按新增任務重新核訓練、資格及授權。",
-                "readiness_evidence": "經機構允許使用的復盤結論或改進記錄。",
-                "responsibility": "參與病例復盤或病史記錄質量改進，新增職責仍須另核許可權。",
+                "readiness_evidence": "經機構允許使用的復盤結論或改進紀錄。",
+                "responsibility": "參與病例復盤或病史紀錄品質改進，新增職責仍須另核權限。",
                 "role": "進階複核"
               }
             ],
@@ -14647,7 +14252,7 @@
             "id": "supplier-cost",
             "stages": [
               {
-                "credentials": "觀察須經機構許可，不等於臨床受訓資格。",
+                "credentials": "觀察須經機構許可，不等於臨牀受訓資格。",
                 "next_moves": "先核適用專案及下一步准入條件。",
                 "readiness_evidence": "個人學習問題清單，不包含真實患者資訊。",
                 "responsibility": "觀察專業人員如何組織眼部檢查，不自行檢查患者或解釋結果。",
@@ -14656,22 +14261,22 @@
               {
                 "credentials": "具體課程/實習准入與監督安排。",
                 "next_moves": "按反饋補學習缺口，不自行接管患者。",
-                "readiness_evidence": "由指定監督人員評價的學習記錄，不公開真實病歷。",
-                "responsibility": "在獲准訓練及指定監督下學習相應裝置和檢查過程。",
+                "readiness_evidence": "由指定監督人員評價的學習紀錄，不公開真實病歷。",
+                "responsibility": "在獲準訓練及指定監督下學習相應裝置和檢查過程。",
                 "role": "受訓執行"
               },
               {
-                "credentials": "美國州執照；大陸對應崗位的法定資格及機構範圍。",
-                "next_moves": "按實際崗位評價與法規要求發展。",
-                "readiness_evidence": "與本次職責相符的專業記錄，並非每次全套檔案。",
+                "credentials": "依臺灣主管機關與任用單位核對實際工作範圍。",
+                "next_moves": "按實際職務評價與法規要求發展。",
+                "readiness_evidence": "與本次職責相符的專業紀錄，並非每次全套檔案。",
                 "responsibility": "具備適用資格後，在個人執業範圍內開展檢查與結果分析。",
                 "role": "獨立交接"
               },
               {
-                "credentials": "繼續教育或質量改進不自動擴充套件執業範圍。",
+                "credentials": "繼續教育或品質改進不自動擴充套件執業範圍。",
                 "next_moves": "按新增任務重新核訓練、資格及授權。",
-                "readiness_evidence": "經機構允許使用的復盤結論或改進記錄。",
-                "responsibility": "持續學習檢查技術並參與質量復盤，不能據此自動增加操作許可權。",
+                "readiness_evidence": "經機構允許使用的復盤結論或改進紀錄。",
+                "responsibility": "持續學習檢查技術並參與品質復盤，不能據此自動增加操作權限。",
                 "role": "進階複核"
               }
             ],
@@ -14681,7 +14286,7 @@
             "id": "records-information",
             "stages": [
               {
-                "credentials": "觀察須經機構許可，不等於臨床受訓資格。",
+                "credentials": "觀察須經機構許可，不等於臨牀受訓資格。",
                 "next_moves": "先核適用專案及下一步准入條件。",
                 "readiness_evidence": "個人學習問題清單，不包含真實患者資訊。",
                 "responsibility": "瞭解處方形成與核對流程，不自行給患者開處方。",
@@ -14690,22 +14295,22 @@
               {
                 "credentials": "具體課程/實習准入與監督安排。",
                 "next_moves": "按反饋補學習缺口，不自行接管患者。",
-                "readiness_evidence": "由指定監督人員評價的學習記錄，不公開真實病歷。",
-                "responsibility": "在獲准臨床教育安排中學習處方核對，執行內容由監督人員決定。",
+                "readiness_evidence": "由指定監督人員評價的學習紀錄，不公開真實病歷。",
+                "responsibility": "在獲準臨牀教育安排中學習處方核對，執行內容由監督人員決定。",
                 "role": "受訓執行"
               },
               {
-                "credentials": "美國州執照；大陸對應崗位的法定資格及機構範圍。",
-                "next_moves": "按實際崗位評價與法規要求發展。",
-                "readiness_evidence": "與本次職責相符的專業記錄，並非每次全套檔案。",
+                "credentials": "依臺灣主管機關與任用單位核對實際工作範圍。",
+                "next_moves": "按實際職務評價與法規要求發展。",
+                "readiness_evidence": "與本次職責相符的專業紀錄，並非每次全套檔案。",
                 "responsibility": "只有符合適用資格和範圍時才開展相應處方服務。",
                 "role": "獨立交接"
               },
               {
-                "credentials": "繼續教育或質量改進不自動擴充套件執業範圍。",
+                "credentials": "繼續教育或品質改進不自動擴充套件執業範圍。",
                 "next_moves": "按新增任務重新核訓練、資格及授權。",
-                "readiness_evidence": "經機構允許使用的復盤結論或改進記錄。",
-                "responsibility": "復盤處方質量與隨訪溝通；新增藥物或操作範圍須另核。",
+                "readiness_evidence": "經機構允許使用的復盤結論或改進紀錄。",
+                "responsibility": "復盤處方品質與隨訪溝通；新增藥物或操作範圍須另核。",
                 "role": "進階複核"
               }
             ],
@@ -14762,7 +14367,7 @@
                 },
                 {
                   "alternate_value": null,
-                  "label": "可能形成的記錄",
+                  "label": "可能形成的紀錄",
                   "secondary_value": null,
                   "value": {
                     "$item": "optometrists.profile.work-context-block.8",
@@ -14775,7 +14380,7 @@
             }
           },
           {
-            "answer": "相關能力包括細緻檢查、解釋資訊與判斷何時轉交；須在相應專業訓練與實踐中評價，興趣或紙面練習不能證明臨床勝任。",
+            "answer": "相關能力包括細緻檢查、解釋資訊與判斷何時轉交；須在相應專業訓練與實踐中評價，興趣或紙面練習不能證明臨牀勝任。",
             "key": "qa2",
             "question": "需要哪些能力？",
             "table": {
@@ -14808,7 +14413,7 @@
                   "alternate_value": null,
                   "label": "處方服務",
                   "secondary_value": "檢查診斷、鏡片處方、用藥與轉診的執業責任",
-                  "value": "按執業許可權開鏡片或接觸鏡處方。"
+                  "value": "按執業權限開鏡片或接觸鏡處方。"
                 },
                 {
                   "alternate_value": null,
@@ -14826,22 +14431,22 @@
             }
           },
           {
-            "answer": "大陸先辨醫師、視光技術及驗配崗位，再核相應教育與資格；美國Optometrist通常需認可OD教育和州許可。",
+            "answer": "依臺灣主管機關與任用單位核對實際工作範圍。",
             "key": "qa1",
             "question": "怎樣入行？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "大陸醫師方向",
+                  "label": "臺灣職務與資料",
                   "secondary_value": "核報名學歷規定、醫師法及目標機構。",
-                  "value": "醫學學歷及實踐、醫師考試和註冊分別核；美國OD不自動授予大陸醫師資格。"
+                  "value": "依臺灣主管機關與任用單位核對實際工作範圍。"
                 },
                 {
                   "alternate_value": null,
-                  "label": "大陸技術與驗配方向",
+                  "label": "臺灣職務與資料",
                   "secondary_value": "核職業標準、技能評價及具體職責。",
-                  "value": "核專業或技能訓練和真實崗位；眼鏡驗光處方不等同藥物處方或醫師執業資格。"
+                  "value": "核專業或技能訓練和真實職務；眼鏡驗光處方不等同藥物處方或醫師執業資格。"
                 },
                 {
                   "alternate_value": null,
@@ -14851,9 +14456,9 @@
                 },
                 {
                   "alternate_value": null,
-                  "label": "受監督臨床訓練",
-                  "secondary_value": "核專案的臨床教學安排。",
-                  "value": "OD課程包含臨床訓練；參與範圍按專案及監督安排。"
+                  "label": "受監督臨牀訓練",
+                  "secondary_value": "核專案的臨牀教學安排。",
+                  "value": "OD課程包含臨牀訓練；參與範圍按專案及監督安排。"
                 },
                 {
                   "alternate_value": null,
@@ -14942,7 +14547,7 @@
               "editorial"
             ],
             "id": "record-version",
-            "mitigation": "核眼別及原記錄；本頁I題只練找衝突，不自行更正真實處方。",
+            "mitigation": "核眼別及原紀錄；本頁I題只練找衝突，不自行更正真實處方。",
             "scenario": "度數或左右眼記錯。",
             "title": "處方錯誤"
           },
@@ -14954,7 +14559,7 @@
               "onet"
             ],
             "id": "personal-data",
-            "mitigation": "核所在地規則和個人執業範圍，不從工具輸出取得處方許可權。",
+            "mitigation": "核所在地規則和個人執業範圍，不從工具輸出取得處方權限。",
             "scenario": "處方超州或地區許可。",
             "title": "越權用藥"
           },
@@ -14990,7 +14595,7 @@
               "onet"
             ],
             "id": "delivery-acceptance",
-            "mitigation": "真實醫療資訊處理須另核適用法律、機構規定與系統條件；練習只用虛構記錄。",
+            "mitigation": "真實醫療資訊處理須另核適用法律、機構規定與系統條件；練習只用合成紀錄。",
             "scenario": "眼部影像病歷外傳。",
             "title": "隱私洩露"
           }
@@ -14998,181 +14603,109 @@
         "schema_version": "career.work_risk.v1",
         "source_links": [
           {
-            "href": "https://www.onetonline.org/link/details/29-1041.00",
-            "id": "onet",
-            "label": "職業任務背景",
-            "scope": "Employer tasks and local authorization vary."
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+            "id": "tw-b1-pay-3",
+            "label": "勞動部職類別薪資調查表 3｜工業及服務業"
           },
           {
-            "href": "https://www.bls.gov/ooh/healthcare/optometrists.htm",
-            "id": "bls",
-            "label": "美國資格範圍",
-            "scope": "OD通常四年研究生學習、每州須執照，允許藥物種類與手術等範圍因州不同。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435009.ods",
+            "id": "tw-b1-pay-9",
+            "label": "勞動部職類別薪資調查表 9｜批發及零售業"
           },
           {
-            "href": "https://www.cdc.gov/contact-lenses/causes/index.html",
-            "id": "facilities",
-            "label": "接觸鏡感染",
-            "scope": "已讀感染風險及症狀指定段；眼痛、突發模糊等需立即聯絡眼科專業人員，不擴為所有眼病診療流程。"
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020190",
+            "id": "tw-b1-law",
+            "label": "驗光人員法"
           },
           {
-            "href": "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm",
-            "id": "privacy",
-            "label": "大陸個人資訊保護",
-            "scope": "僅引用第4、28、29條；醫療健康等敏感個人資訊與處理條件，不認定某平臺已合規。"
+            "href": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf",
+            "id": "tw-b1-class",
+            "label": "主計總處｜職業標準分類"
           },
           {
-            "href": "https://www.onetonline.org/link/details/29-1041.00",
-            "id": "onet",
-            "label": "職業協作背景",
-            "scope": "Employer tasks and local authorization vary."
-          },
-          {
-            "href": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/glaucoma",
-            "id": "nei",
-            "label": "青光眼特定警示資訊",
-            "scope": "症狀與立即求助資訊；不作個案診斷或全科分診標準。"
-          },
-          {
-            "href": "https://fermatmind.com/zh/career/jobs/optometrists",
-            "id": "editorial",
-            "label": "本頁I/J虛構記錄練習",
-            "scope": "僅紙面記錄核對；不驗證真實臨床能力。"
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=R0040078",
+            "id": "tw-wave-extra-5",
+            "label": "考選部｜驗光人員高等暨普通考試規則"
           }
         ]
       },
       "career_snapshot_primary_locale": {
+        "callout": "勞動部合列配鏡及驗光技術員，未分執照類別、店面銷售或眼科場域。",
         "salary": {
           "bls_table": [
             {
-              "指标": "中國職業工資資料",
-              "数值": "未提供",
-              "说明": "未取得與該職業精確對應的全國工資分佈。"
+              "fact_ref": "tw-pay-b1-3",
+              "指标": "表 3｜工業及服務業",
+              "数值": "每月 37,755 元；全年 49.5 萬元",
+              "说明": "配鏡、驗光技術員，月底全時受僱 3,342 人。"
             },
             {
-              "指标": "行業平均工資",
-              "数值": "不替代職業工資",
-              "说明": "行業平均不能直接當作職業中位數。"
-            },
-            {
-              "指标": "統一起薪",
-              "数值": "未提供",
-              "说明": "沒有同範圍、同地區、同崗位的可比資料。"
-            },
-            {
-              "指标": "2025衛生和社會工作·城鎮非私營",
-              "数值": "146,266元/年（稅前）",
-              "说明": "衛生和社會工作行業的單位就業人員均值，含多種崗位，不是驗光師工資或個人區間；眼鏡零售單位按其行業分類核對，不能用於個體經營收入或診所利潤。"
-            },
-            {
-              "指标": "2025衛生和社會工作·城鎮私營",
-              "数值": "75,631元/年（稅前）",
-              "说明": "衛生和社會工作行業的單位就業人員均值，含多種崗位，不是驗光師工資或個人區間；眼鏡零售單位按其行業分類核對，不能用於個體經營收入或診所利潤。"
+              "fact_ref": "tw-pay-b1-9",
+              "指标": "表 9｜批發及零售業",
+              "数值": "每月 38,289 元；全年 50.0 萬元",
+              "说明": "配鏡、驗光技術員，月底全時受僱 2,554 人。"
             }
           ],
-          "china_ai_row": {
-            "$item": "optometrists.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "optometrists.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
+          "china_ai_row": "公表未分列工具對待遇的影響。",
+          "china_class_row": "配鏡、驗光技術員",
           "china_edu_table": [
             {
-              "学历段": "眼視光醫學等臨床路徑",
-              "岗位方向": "臨床醫師方向",
-              "说明": "專業名稱相近不等於報考資格；核符合條件的醫學學歷、實踐、考試及醫師註冊。"
+              "学历段": "準備",
+              "岗位方向": "職務規範",
+              "说明": "先核對招募條件及應備文件。"
             },
             {
-              "学历段": "眼視光學或眼視光技術",
-              "岗位方向": "視光技術方向",
-              "说明": "核具體專案培養與實踐安排；技術學歷或技能證書不自動授予醫師執業資格。"
+              "学历段": "入門",
+              "岗位方向": "訓練",
+              "说明": "問清楚哪些工作有人督導。"
             },
             {
-              "学历段": "眼鏡驗光員技能崗位",
-              "岗位方向": "眼鏡驗光及相關服務",
-              "说明": "國家標準描述眼鏡驗光處方和視覺康復訓練；不等同藥物處方或眼病診療許可權。"
+              "学历段": "在職",
+              "岗位方向": "交接",
+              "说明": "要能讀回操作紀錄與審定版本。"
             },
             {
-              "学历段": "目標崗位要求",
-              "岗位方向": "僱主、機構及地區",
-              "说明": "分別核真實職責、訓練監督、資格及機構範圍，不按美國OD直接換證。"
+              "学历段": "進階",
+              "岗位方向": "複核",
+              "说明": "適用執業資格依案另行核對。"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "醫療機構技術或輔助崗位",
-              "需求": "按資格、監督與職責配合檢查、記錄及服務。"
+              "行业": "全體工業及服務業",
+              "需求": "可看錶 3 的發表職類。"
             },
             {
-              "行业": "眼鏡驗配服務場景",
-              "需求": "驗光配鏡、顧客溝通、產品與售後職責須逐崗核。"
+              "行业": "批發及零售業",
+              "需求": "比對表 9 的對應職類。"
             },
             {
-              "行业": "臨床醫師崗位",
-              "需求": "核醫師資格、註冊、機構及個人執業範圍。"
+              "行业": "個別用人單位",
+              "需求": "另確認值勤、津貼與獎金條件。"
             }
           ],
-          "china_intl": "O*NET美國職業任務｜https://www.onetonline.org/link/details/29-1041.00",
-          "china_name_row": "大陸工資：行業背景與單僱主樣本",
-          "china_open": "大陸相關崗位包括眼鏡驗光員及醫療機構中的眼視光崗位，與美國O.D.不一一對應。眼鏡驗光處方不等於藥物處方或醫師執業資格；涉及眼病診療須另核醫師註冊、機構及崗位範圍。技能等級、學歷、醫師資格與僱主要求分別核對。",
-          "china_open_note": "核地區、僱主、資格、工時與福利。",
-          "china_ref": "2025年城鎮單位就業人員年平均工資情況｜https://www.stats.gov.cn/zwfwck/sjfb/202605/t20260515_1963707.html",
-          "china_salary_note": {
-            "$join": [
-              "未取得大陸驗光相關崗位同口徑全國工資中位數。2025年衛生和社會工作行業城鎮非私營單位年平均工資為146,266元，私營單位為75,631元，均為稅前行業背景。衛生和社會工作行業的單位就業人員均值，含多種崗位，不是驗光師工資或個人區間；眼鏡零售單位按其行業分類核對，不能用於個體經營收入或診所利潤。",
-              {
-                "$item": "optometrists.china-salary.career-snapshot-primary-locale.5",
-                "block": "china-salary",
-                "copy_key": "career.item.career-snapshot-primary-locale",
-                "type": "prose"
-              }
-            ],
-            "separator": "；"
-          },
+          "china_intl": "美國調查方法另參考 BLS OEWS｜https://www.bls.gov/oes/",
+          "china_name_row": "臺灣薪資調查比較",
+          "china_open": "職缺條件向招募單位確認。",
+          "china_ref": "勞動部薪資原表｜https://statdb.mol.gov.tw/html/s3/svy14/i0000081435000.htm",
+          "china_salary_note": "月欄是 114 年 7 月平均經常性薪資，年欄是 113 年全年在職者平均所得，均為新臺幣。",
           "china_salary_table": [
             {
-              "城市/区间": "中國資料狀態",
-              "月薪参考": {
-                "$item": "optometrists.china-salary.career-snapshot-primary-locale.1",
-                "block": "china-salary",
-                "copy_key": "career.item.career-snapshot-primary-locale",
-                "type": "prose"
-              }
+              "城市/区间": "表 3｜工業及服務業",
+              "月薪参考": "37,755 元"
             },
             {
-              "城市/区间": "公開來源覆蓋",
-              "月薪参考": "單一歷史僱主樣本不能代表全國職業中位數。"
+              "城市/区间": "表 9｜批發及零售業",
+              "月薪参考": "38,289 元"
             },
             {
-              "城市/区间": "使用邊界",
-              "月薪参考": "不得用其他職業或泛崗位數字替代"
+              "城市/区间": "同地相近職級",
+              "月薪参考": "按書面待遇及每月固定津貼比較。"
             }
           ],
-          "china_soc_row": {
-            "$item": "optometrists.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": "工作場景為區分崗位的示例，不是行業份額或崗位需求預測；工資見國家統計局2025原表，資格見職業標準及醫師相關原章，招聘僅安康單僱主歷史樣本。",
-          "ui": {
-            "ai_heading": "工具與責任邊界",
-            "driver_heading": "影響因素",
-            "official_heading": "中國工資資料狀態",
-            "scenario_caption": "不以不可得的精確數字替代證據。",
-            "scenario_heading": "場景化判斷",
-            "scenario_interpretation_label": "說明",
-            "scenario_role_label": "學歷段",
-            "scenario_value_label": "崗位方向"
-          },
-          "us_growth": "9.5%",
-          "us_median": "$136,570"
+          "china_soc_row": "依主計總處分類，使用實際工作內容核對。",
+          "us_growth": "美國就業預測見下方獨立資料。",
+          "us_median": "美國薪資統計與臺灣表列分開閱讀。"
         }
       },
       "career_snapshot_secondary_locale": {
@@ -15181,27 +14714,27 @@
           {
             "指标": "薪資第10百分位",
             "数值": "$74,870",
-            "说明": "2025美國29-1041精確工資分佈，分位非起薪個人合同。"
+            "说明": "2025美國29-1041精確工資分佈，分位非起薪個人契約。"
           },
           {
             "指标": "薪資第25百分位",
             "数值": "$109,400",
-            "说明": "2025美國29-1041精確工資分佈，分位非起薪個人合同。"
+            "说明": "2025美國29-1041精確工資分佈，分位非起薪個人契約。"
           },
           {
             "指标": "薪資中位數",
             "数值": "$136,570",
-            "说明": "2025美國29-1041精確工資分佈，分位非起薪個人合同。"
+            "说明": "2025美國29-1041精確工資分佈，分位非起薪個人契約。"
           },
           {
             "指标": "薪資第75百分位",
             "数值": "$165,120",
-            "说明": "2025美國29-1041精確工資分佈，分位非起薪個人合同。"
+            "说明": "2025美國29-1041精確工資分佈，分位非起薪個人契約。"
           },
           {
             "指标": "薪資第90百分位",
             "数值": "$202,180",
-            "说明": "2025美國29-1041精確工資分佈，分位非起薪個人合同。"
+            "说明": "2025美國29-1041精確工資分佈，分位非起薪個人契約。"
           },
           {
             "指标": "就業人數",
@@ -15214,15 +14747,15 @@
             "说明": "精確總體9.5%、官方淨增4300，非AI歸因。"
           },
           {
-            "指标": "就業崗位空缺（平均年度）",
+            "指标": "就業職務空缺（平均年度）",
             "数值": "約2,000個/年",
-            "说明": "年均2000含替補，非淨增4300或當前招聘。"
+            "说明": "年均2000含替補，非淨增4300或當前招募。"
           }
         ],
         "boundary": "僅適用美國29-1041.00；不能跨國換算、代替個人報價或混用父類統計。",
         "direct_answer": {
           "$join": [
-            "2025—2035年預計總體就業增長9.5%、淨增約4,300人，年均2,000個空缺含增長與替補，不是當前招聘或AI效果。",
+            "2025—2035年預計總體就業增長9.5%、淨增約4,300人，年均2,000個空缺含增長與替補，不是當前招募或AI效果。",
             {
               "$item": "optometrists.us-salary.career-snapshot-secondary-locale.1",
               "block": "us-salary",
@@ -15234,7 +14767,7 @@
         },
         "factor_rows": [
           {
-            "answer": "藥物與臨床許可權不同。",
+            "answer": "藥物與臨牀權限不同。",
             "factor": "執業範圍"
           },
           {
@@ -15249,7 +14782,7 @@
         "factors_heading": "影響實際報價的因素",
         "growth": "9.5%",
         "heading": "美國29-1041.00：2025工資與就業",
-        "industry_heading": "行業與崗位差異",
+        "industry_heading": "行業與職務差異",
         "industry_period": "2025年5月",
         "industry_rows": [
           {
@@ -15279,7 +14812,7 @@
           {
             "answer": {
               "$join": [
-                "不能；市場和崗位口徑不同。",
+                "不能；市場和職務口徑不同。",
                 {
                   "$item": "optometrists.us-salary.career-snapshot-secondary-locale.5",
                   "block": "us-salary",
@@ -15289,7 +14822,7 @@
               ],
               "separator": "；"
             },
-            "question": "美國數值可換算中國工資嗎？"
+            "question": "臺灣數字以本頁勞動部職類薪資表為準。"
           },
           {
             "answer": {
@@ -15308,7 +14841,7 @@
           },
           {
             "answer": "不是；年均2000空缺含替補，非十年淨增4300。",
-            "question": "年均空缺是當前招聘嗎？"
+            "question": "年均空缺是當前招募嗎？"
           },
           {
             "answer": "不能從總體預測推導單項技術因果。",
@@ -15327,10 +14860,10 @@
         "wage_heading": "工資資料",
         "wage_tiers": [
           {
-            "equivalent": "不換算中國月薪",
+            "equivalent": "臺灣數字以本頁勞動部職類薪資表為準。",
             "interpretation": {
               "$join": [
-                "工資分位不等於個人合同或起薪。",
+                "工資分位不等於個人契約或起薪。",
                 {
                   "$item": "optometrists.us-salary.career-snapshot-secondary-locale.2",
                   "block": "us-salary",
@@ -15344,10 +14877,10 @@
             "value": "$74,870"
           },
           {
-            "equivalent": "不換算中國月薪",
+            "equivalent": "臺灣數字以本頁勞動部職類薪資表為準。",
             "interpretation": {
               "$join": [
-                "工資分位不等於個人合同或起薪。",
+                "工資分位不等於個人契約或起薪。",
                 {
                   "$item": "optometrists.us-salary.career-snapshot-secondary-locale.3",
                   "block": "us-salary",
@@ -15361,10 +14894,10 @@
             "value": "$136,570"
           },
           {
-            "equivalent": "不換算中國月薪",
+            "equivalent": "臺灣數字以本頁勞動部職類薪資表為準。",
             "interpretation": {
               "$join": [
-                "工資分位不等於個人合同或起薪。",
+                "工資分位不等於個人契約或起薪。",
                 {
                   "$item": "optometrists.us-salary.career-snapshot-secondary-locale.4",
                   "block": "us-salary",
@@ -15379,7 +14912,7 @@
           }
         ]
       },
-      "definition_block": "本頁按美國O*NET 29-1041.00介紹Optometrists：檢查眼和視覺系統，在州許可範圍內診斷、管理和治療相關問題，並開具矯正鏡片處方。藥物及部分操作許可權因州而異；超出本人執業範圍或經驗時轉診。",
+      "definition_block": "驗光師在法定範圍內做驗光及配鏡相關服務，與眼科醫師的眼病檢查和治療職責區分。零售端也有訂單、鏡片及度數紀錄交接。",
       "faq_block": {
         "items": {
           "$item": "optometrists.sources.faq-block.1",
@@ -15395,33 +14928,23 @@
           "copy_key": "career.item.fit-decision-checklist",
           "type": "prose"
         },
-        "summary": "若對視光任務感興趣，先比較大陸不同崗位路徑與美國OD範圍，再核目標教育、職責與資格；本文I/J只用於紙面記錄探索。",
-        "title": "驗光師"
+        "summary": "從店端配鏡及院所眼科轉介看起，再釐清職缺會如何分派接案和紀錄。",
+        "title": "驗光有法定業務範圍"
       },
       "fit_decision_checklist": {
         "boundary": {
-          "$item": "optometrists.quick-decision.fermat-decision-card.1",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "how": {
           "$item": "optometrists.quick-decision.fit-decision-checklist.2",
           "block": "quick-decision",
           "copy_key": "career.item.fermat-decision-card",
           "type": "prose"
         },
-        "suit": {
-          "$item": "optometrists.quick-decision.fit-decision-checklist.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "how": "先做一份不含度數的眼鏡取件單，確認實際職缺是否包含執業業務。",
+        "suit": "會為一張矛盾的標籤停下，知道什麼由眼科協助。"
       },
       "hero": {
-        "h1": "验光师",
-        "quick_answer": "本页按美国O*NET 29-1041.00介绍Optometrists：检查眼和视觉系统，在州许可范围内诊断、管理和治疗相关问题，并开具矫正镜片处方。药物及部分操作权限因州而异；超出本人执业范围或经验时转诊。",
-        "title": "验光师"
+        "h1": "驗光師",
+        "quick_answer": "若你更喜歡測試可靠和解釋配鏡流程，而非只追成交，可以先了解有證照的驗光工作。",
+        "title": "驗光師"
       },
       "market_signal_card": {
         "context_links": [
@@ -15475,8 +14998,8 @@
               ],
               "separator": "；"
             },
-            "limitation": "29-1041驗光師單項規模；非當前招聘、AI歸因或中國需求。",
-            "metric": "2025在崗",
+            "limitation": "核對交接紀錄的版本、責任與適用範圍。",
+            "metric": "2025在職",
             "occupation_scope": "美國29-1041.00",
             "source_id": "bls",
             "value": "約45,100人"
@@ -15485,7 +15008,7 @@
             "geography": "美國29-1041精確職業",
             "horizon": "2025—2035年",
             "interpretation": "總體9.5%、官方淨增4300人。",
-            "limitation": "非AI採用替代、個人失業或中國需求。",
+            "limitation": "核對交接紀錄的版本、責任與適用範圍。",
             "metric": "2025—2035增長",
             "occupation_scope": "BLS精確職業",
             "source_id": "bls",
@@ -15494,8 +15017,8 @@
           {
             "geography": "美國29-1041精確職業",
             "horizon": "2025—2035年",
-            "interpretation": "年均2000含替補，非淨增4300或當前招聘。",
-            "limitation": "非AI採用替代、個人失業或中國需求。",
+            "interpretation": "年均2000含替補，非淨增4300或當前招募。",
+            "limitation": "核對交接紀錄的版本、責任與適用範圍。",
             "metric": "年均空缺",
             "occupation_scope": "預測含替代",
             "source_id": "bls",
@@ -15505,34 +15028,35 @@
         "schema_version": "career.outlook_transitions.v1",
         "source_links": [
           {
-            "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
-            "id": "bls",
-            "label": "就業預測",
-            "scope": "美國29-1041.00精確職業"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+            "id": "tw-b1-pay-3",
+            "label": "勞動部職類別薪資調查表 3｜工業及服務業"
           },
           {
-            "href": "https://www.onetonline.org/link/details/29-1041.00",
-            "id": "ep",
-            "label": "職業任務",
-            "scope": "美國29-1041.00精確職業"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435009.ods",
+            "id": "tw-b1-pay-9",
+            "label": "勞動部職類別薪資調查表 9｜批發及零售業"
           },
           {
-            "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
-            "id": "nbs",
-            "label": "工資口徑",
-            "scope": "美國29-1041.00精確職業"
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020190",
+            "id": "tw-b1-law",
+            "label": "驗光人員法"
           },
           {
-            "href": "https://www.onetonline.org/link/details/29-1041.00",
-            "id": "onet",
-            "label": "工作環境",
-            "scope": "美國29-1041.00精確職業"
+            "href": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf",
+            "id": "tw-b1-class",
+            "label": "主計總處｜職業標準分類"
+          },
+          {
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=R0040078",
+            "id": "tw-wave-extra-5",
+            "label": "考選部｜驗光人員高等暨普通考試規則"
           }
         ],
         "transitions": [
           {
             "capability_gaps": "須核醫師教育、資格及手術訓練，不能直接換崗。",
-            "shared_capabilities": "患者溝通與眼部資訊記錄的既有經驗。",
+            "shared_capabilities": "患者溝通與眼部資訊紀錄的既有經驗。",
             "target_href": "/zh/career/jobs/ophthalmologists-except-pediatric",
             "target_slug": "ophthalmologists-except-pediatric",
             "target_title": "眼科醫師",
@@ -15540,15 +15064,15 @@
           },
           {
             "capability_gaps": "補成品核驗、驗配流程及當地資格要求。",
-            "shared_capabilities": "鏡片資料、測量記錄與顧客解釋經驗。",
+            "shared_capabilities": "鏡片資料、測量紀錄與顧客解釋經驗。",
             "target_href": "/zh/career/jobs/opticians-dispensing",
             "target_slug": "opticians-dispensing",
             "target_title": "配鏡師",
             "transition_distance": "以下是需核對的經驗與缺口，不代表可以自動轉崗。"
           },
           {
-            "capability_gaps": "核目標檢查專案的訓練、監督及崗位範圍。",
-            "shared_capabilities": "病史記錄、裝置使用和團隊交接經驗。",
+            "capability_gaps": "核目標檢查專案的訓練、監督及職務範圍。",
+            "shared_capabilities": "病史紀錄、裝置使用和團隊交接經驗。",
             "target_href": "/zh/career/jobs/ophthalmic-medical-technicians",
             "target_slug": "ophthalmic-medical-technicians",
             "target_title": "眼科醫療技術員",
@@ -15556,7 +15080,7 @@
           },
           {
             "capability_gaps": "核具體影像、教學指導或手術輔助訓練。",
-            "shared_capabilities": "眼科檢查記錄、裝置和協作經驗。",
+            "shared_capabilities": "眼科檢查紀錄、裝置和協作經驗。",
             "target_href": "/zh/career/jobs/ophthalmic-medical-technologists",
             "target_slug": "ophthalmic-medical-technologists",
             "target_title": "眼科醫療技術師",
@@ -15572,7 +15096,7 @@
           },
           {
             "capability_gaps": "核生產裝置操作、工藝、檢驗和安全訓練。",
-            "shared_capabilities": "處方規格閱讀與產品質量核對經驗。",
+            "shared_capabilities": "處方規格閱讀與產品品質核對經驗。",
             "target_href": "/zh/career/jobs/ophthalmic-laboratory-technicians",
             "target_slug": "ophthalmic-laboratory-technicians",
             "target_title": "眼鏡光學實驗室技師",
@@ -15584,7 +15108,7 @@
             "target_href": "/zh/career/jobs/ophthalmologists-except-pediatric",
             "target_slug": "ophthalmologists-except-pediatric",
             "target_title": "眼科醫師",
-            "transition_distance": "專門核對目標資格或操作要求，不是第二份崗位機會統計。"
+            "transition_distance": "專門核對目標資格或操作要求，不是第二份職務機會統計。"
           },
           {
             "capability_gaps": "需瞭解目標門店的鏡架調整、售後及產品服務職責。",
@@ -15592,7 +15116,7 @@
             "target_href": "/zh/career/jobs/opticians-dispensing",
             "target_slug": "opticians-dispensing",
             "target_title": "配鏡師",
-            "transition_distance": "專門核對目標資格或操作要求，不是第二份崗位機會統計。"
+            "transition_distance": "專門核對目標資格或操作要求，不是第二份職務機會統計。"
           }
         ]
       },
@@ -15610,7 +15134,7 @@
             "alternate_value": null,
             "label": "任務",
             "secondary_value": null,
-            "value": "本頁按美國O*NET 29-1041.00介紹Optometrists：檢查眼和視覺系統，在州許可範圍內診斷、管理和治療相關問題，並開具矯正鏡片處方。藥物及部分操作許可權因州而異；超出本人執業範圍或經驗時轉診。"
+            "value": "本頁按美國O*NET 29-1041.00介紹Optometrists：檢查眼和視覺系統，在州許可範圍內診斷、管理和治療相關問題，並開具矯正鏡片處方。藥物及部分操作權限因州而異；超出本人執業範圍或經驗時轉診。"
           },
           {
             "alternate_value": null,
@@ -15659,29 +15183,29 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "list"
             },
-            "watchout": "測評僅探索興趣，不驗證這些問題對應的臨床能力或資格。"
+            "watchout": "測評僅探索興趣，不驗證這些問題對應的臨牀能力或資格。"
           },
           {
-            "answer": "只觀察虛構記錄核對習慣，不把發現幾處衝突當臨床能力證明。",
+            "answer": "只觀察合成紀錄核對習慣，不把發現幾處衝突當臨牀能力證明。",
             "cta_href": "/zh/tests/big-five-personality-test-ocean-model",
             "cta_label": "檢視大五人格測評",
-            "evidence_level": "編輯探索問題，不是預測臨床績效、安全或資格的效度證據。",
+            "evidence_level": "編輯探索問題，不是預測臨牀績效、安全或資格的效度證據。",
             "id": "big-five",
-            "label": "記錄習慣",
-            "question": "我願意怎樣核對記錄細節？",
+            "label": "紀錄習慣",
+            "question": "我願意怎樣核對紀錄細節？",
             "signals": {
               "$item": "optometrists.fit.personality-fit-block.2",
               "block": "fit",
               "copy_key": "career.item.riasec-fit-block",
               "type": "list"
             },
-            "watchout": "測評僅探索興趣，不驗證這些問題對應的臨床能力或資格。"
+            "watchout": "測評僅探索興趣，不驗證這些問題對應的臨牀能力或資格。"
           },
           {
             "answer": "詢問檢查、監督、資格及轉交要求，不讓測評替代專業判斷。",
             "cta_href": "/zh/tests/mbti-personality-test-16-personality-types",
             "cta_label": "檢視 MBTI 型別測評",
-            "evidence_level": "編輯探索問題，不是預測臨床績效、安全或資格的效度證據。",
+            "evidence_level": "編輯探索問題，不是預測臨牀績效、安全或資格的效度證據。",
             "id": "mbti",
             "label": "責任問題",
             "question": "有哪些職責邊界需要向專業人員詢問？",
@@ -15691,13 +15215,13 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "list"
             },
-            "watchout": "測評僅探索興趣，不驗證這些問題對應的臨床能力或資格。"
+            "watchout": "測評僅探索興趣，不驗證這些問題對應的臨牀能力或資格。"
           },
           {
             "answer": "瞭解解釋資訊、傾聽疑問和持續溝通的現實，不保證特定性格更適合。",
             "cta_href": "/zh/tests/enneagram-personality-test-nine-types",
             "cta_label": "檢視九型人格測評",
-            "evidence_level": "編輯探索問題，不是預測臨床績效、安全或資格的效度證據。",
+            "evidence_level": "編輯探索問題，不是預測臨牀績效、安全或資格的效度證據。",
             "id": "enneagram",
             "label": "服務價值",
             "question": "我是否願瞭解患者教育與隨訪？",
@@ -15707,13 +15231,13 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "list"
             },
-            "watchout": "測評僅探索興趣，不驗證這些問題對應的臨床能力或資格。"
+            "watchout": "測評僅探索興趣，不驗證這些問題對應的臨牀能力或資格。"
           },
           {
-            "answer": "比較診所、醫療機構與零售崗位的職責和班次，避免只憑名稱選擇。",
+            "answer": "比較診所、醫療機構與零售職務的職責和班次，避免只憑名稱選擇。",
             "cta_href": "/zh/tests/iq-test-intelligence-quotient-assessment",
             "cta_label": "檢視認知推理測評",
-            "evidence_level": "編輯探索問題，不是預測臨床績效、安全或資格的效度證據。",
+            "evidence_level": "編輯探索問題，不是預測臨牀績效、安全或資格的效度證據。",
             "id": "iq",
             "label": "工作場景",
             "question": "哪些工作場景值得實地瞭解？",
@@ -15723,13 +15247,13 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "list"
             },
-            "watchout": "測評僅探索興趣，不驗證這些問題對應的臨床能力或資格。"
+            "watchout": "測評僅探索興趣，不驗證這些問題對應的臨牀能力或資格。"
           },
           {
             "answer": "沿原I/J核對眼別、單項推斷及授權缺項，不改真實病歷或代簽處方。",
             "cta_href": "/zh/tests/eq-test-emotional-intelligence-assessment",
             "cta_label": "檢視情緒能力測評",
-            "evidence_level": "編輯探索問題，不是預測臨床績效、安全或資格的效度證據。",
+            "evidence_level": "編輯探索問題，不是預測臨牀績效、安全或資格的效度證據。",
             "id": "eq",
             "label": "紙面復盤",
             "question": "I/J練習留下了哪些未決問題？",
@@ -15739,11 +15263,11 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "list"
             },
-            "watchout": "測評僅探索興趣，不驗證這些問題對應的臨床能力或資格。"
+            "watchout": "測評僅探索興趣，不驗證這些問題對應的臨牀能力或資格。"
           }
         ],
         "boundary": "興趣測評不證明檢查診斷、鏡片處方、用藥與轉診的執業責任能力或資格。",
-        "direct_answer": "先看興趣與工作情境，再核專業訓練及資格；興趣分數不評價臨床能力。",
+        "direct_answer": "先看興趣與工作情境，再核專業訓練及資格；興趣分數不評價臨牀能力。",
         "directions": [
           {
             "direction": "眼科醫師",
@@ -15767,13 +15291,13 @@
           },
           {
             "direction": "眼科醫療技術員",
-            "fit_signals": "希望瞭解臨床團隊中的檢查輔助工作。",
+            "fit_signals": "希望瞭解臨牀團隊中的檢查輔助工作。",
             "target": {
               "href": "/zh/career/jobs/ophthalmic-medical-technicians",
               "slug": "ophthalmic-medical-technicians",
               "title": "眼科醫療技術員"
             },
-            "watchouts": "核目標檢查專案的訓練、監督及崗位範圍。"
+            "watchouts": "核目標檢查專案的訓練、監督及職務範圍。"
           },
           {
             "direction": "眼科醫療技術師",
@@ -15809,15 +15333,15 @@
         "heading": "誰適合驗光師？",
         "questions": [
           {
-            "answer": "先區分記錄問題與臨床判斷，不用虛構材料推斷真實病史。",
+            "answer": "先區分紀錄問題與臨牀判斷，不用合成材料推斷真實病史。",
             "question": "想了解病史採集中的哪些問題？"
           },
           {
-            "answer": "瞭解測量裝置、患者接觸與記錄工作，再核訓練路徑。",
+            "answer": "瞭解測量裝置、患者接觸與紀錄工作，再核訓練路徑。",
             "question": "想了解視力檢查的哪些工作內容？"
           },
           {
-            "answer": "向目標機構核獲准專案、監督人和學習參與範圍。",
+            "answer": "向目標機構核獲準專案、監督人和學習參與範圍。",
             "question": "哪些眼部檢查需要特定訓練與監督？"
           },
           {
@@ -15826,11 +15350,11 @@
           },
           {
             "answer": "按法域、個人資格及具體操作核，不按職位名推斷。",
-            "question": "目標崗位的處方許可權如何核？"
+            "question": "目標職務的處方權限如何核？"
           },
           {
             "answer": "詢問目標機構的實際職責分工，不由本頁決定患者處置。",
-            "question": "臨床人員何時需要轉交其他專業人員？"
+            "question": "臨牀人員何時需要轉交其他專業人員？"
           },
           {
             "answer": "瞭解如何解釋既定資訊、傾聽疑問和安排後續溝通。",
@@ -15842,17 +15366,17 @@
           },
           {
             "answer": "保留左右眼原輸入和單項結果，列衝突與過度推斷。",
-            "question": "如何在I題識別記錄或推理缺口？"
+            "question": "如何在I題識別紀錄或推理缺口？"
           },
           {
             "answer": "列缺項和待授權人員核對的問題，不自行補籤或選藥。",
-            "question": "如何在J題標出未核許可權和簽名？"
+            "question": "如何在J題標出未核權限和簽名？"
           }
         ],
         "schema_version": "career.fit_decision_center.v1",
         "signals": [
           {
-            "body": "是否對分析檢查資訊、解釋眼健康問題及精細裝置工作感興趣？興趣只支援探索，不能評價臨床勝任。",
+            "body": "是否對分析檢查資訊、解釋眼健康問題及精細裝置工作感興趣？興趣只支援探索，不能評價臨牀勝任。",
             "id": "fit",
             "label": "興趣",
             "tone": "positive"
@@ -15864,7 +15388,7 @@
             "tone": "caution"
           },
           {
-            "body": "使用本文I/J虛構記錄，不接觸真實患者資料。",
+            "body": "使用本文I/J合成紀錄，不接觸真實患者資料。",
             "id": "experiment",
             "label": "可選紙面嘗試",
             "tone": "action"
@@ -15872,49 +15396,34 @@
         ],
         "source_links": [
           {
-            "href": "https://www.onetonline.org/link/details/29-1041.00",
-            "label": "O*NET 29-1041.00",
-            "usage": "職業背景支援探索提問，不提供本頁自評的臨床效度證據。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+            "id": "tw-b1-pay-3",
+            "label": "勞動部職類別薪資調查表 3｜工業及服務業"
           },
           {
-            "href": "https://www.onetonline.org/link/details/29-1041.00",
-            "label": "O*NET 29-1041.00",
-            "usage": "職業背景支援探索提問，不提供本頁自評的臨床效度證據。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435009.ods",
+            "id": "tw-b1-pay-9",
+            "label": "勞動部職類別薪資調查表 9｜批發及零售業"
           },
           {
-            "href": "https://www.onetonline.org/link/details/29-1041.00",
-            "label": "O*NET 29-1041.00",
-            "usage": "職業背景支援探索提問，不提供本頁自評的臨床效度證據。"
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020190",
+            "id": "tw-b1-law",
+            "label": "驗光人員法"
           },
           {
-            "href": "https://www.onetonline.org/link/details/29-1041.00",
-            "label": "O*NET 29-1041.00",
-            "usage": "職業背景支援探索提問，不提供本頁自評的臨床效度證據。"
+            "href": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf",
+            "id": "tw-b1-class",
+            "label": "主計總處｜職業標準分類"
           },
           {
-            "href": "https://www.onetonline.org/link/details/29-1041.00",
-            "label": "O*NET 29-1041.00",
-            "usage": "職業背景支援探索提問，不提供本頁自評的臨床效度證據。"
-          },
-          {
-            "href": "https://www.onetonline.org/link/details/29-1041.00",
-            "label": "O*NET 29-1041.00",
-            "usage": "職業背景支援探索提問，不提供本頁自評的臨床效度證據。"
-          },
-          {
-            "href": "https://www.onetonline.org/link/details/29-1041.00",
-            "label": "O*NET 29-1041.00",
-            "usage": "職業背景支援探索提問，不提供本頁自評的臨床效度證據。"
-          },
-          {
-            "href": "https://www.onetonline.org/link/details/29-1041.00",
-            "label": "O*NET 29-1041.00",
-            "usage": "職業背景支援探索提問，不提供本頁自評的臨床效度證據。"
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=R0040078",
+            "id": "tw-wave-extra-5",
+            "label": "考選部｜驗光人員高等暨普通考試規則"
           }
         ]
       },
       "primary_cta": {
-        "entry_surface": "职业资料与兴趣测评入口",
+        "entry_surface": "career_job_detail",
         "href": {
           "$link": "optometrists.navigation.links.1",
           "block": "navigation",
@@ -15923,10 +15432,10 @@
           "field": "url"
         },
         "label": "檢視職業興趣測評",
-        "source_page_type": "职业资料页",
+        "source_page_type": "career_job_detail",
         "subject_key": "optometrists",
-        "subject_kind": "验光师",
-        "target_action": "探索职业兴趣；不评价临床能力或授予执业资格",
+        "subject_kind": "career_job",
+        "target_action": "start_riasec_test",
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": {
@@ -15936,15 +15445,15 @@
         "type": "list"
       },
       "riasec_fit_block": {
-        "fit_interest": "是否對分析檢查資訊、解釋眼健康問題及精細裝置工作感興趣？興趣只支援探索，不能評價臨床勝任。",
-        "interest": "是否對分析檢查資訊、解釋眼健康問題及精細裝置工作感興趣？興趣只支援探索，不能評價臨床勝任。",
-        "riasec": "職業興趣可用於探索；量表不證明崗位能力或授權。",
+        "fit_interest": "是否對分析檢查資訊、解釋眼健康問題及精細裝置工作感興趣？興趣只支援探索，不能評價臨牀勝任。",
+        "interest": "是否對分析檢查資訊、解釋眼健康問題及精細裝置工作感興趣？興趣只支援探索，不能評價臨牀勝任。",
+        "riasec": "職業興趣可用於探索；量表不證明職務能力或授權。",
         "riasec_short": "資訊分析、服務溝通與精細工作"
       },
       "source_card": {
         "eeat_signals": {
-          "author": "费马测试编辑部",
-          "source": "O*NET精確任務及BLS2025工資分位；BLS行業工資、OD與州執照概述及2025—2035單項預測；NBS衛生社會工作寬行業背景。",
+          "author": "費馬測試編輯部",
+          "source": "臺灣數字以本頁勞動部職類薪資表為準。",
           "updated_at": "2026-11-09"
         },
         "note": {
@@ -16002,17 +15511,88 @@
           }
         ]
       },
-      "work_context_block": "在視光診所、眼科門診或零售配套機構接診，與患者和眼科醫生協作。"
+      "work_context_block": "衛生福利部、考選部、驗光人員法、驗光師、驗光生、執業登記、驗光所、眼科醫師、配鏡資料。準備一頁無個人資料的配鏡行政交接，另問要查的資格和轉介流程。"
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
+      "interface.ai_impact.actions.heading": "不同族羣應該如何應對？",
+      "interface.ai_impact.differences.change_label": "AI 主要改變",
+      "interface.ai_impact.differences.heading": "不同工作方向受到的影響為什麼不同？",
+      "interface.ai_impact.differences.human_responsibility_label": "仍由人負責",
+      "interface.ai_impact.evidence.conclusion_label": "主要結論",
+      "interface.ai_impact.evidence.heading": "為什麼就業證據會得出不同結論？",
+      "interface.ai_impact.evidence.limitation_label": "使用限制",
+      "interface.ai_impact.evidence.source_link_label": "檢視來源 ↗",
+      "interface.ai_impact.evidence.study_scope_label": "研究對象",
+      "interface.ai_impact.heading": "AI 對職業的影響",
+      "interface.ai_impact.method_cards_label": "AI 影響判斷層次",
+      "interface.ai_impact.questions.heading": "關於 AI 與職業發展的常見問題",
+      "interface.ai_impact.questions.source_label": "來源：",
+      "interface.ai_impact.questions.source_link_label": "原始資料 ↗",
+      "interface.ai_impact.responsibility.heading": "AI 進入專業流程後，責任鏈不能斷",
+      "interface.ai_impact.risks.control_label": "控制方式：",
+      "interface.ai_impact.risks.heading": "使用 AI 的專業風險",
+      "interface.ai_impact.sources.heading": "權威來源與使用邊界",
+      "interface.ai_impact.tasks.caption": "職業任務受到人工智慧影響的比較",
+      "interface.ai_impact.tasks.change_header": "當前變化",
+      "interface.ai_impact.tasks.direction_header": "工作方向",
+      "interface.ai_impact.tasks.heading": "任務影響矩陣",
+      "interface.ai_impact.tasks.human_control_header": "人的控制點",
+      "interface.ai_impact.tasks.task_header": "任務",
+      "interface.china_salary.section_label": "臺灣數字以本頁勞動部職類薪資表為準。",
+      "interface.china_salary.sources_label": "臺灣數字以本頁勞動部職類薪資表為準。",
+      "interface.direction_comparison.conclusion_heading": "怎麼選",
+      "interface.direction_comparison.evidence_label": "職業方向比較依據",
+      "interface.direction_comparison.table.caption": "職業方向、工作產出與選擇條件比較",
+      "interface.direction_comparison.table.choice_header": "更適合什麼選擇",
+      "interface.direction_comparison.table.direction_header": "職業方向",
+      "interface.direction_comparison.table.distinction_header": "關鍵區別",
+      "interface.direction_comparison.table.work_output_header": "核心工作與產出",
+      "interface.fit.assessment_misuse_label": "別這樣用：",
+      "interface.fit.assessments_heading": "不要用一個測試替你決定職業",
+      "interface.fit.direction_caution_label": "注意：",
+      "interface.fit.direction_match_label": "更匹配：",
       "interface.fit.directions_heading": "相鄰職業方向",
+      "interface.fit.interest_baseline_label": "O*NET 職業興趣基線",
       "interface.fit.interest_code_heading": "興趣傾向",
+      "interface.fit.interest_experience_heading": "這類工作的興趣體驗",
+      "interface.fit.questions_heading": "職業適配常見問題",
+      "interface.fit.related_career_label": "檢視相關職業：",
+      "interface.navigation.desktop_heading": "職業檔案",
+      "interface.navigation.mobile_heading": "目錄",
+      "interface.outlook.capability_gaps_label": "需補足",
+      "interface.outlook.detail_link_label": "檢視職業詳情",
+      "interface.outlook.evidence_heading": "三類資料，三種不同口徑",
+      "interface.outlook.evidence_limitation_label": "不能說明",
+      "interface.outlook.shared_capabilities_label": "可遷移",
+      "interface.outlook.transitions_heading": "現有能力可以遷移到哪裡？",
+      "interface.outlook.transitions_intro": "這些是能力鄰近關係，不代表自動晉升或無需補課。",
+      "interface.path.competence_ladder_heading": "能力階梯：晉升看什麼證據？",
+      "interface.path.credential_boundary_label": "資格邊界",
+      "interface.path.next_step_label": "下一步",
+      "interface.path.promotion_evidence_label": "晉升證據",
+      "interface.path.responsibilities_label": "典型職責",
+      "interface.profile.comparison.dimension_header": "維度",
+      "interface.profile.comparison.primary_header": "主要方向",
+      "interface.profile.comparison.secondary_header": "比較方向",
+      "interface.profile.responsibilities_heading": "核心工作",
+      "interface.quick_decision.caution_heading": "哪些情況應慎重考慮驗光師？",
+      "interface.quick_decision.experiment_heading": "如何用紙筆試做評估自己是否適合？",
+      "interface.quick_decision.suit_heading": "哪些工作習慣有助於適應驗光師？",
+      "interface.risk.affected_roles_label": "主要職務",
+      "interface.risk.consequence_label": "可能後果",
+      "interface.risk.evidence_label": "依據",
+      "interface.risk.mitigation_label": "降低風險",
+      "interface.risk.scenario_label": "典型場景",
+      "interface.sources.heading": "資料來源",
+      "interface.sources.limitation_label": "使用限制",
+      "interface.sources.original_source_link_label": "檢視原始資料",
       "interface.us_salary.industry.industry_header": "行業",
       "interface.us_salary.industry.interpretation_header": "解讀邊界",
       "interface.us_salary.section_label": "美國工資",
       "interface.us_salary.sources_label": "資料來源"
     },
+    "locale": "zh-TW",
     "native_items": [
       {
         "block": "path",
@@ -16044,13 +15624,6 @@
       },
       {
         "block": "path",
-        "copy_key": "career.item.seven-day-trial",
-        "id": "optometrists.path.seven-day-trial.6",
-        "location": "entry_decisions",
-        "type": "timeline"
-      },
-      {
-        "block": "path",
         "copy_key": "career.item.credential-decision",
         "id": "optometrists.path.credential-decision.7",
         "location": "entry_decisions",
@@ -16076,6 +15649,20 @@
         "id": "optometrists.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "optometrists.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "optometrists.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": {
@@ -16087,13 +15674,13 @@
     },
     "section_titles": {
       "ai-impact": "AI影響度",
-      "china-salary": "中國大陸薪資參考",
+      "china-salary": "臺灣職類薪資",
       "direction-comparison": "職業方向比較",
-      "fit": "職業適配指南",
+      "fit": "工作適合度指南",
       "market-signals": "職業前景與相關職業轉向",
-      "navigation": "下一步与相关入口",
+      "navigation": "下一步與相關入口",
       "path": "入行、資格與職業發展",
-      "profile": "職業畫像",
+      "profile": "職務概況",
       "quick-decision": "快速判斷",
       "risk": "工作壓力、風險與職業邊界",
       "source-register": "資料來源",
@@ -16107,45 +15694,21 @@
         "derivation": null,
         "display_value": "O*NET 29-1041.00",
         "fact_id": "occupation-identity",
-        "market": "美国",
+        "market": "美國",
         "measure": "official occupation code",
         "occupation_scope": "Optometrists exact occupation",
-        "period": "O*NET 2026职业页面；2026-11-09核指定段",
+        "period": "O*NET 2026職業頁面；2026-11-09核指定段",
         "source_refs": [
           "onet-details"
         ]
       },
       {
         "derivation": null,
-        "display_value": "146,266元/年（稅前）",
-        "fact_id": "cn-wage-nonprivate",
-        "market": "中国大陆",
-        "measure": "卫生社会工作城镇非私营年平均工资",
-        "occupation_scope": "卫生和社会工作行业的单位就业人员均值，含多种岗位，不是验光师工资或个人区间；眼镜零售单位按其行业分类核对，不能用于个体经营收入或诊所利润。",
-        "period": "2025年工资",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "75,631元/年（税前）",
-        "fact_id": "cn-wage-private",
-        "market": "中国大陆",
-        "measure": "卫生社会工作城镇私营年平均工资",
-        "occupation_scope": "卫生和社会工作行业的单位就业人员均值，含多种岗位，不是验光师工资或个人区间；眼镜零售单位按其行业分类核对，不能用于个体经营收入或诊所利润。",
-        "period": "2025年工资",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
         "display_value": "136,570美元/年",
         "fact_id": "us-wage",
-        "market": "美国",
+        "market": "美國",
         "measure": "annual median wage",
-        "occupation_scope": "精确职业29-1041.00",
+        "occupation_scope": "精確職業29-1041.00",
         "period": "2025年5月",
         "source_refs": [
           "bls-2025-35-29-1041"
@@ -16153,9 +15716,9 @@
       },
       {
         "derivation": null,
-        "display_value": "认证不等于许可或授权（O*NET 2026）",
+        "display_value": "認證不等於許可或授權（O*NET 2026）",
         "fact_id": "credential-boundary",
-        "market": "美国",
+        "market": "美國",
         "measure": "qualification boundary",
         "occupation_scope": "Optometrists",
         "period": "O*NET credential data current 2026; accessed 2026-08-31",
@@ -16167,9 +15730,9 @@
         "derivation": null,
         "display_value": "增長9.5%",
         "fact_id": "employment-projection",
-        "market": "美国",
-        "measure": "总体就业变化，非AI归因",
-        "occupation_scope": "29-1041精确职业总体9.5%，官方净增4300，非个人失业",
+        "market": "美國",
+        "measure": "總體就業變化，非AI歸因",
+        "occupation_scope": "29-1041精確職業總體9.5%，官方淨增4300，非個人失業",
         "period": "2025—2035年",
         "source_refs": [
           "bls-2025-35-29-1041"
@@ -16179,9 +15742,9 @@
         "derivation": "官方45.1千乘1000。",
         "display_value": "45,100人",
         "fact_id": "us-optometrist-employment-2025",
-        "market": "美国",
-        "measure": "精确总体就业存量",
-        "occupation_scope": "29-1041精确职业，非AI采用替代个人失业中国需求",
+        "market": "美國",
+        "measure": "精確總體就業存量",
+        "occupation_scope": "核對交接紀錄的版本、責任與適用範圍。",
         "period": "2025年",
         "source_refs": [
           "bls-2025-35-29-1041"
@@ -16191,24 +15754,48 @@
         "derivation": "官方2.0千乘1000。",
         "display_value": "2,000/年",
         "fact_id": "us-optometrist-openings-2025",
-        "market": "美国",
-        "measure": "年均空缺含替补，非净增4300",
-        "occupation_scope": "29-1041精确职业，非AI采用替代个人失业中国需求",
+        "market": "美國",
+        "measure": "年均空缺含替補，非淨增4300",
+        "occupation_scope": "核對交接紀錄的版本、責任與適用範圍。",
         "period": "2025—2035年",
         "source_refs": [
           "bls-2025-35-29-1041"
         ]
       },
       {
-        "derivation": "原42%编辑估算已撤回：现有原证不足以验证三项临床任务的25/50/50档位；不另造替代分数。",
-        "display_value": "尚无可核验定量",
+        "derivation": "原42%編輯估算已撤回：現有原證不足以驗證三項臨牀任務的25/50/50檔位；不另造替代分數。",
+        "display_value": "尚無可查驗定量",
         "fact_id": "fermatmind-ai-impact-estimate",
-        "market": "不限定单一地区；依赖具体组织场景",
-        "measure": "AI任务级定量证据状态",
-        "occupation_scope": "本职业；不能由任务描述、招聘技术提及或就业预测推算临床AI效果",
-        "period": "2026-11-09复核",
+        "market": "不限定單一地區；依賴具體組織場景",
+        "measure": "AI任務級定量證據狀態",
+        "occupation_scope": "本職業；不能由任務描述、招募技術提及或就業預測推算臨牀AI效果",
+        "period": "2026-11-09複覈",
         "source_refs": [
           "source-fermatmind-ai-rubric"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "每月 37,755 元；全年 49.5 萬元",
+        "fact_id": "tw-pay-b1-3",
+        "market": "臺灣",
+        "measure": "平均經常性薪資及平均全年薪資所得",
+        "occupation_scope": "配鏡、驗光技術員；工業及服務業",
+        "period": "114 年 7 月及 113 年全年",
+        "source_refs": [
+          "tw-b1-pay-3"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "每月 38,289 元；全年 50.0 萬元",
+        "fact_id": "tw-pay-b1-9",
+        "market": "臺灣",
+        "measure": "平均經常性薪資及平均全年薪資所得",
+        "occupation_scope": "配鏡、驗光技術員；批發及零售業",
+        "period": "114 年 7 月及 113 年全年",
+        "source_refs": [
+          "tw-b1-pay-9"
         ]
       }
     ]
@@ -16221,9 +15808,9 @@
       "label": "AI影響度"
     },
     "badges": [
-      "驗光師 · O*NET 29-1041.00",
-      "視覺檢查、處方與轉診",
-      "美國29-1041單項統計"
+      "臺灣職務指南",
+      "勞動部職類別薪資",
+      "離線紙本練習"
     ],
     "metrics": [
       {
@@ -16251,10 +15838,10 @@
         "label": "年均空缺（含替補）"
       },
       {
-        "availability": "available",
-        "fact_ref": "cn-wage-nonprivate",
+        "availability": "missing",
+        "fact_ref": null,
         "key": "china_pay",
-        "label": "衛生社會工作·非私營"
+        "label": "臺灣薪資見職類調查"
       }
     ]
   },
@@ -16262,17 +15849,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "瞭解驗光師的真實任務、美國2025職業工資與2025—2035就業預測，以及中國工資證據邊界。"
+      "text": "先分驗光師、驗光生和眼科醫師，再看臺灣配鏡紀錄、年齡限制和轉介角色。紙上題只核對訂單號，另查批發零售業驗光技術職類的薪資。"
     },
     "title": {
       "availability": "available",
-      "text": "驗光師：工作、工資與入行路徑"
+      "text": "臺灣驗光師能做什麼？從配鏡到眼科轉介"
     }
   },
-  "source_content_sha256": "6187bc725ffd2a3a1e4b263b4b2d8c39dbbf7bb5d82f7f8cedb6574416363db4",
+  "source_content_sha256": "7be3edefeb40c123c949bf034616e0ee8d4499d7204d78360d4c78b839c3f5bb",
   "subject": {
     "canonical_slug": "optometrists",
     "name": "驗光師",
-    "summary": "本頁按美國O*NET 29-1041.00介紹Optometrists：檢查眼和視覺系統，在州許可範圍內診斷、管理和治療相關問題，並開具矯正鏡片處方。藥物及部分操作許可權因州而異；超出本人執業範圍或經驗時轉診。"
+    "summary": "驗光師在法定範圍內做驗光及配鏡相關服務，與眼科醫師的眼病檢查和治療職責區分。零售端也有訂單、鏡片及度數紀錄交接。"
   }
 }

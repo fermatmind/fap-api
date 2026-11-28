@@ -2,16 +2,7 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
-      "fact:cn-finance-nonprivate-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-finance-private-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-national-nonprivate-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-wage-gap": {
+      "fact:b2-wage-0": {
         "status": "pending_mapping"
       },
       "fact:us-employment-2024": {
@@ -54,24 +45,6 @@
         "status": "pending_mapping"
       },
       "item:loan-interviewers-and-clerks.ai-impact.ai-impact-table.6": {
-        "status": "pending_mapping"
-      },
-      "item:loan-interviewers-and-clerks.ai-impact.ai-impact-table.7": {
-        "status": "pending_mapping"
-      },
-      "item:loan-interviewers-and-clerks.ai-impact.ai-impact-table.8": {
-        "status": "pending_mapping"
-      },
-      "item:loan-interviewers-and-clerks.china-salary.career-snapshot-primary-locale.1": {
-        "status": "pending_mapping"
-      },
-      "item:loan-interviewers-and-clerks.china-salary.career-snapshot-primary-locale.2": {
-        "status": "pending_mapping"
-      },
-      "item:loan-interviewers-and-clerks.china-salary.career-snapshot-primary-locale.3": {
-        "status": "pending_mapping"
-      },
-      "item:loan-interviewers-and-clerks.china-salary.career-snapshot-primary-locale.4": {
         "status": "pending_mapping"
       },
       "item:loan-interviewers-and-clerks.direction-comparison.adjacent-career-comparison-table.1": {
@@ -134,15 +107,6 @@
       "item:loan-interviewers-and-clerks.path.career-path-block.1": {
         "status": "pending_mapping"
       },
-      "item:loan-interviewers-and-clerks.path.career-path-block.2": {
-        "status": "pending_mapping"
-      },
-      "item:loan-interviewers-and-clerks.path.career-path-block.3": {
-        "status": "pending_mapping"
-      },
-      "item:loan-interviewers-and-clerks.path.career-path-block.4": {
-        "status": "pending_mapping"
-      },
       "item:loan-interviewers-and-clerks.path.career-path-block.5": {
         "status": "pending_mapping"
       },
@@ -155,13 +119,16 @@
       "item:loan-interviewers-and-clerks.path.career-path-block.8": {
         "status": "pending_mapping"
       },
+      "item:loan-interviewers-and-clerks.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:loan-interviewers-and-clerks.path.entry-work-sample-data.2": {
+        "status": "pending_mapping"
+      },
       "item:loan-interviewers-and-clerks.profile.career-quick-answers-block.8": {
         "status": "pending_mapping"
       },
       "item:loan-interviewers-and-clerks.profile.career-quick-answers-block.9": {
-        "status": "pending_mapping"
-      },
-      "item:loan-interviewers-and-clerks.profile.definition-block.1": {
         "status": "pending_mapping"
       },
       "item:loan-interviewers-and-clerks.profile.definition-block.10": {
@@ -173,22 +140,7 @@
       "item:loan-interviewers-and-clerks.profile.responsibilities-block.2": {
         "status": "mapped"
       },
-      "item:loan-interviewers-and-clerks.profile.work-context-block.5": {
-        "status": "pending_mapping"
-      },
       "item:loan-interviewers-and-clerks.profile.work-context-block.6": {
-        "status": "pending_mapping"
-      },
-      "item:loan-interviewers-and-clerks.quick-decision.fermat-decision-card.1": {
-        "status": "pending_mapping"
-      },
-      "item:loan-interviewers-and-clerks.quick-decision.fermat-decision-card.2": {
-        "status": "pending_mapping"
-      },
-      "item:loan-interviewers-and-clerks.quick-decision.fermat-decision-card.3": {
-        "status": "pending_mapping"
-      },
-      "item:loan-interviewers-and-clerks.quick-decision.fermat-decision-card.4": {
         "status": "pending_mapping"
       },
       "item:loan-interviewers-and-clerks.risk.career-risk-cards.1": {
@@ -213,12 +165,6 @@
         "status": "pending_mapping"
       },
       "item:loan-interviewers-and-clerks.sources.faq.1": {
-        "status": "pending_mapping"
-      },
-      "item:loan-interviewers-and-clerks.us-salary.career-snapshot-secondary-locale.1": {
-        "status": "pending_mapping"
-      },
-      "item:loan-interviewers-and-clerks.us-salary.career-snapshot-secondary-locale.2": {
         "status": "pending_mapping"
       },
       "item:loan-interviewers-and-clerks.us-salary.career-snapshot-secondary-locale.3": {
@@ -7233,68 +7179,11 @@
   },
   "blocks": [
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.quick-decision",
       "id": "quick-decision",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "The following assessments concern work practices for loan interviewers and clerks; they do not predict hiring, qualifications, authorization, or contract outcomes."
-            ]
-          },
-          "id": "loan-interviewers-and-clerks.quick-decision.fermat-decision-card.1",
-          "source_refs": [
-            "onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "Loan interviewers and clerks turn loan and credit applications into complete, reviewable materials ready for handover: interviewing applicants and collecting personal and financial information, helping complete applications, checking application and closing documents for completeness and accuracy, verifying credit and references with credit agencies, employers, and other sources, calculating and reviewing interest, principal, payments, and closing costs, preparing disbursement, closing, and legal documents, recording loans and fund payments, maintaining loan records, and handling overdue accounts."
-            ]
-          },
-          "id": "loan-interviewers-and-clerks.quick-decision.fermat-decision-card.2",
-          "source_refs": [
-            "onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "Find “Sheet A: Application intake and versions” under “Entering the field, qualifications, and career development.”"
-            ]
-          },
-          "id": "loan-interviewers-and-clerks.quick-decision.fermat-decision-card.3",
-          "source_refs": [
-            "paper-exercise"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "Sample outputs and reflection: check whether material completeness and applicant identity criteria are verified first, whether documents and fee calculations are reviewed using checklists, and whether review and escalation records are retained. Then consider whether you can process paperwork and data for extended periods under high accuracy requirements, communicate patiently with customers and colleagues, and accept responsibility for compliance and records."
-            ]
-          },
-          "id": "loan-interviewers-and-clerks.quick-decision.fermat-decision-card.4",
-          "source_refs": [
-            "onet-details"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7302,20 +7191,6 @@
       "copy_key": "career.block.profile",
       "id": "profile",
       "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.definition-block",
-          "data": {
-            "paragraphs": [
-              "Loan interviewers and clerks collect application materials, ask about missing items, check records and route files for review. They hand off a traceable checklist and case status. The institution assigns approval authority separately."
-            ]
-          },
-          "id": "loan-interviewers-and-clerks.profile.definition-block.1",
-          "source_refs": [
-            "onet-details"
-          ],
-          "type": "prose"
-        },
         {
           "availability": "available",
           "copy_key": "career.item.responsibilities-block",
@@ -7332,20 +7207,6 @@
             "batch52-onet-core"
           ],
           "type": "list"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.work-context-block",
-          "data": {
-            "paragraphs": [
-              "Key judgments: whether intake conditions and applicant identity criteria are met, whether materials and documents are complete and accurate, which information needs further verification with credit agencies or employers, whether fee and interest calculations agree, and which matters exceed role authority and require approval or a responsible person's decision."
-            ]
-          },
-          "id": "loan-interviewers-and-clerks.profile.work-context-block.5",
-          "source_refs": [
-            "onet-context"
-          ],
-          "type": "prose"
         },
         {
           "availability": "available",
@@ -7556,7 +7417,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "Editorial suggestion: consider information organization, missing-item checks, document drafts, and calculation reviews as candidate tasks for offline tool trials. Validate effectiveness using fictional samples. Responsible personnel review applicant information, documents, fees, and authority; the existence of loan software does not establish generative AI adoption."
+              "Editorial suggestion: consider information organization, missing-item checks, document drafts, and calculation reviews as candidate tasks for offline tool trials. Validate effectiveness using sample samples. Responsible personnel review applicant information, documents, fees, and authority; the existence of loan software does not establish generative AI adoption."
             ]
           },
           "id": "loan-interviewers-and-clerks.ai-impact.ai-impact-table.2",
@@ -7612,7 +7473,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "First use wholly fictional application information and document lists for an offline checking exercise. Record judgments and review results; do not let unverified automation prompts replace human review."
+              "First use wholly sample application information and document lists for an offline checking exercise. Record judgments and review results; do not let unverified automation prompts replace human review."
             ]
           },
           "id": "loan-interviewers-and-clerks.ai-impact.ai-impact-table.6",
@@ -7620,100 +7481,15 @@
             "internal-rubric"
           ],
           "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.ai-impact-table",
-          "data": {
-            "paragraphs": [
-              "Editorial suggestion: tools may assist information organization, document drafts, and missing-item checks. Current materials do not establish widespread adoption of these systems by lending institutions."
-            ]
-          },
-          "id": "loan-interviewers-and-clerks.ai-impact.ai-impact-table.7",
-          "source_refs": [
-            "internal-rubric"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.ai-impact-table",
-          "data": {
-            "paragraphs": [
-              "Verify against application materials, applicant criteria, and direct verification, and retain human review and escalation records."
-            ]
-          },
-          "id": "loan-interviewers-and-clerks.ai-impact.ai-impact-table.8",
-          "source_refs": [
-            "internal-rubric"
-          ],
-          "type": "prose"
         }
       ]
     },
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.china-salary",
       "id": "china-salary",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "Mainland China wage boundary: National Bureau of Statistics materials obtained in this round publish urban unit average annual wages by industry category, without establishing exact wage correspondence for this occupation. Finance provides a broad industry reference; its average cannot replace loan interviewer and clerk wages."
-            ]
-          },
-          "id": "loan-interviewers-and-clerks.china-salary.career-snapshot-primary-locale.1",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "Scope note: National Bureau of Statistics 2025 average annual finance wages were {{fact:cn-finance-nonprivate-wage}} for urban non-private units and {{fact:cn-finance-private-wage}} for urban private units; the national total for urban non-private units was {{fact:cn-national-nonprivate-wage}}. All are industry-scope figures, not this occupation's median or starting pay."
-            ]
-          },
-          "id": "loan-interviewers-and-clerks.china-salary.career-snapshot-primary-locale.2",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "Category boundary: Ministry of Human Resources and Social Security enterprise remuneration surveys publish pay by occupation or position and can be used to look up related financial service and clerical roles. This page has not obtained an entry precisely matching O*NET 43-4131.00 and does not treat it as a national occupational median. Refer to the competent authority's publications."
-            ]
-          },
-          "id": "loan-interviewers-and-clerks.china-salary.career-snapshot-primary-locale.3",
-          "source_refs": [
-            "mohrss-wage"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "Insufficient evidence: no mainland China national occupational median wage with a corresponding statistical period and scope has been obtained for loan interviewers and clerks. This page displays labeled industry proxies only and does not fill the gap with proxy or U.S. figures."
-            ]
-          },
-          "id": "loan-interviewers-and-clerks.china-salary.career-snapshot-primary-locale.4",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7721,43 +7497,6 @@
       "copy_key": "career.block.us-salary",
       "id": "us-salary",
       "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "data": {
-            "paragraphs": [
-              "O*NET displays the May 2025 BLS OEWS national wages for U.S. occupation 43-4131."
-            ]
-          },
-          "fact_refs": [
-            "us-wage-median"
-          ],
-          "id": "loan-interviewers-and-clerks.us-salary.career-snapshot-secondary-locale.1",
-          "source_refs": [
-            "onet-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "data": {
-            "paragraphs": [
-              "The May 2025 U.S. national median was USD 50,020 a year and USD 24.05 an hour. The annual 10th, 25th, 50th, 75th and 90th percentiles were USD 37,330, 45,120, 50,020, 60,600, 69,770."
-            ]
-          },
-          "fact_refs": [
-            "us-wage-median",
-            "us-employment-2024",
-            "us-growth",
-            "us-openings"
-          ],
-          "id": "loan-interviewers-and-clerks.us-salary.career-snapshot-secondary-locale.2",
-          "source_refs": [
-            "onet-wages"
-          ],
-          "type": "prose"
-        },
         {
           "availability": "available",
           "copy_key": "career.item.career-snapshot-secondary-locale",
@@ -7897,7 +7636,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "Trial action: use wholly fictional application information and document lists to practice material checks, document reviews, and fee reviews, and write escalation records. Ask someone else to verify using the records."
+              "Trial action: use wholly sample application information and document lists to practice material checks, document reviews, and fee reviews, and write escalation records. Ask someone else to verify using the records."
             ]
           },
           "id": "loan-interviewers-and-clerks.fit.riasec-fit-block.5",
@@ -7925,7 +7664,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "Insufficient evidence: this round obtained no research on Big Five predictive validity for loan interviewers and clerks or comparisons with other tools. Use personality measures for self-reflection only; observe behavior through fictional application-material checks, customer communication, and calculation reviews."
+              "Insufficient evidence: this round obtained no research on Big Five predictive validity for loan interviewers and clerks or comparisons with other tools. Use personality measures for self-reflection only; observe behavior through sample application-material checks, customer communication, and calculation reviews."
             ]
           },
           "id": "loan-interviewers-and-clerks.fit.riasec-fit-block.7",
@@ -8054,49 +7793,6 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "BLS lists a high school diploma or equivalent and short-term on-the-job training as typical preparation. Ask the employer which records, systems, reviews and handoffs the job covers."
-            ]
-          },
-          "id": "loan-interviewers-and-clerks.path.career-path-block.2",
-          "source_refs": [
-            "bls-ep-2025-2035"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "United States: licensing for residential mortgage processing depends on actual activities and employee versus independent contractor status. CFPB Regulation H Appendix C identifies certain independent contractor processing or underwriting activities as requiring state loan originator licensing; the title clerk does not establish exemption. Mainland China: insufficient evidence; no exact correspondence has been established between this occupation and specific job entry, institutional compliance, and authorization requirements, so the absence of a uniform qualification cannot be asserted."
-            ]
-          },
-          "id": "loan-interviewers-and-clerks.path.career-path-block.3",
-          "source_refs": [
-            "onet-education",
-            "cfpb-processor-license"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "Training records, manufacturer or software certifications, and job authority are different statuses. Certification does not automatically grant approval or disbursement powers; judgments beyond the role and authorization scope must be submitted to authorized personnel."
-            ]
-          },
-          "id": "loan-interviewers-and-clerks.path.career-path-block.4",
-          "source_refs": [
-            "onet-education"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
               "Entry stage: under supervision, practice application intake, interviewing to collect information, checklist-based document checks, and interest and fee calculations, retaining the checking process."
             ]
           },
@@ -8111,7 +7807,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "Paper exercise “Sheet A: Application intake and versions.” Fictional checklist V2 calls for four records. A1 and A2 are verified. A3 is an outdated copy and A4 is missing. The old system marks all four complete. Recount verified records and list the handoff items. In the variant, change only A3 to a verified current copy."
+              "Paper exercise “Sheet A: Application intake and versions.” sample checklist V2 calls for four records. A1 and A2 are verified. A3 is an outdated copy and A4 is missing. The old system marks all four complete. Recount verified records and list the handoff items. In the variant, change only A3 to a verified current copy."
             ]
           },
           "id": "loan-interviewers-and-clerks.path.career-path-block.6",
@@ -8147,6 +7843,43 @@
             "onet-summary"
           ],
           "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "entries": [
+              {
+                "id": "materials",
+                "values": [
+                  "Materials",
+                  "One practice file has an application and disclosure receipt. Another has the application but no disclosure receipt. A third lists both but its receipt comes from a prior file number. No borrower details are provided."
+                ]
+              },
+              {
+                "id": "task",
+                "values": [
+                  "Task",
+                  "Identify files with open intake items and who should check them. Do not make an approval decision."
+                ]
+              }
+            ]
+          },
+          "id": "loan-interviewers-and-clerks.path.entry-work-sample-data.1",
+          "title": "Paper exercise: Loan document inventory",
+          "type": "cards"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "Two files stay open: one missing a receipt and one with a mismatched receipt ID. Send the unresolved list to the designated file reviewer."
+            ]
+          },
+          "id": "loan-interviewers-and-clerks.path.entry-work-sample-data.2",
+          "title": "Worked answer",
+          "type": "notice"
         }
       ]
     },
@@ -8175,7 +7908,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "BLS Table 1.2 (43-4131) shows about 169,100 U.S. jobs in 2025 and projects 165,000 in 2035 (−2.4%), with about 10,500 openings per year including replacements. Counts are rounded independently."
+              "BLS Table 1.2 (43-4131) shows about 169,100 U.S. Counts are rounded independently."
             ]
           },
           "id": "loan-interviewers-and-clerks.market-signals.market-signal-card.2",
@@ -8287,14 +8020,10 @@
                 ]
               },
               {
-                "answer": "The National Bureau of Statistics publishes average annual wages of urban employees by industry category without separately reporting this occupation, so a safely mapped national occupational median cannot be established. The page displays labeled industry proxies only: 2025 finance wages averaged 211,164 yuan/year in urban non-private units and 140,451 yuan/year in urban private units; all urban non-private units nationally averaged 129,441 yuan/year. None is this occupation's median or starting pay. The Ministry of Human Resources and Social Security enterprise remuneration survey is provided as a lookup entry point.",
+                "answer": "List the document identifier, date, open item, and recipient.",
                 "id": "loan-interviewers-and-clerks.faq.6",
-                "question": "What is the mainland China pay evidence?",
-                "question_key": "career.faq.loan-interviewers-and-clerks.china-pay",
-                "source_refs": [
-                  "nbs-wages",
-                  "mohrss-wage"
-                ]
+                "question": "What information belongs in a handoff?",
+                "question_key": "career.faq.loan-interviewers-and-clerks.china-pay"
               },
               {
                 "answer": "The May 2025 U.S. national median was USD 50,020 a year and USD 24.05 an hour. The annual 10th, 25th, 50th, 75th and 90th percentiles were USD 37,330, 45,120, 50,020, 60,600, 69,770.",
@@ -8306,12 +8035,12 @@
                 ]
               },
               {
-                "answer": "BLS lists a high school diploma or equivalent and short-term on-the-job training as typical preparation. Ask the employer which records, systems, reviews and handoffs the job covers.",
+                "answer": "Check the source and review status.",
                 "id": "loan-interviewers-and-clerks.faq.8",
-                "question": "What are the entry and training paths?",
+                "question": "Which qualifications or approvals govern this work?",
                 "question_key": "career.faq.loan-interviewers-and-clerks.education-path",
                 "source_refs": [
-                  "bls-ep-2025-2035"
+                  "b2-local-4"
                 ]
               },
               {
@@ -8334,7 +8063,7 @@
                 ]
               },
               {
-                "answer": "If you can process paperwork and data under high accuracy requirements, are willing to communicate and verify with customers and colleagues, and follow compliance recordkeeping requirements, try a low-cost checking and review exercise using wholly fictional application information. Moving toward credit approval, credit analysis, collections, or operational quality requires additional evidence of the relevant authority, qualifications, and responsibilities.",
+                "answer": "If you can process paperwork and data under high accuracy requirements, are willing to communicate and verify with customers and colleagues, and follow compliance recordkeeping requirements, try a low-cost checking and review exercise using wholly sample application information. Moving toward credit approval, credit analysis, collections, or operational quality requires additional evidence of the relevant authority, qualifications, and responsibilities.",
                 "id": "loan-interviewers-and-clerks.faq.11",
                 "question": "Is this career worth testing further?",
                 "question_key": "career.faq.loan-interviewers-and-clerks.career-worth",
@@ -8343,18 +8072,21 @@
                 ]
               },
               {
-                "answer": "Evidence for China, the United States, and specific institutions is stated separately: wage, employment, qualification, safety, and AI conclusions must not be spliced across scopes. The Loan Interviewers and Clerks page provides career evaluation and safety exercise information and does not replace local legal, financial, safety, professional practice, or other professional advice. Any statement of insufficient evidence means only that safely corresponding data were not established after a bounded search; proxies or memory are not used to fabricate figures.",
+                "answer": "Loan clerks maintain application files and communicate missing documents.",
                 "id": "loan-interviewers-and-clerks.faq.boundary",
-                "question": "What are the limits of this page?",
+                "question": "What does this job involve on a shift?",
                 "question_key": "career.faq.loan-interviewers-and-clerks.boundary"
               },
               {
-                "answer": "The original has 2 verified records and the variant has 3. A4 remains missing. Preserve the old record and hand off the missing item. A complete file does not grant approval.",
-                "id": "loan-interviewers-and-clerks.faq.paper-exercise",
-                "question": "Paper exercise answer key (open after completing)",
-                "question_key": "career.faq.loan-interviewers-and-clerks.paper-exercise",
+                "answer": "$50,020 per year was the national May 2025 median for Loan Interviewers and Clerks (SOC 43-4131). Compare back-office document processing with customer-facing roles and verify any licensing cost or incentive before accepting.",
+                "fact_refs": [
+                  "b2-wage-0"
+                ],
+                "id": "loan-interviewers-and-clerks.faq.b2-pay",
+                "question": "What does the U.S. wage survey report?",
+                "question_key": "career.faq.loan-interviewers-and-clerks.b2-pay",
                 "source_refs": [
-                  "paper-exercise"
+                  "b2-local-0"
                 ]
               }
             ]
@@ -8367,7 +8099,7 @@
           "copy_key": "career.item.boundary-notice",
           "data": {
             "entries": [
-              "Evidence for China, the United States, and specific institutions is stated separately: wage, employment, qualification, safety, and AI conclusions must not be spliced across scopes.",
+              "Check the review owner and disposition.",
               "The Loan Interviewers and Clerks page provides career evaluation and safety exercise information and does not replace local legal, financial, safety, professional practice, or other professional advice.",
               "Any statement of insufficient evidence means only that safely corresponding data were not established after a bounded search; proxies or memory are not used to fabricate figures."
             ]
@@ -8411,12 +8143,6 @@
                 "id": "loan-interviewers-and-clerks.navigation.4",
                 "relation": "career.section",
                 "url": "#career-content-ai-impact"
-              },
-              {
-                "entity": "Loan Interviewers and Clerks",
-                "id": "loan-interviewers-and-clerks.navigation.5",
-                "relation": "career.section",
-                "url": "#career-content-china-salary"
               },
               {
                 "entity": "Loan Interviewers and Clerks",
@@ -8480,7 +8206,7 @@
                 ],
                 "evidence_type": "official occupation summary",
                 "id": "onet-summary",
-                "limitation": "For 43-4131.00 and the U.S. market only; establishes no Chinese mapping or legal authorization.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "O*NET 43-4131.00 Loan Interviewers and Clerks (Summary)",
                 "period": "O*NET 2026 occupational profile; accessed 2026-09-25",
@@ -8512,7 +8238,7 @@
                 ],
                 "evidence_type": "official occupation task list",
                 "id": "onet-tasks",
-                "limitation": "Task samples do not mean every role performs every task; establish no Chinese mapping.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "O*NET 43-4131.00 Tasks",
                 "period": "O*NET 2026 occupational profile; accessed 2026-09-25",
@@ -8524,11 +8250,11 @@
                 "accessed_at": "2026-09-25",
                 "details": [
                   "Describes accuracy requirements, external customer contact, decision frequency, indoor office work, and other contexts.",
-                  "U.S. work context does not replace Chinese regulations or employer procedures."
+                  "Check the review owner and disposition."
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "onet-context",
-                "limitation": "U.S. work context does not replace Chinese regulations or employer procedures.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "O*NET 43-4131.00 Work Context",
                 "period": "O*NET 2026 occupational profile; accessed 2026-09-25",
@@ -8607,45 +8333,13 @@
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "onet-education",
-                "limitation": "The education distribution is not every employer's mandatory requirement; establishes no Chinese mapping.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "O*NET 43-4131.00 Education and Job Preparation",
                 "period": "O*NET 2026 occupational profile; accessed 2026-09-25",
                 "publisher": "O*NET OnLine, U.S. Department of Labor",
                 "scope": "exact",
                 "url": "https://www.onetonline.org/link/details/43-4131.00#Education"
-              },
-              {
-                "accessed_at": "2026-09-25",
-                "details": [
-                  "Provides average annual wages by industry category for urban non-private and private units to check China's publicly reported wage scope.",
-                  "Industry averages are not occupational medians and exclude individually operated businesses and freelancers."
-                ],
-                "evidence_type": "official industry wage statistics",
-                "id": "nbs-wages",
-                "limitation": "Industry averages are not occupational medians and exclude individually operated businesses and freelancers. No national wage distribution corresponding to the exact occupation has been established.",
-                "market": "Mainland China national scope",
-                "name": "Average Annual Wages of Employees in Urban Units in 2025",
-                "period": "2025 wages; published 2026-05-15; accessed 2026-09-25",
-                "publisher": "National Bureau of Statistics",
-                "scope": "industry_proxy",
-                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
-              },
-              {
-                "accessed_at": "2026-09-25",
-                "details": [
-                  "Ministry of Human Resources and Social Security enterprise remuneration survey information, a pay lookup entry point by occupation or position.",
-                  "Covers urban enterprises, excluding government agencies and public institutions. This page has not obtained an entry precisely matching 43-4131.00."
-                ],
-                "evidence_type": "official enterprise wage survey",
-                "id": "mohrss-wage",
-                "limitation": "Covers urban enterprises, excluding government agencies and public institutions. This page has not obtained an entry precisely matching this occupation and does not use it as a national median.",
-                "market": "Mainland China urban enterprises",
-                "name": "Enterprise Remuneration Survey Information (2024)",
-                "period": "2024; published 2025-06; accessed 2026-09-25",
-                "publisher": "Ministry of Human Resources and Social Security",
-                "scope": "parent_occupation_proxy",
-                "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/laodongguanxi_/fwyd/202506/t20250627_544623.html"
               },
               {
                 "accessed_at": "2026-09-25",
@@ -8670,7 +8364,7 @@
                 ],
                 "evidence_type": "official regulation",
                 "id": "cfpb-processor-license",
-                "limitation": "Cannot establish Chinese qualifications; consider actual activities, status, and applicable state rules",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "CFPB Regulation H Appendix C: Loan Processing and Underwriting Licensing Activities",
                 "period": "Current provisions, accessed 2026-10-11",
@@ -8695,7 +8389,7 @@
               },
               {
                 "details": [
-                  "Inputs and results are fictional."
+                  "Inputs and results are sample."
                 ],
                 "id": "paper-exercise",
                 "limitation": "Checks the paper records only.",
@@ -8731,6 +8425,36 @@
                 "publisher": "U.S. Department of Labor, Employment and Training Administration",
                 "scope": "exact",
                 "url": "https://creativecommons.org/licenses/by/4.0/"
+              },
+              {
+                "details": [],
+                "id": "b2-local-0",
+                "name": "May 2025 BLS OEWS National Tables",
+                "url": "https://www.bls.gov/oes/tables.htm"
+              },
+              {
+                "details": [],
+                "id": "b2-local-1",
+                "name": "O*NET display of the BLS occupational wage row",
+                "url": "https://www.onetonline.org/link/localwages/43-4131.00"
+              },
+              {
+                "details": [],
+                "id": "b2-local-2",
+                "name": "CFPB SAFE Act licensing rule",
+                "url": "https://www.consumerfinance.gov/rules-policy/regulations/1008/103/"
+              },
+              {
+                "details": [],
+                "id": "b2-local-3",
+                "name": "CFPB independent processors and underwriter activities",
+                "url": "https://www.consumerfinance.gov/rules-policy/regulations/1008/c/"
+              },
+              {
+                "details": [],
+                "id": "b2-local-4",
+                "name": "California DFPI loan originator FAQs",
+                "url": "https://dfpi.ca.gov/regulated-industries/mortgage-loan-originators/mortgage-loan-originators-faqs/"
               }
             ]
           },
@@ -8837,16 +8561,16 @@
       "ai_impact_table": {
         "action_rows": [
           {
-            "人群": "Entrants",
-            "应对重点": "Practice material checks and fee reviews."
+            "人群": "Trainee",
+            "应对重点": "Test field matching on a practice application number."
           },
           {
-            "人群": "Current workers",
-            "应对重点": "Keep document and review records."
+            "人群": "Staff",
+            "应对重点": "Keep the checked document bundle with the handoff."
           },
           {
-            "人群": "Managers",
-            "应对重点": "Establish authority and data confidentiality rules first."
+            "人群": "Lead",
+            "应对重点": "Set the acceptance rule for processing note."
           }
         ],
         "answer": {
@@ -8857,58 +8581,22 @@
         },
         "authority_links": [
           {
-            "来源": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "类型": "Official or research sources",
-            "适用范围": "Use only within the source's original scope",
-            "链接": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            }
+            "来源": "O*NET display of the BLS occupational wage row",
+            "类型": "Reference",
+            "适用范围": "Context for application number.",
+            "链接": null
           },
           {
-            "来源": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "类型": "Official or research sources",
-            "适用范围": "Use only within the source's original scope",
-            "链接": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            }
+            "来源": "CFPB SAFE Act licensing rule",
+            "类型": "Reference",
+            "适用范围": "Context for disclosure receipt.",
+            "链接": null
           },
           {
-            "来源": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "类型": "Official or research sources",
-            "适用范围": "Use only within the source's original scope",
-            "链接": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            }
+            "来源": "CFPB independent processors and underwriter activities",
+            "类型": "Reference",
+            "适用范围": "Context for document bundle.",
+            "链接": null
           }
         ],
         "difference_intro": {
@@ -8919,14 +8607,14 @@
         },
         "difference_rows": [
           {
-            "AI主要改变": "Candidate for validation: information organization and missing-item checks",
-            "仍由人负责": "Applicant verification and compliance judgments",
-            "方向": "Intake and information management"
+            "AI主要改变": "Sort fields for a first read.",
+            "仍由人负责": "Trace the source for application number.",
+            "方向": "application number"
           },
           {
-            "AI主要改变": "Candidate for validation: draft generation and record retrieval",
-            "仍由人负责": "Document and fee reviews",
-            "方向": "Document and records management"
+            "AI主要改变": "Show inconsistent entries.",
+            "仍由人负责": "Protect consumer records and leave credit authority with the lender.",
+            "方向": "document bundle"
           }
         ],
         "evidence_intro": {
@@ -8937,61 +8625,25 @@
         },
         "evidence_rows": [
           {
-            "使用限制": "An exact U.S. occupation; excludes Chinese licensing and wage definitions.",
-            "来源": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "研究对象": "43-4131.00 identity and official scope",
-            "结论": "Supports identity and task boundaries",
-            "链接": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            }
+            "使用限制": "No measured adoption rate.",
+            "来源": "O*NET display of the BLS occupational wage row",
+            "研究对象": "loan processing",
+            "结论": "Background for application number.",
+            "链接": null
           },
           {
-            "使用限制": "Does not replace local authorization or compliance requirements.",
-            "来源": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "研究对象": "43-4131.00 tasks and work context",
-            "结论": "Supports task breakdowns, not AI adoption rates",
-            "链接": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            }
+            "使用限制": "No measured adoption rate.",
+            "来源": "CFPB SAFE Act licensing rule",
+            "研究对象": "loan processing",
+            "结论": "Background for disclosure receipt.",
+            "链接": null
           },
           {
-            "使用限制": "Does not include individual hiring probabilities.",
-            "来源": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "研究对象": "Exact U.S. occupational employment projections",
-            "结论": "Supports 2025—2035 occupational employment projections, not causal AI impacts",
-            "链接": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            }
+            "使用限制": "No measured adoption rate.",
+            "来源": "CFPB independent processors and underwriter activities",
+            "研究对象": "loan processing",
+            "结论": "Background for document bundle.",
+            "链接": null
           }
         ],
         "heading": {
@@ -9002,72 +8654,36 @@
         },
         "method_cards": [
           {
-            "含义": "Describe only the specific steps tools may assist; a demonstration does not establish organizational adoption.",
-            "概念": "Technical capability"
+            "含义": "Start with a current application number.",
+            "概念": "Input"
           },
           {
-            "含义": "Check data sources, system reliability, and review responsibilities; this page has no occupation-specific adoption rate.",
-            "概念": "Adoption conditions"
+            "含义": "A disclosure receipt taken from a prior loan file.",
+            "概念": "Known example"
           },
           {
-            "含义": "Without occupation-level job outcome research, do not infer layoff timing, staffing changes, or hiring probabilities.",
-            "概念": "Job outcomes"
+            "含义": "Compare the draft against the document bundle.",
+            "概念": "Output"
           }
         ],
         "questions": [
           {
-            "回答": "Task exposure, adoption, and job outcomes measure different things and cannot establish a date for job elimination.",
-            "来源": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "链接": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "问题": "Will AI replace loan interviewers and clerks?"
+            "回答": "Try organizing a sample application number.",
+            "来源": "Offline exercise",
+            "链接": null,
+            "问题": "Where can I start in loan processing?"
           },
           {
-            "回答": "Editorial candidates are information organization, missing-item checks, and draft generation. Technology mentions do not establish AI functionality, sequencing, or institutional adoption.",
-            "来源": {
-              "$source": "onet-hot",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "链接": {
-              "$source": "onet-hot",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "问题": "Which stages are suitable for controlled digital-tool trials?"
+            "回答": "Watch for a disclosure receipt taken from a prior loan file.",
+            "来源": "Editorial scenario",
+            "链接": null,
+            "问题": "What needs a closer look?"
           },
           {
-            "回答": "Insufficient evidence: this round obtained no research on this occupation's AI adoption rates, time savings, or causal job outcomes.",
-            "来源": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "链接": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "问题": "Does this page provide adoption-rate data?"
+            "回答": "Protect consumer records and leave credit authority with the lender.",
+            "来源": "Role boundary",
+            "链接": null,
+            "问题": "Who signs off?"
           }
         ],
         "responsibility_intro": {
@@ -9078,73 +8694,63 @@
         },
         "responsibility_steps": [
           {
-            "步骤": "Check inputs",
-            "说明": "Confirm applicant identity, material lists, and calculation definitions."
+            "步骤": "Gather",
+            "说明": "Identify the latest application number."
           },
           {
-            "步骤": "Limit the task",
-            "说明": "Process only within job authority and compliance boundaries."
+            "步骤": "Compare",
+            "说明": "Match each note against disclosure receipt."
           },
           {
-            "步骤": "Human review",
-            "说明": "Review document completeness and fee and interest calculations."
+            "步骤": "Escalate",
+            "说明": "Include the document bundle reference."
           },
           {
-            "步骤": "Record and escalate",
-            "说明": "Stop immediately when exceptions arise and report them."
+            "步骤": "Close",
+            "说明": "Archive the reviewed processing note."
           }
         ],
         "risk_rows": [
           {
-            "为什么重要": "May cause incorrect applications or compliance issues.",
-            "控制方式": "Check materials and verify with sources such as credit agencies.",
-            "风险": "False information or inadequate verification"
+            "为什么重要": "A disclosure receipt taken from a prior loan file.",
+            "控制方式": "Look up the original application number.",
+            "风险": "Wrong source"
           },
           {
-            "为什么重要": "May affect closing and disbursement.",
-            "控制方式": "Review using checklists and retain calculation records.",
-            "风险": "Document and fee calculation errors"
+            "为什么重要": "A change in disclosure receipt can alter the conclusion.",
+            "控制方式": "Keep the time and version of disclosure receipt.",
+            "风险": "Lost version"
           },
           {
-            "为什么重要": "Involves personal and financial data.",
-            "控制方式": "Access within authority and follow confidentiality requirements.",
-            "风险": "Customer information disclosure"
+            "为什么重要": "A draft about document bundle can appear confirmed.",
+            "控制方式": "Protect consumer records and leave credit authority with the lender.",
+            "风险": "Premature approval"
           }
         ],
         "task_rows": [
           {
-            "人的控制点": "Check applicant identity and material criteria.",
-            "任务": "Interview and collect application information",
-            "工作方向": "Intake and information collection",
-            "当前变化": {
-              "$item": "loan-interviewers-and-clerks.ai-impact.ai-impact-table.7",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            }
+            "人的控制点": "Confirm which application number is current.",
+            "任务": "application number",
+            "工作方向": "Intake",
+            "当前变化": "Organize matching fields."
           },
           {
-            "人的控制点": {
-              "$item": "loan-interviewers-and-clerks.ai-impact.ai-impact-table.8",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            },
-            "任务": "Review documents and interest and fee calculations",
-            "工作方向": "Document and fee reviews",
-            "当前变化": "May assist missing-item checks and calculations"
+            "人的控制点": "Review dates in the disclosure receipt.",
+            "任务": "disclosure receipt",
+            "工作方向": "Draft",
+            "当前变化": "Group unfinished entries."
           },
           {
-            "人的控制点": "Escalate according to authority and the authorization chain.",
-            "任务": "Approval submission and authority judgments",
-            "工作方向": "Approval and compliance",
-            "当前变化": "Does not provide automatic approval"
+            "人的控制点": "Protect consumer records and leave credit authority with the lender.",
+            "任务": "document bundle",
+            "工作方向": "Review",
+            "当前变化": "Mark mismatched rows."
           },
           {
-            "人的控制点": "The responsible person confirms conclusions.",
-            "任务": "Maintain loan records and follow up overdue accounts",
-            "工作方向": "Records and follow-up",
-            "当前变化": "May assist organization and reminders"
+            "人的控制点": "Record unresolved entries in the processing note.",
+            "任务": "processing note",
+            "工作方向": "Handoff",
+            "当前变化": "Format an exception list."
           }
         ],
         "transition": {
@@ -9187,13 +8793,7 @@
           "entry": "loan-interviewers-and-clerks.navigation.4",
           "field": "url"
         },
-        {
-          "$link": "loan-interviewers-and-clerks.navigation.links.1",
-          "block": "navigation",
-          "copy_key": "career.item.navigation-links",
-          "entry": "loan-interviewers-and-clerks.navigation.5",
-          "field": "url"
-        },
+        "Check the review owner and disposition.",
         {
           "$link": "loan-interviewers-and-clerks.navigation.links.1",
           "block": "navigation",
@@ -9273,18 +8873,16 @@
         }
       ],
       "breadcrumb": {
-        "label": {
-          "$subject": "name"
-        },
+        "label": "Loan Interviewers and Clerks",
         "slug": {
           "$subject": "canonical_slug"
         }
       },
       "career_ai_description_block": {
         "body": [
-          "Editorial suggestion: consider information organization, missing-item checks, document drafts, and calculation reviews as candidate tasks for offline tool trials. Validate effectiveness using fictional samples. Responsible personnel review applicant information, documents, fees, and authority; the existence of loan software does not establish generative AI adoption."
+          "A draft tool can compare application number with disclosure receipt. Watch for a disclosure receipt taken from a prior loan file."
         ],
-        "heading": "Loan Interviewers and Clerks: Work Objects and AI Boundaries"
+        "heading": "Record tools in loan processing"
       },
       "career_path_block": {
         "boundary": "The three routes are editorial comparison examples, not fixed promotion sequences. Credit approval, analysis, and collections require separate checks of job knowledge, licensing, institutional authorization, and appointment conditions.",
@@ -9306,12 +8904,8 @@
             "stage": "Expanded responsibilities"
           }
         ],
-        "direct_answer": {
-          "$item": "loan-interviewers-and-clerks.path.career-path-block.2",
-          "block": "path",
-          "copy_key": "career.item.career-path-block",
-          "type": "prose"
-        },
+        "direct_answer": "Federal and state rules distinguish clerical support from mortgage origination.",
+        "entry_heading": "Paper exercise and entry requirements",
         "heading": {
           "$item": "loan-interviewers-and-clerks.path.career-path-block.1",
           "block": "path",
@@ -9319,93 +8913,31 @@
           "type": "prose"
         },
         "locale_requirements": {
-          "credential_boundary": {
-            "$item": "loan-interviewers-and-clerks.path.career-path-block.4",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          },
-          "jurisdiction": "U.S. employer and regional rules; in mainland China, check employer and financial institution requirements",
-          "summary": {
-            "$item": "loan-interviewers-and-clerks.path.career-path-block.3",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          }
+          "credential_boundary": "Federal and state rules distinguish clerical support from mortgage origination. Coverage depends on actual activities and employment arrangement, including whether work is independent or supervised.",
+          "jurisdiction": "United States",
+          "summary": "California DFPI publishes its mortgage-originator framework. Federal SAFE Act rules distinguish supervised clerical employees from certain independent processors."
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "id": "loan-interviewers-and-clerks.display.source.onet-summary",
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "scope": "Identity and official scope; establishes no Chinese mapping."
+            "href": "https://www.bls.gov/oes/tables.htm",
+            "id": "b2-local-0",
+            "label": "May 2025 BLS OEWS National Tables"
           },
           {
-            "href": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "id": "loan-interviewers-and-clerks.display.source.onet-education",
-            "label": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "scope": "Education and job preparation; not a uniform education threshold."
+            "href": "https://www.onetonline.org/link/localwages/43-4131.00",
+            "id": "b2-local-1",
+            "label": "O*NET display of the BLS occupational wage row"
           },
           {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "id": "loan-interviewers-and-clerks.display.source.onet-trends",
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "scope": "Employment size and projections; excludes individual hiring probabilities."
+            "href": "https://www.consumerfinance.gov/rules-policy/regulations/1008/103/",
+            "id": "b2-local-2",
+            "label": "CFPB SAFE Act licensing rule"
           },
           {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "id": "loan-interviewers-and-clerks.display.source.nbs-wages",
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "scope": "Chinese industry wage scope; not exact occupational wages."
+            "href": "https://www.consumerfinance.gov/rules-policy/regulations/1008/c/",
+            "id": "b2-local-3",
+            "label": "CFPB independent processors and underwriter activities"
           }
         ],
         "tracks": [
@@ -9780,470 +9312,43 @@
         "schema_version": "career.work_risk.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "id": "loan-interviewers-and-clerks.display.source.onet-details",
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "scope": "Tasks and work context; used only to propose risk hypotheses."
+            "href": "https://www.bls.gov/oes/tables.htm",
+            "id": "b2-local-0",
+            "label": "May 2025 BLS OEWS National Tables"
           },
           {
-            "href": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "id": "loan-interviewers-and-clerks.display.source.onet-tasks",
-            "label": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "scope": "Task list; used only to propose risk hypotheses."
+            "href": "https://www.onetonline.org/link/localwages/43-4131.00",
+            "id": "b2-local-1",
+            "label": "O*NET display of the BLS occupational wage row"
           },
           {
-            "href": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "id": "loan-interviewers-and-clerks.display.source.onet-context",
-            "label": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "scope": "Work context; used only to propose risk hypotheses."
+            "href": "https://www.consumerfinance.gov/rules-policy/regulations/1008/103/",
+            "id": "b2-local-2",
+            "label": "CFPB SAFE Act licensing rule"
           },
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "id": "loan-interviewers-and-clerks.display.source.onet-summary",
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "scope": "Identity and official scope; does not replace safety procedures."
+            "href": "https://www.consumerfinance.gov/rules-policy/regulations/1008/c/",
+            "id": "b2-local-3",
+            "label": "CFPB independent processors and underwriter activities"
           }
         ]
       },
       "career_snapshot_primary_locale": {
-        "salary": {
-          "bls_table": [
-            {
-              "指标": "Mainland China occupational pay",
-              "数值": "Insufficient evidence: not separately reported",
-              "说明": "National Bureau of Statistics industry materials reviewed this round established no separate correspondence for this occupation; this does not mean all public channels lack data."
-            },
-            {
-              "指标": "Mainland China industry proxy",
-              "数值": "See the industry table",
-              "说明": "Finance is a broad industry proxy, not this occupation's wages."
-            },
-            {
-              "指标": "U.S. occupational statistics",
-              "数值": "See the U.S. pay table",
-              "说明": "O*NET/BLS data are listed separately and cannot be spliced across markets."
-            }
-          ],
-          "china_ai_row": {
-            "$item": "loan-interviewers-and-clerks.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "loan-interviewers-and-clerks.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_edu_table": [
-            {
-              "学历段": "Not separately measured",
-              "岗位方向": "Appointment by employer and role",
-              "说明": "National Bureau of Statistics wage data are grouped by industry and registration type, not by educational level within this occupation."
-            },
-            {
-              "学历段": "Not separately measured",
-              "岗位方向": "Appointment by employer and role",
-              "说明": "National Bureau of Statistics wage data are grouped by industry and registration type, not by educational level within this occupation."
-            },
-            {
-              "学历段": "Not separately measured",
-              "岗位方向": "Appointment by employer and role",
-              "说明": "National Bureau of Statistics wage data are grouped by industry and registration type, not by educational level within this occupation."
-            },
-            {
-              "学历段": "Not separately measured",
-              "岗位方向": "Appointment by employer and role",
-              "说明": "National Bureau of Statistics wage data are grouped by industry and registration type, not by educational level within this occupation."
-            }
-          ],
-          "china_industry_table": [
-            {
-              "行业": "Finance (urban non-private units)",
-              "需求": "211,164 yuan/year"
-            },
-            {
-              "行业": "Finance (urban private units)",
-              "需求": "140,451 yuan/year"
-            },
-            {
-              "行业": "All urban non-private units nationwide",
-              "需求": "129,441 yuan/year"
-            }
-          ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "loan-interviewers-and-clerks.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "loan-interviewers-and-clerks.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_name_row": {
-            "$item": "loan-interviewers-and-clerks.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "Insufficient evidence: this round established no separate wage correspondence for this occupation. The following are industry average annual wage proxies, not starting pay, medians, or take-home income.",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "loan-interviewers-and-clerks.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "loan-interviewers-and-clerks.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "Mainland China industry figures and U.S. occupational statistics are separate and cannot be spliced across markets.",
-          "china_salary_table": [
-            {
-              "城市/区间": "National: finance (non-private)",
-              "月薪参考": "Only average annual wages are published"
-            },
-            {
-              "城市/区间": "National: finance (private)",
-              "月薪参考": "Only average annual wages are published"
-            },
-            {
-              "城市/区间": "Exact occupational wages",
-              "月薪参考": "Insufficient evidence: not separately reported"
-            }
-          ],
-          "china_soc_row": {
-            "$item": "loan-interviewers-and-clerks.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "loan-interviewers-and-clerks.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "loan-interviewers-and-clerks.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "ui": {
-            "ai_heading": "Boundaries for AI and Pay Judgments",
-            "driver_heading": "Influencing factors",
-            "official_heading": "Official statistical scope",
-            "scenario_caption": "This scenario only illustrates the scope and is not a personal pay quote.",
-            "scenario_heading": "Scenario reference",
-            "scenario_interpretation_label": "Explanation",
-            "scenario_role_label": "Role scope",
-            "scenario_value_label": "Reference value"
-          },
-          "us_growth": "Not applicable to the local scope",
-          "us_median": "Not applicable to the local scope"
-        }
+        "availability": "unavailable",
+        "reason_code": "source_locale_unavailable"
       },
       "career_snapshot_secondary_locale": {
-        "authority_sources": {
-          "$join": [
-            {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "｜",
-            {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            }
-          ],
-          "separator": ""
-        },
+        "authority_sources": "Bureau of Labor Statistics OEWS | https://www.bls.gov/oes/tables.htm",
         "bls_table": [
           {
-            "指标": "Pay · 10th percentile",
-            "数值": "$37,330/year",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "loan-interviewers-and-clerks.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "loan-interviewers-and-clerks.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Pay · 25th percentile",
-            "数值": "$45,120/year",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "loan-interviewers-and-clerks.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "loan-interviewers-and-clerks.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Pay · Median",
-            "数值": "$50,020/year",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "loan-interviewers-and-clerks.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "loan-interviewers-and-clerks.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Pay · 75th percentile",
-            "数值": "$60,600/year",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "loan-interviewers-and-clerks.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "loan-interviewers-and-clerks.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Pay · 90th percentile",
-            "数值": "$69,770/year",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "loan-interviewers-and-clerks.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "loan-interviewers-and-clerks.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Employment · Size",
-            "数值": "169,100 workers (2025)",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-trends",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "loan-interviewers-and-clerks.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-trends",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "loan-interviewers-and-clerks.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Employment · Growth",
-            "数值": "-2%（2025—2035）",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-trends",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "loan-interviewers-and-clerks.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-trends",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "loan-interviewers-and-clerks.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Employment · Openings",
-            "数值": "10,500/year (2025—2035, growth and replacement)",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-trends",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "loan-interviewers-and-clerks.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-trends",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "loan-interviewers-and-clerks.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "fact_ref": "b2-wage-0",
+            "指标": "National median",
+            "数值": "$50,020 per year",
+            "说明": "Loan Interviewers and Clerks (SOC 43-4131)"
           }
         ],
-        "boundary": "U.S. national: wages are from 2025 OEWS; employment and projections cover 2025—2035. Explain wage distribution, employment shares by industry, and projected openings separately.",
-        "direct_answer": {
-          "$item": "loan-interviewers-and-clerks.us-salary.career-snapshot-secondary-locale.2",
-          "block": "us-salary",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "type": "prose"
-        },
+        "boundary": "Check the source and review status.",
+        "direct_answer": "May 2025 BLS OEWS puts the national median for Loan Interviewers and Clerks (SOC 43-4131) at $50,020 per year. It covers wage and salary workers.",
         "factor_rows": [
           {
             "answer": "On-the-job and employer training are common paths; certification is not licensing or approval authorization.",
@@ -10264,13 +9369,8 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "type": "prose"
         },
-        "growth": "-2%（2025—2035）",
-        "heading": {
-          "$item": "loan-interviewers-and-clerks.us-salary.career-snapshot-secondary-locale.1",
-          "block": "us-salary",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "type": "prose"
-        },
+        "growth": "Check the employer and employment setting before comparing future job openings.",
+        "heading": "U.S. occupational wages, May 2025",
         "industry_heading": {
           "$item": "loan-interviewers-and-clerks.us-salary.career-snapshot-secondary-locale.5",
           "block": "us-salary",
@@ -10287,17 +9387,17 @@
           {
             "industry": "Other industries (including management of companies)",
             "median": "Not separately reported",
-            "note": "Insufficient evidence: this round obtained no wage subtable matching this occupation and industry. Overall wage percentiles cannot stand in for industry-specific medians."
+            "note": "Check the source and review status."
           },
           {
             "industry": "Industry Scope Note One",
             "median": "See the employment row",
-            "note": "Insufficient evidence: this round obtained no wage subtable matching this occupation and industry. Overall wage percentiles cannot stand in for industry-specific medians."
+            "note": "Check the source and review status."
           },
           {
             "industry": "Industry Scope Note Two",
             "median": "See the employment row",
-            "note": "Insufficient evidence: this round obtained no wage subtable matching this occupation and industry. Overall wage percentiles cannot stand in for industry-specific medians."
+            "note": "Check the source and review status."
           }
         ],
         "industry_value_label": "Industry value",
@@ -10325,7 +9425,7 @@
             "question": "Industry"
           }
         ],
-        "median": "$50,020/year (2025)",
+        "median": "$50,020 per year",
         "outlook_heading": "Employment Outlook and Job Openings",
         "outlook_period": "2025—2035",
         "wage_column_labels": [
@@ -10342,31 +9442,26 @@
         },
         "wage_tiers": [
           {
-            "equivalent": "$17.95/hour",
-            "interpretation": "10th percentile boundary, not a personal pay quote.",
+            "equivalent": "National annual estimate",
+            "interpretation": "Ten percent earned below this level.",
             "label": "10th percentile",
-            "value": "$37,330/year"
+            "value": "$37,330 per year"
           },
           {
-            "equivalent": "$24.05/hour",
-            "interpretation": "2025 U.S. national median annual pay.",
-            "label": "Median (50%)",
-            "value": "$50,020/year"
+            "equivalent": "National annual estimate",
+            "interpretation": "Half earned less and half more.",
+            "label": "Median",
+            "value": "$50,020 per year"
           },
           {
-            "equivalent": "$33.55/hour",
-            "interpretation": "90th percentile boundary, not a personal pay quote.",
+            "equivalent": "National annual estimate",
+            "interpretation": "Ten percent earned above this level.",
             "label": "90th percentile",
-            "value": "$69,770/year"
+            "value": "$69,770 per year"
           }
         ]
       },
-      "definition_block": {
-        "$item": "loan-interviewers-and-clerks.profile.definition-block.1",
-        "block": "profile",
-        "copy_key": "career.item.definition-block",
-        "type": "prose"
-      },
+      "definition_block": "Loan clerks maintain application files and communicate missing documents.",
       "faq_block": {
         "items": {
           "$item": "loan-interviewers-and-clerks.sources.faq.1",
@@ -10376,45 +9471,19 @@
         }
       },
       "fermat_decision_card": {
-        "caveat": {
-          "$item": "loan-interviewers-and-clerks.quick-decision.fermat-decision-card.1",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "summary": {
-          "$item": "loan-interviewers-and-clerks.quick-decision.fermat-decision-card.2",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "title": "Who might find loan interviewing and clerical work a good fit?"
+        "caveat": "Check whether the actual duties go beyond supervised clerical support.",
+        "summary": "The intake role needs timely follow-up while protecting borrower information.",
+        "title": "Can you keep an application moving without assuming it's approved?"
       },
       "fit_decision_checklist": {
-        "boundary": "This is a wholly fictional loan intake sample check, not a personality diagnosis, hiring conclusion, or qualification assessment.",
-        "how": {
-          "$item": "loan-interviewers-and-clerks.quick-decision.fermat-decision-card.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "loan-interviewers-and-clerks.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "boundary": "If you like customer conversation, also ask about document follow-up, multiple queues, and how lender staff handle sensitive information.",
+        "how": "Read the loan document inventory in the entry section and compare your notes with the worked answer.",
+        "suit": "The role differs from credit approval and from taking applications or negotiating terms in a regulated mortgage-originator capacity."
       },
       "hero": {
-        "h1": {
-          "$subject": "name"
-        },
-        "quick_answer": {
-          "$subject": "summary"
-        },
-        "title": {
-          "$subject": "name"
-        }
+        "h1": "Loan Interviewers and Clerks",
+        "quick_answer": "The intake role needs timely follow-up while protecting borrower information..",
+        "title": "Loan Interviewers and Clerks"
       },
       "market_signal_card": {
         "context_links": [
@@ -10472,76 +9541,24 @@
         "schema_version": "career.outlook_transitions.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "id": "loan-interviewers-and-clerks.display.source.onet-trends",
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "scope": "Employment size and projections; does not provide individual hiring probabilities."
+            "href": "https://www.bls.gov/oes/tables.htm",
+            "id": "b2-local-0",
+            "label": "May 2025 BLS OEWS National Tables"
           },
           {
-            "href": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "id": "loan-interviewers-and-clerks.display.source.onet-industry",
-            "label": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "scope": "Industry distribution; not demand projections."
+            "href": "https://www.onetonline.org/link/localwages/43-4131.00",
+            "id": "b2-local-1",
+            "label": "O*NET display of the BLS occupational wage row"
           },
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "id": "loan-interviewers-and-clerks.display.source.onet-summary",
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "scope": "Identity and tasks; does not provide individual hiring probabilities."
+            "href": "https://www.consumerfinance.gov/rules-policy/regulations/1008/103/",
+            "id": "b2-local-2",
+            "label": "CFPB SAFE Act licensing rule"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "id": "loan-interviewers-and-clerks.display.source.onet-details",
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "scope": "Tasks and work context; used only to propose transition hypotheses."
+            "href": "https://www.consumerfinance.gov/rules-policy/regulations/1008/c/",
+            "id": "b2-local-3",
+            "label": "CFPB independent processors and underwriter activities"
           }
         ],
         "transitions": [
@@ -10578,30 +9595,6 @@
             "target_slug": "credit-authorizers-checkers-and-clerks",
             "target_title": "Credit Authorizers, Checkers, and Clerks",
             "transition_distance": "More evidence needed"
-          },
-          {
-            "capability_gaps": "Requires additional collections compliance and negotiation skills.",
-            "shared_capabilities": "Account follow-up and customer communication.",
-            "target_href": "/zh/career/jobs/bill-and-account-collectors",
-            "target_slug": "bill-and-account-collectors",
-            "target_title": "Bill and Account Collectors",
-            "transition_distance": "More evidence needed"
-          },
-          {
-            "capability_gaps": "Requires additional accounting and auditing foundations.",
-            "shared_capabilities": "Data and document checks and record maintenance.",
-            "target_href": "/zh/career/jobs/bookkeeping-accounting-and-auditing-clerks",
-            "target_slug": "bookkeeping-accounting-and-auditing-clerks",
-            "target_title": "Bookkeeping, Accounting, and Auditing Clerks",
-            "transition_distance": "More evidence needed"
-          },
-          {
-            "capability_gaps": "Requires additional account-opening and compliance requirements.",
-            "shared_capabilities": "Customer information collection and document processing.",
-            "target_href": "/zh/career/jobs/new-accounts-clerks",
-            "target_slug": "new-accounts-clerks",
-            "target_title": "New Accounts Clerks",
-            "transition_distance": "More evidence needed"
           }
         ]
       },
@@ -10632,7 +9625,7 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/en/tests/holland-career-interest-test-riasec",
             "cta_label": "Start a Career Interest Trial",
             "evidence_level": "Work sample",
             "id": "riasec",
@@ -10651,7 +9644,7 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/en/tests/holland-career-interest-test-riasec",
             "cta_label": "Start a Career Interest Trial",
             "evidence_level": "Work sample",
             "id": "big-five",
@@ -10670,7 +9663,7 @@
               "copy_key": "career.item.personality-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/en/tests/holland-career-interest-test-riasec",
             "cta_label": "Start a Career Interest Trial",
             "evidence_level": "Work sample",
             "id": "mbti",
@@ -10684,7 +9677,7 @@
           },
           {
             "answer": "Continue checking against actual tasks, responsibility boundaries, and verifiable deliverables.",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/en/tests/holland-career-interest-test-riasec",
             "cta_label": "Start a Career Interest Trial",
             "evidence_level": "Work sample",
             "id": "enneagram",
@@ -10698,7 +9691,7 @@
           },
           {
             "answer": "Continue checking against actual tasks, responsibility boundaries, and verifiable deliverables.",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/en/tests/holland-career-interest-test-riasec",
             "cta_label": "Start a Career Interest Trial",
             "evidence_level": "Work sample",
             "id": "iq",
@@ -10712,7 +9705,7 @@
           },
           {
             "answer": "Continue checking against actual tasks, responsibility boundaries, and verifiable deliverables.",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/en/tests/holland-career-interest-test-riasec",
             "cta_label": "Start a Career Interest Trial",
             "evidence_level": "Work sample",
             "id": "eq",
@@ -10752,16 +9745,6 @@
             "direction": "Compliance and records",
             "fit_signals": "Willing to maintain records and an audit trail under compliance requirements.",
             "watchouts": "Do not exceed job authority."
-          },
-          {
-            "direction": "Software and data",
-            "fit_signals": "Willing to learn loan tracking and office software.",
-            "watchouts": "Check data and versions."
-          },
-          {
-            "direction": "Customer communication and conflict",
-            "fit_signals": "Able to communicate professionally with emotional customers.",
-            "watchouts": "Escalate matters beyond scope."
           }
         ],
         "heading": {
@@ -10800,7 +9783,7 @@
             "question": "How can others verify your work?"
           },
           {
-            "answer": "Use wholly fictional application information to practice checks and reviews.",
+            "answer": "Use wholly sample application information to practice checks and reviews.",
             "question": "How can you test this next?"
           }
         ],
@@ -10842,174 +9825,23 @@
         ],
         "source_links": [
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "usage": "Identity and official scope."
+            "href": "https://www.bls.gov/oes/tables.htm",
+            "id": "b2-local-0",
+            "label": "May 2025 BLS OEWS National Tables"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "usage": "Tasks and work context."
+            "href": "https://www.onetonline.org/link/localwages/43-4131.00",
+            "id": "b2-local-1",
+            "label": "O*NET display of the BLS occupational wage row"
           },
           {
-            "href": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "usage": "Task list."
+            "href": "https://www.consumerfinance.gov/rules-policy/regulations/1008/103/",
+            "id": "b2-local-2",
+            "label": "CFPB SAFE Act licensing rule"
           },
           {
-            "href": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "usage": "Work context; used only to propose fit hypotheses."
-          },
-          {
-            "href": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "usage": "U.S. 2025 wage percentiles."
-          },
-          {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "usage": "Employment size and projections."
-          },
-          {
-            "href": {
-              "$source": "onet-hot",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-hot",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "usage": "Related technology; not adoption rates."
-          },
-          {
-            "href": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "usage": "Industry distribution; not demand projections."
-          },
-          {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "usage": "Chinese industry wage scope."
-          },
-          {
-            "href": {
-              "$source": "mohrss-wage",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "label": {
-              "$source": "mohrss-wage",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "usage": "Chinese job pay lookup entry point."
+            "href": "https://www.onetonline.org/link/summary/43-4131.00",
+            "label": "O*NET 43-4131.00 Loan Interviewers and Clerks (Summary)"
           }
         ]
       },
@@ -11046,32 +9878,15 @@
       "source_card": {
         "eeat_signals": {
           "author": "FermatMind research workflow",
-          "source": {
-            "$source": "nbs-wages",
-            "block": "source-register",
-            "copy_key": "career.item.published-sources",
-            "field": "name",
-            "item": "loan-interviewers-and-clerks.source-register.published.1"
-          },
-          "updated_at": {
-            "$source": "nbs-wages",
-            "block": "source-register",
-            "copy_key": "career.item.published-sources",
-            "field": "period",
-            "item": "loan-interviewers-and-clerks.source-register.published.1"
-          }
+          "source": "Check the review owner and disposition.",
+          "updated_at": "Check the review owner and disposition."
         },
         "note": "O*NET describes the tasks, OEWS provides wage estimates, and BLS Table 1.2 provides employment projections."
       },
-      "work_context_block": {
-        "$item": "loan-interviewers-and-clerks.profile.work-context-block.5",
-        "block": "profile",
-        "copy_key": "career.item.work-context-block",
-        "type": "prose"
-      }
+      "work_context_block": "Documents, organizations, and terms: CFPB, SAFE Act, NMLS, loan application, document verification, credit file, loan processor, Privacy Act."
     },
     "contract_version": "career.detail.display.v1",
-    "locale": "zh-CN",
+    "locale": "en",
     "native_items": [
       {
         "block": "source-register",
@@ -11079,12 +9894,26 @@
         "id": "loan-interviewers-and-clerks.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "loan-interviewers-and-clerks.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "loan-interviewers-and-clerks.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/en/career/jobs/loan-interviewers-and-clerks",
     "section_titles": {
       "ai-impact": "AI tools and human review",
-      "china-salary": "Mainland China Pay",
+      "china-salary": "Check the review owner and disposition.",
       "direction-comparison": "Compare Related Occupations",
       "fit": "Fit Signals",
       "market-signals": "Market Signals",
@@ -11198,50 +10027,15 @@
       },
       {
         "derivation": null,
-        "display_value": "211,164 yuan/year",
-        "fact_id": "cn-finance-nonprivate-wage",
-        "market": "Mainland China national scope (industry)",
-        "measure": "Average annual wages of employees in urban non-private units by industry category",
-        "occupation_scope": "Finance (industry scope, not this occupation)",
-        "period": "2025 wages; published 2026-05-15; accessed 2026-09-25",
+        "display_value": "$50,020 per year",
+        "fact_id": "b2-wage-0",
+        "market": "United States",
+        "measure": "Median occupational wage",
+        "occupation_scope": "Loan Interviewers and Clerks (SOC 43-4131)",
+        "period": "May 2025",
         "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "140,451 yuan/year",
-        "fact_id": "cn-finance-private-wage",
-        "market": "Mainland China national scope (industry)",
-        "measure": "Average annual wages of employees in urban private units by industry category",
-        "occupation_scope": "Finance (industry scope, not this occupation)",
-        "period": "2025 wages; published 2026-05-15; accessed 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "129,441 yuan/year",
-        "fact_id": "cn-national-nonprivate-wage",
-        "market": "Mainland China national scope",
-        "measure": "Average annual wages of employees in urban non-private units (all industries combined)",
-        "occupation_scope": "All urban non-private units nationwide (not this occupation)",
-        "period": "2025 wages; published 2026-05-15; accessed 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "Insufficient evidence: no mainland China national occupational median wage obtained for loan interviewers and clerks (2025 official public scope)",
-        "fact_id": "cn-wage-gap",
-        "market": "Mainland China national scope",
-        "measure": "occupation wage availability",
-        "occupation_scope": "no exact CN mapping for O*NET 43-4131.00",
-        "period": "2025 annual wage; published 2026-05-15; accessed 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
+          "b2-local-0",
+          "b2-local-1"
         ]
       }
     ]
@@ -11254,16 +10048,16 @@
       "label": "AI tools and human review"
     },
     "badges": [
-      "Loan Interviewers and Clerks",
-      "Wages and projections use separate tables",
-      "China occupational wage distribution unavailable"
+      "United States",
+      "May 2025 occupational wages",
+      "Paper work sample"
     ],
     "metrics": [
       {
         "availability": "available",
-        "fact_ref": "us-wage-median",
+        "fact_ref": "b2-wage-0",
         "key": "us_pay",
-        "label": "U.S. median annual wage (May 2025)"
+        "label": "U.S. wage median, May 2025"
       },
       {
         "availability": "available",
@@ -11287,7 +10081,7 @@
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "Mainland China pay reference"
+        "label": "U.S. wage reference"
       }
     ]
   },
@@ -11295,17 +10089,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "Explore loan interviewers and clerks tasks, U.S. wage percentiles and employment projections, with a paper exercise on checking records."
+      "text": "Learn how U.S. loan interviewers and clerks collect documents, keep applications moving, and distinguish clerical work from licensed mortgage activity."
     },
     "title": {
       "availability": "available",
-      "text": "Loan Interviewers and Clerks: Tasks, Pay and Training"
+      "text": "Loan Clerk Work: Application Intake, Files, and Authority"
     }
   },
-  "source_content_sha256": "129a2e76ae54c5de6c69a6e6f5725056f82621a6dcd106e7411841873ed1031d",
+  "source_content_sha256": "3433b2a5b23c30f59c5cdcd8558cb8ae8d24ff204e859efb754a326475eee833",
   "subject": {
     "canonical_slug": "loan-interviewers-and-clerks",
     "name": "Loan Interviewers and Clerks",
-    "summary": "Loan interviewers and clerks collect application materials, ask about missing items, check records and route files for review. They hand off a traceable checklist and case status. The institution assigns approval authority separately."
+    "summary": "Loan clerks maintain application files and communicate missing documents. The role differs from credit approval and from taking applications or negotiating terms in a regulated mortgage-originator capacity."
   }
 }

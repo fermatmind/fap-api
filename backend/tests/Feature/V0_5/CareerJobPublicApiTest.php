@@ -613,9 +613,13 @@ final class CareerJobPublicApiTest extends TestCase
         }
     }
 
-    public function test_accountants_zh_seo_descriptions_use_the_current_v3_authoritative_summary_only(): void
+    public function test_accountants_zh_seo_descriptions_use_current_v3_instead_of_database_excerpt(): void
     {
-        $summary = '把交易、凭证、报表和内控证据，转化为可核验的财务信息。它更适合重视准确性、规则、截止日期和跨部门沟通的人——而不是只会"算数"的人。';
+        $file = base_path('content_assets/career/current/careers/accountants-and-auditors/zh-CN.json');
+        $source = json_decode((string) file_get_contents($file), true, 512, JSON_THROW_ON_ERROR);
+        $description = $source['seo']['description']['text'];
+        self::assertSame('available', $source['seo']['description']['availability']);
+        self::assertNotSame($source['subject']['summary'], $description);
 
         $job = $this->createJob([
             'job_code' => 'accountants-and-auditors',
@@ -641,9 +645,9 @@ final class CareerJobPublicApiTest extends TestCase
 
         $zh = $this->getJson('/api/v0.5/career-jobs/accountants-and-auditors/seo?locale=zh-CN')
             ->assertOk();
-        self::assertSame($summary, $zh->json('meta.description'));
-        self::assertSame($summary, $zh->json('meta.og.description'));
-        self::assertSame($summary, $zh->json('meta.twitter.description'));
+        self::assertSame($description, $zh->json('meta.description'));
+        self::assertSame($description, $zh->json('meta.og.description'));
+        self::assertSame($description, $zh->json('meta.twitter.description'));
     }
 
     public function test_seo_endpoint_returns_not_found_for_missing_or_hidden_jobs(): void

@@ -2,19 +2,13 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
-      "fact:cn-manufacturing-nonprivate-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-manufacturing-private-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-national-nonprivate-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-wage-gap": {
-        "status": "pending_mapping"
-      },
       "fact:fermatmind-ai-impact-estimate": {
+        "status": "pending_mapping"
+      },
+      "fact:tw-pay-b1-3": {
+        "status": "pending_mapping"
+      },
+      "fact:tw-pay-b1-5": {
         "status": "pending_mapping"
       },
       "fact:us-employment-2024": {
@@ -51,18 +45,6 @@
         "status": "pending_mapping"
       },
       "item:manufacturing-engineers.ai-impact.ai-impact-table.8": {
-        "status": "pending_mapping"
-      },
-      "item:manufacturing-engineers.china-salary.career-snapshot-primary-locale.1": {
-        "status": "pending_mapping"
-      },
-      "item:manufacturing-engineers.china-salary.career-snapshot-primary-locale.2": {
-        "status": "pending_mapping"
-      },
-      "item:manufacturing-engineers.china-salary.career-snapshot-primary-locale.3": {
-        "status": "pending_mapping"
-      },
-      "item:manufacturing-engineers.china-salary.career-snapshot-primary-locale.4": {
         "status": "pending_mapping"
       },
       "item:manufacturing-engineers.direction-comparison.adjacent-career-comparison-table.1": {
@@ -125,15 +107,6 @@
       "item:manufacturing-engineers.path.career-path-block.1": {
         "status": "pending_mapping"
       },
-      "item:manufacturing-engineers.path.career-path-block.2": {
-        "status": "pending_mapping"
-      },
-      "item:manufacturing-engineers.path.career-path-block.3": {
-        "status": "pending_mapping"
-      },
-      "item:manufacturing-engineers.path.career-path-block.4": {
-        "status": "pending_mapping"
-      },
       "item:manufacturing-engineers.path.career-path-block.5": {
         "status": "pending_mapping"
       },
@@ -146,13 +119,16 @@
       "item:manufacturing-engineers.path.career-path-block.8": {
         "status": "pending_mapping"
       },
+      "item:manufacturing-engineers.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:manufacturing-engineers.path.entry-work-sample-data.2": {
+        "status": "pending_mapping"
+      },
       "item:manufacturing-engineers.profile.career-quick-answers-block.8": {
         "status": "pending_mapping"
       },
       "item:manufacturing-engineers.profile.career-quick-answers-block.9": {
-        "status": "pending_mapping"
-      },
-      "item:manufacturing-engineers.profile.definition-block.1": {
         "status": "pending_mapping"
       },
       "item:manufacturing-engineers.profile.definition-block.10": {
@@ -170,9 +146,6 @@
       "item:manufacturing-engineers.profile.responsibilities-block.4": {
         "status": "pending_mapping"
       },
-      "item:manufacturing-engineers.profile.work-context-block.5": {
-        "status": "pending_mapping"
-      },
       "item:manufacturing-engineers.profile.work-context-block.6": {
         "status": "pending_mapping"
       },
@@ -180,12 +153,6 @@
         "status": "pending_mapping"
       },
       "item:manufacturing-engineers.quick-decision.fermat-decision-card.2": {
-        "status": "pending_mapping"
-      },
-      "item:manufacturing-engineers.quick-decision.fermat-decision-card.3": {
-        "status": "pending_mapping"
-      },
-      "item:manufacturing-engineers.quick-decision.fermat-decision-card.4": {
         "status": "pending_mapping"
       },
       "item:manufacturing-engineers.risk.career-risk-cards.1": {
@@ -7208,7 +7175,7 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "以下判斷針對製造工程師的工程與改進方式，不預測錄用、註冊、資格或合同結果。"
+              "以下判斷針對製造工程師的工程與改進方式，不預測錄用、註冊、資格或契約結果。"
             ]
           },
           "id": "manufacturing-engineers.quick-decision.fermat-decision-card.1",
@@ -7222,38 +7189,10 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "製造工程師的核心是讓製造系統穩定、高效並可持續：排查產品在設計、材料或流程上的問題，調查並解決用料偏差與瓶頸，識別並實施流程或產品改進以降低成本，應用精益等方法提升質量與可靠性，稽核產品設計的可製造性，用統計方法確定失效根因，設計裝置與工位佈局，編寫流程與工程文件，估算成本、工時與人員需求，並評估環境可持續性。"
+              "製造工程師的核心是讓製造系統穩定、高效並可持續：排查產品在設計、材料或流程上的問題，調查並解決用料偏差與瓶頸，識別並實施流程或產品改進以降低成本，應用精益等方法提升品質與可靠性，稽查產品設計的可製造性，用統計方法確定失效根因，設計裝置與工位佈局，編寫流程與工程文件，估算成本、工時與人員需求，並評估環境可持續性。"
             ]
           },
           "id": "manufacturing-engineers.quick-decision.fermat-decision-card.2",
-          "source_refs": [
-            "onet-tasks"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "完全虛構的任務包：給出一份虛構的產線流程與質量資料（含 1 份現狀流程、1 組關鍵指標與 1 個待解決瓶頸），要求在 60 分鐘內寫出問題界定、資料分析框架、兩條改進方案與取捨依據、成本與風險估算以及驗證方式；不使用真實企業、產線或產品資料。"
-            ]
-          },
-          "id": "manufacturing-engineers.quick-decision.fermat-decision-card.3",
-          "source_refs": [
-            "onet-tasks"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "樣本輸出與反思：檢查是否先界定問題與口徑、是否區分事實與假設、是否給出可比較的改進方案與取捨、是否寫明驗證與風險；再問自己能否在產線與成本約束下做工程取捨、能否與設計、生產與質量多方溝通，以及是否願意為改進的證據與後果負責。"
-            ]
-          },
-          "id": "manufacturing-engineers.quick-decision.fermat-decision-card.4",
           "source_refs": [
             "onet-tasks"
           ],
@@ -7269,26 +7208,10 @@
       "items": [
         {
           "availability": "available",
-          "copy_key": "career.item.definition-block",
-          "data": {
-            "paragraphs": [
-              "製造工程師設計、整合或改進製造流程，協調工裝、作業步驟和質量要求，並用試產記錄驗證流程能否穩定執行。職責會隨產品和工廠變化。"
-            ]
-          },
-          "id": "manufacturing-engineers.profile.definition-block.1",
-          "source_refs": [
-            "onet-summary",
-            "cn-xd-npi",
-            "cn-hust-process"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "投入物件：產品與工藝設計、材料與公差、產線與裝置、質量與檢驗標準、生產與質量資料、成本與產能約束、相關方需求與專案範圍、法規與可持續性要求。"
+              "投入物件：產品與工藝設計、材料與公差、產線與裝置、品質與檢驗標準、生產與品質資料、成本與產能約束、相關方需求與專案範圍、法規與可持續性要求。"
             ]
           },
           "id": "manufacturing-engineers.profile.responsibilities-block.2",
@@ -7316,7 +7239,7 @@
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "完整工作流程：界定問題與目標 → 收集產線與質量資料 → 分析並驗證假設與根因 → 形成並比較改進方案 → 實施與試產驗證 → 更新文件與標準 → 跟蹤效果並復盤的閉環。"
+              "完整工作流程：界定問題與目標 → 收集產線與品質資料 → 分析並驗證假設與根因 → 形成並比較改進方案 → 實施與試產驗證 → 更新文件與標準 → 跟蹤效果並復盤的閉環。"
             ]
           },
           "id": "manufacturing-engineers.profile.responsibilities-block.4",
@@ -7330,21 +7253,7 @@
           "copy_key": "career.item.work-context-block",
           "data": {
             "paragraphs": [
-              "關鍵判斷：問題界定與資料口徑是否清晰、改進方案是否兼顧質量與成本、統計結論是否支援根因、變更是否影響安全與合規，以及建議是否越出工程與授權邊界。"
-            ]
-          },
-          "id": "manufacturing-engineers.profile.work-context-block.5",
-          "source_refs": [
-            "onet-context"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.work-context-block",
-          "data": {
-            "paragraphs": [
-              "环境与节奏：以受控室内环境为主，兼顾工厂现场；需大量邮件与会议沟通、长时间分析与文档撰写，强调精确，多数一周工作超过 40 小时，可能接触设备与污染物并承担安全责任。"
+              "環境與節奏：以受控室內環境爲主，兼顧工廠現場；需大量郵件與會議溝通、長時間分析與文檔撰寫，強調精確，多數一週工作超過 40 小時，可能接觸設備與污染物並承擔安全責任。"
             ]
           },
           "id": "manufacturing-engineers.profile.work-context-block.6",
@@ -7359,7 +7268,7 @@
           "copy_key": "career.item.onet-structured-fields-block",
           "data": {
             "paragraphs": [
-              "研究輸入：O*NET 17-2112.03 的職業身份、任務、工作活動、工作情境、技能與知識、興趣程式碼、教育與 Job Zone；該頁工資、就業與行業資料中工資與就業為父職業 Industrial Engineers 展示口徑，研究結論不據此推定中國大陸的資格、工資或就業口徑。"
+              "臺灣數字以本頁勞動部職類薪資表為準。"
             ]
           },
           "id": "manufacturing-engineers.profile.onet-structured-fields-block.7",
@@ -7374,7 +7283,7 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "用虛構工序記錄基線、變更、驗證指標、異常及回退條件。西電就業網 NPI 樣本列試製報告和異常閉環，可用於瞭解新品匯入分工。"
+              "用合成工序記錄基線、變更、驗證指標、異常及回退條件。西電就業網 NPI 樣本列試製報告和異常閉環，可用於瞭解新品匯入分工。"
             ]
           },
           "id": "manufacturing-engineers.profile.career-quick-answers-block.8",
@@ -7405,7 +7314,7 @@
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "相邻职责边界：本页只覆盖制造工程师；汽车工程师负责整车与零部件、人因工程师负责人与系统交互、工业工程师负责生产系统与效率、材料工程师负责材料选型与工艺；各专业判断与授权不得与本页互换。"
+              "相鄰職責邊界：本頁只覆蓋製造工程師；汽車工程師負責整車與零部件、人因工程師負責人與系統交互、工業工程師負責生產系統與效率、材料工程師負責材料選型與工藝；各專業判斷與授權不得與本頁互換。"
             ]
           },
           "id": "manufacturing-engineers.profile.definition-block.10",
@@ -7479,7 +7388,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "人因工程師與工效學家研究人與系統互動、工作負荷與安全；製造工程師聚焦製造流程、質量與成本，取向與方法不同。"
+              "人因工程師與工效學家研究人與系統互動、工作負荷與安全；製造工程師聚焦製造流程、品質與成本，取向與方法不同。"
             ]
           },
           "id": "manufacturing-engineers.direction-comparison.adjacent-career-comparison-table.3",
@@ -7493,7 +7402,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "工業工程師關注生產系統、資源與效率的整體設計，兩者高度鄰近；製造工程師更聚焦具體制造工藝、裝置與產品質量。"
+              "工業工程師關注生產系統、資源與效率的整體設計，兩者高度鄰近；製造工程師更聚焦具體製造工藝、裝置與產品品質。"
             ]
           },
           "id": "manufacturing-engineers.direction-comparison.adjacent-career-comparison-table.4",
@@ -7507,7 +7416,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "材料工程師負責材料選型、效能與工藝開發；製造工程師負責在既定材料下實現可製造與穩定質量，涉及材料改性的結論須與材料工程協同。"
+              "材料工程師負責材料選型、效能與工藝開發；製造工程師負責在既定材料下實現可製造與穩定品質，涉及材料改性的結論須與材料工程協同。"
             ]
           },
           "id": "manufacturing-engineers.direction-comparison.adjacent-career-comparison-table.5",
@@ -7544,7 +7453,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "編輯任務假設：經驗證的分析或模擬工具可能輔助產線資料處理和方案比較，生成式AI可起草虛構材料下的文件。傳統模擬/CAD/統計軟體不等於生成式AI；未取得本職業採用率或崗位結果。根因要用資料和實驗核驗，方案實施、質量與安全審批仍由授權人員負責。 AI影響度 58% 為編輯估算。三項代表核心任務等權的模型影響指數，非實際工時佔比或失業機率。floor((75+75+25)/3+0.5)=58; fermatmind-ai-impact-v1; 2026-10-18. 三項任務、檔位和來源見本頁FermatMind方法來源記錄。"
+              "編輯任務假設：經驗證的分析或模擬工具可能輔助產線資料處理和方案比較，生成式AI可起草合成材料下的文件。傳統模擬/CAD/統計軟體不等於生成式AI；未取得本職業採用率或職務結果。根因要用資料和實驗核驗，方案實施、品質與安全審批仍由授權人員負責。 AI影響度 58% 為編輯估算。三項代表核心任務等權的模型影響指數，非實際工時佔比或失業機率。floor((75+75+25)/3+0.5)=58; fermatmind-ai-impact-v1; 2026-10-18. 三項任務、檔位和來源見本頁FermatMind方法來源記錄。"
             ]
           },
           "id": "manufacturing-engineers.ai-impact.ai-impact-table.2",
@@ -7558,7 +7467,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "職業來源說明該職業實際處理的任務與物件（產品與工藝、產線與裝置、質量與資料、成本與產能）；工具能力、機構採用與崗位結果分別記錄，不用工資或就業資料替代 AI 證據。"
+              "職業來源說明該職業實際處理的任務與物件（產品與工藝、產線與裝置、品質與資料、成本與產能）；工具能力、機構採用與職務結果分別記錄，不用工資或就業資料替代 AI 證據。"
             ]
           },
           "id": "manufacturing-engineers.ai-impact.ai-impact-table.3",
@@ -7586,7 +7495,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "人的控制點：界定問題與目標、判斷資料口徑與統計結論、在質量成本安全間取捨、對變更與後果負責，並遵守工程倫理與授權邊界。"
+              "人的控制點：界定問題與目標、判斷資料口徑與統計結論、在品質成本安全間取捨、對變更與後果負責，並遵守工程倫理與授權邊界。"
             ]
           },
           "id": "manufacturing-engineers.ai-impact.ai-impact-table.5",
@@ -7600,7 +7509,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "先用完全虛構的產線與質量資料做一次離線演練，寫出問題界定、分析框架、改進方案與驗證方式，不依賴未核實的自動分析替代工程判斷。"
+              "先用完全合成的產線與品質資料做一次離線演練，寫出問題界定、分析框架、改進方案與驗證方式，不依賴未核實的自動分析替代工程判斷。"
             ]
           },
           "id": "manufacturing-engineers.ai-impact.ai-impact-table.6",
@@ -7640,68 +7549,11 @@
       ]
     },
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.china-salary",
       "id": "china-salary",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "證據不足：本次未建立中國製造工程師精確職業工資分佈；製造業城鎮單位年均工資僅供相應僱主行業背景，不推斷所有公開來源都無職業資料，也不證明全國從業者主要歸此門類。"
-            ]
-          },
-          "id": "manufacturing-engineers.china-salary.career-snapshot-primary-locale.1",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "口徑說明：國家統計局 2025 年製造業就業人員年平均工資，城鎮非私營單位為 {{fact:cn-manufacturing-nonprivate-wage}}、城鎮私營單位為 {{fact:cn-manufacturing-private-wage}}；全國城鎮非私營單位合計為 {{fact:cn-national-nonprivate-wage}}。均為行業口徑，不等於本職業中位數或起薪。"
-            ]
-          },
-          "id": "manufacturing-engineers.china-salary.career-snapshot-primary-locale.2",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "類別邊界：人力資源社會保障部企業薪酬調查資訊按職業/崗位分類釋出，可用於查詢製造相關崗位薪酬，但本頁未取得與 O*NET 17-2112.03 精確對應的條目，不作為本職業全國中位數；具體以主管部門釋出為準。"
-            ]
-          },
-          "id": "manufacturing-engineers.china-salary.career-snapshot-primary-locale.3",
-          "source_refs": [
-            "mohrss-wage"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "證據不足：未取得中國大陸製造工程師對應的全國職業工資中位數、統計期與口徑；本頁僅展示行業代理並標明其為行業口徑，不使用代理數字或美國數字填補。"
-            ]
-          },
-          "id": "manufacturing-engineers.china-salary.career-snapshot-primary-locale.4",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7731,7 +7583,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "2025美國工資參考為父職業Industrial Engineers（17-2112），非17-2112.03製造工程師精確值：年薪中位102,440、時薪49.25美元，父職業P10/25/50/75/90見原表。美國 BLS 表1.2 上位職業 Industrial Engineers：17-2112 2025 年就業約 365,100 人，預計 2035 年約 410,600 人，2025—2035 年變化 +12.4%，年均約 23,100 個空缺。人數為獨立取整，空缺包含替換，不是當前招聘。最新父職業為2025年365,100人、2025—2035增長12%、年均23,100；不同版本不拼接。"
+              "2025美國工資參考為父職業Industrial Engineers（17-2112），非17-2112.03製造工程師精確值：年薪中位102,440、時薪49.25美元，父職業P10/25/50/75/90見原表。美國 BLS 表1.2 上位職業 Industrial Engineers：17-2112 2025 年就業約 365,100 人，預計 2035 年約 410,600 人，2025—2035 年變化 +12.4%，年均約 23,100 個空缺。人數為獨立取整，空缺包含替換，不是當前招募。最新父職業為2025年365,100人、2025—2035增長12%、年均23,100；不同版本不拼接。"
             ]
           },
           "fact_refs": [
@@ -7786,7 +7638,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "分行業參考仍是父職業Industrial Engineers：BLS2025年5月專業科學技術服務107,610、計算機電子產品製造105,370、運輸裝置製造102,390、機械製造99,070美元/年中位。每行均不等於製造工程師細分工資；未取得本細分精確行業表。"
+              "分行業參考仍是父職業Industrial Engineers：BLS2025年5月專業科學技術服務107,610、電腦電子產品製造105,370、運輸裝置製造102,390、機械製造99,070美元/年中位。每行均不等於製造工程師細分工資；未取得本細分精確行業表。"
             ]
           },
           "fact_refs": [
@@ -7803,7 +7655,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "美國 BLS 表1.2 上位職業 Industrial Engineers：17-2112 2025 年就業約 365,100 人，預計 2035 年約 410,600 人，2025—2035 年變化 +12.4%，年均約 23,100 個空缺。人數為獨立取整，空缺包含替換，不是當前招聘。空缺含替補，非淨新增、十年合計或當前招聘。"
+              "美國 BLS 表1.2 上位職業 Industrial Engineers：17-2112 2025 年就業約 365,100 人，預計 2035 年約 410,600 人，2025—2035 年變化 +12.4%，年均約 23,100 個空缺。人數為獨立取整，空缺包含替換，不是當前招募。空缺含替補，非淨新增、十年合計或當前招募。"
             ]
           },
           "fact_refs": [
@@ -7844,7 +7696,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "判斷是否適合，先看能否把產線問題拆成可驗證的工程假設、能否用資料與統計方法判斷根因、能否在質量成本與安全之間做取捨、能否與設計、生產與質量多方溝通並推動變更、能否持續學習工藝與技術；RIASEC 等工具只能提出假設，不能替代真實任務體驗。"
+              "判斷是否適合，先看能否把產線問題拆成可驗證的工程假設、能否用資料與統計方法判斷根因、能否在品質成本與安全之間做取捨、能否與設計、生產與品質多方溝通並推動變更、能否持續學習工藝與技術；RIASEC 等工具只能提出假設，不能替代真實任務體驗。"
             ]
           },
           "id": "manufacturing-engineers.fit.riasec-fit-block.2",
@@ -7872,7 +7724,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "謹慎條件：難以把模糊問題量化、傾向憑經驗跳過資料驗證、不願在生產現場溝通推進，或無法承受質量與成本壓力的人需謹慎。"
+              "謹慎條件：難以把模糊問題量化、傾向憑經驗跳過資料驗證、不願在生產現場溝通推進，或無法承受品質與成本壓力的人需謹慎。"
             ]
           },
           "id": "manufacturing-engineers.fit.riasec-fit-block.4",
@@ -7886,7 +7738,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "試驗動作：用完全虛構的產線與質量資料，完成一次問題界定、根因分析、改進方案與驗證方式的演練，請他人按記錄複核。"
+              "試驗動作：用完全合成的產線與品質資料，完成一次問題界定、根因分析、改進方案與驗證方式的演練，請他人按記錄複核。"
             ]
           },
           "id": "manufacturing-engineers.fit.riasec-fit-block.5",
@@ -7900,7 +7752,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "O*NET 興趣程式碼為 RIC（現實型—研究型—常規型）：偏動手實踐、研究分析與按規程組織資訊；相關標籤只描述活動偏好，不能決定勝任或資格。"
+              "O*NET 興趣代碼為 RIC（現實型—研究型—常規型）：偏動手實踐、研究分析與按規程組織資訊；相關標籤只描述活動偏好，不能決定勝任或資格。"
             ]
           },
           "id": "manufacturing-engineers.fit.riasec-fit-block.6",
@@ -7914,7 +7766,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "大五等通用人格量表不提供本職業的崗位證據，只能用於自我反思；應結合真實的產線問題分析、資料驗證與改進推動體驗繼續核對。"
+              "大五等通用人格量表不提供本職業的職務證據，只能用於自我反思；應結合真實的產線問題分析、資料驗證與改進推動體驗繼續核對。"
             ]
           },
           "id": "manufacturing-engineers.fit.riasec-fit-block.7",
@@ -7964,7 +7816,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "變更影響質量與安全風險"
+              "變更影響品質與安全風險"
             ]
           },
           "id": "manufacturing-engineers.risk.career-risk-cards.2",
@@ -8043,51 +7895,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "ONet本職業新聘學歷調查76%本科、16%兩年學位、4%部分大學未獲學位，屬調查回答而非法定統一門檻；Job Zone4描述職業組準備程度，不證明每個入門崗位須數年經歷。實際要求按目標工藝與僱主核查。"
-            ]
-          },
-          "id": "manufacturing-engineers.path.career-path-block.2",
-          "source_refs": [
-            "onet-education"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "美國可參考工業、製造、機械等工程學習與專案實踐；BLS父職業通常本科、入門不要求PE許可，向公眾提供專業服務或法定簽字另核州與任務，不能寫所有制造崗位須註冊。未取得本細分碩士偏好比例。中國本次未建立精確資格對映，實際活動的安全、特種裝置及簽字許可權須按適用制度核查。"
-            ]
-          },
-          "id": "manufacturing-engineers.path.career-path-block.3",
-          "source_refs": [
-            "onet-education",
-            "bls-ooh-industrial"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "學歷、職業認證與執業資格（如註冊工程師、特種裝置相關資格）是不同狀態：完成學位或取得認證不自動授予執業資格；涉及法定簽字與安全結論時須由具備相應資格的人員或機構出具。"
-            ]
-          },
-          "id": "manufacturing-engineers.path.career-path-block.4",
-          "source_refs": [
-            "onet-cert",
-            "onet-education"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "入口階段：在監督下練習產線資料收集與整理、問題界定與基礎統計分析、工藝與裝置瞭解、文件撰寫，學習安全與質量規程並保留過程記錄。"
+              "入口階段：在監督下練習產線資料收集與整理、問題界定與基礎統計分析、工藝與裝置瞭解、文件撰寫，學習安全與品質規程並保留過程記錄。"
             ]
           },
           "id": "manufacturing-engineers.path.career-path-block.5",
@@ -8115,7 +7923,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "下一步：核對目標僱主的工藝與合規要求、使用的質量與統計方法、安全與裝置約束，並在受監督的真實產線專案中驗證分析、實施與推動能力。"
+              "下一步：核對目標僱主的工藝與合規要求、使用的品質與統計方法、安全與裝置約束，並在受監督的真實產線專案中驗證分析、實施與推動能力。"
             ]
           },
           "id": "manufacturing-engineers.path.career-path-block.7",
@@ -8129,7 +7937,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "向更高責任過渡：積累經驗後可負責端到端工藝或產品線的改進、帶教新人並形成方法體系，或轉向製造管理、質量與運營方向。"
+              "向更高責任過渡：積累經驗後可負責端到端工藝或產品線的改進、帶教新人並形成方法體系，或轉向製造管理、品質與運營方向。"
             ]
           },
           "id": "manufacturing-engineers.path.career-path-block.8",
@@ -8137,6 +7945,43 @@
             "onet-summary"
           ],
           "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "entries": [
+              {
+                "id": "materials",
+                "values": [
+                  "題目資料",
+                  "同一批投入 240 件，合格 228 件。紙面移交門檻 97%，未達時要提方案並由品管審查。"
+                ]
+              },
+              {
+                "id": "task",
+                "values": [
+                  "任務",
+                  "計算良率及與門檻的差距，註記交接狀態。"
+                ]
+              }
+            ]
+          },
+          "id": "manufacturing-engineers.path.entry-work-sample-data.1",
+          "title": "紙面題｜試產良率",
+          "type": "cards"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "良率 95%，低 2 個百分點。先列待改善，提交原試產紀錄與方案給品管複核，勿標已移交。"
+            ]
+          },
+          "id": "manufacturing-engineers.path.entry-work-sample-data.2",
+          "title": "紙面樣答",
+          "type": "notice"
         }
       ]
     },
@@ -8165,7 +8010,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "美國 BLS 表1.2 上位職業 Industrial Engineers：17-2112 2025 年就業約 365,100 人，預計 2035 年約 410,600 人，2025—2035 年變化 +12.4%，年均約 23,100 個空缺。人數為獨立取整，空缺包含替換，不是當前招聘。最新BLS父職業2025年365,100人、2025—2035增長12%、年均23,100；不是製造工程師精確規模、招聘樣本或個人錄用機率。"
+              "人數為獨立取整，空缺包含替換，不是當前招募。最新BLS父職業2025年365,100人、2025—2035增長12%、年均23,100；不是製造工程師精確規模、招募樣本或個人錄用機率。"
             ]
           },
           "id": "manufacturing-engineers.market-signals.market-signal-card.2",
@@ -8194,7 +8039,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "可遷移能力：問題界定與統計根因分析、資料與實驗設計、工藝與質量方法、成本與產能評估、流程與文件撰寫、跨部門溝通與變更推動。"
+              "可遷移能力：問題界定與統計根因分析、資料與實驗設計、工藝與品質方法、成本與產能評估、流程與文件撰寫、跨部門溝通與變更推動。"
             ]
           },
           "id": "manufacturing-engineers.market-signals.market-signal-card.4",
@@ -8231,7 +8076,7 @@
           "data": {
             "entries": [
               {
-                "answer": "本頁製造工程師指 O*NET 17-2112.03：設計、整合或改進製造系統或相關流程，可與設計人員合作改進產品以提高可製造性並降低成本；工作包括排查產品與流程問題、解決用料偏差與瓶頸、應用精益等方法、稽核可製造性、用統計方法確定失效根因、設計裝置佈局、編寫流程文件並評估環境可持續性。工作以工廠現場與辦公室為主。它不等同於汽車工程師、人因工程師、工業工程師或材料工程師。",
+                "answer": "本頁製造工程師指 O*NET 17-2112.03：設計、整合或改進製造系統或相關流程，可與設計人員合作改進產品以提高可製造性並降低成本；工作包括排查產品與流程問題、解決用料偏差與瓶頸、應用精益等方法、稽查可製造性、用統計方法確定失效根因、設計裝置佈局、編寫流程文件並評估環境可持續性。工作以工廠現場與辦公室為主。它不等同於汽車工程師、人因工程師、工業工程師或材料工程師。",
                 "id": "manufacturing-engineers.faq.1",
                 "question": "日常工作和工時如何？",
                 "question_key": "career.faq.manufacturing-engineers.daily-work",
@@ -8241,7 +8086,7 @@
                 ]
               },
               {
-                "answer": "汽車工程師聚焦整車與零部件；人因工程師研究人與系統互動；工業工程師關注生產系統與效率整體設計；材料工程師負責材料選型與工藝開發。製造工程師聚焦具體制造工藝、裝置與產品質量的可製造性與效率，區分應比較問題域、交付物與專業邊界。",
+                "answer": "汽車工程師聚焦整車與零部件；人因工程師研究人與系統互動；工業工程師關注生產系統與效率整體設計；材料工程師負責材料選型與工藝開發。製造工程師聚焦具體製造工藝、裝置與產品品質的可製造性與效率，區分應比較問題域、交付物與專業邊界。",
                 "id": "manufacturing-engineers.faq.2",
                 "question": "這個職業與相鄰職業如何區分？",
                 "question_key": "career.faq.manufacturing-engineers.role-comparison",
@@ -8251,7 +8096,7 @@
                 ]
               },
               {
-                "answer": "可觀察訊號：能結構化分析產線問題、能依據資料與統計下判斷、能在質量成本與安全間取捨、能跨部門溝通推動改進、能對變更後果負責；O*NET 興趣程式碼 RIC 只描述活動偏好，不能決定勝任或資格。",
+                "answer": "可觀察訊號：能結構化分析產線問題、能依據資料與統計下判斷、能在品質成本與安全間取捨、能跨部門溝通推動改進、能對變更後果負責；O*NET 興趣代碼 RIC 只描述活動偏好，不能決定勝任或資格。",
                 "id": "manufacturing-engineers.faq.3",
                 "question": "什麼訊號說明我可能適合？",
                 "question_key": "career.faq.manufacturing-engineers.fit",
@@ -8261,7 +8106,7 @@
                 ]
               },
               {
-                "answer": "流程模擬與最佳化、資料分析與根因輔助、文件與報表生成、圖紙與工藝引數檢索等工具可輔助分析產線資料、識別瓶頸並起草文件，但問題界定、現場判斷、方案取捨、變更審批與安全合規判斷仍由人負責；本頁只把工具用途寫成任務假設，不代表機構普遍採用。",
+                "answer": "流程模擬與最佳化、資料分析與根因輔助、文件與報表生成、圖面與工藝參數檢索等工具可輔助分析產線資料、識別瓶頸並起草文件，但問題界定、現場判斷、方案取捨、變更審批與安全合規判斷仍由人負責；本頁只把工具用途寫成任務假設，不代表機構普遍採用。",
                 "id": "manufacturing-engineers.faq.4",
                 "question": "AI 會如何影響這個職業？",
                 "question_key": "career.faq.manufacturing-engineers.ai-impact",
@@ -8270,7 +8115,7 @@
                 ]
               },
               {
-                "answer": "必須由人負責的包括：界定問題與目標、判斷資料口徑與統計結論、在質量成本與安全之間取捨、對變更與後果負責，以及遵守工程倫理與授權邊界。",
+                "answer": "必須由人負責的包括：界定問題與目標、判斷資料口徑與統計結論、在品質成本與安全之間取捨、對變更與後果負責，以及遵守工程倫理與授權邊界。",
                 "id": "manufacturing-engineers.faq.5",
                 "question": "哪些判斷必須由人負責？",
                 "question_key": "career.faq.manufacturing-engineers.human-control",
@@ -8279,36 +8124,36 @@
                 ]
               },
               {
-                "answer": "國家統計局按行業門類釋出城鎮單位就業人員年平均工資，未單列本職業，因此無法建立可安全對映的全國職業工資中位數；頁面僅展示行業代理並標明其為行業口徑：2025 年製造業城鎮非私營單位為 113,594 元/年、城鎮私營單位為 76,055 元/年，全國城鎮非私營單位合計為 129,441 元/年，均不等於本職業中位數或起薪，並使用人力資源和社會保障部企業薪酬調查資訊作為查詢入口。",
+                "answer": "表 3 工業及服務業月均 60,621 元、全年均 100.9 萬元；表 5 製造業月均 59,987 元、全年均 101.3 萬元。按公表職類比較，月欄、年欄是不同期間。",
                 "id": "manufacturing-engineers.faq.6",
-                "question": "中國大陸薪資證據是什麼？",
+                "question": "臺灣職類薪資調查列了哪些數字？",
                 "question_key": "career.faq.manufacturing-engineers.china-pay",
                 "source_refs": [
-                  "nbs-wages",
-                  "mohrss-wage"
+                  "tw-b1-pay-3",
+                  "tw-b1-pay-5"
                 ]
               },
               {
-                "answer": "O*NET 該職業頁展示的工資為父職業 Industrial Engineers（17-2112.00）口徑：2025 年 BLS OEWS 年薪中位數 102,440 美元（約 49.25 美元/小時）；該頁未展示本職業 17-2112.03 的精確值或分位工資。這是美國全國統計口徑與父職業展示，不含個人到手收入或起薪。",
+                "answer": "用同縣市、相近職級和工時比固定給付，另外確認輪值與年終。",
                 "id": "manufacturing-engineers.faq.7",
-                "question": "美國薪資證據是什麼？",
+                "question": "比較錄取待遇時先核對什麼？",
                 "question_key": "career.faq.manufacturing-engineers.us-pay",
                 "source_refs": [
-                  "onet-wages"
+                  "tw-b1-pay-3",
+                  "tw-b1-pay-5"
                 ]
               },
               {
-                "answer": "美國側該職業屬 Job Zone 4，多數崗位要求四年制學士學位、部分要求兩年制學位並通常需數年相關經驗；涉及註冊或特種裝置類結論須由具備資格的人員出具。中國大陸：無與該 O*NET 精確對應的統一職業資格，按用人單位與行業要求核對。",
+                "answer": "公司內部試產與放行按授權和品質程序。若依法以技師名義承辦或簽署，另核對技師執照、科別與登記業務。",
                 "id": "manufacturing-engineers.faq.8",
-                "question": "入行和訓練路徑是什麼？",
+                "question": "臺灣入行與執業資格如何核對？",
                 "question_key": "career.faq.manufacturing-engineers.education-path",
                 "source_refs": [
-                  "onet-education",
-                  "onet-cert"
+                  "tw-b1-law"
                 ]
               },
               {
-                "answer": "主要風險包括統計結論與資料口徑、變更對質量與安全的影響、成本與產能約束、跨部門推進與變更管理以及工程授權與合規邊界；控制方式是明確資料口徑與統計方法、評估變更影響並按流程審批、核算成本與產能、溝通推進並在越界時轉交具備資格的人員；具體規則按僱主與適用法規核對。",
+                "answer": "主要風險包括統計結論與資料口徑、變更對品質與安全的影響、成本與產能約束、跨部門推進與變更管理以及工程授權與合規邊界；控制方式是明確資料口徑與統計方法、評估變更影響並按流程審批、覈算成本與產能、溝通推進並在越界時轉交具備資格的人員；具體規則按僱主與適用法規核對。",
                 "id": "manufacturing-engineers.faq.9",
                 "question": "主要風險和控制邊界是什麼？",
                 "question_key": "career.faq.manufacturing-engineers.risk-boundary",
@@ -8318,7 +8163,7 @@
                 ]
               },
               {
-                "answer": "美國 BLS 表1.2 上位職業 Industrial Engineers：17-2112 2025 年就業約 365,100 人，預計 2035 年約 410,600 人，2025—2035 年變化 +12.4%，年均約 23,100 個空缺。人數為獨立取整，空缺包含替換，不是當前招聘。",
+                "answer": "人數為獨立取整，空缺包含替換，不是當前招募。",
                 "id": "manufacturing-engineers.faq.10",
                 "question": "市場訊號應如何理解？",
                 "question_key": "career.faq.manufacturing-engineers.outlook-transition",
@@ -8328,7 +8173,7 @@
                 ]
               },
               {
-                "answer": "若能把產線問題結構化並用資料驗證，值得用一份完全虛構的產線與質量資料做一次低成本演練；轉向工業工程、質量或運營方向需要補足對應方法與責任證據。",
+                "answer": "若能把產線問題結構化並用資料驗證，值得用一份完全合成的產線與品質資料做一次低成本演練；轉向工業工程、品質或運營方向需要補足對應方法與責任證據。",
                 "id": "manufacturing-engineers.faq.11",
                 "question": "這個職業值得進一步試驗嗎？",
                 "question_key": "career.faq.manufacturing-engineers.career-worth",
@@ -8337,9 +8182,9 @@
                 ]
               },
               {
-                "answer": "中國、美國與具體機構口徑的證據分別陳述：工資、就業、資格/資質、安全與 AI 結論不得跨範圍拼接；O*NET 本頁工資與就業為父職業展示口徑。；製造工程師頁面提供職業判斷與改進演練資訊，不替代所在地法律、工程規範或其他專業意見。；任何「證據不足」只表示在有界檢索後未建立安全對應的資料，不使用代理或記憶偽造數字。",
+                "answer": "標明資料由誰提供、哪些欄位待查，以及下次何時由誰確認。",
                 "id": "manufacturing-engineers.faq.boundary",
-                "question": "頁面使用邊界是什麼？",
+                "question": "交接時怎樣標記未完成事項？",
                 "question_key": "career.faq.manufacturing-engineers.boundary"
               }
             ]
@@ -8352,7 +8197,7 @@
           "copy_key": "career.item.boundary-notice",
           "data": {
             "entries": [
-              "中國、美國與具體機構口徑的證據分別陳述：工資、就業、資格/資質、安全與 AI 結論不得跨範圍拼接；O*NET 本頁工資與就業為父職業展示口徑。",
+              "臺灣數字以本頁勞動部職類薪資表為準。",
               "製造工程師頁面提供職業判斷與改進演練資訊，不替代所在地法律、工程規範或其他專業意見。",
               "任何「證據不足」只表示在有界檢索後未建立安全對應的資料，不使用代理或記憶偽造數字。"
             ]
@@ -8374,67 +8219,67 @@
           "data": {
             "entries": [
               {
-                "entity": "制造工程师",
+                "entity": "製造工程師",
                 "id": "manufacturing-engineers.navigation.1",
                 "relation": "career.section",
                 "url": "/zh/tests/holland-career-interest-test-riasec"
               },
               {
-                "entity": "制造工程师",
+                "entity": "製造工程師",
                 "id": "manufacturing-engineers.navigation.2",
                 "relation": "career.section",
                 "url": "#career-content-profile"
               },
               {
-                "entity": "制造工程师",
+                "entity": "製造工程師",
                 "id": "manufacturing-engineers.navigation.3",
                 "relation": "career.section",
                 "url": "#career-content-direction-comparison"
               },
               {
-                "entity": "制造工程师",
+                "entity": "製造工程師",
                 "id": "manufacturing-engineers.navigation.4",
                 "relation": "career.section",
                 "url": "#career-content-ai-impact"
               },
               {
-                "entity": "制造工程师",
+                "entity": "製造工程師",
                 "id": "manufacturing-engineers.navigation.5",
                 "relation": "career.section",
                 "url": "#career-content-china-salary"
               },
               {
-                "entity": "制造工程师",
+                "entity": "製造工程師",
                 "id": "manufacturing-engineers.navigation.6",
                 "relation": "career.section",
                 "url": "#career-content-us-salary"
               },
               {
-                "entity": "制造工程师",
+                "entity": "製造工程師",
                 "id": "manufacturing-engineers.navigation.7",
                 "relation": "career.section",
                 "url": "#career-content-fit"
               },
               {
-                "entity": "制造工程师",
+                "entity": "製造工程師",
                 "id": "manufacturing-engineers.navigation.8",
                 "relation": "career.section",
                 "url": "#career-content-risk"
               },
               {
-                "entity": "制造工程师",
+                "entity": "製造工程師",
                 "id": "manufacturing-engineers.navigation.9",
                 "relation": "career.section",
                 "url": "#career-content-path"
               },
               {
-                "entity": "制造工程师",
+                "entity": "製造工程師",
                 "id": "manufacturing-engineers.navigation.10",
                 "relation": "career.section",
                 "url": "#career-content-market-signals"
               },
               {
-                "entity": "制造工程师",
+                "entity": "製造工程師",
                 "id": "manufacturing-engineers.navigation.11",
                 "relation": "career.section",
                 "url": "#career-content-sources"
@@ -8460,12 +8305,12 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "提供 17-2112.03 的職業身份、官方描述、興趣程式碼、Job Zone、技能與知識。",
+                  "提供 17-2112.03 的職業身分、官方描述、興趣代碼、Job Zone、技能與知識。",
                   "該頁工資與就業資料展示父職業 Industrial Engineers（17-2112.00）口徑。"
                 ],
                 "evidence_type": "official occupation summary",
                 "id": "onet-summary",
-                "limitation": "僅用於 17-2112.03 與美國市場；其工資與就業為父職業展示口徑；不建立中國對映。",
+                "limitation": "臺灣數字以本頁勞動部職類薪資表為準。",
                 "market": "美國",
                 "name": "O*NET 17-2112.03 製造工程師（摘要）",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
@@ -8477,11 +8322,11 @@
                 "accessed_at": "2026-09-25",
                 "details": [
                   "提供排除產品與流程問題、改進製造流程與產品、應用精益等持續改進方法、評估可製造性、用統計方法確定失效根因、設計裝置佈局、編寫流程文件、評估製造成本與可持續性等任務清單。",
-                  "任務樣本不代表每個崗位執行全部任務。"
+                  "任務樣本不代表每個職務執行全部任務。"
                 ],
                 "evidence_type": "official occupation task list",
                 "id": "onet-tasks",
-                "limitation": "任務樣本不代表每個崗位執行全部任務；不建立中國對映。",
+                "limitation": "核對交接紀錄的版本、責任與適用範圍。",
                 "market": "美國",
                 "name": "O*NET 17-2112.03 任務（Tasks）",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
@@ -8493,11 +8338,11 @@
                 "accessed_at": "2026-09-25",
                 "details": [
                   "描述受控室內為主、使用郵件與會議溝通、需精確、對他人健康與安全負責、多數一週超過 40 小時、接觸裝置與汙染物等工作情境。",
-                  "美國工作情境不替代中國法律與僱主規程。"
+                  "核對交接紀錄的版本、責任與適用範圍。"
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "onet-context",
-                "limitation": "美國工作情境不替代中國法律與僱主規程。",
+                "limitation": "核對交接紀錄的版本、責任與適用範圍。",
                 "market": "美國",
                 "name": "O*NET 17-2112.03 工作情境（Work Context）",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
@@ -8524,7 +8369,7 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "美國 BLS 表1.2 上位職業 Industrial Engineers：17-2112 2025 年就業約 365,100 人，預計 2035 年約 410,600 人，2025—2035 年變化 +12.4%，年均約 23,100 個空缺。人數為獨立取整，空缺包含替換，不是當前招聘。",
+                  "美國 BLS 表1.2 上位職業 Industrial Engineers：17-2112 2025 年就業約 365,100 人，預計 2035 年約 410,600 人，2025—2035 年變化 +12.4%，年均約 23,100 個空缺。人數為獨立取整，空缺包含替換，不是當前招募。",
                   "預測不是錄用保證。"
                 ],
                 "evidence_type": "official employment data",
@@ -8556,12 +8401,12 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "Job Zone 4（需要大量準備）：多數崗位要求四年制學士學位（約 76%），部分要求兩年制學位；通常需要數年相關工作、在職或職業培訓。",
+                  "Job Zone 4（需要大量準備）：多數職務要求四年制學士學位（約 76%），部分要求兩年制學位；通常需要數年相關工作、在職或職業培訓。",
                   "教育分佈不等於每個僱主的硬性要求。"
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "onet-education",
-                "limitation": "教育分佈不等於每個僱主的硬性要求；不建立中國對映。",
+                "limitation": "核對交接紀錄的版本、責任與適用範圍。",
                 "market": "美國",
                 "name": "O*NET 17-2112.03 教育與職業準備",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
@@ -8572,7 +8417,7 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "O*NET 提供的美國州執照與全國認證查詢入口（如製造、質量與精益相關認證）。",
+                  "O*NET 提供的美國州執照與全國認證查詢入口（如製造、品質與精益相關認證）。",
                   "證書與培訓不等於執業授權或僱主錄用條件。"
                 ],
                 "evidence_type": "official license and certification directory",
@@ -8589,7 +8434,7 @@
                 "accessed_at": "2026-09-25",
                 "details": [
                   "按任務層面評估生成式 AI 的職業暴露，用於任務級討論。",
-                  "暴露指數不等於採用率、崗位結果或錄用機率。"
+                  "暴露指數不等於採用率、職務結果或錄用機率。"
                 ],
                 "evidence_type": "official research report",
                 "id": "ilo-genai",
@@ -8600,38 +8445,6 @@
                 "publisher": "International Labour Organization",
                 "scope": "market_signal",
                 "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
-              },
-              {
-                "accessed_at": "2026-09-25",
-                "details": [
-                  "提供城鎮非私營與私營單位分行業門類年平均工資（含製造業），用於核對中國工資公開口徑。",
-                  "行業平均不是職業中位數，且不含個體工商戶與自由職業者。"
-                ],
-                "evidence_type": "official industry wage statistics",
-                "id": "nbs-wages",
-                "limitation": "行業平均不是職業中位數，且不含個體工商戶與自由職業者；未建立與精確職業對應的全國工資分佈。",
-                "market": "中國大陸全國口徑",
-                "name": "2025年城鎮單位就業人員年平均工資情況",
-                "period": "2025 年度工資；釋出 2026-05-15；查閱 2026-09-25",
-                "publisher": "國家統計局",
-                "scope": "industry_proxy",
-                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
-              },
-              {
-                "accessed_at": "2026-09-25",
-                "details": [
-                  "人力資源和社會保障部企業薪酬調查資訊，按職業/崗位分類的薪酬查詢入口。",
-                  "覆蓋城鎮企業，不含機關事業單位；本頁未取得與 17-2112.03 精確對應的條目。"
-                ],
-                "evidence_type": "official enterprise wage survey",
-                "id": "mohrss-wage",
-                "limitation": "覆蓋城鎮企業，不含機關事業單位；本頁未取得與本職業精確對應的條目，不作為全國中位數。",
-                "market": "中國大陸城鎮企業",
-                "name": "企業薪酬調查資訊（2024年）",
-                "period": "2024 年度；釋出 2025-06；查閱 2026-09-25",
-                "publisher": "人力資源和社會保障部",
-                "scope": "parent_occupation_proxy",
-                "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/laodongguanxi_/fwyd/202506/t20250627_544623.html"
               },
               {
                 "accessed_at": "2026-09-25",
@@ -8656,7 +8469,7 @@
                 ],
                 "evidence_type": "official occupation or safety guidance",
                 "id": "bls-ooh-industrial",
-                "limitation": "按父職業或觸發作業範圍使用，不證明製造工程師細分統計、所有崗位任務或中國許可。",
+                "limitation": "依臺灣主管機關與任用單位核對實際工作範圍。",
                 "market": "美國",
                 "name": "BLS工業工程師職業手冊（父職業參考）",
                 "period": "2025統計/現行網頁；2026-10-11查閱",
@@ -8671,7 +8484,7 @@
                 ],
                 "evidence_type": "official occupation or safety guidance",
                 "id": "osha-energy",
-                "limitation": "按父職業或觸發作業範圍使用，不證明製造工程師細分統計、所有崗位任務或中國許可。",
+                "limitation": "依臺灣主管機關與任用單位核對實際工作範圍。",
                 "market": "美國",
                 "name": "OSHA危險能量控制",
                 "period": "2025統計/現行網頁；2026-10-11查閱",
@@ -8689,7 +8502,7 @@
                 ],
                 "evidence_type": "編輯模型估算方法",
                 "id": "source-fermatmind-ai-rubric",
-                "limitation": "依據本頁既有職業職責與AI任務分析作檔位判斷；不代表採用率、實測效果、崗位消失或個人失業機率，也不是斯坦福或其他外部機構官方分數；未使用實際工時權重，不假定未來機器人部署。",
+                "limitation": "依據本頁既有職業職責與AI任務分析作檔位判斷；不代表採用率、實測效果、職務消失或個人失業機率，也不是斯坦福或其他外部機構官方分數；未使用實際工時權重，不假定未來機器人部署。",
                 "name": "FermatMind AI影響度估算方法 v1",
                 "period": "2026-10-18",
                 "publisher": "FermatMind / 費馬測試",
@@ -8703,11 +8516,11 @@
                 ],
                 "id": "cn-xd-npi",
                 "limitation": "NPI 是部分製造工程工作的近鄰或方向。",
-                "market": "中國大陸",
-                "name": "NPI 工程師校園崗位",
+                "market": "其他市場",
+                "name": "NPI 工程師校園職務",
                 "period": "2026屆",
                 "publisher": "西安電子科技大學就業網",
-                "scope": "具名崗位或制度",
+                "scope": "具名職務或制度",
                 "url": "https://job.xidian.edu.cn/job/view/id/1515058"
               },
               {
@@ -8717,17 +8530,17 @@
                 ],
                 "id": "cn-hust-process",
                 "limitation": "試產與工藝樣本，不外推所有工廠。",
-                "market": "中國大陸",
-                "name": "華中科技大學就業網工藝崗位",
+                "market": "其他市場",
+                "name": "華中科技大學就業網工藝職務",
                 "period": "2026",
                 "publisher": "華中科技大學就業網",
-                "scope": "具名崗位或制度",
+                "scope": "具名職務或制度",
                 "url": "https://job.hust.edu.cn/zjob/2435001.htm"
               },
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "美國 BLS 表1.2 上位職業 Industrial Engineers：17-2112 2025 年就業約 365,100 人，預計 2035 年約 410,600 人，2025—2035 年變化 +12.4%，年均約 23,100 個空缺。人數為獨立取整，空缺包含替換，不是當前招聘。"
+                  "美國 BLS 表1.2 上位職業 Industrial Engineers：17-2112 2025 年就業約 365,100 人，預計 2035 年約 410,600 人，2025—2035 年變化 +12.4%，年均約 23,100 個空缺。人數為獨立取整，空缺包含替換，不是當前招募。"
                 ],
                 "id": "bls-design-ep",
                 "market": "美國",
@@ -8735,6 +8548,34 @@
                 "period": "2025–2035",
                 "publisher": "U.S. Bureau of Labor Statistics",
                 "url": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+              },
+              {
+                "details": [
+                  "114 年 7 月月平均經常性薪資；113 年全年平均薪資所得"
+                ],
+                "id": "tw-b1-pay-3",
+                "name": "勞動部職類別薪資調查表 3｜工業及服務業",
+                "url": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods"
+              },
+              {
+                "details": [
+                  "114 年 7 月月平均經常性薪資；113 年全年平均薪資所得"
+                ],
+                "id": "tw-b1-pay-5",
+                "name": "勞動部職類別薪資調查表 5｜製造業",
+                "url": "https://statdb.mol.gov.tw/html/s3/svy14/1435005.ods"
+              },
+              {
+                "details": [],
+                "id": "tw-b1-class",
+                "name": "主計總處｜職業標準分類",
+                "url": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf"
+              },
+              {
+                "details": [],
+                "id": "tw-b1-law",
+                "name": "技師法",
+                "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0030022"
               }
             ]
           },
@@ -8789,7 +8630,7 @@
         ],
         "evidence_note": "相鄰關係只用於方向比較，不代表自動轉崗或資格互認。",
         "heading": "相鄰職業比較",
-        "intro": "以下按真實問題域、核心交付與專業邊界比較製造工程師及其相鄰崗位，不按標題互換資格。",
+        "intro": "以下按真實問題域、核心交付與專業邊界比較製造工程師及其相鄰職務，不按標題互換資格。",
         "rows": [
           {
             "关键区别": "聚焦整車與零部件設計與驗證。",
@@ -8846,7 +8687,7 @@
           },
           {
             "人群": "在崗者",
-            "应对重点": "用授權資料及原始記錄複核；未獲許可不向外部AI提交工藝引數或客戶資料。"
+            "应对重点": "用授權資料及原始記錄複核；未獲許可不向外部AI提交工藝參數或客戶資料。"
           },
           {
             "人群": "管理者",
@@ -8928,7 +8769,7 @@
             "方向": "分析與根因"
           },
           {
-            "AI主要改变": "可能起草文件，工程引數與依據須逐項複核。",
+            "AI主要改变": "可能起草文件，工程參數與依據須逐項複核。",
             "仍由人负责": "取捨與責任",
             "方向": "方案與文件"
           }
@@ -8949,8 +8790,8 @@
               "field": "name",
               "item": "manufacturing-engineers.source-register.published.1"
             },
-            "研究对象": "17-2112.03 的身份與範圍",
-            "结论": "支援身份與任務邊界",
+            "研究对象": "17-2112.03 的身分與範圍",
+            "结论": "支援身分與任務邊界",
             "链接": {
               "$source": "onet-summary",
               "block": "source-register",
@@ -9014,13 +8855,13 @@
             "概念": "採用條件"
           },
           {
-            "含义": "沒有職業級崗位結果研究就不推導裁員時間、編制變化或錄用機率。",
-            "概念": "崗位結果"
+            "含义": "沒有職業級職務結果研究就不推導裁員時間、編制變化或錄用機率。",
+            "概念": "職務結果"
           }
         ],
         "questions": [
           {
-            "回答": "任務暴露與採用、崗位結果是不同測量物件，不能據此推導裁撤日期。",
+            "回答": "任務暴露與採用、職務結果是不同測量物件，不能據此推導裁撤日期。",
             "来源": {
               "$source": "onet-tasks",
               "block": "source-register",
@@ -9071,7 +8912,7 @@
               "field": "url",
               "item": "manufacturing-engineers.source-register.published.1"
             },
-            "问题": "本頁有采用率資料嗎？"
+            "问题": "本頁有採用率資料嗎？"
           }
         ],
         "responsibility_intro": {
@@ -9107,11 +8948,11 @@
           {
             "为什么重要": "可能影響產品與人員安全。",
             "控制方式": "評估影響並按流程審批。",
-            "风险": "變更影響質量與安全"
+            "风险": "變更影響品質與安全"
           },
           {
             "为什么重要": "可能影響改進可行性。",
-            "控制方式": "核算成本、產能與回收期。",
+            "控制方式": "覈算成本、產能與回收期。",
             "风险": "成本與產能約束"
           }
         ],
@@ -9270,18 +9111,16 @@
         }
       ],
       "breadcrumb": {
-        "label": {
-          "$subject": "name"
-        },
+        "label": "製造工程師",
         "slug": {
           "$subject": "canonical_slug"
         }
       },
       "career_ai_description_block": {
         "body": [
-          "編輯任務假設：經驗證的分析或模擬工具可能輔助產線資料處理和方案比較，生成式AI可起草虛構材料下的文件。傳統模擬/CAD/統計軟體不等於生成式AI；未取得本職業採用率或崗位結果。根因要用資料和實驗核驗，方案實施、質量與安全審批仍由授權人員負責。"
+          "編輯任務假設：經驗證的分析或模擬工具可能輔助產線資料處理和方案比較，生成式AI可起草合成材料下的文件。傳統模擬/CAD/統計軟體不等於生成式AI；未取得本職業採用率或職務結果。根因要用資料和實驗核驗，方案實施、品質與安全審批仍由授權人員負責。"
         ],
-        "heading": "製造工程師的工作物件與 AI 邊界"
+        "heading": "製造工程師的工作對象與 AI 邊界"
       },
       "career_path_block": {
         "boundary": "工程執業與註冊資格按具體法域與主管部門核驗；學位與認證不等於執業授權。",
@@ -9303,12 +9142,8 @@
             "stage": "責任擴展"
           }
         ],
-        "direct_answer": {
-          "$item": "manufacturing-engineers.path.career-path-block.2",
-          "block": "path",
-          "copy_key": "career.item.career-path-block",
-          "type": "prose"
-        },
+        "direct_answer": "先向用人單位確認入行職務的督導與核決範圍。",
+        "entry_heading": "入行練習和職務資格",
         "heading": {
           "$item": "manufacturing-engineers.path.career-path-block.1",
           "block": "path",
@@ -9316,111 +9151,31 @@
           "type": "prose"
         },
         "locale_requirements": {
-          "credential_boundary": {
-            "$item": "manufacturing-engineers.path.career-path-block.4",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          },
-          "jurisdiction": "美國工程本科與專案實踐，註冊類資格按州；中國大陸按用人單位與行業要求核對",
-          "summary": {
-            "$item": "manufacturing-engineers.path.career-path-block.3",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          }
+          "credential_boundary": "公司內部試產與放行按授權和品質程序。若依法以技師名義承辦或簽署，另核對技師執照、科別與登記業務。",
+          "jurisdiction": "臺灣",
+          "summary": "依職缺與適用規章核對。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "id": "manufacturing-engineers.display.source.onet-summary",
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "scope": "身份與範圍；工資就業為父職業展示口徑。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+            "id": "tw-b1-pay-3",
+            "label": "勞動部職類別薪資調查表 3｜工業及服務業"
           },
           {
-            "href": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "id": "manufacturing-engineers.display.source.onet-education",
-            "label": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "scope": "教育與職業準備；不等於統一學歷門檻。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435005.ods",
+            "id": "tw-b1-pay-5",
+            "label": "勞動部職類別薪資調查表 5｜製造業"
           },
           {
-            "href": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "id": "manufacturing-engineers.display.source.onet-cert",
-            "label": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "scope": "執照與認證入口；不等於執業授權。"
+            "href": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf",
+            "id": "tw-b1-class",
+            "label": "主計總處｜職業標準分類"
           },
           {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "id": "manufacturing-engineers.display.source.onet-trends",
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "scope": "就業規模與預測（父職業）；不含個人錄用機率。"
-          },
-          {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "id": "manufacturing-engineers.display.source.nbs-wages",
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "scope": "中國行業工資口徑；不等於本職業精確工資。"
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0030022",
+            "id": "tw-b1-law",
+            "label": "技師法"
           }
         ],
         "tracks": [
@@ -9483,24 +9238,24 @@
             "stages": [
               {
                 "credentials": "按僱主要求核驗。",
-                "next_moves": "補足質量與運營方法。",
+                "next_moves": "補足品質與運營方法。",
                 "readiness_evidence": "保留分析與記錄。",
-                "responsibility": "在監督下參與質量與運營分析。",
-                "role": "質量/運營助理"
+                "responsibility": "在監督下參與品質與運營分析。",
+                "role": "品質/運營助理"
               },
               {
                 "credentials": "按僱主要求核驗。",
                 "next_moves": "補足方法體系證據。",
                 "readiness_evidence": "保留體系與改進記錄。",
-                "responsibility": "獨立負責質量體系或運營改進。",
-                "role": "質量或運營工程師"
+                "responsibility": "獨立負責品質體系或運營改進。",
+                "role": "品質或運營工程師"
               },
               {
                 "credentials": "按僱主要求核驗。",
                 "next_moves": "補足審計與治理證據。",
                 "readiness_evidence": "保留標準與審計記錄。",
                 "responsibility": "負責標準、審計與跨部門推進。",
-                "role": "質量/運營負責人"
+                "role": "品質/運營負責人"
               },
               {
                 "credentials": "按僱主要求核驗。",
@@ -9510,7 +9265,7 @@
                 "role": "運營總監"
               }
             ],
-            "title": "轉向質量與運營"
+            "title": "轉向品質與運營"
           },
           {
             "id": "track-2",
@@ -9567,7 +9322,7 @@
                   "alternate_value": null,
                   "label": "物件",
                   "secondary_value": null,
-                  "value": "產品與工藝、產線與質量資料"
+                  "value": "產品與工藝、產線與品質資料"
                 },
                 {
                   "alternate_value": null,
@@ -9611,7 +9366,7 @@
                   "alternate_value": null,
                   "label": "步驟二",
                   "secondary_value": null,
-                  "value": "收集產線與質量資料"
+                  "value": "收集產線與品質資料"
                 },
                 {
                   "alternate_value": null,
@@ -9641,7 +9396,7 @@
             }
           },
           {
-            "answer": "美國側該職業屬 Job Zone 4，多數崗位要求四年制學士學位並通常需數年相關經驗；註冊或特種裝置類結論須由具備資格的人員出具；本頁不判斷個人是否符合條件。",
+            "answer": "美國側該職業屬 Job Zone 4，多數職務要求四年制學士學位並通常需數年相關經驗；註冊或特種裝置類結論須由具備資格的人員出具；本頁不判斷個人是否符合條件。",
             "key": "qa1",
             "question": "資格邊界是什麼？",
             "table": {
@@ -9701,7 +9456,7 @@
         "heading": "製造工程師的工作風險與邊界",
         "risks": [
           {
-            "affected_roles": "分析與改進崗位",
+            "affected_roles": "分析與改進職務",
             "consequence": "可能做出無效或錯誤改進。",
             "evidence_refs": [
               "manufacturing-engineers.display.source.onet-tasks"
@@ -9717,14 +9472,14 @@
             }
           },
           {
-            "affected_roles": "改進與實施崗位",
+            "affected_roles": "改進與實施職務",
             "consequence": "可能影響產品與人員安全。",
             "evidence_refs": [
               "manufacturing-engineers.display.source.osha-energy"
             ],
             "id": "risk-2",
-            "mitigation": "評估變更質量/安全影響並審批驗證；涉及檢修、改造及危險能量時由訓練授權人員執行能量隔離程式，不把停機等於安全隔離。",
-            "scenario": "變更未評估質量與安全影響。",
+            "mitigation": "評估變更品質/安全影響並審批驗證；涉及檢修、改造及危險能量時由訓練授權人員執行能量隔離程式，不把停機等於安全隔離。",
+            "scenario": "變更未評估品質與安全影響。",
             "title": {
               "$item": "manufacturing-engineers.risk.career-risk-cards.2",
               "block": "risk",
@@ -9733,13 +9488,13 @@
             }
           },
           {
-            "affected_roles": "改進與規劃崗位",
+            "affected_roles": "改進與規劃職務",
             "consequence": "可能導致改進無法落地。",
             "evidence_refs": [
               "manufacturing-engineers.display.source.onet-tasks"
             ],
             "id": "risk-3",
-            "mitigation": "核算成本、產能與回收期。",
+            "mitigation": "覈算成本、產能與回收期。",
             "scenario": "成本或產能約束估算不足。",
             "title": {
               "$item": "manufacturing-engineers.risk.career-risk-cards.3",
@@ -9749,7 +9504,7 @@
             }
           },
           {
-            "affected_roles": "改進與實施崗位",
+            "affected_roles": "改進與實施職務",
             "consequence": "可能導致方案無法落地。",
             "evidence_refs": [
               "manufacturing-engineers.display.source.onet-summary"
@@ -9765,13 +9520,13 @@
             }
           },
           {
-            "affected_roles": "工程判斷崗位",
+            "affected_roles": "工程判斷職務",
             "consequence": "可能違反工程規範與責任要求。",
             "evidence_refs": [
               "manufacturing-engineers.display.source.bls-ooh-industrial"
             ],
             "id": "risk-5",
-            "mitigation": "核實際任務、僱主授權與適用簽字資格；普通入門崗位不因此全部需要PE，法定專業活動交適格人員且保留自身職責。",
+            "mitigation": "核實際任務、僱主授權與適用簽字資格；普通入門職務不因此全部需要PE，法定專業活動交適格人員且保留自身職責。",
             "scenario": "超出工程或授權邊界出具結論。",
             "title": {
               "$item": "manufacturing-engineers.risk.career-risk-cards.5",
@@ -9781,272 +9536,118 @@
             }
           },
           {
-            "affected_roles": "現場與工藝崗位",
+            "affected_roles": "現場與工藝職務",
             "consequence": "可能導致返工或誤判。",
             "evidence_refs": [
               "manufacturing-engineers.display.source.onet-tasks"
             ],
             "id": "risk-6",
             "mitigation": "先核實並記錄差異，再決定繼續或升級。",
-            "scenario": "現場實際與圖紙、標準或資料不一致。",
+            "scenario": "現場實際與圖面、標準或資料不一致。",
             "title": "現場條件與資料不一致"
           }
         ],
         "schema_version": "career.work_risk.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "id": "manufacturing-engineers.display.source.onet-tasks",
-            "label": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "scope": "任務清單；僅用於提出風險假設。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+            "id": "tw-b1-pay-3",
+            "label": "勞動部職類別薪資調查表 3｜工業及服務業"
           },
           {
-            "href": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "id": "manufacturing-engineers.display.source.onet-context",
-            "label": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "scope": "工作情境；僅用於提出風險假設。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435005.ods",
+            "id": "tw-b1-pay-5",
+            "label": "勞動部職類別薪資調查表 5｜製造業"
           },
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "id": "manufacturing-engineers.display.source.onet-summary",
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "scope": "身份與範圍；不替代工程規範。"
+            "href": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf",
+            "id": "tw-b1-class",
+            "label": "主計總處｜職業標準分類"
           },
           {
-            "href": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "id": "manufacturing-engineers.display.source.onet-cert",
-            "label": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "scope": "執照與認證入口；不替代執業授權。"
-          },
-          {
-            "href": "https://www.bls.gov/ooh/architecture-and-engineering/industrial-engineers.htm",
-            "id": "manufacturing-engineers.display.source.bls-ooh-industrial",
-            "label": "BLS工業工程師職業手冊（父職業參考）",
-            "scope": "2025父職業工資/分行業及就業，教育和PE規則均按工業工程師範圍使用。"
-          },
-          {
-            "href": "https://www.osha.gov/control-hazardous-energy",
-            "id": "manufacturing-engineers.display.source.osha-energy",
-            "label": "OSHA危險能量控制",
-            "scope": "裝置檢修或改造觸發危險能量控制時，按訓練授權程式執行；非所有制造工程師日常任務。"
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0030022",
+            "id": "tw-b1-law",
+            "label": "技師法"
           }
         ]
       },
       "career_snapshot_primary_locale": {
+        "callout": "發表職類可能涵蓋多種工作；比較錄取待遇時另核職級與工時。",
         "salary": {
           "bls_table": [
             {
-              "指标": "中國大陸職業工資",
-              "数值": "證據不足：未單列",
-              "说明": "本次未取得安全對應職業分佈；不能證明所有公開來源未釋出。"
+              "fact_ref": "tw-pay-b1-3",
+              "指标": "表 3｜工業及服務業",
+              "数值": "每月 60,621 元；全年 100.9 萬元",
+              "说明": "品管、工管及生管工程師，月底全時受僱 53,809 人。"
             },
             {
-              "指标": "中國大陸行業代理",
-              "数值": "見行業表",
-              "说明": "製造業為寬行業代理，不等於本職業工資。"
-            },
-            {
-              "指标": "美國職業統計",
-              "数值": "見美國工資表",
-              "说明": "為父職業 Industrial Engineers 展示口徑，不能跨市場拼接。"
+              "fact_ref": "tw-pay-b1-5",
+              "指标": "表 5｜製造業",
+              "数值": "每月 59,987 元；全年 101.3 萬元",
+              "说明": "品管、工管及生管工程師，月底全時受僱 48,287 人。"
             }
           ],
-          "china_ai_row": {
-            "$item": "manufacturing-engineers.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "manufacturing-engineers.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
+          "china_ai_row": "公表未分列工具對待遇的影響。",
+          "china_class_row": "品管、工管及生管工程師",
           "china_edu_table": [
             {
-              "学历段": "不單獨統計",
-              "岗位方向": "按僱主與崗位聘任",
-              "说明": "國家統計局工資統計按行業與登記註冊型別，不按本職業學歷分檔。"
+              "学历段": "準備",
+              "岗位方向": "職務規範",
+              "说明": "先核對招募條件及應備文件。"
             },
             {
-              "学历段": "不單獨統計",
-              "岗位方向": "按僱主與崗位聘任",
-              "说明": "國家統計局工資統計按行業與登記註冊型別，不按本職業學歷分檔。"
+              "学历段": "入門",
+              "岗位方向": "訓練",
+              "说明": "問清楚哪些工作有人督導。"
             },
             {
-              "学历段": "不單獨統計",
-              "岗位方向": "按僱主與崗位聘任",
-              "说明": "國家統計局工資統計按行業與登記註冊型別，不按本職業學歷分檔。"
+              "学历段": "在職",
+              "岗位方向": "交接",
+              "说明": "要能讀回操作紀錄與審定版本。"
             },
             {
-              "学历段": "不單獨統計",
-              "岗位方向": "按僱主與崗位聘任",
-              "说明": "國家統計局工資統計按行業與登記註冊型別，不按本職業學歷分檔。"
+              "学历段": "進階",
+              "岗位方向": "複核",
+              "说明": "適用執業資格依案另行核對。"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "製造業（非私營）",
-              "需求": "113,594 元/年"
+              "行业": "全體工業及服務業",
+              "需求": "可看錶 3 的發表職類。"
             },
             {
-              "行业": "製造業（私營）",
-              "需求": "76,055 元/年"
+              "行业": "製造業",
+              "需求": "比對表 5 的對應職類。"
             },
             {
-              "行业": "全國城鎮非私營單位合計",
-              "需求": "129,441 元/年"
+              "行业": "個別用人單位",
+              "需求": "另確認值勤、津貼與獎金條件。"
             }
           ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "manufacturing-engineers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "manufacturing-engineers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_name_row": {
-            "$item": "manufacturing-engineers.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "未取得中國精確職業分佈；製造業單位均值僅為對應僱主背景，不含個體工商戶和自由職業者，不代起薪或職業中位數。",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "manufacturing-engineers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "manufacturing-engineers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "中國大陸行業口徑與美國職業統計分開，不能跨市場拼接。",
+          "china_intl": "美國調查方法另參考 BLS OEWS｜https://www.bls.gov/oes/",
+          "china_name_row": "臺灣薪資調查比較",
+          "china_open": "職缺條件向招募單位確認。",
+          "china_ref": "勞動部薪資原表｜https://statdb.mol.gov.tw/html/s3/svy14/i0000081435000.htm",
+          "china_salary_note": "月欄是 114 年 7 月平均經常性薪資，年欄是 113 年全年在職者平均所得，均為新臺幣。",
           "china_salary_table": [
             {
-              "城市/区间": "全國·製造業（非私營）",
-              "月薪参考": "僅釋出年平均工資"
+              "城市/区间": "表 3｜工業及服務業",
+              "月薪参考": "60,621 元"
             },
             {
-              "城市/区间": "全國·製造業（私營）",
-              "月薪参考": "僅釋出年平均工資"
+              "城市/区间": "表 5｜製造業",
+              "月薪参考": "59,987 元"
             },
             {
-              "城市/区间": "本職業精確工資",
-              "月薪参考": "證據不足：未取得安全對應分佈"
+              "城市/区间": "同地相近職級",
+              "月薪参考": "按書面待遇及每月固定津貼比較。"
             }
           ],
-          "china_soc_row": {
-            "$item": "manufacturing-engineers.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "manufacturing-engineers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "manufacturing-engineers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "ui": {
-            "ai_heading": "AI 與薪資判斷邊界",
-            "driver_heading": "影響因素",
-            "official_heading": "官方統計口徑",
-            "scenario_caption": "本情景僅用於說明口徑，不是個人報價。",
-            "scenario_heading": "情景化參考",
-            "scenario_interpretation_label": "解釋",
-            "scenario_role_label": "崗位範圍",
-            "scenario_value_label": "參考值"
-          },
-          "us_growth": "不适用本地口径",
-          "us_median": "不适用本地口径"
+          "china_soc_row": "主計總處細類參照 2141。",
+          "us_growth": "美國就業預測見下方獨立資料。",
+          "us_median": "美國薪資統計與臺灣表列分開閱讀。"
         }
       },
       "career_snapshot_secondary_locale": {
@@ -10080,122 +9681,27 @@
           {
             "指标": "薪資 · 中位數",
             "数值": "$102,440/年（2025，父職業）",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "manufacturing-engineers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "manufacturing-engineers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "統計來源見本區原表連結。"
           },
           {
             "指标": "薪資 · 小時中位",
             "数值": "$49.25/小時（2025，父職業）",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "manufacturing-engineers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "manufacturing-engineers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "統計來源見本區原表連結。"
           },
           {
             "指标": "薪資 · 最低 10%",
             "数值": "$74,370/年（P10，父職業）",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "manufacturing-engineers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "manufacturing-engineers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "統計來源見本區原表連結。"
           },
           {
             "指标": "薪資 · P90分位（父職業）",
             "数值": "$159,860/年（P90，父職業）",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "manufacturing-engineers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "manufacturing-engineers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "統計來源見本區原表連結。"
           },
           {
             "指标": "薪資 · 統計口徑",
             "数值": "Industrial Engineers（17-2112.00 父職業展示）",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "manufacturing-engineers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "manufacturing-engineers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "統計來源見本區原表連結。"
           },
           {
             "指标": "就業 · 規模",
@@ -10270,7 +9776,7 @@
             }
           }
         ],
-        "boundary": "美國工資和預測屬於上位工業工程師（17-2112），並非製造工程師獨立資料；預測不是當前招聘。",
+        "boundary": "美國工資和預測屬於上位工業工程師（17-2112），並非製造工程師獨立資料；預測不是當前招募。",
         "direct_answer": {
           "$item": "manufacturing-engineers.us-salary.career-snapshot-secondary-locale.2",
           "block": "us-salary",
@@ -10283,7 +9789,7 @@
             "factor": "資格"
           },
           {
-            "answer": "核目標崗位工藝、統計、質量和專案交付要求；未取得分析結果與證書錄用權重比較。",
+            "answer": "核目標職務工藝、統計、品質和專案交付要求；未取得分析結果與證書錄用權重比較。",
             "factor": "經驗"
           },
           {
@@ -10297,7 +9803,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "type": "prose"
         },
-        "growth": "+12.4%（上位职业）",
+        "growth": "+12.4%（上位職業）",
         "heading": {
           "$item": "manufacturing-engineers.us-salary.career-snapshot-secondary-locale.1",
           "block": "us-salary",
@@ -10310,7 +9816,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "type": "prose"
         },
-        "industry_period": "2025年5月（父职业17-2112）",
+        "industry_period": "2025年5月（父職業17-2112）",
         "industry_rows": [
           {
             "industry": "專業、科學和技術服務",
@@ -10318,7 +9824,7 @@
             "note": "2025年5月父職業Industrial Engineers；非製造工程師細分工資。"
           },
           {
-            "industry": "計算機和電子產品製造",
+            "industry": "電腦和電子產品製造",
             "median": "$105,370/年",
             "note": "2025年5月父職業Industrial Engineers；非製造工程師細分工資。"
           },
@@ -10358,7 +9864,7 @@
             "question": "行業"
           }
         ],
-        "median": "$102,440/年（2025，父职业）",
+        "median": "$102,440/年（2025，父職業）",
         "outlook_heading": "就業展望與職位空缺",
         "outlook_period": "2025–2035",
         "wage_column_labels": [
@@ -10406,12 +9912,7 @@
           }
         ]
       },
-      "definition_block": {
-        "$item": "manufacturing-engineers.profile.definition-block.1",
-        "block": "profile",
-        "copy_key": "career.item.definition-block",
-        "type": "prose"
-      },
+      "definition_block": "把試產條件、良率和量產變更整理成可追溯文件。產線、設備和品管應能查到影響哪批、哪些條件待覈以及放行由誰處理。",
       "faq_block": {
         "items": {
           "$item": "manufacturing-engineers.sources.faq.1",
@@ -10436,30 +9937,14 @@
         "title": "製造工程師適合什麼樣的人？"
       },
       "fit_decision_checklist": {
-        "boundary": "這是完全虛構的產線改進情境核對，不是人格診斷、錄用結論或資格評估。",
-        "how": {
-          "$item": "manufacturing-engineers.quick-decision.fermat-decision-card.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "manufacturing-engineers.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "boundary": "若你偏好只解決眼前停線，卻跳過批號與變更紀錄，先練習按班別保留分母、處置及待改善事項。",
+        "how": "先在入行區完成紙本題目，再比對樣答。",
+        "suit": "適合願意追查文件版本、核對證據和交接條件的人。"
       },
       "hero": {
-        "h1": {
-          "$subject": "name"
-        },
-        "quick_answer": {
-          "$subject": "summary"
-        },
-        "title": {
-          "$subject": "name"
-        }
+        "h1": "製造工程師",
+        "quick_answer": "從實際任務、書面交接和工作權限瞭解職務。",
+        "title": "製造工程師"
       },
       "market_signal_card": {
         "context_links": [
@@ -10485,7 +9970,7 @@
             "geography": "美國全國",
             "horizon": "2025–2035",
             "interpretation": "美國 BLS 表1.2 上位工業工程師（17-2112）：2025 年約 365,100 人，2035 年預計約 410,600 人（+12.4%），年均約 23,100 個空缺。包括替換。",
-            "limitation": "美國工資和預測屬於上位工業工程師（17-2112），並非製造工程師獨立資料；預測不是當前招聘。",
+            "limitation": "美國工資和預測屬於上位工業工程師（17-2112），並非製造工程師獨立資料；預測不是當前招募。",
             "metric": "就業規模與變化",
             "occupation_scope": "展示口徑：Industrial Engineers（17-2112.00 父職業）",
             "value": {
@@ -10499,7 +9984,7 @@
             "geography": "美國全國",
             "horizon": "2025–2035",
             "interpretation": "空缺包含替換。",
-            "limitation": "美國工資和預測屬於上位工業工程師（17-2112），並非製造工程師獨立資料；預測不是當前招聘。",
+            "limitation": "美國工資和預測屬於上位工業工程師（17-2112），並非製造工程師獨立資料；預測不是當前招募。",
             "metric": "預測年均職位空缺（父職業）",
             "occupation_scope": "展示口徑：Industrial Engineers（17-2112.00 父職業）",
             "value": "年均約 23,100 個（上位職業）"
@@ -10517,76 +10002,24 @@
         "schema_version": "career.outlook_transitions.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "id": "manufacturing-engineers.display.source.onet-trends",
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "scope": "就業規模與預測（父職業）；不提供個人錄用機率。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+            "id": "tw-b1-pay-3",
+            "label": "勞動部職類別薪資調查表 3｜工業及服務業"
           },
           {
-            "href": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "id": "manufacturing-engineers.display.source.onet-industry",
-            "label": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "scope": "行業分佈；不等於需求預測。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435005.ods",
+            "id": "tw-b1-pay-5",
+            "label": "勞動部職類別薪資調查表 5｜製造業"
           },
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "id": "manufacturing-engineers.display.source.onet-summary",
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "scope": "身份與範圍；不提供個人錄用機率。"
+            "href": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf",
+            "id": "tw-b1-class",
+            "label": "主計總處｜職業標準分類"
           },
           {
-            "href": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "id": "manufacturing-engineers.display.source.onet-tasks",
-            "label": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "scope": "任務與工作情境；僅用於提出轉型假設。"
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0030022",
+            "id": "tw-b1-law",
+            "label": "技師法"
           }
         ],
         "transitions": [
@@ -10642,7 +10075,7 @@
           },
           {
             "capability_gaps": "須補感測、執行機構、電氣/控制與軟硬體整合驗證；產線改進經驗不直接授予機電系統設計能力。",
-            "shared_capabilities": "裝置與工藝需求分析，不假定所有崗位已有自動化控制設計經驗。",
+            "shared_capabilities": "裝置與工藝需求分析，不假定所有職務已有自動化控制設計經驗。",
             "target_href": "/zh/career/jobs/mechatronics-engineers",
             "target_slug": "mechatronics-engineers",
             "target_title": "機電一體化工程師",
@@ -10791,7 +10224,7 @@
           {
             "direction": "工藝改進",
             "fit_signals": "能形成可比較的改進方案。",
-            "watchouts": "須評估質量與成本。"
+            "watchouts": "須評估品質與成本。"
           },
           {
             "direction": "實施與驗證",
@@ -10800,7 +10233,7 @@
           },
           {
             "direction": "跨部門溝通",
-            "fit_signals": "能與設計生產質量協作。",
+            "fit_signals": "能與設計生產品質協作。",
             "watchouts": "須處理變更阻力。"
           },
           {
@@ -10826,11 +10259,11 @@
           },
           {
             "answer": "評估權衡與判斷能力。",
-            "question": "你能在質量成本與安全間取捨嗎？"
+            "question": "你能在品質成本與安全間取捨嗎？"
           },
           {
             "answer": "先核對來源並標註不確定。",
-            "question": "發現數據口徑存疑你會怎麼做？"
+            "question": "發現資料口徑存疑你會怎麼做？"
           },
           {
             "answer": "評估跨部門推進能力。",
@@ -10845,7 +10278,7 @@
             "question": "你的工作如何被複核？"
           },
           {
-            "answer": "用完全虛構的產線與質量資料完成一次演練。",
+            "answer": "用完全合成的產線與品質資料完成一次演練。",
             "question": "下一步如何試驗？"
           }
         ],
@@ -10887,174 +10320,24 @@
         ],
         "source_links": [
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "usage": "身份與範圍；工資就業為父職業展示口徑。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+            "id": "tw-b1-pay-3",
+            "label": "勞動部職類別薪資調查表 3｜工業及服務業"
           },
           {
-            "href": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "usage": "任務清單。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435005.ods",
+            "id": "tw-b1-pay-5",
+            "label": "勞動部職類別薪資調查表 5｜製造業"
           },
           {
-            "href": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "usage": "工作情境；僅用於提出適配假設。"
+            "href": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf",
+            "id": "tw-b1-class",
+            "label": "主計總處｜職業標準分類"
           },
           {
-            "href": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "usage": "美國 2025 工資中位數（父職業展示）。"
-          },
-          {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "usage": "就業規模與預測（父職業展示）。"
-          },
-          {
-            "href": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "usage": "教育與職業準備。"
-          },
-          {
-            "href": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "usage": "行業分佈；不等於需求預測。"
-          },
-          {
-            "href": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "usage": "執照與認證查詢入口；不等於執業授權。"
-          },
-          {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "usage": "中國行業工資口徑。"
-          },
-          {
-            "href": {
-              "$source": "mohrss-wage",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "label": {
-              "$source": "mohrss-wage",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "manufacturing-engineers.source-register.published.1"
-            },
-            "usage": "中國崗位薪酬查詢入口。"
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0030022",
+            "id": "tw-b1-law",
+            "label": "技師法"
           }
         ]
       },
@@ -11135,21 +10418,90 @@
             "item": "manufacturing-engineers.source-register.published.1"
           }
         },
-        "note": "美國工資和預測屬於上位工業工程師（17-2112），並非製造工程師獨立資料；預測不是當前招聘。"
+        "note": "美國工資和預測屬於上位工業工程師（17-2112），並非製造工程師獨立資料；預測不是當前招募。"
       },
-      "work_context_block": {
-        "$item": "manufacturing-engineers.profile.work-context-block.5",
-        "block": "profile",
-        "copy_key": "career.item.work-context-block",
-        "type": "prose"
-      }
+      "work_context_block": "臺灣職務用語和工作情境：試產、量產、良率、工業工程技師、金屬製品、電子零組件、製程管制、品質確認。製造業總計包括不同產品及班別。和設備或品管同事交接時，將產出定義、批次、時間和變更單列清楚；面試作品可以說明你如何發現分母口徑變動，而非只報良率數字。"
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
+      "interface.ai_impact.actions.heading": "不同族羣應該如何應對？",
+      "interface.ai_impact.differences.change_label": "AI 主要改變",
+      "interface.ai_impact.differences.heading": "不同工作方向受到的影響為什麼不同？",
+      "interface.ai_impact.differences.human_responsibility_label": "仍由人負責",
+      "interface.ai_impact.evidence.conclusion_label": "主要結論",
+      "interface.ai_impact.evidence.heading": "為什麼就業證據會得出不同結論？",
+      "interface.ai_impact.evidence.limitation_label": "使用限制",
+      "interface.ai_impact.evidence.source_link_label": "檢視來源 ↗",
+      "interface.ai_impact.evidence.study_scope_label": "研究對象",
+      "interface.ai_impact.heading": "AI 對職業的影響",
+      "interface.ai_impact.method_cards_label": "AI 影響判斷層次",
+      "interface.ai_impact.questions.heading": "關於 AI 與職業發展的常見問題",
+      "interface.ai_impact.questions.source_label": "來源：",
+      "interface.ai_impact.questions.source_link_label": "原始資料 ↗",
+      "interface.ai_impact.responsibility.heading": "AI 進入專業流程後，責任鏈不能斷",
+      "interface.ai_impact.risks.control_label": "控制方式：",
+      "interface.ai_impact.risks.heading": "使用 AI 的專業風險",
+      "interface.ai_impact.sources.heading": "權威來源與使用邊界",
+      "interface.ai_impact.tasks.caption": "職業任務受到人工智慧影響的比較",
+      "interface.ai_impact.tasks.change_header": "當前變化",
+      "interface.ai_impact.tasks.direction_header": "工作方向",
+      "interface.ai_impact.tasks.heading": "任務影響矩陣",
+      "interface.ai_impact.tasks.human_control_header": "人的控制點",
+      "interface.ai_impact.tasks.task_header": "任務",
+      "interface.china_salary.section_label": "臺灣數字以本頁勞動部職類薪資表為準。",
+      "interface.china_salary.sources_label": "臺灣數字以本頁勞動部職類薪資表為準。",
+      "interface.direction_comparison.conclusion_heading": "怎麼選",
+      "interface.direction_comparison.evidence_label": "職業方向比較依據",
+      "interface.direction_comparison.table.caption": "職業方向、工作產出與選擇條件比較",
+      "interface.direction_comparison.table.choice_header": "更適合什麼選擇",
+      "interface.direction_comparison.table.direction_header": "職業方向",
+      "interface.direction_comparison.table.distinction_header": "關鍵區別",
+      "interface.direction_comparison.table.work_output_header": "核心工作與產出",
+      "interface.fit.assessment_misuse_label": "別這樣用：",
+      "interface.fit.assessments_heading": "不要用一個測試替你決定職業",
+      "interface.fit.direction_caution_label": "注意：",
+      "interface.fit.direction_match_label": "更匹配：",
       "interface.fit.directions_heading": "你更可能適合哪條工程與改進方向？",
-      "interface.fit.interest_code_heading": "怎樣理解 RIC 興趣程式碼"
+      "interface.fit.interest_baseline_label": "O*NET 職業興趣基線",
+      "interface.fit.interest_code_heading": "怎樣理解 RIC 興趣代碼",
+      "interface.fit.interest_experience_heading": "這類工作的興趣體驗",
+      "interface.fit.questions_heading": "職業適配常見問題",
+      "interface.fit.related_career_label": "檢視相關職業：",
+      "interface.navigation.desktop_heading": "職業檔案",
+      "interface.navigation.mobile_heading": "目錄",
+      "interface.outlook.capability_gaps_label": "需補足",
+      "interface.outlook.detail_link_label": "檢視職業詳情",
+      "interface.outlook.evidence_heading": "三類資料，三種不同口徑",
+      "interface.outlook.evidence_limitation_label": "不能說明",
+      "interface.outlook.shared_capabilities_label": "可遷移",
+      "interface.outlook.transitions_heading": "現有能力可以遷移到哪裡？",
+      "interface.outlook.transitions_intro": "這些是能力鄰近關係，不代表自動晉升或無需補課。",
+      "interface.path.competence_ladder_heading": "能力階梯：晉升看什麼證據？",
+      "interface.path.credential_boundary_label": "資格邊界",
+      "interface.path.next_step_label": "下一步",
+      "interface.path.promotion_evidence_label": "晉升證據",
+      "interface.path.responsibilities_label": "典型職責",
+      "interface.profile.comparison.dimension_header": "維度",
+      "interface.profile.comparison.primary_header": "主要方向",
+      "interface.profile.comparison.secondary_header": "比較方向",
+      "interface.profile.responsibilities_heading": "核心工作",
+      "interface.quick_decision.caution_heading": "哪些情況應慎重考慮製造工程師？",
+      "interface.quick_decision.experiment_heading": "如何用紙筆試做評估自己是否適合？",
+      "interface.quick_decision.suit_heading": "哪些工作習慣有助於適應製造工程師？",
+      "interface.risk.affected_roles_label": "主要職務",
+      "interface.risk.consequence_label": "可能後果",
+      "interface.risk.evidence_label": "依據",
+      "interface.risk.mitigation_label": "降低風險",
+      "interface.risk.scenario_label": "典型場景",
+      "interface.sources.heading": "資料來源",
+      "interface.sources.limitation_label": "使用限制",
+      "interface.sources.original_source_link_label": "檢視原始資料",
+      "interface.us_salary.industry.industry_header": "行業",
+      "interface.us_salary.industry.interpretation_header": "怎麼理解",
+      "interface.us_salary.section_label": "美國薪資參考",
+      "interface.us_salary.sources_label": "美國薪資和就業資料來源"
     },
-    "locale": "zh-CN",
+    "locale": "zh-TW",
     "native_items": [
       {
         "block": "source-register",
@@ -11157,16 +10509,30 @@
         "id": "manufacturing-engineers.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "manufacturing-engineers.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "manufacturing-engineers.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/zh-TW/career/jobs/manufacturing-engineers",
     "section_titles": {
       "ai-impact": "AI影響度",
-      "china-salary": "中國大陸薪資",
+      "china-salary": "臺灣職類薪資",
       "direction-comparison": "相鄰職業比較",
       "fit": "適配訊號",
       "market-signals": "市場訊號",
-      "navigation": "页面导航",
+      "navigation": "頁面導航",
       "path": "入行路徑",
       "profile": "職業定義與職責",
       "quick-decision": "快速判斷",
@@ -11182,108 +10548,84 @@
         "derivation": null,
         "display_value": "102,440 美元/年",
         "fact_id": "us-wage-median",
-        "market": "美国（父职业展示口径）",
-        "measure": "2025 年年薪中位数（约 49.25 美元/小时）",
-        "occupation_scope": "美国上位职业 Industrial Engineers（17-2112）",
-        "period": "2025 BLS OEWS；查阅 2026-09-25",
+        "market": "美國（父職業展示口徑）",
+        "measure": "2025 年年薪中位數（約 49.25 美元/小時）",
+        "occupation_scope": "美國上位職業 Industrial Engineers（17-2112）",
+        "period": "2025 BLS OEWS；查閱 2026-09-25",
         "source_refs": [
           "onet-wages"
         ]
       },
       {
-        "derivation": "美国 BLS 表1.2 上位职业 Industrial Engineers：17-2112 2025 年就业约 365,100 人，预计 2035 年约 410,600 人，2025—2035 年变化 +12.4%，年均约 23,100 个空缺。人数为独立取整，空缺包含替换，不是当前招聘。",
+        "derivation": "美國 BLS 表1.2 上位職業 Industrial Engineers：17-2112 2025 年就業約 365,100 人，預計 2035 年約 410,600 人，2025—2035 年變化 +12.4%，年均約 23,100 個空缺。人數爲獨立取整，空缺包含替換，不是當前招募。",
         "display_value": "約 365,100 人",
         "fact_id": "us-employment-2024",
-        "market": "美国（父职业展示口径）",
-        "measure": "2024 年在岗人数（父职业）",
-        "occupation_scope": "美国上位职业 Industrial Engineers（17-2112）",
+        "market": "美國（父職業展示口徑）",
+        "measure": "2024 年在崗人數（父職業）",
+        "occupation_scope": "美國上位職業 Industrial Engineers（17-2112）",
         "period": "2025",
         "source_refs": [
           "bls-design-ep"
         ]
       },
       {
-        "derivation": "美国 BLS 表1.2 上位职业 Industrial Engineers：17-2112 2025 年就业约 365,100 人，预计 2035 年约 410,600 人，2025—2035 年变化 +12.4%，年均约 23,100 个空缺。人数为独立取整，空缺包含替换，不是当前招聘。",
+        "derivation": "美國 BLS 表1.2 上位職業 Industrial Engineers：17-2112 2025 年就業約 365,100 人，預計 2035 年約 410,600 人，2025—2035 年變化 +12.4%，年均約 23,100 個空缺。人數爲獨立取整，空缺包含替換，不是當前招募。",
         "display_value": "+12.4%",
         "fact_id": "us-growth",
-        "market": "美国（父职业展示口径）",
-        "measure": "就业增长预测（父职业）",
-        "occupation_scope": "美国上位职业 Industrial Engineers（17-2112）",
+        "market": "美國（父職業展示口徑）",
+        "measure": "就業增長預測（父職業）",
+        "occupation_scope": "美國上位職業 Industrial Engineers（17-2112）",
         "period": "2025–2035",
         "source_refs": [
           "bls-design-ep"
         ]
       },
       {
-        "derivation": "美国 BLS 表1.2 上位职业 Industrial Engineers：17-2112 2025 年就业约 365,100 人，预计 2035 年约 410,600 人，2025—2035 年变化 +12.4%，年均约 23,100 个空缺。人数为独立取整，空缺包含替换，不是当前招聘。",
+        "derivation": "美國 BLS 表1.2 上位職業 Industrial Engineers：17-2112 2025 年就業約 365,100 人，預計 2035 年約 410,600 人，2025—2035 年變化 +12.4%，年均約 23,100 個空缺。人數爲獨立取整，空缺包含替換，不是當前招募。",
         "display_value": "年均約 23,100 個",
         "fact_id": "us-openings",
-        "market": "美国（父职业展示口径）",
-        "measure": "预计职位空缺（期间合计，父职业）",
-        "occupation_scope": "美国上位职业 Industrial Engineers（17-2112）",
+        "market": "美國（父職業展示口徑）",
+        "measure": "預計職位空缺（期間合計，父職業）",
+        "occupation_scope": "美國上位職業 Industrial Engineers（17-2112）",
         "period": "2025–2035",
         "source_refs": [
           "bls-design-ep"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "113,594 元/年",
-        "fact_id": "cn-manufacturing-nonprivate-wage",
-        "market": "中国大陆全国城镇单位口径（行业门类 制造业，非本职业）",
-        "measure": "城镇非私营单位分行业门类就业人员年平均工资",
-        "occupation_scope": "制造业（行业口径，非本职业）",
-        "period": "2025 年度工资；发布 2026-05-15；查阅 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "76,055 元/年",
-        "fact_id": "cn-manufacturing-private-wage",
-        "market": "中国大陆全国城镇单位口径（行业门类 制造业，非本职业）",
-        "measure": "城镇私营单位分行业门类就业人员年平均工资",
-        "occupation_scope": "制造业（行业口径，非本职业）",
-        "period": "2025 年度工资；发布 2026-05-15；查阅 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "129,441 元/年",
-        "fact_id": "cn-national-nonprivate-wage",
-        "market": "中国大陆全国口径",
-        "measure": "城镇非私营单位就业人员年平均工资（全行业合计）",
-        "occupation_scope": "全国城镇非私营单位合计（非本职业）",
-        "period": "2025 年度工资；发布 2026-05-15；查阅 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "证据不足：未取得中国大陆制造工程师的全国职业工资中位数（2025 官方公开口径）",
-        "fact_id": "cn-wage-gap",
-        "market": "中国大陆全国口径",
-        "measure": "occupation wage availability",
-        "occupation_scope": "no exact CN mapping for O*NET 17-2112.03",
-        "period": "2025 annual wage; published 2026-05-15; accessed 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
         ]
       },
       {
         "derivation": "三項代表核心任務等權的模型影響指數，非實際工時佔比或失業機率。floor((75+75+25)/3+0.5)=58; fermatmind-ai-impact-v1; 2026-10-18.",
         "display_value": "58%",
         "fact_id": "fermatmind-ai-impact-estimate",
-        "market": "不限定单一地区；依赖具体组织场景",
-        "measure": "AI影响度（编辑估算）",
-        "occupation_scope": "制造工程师",
-        "period": "2026-10-18 评估；2026年前后工具能力边界",
+        "market": "不限定單一地區；依賴具體組織場景",
+        "measure": "AI影響度（編輯估算）",
+        "occupation_scope": "製造工程師",
+        "period": "2026-10-18 評估；2026年前後工具能力邊界",
         "source_refs": [
           "source-fermatmind-ai-rubric"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "每月 60,621 元；全年 100.9 萬元",
+        "fact_id": "tw-pay-b1-3",
+        "market": "臺灣",
+        "measure": "平均經常性薪資及平均全年薪資所得",
+        "occupation_scope": "品管、工管及生管工程師；工業及服務業",
+        "period": "114 年 7 月及 113 年全年",
+        "source_refs": [
+          "tw-b1-pay-3"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "每月 59,987 元；全年 101.3 萬元",
+        "fact_id": "tw-pay-b1-5",
+        "market": "臺灣",
+        "measure": "平均經常性薪資及平均全年薪資所得",
+        "occupation_scope": "品管、工管及生管工程師；製造業",
+        "period": "114 年 7 月及 113 年全年",
+        "source_refs": [
+          "tw-b1-pay-5"
         ]
       }
     ]
@@ -11296,9 +10638,9 @@
       "label": "AI影響度"
     },
     "badges": [
-      "製造流程設計",
-      "持續改進與質量",
-      "成本與可製造性"
+      "臺灣職務指南",
+      "勞動部職類別薪資",
+      "離線紙本練習"
     ],
     "metrics": [
       {
@@ -11329,7 +10671,7 @@
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "中國大陸薪資參考"
+        "label": "臺灣薪資見職類調查"
       }
     ]
   },
@@ -11337,17 +10679,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "瞭解製造工程師如何設計流程、驗證試產並與生產管理及質量團隊交接。"
+      "text": "想在臺灣從事製造工程師相關工作？先看日常如何整理試產條件、核對良率並交接量產製程變更，再核對製造業職羣薪資、個別招募待遇與輪班津貼。比較職缺前，可先記下想問僱主的工作範圍。"
     },
     "title": {
       "availability": "available",
-      "text": "製造工程師做什麼：工藝設計、試產和量產驗證"
+      "text": "臺灣製造工程師工作與薪資｜試產、良率與量產交接"
     }
   },
-  "source_content_sha256": "64e5e5ed68362dfa1dc1b17f2e969c32b4afacff297cb2365db2d37f6d9d333d",
+  "source_content_sha256": "eeb36e276fc05effae87366ede958407e5662df8bc2be6da731be0bef1b0a172",
   "subject": {
     "canonical_slug": "manufacturing-engineers",
     "name": "製造工程師",
-    "summary": "製造工程師設計、整合或改進製造流程，協調工裝、作業步驟和質量要求，並用試產記錄驗證流程能否穩定執行。職責會隨產品和工廠變化。"
+    "summary": "把試產條件、良率和量產變更整理成可追溯文件。產線、設備和品管應能查到影響哪批、哪些條件待覈以及放行由誰處理。"
   }
 }

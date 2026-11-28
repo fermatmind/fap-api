@@ -8579,9 +8579,21 @@
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "Pace and handoffs",
-                  "secondary_value": null,
-                  "value": "Bench and production shifts have different review tempos."
+                  "label": "Prototype bench",
+                  "secondary_value": "Hand over the raw result with any deviation marked.",
+                  "value": "The test sheet should identify the prototype revision and the approved test condition."
+                },
+                {
+                  "alternate_value": null,
+                  "label": "Production support",
+                  "secondary_value": "Separate the suspect lot for the authorized reviewer.",
+                  "value": "Compare results from units built to the same revision before labeling a recurring fault."
+                },
+                {
+                  "alternate_value": null,
+                  "label": "Shared foundation",
+                  "secondary_value": "Use a handoff that another technician can follow.",
+                  "value": "Connect the reading to the correct unit, test fixture and instrument record."
                 }
               ]
             }
@@ -8594,9 +8606,45 @@
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "Review responsibility",
+                  "label": "Test request",
                   "secondary_value": null,
-                  "value": "A change in board or instrument version requires a new review."
+                  "value": "Read the engineering request to identify the product under test and why the measurement was requested."
+                },
+                {
+                  "alternate_value": null,
+                  "label": "Drawings and bills of material",
+                  "secondary_value": null,
+                  "value": "Use the revision listed on the work order. Record the discrepancy if the controlled drawing is different."
+                },
+                {
+                  "alternate_value": null,
+                  "label": "Instrument records",
+                  "secondary_value": null,
+                  "value": "Match the meter or oscilloscope identifier to the instrument log. Report an expired check to the lab lead."
+                },
+                {
+                  "alternate_value": null,
+                  "label": "Fixture identity",
+                  "secondary_value": null,
+                  "value": "Record which fixture was issued for the test so a later result can be compared with the first one."
+                },
+                {
+                  "alternate_value": null,
+                  "label": "Observed result",
+                  "secondary_value": null,
+                  "value": "Write the reading with its unit and mark whether the approved acceptance band was met."
+                },
+                {
+                  "alternate_value": null,
+                  "label": "Exception handling",
+                  "secondary_value": null,
+                  "value": "Tag the original result when a prototype or fixture changes. Keep the later measurement as a separate entry."
+                },
+                {
+                  "alternate_value": null,
+                  "label": "Engineering handoff",
+                  "secondary_value": null,
+                  "value": "Send the unit identifier, test record and open discrepancy to the assigned reviewer before closing the work order."
                 }
               ]
             }
@@ -8609,9 +8657,39 @@
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "Entry route",
+                  "label": "Education",
                   "secondary_value": null,
-                  "value": "AAS and supervised bench work"
+                  "value": "An associate degree is a typical entry route. Relevant programs include electronics or electrical engineering technology."
+                },
+                {
+                  "alternate_value": null,
+                  "label": "Portfolio",
+                  "secondary_value": null,
+                  "value": "Show a bench record that links a board revision to its test results and identifies unresolved exceptions."
+                },
+                {
+                  "alternate_value": null,
+                  "label": "Early supervision",
+                  "secondary_value": null,
+                  "value": "Ask which tasks a new hire may perform and which must wait for a supervisor or qualified worker."
+                },
+                {
+                  "alternate_value": null,
+                  "label": "Electrical safety",
+                  "secondary_value": null,
+                  "value": "Read the employer's electrical safety policy. Never assume that a laboratory assignment authorizes energized work."
+                },
+                {
+                  "alternate_value": null,
+                  "label": "Scope of work",
+                  "secondary_value": null,
+                  "value": "Compare prototype support, product testing and field maintenance. They can require different training."
+                },
+                {
+                  "alternate_value": null,
+                  "label": "Release responsibility",
+                  "secondary_value": null,
+                  "value": "Confirm who accepts a unit and who can authorize rework. A technician's log is evidence for those decisions."
                 }
               ]
             }
@@ -9696,7 +9774,7 @@
       "text": "Electronics Engineering Technicians: Bench Work and Pay"
     }
   },
-  "source_content_sha256": "36bdcdd0a46bea4a181c20cf96d94397939dea3e92a5da04ac687404800126e5",
+  "source_content_sha256": "bd6755b1124544eba62f8121a4ffd89f150005f2a3b4b79ed8093354393ad021",
   "subject": {
     "canonical_slug": "electrical-and-electronics-engineering-technicians",
     "name": "Electrical and Electronics Engineering Technicians",

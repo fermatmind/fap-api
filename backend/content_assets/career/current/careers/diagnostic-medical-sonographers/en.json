@@ -2,6 +2,9 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
+      "fact:b2-wage-0": {
+        "status": "pending_mapping"
+      },
       "fact:infection-control": {
         "status": "pending_mapping"
       },
@@ -42,18 +45,6 @@
         "status": "pending_mapping"
       },
       "item:diagnostic-medical-sonographers.ai-impact.ai-impact-table.8": {
-        "status": "pending_mapping"
-      },
-      "item:diagnostic-medical-sonographers.china-salary.career-snapshot-primary-locale.1": {
-        "status": "pending_mapping"
-      },
-      "item:diagnostic-medical-sonographers.china-salary.career-snapshot-primary-locale.2": {
-        "status": "pending_mapping"
-      },
-      "item:diagnostic-medical-sonographers.china-salary.career-snapshot-primary-locale.3": {
-        "status": "pending_mapping"
-      },
-      "item:diagnostic-medical-sonographers.china-salary.career-snapshot-primary-locale.4": {
         "status": "pending_mapping"
       },
       "item:diagnostic-medical-sonographers.direction-comparison.adjacent-career-comparison-table.1": {
@@ -116,9 +107,6 @@
       "item:diagnostic-medical-sonographers.path.career-path-block.1": {
         "status": "pending_mapping"
       },
-      "item:diagnostic-medical-sonographers.path.career-path-block.2": {
-        "status": "pending_mapping"
-      },
       "item:diagnostic-medical-sonographers.path.career-path-block.3": {
         "status": "pending_mapping"
       },
@@ -137,19 +125,10 @@
       "item:diagnostic-medical-sonographers.path.career-path-block.8": {
         "status": "pending_mapping"
       },
-      "item:diagnostic-medical-sonographers.path.credential-decision.current.v1": {
+      "item:diagnostic-medical-sonographers.path.entry-work-sample-data.1": {
         "status": "pending_mapping"
       },
-      "item:diagnostic-medical-sonographers.path.entry-role-comparison.current.v1": {
-        "status": "pending_mapping"
-      },
-      "item:diagnostic-medical-sonographers.path.entry-work-sample-data.current.v1": {
-        "status": "pending_mapping"
-      },
-      "item:diagnostic-medical-sonographers.path.interview-probation.current.v1": {
-        "status": "pending_mapping"
-      },
-      "item:diagnostic-medical-sonographers.path.recruitment-sample.current.v1": {
+      "item:diagnostic-medical-sonographers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
       "item:diagnostic-medical-sonographers.profile.career-quick-answers-block.1": {
@@ -158,35 +137,11 @@
       "item:diagnostic-medical-sonographers.profile.career-quick-answers-block.2": {
         "status": "pending_mapping"
       },
-      "item:diagnostic-medical-sonographers.profile.definition-block.1": {
-        "status": "pending_mapping"
-      },
-      "item:diagnostic-medical-sonographers.profile.definition-block.2": {
-        "status": "pending_mapping"
-      },
       "item:diagnostic-medical-sonographers.profile.onet-structured-fields-block.1": {
         "status": "pending_mapping"
       },
       "item:diagnostic-medical-sonographers.profile.responsibilities-block.1": {
         "status": "mapped"
-      },
-      "item:diagnostic-medical-sonographers.profile.work-context-block.1": {
-        "status": "pending_mapping"
-      },
-      "item:diagnostic-medical-sonographers.profile.work-context-block.2": {
-        "status": "pending_mapping"
-      },
-      "item:diagnostic-medical-sonographers.quick-decision.fermat-decision-card.1": {
-        "status": "pending_mapping"
-      },
-      "item:diagnostic-medical-sonographers.quick-decision.fermat-decision-card.2": {
-        "status": "pending_mapping"
-      },
-      "item:diagnostic-medical-sonographers.quick-decision.fermat-decision-card.3": {
-        "status": "pending_mapping"
-      },
-      "item:diagnostic-medical-sonographers.quick-decision.fermat-decision-card.4": {
-        "status": "pending_mapping"
       },
       "item:diagnostic-medical-sonographers.risk.career-risk-cards.1": {
         "status": "pending_mapping"
@@ -206,22 +161,7 @@
       "item:diagnostic-medical-sonographers.source-register.published.1": {
         "status": "pending_mapping"
       },
-      "item:diagnostic-medical-sonographers.sources.boundary.1": {
-        "status": "pending_mapping"
-      },
-      "item:diagnostic-medical-sonographers.sources.boundary.1.2": {
-        "status": "pending_mapping"
-      },
-      "item:diagnostic-medical-sonographers.sources.boundary.1.3": {
-        "status": "pending_mapping"
-      },
       "item:diagnostic-medical-sonographers.sources.faq.1": {
-        "status": "pending_mapping"
-      },
-      "item:diagnostic-medical-sonographers.us-salary.career-snapshot-secondary-locale.1": {
-        "status": "pending_mapping"
-      },
-      "item:diagnostic-medical-sonographers.us-salary.career-snapshot-secondary-locale.2": {
         "status": "pending_mapping"
       },
       "item:diagnostic-medical-sonographers.us-salary.career-snapshot-secondary-locale.3": {
@@ -7255,68 +7195,11 @@
   },
   "blocks": [
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.quick-decision",
       "id": "quick-decision",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "Direct judgment: the core of this job is not reading an image, but verifying the patient and the examination site, operating ultrasound equipment to complete the required scanning, checking image and measurement quality, and handing traceable records to the physician for use. If you are unwilling to take on high accuracy requirements, close-range communication and repetitive postural load, you should first gain some cautious experience."
-            ]
-          },
-          "id": "diagnostic-medical-sonographers.quick-decision.fermat-decision-card.1",
-          "source_refs": [
-            "onet-sonographer-current"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "Observable signals: can continuously verify identity, site, order and file labels across multiple pieces of information; when a conflict is found, does not guess, can pause and explain to a clearly identified responsible person what is missing."
-            ]
-          },
-          "id": "diagnostic-medical-sonographers.quick-decision.fermat-decision-card.2",
-          "source_refs": [
-            "editorial-work"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "Open “Getting started, certificates and career development,” then find “US-09 | Ultrasound record handoff.” Check the five files and probe statuses before reading the reference. Use paper records only."
-            ]
-          },
-          "id": "diagnostic-medical-sonographers.quick-decision.fermat-decision-card.3",
-          "source_refs": [
-            "editorial-work"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "Explore this role if you are comfortable repeatedly checking identifiers and labels, communicating with patients at close range and explaining exceptions to the team."
-            ]
-          },
-          "id": "diagnostic-medical-sonographers.quick-decision.fermat-decision-card.4",
-          "source_refs": [
-            "editorial-work"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7324,21 +7207,6 @@
       "copy_key": "career.block.profile",
       "id": "profile",
       "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.definition-block",
-          "data": {
-            "paragraphs": [
-              "This page corresponds precisely to United States O*NET 29-2032.00 Diagnostic Medical Sonographers: producing ultrasound records of internal organs for physicians to use, and including vascular ultrasound technologists; technical records are not equated with a final medical diagnosis."
-            ]
-          },
-          "id": "diagnostic-medical-sonographers.profile.definition-block.1",
-          "source_refs": [
-            "editorial-work",
-            "onet-sonographer-current"
-          ],
-          "type": "prose"
-        },
         {
           "availability": "available",
           "copy_key": "career.item.responsibilities-block",
@@ -7355,35 +7223,6 @@
             "batch52-onet-core"
           ],
           "type": "list"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.work-context-block",
-          "data": {
-            "paragraphs": [
-              "On-site judgment centres on whether the images meet quality requirements, whether additional required views are needed, whether the patient can safely continue, whether the equipment is functioning normally, and when to stop and escalate."
-            ]
-          },
-          "id": "diagnostic-medical-sonographers.profile.work-context-block.1",
-          "source_refs": [
-            "bls-sonographer-current"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.work-context-block",
-          "data": {
-            "paragraphs": [
-              "United States O*NET context feedback for this occupation: 99% use both hands continuously or almost continuously, 97% are in continuous contact with others, 94% consider accuracy extremely important, 77% make repetitive motions continuously, and 66% face exposure to disease or infection every day. These are response percentages, not patient infection rates or Chinese working conditions; BLS notes that nights, weekends or night shifts are possible."
-            ]
-          },
-          "id": "diagnostic-medical-sonographers.profile.work-context-block.2",
-          "source_refs": [
-            "onet-sonographer-current",
-            "bls-sonographer-current"
-          ],
-          "type": "prose"
         },
         {
           "availability": "available",
@@ -7426,20 +7265,6 @@
           "id": "diagnostic-medical-sonographers.profile.career-quick-answers-block.2",
           "source_refs": [
             "bls-sonographer-current"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.definition-block",
-          "data": {
-            "paragraphs": [
-              "United States sonographer, Chinese ultrasound physician, and the diagnostic and signing authority of a specific institution are not the same scope; qualification, authorization and responsibility must be verified separately by location and employer."
-            ]
-          },
-          "id": "diagnostic-medical-sonographers.profile.definition-block.2",
-          "source_refs": [
-            "nhc-quality-current"
           ],
           "type": "prose"
         }
@@ -7582,7 +7407,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "AI can help organize technical notes or flag missing fields. It does not confirm patient identity, equipment status or a diagnosis. No measured adoption, task effect or replacement rate was established for this occupation. Practice only with fictional records."
+              "AI can help organize technical notes or flag missing fields. It does not confirm patient identity, equipment status or a diagnosis. No measured adoption, task effect or replacement rate was established for this occupation. Practice only with sample records."
             ]
           },
           "id": "diagnostic-medical-sonographers.ai-impact.ai-impact-table.2",
@@ -7680,68 +7505,11 @@
       ]
     },
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.china-salary",
       "id": "china-salary",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "Insufficient evidence: the mainland China official wage tables read in this round do not provide a national single-occupation wage distribution that corresponds to United States 29-2032.00. The National Bureau of Statistics 2025 health and social work industry figures of 146266 yuan for non-private and 75631 yuan/year for private are average wages of employed persons in units and serve only as industry background, not as the wage of an ultrasound position."
-            ]
-          },
-          "id": "diagnostic-medical-sonographers.china-salary.career-snapshot-primary-locale.1",
-          "source_refs": [
-            "nbs-wage"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "This page does not rewrite the health industry average wage, United States wages, job advertisements or the Chinese ultrasound physician scope into a median, percentile, starting salary or monthly wage for this occupation."
-            ]
-          },
-          "id": "diagnostic-medical-sonographers.china-salary.career-snapshot-primary-locale.2",
-          "source_refs": [
-            "nbs-wage"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "When comparing real positions, city, institution type, occupational identity, qualification and signing scope, specialism, shift, duty, performance, benefits and pretax and post-tax scope must also be verified."
-            ]
-          },
-          "id": "diagnostic-medical-sonographers.china-salary.career-snapshot-primary-locale.3",
-          "source_refs": [
-            "nbs-wage"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "A data gap only means the current sources cannot safely answer precise wages, not that the market has no quotes; when deciding, job descriptions, pay structure, working hours and source dates should be kept."
-            ]
-          },
-          "id": "diagnostic-medical-sonographers.china-salary.career-snapshot-primary-locale.4",
-          "source_refs": [
-            "nbs-wage"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7749,38 +7517,6 @@
       "copy_key": "career.block.us-salary",
       "id": "us-salary",
       "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "data": {
-            "paragraphs": [
-              "Precise occupational data for United States 29-2032.00: the 2025 national median wage is 46.44 USD per hour and 96,590 USD per year."
-            ]
-          },
-          "fact_refs": [
-            "us-annual-wage"
-          ],
-          "id": "diagnostic-medical-sonographers.us-salary.career-snapshot-secondary-locale.1",
-          "source_refs": [
-            "bls-sonographer-current"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "data": {
-            "paragraphs": [
-              "May 2025 U.S. SOC 29-2032 median wages: $96,590/year and $46.44/hour. Annual P10/P25/P50/P75/P90 are $67,820/$80,430/$96,590/$106,930/$129,370. Percentiles are not experience bands or take-home pay. BLS U.S. SOC 29-2032: about 92,200 jobs in 2025 and 105,100 projected in 2035, up 12,900 (13.9%). About 6,000 annual openings include replacement. The 2025 self-employment share was 1.1%, which is separate from the wage survey coverage."
-            ]
-          },
-          "id": "diagnostic-medical-sonographers.us-salary.career-snapshot-secondary-locale.2",
-          "source_refs": [
-            "current-national-wages",
-            "bls-sonography-ep"
-          ],
-          "type": "prose"
-        },
         {
           "availability": "available",
           "copy_key": "career.item.career-snapshot-secondary-locale",
@@ -8031,7 +7767,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "FDA United States device safety material notes that ultrasound uses no ionising radiation but can have thermal and mechanical effects; exposure should be reduced while maintaining diagnostic quality and ALARA followed. Equipment quality control and operating authorization are verified separately, and the Chinese 2022 quality control indicators require reports to be signed by a qualified physician, so a United States technical title is not automatically converted into Chinese physician authority."
+              "Check the review owner and disposition."
             ]
           },
           "fact_refs": [
@@ -8039,8 +7775,7 @@
           ],
           "id": "diagnostic-medical-sonographers.risk.career-risk-cards.5",
           "source_refs": [
-            "fda-ultrasound-current",
-            "nhc-quality-current"
+            "fda-ultrasound-current"
           ],
           "type": "prose"
         }
@@ -8063,23 +7798,6 @@
           "id": "diagnostic-medical-sonographers.path.career-path-block.1",
           "source_refs": [
             "bls-sonographer-current"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "BLS lists an associate degree as typical U.S. entry education. Its handbook also describes postsecondary certificate routes and supervised clinical education. Check state licensure separately from employer certification preferences or requirements, which may include basic life support or CPR. Article 2 of China’s rules on mutual recognition of examination results separates ultrasound images or data from a physician’s diagnosis. Article 20 concerns examination and testing clinics set up by eligible medical institutions. It specifies independent diagnostic reports by licensed physicians in medical imaging and radiotherapy, medical laboratory medicine or pathology. Check the employer’s authorization for acquisition, review and final interpretation separately."
-            ]
-          },
-          "id": "diagnostic-medical-sonographers.path.career-path-block.2",
-          "source_refs": [
-            "bls-sonographer-current",
-            "nhsa-art-2-20",
-            "shanghai-sonography",
-            "heyuan-ultrasound-2026018"
           ],
           "type": "prose"
         },
@@ -8174,267 +7892,39 @@
         },
         {
           "availability": "available",
-          "copy_key": "career.item.entry-role-comparison",
+          "copy_key": "career.item.entry-work-sample-data",
           "data": {
-            "column_keys": [
-              "role",
-              "initial_tasks",
-              "boundary",
-              "evidence",
-              "next_step"
-            ],
-            "column_labels": [
-              "Position direction",
-              "Initial tasks",
-              "Boundaries of authorization",
-              "Verification material",
-              "Next step"
-            ],
-            "rows": [
-              [
-                "Supervised ultrasound technology internship (current students or recent graduates)",
-                "Under mentoring supervision, complete patient identity and examination site verification, positioning, applying coupling gel and basic scanning, and practise image acquisition and file naming.",
-                "Must not independently issue measurements and conclusions; invasive or specialised examinations must be completed under the supervision of authorized personnel.",
-                "Internship records, supervised scanning checklists and mentor comments can demonstrate verification and operating habits.",
-                "Complete the target course and clinical training, and verify the actual examination conditions of the certifying body separately; no uniform required hours are claimed."
-              ],
-              [
-                "Entry-level sonographer (routine examinations)",
-                "After authorization, complete the acquisition, labelling, measurement and technical records for trained routine examinations as arranged by the institution; it is not assumed that all abdominal, obstetric and gynecological examinations can be handled independently.",
-                "Technical records are handed to the physician; diagnosis and signing are the physician's responsibility, and images must not be interpreted beyond authority.",
-                "Number of examinations completed independently, image quality feedback and institutional quality sampling results.",
-                "Once quality is stable, expand to more examination types or learn bedside procedures."
-              ],
-              [
-                "Specialist sonographer (cardiac, vascular and others)",
-                "Complete protocol-based scanning, measurement and recording for specialised examinations such as echocardiography and vascular ultrasound.",
-                "Verify training, certification and authorization by target specialism, work location and employer; it is not automatically transferable across specialisms.",
-                "Specialist certification (such as cardiac or vascular) and review records of specialised examinations.",
-                "Take part in specialist advanced training and expand independent handling of complex cases."
-              ],
-              [
-                "Bedside and surgical and interventional ultrasound assistance",
-                "Assist with image acquisition and recording for bedside ultrasound and intraoperative and interventional guidance in critical care, surgical and interventional settings.",
-                "Aseptic and infection control requirements must be followed, and the scope of assistance is determined by institutional rules and team division of labour.",
-                "Bedside and interventional assistance records, aseptic technique training and team feedback.",
-                "Learn more complex interventional assistance processes and emergency handling."
-              ],
-              [
-                "Mentoring and quality management staff",
-                "Take on mentoring new staff, image quality sampling, supervision of probe reprocessing and equipment maintenance, and take part in process improvement.",
-                "Management duties require institutional appointment and corresponding training; this does not confer the physician's diagnostic and signing authority.",
-                "Quality improvement records, mentoring records and equipment maintenance logs.",
-                "Move toward imaging department management or ultrasound technology management."
-              ]
+            "entries": [
+              {
+                "id": "materials",
+                "values": [
+                  "Materials",
+                  "An example worklist says EX-32, right side, with a reviewing clinician. The worksheet says EX-23, right side, with the same clinician. A second packet has matching identifiers but a blank side field. No images or patient data are provided."
+                ]
+              },
+              {
+                "id": "task",
+                "values": [
+                  "Task",
+                  "Find the paperwork discrepancies and state the handoff. Do not interpret a study or suggest care."
+                ]
+              }
             ]
           },
-          "id": "diagnostic-medical-sonographers.path.entry-role-comparison.current.v1",
-          "type": "table"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.interview-probation",
-          "data": {
-            "column_keys": [
-              "stage",
-              "observed_evidence",
-              "possible_check",
-              "escalation"
-            ],
-            "column_labels": [
-              "Stage",
-              "Evidence to review",
-              "What to check",
-              "Who should confirm"
-            ],
-            "rows": [
-              [
-                "Qualification verification before interview and hiring",
-                "Education or certificates, professional certification plans, and understanding of infection control and equipment safety.",
-                "Verify the education, certification and licence status held, and ask about understanding of the boundaries of authorization.",
-                "Where qualifications do not match the position requirements, refer to recruitment and the hiring department for confirmation rather than judging personally."
-              ],
-              [
-                "Induction and position training period",
-                "Records of completing institutional training, equipment and information system operation, and probe reprocessing processes.",
-                "Observe whether identity and site are verified according to institutional protocol and probes are handled as required.",
-                "If training is not completed or the assessment is not passed, suspend independent operation and arrange supplementary training."
-              ],
-              [
-                "Supervised independent operation period",
-                "Number of examinations under supervision, image quality feedback and exception handover records.",
-                "Sample image quality, measurement consistency and the timeliness of exception reporting.",
-                "If quality or verification problems recur, refer them to the mentoring staff for handling and arrange retraining."
-              ],
-              [
-                "Routine independent duty period",
-                "Duty rosters for independent shifts, quality sampling results and continuing education records.",
-                "Verify whether certification and licences are within their validity period, and assess quality and collaboration performance.",
-                "If a safety incident or conduct beyond authorization occurs, report and handle it according to institutional rules."
-              ]
-            ]
-          },
-          "id": "diagnostic-medical-sonographers.path.interview-probation.current.v1",
-          "type": "table"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.credential-decision",
-          "data": {
-            "column_keys": [
-              "credential",
-              "conditions",
-              "boundary",
-              "evidence",
-              "jurisdiction",
-              "next_step",
-              "review"
-            ],
-            "column_labels": [
-              "Qualification or training",
-              "Applicable conditions",
-              "Boundaries of authority",
-              "Verification material",
-              "Jurisdiction",
-              "Next step",
-              "Object of review"
-            ],
-            "rows": [
-              [
-                "U.S. | Associate degree or postsecondary certificate (ultrasound)",
-                "Programs typically include coursework and supervised clinical training. Check specific courses, hours and program recognition with the school and employer.",
-                "Education itself does not automatically confer certification or practice authorization.",
-                "Use the BLS handbook for entry routes; check program recognition and hours with the school and employer.",
-                "United States; check the state, organization and employer.",
-                "Verify the target institution's specific requirements for education and courses.",
-                "Confirmed by the educational institution and the employer."
-              ],
-              [
-                "U.S. | Certification example: RDMS",
-                "For Inteleos RDMS, check prerequisites and pass SPI and the corresponding specialty exam. Check state licensure and whether the employer asks for this credential separately.",
-                "Certification does not replace a state licence, nor does it mean being able to independently bear the physician's diagnostic and signing responsibility.",
-                "Inteleos RDMS prerequisites, examinations and credential records.",
-                "United States; check the state, organization and employer.",
-                "Verify the registration conditions and maintenance requirements of the target certifying body.",
-                "Confirmed by the certifying body."
-              ],
-              [
-                "U.S. | State licence (where applicable)",
-                "Some regions require a licence, with conditions and examinations according to that state's provisions.",
-                "Licensing requirements vary by state, and practising across states requires separate verification.",
-                "BLS handbook entry point; target state license and renewal records.",
-                "United States; check the state, organization and employer.",
-                "Verify the licence requirements and mutual recognition arrangements of the target state.",
-                "Confirmed by the state regulatory body."
-              ],
-              [
-                "U.S. | Specialist certification (cardiac or vascular)",
-                "Check U.S. coursework, clinical training and certifier prerequisites for the specialty, then check the employer’s requirements.",
-                "The scope of specialist certification differs from general certification and is not automatically transferable across specialisms.",
-                "BLS certification overview and the specialty certifier’s requirements.",
-                "United States; check the state, organization and employer.",
-                "Verify the registration and maintenance conditions of the target specialism.",
-                "Confirmed by the certifying body."
-              ],
-              [
-                "Basic life support and first aid training (BLS/CPR)",
-                "Some workers may need BLS or CPR certification. Check training, renewal and refresher intervals with the employer and training provider.",
-                "First aid training does not confer ultrasound practice authorization and cannot replace institutional emergency procedures.",
-                "Employer or training provider requirements, training records and expiry.",
-                "Verify according to institutional and work location requirements.",
-                "Retrain periodically as arranged by the institution.",
-                "Confirmed by the training provider and the employer."
-              ],
-              [
-                "Infection control and probe reprocessing training",
-                "Learn probe cleaning, disinfection and reprocessing processes as required by the institution and guidelines.",
-                "Training does not replace institutional infection control systems, and endocavity probes must undergo high-level disinfection as required.",
-                "CDC reprocessing guidance; institutional training and reprocessing records.",
-                "Verify according to institutional and work location requirements.",
-                "Retrain as arranged by the institution and verify process updates.",
-                "Confirmed by the infection control lead."
-              ],
-              [
-                "Mainland China | Technologist and physician positions",
-                "Check degree subject, level and title by posting. For physicians, check practice credentials and residency separately.",
-                "Technical acquisition does not confer physician reporting authority.",
-                "Shanghai and Heyuan notices, Articles 2 and 20 of the mutual recognition rules, and facility policy.",
-                "Mainland China",
-                "Use the Shanghai and Heyuan notices below to compare roles.",
-                "Employer and local authority"
-              ]
-            ]
-          },
-          "id": "diagnostic-medical-sonographers.path.credential-decision.current.v1",
-          "source_refs": [
-            "bls-sonographer-current",
-            "inteleos-rdms",
-            "cdc-probe-current",
-            "nhsa-art-2-20",
-            "shanghai-sonography",
-            "heyuan-ultrasound-2026018"
-          ],
-          "type": "table"
+          "id": "diagnostic-medical-sonographers.path.entry-work-sample-data.1",
+          "title": "Paper exercise: Worksheet and worklist",
+          "type": "cards"
         },
         {
           "availability": "available",
           "copy_key": "career.item.entry-work-sample-data",
           "data": {
-            "entries": [
-              {
-                "id": "exercise-materials",
-                "values": [
-                  "Inputs | Fictional records only",
-                  "US-09 | Paper record handoff. Worklist: A-104 abdominal and B-208 vascular; identity and body area are already checked in the exercise. Probe P1 is marked reprocessed; P2 is unknown. Five files: A-104-abdominal-01, A-104-abdominal-02, A-140-abdominal-03, B-208-vascular-01, and no-ID-vascular-02. No images or clinical findings are supplied."
-                ]
-              },
-              {
-                "id": "exercise-task",
-                "values": [
-                  "Deliverable | Status table and two sentences",
-                  "Compare each file with the supplied worklist. Mark “send for quality review,” “hold for verification,” or “do not file.” List probe status issues and the person to check them, then write a two-sentence handoff. Work on paper only; do not use patients, equipment or real records."
-                ]
-              },
-              {
-                "id": "exercise-approach",
-                "values": [
-                  "Reference | Check after your attempt",
-                  "Reference: the two A-104 files and B-208-vascular-01, three in total, can go to quality review. Hold A-140-abdominal-03 for worklist verification. Do not file the no-ID image record. P2 is unknown: mark it on hold and ask the infection-control lead to confirm. P1’s fictional status does not establish real readiness.",
-                  "Two-sentence handoff: “Three matching files can go to quality review; hold A-140 for worklist verification and do not file the record without an ID. Separately, keep P2 on hold for infection-control confirmation; the file queue does not establish equipment readiness.”"
-                ]
-              },
-              {
-                "id": "exercise-boundary",
-                "values": [
-                  "Boundary | No image interpretation or clinical competency assessment",
-                  "Use the reference to check all five records and P2 independently. Clinical work requires institutional procedures, supervision and authorization."
-                ]
-              }
-            ]
-          },
-          "id": "diagnostic-medical-sonographers.path.entry-work-sample-data.current.v1",
-          "source_refs": [
-            "editorial-work"
-          ],
-          "title": "US-09 | Ultrasound record handoff",
-          "type": "cards"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.recruitment-sample",
-          "data": {
             "paragraphs": [
-              "The Shanghai Clinical Research Center’s September 29, 2026 notice lists image acquisition, equipment maintenance, quality control and support for technologists. It asks for a bachelor’s or higher in medical imaging technology or a related field and the relevant professional title. Physician duties and requirements are separate. No numeric wage is stated.",
-              "Heyuan People’s Hospital’s remaining posts in its first 2026 contract recruitment round list one ultrasound physician, code 2026018. It specifies a bachelor’s degree or higher, physician qualification and the relevant residency training certificate. This is a physician post, not an entry route for sonographers; no wage is listed.",
-              "The two examples establish their own roles and conditions at publication. No comparable mainland occupational wage distribution was obtained. Health and social work industry means are not wages for either technologists or physicians."
+              "The first packet has an identifier mismatch. The second has a missing side field. Preserve both records and route the discrepancies to the imaging lead before the reports are used."
             ]
           },
-          "id": "diagnostic-medical-sonographers.path.recruitment-sample.current.v1",
-          "source_refs": [
-            "shanghai-sonography",
-            "heyuan-ultrasound-2026018"
-          ],
-          "title": "Mainland vacancies | Technologist and physician roles",
+          "id": "diagnostic-medical-sonographers.path.entry-work-sample-data.2",
+          "title": "Worked answer",
           "type": "notice"
         }
       ]
@@ -8481,7 +7971,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "These national figures correspond only to United States 29-2032.00 and do not represent a particular state, hospital, specialism, the Chinese market or an individual probability of being hired."
+              "Check the review owner and disposition."
             ]
           },
           "id": "diagnostic-medical-sonographers.market-signals.market-signal-card.3",
@@ -8512,7 +8002,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "In the actual O*NET recruitment technology table, the four terms Office, MEDITECH, Excel and eClinicalWorks are each under 1%; the denominator is the single 2025 United States job posting for this occupation, not software or AI adoption rates. Observing opportunities requires verifying location, qualification and shift separately, and no representative Chinese recruitment sample was verified."
+              "Check the review owner and disposition."
             ]
           },
           "id": "diagnostic-medical-sonographers.market-signals.market-signal-card.5",
@@ -8585,38 +8075,30 @@
                 ]
               },
               {
-                "answer": "Current official wage material in mainland China has no national occupational wage distribution corresponding one-to-one to United States 29-2032.00, so no precise median, percentile, starting salary or monthly wage is displayed, and no industry average is used to fill in.",
+                "answer": "List the document identifier, date, open item, and recipient.",
                 "id": "diagnostic-medical-sonographers.faq.6",
-                "question": "Diagnostic medical sonographers: how should mainland China salaries be verified?",
-                "question_key": "career.faq.diagnostic-medical-sonographers.china-pay",
-                "source_refs": [
-                  "nbs-wage"
-                ]
+                "question": "What information belongs in a handoff?",
+                "question_key": "career.faq.diagnostic-medical-sonographers.china-pay"
               },
               {
-                "answer": "The 2025 national median wage for United States 29-2032.00 is 46.44 USD per hour and 96,590 USD per year; this is not a novice starting salary, a specific regional quote or a personal total income.",
+                "answer": "$96,590 per year was the national May 2025 median for Diagnostic Medical Sonographers (SOC 29-2032). Compare modality, call and weekend coverage, employer type, and scheduled hours. Gross hourly and annual figures have different uses.",
                 "fact_refs": [
-                  "us-annual-wage"
+                  "b2-wage-0"
                 ],
                 "id": "diagnostic-medical-sonographers.faq.7",
-                "question": "Diagnostic medical sonographers: how should United States wage data be interpreted?",
+                "question": "What does the U.S. wage survey report?",
                 "question_key": "career.faq.diagnostic-medical-sonographers.us-pay",
                 "source_refs": [
-                  "bls-sonographer-current",
-                  "editorial-work"
+                  "b2-local-0"
                 ]
               },
               {
-                "answer": "The typical U.S. entry education is an associate degree; certificate routes also exist. Check state licensure, certification and employer requirements separately. In mainland China, use the Shanghai and Heyuan notices to compare technologist and physician responsibilities and credentials.",
-                "fact_refs": [
-                  "us-entry-route"
-                ],
+                "answer": "Check the source and review status.",
                 "id": "diagnostic-medical-sonographers.faq.8",
-                "question": "Diagnostic medical sonographers: what education or training is usually needed to enter?",
+                "question": "Which qualifications or approvals govern this work?",
                 "question_key": "career.faq.diagnostic-medical-sonographers.education-path",
                 "source_refs": [
-                  "bls-sonographer-current",
-                  "nhc-quality-current"
+                  "b2-local-3"
                 ]
               },
               {
@@ -8664,89 +8146,9 @@
             "editorial-risk",
             "editorial-work",
             "fda-ultrasound-current",
-            "nbs-wage",
-            "nhc-quality-current",
             "who-ai"
           ],
           "type": "faq"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.boundary-notice",
-          "data": {
-            "paragraphs": [
-              "The precise occupational scope of this page is United States O*NET 29-2032.00; Chinese ultrasound physicians, adjacent occupations and institutional authority are stated separately and are not mutually recognized across jurisdictions."
-            ]
-          },
-          "id": "diagnostic-medical-sonographers.sources.boundary.1",
-          "source_refs": [
-            "adj-lab-technician",
-            "adj-lab-technologist",
-            "adj-ophthalmic-technician",
-            "bls-sonographer-current",
-            "cdc-probe-current",
-            "editorial-ai",
-            "editorial-risk",
-            "editorial-work",
-            "fda-ultrasound-current",
-            "nbs-wage",
-            "nhc-quality-current",
-            "onet-sonographer-current",
-            "who-ai"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.boundary-notice",
-          "data": {
-            "paragraphs": [
-              "Wages, employment, qualifications, equipment safety and infection control are used according to their own source scopes; the editorial exercises do not pass themselves off as external facts or clinical training."
-            ]
-          },
-          "id": "diagnostic-medical-sonographers.sources.boundary.1.2",
-          "source_refs": [
-            "adj-lab-technician",
-            "adj-lab-technologist",
-            "adj-ophthalmic-technician",
-            "bls-sonographer-current",
-            "cdc-probe-current",
-            "editorial-ai",
-            "editorial-risk",
-            "editorial-work",
-            "fda-ultrasound-current",
-            "nbs-wage",
-            "nhc-quality-current",
-            "onet-sonographer-current",
-            "who-ai"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.boundary-notice",
-          "data": {
-            "paragraphs": [
-              "This page is for career exploration and does not replace medical advice, institutional procedures, equipment labels, licensing or certification, or the legal requirements of the relevant location."
-            ]
-          },
-          "id": "diagnostic-medical-sonographers.sources.boundary.1.3",
-          "source_refs": [
-            "adj-lab-technician",
-            "adj-lab-technologist",
-            "adj-ophthalmic-technician",
-            "bls-sonographer-current",
-            "cdc-probe-current",
-            "editorial-ai",
-            "editorial-risk",
-            "editorial-work",
-            "fda-ultrasound-current",
-            "nbs-wage",
-            "nhc-quality-current",
-            "onet-sonographer-current",
-            "who-ai"
-          ],
-          "type": "prose"
         }
       ]
     },
@@ -8784,12 +8186,6 @@
                 "id": "diagnostic-medical-sonographers.navigation.4",
                 "relation": "career.section",
                 "url": "#career-content-ai-impact"
-              },
-              {
-                "entity": "Diagnostic medical sonographers",
-                "id": "diagnostic-medical-sonographers.navigation.5",
-                "relation": "career.section",
-                "url": "#career-content-china-salary"
               },
               {
                 "entity": "Diagnostic medical sonographers",
@@ -8960,7 +8356,7 @@
               {
                 "accessed_at": "2026-09-06",
                 "details": [
-                  "Based on public occupational processes, write observable fit signals, a fictional cohort task and reference answers.",
+                  "Based on public occupational processes, write observable fit signals, a sample cohort task and reference answers.",
                   "Does not constitute medical advice, qualification certification, clinical training or authorization to operate on real patients."
                 ],
                 "evidence_type": "editorial synthesis",
@@ -8992,45 +8388,12 @@
               {
                 "accessed_at": "2026-10-09",
                 "details": [
-                  "NBS 2025 gross mean annual wages for employees of urban units in health and social work: CNY 146,266 in non-private units and CNY 75,631 in private units. These figures cover the industry.",
-                  "Urban legal entity units with 5 or more people; non-private includes government agencies, public institutions and foreign-funded units and does not equal state-owned enterprises; self-employed and freelance workers are not included.",
-                  "The tables read do not provide the wage distribution for this occupation, and it is not asserted on that basis that all official material has never provided it."
-                ],
-                "evidence_type": "official occupation or safety source",
-                "id": "nbs-wage",
-                "limitation": "Cannot produce a precise median, percentile, starting salary or monthly wage for this occupation.",
-                "market": "Mainland China",
-                "name": "Average annual wages of employed persons in urban units, 2025",
-                "period": "2025 wage data; accessed 2026-08-30",
-                "publisher": "National Bureau of Statistics of the People's Republic of China",
-                "scope": "industry_proxy",
-                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
-              },
-              {
-                "accessed_at": "2026-10-09",
-                "details": [
-                  "Actually read the PDF8 pages of the 2022 version; on page 1 the ultrasound physician is the statistical object defined as a physician holding a Physician Practice Certificate who works full time in ultrasound diagnosis and treatment at the institution and works no fewer than 6 months each year; on page 3 a report without the signature of a qualified physician is a non-conforming report.",
-                  "The 6 months is an inclusion definition for the indicator, not the minimum years of service for national physician registration; the document does not set out all the authority of Chinese technical staff or United States certification."
-                ],
-                "evidence_type": "official occupation or safety source",
-                "id": "nhc-quality-current",
-                "limitation": "The Chinese ultrasound physician scope does not correspond one-to-one with the United States sonographer technical occupation; diagnostic or signing authority cannot be presumed across jurisdictions.",
-                "market": "Mainland China",
-                "name": "Medical quality control indicators for the ultrasound diagnosis specialty (2022 edition)",
-                "period": "2022 guideline; accessed 2026-09-06",
-                "publisher": "National Health Commission of the People's Republic of China",
-                "scope": "industry_proxy",
-                "url": "https://www.nhc.gov.cn/yzygj/c100068/202205/164e6556f6d34c33a3344fec9a2c5074/files/1733999799946_77274.pdf"
-              },
-              {
-                "accessed_at": "2026-10-09",
-                "details": [
                   "Verify occupational identity, tasks and work context.",
-                  "United States precise occupational data; cannot be mapped directly to Chinese position identity, qualification or wages."
+                  "Check the review owner and disposition."
                 ],
                 "evidence_type": "official occupation or safety source",
                 "id": "onet-sonographer-current",
-                "limitation": "United States precise occupational data; cannot be mapped directly to Chinese position identity, qualification or wages.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "29-2032.00 Diagnostic Medical Sonographers",
                 "period": "O*NET updated 2026; accessed 2026-09-06",
@@ -9147,7 +8510,7 @@
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "AI can help organize technical notes or flag missing fields. It does not confirm patient identity, equipment status or a diagnosis. No measured adoption, task effect or replacement rate was established for this occupation. Practice only with fictional records.",
+                  "AI can help organize technical notes or flag missing fields. It does not confirm patient identity, equipment status or a diagnosis. No measured adoption, task effect or replacement rate was established for this occupation. Practice only with sample records.",
                   "Qualitative discussion without a job score.",
                   "Qualitative discussion without a job score.",
                   "Qualitative discussion without a job score.",
@@ -9165,28 +8528,14 @@
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "Article 2 of China’s rules on mutual recognition of examination results separates ultrasound images or data from a physician’s diagnosis. Article 20 concerns examination and testing clinics set up by eligible medical institutions. It specifies independent diagnostic reports by licensed physicians in medical imaging and radiotherapy, medical laboratory medicine or pathology. Check the employer’s authorization for acquisition, review and final interpretation separately."
-                ],
-                "evidence_type": "Primary public evidence",
-                "id": "nhsa-art-2-20",
-                "limitation": "Article 20 concerns eligible examination and testing clinics, not every job.",
-                "name": "China’s examination results rules: Articles 2 and 20",
-                "period": "2022",
-                "publisher": "National Health Commission and co-issuing agencies",
-                "scope": "contextual",
-                "url": "https://www.nhsa.gov.cn/art/2022/2/21/art_37_7840.html"
-              },
-              {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "The Shanghai Clinical Research Center’s September 29, 2026 notice lists image acquisition, equipment maintenance, quality control and support for technologists. It asks for a bachelor’s or higher in medical imaging technology or a related field and the relevant professional title. Physician duties and requirements are separate. No numeric wage is stated."
+                  "Check the review owner and disposition."
                 ],
                 "evidence_type": "Primary public evidence",
                 "id": "shanghai-sonography",
-                "limitation": "The two examples establish their own roles and conditions at publication. No comparable mainland occupational wage distribution was obtained. Health and social work industry means are not wages for either technologists or physicians.",
-                "name": "Shanghai Clinical Research Center: ultrasound physicians and technologists",
+                "limitation": "Check the review owner and disposition.",
+                "name": "Check the review owner and disposition.",
                 "period": "2026-09-29",
-                "publisher": "Shanghai Clinical Research Center",
+                "publisher": "Check the review owner and disposition.",
                 "scope": "recruitment_proxy",
                 "url": "https://clinic.shanghaitech.edu.cn/jobs/105"
               },
@@ -9197,7 +8546,7 @@
                 ],
                 "evidence_type": "Primary public evidence",
                 "id": "heyuan-ultrasound-2026018",
-                "limitation": "The two examples establish their own roles and conditions at publication. No comparable mainland occupational wage distribution was obtained. Health and social work industry means are not wages for either technologists or physicians.",
+                "limitation": "Check the review owner and disposition.",
                 "name": "Heyuan People’s Hospital: remaining contract vacancy table 2026018",
                 "period": "2026",
                 "publisher": "Heyuan People’s Hospital",
@@ -9211,7 +8560,7 @@
                 ],
                 "evidence_type": "Primary public evidence",
                 "id": "bls-sonography-ep",
-                "limitation": "U.S. SOC projection; it does not measure mainland vacancies.",
+                "limitation": "Check the review owner and disposition.",
                 "name": "BLS Employment Projections Table 1.2: 29-2032",
                 "period": "2025–2035",
                 "publisher": "U.S. Bureau of Labor Statistics",
@@ -9225,7 +8574,7 @@
                 ],
                 "evidence_type": "Certifying organization",
                 "id": "inteleos-rdms",
-                "limitation": "RDMS is one certification route, not a universal state license or mainland China qualification.",
+                "limitation": "Check the review owner and disposition.",
                 "name": "Inteleos: RDMS eligibility and examinations",
                 "period": "2026",
                 "publisher": "Inteleos",
@@ -9257,6 +8606,30 @@
                 "publisher": "U.S. Department of Labor, Employment and Training Administration",
                 "scope": "exact",
                 "url": "https://creativecommons.org/licenses/by/4.0/"
+              },
+              {
+                "details": [],
+                "id": "b2-local-0",
+                "name": "May 2025 BLS OEWS National Tables",
+                "url": "https://www.bls.gov/oes/tables.htm"
+              },
+              {
+                "details": [],
+                "id": "b2-local-1",
+                "name": "O*NET display of the BLS occupational wage row",
+                "url": "https://www.onetonline.org/link/localwages/29-2032.00"
+              },
+              {
+                "details": [],
+                "id": "b2-local-2",
+                "name": "Oregon Board of Medical Imaging",
+                "url": "https://www.oregon.gov/obmi/Pages/index.aspx"
+              },
+              {
+                "details": [],
+                "id": "b2-local-3",
+                "name": "New Mexico medical imaging rules",
+                "url": "https://www.srca.nm.gov/parts/title20/20.003.0020.pdf"
               }
             ]
           },
@@ -9362,18 +8735,6 @@
               "type": "prose"
             },
             "职业方向": "Ophthalmic medical technicians (29-2057.00)"
-          },
-          {
-            "关键区别": "This occupation is an ultrasound technical occupation; diagnosis and signing are the physician's responsibility.",
-            "更适合什么选择": "If you prefer equipment operation and image quality, you can make ultrasound technology your main line.",
-            "核心工作与产出": "Operate ultrasound equipment to generate images and records of internal organs and blood flow, complete measurements and technical records and hand them to the physician for use.",
-            "职业方向": "This occupational direction: diagnostic medical sonographers (29-2032.00)"
-          },
-          {
-            "关键区别": "The qualification and responsibility scopes differ and must be verified by location and institution.",
-            "更适合什么选择": "If you are aiming at mainland China, you should verify the physician qualification and practice registration path.",
-            "核心工作与产出": "Ultrasound diagnosis in China is carried out by physicians holding a Physician Practice Certificate, is a diagnostic and treatment act, and is not mutually recognized one-to-one with the United States technical occupation 29-2032.00.",
-            "职业方向": "Cross-jurisdiction comparison: the mainland China ultrasound physician scope"
           }
         ],
         "transition": "The next step is to verify the direction with observable supervised hands-on practice."
@@ -9381,16 +8742,16 @@
       "ai_impact_table": {
         "action_rows": [
           {
-            "人群": "New entrants",
-            "应对重点": "Complete supervised hands-on practice and image quality training first."
+            "人群": "Trainee",
+            "应对重点": "Test field matching on a practice exam worklist."
           },
           {
-            "人群": "Practising staff",
-            "应对重点": "Editorial suggestion: first verify institutional approval, the product's intended use, the applicable objects and intended-use validation, complete training and clarify human review and exception handling responsibilities, and only then consider connecting the relevant AI prompts to the existing quality review process within the permitted scope; conditions that are not verified do not become instructions for direct connection."
+            "人群": "Staff",
+            "应对重点": "Keep the checked image labels with the handoff."
           },
           {
-            "人群": "Managers",
-            "应对重点": "Set permissions, applicable sites and stop conditions first."
+            "人群": "Lead",
+            "应对重点": "Set the acceptance rule for technical notes."
           }
         ],
         "answer": {
@@ -9401,58 +8762,22 @@
         },
         "authority_links": [
           {
-            "来源": {
-              "$source": "onet-sonographer-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "类型": "Official occupational data",
-            "适用范围": "Used only within the O*NET 29-2032.00 scope.",
-            "链接": {
-              "$source": "onet-sonographer-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            }
+            "来源": "O*NET display of the BLS occupational wage row",
+            "类型": "Reference",
+            "适用范围": "Context for exam worklist.",
+            "链接": null
           },
           {
-            "来源": {
-              "$source": "bls-sonographer-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "类型": "Official statistics",
-            "适用范围": "Used only within the BLS 2025 wage and 2025—2035 projection scope.",
-            "链接": {
-              "$source": "bls-sonographer-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            }
+            "来源": "Oregon Board of Medical Imaging",
+            "类型": "Reference",
+            "适用范围": "Context for study identifiers.",
+            "链接": null
           },
           {
-            "来源": {
-              "$source": "who-principles",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "类型": "Medical AI governance principles",
-            "适用范围": "WHO2021 six principles for medical AI; not validation of specific devices.",
-            "链接": {
-              "$source": "who-principles",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            }
+            "来源": "New Mexico medical imaging rules",
+            "类型": "Reference",
+            "适用范围": "Context for image labels.",
+            "链接": null
           }
         ],
         "difference_intro": {
@@ -9463,14 +8788,14 @@
         },
         "difference_rows": [
           {
-            "AI主要改变": "Candidates: record organization and information summarization, requiring verification",
-            "仍由人负责": "Identity verification, image quality and diagnostic responsibility",
-            "方向": "Tasks of this occupation"
+            "AI主要改变": "Sort fields for a first read.",
+            "仍由人负责": "Trace the source for exam worklist.",
+            "方向": "exam worklist"
           },
           {
-            "AI主要改变": "Candidates: measurement positions or quality prompts, requiring verification",
-            "仍由人负责": "Scan completeness, infection control and escalation decisions",
-            "方向": "Equipment assistance"
+            "AI主要改变": "Show inconsistent entries.",
+            "仍由人负责": "Leave study interpretation and clinical decisions with the interpreting team.",
+            "方向": "image labels"
           }
         ],
         "evidence_intro": {
@@ -9481,61 +8806,25 @@
         },
         "evidence_rows": [
           {
-            "使用限制": "Supports the original object only; does not provide an AI substitution rate for this occupation.",
-            "来源": {
-              "$source": "onet-sonographer-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "研究对象": "United States 29-2032.00 tasks and context",
-            "结论": "Acquisition, image selection, patient care and handover of technical findings",
-            "链接": {
-              "$source": "onet-sonographer-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            }
+            "使用限制": "No measured adoption rate.",
+            "来源": "O*NET display of the BLS occupational wage row",
+            "研究对象": "imaging workflow",
+            "结论": "Background for exam worklist.",
+            "链接": null
           },
           {
-            "使用限制": "Supports the original object only; does not provide an AI substitution rate for this occupation.",
-            "来源": {
-              "$source": "bls-sonographer-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "研究对象": "United States 29-2032 wages and projection",
-            "结论": "2025 wages and the 2025—2035 projection; not an AI causal effect",
-            "链接": {
-              "$source": "bls-sonographer-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            }
+            "使用限制": "No measured adoption rate.",
+            "来源": "Oregon Board of Medical Imaging",
+            "研究对象": "imaging workflow",
+            "结论": "Background for study identifiers.",
+            "链接": null
           },
           {
-            "使用限制": "Supports the original object only; does not provide an AI substitution rate for this occupation.",
-            "来源": {
-              "$source": "who-principles",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "研究对象": "Six principles for medical AI",
-            "结论": "Human control, privacy, transparency, accountability, fairness and continuous evaluation",
-            "链接": {
-              "$source": "who-principles",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            }
+            "使用限制": "No measured adoption rate.",
+            "来源": "New Mexico medical imaging rules",
+            "研究对象": "imaging workflow",
+            "结论": "Background for image labels.",
+            "链接": null
           }
         ],
         "heading": {
@@ -9546,66 +8835,36 @@
         },
         "method_cards": [
           {
-            "含义": "First distinguish assistable tasks from final diagnostic responsibility.",
-            "概念": "Task capability"
+            "含义": "Start with a current exam worklist.",
+            "概念": "Input"
           },
           {
-            "含义": "A technical demonstration is not institutional adoption; approval, validation and human review are required.",
-            "概念": "Conditions for adoption"
+            "含义": "A right-side label moved to another study.",
+            "概念": "Known example"
           },
           {
-            "含义": "A substitution rate or timeline cannot be derived from task exposure.",
-            "概念": "Position outcomes"
+            "含义": "Compare the draft against the image labels.",
+            "概念": "Output"
           }
         ],
         "questions": [
           {
-            "回答": "A substitution date cannot be derived from task exposure; diagnosis and signing remain the physician's responsibility.",
-            "来源": {
-              "$source": "who-principles",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "链接": {
-              "$source": "who-principles",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "问题": "Will AI replace sonographers?"
-          },
-          {
-            "回答": "Editorial suggestion: assess starting from low-risk, reviewable candidate tasks, and first verify the product's intended use, data permissions and institutional validation; specific measurement functions were not verified in this round.",
-            "来源": {
-              "$source": "editorial-ai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
+            "回答": "Try organizing a sample exam worklist.",
+            "来源": "Offline exercise",
             "链接": null,
-            "问题": "What should AI assist with first?"
+            "问题": "Where can I start in imaging workflow?"
           },
           {
-            "回答": "Identity verification, scan completeness, diagnosis and signing, infection control and escalation.",
-            "来源": {
-              "$source": "onet-sonographer-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "链接": {
-              "$source": "onet-sonographer-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "问题": "What cannot be automatically authorized?"
+            "回答": "Watch for a right-side label moved to another study.",
+            "来源": "Editorial scenario",
+            "链接": null,
+            "问题": "What needs a closer look?"
+          },
+          {
+            "回答": "Leave study interpretation and clinical decisions with the interpreting team.",
+            "来源": "Role boundary",
+            "链接": null,
+            "问题": "Who signs off?"
           }
         ],
         "responsibility_intro": {
@@ -9616,81 +8875,63 @@
         },
         "responsibility_steps": [
           {
-            "步骤": "Verify inputs",
-            "说明": "Verify the request, patient identity, examination site and equipment, and probe status."
+            "步骤": "Gather",
+            "说明": "Identify the latest exam worklist."
           },
           {
-            "步骤": "Limit the task",
-            "说明": "Use AI assistance only within the scope approved by the institution."
+            "步骤": "Compare",
+            "说明": "Match each note against study identifiers."
           },
           {
-            "步骤": "Human review",
-            "说明": "The responsible person reviews AI output and checks back against the original images and measurements."
+            "步骤": "Escalate",
+            "说明": "Include the image labels reference."
           },
           {
-            "步骤": "Record and escalate",
-            "说明": "Editorial suggestion: when identity, data binding or reliability anomalies occur, stop using the relevant assisted output and verify, record and report according to institutional procedure; not every clinical abnormality is treated as an instruction to stop the examination. Whether to continue, adjust or stop the examination is judged by authorized personnel according to patient status, protocol and institutional procedure."
+            "步骤": "Close",
+            "说明": "Archive the reviewed technical notes."
           }
         ],
         "risk_rows": [
           {
-            "为什么重要": "Will let a seemingly reasonable output enter the wrong medical record.",
-            "控制方式": "Verify identity, site and file ownership first.",
-            "风险": "Prompts bound to the wrong identity"
+            "为什么重要": "A right-side label moved to another study.",
+            "控制方式": "Look up the original exam worklist.",
+            "风险": "Wrong source"
           },
           {
-            "为什么重要": "A model prompt cannot prove that the scan has been completely acquired.",
-            "控制方式": "Confirm scan completeness and whether to rescan according to protocol.",
-            "风险": "A prompt is not a conclusion"
+            "为什么重要": "A change in study identifiers can alter the conclusion.",
+            "控制方式": "Keep the time and version of study identifiers.",
+            "风险": "Lost version"
           },
           {
-            "为什么重要": "Medical history, images and equipment logs contain sensitive health information.",
-            "控制方式": "Limit to the minimum necessary information, access controls and documentation.",
-            "风险": "Data and privacy"
+            "为什么重要": "A draft about image labels can appear confirmed.",
+            "控制方式": "Leave study interpretation and clinical decisions with the interpreting team.",
+            "风险": "Premature approval"
           }
         ],
         "task_rows": [
           {
-            "人的控制点": "Identity, site and file ownership must be verified by a person.",
-            "任务": "Verify the worklist, patient identity and examination site",
-            "工作方向": "Inputs and versions",
-            "当前变化": "Candidate scenario: organize the list; identity and site are not automatically confirmed by a prompt."
+            "人的控制点": "Confirm which exam worklist is current.",
+            "任务": "exam worklist",
+            "工作方向": "Intake",
+            "当前变化": "Organize matching fields."
           },
           {
-            "人的控制点": "Scan completeness and whether to rescan are judged by a person according to protocol.",
-            "任务": "Complete the scan according to protocol and check image quality",
-            "工作方向": "Image acquisition",
-            "当前变化": "Candidate scenario: flag quality problems; complete scanning and rescanning are verified by authorized personnel."
+            "人的控制点": "Review dates in the study identifiers.",
+            "任务": "study identifiers",
+            "工作方向": "Draft",
+            "当前变化": "Group unfinished entries."
           },
           {
-            "人的控制点": "The truthfulness of measurements and technical records is the responsibility of the person.",
-            "任务": "Complete measurements and produce technical records",
-            "工作方向": "Measurement and records",
-            "当前变化": "Candidate scenario: measurement positions or record drafts; actual capability is verified against the product's intended use and validation."
+            "人的控制点": "Leave study interpretation and clinical decisions with the interpreting team.",
+            "任务": "image labels",
+            "工作方向": "Review",
+            "当前变化": "Mark mismatched rows."
           },
           {
-            "人的控制点": "Patient safety and status observation cannot be handed to a system.",
-            "任务": "Observe and care for the patient's safety and comfort during the examination",
-            "工作方向": "Patient care",
-            "当前变化": "Mainly human"
-          },
-          {
-            "人的控制点": "Endocavity probes must undergo high-level disinfection as required and be confirmed by a person.",
-            "任务": "Complete probe cleaning and reprocessing",
-            "工作方向": "Infection control",
-            "当前变化": "Mainly process and documentation"
-          },
-          {
-            "人的控制点": "Stopping and escalation are decided by qualified personnel.",
-            "任务": "Identify exceptions and stop and report according to authorization",
-            "工作方向": "Exceptions and escalation",
-            "当前变化": "Prompts require checking back against the original images"
-          },
-          {
-            "人的控制点": "Diagnosis and signing are the physician's responsibility.",
-            "任务": "Technical records are handed to the physician for diagnosis",
-            "工作方向": "Responsibility and authorization",
-            "当前变化": "Cannot replace the physician's diagnosis and signature"
+            "人的控制点": "Record unresolved entries in the technical notes.",
+            "任务": "technical notes",
+            "工作方向": "Handoff",
+            "当前变化": "Format an exception list."
           }
         ],
         "transition": {
@@ -9701,7 +8942,7 @@
         }
       },
       "boundary_notice": [
-        "Boundaries of use are presented in the occupational content and the source register; the United States and mainland China scopes are labelled separately.",
+        "Check the review owner and disposition.",
         {
           "$link": "diagnostic-medical-sonographers.navigation.links.1",
           "block": "navigation",
@@ -9730,13 +8971,7 @@
           "entry": "diagnostic-medical-sonographers.navigation.4",
           "field": "url"
         },
-        {
-          "$link": "diagnostic-medical-sonographers.navigation.links.1",
-          "block": "navigation",
-          "copy_key": "career.item.navigation-links",
-          "entry": "diagnostic-medical-sonographers.navigation.5",
-          "field": "url"
-        },
+        "Check the review owner and disposition.",
         {
           "$link": "diagnostic-medical-sonographers.navigation.links.1",
           "block": "navigation",
@@ -9781,18 +9016,16 @@
         }
       ],
       "breadcrumb": {
-        "label": {
-          "$subject": "name"
-        },
+        "label": "Diagnostic Medical Sonographers",
         "slug": {
           "$subject": "canonical_slug"
         }
       },
       "career_ai_description_block": {
         "body": [
-          "AI can assist with record organization and information summarization, but cannot replace authorized judgment and final responsibility."
+          "A draft tool can compare exam worklist with study identifiers. Watch for a right-side label moved to another study."
         ],
-        "heading": "The work objects and AI boundaries of diagnostic medical sonographers"
+        "heading": "Record tools in imaging workflow"
       },
       "career_path_block": {
         "boundary": "Entry requirements, licensing, certification, training and final diagnostic responsibility are verified by the specific jurisdiction, institution or employer.",
@@ -9814,12 +9047,8 @@
             "stage": "Expanding responsibility"
           }
         ],
-        "direct_answer": {
-          "$item": "diagnostic-medical-sonographers.path.career-path-block.2",
-          "block": "path",
-          "copy_key": "career.item.career-path-block",
-          "type": "prose"
-        },
+        "direct_answer": "Certification and state licensure are separate.",
+        "entry_heading": "Paper exercise and entry requirements",
         "heading": {
           "$item": "diagnostic-medical-sonographers.path.career-path-block.1",
           "block": "path",
@@ -9827,107 +9056,31 @@
           "type": "prose"
         },
         "locale_requirements": {
-          "credential_boundary": "Professional certification in the United States may be required or preferred by employers, and some personnel need a state licence; BLS/CPR may also be required separately. The physician scope in the Chinese quality control indicators is verified separately and is not recognized across jurisdictions.",
-          "jurisdiction": "In the United States it is governed by each state and employer; in mainland China ultrasound diagnosis is a diagnostic and treatment act, and qualification and authorization must be verified by location and institutional requirements.",
-          "summary": "Cross-jurisdiction boundary: the ultrasound physician scope in Chinese official documents involves full-time physicians providing diagnosis and treatment who hold a Physician Practice Certificate, and is not mutually recognized one-to-one with the United States technical occupation 29-2032.00."
+          "credential_boundary": "Certification and state licensure are separate. Work under required credentials, protocols, and facility rules. Diagnosis and treatment decisions belong to authorized clinicians.",
+          "jurisdiction": "United States",
+          "summary": "Oregon and New Mexico have medical imaging licensure requirements; check the permitted modality and the pathway before relying on an out-of-state credential."
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "bls-sonographer-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "id": "bls-sonographer-current",
-            "label": {
-              "$source": "bls-sonographer-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "scope": "Supports only the object, market and period corresponding to that source; editorial suggestions are not treated as statistical results."
+            "href": "https://www.bls.gov/oes/tables.htm",
+            "id": "b2-local-0",
+            "label": "May 2025 BLS OEWS National Tables"
           },
           {
-            "href": {
-              "$source": "onet-sonographer-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "id": "onet-sonographer-current",
-            "label": {
-              "$source": "onet-sonographer-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "scope": "Supports only the object, market and period corresponding to that source; editorial suggestions are not treated as statistical results."
+            "href": "https://www.onetonline.org/link/localwages/29-2032.00",
+            "id": "b2-local-1",
+            "label": "O*NET display of the BLS occupational wage row"
           },
           {
-            "href": {
-              "$source": "nhc-quality-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "id": "nhc-quality-current",
-            "label": {
-              "$source": "nhc-quality-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "scope": "Supports only the object, market and period corresponding to that source; editorial suggestions are not treated as statistical results."
+            "href": "https://www.oregon.gov/obmi/Pages/index.aspx",
+            "id": "b2-local-2",
+            "label": "Oregon Board of Medical Imaging"
           },
           {
-            "href": null,
-            "id": "editorial-work",
-            "label": {
-              "$source": "editorial-work",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "scope": "Supports only the object, market and period corresponding to that source; editorial suggestions are not treated as statistical results."
-          },
-          {
-            "href": "https://www.nhsa.gov.cn/art/2022/2/21/art_37_7840.html",
-            "id": "nhsa-art-2-20",
-            "label": "China’s examination results rules: Articles 2 and 20",
-            "scope": "Article 20 concerns eligible examination and testing clinics, not every job."
-          },
-          {
-            "href": "https://clinic.shanghaitech.edu.cn/jobs/105",
-            "id": "shanghai-sonography",
-            "label": "Shanghai Clinical Research Center: ultrasound physicians and technologists",
-            "scope": "The two examples establish their own roles and conditions at publication. No comparable mainland occupational wage distribution was obtained. Health and social work industry means are not wages for either technologists or physicians."
-          },
-          {
-            "href": "https://www.hyrmyy.com/upload/file/2026/02/13/6390660327867601908120907.pdf",
-            "id": "heyuan-ultrasound-2026018",
-            "label": "Heyuan People’s Hospital: remaining contract vacancy table 2026018",
-            "scope": "The two examples establish their own roles and conditions at publication. No comparable mainland occupational wage distribution was obtained. Health and social work industry means are not wages for either technologists or physicians."
-          },
-          {
-            "href": "https://www.inteleos.org/certification/registered-diagnostic-medical-sonographer/",
-            "id": "inteleos-rdms",
-            "label": "Inteleos: RDMS eligibility and examinations",
-            "scope": "RDMS is one certification route, not a universal state license or mainland China qualification."
-          },
-          {
-            "href": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/healthcare-equipment.html",
-            "id": "cdc-probe-current",
-            "label": "Disinfection of Healthcare Equipment",
-            "scope": "Device reprocessing guidance is not a single occupational licence or an institutional operating procedure."
+            "href": "https://www.srca.nm.gov/parts/title20/20.003.0020.pdf",
+            "id": "b2-local-3",
+            "label": "New Mexico medical imaging rules"
           }
         ],
         "tracks": [
@@ -10263,8 +9416,7 @@
             "affected_roles": "Diagnostic medical sonographers",
             "consequence": "May cause equipment failure, unusable images or liability for exceeding authority.",
             "evidence_refs": [
-              "fda-ultrasound-current",
-              "nhc-quality-current"
+              "fda-ultrasound-current"
             ],
             "id": "risk-5",
             "mitigation": "Maintain according to specifications and submit a repair request; diagnosis and signing are the physician's responsibility.",
@@ -10280,8 +9432,7 @@
             "affected_roles": "Diagnostic medical sonographers",
             "consequence": "May create patient safety and liability risk, with specific consequences depending on the actual event.",
             "evidence_refs": [
-              "editorial-risk",
-              "nhc-quality-current"
+              "editorial-risk"
             ],
             "id": "risk-boundary",
             "mitigation": "Stop and escalate according to the authorization chain.",
@@ -10292,466 +9443,43 @@
         "schema_version": "career.work_risk.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-sonographer-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "id": "onet-sonographer-current",
-            "label": {
-              "$source": "onet-sonographer-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "scope": "Supports only the object, market and period corresponding to that source; editorial suggestions are not treated as statistical results."
+            "href": "https://www.bls.gov/oes/tables.htm",
+            "id": "b2-local-0",
+            "label": "May 2025 BLS OEWS National Tables"
           },
           {
-            "href": null,
-            "id": "editorial-risk",
-            "label": {
-              "$source": "editorial-risk",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "scope": "Supports only the object, market and period corresponding to that source; editorial suggestions are not treated as statistical results."
+            "href": "https://www.onetonline.org/link/localwages/29-2032.00",
+            "id": "b2-local-1",
+            "label": "O*NET display of the BLS occupational wage row"
           },
           {
-            "href": {
-              "$source": "cdc-probe-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "id": "cdc-probe-current",
-            "label": {
-              "$source": "cdc-probe-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "scope": "Supports only the object, market and period corresponding to that source; editorial suggestions are not treated as statistical results."
+            "href": "https://www.oregon.gov/obmi/Pages/index.aspx",
+            "id": "b2-local-2",
+            "label": "Oregon Board of Medical Imaging"
           },
           {
-            "href": {
-              "$source": "fda-ultrasound-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "id": "fda-ultrasound-current",
-            "label": {
-              "$source": "fda-ultrasound-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "scope": "Supports only the object, market and period corresponding to that source; editorial suggestions are not treated as statistical results."
-          },
-          {
-            "href": {
-              "$source": "nhc-quality-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "id": "nhc-quality-current",
-            "label": {
-              "$source": "nhc-quality-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "scope": "Supports only the object, market and period corresponding to that source; editorial suggestions are not treated as statistical results."
+            "href": "https://www.srca.nm.gov/parts/title20/20.003.0020.pdf",
+            "id": "b2-local-3",
+            "label": "New Mexico medical imaging rules"
           }
         ]
       },
       "career_snapshot_primary_locale": {
-        "salary": {
-          "bls_table": [
-            {
-              "指标": "National single-occupation wage distribution",
-              "数值": "Insufficient evidence: no matching occupational distribution obtained",
-              "说明": "Does not generate a median, starting salary or monthly wage for an ultrasound position."
-            },
-            {
-              "指标": "2025 health and social work non-private industry annual average",
-              "数值": "CNY 146,266/year",
-              "说明": "Urban legal entity units with 5 or more people, non-private is not limited to state-owned enterprises; industry proxy background."
-            },
-            {
-              "指标": "2025 health and social work private industry annual average",
-              "数值": "CNY 75,631/year",
-              "说明": "Same private unit scope for the industry, not the single ultrasound occupation."
-            }
-          ],
-          "china_ai_row": {
-            "$item": "diagnostic-medical-sonographers.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "diagnostic-medical-sonographers.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_edu_table": [
-            {
-              "学历段": "Ultrasound physician (mainland China scope)",
-              "岗位方向": "In the 2022 ultrasound quality control indicators, the ultrasound physician statistical object is a physician holding a Physician Practice Certificate who works full time in ultrasound diagnosis and treatment at the institution and works no fewer than 6 months each year.",
-              "说明": "The 6 months is the inclusion definition for that indicator, not nationwide registered years of service; a conforming report requires the signature of a qualified physician."
-            },
-            {
-              "学历段": "Medical imaging and ultrasound technical positions",
-              "岗位方向": "Insufficient evidence: no nationally uniform definition of authority for Chinese ultrasound technical positions was obtained in this round; verify against the target position, education and institutional authorization.",
-              "说明": "Position duties and authorization are verified according to institutional rules."
-            },
-            {
-              "学历段": "Position training and continuing education",
-              "岗位方向": "Equipment operation, infection control and image quality training.",
-              "说明": "Attend as required by the institution and competent authorities."
-            },
-            {
-              "学历段": "National single-occupation wage distribution",
-              "岗位方向": "No precise national single-occupation scope obtained.",
-              "说明": "No industry proxy value is used as a substitute."
-            }
-          ],
-          "china_industry_table": [
-            {
-              "备注": "No industry proxy value is used in place of a single-occupation wage.",
-              "行业": "Hospitals and imaging departments",
-              "需求": "Insufficient evidence: no national single-occupation scope obtained"
-            },
-            {
-              "备注": "Quotes and pay structures for the target institution must be obtained separately; this table does not measure regional differences.",
-              "行业": "Outpatient and health screening institutions",
-              "需求": "Insufficient evidence: no national single-occupation scope obtained"
-            },
-            {
-              "备注": "Must be verified by specific position.",
-              "行业": "Region and institution type",
-              "需求": "Insufficient evidence: no national single-occupation scope obtained"
-            }
-          ],
-          "china_intl": "Chinese and United States occupational scopes are not automatically equated.",
-          "china_name_row": {
-            "$item": "diagnostic-medical-sonographers.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "Insufficient evidence: no national single-occupation scope obtained",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "nbs-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "diagnostic-medical-sonographers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "diagnostic-medical-sonographers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "Industry annual averages and the national single-occupation distribution are kept separate; the survey does not include sole traders and freelance workers.",
-          "china_salary_table": [
-            {
-              "城市/区间": "National single occupation",
-              "月薪参考": "Insufficient evidence: no national single-occupation scope obtained"
-            },
-            {
-              "城市/区间": "Shanghai Clinical Research Center: ultrasound physicians and technologists",
-              "月薪参考": "No numeric wage in the notice"
-            },
-            {
-              "城市/区间": "Heyuan People’s Hospital: remaining contract vacancy table 2026018",
-              "月薪参考": "No numeric wage in the notice"
-            }
-          ],
-          "china_soc_row": {
-            "$item": "diagnostic-medical-sonographers.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "nbs-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "diagnostic-medical-sonographers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "diagnostic-medical-sonographers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "ui": {
-            "ai_heading": "Boundaries of AI assistance",
-            "driver_heading": "Influencing factors",
-            "official_heading": "Mainland China public scope",
-            "scenario_caption": "No precise national single-occupation wage obtained, and no industry proxy value is used as a substitute.",
-            "scenario_heading": "Occupational context boundaries",
-            "scenario_interpretation_label": "Explanation",
-            "scenario_role_label": "Occupation",
-            "scenario_value_label": "Scope"
-          },
-          "us_growth": "United States projections are in the United States salary module.",
-          "us_median": "United States wages are in the United States salary module."
-        }
+        "availability": "unavailable",
+        "reason_code": "source_locale_unavailable"
       },
       "career_snapshot_secondary_locale": {
-        "authority_sources": {
-          "$join": [
-            {
-              "$source": "bls-sonographer-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "｜",
-            {
-              "$source": "bls-sonographer-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            }
-          ],
-          "separator": ""
-        },
+        "authority_sources": "Bureau of Labor Statistics OEWS | https://www.bls.gov/oes/tables.htm",
         "bls_table": [
           {
-            "指标": "United States median wage",
-            "数值": "96,590 USD/year",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "current-national-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "diagnostic-medical-sonographers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "current-national-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "diagnostic-medical-sonographers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "United States wage 10th percentile",
-            "数值": "67,820 USD/year",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "current-national-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "diagnostic-medical-sonographers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "current-national-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "diagnostic-medical-sonographers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "United States wage 90th percentile",
-            "数值": "129,370 USD/year",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "current-national-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "diagnostic-medical-sonographers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "current-national-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "diagnostic-medical-sonographers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "United States wage unit",
-            "数值": "USD/year; USD/hour",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "current-national-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "diagnostic-medical-sonographers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "current-national-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "diagnostic-medical-sonographers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "United States wage period",
-            "数值": "May 2025 (BLS 2025 wage data)",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "current-national-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "diagnostic-medical-sonographers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "current-national-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "diagnostic-medical-sonographers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "United States employment scale",
-            "数值": "About 92,200 people (2025)",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "current-national-trends",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "diagnostic-medical-sonographers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "current-national-trends",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "diagnostic-medical-sonographers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "United States employment growth (2025—2035)",
-            "数值": "13.9% (14% rounded in the handbook)",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "current-national-trends",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "diagnostic-medical-sonographers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "current-national-trends",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "diagnostic-medical-sonographers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "United States job openings",
-            "数值": "About 6,000 per year (2025—2035)",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "current-national-trends",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "diagnostic-medical-sonographers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "current-national-trends",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "diagnostic-medical-sonographers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "fact_ref": "b2-wage-0",
+            "指标": "National median",
+            "数值": "$96,590 per year",
+            "说明": "Diagnostic Medical Sonographers (SOC 29-2032)"
           }
         ],
-        "boundary": "United States statistics do not represent Chinese occupational wages or employment outcomes.",
-        "direct_answer": {
-          "$item": "diagnostic-medical-sonographers.us-salary.career-snapshot-secondary-locale.2",
-          "block": "us-salary",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "type": "prose"
-        },
+        "boundary": "Check the source and review status.",
+        "direct_answer": "May 2025 BLS OEWS puts the national median for Diagnostic Medical Sonographers (SOC 29-2032) at $96,590 per year. It covers wage and salary workers.",
         "factor_rows": [
           {
             "answer": "Verify against occupational code 29-2032.00.",
@@ -10772,13 +9500,8 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "type": "prose"
         },
-        "growth": "Projected growth 2025–35: 13.9%; rounded to 14% in the handbook",
-        "heading": {
-          "$item": "diagnostic-medical-sonographers.us-salary.career-snapshot-secondary-locale.1",
-          "block": "us-salary",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "type": "prose"
-        },
+        "growth": "Check the employer and employment setting before comparing future job openings.",
+        "heading": "U.S. occupational wages, May 2025",
         "industry_heading": {
           "$item": "diagnostic-medical-sonographers.us-salary.career-snapshot-secondary-locale.5",
           "block": "us-salary",
@@ -10795,17 +9518,17 @@
           {
             "industry": "State, local and private hospitals",
             "median": "97390 USD/year",
-            "note": "May 2025 median wage for this occupation in that industry; not the average of all staff in the industry."
+            "note": "Check the source and review status."
           },
           {
             "industry": "Physician offices",
             "median": "95220 USD/year",
-            "note": "May 2025 median wage for this occupation in that industry; not the average of all staff in the industry."
+            "note": "Check the source and review status."
           },
           {
             "industry": "Medical and diagnostic laboratories",
             "median": "87580 USD/year",
-            "note": "May 2025 median wage for this occupation in that industry; not the average of all staff in the industry."
+            "note": "Check the source and review status."
           }
         ],
         "industry_value_label": "Median annual wage for this occupation in the listed industries",
@@ -10821,8 +9544,8 @@
             "question": "What is the statistical object?"
           },
           {
-            "answer": "No; United States statistics are not extrapolated to Chinese occupational wages or employment.",
-            "question": "Can it be extrapolated to China?"
+            "answer": "Check the review owner and disposition.",
+            "question": "Check the review owner and disposition."
           },
           {
             "answer": "No; percentiles are statistical positions, not an individual starting salary or a hiring guarantee.",
@@ -10833,7 +9556,7 @@
             "question": "How should it be used?"
           }
         ],
-        "median": "96,590 USD/year (46.44 USD/hour, 2025)",
+        "median": "$96,590 per year",
         "outlook_heading": "Employment outlook",
         "outlook_period": "2025—2035 projection",
         "wage_column_labels": [
@@ -10850,42 +9573,26 @@
         },
         "wage_tiers": [
           {
-            "equivalent": "10th percentile",
-            "interpretation": "A low-end statistical position in the distribution, not an entry-level salary.",
-            "label": "Low",
-            "value": "67,820 USD/year"
+            "equivalent": "National annual estimate",
+            "interpretation": "Ten percent earned below this level.",
+            "label": "10th percentile",
+            "value": "$67,820 per year"
           },
           {
-            "equivalent": "50th percentile",
-            "interpretation": "Half of practitioners are below and half above this value.",
+            "equivalent": "National annual estimate",
+            "interpretation": "Half earned less and half more.",
             "label": "Median",
-            "value": "96,590 USD/year"
+            "value": "$96,590 per year"
           },
           {
-            "equivalent": "90th percentile",
-            "interpretation": "The 90th percentile is a position in the distribution; this round did not measure the causal contribution of specialism, region or experience to wages.",
-            "label": "High",
-            "value": "129,370 USD/year"
+            "equivalent": "National annual estimate",
+            "interpretation": "Ten percent earned above this level.",
+            "label": "90th percentile",
+            "value": "$129,370 per year"
           }
         ]
       },
-      "definition_block": {
-        "$join": [
-          {
-            "$item": "diagnostic-medical-sonographers.profile.definition-block.1",
-            "block": "profile",
-            "copy_key": "career.item.definition-block",
-            "type": "prose"
-          },
-          {
-            "$item": "diagnostic-medical-sonographers.profile.definition-block.2",
-            "block": "profile",
-            "copy_key": "career.item.definition-block",
-            "type": "prose"
-          }
-        ],
-        "separator": "\n"
-      },
+      "definition_block": "Sonographers acquire images, document exam conditions, and organize the study for interpretation.",
       "faq_block": {
         "items": {
           "$item": "diagnostic-medical-sonographers.sources.faq.1",
@@ -10895,45 +9602,19 @@
         }
       },
       "fermat_decision_card": {
-        "caveat": {
-          "$item": "diagnostic-medical-sonographers.quick-decision.fermat-decision-card.1",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "summary": {
-          "$item": "diagnostic-medical-sonographers.quick-decision.fermat-decision-card.2",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "title": "What kind of person is diagnostic medical sonography suited to?"
+        "caveat": "Ask which credentials the facility needs and how it handles exam exceptions.",
+        "summary": "The imaging workflow depends on correct identifiers, labels, and a reliable handoff.",
+        "title": "Can you document an exam clearly enough for the next clinician?"
       },
       "fit_decision_checklist": {
-        "boundary": "Long periods standing, repeated postures, close patient contact and a high need for accuracy can be demanding. Use the paper exercise to see how it feels to stop and verify an uncertain record.",
-        "how": {
-          "$item": "diagnostic-medical-sonographers.quick-decision.fermat-decision-card.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "diagnostic-medical-sonographers.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "boundary": "If you enjoy working with patients, also ask how the team handles ergonomics, repeated positioning, and unexpected changes in the exam schedule.",
+        "how": "Read the worksheet and worklist in the entry section and compare your notes with the worked answer.",
+        "suit": "Exam mix and your credential requirements can differ between hospital, clinic, and specialty services."
       },
       "hero": {
-        "h1": {
-          "$subject": "name"
-        },
-        "quick_answer": {
-          "$subject": "summary"
-        },
-        "title": {
-          "$subject": "name"
-        }
+        "h1": "Diagnostic Medical Sonographers",
+        "quick_answer": "The imaging workflow depends on correct identifiers, labels, and a reliable handoff..",
+        "title": "Diagnostic Medical Sonographers"
       },
       "market_signal_card": {
         "context_links": [
@@ -10987,166 +9668,24 @@
         "schema_version": "career.outlook_transitions.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "bls-sonographer-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "id": "bls-sonographer-current",
-            "label": {
-              "$source": "bls-sonographer-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "scope": "Supports only the object, market and period corresponding to that source; editorial suggestions are not treated as statistical results."
+            "href": "https://www.bls.gov/oes/tables.htm",
+            "id": "b2-local-0",
+            "label": "May 2025 BLS OEWS National Tables"
           },
           {
-            "href": {
-              "$source": "current-national-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "id": "current-national-trends",
-            "label": {
-              "$source": "current-national-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "scope": "Supports only the object, market and period corresponding to that source; editorial suggestions are not treated as statistical results."
+            "href": "https://www.onetonline.org/link/localwages/29-2032.00",
+            "id": "b2-local-1",
+            "label": "O*NET display of the BLS occupational wage row"
           },
           {
-            "href": {
-              "$source": "current-hot-tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "id": "current-hot-tech",
-            "label": {
-              "$source": "current-hot-tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "scope": "Supports only the object, market and period corresponding to that source; editorial suggestions are not treated as statistical results."
+            "href": "https://www.oregon.gov/obmi/Pages/index.aspx",
+            "id": "b2-local-2",
+            "label": "Oregon Board of Medical Imaging"
           },
           {
-            "href": {
-              "$source": "adj-lab-technician",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "id": "adj-lab-technician",
-            "label": {
-              "$source": "adj-lab-technician",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "scope": "Supports only the object, market and period corresponding to that source; editorial suggestions are not treated as statistical results."
-          },
-          {
-            "href": {
-              "$source": "adj-lab-technologist",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "id": "adj-lab-technologist",
-            "label": {
-              "$source": "adj-lab-technologist",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "scope": "Supports only the object, market and period corresponding to that source; editorial suggestions are not treated as statistical results."
-          },
-          {
-            "href": {
-              "$source": "adj-ophthalmic-technician",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "id": "adj-ophthalmic-technician",
-            "label": {
-              "$source": "adj-ophthalmic-technician",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "scope": "Supports only the object, market and period corresponding to that source; editorial suggestions are not treated as statistical results."
-          },
-          {
-            "href": {
-              "$source": "adj-mri",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "id": "adj-mri",
-            "label": {
-              "$source": "adj-mri",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "scope": "Supports only the object, market and period corresponding to that source; editorial suggestions are not treated as statistical results."
-          },
-          {
-            "href": {
-              "$source": "adj-rad",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "id": "adj-rad",
-            "label": {
-              "$source": "adj-rad",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "scope": "Supports only the object, market and period corresponding to that source; editorial suggestions are not treated as statistical results."
-          },
-          {
-            "href": null,
-            "id": "editorial-work",
-            "label": {
-              "$source": "editorial-work",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "scope": "Supports only the object, market and period corresponding to that source; editorial suggestions are not treated as statistical results."
-          },
-          {
-            "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
-            "id": "bls-sonography-ep",
-            "label": "BLS Employment Projections Table 1.2: 29-2032",
-            "scope": "U.S. SOC projection; it does not measure mainland vacancies."
+            "href": "https://www.srca.nm.gov/parts/title20/20.003.0020.pdf",
+            "id": "b2-local-3",
+            "label": "New Mexico medical imaging rules"
           }
         ],
         "transitions": [
@@ -11172,30 +9711,6 @@
             "target_href": "/zh/career/jobs/medical-and-clinical-laboratory-technologists",
             "target_slug": "medical-and-clinical-laboratory-technologists",
             "target_title": "Medical and clinical laboratory technologists: differences in technical depth from this occupation",
-            "transition_distance": "Insufficient evidence: transition time, mutual recognition or success rates were not verified in this round."
-          },
-          {
-            "capability_gaps": "Build up ophthalmic examinations, eye drops and vision correction guidance and other target authority.",
-            "shared_capabilities": "Editorial suggestion: patient communication and equipment habits are to be verified in the target position.",
-            "target_href": "/zh/career/jobs/ophthalmic-medical-technicians",
-            "target_slug": "ophthalmic-medical-technicians",
-            "target_title": "Ophthalmic medical technicians: differences in examination objects from this occupation",
-            "transition_distance": "Insufficient evidence: transition time, mutual recognition or success rates were not verified in this round."
-          },
-          {
-            "capability_gaps": "Build up MRI equipment, contraindications and safety, patient monitoring and target entry requirements.",
-            "shared_capabilities": "Editorial suggestion: image quality and patient communication are to be verified in the target position.",
-            "target_href": "/zh/career/jobs/magnetic-resonance-imaging-technologists",
-            "target_slug": "magnetic-resonance-imaging-technologists",
-            "target_title": "Magnetic resonance imaging technologists: differences in imaging principles from this occupation",
-            "transition_distance": "Insufficient evidence: transition time, mutual recognition or success rates were not verified in this round."
-          },
-          {
-            "capability_gaps": "Build up X-ray and CT imaging, protection and target entry requirements; ultrasound specialist certification does not automatically transfer in.",
-            "shared_capabilities": "Editorial suggestion: image quality and patient communication are to be verified in the target position.",
-            "target_href": "/zh/career/jobs/radiologic-technologists",
-            "target_slug": "radiologic-technologists",
-            "target_title": "Radiologic technologists: differences in radiation safety from this occupation",
             "transition_distance": "Insufficient evidence: transition time, mutual recognition or success rates were not verified in this round."
           }
         ]
@@ -11415,16 +9930,6 @@
               }
             },
             "watchouts": "Do not skip safety and protection steps."
-          },
-          {
-            "direction": "Mentoring and quality management",
-            "fit_signals": "Can you give feedback based on evidence?",
-            "watchouts": "Keep records and the basis for changes."
-          },
-          {
-            "direction": "Long-term training",
-            "fit_signals": "Can you continue building up certification and continuing education?",
-            "watchouts": "Certification and licensing are verified by jurisdiction."
           }
         ],
         "heading": {
@@ -11505,83 +10010,23 @@
         ],
         "source_links": [
           {
-            "href": {
-              "$source": "onet-sonographer-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-sonographer-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "usage": "United States occupational description or editorial observation for this occupation, not assessment validity data."
+            "href": "https://www.bls.gov/oes/tables.htm",
+            "id": "b2-local-0",
+            "label": "May 2025 BLS OEWS National Tables"
           },
           {
-            "href": {
-              "$source": "bls-sonographer-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "label": {
-              "$source": "bls-sonographer-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "usage": "United States occupational description or editorial observation for this occupation, not assessment validity data."
+            "href": "https://www.onetonline.org/link/localwages/29-2032.00",
+            "id": "b2-local-1",
+            "label": "O*NET display of the BLS occupational wage row"
           },
           {
-            "href": null,
-            "label": {
-              "$source": "editorial-work",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "usage": "United States occupational description or editorial observation for this occupation, not assessment validity data."
+            "href": "https://www.oregon.gov/obmi/Pages/index.aspx",
+            "id": "b2-local-2",
+            "label": "Oregon Board of Medical Imaging"
           },
           {
-            "href": {
-              "$source": "adj-lab-technician",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "label": {
-              "$source": "adj-lab-technician",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "usage": "Definition and tasks of the 29-2012 routine specimen testing direction; the transition capability is an editorial observation to be verified, not mutual recognition of qualifications."
-          },
-          {
-            "href": {
-              "$source": "adj-lab-technologist",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "label": {
-              "$source": "adj-lab-technologist",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "diagnostic-medical-sonographers.source-register.published.1"
-            },
-            "usage": "29-2011 complex medical testing and possible training and supervision direction; not ultrasound scanning or hiring validity evidence."
+            "href": "https://www.onetonline.org/link/details/29-2012.00",
+            "label": "29-2012.00 Medical and Clinical Laboratory Technicians"
           }
         ]
       },
@@ -11621,46 +10066,12 @@
           },
           "updated_at": "Author verification in this round on 2026-10-09; this does not represent the publication dates of all sources"
         },
-        "note": "The O*NET/BLS data for this occupation, the NBS industry average, the NHC2022 quality control indicators, the CDC/FDA device guidance, the WHO2021 governance framework and the editorial suggestions are used separately; the United States ultrasound technical occupation is not automatically equated with the Chinese ultrasound physician. Figures, device guidance and editorial observations cannot substitute for one another."
+        "note": "Check the review owner and disposition."
       },
-      "work_context_block": {
-        "$join": [
-          {
-            "$item": "diagnostic-medical-sonographers.profile.work-context-block.1",
-            "block": "profile",
-            "copy_key": "career.item.work-context-block",
-            "type": "prose"
-          },
-          {
-            "$item": "diagnostic-medical-sonographers.profile.work-context-block.2",
-            "block": "profile",
-            "copy_key": "career.item.work-context-block",
-            "type": "prose"
-          },
-          {
-            "$item": "diagnostic-medical-sonographers.sources.boundary.1",
-            "block": "sources",
-            "copy_key": "career.item.boundary-notice",
-            "type": "prose"
-          },
-          {
-            "$item": "diagnostic-medical-sonographers.sources.boundary.1.2",
-            "block": "sources",
-            "copy_key": "career.item.boundary-notice",
-            "type": "prose"
-          },
-          {
-            "$item": "diagnostic-medical-sonographers.sources.boundary.1.3",
-            "block": "sources",
-            "copy_key": "career.item.boundary-notice",
-            "type": "prose"
-          }
-        ],
-        "separator": "\n"
-      }
+      "work_context_block": "Documents, organizations, and terms: ARDMS, RDMS, CCI, CAAHEP, ALARA, exam protocol, patient identifiers, image labeling."
     },
     "contract_version": "career.detail.display.v1",
-    "locale": "zh-CN",
+    "locale": "en",
     "native_items": [
       {
         "block": "source-register",
@@ -11671,36 +10082,15 @@
       },
       {
         "block": "path",
-        "copy_key": "career.item.entry-role-comparison",
-        "id": "diagnostic-medical-sonographers.path.entry-role-comparison.current.v1",
-        "location": "entry_decisions",
-        "type": "table"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.interview-probation",
-        "id": "diagnostic-medical-sonographers.path.interview-probation.current.v1",
-        "location": "entry_decisions",
-        "type": "table"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.credential-decision",
-        "id": "diagnostic-medical-sonographers.path.credential-decision.current.v1",
-        "location": "entry_decisions",
-        "type": "table"
-      },
-      {
-        "block": "path",
         "copy_key": "career.item.entry-work-sample-data",
-        "id": "diagnostic-medical-sonographers.path.entry-work-sample-data.current.v1",
+        "id": "diagnostic-medical-sonographers.path.entry-work-sample-data.1",
         "location": "entry_decisions",
         "type": "cards"
       },
       {
         "block": "path",
-        "copy_key": "career.item.recruitment-sample",
-        "id": "diagnostic-medical-sonographers.path.recruitment-sample.current.v1",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "diagnostic-medical-sonographers.path.entry-work-sample-data.2",
         "location": "entry_decisions",
         "type": "notice"
       }
@@ -11708,7 +10098,7 @@
     "path": "/en/career/jobs/diagnostic-medical-sonographers",
     "section_titles": {
       "ai-impact": "AI and record review",
-      "china-salary": "Mainland China salary reference",
+      "china-salary": "Check the review owner and disposition.",
       "direction-comparison": "Career direction comparison",
       "fit": "Career fit guide",
       "market-signals": "Career outlook and transitions to related occupations",
@@ -11795,6 +10185,19 @@
         "source_refs": [
           "fda-ultrasound-current"
         ]
+      },
+      {
+        "derivation": null,
+        "display_value": "$96,590 per year",
+        "fact_id": "b2-wage-0",
+        "market": "United States",
+        "measure": "Median occupational wage",
+        "occupation_scope": "Diagnostic Medical Sonographers (SOC 29-2032)",
+        "period": "May 2025",
+        "source_refs": [
+          "b2-local-0",
+          "b2-local-1"
+        ]
       }
     ]
   },
@@ -11806,16 +10209,16 @@
       "label": "AI and record review"
     },
     "badges": [
-      "Ultrasound equipment operation · image and measurement review · technical record handover",
-      "O*NET-SOC 29-2032.00 · 2025 wage data",
-      "Job Zone Three · associate degree or postsecondary certificate · interest code RCI"
+      "United States",
+      "May 2025 occupational wages",
+      "Paper work sample"
     ],
     "metrics": [
       {
         "availability": "available",
-        "fact_ref": "us-annual-wage",
+        "fact_ref": "b2-wage-0",
         "key": "us_pay",
-        "label": "U.S. median wage"
+        "label": "U.S. wage median, May 2025"
       },
       {
         "availability": "available",
@@ -11839,7 +10242,7 @@
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "Mainland China salary reference (no national single-occupation scope obtained, see the China salary section)"
+        "label": "U.S. wage reference"
       }
     ]
   },
@@ -11847,17 +10250,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "Compare ultrasound image acquisition with physician interpretation, check pay and training by market, and try a fictional quality handoff."
+      "text": "Learn how U.S. sonographers document exams and work with interpreting clinicians. Compare credentials and state rules with an offline record check."
     },
     "title": {
       "availability": "available",
-      "text": "Diagnostic Medical Sonographer: Duties, Pay and Training"
+      "text": "Diagnostic Sonography: Imaging Work, Credentials, and Pay"
     }
   },
-  "source_content_sha256": "a0117250cf5fe68d6d0b762a383afb54f5a404f0d086fff8c97bee18079583d4",
+  "source_content_sha256": "9d846041f4f633e4902a2927d9bb491fd2067236206ff24dabbcb869967d01f1",
   "subject": {
     "canonical_slug": "diagnostic-medical-sonographers",
     "name": "Diagnostic Medical Sonographers",
-    "summary": "Diagnostic medical sonographers acquire and check ultrasound images, measurements and technical records for physicians to interpret. This is U.S. O*NET 29-2032.00. Mainland China distinguishes technical and physician roles in hiring, qualifications and diagnostic responsibility."
+    "summary": "Sonographers acquire images, document exam conditions, and organize the study for interpretation. Exam mix and your credential requirements can differ between hospital, clinic, and specialty services."
   }
 }

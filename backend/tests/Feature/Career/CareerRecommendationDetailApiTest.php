@@ -118,7 +118,7 @@ final class CareerRecommendationDetailApiTest extends TestCase
         $simplified = $this->getJson($uri.'?locale=zh-CN')->assertOk()->assertJsonCount(1, 'matched_jobs');
         $traditional = $this->getJson($uri.'?locale=zh-TW')->assertOk()->assertJsonCount(1, 'matched_jobs');
         $expected = $simplified->json('matched_jobs.0');
-        $expected['title_zh_tw'] = '會計師和審計師';
+        $expected['title_zh_tw'] = '會計師與審計人員';
 
         $this->assertSame($expected, $traditional->json('matched_jobs.0'));
         $this->getJson($uri.'?locale=en')->assertOk()->assertJsonMissingPath('matched_jobs.0.title_zh_tw');

@@ -2,6 +2,12 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
+      "fact:b2-wage-0": {
+        "status": "pending_mapping"
+      },
+      "fact:b2-wage-1": {
+        "status": "pending_mapping"
+      },
       "fact:cn-wage-nonprivate": {
         "status": "pending_mapping"
       },
@@ -57,18 +63,6 @@
         "status": "pending_mapping"
       },
       "item:intelligence-analysts.ai-impact.ai-impact-table.8": {
-        "status": "pending_mapping"
-      },
-      "item:intelligence-analysts.china-salary.career-snapshot-primary-locale.1": {
-        "status": "pending_mapping"
-      },
-      "item:intelligence-analysts.china-salary.career-snapshot-primary-locale.2": {
-        "status": "pending_mapping"
-      },
-      "item:intelligence-analysts.china-salary.career-snapshot-primary-locale.3": {
-        "status": "pending_mapping"
-      },
-      "item:intelligence-analysts.china-salary.career-snapshot-primary-locale.4": {
         "status": "pending_mapping"
       },
       "item:intelligence-analysts.direction-comparison.adjacent-career-comparison-table.1": {
@@ -131,15 +125,6 @@
       "item:intelligence-analysts.path.career-path-block.1": {
         "status": "pending_mapping"
       },
-      "item:intelligence-analysts.path.career-path-block.2": {
-        "status": "pending_mapping"
-      },
-      "item:intelligence-analysts.path.career-path-block.3": {
-        "status": "pending_mapping"
-      },
-      "item:intelligence-analysts.path.career-path-block.4": {
-        "status": "pending_mapping"
-      },
       "item:intelligence-analysts.path.career-path-block.5": {
         "status": "pending_mapping"
       },
@@ -152,13 +137,16 @@
       "item:intelligence-analysts.path.career-path-block.8": {
         "status": "pending_mapping"
       },
+      "item:intelligence-analysts.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:intelligence-analysts.path.entry-work-sample-data.2": {
+        "status": "pending_mapping"
+      },
       "item:intelligence-analysts.profile.career-quick-answers-block.8": {
         "status": "pending_mapping"
       },
       "item:intelligence-analysts.profile.career-quick-answers-block.9": {
-        "status": "pending_mapping"
-      },
-      "item:intelligence-analysts.profile.definition-block.1": {
         "status": "pending_mapping"
       },
       "item:intelligence-analysts.profile.definition-block.10": {
@@ -170,22 +158,7 @@
       "item:intelligence-analysts.profile.responsibilities-block.2": {
         "status": "mapped"
       },
-      "item:intelligence-analysts.profile.work-context-block.5": {
-        "status": "pending_mapping"
-      },
       "item:intelligence-analysts.profile.work-context-block.6": {
-        "status": "pending_mapping"
-      },
-      "item:intelligence-analysts.quick-decision.fermat-decision-card.1": {
-        "status": "pending_mapping"
-      },
-      "item:intelligence-analysts.quick-decision.fermat-decision-card.2": {
-        "status": "pending_mapping"
-      },
-      "item:intelligence-analysts.quick-decision.fermat-decision-card.3": {
-        "status": "pending_mapping"
-      },
-      "item:intelligence-analysts.quick-decision.fermat-decision-card.4": {
         "status": "pending_mapping"
       },
       "item:intelligence-analysts.risk.career-risk-cards.1": {
@@ -7248,72 +7221,11 @@
   },
   "blocks": [
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.quick-decision",
       "id": "quick-decision",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "工资与就业只核到美国上位职业；大陆科技情报研究例子不能证明美国执法情报的资格。"
-            ]
-          },
-          "id": "intelligence-analysts.quick-decision.fermat-decision-card.1",
-          "source_refs": [
-            "intel-bls-parent",
-            "onet-wages",
-            "intel-cas-wuhan",
-            "intel-cas-archive"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "你是否愿意核原始来源、版本和转载关系，在资料不足时明确写未知？先做IA-07，再按机构选择入行方向。"
-            ]
-          },
-          "id": "intelligence-analysts.quick-decision.fermat-decision-card.2",
-          "source_refs": [
-            "onet-details",
-            "intel-ia07"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "先做IA-07：对照三条虚构公告，标出转述与更新，写一句结论和一个待核项。"
-            ]
-          },
-          "id": "intelligence-analysts.quick-decision.fermat-decision-card.3",
-          "source_refs": [
-            "intel-ia07"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "适配信号｜O*NET 33-3021.06 的工作活动以与主管同事沟通、使用计算机、获取信息、分析数据、处理信息、建立并维护人际关系为主。若你愿意围绕来源与证据持续探究、能把假设与结论分开并准确记录，并在保密与授权约束下稳定推进，这些日常要求与你的工作方式更接近；兴趣与人格工具只用于设计试验，不能判断录用资格或表现。"
-            ]
-          },
-          "id": "intelligence-analysts.quick-decision.fermat-decision-card.4",
-          "source_refs": [
-            "onet-details"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7321,23 +7233,6 @@
       "copy_key": "career.block.profile",
       "id": "profile",
       "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.definition-block",
-          "data": {
-            "paragraphs": [
-              "情报分析师核对不同来源，区分已知事实与不确定判断，并向有权限的读者提供简报。美国执法情报与中国大陆科技情报、产业研究的任务和入行要求不同；美国工资和就业表只覆盖上位职业。 大陆科技情报的公开例子包括科技资料跟踪、趋势分析和研究咨询；美国执法情报在机构权限内形成安全或案件分析简报。两者共享证据判断，资料权限和行动职责不同。"
-            ]
-          },
-          "id": "intelligence-analysts.profile.definition-block.1",
-          "source_refs": [
-            "onet-details",
-            "intel-fbi",
-            "intel-cas-wuhan",
-            "intel-cas-archive"
-          ],
-          "type": "prose"
-        },
         {
           "availability": "available",
           "copy_key": "career.item.responsibilities-block",
@@ -7354,20 +7249,6 @@
             "batch52-onet-core"
           ],
           "type": "list"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.work-context-block",
-          "data": {
-            "paragraphs": [
-              "关键判断 | O*NET 工作情境答卷中，100% 的受访者报告每天使用电子邮件，87% 报告每天在受控室内环境工作。时间压力方面，48% 回答至少每周一次但非每天，另有 17% 回答每天。雇主和岗位的实际节奏会不同。"
-            ]
-          },
-          "id": "intelligence-analysts.profile.work-context-block.5",
-          "source_refs": [
-            "onet-details"
-          ],
-          "type": "prose"
         },
         {
           "availability": "available",
@@ -7581,7 +7462,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "未核实生成式AI对情报分析师的采用率、工时、质量、工资或岗位影响。可在虚构IA-07中试摘要和对照来源；查工具是否把转载当独立来源，是否补写周日结论。实际访问、分析和分享由授权流程决定。"
+              "未核实生成式AI对情报分析师的采用率、工时、质量、工资或岗位影响。可在合成IA-07中试摘要和对照来源；查工具是否把转载当独立来源，是否补写周日结论。实际访问、分析和分享由授权流程决定。"
             ]
           },
           "id": "intelligence-analysts.ai-impact.ai-impact-table.2",
@@ -7639,7 +7520,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "用IA-07试验时记错项、漏项与虚构项，不以输出流畅判断可信度。只用允许处理的资料。"
+              "用IA-07试验时记错项、漏项与合成项，不以输出流畅判断可信度。只用允许处理的资料。"
             ]
           },
           "id": "intelligence-analysts.ai-impact.ai-impact-table.6",
@@ -7681,89 +7562,11 @@
       ]
     },
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.china-salary",
       "id": "china-salary",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "大陆科技情报或产业研究可作相邻岗位对照。未核到与美国O*NET 33-3021.06精确对应的大陆职业工资。"
-            ]
-          },
-          "fact_refs": [
-            "cn-wage-nonprivate"
-          ],
-          "id": "intelligence-analysts.china-salary.career-snapshot-primary-locale.1",
-          "source_refs": [
-            "intel-cas-wuhan",
-            "intel-cas-archive",
-            "nbs-wages",
-            "onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "大陆科技情报或产业研究可作相邻岗位对照。未核到与美国O*NET 33-3021.06精确对应的大陆职业工资。"
-            ]
-          },
-          "fact_refs": [
-            "cn-wage-private"
-          ],
-          "id": "intelligence-analysts.china-salary.career-snapshot-primary-locale.2",
-          "source_refs": [
-            "intel-cas-wuhan",
-            "intel-cas-archive",
-            "nbs-wages",
-            "onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "大陆科技情报或产业研究可作相邻岗位对照。未核到与美国O*NET 33-3021.06精确对应的大陆职业工资。"
-            ]
-          },
-          "fact_refs": [
-            "cn-wage-nonprivate"
-          ],
-          "id": "intelligence-analysts.china-salary.career-snapshot-primary-locale.3",
-          "source_refs": [
-            "intel-cas-wuhan",
-            "intel-cas-archive",
-            "nbs-wages",
-            "onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "AI与薪资边界｜工具可在授权下作为信息整理的试用候选。证据不足：未取得本职业AI采用、实际效率及薪酬因果效果数据，不据任务暴露推断工资。"
-            ]
-          },
-          "fact_refs": [
-            "cn-wage-private"
-          ],
-          "id": "intelligence-analysts.china-salary.career-snapshot-primary-locale.4",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -8091,53 +7894,6 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "先核对美国雇主。FBI 的学历和经验要求按岗位及职级而异。其公开流程包括推理与写作评估，条件录用后还有背景调查和培训。FBI 要求美国公民身份，并须取得和维持最高机密／敏感隔离信息许可（Top Secret SCI）。"
-            ]
-          },
-          "id": "intelligence-analysts.path.career-path-block.2",
-          "source_refs": [
-            "intel-fbi",
-            "intel-fbi-eligibility"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "大陆可比较两则科技情报招聘。特别研究助理：能源科技战略情报研究1人；基本条件要求博士研究生学历，岗位列能源、电气、化工等相关背景及信息搜集、分析能力；未公布具体薪资。 已截止的战略前沿科技情报研究岗1人，任务为科技信息跟踪、趋势研究和研究咨询；不是执法岗位。 两则只说明实际分工和用人条件，不是美国执法情报的资格对照。"
-            ]
-          },
-          "id": "intelligence-analysts.path.career-path-block.3",
-          "source_refs": [
-            "intel-cas-wuhan",
-            "intel-cas-archive"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "岗位录用、访问权限、保密和披露由具体单位及适用规则决定。公开科技资料研究与执法情报在资料权限和行动职责上不同。"
-            ]
-          },
-          "id": "intelligence-analysts.path.career-path-block.4",
-          "source_refs": [
-            "intel-fbi",
-            "intel-cas-wuhan",
-            "intel-cas-archive",
-            "intel-pipl"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
               "纸面自检：写一条结论、一条依据和一个待核项。用于练习，不是录用、晋升或授权依据。"
             ]
           },
@@ -8152,7 +7908,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "IA-07：虚构图书馆周末开放。A：馆方周一公告称周六10:00开放。B：周二社区简报转载A，写10:00。C：馆方周五更新，周六改为12:00，周日未说明。任务：写周六开馆结论、依据、独立来源数，以及仍待核的问题。"
+              "IA-07：合成图书馆周末开放。A：馆方周一公告称周六10:00开放。B：周二社区简报转载A，写10:00。C：馆方周五更新，周六改为12:00，周日未说明。任务：写周六开馆结论、依据、独立来源数，以及仍待核的问题。"
             ]
           },
           "id": "intelligence-analysts.path.career-path-block.6",
@@ -8190,6 +7946,43 @@
             "intel-cas-archive"
           ],
           "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "entries": [
+              {
+                "id": "materials",
+                "values": [
+                  "题目资料",
+                  "合成来源甲是机构公告。乙引用甲且无新材料。丙是另一机构独立发布的同期报告。题规只有未经同源转载才计另一出处。"
+                ]
+              },
+              {
+                "id": "task",
+                "values": [
+                  "任务",
+                  "算独立出处数量，给乙写证据标记。"
+                ]
+              }
+            ]
+          },
+          "id": "intelligence-analysts.path.entry-work-sample-data.1",
+          "title": "纸面题｜转载关系矩阵",
+          "type": "cards"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "独立出处为甲、丙，共 2 项。乙标「转载甲」，保留标题和发布时间用于回查。"
+            ]
+          },
+          "id": "intelligence-analysts.path.entry-work-sample-data.2",
+          "title": "纸面样答",
+          "type": "notice"
         }
       ]
     },
@@ -8315,7 +8108,7 @@
                 ]
               },
               {
-                "answer": "未核实生成式AI对情报分析师的采用率、工时、质量、工资或岗位影响。可在虚构IA-07中试摘要和对照来源；查工具是否把转载当独立来源，是否补写周日结论。实际访问、分析和分享由授权流程决定。",
+                "answer": "未核实生成式AI对情报分析师的采用率、工时、质量、工资或岗位影响。可在合成IA-07中试摘要和对照来源；查工具是否把转载当独立来源，是否补写周日结论。实际访问、分析和分享由授权流程决定。",
                 "id": "intelligence-analysts.faq.4",
                 "question": "AI 会如何影响这个职业？",
                 "question_key": "career.faq.intelligence-analysts.ai-impact",
@@ -8335,35 +8128,30 @@
                 ]
               },
               {
-                "answer": "大陆精确职业工资分布未核实。科学研究和技术服务业2025年城镇非私营182,064元/年、私营83,560元/年，是单位行业平均；两则中科院科技情报招聘没有公布具体工资。",
+                "answer": "国家统计局 2025 年表 2、表 5 显示，信息传输、软件和信息技术服务业年平均工资为非私营 248752 元、私营 128166 元。职业级全国工资待查。可供网络安全服务与同类信息技术企业参照，市场调查、法务等雇主按所属行业另比。",
                 "id": "intelligence-analysts.faq.6",
-                "question": "中国大陆薪资证据是什么？",
+                "question": "国家统计局的行业工资可以怎么参考？",
                 "question_key": "career.faq.intelligence-analysts.china-pay",
                 "source_refs": [
-                  "nbs-wages",
-                  "intel-cas-wuhan",
-                  "intel-cas-archive"
+                  "b2-local-0"
                 ]
               },
               {
-                "answer": "美国2025年5月OEWS宽类33-3021的工资中位数为93,790美元/年、45.09美元/小时。年薪P10/P25/P50/P75/P90：55,390、69,330、93,790、120,520、160,540美元。O*NET工资原页明确说明来源为侦探与刑事调查员；没有单列情报分析师工资。",
+                "answer": "行业平均工资涵盖统计范围内各类岗位。实际报价须核地区、用人单位、工时与计酬方式。",
                 "id": "intelligence-analysts.faq.7",
-                "question": "美国薪资证据是什么？",
+                "question": "行业均值能代表个人工资吗？",
                 "question_key": "career.faq.intelligence-analysts.us-pay",
                 "source_refs": [
-                  "onet-wages"
+                  "b2-local-0"
                 ]
               },
               {
-                "answer": "先核对美国雇主。FBI 的学历和经验要求按岗位及职级而异。其公开流程包括推理与写作评估，条件录用后还有背景调查和培训。FBI 要求美国公民身份，并须取得和维持最高机密／敏感隔离信息许可（Top Secret SCI）。 大陆可比较两则科技情报招聘。特别研究助理：能源科技战略情报研究1人；基本条件要求博士研究生学历，岗位列能源、电气、化工等相关背景及信息搜集、分析能力；未公布具体薪资。 已截止的战略前沿科技情报研究岗1人，任务为科技信息跟踪、趋势研究和研究咨询；不是执法岗位。 两则只说明实际分工和用人条件，不是美国执法情报的资格对照。",
+                "answer": "资料收集依组织授权及适用法律，不得越权访问或非法获取商业秘密和个人信息。公开可见也要核用途与传播权限，涉国家安全的活动遵守相关法律。",
                 "id": "intelligence-analysts.faq.8",
-                "question": "入行和训练路径是什么？",
+                "question": "在中国大陆做商业情报与威胁情报分析员，要核对哪些上岗条件？",
                 "question_key": "career.faq.intelligence-analysts.education-path",
                 "source_refs": [
-                  "intel-fbi",
-                  "intel-fbi-eligibility",
-                  "intel-cas-wuhan",
-                  "intel-cas-archive"
+                  "b2-local-1"
                 ]
               },
               {
@@ -8397,13 +8185,12 @@
                 ]
               },
               {
-                "answer": "中国、美国、全球与具体法域证据分别陈述；工资、就业、资格、安全和 AI 结论不得跨范围拼接。；情报分析师页面提供职业决策与安全试验信息，不替代所在地法律、医疗、金融、安全、执业或其他专业意见。；任何「证据不足」都只表示有界检索后未建立安全数据，不允许用代理或模型记忆伪造数字。本页只覆盖 O*NET/SOC 33-3021.06「Intelligence Analysts」这一精确职业。",
+                "answer": "共享前核对出处、材料使用条件与授权范围，报告只保留接收人有权使用的内容。",
                 "id": "intelligence-analysts.faq.boundary",
-                "question": "页面使用边界是什么？",
+                "question": "公开来源资料可以直接对外共享吗？",
                 "question_key": "career.faq.intelligence-analysts.boundary",
                 "source_refs": [
-                  "onet-details",
-                  "nbs-wages"
+                  "b2-local-1"
                 ]
               }
             ]
@@ -8427,9 +8214,9 @@
           "copy_key": "career.item.boundary-notice",
           "data": {
             "entries": [
-              "中国、美国、全球与具体法域证据分别陈述；工资、就业、资格、安全和 AI 结论不得跨范围拼接。",
+              "来源与处理权限须合规，报告用合法可共享证据。",
               "情报分析师页面提供职业决策与安全试验信息，不替代所在地法律、医疗、金融、安全、执业或其他专业意见。",
-              "任何「证据不足」都只表示有界检索后未建立安全数据，不允许用代理或模型记忆伪造数字。"
+              "来源与处理权限须合规，报告用合法可共享证据。"
             ]
           },
           "id": "intelligence-analysts.sources.boundary.1",
@@ -8819,7 +8606,7 @@
               },
               {
                 "details": [
-                  "通用风险涵盖模型虚构、信息完整性与人工复核。"
+                  "通用风险涵盖模型合成、信息完整性与人工复核。"
                 ],
                 "evidence_type": "通用风险管理框架",
                 "id": "source-fermatmind-ai-rubric",
@@ -8908,7 +8695,7 @@
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "虚构图书馆开放公告核对，练来源时效、重复引用和已知与未知。"
+                  "合成图书馆开放公告核对，练来源时效、重复引用和已知与未知。"
                 ],
                 "evidence_type": "原始来源",
                 "id": "intel-ia07",
@@ -9005,6 +8792,24 @@
                 "publisher": "美国劳工部就业与培训管理局",
                 "scope": "exact",
                 "url": "https://creativecommons.org/licenses/by/4.0/"
+              },
+              {
+                "details": [],
+                "id": "b2-local-0",
+                "name": "国家统计局｜2025年城镇单位平均工资表 2、表 5",
+                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
+              },
+              {
+                "details": [],
+                "id": "b2-local-1",
+                "name": "国家知识产权局｜反不正当竞争法（2025年修订）",
+                "url": "https://www.cnipa.gov.cn/art/2026/5/20/art_104_206437.html"
+              },
+              {
+                "details": [],
+                "id": "b2-local-2",
+                "name": "市场监管总局｜个人信息保护法",
+                "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_f374e8245320413181742e6d1baf4366.html"
               }
             ]
           },
@@ -9567,9 +9372,7 @@
         }
       ],
       "breadcrumb": {
-        "label": {
-          "$subject": "name"
-        },
+        "label": "商业情报与威胁情报分析员",
         "slug": {
           "$subject": "canonical_slug"
         }
@@ -9600,12 +9403,8 @@
             "stage": "责任扩展"
           }
         ],
-        "direct_answer": {
-          "$item": "intelligence-analysts.path.career-path-block.2",
-          "block": "path",
-          "copy_key": "career.item.career-path-block",
-          "type": "prose"
-        },
+        "direct_answer": "资料收集依组织授权及适用法律，不得越权访问或非法获取商业秘密和个人信息。",
+        "entry_heading": "入行练习与岗位资格",
         "heading": {
           "$item": "intelligence-analysts.path.career-path-block.1",
           "block": "path",
@@ -9613,93 +9412,31 @@
           "type": "prose"
         },
         "locale_requirements": {
-          "credential_boundary": {
-            "$item": "intelligence-analysts.path.career-path-block.4",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          },
-          "jurisdiction": "中国大陆 / 美国",
-          "summary": {
-            "$item": "intelligence-analysts.path.career-path-block.3",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          }
+          "credential_boundary": "资料收集依组织授权及适用法律，不得越权访问或非法获取商业秘密和个人信息。公开可见也要核用途与传播权限，涉国家安全的活动遵守相关法律。",
+          "jurisdiction": "中国大陆",
+          "summary": "按岗位性质核适用资格和责任人。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "intel-fbi",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "id": "intelligence-analysts.display.source.0",
-            "label": {
-              "$source": "intel-fbi",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "scope": "FBI示例，不是美国或全球情报岗位统一入口。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": {
-              "$source": "intel-cas-wuhan",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "id": "intelligence-analysts.display.source.1",
-            "label": {
-              "$source": "intel-cas-wuhan",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "scope": "有日期的科技情报研究招聘样本；不证明当前在招或执法情报资格。"
+            "href": "https://www.cnipa.gov.cn/art/2026/5/20/art_104_206437.html",
+            "id": "b2-local-1",
+            "label": "国家知识产权局｜反不正当竞争法（2025年修订）"
           },
           {
-            "href": {
-              "$source": "intel-cas-archive",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "id": "intelligence-analysts.display.source.2",
-            "label": {
-              "$source": "intel-cas-archive",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "scope": "历史岗位示例；具体公告岗位及学历条件不可外推。"
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_f374e8245320413181742e6d1baf4366.html",
+            "id": "b2-local-2",
+            "label": "市场监管总局｜个人信息保护法"
           },
           {
-            "href": {
-              "$source": "intel-fbi-eligibility",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "id": "intelligence-analysts.display.source.3",
-            "label": {
-              "$source": "intel-fbi-eligibility",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "scope": "具体岗位按公告、审核和实际授权决定。"
+            "href": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
+            "id": "ilo-ai",
+            "label": "Generative AI and Jobs: A Refined Global Index of Occupational Exposure"
           }
         ],
         "tracks": [
@@ -10074,246 +9811,104 @@
         "schema_version": "career.work_risk.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "id": "intelligence-analysts.display.source.0",
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "scope": "Employer tasks and local authorization vary."
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": {
-              "$source": "intel-pipl",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "id": "intelligence-analysts.display.source.1",
-            "label": {
-              "$source": "intel-pipl",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "scope": "不代替机构对具体材料、访问、披露和境内外处理的审查。"
+            "href": "https://www.cnipa.gov.cn/art/2026/5/20/art_104_206437.html",
+            "id": "b2-local-1",
+            "label": "国家知识产权局｜反不正当竞争法（2025年修订）"
           },
           {
-            "href": {
-              "$source": "intel-fbi",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "id": "intelligence-analysts.display.source.2",
-            "label": {
-              "$source": "intel-fbi",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "scope": "FBI示例，不是美国或全球情报岗位统一入口。"
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_f374e8245320413181742e6d1baf4366.html",
+            "id": "b2-local-2",
+            "label": "市场监管总局｜个人信息保护法"
           },
           {
-            "href": {
-              "$source": "source-fermatmind-ai-rubric",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "id": "intelligence-analysts.display.source.3",
-            "label": {
-              "$source": "source-fermatmind-ai-rubric",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "scope": "不是本职业采用率、替代概率或工资影响；不授访问或发布权限。"
+            "href": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
+            "id": "ilo-ai",
+            "label": "Generative AI and Jobs: A Refined Global Index of Occupational Exposure"
           }
         ]
       },
       "career_snapshot_primary_locale": {
+        "callout": "下表为人民币年平均工资。",
         "salary": {
           "bls_table": [
             {
-              "指标": "大陆职业工资",
-              "数值": "未核实",
-              "说明": "行业工资和两招聘不能填补职业分布。"
+              "fact_ref": "b2-wage-0",
+              "指标": "信息传输、软件和信息技术服务业·城镇非私营单位",
+              "数值": "248752 元/年",
+              "说明": "国家统计局行业背景"
             },
             {
-              "指标": "相关行业年平均",
-              "数值": "182,064 / 83,560 元/年",
-              "说明": "2025城镇非私营 / 私营科学研究和技术服务业。"
-            },
-            {
-              "指标": "公告样本",
-              "数值": "两则未列具体薪资",
-              "说明": "看单位、岗位与公告原文。"
+              "fact_ref": "b2-wage-1",
+              "指标": "信息传输、软件和信息技术服务业·城镇私营单位",
+              "数值": "128166 元/年",
+              "说明": "国家统计局行业背景"
             }
           ],
-          "china_ai_row": {
-            "$item": "intelligence-analysts.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "intelligence-analysts.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
+          "china_ai_row": "行业统计未单列工具使用情况。",
+          "china_class_row": "按用人单位行业理解统计。",
           "china_edu_table": [
             {
-              "学历段": "证据不足：未建立安全映射（高中/中专）",
-              "岗位方向": "按机构公告核验",
-              "说明": "不使用代理数字。"
+              "学历段": "招聘条件",
+              "岗位方向": "商业情报与威胁情报分析员",
+              "说明": "查用人单位要求的学历、经历和工作内容。"
             },
             {
-              "学历段": "证据不足：未建立安全映射（大专）",
-              "岗位方向": "按机构公告核验",
-              "说明": "不使用代理数字。"
+              "学历段": "任职资格",
+              "岗位方向": "商业情报与威胁情报分析员",
+              "说明": "按入行区的岗位权限核对是否需要证书。"
             },
             {
-              "学历段": "证据不足：未建立安全映射（本科）",
-              "岗位方向": "按机构公告核验",
-              "说明": "不使用代理数字。"
+              "学历段": "上岗培训",
+              "岗位方向": "商业情报与威胁情报分析员",
+              "说明": "问清培训、实习和带教安排。"
             },
             {
-              "学历段": "证据不足：未建立安全映射（其他）",
-              "岗位方向": "按具体法域核验",
-              "说明": "不使用代理数字。"
+              "学历段": "独立承担",
+              "岗位方向": "商业情报与威胁情报分析员",
+              "说明": "查哪些交付需要具备资格的人员复核。"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "科学研究和技术服务业",
-              "需求": "城镇非私营182,064元/年（2025）"
+              "行业": "单位行业",
+              "需求": "核对用人单位主要业务所属行业门类。"
             },
             {
-              "行业": "科学研究和技术服务业",
-              "需求": "城镇私营83,560元/年（2025）"
+              "行业": "统计对象",
+              "需求": "区分城镇非私营和城镇私营单位。"
             },
             {
-              "行业": "统计范围",
-              "需求": "按单位主要活动；不是情报分析师职业工资。"
+              "行业": "录用条件",
+              "需求": "比较工作地点、工时及书面报酬。"
             }
           ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "intelligence-analysts.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "intelligence-analysts.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_name_row": {
-            "$item": "intelligence-analysts.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "有界检索未建立安全数值；本项不是起薪、到手收入或个人报价。",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "ilo-ai",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "intelligence-analysts.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "ilo-ai",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "intelligence-analysts.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "中国大陆口径与美国、全球及具体单位分开，不能跨市场拼接。",
+          "china_intl": "其他市场另见对应来源。",
+          "china_name_row": "中国大陆城镇单位工资背景",
+          "china_open": "按书面招聘核对实际岗位待遇。",
+          "china_ref": "国家统计局行业工资表｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "china_salary_note": "可供网络安全服务与同类信息技术企业参照，市场调查、法务等雇主按所属行业另比。",
           "china_salary_table": [
             {
-              "城市/区间": "中国大陆职业工资",
-              "月薪参考": "未核实全国职业分布。"
+              "城市/区间": "信息传输、软件和信息技术服务业·城镇非私营单位",
+              "年工资参照（行业/岗位大类）": "248752 元/年"
             },
             {
-              "城市/区间": "武汉｜能源科技战略情报",
-              "月薪参考": "2026年11月公告未列具体薪资。"
+              "城市/区间": "信息传输、软件和信息技术服务业·城镇私营单位",
+              "年工资参照（行业/岗位大类）": "128166 元/年"
             },
             {
-              "城市/区间": "中科院文献情报中心｜战略前沿研究",
-              "月薪参考": "2025届已截止公告未列具体薪资。"
+              "城市/区间": "本职业全国工资",
+              "年工资参照（行业/岗位大类）": "待查"
             }
           ],
-          "china_soc_row": {
-            "$item": "intelligence-analysts.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "ilo-ai",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "intelligence-analysts.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "ilo-ai",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "intelligence-analysts.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "ui": {
-            "ai_heading": "AI 与薪资判断边界",
-            "driver_heading": "影响因素",
-            "official_heading": "大陆招聘样本与工资数据缺口",
-            "scenario_caption": "本情景仅用于说明口径，不是个人报价。",
-            "scenario_heading": "情景化参考",
-            "scenario_interpretation_label": "解释",
-            "scenario_role_label": "岗位范围",
-            "scenario_value_label": "参考值"
-          },
-          "us_growth": "不适用本地口径",
-          "us_median": "不适用本地口径"
+          "china_soc_row": "岗位分类按实际职责核对。",
+          "us_growth": "其他市场的就业数据单列。",
+          "us_median": "其他市场的数据不用于换算。"
         }
       },
       "career_snapshot_secondary_locale": {
@@ -10503,12 +10098,7 @@
           }
         ]
       },
-      "definition_block": {
-        "$item": "intelligence-analysts.profile.definition-block.1",
-        "block": "profile",
-        "copy_key": "career.item.definition-block",
-        "type": "prose"
-      },
+      "definition_block": "企业情报人员要把公开信息的发布时间、原始发布者和复核意见写入矩阵。",
       "faq_block": {
         "items": {
           "$item": "intelligence-analysts.sources.faq.1",
@@ -10518,45 +10108,19 @@
         }
       },
       "fermat_decision_card": {
-        "caveat": {
-          "$item": "intelligence-analysts.quick-decision.fermat-decision-card.1",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "summary": {
-          "$item": "intelligence-analysts.quick-decision.fermat-decision-card.2",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "title": "情报分析师适合什么样的人？"
+        "caveat": "来源与处理权限须合规，报告用合法可共享证据。",
+        "summary": "商业情报与防护情报都要保留原始发布者、时间和复核状态。",
+        "title": "转载很多的消息，有几份独立证据？"
       },
       "fit_decision_checklist": {
-        "boundary": "这是工作样本核对，不是人格诊断或录用结论。",
-        "how": {
-          "$item": "intelligence-analysts.quick-decision.fermat-decision-card.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "intelligence-analysts.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "boundary": "如果你常把多平台转载当作多份独立证据，先体验追溯原文并标记消息尚未得到第二来源支持。",
+        "how": "先在入行区完成「转载关系矩阵」，再对照样答检查你的交接记录。",
+        "suit": "商业分析定位市场问题，威胁情报则向防护团队提供依法可用的风险线索。"
       },
       "hero": {
-        "h1": {
-          "$subject": "name"
-        },
-        "quick_answer": {
-          "$subject": "summary"
-        },
-        "title": {
-          "$subject": "name"
-        }
+        "h1": "商业情报与威胁情报分析员",
+        "quick_answer": "以「转载关系矩阵」观察日常工作方式。",
+        "title": "商业情报与威胁情报分析员"
       },
       "market_signal_card": {
         "context_links": [
@@ -10617,76 +10181,24 @@
         "schema_version": "career.outlook_transitions.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "intel-bls-parent",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "id": "intelligence-analysts.display.source.0",
-            "label": {
-              "$source": "intel-bls-parent",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "scope": "美国宽类33-3021侦探与刑事调查员统计；不代表O*NET 33-3021.06情报分析师单独数值。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": {
-              "$source": "intel-longgang",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "id": "intelligence-analysts.display.source.1",
-            "label": {
-              "$source": "intel-longgang",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "scope": "历史产业研究岗位，仅供对照；不等于科技情报或执法岗位。"
+            "href": "https://www.cnipa.gov.cn/art/2026/5/20/art_104_206437.html",
+            "id": "b2-local-1",
+            "label": "国家知识产权局｜反不正当竞争法（2025年修订）"
           },
           {
-            "href": {
-              "$source": "intel-cas-wuhan",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "id": "intelligence-analysts.display.source.2",
-            "label": {
-              "$source": "intel-cas-wuhan",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "scope": "有日期的科技情报研究招聘样本；不证明当前在招或执法情报资格。"
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_f374e8245320413181742e6d1baf4366.html",
+            "id": "b2-local-2",
+            "label": "市场监管总局｜个人信息保护法"
           },
           {
-            "href": {
-              "$source": "intel-cas-archive",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "id": "intelligence-analysts.display.source.3",
-            "label": {
-              "$source": "intel-cas-archive",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "scope": "历史岗位示例；具体公告岗位及学历条件不可外推。"
+            "href": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
+            "id": "ilo-ai",
+            "label": "Generative AI and Jobs: A Refined Global Index of Occupational Exposure"
           }
         ],
         "transitions": [
@@ -10979,310 +10491,23 @@
         ],
         "source_links": [
           {
-            "href": {
-              "$source": "ilo-ai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "ilo-ai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
+            "href": "https://www.cnipa.gov.cn/art/2026/5/20/art_104_206437.html",
+            "id": "b2-local-1",
+            "label": "国家知识产权局｜反不正当竞争法（2025年修订）"
           },
           {
-            "href": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_f374e8245320413181742e6d1baf4366.html",
+            "id": "b2-local-2",
+            "label": "市场监管总局｜个人信息保护法"
           },
           {
-            "href": {
-              "$source": "onet-custom",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-custom",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
-          },
-          {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
-          },
-          {
-            "href": {
-              "$source": "onet-hot",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-hot",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
-          },
-          {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
-          },
-          {
-            "href": {
-              "$source": "onet-training",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-training",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
-          },
-          {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
-          },
-          {
-            "href": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-custom",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-custom",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-localcert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-localcert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-localtraining",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-localtraining",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-localwages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-localwages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
+            "href": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
+            "label": "Generative AI and Jobs: A Refined Global Index of Occupational Exposure"
           }
         ]
       },
@@ -11330,15 +10555,11 @@
         },
         "note": "2026年11月9日复核。美国职业任务来自O*NET精确细类；美国工资与就业来自宽类。大陆用工看中科院岗位原文，行业工资只作背景。"
       },
-      "work_context_block": {
-        "$item": "intelligence-analysts.profile.work-context-block.5",
-        "block": "profile",
-        "copy_key": "career.item.work-context-block",
-        "type": "prose"
-      }
+      "work_context_block": "工作材料与制度：企业商业情报、开源情报、OSINT、威胁情报、CTI、证据矩阵、保密分级、反不正当竞争法、商业秘密。"
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
+      "interface.china_salary.section_label": "中国大陆行业工资",
       "interface.fit.interest_code_heading": "怎样读懂 I–C–E？",
       "interface.outlook.evidence_heading": "两类证据",
       "interface.path.promotion_evidence_label": "准备情况自检"
@@ -11351,12 +10572,26 @@
         "id": "intelligence-analysts.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "intelligence-analysts.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "intelligence-analysts.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/zh/career/jobs/intelligence-analysts",
     "section_titles": {
       "ai-impact": "AI影响度",
-      "china-salary": "中国大陆薪资",
+      "china-salary": "中国大陆行业工资",
       "direction-comparison": "相邻职业比较",
       "fit": "适配信号",
       "market-signals": "市场信号",
@@ -11374,7 +10609,7 @@
     "facts": [
       {
         "derivation": null,
-        "display_value": "证据不足：2025 年国家统计局公开工资为行业或人员大类聚合口径，未建立与 O*NET 33-3021.06 对应的中国大陆全国职业工资分布（本页按可见数据缺口登记）",
+        "display_value": "口径说明：2025 年国家统计局公开工资为行业或人员大类聚合口径，未建立与 O*NET 33-3021.06 对应的中国大陆全国职业工资分布（本页按可见数据缺口登记）",
         "fact_id": "cn-wage-nonprivate",
         "market": "中国大陆全国口径",
         "measure": "occupation wage availability",
@@ -11386,7 +10621,7 @@
       },
       {
         "derivation": null,
-        "display_value": "证据不足：中文页面语言不构成中国等价职业或工资映射，不得用行业均值或美国数据跨法域外推起薪、中位数或个人收入",
+        "display_value": "口径说明：中文页面语言不构成中国等价职业或工资映射，不得用行业均值或美国数据跨法域外推起薪、中位数或个人收入",
         "fact_id": "cn-wage-private",
         "market": "中国大陆全国口径",
         "measure": "cross-jurisdiction wage boundary",
@@ -11398,7 +10633,7 @@
       },
       {
         "derivation": null,
-        "display_value": "证据不足：认证不等于许可或授权；培训、证书与一次演练不自动产生涉密资格、披露权限或行动建议权（O*NET 33-3021.06）",
+        "display_value": "口径说明：认证不等于许可或授权；培训、证书与一次演练不自动产生涉密资格、披露权限或行动建议权（O*NET 33-3021.06）",
         "fact_id": "credential-boundary",
         "market": "美国",
         "measure": "qualification boundary",
@@ -11503,6 +10738,30 @@
         "source_refs": [
           "source-fermatmind-ai-rubric"
         ]
+      },
+      {
+        "derivation": null,
+        "display_value": "248752 元/年",
+        "fact_id": "b2-wage-0",
+        "market": "中国大陆",
+        "measure": "2025年城镇单位分行业年平均工资",
+        "occupation_scope": "信息传输、软件和信息技术服务业·城镇非私营单位",
+        "period": "2025 年度",
+        "source_refs": [
+          "b2-local-0"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "128166 元/年",
+        "fact_id": "b2-wage-1",
+        "market": "中国大陆",
+        "measure": "2025年城镇单位分行业年平均工资",
+        "occupation_scope": "信息传输、软件和信息技术服务业·城镇私营单位",
+        "period": "2025 年度",
+        "source_refs": [
+          "b2-local-0"
+        ]
       }
     ]
   },
@@ -11514,9 +10773,9 @@
       "label": "AI证据状态"
     },
     "badges": [
-      "来源比较、判断与简报",
-      "执法情报与科技情报分开看",
-      "IA-07：纸面证据核对"
+      "中国大陆岗位参考",
+      "城镇单位工资",
+      "离线练习"
     ],
     "metrics": [
       {
@@ -11547,7 +10806,7 @@
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "中国大陆精确职业工资（未取得）"
+        "label": "本地行业工资见下文"
       }
     ]
   },
@@ -11555,17 +10814,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "了解情报分析师怎样核来源、写判断，区分美国执法情报与大陆科技情报，查工资口径，并试做一份虚构证据简报。"
+      "text": "了解企业商业情报与威胁情报分析的分工，从合法公开资料验证来源、时间和转载关系。通过合成来源矩阵练习证据核对，并查看相关行业工资。"
     },
     "title": {
       "availability": "available",
-      "text": "情报分析师：做什么、入行与工资口径"
+      "text": "企业情报分析怎样核来源、时间和证据独立性"
     }
   },
-  "source_content_sha256": "5c53a4342ef205f46c5cf68b8d49c7600b4d8db758c704a550bee052658c839f",
+  "source_content_sha256": "ee67981bd88da1a403a739cfe902e5a7a7d09187b6f814cb0f39dd0f34ac153d",
   "subject": {
     "canonical_slug": "intelligence-analysts",
-    "name": "情报分析师",
-    "summary": "情报分析师核对不同来源，区分已知事实与不确定判断，并向有权限的读者提供简报。美国执法情报与中国大陆科技情报、产业研究的任务和入行要求不同；美国工资和就业表只覆盖上位职业。"
+    "name": "商业情报与威胁情报分析员",
+    "summary": "企业情报人员要把公开信息的发布时间、原始发布者和复核意见写入矩阵。商业分析定位市场问题，威胁情报则向防护团队提供依法可用的风险线索。"
   }
 }

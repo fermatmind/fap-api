@@ -2,6 +2,12 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
+      "fact:b2-wage-0": {
+        "status": "pending_mapping"
+      },
+      "fact:b2-wage-1": {
+        "status": "pending_mapping"
+      },
       "fact:employment": {
         "status": "pending_mapping"
       },
@@ -63,18 +69,6 @@
         "status": "pending_mapping"
       },
       "item:mental-health-counselors.ai-impact.ai-impact-table.8": {
-        "status": "pending_mapping"
-      },
-      "item:mental-health-counselors.china-salary.career-snapshot-primary-locale.1": {
-        "status": "mapped"
-      },
-      "item:mental-health-counselors.china-salary.career-snapshot-primary-locale.2": {
-        "status": "pending_mapping"
-      },
-      "item:mental-health-counselors.china-salary.career-snapshot-primary-locale.3": {
-        "status": "pending_mapping"
-      },
-      "item:mental-health-counselors.china-salary.career-snapshot-primary-locale.4": {
         "status": "pending_mapping"
       },
       "item:mental-health-counselors.direction-comparison.adjacent-career-comparison-table.1": {
@@ -140,41 +134,20 @@
       "item:mental-health-counselors.path.career-path-block.2": {
         "status": "pending_mapping"
       },
-      "item:mental-health-counselors.path.career-path-block.3": {
-        "status": "pending_mapping"
-      },
       "item:mental-health-counselors.path.career-path-block.4": {
-        "status": "pending_mapping"
-      },
-      "item:mental-health-counselors.path.career-path-block.5": {
         "status": "pending_mapping"
       },
       "item:mental-health-counselors.path.career-path-block.6": {
         "status": "pending_mapping"
       },
-      "item:mental-health-counselors.path.career-path-block.7": {
-        "status": "pending_mapping"
-      },
       "item:mental-health-counselors.path.career-path-block.8": {
-        "status": "pending_mapping"
-      },
-      "item:mental-health-counselors.path.credential-decision.11": {
-        "status": "pending_mapping"
-      },
-      "item:mental-health-counselors.path.entry-role-comparison.9": {
         "status": "pending_mapping"
       },
       "item:mental-health-counselors.path.entry-work-sample-data.1": {
         "status": "pending_mapping"
       },
-      "item:mental-health-counselors.path.interview-probation.10": {
+      "item:mental-health-counselors.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
-      },
-      "item:mental-health-counselors.path.seven-day-decision.1": {
-        "status": "mapped"
-      },
-      "item:mental-health-counselors.path.seven-day-trial.1": {
-        "status": "mapped"
       },
       "item:mental-health-counselors.profile.definition-block.1": {
         "status": "mapped"
@@ -198,18 +171,6 @@
         "status": "pending_mapping"
       },
       "item:mental-health-counselors.profile.definition-block.8": {
-        "status": "pending_mapping"
-      },
-      "item:mental-health-counselors.quick-decision.fermat-decision-card.1": {
-        "status": "mapped"
-      },
-      "item:mental-health-counselors.quick-decision.fermat-decision-card.2": {
-        "status": "pending_mapping"
-      },
-      "item:mental-health-counselors.quick-decision.fermat-decision-card.3": {
-        "status": "mapped"
-      },
-      "item:mental-health-counselors.quick-decision.fermat-decision-card.4": {
         "status": "pending_mapping"
       },
       "item:mental-health-counselors.risk.career-risk-cards.1": {
@@ -243,9 +204,6 @@
         "status": "pending_mapping"
       },
       "item:mental-health-counselors.us-salary.career-snapshot-secondary-locale.3": {
-        "status": "pending_mapping"
-      },
-      "item:mental-health-counselors.us-salary.career-snapshot-secondary-locale.4": {
         "status": "pending_mapping"
       },
       "item:mental-health-counselors.us-salary.career-snapshot-secondary-locale.5": {
@@ -3572,16 +3530,8 @@
         "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.01.explanation": {
-        "ref": {
-          "id": "mental-health-counselors.china-salary.career-snapshot-primary-locale.1",
-          "path": [
-            "data",
-            "paragraphs",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.01.headers.explanation": {
         "ref": null,
@@ -3664,18 +3614,8 @@
         "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.03.metric": {
-        "ref": {
-          "path": [
-            "components",
-            "career_snapshot_primary_locale",
-            "salary",
-            "bls_table",
-            2,
-            "指标"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.03.value": {
         "ref": null,
@@ -4724,550 +4664,172 @@
         "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.01.audience": {
-        "ref": {
-          "id": "mental-health-counselors.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            0,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.01.conditions": {
-        "ref": {
-          "id": "mental-health-counselors.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            0,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.01.credential": {
-        "ref": {
-          "id": "mental-health-counselors.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            0,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.01.investment": {
-        "ref": {
-          "id": "mental-health-counselors.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            0,
-            5
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.01.job_value": {
-        "ref": {
-          "id": "mental-health-counselors.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            0,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.01.limitation": {
-        "ref": {
-          "id": "mental-health-counselors.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            0,
-            6
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.01.universal_entry_requirement": {
-        "ref": {
-          "id": "mental-health-counselors.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            0,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.02.audience": {
-        "ref": {
-          "id": "mental-health-counselors.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            1,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.02.conditions": {
-        "ref": {
-          "id": "mental-health-counselors.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            1,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.02.credential": {
-        "ref": {
-          "id": "mental-health-counselors.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            1,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.02.investment": {
-        "ref": {
-          "id": "mental-health-counselors.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            1,
-            5
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.02.job_value": {
-        "ref": {
-          "id": "mental-health-counselors.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            1,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.02.limitation": {
-        "ref": {
-          "id": "mental-health-counselors.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            1,
-            6
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.02.universal_entry_requirement": {
-        "ref": {
-          "id": "mental-health-counselors.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            1,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.03.audience": {
-        "ref": {
-          "id": "mental-health-counselors.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            2,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.03.conditions": {
-        "ref": {
-          "id": "mental-health-counselors.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            2,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.03.credential": {
-        "ref": {
-          "id": "mental-health-counselors.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            2,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.03.investment": {
-        "ref": {
-          "id": "mental-health-counselors.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            2,
-            5
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.03.job_value": {
-        "ref": {
-          "id": "mental-health-counselors.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            2,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.03.limitation": {
-        "ref": {
-          "id": "mental-health-counselors.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            2,
-            6
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.03.universal_entry_requirement": {
-        "ref": {
-          "id": "mental-health-counselors.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            2,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.04.audience": {
-        "ref": {
-          "id": "mental-health-counselors.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            3,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.04.conditions": {
-        "ref": {
-          "id": "mental-health-counselors.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            3,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.04.credential": {
-        "ref": {
-          "id": "mental-health-counselors.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            3,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.04.investment": {
-        "ref": {
-          "id": "mental-health-counselors.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            3,
-            5
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.04.job_value": {
-        "ref": {
-          "id": "mental-health-counselors.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            3,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.04.limitation": {
-        "ref": {
-          "id": "mental-health-counselors.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            3,
-            6
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.04.universal_entry_requirement": {
-        "ref": {
-          "id": "mental-health-counselors.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            3,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.05.audience": {
-        "ref": {
-          "id": "mental-health-counselors.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            4,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.05.conditions": {
-        "ref": {
-          "id": "mental-health-counselors.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            4,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.05.credential": {
-        "ref": {
-          "id": "mental-health-counselors.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            4,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.05.investment": {
-        "ref": {
-          "id": "mental-health-counselors.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            4,
-            5
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.05.job_value": {
-        "ref": {
-          "id": "mental-health-counselors.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            4,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.05.limitation": {
-        "ref": {
-          "id": "mental-health-counselors.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            4,
-            6
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.05.universal_entry_requirement": {
-        "ref": {
-          "id": "mental-health-counselors.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            4,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.06.audience": {
-        "ref": {
-          "id": "mental-health-counselors.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            5,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.06.conditions": {
-        "ref": {
-          "id": "mental-health-counselors.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            5,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.06.credential": {
-        "ref": {
-          "id": "mental-health-counselors.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            5,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.06.investment": {
-        "ref": {
-          "id": "mental-health-counselors.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            5,
-            5
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.06.job_value": {
-        "ref": {
-          "id": "mental-health-counselors.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            5,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.06.limitation": {
-        "ref": {
-          "id": "mental-health-counselors.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            5,
-            6
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.06.universal_entry_requirement": {
-        "ref": {
-          "id": "mental-health-counselors.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            5,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.title": {
         "ref": null,
@@ -5366,519 +4928,156 @@
         "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.01.distinction": {
-        "ref": {
-          "id": "mental-health-counselors.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            0,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.01.employer_evidence": {
-        "ref": {
-          "id": "mental-health-counselors.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            0,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.01.initial_tasks": {
-        "ref": {
-          "id": "mental-health-counselors.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            0,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.01.no_experience_proof": {
-        "ref": {
-          "id": "mental-health-counselors.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            0,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.01.role": {
-        "ref": {
-          "id": "mental-health-counselors.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            0,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.02.distinction": {
-        "ref": {
-          "id": "mental-health-counselors.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            1,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.02.employer_evidence": {
-        "ref": {
-          "id": "mental-health-counselors.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            1,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.02.initial_tasks": {
-        "ref": {
-          "id": "mental-health-counselors.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            1,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.02.no_experience_proof": {
-        "ref": {
-          "id": "mental-health-counselors.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            1,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.02.role": {
-        "ref": {
-          "id": "mental-health-counselors.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            1,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.03.distinction": {
-        "ref": {
-          "id": "mental-health-counselors.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            2,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.03.employer_evidence": {
-        "ref": {
-          "id": "mental-health-counselors.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            2,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.03.initial_tasks": {
-        "ref": {
-          "id": "mental-health-counselors.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            2,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.03.no_experience_proof": {
-        "ref": {
-          "id": "mental-health-counselors.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            2,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.03.role": {
-        "ref": {
-          "id": "mental-health-counselors.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            2,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.04.distinction": {
-        "ref": {
-          "id": "mental-health-counselors.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            3,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.04.employer_evidence": {
-        "ref": {
-          "id": "mental-health-counselors.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            3,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.04.initial_tasks": {
-        "ref": {
-          "id": "mental-health-counselors.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            3,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.04.no_experience_proof": {
-        "ref": {
-          "id": "mental-health-counselors.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            3,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.04.role": {
-        "ref": {
-          "id": "mental-health-counselors.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            3,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.05.distinction": {
-        "ref": {
-          "id": "mental-health-counselors.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            4,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.05.employer_evidence": {
-        "ref": {
-          "id": "mental-health-counselors.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            4,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.05.initial_tasks": {
-        "ref": {
-          "id": "mental-health-counselors.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            4,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.05.no_experience_proof": {
-        "ref": {
-          "id": "mental-health-counselors.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            4,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.05.role": {
-        "ref": {
-          "id": "mental-health-counselors.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            4,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.title": {
         "ref": null,
         "status": "unfilled"
       },
       "entry_decisions.entry-work-sample-data.entries.01.description.01": {
-        "ref": {
-          "id": "mental-health-counselors.path.entry-work-sample-data.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "exercise-materials"
-            },
-            "values",
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-work-sample-data.entries.01.description.02": {
-        "ref": {
-          "id": "mental-health-counselors.path.entry-work-sample-data.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "exercise-materials"
-            },
-            "values",
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-work-sample-data.entries.01.title": {
-        "ref": {
-          "id": "mental-health-counselors.path.entry-work-sample-data.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "exercise-materials"
-            },
-            "values",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-work-sample-data.entries.02.description.01": {
-        "ref": {
-          "id": "mental-health-counselors.path.entry-work-sample-data.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "exercise-task"
-            },
-            "values",
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-work-sample-data.entries.02.description.02": {
-        "ref": {
-          "id": "mental-health-counselors.path.entry-work-sample-data.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "exercise-task"
-            },
-            "values",
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-work-sample-data.entries.02.title": {
-        "ref": {
-          "id": "mental-health-counselors.path.entry-work-sample-data.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "exercise-task"
-            },
-            "values",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-work-sample-data.entries.03.description.01": {
-        "ref": {
-          "id": "mental-health-counselors.path.entry-work-sample-data.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "exercise-approach"
-            },
-            "values",
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-work-sample-data.entries.03.description.02": {
-        "ref": {
-          "id": "mental-health-counselors.path.entry-work-sample-data.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "exercise-approach"
-            },
-            "values",
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-work-sample-data.entries.03.title": {
-        "ref": {
-          "id": "mental-health-counselors.path.entry-work-sample-data.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "exercise-approach"
-            },
-            "values",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-work-sample-data.entries.04.description.01": {
-        "ref": {
-          "id": "mental-health-counselors.path.entry-work-sample-data.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "exercise-boundary"
-            },
-            "values",
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-work-sample-data.entries.04.title": {
-        "ref": {
-          "id": "mental-health-counselors.path.entry-work-sample-data.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "exercise-boundary"
-            },
-            "values",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-work-sample-data.title": {
-        "ref": {
-          "id": "mental-health-counselors.path.entry-work-sample-data.1",
-          "path": [
-            "title"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.headers.boundary": {
         "ref": null,
@@ -5897,544 +5096,164 @@
         "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.01.boundary": {
-        "ref": {
-          "id": "mental-health-counselors.path.interview-probation.10",
-          "path": [
-            "data",
-            "rows",
-            0,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.01.observed_evidence": {
-        "ref": {
-          "id": "mental-health-counselors.path.interview-probation.10",
-          "path": [
-            "data",
-            "rows",
-            0,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.01.possible_check": {
-        "ref": {
-          "id": "mental-health-counselors.path.interview-probation.10",
-          "path": [
-            "data",
-            "rows",
-            0,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.01.stage": {
-        "ref": {
-          "id": "mental-health-counselors.path.interview-probation.10",
-          "path": [
-            "data",
-            "rows",
-            0,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.02.boundary": {
-        "ref": {
-          "id": "mental-health-counselors.path.interview-probation.10",
-          "path": [
-            "data",
-            "rows",
-            1,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.02.observed_evidence": {
-        "ref": {
-          "id": "mental-health-counselors.path.interview-probation.10",
-          "path": [
-            "data",
-            "rows",
-            1,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.02.possible_check": {
-        "ref": {
-          "id": "mental-health-counselors.path.interview-probation.10",
-          "path": [
-            "data",
-            "rows",
-            1,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.02.stage": {
-        "ref": {
-          "id": "mental-health-counselors.path.interview-probation.10",
-          "path": [
-            "data",
-            "rows",
-            1,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.03.boundary": {
-        "ref": {
-          "id": "mental-health-counselors.path.interview-probation.10",
-          "path": [
-            "data",
-            "rows",
-            2,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.03.observed_evidence": {
-        "ref": {
-          "id": "mental-health-counselors.path.interview-probation.10",
-          "path": [
-            "data",
-            "rows",
-            2,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.03.possible_check": {
-        "ref": {
-          "id": "mental-health-counselors.path.interview-probation.10",
-          "path": [
-            "data",
-            "rows",
-            2,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.03.stage": {
-        "ref": {
-          "id": "mental-health-counselors.path.interview-probation.10",
-          "path": [
-            "data",
-            "rows",
-            2,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.04.boundary": {
-        "ref": {
-          "id": "mental-health-counselors.path.interview-probation.10",
-          "path": [
-            "data",
-            "rows",
-            3,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.04.observed_evidence": {
-        "ref": {
-          "id": "mental-health-counselors.path.interview-probation.10",
-          "path": [
-            "data",
-            "rows",
-            3,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.04.possible_check": {
-        "ref": {
-          "id": "mental-health-counselors.path.interview-probation.10",
-          "path": [
-            "data",
-            "rows",
-            3,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.04.stage": {
-        "ref": {
-          "id": "mental-health-counselors.path.interview-probation.10",
-          "path": [
-            "data",
-            "rows",
-            3,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.title": {
         "ref": null,
         "status": "unfilled"
       },
       "entry_decisions.seven-day-decision.entries.01": {
-        "ref": {
-          "id": "mental-health-counselors.path.seven-day-decision.1",
-          "path": [
-            "data",
-            "entries",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-decision.entries.02": {
-        "ref": {
-          "id": "mental-health-counselors.path.seven-day-decision.1",
-          "path": [
-            "data",
-            "entries",
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-decision.entries.03": {
-        "ref": {
-          "id": "mental-health-counselors.path.seven-day-decision.1",
-          "path": [
-            "data",
-            "entries",
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-decision.entries.04": {
-        "ref": {
-          "id": "mental-health-counselors.path.seven-day-decision.1",
-          "path": [
-            "data",
-            "entries",
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-decision.entries.05": {
-        "ref": {
-          "id": "mental-health-counselors.path.seven-day-decision.1",
-          "path": [
-            "data",
-            "entries",
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-decision.entries.06": {
-        "ref": {
-          "id": "mental-health-counselors.path.seven-day-decision.1",
-          "path": [
-            "data",
-            "entries",
-            5
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-decision.entries.07": {
-        "ref": {
-          "id": "mental-health-counselors.path.seven-day-decision.1",
-          "path": [
-            "data",
-            "entries",
-            6
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-decision.title": {
-        "ref": {
-          "id": "mental-health-counselors.path.seven-day-decision.1",
-          "path": [
-            "title"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.01.description.01": {
-        "ref": {
-          "id": "mental-health-counselors.path.seven-day-trial.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "entry-trial-day-1"
-            },
-            "values",
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.01.title": {
-        "ref": {
-          "id": "mental-health-counselors.path.seven-day-trial.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "entry-trial-day-1"
-            },
-            "values",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.02.description.01": {
-        "ref": {
-          "id": "mental-health-counselors.path.seven-day-trial.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "entry-trial-day-2"
-            },
-            "values",
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.02.title": {
-        "ref": {
-          "id": "mental-health-counselors.path.seven-day-trial.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "entry-trial-day-2"
-            },
-            "values",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.03.description.01": {
-        "ref": {
-          "id": "mental-health-counselors.path.seven-day-trial.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "entry-trial-day-3"
-            },
-            "values",
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.03.title": {
-        "ref": {
-          "id": "mental-health-counselors.path.seven-day-trial.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "entry-trial-day-3"
-            },
-            "values",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.04.description.01": {
-        "ref": {
-          "id": "mental-health-counselors.path.seven-day-trial.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "entry-trial-day-4"
-            },
-            "values",
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.04.title": {
-        "ref": {
-          "id": "mental-health-counselors.path.seven-day-trial.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "entry-trial-day-4"
-            },
-            "values",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.05.description.01": {
-        "ref": {
-          "id": "mental-health-counselors.path.seven-day-trial.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "entry-trial-day-5"
-            },
-            "values",
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.05.title": {
-        "ref": {
-          "id": "mental-health-counselors.path.seven-day-trial.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "entry-trial-day-5"
-            },
-            "values",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.06.description.01": {
-        "ref": {
-          "id": "mental-health-counselors.path.seven-day-trial.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "entry-trial-day-6"
-            },
-            "values",
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.06.title": {
-        "ref": {
-          "id": "mental-health-counselors.path.seven-day-trial.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "entry-trial-day-6"
-            },
-            "values",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.07.description.01": {
-        "ref": {
-          "id": "mental-health-counselors.path.seven-day-trial.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "entry-trial-day-7"
-            },
-            "values",
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.07.title": {
-        "ref": {
-          "id": "mental-health-counselors.path.seven-day-trial.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "entry-trial-day-7"
-            },
-            "values",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.title": {
-        "ref": {
-          "id": "mental-health-counselors.path.seven-day-trial.1",
-          "path": [
-            "title"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "faq_block.items.01.answer": {
         "ref": {
@@ -6693,16 +5512,8 @@
         "status": "unfilled"
       },
       "fermat_decision_card.caveat": {
-        "ref": {
-          "id": "mental-health-counselors.quick-decision.fermat-decision-card.1",
-          "path": [
-            "data",
-            "paragraphs",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "fermat_decision_card.summary": {
         "ref": null,
@@ -6720,16 +5531,8 @@
         "status": "mapped"
       },
       "fit_decision_checklist.boundary": {
-        "ref": {
-          "id": "mental-health-counselors.quick-decision.fermat-decision-card.3",
-          "path": [
-            "data",
-            "paragraphs",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "fit_decision_checklist.how": {
         "ref": null,
@@ -12325,68 +11128,11 @@
   },
   "blocks": [
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.quick-decision",
       "id": "quick-decision",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "如果你更喜欢迅速给建议，不喜欢跟进、记录和督导，选择时要谨慎；心理咨询常需要持续对话并守住职责边界。"
-            ]
-          },
-          "id": "mental-health-counselors.quick-decision.fermat-decision-card.1",
-          "source_refs": [
-            "source-pack-onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "也可以问督导，目标岗位有哪些支持与转介流程。"
-            ]
-          },
-          "id": "mental-health-counselors.quick-decision.fermat-decision-card.2",
-          "source_refs": [
-            "source-pack-onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "如果你喜欢认真倾听、持续跟进对话，并愿意按明确流程转介，可以进一步了解心理咨询工作。"
-            ]
-          },
-          "id": "mental-health-counselors.quick-decision.fermat-decision-card.3",
-          "source_refs": [
-            "source-pack-onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "只使用虚构记录。涉及评估、照护决定或资料披露，按适用流程交具资质或有授权的人处理。"
-            ]
-          },
-          "id": "mental-health-counselors.quick-decision.fermat-decision-card.4",
-          "source_refs": [
-            "source-pack-onet-details"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -12614,7 +11360,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "职业探索只做第 09 节 HC-16 和另一个七日新题 W-HC，两者仅用虚构的预约与交接记录。"
+              "职业探索只做第 09 节 HC-16 和另一个七日新题 W-HC，两者仅用合成的预约与交接记录。"
             ]
           },
           "id": "mental-health-counselors.ai-impact.ai-impact-table.2",
@@ -12710,68 +11456,11 @@
       ]
     },
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.china-salary",
       "id": "china-salary",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "中国大陆心理健康咨询师：工资证据与适用边界"
-            ]
-          },
-          "id": "mental-health-counselors.china-salary.career-snapshot-primary-locale.1",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "国家统计局2025卫生和社会工作行业非私营146,266、私营75,631元/年税前均值；仅匹配相关雇主，行业均值不是心理健康咨询师中位数、分位、月薪或个人收入。"
-            ]
-          },
-          "id": "mental-health-counselors.china-salary.career-snapshot-primary-locale.2",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "类别边界：zh-CN 只是页面语言，不是本职业在中国大陆存在精确等价职业的证明；不得用行业均值或美国工资跨法域外推起薪、中位数或个人收入。"
-            ]
-          },
-          "id": "mental-health-counselors.china-salary.career-snapshot-primary-locale.3",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "证据不足：未取得中国精确对应心理健康咨询师全国工资分布或起薪；下列只作相关卫生和社会工作雇主行业税前年均参考，不填补缺口。"
-            ]
-          },
-          "id": "mental-health-counselors.china-salary.career-snapshot-primary-locale.4",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -12818,20 +11507,6 @@
           "id": "mental-health-counselors.us-salary.career-snapshot-secondary-locale.3",
           "source_refs": [
             "onet-trends"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "data": {
-            "paragraphs": [
-              "当前O*NET21-1014雇主行业分布卫生和社会援助77%、其他（含教育与政府）23%；原页未明示统计年；非组合职业分行业工资或需求率。｜https://www.onetonline.org/link/industry/21-1014.00"
-            ]
-          },
-          "id": "mental-health-counselors.us-salary.career-snapshot-secondary-locale.4",
-          "source_refs": [
-            "source-pack-onet-industry"
           ],
           "type": "prose"
         },
@@ -12922,7 +11597,7 @@
           "data": {
             "entries": [
               "九型人格：可用类型描述提出自我观察问题，不是咨询能力或执业资格证据。",
-              "回到虚构案例核事实与未知项，不能按类型决定当事人的诊断或安全状态。"
+              "回到合成案例核事实与未知项，不能按类型决定当事人的诊断或安全状态。"
             ]
           },
           "id": "mental-health-counselors.fit.riasec-fit-block.4",
@@ -12980,7 +11655,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "职业探索只做第 09 节 HC-16 和另一个七日新题 W-HC，两者仅用虚构的预约与交接记录。"
+              "职业探索只做第 09 节 HC-16 和另一个七日新题 W-HC，两者仅用合成的预约与交接记录。"
             ]
           },
           "id": "mental-health-counselors.fit.riasec-fit-block.8",
@@ -13108,20 +11783,6 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "BLS美国心理健康咨询师通常需硕士与实习，所有州要求执照，考试及督导临床工作等具体要求按州核；这是本职业要求，不由Job Zone Five推出。中国按实际咨询/治疗类别与机构核要求。"
-            ]
-          },
-          "id": "mental-health-counselors.path.career-path-block.3",
-          "source_refs": [
-            "source-pack-onet-localcert"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
               "能力证据：咨询经验常以评估、咨询计划、干预与督导记录为证据，需说明人群、情境与结果（脱敏）。"
             ]
           },
@@ -13136,40 +11797,12 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "合规要求：保密、知情同意、危机处置与强制报告按所在地法律与执照规则核验，不同法域差异较大。"
-            ]
-          },
-          "id": "mental-health-counselors.path.career-path-block.5",
-          "source_refs": [
-            "source-pack-onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "职业探索只做第 09 节 HC-16 和另一个七日新题 W-HC，两者仅用虚构的预约与交接记录。"
+              "职业探索只做第 09 节 HC-16 和另一个七日新题 W-HC，两者仅用合成的预约与交接记录。"
             ]
           },
           "id": "mental-health-counselors.path.career-path-block.6",
           "source_refs": [
             "source-pack-onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "边界：学位、执照、注册与机构授权不是同一状态；能否开展评估、咨询或危机处置取决于法域与执照范围。"
-            ]
-          },
-          "id": "mental-health-counselors.path.career-path-block.7",
-          "source_refs": [
-            "source-pack-onet-localcert"
           ],
           "type": "prose"
         },
@@ -13189,320 +11822,40 @@
         },
         {
           "availability": "available",
-          "copy_key": "career.item.entry-role-comparison",
-          "data": {
-            "column_keys": [
-              "career.column.stage",
-              "career.column.task",
-              "career.column.boundary",
-              "career.column.evidence",
-              "career.column.next"
-            ],
-            "column_labels": [
-              "阶段",
-              "任务",
-              "权限边界",
-              "证明材料",
-              "下一步"
-            ],
-            "rows": [
-              [
-                "学习阶段",
-                "用 HC-16 核虚构预约凭证。",
-                "不接真实个案、不诊断或安全分级",
-                "两行纸面凭证及一份给排班员的交接。",
-                "下一阶段先核资格、督导与机构授权"
-              ],
-              [
-                "受监督训练阶段",
-                "按已核资格与督导范围参与服务",
-                "危机处置须按流程升级",
-                "评估、咨询与督导记录",
-                "下一阶段先核资格、督导与机构授权"
-              ],
-              [
-                "授权内常规服务",
-                "在授权范围承担常规咨询与记录",
-                "处置权限按执照与机构确认",
-                "复杂案例与转介记录",
-                "下一阶段先核资格、督导与机构授权"
-              ],
-              [
-                "复杂协作阶段",
-                "按资格与授权参与复杂协作转介",
-                "授权与合规由机构确认",
-                "督导与改进记录",
-                "下一阶段先核资格、督导与机构授权"
-              ],
-              [
-                "授权带教阶段",
-                "在授权范围内主导规范与培训",
-                "不得替代法律与监管职能",
-                "规范与培训记录",
-                "下一阶段先核资格、督导与机构授权"
-              ]
-            ]
-          },
-          "id": "mental-health-counselors.path.entry-role-comparison.9",
-          "source_refs": [
-            "source-pack-onet-details"
-          ],
-          "type": "table"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.interview-probation",
-          "data": {
-            "column_keys": [
-              "career.column.scenario",
-              "career.column.action",
-              "career.column.review",
-              "career.column.evidence"
-            ],
-            "column_labels": [
-              "情境",
-              "行动",
-              "复核要点",
-              "交付证据"
-            ],
-            "rows": [
-              [
-                "面试前准备",
-                "到第 09 节用 HC-16 核虚构预约凭证，拟交排班员的便笺。独立的 W-HC 核联系偏好和督导签认。",
-                "按 HC-16 题后量规独立回核，同伴复核可选。",
-                "虚构凭证便笺、待核项与纸面交接。"
-              ],
-              [
-                "面试现场",
-                "说明如何做风险筛查与升级",
-                "由面试方确认结论逻辑",
-                "风险与升级说明"
-              ],
-              [
-                "监督下交付",
-                "按已核资格与督导范围参与服务记录",
-                "由督导复核服务与记录",
-                "评估与记录样本"
-              ],
-              [
-                "实际岗位评价阶段",
-                "在已核资格、督导和机构授权范围内承担常规任务",
-                "由督导确认范围与合规",
-                "咨询与督导记录"
-              ]
-            ]
-          },
-          "id": "mental-health-counselors.path.interview-probation.10",
-          "source_refs": [
-            "source-pack-onet-details"
-          ],
-          "type": "table"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.credential-decision",
-          "data": {
-            "column_keys": [
-              "career.column.state",
-              "career.column.proof",
-              "career.column.authority",
-              "career.column.condition",
-              "career.column.gap",
-              "career.column.owner",
-              "career.column.next"
-            ],
-            "column_labels": [
-              "类别",
-              "证明材料",
-              "核验方",
-              "核验条件",
-              "权限边界",
-              "责任方",
-              "下一步"
-            ],
-            "rows": [
-              [
-                "学历",
-                "美国通常硕士与实习；中国按实际岗位要求核",
-                "用人单位与院校",
-                "按岗位核验",
-                "学历不等同执照",
-                "用人单位",
-                "按岗位要求核对"
-              ],
-              [
-                "实习与督导",
-                "受督导实习时数",
-                "院校与机构",
-                "按时数与内容核验",
-                "实习不等同独立执业",
-                "院校与机构",
-                "核对督导记录"
-              ],
-              [
-                "执照或注册",
-                "按法域要求的执照",
-                "主管部门",
-                "按所在地规则核验",
-                "执照范围不等同全部职责",
-                "主管部门",
-                "核对适用范围"
-              ],
-              [
-                "伦理培训",
-                "伦理与保密培训",
-                "院校或机构",
-                "按机构要求核验",
-                "培训不等同执照",
-                "机构",
-                "核对培训有效性"
-              ],
-              [
-                "机构授权",
-                "岗位授权与权限说明",
-                "用人单位",
-                "按机构流程核验",
-                "授权不等同临床诊断权",
-                "用人单位",
-                "核对授权链"
-              ],
-              [
-                "危机处置授权",
-                "危机处置与转介流程",
-                "机构与督导",
-                "按职能类型核验",
-                "处置不等同法律职能",
-                "机构与督导",
-                "按流程确认"
-              ]
-            ]
-          },
-          "id": "mental-health-counselors.path.credential-decision.11",
-          "source_refs": [
-            "source-pack-onet-localcert"
-          ],
-          "type": "table"
-        },
-        {
-          "availability": "available",
           "copy_key": "career.item.entry-work-sample-data",
           "data": {
             "entries": [
               {
-                "id": "exercise-materials",
+                "id": "materials",
                 "values": [
-                  "虚构材料：HC-16（约 10 分钟）",
-                  "虚构训练台规定：预约须记录偏好时段及排班确认，才标为已约。",
-                  "H2 有偏好时段及排班确认；H3 有偏好时段及日历占位草稿。",
-                  "由排班员确认预约，不做心理评估，也不使用真人资料。"
+                  "题目资料",
+                  "一份机构示例有服务范围确认、记录共享对象、接收人三个字段。预约 H7 有服务范围确认，授权只许给督导，接收栏却填前台共享盘。"
                 ]
               },
               {
-                "id": "exercise-task",
+                "id": "task",
                 "values": [
-                  "任务与交付",
-                  "写两行跟进，逐一列编号、凭证和下一步。",
-                  "写清谁可确认排班。"
-                ]
-              },
-              {
-                "id": "exercise-approach",
-                "values": [
-                  "题后参考",
-                  "H2 两种凭证齐全；H3 的占位草稿不是预约确认。",
-                  "把疑问交排班员，H3 保留待办。"
-                ]
-              },
-              {
-                "id": "exercise-boundary",
-                "values": [
-                  "独立自核量规",
-                  "核两个编号、确认凭证和决定责任。"
+                  "任务",
+                  "指出冲突，写一条给机构督导的移交说明。仅用编号。"
                 ]
               }
             ]
           },
           "id": "mental-health-counselors.path.entry-work-sample-data.1",
-          "title": "HC-16：准备一次后续预约交接",
+          "title": "离线练习｜初访记录移交",
           "type": "cards"
         },
         {
           "availability": "available",
-          "copy_key": "career.item.seven-day-trial",
+          "copy_key": "career.item.entry-work-sample-data",
           "data": {
-            "entries": [
-              {
-                "id": "entry-trial-day-1",
-                "values": [
-                  "第 1 天",
-                  "开始新题 W-HC。虚构训练服务要求 J8、J9 发跟进前有联系偏好及督导签认。抄下规则。"
-                ]
-              },
-              {
-                "id": "entry-trial-day-2",
-                "values": [
-                  "第 2 天",
-                  "J8 偏好书面留言；J9 的偏好栏空白。分别登记，不猜测。"
-                ]
-              },
-              {
-                "id": "entry-trial-day-3",
-                "values": [
-                  "第 3 天",
-                  "J8 有督导签认；J9 只有未签草稿。分别标出证据。"
-                ]
-              },
-              {
-                "id": "entry-trial-day-4",
-                "values": [
-                  "第 4 天",
-                  "写一句给虚构督导的问题，核 J9 缺失记录。"
-                ]
-              },
-              {
-                "id": "entry-trial-day-5",
-                "values": [
-                  "第 5 天",
-                  "写两行交接，列依据和下一步，先不发送消息。"
-                ]
-              },
-              {
-                "id": "entry-trial-day-6",
-                "values": [
-                  "第 6 天",
-                  "独立对照第 1 天规则及第 2–3 天记录复核交接；完成后可选请同伴看。"
-                ]
-              },
-              {
-                "id": "entry-trial-day-7",
-                "values": [
-                  "第 7 天",
-                  "写下你是否喜欢细致跟进，以及入行前想了解哪种督导。"
-                ]
-              }
+            "paragraphs": [
+              "H7 的授权限于督导，现有接收栏越出授权。保留原记录，向督导核对接收对象及更正流程。题面不涉及诊断或处方。"
             ]
           },
-          "id": "mental-health-counselors.path.seven-day-trial.1",
-          "title": "七天纸面体验：独立新题",
-          "type": "timeline"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.seven-day-decision",
-          "data": {
-            "entries": [
-              "我列了两个编号。",
-              "我核了两项条件。",
-              "我没有猜测缺失资料。",
-              "我写清了下一责任人。",
-              "我只使用虚构材料。",
-              "我可以独立再核一遍。",
-              "我确定了一项要练的能力。"
-            ]
-          },
-          "id": "mental-health-counselors.path.seven-day-decision.1",
-          "title": "七天后的判断问题",
-          "type": "list"
+          "id": "mental-health-counselors.path.entry-work-sample-data.2",
+          "title": "纸面样答",
+          "type": "notice"
         }
       ]
     },
@@ -13644,33 +11997,30 @@
                 ]
               },
               {
-                "answer": "证据不足：本页未取得与O*NET21-1014.00精确对应的中国大陆全国职业工资分布。此前公开资料有界核查不能证明不存在统计；行业或人员大类平均不能替代本职业中位数，本页不代填。",
+                "answer": "国家统计局 2025 年表 2、表 5 显示，卫生和社会工作年平均工资为非私营 146266 元、私营 75631 元。职业级全国工资待查。仅适用于该行业单位作背景。机构雇员与独立咨询的固定工资、排班以及按次收费不能直接比较。",
                 "id": "mental-health-counselors.faq.6",
-                "question": "中国大陆薪资证据是什么？",
+                "question": "国家统计局的行业工资可以怎么参考？",
                 "question_key": "career.faq.mental-health-counselors.6",
                 "source_refs": [
-                  "nbs-wages"
+                  "b2-local-0"
                 ]
               },
               {
-                "answer": "BLS 表 1.2 的物质使用、行为障碍及心理健康咨询师（21-1018 合计）：2025 年 5 月年工资中位数 59,350 美元；2025 年美国有 533,400 个岗位，2035 年预计 631,400 个（+18.4%），预计年均空缺 50,500 个，含替换需求。 这是组合统计，不单列心理健康咨询师。",
+                "answer": "行业平均工资涵盖统计范围内各类岗位。实际报价须核地区、用人单位、工时与计酬方式。",
                 "id": "mental-health-counselors.faq.7",
-                "question": "美国薪资证据是什么？",
+                "question": "行业均值能代表个人工资吗？",
                 "question_key": "career.faq.mental-health-counselors.7",
                 "source_refs": [
-                  "onet-wages",
-                  "onet-trends"
+                  "b2-local-0"
                 ]
               },
               {
-                "answer": "美国 BLS 将心理健康咨询师的执照规则与统计组合区分：全美各州均要求其持照，包含全国考试和受督导临床实务；细节以目标州主管部门为准。中国大陆《精神卫生法》第 23 条规定，心理咨询人员依执业规范提供专业心理咨询，不得从事心理治疗或者精神障碍的诊断、治疗；发现来访者可能患有精神障碍时，应建议到符合法定条件的医疗机构就诊。",
+                "answer": "社会面心理咨询人员可以提供心理健康支持，精神卫生法规定其不得从事心理治疗或者精神障碍的诊断、治疗。发现可能有精神障碍的，建议到符合规定的医疗机构就诊，并履行隐私和保密义务。",
                 "id": "mental-health-counselors.faq.8",
-                "question": "入行和训练路径通常是什么样的？",
+                "question": "在中国大陆做心理咨询从业者，要核对哪些上岗条件？",
                 "question_key": "career.faq.mental-health-counselors.8",
                 "source_refs": [
-                  "source-pack-onet-localcert",
-                  "bls-ooh-licensure",
-                  "cn-mental-health-law-article23"
+                  "b2-local-1"
                 ]
               }
             ]
@@ -14116,6 +12466,24 @@
                 "publisher": "美国劳工部就业与培训管理局",
                 "scope": "exact",
                 "url": "https://creativecommons.org/licenses/by/4.0/"
+              },
+              {
+                "details": [],
+                "id": "b2-local-0",
+                "name": "国家统计局｜2025年城镇单位平均工资表 2、表 5",
+                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
+              },
+              {
+                "details": [],
+                "id": "b2-local-1",
+                "name": "卫生健康主管部门｜精神卫生法",
+                "url": "https://wjw.wuhan.gov.cn/zwgk_28/zcgz/202001/t20200114_803361.shtml"
+              },
+              {
+                "details": [],
+                "id": "b2-local-2",
+                "name": "市场监管总局｜个人信息保护法",
+                "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_f374e8245320413181742e6d1baf4366.html"
               }
             ]
           },
@@ -14366,7 +12734,7 @@
             "方向": "咨询与安全"
           }
         ],
-        "evidence_intro": "证据不足：未取得本职业生成式AI组织采用率、可靠咨询效果或岗位因果数据；现有任务和组合预测不测这些结果。各任务辅助为编辑假设。",
+        "evidence_intro": "口径说明：未取得本职业生成式AI组织采用率、可靠咨询效果或岗位因果数据；现有任务和组合预测不测这些结果。各任务辅助为编辑假设。",
         "evidence_rows": [
           {
             "使用限制": "来源按本页登记口径使用；任务辅助是编辑假设，不证明组织采用、临床效能或替代。",
@@ -14445,7 +12813,7 @@
             "问题": "应核对什么证据？"
           },
           {
-            "回答": "在本虚构题面权限未知，交负责人核适用规则，不自行披露。",
+            "回答": "在本合成题面权限未知，交负责人核适用规则，不自行披露。",
             "来源": "本职业任务基础与编辑边界",
             "链接": "https://www.onetonline.org/link/details/21-1014.00",
             "问题": "亲友索要记录怎么办？"
@@ -14457,7 +12825,7 @@
             "问题": "工具可以确认安全吗？"
           },
           {
-            "回答": "用 HC-16 核虚构预约凭证并拟交接；不使用真实来访者资料。",
+            "回答": "用 HC-16 核合成预约凭证并拟交接；不使用真实来访者资料。",
             "来源": "本职业任务基础与编辑边界",
             "链接": "https://www.onetonline.org/link/details/21-1014.00",
             "问题": "如何开始纸面试验？"
@@ -14467,7 +12835,7 @@
         "responsibility_steps": [
           {
             "步骤": "核输入",
-            "说明": "只用本练习虚构材料，不上传真实个案信息。"
+            "说明": "只用本练习合成材料，不上传真实个案信息。"
           },
           {
             "步骤": "限权限",
@@ -14560,7 +12928,7 @@
         "transition": "比较相邻咨询与社会服务方向时，核目标任务、学历、执照和督导；不得自动互认。"
       },
       "breadcrumb": {
-        "label": "心理健康咨询师",
+        "label": "心理咨询从业者",
         "slug": "mental-health-counselors"
       },
       "career_path_block": {
@@ -14608,74 +12976,35 @@
             "stage": "责任扩展"
           }
         ],
-        "direct_answer": "BLS美国心理健康咨询师通常需硕士与实习，所有州要求执照，考试及督导临床工作等具体要求按州核；这是本职业要求，不由Job Zone Five推出。中国按实际咨询/治疗类别与机构核要求。 中国大陆《精神卫生法》第 23 条规定，心理咨询人员依执业规范提供专业心理咨询，不得从事心理治疗或者精神障碍的诊断、治疗；发现来访者可能患有精神障碍时，应建议到符合法定条件的医疗机构就诊。",
-        "entry_heading": "入行路径与可检查证据",
+        "direct_answer": "社会面心理咨询人员可以提供心理健康支持，精神卫生法规定其不得从事心理治疗或者精神障碍的诊断、治疗。",
+        "entry_heading": "入行练习与岗位资格",
         "heading": "心理健康咨询师的入行路径、资格边界与职业发展",
         "locale_requirements": {
-          "credential_boundary": "学位、执照、注册与机构授权不是同一状态；能否开展评估、咨询或危机处置取决于法域与执照范围。",
-          "jurisdiction": "美国州执照要求；中国精神卫生法按实际咨询/治疗职责分别核",
-          "summary": {
-            "$join": [
-              {
-                "$item": "mental-health-counselors.path.career-path-block.3",
-                "block": "path",
-                "copy_key": "career.item.career-path-block",
-                "type": "prose"
-              },
-              {
-                "$item": "mental-health-counselors.path.career-path-block.5",
-                "block": "path",
-                "copy_key": "career.item.career-path-block",
-                "type": "prose"
-              },
-              {
-                "$item": "mental-health-counselors.path.career-path-block.7",
-                "block": "path",
-                "copy_key": "career.item.career-path-block",
-                "type": "prose"
-              },
-              "BLS美国心理健康咨询师通常需硕士与实习，所有州要求执照，考试及督导临床工作等具体要求按州核；这是本职业要求，不由Job Zone Five推出。中国按实际咨询/治疗类别与机构核要求。"
-            ],
-            "separator": "；"
-          }
+          "credential_boundary": "社会面心理咨询人员可以提供心理健康支持，精神卫生法规定其不得从事心理治疗或者精神障碍的诊断、治疗。发现可能有精神障碍的，建议到符合规定的医疗机构就诊，并履行隐私和保密义务。",
+          "jurisdiction": "中国大陆",
+          "summary": "按岗位性质核适用资格和责任人。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": "https://www.bls.gov/ooh/community-and-social-service/substance-abuse-behavioral-disorder-and-mental-health-counselors.htm",
-            "id": "source-pack-onet-summary",
-            "label": "BLS心理健康咨询师入行要求",
-            "scope": "组合页面中本职业教育、实习、州执照段落，非中国许可"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": "https://www.onetonline.org/link/details/21-1014.00",
-            "id": "source-pack-onet-details",
-            "label": "本职业任务与范围",
-            "scope": "不得用学习年限自动解锁执业。"
+            "href": "https://wjw.wuhan.gov.cn/zwgk_28/zcgz/202001/t20200114_803361.shtml",
+            "id": "b2-local-1",
+            "label": "卫生健康主管部门｜精神卫生法"
           },
           {
-            "href": "https://www.onetonline.org/link/localtraining/21-1014.00",
-            "id": "source-pack-onet-localtraining",
-            "label": "美国训练查询入口",
-            "scope": "目录不证明完成训练或已有资格。"
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_f374e8245320413181742e6d1baf4366.html",
+            "id": "b2-local-2",
+            "label": "市场监管总局｜个人信息保护法"
           },
           {
-            "href": "https://www.onetonline.org/link/localcert/21-1014.00",
-            "id": "source-pack-onet-localcert",
-            "label": "美国认证查询入口",
-            "scope": "目录不是州执照或机构授权。"
-          },
-          {
-            "href": "https://www.pkusz.edu.cn/info/1056/6599.htm",
-            "id": "cn-pkusz-counseling-vacancy",
-            "label": "北京大学深圳研究生院心理咨询岗位",
-            "scope": "2026 年 3 月 20 日公告列日常咨询、预约流程和对外协作；申请已于 4 月 3 日截止，条件仅代表该校。"
-          },
-          {
-            "href": "https://wjw.beijing.gov.cn/zwgk_20040/zcwj2022/flfg/202304/t20230407_2992810.html",
-            "id": "cn-mental-health-law-article23",
-            "label": "《中华人民共和国精神卫生法》第 23 条",
-            "scope": "中国大陆《精神卫生法》第 23 条规定，心理咨询人员依执业规范提供专业心理咨询，不得从事心理治疗或者精神障碍的诊断、治疗；发现来访者可能患有精神障碍时，应建议到符合法定条件的医疗机构就诊。"
+            "href": "https://www.onetcenter.org/database.html",
+            "id": "onet-database",
+            "label": "O*NET Database"
           }
         ],
         "tracks": [
@@ -14685,7 +13014,7 @@
               {
                 "credentials": "按具体法域、机构与雇主规则核验。",
                 "next_moves": "核下一阶段任务、资格及授权后再训练，不保证独立执业或晋升。",
-                "readiness_evidence": "职业探索只做第 09 节 HC-16 和另一个七日新题 W-HC，两者仅用虚构的预约与交接记录。",
+                "readiness_evidence": "职业探索只做第 09 节 HC-16 和另一个七日新题 W-HC，两者仅用合成的预约与交接记录。",
                 "responsibility": "HC-16 与 W-HC 仅作纸面练习；真实服务须核资格、督导和机构授权。",
                 "role": "纸面需求摘录"
               },
@@ -15073,154 +13402,104 @@
         "schema_version": "career.work_risk.v1",
         "source_links": [
           {
-            "href": "https://www.onetonline.org/link/details/21-1014.00",
-            "id": "onet-details",
-            "label": "Mental Health Counselors 21-1014.00",
-            "scope": "职业范围、来源口径与责任边界"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": "https://www.onetonline.org/link/details/21-1014.00",
-            "id": "source-pack-onet-details",
-            "label": "21-1014.00 - Mental Health Counselors",
-            "scope": "职业范围、来源口径与责任边界"
+            "href": "https://wjw.wuhan.gov.cn/zwgk_28/zcgz/202001/t20200114_803361.shtml",
+            "id": "b2-local-1",
+            "label": "卫生健康主管部门｜精神卫生法"
           },
           {
-            "href": "https://www.onetonline.org/link/summary/21-1014.00",
-            "id": "source-pack-onet-summary",
-            "label": "21-1014.00 - Mental Health Counselors",
-            "scope": "职业范围、来源口径与责任边界"
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_f374e8245320413181742e6d1baf4366.html",
+            "id": "b2-local-2",
+            "label": "市场监管总局｜个人信息保护法"
           },
           {
-            "href": "https://www.onetonline.org/link/industry/21-1014.00",
-            "id": "source-pack-onet-industry",
-            "label": "Industries: 21-1014.00 - Mental Health Counselors",
-            "scope": "职业范围、来源口径与责任边界"
-          },
-          {
-            "href": "https://wjw.beijing.gov.cn/zwgk_20040/zcwj2022/flfg/202304/t20230407_2992810.html",
-            "id": "source-pack-onet-custom",
-            "label": "中国精神卫生法",
-            "scope": "中国保密与咨询/治疗/诊断职责，不代替美国州执照规则"
+            "href": "https://www.onetcenter.org/database.html",
+            "id": "onet-database",
+            "label": "O*NET Database"
           }
         ]
       },
       "career_snapshot_primary_locale": {
+        "callout": "下表为人民币年平均工资。",
         "salary": {
           "bls_table": [
             {
-              "指标": "中国职业工资数据",
-              "数值": "未提供",
-              "说明": "未取得与该职业精确对应的全国工资分布。"
+              "fact_ref": "b2-wage-0",
+              "指标": "卫生和社会工作·城镇非私营单位",
+              "数值": "146266 元/年",
+              "说明": "国家统计局行业背景"
             },
             {
-              "指标": "2025卫生和社会工作行业参考",
-              "数值": "非私营146,266；私营75,631元/年",
-              "说明": "中国城镇单位卫生和社会工作行业内就业人员税前年平均工资；非职业中位/月薪｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
-            },
-            {
-              "指标": "统一起薪",
-              "数值": "未提供",
-              "说明": "没有同范围、同地区、同岗位的可比数据。"
+              "fact_ref": "b2-wage-1",
+              "指标": "卫生和社会工作·城镇私营单位",
+              "数值": "75631 元/年",
+              "说明": "国家统计局行业背景"
             }
           ],
-          "china_ai_row": {
-            "$item": "mental-health-counselors.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "mental-health-counselors.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
+          "china_ai_row": "行业统计未单列工具使用情况。",
+          "china_class_row": "按用人单位行业理解统计。",
           "china_edu_table": [
             {
-              "学历段": "学历核对",
-              "岗位方向": "心理健康咨询学习",
-              "说明": "美国Job Zone5为研究生准备线索，不设中国统一学历门槛。"
+              "学历段": "招聘条件",
+              "岗位方向": "心理咨询从业者",
+              "说明": "查用人单位要求的学历、经历和工作内容。"
             },
             {
-              "学历段": "实践训练",
-              "岗位方向": "受监督学习与记录",
-              "说明": "纸面作品不代替真实训练、督导或个案能力。"
+              "学历段": "任职资格",
+              "岗位方向": "心理咨询从业者",
+              "说明": "按入行区的岗位权限核对是否需要证书。"
             },
             {
-              "学历段": "资格核对",
-              "岗位方向": "执业与注册范围",
-              "说明": "按所在地和岗位查规则，不用美国资格推定中国许可。"
+              "学历段": "上岗培训",
+              "岗位方向": "心理咨询从业者",
+              "说明": "问清培训、实习和带教安排。"
             },
             {
-              "学历段": "机构授权",
-              "岗位方向": "安全、保密与转介",
-              "说明": "学历或课程不能自动授予咨询、诊断或危机处置权限。"
+              "学历段": "独立承担",
+              "岗位方向": "心理咨询从业者",
+              "说明": "查哪些交付需要具备资格的人员复核。"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "社区与社会服务场景",
-              "需求": "编辑按任务归纳，需查真实岗位与服务范围。"
+              "行业": "单位行业",
+              "需求": "核对用人单位主要业务所属行业门类。"
             },
             {
-              "行业": "医疗及行为健康机构场景",
-              "需求": "核对人群、督导及执业规则，不推算工资或需求量。"
+              "行业": "统计对象",
+              "需求": "区分城镇非私营和城镇私营单位。"
             },
             {
-              "行业": "教育与其他机构场景",
-              "需求": "职责和资格按当地岗位核对，不把机构名单当招聘样本。"
+              "行业": "录用条件",
+              "需求": "比较工作地点、工时及书面报酬。"
             }
           ],
-          "china_intl": "Mental Health Counselors 21-1014.00｜https://www.onetonline.org/link/details/21-1014.00",
-          "china_name_row": {
-            "$item": "mental-health-counselors.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "可用公开职责与技能信息做职业探索，但不能据此推导中国市场工资。",
-          "china_open_note": "如需薪资判断，应回到具体城市、雇主、岗位级别和公开招聘条件核对。",
-          "china_ref": "2025年城镇单位就业人员年平均工资情况｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
-          "china_salary_note": "证据不足：未取得中国精确对应心理健康咨询师全国工资分布或起薪；下列只作相关卫生和社会工作雇主行业税前年均参考，不填补缺口。",
+          "china_intl": "其他市场另见对应来源。",
+          "china_name_row": "中国大陆城镇单位工资背景",
+          "china_open": "按书面招聘核对实际岗位待遇。",
+          "china_ref": "国家统计局行业工资表｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "china_salary_note": "仅适用于该行业单位作背景。机构雇员与独立咨询的固定工资、排班以及按次收费不能直接比较。",
           "china_salary_table": [
             {
-              "城市/区间": "2025中国城镇非私营卫生和社会工作行业",
-              "月薪参考": "146,266元/年；税前年均，非职业月薪"
+              "城市/区间": "卫生和社会工作·城镇非私营单位",
+              "年工资参照（行业/岗位大类）": "146266 元/年"
             },
             {
-              "城市/区间": "2025中国城镇私营卫生和社会工作行业",
-              "月薪参考": "75,631元/年；税前年均，非起薪或到手收入"
+              "城市/区间": "卫生和社会工作·城镇私营单位",
+              "年工资参照（行业/岗位大类）": "75631 元/年"
             },
             {
-              "城市/区间": "精确职业缺口",
-              "月薪参考": "未取得全国对应职业工资；行业统计不含个体经营者、自由职业者"
+              "城市/区间": "本职业全国工资",
+              "年工资参照（行业/岗位大类）": "待查"
             }
           ],
-          "china_soc_row": {
-            "$join": [
-              {
-                "$item": "mental-health-counselors.china-salary.career-snapshot-primary-locale.2",
-                "block": "china-salary",
-                "copy_key": "career.item.career-snapshot-primary-locale",
-                "type": "prose"
-              },
-              "此前公开资料有界检索未取得与O*NET21-1014.00精确对应的全国职业工资分布；未取得不证明没有发布，本页不生成精确中位数、分位或稳定月薪。"
-            ],
-            "separator": "；"
-          },
-          "sources_note": "2025年城镇单位就业人员年平均工资情况｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
-          "ui": {
-            "ai_heading": "工具与责任边界",
-            "driver_heading": "影响因素",
-            "official_heading": "中国精确缺口与行业参考",
-            "scenario_caption": "相关卫生和社会工作雇主参考；教育及其他雇主另核，任务场景不作需求率。",
-            "scenario_heading": "场景化判断",
-            "scenario_interpretation_label": "解释",
-            "scenario_role_label": "岗位方向",
-            "scenario_value_label": "数据状态"
-          },
-          "us_growth": "未提供",
-          "us_median": "未提供"
+          "china_soc_row": "岗位分类按实际职责核对。",
+          "us_growth": "其他市场的就业数据单列。",
+          "us_median": "其他市场的数据不用于换算。"
         }
       },
       "career_snapshot_secondary_locale": {
@@ -15324,33 +13603,22 @@
           {
             "industry": "教育服务（州、地方及私营）",
             "median": "62,070美元/年",
-            "note": {
-              "$join": [
-                "2025行业内21-1018组合职业中位年薪；非单列心理健康咨询师、非行业全员均值｜https://www.bls.gov/ooh/community-and-social-service/substance-abuse-behavioral-disorder-and-mental-health-counselors.htm",
-                {
-                  "$item": "mental-health-counselors.us-salary.career-snapshot-secondary-locale.4",
-                  "block": "us-salary",
-                  "copy_key": "career.item.career-snapshot-secondary-locale",
-                  "type": "prose"
-                }
-              ],
-              "separator": "；"
-            }
+            "note": "美国教育服务行业的组合职业中位数。"
           },
           {
             "industry": "心理健康与物质滥用门诊中心",
             "median": "58,750美元/年",
-            "note": "2025行业内21-1018组合职业中位年薪；非单列心理健康咨询师、非行业全员均值｜https://www.bls.gov/ooh/community-and-social-service/substance-abuse-behavioral-disorder-and-mental-health-counselors.htm"
+            "note": "2025行业内21-1018组合职业中位年薪；"
           },
           {
             "industry": "个人与家庭服务",
             "median": "58,440美元/年",
-            "note": "2025行业内21-1018组合职业中位年薪；非单列心理健康咨询师、非行业全员均值｜https://www.bls.gov/ooh/community-and-social-service/substance-abuse-behavioral-disorder-and-mental-health-counselors.htm"
+            "note": "2025行业内21-1018组合职业中位年薪；"
           },
           {
             "industry": "其他健康从业者诊所",
             "median": "58,240美元/年",
-            "note": "2025行业内21-1018组合职业中位年薪；非单列心理健康咨询师、非行业全员均值｜https://www.bls.gov/ooh/community-and-social-service/substance-abuse-behavioral-disorder-and-mental-health-counselors.htm"
+            "note": "2025行业内21-1018组合职业中位年薪；"
           }
         ],
         "industry_value_label": "组合职业中位年薪",
@@ -15415,7 +13683,7 @@
           }
         ]
       },
-      "definition_block": "心理健康咨询师对应 O*NET 21-1014.00，职责为为个人与团体提供咨询与建议以促进最佳心理与情绪健康，并以预防为重点；工作可帮助处理成瘾与物质使用、家庭与婚姻、压力管理、自尊与老龄等议题。",
+      "definition_block": "初访从理解来访目标、说明服务范围和建立记录权限开始。",
       "faq_block": {
         "items": {
           "$item": "mental-health-counselors.sources.faq-block.1",
@@ -15425,45 +13693,19 @@
         }
       },
       "fermat_decision_card": {
-        "caveat": {
-          "$item": "mental-health-counselors.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "summary": "如果你喜欢认真倾听、持续跟进对话，并愿意按明确流程转介，可以进一步了解心理咨询工作。",
-        "title": "谁可能适合做心理健康咨询师？"
+        "caveat": "咨询范围由法律和服务规则共同限定，临床需要按程序转介。",
+        "summary": "初访、督导与授权记录让支持服务有清楚的接手人。",
+        "title": "倾听之后，你能把服务和医疗转介分清吗？"
       },
       "fit_decision_checklist": {
-        "boundary": {
-          "$item": "mental-health-counselors.quick-decision.fermat-decision-card.1",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "how": "到目录「09 入行、资格与职业发展」找《HC-16：准备一次后续预约交接》，用约 10 分钟核虚构记录，再读题后参考。",
-        "suit": {
-          "$join": [
-            {
-              "$item": "mental-health-counselors.quick-decision.fermat-decision-card.3",
-              "block": "quick-decision",
-              "copy_key": "career.item.fit-decision-checklist",
-              "type": "prose"
-            },
-            {
-              "$item": "mental-health-counselors.quick-decision.fermat-decision-card.2",
-              "block": "quick-decision",
-              "copy_key": "career.item.fermat-decision-card",
-              "type": "prose"
-            }
-          ],
-          "separator": "；"
-        }
+        "boundary": "如果你喜欢倾听却容易代人决定，先观察自己是否能允许沉默、保留不同选择，并在风险超出职责时按流程转交。",
+        "how": "先在入行区完成「离线练习｜初访记录移交」，再对照样答检查你的交接记录。",
+        "suit": "团队根据机构制度安排支持、督导或转介，接手人员需要看得懂未完成的事项。"
       },
       "hero": {
-        "h1": "心理健康咨询师",
-        "quick_answer": "心理健康咨询师围绕工作对象、任务过程、结果复核与责任交接完成可检查的职业闭环；具体要求应回到官方职业来源、雇主流程和所在地规则。",
-        "title": "心理健康咨询师"
+        "h1": "心理咨询从业者",
+        "quick_answer": "以「离线练习｜初访记录移交」观察日常工作方式。",
+        "title": "心理咨询从业者"
       },
       "market_signal_card": {
         "context_links": [
@@ -15550,28 +13792,24 @@
         "schema_version": "career.outlook_transitions.v1",
         "source_links": [
           {
-            "href": "https://www.onetonline.org/link/localwages/21-1014.00",
-            "id": "onet-wages",
-            "label": "组合职业全国工资",
-            "scope": "2025组合统计，不是单列子职业"
-          },
-          {
-            "href": "https://www.onetonline.org/link/localtrends/21-1014.00",
-            "id": "onet-trends",
-            "label": "组合职业全国趋势",
-            "scope": "美国21-1018组合职业2025—2035总体预测，非AI归因"
-          },
-          {
-            "href": "https://www.onetonline.org/link/summary/21-1014.00",
-            "id": "onet-summary",
-            "label": "心理健康咨询师摘要",
-            "scope": "本职业身份任务，不证明中国资格"
-          },
-          {
             "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
-            "id": "nbs-wages",
-            "label": "国家统计局行业工资",
-            "scope": "行业统计不替代职业工资"
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
+          },
+          {
+            "href": "https://wjw.wuhan.gov.cn/zwgk_28/zcgz/202001/t20200114_803361.shtml",
+            "id": "b2-local-1",
+            "label": "卫生健康主管部门｜精神卫生法"
+          },
+          {
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_f374e8245320413181742e6d1baf4366.html",
+            "id": "b2-local-2",
+            "label": "市场监管总局｜个人信息保护法"
+          },
+          {
+            "href": "https://www.onetcenter.org/database.html",
+            "id": "onet-database",
+            "label": "O*NET Database"
           }
         ],
         "transitions": [
@@ -15681,7 +13919,7 @@
       "personality_fit_block": {
         "assessments": [
           {
-            "answer": "SI 提示你可能对助人和凭证核对有兴趣。先用 HC-16 核虚构预约记录，看看你是否喜欢这类任务。",
+            "answer": "SI 提示你可能对助人和凭证核对有兴趣。先用 HC-16 核合成预约记录，看看你是否喜欢这类任务。",
             "cta_href": "/zh/tests/holland-career-interest-test-riasec",
             "cta_label": "做RIASEC兴趣探索",
             "evidence_level": {
@@ -15861,7 +14099,7 @@
             "question": "必须是某种MBTI类型吗？"
           },
           {
-            "answer": "不能。职业探索中的类型描述不授予诊断权，也不能用来给虚构角色确定心理问题或安全等级。",
+            "answer": "不能。职业探索中的类型描述不授予诊断权，也不能用来给合成角色确定心理问题或安全等级。",
             "question": "九型人格可以给个案定性吗？"
           },
           {
@@ -15874,7 +14112,7 @@
           },
           {
             "answer": "用 HC-16 核每份预约凭证支持什么、哪些信息待核；拟给排班员的交接，不实际联系任何人。",
-            "question": "虚构交接可核什么？"
+            "question": "合成交接可核什么？"
           },
           {
             "answer": "用 W-HC 分栏写联系偏好和督导签认证据。缺证就留给指定督导复核，不发送消息。",
@@ -15909,7 +14147,7 @@
             "tone": "caution"
           },
           {
-            "body": "到第 09 节用 HC-16 核虚构预约凭证，拟交排班员的便笺。独立的 W-HC 核联系偏好和督导签认。",
+            "body": "到第 09 节用 HC-16 核合成预约凭证，拟交排班员的便笺。独立的 W-HC 核联系偏好和督导签认。",
             "id": "experiment",
             "label": "下一步试验动作",
             "tone": "action"
@@ -15917,49 +14155,28 @@
         ],
         "source_links": [
           {
-            "href": "https://www.onetonline.org/link/details/21-1014.00",
-            "label": "本职业任务",
-            "usage": "任务不是测评效能"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": "https://www.onetonline.org/link/summary/21-1014.00",
-            "label": "本职业兴趣SI",
-            "usage": "活动偏好不是适任结论"
+            "href": "https://wjw.wuhan.gov.cn/zwgk_28/zcgz/202001/t20200114_803361.shtml",
+            "id": "b2-local-1",
+            "label": "卫生健康主管部门｜精神卫生法"
           },
           {
-            "href": "https://www.onetonline.org/link/details/21-1014.00#WorkContext",
-            "label": "本职业工作情境",
-            "usage": "情境不证明个人承受能力"
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_f374e8245320413181742e6d1baf4366.html",
+            "id": "b2-local-2",
+            "label": "市场监管总局｜个人信息保护法"
           },
           {
-            "href": "https://www.onetonline.org/link/details/21-1014.00#Education",
-            "label": "本职业教育",
-            "usage": "教育调查不是统一资格"
-          },
-          {
-            "href": "https://www.onetonline.org/link/details/21-1014.00#JobZone",
-            "label": "本职业准备程度",
-            "usage": "美国一般准备不设中国门槛"
-          },
-          {
-            "href": "https://www.onetonline.org/link/localtraining/21-1014.00",
-            "label": "美国训练入口",
-            "usage": "目录不证明已完成训练"
-          },
-          {
-            "href": "https://www.onetonline.org/link/localcert/21-1014.00",
-            "label": "美国认证入口",
-            "usage": "认证查询不是州执照"
-          },
-          {
-            "href": "https://www.onetonline.org/link/summary/21-1014.00",
-            "label": "本职业摘要和范围",
-            "usage": "测评和纸面作品不证明咨询能力"
+            "href": "https://www.onetcenter.org/database.html",
+            "label": "O*NET Database"
           }
         ]
       },
       "primary_cta": {
-        "entry_surface": "心理健康咨询师为个人与团体提供心理健康咨询与预防服务，帮助处理成瘾、家庭、压力与自尊等议题，并按保密与执业规范记录。",
+        "entry_surface": "career_job_detail",
         "href": {
           "$link": "mental-health-counselors.navigation.links.1",
           "block": "navigation",
@@ -15968,10 +14185,10 @@
           "field": "url"
         },
         "label": "测我的职业兴趣是否适合心理健康咨询师",
-        "source_page_type": "职业任务、工作情境与执业边界档案",
+        "source_page_type": "career_job_detail",
         "subject_key": "mental-health-counselors",
-        "subject_kind": "心理健康咨询与预防岗位",
-        "target_action": "用咨询样本核对评估、保密与安全边界",
+        "subject_kind": "career_job",
+        "target_action": "start_riasec_test",
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": {
@@ -16047,11 +14264,12 @@
           }
         ]
       },
-      "work_context_block": "O*NET21-1014调查：88%每天面对面讨论，86%持续接触他人，36%每天有时间压力；分别是回答比例，不是1—5分或中国调查。"
+      "work_context_block": "工作材料与制度：精神卫生法、心理咨询、医疗机构、心理治疗、知情同意、咨询记录、个人信息保护法、危机转介。"
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
       "interface.ai_impact.evidence.heading": "这些证据支持什么判断？",
+      "interface.china_salary.section_label": "中国大陆行业工资",
       "interface.fit.directions_heading": "适配方向与谨慎条件",
       "interface.fit.interest_code_heading": "兴趣代码与活动偏好",
       "interface.us_salary.industry.industry_header": "行业分布",
@@ -16059,28 +14277,8 @@
       "interface.us_salary.section_label": "美国薪资参考",
       "interface.us_salary.sources_label": "来源口径与限制"
     },
+    "locale": "zh-CN",
     "native_items": [
-      {
-        "block": "path",
-        "copy_key": "career.item.entry-role-comparison",
-        "id": "mental-health-counselors.path.entry-role-comparison.9",
-        "location": "entry_decisions",
-        "type": "table"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.interview-probation",
-        "id": "mental-health-counselors.path.interview-probation.10",
-        "location": "entry_decisions",
-        "type": "table"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.credential-decision",
-        "id": "mental-health-counselors.path.credential-decision.11",
-        "location": "entry_decisions",
-        "type": "table"
-      },
       {
         "block": "source-register",
         "copy_key": "career.item.published-sources",
@@ -16097,17 +14295,10 @@
       },
       {
         "block": "path",
-        "copy_key": "career.item.seven-day-trial",
-        "id": "mental-health-counselors.path.seven-day-trial.1",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "mental-health-counselors.path.entry-work-sample-data.2",
         "location": "entry_decisions",
-        "type": "timeline"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.seven-day-decision",
-        "id": "mental-health-counselors.path.seven-day-decision.1",
-        "location": "entry_decisions",
-        "type": "list"
+        "type": "notice"
       }
     ],
     "path": {
@@ -16119,7 +14310,7 @@
     },
     "section_titles": {
       "ai-impact": "AI影响度",
-      "china-salary": "中国大陆薪资参考",
+      "china-salary": "中国大陆行业工资",
       "direction-comparison": "职业方向比较",
       "fit": "职业适配指南",
       "market-signals": "职业前景与相关职业转向",
@@ -16290,6 +14481,30 @@
         "source_refs": [
           "source-fermatmind-ai-rubric"
         ]
+      },
+      {
+        "derivation": null,
+        "display_value": "146266 元/年",
+        "fact_id": "b2-wage-0",
+        "market": "中国大陆",
+        "measure": "2025年城镇单位分行业年平均工资",
+        "occupation_scope": "卫生和社会工作·城镇非私营单位",
+        "period": "2025 年度",
+        "source_refs": [
+          "b2-local-0"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "75631 元/年",
+        "fact_id": "b2-wage-1",
+        "market": "中国大陆",
+        "measure": "2025年城镇单位分行业年平均工资",
+        "occupation_scope": "卫生和社会工作·城镇私营单位",
+        "period": "2025 年度",
+        "source_refs": [
+          "b2-local-0"
+        ]
       }
     ]
   },
@@ -16301,9 +14516,9 @@
       "label": "AI影响度"
     },
     "badges": [
-      "咨询与评估",
-      "预防与干预",
-      "保密与执业边界"
+      "中国大陆岗位参考",
+      "城镇单位工资",
+      "离线练习"
     ],
     "metrics": [
       {
@@ -16334,7 +14549,7 @@
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "中国大陆：未核实本职业全国精确工资"
+        "label": "本地行业工资见下文"
       }
     ]
   },
@@ -16342,17 +14557,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "了解心理咨询工作、美国合计工资与岗位数据、中国大陆雇主样本，并用纸面题体验预约交接。"
+      "text": "了解中国大陆社会面心理咨询如何开展初访、知情同意与转介，区分咨询、医疗机构心理治疗和医师诊疗。用一份离线预约记录练习核对授权。"
     },
     "title": {
       "availability": "available",
-      "text": "心理健康咨询师：工作内容、美国工资与入行 | 费马测试"
+      "text": "心理咨询在国内的工作边界、保密与危机转介"
     }
   },
-  "source_content_sha256": "94515b274a5b834e7d02f72dc0b2161dc5f03cdbc5c50edd60edba3dc0ddfdea",
+  "source_content_sha256": "7dfe3a62bab602ddf35bcc448994df28ce3dbaf26aa30ff6574accd92050cf0a",
   "subject": {
     "canonical_slug": "mental-health-counselors",
-    "name": "心理健康咨询师",
-    "summary": "心理健康咨询师（O*NET 21-1014.00）为个人与团体提供心理健康咨询与预防服务，帮助处理成瘾、家庭、压力与自尊等议题；评估与治疗须按执照与法域核验。"
+    "name": "心理咨询从业者",
+    "summary": "初访从理解来访目标、说明服务范围和建立记录权限开始。团队根据机构制度安排支持、督导或转介，接手人员需要看得懂未完成的事项。"
   }
 }

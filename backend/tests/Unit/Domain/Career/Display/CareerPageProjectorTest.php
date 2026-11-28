@@ -109,9 +109,10 @@ final class CareerPageProjectorTest extends TestCase
     public function test_actuary_positive_and_caution_conditions_reach_the_correct_fields(): void
     {
         $checklist = $this->projector()->read('actuaries', 'zh-CN')['display']['components']['fit_decision_checklist'];
-        self::assertStringContainsString('愿意追分母、独立复算', $checklist['suit']);
-        self::assertStringContainsString('排斥长期复算', $checklist['boundary']);
-        self::assertStringNotContainsString('排斥长期复算', $checklist['suit']);
+        self::assertStringContainsString('记录模型、数据日期以及复核后的变动', $checklist['suit']);
+        self::assertStringContainsString('解释结果对假设的敏感性', $checklist['boundary']);
+        self::assertStringNotContainsString('解释结果对假设的敏感性', $checklist['suit']);
+        self::assertStringContainsString('准备金差异桥', $checklist['how']);
     }
 
     public function test_actuary_outlook_and_adjacent_rows_keep_field_semantics_and_source_binding(): void
@@ -125,7 +126,8 @@ final class CareerPageProjectorTest extends TestCase
             self::assertSame('美国', $market['outlook_evidence'][$i]['geography']);
             self::assertSame('ep', $market['outlook_evidence'][$i]['source_id']);
         }
-        self::assertSame('https://www.bls.gov/ooh/math/actuaries.htm', $market['source_links'][0]['href']);
+        $links = array_column($market['source_links'], 'href', 'id');
+        self::assertSame('https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm', $links['ep']);
         self::assertStringContainsString('不等于净新增就业', $market['outlook_evidence'][2]['interpretation']);
         self::assertStringContainsString('78%', $market['direct_answer']);
         $names = ['financial-risk-specialists' => '金融风险专员', 'statisticians' => '统计师', 'insurance-underwriters' => '保险承保人', 'bioinformatics-technicians' => '生物信息技术员'];
@@ -271,16 +273,35 @@ final class CareerPageProjectorTest extends TestCase
             self::assertNotSame('', trim($fit['how']), $slug);
             self::assertNotSame('', trim($fit['boundary']), $slug);
             self::assertNotSame('', trim($page['display']['interface']['interface.quick_decision.experiment_heading']), $slug);
+            $boundaryUsesRetainedItem = in_array($slug, [
+                'barbers-hairstylists-and-cosmetologists',
+                'audiologists',
+                'athletes-and-sports-competitors',
+            ], true);
             foreach (['suit' => '2', 'boundary' => '3', 'how' => '1'] as $key => $suffix) {
                 $slot = $source['authoring_structure']['slots']['fit_decision_checklist.'.$key];
                 $binding = $source['display']['components']['fit_decision_checklist'][$key];
+                $prefix = $slug.'.quick-decision.fit-decision-checklist.';
                 if (is_string($binding)) {
-                    self::assertSame(['ref' => null, 'status' => 'unfilled'], $slot, $slug);
                     self::assertSame($binding, $fit[$key], $slug);
+                    if ($key === 'suit' && $boundaryUsesRetainedItem) {
+                        self::assertSame('mapped', $slot['status'], $slug);
+                        self::assertSame($prefix.$suffix, $slot['ref']['id'], $slug);
+                    } else {
+                        self::assertSame(['ref' => null, 'status' => 'unfilled'], $slot, $slug);
+                    }
 
                     continue;
                 }
-                self::assertSame($slug.'.quick-decision.fit-decision-checklist.'.$suffix, $slot['ref']['id'], $slug);
+                if ($key === 'boundary' && $boundaryUsesRetainedItem) {
+                    self::assertSame($prefix.'2', $binding['$item'], $slug);
+                    self::assertSame(['ref' => null, 'status' => 'unfilled'], $slot, $slug);
+
+                    continue;
+                }
+                self::assertSame($prefix.$suffix, $binding['$item'], $slug);
+                self::assertSame('mapped', $slot['status'], $slug);
+                self::assertSame($prefix.$suffix, $slot['ref']['id'], $slug);
             }
         }
     }

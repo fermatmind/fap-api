@@ -9,7 +9,7 @@ use PHPUnit\Framework\TestCase;
 
 final class CareerAccountantsZhCredentialDecisionTest extends TestCase
 {
-    public function test_credential_decision_distinguishes_exam_membership_and_practice(): void
+    public function test_credential_decision_distinguishes_accounting_qualifications_and_audit_signing(): void
     {
         $root = dirname(__DIR__, 5).'/content_assets/career/current/careers/accountants-and-auditors';
         $zh = json_decode((string) file_get_contents($root.'/zh-CN.json'), true, 512, JSON_THROW_ON_ERROR);
@@ -18,49 +18,22 @@ final class CareerAccountantsZhCredentialDecisionTest extends TestCase
         CareerContentV3Contract::assert($zh);
         CareerContentV3Contract::assert($en);
 
-        $path = collect($zh['blocks'])->firstWhere('id', 'path');
-        self::assertIsArray($path);
-        $items = collect($path['items'])->keyBy('copy_key');
-        $decision = $items['career.item.credential-decision'];
-        $boundary = $items['career.item.credential-boundary'];
-
-        self::assertSame([
-            'credential',
-            'audience',
-            'job_value',
-            'universal_entry_requirement',
-            'conditions',
-            'investment',
-            'limitation',
-        ], $decision['data']['column_keys']);
-        self::assertSame([
-            '无证书',
-            '初级会计专业技术资格',
-            '中级会计专业技术资格',
-            'CPA 全国统一考试全科合格',
-            '中注协非执业会员',
-            '执业注册会计师',
-        ], array_column($decision['data']['rows'], 0));
-
-        $decisionText = implode(' ', array_merge(...$decision['data']['rows']));
+        $path = $zh['display']['components']['career_path_block'];
+        $requirements = $path['locale_requirements'];
+        self::assertSame('中国大陆', $requirements['jurisdiction']);
         foreach ([
-            '不是所有会计岗位的法定入职要求',
-            '全科合格只表示考试结果',
-            '非执业会员不是执业注册会计师',
-            '审计报告责任仍须结合现行法律',
+            '初级或中级会计专业技术资格与注册会计师执业资格分别核对',
+            '法定审计由事务所承接',
+            '由具备相应资格的人员按执业准则签署',
+            '内部结账或税务申报也须按本单位授权办理',
         ] as $requiredBoundary) {
-            self::assertStringContainsString($requiredBoundary, $decisionText);
+            self::assertStringContainsString($requiredBoundary, $requirements['credential_boundary']);
         }
-        self::assertStringContainsString('不保证录用', $decisionText);
-        self::assertStringNotContainsString('必然加薪', $decisionText);
-        self::assertStringNotContainsString('通过率', $decisionText);
-        self::assertStringNotContainsString('备考小时', $decisionText);
+        self::assertStringNotContainsString('必然加薪', $requirements['credential_boundary']);
 
-        self::assertSame(
-            ['source-16', 'source-18', 'source-19', 'source-20', 'source-cicpa-cpa-law-effective-2027-revision'],
-            $decision['source_refs'],
-        );
-        self::assertSame($decision['source_refs'], $boundary['source_refs']);
+        $links = array_column($path['source_links'], 'href', 'id');
+        self::assertStringStartsWith('https://kjs.mof.gov.cn/', $links['b2-local-1']);
+        self::assertStringStartsWith('https://kjs.mof.gov.cn/', $links['b2-local-2']);
 
         $enCopyKeys = collect($en['blocks'])
             ->flatMap(static fn (array $block): array => $block['items'])

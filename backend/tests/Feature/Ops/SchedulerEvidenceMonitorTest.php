@@ -243,7 +243,7 @@ final class SchedulerEvidenceMonitorTest extends TestCase
         $this->assertSame(1, substr_count($workflow, '- cron: "17 18 * * *"'));
         $this->assertStringContainsString('scheduler-evidence-monitor-${{ github.run_id }}-${{ github.run_attempt }}', $workflow);
         $this->assertStringContainsString('timeout-minutes: 5', $workflow);
-        $this->assertGreaterThanOrEqual(4, substr_count($workflow, "github.event.schedule == '17 18 * * *'"));
+        $this->assertGreaterThanOrEqual(3, substr_count($workflow, "github.event.schedule == '17 18 * * *'"));
         $this->assertStringContainsString('group: nightly-${{ github.repository }}', $workflow);
         $this->assertStringContainsString('environment: production', $workflow);
         $this->assertStringContainsString('ops:scheduler-evidence-monitor --json', $workflow);

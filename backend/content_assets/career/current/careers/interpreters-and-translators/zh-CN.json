@@ -2,6 +2,12 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
+      "fact:b2-wage-0": {
+        "status": "pending_mapping"
+      },
+      "fact:b2-wage-1": {
+        "status": "pending_mapping"
+      },
       "fact:us-employment-2024": {
         "status": "pending_mapping"
       },
@@ -45,18 +51,6 @@
         "status": "pending_mapping"
       },
       "item:interpreters-and-translators.ai-impact.ai-impact-table.8": {
-        "status": "pending_mapping"
-      },
-      "item:interpreters-and-translators.china-salary.career-snapshot-primary-locale.1": {
-        "status": "pending_mapping"
-      },
-      "item:interpreters-and-translators.china-salary.career-snapshot-primary-locale.2": {
-        "status": "pending_mapping"
-      },
-      "item:interpreters-and-translators.china-salary.career-snapshot-primary-locale.3": {
-        "status": "pending_mapping"
-      },
-      "item:interpreters-and-translators.china-salary.career-snapshot-primary-locale.4": {
         "status": "pending_mapping"
       },
       "item:interpreters-and-translators.direction-comparison.adjacent-career-comparison-table.1": {
@@ -122,12 +116,6 @@
       "item:interpreters-and-translators.path.career-path-block.2": {
         "status": "pending_mapping"
       },
-      "item:interpreters-and-translators.path.career-path-block.3": {
-        "status": "pending_mapping"
-      },
-      "item:interpreters-and-translators.path.career-path-block.4": {
-        "status": "pending_mapping"
-      },
       "item:interpreters-and-translators.path.career-path-block.5": {
         "status": "pending_mapping"
       },
@@ -140,13 +128,16 @@
       "item:interpreters-and-translators.path.career-path-block.8": {
         "status": "pending_mapping"
       },
+      "item:interpreters-and-translators.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:interpreters-and-translators.path.entry-work-sample-data.2": {
+        "status": "pending_mapping"
+      },
       "item:interpreters-and-translators.profile.career-quick-answers-block.8": {
         "status": "pending_mapping"
       },
       "item:interpreters-and-translators.profile.career-quick-answers-block.9": {
-        "status": "pending_mapping"
-      },
-      "item:interpreters-and-translators.profile.definition-block.1": {
         "status": "pending_mapping"
       },
       "item:interpreters-and-translators.profile.definition-block.10": {
@@ -158,9 +149,6 @@
       "item:interpreters-and-translators.profile.responsibilities-block.2": {
         "status": "mapped"
       },
-      "item:interpreters-and-translators.profile.work-context-block.5": {
-        "status": "pending_mapping"
-      },
       "item:interpreters-and-translators.profile.work-context-block.6": {
         "status": "pending_mapping"
       },
@@ -168,12 +156,6 @@
         "status": "pending_mapping"
       },
       "item:interpreters-and-translators.quick-decision.fermat-decision-card.2": {
-        "status": "pending_mapping"
-      },
-      "item:interpreters-and-translators.quick-decision.fermat-decision-card.3": {
-        "status": "pending_mapping"
-      },
-      "item:interpreters-and-translators.quick-decision.fermat-decision-card.4": {
         "status": "pending_mapping"
       },
       "item:interpreters-and-translators.risk.career-risk-cards.1": {
@@ -7261,38 +7243,10 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "承担判断｜真正的适配来自能不能在同一项工作中同时完成三件事：把语言转换做实（确认语言对与领域、准备术语与背景资料、准确转换内容与语境与语体、审校与统一术语、按用途交付，产出可复核的译文或口译记录）；把规范与职业伦理管住（保密与信息处理、角色与权限边界、不越权提供法律医疗等专业意见、必要时声明无法准确传达，按行业准则与合同执行）；并承担可界定的岗位责任（对本人译文与口译质量负责，对法律效力、专业结论与对外发布按流程请示或转交）。建议用一次可核验的体验（用完全虚构的文本与术语表完成一份译文与审校说明）来检验，而不是仅依据兴趣问卷的结论。"
+              "承担判断｜真正的适配来自能不能在同一项工作中同时完成三件事：把语言转换做实（确认语言对与领域、准备术语与背景资料、准确转换内容与语境与语体、审校与统一术语、按用途交付，产出可复核的译文或口译记录）；把规范与职业伦理管住（保密与信息处理、角色与权限边界、不越权提供法律医疗等专业意见、必要时声明无法准确传达，按行业准则与合同执行）；并承担可界定的岗位责任（对本人译文与口译质量负责，对法律效力、专业结论与对外发布按流程请示或转交）。建议用一次可核验的体验（用完全合成的文本与术语表完成一份译文与审校说明）来检验，而不是仅依据兴趣问卷的结论。"
             ]
           },
           "id": "interpreters-and-translators.quick-decision.fermat-decision-card.2",
-          "source_refs": [
-            "bls-ooh"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "见「入行、资格与职业发展」的纸面练习《T 稿：交期与术语复核》。"
-            ]
-          },
-          "id": "interpreters-and-translators.quick-decision.fermat-decision-card.3",
-          "source_refs": [
-            "paper-exercise"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "适配信号｜O*NET 27-3091.00 的工作活动以为他人解读信息含义、建立并维护人际关系、与主管同事沟通、更新并使用相关知识、识别信息为主。若你愿意围绕语言、语境与术语持续钻研，能在高度专注与时间压力下保持准确，并遵守保密与角色边界，这些日常要求与你的工作方式更接近；兴趣与人格工具只用于设计试验，不能判断录用资格或表现。"
-            ]
-          },
-          "id": "interpreters-and-translators.quick-decision.fermat-decision-card.4",
           "source_refs": [
             "bls-ooh"
           ],
@@ -7306,20 +7260,6 @@
       "copy_key": "career.block.profile",
       "id": "profile",
       "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.definition-block",
-          "data": {
-            "paragraphs": [
-              "口译与笔译人员在语言之间传达原意。口译随交流进行，笔译可以反复修订。两者都要核术语、数字和原文版本，并标出需确认的表达。"
-            ]
-          },
-          "id": "interpreters-and-translators.profile.definition-block.1",
-          "source_refs": [
-            "onet-details"
-          ],
-          "type": "prose"
-        },
         {
           "availability": "available",
           "copy_key": "career.item.responsibilities-block",
@@ -7336,20 +7276,6 @@
             "batch52-onet-core"
           ],
           "type": "list"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.work-context-block",
-          "data": {
-            "paragraphs": [
-              "关键判断｜O*NET 工作情境显示：精确或准确 92% 极其重要、与他人共同工作 88% 极其重要、面对面讨论 80% 每天、与他人持续接触 71%、时间压力 72% 每天、错误的后果 51% 极其严重。判断依据是原文与语境、术语一致性、以及保密与角色权限的伦理与合同要求。"
-            ]
-          },
-          "id": "interpreters-and-translators.profile.work-context-block.5",
-          "source_refs": [
-            "onet-details"
-          ],
-          "type": "prose"
         },
         {
           "availability": "available",
@@ -7657,68 +7583,11 @@
       ]
     },
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.china-salary",
       "id": "china-salary",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "职业名称对照｜口译与笔译人员（美国 O*NET-SOC 27-3091.00 Interpreters and Translators）。中国公开统计没有与该精确职业对应的单职业工资；行业平均工资不能冒充中位数，中文页面语言也不构成中国等价职业或工资映射。"
-            ]
-          },
-          "id": "interpreters-and-translators.china-salary.career-snapshot-primary-locale.1",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "宽口径参考｜语言服务与商务项目职责与租赁和商务服务业相关。国家统计局表2/5：2025中国城镇租赁和商务服务业单位就业人员平均年工资，非私营单位110,162元、私营单位68,919元。二者不是本职业工资区间、中位数或到手收入。依据：https://www.stats.gov.cn/zwfwck/sjfb/202605/t20260515_1963707.html。"
-            ]
-          },
-          "id": "interpreters-and-translators.china-salary.career-snapshot-primary-locale.2",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "证据不足：未建立中国大陆口译与笔译人员全国单职业工资中位数或分位数；信息传输、文化或专业服务行业平均工资不能替代语言对、领域、雇佣或项目制与个人报价的差异，本页不提供中国工资数值。"
-            ]
-          },
-          "id": "interpreters-and-translators.china-salary.career-snapshot-primary-locale.3",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "AI与薪资边界｜工具可在授权下作为信息整理的试用候选。证据不足：未取得本职业AI采用、实际效率及薪酬因果效果数据，不据任务暴露推断工资。"
-            ]
-          },
-          "id": "interpreters-and-translators.china-salary.career-snapshot-primary-locale.4",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7879,7 +7748,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "试验动作｜用完全虚构的文本与术语表做一次演练：完成初稿或口译、自我审校与术语一致性检查、写出对含义与语体的处理说明；用可观察交付检验，而不是只凭兴趣问卷。"
+              "试验动作｜用完全合成的文本与术语表做一次演练：完成初稿或口译、自我审校与术语一致性检查、写出对含义与语体的处理说明；用可观察交付检验，而不是只凭兴趣问卷。"
             ]
           },
           "id": "interpreters-and-translators.fit.riasec-fit-block.5",
@@ -8053,34 +7922,6 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "南京具名公告的笔试考查西班牙语、英语和中文综合能力。该例只说明一个外事岗位。"
-            ]
-          },
-          "id": "interpreters-and-translators.path.career-path-block.3",
-          "source_refs": [
-            "cn-work-example"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "资格边界｜课程、证书或考试不自动授予法庭口译、医疗口译或对外发布的法定权限；学历、证书、资格认证、岗位录用、机构授权与专业权限是不同状态，具体要求取决于法域与场景。"
-            ]
-          },
-          "id": "interpreters-and-translators.path.career-path-block.4",
-          "source_refs": [
-            "mohrss-exam"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
               "阶段责任｜入口与试验阶段在审校与监督下完成转换与交付；后续阶段按授权独立完成译文或口译并对准确性、术语与保密负责。"
             ]
           },
@@ -8095,7 +7936,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "纸面练习《T 稿：交期与术语复核》。 虚构原文 V2 写交付 18 件、周四送达，草稿沿用 V1 的 16 件和周五。术语 G 没有核准译法。写更正记录、待确认问题和交接对象。变式只把 V2 的交付量改为 20 件。"
+              "纸面练习《T 稿：交期与术语复核》。 合成原文 V2 写交付 18 件、周四送达，草稿沿用 V1 的 16 件和周五。术语 G 没有核准译法。写更正记录、待确认问题和交接对象。变式只把 V2 的交付量改为 20 件。"
             ]
           },
           "id": "interpreters-and-translators.path.career-path-block.6",
@@ -8131,6 +7972,43 @@
             "mohrss-exam"
           ],
           "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "entries": [
+              {
+                "id": "materials",
+                "values": [
+                  "题目资料",
+                  "客户确认术语 T 的译法为甲。项目有 4 处 T，稿件里 3 处为甲、1 处为乙。委托方约定文件仅在内部审校。"
+                ]
+              },
+              {
+                "id": "task",
+                "values": [
+                  "任务",
+                  "求需核对的处数并写简短交接。"
+                ]
+              }
+            ]
+          },
+          "id": "interpreters-and-translators.path.entry-work-sample-data.1",
+          "title": "纸面题：审校交接",
+          "type": "cards"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "有 1 处要核对。标出原位置、现用译名和客户确认记录，交内部审校；文件保留在约定的环境。"
+            ]
+          },
+          "id": "interpreters-and-translators.path.entry-work-sample-data.2",
+          "title": "纸面样答",
+          "type": "notice"
         }
       ]
     },
@@ -8174,7 +8052,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "美国总体就业预测，非AI归因｜O*NET 27-3091.00：2025年就业73,900人，2025—2035增长1%—2%（分组标签），预计年均空缺6,000个（含增长与替补）。证据不足：中国该职业全国就业预测及规范招聘样本未取得，不能转换个人录用概率。"
+              "美国总体就业预测，非AI归因｜O*NET 27-3091.00：2025年就业73,900人，2025—2035增长1%—2%（分组标签），预计年均空缺6,000个（含增长与替补）。口径说明：中国该职业全国就业预测及规范招聘样本未取得，不能转换个人录用概率。"
             ]
           },
           "id": "interpreters-and-translators.market-signals.market-signal-card.3",
@@ -8275,32 +8153,30 @@
                 ]
               },
               {
-                "answer": "证据不足：未建立中国大陆口译与笔译人员全国单职业工资中位数或分位数；信息传输、文化或专业服务行业平均工资不能替代语言对、领域、雇佣或项目制与个人报价的差异，本页展示缺失而不使用行业均值或美国数据代填。",
+                "answer": "国家统计局2025年城镇单位资料中，租赁和商务服务业年平均工资为非私营 110,162 元、私营 68,919 元。两个数字是行业背景，本职业没有可直接采用的全国工资中位数。该行业仅作任职主体确属该行业时的背景，未覆盖自由译者报价。",
                 "id": "interpreters-and-translators.faq.6",
-                "question": "中国大陆薪资证据是什么？",
+                "question": "国家统计局的行业工资可以怎么参考？",
                 "question_key": "career.faq.interpreters-and-translators.china-pay",
                 "source_refs": [
-                  "nbs-wages",
-                  "mohrss-exam"
+                  "b2-local-0"
                 ]
               },
               {
-                "answer": "2025 年 5 月美国全国年薪中位数 60,170 美元，时薪中位数 28.93 美元。年薪第 10、25、50、75、90 分位依次为 37,070、46,530、60,170、80,830、103,660 美元。",
+                "answer": "行业平均工资涵盖统计范围内各类岗位。实际报价须核地区、用人单位、工时与计酬方式。",
                 "id": "interpreters-and-translators.faq.7",
-                "question": "美国薪资证据是什么？",
+                "question": "行业均值能代表个人工资吗？",
                 "question_key": "career.faq.interpreters-and-translators.us-pay",
                 "source_refs": [
-                  "source-pack-onet-localwages"
+                  "b2-local-0"
                 ]
               },
               {
-                "answer": "美国 BLS 将学士学位列为典型入门学历。口译或笔译的语种、领域经验和具体资格另按用人单位核。 南京具名公告的笔试考查西班牙语、英语和中文综合能力。该例只说明一个外事岗位。",
+                "answer": "CATTI 分语种、类别和级别，一级、二级、三级按当期考试简章核对。资格证可作能力依据；保密协议、外包授权与敏感行业的委托条件须分别确认。",
                 "id": "interpreters-and-translators.faq.8",
-                "question": "入行和训练路径是什么？",
+                "question": "这个岗位的技能和执业权限怎么核对？",
                 "question_key": "career.faq.interpreters-and-translators.education-path",
                 "source_refs": [
-                  "bls-ep-2025-2035",
-                  "cn-work-example"
+                  "b2-local-1"
                 ]
               },
               {
@@ -8323,7 +8199,7 @@
                 ]
               },
               {
-                "answer": "本页不给出就业或录用结论，而是提供可核验的试验路径：用完全虚构的文本与术语表完成译文或口译记录、术语一致性说明与审校记录；用可观察交付判断是否继续，而不是只凭兴趣问卷或宣传。",
+                "answer": "本页不给出就业或录用结论，而是提供可核验的试验路径：用完全合成的文本与术语表完成译文或口译记录、术语一致性说明与审校记录；用可观察交付判断是否继续，而不是只凭兴趣问卷或宣传。",
                 "id": "interpreters-and-translators.faq.11",
                 "question": "这个职业值得进一步试验吗？",
                 "question_key": "career.faq.interpreters-and-translators.career-worth",
@@ -8340,15 +8216,6 @@
                 "source_refs": [
                   "onet-details",
                   "nbs-wages"
-                ]
-              },
-              {
-                "answer": "原题保留草稿原值，把数量与日期改成 18 件、周四。变式改为 20 件、周四。G 待确认，两题都不能自定译法。",
-                "id": "interpreters-and-translators.faq.paper-exercise",
-                "question": "纸面练习参考解（完成后打开）",
-                "question_key": "career.faq.interpreters-and-translators.paper-exercise",
-                "source_refs": [
-                  "paper-exercise"
                 ]
               }
             ]
@@ -8736,7 +8603,7 @@
               },
               {
                 "details": [
-                  "记录与结果均为虚构。"
+                  "记录与结果均为合成。"
                 ],
                 "id": "paper-exercise",
                 "limitation": "用于复核纸面记录。",
@@ -8772,6 +8639,30 @@
                 "publisher": "美国劳工部就业与培训管理局",
                 "scope": "exact",
                 "url": "https://creativecommons.org/licenses/by/4.0/"
+              },
+              {
+                "details": [],
+                "id": "b2-local-0",
+                "name": "国家统计局｜2025年城镇单位平均工资",
+                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
+              },
+              {
+                "details": [],
+                "id": "b2-local-1",
+                "name": "全国翻译专业资格考试",
+                "url": "https://www.aticicg.org.cn/2026-09/18/content_42612741.html"
+              },
+              {
+                "details": [],
+                "id": "b2-local-2",
+                "name": "中国人事考试网",
+                "url": "https://www.cpta.com.cn/"
+              },
+              {
+                "details": [],
+                "id": "b2-local-3",
+                "name": "国家统计局｜单位就业人员平均工资定义",
+                "url": "https://www.stats.gov.cn/zs/tjws/zytjzbqs/dwjyry/202409/t20240910_1956362.html"
               }
             ]
           },
@@ -9314,9 +9205,7 @@
         }
       ],
       "breadcrumb": {
-        "label": {
-          "$subject": "name"
-        },
+        "label": "口译与笔译人员",
         "slug": {
           "$subject": "canonical_slug"
         }
@@ -9353,6 +9242,7 @@
           "copy_key": "career.item.career-path-block",
           "type": "prose"
         },
+        "entry_heading": "入行练习与岗位资格",
         "heading": {
           "$item": "interpreters-and-translators.path.career-path-block.1",
           "block": "path",
@@ -9360,93 +9250,31 @@
           "type": "prose"
         },
         "locale_requirements": {
-          "credential_boundary": {
-            "$item": "interpreters-and-translators.path.career-path-block.4",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          },
-          "jurisdiction": "中国大陆 / 美国",
-          "summary": {
-            "$item": "interpreters-and-translators.path.career-path-block.3",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          }
+          "credential_boundary": "CATTI 分语种、类别和级别，一级、二级、三级按当期考试简章核对。资格证可作能力依据；保密协议、外包授权与敏感行业的委托条件须分别确认。",
+          "jurisdiction": "中国大陆",
+          "summary": "按当地机构与岗位依法核对。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "id": "interpreters-and-translators.display.source.0",
-            "label": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "scope": "O*NET/BLS 27-3091.00 精确职业就业与展望，不设定中国资格。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资"
           },
           {
-            "href": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "id": "interpreters-and-translators.display.source.1",
-            "label": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "scope": "生成式 AI 任务暴露与转型边界，不是自动化率或企业部署证据。"
+            "href": "https://www.aticicg.org.cn/2026-09/18/content_42612741.html",
+            "id": "b2-local-1",
+            "label": "全国翻译专业资格考试"
           },
           {
-            "href": {
-              "$source": "mohrss-exam",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "id": "interpreters-and-translators.display.source.2",
-            "label": {
-              "$source": "mohrss-exam",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "scope": "中国翻译专业资格与语言测试口径，说明评价路径而不提供工资数值。"
+            "href": "https://www.cpta.com.cn/",
+            "id": "b2-local-2",
+            "label": "中国人事考试网"
           },
           {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "id": "interpreters-and-translators.display.source.3",
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "scope": "中国行业门类平均工资，不能替代本职业全国单职业工资分布。"
+            "href": "https://www.stats.gov.cn/zs/tjws/zytjzbqs/dwjyry/202409/t20240910_1956362.html",
+            "id": "b2-local-3",
+            "label": "国家统计局｜单位就业人员平均工资定义"
           }
         ],
         "tracks": [
@@ -9821,246 +9649,104 @@
         "schema_version": "career.work_risk.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "id": "interpreters-and-translators.display.source.0",
-            "label": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "scope": "来源支持职业任务或工作情境背景；风险卡为编辑情景分析，不据此证明事故率、中国法定资格或AI采用效果。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资"
           },
           {
-            "href": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "id": "interpreters-and-translators.display.source.1",
-            "label": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "scope": "生成式 AI 任务暴露与转型边界，不是自动化率或企业部署证据。"
+            "href": "https://www.aticicg.org.cn/2026-09/18/content_42612741.html",
+            "id": "b2-local-1",
+            "label": "全国翻译专业资格考试"
           },
           {
-            "href": {
-              "$source": "mohrss-exam",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "id": "interpreters-and-translators.display.source.2",
-            "label": {
-              "$source": "mohrss-exam",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "scope": "中国翻译专业资格与语言测试口径，说明评价路径而不提供工资数值。"
+            "href": "https://www.cpta.com.cn/",
+            "id": "b2-local-2",
+            "label": "中国人事考试网"
           },
           {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "id": "interpreters-and-translators.display.source.3",
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "scope": "中国行业门类平均工资，不能替代本职业全国单职业工资分布。"
+            "href": "https://www.stats.gov.cn/zs/tjws/zytjzbqs/dwjyry/202409/t20240910_1956362.html",
+            "id": "b2-local-3",
+            "label": "国家统计局｜单位就业人员平均工资定义"
           }
         ]
       },
       "career_snapshot_primary_locale": {
+        "callout": "下表为人民币年平均工资。",
         "salary": {
           "bls_table": [
             {
-              "指标": "中国大陆薪资口径",
-              "数值": "暂无安全数值",
-              "说明": "有界检索未建立安全映射。"
+              "fact_ref": "b2-wage-0",
+              "指标": "租赁和商务服务业城镇非私营单位",
+              "数值": "110,162 元/年",
+              "说明": "国家统计局行业背景"
             },
             {
-              "指标": "中国大陆薪资口径",
-              "数值": "暂无安全数值",
-              "说明": "有界检索未建立安全映射。"
-            },
-            {
-              "指标": "中国大陆薪资口径",
-              "数值": "暂无安全数值",
-              "说明": "有界检索未建立安全映射。"
+              "fact_ref": "b2-wage-1",
+              "指标": "租赁和商务服务业城镇私营单位",
+              "数值": "68,919 元/年",
+              "说明": "国家统计局行业背景"
             }
           ],
-          "china_ai_row": {
-            "$item": "interpreters-and-translators.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "interpreters-and-translators.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
+          "china_ai_row": "行业工资不能衡量工具使用对个人收入的影响。",
+          "china_class_row": "按用人单位行业理解统计。",
           "china_edu_table": [
             {
-              "学历段": "证据不足：未建立安全映射（高中/中专）",
-              "岗位方向": "按机构公告核验",
-              "说明": "不使用代理数字。"
+              "学历段": "入门",
+              "岗位方向": "口译与笔译人员",
+              "说明": "核对征才条件。"
             },
             {
-              "学历段": "证据不足：未建立安全映射（大专）",
-              "岗位方向": "按机构公告核验",
-              "说明": "不使用代理数字。"
+              "学历段": "培训",
+              "岗位方向": "口译与笔译人员",
+              "说明": "确认培训及督导安排。"
             },
             {
-              "学历段": "证据不足：未建立安全映射（本科）",
-              "岗位方向": "按机构公告核验",
-              "说明": "不使用代理数字。"
+              "学历段": "工作范围",
+              "岗位方向": "口译与笔译人员",
+              "说明": "确认可同意的工作范围。"
             },
             {
-              "学历段": "证据不足：未建立安全映射（其他）",
-              "岗位方向": "按具体法域核验",
-              "说明": "不使用代理数字。"
+              "学历段": "复核",
+              "岗位方向": "口译与笔译人员",
+              "说明": "询问雇主采认哪些纪录。"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "信息传输、软件和信息技术服务业（行业门类）",
-              "需求": "暂无安全数值"
+              "行业": "产业",
+              "需求": "对照用人单位的主要业务。"
             },
             {
-              "行业": "教育（行业门类）",
-              "需求": "暂无安全数值"
+              "行业": "职类",
+              "需求": "注意公表是否采较大的职类。"
             },
             {
-              "行业": "文化、体育和娱乐业（行业门类）",
-              "需求": "暂无安全数值"
+              "行业": "地点",
+              "需求": "地点差异回到当地书面条件。"
             }
           ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "ilo-genai",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "interpreters-and-translators.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "ilo-genai",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "interpreters-and-translators.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_name_row": {
-            "$item": "interpreters-and-translators.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "有界检索未建立安全数值；本项不是起薪、到手收入或个人报价。",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "bls-ooh",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "interpreters-and-translators.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "bls-ooh",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "interpreters-and-translators.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "中国大陆口径与美国、全球及具体单位分开，不能跨市场拼接。",
+          "china_intl": "其他市场另见对应来源。",
+          "china_name_row": "中国大陆城镇单位工资背景",
+          "china_open": "单个岗位待遇以书面条件核对。",
+          "china_ref": "本地薪资公表｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "china_salary_note": "行业均值不代表岗位起薪、工资中位数或个人到手收入。",
           "china_salary_table": [
             {
-              "城市/区间": "证据不足：未建立安全映射",
-              "月薪参考": "暂无安全数值"
+              "城市/区间": "租赁和商务服务业城镇非私营单位",
+              "月薪参考": "110,162 元/年"
             },
             {
-              "城市/区间": "证据不足：未建立安全映射",
-              "月薪参考": "暂无安全数值"
+              "城市/区间": "租赁和商务服务业城镇私营单位",
+              "月薪参考": "68,919 元/年"
             },
             {
-              "城市/区间": "证据不足：未建立安全映射",
-              "月薪参考": "暂无安全数值"
+              "城市/区间": "个人岗位",
+              "月薪参考": "查书面招聘及用工安排。"
             }
           ],
-          "china_soc_row": {
-            "$item": "interpreters-and-translators.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "bls-ooh",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "interpreters-and-translators.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "bls-ooh",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "interpreters-and-translators.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "ui": {
-            "ai_heading": "AI 与薪资判断边界",
-            "driver_heading": "影响因素",
-            "official_heading": "官方统计口径",
-            "scenario_caption": "本情景仅用于说明口径，不是个人报价。",
-            "scenario_heading": "情景化参考",
-            "scenario_interpretation_label": "解释",
-            "scenario_role_label": "岗位范围",
-            "scenario_value_label": "参考值"
-          },
-          "us_growth": "不适用本地口径",
-          "us_median": "不适用本地口径"
+          "china_soc_row": "岗位分类按实际职责核对。",
+          "us_growth": "其他市场的就业数据单列。",
+          "us_median": "其他市场的数据不用于换算。"
         }
       },
       "career_snapshot_secondary_locale": {
@@ -10345,12 +10031,7 @@
           }
         ]
       },
-      "definition_block": {
-        "$item": "interpreters-and-translators.profile.definition-block.1",
-        "block": "profile",
-        "copy_key": "career.item.definition-block",
-        "type": "prose"
-      },
+      "definition_block": "笔译把原文、术语、译文和修改记录交付给审校人；口译更侧重会前准备、现场理解和委托方沟通。遇到敏感材料须按客户许可约束软件与共享方式。",
       "faq_block": {
         "items": {
           "$item": "interpreters-and-translators.sources.faq.1",
@@ -10375,30 +10056,14 @@
         "title": "口译与笔译人员适合什么样的人？"
       },
       "fit_decision_checklist": {
-        "boundary": "这是工作样本核对，不是人格诊断或录用结论。",
-        "how": {
-          "$item": "interpreters-and-translators.quick-decision.fermat-decision-card.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "interpreters-and-translators.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "boundary": "如果你只追求译文通顺却不留版本或来源，先练习把专名和客户偏好标出来，再把不确定条目交审校确认。",
+        "how": "先完成入行区的纸面题，再核对样答。",
+        "suit": "先观察自己是否愿意逐项核对工作记录。"
       },
       "hero": {
-        "h1": {
-          "$subject": "name"
-        },
-        "quick_answer": {
-          "$subject": "summary"
-        },
-        "title": {
-          "$subject": "name"
-        }
+        "h1": "口译与笔译人员",
+        "quick_answer": "先了解用人单位的任务、资格和交接方式。",
+        "title": "口译与笔译人员"
       },
       "market_signal_card": {
         "context_links": [
@@ -10456,76 +10121,24 @@
         "schema_version": "career.outlook_transitions.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "id": "interpreters-and-translators.display.source.0",
-            "label": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "scope": "O*NET/BLS 27-3091.00 精确职业就业与展望，不设定中国资格。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资"
           },
           {
-            "href": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "id": "interpreters-and-translators.display.source.1",
-            "label": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "scope": "生成式 AI 任务暴露与转型边界，不是自动化率或企业部署证据。"
+            "href": "https://www.aticicg.org.cn/2026-09/18/content_42612741.html",
+            "id": "b2-local-1",
+            "label": "全国翻译专业资格考试"
           },
           {
-            "href": {
-              "$source": "mohrss-exam",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "id": "interpreters-and-translators.display.source.2",
-            "label": {
-              "$source": "mohrss-exam",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "scope": "中国翻译专业资格与语言测试口径，说明评价路径而不提供工资数值。"
+            "href": "https://www.cpta.com.cn/",
+            "id": "b2-local-2",
+            "label": "中国人事考试网"
           },
           {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "id": "interpreters-and-translators.display.source.3",
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "scope": "中国行业门类平均工资，不能替代本职业全国单职业工资分布。"
+            "href": "https://www.stats.gov.cn/zs/tjws/zytjzbqs/dwjyry/202409/t20240910_1956362.html",
+            "id": "b2-local-3",
+            "label": "国家统计局｜单位就业人员平均工资定义"
           }
         ],
         "transitions": [
@@ -10834,259 +10447,24 @@
         ],
         "source_links": [
           {
-            "href": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "label": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资"
           },
           {
-            "href": {
-              "$source": "hhs-language-access",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "label": {
-              "$source": "hhs-language-access",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
+            "href": "https://www.aticicg.org.cn/2026-09/18/content_42612741.html",
+            "id": "b2-local-1",
+            "label": "全国翻译专业资格考试"
           },
           {
-            "href": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "label": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
+            "href": "https://www.cpta.com.cn/",
+            "id": "b2-local-2",
+            "label": "中国人事考试网"
           },
           {
-            "href": {
-              "$source": "iso-17100",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "label": {
-              "$source": "iso-17100",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
-          },
-          {
-            "href": {
-              "$source": "mohrss-exam",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "label": {
-              "$source": "mohrss-exam",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
-          },
-          {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
-          },
-          {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-custom",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-custom",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-localcert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-localcert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-localwages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-localwages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
-          },
-          {
-            "href": {
-              "$source": "us-courts",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "label": {
-              "$source": "us-courts",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "interpreters-and-translators.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
+            "href": "https://www.stats.gov.cn/zs/tjws/zytjzbqs/dwjyry/202409/t20240910_1956362.html",
+            "id": "b2-local-3",
+            "label": "国家统计局｜单位就业人员平均工资定义"
           }
         ]
       },
@@ -11140,12 +10518,7 @@
         },
         "note": "O*NET 提供任务信息，OEWS 提供工资，BLS 表 1.2 提供就业预测。"
       },
-      "work_context_block": {
-        "$item": "interpreters-and-translators.profile.work-context-block.5",
-        "block": "profile",
-        "copy_key": "career.item.work-context-block",
-        "type": "prose"
-      }
+      "work_context_block": "岗位工作用语：CATTI、一级翻译、二级翻译、三级翻译、Trados、memoQ、术语库、保密审校、翻译记忆库。做笔译可以先问修订追踪与术语库由谁确认；做现场口译则问准备材料、交接联系人和保密限制。哪怕客户提出紧急交付，也应保留文件接收和审校范围。"
     },
     "contract_version": "career.detail.display.v1",
     "locale": "zh-CN",
@@ -11156,12 +10529,26 @@
         "id": "interpreters-and-translators.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "interpreters-and-translators.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "interpreters-and-translators.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/zh/career/jobs/interpreters-and-translators",
     "section_titles": {
       "ai-impact": "AI 与人工复核",
-      "china-salary": "中国大陆薪资",
+      "china-salary": "中国大陆行业工资",
       "direction-comparison": "相邻职业比较",
       "fit": "适配信号",
       "market-signals": "市场信号",
@@ -11260,6 +10647,30 @@
         "source_refs": [
           "source-pack-onet-localwages"
         ]
+      },
+      {
+        "derivation": null,
+        "display_value": "110,162 元/年",
+        "fact_id": "b2-wage-0",
+        "market": "中国大陆",
+        "measure": "行业年平均工资",
+        "occupation_scope": "租赁和商务服务业城镇非私营单位",
+        "period": "2025 年度",
+        "source_refs": [
+          "b2-local-0"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "68,919 元/年",
+        "fact_id": "b2-wage-1",
+        "market": "中国大陆",
+        "measure": "行业年平均工资",
+        "occupation_scope": "租赁和商务服务业城镇私营单位",
+        "period": "2025 年度",
+        "source_refs": [
+          "b2-local-0"
+        ]
       }
     ]
   },
@@ -11271,9 +10682,9 @@
       "label": "AI 与人工复核"
     },
     "badges": [
-      "口译与笔译人员",
-      "工资与就业采用不同原表",
-      "中国大陆职业工资分布缺证"
+      "中国大陆岗位参考",
+      "城镇单位工资",
+      "离线练习"
     ],
     "metrics": [
       {
@@ -11304,7 +10715,7 @@
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "中国大陆精确职业工资（未取得）"
+        "label": "本地行业工资见下文"
       }
     ]
   },
@@ -11312,17 +10723,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "了解口译与笔译人员的日常交付、美国工资分位与就业预测，并用纸面练习核对原始记录。"
+      "text": "了解口译与笔译在准备、交付与审校上的分工。查 CATTI 级别、行业工资口径和翻译软件的用途，再用离线术语题练习统一译名与保密交接。"
     },
     "title": {
       "availability": "available",
-      "text": "口译与笔译人员做什么：任务、工资与入行"
+      "text": "口译与笔译工作及工资｜CATTI、术语管理和保密"
     }
   },
-  "source_content_sha256": "6464e98aeddc01ed51707f853d38f1e31d3343df29303e45115b0123e42c2ce4",
+  "source_content_sha256": "ef5274ecdd8aac5c547f2b7e651a1c7bd5d00690e63191552bc755d09bf640ef",
   "subject": {
     "canonical_slug": "interpreters-and-translators",
     "name": "口译与笔译人员",
-    "summary": "口译与笔译人员在语言之间传达原意。口译随交流进行，笔译可以反复修订。两者都要核术语、数字和原文版本，并标出需确认的表达。"
+    "summary": "笔译把原文、术语、译文和修改记录交付给审校人；口译更侧重会前准备、现场理解和委托方沟通。遇到敏感材料须按客户许可约束软件与共享方式。"
   }
 }

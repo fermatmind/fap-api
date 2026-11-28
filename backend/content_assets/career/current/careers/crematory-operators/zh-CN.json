@@ -2,6 +2,12 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
+      "fact:b2-wage-0": {
+        "status": "pending_mapping"
+      },
+      "fact:b2-wage-1": {
+        "status": "pending_mapping"
+      },
       "fact:fermatmind-ai-impact-estimate": {
         "status": "pending_mapping"
       },
@@ -68,16 +74,7 @@
       "item:crematory-operators.ai-impact.ai-impact-table.8": {
         "status": "pending_mapping"
       },
-      "item:crematory-operators.china-salary.career-snapshot-primary-locale.1": {
-        "status": "pending_mapping"
-      },
-      "item:crematory-operators.china-salary.career-snapshot-primary-locale.2": {
-        "status": "pending_mapping"
-      },
       "item:crematory-operators.china-salary.career-snapshot-primary-locale.3": {
-        "status": "pending_mapping"
-      },
-      "item:crematory-operators.china-salary.career-snapshot-primary-locale.4": {
         "status": "pending_mapping"
       },
       "item:crematory-operators.direction-comparison.adjacent-career-comparison-table.1": {
@@ -140,15 +137,6 @@
       "item:crematory-operators.path.career-path-block.1": {
         "status": "pending_mapping"
       },
-      "item:crematory-operators.path.career-path-block.2": {
-        "status": "pending_mapping"
-      },
-      "item:crematory-operators.path.career-path-block.3": {
-        "status": "pending_mapping"
-      },
-      "item:crematory-operators.path.career-path-block.4": {
-        "status": "pending_mapping"
-      },
       "item:crematory-operators.path.career-path-block.5": {
         "status": "pending_mapping"
       },
@@ -161,25 +149,16 @@
       "item:crematory-operators.path.career-path-block.8": {
         "status": "pending_mapping"
       },
-      "item:crematory-operators.path.credential-decision.current.v1": {
+      "item:crematory-operators.path.entry-work-sample-data.1": {
         "status": "pending_mapping"
       },
-      "item:crematory-operators.path.entry-role-comparison.current.v1": {
-        "status": "pending_mapping"
-      },
-      "item:crematory-operators.path.interview-probation.current.v1": {
+      "item:crematory-operators.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
       "item:crematory-operators.profile.career-quick-answers-block.1": {
         "status": "pending_mapping"
       },
       "item:crematory-operators.profile.career-quick-answers-block.2": {
-        "status": "pending_mapping"
-      },
-      "item:crematory-operators.profile.definition-block.1": {
-        "status": "pending_mapping"
-      },
-      "item:crematory-operators.profile.definition-block.2": {
         "status": "pending_mapping"
       },
       "item:crematory-operators.profile.onet-structured-fields-block.1": {
@@ -192,24 +171,6 @@
         "status": "pending_mapping"
       },
       "item:crematory-operators.profile.responsibilities-block.3": {
-        "status": "pending_mapping"
-      },
-      "item:crematory-operators.profile.work-context-block.1": {
-        "status": "pending_mapping"
-      },
-      "item:crematory-operators.profile.work-context-block.2": {
-        "status": "pending_mapping"
-      },
-      "item:crematory-operators.quick-decision.fermat-decision-card.1": {
-        "status": "pending_mapping"
-      },
-      "item:crematory-operators.quick-decision.fermat-decision-card.2": {
-        "status": "pending_mapping"
-      },
-      "item:crematory-operators.quick-decision.fermat-decision-card.3": {
-        "status": "pending_mapping"
-      },
-      "item:crematory-operators.quick-decision.fermat-decision-card.4": {
         "status": "pending_mapping"
       },
       "item:crematory-operators.risk.career-risk-cards.1": {
@@ -228,15 +189,6 @@
         "status": "pending_mapping"
       },
       "item:crematory-operators.source-register.published.1": {
-        "status": "pending_mapping"
-      },
-      "item:crematory-operators.sources.boundary.1": {
-        "status": "pending_mapping"
-      },
-      "item:crematory-operators.sources.boundary.1.2": {
-        "status": "pending_mapping"
-      },
-      "item:crematory-operators.sources.boundary.1.3": {
         "status": "pending_mapping"
       },
       "item:crematory-operators.sources.faq.1": {
@@ -7247,68 +7199,11 @@
   },
   "blocks": [
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.quick-decision",
       "id": "quick-decision",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "直接判断：核心是以身份和文件链为前提，按授权控制火化设备、骨灰收集、设备清洁检查与完整记录；尊重和零错置优先于速度。"
-            ]
-          },
-          "id": "crematory-operators.quick-decision.fermat-decision-card.1",
-          "source_refs": [
-            "onet-394012"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "适配信号：能反复核对标签与文件、遵守停机隔离、面对遗体保持尊重，并在任何身份或设备状态不一致时停止。"
-            ]
-          },
-          "id": "crematory-operators.quick-decision.fermat-decision-card.2",
-          "source_refs": [
-            "onet-summary-394012"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "安全体验：只用本页完全虚构的编号卡做纸面身份链核对，不接触遗体、骨灰、设备、燃料或真实个人信息。"
-            ]
-          },
-          "id": "crematory-operators.quick-decision.fermat-decision-card.3",
-          "source_refs": [
-            "editorial-identity-exercise"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "复核标准：逐案给出一致/不一致、缺失项、停止点和升级对象；未知状态不能默认为通过。"
-            ]
-          },
-          "id": "crematory-operators.quick-decision.fermat-decision-card.4",
-          "source_refs": [
-            "editorial-identity-exercise"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7316,24 +7211,6 @@
       "copy_key": "career.block.profile",
       "id": "profile",
       "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.definition-block",
-          "data": {
-            "paragraphs": [
-              "职业范围：美国O*NET-SOC39-4012.00 Crematory Operators，包括设备处理人或动物遗体及可能兼遗体准备、接运和家属服务。美国39-4012.00当前12项任务：清洁设施设备、记录分装遗体部分防错置、遗体防腐穿衣或瞻仰准备、向家属解释火化并慰藉、尊重接取人或宠物遗体、用火焰/热或碱性水解设备处理、粉碎剩余骨块、读文件核身份、取下个人物品、清理火化室收集骨灰、车辆转运。档案未给Core/Supplemental分类，不把全部任务写每岗每日必做；美国范围不能直接套中国人类遗体服务或宠物业务。 中国正式国家职业技能标准通知人社厅发〔2021〕82号列遗体火化师4-10-06-03；与美国涵盖人/宠物、碱性水解等范围不自动一一相同。技能标准不等个人行政准入许可，正文PDF本轮未能取得，不编其中学历、申报条件或培训课时。"
-            ]
-          },
-          "fact_refs": [
-            "onet-code-39-4012"
-          ],
-          "id": "crematory-operators.profile.definition-block.1",
-          "source_refs": [
-            "onet-394012",
-            "g04-cncode"
-          ],
-          "type": "prose"
-        },
         {
           "availability": "available",
           "copy_key": "career.item.responsibilities-block",
@@ -7378,35 +7255,6 @@
         },
         {
           "availability": "available",
-          "copy_key": "career.item.work-context-block",
-          "data": {
-            "paragraphs": [
-              "编辑判断点为身份文件、设备状态、容器匹配和异常报告；危险能量隔离按具体维修适用性和授权，不是每次常规作业固定动作。美国OSHA1910.147主要管维修维护中意外启动或储能释放，正常生产有适用例外；雇主建立程序培训，授权维修人员与受影响人员分工不同。不是每次常规火化都锁定，也不直接作中国强制法；具体设备及单位规程另核。"
-            ]
-          },
-          "id": "crematory-operators.profile.work-context-block.1",
-          "source_refs": [
-            "g04-osha",
-            "editorial-crematory-controls"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.work-context-block",
-          "data": {
-            "paragraphs": [
-              "O*NET本岗为部分档案；当前12任务、17详细工作活动、软件与工作风格可读，未取得本岗Work Context响应百分比、教育回答分布，不补零或由别岗推频率。 高温、家属服务及记录负担可作任务观察，不编固定班次、暴露比例或疾病发生率。"
-            ]
-          },
-          "id": "crematory-operators.profile.work-context-block.2",
-          "source_refs": [
-            "onet-394012"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
           "copy_key": "career.item.onet-structured-fields-block",
           "data": {
             "paragraphs": [
@@ -7445,25 +7293,6 @@
           "id": "crematory-operators.profile.career-quick-answers-block.2",
           "source_refs": [
             "onet-394012"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.definition-block",
-          "data": {
-            "paragraphs": [
-              "相邻防腐、服务员、安排员、经理和维修职业有交叠任务，不能按名称绝对排除接运、防腐或协助火化；实际职责和许可分别核。编辑核对建议：核原记录、事实与权限，按适用设备和单位制度处理异常及报告；停机、隔离、维修、复机由各自有权人员执行，本页不授予权限，也不把普通记录异常统一等同立即停全部业务。"
-            ]
-          },
-          "id": "crematory-operators.profile.definition-block.2",
-          "source_refs": [
-            "g04-embalmer",
-            "g04-attendant",
-            "g04-arranger",
-            "g04-manager",
-            "g04-maintenance",
-            "editorial-crematory-controls"
           ],
           "type": "prose"
         }
@@ -7683,7 +7512,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "证据不足：本轮未取本岗AI采用率、精确匹配暴露值、效率和就业工资因果；非断言研究完全不存在。"
+              "口径说明：本轮未取本岗AI采用率、精确匹配暴露值、效率和就业工资因果；非断言研究完全不存在。"
             ]
           },
           "id": "crematory-operators.ai-impact.ai-impact-table.8",
@@ -7706,34 +7535,6 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "证据不足：本次核查的国家统计材料未提供火化设备操作员（O*NET 39-4012.00 对应口径）中国大陆全国精确职业工资分布；不以行业门类平均工资或邻近职业数值替代。"
-            ]
-          },
-          "id": "crematory-operators.china-salary.career-snapshot-primary-locale.1",
-          "source_refs": [
-            "nbs-wages-2025"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "证据不足：中国全国本岗职业工资分位、招聘报价统计未取得。NBS2025居民服务修理和其他服务业非私营70,226/私营52,059元税前年平均，只有法人主营行业匹配才作条件背景；城镇5人及以上法人，不含个体自由职业。行业均值非本岗中位、起薪或月到手，不按美国占比混合。"
-            ]
-          },
-          "id": "crematory-operators.china-salary.career-snapshot-primary-locale.2",
-          "source_refs": [
-            "g04-nbs"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
               "比较岗位时另核城市、机构性质、班次、职责范围、津贴、税前税后、统计期和样本。"
             ]
           },
@@ -7743,20 +7544,6 @@
           ],
           "type": "prose",
           "visibility": "internal"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "数据缺口不表示没有报价：保存原公告、工资组成、岗位范围与访问日期，并区分税前税后、班次与统计期，不以行业或邻近职业数值替代。"
-            ]
-          },
-          "id": "crematory-operators.china-salary.career-snapshot-primary-locale.4",
-          "source_refs": [
-            "nbs-wages-2025"
-          ],
-          "type": "prose"
         }
       ]
     },
@@ -7929,7 +7716,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "先用本页完全虚构的编号练习完成一次身份链核对与停止分流，不接触遗体、骨灰、设备或真实个人信息，再判断偏好。"
+              "先用本页完全合成的编号练习完成一次身份链核对与停止分流，不接触遗体、骨灰、设备或真实个人信息，再判断偏好。"
             ]
           },
           "id": "crematory-operators.fit.riasec-fit-block.5",
@@ -8099,55 +7886,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "BLS当前本岗典型入门学历高中或同等、相关工作经验None、短期在岗训练；为美国典型统计非每岗硬门槛。O*NET通用Zone1–2/SVP<6的几天至一年描述不是本岗训练期，更不是中国条件。 中国正式国家职业技能标准通知人社厅发〔2021〕82号列遗体火化师4-10-06-03；与美国涵盖人/宠物、碱性水解等范围不自动一一相同。技能标准不等个人行政准入许可，正文PDF本轮未能取得，不编其中学历、申报条件或培训课时。 入行岗位和训练内容按实际机构核，不称辅助到独立到带训为必经路线。"
-            ]
-          },
-          "id": "crematory-operators.path.career-path-block.2",
-          "source_refs": [
-            "g04-bls-entry",
-            "g04-cncode",
-            "onet-394012"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "O*NET本岗为部分档案；当前12任务、17详细工作活动、软件与工作风格可读，未取得本岗Work Context响应百分比、教育回答分布，不补零或由别岗推频率。 BLS当前本岗典型入门学历高中或同等、相关工作经验None、短期在岗训练；为美国典型统计非每岗硬门槛。O*NET通用Zone1–2/SVP<6的几天至一年描述不是本岗训练期，更不是中国条件。 中国正式国家职业技能标准通知人社厅发〔2021〕82号列遗体火化师4-10-06-03；与美国涵盖人/宠物、碱性水解等范围不自动一一相同。技能标准不等个人行政准入许可，正文PDF本轮未能取得，不编其中学历、申报条件或培训课时。"
-            ]
-          },
-          "id": "crematory-operators.path.career-path-block.3",
-          "source_refs": [
-            "g04-bls-entry",
-            "g04-cncode",
-            "onet-394012"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "现行2025修订殡葬管理条例自2026-03-30施行：25条遗体接运存放防腐整容火化由殡仪馆专门提供；28条凭死亡证明和火化确认书火化、开火化证明，存放火化区影像至少90日。义务主体是机构，不能自动归每位操作员或扩至宠物、养老临终机构。 GB13801–2015适用燃油燃气等新型燃料火化机及遗物焚烧设施大气排放；现有与新建单位的遗体火化按4.2/4.3执行表2，遗物祭品焚烧专用设施按4.4/4.5执行表3，地方或环评更严要求另核。5.1自主监测、原记录与公开为火葬场义务，含运行监测要求，不是身份核验、个人资格或危险能量隔离规则。 技能标准、机构训练、个人授权、机构许可和排放义务分项核。"
-            ]
-          },
-          "id": "crematory-operators.path.career-path-block.4",
-          "source_refs": [
-            "samr-funeral-regulation-2025",
-            "mee-crematory-emissions-2015",
-            "g04-cncode"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "在监督下完成身份与文件逐项核对、设备外观检查与记录填写，并用本页完全虚构的编号材料做纸面练习。"
+              "在监督下完成身份与文件逐项核对、设备外观检查与记录填写，并用本页完全合成的编号材料做纸面练习。"
             ]
           },
           "id": "crematory-operators.path.career-path-block.5",
@@ -8200,197 +7939,40 @@
         },
         {
           "availability": "available",
-          "copy_key": "career.item.entry-role-comparison",
+          "copy_key": "career.item.entry-work-sample-data",
           "data": {
-            "column_keys": [
-              "role",
-              "initial_tasks",
-              "boundary",
-              "evidence",
-              "next_step"
-            ],
-            "column_labels": [
-              "编辑岗位方向",
-              "任务观察",
-              "职责权限边界",
-              "观察材料（非资质）",
-              "后续核对"
-            ],
-            "rows": [
-              [
-                "受训辅助（在监督下）",
-                "在监督下完成身份与文件逐项核对、设备外观检查与记录填写。",
-                "不得独立操作、独立启动设备或自行判断授权。",
-                "一份完全虚构的编号核对与设备检查记录。",
-                "熟悉身份链与设备检查表。"
-              ],
-              [
-                "独立操作（授权范围内）",
-                "独立完成常规案件的核对、依授权操作与骨灰收集记录。",
-                "授权限机构、设备与班次范围，超出即由指定人员评估。",
-                "一份完全虚构的逐案核对表与操作记录。",
-                "学习异常处置与带训。"
-              ],
-              [
-                "班组骨干与带训",
-                "处理身份冲突与设备异常案件，并带教新人。",
-                "异常判定与恢复授权由指定人员决定。",
-                "一份完全虚构的异常处置与带训记录。",
-                "学习排放监测与记录管理。"
-              ],
-              [
-                "火化线或殡仪馆管理方向（相邻）",
-                "组织排程、分工、合规记录与异常处置决策。",
-                "授权与责任由单位制度规定。",
-                "一份完全虚构的排程与合规检查清单。",
-                "核对该方向的职责与任职要求。"
-              ],
-              [
-                "遗体防腐或殡葬服务方向（相邻）",
-                "从事遗体防腐修复或殡葬服务接待与流程支持。",
-                "美国本岗、防腐师和服务员任务有遗体准备、接运及火化协作交叠；具体职责许可另核。",
-                "一份完全虚构的遗体处理或服务流程记录。",
-                "核对目标方向的资质与要求。"
-              ]
+            "entries": [
+              {
+                "id": "materials",
+                "values": [
+                  "题目资料",
+                  "示例中台账为 C19、C20。C19 的凭据和复核签名均齐备。C20 的凭据误写 C02，复核栏也为空。"
+                ]
+              },
+              {
+                "id": "task",
+                "values": [
+                  "任务",
+                  "按题设检查 C20 的缺项和下一位复核人。"
+                ]
+              }
             ]
           },
-          "id": "crematory-operators.path.entry-role-comparison.current.v1",
-          "type": "table"
+          "id": "crematory-operators.path.entry-work-sample-data.1",
+          "title": "纸面题｜骨灰交接单",
+          "type": "cards"
         },
         {
           "availability": "available",
-          "copy_key": "career.item.interview-probation",
+          "copy_key": "career.item.entry-work-sample-data",
           "data": {
-            "column_keys": [
-              "stage",
-              "observed_evidence",
-              "possible_check",
-              "escalation"
-            ],
-            "column_labels": [
-              "环节",
-              "观察证据",
-              "可能核对方式",
-              "条件与升级"
-            ],
-            "rows": [
-              [
-                "身份链与文件问答",
-                "能否说清死亡与火化文件、遗体标签与授权之间的关系，以及不一致时的处置。",
-                "口头或书面测。",
-                "考核方式由机构规定。"
-              ],
-              [
-                "情景判断",
-                "遇到身份、文件或标签冲突以及设备状态异常时，能否说出核对顺序与停止条件。",
-                "答题记录。",
-                "考察范围由机构规定。"
-              ],
-              [
-                "检查与记录实操",
-                "按检查表核对设备状态，正确填写逐案核对与操作记录。",
-                "实操或模拟记录。",
-                "按机构与设备范围评价。"
-              ],
-              [
-                "试用期观察",
-                "授权范围内的操作是否规范、是否按停止条件停止并升级。",
-                "试用记录与带教评价。",
-                "聘任条件由机构规定。"
-              ]
+            "paragraphs": [
+              "C20 有两处缺口，编号不一致且缺复核签名。保留原记录，把凭据交接待与复核人员核对。"
             ]
           },
-          "id": "crematory-operators.path.interview-probation.current.v1",
-          "type": "table"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.credential-decision",
-          "data": {
-            "column_keys": [
-              "credential",
-              "conditions",
-              "boundary",
-              "evidence",
-              "jurisdiction",
-              "next_step",
-              "review"
-            ],
-            "column_labels": [
-              "要求或标准",
-              "适用对象",
-              "边界",
-              "依据",
-              "法域",
-              "核对建议",
-              "复核"
-            ],
-            "rows": [
-              [
-                "美国州与地方火化操作规则",
-                "目标州、地方、业务和机构规则另核；本轮未取得各州具体统一操作许可。",
-                "限所在法域与机构。",
-                "规则文件与机构程序。",
-                "美国",
-                "按所在地与机构办理。",
-                "按现行规定复核。"
-              ],
-              [
-                "机构设备与安全培训",
-                "美国OSHA1910.147主要管维修维护中意外启动或储能释放，正常生产有适用例外；雇主建立程序培训，授权维修人员与受影响人员分工不同。不是每次常规火化都锁定，也不直接作中国强制法；具体设备及单位规程另核。",
-                "限授权设备与班次。",
-                "培训与授权记录。",
-                "按机构",
-                "按机构要求取证或授权。",
-                "按机构要求复核。"
-              ],
-              [
-                "中国遗体火化与火化证明要求",
-                "现行2025修订殡葬管理条例自2026-03-30施行：25条遗体接运存放防腐整容火化由殡仪馆专门提供；28条凭死亡证明和火化确认书火化、开火化证明，存放火化区影像至少90日。义务主体是机构，不能自动归每位操作员或扩至宠物、养老临终机构。",
-                "限所在地殡葬管理要求。",
-                "死亡证明、火化确认书、火化证明和机构影像记录；非全部个人持证要求。",
-                "中国内地",
-                "按地方规程办理。",
-                "按现行规定复核。"
-              ],
-              [
-                "火葬场排放与监测要求",
-                "GB13801–2015适用燃油燃气等新型燃料火化机及遗物焚烧设施大气排放；现有与新建单位的遗体火化按4.2/4.3执行表2，遗物祭品焚烧专用设施按4.4/4.5执行表3，地方或环评更严要求另核。5.1自主监测、原记录与公开为火葬场义务，含运行监测要求，不是身份核验、个人资格或危险能量隔离规则。",
-                "排放要求不是个人岗位资格或工资来源。",
-                "排放与监测记录。",
-                "中国内地",
-                "按机构环保要求执行。",
-                "按现行标准复核。"
-              ],
-              [
-                "在岗复训与带训能力",
-                "中国正式国家职业技能标准通知人社厅发〔2021〕82号列遗体火化师4-10-06-03；与美国涵盖人/宠物、碱性水解等范围不自动一一相同。技能标准不等个人行政准入许可，正文PDF本轮未能取得，不编其中学历、申报条件或培训课时。",
-                "管理方向另核任职条件。",
-                "复训与带教记录。",
-                "按机构",
-                "按机构制度办理。",
-                "按岗位要求复核。"
-              ],
-              [
-                "家属沟通与隐私保护",
-                "个人信息保护法4/13/49按自然人信息及合法基础核；死者近亲属因自身合法正当利益可按49条行使相关权利，死者生前另安排例外。家属信息、遗体资料与机构影像分项核，批准系统标签不替代合法处理基础；不一概全属敏感信息。",
-                "不提供医疗、法律或财务建议。",
-                "沟通与信息处理记录。",
-                "按机构",
-                "按机构制度办理。",
-                "按岗位要求复核。"
-              ]
-            ]
-          },
-          "id": "crematory-operators.path.credential-decision.current.v1",
-          "source_refs": [
-            "samr-funeral-regulation-2025",
-            "mee-crematory-emissions-2015",
-            "g04-osha",
-            "g04-cncode",
-            "g04-pipl"
-          ],
-          "type": "table"
+          "id": "crematory-operators.path.entry-work-sample-data.2",
+          "title": "纸面样答",
+          "type": "notice"
         }
       ]
     },
@@ -8542,40 +8124,30 @@
                 ]
               },
               {
-                "answer": "美国 2025 年 5 月工资中位数为 43,650 美元/年、20.98 美元/小时。 霍山殡仪馆公告招编外火化工 2 名，要求本县户籍、初中及以上，薪酬按核定标准，未列金额。道县公告的火化工约 5,400 元/月，含单位和个人承担的四项社保缴费，加班费另计。该金额不能当成到手工资。",
+                "answer": "国家统计局 2025 年表 2、表 5 显示，居民服务、修理和其他服务业年平均工资为非私营 70226 元、私营 52059 元。职业级全国工资待查。为殡葬服务相关单位的宽行业参照，具体任职主体、夜间轮值及补贴须另查。",
                 "id": "crematory-operators.faq.6",
-                "question": "火化设备操作员：中国大陆薪资应如何核对？",
+                "question": "国家统计局的行业工资可以怎么参考？",
                 "question_key": "career.faq.crematory-operators.china-pay",
                 "source_refs": [
-                  "onet-394012",
-                  "crematory-huoshan",
-                  "crematory-daoxian"
+                  "b2-local-0"
                 ]
               },
               {
-                "answer": "美国火化设备操作员2025年年薪中位数为43,650美元；美国该职业2025年第10百分位年薪33,270美元，第90百分位62,460美元；43,650美元/年；33,270—62,460美元/年（第10—第90百分位）。",
-                "fact_refs": [
-                  "us-median-wage-2025",
-                  "us-wage-range-2025"
-                ],
+                "answer": "公报统计单位就业人员报酬。当前岗位数量需要另外查阅招募信息。",
                 "id": "crematory-operators.faq.7",
-                "question": "火化设备操作员：美国工资数据应如何解释？",
+                "question": "工资公报能说明当前有多少空缺吗？",
                 "question_key": "career.faq.crematory-operators.us-pay",
                 "source_refs": [
-                  "onet-wages-394012"
+                  "b2-local-0"
                 ]
               },
               {
-                "answer": "O*NET把该职业列为Job Zone 1-2，通常需要高中学历或同等学历并接受在岗培训；中国殡仪馆应凭死亡证明和火化确认书火化遗体并出具证明，关键区域还须保存影像；具体操作资格依机构与所在地规则；高中学历或同等学历，通常配合在岗培训。",
-                "fact_refs": [
-                  "us-entry-education-2025"
-                ],
+                "answer": "现行殡葬管理条例要求殡仪馆凭死亡证明和火化确认书火化，并出具火化证明。机构资质、人员技能评价和尾气监测分别按适用规则办理。",
                 "id": "crematory-operators.faq.8",
-                "question": "火化设备操作员：入行通常需要什么教育或训练？",
+                "question": "在中国大陆做遗体火化师，要核对哪些上岗条件？",
                 "question_key": "career.faq.crematory-operators.education-path",
                 "source_refs": [
-                  "onet-summary-394012",
-                  "samr-funeral-regulation-2025"
+                  "b2-local-1"
                 ]
               },
               {
@@ -8589,13 +8161,10 @@
                 ]
               },
               {
-                "answer": "美国 BLS 预计 39-4012 就业从 2025 年约 3,000 到 2035 年约 3,100（+3.1%）。年均约 500 个空缺，包含替补需求。",
+                "answer": "殡仪机构要把身份、证明、处理记录和骨灰领取凭据关联到同一编号。火化师依分工核工作单，再交其他负责人员复核。",
                 "id": "crematory-operators.faq.10",
-                "question": "美国就业预测怎么读？",
-                "question_key": "career.faq.crematory-operators.outlook-transition",
-                "source_refs": [
-                  "a21-bls-projections"
-                ]
+                "question": "一天的工作会交付哪些记录？",
+                "question_key": "career.faq.crematory-operators.outlook-transition"
               },
               {
                 "answer": "O*NET职业资料支持把尊重处理遗体、重视准确性和谨慎操作生产设备作为可观察工作风格与任务要求；它不规定具体停机或危险能量程序。",
@@ -8620,99 +8189,6 @@
             "samr-funeral-regulation-2025"
           ],
           "type": "faq"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.boundary-notice",
-          "data": {
-            "paragraphs": [
-              "本页精确职业口径是美国O*NET 39-4012.00；中国文件规则、工资缺口与相邻岗位分别标注。"
-            ]
-          },
-          "id": "crematory-operators.sources.boundary.1",
-          "source_refs": [
-            "editorial-crematory-controls",
-            "editorial-identity-exercise",
-            "ilo-genai-2025",
-            "mee-crematory-emissions-2015",
-            "nbs-wages-2025",
-            "onet-394012",
-            "onet-hot-tech-394012",
-            "onet-summary-394012",
-            "onet-wages-394012",
-            "samr-funeral-regulation-2025",
-            "source-pack-onet-custom",
-            "source-pack-onet-details",
-            "source-pack-onet-hot_tech",
-            "source-pack-onet-industry",
-            "source-pack-onet-localcert",
-            "source-pack-onet-localtraining",
-            "source-pack-onet-localwages",
-            "source-pack-onet-summary"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.boundary-notice",
-          "data": {
-            "paragraphs": [
-              "工资、就业、AI与风险按来源范围使用；虚构编号练习不构成遗体处置或设备操作授权。"
-            ]
-          },
-          "id": "crematory-operators.sources.boundary.1.2",
-          "source_refs": [
-            "editorial-crematory-controls",
-            "editorial-identity-exercise",
-            "ilo-genai-2025",
-            "mee-crematory-emissions-2015",
-            "nbs-wages-2025",
-            "onet-394012",
-            "onet-hot-tech-394012",
-            "onet-summary-394012",
-            "onet-wages-394012",
-            "samr-funeral-regulation-2025",
-            "source-pack-onet-custom",
-            "source-pack-onet-details",
-            "source-pack-onet-hot_tech",
-            "source-pack-onet-industry",
-            "source-pack-onet-localcert",
-            "source-pack-onet-localtraining",
-            "source-pack-onet-localwages",
-            "source-pack-onet-summary"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.boundary-notice",
-          "data": {
-            "paragraphs": [
-              "具体许可、排放、设备、锁定挂牌和机构流程按所在地及雇主要求执行。"
-            ]
-          },
-          "id": "crematory-operators.sources.boundary.1.3",
-          "source_refs": [
-            "editorial-crematory-controls",
-            "editorial-identity-exercise",
-            "ilo-genai-2025",
-            "mee-crematory-emissions-2015",
-            "nbs-wages-2025",
-            "onet-394012",
-            "onet-hot-tech-394012",
-            "onet-summary-394012",
-            "onet-wages-394012",
-            "samr-funeral-regulation-2025",
-            "source-pack-onet-custom",
-            "source-pack-onet-details",
-            "source-pack-onet-hot_tech",
-            "source-pack-onet-industry",
-            "source-pack-onet-localcert",
-            "source-pack-onet-localtraining",
-            "source-pack-onet-localwages",
-            "source-pack-onet-summary"
-          ],
-          "type": "prose"
         }
       ]
     },
@@ -8830,7 +8306,7 @@
               {
                 "accessed_at": "2026-09-06",
                 "details": [
-                  "基于已核身份链与授权边界，编辑形成完全虚构编号核对练习。",
+                  "基于已核身份链与授权边界，编辑形成完全合成编号核对练习。",
                   "不构成遗体处置、设备操作、机构培训或法定程序。"
                 ],
                 "evidence_type": "editorial synthesis",
@@ -9154,7 +8630,7 @@
               {
                 "accessed_at": "2026-10-09",
                 "details": [
-                  "证据不足：中国全国本岗职业工资分位、招聘报价统计未取得。NBS2025居民服务修理和其他服务业非私营70,226/私营52,059元税前年平均，只有法人主营行业匹配才作条件背景；城镇5人及以上法人，不含个体自由职业。行业均值非本岗中位、起薪或月到手，不按美国占比混合。"
+                  "口径说明：中国全国本岗职业工资分位、招聘报价统计未取得。NBS2025居民服务修理和其他服务业非私营70,226/私营52,059元税前年平均，只有法人主营行业匹配才作条件背景；城镇5人及以上法人，不含个体自由职业。行业均值非本岗中位、起薪或月到手，不按美国占比混合。"
                 ],
                 "evidence_type": "official wage statistics",
                 "id": "g04-nbs",
@@ -9347,6 +8823,24 @@
                 "publisher": "道县人力资源和社会保障局",
                 "scope": "recruitment_proxy",
                 "url": "https://www.dx.gov.cn/dxrsj/0200/202606/0b935ab02cde454f8d4ca92b99078099.shtml"
+              },
+              {
+                "details": [],
+                "id": "b2-local-0",
+                "name": "国家统计局｜2025年城镇单位平均工资表 2、表 5",
+                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
+              },
+              {
+                "details": [],
+                "id": "b2-local-1",
+                "name": "国务院｜殡葬管理条例（2026年施行）",
+                "url": "https://www.gov.cn/zhengce/content/202601/content_7054168.htm"
+              },
+              {
+                "details": [],
+                "id": "b2-local-2",
+                "name": "人力资源社会保障部、民政部｜遗体火化师等国家职业技能标准",
+                "url": "https://chinajob.mohrss.gov.cn/c/2021-11-26/332465.shtml"
               }
             ]
           },
@@ -9461,12 +8955,12 @@
           },
           {
             "关键区别": "核心责任是身份链不断裂、零错置与异常时停止升级；本页只覆盖该单一职业口径。",
-            "更适合什么选择": "先用本页虚构编号练习核对身份链与停止条件，不接触遗体、骨灰或设备。",
+            "更适合什么选择": "先用本页合成编号练习核对身份链与停止条件，不接触遗体、骨灰或设备。",
             "核心工作与产出": "读取身份与火化文件，确认授权与设备状态，操作火化设备、收集并核对骨灰并完整记录。",
             "职业方向": "火化设备操作员（39-4012.00，本职业）"
           }
         ],
-        "transition": "下一步：用本页的虚构编号练习跟做一次身份链核对与停止分流，核对目标方向的资质、授权范围与责任边界，再决定方向。"
+        "transition": "下一步：用本页的合成编号练习跟做一次身份链核对与停止分流，核对目标方向的资质、授权范围与责任边界，再决定方向。"
       },
       "ai_impact_table": {
         "action_rows": [
@@ -9783,7 +9277,7 @@
             "人的控制点": "不能从任务暴露推导岗位裁撤日期或收入变化。",
             "任务": "判断采用与替代影响",
             "工作方向": "任务变化判断",
-            "当前变化": "证据不足：本轮未取本岗采用、替代时间及工资因果。"
+            "当前变化": "口径说明：本轮未取本岗采用、替代时间及工资因果。"
           }
         ],
         "transition": {
@@ -9874,9 +9368,7 @@
         }
       ],
       "breadcrumb": {
-        "label": {
-          "$subject": "name"
-        },
+        "label": "遗体火化师",
         "slug": {
           "$subject": "canonical_slug"
         }
@@ -9888,7 +9380,7 @@
         "heading": "火化设备操作员的工作对象与 AI 边界"
       },
       "career_path_block": {
-        "boundary": "入口要求、授权与最终责任由具体法域、机构或雇主核验；本页练习为完全虚构的纸面材料，不构成遗体处置、设备操作或排放合规授权。",
+        "boundary": "入口要求、授权与最终责任由具体法域、机构或雇主核验；本页练习为完全合成的纸面材料，不构成遗体处置、设备操作或排放合规授权。",
         "competence_ladder": [
           {
             "description": "在监督下完成身份与文件核对、设备检查与基础操作，建立零错置与安全习惯。",
@@ -9907,12 +9399,8 @@
             "stage": "带训与流程管理"
           }
         ],
-        "direct_answer": {
-          "$item": "crematory-operators.path.career-path-block.2",
-          "block": "path",
-          "copy_key": "career.item.career-path-block",
-          "type": "prose"
-        },
+        "direct_answer": "现行殡葬管理条例要求殡仪馆凭死亡证明和火化确认书火化，并出具火化证明。",
+        "entry_heading": "入行练习与岗位资格",
         "heading": {
           "$item": "crematory-operators.path.career-path-block.1",
           "block": "path",
@@ -9920,165 +9408,31 @@
           "type": "prose"
         },
         "locale_requirements": {
-          "credential_boundary": {
-            "$item": "crematory-operators.path.career-path-block.4",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          },
-          "jurisdiction": "现行2025修订殡葬管理条例自2026-03-30施行：25条遗体接运存放防腐整容火化由殡仪馆专门提供；28条凭死亡证明和火化确认书火化、开火化证明，存放火化区影像至少90日。义务主体是机构，不能自动归每位操作员或扩至宠物、养老临终机构。 GB13801–2015适用燃油燃气等新型燃料火化机及遗物焚烧设施大气排放；现有与新建单位的遗体火化按4.2/4.3执行表2，遗物祭品焚烧专用设施按4.4/4.5执行表3，地方或环评更严要求另核。5.1自主监测、原记录与公开为火葬场义务，含运行监测要求，不是身份核验、个人资格或危险能量隔离规则。",
-          "summary": {
-            "$item": "crematory-operators.path.career-path-block.3",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          }
+          "credential_boundary": "现行殡葬管理条例要求殡仪馆凭死亡证明和火化确认书火化，并出具火化证明。机构资质、人员技能评价和尾气监测分别按适用规则办理。",
+          "jurisdiction": "中国大陆",
+          "summary": "按岗位性质核适用资格和责任人。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-394012",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "onet-394012",
-            "label": {
-              "$source": "onet-394012",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "仅按该来源明确陈述的对象、市场、时期和职业口径使用。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": {
-              "$source": "source-pack-onet-localcert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "source-pack-onet-localcert",
-            "label": {
-              "$source": "source-pack-onet-localcert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "仅按该来源明确陈述的对象、市场、时期和职业口径使用。"
+            "href": "https://www.gov.cn/zhengce/content/202601/content_7054168.htm",
+            "id": "b2-local-1",
+            "label": "国务院｜殡葬管理条例（2026年施行）"
           },
           {
-            "href": {
-              "$source": "source-pack-onet-localtraining",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "source-pack-onet-localtraining",
-            "label": {
-              "$source": "source-pack-onet-localtraining",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "仅按该来源明确陈述的对象、市场、时期和职业口径使用。"
+            "href": "https://chinajob.mohrss.gov.cn/c/2021-11-26/332465.shtml",
+            "id": "b2-local-2",
+            "label": "人力资源社会保障部、民政部｜遗体火化师等国家职业技能标准"
           },
           {
-            "href": {
-              "$source": "samr-funeral-regulation-2025",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "samr-funeral-regulation-2025",
-            "label": {
-              "$source": "samr-funeral-regulation-2025",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "仅按该来源明确陈述的对象、市场、时期和职业口径使用。"
-          },
-          {
-            "href": {
-              "$source": "g04-bls-entry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "g04-bls-entry",
-            "label": {
-              "$source": "g04-bls-entry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "典型统计非每岗硬门槛或中国条件"
-          },
-          {
-            "href": {
-              "$source": "g04-cncode",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "g04-cncode",
-            "label": {
-              "$source": "g04-cncode",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "仅通知及目录实际读；正式PDF404，未据征求意见稿补学历课时；不是行政许可名录"
-          },
-          {
-            "href": {
-              "$source": "g04-osha",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "g04-osha",
-            "label": {
-              "$source": "g04-osha",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "美国维修维护适用性与培训角色，不直接套中国或每次生产作业"
-          },
-          {
-            "href": {
-              "$source": "g04-manager",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "g04-manager",
-            "label": {
-              "$source": "g04-manager",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "任务交叠不等个人许可互通；编辑转岗缺口不证时间成功率"
+            "href": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
+            "id": "ilo-genai-2025",
+            "label": "Generative AI and jobs: A 2025 update"
           }
         ],
         "tracks": [
@@ -10460,255 +9814,104 @@
         "schema_version": "career.work_risk.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-394012",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "onet-394012",
-            "label": {
-              "$source": "onet-394012",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "仅按该来源明确陈述的对象、市场、时期和职业口径使用。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": {
-              "$source": "mee-crematory-emissions-2015",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "mee-crematory-emissions-2015",
-            "label": {
-              "$source": "mee-crematory-emissions-2015",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "仅按该来源明确陈述的对象、市场、时期和职业口径使用。"
+            "href": "https://www.gov.cn/zhengce/content/202601/content_7054168.htm",
+            "id": "b2-local-1",
+            "label": "国务院｜殡葬管理条例（2026年施行）"
           },
           {
-            "href": {
-              "$source": "samr-funeral-regulation-2025",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "samr-funeral-regulation-2025",
-            "label": {
-              "$source": "samr-funeral-regulation-2025",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "仅按该来源明确陈述的对象、市场、时期和职业口径使用。"
+            "href": "https://chinajob.mohrss.gov.cn/c/2021-11-26/332465.shtml",
+            "id": "b2-local-2",
+            "label": "人力资源社会保障部、民政部｜遗体火化师等国家职业技能标准"
           },
           {
-            "href": {
-              "$source": "onet-summary-394012",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "onet-summary-394012",
-            "label": {
-              "$source": "onet-summary-394012",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "仅按该来源明确陈述的对象、市场、时期和职业口径使用。"
-          },
-          {
-            "href": {
-              "$source": "g04-osha",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "g04-osha",
-            "label": {
-              "$source": "g04-osha",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "美国维修维护适用性与培训角色，不直接套中国或每次生产作业"
-          },
-          {
-            "href": {
-              "$source": "g04-pipl",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "g04-pipl",
-            "label": {
-              "$source": "g04-pipl",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "相关4/13/49实际读，信息对象和处理基础分开；非个案合规验收"
+            "href": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
+            "id": "ilo-genai-2025",
+            "label": "Generative AI and jobs: A 2025 update"
           }
         ]
       },
       "career_snapshot_primary_locale": {
+        "callout": "下表为人民币年平均工资。",
         "salary": {
           "bls_table": [
             {
-              "指标": "中国大陆薪资口径",
-              "数值": "证据不足：未取得中国大陆该职业单列数值",
-              "说明": "本轮取得NBS行业均值，未取得全国本岗职业工资；不推官方最高细分或从未发布。"
+              "fact_ref": "b2-wage-0",
+              "指标": "居民服务、修理和其他服务业·城镇非私营单位",
+              "数值": "70226 元/年",
+              "说明": "国家统计局行业背景"
+            },
+            {
+              "fact_ref": "b2-wage-1",
+              "指标": "居民服务、修理和其他服务业·城镇私营单位",
+              "数值": "52059 元/年",
+              "说明": "国家统计局行业背景"
             }
           ],
-          "china_ai_row": {
-            "$item": "crematory-operators.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": "中国正式国家职业技能标准通知人社厅发〔2021〕82号列遗体火化师4-10-06-03；与美国涵盖人/宠物、碱性水解等范围不自动一一相同。技能标准不等个人行政准入许可，正文PDF本轮未能取得，不编其中学历、申报条件或培训课时。",
+          "china_ai_row": "行业统计未单列工具使用情况。",
+          "china_class_row": "按用人单位行业理解统计。",
           "china_edu_table": [
             {
-              "学历段": "基础资料与设备知识（编辑观察）",
-              "岗位方向": "殡仪馆火化设备操作岗",
-              "说明": "未取得中国统一入职学历；美国高中典型统计不套中国。"
+              "学历段": "招聘条件",
+              "岗位方向": "遗体火化师",
+              "说明": "查用人单位要求的学历、经历和工作内容。"
             },
             {
-              "学历段": "正式职业技能标准与课程（另核正文）",
-              "岗位方向": "殡葬服务与火化操作岗",
-              "说明": "中国正式国家职业技能标准通知人社厅发〔2021〕82号列遗体火化师4-10-06-03；与美国涵盖人/宠物、碱性水解等范围不自动一一相同。技能标准不等个人行政准入许可，正文PDF本轮未能取得，不编其中学历、申报条件或培训课时。"
+              "学历段": "任职资格",
+              "岗位方向": "遗体火化师",
+              "说明": "按入行区的岗位权限核对是否需要证书。"
             },
             {
-              "学历段": "设备检查与异常协作（编辑方向）",
-              "岗位方向": "火化线班组骨干",
-              "说明": "设备与排放要求按所在地与机构核验。"
+              "学历段": "上岗培训",
+              "岗位方向": "遗体火化师",
+              "说明": "问清培训、实习和带教安排。"
             },
             {
-              "学历段": "带训与管理（编辑方向）",
-              "岗位方向": "火化线与殡仪馆管理方向",
-              "说明": "任职条件由单位规定。"
+              "学历段": "独立承担",
+              "岗位方向": "遗体火化师",
+              "说明": "查哪些交付需要具备资格的人员复核。"
             }
           ],
           "china_industry_table": [
             {
-              "备注": "现行2025修订殡葬管理条例自2026-03-30施行：25条遗体接运存放防腐整容火化由殡仪馆专门提供；28条凭死亡证明和火化确认书火化、开火化证明，存放火化区影像至少90日。义务主体是机构，不能自动归每位操作员或扩至宠物、养老临终机构。 全国岗位占比未取。",
-              "行业": "殡仪馆与殡葬服务机构",
-              "需求": "证据不足：未取得职业级需求数值"
+              "行业": "单位行业",
+              "需求": "核对用人单位主要业务所属行业门类。"
             },
             {
-              "备注": "养老临终机构不因服务对象相关即获人类遗体火化权限；按殡仪馆专门服务规则核。",
-              "行业": "养老与临终协作对象（非当然火化服务提供者）",
-              "需求": "证据不足：未取得职业级需求数值"
+              "行业": "统计对象",
+              "需求": "区分城镇非私营和城镇私营单位。"
             },
             {
-              "备注": "美国档案含宠物不直接套中国人类殡葬条例；中国宠物业务准入和全国占比本轮未取。",
-              "行业": "宠物殡葬服务",
-              "需求": "证据不足：未取得职业级需求数值"
+              "行业": "录用条件",
+              "需求": "比较工作地点、工时及书面报酬。"
             }
           ],
-          "china_intl": "中国与美国职业口径不作自动等同。",
-          "china_name_row": {
-            "$item": "crematory-operators.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "本轮实际查NBS2025行业均值、职业标准通知和现行条例；全国本岗工资及招聘报价分布未取。",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "g04-nbs",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "crematory-operators.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "g04-nbs",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "crematory-operators.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": {
-            "$item": "crematory-operators.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
+          "china_intl": "其他市场另见对应来源。",
+          "china_name_row": "中国大陆城镇单位工资背景",
+          "china_open": "按书面招聘核对实际岗位待遇。",
+          "china_ref": "国家统计局行业工资表｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "china_salary_note": "为殡葬服务相关单位的宽行业参照，具体任职主体、夜间轮值及补贴须另查。",
           "china_salary_table": [
             {
-              "城市/区间": "中国大陆（全国职业级口径）",
-              "月薪参考": "证据不足：未取得该口径数值"
+              "城市/区间": "居民服务、修理和其他服务业·城镇非私营单位",
+              "年工资参照（行业/岗位大类）": "70226 元/年"
             },
             {
-              "城市/区间": "中国大陆（行业均值代理口径）",
-              "月薪参考": "不适用（不用行业均值替代职业工资）"
+              "城市/区间": "居民服务、修理和其他服务业·城镇私营单位",
+              "年工资参照（行业/岗位大类）": "52059 元/年"
             },
             {
-              "城市/区间": "大陆招聘样本",
-              "月薪参考": "霍山殡仪馆公告招编外火化工 2 名，要求本县户籍、初中及以上，薪酬按核定标准，未列金额。道县公告的火化工约 5,400 元/月，含单位和个人承担的四项社保缴费，加班费另计。该金额不能当成到手工资。"
+              "城市/区间": "本职业全国工资",
+              "年工资参照（行业/岗位大类）": "待查"
             }
           ],
-          "china_soc_row": "中国正式国家职业技能标准通知人社厅发〔2021〕82号列遗体火化师4-10-06-03；与美国涵盖人/宠物、碱性水解等范围不自动一一相同。技能标准不等个人行政准入许可，正文PDF本轮未能取得，不编其中学历、申报条件或培训课时。",
-          "fact_refs": [
-            "posting-crematory-huoshan",
-            "posting-crematory-daoxian"
-          ],
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "onet-wages-394012",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "crematory-operators.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "onet-wages-394012",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "crematory-operators.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "ui": {
-            "ai_heading": "AI 或自动化会影响火化设备操作员的工资吗？",
-            "driver_heading": "火化作业怎样安排班次与周期？",
-            "official_heading": "官方统计、行业参照与招聘样本",
-            "scenario_caption": "编辑准备观察；非中国统一学历或工资统计",
-            "scenario_heading": "准备能力与岗位方向怎样核对？",
-            "scenario_interpretation_label": "说明与核对建议",
-            "scenario_role_label": "准备观察方向",
-            "scenario_value_label": "岗位方向"
-          },
-          "us_growth": "美国2025就业3,000人→2035预测3,100人，2025—2035增长3%（Average标签3%—4%），年均空缺500个含增长及替换；非净增、累计数或个人录用保证。",
-          "us_median": "43,650 美元/年（2025 年）"
+          "china_soc_row": "岗位分类按实际职责核对。",
+          "us_growth": "其他市场的就业数据单列。",
+          "us_median": "其他市场的数据不用于换算。"
         }
       },
       "career_snapshot_secondary_locale": {
@@ -10941,8 +10144,8 @@
           },
           {
             "industry": "行业细分状态",
-            "median": "证据不足：未取得更多行业的职业级占比",
-            "note": "当前页94/6两组；其他组含专业科学技术，未取得组内比例，不補0。"
+            "median": "口径说明：未取得更多行业的职业级占比",
+            "note": "当前页94/6两组；其他组含专业科学技术，未取得组内比例，不补0。"
           },
           {
             "industry": "行业占比用途",
@@ -11011,23 +10214,7 @@
           }
         ]
       },
-      "definition_block": {
-        "$join": [
-          {
-            "$item": "crematory-operators.profile.definition-block.1",
-            "block": "profile",
-            "copy_key": "career.item.definition-block",
-            "type": "prose"
-          },
-          {
-            "$item": "crematory-operators.profile.definition-block.2",
-            "block": "profile",
-            "copy_key": "career.item.definition-block",
-            "type": "prose"
-          }
-        ],
-        "separator": "\n"
-      },
+      "definition_block": "殡仪机构要把身份、证明、处理记录和骨灰领取凭据关联到同一编号。",
       "faq_block": {
         "items": {
           "$item": "crematory-operators.sources.faq.1",
@@ -11037,45 +10224,19 @@
         }
       },
       "fermat_decision_card": {
-        "caveat": {
-          "$item": "crematory-operators.quick-decision.fermat-decision-card.1",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "summary": {
-          "$item": "crematory-operators.quick-decision.fermat-decision-card.2",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "title": "火化设备操作员适合什么样的人？"
+        "caveat": "按殡仪机构职责接手，家属资料按权限查看。",
+        "summary": "身份核验和骨灰接收间隔多个环节，原始记录须能互相追溯。",
+        "title": "编号对不上时，你能暂停交接并保留凭据吗？"
       },
       "fit_decision_checklist": {
-        "boundary": "这是工作样本核对，不是人格诊断或录用结论。",
-        "how": {
-          "$item": "crematory-operators.quick-decision.fermat-decision-card.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "crematory-operators.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "boundary": "能尊重家属隐私、准确留存凭证并在催办时坚持核对，是这份工作较难替代的习惯。",
+        "how": "先在入行区完成「骨灰交接单」，再对照样答检查你的交接记录。",
+        "suit": "火化师依分工核工作单，再交其他负责人员复核。"
       },
       "hero": {
-        "h1": {
-          "$subject": "name"
-        },
-        "quick_answer": {
-          "$subject": "summary"
-        },
-        "title": {
-          "$subject": "name"
-        }
+        "h1": "遗体火化师",
+        "quick_answer": "以「骨灰交接单」观察日常工作方式。",
+        "title": "遗体火化师"
       },
       "market_signal_card": {
         "context_links": [
@@ -11128,184 +10289,24 @@
         "schema_version": "career.outlook_transitions.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-summary-394012",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "onet-summary-394012",
-            "label": {
-              "$source": "onet-summary-394012",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "仅按该来源明确陈述的对象、市场、时期和职业口径使用。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": {
-              "$source": "onet-394012",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "onet-394012",
-            "label": {
-              "$source": "onet-394012",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "仅按该来源明确陈述的对象、市场、时期和职业口径使用。"
+            "href": "https://www.gov.cn/zhengce/content/202601/content_7054168.htm",
+            "id": "b2-local-1",
+            "label": "国务院｜殡葬管理条例（2026年施行）"
           },
           {
-            "href": {
-              "$source": "ilo-genai-2025",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
+            "href": "https://chinajob.mohrss.gov.cn/c/2021-11-26/332465.shtml",
+            "id": "b2-local-2",
+            "label": "人力资源社会保障部、民政部｜遗体火化师等国家职业技能标准"
+          },
+          {
+            "href": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
             "id": "ilo-genai-2025",
-            "label": {
-              "$source": "ilo-genai-2025",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "仅按该来源明确陈述的对象、市场、时期和职业口径使用。"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "source-pack-onet-industry",
-            "label": {
-              "$source": "source-pack-onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "仅按该来源明确陈述的对象、市场、时期和职业口径使用。"
-          },
-          {
-            "href": {
-              "$source": "g04-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "g04-trends",
-            "label": {
-              "$source": "g04-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "非实际AI效果或个人录用保证"
-          },
-          {
-            "href": {
-              "$source": "g04-embalmer",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "g04-embalmer",
-            "label": {
-              "$source": "g04-embalmer",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "任务交叠不等个人许可互通；编辑转岗缺口不证时间成功率"
-          },
-          {
-            "href": {
-              "$source": "g04-attendant",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "g04-attendant",
-            "label": {
-              "$source": "g04-attendant",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "任务交叠不等个人许可互通；编辑转岗缺口不证时间成功率"
-          },
-          {
-            "href": {
-              "$source": "g04-arranger",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "g04-arranger",
-            "label": {
-              "$source": "g04-arranger",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "任务交叠不等个人许可互通；编辑转岗缺口不证时间成功率"
-          },
-          {
-            "href": {
-              "$source": "g04-hazmat",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "g04-hazmat",
-            "label": {
-              "$source": "g04-hazmat",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "任务交叠不等个人许可互通；编辑转岗缺口不证时间成功率"
-          },
-          {
-            "href": {
-              "$source": "g04-maintenance",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "g04-maintenance",
-            "label": {
-              "$source": "g04-maintenance",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "任务交叠不等个人许可互通；编辑转岗缺口不证时间成功率"
+            "label": "Generative AI and jobs: A 2025 update"
           }
         ],
         "transitions": [
@@ -11627,7 +10628,7 @@
             "question": "能否按法域与机构补足资格？"
           },
           {
-            "answer": "完成一份完全虚构的编号练习并请有经验者评阅。",
+            "answer": "完成一份完全合成的编号练习并请有经验者评阅。",
             "question": "如何继续验证？"
           }
         ],
@@ -11669,162 +10670,23 @@
         ],
         "source_links": [
           {
-            "href": {
-              "$source": "onet-394012",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-394012",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "usage": "仅支持该来源明确的职业、市场、时期和工作边界。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": {
-              "$source": "mee-crematory-emissions-2015",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "label": {
-              "$source": "mee-crematory-emissions-2015",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "usage": "仅支持该来源明确的职业、市场、时期和工作边界。"
+            "href": "https://www.gov.cn/zhengce/content/202601/content_7054168.htm",
+            "id": "b2-local-1",
+            "label": "国务院｜殡葬管理条例（2026年施行）"
           },
           {
-            "href": {
-              "$source": "samr-funeral-regulation-2025",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "label": {
-              "$source": "samr-funeral-regulation-2025",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "usage": "仅支持该来源明确的职业、市场、时期和工作边界。"
+            "href": "https://chinajob.mohrss.gov.cn/c/2021-11-26/332465.shtml",
+            "id": "b2-local-2",
+            "label": "人力资源社会保障部、民政部｜遗体火化师等国家职业技能标准"
           },
           {
-            "href": {
-              "$source": "onet-summary-394012",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-summary-394012",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "usage": "仅支持该来源明确的职业、市场、时期和工作边界。"
-          },
-          {
-            "href": {
-              "$source": "g04-cncode",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "g04-cncode",
-            "label": {
-              "$source": "g04-cncode",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "仅通知及目录实际读；正式PDF404，未据征求意见稿补学历课时；不是行政许可名录"
-          },
-          {
-            "href": {
-              "$source": "g04-embalmer",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "g04-embalmer",
-            "label": {
-              "$source": "g04-embalmer",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "任务交叠不等个人许可互通；编辑转岗缺口不证时间成功率"
-          },
-          {
-            "href": {
-              "$source": "g04-attendant",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "g04-attendant",
-            "label": {
-              "$source": "g04-attendant",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "任务交叠不等个人许可互通；编辑转岗缺口不证时间成功率"
-          },
-          {
-            "href": {
-              "$source": "g04-arranger",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "g04-arranger",
-            "label": {
-              "$source": "g04-arranger",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "任务交叠不等个人许可互通；编辑转岗缺口不证时间成功率"
-          },
-          {
-            "href": {
-              "$source": "g04-excavator",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "g04-excavator",
-            "label": {
-              "$source": "g04-excavator",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "任务交叠不等个人许可互通；编辑转岗缺口不证时间成功率"
+            "href": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
+            "label": "Generative AI and jobs: A 2025 update"
           }
         ]
       },
@@ -11911,44 +10773,11 @@
           }
         ]
       },
-      "work_context_block": {
-        "$join": [
-          {
-            "$item": "crematory-operators.profile.work-context-block.1",
-            "block": "profile",
-            "copy_key": "career.item.work-context-block",
-            "type": "prose"
-          },
-          {
-            "$item": "crematory-operators.profile.work-context-block.2",
-            "block": "profile",
-            "copy_key": "career.item.work-context-block",
-            "type": "prose"
-          },
-          {
-            "$item": "crematory-operators.sources.boundary.1",
-            "block": "sources",
-            "copy_key": "career.item.boundary-notice",
-            "type": "prose"
-          },
-          {
-            "$item": "crematory-operators.sources.boundary.1.2",
-            "block": "sources",
-            "copy_key": "career.item.boundary-notice",
-            "type": "prose"
-          },
-          {
-            "$item": "crematory-operators.sources.boundary.1.3",
-            "block": "sources",
-            "copy_key": "career.item.boundary-notice",
-            "type": "prose"
-          }
-        ],
-        "separator": "\n"
-      }
+      "work_context_block": "工作材料与制度：殡葬管理条例、遗体火化师、职业技能标准、死亡证明、火化确认书、火化证明、火化登记、尾气监测、骨灰交接。"
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
+      "interface.china_salary.section_label": "中国大陆行业工资",
       "interface.fit.directions_heading": "你更可能适合哪条火化设备操作员方向？"
     },
     "locale": "zh-CN",
@@ -11962,30 +10791,23 @@
       },
       {
         "block": "path",
-        "copy_key": "career.item.entry-role-comparison",
-        "id": "crematory-operators.path.entry-role-comparison.current.v1",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "crematory-operators.path.entry-work-sample-data.1",
         "location": "entry_decisions",
-        "type": "table"
+        "type": "cards"
       },
       {
         "block": "path",
-        "copy_key": "career.item.interview-probation",
-        "id": "crematory-operators.path.interview-probation.current.v1",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "crematory-operators.path.entry-work-sample-data.2",
         "location": "entry_decisions",
-        "type": "table"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.credential-decision",
-        "id": "crematory-operators.path.credential-decision.current.v1",
-        "location": "entry_decisions",
-        "type": "table"
+        "type": "notice"
       }
     ],
     "path": "/zh/career/jobs/crematory-operators",
     "section_titles": {
       "ai-impact": "AI影响度",
-      "china-salary": "中国大陆薪资参考",
+      "china-salary": "中国大陆行业工资",
       "direction-comparison": "职业方向比较",
       "fit": "职业适配指南",
       "market-signals": "职业前景与相关职业转向",
@@ -12168,6 +10990,30 @@
         "source_refs": [
           "crematory-daoxian"
         ]
+      },
+      {
+        "derivation": null,
+        "display_value": "70226 元/年",
+        "fact_id": "b2-wage-0",
+        "market": "中国大陆",
+        "measure": "2025年城镇单位分行业年平均工资",
+        "occupation_scope": "居民服务、修理和其他服务业·城镇非私营单位",
+        "period": "2025 年度",
+        "source_refs": [
+          "b2-local-0"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "52059 元/年",
+        "fact_id": "b2-wage-1",
+        "market": "中国大陆",
+        "measure": "2025年城镇单位分行业年平均工资",
+        "occupation_scope": "居民服务、修理和其他服务业·城镇私营单位",
+        "period": "2025 年度",
+        "source_refs": [
+          "b2-local-0"
+        ]
       }
     ]
   },
@@ -12179,9 +11025,9 @@
       "label": "AI影响度"
     },
     "badges": [
-      "个人服务 · 殡葬服务与火化操作",
-      "O*NET-SOC 39-4012.00 · 单一职业口径（BLS 就业预测经 O*NET 就业趋势页发布）· 复核边界",
-      "核身份与文件 · 查设备状态 · 依授权操作 · 收集核对骨灰 · 记录与交接"
+      "中国大陆岗位参考",
+      "城镇单位工资",
+      "离线练习"
     ],
     "metrics": [
       {
@@ -12212,7 +11058,7 @@
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "中国大陆薪资参考（职业级口径缺口，见中国薪资板块）"
+        "label": "本地行业工资见下文"
       }
     ]
   },
@@ -12220,17 +11066,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "火化操作员如何核身份、操作设备和交接骨灰？对照霍山、道县招聘与美国工资和就业数据。"
+      "text": "大陆遗体火化岗位重视证明核验、火化记录、排放和骨灰交接。了解职业技能等级及殡仪机构责任，用完全示例的编号练习复核台账与签名栏。"
     },
     "title": {
       "availability": "available",
-      "text": "火化设备操作员"
+      "text": "遗体火化师工作流程中的证件与双人交接"
     }
   },
-  "source_content_sha256": "78d04decd354b71bce867d4f70135072742de81d53deb532acafa26658e238ee",
+  "source_content_sha256": "51b9e6f8c232627d74ef3ea18726c5c6f8c2332597a3f0aa09b9091559d99d68",
   "subject": {
     "canonical_slug": "crematory-operators",
-    "name": "火化设备操作员",
-    "summary": "按殡仪馆规程核对身份、许可和交接记录，操作并监控火化设备，记录过程与异常，标识并移交骨灰。操作、审批与告别服务按岗位分工。"
+    "name": "遗体火化师",
+    "summary": "殡仪机构要把身份、证明、处理记录和骨灰领取凭据关联到同一编号。火化师依分工核工作单，再交其他负责人员复核。"
   }
 }

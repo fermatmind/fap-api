@@ -2,16 +2,10 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
-      "fact:cn-finance-nonprivate-wage": {
+      "fact:tw-pay-b1-13": {
         "status": "pending_mapping"
       },
-      "fact:cn-finance-private-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-national-nonprivate-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-wage-gap": {
+      "fact:tw-pay-b1-3": {
         "status": "pending_mapping"
       },
       "fact:us-employment-2024": {
@@ -60,18 +54,6 @@
         "status": "pending_mapping"
       },
       "item:loan-interviewers-and-clerks.ai-impact.ai-impact-table.8": {
-        "status": "pending_mapping"
-      },
-      "item:loan-interviewers-and-clerks.china-salary.career-snapshot-primary-locale.1": {
-        "status": "pending_mapping"
-      },
-      "item:loan-interviewers-and-clerks.china-salary.career-snapshot-primary-locale.2": {
-        "status": "pending_mapping"
-      },
-      "item:loan-interviewers-and-clerks.china-salary.career-snapshot-primary-locale.3": {
-        "status": "pending_mapping"
-      },
-      "item:loan-interviewers-and-clerks.china-salary.career-snapshot-primary-locale.4": {
         "status": "pending_mapping"
       },
       "item:loan-interviewers-and-clerks.direction-comparison.adjacent-career-comparison-table.1": {
@@ -134,15 +116,6 @@
       "item:loan-interviewers-and-clerks.path.career-path-block.1": {
         "status": "pending_mapping"
       },
-      "item:loan-interviewers-and-clerks.path.career-path-block.2": {
-        "status": "pending_mapping"
-      },
-      "item:loan-interviewers-and-clerks.path.career-path-block.3": {
-        "status": "pending_mapping"
-      },
-      "item:loan-interviewers-and-clerks.path.career-path-block.4": {
-        "status": "pending_mapping"
-      },
       "item:loan-interviewers-and-clerks.path.career-path-block.5": {
         "status": "pending_mapping"
       },
@@ -155,13 +128,16 @@
       "item:loan-interviewers-and-clerks.path.career-path-block.8": {
         "status": "pending_mapping"
       },
+      "item:loan-interviewers-and-clerks.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:loan-interviewers-and-clerks.path.entry-work-sample-data.2": {
+        "status": "pending_mapping"
+      },
       "item:loan-interviewers-and-clerks.profile.career-quick-answers-block.8": {
         "status": "pending_mapping"
       },
       "item:loan-interviewers-and-clerks.profile.career-quick-answers-block.9": {
-        "status": "pending_mapping"
-      },
-      "item:loan-interviewers-and-clerks.profile.definition-block.1": {
         "status": "pending_mapping"
       },
       "item:loan-interviewers-and-clerks.profile.definition-block.10": {
@@ -179,22 +155,10 @@
       "item:loan-interviewers-and-clerks.profile.responsibilities-block.4": {
         "status": "pending_mapping"
       },
-      "item:loan-interviewers-and-clerks.profile.work-context-block.5": {
-        "status": "pending_mapping"
-      },
       "item:loan-interviewers-and-clerks.profile.work-context-block.6": {
         "status": "pending_mapping"
       },
       "item:loan-interviewers-and-clerks.quick-decision.fermat-decision-card.1": {
-        "status": "pending_mapping"
-      },
-      "item:loan-interviewers-and-clerks.quick-decision.fermat-decision-card.2": {
-        "status": "pending_mapping"
-      },
-      "item:loan-interviewers-and-clerks.quick-decision.fermat-decision-card.3": {
-        "status": "pending_mapping"
-      },
-      "item:loan-interviewers-and-clerks.quick-decision.fermat-decision-card.4": {
         "status": "pending_mapping"
       },
       "item:loan-interviewers-and-clerks.risk.career-risk-cards.1": {
@@ -7217,52 +7181,10 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "以下判斷針對貸款面談員與文員的現場工作方式，不預測錄用、資格、授權或合同結果。"
+              "以下判斷針對貸款面談員與文員的現場工作方式，不預測錄用、資格、授權或契約結果。"
             ]
           },
           "id": "loan-interviewers-and-clerks.quick-decision.fermat-decision-card.1",
-          "source_refs": [
-            "onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "貸款面談員與文員的核心是把貸款和信貸申請變成可審、可交付的完整材料：與申請人面談並收集個人與財務資料，協助完成申請；核對申請與結清檔案的完整性和準確性；聯絡信用機構、僱主等來源核實信用與推薦資訊；計算並複核利息、本金、還款額與結清費用；準備放款、結清與法務檔案，登記放款與資金支付，維護貸款記錄並處理逾期賬款。"
-            ]
-          },
-          "id": "loan-interviewers-and-clerks.quick-decision.fermat-decision-card.2",
-          "source_refs": [
-            "onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "見「入行、資格與職業發展」的紙面練習《A 表：受理材料版本核對》。"
-            ]
-          },
-          "id": "loan-interviewers-and-clerks.quick-decision.fermat-decision-card.3",
-          "source_refs": [
-            "paper-exercise"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "樣本輸出與反思：檢查是否先核對材料完整性與申請人身份口徑、是否按清單複核檔案與費用計算、是否保留複核與升級記錄；再問自己能否在高準確性要求下長時間處理文書與資料、能否耐心與客戶及同事溝通，以及是否願意為合規與記錄承擔責任。"
-            ]
-          },
-          "id": "loan-interviewers-and-clerks.quick-decision.fermat-decision-card.4",
           "source_refs": [
             "onet-details"
           ],
@@ -7278,24 +7200,10 @@
       "items": [
         {
           "availability": "available",
-          "copy_key": "career.item.definition-block",
-          "data": {
-            "paragraphs": [
-              "貸款受理與文書人員收集申請材料、詢問缺項、核對記錄並轉交審查。常見交付是可追溯的資料清單和處理狀態，籤批許可權由機構另行分配。"
-            ]
-          },
-          "id": "loan-interviewers-and-clerks.profile.definition-block.1",
-          "source_refs": [
-            "onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "投入物件：貸款與信貸申請、申請人個人與財務資料、信用機構與僱主等核實來源、申請與結清檔案、利息與結清費用計算、放款與資金支付記錄、貸款檔案與逾期賬款。"
+              "投入物件：貸款與信貸申請、申請人個人與財務資料、信用機構與僱主等核實來源、申請與結清檔案、利息與結清費用計算、放款與資金支付紀錄、貸款檔案與逾期賬款。"
             ]
           },
           "id": "loan-interviewers-and-clerks.profile.responsibilities-block.2",
@@ -7309,7 +7217,7 @@
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "可檢查產出：完整且經核對的申請材料、符合要求的申請與結清檔案、經複核的利息與費用計算、放款與資金支付登記、及時更新的貸款記錄與逾期跟進記錄。"
+              "可檢查產出：完整且經核對的申請材料、符合要求的申請與結清檔案、經複核的利息與費用計算、放款與資金支付登記、及時更新的貸款紀錄與逾期跟進紀錄。"
             ]
           },
           "id": "loan-interviewers-and-clerks.profile.responsibilities-block.3",
@@ -7323,7 +7231,7 @@
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "完整工作流程：受理申請並面談收集資料 → 協助填寫申請 → 核實信用與推薦資訊 → 複核檔案完整性與準確性 → 計算與複核利息、本金、還款額及結清費用 → 提交審批或準備結清檔案 → 登記放款與資金支付 → 維護貸款記錄並跟進逾期賬款。"
+              "完整工作流程：受理申請並面談收集資料 → 協助填寫申請 → 核實信用與推薦資訊 → 複核檔案完整性與準確性 → 計算與複核利息、本金、還款額及結清費用 → 提交審批或準備結清檔案 → 登記放款與資金支付 → 維護貸款紀錄並跟進逾期賬款。"
             ]
           },
           "id": "loan-interviewers-and-clerks.profile.responsibilities-block.4",
@@ -7337,21 +7245,7 @@
           "copy_key": "career.item.work-context-block",
           "data": {
             "paragraphs": [
-              "關鍵判斷：受理條件與申請人身份口徑是否滿足、材料與檔案是否完整準確、哪些資訊需向信用機構或僱主進一步核實、費用與利息計算是否一致，以及哪些事項超出崗位許可權須提交審批或交由責任人決定。"
-            ]
-          },
-          "id": "loan-interviewers-and-clerks.profile.work-context-block.5",
-          "source_refs": [
-            "onet-context"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.work-context-block",
-          "data": {
-            "paragraphs": [
-              "环境与节奏：以室内受控办公环境为主，几乎每天使用电子邮件与电话、每天进行面对面沟通和决策；准确性要求极高，错误的后果被受访者评为严重或非常严重；约半数受访者每周工作超过 40 小时。"
+              "環境與節奏：以室內受控辦公環境爲主，幾乎每天使用電子郵件與電話、每天進行面對面溝通和決策；準確性要求極高，錯誤的後果被受訪者評爲嚴重或非常嚴重；約半數受訪者每週工作超過 40 小時。"
             ]
           },
           "id": "loan-interviewers-and-clerks.profile.work-context-block.6",
@@ -7382,7 +7276,7 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "先核對的內容：申請人身份與申請條件、所需材料清單是否齊全、檔案簽署與格式是否完整、利息與費用計算口徑是否一致、需核實的信用與推薦來源，以及哪些事項須提交審批。"
+              "先核對的內容：申請人身分與申請條件、所需材料清單是否齊全、檔案簽署與格式是否完整、利息與費用計算口徑是否一致、需核實的信用與推薦來源，以及哪些事項須提交審批。"
             ]
           },
           "id": "loan-interviewers-and-clerks.profile.career-quick-answers-block.8",
@@ -7396,7 +7290,7 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "工作閉環：從受理申請與面談收集資料開始，經過協助填寫、資訊核實、檔案與費用複核，到提交審批或準備結清檔案、登記放款與資金支付、維護記錄並跟進逾期賬款；任一材料或口徑未確認前不進入下一環節。"
+              "工作閉環：從受理申請與面談收集資料開始，經過協助填寫、資訊核實、檔案與費用複核，到提交審批或準備結清檔案、登記放款與資金支付、維護紀錄並跟進逾期賬款；任一材料或口徑未確認前不進入下一環節。"
             ]
           },
           "id": "loan-interviewers-and-clerks.profile.career-quick-answers-block.9",
@@ -7410,7 +7304,7 @@
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "相邻职责边界：本页对象是贷款面谈与文书处理，不把信贷专员、信用分析师或催收员整体并入。同一机构内具体任务可能重叠，实际审批、额度调整、放款和账户处理权限以岗位授权为准，不能仅凭职位名称判断。"
+              "相鄰職責邊界：本頁對象是貸款面談與文書處理，不把信貸專員、信用分析師或催收員整體併入。同一機構內具體任務可能重疊，實際審批、額度調整、放款和賬戶處理權限以職務授權爲準，不能僅憑職位名稱判斷。"
             ]
           },
           "id": "loan-interviewers-and-clerks.profile.definition-block.10",
@@ -7476,7 +7370,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "信貸專員（Loan Officers）評估借款人的財務狀況與信用資質並做出或推薦信貸審批決定，承擔信貸決策責任；貸款面談員與文員主要負責受理申請、收集與核實資料、複核檔案與費用並維護記錄，通常不擁有最終審批權。"
+              "信貸專員（Loan Officers）評估借款人的財務狀況與信用資格並做出或推薦信貸審批決定，承擔信貸決策責任；貸款面談員與文員主要負責受理申請、收集與核實資料、複核檔案與費用並維護紀錄，通常不擁有最終審批權。"
             ]
           },
           "id": "loan-interviewers-and-clerks.direction-comparison.adjacent-career-comparison-table.2",
@@ -7504,7 +7398,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "信貸授權員、核查員與文員在既定額度與規則內授權授信、核查信用並處理申請，規則判斷更集中；貸款面談員與文員覆蓋面談受理到結清與放款的完整流程，客戶接觸與文書處理更多。"
+              "信貸授權員、覈查員與文員在既定額度與規則內授權授信、覈查信用並處理申請，規則判斷更集中；貸款面談員與文員覆蓋面談受理到結清與放款的完整流程，客戶接觸與文書處理更多。"
             ]
           },
           "id": "loan-interviewers-and-clerks.direction-comparison.adjacent-career-comparison-table.4",
@@ -7555,7 +7449,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "編輯建議：可把資料整理、缺項檢查、檔案草稿與計算複核作為離線工具試驗的候選任務。是否有效須用虛構樣本驗證；申請人資訊、檔案、費用與許可權由責任人複核，不把貸款軟體存在等同於生成式 AI 已採用。"
+              "編輯建議：可把資料整理、缺項檢查、檔案草稿與計算複核作為離線工具試驗的候選任務。是否有效須用合成樣本驗證；申請人資訊、檔案、費用與權限由責任人複核，不把貸款軟體存在等同於生成式 AI 已採用。"
             ]
           },
           "id": "loan-interviewers-and-clerks.ai-impact.ai-impact-table.2",
@@ -7569,7 +7463,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "職業來源說明該職業實際處理的任務與物件（申請、申請人資料、信用與推薦核實、檔案與費用計算、記錄與催收）；工具能力、組織採用與崗位結果分別記錄，不用工資或就業資料替代 AI 證據。"
+              "職業來源說明該職業實際處理的任務與物件（申請、申請人資料、信用與推薦核實、檔案與費用計算、紀錄與催收）；工具能力、組織採用與職務結果分別紀錄，不用工資或就業資料替代 AI 證據。"
             ]
           },
           "id": "loan-interviewers-and-clerks.ai-impact.ai-impact-table.3",
@@ -7597,7 +7491,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "人的控制點是核對申請人身份與材料、複核檔案與費用計算、判斷何時提交審批或升級，並對合規與記錄承擔責任。"
+              "人的控制點是核對申請人身分與材料、複核檔案與費用計算、判斷何時提交審批或升級，並對合規與紀錄承擔責任。"
             ]
           },
           "id": "loan-interviewers-and-clerks.ai-impact.ai-impact-table.5",
@@ -7611,7 +7505,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "先用完全虛構的申請資料與檔案清單做離線核對演練，記錄判斷與複核結果，不依賴未經核實的自動化提示替代人工複核。"
+              "先用完全合成的申請資料與檔案清單做離線核對演練，紀錄判斷與複核結果，不依賴未經核實的自動化提示替代人工複核。"
             ]
           },
           "id": "loan-interviewers-and-clerks.ai-impact.ai-impact-table.6",
@@ -7639,7 +7533,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "以申請材料、申請人口徑與現場核實為準，保留人工複核與升級記錄。"
+              "以申請材料、申請人口徑與現場核實為準，保留人工複核與升級紀錄。"
             ]
           },
           "id": "loan-interviewers-and-clerks.ai-impact.ai-impact-table.8",
@@ -7651,68 +7545,11 @@
       ]
     },
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.china-salary",
       "id": "china-salary",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "中國大陸工資邊界：本輪取得的國家統計局資料按行業門類釋出城鎮單位年平均工資，未建立本職業的精確工資對應。金融業可作寬行業參考，行業平均不能替代貸款面談員與文員工資。"
-            ]
-          },
-          "id": "loan-interviewers-and-clerks.china-salary.career-snapshot-primary-locale.1",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "口徑說明：國家統計局 2025 年金融業就業人員年平均工資，城鎮非私營單位為 {{fact:cn-finance-nonprivate-wage}}、城鎮私營單位為 {{fact:cn-finance-private-wage}}；全國城鎮非私營單位合計為 {{fact:cn-national-nonprivate-wage}}。均為行業口徑，不等於本職業中位數或起薪。"
-            ]
-          },
-          "id": "loan-interviewers-and-clerks.china-salary.career-snapshot-primary-locale.2",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "類別邊界：人力資源社會保障部企業薪酬調查資訊按職業/崗位分類釋出，可用於查詢相關金融服務與文員崗位薪酬，但本頁未取得與 O*NET 43-4131.00 精確對應的條目，不作為本職業全國中位數；具體以主管部門釋出為準。"
-            ]
-          },
-          "id": "loan-interviewers-and-clerks.china-salary.career-snapshot-primary-locale.3",
-          "source_refs": [
-            "mohrss-wage"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "證據不足：未取得中國大陸貸款面談員與文員對應的全國職業工資中位數、統計期與口徑；本頁僅展示行業代理並標明其為行業口徑，不使用代理數字或美國數字填補。"
-            ]
-          },
-          "id": "loan-interviewers-and-clerks.china-salary.career-snapshot-primary-locale.4",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7797,7 +7634,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "O*NET 2025 行業分佈顯示金融與保險業佔 86%。這是本職業所在行業的就業份額，不是行業工資或未來招聘需求；未展示的細項不自行分配。"
+              "O*NET 2025 行業分佈顯示金融與保險業佔 86%。這是本職業所在行業的就業份額，不是行業工資或未來招募需求；未展示的細項不自行分配。"
             ]
           },
           "fact_refs": [
@@ -7854,7 +7691,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "判斷是否適合，先看能否在高準確性要求下長時間處理文書與資料、能否耐心與客戶及內部同事溝通並核實資訊、能否按規程複核檔案與計算並保留記錄，以及是否願意為合規與記錄承擔責任；RIASEC 等工具只能提出假設，不能替代真實任務體驗。"
+              "判斷是否適合，先看能否在高準確性要求下長時間處理文書與資料、能否耐心與客戶及內部同事溝通並核實資訊、能否按規程複核檔案與計算並保留紀錄，以及是否願意為合規與紀錄承擔責任；RIASEC 等工具只能提出假設，不能替代真實任務體驗。"
             ]
           },
           "id": "loan-interviewers-and-clerks.fit.riasec-fit-block.2",
@@ -7868,7 +7705,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "積極訊號：做事細緻、能按清單與規程核對材料、願意核對資料與檔案差異、善於與客戶和同事溝通並如實記錄，接受複核與監督。"
+              "積極訊號：做事細緻、能按清單與規程核對材料、願意核對資料與檔案差異、善於與客戶和同事溝通並如實紀錄，接受複核與監督。"
             ]
           },
           "id": "loan-interviewers-and-clerks.fit.riasec-fit-block.3",
@@ -7896,7 +7733,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "試驗動作：用完全虛構的申請資料與檔案清單，完成一次材料核對、檔案複核與費用複核演練並寫出升級記錄，請他人按記錄複核。"
+              "試驗動作：用完全合成的申請資料與檔案清單，完成一次材料核對、檔案複核與費用複核演練並寫出升級紀錄，請他人按紀錄複核。"
             ]
           },
           "id": "loan-interviewers-and-clerks.fit.riasec-fit-block.5",
@@ -7910,7 +7747,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "RIASEC 興趣程式碼為 CES（常規型—企業型—社會型）：偏按規程處理資訊、在商務情境中溝通與服務他人；相關標籤只描述活動偏好，不能決定勝任或資格授權。"
+              "RIASEC 興趣代碼為 CES（常規型—企業型—社會型）：偏按規程處理資訊、在商務情境中溝通與服務他人；相關標籤只描述活動偏好，不能決定勝任或資格授權。"
             ]
           },
           "id": "loan-interviewers-and-clerks.fit.riasec-fit-block.6",
@@ -7924,7 +7761,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "證據不足：本輪未取得針對貸款面談員與文員的大五預測效度或與其他工具比較的研究。人格量表只作自我反思；通過虛構申請材料核對、客戶溝通與計算複核來觀察行為。"
+              "資料範圍：本輪未取得針對貸款面談員與文員的大五預測效度或與其他工具比較的研究。人格量表只作自我反思；通過合成申請材料核對、客戶溝通與計算複核來觀察行為。"
             ]
           },
           "id": "loan-interviewers-and-clerks.fit.riasec-fit-block.7",
@@ -7988,7 +7825,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "審批許可權與合規越界風險"
+              "審批權限與合規越界風險"
             ]
           },
           "id": "loan-interviewers-and-clerks.risk.career-risk-cards.3",
@@ -8016,7 +7853,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "逾期賬款與記錄跟進風險"
+              "逾期賬款與紀錄跟進風險"
             ]
           },
           "id": "loan-interviewers-and-clerks.risk.career-risk-cards.5",
@@ -8053,49 +7890,6 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "美國 BLS 將高中或同等學歷和短期在崗訓練列為典型入門路徑。向僱主核對負責的資料、系統、複核和交接範圍。"
-            ]
-          },
-          "id": "loan-interviewers-and-clerks.path.career-path-block.2",
-          "source_refs": [
-            "bls-ep-2025-2035"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "美國：住宅抵押貸款處理的許可判斷須區分實際活動、僱員與獨立承包人；CFPB Regulation H 附錄 C 列明部分獨立承包處理或承保活動涉及州貸款發起人許可，不能按“文員”名稱豁免。中國大陸：證據不足，尚未建立本職業與具體崗位準入、機構合規及授權要求的精確對應，不能斷言無統一資格。"
-            ]
-          },
-          "id": "loan-interviewers-and-clerks.path.career-path-block.3",
-          "source_refs": [
-            "onet-education",
-            "cfpb-processor-license"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "培訓證明、廠商或軟體認證與崗位許可權是不同狀態：認證不自動授予審批或放款許可權；超過崗位與授權範圍的判斷應提交有許可權的人員。"
-            ]
-          },
-          "id": "loan-interviewers-and-clerks.path.career-path-block.4",
-          "source_refs": [
-            "onet-education"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
               "入口階段：在監督下練習受理申請、面談收集資料、按清單核對檔案與計算利息和費用，並保留核對過程。"
             ]
           },
@@ -8110,7 +7904,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "紙面練習《A 表：受理材料版本核對》。 虛構清單 V2 要四份材料。A1、A2 已核，A3 只收到舊版，A4 缺失。舊系統把四份都標齊。重算已核數量並列交接。變式只把 A3 改為收到並核實最新版。"
+              "紙面練習《A 表：受理材料版本核對》。 合成清單 V2 要四份材料。A1、A2 已核，A3 只收到舊版，A4 缺失。舊系統把四份都標齊。重算已核數量並列交接。變式只把 A3 改為收到並核實最新版。"
             ]
           },
           "id": "loan-interviewers-and-clerks.path.career-path-block.6",
@@ -8124,7 +7918,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "先做原題和變式，儲存第一稿。再到「常見問題與資料來源」開啟「紙面練習參考解（完成後開啟）」。複核能否追溯原值、待核原因和交接物件。"
+              "先做原題和變式，儲存第一稿。再到「常見問題與資料來源」開啟「紙面練習參考解（完成後開啟）」。複核能否追溯原值、待覈原因和交接物件。"
             ]
           },
           "id": "loan-interviewers-and-clerks.path.career-path-block.7",
@@ -8138,7 +7932,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "編輯路徑示例：可在已有受理、核實與複核證據基礎上申請複雜檔案處理或帶教職責；信貸審批、信用分析、催收和運營質量是另行評估的目標崗位，須補足專業知識、合規與授權，不構成必經晉升順序。"
+              "編輯路徑示例：可在已有受理、核實與複核證據基礎上申請複雜檔案處理或帶教職責；信貸審批、信用分析、催收和運營品質是另行評估的目標職務，須補足專業知識、合規與授權，不構成必經晉升順序。"
             ]
           },
           "id": "loan-interviewers-and-clerks.path.career-path-block.8",
@@ -8146,6 +7940,43 @@
             "onet-summary"
           ],
           "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "entries": [
+              {
+                "id": "materials",
+                "values": [
+                  "題目資料",
+                  "題設要求驗身分、附件及授權三欄。L1 只有身分與附件，L2 三欄具全，L3 只有身分。"
+                ]
+              },
+              {
+                "id": "task",
+                "values": [
+                  "任務",
+                  "列可轉送哪件、其餘一共要補幾欄。"
+                ]
+              }
+            ]
+          },
+          "id": "loan-interviewers-and-clerks.path.entry-work-sample-data.1",
+          "title": "哪些申請只差一項",
+          "type": "cards"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "L2 可送承辦審查；L1 補授權一欄，L3 補附件、授權兩欄，共三欄。尚無案件可由此判定審定。"
+            ]
+          },
+          "id": "loan-interviewers-and-clerks.path.entry-work-sample-data.2",
+          "title": "紙面樣答",
+          "type": "notice"
         }
       ]
     },
@@ -8174,7 +8005,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "BLS 表 1.2（43-4131）：2025 年美國約 169,100 個崗位，2035 年預計約 165,000 個，變化 −2.4%，年均約 10,500 個職位空缺，含人員替補。人數分別取整。"
+              "BLS 表 1.2（43-4131）：2025 年美國約 169,100 個職務，2035 年預計約 165,000 個，變化 −2.4%，年均約 10,500 個職位空缺，含人員替補。人數分別取整。"
             ]
           },
           "id": "loan-interviewers-and-clerks.market-signals.market-signal-card.2",
@@ -8188,7 +8019,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "O*NET 2025 年行業分佈中金融與保險業佔 86%；這是僱主場景訊號，不能據此推斷地區崗位需求或個人機會。"
+              "O*NET 2025 年行業分佈中金融與保險業佔 86%；這是僱主場景訊號，不能據此推斷地區職務需求或個人機會。"
             ]
           },
           "id": "loan-interviewers-and-clerks.market-signals.market-signal-card.3",
@@ -8202,7 +8033,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "可遷移能力：申請受理與資料收集、信用與推薦資訊核實、檔案與費用複核、客戶與同事溝通、合規記錄與資料維護。"
+              "可遷移能力：申請受理與資料收集、信用與推薦資訊核實、檔案與費用複核、客戶與同事溝通、合規紀錄與資料維護。"
             ]
           },
           "id": "loan-interviewers-and-clerks.market-signals.market-signal-card.4",
@@ -8216,7 +8047,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "需要補足：目標崗位的審批許可權與合規要求、專業軟體與承保工具操作，或轉向信貸審批、信用分析與催收所需的資格與責任經驗。"
+              "需要補足：目標職務的審批權限與合規要求、專業軟體與承保工具操作，或轉向信貸審批、信用分析與催收所需的資格與責任經驗。"
             ]
           },
           "id": "loan-interviewers-and-clerks.market-signals.market-signal-card.5",
@@ -8239,7 +8070,7 @@
           "data": {
             "entries": [
               {
-                "answer": "本頁貸款面談員與文員指 O*NET 43-4131.00：受理貸款與信貸申請、與申請人面談收集資料、核實信用與推薦資訊、複核申請與結清檔案、計算利息與結清費用、準備放款與結清檔案並維護貸款記錄；工作以室內辦公與頻繁使用計算機、電話和電子郵件為主，強調準確性。它不等同於信貸專員、信用分析師或賬務催收員。",
+                "answer": "本頁貸款面談員與文員指 O*NET 43-4131.00：受理貸款與信貸申請、與申請人面談收集資料、核實信用與推薦資訊、複核申請與結清檔案、計算利息與結清費用、準備放款與結清檔案並維護貸款紀錄；工作以室內辦公與頻繁使用電腦、電話和電子郵件為主，強調準確性。它不等同於信貸專員、信用分析師或賬務催收員。",
                 "id": "loan-interviewers-and-clerks.faq.1",
                 "question": "日常工作和工時如何？",
                 "question_key": "career.faq.loan-interviewers-and-clerks.daily-work",
@@ -8249,7 +8080,7 @@
                 ]
               },
               {
-                "answer": "信貸專員評估資質並做出或推薦信貸審批決定；信用分析師偏風險評估與分析；信貸授權員與核查員在規則內授權授信；賬單與賬款催收員專注追收未結賬款；簿記、會計與審計文員處理賬務記錄。貸款面談員與文員以受理、核實、檔案與費用複核及記錄為核心，區分應比較審批許可權、交付物與責任邊界。",
+                "answer": "信貸專員評估資格並做出或推薦信貸審批決定；信用分析師偏風險評估與分析；信貸授權員與覈查員在規則內授權授信；賬單與賬款催收員專注追收未結賬款；簿記、會計與審計文員處理賬務紀錄。貸款面談員與文員以受理、核實、檔案與費用複核及紀錄為核心，區分應比較審批權限、交付物與責任邊界。",
                 "id": "loan-interviewers-and-clerks.faq.2",
                 "question": "這個職業與相鄰職業如何區分？",
                 "question_key": "career.faq.loan-interviewers-and-clerks.role-comparison",
@@ -8259,7 +8090,7 @@
                 ]
               },
               {
-                "answer": "可觀察訊號：做事細緻、能按清單核對材料、願意核對資料與檔案差異、善於與客戶和同事溝通並如實記錄；O*NET 興趣程式碼 CES 只描述活動偏好，不能決定勝任或資格授權。",
+                "answer": "可觀察訊號：做事細緻、能按清單核對材料、願意核對資料與檔案差異、善於與客戶和同事溝通並如實紀錄；O*NET 興趣代碼 CES 只描述活動偏好，不能決定勝任或資格授權。",
                 "id": "loan-interviewers-and-clerks.faq.3",
                 "question": "什麼訊號說明我可能適合？",
                 "question_key": "career.faq.loan-interviewers-and-clerks.fit",
@@ -8277,7 +8108,7 @@
                 ]
               },
               {
-                "answer": "必須由人負責的包括：核對申請人身份與申請條件、核實信用與推薦資訊、複核檔案與費用計算、判斷何時提交審批或升級，以及如實記錄過程與異常。",
+                "answer": "必須由人負責的包括：核對申請人身分與申請條件、核實信用與推薦資訊、複核檔案與費用計算、判斷何時提交審批或升級，以及如實紀錄過程與異常。",
                 "id": "loan-interviewers-and-clerks.faq.5",
                 "question": "哪些判斷必須由人負責？",
                 "question_key": "career.faq.loan-interviewers-and-clerks.human-control",
@@ -8286,35 +8117,36 @@
                 ]
               },
               {
-                "answer": "國家統計局按行業門類釋出城鎮單位就業人員年平均工資，未單列本職業，因此無法建立可安全對映的全國職業工資中位數；頁面僅展示行業代理並標明其為行業口徑：2025 年金融業城鎮非私營單位為 211,164 元/年、城鎮私營單位為 140,451 元/年，全國城鎮非私營單位合計為 129,441 元/年，均不等於本職業中位數或起薪，並使用人力資源社會保障部企業薪酬調查資訊作為查詢入口。",
+                "answer": "表 3 工業及服務業月均 61,554 元、全年均 116.9 萬元；表 13 金融及保險業月均 61,600 元、全年均 117.0 萬元。表 3 和金融業表 13 合列信用及貸款，未單列收件人員或資料處理專員。",
                 "id": "loan-interviewers-and-clerks.faq.6",
-                "question": "中國大陸薪資證據是什麼？",
+                "question": "臺灣職類薪資調查列了哪些數字？",
                 "question_key": "career.faq.loan-interviewers-and-clerks.china-pay",
                 "source_refs": [
-                  "nbs-wages",
-                  "mohrss-wage"
+                  "tw-b1-pay-3",
+                  "tw-b1-pay-13"
                 ]
               },
               {
-                "answer": "2025 年 5 月美國全國年薪中位數 50,020 美元，時薪中位數 24.05 美元。年薪第 10、25、50、75、90 分位依次為 37,330、45,120、50,020、60,600、69,770 美元。",
+                "answer": "用同縣市、相近職級和工時比固定給付，另外確認輪值與年終。",
                 "id": "loan-interviewers-and-clerks.faq.7",
-                "question": "美國薪資證據是什麼？",
+                "question": "比較錄取待遇時先核對什麼？",
                 "question_key": "career.faq.loan-interviewers-and-clerks.us-pay",
                 "source_refs": [
-                  "onet-wages"
+                  "tw-b1-pay-3",
+                  "tw-b1-pay-13"
                 ]
               },
               {
-                "answer": "美國 BLS 將高中或同等學歷和短期在崗訓練列為典型入門路徑。向僱主核對負責的資料、系統、複核和交接範圍。",
+                "answer": "銀行按招募及內訓分派受理、徵信和核準權限；前線經辦不因收齊文件而取得核貸權。試題不看真實客戶或提供貸款建議。",
                 "id": "loan-interviewers-and-clerks.faq.8",
-                "question": "入行和訓練路徑是什麼？",
+                "question": "臺灣入行與執業資格如何核對？",
                 "question_key": "career.faq.loan-interviewers-and-clerks.education-path",
                 "source_refs": [
-                  "bls-ep-2025-2035"
+                  "tw-b1-law"
                 ]
               },
               {
-                "answer": "主要風險包括資料真實性與核實、檔案與費用計算錯誤、審批許可權與合規越界、客戶資訊與資料保密、逾期賬款與記錄跟進；控制方式是按清單核對材料、複核檔案與計算、在許可權內處理並如實記錄，異常時停止並升級；法律與授權事項按適用法域核對。",
+                "answer": "主要風險包括資料真實性與核實、檔案與費用計算錯誤、審批權限與合規越界、客戶資訊與資料保密、逾期賬款與紀錄跟進；控制方式是按清單核對材料、複核檔案與計算、在權限內處理並如實紀錄，異常時停止並升級；法律與授權事項按適用法域核對。",
                 "id": "loan-interviewers-and-clerks.faq.9",
                 "question": "主要風險和控制邊界是什麼？",
                 "question_key": "career.faq.loan-interviewers-and-clerks.risk-boundary",
@@ -8324,7 +8156,7 @@
                 ]
               },
               {
-                "answer": "BLS 表 1.2（43-4131）：2025 年美國約 169,100 個崗位，2035 年預計約 165,000 個，變化 −2.4%，年均約 10,500 個職位空缺，含人員替補。人數分別取整。",
+                "answer": "BLS 表 1.2（43-4131）：2025 年美國約 169,100 個職務，2035 年預計約 165,000 個，變化 −2.4%，年均約 10,500 個職位空缺，含人員替補。人數分別取整。",
                 "id": "loan-interviewers-and-clerks.faq.10",
                 "question": "市場訊號應如何理解？",
                 "question_key": "career.faq.loan-interviewers-and-clerks.outlook-transition",
@@ -8333,7 +8165,7 @@
                 ]
               },
               {
-                "answer": "若能在高準確性要求下處理文書與資料、願意與客戶和同事溝通核實並遵守合規記錄要求，值得用一份完全虛構的申請資料做一次低成本的核對與複核演練；向信貸審批、信用分析、催收或運營質量方向轉型需要補足對應的許可權、資格與責任證據。",
+                "answer": "若能在高準確性要求下處理文書與資料、願意與客戶和同事溝通核實並遵守合規紀錄要求，值得用一份完全合成的申請資料做一次低成本的核對與複核演練；向信貸審批、信用分析、催收或運營品質方向轉型需要補足對應的權限、資格與責任證據。",
                 "id": "loan-interviewers-and-clerks.faq.11",
                 "question": "這個職業值得進一步試驗嗎？",
                 "question_key": "career.faq.loan-interviewers-and-clerks.career-worth",
@@ -8342,19 +8174,10 @@
                 ]
               },
               {
-                "answer": "中國、美國與具體機構口徑的證據分別陳述：工資、就業、資格、安全與 AI 結論不得跨範圍拼接。；貸款面談員與文員頁面提供職業判斷與安全演練資訊，不替代所在地法律、金融、安全、執業或其他專業意見。；任何「證據不足」只表示在有界檢索後未建立安全對應的資料，不使用代理或記憶偽造數字。",
+                "answer": "標明資料由誰提供、哪些欄位待查，以及下次何時由誰確認。",
                 "id": "loan-interviewers-and-clerks.faq.boundary",
-                "question": "頁面使用邊界是什麼？",
+                "question": "交接時怎樣標記未完成事項？",
                 "question_key": "career.faq.loan-interviewers-and-clerks.boundary"
-              },
-              {
-                "answer": "原題已核 2 份，變式 3 份，A4 仍缺。保留舊記錄，交接待補項；資料齊全不等於貸款獲批。",
-                "id": "loan-interviewers-and-clerks.faq.paper-exercise",
-                "question": "紙面練習參考解（完成後開啟）",
-                "question_key": "career.faq.loan-interviewers-and-clerks.paper-exercise",
-                "source_refs": [
-                  "paper-exercise"
-                ]
               }
             ]
           },
@@ -8366,7 +8189,7 @@
           "copy_key": "career.item.boundary-notice",
           "data": {
             "entries": [
-              "中國、美國與具體機構口徑的證據分別陳述：工資、就業、資格、安全與 AI 結論不得跨範圍拼接。",
+              "臺灣數字以本頁勞動部職類薪資表為準。",
               "貸款面談員與文員頁面提供職業判斷與安全演練資訊，不替代所在地法律、金融、安全、執業或其他專業意見。",
               "任何「證據不足」只表示在有界檢索後未建立安全對應的資料，不使用代理或記憶偽造數字。"
             ]
@@ -8388,67 +8211,67 @@
           "data": {
             "entries": [
               {
-                "entity": "贷款面谈员与文员",
+                "entity": "貸款面談員與文員",
                 "id": "loan-interviewers-and-clerks.navigation.1",
                 "relation": "career.section",
                 "url": "/zh/tests/holland-career-interest-test-riasec"
               },
               {
-                "entity": "贷款面谈员与文员",
+                "entity": "貸款面談員與文員",
                 "id": "loan-interviewers-and-clerks.navigation.2",
                 "relation": "career.section",
                 "url": "#career-content-profile"
               },
               {
-                "entity": "贷款面谈员与文员",
+                "entity": "貸款面談員與文員",
                 "id": "loan-interviewers-and-clerks.navigation.3",
                 "relation": "career.section",
                 "url": "#career-content-direction-comparison"
               },
               {
-                "entity": "贷款面谈员与文员",
+                "entity": "貸款面談員與文員",
                 "id": "loan-interviewers-and-clerks.navigation.4",
                 "relation": "career.section",
                 "url": "#career-content-ai-impact"
               },
               {
-                "entity": "贷款面谈员与文员",
+                "entity": "貸款面談員與文員",
                 "id": "loan-interviewers-and-clerks.navigation.5",
                 "relation": "career.section",
                 "url": "#career-content-china-salary"
               },
               {
-                "entity": "贷款面谈员与文员",
+                "entity": "貸款面談員與文員",
                 "id": "loan-interviewers-and-clerks.navigation.6",
                 "relation": "career.section",
                 "url": "#career-content-us-salary"
               },
               {
-                "entity": "贷款面谈员与文员",
+                "entity": "貸款面談員與文員",
                 "id": "loan-interviewers-and-clerks.navigation.7",
                 "relation": "career.section",
                 "url": "#career-content-fit"
               },
               {
-                "entity": "贷款面谈员与文员",
+                "entity": "貸款面談員與文員",
                 "id": "loan-interviewers-and-clerks.navigation.8",
                 "relation": "career.section",
                 "url": "#career-content-risk"
               },
               {
-                "entity": "贷款面谈员与文员",
+                "entity": "貸款面談員與文員",
                 "id": "loan-interviewers-and-clerks.navigation.9",
                 "relation": "career.section",
                 "url": "#career-content-path"
               },
               {
-                "entity": "贷款面谈员与文员",
+                "entity": "貸款面談員與文員",
                 "id": "loan-interviewers-and-clerks.navigation.10",
                 "relation": "career.section",
                 "url": "#career-content-market-signals"
               },
               {
-                "entity": "贷款面谈员与文员",
+                "entity": "貸款面談員與文員",
                 "id": "loan-interviewers-and-clerks.navigation.11",
                 "relation": "career.section",
                 "url": "#career-content-sources"
@@ -8474,12 +8297,12 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "提供 43-4131.00 的職業身份、任務、興趣程式碼、教育與相關職業。",
+                  "提供 43-4131.00 的職業身分、任務、興趣代碼、教育與相關職業。",
                   "摘要與詳細檔案需合併解釋。"
                 ],
                 "evidence_type": "official occupation summary",
                 "id": "onet-summary",
-                "limitation": "僅用於 43-4131.00 與美國市場；不建立中國對映或法律授權。",
+                "limitation": "核對交接紀錄的版本、責任與適用範圍。",
                 "market": "美國",
                 "name": "O*NET 43-4131.00 貸款面談員與文員（摘要）",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
@@ -8506,12 +8329,12 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "提供受理申請、資料核實、檔案複核、結清與記錄等任務清單。",
-                  "任務樣本不代表每個崗位執行全部任務。"
+                  "提供受理申請、資料核實、檔案複核、結清與紀錄等任務清單。",
+                  "任務樣本不代表每個職務執行全部任務。"
                 ],
                 "evidence_type": "official occupation task list",
                 "id": "onet-tasks",
-                "limitation": "任務樣本不代表每個崗位執行全部任務；不建立中國對映。",
+                "limitation": "核對交接紀錄的版本、責任與適用範圍。",
                 "market": "美國",
                 "name": "O*NET 43-4131.00 任務（Tasks）",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
@@ -8523,11 +8346,11 @@
                 "accessed_at": "2026-09-25",
                 "details": [
                   "描述準確性要求、與外部客戶接觸、決策頻率與室內辦公等情境。",
-                  "美國工作情境不替代中國法規與僱主規程。"
+                  "依臺灣主管機關與任用單位核對實際工作範圍。"
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "onet-context",
-                "limitation": "美國工作情境不替代中國法規與僱主規程。",
+                "limitation": "依臺灣主管機關與任用單位核對實際工作範圍。",
                 "market": "美國",
                 "name": "O*NET 43-4131.00 工作情境（Work Context）",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
@@ -8570,11 +8393,11 @@
                 "accessed_at": "2026-09-25",
                 "details": [
                   "與該職業關聯的技術與軟體提及（如貸款跟蹤、承保與辦公軟體）。",
-                  "招聘提及不證明熟練度、採用率或自動化比例。"
+                  "招募提及不證明熟練度、採用率或自動化比例。"
                 ],
                 "evidence_type": "official job-posting technology summary",
                 "id": "onet-hot",
-                "limitation": "招聘提及不證明熟練度、採用率或自動化比例。",
+                "limitation": "招募提及不證明熟練度、採用率或自動化比例。",
                 "market": "美國",
                 "name": "Hot Technologies: 43-4131.00",
                 "period": "O*NET technology data current 2026; accessed 2026-09-25",
@@ -8606,7 +8429,7 @@
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "onet-education",
-                "limitation": "教育分佈不等於每個僱主的硬性要求；不建立中國對映。",
+                "limitation": "核對交接紀錄的版本、責任與適用範圍。",
                 "market": "美國",
                 "name": "O*NET 43-4131.00 教育與職業準備",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
@@ -8617,40 +8440,8 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "提供城鎮非私營與私營單位分行業門類年平均工資，用於核對中國工資公開口徑。",
-                  "行業平均不是職業中位數，且不含個體工商戶與自由職業者。"
-                ],
-                "evidence_type": "official industry wage statistics",
-                "id": "nbs-wages",
-                "limitation": "行業平均不是職業中位數，且不含個體工商戶與自由職業者；未建立與精確職業對應的全國工資分佈。",
-                "market": "中國大陸全國口徑",
-                "name": "2025年城鎮單位就業人員年平均工資情況",
-                "period": "2025 年度工資；釋出 2026-05-15；查閱 2026-09-25",
-                "publisher": "國家統計局",
-                "scope": "industry_proxy",
-                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
-              },
-              {
-                "accessed_at": "2026-09-25",
-                "details": [
-                  "人力資源和社會保障部企業薪酬調查資訊，按職業/崗位分類的薪酬查詢入口。",
-                  "覆蓋城鎮企業，不含機關事業單位；本頁未取得與 43-4131.00 精確對應的條目。"
-                ],
-                "evidence_type": "official enterprise wage survey",
-                "id": "mohrss-wage",
-                "limitation": "覆蓋城鎮企業，不含機關事業單位；本頁未取得與本職業精確對應的條目，不作為全國中位數。",
-                "market": "中國大陸城鎮企業",
-                "name": "企業薪酬調查資訊（2024年）",
-                "period": "2024 年度；釋出 2025-06；查閱 2026-09-25",
-                "publisher": "人力資源和社會保障部",
-                "scope": "parent_occupation_proxy",
-                "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/laodongguanxi_/fwyd/202506/t20250627_544623.html"
-              },
-              {
-                "accessed_at": "2026-09-25",
-                "details": [
-                  "工具只能輔助整理記錄，關鍵內容須回到原件複核。",
-                  "工具只能輔助整理記錄，關鍵內容須回到原件複核。"
+                  "工具只能輔助整理紀錄，關鍵內容須回到原件複核。",
+                  "工具只能輔助整理紀錄，關鍵內容須回到原件複核。"
                 ],
                 "evidence_type": "編輯說明",
                 "id": "internal-rubric",
@@ -8665,11 +8456,11 @@
               {
                 "accessed_at": "2026-10-11",
                 "details": [
-                  "美國許可按活動與身份區分，不由文員名稱決定"
+                  "美國許可按活動與身分區分，不由文員名稱決定"
                 ],
                 "evidence_type": "official regulation",
                 "id": "cfpb-processor-license",
-                "limitation": "不能外推中國資格；需結合實際活動、身份和適用州規定",
+                "limitation": "依臺灣主管機關與任用單位核對實際工作範圍。",
                 "market": "美國",
                 "name": "CFPB Regulation H Appendix C：貸款處理與承保許可活動",
                 "period": "當前條文，2026-10-11查閱",
@@ -8680,8 +8471,8 @@
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "BLS 表 1.2（43-4131）：2025 年美國約 169,100 個崗位，2035 年預計約 165,000 個，變化 −2.4%，年均約 10,500 個職位空缺，含人員替補。人數分別取整。",
-                  "美國 BLS 將高中或同等學歷和短期在崗訓練列為典型入門路徑。向僱主核對負責的資料、系統、複核和交接範圍。"
+                  "BLS 表 1.2（43-4131）：2025 年美國約 169,100 個職務，2035 年預計約 165,000 個，變化 −2.4%，年均約 10,500 個職位空缺，含人員替補。人數分別取整。",
+                  "美國 BLS 將高中或同等學歷和短期在職訓練列為典型入門路徑。向僱主核對負責的資料、系統、複核和交接範圍。"
                 ],
                 "id": "bls-ep-2025-2035",
                 "limitation": "就業和空缺人數分別取整，空缺含替補。",
@@ -8694,16 +8485,50 @@
               },
               {
                 "details": [
-                  "記錄與結果均為虛構。"
+                  "紀錄與結果均為合成。"
                 ],
                 "id": "paper-exercise",
-                "limitation": "用於複核紙面記錄。",
+                "limitation": "用於複核紙面紀錄。",
                 "market": "適用於本頁",
                 "name": "A 表：受理材料版本核對",
                 "period": "本頁",
                 "publisher": "FermatMind",
                 "scope": "紙面練習",
                 "url": "#career-content-path"
+              },
+              {
+                "details": [
+                  "114 年 7 月平均經常性薪資；113 年全年平均薪資所得"
+                ],
+                "id": "tw-b1-pay-3",
+                "name": "勞動部職類別薪資調查表 3｜工業及服務業",
+                "url": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods"
+              },
+              {
+                "details": [
+                  "114 年 7 月平均經常性薪資；113 年全年平均薪資所得"
+                ],
+                "id": "tw-b1-pay-13",
+                "name": "勞動部職類別薪資調查表 13｜金融及保險業",
+                "url": "https://statdb.mol.gov.tw/html/s3/svy14/1435013.ods"
+              },
+              {
+                "details": [],
+                "id": "tw-b1-law",
+                "name": "金融消費者保護法",
+                "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380226"
+              },
+              {
+                "details": [],
+                "id": "tw-b1-class",
+                "name": "主計總處｜職業標準分類",
+                "url": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf"
+              },
+              {
+                "details": [],
+                "id": "tw-wave-extra-9",
+                "name": "臺灣銀行｜消費者貸款申請書及約定事項",
+                "url": "https://www.mnd.gov.tw/File/56170"
               }
             ]
           },
@@ -8743,7 +8568,7 @@
     ],
     "components": {
       "adjacent_career_comparison_table": {
-        "conclusion": "先用可複核的申請核對記錄、檔案複核清單與費用計算複核表驗證物件、方法與邊界，再判斷方向，不按收入或人格給唯一排名。",
+        "conclusion": "先用可複核的申請核對紀錄、檔案複核清單與費用計算複核表驗證物件、方法與邊界，再判斷方向，不按收入或人格給唯一排名。",
         "evidence_links": [
           {
             "href": {
@@ -8758,10 +8583,10 @@
         ],
         "evidence_note": "相鄰關係只用於方向比較，不代表自動轉崗、資格互認或審批授權。",
         "heading": "相鄰職業比較",
-        "intro": "以下按真實工作物件、核心交付與責任邊界比較貸款面談員與文員及其相鄰崗位，不按標題互換資格。",
+        "intro": "以下按真實工作對象、核心交付與責任邊界比較貸款面談員與文員及其相鄰職務，不按標題互換資格。",
         "rows": [
           {
-            "关键区别": "評估借款人資質並做出或推薦信貸審批決定，承擔信貸決策責任。",
+            "关键区别": "評估借款人資格並做出或推薦信貸審批決定，承擔信貸決策責任。",
             "更适合什么选择": "偏好信貸決策與客戶開發時比較。",
             "核心工作与产出": {
               "$item": "loan-interviewers-and-clerks.direction-comparison.adjacent-career-comparison-table.2",
@@ -8783,7 +8608,7 @@
             "职业方向": "信用分析師"
           },
           {
-            "关键区别": "在既定額度與規則內授權授信、核查信用並處理申請。",
+            "关键区别": "在既定額度與規則內授權授信、覈查信用並處理申請。",
             "更适合什么选择": "偏好規則化授權判斷時比較。",
             "核心工作与产出": {
               "$item": "loan-interviewers-and-clerks.direction-comparison.adjacent-career-comparison-table.4",
@@ -8791,7 +8616,7 @@
               "copy_key": "career.item.adjacent-career-comparison-table",
               "type": "prose"
             },
-            "职业方向": "信貸授權員、核查員與文員"
+            "职业方向": "信貸授權員、覈查員與文員"
           },
           {
             "关键区别": "專注追收未結賬款並與欠款人協商還款。",
@@ -8814,12 +8639,12 @@
             "应对重点": "練習材料核對與費用複核。"
           },
           {
-            "人群": "在崗者",
-            "应对重点": "保留檔案與複核記錄。"
+            "人群": "在職者",
+            "应对重点": "保留檔案與複核紀錄。"
           },
           {
             "人群": "管理者",
-            "应对重点": "先定許可權與資料保密規則。"
+            "应对重点": "先定權限與資料保密規則。"
           }
         ],
         "answer": {
@@ -8897,9 +8722,9 @@
             "方向": "受理與資料管理"
           },
           {
-            "AI主要改变": "待驗證候選：草稿生成與記錄檢索",
+            "AI主要改变": "待驗證候選：草稿生成與紀錄檢索",
             "仍由人负责": "檔案與費用複核",
-            "方向": "檔案與記錄管理"
+            "方向": "檔案與紀錄管理"
           }
         ],
         "evidence_intro": {
@@ -8910,7 +8735,7 @@
         },
         "evidence_rows": [
           {
-            "使用限制": "美國精確職業；不含中國執照或工資口徑。",
+            "使用限制": "臺灣數字以本頁勞動部職類薪資表為準。",
             "来源": {
               "$source": "onet-summary",
               "block": "source-register",
@@ -8918,8 +8743,8 @@
               "field": "name",
               "item": "loan-interviewers-and-clerks.source-register.published.1"
             },
-            "研究对象": "43-4131.00 的身份與官方範圍",
-            "结论": "支援身份與任務邊界",
+            "研究对象": "43-4131.00 的身分與官方範圍",
+            "结论": "支援身分與任務邊界",
             "链接": {
               "$source": "onet-summary",
               "block": "source-register",
@@ -8983,13 +8808,13 @@
             "概念": "採用條件"
           },
           {
-            "含义": "沒有職業級崗位結果研究就不推導裁員時間、編制變化或錄用機率。",
-            "概念": "崗位結果"
+            "含义": "沒有職業級職務結果研究就不推導裁員時間、編制變化或錄用機率。",
+            "概念": "職務結果"
           }
         ],
         "questions": [
           {
-            "回答": "任務暴露與採用、崗位結果是不同測量物件，不能據此推導裁撤日期。",
+            "回答": "任務暴露與採用、職務結果是不同測量物件，不能據此推導裁撤日期。",
             "来源": {
               "$source": "onet-context",
               "block": "source-register",
@@ -9025,7 +8850,7 @@
             "问题": "數字化工具可在哪些環節做受控試驗？"
           },
           {
-            "回答": "證據不足：本輪未取得該職業 AI 採用率、節省工時或崗位因果結果研究。",
+            "回答": "資料範圍：本輪未取得該職業 AI 採用率、節省工時或職務因果結果研究。",
             "来源": {
               "$source": "onet-details",
               "block": "source-register",
@@ -9040,7 +8865,7 @@
               "field": "url",
               "item": "loan-interviewers-and-clerks.source-register.published.1"
             },
-            "问题": "本頁有采用率資料嗎？"
+            "问题": "本頁有採用率資料嗎？"
           }
         ],
         "responsibility_intro": {
@@ -9052,18 +8877,18 @@
         "responsibility_steps": [
           {
             "步骤": "核對輸入",
-            "说明": "確認申請人身份、材料清單與計算口徑。"
+            "说明": "確認申請人身分、材料清單與計算口徑。"
           },
           {
             "步骤": "限定任務",
-            "说明": "只在崗位許可權與合規範圍內處理。"
+            "说明": "只在職務權限與合規範圍內處理。"
           },
           {
             "步骤": "人工複核",
             "说明": "複核檔案完整性、費用與利息計算。"
           },
           {
-            "步骤": "記錄升級",
+            "步骤": "紀錄升級",
             "说明": "異常立即停止並上報。"
           }
         ],
@@ -9075,18 +8900,18 @@
           },
           {
             "为什么重要": "可能影響結清與放款。",
-            "控制方式": "按清單複核並保留計算記錄。",
+            "控制方式": "按清單複核並保留計算紀錄。",
             "风险": "檔案與費用計算錯誤"
           },
           {
             "为什么重要": "涉及個人與財務資料。",
-            "控制方式": "按許可權訪問並遵守保密要求。",
+            "控制方式": "按權限訪問並遵守保密要求。",
             "风险": "客戶資訊洩露"
           }
         ],
         "task_rows": [
           {
-            "人的控制点": "核對申請人身份與材料口徑。",
+            "人的控制点": "核對申請人身分與材料口徑。",
             "任务": "面談並收集申請資料",
             "工作方向": "受理與資料收集",
             "当前变化": {
@@ -9108,15 +8933,15 @@
             "当前变化": "可能輔助檢查缺項與計算"
           },
           {
-            "人的控制点": "按許可權與授權鏈升級。",
-            "任务": "提交審批與許可權判定",
+            "人的控制点": "按權限與授權鏈升級。",
+            "任务": "提交審批與權限判定",
             "工作方向": "審批與合規",
             "当前变化": "不作自動審批"
           },
           {
             "人的控制点": "由責任人確認結論。",
-            "任务": "維護貸款記錄與逾期跟進",
-            "工作方向": "記錄與跟進",
+            "任务": "維護貸款紀錄與逾期跟進",
+            "工作方向": "紀錄與跟進",
             "当前变化": "可能輔助整理與提醒"
           }
         ],
@@ -9246,24 +9071,22 @@
         }
       ],
       "breadcrumb": {
-        "label": {
-          "$subject": "name"
-        },
+        "label": "貸款受理與文件經辦",
         "slug": {
           "$subject": "canonical_slug"
         }
       },
       "career_ai_description_block": {
         "body": [
-          "編輯建議：可把資料整理、缺項檢查、檔案草稿與計算複核作為離線工具試驗的候選任務。是否有效須用虛構樣本驗證；申請人資訊、檔案、費用與許可權由責任人複核，不把貸款軟體存在等同於生成式 AI 已採用。"
+          "編輯建議：可把資料整理、缺項檢查、檔案草稿與計算複核作為離線工具試驗的候選任務。是否有效須用合成樣本驗證；申請人資訊、檔案、費用與權限由責任人複核，不把貸款軟體存在等同於生成式 AI 已採用。"
         ],
-        "heading": "貸款面談員與文員的工作物件與 AI 邊界"
+        "heading": "貸款面談員與文員的工作對象與 AI 邊界"
       },
       "career_path_block": {
-        "boundary": "三條路線為編輯比較示例，階段不是固定晉升順序。信貸審批、分析與催收需獨立核崗位知識、許可、機構授權和任用條件。",
+        "boundary": "三條路線為編輯比較示例，階段不是固定晉升順序。信貸審批、分析與催收需獨立核職務知識、許可、機構授權和任用條件。",
         "competence_ladder": [
           {
-            "description": "確認申請人身份、材料清單與計算口徑。",
+            "description": "確認申請人身分、材料清單與計算口徑。",
             "stage": "核對輸入"
           },
           {
@@ -9271,7 +9094,7 @@
             "stage": "過程控制"
           },
           {
-            "description": "形成可複核的檔案、費用與異常記錄。",
+            "description": "形成可複核的檔案、費用與異常紀錄。",
             "stage": "結果復盤"
           },
           {
@@ -9279,12 +9102,8 @@
             "stage": "責任擴展"
           }
         ],
-        "direct_answer": {
-          "$item": "loan-interviewers-and-clerks.path.career-path-block.2",
-          "block": "path",
-          "copy_key": "career.item.career-path-block",
-          "type": "prose"
-        },
+        "direct_answer": "先練寫補件清單，再問職缺究竟是接件、獨立分析還是核決。",
+        "entry_heading": "入行練習和職務資格",
         "heading": {
           "$item": "loan-interviewers-and-clerks.path.career-path-block.1",
           "block": "path",
@@ -9292,93 +9111,36 @@
           "type": "prose"
         },
         "locale_requirements": {
-          "credential_boundary": {
-            "$item": "loan-interviewers-and-clerks.path.career-path-block.4",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          },
-          "jurisdiction": "美國僱主與地區規定；中國大陸按僱主與金融機構要求核對",
-          "summary": {
-            "$item": "loan-interviewers-and-clerks.path.career-path-block.3",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          }
+          "credential_boundary": "銀行按招募及內訓分派受理、徵信和核準權限；前線經辦不因收齊文件而取得核貸權。試題不看真實客戶或提供貸款建議。",
+          "jurisdiction": "臺灣",
+          "summary": "依職缺與適用規章核對。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "id": "loan-interviewers-and-clerks.display.source.onet-summary",
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "scope": "身份與官方範圍；不建立中國對映。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+            "id": "tw-b1-pay-3",
+            "label": "勞動部職類別薪資調查表 3｜工業及服務業"
           },
           {
-            "href": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "id": "loan-interviewers-and-clerks.display.source.onet-education",
-            "label": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "scope": "教育與職業準備；不等於統一學歷門檻。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435013.ods",
+            "id": "tw-b1-pay-13",
+            "label": "勞動部職類別薪資調查表 13｜金融及保險業"
           },
           {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "id": "loan-interviewers-and-clerks.display.source.onet-trends",
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "scope": "就業規模與預測；不含個人錄用機率。"
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380226",
+            "id": "tw-b1-law",
+            "label": "金融消費者保護法"
           },
           {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "id": "loan-interviewers-and-clerks.display.source.nbs-wages",
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "scope": "中國行業工資口徑；不等於本職業精確工資。"
+            "href": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf",
+            "id": "tw-b1-class",
+            "label": "主計總處｜職業標準分類"
+          },
+          {
+            "href": "https://www.mnd.gov.tw/File/56170",
+            "id": "tw-wave-extra-9",
+            "label": "臺灣銀行｜消費者貸款申請書及約定事項"
           }
         ],
         "tracks": [
@@ -9386,7 +9148,7 @@
             "id": "track-0",
             "stages": [
               {
-                "credentials": "按僱主與培訓要求核驗。",
+                "credentials": "按僱主與訓練要求核驗。",
                 "next_moves": {
                   "$item": "loan-interviewers-and-clerks.path.career-path-block.7",
                   "block": "path",
@@ -9408,30 +9170,30 @@
                 "role": "文書處理/助理"
               },
               {
-                "credentials": "按崗位與合規要求核驗。",
+                "credentials": "按職務與合規要求核驗。",
                 "next_moves": {
                   "$item": "loan-interviewers-and-clerks.path.career-path-block.8",
                   "block": "path",
                   "copy_key": "career.item.career-path-block",
                   "type": "prose"
                 },
-                "readiness_evidence": "保留可複核的檔案與費用複核記錄。",
-                "responsibility": "按崗位職責完成受理、核實、複核與記錄。",
+                "readiness_evidence": "保留可複核的檔案與費用複核紀錄。",
+                "responsibility": "按職務職責完成受理、核實、複核與紀錄。",
                 "role": "貸款面談員與文員"
               },
               {
-                "credentials": "按崗位許可權與僱主聘任決定。",
-                "next_moves": "補足目標方向的許可權與資格證據。",
-                "readiness_evidence": "保留複核與異常處置記錄。",
-                "responsibility": "承擔更復雜的申請與結清流程並帶教新人。",
+                "credentials": "按職務權限與僱主聘任決定。",
+                "next_moves": "補足目標方向的權限與資格證據。",
+                "readiness_evidence": "保留複核與異常處置紀錄。",
+                "responsibility": "承擔更複雜的申請與結清流程並帶教新人。",
                 "role": "高階文員/流程骨幹"
               },
               {
-                "credentials": "按僱主與崗位要求核驗。",
+                "credentials": "按僱主與職務要求核驗。",
                 "next_moves": "補足管理與合規責任證據。",
-                "readiness_evidence": "保留質量與合規檢查記錄。",
-                "responsibility": "負責流程質量與合規檢查。",
-                "role": "運營/質量骨幹"
+                "readiness_evidence": "保留品質與合規檢查紀錄。",
+                "responsibility": "負責流程品質與合規檢查。",
+                "role": "運營/品質骨幹"
               }
             ],
             "title": "貸款受理與檔案處理"
@@ -9440,30 +9202,30 @@
             "id": "track-1",
             "stages": [
               {
-                "credentials": "按僱主與崗位要求核驗。",
+                "credentials": "按僱主與職務要求核驗。",
                 "next_moves": "補足信貸產品與合規知識。",
-                "readiness_evidence": "保留材料準備與核對記錄。",
+                "readiness_evidence": "保留材料準備與核對紀錄。",
                 "responsibility": "在監督下協助準備審批材料。",
                 "role": "信貸助理"
               },
               {
                 "credentials": "按適用法域與機構要求核驗。",
                 "next_moves": "補足風險分析與產品知識。",
-                "readiness_evidence": "保留審批依據與記錄。",
-                "responsibility": "在許可權內評估資質並做出或推薦審批決定。",
+                "readiness_evidence": "保留審批依據與紀錄。",
+                "responsibility": "在權限內評估資格並做出或推薦審批決定。",
                 "role": "信貸專員"
               },
               {
-                "credentials": "按崗位與僱主要求核驗。",
+                "credentials": "按職務與僱主要求核驗。",
                 "next_moves": "補足建模與資料能力證據。",
                 "readiness_evidence": "保留分析方法與分析報告。",
                 "responsibility": "評估信用風險並撰寫分析結論。",
                 "role": "信用分析師"
               },
               {
-                "credentials": "按機構與崗位要求核驗。",
+                "credentials": "按機構與職務要求核驗。",
                 "next_moves": "補足授權與責任證據。",
-                "readiness_evidence": "保留複雜案例與複核記錄。",
+                "readiness_evidence": "保留複雜案例與複核紀錄。",
                 "responsibility": "承擔複雜風險判斷與複核。",
                 "role": "高階分析師/審批骨幹"
               }
@@ -9476,29 +9238,29 @@
               {
                 "credentials": "按僱主要求核驗。",
                 "next_moves": "補足溝通與合規知識。",
-                "readiness_evidence": "保留跟進與溝通記錄。",
-                "responsibility": "按清單跟進逾期賬戶並記錄。",
+                "readiness_evidence": "保留跟進與溝通紀錄。",
+                "responsibility": "按清單跟進逾期賬戶並紀錄。",
                 "role": "賬款跟進助理"
               },
               {
                 "credentials": "按適用法域與機構要求核驗。",
                 "next_moves": "補足談判與合規證據。",
-                "readiness_evidence": "保留協商與處理記錄。",
+                "readiness_evidence": "保留協商與處理紀錄。",
                 "responsibility": "與欠款人協商還款並處理賬戶。",
                 "role": "催收專員"
               },
               {
-                "credentials": "按崗位與僱主要求核驗。",
+                "credentials": "按職務與僱主要求核驗。",
                 "next_moves": "補足管理與流程知識。",
-                "readiness_evidence": "保留質量與合規記錄。",
-                "responsibility": "負責流程質量、合規與資料管理。",
-                "role": "運營/質量骨幹"
+                "readiness_evidence": "保留品質與合規紀錄。",
+                "responsibility": "負責流程品質、合規與資料管理。",
+                "role": "運營/品質骨幹"
               },
               {
-                "credentials": "按機構與崗位要求核驗。",
+                "credentials": "按機構與職務要求核驗。",
                 "next_moves": "補足管理責任證據。",
-                "readiness_evidence": "保留團隊與流程管理記錄。",
-                "responsibility": "負責團隊流程與許可權管理。",
+                "readiness_evidence": "保留團隊與流程管理紀錄。",
+                "responsibility": "負責團隊流程與權限管理。",
                 "role": "運營/信貸主管"
               }
             ],
@@ -9537,7 +9299,7 @@
                   "alternate_value": null,
                   "label": "交付",
                   "secondary_value": null,
-                  "value": "可複核的申請、檔案與記錄"
+                  "value": "可複核的申請、檔案與紀錄"
                 }
               ]
             }
@@ -9557,7 +9319,7 @@
                   "alternate_value": null,
                   "label": "閉環",
                   "secondary_value": null,
-                  "value": "從受理申請到記錄與逾期跟進"
+                  "value": "從受理申請到紀錄與逾期跟進"
                 },
                 {
                   "alternate_value": null,
@@ -9593,13 +9355,13 @@
                   "alternate_value": null,
                   "label": "步驟六",
                   "secondary_value": null,
-                  "value": "登記放款並維護記錄"
+                  "value": "登記放款並維護紀錄"
                 }
               ]
             }
           },
           {
-            "answer": "美國側該職業通常從文員或在職訓練起步，認證不等於許可或審批授權；是否需特定資格取決於崗位、僱主與地區；本頁不判斷個人是否符合條件。",
+            "answer": "美國側該職業通常從文員或在職訓練起步，認證不等於許可或審批授權；是否需特定資格取決於職務、僱主與地區；本頁不判斷個人是否符合條件。",
             "key": "qa1",
             "question": "資格邊界是什麼？",
             "table": {
@@ -9608,7 +9370,7 @@
                   "alternate_value": null,
                   "label": "邊界",
                   "secondary_value": null,
-                  "value": "按崗位與許可權核驗"
+                  "value": "按職務與權限核驗"
                 },
                 {
                   "alternate_value": null,
@@ -9626,7 +9388,7 @@
                   "alternate_value": null,
                   "label": "訓練",
                   "secondary_value": null,
-                  "value": "按僱主與培訓要求確認"
+                  "value": "按僱主與訓練要求確認"
                 },
                 {
                   "alternate_value": null,
@@ -9638,7 +9400,7 @@
                   "alternate_value": null,
                   "label": "證據",
                   "secondary_value": null,
-                  "value": "保留可複核記錄"
+                  "value": "保留可複核紀錄"
                 }
               ]
             }
@@ -9659,7 +9421,7 @@
         "heading": "貸款面談員與文員的工作風險與邊界",
         "risks": [
           {
-            "affected_roles": "受理與資料核實崗位",
+            "affected_roles": "受理與資料核實職務",
             "consequence": "可能導致錯誤申請、審批延誤或合規問題。",
             "evidence_refs": [
               "loan-interviewers-and-clerks.display.source.onet-tasks"
@@ -9675,13 +9437,13 @@
             }
           },
           {
-            "affected_roles": "檔案與費用複核崗位",
+            "affected_roles": "檔案與費用複核職務",
             "consequence": "可能導致結清金額錯誤或客戶爭議。",
             "evidence_refs": [
               "loan-interviewers-and-clerks.display.source.onet-tasks"
             ],
             "id": "risk-2",
-            "mitigation": "按口徑複核計算並保留複核記錄，異常提交上級確認。",
+            "mitigation": "按口徑複核計算並保留複核紀錄，異常提交上級確認。",
             "scenario": "利息、費用或結清金額計算錯誤時。",
             "title": {
               "$item": "loan-interviewers-and-clerks.risk.career-risk-cards.2",
@@ -9691,13 +9453,13 @@
             }
           },
           {
-            "affected_roles": "受理與流程推進崗位",
+            "affected_roles": "受理與流程推進職務",
             "consequence": "可能越權處理並改變責任邊界。",
             "evidence_refs": [
               "loan-interviewers-and-clerks.display.source.onet-details"
             ],
             "id": "risk-3",
-            "mitigation": "按崗位許可權提交審批，超出許可權即停止並升級。",
+            "mitigation": "按職務權限提交審批，超出權限即停止並升級。",
             "scenario": "在無授權情況下做出審批或放款判斷時。",
             "title": {
               "$item": "loan-interviewers-and-clerks.risk.career-risk-cards.3",
@@ -9707,13 +9469,13 @@
             }
           },
           {
-            "affected_roles": "全體受理與文員崗位",
+            "affected_roles": "全體受理與文員職務",
             "consequence": "可能造成隱私與合規風險。",
             "evidence_refs": [
               "loan-interviewers-and-clerks.display.source.onet-context"
             ],
             "id": "risk-4",
-            "mitigation": "按許可權訪問、遵守保密要求並保留訪問記錄。",
+            "mitigation": "按權限訪問、遵守保密要求並保留訪問紀錄。",
             "scenario": "客戶個人與財務資料被越權訪問或洩露時。",
             "title": {
               "$item": "loan-interviewers-and-clerks.risk.career-risk-cards.4",
@@ -9723,14 +9485,14 @@
             }
           },
           {
-            "affected_roles": "記錄與賬款跟進崗位",
+            "affected_roles": "紀錄與賬款跟進職務",
             "consequence": "可能影響賬戶狀態與後續處理。",
             "evidence_refs": [
               "loan-interviewers-and-clerks.display.source.onet-summary"
             ],
             "id": "risk-5",
-            "mitigation": "按週期更新記錄並跟進，異常移交有責任的人員。",
-            "scenario": "逾期賬款與貸款記錄未及時跟進而資訊過期時。",
+            "mitigation": "按週期更新紀錄並跟進，異常移交有責任的人員。",
+            "scenario": "逾期賬款與貸款紀錄未及時跟進而資訊過期時。",
             "title": {
               "$item": "loan-interviewers-and-clerks.risk.career-risk-cards.5",
               "block": "risk",
@@ -9739,13 +9501,13 @@
             }
           },
           {
-            "affected_roles": "受理與複核協同崗位",
-            "consequence": "可能導致資料、計算或許可權判斷與事實不符。",
+            "affected_roles": "受理與複核協同職務",
+            "consequence": "可能導致資料、計算或權限判斷與事實不符。",
             "evidence_refs": [
               "loan-interviewers-and-clerks.display.source.onet-details"
             ],
             "id": "risk-6",
-            "mitigation": "以申請材料與口徑核實為準，保留人工複核與升級記錄。",
+            "mitigation": "以申請材料與口徑核實為準，保留人工複核與升級紀錄。",
             "scenario": "把軟體或系統提示未經核實當作可用結論時。",
             "title": "自動化或提示資訊的直接採信"
           }
@@ -9753,246 +9515,109 @@
         "schema_version": "career.work_risk.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "id": "loan-interviewers-and-clerks.display.source.onet-details",
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "scope": "任務與工作情境；僅用於提出風險假設。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+            "id": "tw-b1-pay-3",
+            "label": "勞動部職類別薪資調查表 3｜工業及服務業"
           },
           {
-            "href": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "id": "loan-interviewers-and-clerks.display.source.onet-tasks",
-            "label": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "scope": "任務清單；僅用於提出風險假設。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435013.ods",
+            "id": "tw-b1-pay-13",
+            "label": "勞動部職類別薪資調查表 13｜金融及保險業"
           },
           {
-            "href": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "id": "loan-interviewers-and-clerks.display.source.onet-context",
-            "label": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "scope": "工作情境；僅用於提出風險假設。"
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380226",
+            "id": "tw-b1-law",
+            "label": "金融消費者保護法"
           },
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "id": "loan-interviewers-and-clerks.display.source.onet-summary",
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "scope": "身份與官方範圍；不替代安全規程。"
+            "href": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf",
+            "id": "tw-b1-class",
+            "label": "主計總處｜職業標準分類"
+          },
+          {
+            "href": "https://www.mnd.gov.tw/File/56170",
+            "id": "tw-wave-extra-9",
+            "label": "臺灣銀行｜消費者貸款申請書及約定事項"
           }
         ]
       },
       "career_snapshot_primary_locale": {
+        "callout": "表 3 和金融業表 13 合列信用及貸款，未單列收件人員或資料處理專員。",
         "salary": {
           "bls_table": [
             {
-              "指标": "中國大陸職業工資",
-              "数值": "證據不足：未單列",
-              "说明": "本輪國家統計局行業資料未建立本職業單列對應；不表示所有公開渠道均無資料。"
+              "fact_ref": "tw-pay-b1-3",
+              "指标": "表 3｜工業及服務業",
+              "数值": "每月 61,554 元；全年 116.9 萬元",
+              "说明": "信用及貸款人員，月底全時受僱 21,350 人。"
             },
             {
-              "指标": "中國大陸行業代理",
-              "数值": "見行業表",
-              "说明": "金融業為寬行業代理，不等於本職業工資。"
-            },
-            {
-              "指标": "美國職業統計",
-              "数值": "見美國工資表",
-              "说明": "O*NET/BLS 另列，不能跨市場拼接。"
+              "fact_ref": "tw-pay-b1-13",
+              "指标": "表 13｜金融及保險業",
+              "数值": "每月 61,600 元；全年 117.0 萬元",
+              "说明": "信用及貸款人員，月底全時受僱 21,297 人。"
             }
           ],
-          "china_ai_row": {
-            "$item": "loan-interviewers-and-clerks.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "loan-interviewers-and-clerks.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
+          "china_ai_row": "公表未分列工具對待遇的影響。",
+          "china_class_row": "信用及貸款人員",
           "china_edu_table": [
             {
-              "学历段": "不單獨統計",
-              "岗位方向": "按僱主與崗位聘任",
-              "说明": "國家統計局工資統計按行業與登記註冊型別，不按本職業學歷分檔。"
+              "学历段": "準備",
+              "岗位方向": "職務規範",
+              "说明": "先核對招募條件及應備文件。"
             },
             {
-              "学历段": "不單獨統計",
-              "岗位方向": "按僱主與崗位聘任",
-              "说明": "國家統計局工資統計按行業與登記註冊型別，不按本職業學歷分檔。"
+              "学历段": "入門",
+              "岗位方向": "訓練",
+              "说明": "問清楚哪些工作有人督導。"
             },
             {
-              "学历段": "不單獨統計",
-              "岗位方向": "按僱主與崗位聘任",
-              "说明": "國家統計局工資統計按行業與登記註冊型別，不按本職業學歷分檔。"
+              "学历段": "在職",
+              "岗位方向": "交接",
+              "说明": "要能讀回操作紀錄與審定版本。"
             },
             {
-              "学历段": "不單獨統計",
-              "岗位方向": "按僱主與崗位聘任",
-              "说明": "國家統計局工資統計按行業與登記註冊型別，不按本職業學歷分檔。"
+              "学历段": "進階",
+              "岗位方向": "複核",
+              "说明": "適用執業資格依案另行核對。"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "金融業（城鎮非私營單位）",
-              "需求": "211,164 元/年"
+              "行业": "全體工業及服務業",
+              "需求": "可看錶 3 的發表職類。"
             },
             {
-              "行业": "金融業（城鎮私營單位）",
-              "需求": "140,451 元/年"
+              "行业": "金融及保險業",
+              "需求": "比對表 13 的對應職類。"
             },
             {
-              "行业": "全國城鎮非私營單位合計",
-              "需求": "129,441 元/年"
+              "行业": "個別用人單位",
+              "需求": "另確認值勤、津貼與獎金條件。"
             }
           ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "loan-interviewers-and-clerks.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "loan-interviewers-and-clerks.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_name_row": {
-            "$item": "loan-interviewers-and-clerks.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "證據不足：本輪未建立本職業單列工資對應；下列為行業年平均工資代理，不是起薪、中位數或到手收入。",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "loan-interviewers-and-clerks.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "loan-interviewers-and-clerks.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "中國大陸行業口徑與美國職業統計分開，不能跨市場拼接。",
+          "china_intl": "美國調查方法另參考 BLS OEWS｜https://www.bls.gov/oes/",
+          "china_name_row": "臺灣薪資調查比較",
+          "china_open": "職缺條件向招募單位確認。",
+          "china_ref": "勞動部薪資原表｜https://statdb.mol.gov.tw/html/s3/svy14/i0000081435000.htm",
+          "china_salary_note": "月欄是 114 年 7 月平均經常性薪資，年欄是 113 年全年在職者平均所得，均為新臺幣。",
           "china_salary_table": [
             {
-              "城市/区间": "全國·金融業（非私營）",
-              "月薪参考": "僅釋出年平均工資"
+              "城市/区间": "表 3｜工業及服務業",
+              "月薪参考": "61,554 元"
             },
             {
-              "城市/区间": "全國·金融業（私營）",
-              "月薪参考": "僅釋出年平均工資"
+              "城市/区间": "表 13｜金融及保險業",
+              "月薪参考": "61,600 元"
             },
             {
-              "城市/区间": "本職業精確工資",
-              "月薪参考": "證據不足：未單列"
+              "城市/区间": "同地相近職級",
+              "月薪参考": "按書面待遇及每月固定津貼比較。"
             }
           ],
-          "china_soc_row": {
-            "$item": "loan-interviewers-and-clerks.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "loan-interviewers-and-clerks.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "loan-interviewers-and-clerks.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "ui": {
-            "ai_heading": "AI 與薪資判斷邊界",
-            "driver_heading": "影響因素",
-            "official_heading": "官方統計口徑",
-            "scenario_caption": "本情景僅用於說明口徑，不是個人報價。",
-            "scenario_heading": "情景化參考",
-            "scenario_interpretation_label": "解釋",
-            "scenario_role_label": "崗位範圍",
-            "scenario_value_label": "參考值"
-          },
-          "us_growth": "不适用本地口径",
-          "us_median": "不适用本地口径"
+          "china_soc_row": "依主計總處分類，使用實際工作內容核對。",
+          "us_growth": "美國就業預測見下方獨立資料。",
+          "us_median": "美國薪資統計與臺灣表列分開閱讀。"
         }
       },
       "career_snapshot_secondary_locale": {
@@ -10219,15 +9844,15 @@
         },
         "factor_rows": [
           {
-            "answer": "多以在職訓練與僱主培訓為常見路徑；認證不等於許可或審批授權。",
+            "answer": "多以在職訓練與僱主訓練為常見路徑；認證不等於許可或審批授權。",
             "factor": "資格"
           },
           {
-            "answer": "編輯求職建議：展示檔案、資料核對與合規記錄，同時核對僱主學歷及經驗要求；本輪沒有證明經驗與學歷的相對錄用權重。",
+            "answer": "編輯求職建議：展示檔案、資料核對與合規紀錄，同時核對僱主學歷及經驗要求；本輪沒有證明經驗與學歷的相對錄用權重。",
             "factor": "經驗"
           },
           {
-            "answer": "受金融機構與崗位型別影響大，不得跨地區外推。",
+            "answer": "受金融機構與職務型別影響大，不得跨地區外推。",
             "factor": "地區"
           }
         ],
@@ -10255,22 +9880,22 @@
           {
             "industry": "金融與保險業",
             "median": "未單列",
-            "note": "證據不足：本輪未取得本職業與該行業對應的工資子表；整體工資分位不能冒充分行業中位數。"
+            "note": "資料範圍：本輪未取得本職業與該行業對應的工資子表；整體工資分位不能冒充分行業中位數。"
           },
           {
             "industry": "其他行業（含企業管理）",
             "median": "未單列",
-            "note": "證據不足：本輪未取得本職業與該行業對應的工資子表；整體工資分位不能冒充分行業中位數。"
+            "note": "資料範圍：本輪未取得本職業與該行業對應的工資子表；整體工資分位不能冒充分行業中位數。"
           },
           {
             "industry": "行業口徑說明一",
             "median": "見就業行",
-            "note": "證據不足：本輪未取得本職業與該行業對應的工資子表；整體工資分位不能冒充分行業中位數。"
+            "note": "資料範圍：本輪未取得本職業與該行業對應的工資子表；整體工資分位不能冒充分行業中位數。"
           },
           {
             "industry": "行業口徑說明二",
             "median": "見就業行",
-            "note": "證據不足：本輪未取得本職業與該行業對應的工資子表；整體工資分位不能冒充分行業中位數。"
+            "note": "資料範圍：本輪未取得本職業與該行業對應的工資子表；整體工資分位不能冒充分行業中位數。"
           }
         ],
         "industry_value_label": "行業值",
@@ -10286,7 +9911,7 @@
             "question": "工資"
           },
           {
-            "answer": "2025 年就業人數，不是即時招聘職位數。",
+            "answer": "2025 年就業人數，不是即時招募職位數。",
             "question": "就業"
           },
           {
@@ -10334,12 +9959,7 @@
           }
         ]
       },
-      "definition_block": {
-        "$item": "loan-interviewers-and-clerks.profile.definition-block.1",
-        "block": "profile",
-        "copy_key": "career.item.definition-block",
-        "type": "prose"
-      },
+      "definition_block": "貸款受理人員請申請人說清用途並收齊身分、收入和授權文件，紀錄補件時點，再交授信人員或核決流程。",
       "faq_block": {
         "items": {
           "$item": "loan-interviewers-and-clerks.sources.faq.1",
@@ -10355,39 +9975,18 @@
           "copy_key": "career.item.fermat-decision-card",
           "type": "prose"
         },
-        "summary": {
-          "$item": "loan-interviewers-and-clerks.quick-decision.fermat-decision-card.2",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "title": "貸款面談員與文員適合什麼樣的人？"
+        "summary": "可先練逐件列補件原因，喜歡分析借款能力的人再看獨立授信方向。",
+        "title": "收件齊全仍待授信審查"
       },
       "fit_decision_checklist": {
-        "boundary": "這是完全虛構的貸款受理樣本核對，不是人格診斷、錄用結論或資格評估。",
-        "how": {
-          "$item": "loan-interviewers-and-clerks.quick-decision.fermat-decision-card.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "loan-interviewers-and-clerks.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "boundary": "查聯徵與保存收入證明必須在機構授權及依法可用目的內，文件齊也不能承諾審定或費率。",
+        "how": "先練寫補件清單，再問職缺究竟是接件、獨立分析還是核決。",
+        "suit": "能準確說明還要交哪些文件，避免把收件做成預先審定。"
       },
       "hero": {
-        "h1": {
-          "$subject": "name"
-        },
-        "quick_answer": {
-          "$subject": "summary"
-        },
-        "title": {
-          "$subject": "name"
-        }
+        "h1": "貸款受理與文件經辦",
+        "quick_answer": "想和銀行客戶溝通又不想主導風險決策，可以先看櫃臺或受理支援。",
+        "title": "貸款受理與文件經辦"
       },
       "market_signal_card": {
         "context_links": [
@@ -10426,7 +10025,7 @@
           {
             "geography": "美國全國",
             "horizon": "2025—2035",
-            "interpretation": "含替代與新增需求，不等於在招崗位數。",
+            "interpretation": "含替代與新增需求，不等於在招職務數。",
             "limitation": "不能作為個人錄用機率。",
             "metric": "年均職位空缺",
             "occupation_scope": "O*NET 43-4131.00（美國全國）",
@@ -10445,76 +10044,29 @@
         "schema_version": "career.outlook_transitions.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "id": "loan-interviewers-and-clerks.display.source.onet-trends",
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "scope": "就業規模與預測；不提供個人錄用機率。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+            "id": "tw-b1-pay-3",
+            "label": "勞動部職類別薪資調查表 3｜工業及服務業"
           },
           {
-            "href": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "id": "loan-interviewers-and-clerks.display.source.onet-industry",
-            "label": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "scope": "行業分佈；不等於需求預測。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435013.ods",
+            "id": "tw-b1-pay-13",
+            "label": "勞動部職類別薪資調查表 13｜金融及保險業"
           },
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "id": "loan-interviewers-and-clerks.display.source.onet-summary",
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "scope": "身份與任務；不提供個人錄用機率。"
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380226",
+            "id": "tw-b1-law",
+            "label": "金融消費者保護法"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "id": "loan-interviewers-and-clerks.display.source.onet-details",
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "scope": "任務與工作情境；僅用於提出轉型假設。"
+            "href": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf",
+            "id": "tw-b1-class",
+            "label": "主計總處｜職業標準分類"
+          },
+          {
+            "href": "https://www.mnd.gov.tw/File/56170",
+            "id": "tw-wave-extra-9",
+            "label": "臺灣銀行｜消費者貸款申請書及約定事項"
           }
         ],
         "transitions": [
@@ -10549,7 +10101,7 @@
             "shared_capabilities": "資料核實與檔案處理。",
             "target_href": "/zh/career/jobs/credit-authorizers-checkers-and-clerks",
             "target_slug": "credit-authorizers-checkers-and-clerks",
-            "target_title": "信貸授權員、核查員與文員",
+            "target_title": "信貸授權員、覈查員與文員",
             "transition_distance": "需補證據"
           },
           {
@@ -10562,7 +10114,7 @@
           },
           {
             "capability_gaps": "需補足會計與審計基礎。",
-            "shared_capabilities": "資料與檔案核對、記錄維護。",
+            "shared_capabilities": "資料與檔案核對、紀錄維護。",
             "target_href": "/zh/career/jobs/bookkeeping-accounting-and-auditing-clerks",
             "target_slug": "bookkeeping-accounting-and-auditing-clerks",
             "target_title": "簿記、會計與審計文員",
@@ -10613,7 +10165,7 @@
             "question": "用工作樣本核對，而不是用標籤替代判斷。",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
             "watchout": "不能據此推導錄用、資格或表現。"
           },
@@ -10632,7 +10184,7 @@
             "question": "用工作樣本核對，而不是用標籤替代判斷。",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
             "watchout": "不能據此推導錄用、資格或表現。"
           },
@@ -10651,7 +10203,7 @@
             "question": "用工作樣本核對，而不是用標籤替代判斷。",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
             "watchout": "不能據此推導錄用、資格或表現。"
           },
@@ -10665,7 +10217,7 @@
             "question": "用工作樣本核對，而不是用標籤替代判斷。",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
             "watchout": "不能據此推導錄用、資格或表現。"
           },
@@ -10679,7 +10231,7 @@
             "question": "用工作樣本核對，而不是用標籤替代判斷。",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
             "watchout": "不能據此推導錄用、資格或表現。"
           },
@@ -10693,7 +10245,7 @@
             "question": "用工作樣本核對，而不是用標籤替代判斷。",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
             "watchout": "不能據此推導錄用、資格或表現。"
           }
@@ -10709,12 +10261,12 @@
           {
             "direction": "受理與面談",
             "fit_signals": "願意與客戶溝通並收集資料。",
-            "watchouts": "須核對身份與申請條件。"
+            "watchouts": "須核對身分與申請條件。"
           },
           {
             "direction": "資料核實",
             "fit_signals": "能按清單向信用機構等來源核實。",
-            "watchouts": "須保留核實記錄。"
+            "watchouts": "須保留核實紀錄。"
           },
           {
             "direction": "檔案與費用複核",
@@ -10722,9 +10274,9 @@
             "watchouts": "發現差異須停止並升級。"
           },
           {
-            "direction": "合規與記錄",
-            "fit_signals": "願意按合規要求記錄與留痕。",
-            "watchouts": "不得超出崗位許可權。"
+            "direction": "合規與紀錄",
+            "fit_signals": "願意按合規要求紀錄與留痕。",
+            "watchouts": "不得超出職務權限。"
           },
           {
             "direction": "軟體與資料",
@@ -10749,7 +10301,7 @@
             "question": "你能長時間處理文書與資料嗎？"
           },
           {
-            "answer": "按崗位流程核對核實來源與記錄。",
+            "answer": "按職務流程核對核實來源與紀錄。",
             "question": "你能耐心核實資訊嗎？"
           },
           {
@@ -10769,11 +10321,11 @@
             "question": "你能接受高頻客戶溝通嗎？"
           },
           {
-            "answer": "用檔案與費用複核記錄讓他人複核。",
+            "answer": "用檔案與費用複核紀錄讓他人複核。",
             "question": "你的工作如何被複核？"
           },
           {
-            "answer": "用完全虛構的申請資料完成一次核對與複核練習。",
+            "answer": "用完全合成的申請資料完成一次核對與複核練習。",
             "question": "下一步如何試驗？"
           }
         ],
@@ -10815,174 +10367,29 @@
         ],
         "source_links": [
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "usage": "身份與官方範圍。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+            "id": "tw-b1-pay-3",
+            "label": "勞動部職類別薪資調查表 3｜工業及服務業"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "usage": "任務與工作情境。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435013.ods",
+            "id": "tw-b1-pay-13",
+            "label": "勞動部職類別薪資調查表 13｜金融及保險業"
           },
           {
-            "href": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "usage": "任務清單。"
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380226",
+            "id": "tw-b1-law",
+            "label": "金融消費者保護法"
           },
           {
-            "href": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "usage": "工作情境；僅用於提出適配假設。"
+            "href": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf",
+            "id": "tw-b1-class",
+            "label": "主計總處｜職業標準分類"
           },
           {
-            "href": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "usage": "美國 2025 工資分位。"
-          },
-          {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "usage": "就業規模與預測。"
-          },
-          {
-            "href": {
-              "$source": "onet-hot",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-hot",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "usage": "關聯技術；不等於採用率。"
-          },
-          {
-            "href": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "usage": "行業分佈；不等於需求預測。"
-          },
-          {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "usage": "中國行業工資口徑。"
-          },
-          {
-            "href": {
-              "$source": "mohrss-wage",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "label": {
-              "$source": "mohrss-wage",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "loan-interviewers-and-clerks.source-register.published.1"
-            },
-            "usage": "中國崗位薪酬查詢入口。"
+            "href": "https://www.mnd.gov.tw/File/56170",
+            "id": "tw-wave-extra-9",
+            "label": "臺灣銀行｜消費者貸款申請書及約定事項"
           }
         ]
       },
@@ -11048,32 +10455,93 @@
       "source_card": {
         "eeat_signals": {
           "author": "FermatMind research workflow",
-          "source": {
-            "$source": "nbs-wages",
-            "block": "source-register",
-            "copy_key": "career.item.published-sources",
-            "field": "name",
-            "item": "loan-interviewers-and-clerks.source-register.published.1"
-          },
-          "updated_at": {
-            "$source": "nbs-wages",
-            "block": "source-register",
-            "copy_key": "career.item.published-sources",
-            "field": "period",
-            "item": "loan-interviewers-and-clerks.source-register.published.1"
-          }
+          "source": "臺灣職務原證",
+          "updated_at": "本頁原證"
         },
         "note": "O*NET 提供任務資訊，OEWS 提供工資，BLS 表 1.2 提供就業預測。"
       },
-      "work_context_block": {
-        "$item": "loan-interviewers-and-clerks.profile.work-context-block.5",
-        "block": "profile",
-        "copy_key": "career.item.work-context-block",
-        "type": "prose"
-      }
+      "work_context_block": "金管會銀行局、金融聯合徵信中心、金融消費者保護法、個人資料保護法、申貸文件、徵信授權、受理補件、授信審查、撥款。可練一張收件日期、授權和補件原因的內部表，不存真實身分證資料。"
     },
     "contract_version": "career.detail.display.v1",
-    "locale": "zh-CN",
+    "interface": {
+      "interface.ai_impact.actions.heading": "不同族羣應該如何應對？",
+      "interface.ai_impact.differences.change_label": "AI 主要改變",
+      "interface.ai_impact.differences.heading": "不同工作方向受到的影響為什麼不同？",
+      "interface.ai_impact.differences.human_responsibility_label": "仍由人負責",
+      "interface.ai_impact.evidence.conclusion_label": "主要結論",
+      "interface.ai_impact.evidence.heading": "為什麼就業證據會得出不同結論？",
+      "interface.ai_impact.evidence.limitation_label": "使用限制",
+      "interface.ai_impact.evidence.source_link_label": "檢視來源 ↗",
+      "interface.ai_impact.evidence.study_scope_label": "研究對象",
+      "interface.ai_impact.heading": "AI 對職業的影響",
+      "interface.ai_impact.method_cards_label": "AI 影響判斷層次",
+      "interface.ai_impact.questions.heading": "關於 AI 與職業發展的常見問題",
+      "interface.ai_impact.questions.source_label": "來源：",
+      "interface.ai_impact.questions.source_link_label": "原始資料 ↗",
+      "interface.ai_impact.responsibility.heading": "AI 進入專業流程後，責任鏈不能斷",
+      "interface.ai_impact.risks.control_label": "控制方式：",
+      "interface.ai_impact.risks.heading": "使用 AI 的專業風險",
+      "interface.ai_impact.sources.heading": "權威來源與使用邊界",
+      "interface.ai_impact.tasks.caption": "職業任務受到人工智慧影響的比較",
+      "interface.ai_impact.tasks.change_header": "當前變化",
+      "interface.ai_impact.tasks.direction_header": "工作方向",
+      "interface.ai_impact.tasks.heading": "任務影響矩陣",
+      "interface.ai_impact.tasks.human_control_header": "人的控制點",
+      "interface.ai_impact.tasks.task_header": "任務",
+      "interface.china_salary.section_label": "臺灣數字以本頁勞動部職類薪資表為準。",
+      "interface.china_salary.sources_label": "臺灣數字以本頁勞動部職類薪資表為準。",
+      "interface.direction_comparison.conclusion_heading": "怎麼選",
+      "interface.direction_comparison.evidence_label": "職業方向比較依據",
+      "interface.direction_comparison.table.caption": "職業方向、工作產出與選擇條件比較",
+      "interface.direction_comparison.table.choice_header": "更適合什麼選擇",
+      "interface.direction_comparison.table.direction_header": "職業方向",
+      "interface.direction_comparison.table.distinction_header": "關鍵區別",
+      "interface.direction_comparison.table.work_output_header": "核心工作與產出",
+      "interface.fit.assessment_misuse_label": "別這樣用：",
+      "interface.fit.assessments_heading": "不要用一個測試替你決定職業",
+      "interface.fit.direction_caution_label": "注意：",
+      "interface.fit.direction_match_label": "更匹配：",
+      "interface.fit.directions_heading": "你更可能適合哪條電氣工程師工作方向？",
+      "interface.fit.interest_baseline_label": "O*NET 職業興趣基線",
+      "interface.fit.interest_code_heading": "怎樣理解職業興趣代碼",
+      "interface.fit.interest_experience_heading": "這類工作的興趣體驗",
+      "interface.fit.questions_heading": "職業適配常見問題",
+      "interface.fit.related_career_label": "檢視相關職業：",
+      "interface.navigation.desktop_heading": "職業檔案",
+      "interface.navigation.mobile_heading": "目錄",
+      "interface.outlook.capability_gaps_label": "需補足",
+      "interface.outlook.detail_link_label": "檢視職業詳情",
+      "interface.outlook.evidence_heading": "三類資料，三種不同口徑",
+      "interface.outlook.evidence_limitation_label": "不能說明",
+      "interface.outlook.shared_capabilities_label": "可遷移",
+      "interface.outlook.transitions_heading": "現有能力可以遷移到哪裡？",
+      "interface.outlook.transitions_intro": "這些是能力鄰近關係，不代表自動晉升或無需補課。",
+      "interface.path.competence_ladder_heading": "能力階梯：晉升看什麼證據？",
+      "interface.path.credential_boundary_label": "資格邊界",
+      "interface.path.next_step_label": "下一步",
+      "interface.path.promotion_evidence_label": "晉升證據",
+      "interface.path.responsibilities_label": "典型職責",
+      "interface.profile.comparison.dimension_header": "維度",
+      "interface.profile.comparison.primary_header": "主要方向",
+      "interface.profile.comparison.secondary_header": "比較方向",
+      "interface.profile.responsibilities_heading": "核心工作",
+      "interface.quick_decision.caution_heading": "哪些情況應慎重考慮貸款受理與文件經辦？",
+      "interface.quick_decision.experiment_heading": "如何用紙筆試做評估自己是否適合？",
+      "interface.quick_decision.suit_heading": "哪些工作習慣有助於適應貸款受理與文件經辦？",
+      "interface.risk.affected_roles_label": "主要職務",
+      "interface.risk.consequence_label": "可能後果",
+      "interface.risk.evidence_label": "依據",
+      "interface.risk.mitigation_label": "降低風險",
+      "interface.risk.scenario_label": "典型場景",
+      "interface.sources.heading": "資料來源",
+      "interface.sources.limitation_label": "使用限制",
+      "interface.sources.original_source_link_label": "檢視原始資料",
+      "interface.us_salary.industry.industry_header": "行業",
+      "interface.us_salary.industry.interpretation_header": "怎麼理解",
+      "interface.us_salary.section_label": "美國薪資參考",
+      "interface.us_salary.sources_label": "美國薪資和就業資料來源"
+    },
+    "locale": "zh-TW",
     "native_items": [
       {
         "block": "source-register",
@@ -11081,16 +10549,30 @@
         "id": "loan-interviewers-and-clerks.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "loan-interviewers-and-clerks.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "loan-interviewers-and-clerks.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/zh-TW/career/jobs/loan-interviewers-and-clerks",
     "section_titles": {
       "ai-impact": "AI 與人工複核",
-      "china-salary": "中國大陸薪資",
+      "china-salary": "臺灣職類薪資",
       "direction-comparison": "相鄰職業比較",
       "fit": "適配訊號",
       "market-signals": "市場訊號",
-      "navigation": "页面导航",
+      "navigation": "頁面導航",
       "path": "入行路徑",
       "profile": "職業定義與職責",
       "quick-decision": "快速判斷",
@@ -11106,8 +10588,8 @@
         "derivation": null,
         "display_value": "50,020 美元/年",
         "fact_id": "us-wage-median",
-        "market": "美国",
-        "measure": "美国年薪中位数（2025 年 5 月）",
+        "market": "美國",
+        "measure": "美國年薪中位數（2025 年 5 月）",
         "occupation_scope": "43-4131",
         "period": "2025-05",
         "source_refs": [
@@ -11118,10 +10600,10 @@
         "derivation": null,
         "display_value": "37,330 美元/年",
         "fact_id": "us-wage-p10-2025",
-        "market": "美国",
+        "market": "美國",
         "measure": "年薪第 10 分位",
         "occupation_scope": "O*NET 43-4131.00",
-        "period": "2025 BLS OEWS；查阅 2026-09-25",
+        "period": "2025 BLS OEWS；查閱 2026-09-25",
         "source_refs": [
           "onet-wages"
         ]
@@ -11130,10 +10612,10 @@
         "derivation": null,
         "display_value": "45,120 美元/年",
         "fact_id": "us-wage-p25-2025",
-        "market": "美国",
+        "market": "美國",
         "measure": "年薪第 25 分位",
         "occupation_scope": "O*NET 43-4131.00",
-        "period": "2025 BLS OEWS；查阅 2026-09-25",
+        "period": "2025 BLS OEWS；查閱 2026-09-25",
         "source_refs": [
           "onet-wages"
         ]
@@ -11142,10 +10624,10 @@
         "derivation": null,
         "display_value": "60,600 美元/年",
         "fact_id": "us-wage-p75-2025",
-        "market": "美国",
+        "market": "美國",
         "measure": "年薪第 75 分位",
         "occupation_scope": "O*NET 43-4131.00",
-        "period": "2025 BLS OEWS；查阅 2026-09-25",
+        "period": "2025 BLS OEWS；查閱 2026-09-25",
         "source_refs": [
           "onet-wages"
         ]
@@ -11154,20 +10636,20 @@
         "derivation": null,
         "display_value": "69,770 美元/年",
         "fact_id": "us-wage-p90-2025",
-        "market": "美国",
+        "market": "美國",
         "measure": "年薪第 90 分位",
         "occupation_scope": "O*NET 43-4131.00",
-        "period": "2025 BLS OEWS；查阅 2026-09-25",
+        "period": "2025 BLS OEWS；查閱 2026-09-25",
         "source_refs": [
           "onet-wages"
         ]
       },
       {
         "derivation": null,
-        "display_value": "約 169,100 個崗位",
+        "display_value": "約 169,100 個職務",
         "fact_id": "us-employment-2024",
-        "market": "美国",
-        "measure": "美国就业岗位（2025）",
+        "market": "美國",
+        "measure": "美國就業職務（2025）",
         "occupation_scope": "43-4131",
         "period": "2025",
         "source_refs": [
@@ -11178,8 +10660,8 @@
         "derivation": null,
         "display_value": "−2.4%",
         "fact_id": "us-growth",
-        "market": "美国",
-        "measure": "美国预计就业变化（2025—2035）",
+        "market": "美國",
+        "measure": "美國預計就業變化（2025—2035）",
         "occupation_scope": "43-4131",
         "period": "2025–2035",
         "source_refs": [
@@ -11190,8 +10672,8 @@
         "derivation": null,
         "display_value": "年均約 10,500 個",
         "fact_id": "us-openings",
-        "market": "美国",
-        "measure": "美国年均职位空缺（2025—2035）",
+        "market": "美國",
+        "measure": "美國年均職位空缺（2025—2035）",
         "occupation_scope": "43-4131",
         "period": "2025–2035",
         "source_refs": [
@@ -11200,50 +10682,26 @@
       },
       {
         "derivation": null,
-        "display_value": "211,164 元/年",
-        "fact_id": "cn-finance-nonprivate-wage",
-        "market": "中国大陆全国口径（行业）",
-        "measure": "城镇非私营单位分行业门类就业人员年平均工资",
-        "occupation_scope": "金融业（行业口径，非本职业）",
-        "period": "2025 年度工资；发布 2026-05-15；查阅 2026-09-25",
+        "display_value": "每月 61,554 元；全年 116.9 萬元",
+        "fact_id": "tw-pay-b1-3",
+        "market": "臺灣",
+        "measure": "平均經常性薪資及平均全年薪資所得",
+        "occupation_scope": "信用及貸款人員；工業及服務業",
+        "period": "114 年 7 月及 113 年全年",
         "source_refs": [
-          "nbs-wages"
+          "tw-b1-pay-3"
         ]
       },
       {
         "derivation": null,
-        "display_value": "140,451 元/年",
-        "fact_id": "cn-finance-private-wage",
-        "market": "中国大陆全国口径（行业）",
-        "measure": "城镇私营单位分行业门类就业人员年平均工资",
-        "occupation_scope": "金融业（行业口径，非本职业）",
-        "period": "2025 年度工资；发布 2026-05-15；查阅 2026-09-25",
+        "display_value": "每月 61,600 元；全年 117.0 萬元",
+        "fact_id": "tw-pay-b1-13",
+        "market": "臺灣",
+        "measure": "平均經常性薪資及平均全年薪資所得",
+        "occupation_scope": "信用及貸款人員；金融及保險業",
+        "period": "114 年 7 月及 113 年全年",
         "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "129,441 元/年",
-        "fact_id": "cn-national-nonprivate-wage",
-        "market": "中国大陆全国口径",
-        "measure": "城镇非私营单位就业人员年平均工资（全行业合计）",
-        "occupation_scope": "全国城镇非私营单位合计（非本职业）",
-        "period": "2025 年度工资；发布 2026-05-15；查阅 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "证据不足：未取得中国大陆贷款面谈员与文员的全国职业工资中位数（2025 官方公开口径）",
-        "fact_id": "cn-wage-gap",
-        "market": "中国大陆全国口径",
-        "measure": "occupation wage availability",
-        "occupation_scope": "no exact CN mapping for O*NET 43-4131.00",
-        "period": "2025 annual wage; published 2026-05-15; accessed 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
+          "tw-b1-pay-13"
         ]
       }
     ]
@@ -11256,9 +10714,9 @@
       "label": "AI 與人工複核"
     },
     "badges": [
-      "貸款受理與文書人員",
-      "工資與就業採用不同原表",
-      "中國大陸職業工資分佈缺證"
+      "臺灣職務指南",
+      "勞動部職類別薪資",
+      "離線紙本練習"
     ],
     "metrics": [
       {
@@ -11277,7 +10735,7 @@
         "availability": "available",
         "fact_ref": "us-employment-2024",
         "key": "us_employment",
-        "label": "美國就業崗位（2025）"
+        "label": "美國就業職務（2025）"
       },
       {
         "availability": "available",
@@ -11289,7 +10747,7 @@
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "中國大陸薪資參考"
+        "label": "臺灣薪資見職類調查"
       }
     ]
   },
@@ -11297,17 +10755,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "瞭解貸款受理與文書人員的日常交付、美國工資分位與就業預測，並用紙面練習核對原始記錄。"
+      "text": "臺灣貸款經辦要查附件、徵信授權及補件，再交由授信核決。做一題收件分流了解金融消費者保護與個資界線，並讀信用貸款職類薪資。"
     },
     "title": {
       "availability": "available",
-      "text": "貸款受理與文書人員做什麼：任務、工資與入行"
+      "text": "臺灣貸款經辦如何收件？徵信授權和補件順序"
     }
   },
-  "source_content_sha256": "7b02594a94cb928c83297e795c7a074b8f12fd00be0e770e8af1ed8593d32225",
+  "source_content_sha256": "7fb83079a3824f03b9d8b240a0a1186d37809f8a1ef0f12e1b76d2b2f647ac86",
   "subject": {
     "canonical_slug": "loan-interviewers-and-clerks",
-    "name": "貸款受理與文書人員",
-    "summary": "貸款受理與文書人員收集申請材料、詢問缺項、核對記錄並轉交審查。常見交付是可追溯的資料清單和處理狀態，籤批許可權由機構另行分配。"
+    "name": "貸款受理與文件經辦",
+    "summary": "貸款受理人員請申請人說清用途並收齊身分、收入和授權文件，紀錄補件時點，再交授信人員或核決流程。"
   }
 }

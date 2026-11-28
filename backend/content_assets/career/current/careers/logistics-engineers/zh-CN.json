@@ -2,6 +2,12 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
+      "fact:b2-wage-0": {
+        "status": "pending_mapping"
+      },
+      "fact:b2-wage-1": {
+        "status": "pending_mapping"
+      },
       "fact:cn-national-nonprivate-wage": {
         "status": "pending_mapping"
       },
@@ -65,18 +71,6 @@
       "item:logistics-engineers.ai-impact.ai-impact-table.8": {
         "status": "pending_mapping"
       },
-      "item:logistics-engineers.china-salary.career-snapshot-primary-locale.1": {
-        "status": "pending_mapping"
-      },
-      "item:logistics-engineers.china-salary.career-snapshot-primary-locale.2": {
-        "status": "pending_mapping"
-      },
-      "item:logistics-engineers.china-salary.career-snapshot-primary-locale.3": {
-        "status": "pending_mapping"
-      },
-      "item:logistics-engineers.china-salary.career-snapshot-primary-locale.4": {
-        "status": "pending_mapping"
-      },
       "item:logistics-engineers.direction-comparison.adjacent-career-comparison-table.1": {
         "status": "pending_mapping"
       },
@@ -137,15 +131,6 @@
       "item:logistics-engineers.path.career-path-block.1": {
         "status": "pending_mapping"
       },
-      "item:logistics-engineers.path.career-path-block.2": {
-        "status": "pending_mapping"
-      },
-      "item:logistics-engineers.path.career-path-block.3": {
-        "status": "pending_mapping"
-      },
-      "item:logistics-engineers.path.career-path-block.4": {
-        "status": "pending_mapping"
-      },
       "item:logistics-engineers.path.career-path-block.5": {
         "status": "pending_mapping"
       },
@@ -158,13 +143,16 @@
       "item:logistics-engineers.path.career-path-block.8": {
         "status": "pending_mapping"
       },
+      "item:logistics-engineers.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:logistics-engineers.path.entry-work-sample-data.2": {
+        "status": "pending_mapping"
+      },
       "item:logistics-engineers.profile.career-quick-answers-block.8": {
         "status": "pending_mapping"
       },
       "item:logistics-engineers.profile.career-quick-answers-block.9": {
-        "status": "pending_mapping"
-      },
-      "item:logistics-engineers.profile.definition-block.1": {
         "status": "pending_mapping"
       },
       "item:logistics-engineers.profile.definition-block.10": {
@@ -182,22 +170,7 @@
       "item:logistics-engineers.profile.responsibilities-block.4": {
         "status": "pending_mapping"
       },
-      "item:logistics-engineers.profile.work-context-block.5": {
-        "status": "pending_mapping"
-      },
       "item:logistics-engineers.profile.work-context-block.6": {
-        "status": "pending_mapping"
-      },
-      "item:logistics-engineers.quick-decision.fermat-decision-card.1": {
-        "status": "pending_mapping"
-      },
-      "item:logistics-engineers.quick-decision.fermat-decision-card.2": {
-        "status": "pending_mapping"
-      },
-      "item:logistics-engineers.quick-decision.fermat-decision-card.3": {
-        "status": "pending_mapping"
-      },
-      "item:logistics-engineers.quick-decision.fermat-decision-card.4": {
         "status": "pending_mapping"
       },
       "item:logistics-engineers.risk.career-risk-cards.1": {
@@ -7210,68 +7183,11 @@
   },
   "blocks": [
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.quick-decision",
       "id": "quick-decision",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "以下判断针对物流工程师的现场工作方式，不预测录用、资格、授权或合同结果。"
-            ]
-          },
-          "id": "logistics-engineers.quick-decision.fermat-decision-card.1",
-          "source_refs": [
-            "onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "物流工程师的核心是把物流与供应链问题变成可执行的工程方案：识别成本削减与流程改进机会，分析物流数据并开展费率、网络与流程路径研究；编制物流策略与概念设计，用建模支持流程改进、设施布局与配送中心设计；开发物流指标与关键绩效指标、制定标准操作规程，评估库存追踪与仓储自动化技术，并为新建设施或改造做可行性分析。"
-            ]
-          },
-          "id": "logistics-engineers.quick-decision.fermat-decision-card.2",
-          "source_refs": [
-            "onet-tasks"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "完全虚构的工程样本：给出一份虚构的配送网络情境（含 2 个候选仓址与面积约束、1 张按线路的费率与时效表、1 项产能目标与 1 条碳排放要求），要求在 60 分钟内写出方案假设、网络与产能测算、成本与环境影响比较及建议；不使用真实企业、仓址或合同数据。"
-            ]
-          },
-          "id": "logistics-engineers.quick-decision.fermat-decision-card.3",
-          "source_refs": [
-            "onet-tasks"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "样本输出与反思：检查是否写清了约束与假设、是否用可比口径比较方案、是否说明结论的适用边界；再问自己能否把工程测算讲清给运营与客户、能否在项目节点压力下保持严谨，以及是否愿意为方案假设与结论承担责任。"
-            ]
-          },
-          "id": "logistics-engineers.quick-decision.fermat-decision-card.4",
-          "source_refs": [
-            "onet-tasks"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7279,23 +7195,6 @@
       "copy_key": "career.block.profile",
       "id": "profile",
       "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.definition-block",
-          "data": {
-            "paragraphs": [
-              "物流工程师用订单、产能和场地约束设计仓储、配送或运输方案，再通过测算、仿真或现场验证查找瓶颈。中国职业分类中的物流工程技术人员还涉及装备、信息系统和项目实施；招聘时可看仓储物流方案、物流规划或系统实施等岗位。"
-            ]
-          },
-          "id": "logistics-engineers.profile.definition-block.1",
-          "source_refs": [
-            "onet-summary",
-            "cn-logistics-classification",
-            "cn-logistics-study",
-            "cn-logistics-cq-job"
-          ],
-          "type": "prose"
-        },
         {
           "availability": "available",
           "copy_key": "career.item.responsibilities-block",
@@ -7343,20 +7242,6 @@
           "copy_key": "career.item.work-context-block",
           "data": {
             "paragraphs": [
-              "关键判断：约束与假设是否完整、方案比较是否采用可比口径、产能与成本测算是否可复算、环境影响与合规要求如何权衡，以及哪些结论超出数据支持、须经客户或管理层确认。"
-            ]
-          },
-          "id": "logistics-engineers.profile.work-context-block.5",
-          "source_refs": [
-            "onet-context"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.work-context-block",
-          "data": {
-            "paragraphs": [
               "环境与节奏：以室内分析与项目协作为主，需频繁使用表格与建模工具并到设施现场踏勘；项目节点、多方案比较与跨部门评审带来集中压力。"
             ]
           },
@@ -7387,7 +7272,7 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "做一份虚构仓库的方案对比：写明订单峰值、可用面积和吞吐要求，画出两种布局，再说明怎样验证容量。西南交大课程示例含物流中心规划、制图和仿真；重庆一份方案设计社招还要求做需求调研、订单和作业效率测算。"
+              "做一份合成仓库的方案对比：写明订单峰值、可用面积和吞吐要求，画出两种布局，再说明怎样验证容量。西南交大课程示例含物流中心规划、制图和仿真；重庆一份方案设计社招还要求做需求调研、订单和作业效率测算。"
             ]
           },
           "id": "logistics-engineers.profile.career-quick-answers-block.8",
@@ -7563,7 +7448,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "编辑试验候选：用虚构配送网络、费率、容量与设施约束比较方案并整理说明。优化求解器、仿真或可视化不等于生成式AI采用，输入、约束、敏感性与现场可实施性由责任人复核。 AI影响度 58% 为编辑估算。三项代表核心任务等权的模型影响指数，非实际工时占比或失业概率。floor((50+75+50)/3+0.5)=58; fermatmind-ai-impact-v1; 2026-10-18. 三项任务、档位和来源见本页FermatMind方法来源记录。"
+              "编辑试验候选：用合成配送网络、费率、容量与设施约束比较方案并整理说明。优化求解器、仿真或可视化不等于生成式AI采用，输入、约束、敏感性与现场可实施性由责任人复核。 AI影响度 58% 为编辑估算。三项代表核心任务等权的模型影响指数，非实际工时占比或失业概率。floor((50+75+50)/3+0.5)=58; fermatmind-ai-impact-v1; 2026-10-18. 三项任务、档位和来源见本页FermatMind方法来源记录。"
             ]
           },
           "id": "logistics-engineers.ai-impact.ai-impact-table.2",
@@ -7619,7 +7504,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "先用完全虚构的配送网络情境做离线建模与方案比较演练，记录约束、假设与局限，不依赖未经核实的求解结果替代工程判断。"
+              "先用完全合成的配送网络情境做离线建模与方案比较演练，记录约束、假设与局限，不依赖未经核实的求解结果替代工程判断。"
             ]
           },
           "id": "logistics-engineers.ai-impact.ai-impact-table.6",
@@ -7659,68 +7544,11 @@
       ]
     },
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.china-salary",
       "id": "china-salary",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "本轮未建立13-1081.01中国单列工资对应；NBS2025运输仓储邮政133981/73133元仅该类企业行业代理，不覆盖全部物流工程岗位雇主或等于职业中位数。"
-            ]
-          },
-          "id": "logistics-engineers.china-salary.career-snapshot-primary-locale.1",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "口径说明：国家统计局 2025 年交通运输、仓储和邮政业就业人员年平均工资，城镇非私营单位为 {{fact:cn-transport-nonprivate-wage}}、城镇私营单位为 {{fact:cn-transport-private-wage}}；全国城镇非私营单位合计为 {{fact:cn-national-nonprivate-wage}}。均为行业口径，不等于本职业中位数或起薪。"
-            ]
-          },
-          "id": "logistics-engineers.china-salary.career-snapshot-primary-locale.2",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "类别边界：人力资源社会保障部企业薪酬调查信息按职业/岗位分类发布，可用于查询相关物流与工程岗位薪酬，但本页未取得与 O*NET 13-1081.01 精确对应的条目，不作为本职业全国中位数；具体以主管部门发布为准。"
-            ]
-          },
-          "id": "logistics-engineers.china-salary.career-snapshot-primary-locale.3",
-          "source_refs": [
-            "mohrss-wage"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "证据不足：未取得中国大陆物流工程师对应的全国职业工资中位数、统计期与口径；本页仅展示行业代理并标明其为行业口径，不使用代理数字或美国数字填补。"
-            ]
-          },
-          "id": "logistics-engineers.china-salary.career-snapshot-primary-locale.4",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7904,7 +7732,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "试验动作：用完全虚构的配送网络情境，完成一次约束界定、方案比较与可行性说明演练，并写明假设与局限，请他人按记录复核。"
+              "试验动作：用完全合成的配送网络情境，完成一次约束界定、方案比较与可行性说明演练，并写明假设与局限，请他人按记录复核。"
             ]
           },
           "id": "logistics-engineers.fit.riasec-fit-block.5",
@@ -7932,7 +7760,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "本轮未取得物流工程师人格效度研究；用虚构网络约束、容量测算和方案比较观察复核行为，量表不判断工程签署或录用。"
+              "本轮未取得物流工程师人格效度研究；用合成网络约束、容量测算和方案比较观察复核行为，量表不判断工程签署或录用。"
             ]
           },
           "id": "logistics-engineers.fit.riasec-fit-block.7",
@@ -8061,49 +7889,6 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "O*NET物流工程师调查74%受访者认为新入职者需学士、9%部分大学无学位、4%副学士或两年制，不是在岗学历。JobZone4准备程度按组别理解；目标数据工具、经验与训练逐岗核。"
-            ]
-          },
-          "id": "logistics-engineers.path.career-path-block.2",
-          "source_refs": [
-            "onet-education"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "中国物流服务师国家职业技能标准（2020，4-02-06-03）可核相关技能评价，不能直接对应物流工程师或证明强制准入。两地分别核项目类型、工程评审、设计签署与合同承诺权限；软件认证或技能评价不自动授予工程权限，本轮未建立完整中国工程准入对应。"
-            ]
-          },
-          "id": "logistics-engineers.path.career-path-block.3",
-          "source_refs": [
-            "onet-education",
-            "cn-logistics-skill-standard"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "培训证明、软件或行业认证与项目设计权限是不同状态：认证不自动授予方案批准、合同承诺或工程签署权限；超出岗位与授权范围的结论应交由有权限的人员。"
-            ]
-          },
-          "id": "logistics-engineers.path.career-path-block.4",
-          "source_refs": [
-            "onet-education"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
               "入口阶段：在监督下练习数据整理、工时与费率测算、基础建模与设施踏勘记录，参与小范围方案比较并保留过程文档。"
             ]
           },
@@ -8154,6 +7939,43 @@
             "onet-summary"
           ],
           "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "entries": [
+              {
+                "id": "materials",
+                "values": [
+                  "题目资料",
+                  "题设共 20 单，17 单准时且足量，2 单准时但少件，1 单足量但晚到。OTIF 只计两项同时达标。"
+                ]
+              },
+              {
+                "id": "task",
+                "values": [
+                  "任务",
+                  "算 OTIF 和未计入订单数。"
+                ]
+              }
+            ]
+          },
+          "id": "logistics-engineers.path.entry-work-sample-data.1",
+          "title": "纸面题｜交付率复算",
+          "type": "cards"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "17÷20＝85%，未计入 3 单。分别保留少件和晚到原因类别。"
+            ]
+          },
+          "id": "logistics-engineers.path.entry-work-sample-data.2",
+          "title": "纸面样答",
+          "type": "notice"
         }
       ]
     },
@@ -8294,26 +8116,25 @@
                 ]
               },
               {
-                "answer": "国家统计局按行业门类发布城镇单位就业人员年平均工资，未单列本职业，因此无法建立可安全映射的全国职业工资中位数；页面仅展示行业代理并标明其为行业口径：2025 年交通运输、仓储和邮政业城镇非私营单位为 133,981 元/年、城镇私营单位为 73,133 元/年，全国城镇非私营单位合计为 129,441 元/年，均不等于本职业中位数或起薪，并使用人力资源社会保障部企业薪酬调查信息作为查询入口。",
+                "answer": "国家统计局 2025 年表 2、表 5 显示，交通运输、仓储和邮政业年平均工资为非私营 133981 元、私营 73133 元。职业级全国工资待查。可作运输和仓储雇主行业背景，生产企业内部物流工程岗位随用人单位行业另比。",
                 "id": "logistics-engineers.faq.6",
-                "question": "中国大陆薪资证据是什么？",
+                "question": "国家统计局的行业工资可以怎么参考？",
                 "question_key": "career.faq.logistics-engineers.china-pay",
                 "source_refs": [
-                  "nbs-wages",
-                  "mohrss-wage"
+                  "b2-local-0"
                 ]
               },
               {
-                "answer": "O*NET 该页的 2025 年 BLS OEWS 数据显示年薪中位数 82,320 美元（约 39.58 美元/小时）、第 10 至第 90 分位为 50,890—133,160 美元；O*NET 明确把这些工资数据标注为 Logisticians（13-1081.00）口径，而非单列本职业，引用时必须保留该范围限制。这是全国统计口径，不含个人到手收入或起薪。",
+                "answer": "行业平均工资涵盖统计范围内各类岗位。实际报价须核地区、用人单位、工时与计酬方式。",
                 "id": "logistics-engineers.faq.7",
-                "question": "美国薪资证据是什么？",
+                "question": "行业均值能代表个人工资吗？",
                 "question_key": "career.faq.logistics-engineers.us-pay",
                 "source_refs": [
-                  "onet-wages"
+                  "b2-local-0"
                 ]
               },
               {
-                "answer": "做一份虚构仓库的方案对比：写明订单峰值、可用面积和吞吐要求，画出两种布局，再说明怎样验证容量。西南交大课程示例含物流中心规划、制图和仿真；重庆一份方案设计社招还要求做需求调研、订单和作业效率测算。",
+                "answer": "做一份合成仓库的方案对比：写明订单峰值、可用面积和吞吐要求，画出两种布局，再说明怎样验证容量。西南交大课程示例含物流中心规划、制图和仿真；重庆一份方案设计社招还要求做需求调研、订单和作业效率测算。",
                 "id": "logistics-engineers.faq.8",
                 "question": "应聘仓储物流规划岗位，准备什么作品？",
                 "question_key": "career.faq.logistics-engineers.education-path",
@@ -8344,7 +8165,7 @@
                 ]
               },
               {
-                "answer": "若喜欢把模糊问题变成有约束的工程方案、愿意到现场核对条件并写清假设，值得用一份完全虚构的配送网络情境做一次低成本的方案与比较演练；转向供应链管理、工业工程或运营管理需要补足对应的权限、项目与责任证据。",
+                "answer": "若喜欢把模糊问题变成有约束的工程方案、愿意到现场核对条件并写清假设，值得用一份完全合成的配送网络情境做一次低成本的方案与比较演练；转向供应链管理、工业工程或运营管理需要补足对应的权限、项目与责任证据。",
                 "id": "logistics-engineers.faq.11",
                 "question": "这个职业值得进一步试验吗？",
                 "question_key": "career.faq.logistics-engineers.career-worth",
@@ -8735,6 +8556,18 @@
                 "publisher": "重庆市国资委网站",
                 "scope": "具名职业分类、培养或招聘证据",
                 "url": "https://gzw.cq.gov.cn/gqzp/202604/t20260424_15636092_wap.html"
+              },
+              {
+                "details": [],
+                "id": "b2-local-0",
+                "name": "国家统计局｜2025年城镇单位平均工资表 2、表 5",
+                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
+              },
+              {
+                "details": [],
+                "id": "b2-local-1",
+                "name": "政府公开文本｜GB 31605 食品冷链物流卫生规范",
+                "url": "https://www.mawei.gov.cn/xjwz/zwgk/zfxxgkzdgz/spypaq/spaqbz/202012/P020201228519962293099.pdf"
               }
             ]
           },
@@ -9038,7 +8871,7 @@
             "问题": "AI 会取代物流工程师吗？"
           },
           {
-            "回答": "编辑试验候选：用虚构配送网络、费率、容量与设施约束比较方案并整理说明。优化求解器、仿真或可视化不等于生成式AI采用，输入、约束、敏感性与现场可实施性由责任人复核。",
+            "回答": "编辑试验候选：用合成配送网络、费率、容量与设施约束比较方案并整理说明。优化求解器、仿真或可视化不等于生成式AI采用，输入、约束、敏感性与现场可实施性由责任人复核。",
             "来源": {
               "$source": "onet-details",
               "block": "source-register",
@@ -9056,7 +8889,7 @@
             "问题": "数字化工具可在哪些步骤做受控试验？"
           },
           {
-            "回答": "证据不足：本轮未取得该职业AI采用率、节省工时或因果就业研究。",
+            "回答": "口径说明：本轮未取得该职业AI采用率、节省工时或因果就业研究。",
             "来源": {
               "$source": "onet-details",
               "block": "source-register",
@@ -9277,16 +9110,14 @@
         }
       ],
       "breadcrumb": {
-        "label": {
-          "$subject": "name"
-        },
+        "label": "物流工程师",
         "slug": {
           "$subject": "canonical_slug"
         }
       },
       "career_ai_description_block": {
         "body": [
-          "编辑试验候选：用虚构配送网络、费率、容量与设施约束比较方案并整理说明。优化求解器、仿真或可视化不等于生成式AI采用，输入、约束、敏感性与现场可实施性由责任人复核。"
+          "编辑试验候选：用合成配送网络、费率、容量与设施约束比较方案并整理说明。优化求解器、仿真或可视化不等于生成式AI采用，输入、约束、敏感性与现场可实施性由责任人复核。"
         ],
         "heading": "物流工程师的工作对象与 AI 边界"
       },
@@ -9310,12 +9141,8 @@
             "stage": "责任扩展"
           }
         ],
-        "direct_answer": {
-          "$item": "logistics-engineers.path.career-path-block.2",
-          "block": "path",
-          "copy_key": "career.item.career-path-block",
-          "type": "prose"
-        },
+        "direct_answer": "岗位通常按项目与系统经验招录。",
+        "entry_heading": "入行练习与岗位资格",
         "heading": {
           "$item": "logistics-engineers.path.career-path-block.1",
           "block": "path",
@@ -9323,93 +9150,31 @@
           "type": "prose"
         },
         "locale_requirements": {
-          "credential_boundary": {
-            "$item": "logistics-engineers.path.career-path-block.4",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          },
-          "jurisdiction": "美国雇主与联邦规定；中国大陆按雇主与工程规范要求核对",
-          "summary": {
-            "$item": "logistics-engineers.path.career-path-block.3",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          }
+          "credential_boundary": "岗位通常按项目与系统经验招录。涉及食品冷链或特殊货物时，按货种标准、承运及仓储资质执行，流程优化由获授权的团队确认。",
+          "jurisdiction": "中国大陆",
+          "summary": "按岗位性质核适用资格和责任人。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logistics-engineers.source-register.published.1"
-            },
-            "id": "logistics-engineers.display.source.onet-summary",
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logistics-engineers.source-register.published.1"
-            },
-            "scope": "身份与范围；工资就业为合并口径。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logistics-engineers.source-register.published.1"
-            },
-            "id": "logistics-engineers.display.source.onet-education",
-            "label": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logistics-engineers.source-register.published.1"
-            },
-            "scope": "教育与职业准备；不等于统一学历门槛。"
+            "href": "https://www.mawei.gov.cn/xjwz/zwgk/zfxxgkzdgz/spypaq/spaqbz/202012/P020201228519962293099.pdf",
+            "id": "b2-local-1",
+            "label": "政府公开文本｜GB 31605 食品冷链物流卫生规范"
           },
           {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logistics-engineers.source-register.published.1"
-            },
-            "id": "logistics-engineers.display.source.onet-trends",
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logistics-engineers.source-register.published.1"
-            },
-            "scope": "就业规模与预测（合并口径）；不含个人录用概率。"
+            "href": "https://www.onetonline.org/link/summary/13-1081.01",
+            "id": "onet-summary",
+            "label": "O*NET 13-1081.01 物流工程师（摘要）"
           },
           {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logistics-engineers.source-register.published.1"
-            },
-            "id": "logistics-engineers.display.source.nbs-wages",
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logistics-engineers.source-register.published.1"
-            },
-            "scope": "中国行业工资口径；不等于本职业精确工资。"
+            "href": "https://www.onetonline.org/link/details/13-1081.01",
+            "id": "onet-details",
+            "label": "O*NET 13-1081.01（详细档案）"
           }
         ],
         "tracks": [
@@ -9784,246 +9549,104 @@
         "schema_version": "career.work_risk.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logistics-engineers.source-register.published.1"
-            },
-            "id": "logistics-engineers.display.source.onet-tasks",
-            "label": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logistics-engineers.source-register.published.1"
-            },
-            "scope": "任务清单；仅用于提出风险假设。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logistics-engineers.source-register.published.1"
-            },
-            "id": "logistics-engineers.display.source.onet-details",
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logistics-engineers.source-register.published.1"
-            },
-            "scope": "任务与工作情境；仅用于提出风险假设。"
+            "href": "https://www.mawei.gov.cn/xjwz/zwgk/zfxxgkzdgz/spypaq/spaqbz/202012/P020201228519962293099.pdf",
+            "id": "b2-local-1",
+            "label": "政府公开文本｜GB 31605 食品冷链物流卫生规范"
           },
           {
-            "href": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logistics-engineers.source-register.published.1"
-            },
-            "id": "logistics-engineers.display.source.onet-context",
-            "label": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logistics-engineers.source-register.published.1"
-            },
-            "scope": "工作情境；仅用于提出风险假设。"
+            "href": "https://www.onetonline.org/link/summary/13-1081.01",
+            "id": "onet-summary",
+            "label": "O*NET 13-1081.01 物流工程师（摘要）"
           },
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logistics-engineers.source-register.published.1"
-            },
-            "id": "logistics-engineers.display.source.onet-summary",
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logistics-engineers.source-register.published.1"
-            },
-            "scope": "身份与范围；不替代工程规范。"
+            "href": "https://www.onetonline.org/link/details/13-1081.01",
+            "id": "onet-details",
+            "label": "O*NET 13-1081.01（详细档案）"
           }
         ]
       },
       "career_snapshot_primary_locale": {
+        "callout": "下表为人民币年平均工资。",
         "salary": {
           "bls_table": [
             {
-              "指标": "中国大陆职业工资",
-              "数值": "证据不足：未单列",
-              "说明": "本轮国家统计局行业资料未建立本职业单列对应；不表示所有公开渠道均无数据。"
+              "fact_ref": "b2-wage-0",
+              "指标": "交通运输、仓储和邮政业·城镇非私营单位",
+              "数值": "133981 元/年",
+              "说明": "国家统计局行业背景"
             },
             {
-              "指标": "中国大陆行业代理",
-              "数值": "见行业表",
-              "说明": "交通运输、仓储和邮政业为宽行业代理，不等于本职业工资。"
-            },
-            {
-              "指标": "美国职业统计",
-              "数值": "见美国工资表",
-              "说明": "展示口径为 Logisticians，不能跨市场拼接。"
+              "fact_ref": "b2-wage-1",
+              "指标": "交通运输、仓储和邮政业·城镇私营单位",
+              "数值": "73133 元/年",
+              "说明": "国家统计局行业背景"
             }
           ],
-          "china_ai_row": {
-            "$item": "logistics-engineers.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "logistics-engineers.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
+          "china_ai_row": "行业统计未单列工具使用情况。",
+          "china_class_row": "按用人单位行业理解统计。",
           "china_edu_table": [
             {
-              "学历段": "不单独统计",
-              "岗位方向": "按雇主与岗位聘任",
-              "说明": "国家统计局工资统计按行业与登记注册类型，不按本职业学历分档。"
+              "学历段": "招聘条件",
+              "岗位方向": "物流工程师",
+              "说明": "查用人单位要求的学历、经历和工作内容。"
             },
             {
-              "学历段": "不单独统计",
-              "岗位方向": "按雇主与岗位聘任",
-              "说明": "国家统计局工资统计按行业与登记注册类型，不按本职业学历分档。"
+              "学历段": "任职资格",
+              "岗位方向": "物流工程师",
+              "说明": "按入行区的岗位权限核对是否需要证书。"
             },
             {
-              "学历段": "不单独统计",
-              "岗位方向": "按雇主与岗位聘任",
-              "说明": "国家统计局工资统计按行业与登记注册类型，不按本职业学历分档。"
+              "学历段": "上岗培训",
+              "岗位方向": "物流工程师",
+              "说明": "问清培训、实习和带教安排。"
             },
             {
-              "学历段": "不单独统计",
-              "岗位方向": "按雇主与岗位聘任",
-              "说明": "国家统计局工资统计按行业与登记注册类型，不按本职业学历分档。"
+              "学历段": "独立承担",
+              "岗位方向": "物流工程师",
+              "说明": "查哪些交付需要具备资格的人员复核。"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "交通运输、仓储和邮政业（非私营）",
-              "需求": "133,981 元/年"
+              "行业": "单位行业",
+              "需求": "核对用人单位主要业务所属行业门类。"
             },
             {
-              "行业": "交通运输、仓储和邮政业（私营）",
-              "需求": "73,133 元/年"
+              "行业": "统计对象",
+              "需求": "区分城镇非私营和城镇私营单位。"
             },
             {
-              "行业": "全国城镇非私营单位合计",
-              "需求": "129,441 元/年"
+              "行业": "录用条件",
+              "需求": "比较工作地点、工时及书面报酬。"
             }
           ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "logistics-engineers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "logistics-engineers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_name_row": {
-            "$item": "logistics-engineers.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "证据不足：本轮未建立本职业单列工资对应；下列行业平均仅作宽口径代理，非职业中位数、起薪或到手收入。",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "logistics-engineers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "logistics-engineers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "中国大陆行业口径与美国职业统计分开，不能跨市场拼接。",
+          "china_intl": "其他市场另见对应来源。",
+          "china_name_row": "中国大陆城镇单位工资背景",
+          "china_open": "按书面招聘核对实际岗位待遇。",
+          "china_ref": "国家统计局行业工资表｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "china_salary_note": "可作运输和仓储雇主行业背景，生产企业内部物流工程岗位随用人单位行业另比。",
           "china_salary_table": [
             {
-              "城市/区间": "全国·交通运输业（非私营）",
-              "月薪参考": "仅发布年平均工资"
+              "城市/区间": "交通运输、仓储和邮政业·城镇非私营单位",
+              "年工资参照（行业/岗位大类）": "133981 元/年"
             },
             {
-              "城市/区间": "全国·交通运输业（私营）",
-              "月薪参考": "仅发布年平均工资"
+              "城市/区间": "交通运输、仓储和邮政业·城镇私营单位",
+              "年工资参照（行业/岗位大类）": "73133 元/年"
             },
             {
-              "城市/区间": "本职业精确工资",
-              "月薪参考": "证据不足：未单列"
+              "城市/区间": "本职业全国工资",
+              "年工资参照（行业/岗位大类）": "待查"
             }
           ],
-          "china_soc_row": {
-            "$item": "logistics-engineers.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "logistics-engineers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "logistics-engineers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "ui": {
-            "ai_heading": "AI 与薪资判断边界",
-            "driver_heading": "影响因素",
-            "official_heading": "官方统计口径",
-            "scenario_caption": "本情景仅用于说明口径，不是个人报价。",
-            "scenario_heading": "情景化参考",
-            "scenario_interpretation_label": "解释",
-            "scenario_role_label": "岗位范围",
-            "scenario_value_label": "参考值"
-          },
-          "us_growth": "不适用本地口径",
-          "us_median": "不适用本地口径"
+          "china_soc_row": "岗位分类按实际职责核对。",
+          "us_growth": "其他市场的就业数据单列。",
+          "us_median": "其他市场的数据不用于换算。"
         }
       },
       "career_snapshot_secondary_locale": {
@@ -10286,22 +9909,22 @@
           {
             "industry": "制造业",
             "median": "未单列",
-            "note": "证据不足：本轮未取得该职业×行业工资子表；整体分位不能冒充分行业中位工资。"
+            "note": "口径说明：本轮未取得该职业×行业工资子表；整体分位不能冒充分行业中位工资。"
           },
           {
             "industry": "政府",
             "median": "未单列",
-            "note": "证据不足：本轮未取得该职业×行业工资子表；整体分位不能冒充分行业中位工资。"
+            "note": "口径说明：本轮未取得该职业×行业工资子表；整体分位不能冒充分行业中位工资。"
           },
           {
             "industry": "行业口径说明一",
             "median": "见就业行",
-            "note": "证据不足：本轮未取得该职业×行业工资子表；整体分位不能冒充分行业中位工资。"
+            "note": "口径说明：本轮未取得该职业×行业工资子表；整体分位不能冒充分行业中位工资。"
           },
           {
             "industry": "行业口径说明二",
             "median": "见就业行",
-            "note": "证据不足：本轮未取得该职业×行业工资子表；整体分位不能冒充分行业中位工资。"
+            "note": "口径说明：本轮未取得该职业×行业工资子表；整体分位不能冒充分行业中位工资。"
           }
         ],
         "industry_value_label": "行业值",
@@ -10365,12 +9988,7 @@
           }
         ]
       },
-      "definition_block": {
-        "$item": "logistics-engineers.profile.definition-block.1",
-        "block": "profile",
-        "copy_key": "career.item.definition-block",
-        "type": "prose"
-      },
+      "definition_block": "物流工程师需要把入库、拣选和运输能力放在同一流程，再验证方案能否稳定履约。",
       "faq_block": {
         "items": {
           "$item": "logistics-engineers.sources.faq.1",
@@ -10380,45 +9998,19 @@
         }
       },
       "fermat_decision_card": {
-        "caveat": {
-          "$item": "logistics-engineers.quick-decision.fermat-decision-card.1",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "summary": {
-          "$item": "logistics-engineers.quick-decision.fermat-decision-card.2",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "title": "物流工程师适合什么样的人？"
+        "caveat": "准时和足量的统计口径要事先说清，保留失约原因。",
+        "summary": "仓储和运输优化要同时考虑拣选、装载、温控和送达结果。",
+        "title": "动线更短后，能用履约率验证整体变化吗？"
       },
       "fit_decision_checklist": {
-        "boundary": "这是完全虚构的工程样本核对，不是人格诊断、录用结论或资格评估。",
-        "how": {
-          "$item": "logistics-engineers.quick-decision.fermat-decision-card.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "logistics-engineers.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "boundary": "如果常把单次路线更短视为现成收益，先核拥堵、补货、库位周转和装载限制会不会改变结果。",
+        "how": "先在入行区完成「交付率复算」，再对照样答检查你的交接记录。",
+        "suit": "冷链场景还要将温控异常与交接节点分别留档。"
       },
       "hero": {
-        "h1": {
-          "$subject": "name"
-        },
-        "quick_answer": {
-          "$subject": "summary"
-        },
-        "title": {
-          "$subject": "name"
-        }
+        "h1": "物流工程师",
+        "quick_answer": "以「交付率复算」观察日常工作方式。",
+        "title": "物流工程师"
       },
       "market_signal_card": {
         "context_links": [
@@ -10476,76 +10068,24 @@
         "schema_version": "career.outlook_transitions.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logistics-engineers.source-register.published.1"
-            },
-            "id": "logistics-engineers.display.source.onet-trends",
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logistics-engineers.source-register.published.1"
-            },
-            "scope": "就业规模与预测（合并口径）；不提供个人录用概率。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logistics-engineers.source-register.published.1"
-            },
-            "id": "logistics-engineers.display.source.onet-industry",
-            "label": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logistics-engineers.source-register.published.1"
-            },
-            "scope": "行业分布；不等于需求预测。"
+            "href": "https://www.mawei.gov.cn/xjwz/zwgk/zfxxgkzdgz/spypaq/spaqbz/202012/P020201228519962293099.pdf",
+            "id": "b2-local-1",
+            "label": "政府公开文本｜GB 31605 食品冷链物流卫生规范"
           },
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logistics-engineers.source-register.published.1"
-            },
-            "id": "logistics-engineers.display.source.onet-summary",
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logistics-engineers.source-register.published.1"
-            },
-            "scope": "身份与范围；不提供个人录用概率。"
+            "href": "https://www.onetonline.org/link/summary/13-1081.01",
+            "id": "onet-summary",
+            "label": "O*NET 13-1081.01 物流工程师（摘要）"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logistics-engineers.source-register.published.1"
-            },
-            "id": "logistics-engineers.display.source.onet-details",
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logistics-engineers.source-register.published.1"
-            },
-            "scope": "任务与工作情境；仅用于提出转型假设。"
+            "href": "https://www.onetonline.org/link/details/13-1081.01",
+            "id": "onet-details",
+            "label": "O*NET 13-1081.01（详细档案）"
           }
         ],
         "transitions": [
@@ -10804,7 +10344,7 @@
             "question": "你的工作如何被复核？"
           },
           {
-            "answer": "用完全虚构的网络情境完成一次方案与比较练习。",
+            "answer": "用完全合成的网络情境完成一次方案与比较练习。",
             "question": "下一步如何试验？"
           }
         ],
@@ -10846,174 +10386,22 @@
         ],
         "source_links": [
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logistics-engineers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logistics-engineers.source-register.published.1"
-            },
-            "usage": "身份与范围；工资就业为合并口径。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logistics-engineers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logistics-engineers.source-register.published.1"
-            },
-            "usage": "任务与工作情境。"
+            "href": "https://www.mawei.gov.cn/xjwz/zwgk/zfxxgkzdgz/spypaq/spaqbz/202012/P020201228519962293099.pdf",
+            "id": "b2-local-1",
+            "label": "政府公开文本｜GB 31605 食品冷链物流卫生规范"
           },
           {
-            "href": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logistics-engineers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logistics-engineers.source-register.published.1"
-            },
-            "usage": "任务清单。"
+            "href": "https://www.onetonline.org/link/summary/13-1081.01",
+            "label": "O*NET 13-1081.01 物流工程师（摘要）"
           },
           {
-            "href": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logistics-engineers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logistics-engineers.source-register.published.1"
-            },
-            "usage": "工作情境；仅用于提出适配假设。"
-          },
-          {
-            "href": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logistics-engineers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logistics-engineers.source-register.published.1"
-            },
-            "usage": "美国 2025 工资分位（合并口径）。"
-          },
-          {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logistics-engineers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logistics-engineers.source-register.published.1"
-            },
-            "usage": "就业规模与预测（合并口径）。"
-          },
-          {
-            "href": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logistics-engineers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logistics-engineers.source-register.published.1"
-            },
-            "usage": "教育与职业准备。"
-          },
-          {
-            "href": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logistics-engineers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logistics-engineers.source-register.published.1"
-            },
-            "usage": "行业分布；不等于需求预测。"
-          },
-          {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logistics-engineers.source-register.published.1"
-            },
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logistics-engineers.source-register.published.1"
-            },
-            "usage": "中国行业工资口径。"
-          },
-          {
-            "href": {
-              "$source": "mohrss-wage",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logistics-engineers.source-register.published.1"
-            },
-            "label": {
-              "$source": "mohrss-wage",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logistics-engineers.source-register.published.1"
-            },
-            "usage": "中国岗位薪酬查询入口。"
+            "href": "https://www.onetonline.org/link/details/13-1081.01",
+            "label": "O*NET 13-1081.01（详细档案）"
           }
         ]
       },
@@ -11096,12 +10484,7 @@
         },
         "note": "美国工资与就业预测来自 BLS；大陆工资仅提供行业背景，具名招聘仅说明单个岗位。"
       },
-      "work_context_block": {
-        "$item": "logistics-engineers.profile.work-context-block.5",
-        "block": "profile",
-        "copy_key": "career.item.work-context-block",
-        "type": "prose"
-      }
+      "work_context_block": "工作材料与制度：仓储管理系统、WMS、运输管理系统、TMS、库位规划、拣选动线、冷链温控、装载规划、OTIF。"
     },
     "contract_version": "career.detail.display.v1",
     "locale": "zh-CN",
@@ -11112,12 +10495,26 @@
         "id": "logistics-engineers.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "logistics-engineers.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "logistics-engineers.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/zh/career/jobs/logistics-engineers",
     "section_titles": {
       "ai-impact": "AI影响度",
-      "china-salary": "中国大陆薪资",
+      "china-salary": "中国大陆行业工资",
       "direction-comparison": "相邻职业比较",
       "fit": "适配信号",
       "market-signals": "市场信号",
@@ -11267,7 +10664,7 @@
       },
       {
         "derivation": null,
-        "display_value": "证据不足：未取得中国大陆物流工程师的全国职业工资中位数（2025 官方公开口径）",
+        "display_value": "口径说明：未取得中国大陆物流工程师的全国职业工资中位数（2025 官方公开口径）",
         "fact_id": "cn-wage-gap",
         "market": "中国大陆全国口径",
         "measure": "occupation wage availability",
@@ -11288,6 +10685,30 @@
         "source_refs": [
           "source-fermatmind-ai-rubric"
         ]
+      },
+      {
+        "derivation": null,
+        "display_value": "133981 元/年",
+        "fact_id": "b2-wage-0",
+        "market": "中国大陆",
+        "measure": "2025年城镇单位分行业年平均工资",
+        "occupation_scope": "交通运输、仓储和邮政业·城镇非私营单位",
+        "period": "2025 年度",
+        "source_refs": [
+          "b2-local-0"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "73133 元/年",
+        "fact_id": "b2-wage-1",
+        "market": "中国大陆",
+        "measure": "2025年城镇单位分行业年平均工资",
+        "occupation_scope": "交通运输、仓储和邮政业·城镇私营单位",
+        "period": "2025 年度",
+        "source_refs": [
+          "b2-local-0"
+        ]
       }
     ]
   },
@@ -11299,9 +10720,9 @@
       "label": "AI影响度"
     },
     "badges": [
-      "物流方案与网络设计",
-      "数据建模与成本分析",
-      "设施与流程改善"
+      "中国大陆岗位参考",
+      "城镇单位工资",
+      "离线练习"
     ],
     "metrics": [
       {
@@ -11332,7 +10753,7 @@
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "中国大陆薪资参考"
+        "label": "本地行业工资见下文"
       }
     ]
   },
@@ -11340,17 +10761,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "了解物流工程师如何做仓库与配送设计、怎样用仿真验证方案，以及为什么美国工资只作上位职业参考。"
+      "text": "从仓储系统、运输调度到拣选动线和装载约束，了解物流工程师如何用履约数据复盘。参照大陆相关行业工资，并复算一次纸面准时足量交付率。"
     },
     "title": {
       "availability": "available",
-      "text": "物流工程师做什么：仓储规划、系统仿真和入行准备"
+      "text": "物流工程师怎样优化库位、温控和准时交付"
     }
   },
-  "source_content_sha256": "99bd59e7382f702c9c129625ffbed7f00aa16bb89b3a40b00cdd65bd650ef8b7",
+  "source_content_sha256": "99b386ace905e312ef25810afb88eea7e1dc9fd57827359454e20763c488f17d",
   "subject": {
     "canonical_slug": "logistics-engineers",
     "name": "物流工程师",
-    "summary": "物流工程师用订单、产能和场地约束设计仓储、配送或运输方案，再通过测算、仿真或现场验证查找瓶颈。中国职业分类中的物流工程技术人员还涉及装备、信息系统和项目实施；招聘时可看仓储物流方案、物流规划或系统实施等岗位。"
+    "summary": "物流工程师需要把入库、拣选和运输能力放在同一流程，再验证方案能否稳定履约。冷链场景还要将温控异常与交接节点分别留档。"
   }
 }

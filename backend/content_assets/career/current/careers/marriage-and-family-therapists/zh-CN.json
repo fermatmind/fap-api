@@ -2,6 +2,12 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
+      "fact:b2-wage-0": {
+        "status": "pending_mapping"
+      },
+      "fact:b2-wage-1": {
+        "status": "pending_mapping"
+      },
       "fact:cn-health-nonprivate-wage": {
         "status": "pending_mapping"
       },
@@ -48,18 +54,6 @@
         "status": "pending_mapping"
       },
       "item:marriage-and-family-therapists.ai-impact.ai-impact-table.8": {
-        "status": "pending_mapping"
-      },
-      "item:marriage-and-family-therapists.china-salary.career-snapshot-primary-locale.1": {
-        "status": "pending_mapping"
-      },
-      "item:marriage-and-family-therapists.china-salary.career-snapshot-primary-locale.2": {
-        "status": "pending_mapping"
-      },
-      "item:marriage-and-family-therapists.china-salary.career-snapshot-primary-locale.3": {
-        "status": "pending_mapping"
-      },
-      "item:marriage-and-family-therapists.china-salary.career-snapshot-primary-locale.4": {
         "status": "pending_mapping"
       },
       "item:marriage-and-family-therapists.direction-comparison.adjacent-career-comparison-table.1": {
@@ -122,15 +116,6 @@
       "item:marriage-and-family-therapists.path.career-path-block.1": {
         "status": "pending_mapping"
       },
-      "item:marriage-and-family-therapists.path.career-path-block.2": {
-        "status": "pending_mapping"
-      },
-      "item:marriage-and-family-therapists.path.career-path-block.3": {
-        "status": "pending_mapping"
-      },
-      "item:marriage-and-family-therapists.path.career-path-block.4": {
-        "status": "pending_mapping"
-      },
       "item:marriage-and-family-therapists.path.career-path-block.5": {
         "status": "pending_mapping"
       },
@@ -143,13 +128,16 @@
       "item:marriage-and-family-therapists.path.career-path-block.8": {
         "status": "pending_mapping"
       },
+      "item:marriage-and-family-therapists.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:marriage-and-family-therapists.path.entry-work-sample-data.2": {
+        "status": "pending_mapping"
+      },
       "item:marriage-and-family-therapists.profile.career-quick-answers-block.8": {
         "status": "pending_mapping"
       },
       "item:marriage-and-family-therapists.profile.career-quick-answers-block.9": {
-        "status": "pending_mapping"
-      },
-      "item:marriage-and-family-therapists.profile.definition-block.1": {
         "status": "pending_mapping"
       },
       "item:marriage-and-family-therapists.profile.definition-block.10": {
@@ -161,22 +149,7 @@
       "item:marriage-and-family-therapists.profile.responsibilities-block.2": {
         "status": "mapped"
       },
-      "item:marriage-and-family-therapists.profile.work-context-block.5": {
-        "status": "pending_mapping"
-      },
       "item:marriage-and-family-therapists.profile.work-context-block.6": {
-        "status": "pending_mapping"
-      },
-      "item:marriage-and-family-therapists.quick-decision.fermat-decision-card.1": {
-        "status": "pending_mapping"
-      },
-      "item:marriage-and-family-therapists.quick-decision.fermat-decision-card.2": {
-        "status": "pending_mapping"
-      },
-      "item:marriage-and-family-therapists.quick-decision.fermat-decision-card.3": {
-        "status": "pending_mapping"
-      },
-      "item:marriage-and-family-therapists.quick-decision.fermat-decision-card.4": {
         "status": "pending_mapping"
       },
       "item:marriage-and-family-therapists.risk.career-risk-cards.1": {
@@ -7221,69 +7194,11 @@
   },
   "blocks": [
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.quick-decision",
       "id": "quick-decision",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "以下判断针对婚姻与家庭治疗师的临床与治疗方式，不预测录用、执照、资格或诊断结果，也不替代临床评估。"
-            ]
-          },
-          "id": "marriage-and-family-therapists.quick-decision.fermat-decision-card.1",
-          "source_refs": [
-            "onet-summary"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "适合能听清不同家庭成员的诉求、记录各方同意的人。授权不明时，先保留原记录并核对接收方权限，确认授权后再交接。"
-            ]
-          },
-          "id": "marriage-and-family-therapists.quick-decision.fermat-decision-card.2",
-          "source_refs": [
-            "onet-tasks"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "到「入行与 F 表：记录与交接权限」做纸面练习。"
-            ]
-          },
-          "id": "marriage-and-family-therapists.quick-decision.fermat-decision-card.3",
-          "source_refs": [
-            "paper-exercise"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "如果你愿意听伴侣或家庭成员讲不同的经历，能区分观察和解释，并在督导下复盘记录，这类工作值得探索。"
-            ]
-          },
-          "id": "marriage-and-family-therapists.quick-decision.fermat-decision-card.4",
-          "source_refs": [
-            "onet-tasks",
-            "bls-ooh"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7291,20 +7206,6 @@
       "copy_key": "career.block.profile",
       "id": "profile",
       "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.definition-block",
-          "data": {
-            "paragraphs": [
-              "美国婚姻与家庭治疗师评估来访者的关系与家庭情境，与个人、伴侣或家庭制定治疗目标，记录进展，并按需要协调其他专业支持。"
-            ]
-          },
-          "id": "marriage-and-family-therapists.profile.definition-block.1",
-          "source_refs": [
-            "onet-summary"
-          ],
-          "type": "prose"
-        },
         {
           "availability": "available",
           "copy_key": "career.item.responsibilities-block",
@@ -7321,20 +7222,6 @@
             "batch52-onet-core"
           ],
           "type": "list"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.work-context-block",
-          "data": {
-            "paragraphs": [
-              "关键判断：来访者与家属的安全风险、诊断与治疗是否在授权与能力范围内、是否需要转介给相应医疗或精神卫生专业人员、保密与知情同意的边界，以及记录与督导是否到位。"
-            ]
-          },
-          "id": "marriage-and-family-therapists.profile.work-context-block.5",
-          "source_refs": [
-            "onet-context"
-          ],
-          "type": "prose"
         },
         {
           "availability": "available",
@@ -7545,7 +7432,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "编辑任务假设：预约管理与生成式AI分开；后者可能草拟虚构材料摘要，未取得本职业采用率或岗位结果。真实会谈数据须核保密、同意与机构授权，记录仍由人员检查；AI不自主诊断、治疗或处理危机，跨境执业须核实际法域。"
+              "编辑任务假设：预约管理与生成式AI分开；后者可能草拟合成材料摘要，未取得本职业采用率或岗位结果。真实会谈数据须核保密、同意与机构授权，记录仍由人员检查；AI不自主诊断、治疗或处理危机，跨境执业须核实际法域。"
             ]
           },
           "id": "marriage-and-family-therapists.ai-impact.ai-impact-table.2",
@@ -7601,7 +7488,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "用入行区虚构记录练习整理交接。若试用自动化工具，逐项回查编号、缺项和更正依据。"
+              "用入行区合成记录练习整理交接。若试用自动化工具，逐项回查编号、缺项和更正依据。"
             ]
           },
           "id": "marriage-and-family-therapists.ai-impact.ai-impact-table.6",
@@ -7641,68 +7528,11 @@
       ]
     },
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.china-salary",
       "id": "china-salary",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "中国大陆工资：数据缺口"
-            ]
-          },
-          "id": "marriage-and-family-therapists.china-salary.career-snapshot-primary-locale.1",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "口径说明：国家统计局 2025 年卫生和社会工作就业人员年平均工资，城镇非私营单位为 {{fact:cn-health-nonprivate-wage}}、城镇私营单位为 {{fact:cn-health-private-wage}}；全国城镇非私营单位合计为 {{fact:cn-national-nonprivate-wage}}。均为行业口径，不等于本职业中位数或起薪。"
-            ]
-          },
-          "id": "marriage-and-family-therapists.china-salary.career-snapshot-primary-locale.2",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "类别边界：人力资源社会保障部企业薪酬调查信息按职业/岗位分类发布，可用于查询卫生与社会工作相关岗位薪酬，但本页未取得与 O*NET 21-1013.00 精确对应的条目，不作为本职业全国中位数；具体以主管部门发布为准。"
-            ]
-          },
-          "id": "marriage-and-family-therapists.china-salary.career-snapshot-primary-locale.3",
-          "source_refs": [
-            "mohrss-wage"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "证据不足：未取得中国大陆婚姻与家庭治疗师对应的全国职业工资中位数、统计期与口径；本页仅展示行业代理并标明其为行业口径，不使用代理数字或美国数字填补。"
-            ]
-          },
-          "id": "marriage-and-family-therapists.china-salary.career-snapshot-primary-locale.4",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -8042,55 +7872,6 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "在中国大陆，可先了解婚姻家庭辅导师等相关岗位。《婚姻登记条例》第五条规定登记机关提供婚姻家庭辅导。辽宁省民政厅的线上线下辅导是地方实施例。先问岗位做关系辅导、咨询还是医疗服务，并核培训、职责和授权。心理咨询人员不得开展心理治疗或精神障碍诊疗，心理治疗在医疗机构开展。 美国婚姻与家庭治疗师是持照临床路径，BLS 列硕士为典型准备，各州执照及督导要求另核。"
-            ]
-          },
-          "id": "marriage-and-family-therapists.path.career-path-block.2",
-          "source_refs": [
-            "cn-marriage-registration-2025",
-            "cn-work-example",
-            "cn-mental-health-law",
-            "bls-ep-2025-2035",
-            "bls-ooh"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "辽宁省民政厅介绍婚姻登记机关的线上线下辅导及相对独立的辅导室。该例是地方公共服务安排，与美国持照临床治疗师的执业制度分开理解。 在中国大陆，婚姻登记机关依《婚姻登记条例》提供婚姻家庭辅导，辽宁为地方实施例。按《精神卫生法》第 23、51 条，心理咨询人员不得开展心理治疗或精神障碍诊疗，心理治疗在医疗机构开展。先向目标机构核对岗位负责的是辅导、咨询还是医疗服务。"
-            ]
-          },
-          "id": "marriage-and-family-therapists.path.career-path-block.3",
-          "source_refs": [
-            "cn-marriage-registration-2025",
-            "cn-work-example",
-            "cn-mental-health-law"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "学历、培训、认证与执照是不同状态：完成硕士或取得相关认证不自动授予执业执照；可独立诊断与治疗的执照要求须按州（美国）与所在地主管部门核对，未获授权不得执业。"
-            ]
-          },
-          "id": "marriage-and-family-therapists.path.career-path-block.4",
-          "source_refs": [
-            "bls-ooh",
-            "onet-education"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
               "入口阶段：在持照治疗师督导下练习评估与访谈、基础治疗技术、个案记录与转介流程，学习伦理、保密与执照要求并保留督导记录。"
             ]
           },
@@ -8105,7 +7886,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "纸面练习《F 表：记录与交接权限》。 虚构项目仅允许对编号和接收方授权均匹配的摘要作纸面交接。F1 的编号与接收方授权均匹配。F2 编号匹配、接收方授权空白。F3 编号冲突、接收方授权匹配。旧表标记三项可交接。只使用本题虚构记录，在纸面模拟交接。分别列待核原因和下一位复核人。变式只补 F2 的有效接收方授权。 题设分工：授权登记负责人复核接收方授权；记录管理员核对记录编号。两种角色均为虚构。 本练习仅供职业探索，实际技能与资质需另行核对。"
+              "纸面练习《F 表：记录与交接权限》。 合成项目仅允许对编号和接收方授权均匹配的摘要作纸面交接。F1 的编号与接收方授权均匹配。F2 编号匹配、接收方授权空白。F3 编号冲突、接收方授权匹配。旧表标记三项可交接。只使用本题合成记录，在纸面模拟交接。分别列待核原因和下一位复核人。变式只补 F2 的有效接收方授权。 题设分工：授权登记负责人复核接收方授权；记录管理员核对记录编号。两种角色均为合成。 本练习仅供职业探索，实际技能与资质需另行核对。"
             ]
           },
           "id": "marriage-and-family-therapists.path.career-path-block.6",
@@ -8141,6 +7922,43 @@
             "onet-summary"
           ],
           "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "entries": [
+              {
+                "id": "materials",
+                "values": [
+                  "题目资料",
+                  "合成编号 A、B、C。题规移交须同时有参与同意记录及授权范围。A 两栏齐，B 缺同意记录，C 缺授权范围。"
+                ]
+              },
+              {
+                "id": "task",
+                "values": [
+                  "任务",
+                  "数未达移交条件文件。仅处理题面文件。"
+                ]
+              }
+            ]
+          },
+          "id": "marriage-and-family-therapists.path.entry-work-sample-data.1",
+          "title": "纸面题｜会谈文件权限",
+          "type": "cards"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "B、C 共 2 份不满足。B 核同意记录，C 查授权范围。原表保留在授权环境。"
+            ]
+          },
+          "id": "marriage-and-family-therapists.path.entry-work-sample-data.2",
+          "title": "纸面样答",
+          "type": "notice"
         }
       ]
     },
@@ -8284,35 +8102,30 @@
                 ]
               },
               {
-                "answer": "国家统计局按行业门类发布城镇单位就业人员年平均工资，未单列本职业，因此无法建立可安全映射的全国职业工资中位数；页面仅展示行业代理并标明其为行业口径：2025 年卫生和社会工作城镇非私营单位为 146,266 元/年、城镇私营单位为 75,631 元/年，全国城镇非私营单位合计为 129,441 元/年，均不等于本职业中位数或起薪，并使用人力资源和社会保障部企业薪酬调查信息作为查询入口。",
+                "answer": "国家统计局 2025 年表 2、表 5 显示，卫生和社会工作年平均工资为非私营 146266 元、私营 75631 元。职业级全国工资待查。只在医疗和社会工作用人单位适用，社会面咨询工作室或平台需按实际行业及服务合同另查。",
                 "id": "marriage-and-family-therapists.faq.6",
-                "question": "中国大陆薪资证据是什么？",
+                "question": "国家统计局的行业工资可以怎么参考？",
                 "question_key": "career.faq.marriage-and-family-therapists.china-pay",
                 "source_refs": [
-                  "nbs-wages",
-                  "mohrss-wage"
+                  "b2-local-0"
                 ]
               },
               {
-                "answer": "2025 年 5 月美国本职业 21-1013全国年薪中位数 66,940 美元，时薪中位数 32.18 美元。年薪第 10、25、50、75、90 分位依次为 44,650、50,070、66,940、93,840、123,730 美元。",
+                "answer": "行业平均工资涵盖统计范围内各类岗位。实际报价须核地区、用人单位、工时与计酬方式。",
                 "id": "marriage-and-family-therapists.faq.7",
-                "question": "美国薪资证据是什么？",
+                "question": "行业均值能代表个人工资吗？",
                 "question_key": "career.faq.marriage-and-family-therapists.us-pay",
                 "source_refs": [
-                  "onet-wages"
+                  "b2-local-0"
                 ]
               },
               {
-                "answer": "美国 BLS 将硕士学位列为典型学历，并说明各州要求执照。初次领证需按州要求完成毕业后受督导临床实践和考试。持照后的继续教育按州规则办理。 辽宁省民政厅介绍婚姻登记机关的线上线下辅导及相对独立的辅导室。该例是地方公共服务安排，与美国持照临床治疗师的执业制度分开理解。 在中国大陆，婚姻登记机关依《婚姻登记条例》提供婚姻家庭辅导，辽宁为地方实施例。按《精神卫生法》第 23、51 条，心理咨询人员不得开展心理治疗或精神障碍诊疗，心理治疗在医疗机构开展。先向目标机构核对岗位负责的是辅导、咨询还是医疗服务。",
+                "answer": "中国大陆心理治疗在医疗机构内开展，由具备相应资质人员依职责实施，精神障碍诊断和处方由依法有权的医师负责。社会面咨询与美国 LMFT 制度不同，保密例外和危机转介依法律及机构规范。",
                 "id": "marriage-and-family-therapists.faq.8",
-                "question": "入行和训练路径是什么？",
+                "question": "在中国大陆做婚姻家庭咨询师，要核对哪些上岗条件？",
                 "question_key": "career.faq.marriage-and-family-therapists.education-path",
                 "source_refs": [
-                  "cn-marriage-registration-2025",
-                  "bls-ep-2025-2035",
-                  "cn-work-example",
-                  "bls-ooh",
-                  "cn-mental-health-law"
+                  "b2-local-1"
                 ]
               },
               {
@@ -8344,18 +8157,12 @@
                 ]
               },
               {
-                "answer": "中国、美国与具体机构口径的证据分别陈述：工资、就业、资格/执照、安全与 AI 结论不得跨范围拼接。婚姻与家庭治疗师页面提供职业判断与教学演练信息，不替代所在地法律、执业规范、临床督导或其他专业意见，也不用于诊断或治疗。任何「证据不足」只表示在有界检索后未建立安全对应的数据，不使用代理或记忆伪造数字。",
+                "answer": "由机构责任人核对法律和服务规则，记录披露依据、对象与必要范围，并按制度转介。",
                 "id": "marriage-and-family-therapists.faq.boundary",
-                "question": "页面使用边界是什么？",
-                "question_key": "career.faq.marriage-and-family-therapists.boundary"
-              },
-              {
-                "answer": "原题仅 F1 符合纸面条件。变式 F1、F2 符合，F3 编号仍冲突。保留旧表与更正依据。练习不使用真实记录，也不判断治疗内容或对外披露许可。 原题把 F2 缺接收授权交虚构授权登记负责人复核，把 F3 编号冲突交虚构记录管理员核对。变式中 F2 已补授权，F3 的交接不变。",
-                "id": "marriage-and-family-therapists.faq.paper-exercise",
-                "question": "纸面练习参考解（完成后打开）",
-                "question_key": "career.faq.marriage-and-family-therapists.paper-exercise",
+                "question": "会谈资料遇到保密例外时怎么处理？",
+                "question_key": "career.faq.marriage-and-family-therapists.boundary",
                 "source_refs": [
-                  "paper-exercise"
+                  "b2-local-1"
                 ]
               }
             ]
@@ -8368,9 +8175,9 @@
           "copy_key": "career.item.boundary-notice",
           "data": {
             "entries": [
-              "中国、美国与具体机构口径的证据分别陈述：工资、就业、资格/执照、安全与 AI 结论不得跨范围拼接。",
+              "危机按机构制度转介，医疗心理治疗由医疗机构内适格人员承担。",
               "婚姻与家庭治疗师页面提供职业判断与教学演练信息，不替代所在地法律、执业规范、临床督导或其他专业意见，也不用于诊断或治疗。",
-              "任何「证据不足」只表示在有界检索后未建立安全对应的数据，不使用代理或记忆伪造数字。"
+              "危机按机构制度转介，医疗心理治疗由医疗机构内适格人员承担。"
             ]
           },
           "id": "marriage-and-family-therapists.sources.boundary.1",
@@ -8754,7 +8561,7 @@
               },
               {
                 "details": [
-                  "记录与结果均为虚构。"
+                  "记录与结果均为合成。"
                 ],
                 "id": "paper-exercise",
                 "limitation": "用于复核纸面记录。",
@@ -8801,6 +8608,24 @@
                 "publisher": "美国劳工部就业与培训管理局",
                 "scope": "exact",
                 "url": "https://creativecommons.org/licenses/by/4.0/"
+              },
+              {
+                "details": [],
+                "id": "b2-local-0",
+                "name": "国家统计局｜2025年城镇单位平均工资表 2、表 5",
+                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
+              },
+              {
+                "details": [],
+                "id": "b2-local-1",
+                "name": "武汉市卫健委｜精神卫生法",
+                "url": "https://wjw.wuhan.gov.cn/zwgk_28/zcgz/202001/t20200114_803361.shtml"
+              },
+              {
+                "details": [],
+                "id": "b2-local-2",
+                "name": "市场监管总局｜个人信息保护法",
+                "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_f374e8245320413181742e6d1baf4366.html"
               }
             ]
           },
@@ -9343,16 +9168,14 @@
         }
       ],
       "breadcrumb": {
-        "label": {
-          "$subject": "name"
-        },
+        "label": "婚姻家庭咨询师",
         "slug": {
           "$subject": "canonical_slug"
         }
       },
       "career_ai_description_block": {
         "body": [
-          "编辑任务假设：预约管理与生成式AI分开；后者可能草拟虚构材料摘要，未取得本职业采用率或岗位结果。真实会谈数据须核保密、同意与机构授权，记录仍由人员检查；AI不自主诊断、治疗或处理危机，跨境执业须核实际法域。"
+          "编辑任务假设：预约管理与生成式AI分开；后者可能草拟合成材料摘要，未取得本职业采用率或岗位结果。真实会谈数据须核保密、同意与机构授权，记录仍由人员检查；AI不自主诊断、治疗或处理危机，跨境执业须核实际法域。"
         ],
         "heading": "婚姻与家庭治疗师的工作对象与 AI 边界"
       },
@@ -9376,12 +9199,8 @@
             "stage": "责任扩展"
           }
         ],
-        "direct_answer": {
-          "$item": "marriage-and-family-therapists.path.career-path-block.2",
-          "block": "path",
-          "copy_key": "career.item.career-path-block",
-          "type": "prose"
-        },
+        "direct_answer": "中国大陆心理治疗在医疗机构内开展，由具备相应资质人员依职责实施，精神障碍诊断和处方由依法有权的医师负责。",
+        "entry_heading": "入行练习与岗位资格",
         "heading": {
           "$item": "marriage-and-family-therapists.path.career-path-block.1",
           "block": "path",
@@ -9389,171 +9208,31 @@
           "type": "prose"
         },
         "locale_requirements": {
-          "credential_boundary": {
-            "$item": "marriage-and-family-therapists.path.career-path-block.4",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          },
-          "jurisdiction": "美国州执照与督导要求；中国咨询/心理治疗/精神障碍诊疗法定边界分别核验",
-          "summary": {
-            "$item": "marriage-and-family-therapists.path.career-path-block.3",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          }
+          "credential_boundary": "中国大陆心理治疗在医疗机构内开展，由具备相应资质人员依职责实施，精神障碍诊断和处方由依法有权的医师负责。社会面咨询与美国 LMFT 制度不同，保密例外和危机转介依法律及机构规范。",
+          "jurisdiction": "中国大陆",
+          "summary": "按岗位性质核适用资格和责任人。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "id": "marriage-and-family-therapists.display.source.onet-summary",
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "scope": "身份与范围；工资就业为本职业口径。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "id": "marriage-and-family-therapists.display.source.bls-ooh",
-            "label": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "scope": "美国执业要求；各州均要求持照。"
+            "href": "https://wjw.wuhan.gov.cn/zwgk_28/zcgz/202001/t20200114_803361.shtml",
+            "id": "b2-local-1",
+            "label": "武汉市卫健委｜精神卫生法"
           },
           {
-            "href": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "id": "marriage-and-family-therapists.display.source.onet-education",
-            "label": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "scope": "教育与职业准备；不等于统一学历门槛。"
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_f374e8245320413181742e6d1baf4366.html",
+            "id": "b2-local-2",
+            "label": "市场监管总局｜个人信息保护法"
           },
           {
-            "href": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "id": "marriage-and-family-therapists.display.source.onet-cert",
-            "label": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "scope": "执照与认证入口；不等于执业授权。"
-          },
-          {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "id": "marriage-and-family-therapists.display.source.nbs-wages",
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "scope": "中国行业工资口径；不等于本职业精确工资。"
-          },
-          {
-            "href": "https://wjw.beijing.gov.cn/zwgk_20040/zcwj2022/flfg/202304/t20230407_2992810.html",
-            "id": "marriage-and-family-therapists.display.source.cn-mental-health-law",
-            "label": "中国精神卫生法",
-            "scope": "中国服务法定边界，不是美国资格。"
-          },
-          {
-            "href": {
-              "$source": "cn-marriage-registration-2025",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "id": "cn-marriage-registration-2025",
-            "label": {
-              "$source": "cn-marriage-registration-2025",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "scope": "大陆框架或具名地方样本"
-          },
-          {
-            "href": {
-              "$source": "cn-work-example",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "id": "cn-work-example",
-            "label": {
-              "$source": "cn-work-example",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "scope": "大陆框架或具名地方样本"
-          },
-          {
-            "href": {
-              "$source": "cn-mental-health-law",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "id": "cn-mental-health-law",
-            "label": {
-              "$source": "cn-mental-health-law",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "scope": "大陆框架或具名地方样本"
+            "href": "https://www.onetonline.org/link/summary/21-1013.00",
+            "id": "onet-summary",
+            "label": "O*NET 21-1013.00 婚姻与家庭治疗师（摘要）"
           }
         ],
         "tracks": [
@@ -9930,258 +9609,104 @@
         "schema_version": "career.work_risk.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "id": "marriage-and-family-therapists.display.source.onet-tasks",
-            "label": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "scope": "任务清单；仅用于提出风险假设。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "id": "marriage-and-family-therapists.display.source.onet-context",
-            "label": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "scope": "工作情境；仅用于提出风险假设。"
+            "href": "https://wjw.wuhan.gov.cn/zwgk_28/zcgz/202001/t20200114_803361.shtml",
+            "id": "b2-local-1",
+            "label": "武汉市卫健委｜精神卫生法"
           },
           {
-            "href": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "id": "marriage-and-family-therapists.display.source.bls-ooh",
-            "label": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "scope": "执业与入职要求；各州均要求持照。"
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_f374e8245320413181742e6d1baf4366.html",
+            "id": "b2-local-2",
+            "label": "市场监管总局｜个人信息保护法"
           },
           {
-            "href": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "id": "marriage-and-family-therapists.display.source.onet-cert",
-            "label": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "scope": "执照与认证入口；不替代执业授权。"
-          },
-          {
-            "href": "https://wjw.beijing.gov.cn/zwgk_20040/zcwj2022/flfg/202304/t20230407_2992810.html",
-            "id": "marriage-and-family-therapists.display.source.cn-mental-health-law",
-            "label": "中国精神卫生法",
-            "scope": "中国咨询/治疗/诊断边界。"
-          },
-          {
-            "href": "https://www.aamft.org/web/Action-Advocacy/Code-of-Ethics-New.aspx",
-            "id": "marriage-and-family-therapists.display.source.aamft-ethics-2026",
-            "label": "AAMFT2026伦理前言",
-            "scope": "伦理不明咨询；未引用未读取条文。"
+            "href": "https://www.onetonline.org/link/summary/21-1013.00",
+            "id": "onet-summary",
+            "label": "O*NET 21-1013.00 婚姻与家庭治疗师（摘要）"
           }
         ]
       },
       "career_snapshot_primary_locale": {
+        "callout": "下表为人民币年平均工资。",
         "salary": {
           "bls_table": [
             {
-              "指标": "中国大陆职业工资",
-              "数值": "证据不足：未单列",
-              "说明": "未建立精确职业映射与分布，不能推断所有公开资料不存在。"
+              "fact_ref": "b2-wage-0",
+              "指标": "卫生和社会工作·城镇非私营单位",
+              "数值": "146266 元/年",
+              "说明": "国家统计局行业背景"
             },
             {
-              "指标": "中国大陆行业代理",
-              "数值": "见行业表",
-              "说明": "卫生和社会工作为宽行业代理，不等于本职业工资。"
-            },
-            {
-              "指标": "美国职业统计",
-              "数值": "见美国工资表",
-              "说明": "为本职业 21-1013.00 口径，不能跨市场拼接。"
+              "fact_ref": "b2-wage-1",
+              "指标": "卫生和社会工作·城镇私营单位",
+              "数值": "75631 元/年",
+              "说明": "国家统计局行业背景"
             }
           ],
-          "china_ai_row": {
-            "$item": "marriage-and-family-therapists.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "marriage-and-family-therapists.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
+          "china_ai_row": "行业统计未单列工具使用情况。",
+          "china_class_row": "按用人单位行业理解统计。",
           "china_edu_table": [
             {
-              "学历段": "不单独统计",
-              "岗位方向": "按雇主与岗位聘任",
-              "说明": "国家统计局工资统计按行业与登记注册类型，不按本职业学历分档。"
+              "学历段": "招聘条件",
+              "岗位方向": "婚姻家庭咨询师",
+              "说明": "查用人单位要求的学历、经历和工作内容。"
             },
             {
-              "学历段": "不单独统计",
-              "岗位方向": "按雇主与岗位聘任",
-              "说明": "国家统计局工资统计按行业与登记注册类型，不按本职业学历分档。"
+              "学历段": "任职资格",
+              "岗位方向": "婚姻家庭咨询师",
+              "说明": "按入行区的岗位权限核对是否需要证书。"
             },
             {
-              "学历段": "不单独统计",
-              "岗位方向": "按雇主与岗位聘任",
-              "说明": "国家统计局工资统计按行业与登记注册类型，不按本职业学历分档。"
+              "学历段": "上岗培训",
+              "岗位方向": "婚姻家庭咨询师",
+              "说明": "问清培训、实习和带教安排。"
             },
             {
-              "学历段": "不单独统计",
-              "岗位方向": "按雇主与岗位聘任",
-              "说明": "国家统计局工资统计按行业与登记注册类型，不按本职业学历分档。"
+              "学历段": "独立承担",
+              "岗位方向": "婚姻家庭咨询师",
+              "说明": "查哪些交付需要具备资格的人员复核。"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "卫生和社会工作（非私营）",
-              "需求": "146,266 元/年"
+              "行业": "单位行业",
+              "需求": "核对用人单位主要业务所属行业门类。"
             },
             {
-              "行业": "卫生和社会工作（私营）",
-              "需求": "75,631 元/年"
+              "行业": "统计对象",
+              "需求": "区分城镇非私营和城镇私营单位。"
             },
             {
-              "行业": "全国城镇非私营单位合计",
-              "需求": "129,441 元/年"
+              "行业": "录用条件",
+              "需求": "比较工作地点、工时及书面报酬。"
             }
           ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "marriage-and-family-therapists.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "marriage-and-family-therapists.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_name_row": {
-            "$item": "marriage-and-family-therapists.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "本次未取得精确职业工资；卫生社会工作单位均值仅相应背景，不替代职业中位数，不涵盖个体经营收入。",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "marriage-and-family-therapists.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "marriage-and-family-therapists.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "中国大陆行业口径与美国职业统计分开，不能跨市场拼接。",
+          "china_intl": "其他市场另见对应来源。",
+          "china_name_row": "中国大陆城镇单位工资背景",
+          "china_open": "按书面招聘核对实际岗位待遇。",
+          "china_ref": "国家统计局行业工资表｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "china_salary_note": "只在医疗和社会工作用人单位适用，社会面咨询工作室或平台需按实际行业及服务合同另查。",
           "china_salary_table": [
             {
-              "城市/区间": "全国·卫生和社会工作（非私营）",
-              "月薪参考": "仅发布年平均工资"
+              "城市/区间": "卫生和社会工作·城镇非私营单位",
+              "年工资参照（行业/岗位大类）": "146266 元/年"
             },
             {
-              "城市/区间": "全国·卫生和社会工作（私营）",
-              "月薪参考": "仅发布年平均工资"
+              "城市/区间": "卫生和社会工作·城镇私营单位",
+              "年工资参照（行业/岗位大类）": "75631 元/年"
             },
             {
-              "城市/区间": "本职业精确工资",
-              "月薪参考": "证据不足：未单列"
+              "城市/区间": "本职业全国工资",
+              "年工资参照（行业/岗位大类）": "待查"
             }
           ],
-          "china_soc_row": {
-            "$item": "marriage-and-family-therapists.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "marriage-and-family-therapists.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "marriage-and-family-therapists.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "ui": {
-            "ai_heading": "AI 与薪资判断边界",
-            "driver_heading": "影响因素",
-            "official_heading": "官方统计口径",
-            "scenario_caption": "本情景仅用于说明口径，不是个人报价。",
-            "scenario_heading": "情景化参考",
-            "scenario_interpretation_label": "解释",
-            "scenario_role_label": "岗位范围",
-            "scenario_value_label": "参考值"
-          },
-          "us_growth": "不适用本地口径",
-          "us_median": "不适用本地口径"
+          "china_soc_row": "岗位分类按实际职责核对。",
+          "us_growth": "其他市场的就业数据单列。",
+          "us_median": "其他市场的数据不用于换算。"
         }
       },
       "career_snapshot_secondary_locale": {
@@ -10541,12 +10066,7 @@
           }
         ]
       },
-      "definition_block": {
-        "$item": "marriage-and-family-therapists.profile.definition-block.1",
-        "block": "profile",
-        "copy_key": "career.item.definition-block",
-        "type": "prose"
-      },
+      "definition_block": "婚姻家庭咨询人员可以在非医疗服务中促进沟通、整理家庭议题和支持选择。",
       "faq_block": {
         "items": {
           "$item": "marriage-and-family-therapists.sources.faq.1",
@@ -10556,45 +10076,19 @@
         }
       },
       "fermat_decision_card": {
-        "caveat": {
-          "$item": "marriage-and-family-therapists.quick-decision.fermat-decision-card.1",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "summary": {
-          "$item": "marriage-and-family-therapists.quick-decision.fermat-decision-card.2",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "title": "婚姻与家庭治疗师适合什么样的人？"
+        "caveat": "危机按机构制度转介，医疗心理治疗由医疗机构内适格人员承担。",
+        "summary": "家庭访谈先厘清服务目标，再明确谁能查看和转交哪些信息。",
+        "title": "有多人参与时，你能厘清同意和记录权限吗？"
       },
       "fit_decision_checklist": {
-        "boundary": "如果你很难在关系冲突中保持专业边界，或工作时段无法容纳部分晚间会谈，先问清个案安排与督导支持。",
-        "how": {
-          "$item": "marriage-and-family-therapists.quick-decision.fermat-decision-card.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "marriage-and-family-therapists.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "boundary": "如果你倾向快速评判家庭成员，先观察自己能否区分个人陈述、共同约定和需要按机构程序跟进的风险线索。",
+        "how": "先在入行区完成「会谈文件权限」，再对照样答检查你的交接记录。",
+        "suit": "开始服务前说明每位参与者的同意、记录的可见范围及转介流程。"
       },
       "hero": {
-        "h1": {
-          "$subject": "name"
-        },
-        "quick_answer": {
-          "$subject": "summary"
-        },
-        "title": {
-          "$subject": "name"
-        }
+        "h1": "婚姻家庭咨询师",
+        "quick_answer": "以「会谈文件权限」观察日常工作方式。",
+        "title": "婚姻家庭咨询师"
       },
       "market_signal_card": {
         "context_links": [
@@ -10652,82 +10146,24 @@
         "schema_version": "career.outlook_transitions.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "id": "marriage-and-family-therapists.display.source.onet-trends",
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "scope": "就业规模与预测；不提供个人录用概率。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "id": "marriage-and-family-therapists.display.source.onet-industry",
-            "label": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "scope": "行业分布；不等于需求预测。"
+            "href": "https://wjw.wuhan.gov.cn/zwgk_28/zcgz/202001/t20200114_803361.shtml",
+            "id": "b2-local-1",
+            "label": "武汉市卫健委｜精神卫生法"
           },
           {
-            "href": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "id": "marriage-and-family-therapists.display.source.bls-ooh",
-            "label": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "scope": "执业与入职要求；不提供个人录用概率。"
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_f374e8245320413181742e6d1baf4366.html",
+            "id": "b2-local-2",
+            "label": "市场监管总局｜个人信息保护法"
           },
           {
-            "href": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "id": "marriage-and-family-therapists.display.source.onet-tasks",
-            "label": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "scope": "任务与工作情境；仅用于提出转型假设。"
-          },
-          {
-            "href": "https://www.bls.gov/ooh/life-physical-and-social-science/psychologists.htm",
-            "id": "marriage-and-family-therapists.display.source.bls-psychologists",
-            "label": "BLS心理学家",
-            "scope": "第一目标博士/实习/执照。"
+            "href": "https://www.onetonline.org/link/summary/21-1013.00",
+            "id": "onet-summary",
+            "label": "O*NET 21-1013.00 婚姻与家庭治疗师（摘要）"
           }
         ],
         "transitions": [
@@ -10986,7 +10422,7 @@
             "question": "你的工作如何被复核？"
           },
           {
-            "answer": "用虚构 F 表完成记录核对和授权交接。",
+            "answer": "用合成 F 表完成记录核对和授权交接。",
             "question": "下一步如何试验？"
           }
         ],
@@ -11028,174 +10464,23 @@
         ],
         "source_links": [
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "usage": "身份与范围；工资就业为本职业口径。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "usage": "任务清单。"
+            "href": "https://wjw.wuhan.gov.cn/zwgk_28/zcgz/202001/t20200114_803361.shtml",
+            "id": "b2-local-1",
+            "label": "武汉市卫健委｜精神卫生法"
           },
           {
-            "href": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "usage": "工作情境；仅用于提出适配假设。"
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_f374e8245320413181742e6d1baf4366.html",
+            "id": "b2-local-2",
+            "label": "市场监管总局｜个人信息保护法"
           },
           {
-            "href": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "label": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "usage": "美国执业与入职要求；各州均要求持照。"
-          },
-          {
-            "href": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "usage": "美国 2025 工资中位数。"
-          },
-          {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "usage": "就业规模与预测。"
-          },
-          {
-            "href": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "usage": "教育与职业准备。"
-          },
-          {
-            "href": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "usage": "行业分布；不等于需求预测。"
-          },
-          {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "usage": "中国行业工资口径。"
-          },
-          {
-            "href": {
-              "$source": "mohrss-wage",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "label": {
-              "$source": "mohrss-wage",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marriage-and-family-therapists.source-register.published.1"
-            },
-            "usage": "中国岗位薪酬查询入口。"
+            "href": "https://www.onetonline.org/link/summary/21-1013.00",
+            "label": "O*NET 21-1013.00 婚姻与家庭治疗师（摘要）"
           }
         ]
       },
@@ -11249,15 +10534,11 @@
         },
         "note": "O*NET 提供任务信息，OEWS 提供工资，BLS 表 1.2 提供就业预测。"
       },
-      "work_context_block": {
-        "$item": "marriage-and-family-therapists.profile.work-context-block.5",
-        "block": "profile",
-        "copy_key": "career.item.work-context-block",
-        "type": "prose"
-      }
+      "work_context_block": "工作材料与制度：精神卫生法、医疗机构、心理治疗专业技术资格、婚姻家庭咨询、家庭系统访谈、知情同意、保密例外、危机转介。"
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
+      "interface.china_salary.section_label": "中国大陆行业工资",
       "interface.fit.directions_heading": "你更可能适合哪条临床与治疗方向？",
       "interface.fit.interest_code_heading": "怎样理解 SI 兴趣代码",
       "interface.path.promotion_evidence_label": "阶段记录与探索练习",
@@ -11271,12 +10552,26 @@
         "id": "marriage-and-family-therapists.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "marriage-and-family-therapists.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "marriage-and-family-therapists.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/zh/career/jobs/marriage-and-family-therapists",
     "section_titles": {
       "ai-impact": "AI 与人工复核",
-      "china-salary": "中国大陆薪资",
+      "china-salary": "中国大陆行业工资",
       "direction-comparison": "相邻职业比较",
       "fit": "适配信号",
       "market-signals": "市场信号",
@@ -11378,7 +10673,7 @@
       },
       {
         "derivation": null,
-        "display_value": "证据不足：未取得中国大陆婚姻与家庭治疗师的全国职业工资中位数（2025 官方公开口径）",
+        "display_value": "口径说明：未取得中国大陆婚姻与家庭治疗师的全国职业工资中位数（2025 官方公开口径）",
         "fact_id": "cn-wage-gap",
         "market": "中国大陆全国口径",
         "measure": "occupation wage availability",
@@ -11386,6 +10681,30 @@
         "period": "2025 annual wage; published 2026-05-15; accessed 2026-09-25",
         "source_refs": [
           "nbs-wages"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "146266 元/年",
+        "fact_id": "b2-wage-0",
+        "market": "中国大陆",
+        "measure": "2025年城镇单位分行业年平均工资",
+        "occupation_scope": "卫生和社会工作·城镇非私营单位",
+        "period": "2025 年度",
+        "source_refs": [
+          "b2-local-0"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "75631 元/年",
+        "fact_id": "b2-wage-1",
+        "market": "中国大陆",
+        "measure": "2025年城镇单位分行业年平均工资",
+        "occupation_scope": "卫生和社会工作·城镇私营单位",
+        "period": "2025 年度",
+        "source_refs": [
+          "b2-local-0"
         ]
       }
     ]
@@ -11398,9 +10717,9 @@
       "label": "AI 与人工复核"
     },
     "badges": [
-      "婚姻与家庭治疗师",
-      "工资与就业采用不同原表",
-      "中国大陆职业工资分布缺证"
+      "中国大陆岗位参考",
+      "城镇单位工资",
+      "离线练习"
     ],
     "metrics": [
       {
@@ -11431,7 +10750,7 @@
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "中国大陆薪资参考"
+        "label": "本地行业工资见下文"
       }
     ]
   },
@@ -11439,17 +10758,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "了解婚姻与家庭治疗师的日常交付、美国工资分位与就业预测，并用纸面练习核对原始记录。"
+      "text": "了解大陆婚姻家庭咨询如何记录家庭访谈、知情同意与保密，核对咨询和医疗机构心理治疗的权限。用合成会谈文件练习查找交接前的缺项。"
     },
     "title": {
       "availability": "available",
-      "text": "婚姻与家庭治疗师做什么：任务、工资与入行"
+      "text": "婚姻家庭咨询与医院心理治疗的分工边界"
     }
   },
-  "source_content_sha256": "98fef8d23ba3b507d462c89f83e54a952e064dadcffbc3f9c2c17853ab401de6",
+  "source_content_sha256": "50c18cddf94f23b156af6e45f8aa260a601605f6056f6065fc6ddc98397dfafe",
   "subject": {
     "canonical_slug": "marriage-and-family-therapists",
-    "name": "婚姻与家庭治疗师",
-    "summary": "中国大陆可在婚姻家庭辅导师等岗位了解关系辅导与转介。美国婚姻与家庭治疗师是持照临床职业。两类路径都涉及听清家庭成员需求、管理记录和交接，具体服务与执业权限按所在地核对。"
+    "name": "婚姻家庭咨询师",
+    "summary": "婚姻家庭咨询人员可以在非医疗服务中促进沟通、整理家庭议题和支持选择。开始服务前说明每位参与者的同意、记录的可见范围及转介流程。"
   }
 }

@@ -5,15 +5,6 @@
       "fact:care-context": {
         "status": "pending_mapping"
       },
-      "fact:cn-industry-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-industry-wage-health": {
-        "status": "pending_mapping"
-      },
-      "fact:credential-cn": {
-        "status": "pending_mapping"
-      },
       "fact:credential-us": {
         "status": "pending_mapping"
       },
@@ -39,6 +30,12 @@
         "status": "pending_mapping"
       },
       "fact:tasks": {
+        "status": "pending_mapping"
+      },
+      "fact:tw-pay-b1-18": {
+        "status": "pending_mapping"
+      },
+      "fact:tw-pay-b1-3": {
         "status": "pending_mapping"
       },
       "fact:us-employment-2024": {
@@ -87,21 +84,6 @@
         "status": "pending_mapping"
       },
       "item:nursing-assistants.ai-impact.ai-impact-table.8": {
-        "status": "pending_mapping"
-      },
-      "item:nursing-assistants.china-salary.career-snapshot-primary-locale.1": {
-        "status": "mapped"
-      },
-      "item:nursing-assistants.china-salary.career-snapshot-primary-locale.2": {
-        "status": "pending_mapping"
-      },
-      "item:nursing-assistants.china-salary.career-snapshot-primary-locale.3": {
-        "status": "pending_mapping"
-      },
-      "item:nursing-assistants.china-salary.career-snapshot-primary-locale.4": {
-        "status": "pending_mapping"
-      },
-      "item:nursing-assistants.china-salary.career-snapshot-primary-locale.5": {
         "status": "pending_mapping"
       },
       "item:nursing-assistants.direction-comparison.adjacent-career-comparison-table.1": {
@@ -176,7 +158,10 @@
       "item:nursing-assistants.path.entry-role-comparison.10": {
         "status": "pending_mapping"
       },
-      "item:nursing-assistants.path.entry-work-sample-data.3": {
+      "item:nursing-assistants.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:nursing-assistants.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
       "item:nursing-assistants.path.interview-probation.4": {
@@ -186,12 +171,6 @@
         "status": "pending_mapping"
       },
       "item:nursing-assistants.path.recruitment-signals.2": {
-        "status": "pending_mapping"
-      },
-      "item:nursing-assistants.path.seven-day-trial.5": {
-        "status": "pending_mapping"
-      },
-      "item:nursing-assistants.path.work-sample-draft-20261110.1": {
         "status": "pending_mapping"
       },
       "item:nursing-assistants.profile.career-quick-answers-block.4": {
@@ -215,17 +194,11 @@
       "item:nursing-assistants.profile.work-context-block.8": {
         "status": "pending_mapping"
       },
-      "item:nursing-assistants.quick-decision.fermat-decision-card.1": {
-        "status": "mapped"
-      },
       "item:nursing-assistants.quick-decision.fermat-decision-card.4": {
         "status": "pending_mapping"
       },
       "item:nursing-assistants.quick-decision.fit-decision-checklist.2": {
         "status": "pending_mapping"
-      },
-      "item:nursing-assistants.quick-decision.fit-decision-checklist.3": {
-        "status": "mapped"
       },
       "item:nursing-assistants.risk.career-risk-cards.1": {
         "status": "mapped"
@@ -3587,16 +3560,8 @@
         "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.01.explanation": {
-        "ref": {
-          "id": "nursing-assistants.china-salary.career-snapshot-primary-locale.1",
-          "path": [
-            "data",
-            "paragraphs",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.01.headers.explanation": {
         "ref": null,
@@ -3679,18 +3644,8 @@
         "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.03.metric": {
-        "ref": {
-          "path": [
-            "components",
-            "career_snapshot_primary_locale",
-            "salary",
-            "bls_table",
-            2,
-            "指标"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.03.value": {
         "ref": null,
@@ -6074,100 +6029,28 @@
         "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.01.description.01": {
-        "ref": {
-          "id": "nursing-assistants.path.seven-day-trial.5",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nursing-assistants.d1"
-            },
-            "values",
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.01.title": {
-        "ref": {
-          "id": "nursing-assistants.path.seven-day-trial.5",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nursing-assistants.d1"
-            },
-            "values",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.02.description.01": {
-        "ref": {
-          "id": "nursing-assistants.path.seven-day-trial.5",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nursing-assistants.d3"
-            },
-            "values",
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.02.title": {
-        "ref": {
-          "id": "nursing-assistants.path.seven-day-trial.5",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nursing-assistants.d3"
-            },
-            "values",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.03.description.01": {
-        "ref": {
-          "id": "nursing-assistants.path.seven-day-trial.5",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nursing-assistants.d7"
-            },
-            "values",
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.03.title": {
-        "ref": {
-          "id": "nursing-assistants.path.seven-day-trial.5",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nursing-assistants.d7"
-            },
-            "values",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.04.description.01": {
         "ref": null,
@@ -6462,16 +6345,8 @@
         "status": "unfilled"
       },
       "fermat_decision_card.caveat": {
-        "ref": {
-          "id": "nursing-assistants.quick-decision.fermat-decision-card.1",
-          "path": [
-            "data",
-            "paragraphs",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "fermat_decision_card.summary": {
         "ref": null,
@@ -6489,16 +6364,8 @@
         "status": "mapped"
       },
       "fit_decision_checklist.boundary": {
-        "ref": {
-          "id": "nursing-assistants.quick-decision.fit-decision-checklist.3",
-          "path": [
-            "data",
-            "paragraphs",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "fit_decision_checklist.how": {
         "ref": null,
@@ -9577,69 +9444,24 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.01.accessed_at": {
-        "ref": {
-          "id": "nursing-assistants.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages-boundary"
-            },
-            "accessed_at"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.01.details.01": {
-        "ref": {
-          "id": "nursing-assistants.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages-boundary"
-            },
-            "details",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.01.details.02": {
         "ref": null,
         "status": "unfilled"
       },
       "sources.published-sources.entries.01.evidence_type": {
-        "ref": {
-          "id": "nursing-assistants.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages-boundary"
-            },
-            "evidence_type"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.01.limitation": {
-        "ref": {
-          "id": "nursing-assistants.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages-boundary"
-            },
-            "limitation"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.01.market": {
         "ref": {
@@ -9655,79 +9477,24 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.01.name": {
-        "ref": {
-          "id": "nursing-assistants.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages-boundary"
-            },
-            "name"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.01.period": {
-        "ref": {
-          "id": "nursing-assistants.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages-boundary"
-            },
-            "period"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.01.publisher": {
-        "ref": {
-          "id": "nursing-assistants.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages-boundary"
-            },
-            "publisher"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.01.scope": {
-        "ref": {
-          "id": "nursing-assistants.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages-boundary"
-            },
-            "scope"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.01.url": {
-        "ref": {
-          "id": "nursing-assistants.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages-boundary"
-            },
-            "url"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.accessed_at": {
         "ref": {
@@ -11455,21 +11222,7 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "一句話判斷｜如果你願意在持證護理人員的指導下長期承擔餵食、沐浴、穿衣、如廁與患者轉運等基礎照護，能在高體力消耗與感染暴露下保持耐心與記錄習慣，並接受崗位培訓與考核要求，這個職業才值得繼續驗證；只被「照顧別人」的想像吸引並不足夠。"
-            ]
-          },
-          "id": "nursing-assistants.quick-decision.fermat-decision-card.1",
-          "source_refs": [
-            "source-pack-onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "核心產出｜把生命體徵與攝入排出記錄、患者觀察與主訴報告、移動與轉運記錄、飲食與清潔照護記錄連成可追溯的照護記錄：可複核的照護執行與交班記錄，而不是一次照護動作。"
+              "觀察到狀況改變就通知值班護理或責任人員，不自行侵入處置、判定病情或更改用藥。"
             ]
           },
           "id": "nursing-assistants.quick-decision.fit-decision-checklist.2",
@@ -11483,21 +11236,7 @@
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "60分鐘完全虛構紙面ABC包，不接觸患者或真實健康資料。A：物件編號Q12，飲食禁忌、移動協助計劃和崗位授權均未給。B：08:00飲水記錄100毫升、09:00記錄150毫升，彙總卻寫300毫升；另一頁編號Q21。C：09:05主訴“頭暈，想自己站起”，護士接收確認未給。提交原始記錄清單、數量及編號差異、未知事項與及時交接草案；不補量、不制定喂水或移動方案、不診斷或給藥。"
-            ]
-          },
-          "id": "nursing-assistants.quick-decision.fit-decision-checklist.3",
-          "source_refs": [
-            "source-pack-onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "美國31-1131在持證護理人員指導下工作；認證護理助理CNA、給藥助理CMA依州別、實際任務與僱主要求核對，目錄或培訓不等於授權，不能移植中國。 中國醫療護理員4-14-01-02是相近角色供比較，不是美國31-1131法定等價對映。2024國家職業標準規定生活照護與醫務人員指導下的部分輔助工作、五個技能等級；等級不能替代護士許可權。2025醫院免陪照護試點明確醫療護理員不屬於衛生專業技術人員，提供生活照護，不得從事醫療護理專業技術性工作或替代醫務人員；該試點要求不被擴寫為所有場景的統一準入法。實際崗位核對所在地及機構規則，不把美國給藥、導尿任務外推中國。"
+              "核對交接紀錄的版本、責任與適用範圍。"
             ]
           },
           "id": "nursing-assistants.quick-decision.fermat-decision-card.4",
@@ -11533,12 +11272,12 @@
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "日常生活照護｜協助或完成沐浴、擦洗、穿衣、儀容整理、如廁與進食飲水，提供身體支撐協助下床、站立、行走與鍛鍊。",
-              "健康觀察與記錄｜觀察患者症狀（瘀傷、開放性傷口、尿血等），按醫護指示測量並記錄體溫、血壓、脈搏與呼吸，記錄攝入排出量並報告變化。",
-              "移動與轉運｜使用輪椅、擔架或可移動床轉運患者，搬運或協助搬運患者上下床、檢查臺與手術檯。",
+              "日常生活照護｜協助或完成沐浴、擦洗、穿衣、儀容整理、如廁與進食飲水，提供身體支撐協助下牀、站立、行走與鍛鍊。",
+              "健康觀察與紀錄｜觀察患者症狀（瘀傷、開放性傷口、尿血等），按醫護指示測量並紀錄體溫、血壓、脈搏與呼吸，紀錄攝入排出量並報告變化。",
+              "移動與轉運｜使用輪椅、擔架或可移動牀轉運患者，搬運或協助搬運患者上下牀、檢查臺與手術檯。",
               "溝通與呼叫響應｜接聽呼叫訊號與對講，判斷患者需求並與患者溝通其感受或社會情感需求，向護士報告觀察與主訴。",
               "飲食與營養支援｜餵食或協助進食飲水，核對飲食限制、過敏與偏好，準備或供應餐盤。",
-              "醫療輔助與環境｜在護士或醫生指導下給藥或治療（導尿、栓劑、沖洗、灌腸、應用敷料與支撐繃帶）、採集標本，更換床單並清潔消毒患者區域、補充衛生用品。"
+              "醫療輔助與環境｜在護士或醫生指導下給藥或治療（導尿、栓劑、沖洗、灌腸、應用敷料與支撐繃帶）、採集標本，更換牀單並清潔消毒患者區域、補充衛生用品。"
             ]
           },
           "id": "nursing-assistants.profile.responsibilities-block.2",
@@ -11580,7 +11319,7 @@
           "copy_key": "career.item.onet-structured-fields-block",
           "data": {
             "paragraphs": [
-              "O*NET 的興趣程式碼為 SRC（社會型、現實型、常規型）；工作風格以樂觀、真誠、同理心、自控、社交傾向、合作、誠信、注重細節與可靠為主；Job Zone 3（SVP 6.0 至低於 7.0），教育調查顯示 39% 高中或同等學歷、24% 中學後非學位證書、12% 部分大學教育。這些維度描述活動偏好與工作要求，不能當作錄用標準、能力測評結論或職業命運判斷。"
+              "O*NET 的興趣代碼為 SRC（社會型、現實型、常規型）；工作風格以樂觀、真誠、同理心、自控、社交傾向、合作、誠信、注重細節與可靠為主；Job Zone 3（SVP 6.0 至低於 7.0），教育調查顯示 39% 高中或同等學歷、24% 中學後非學位證書、12% 部分大學教育。這些維度描述活動偏好與工作要求，不能當作錄用標準、能力測評結論或職業命運判斷。"
             ]
           },
           "id": "nursing-assistants.profile.onet-structured-fields-block.5",
@@ -11608,13 +11347,11 @@
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "美國31-1131在持證護理人員指導下工作；認證護理助理CNA、給藥助理CMA依州別、實際任務與僱主要求核對，目錄或培訓不等於授權，不能移植中國。 中國醫療護理員4-14-01-02是相近角色供比較，不是美國31-1131法定等價對映。2024國家職業標準規定生活照護與醫務人員指導下的部分輔助工作、五個技能等級；等級不能替代護士許可權。2025醫院免陪照護試點明確醫療護理員不屬於衛生專業技術人員，提供生活照護，不得從事醫療護理專業技術性工作或替代醫務人員；該試點要求不被擴寫為所有場景的統一準入法。實際崗位核對所在地及機構規則，不把美國給藥、導尿任務外推中國。"
+              "核對交接紀錄的版本、責任與適用範圍。"
             ]
           },
           "id": "nursing-assistants.profile.work-context-block.8",
           "source_refs": [
-            "cn-medical-nursing-service-2025",
-            "cn-medical-nursing-standard",
             "onet-summary"
           ],
           "type": "prose"
@@ -11632,7 +11369,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "護理員與註冊護士、執業護士與職業護士、家庭健康與個人照護助理、醫療助理、急救醫療技術員等相鄰，應按主要工作物件、獨立執業許可權、監督關係和照護責任區分，而不是按職位名稱相似度判斷。"
+              "護理員與註冊護士、執業護士與職業護士、家庭健康與個人照護助理、醫療助理、急救醫療技術員等相鄰，應按主要工作對象、獨立執業權限、監督關係和照護責任區分，而不是按職位名稱相似度判斷。"
             ]
           },
           "id": "nursing-assistants.direction-comparison.adjacent-career-comparison-table.1",
@@ -11646,7 +11383,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "比較為編輯歸納，參考美國職業任務；中國醫療護理員僅相近角色，不是法定SOC對映。中國醫療護理員4-14-01-02是相近角色供比較，不是美國31-1131法定等價對映。2024國家職業標準規定生活照護與醫務人員指導下的部分輔助工作、五個技能等級；等級不能替代護士許可權。2025醫院免陪照護試點明確醫療護理員不屬於衛生專業技術人員，提供生活照護，不得從事醫療護理專業技術性工作或替代醫務人員；該試點要求不被擴寫為所有場景的統一準入法。實際崗位核對所在地及機構規則，不把美國給藥、導尿任務外推中國。"
+              "核對交接紀錄的版本、責任與適用範圍。"
             ]
           },
           "id": "nursing-assistants.direction-comparison.adjacent-career-comparison-table.2",
@@ -11660,7 +11397,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "下表在同一維度上比較本職業與相鄰方向：主要工作物件、核心產出、關鍵區別與選擇訊號；比較用於職業探索，不代表資格互認、自動轉崗或錄用承諾。"
+              "下表在同一維度上比較本職業與相鄰方向：主要工作對象、核心產出、關鍵區別與選擇訊號；比較用於職業探索，不代表資格互認、自動轉崗或錄用承諾。"
             ]
           },
           "id": "nursing-assistants.direction-comparison.adjacent-career-comparison-table.3",
@@ -11674,7 +11411,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "註冊護士路徑涉及專門教育與執照及護理判斷責任；護理員主要在指導下完成基礎照護與觀察交接。執業護士另受州別監督範圍約束；居家健康助理和個人照護並非同一許可權，不能把場所當作技術許可權依據。"
+              "註冊護士路徑涉及專門教育與執照及護理判斷責任；護理員主要在指導下完成基礎照護與觀察交接。執業護士另受州別監督範圍約束；居家健康助理和個人照護並非同一權限，不能把場所當作技術權限依據。"
             ]
           },
           "id": "nursing-assistants.direction-comparison.adjacent-career-comparison-table.4",
@@ -11688,7 +11425,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "想驗證監督下照護與準確記錄的工作方式，可先做紙面ABC練習再核培訓崗位條件；若希望承擔註冊護士的護理判斷責任，須核相應教育與執照，不能憑護理員或LPN標題推定獨立許可權。"
+              "想驗證監督下照護與準確紀錄的工作方式，可先做紙面ABC練習再核訓練職務條件；若希望承擔註冊護士的護理判斷責任，須核相應教育與執照，不能憑護理員或LPN標題推定獨立權限。"
             ]
           },
           "id": "nursing-assistants.direction-comparison.adjacent-career-comparison-table.5",
@@ -11724,7 +11461,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "60分鐘完全虛構紙面ABC包，不接觸患者或真實健康資料。A：物件編號Q12，飲食禁忌、移動協助計劃和崗位授權均未給。B：08:00飲水記錄100毫升、09:00記錄150毫升，彙總卻寫300毫升；另一頁編號Q21。C：09:05主訴“頭暈，想自己站起”，護士接收確認未給。提交原始記錄清單、數量及編號差異、未知事項與及時交接草案；不補量、不制定喂水或移動方案、不診斷或給藥。 參考：已給兩筆合計250毫升，與300相差50毫升，原因未知不能補寫第三筆；Q12/Q21不一致不能自行認定同一人。主訴按09:05原話記錄，護士接收確認與飲食/移動限制未知。紙面草案標明須及時按機構流程交有許可權醫務人員核驗，不能說已接收或安全；真實異常應及時報告，不能等七日計劃結束。"
+              "60分鐘完全合成紙面ABC包，不接觸患者或真實健康資料。A：物件編號Q12，飲食禁忌、移動協助計劃和職務授權均未給。B：08:00飲水紀錄100毫升、09:00紀錄150毫升，彙總卻寫300毫升；另一頁編號Q21。C：09:05主訴“頭暈，想自己站起”，護士接收確認未給。提交原始紀錄清單、數量及編號差異、未知事項與及時交接草案；不補量、不制定喂水或移動方案、不診斷或給藥。 參考：已給兩筆合計250毫升，與300相差50毫升，原因未知不能補寫第三筆；Q12/Q21不一致不能自行認定同一人。主訴按09:05原話紀錄，護士接收確認與飲食/移動限制未知。紙面草案標明須及時按機構流程交有權限醫務人員核驗，不能說已接收或安全；真實異常應及時報告，不能等七日計劃結束。"
             ]
           },
           "id": "nursing-assistants.ai-impact.ai-impact-table.2",
@@ -11738,7 +11475,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "在崗護理員"
+              "在職護理員"
             ]
           },
           "id": "nursing-assistants.ai-impact.ai-impact-table.3",
@@ -11752,7 +11489,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "把工具用於記錄整理與交班摘要草稿；保留原始觀察資料與上報依據，任何進入正式照護記錄的內容都要人工複核並簽字。"
+              "把工具用於紀錄整理與交班摘要草稿；保留原始觀察資料與上報依據，任何進入正式照護紀錄的內容都要人工複核並簽字。"
             ]
           },
           "id": "nursing-assistants.ai-impact.ai-impact-table.4",
@@ -11766,7 +11503,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "護理單元與質量安全負責人"
+              "護理單元與品質安全負責人"
             ]
           },
           "id": "nursing-assistants.ai-impact.ai-impact-table.5",
@@ -11780,7 +11517,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "明確哪些工具輸出可以進入照護與質控記錄、哪些必須人工複核；按機構制度與感染控制、不良事件報告要求留檔。"
+              "明確哪些工具輸出可以進入照護與質控紀錄、哪些必須人工複核；按機構制度與感染控制、不良事件報告要求留檔。"
             ]
           },
           "id": "nursing-assistants.ai-impact.ai-impact-table.6",
@@ -11808,13 +11545,11 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "美國31-1131在持證護理人員指導下工作；認證護理助理CNA、給藥助理CMA依州別、實際任務與僱主要求核對，目錄或培訓不等於授權，不能移植中國。 中國崗位先核2019培訓物件及機構要求，2024技能等級按具體申報條件核對，不聲稱全部崗位必須先逐級定級。"
+              "核對交接紀錄的版本、責任與適用範圍。"
             ]
           },
           "id": "nursing-assistants.ai-impact.ai-impact-table.8",
           "source_refs": [
-            "cn-medical-nursing-service-2025",
-            "cn-medical-nursing-standard",
             "onet-summary"
           ],
           "type": "prose"
@@ -11822,89 +11557,11 @@
       ]
     },
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.china-salary",
       "id": "china-salary",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "中國大陸護理員：工資證據與角色邊界"
-            ]
-          },
-          "id": "nursing-assistants.china-salary.career-snapshot-primary-locale.1",
-          "source_refs": [
-            "cn-medical-nursing-service-2025",
-            "cn-medical-nursing-standard",
-            "onet-summary"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "醫療護理員4-14-01-02是中國相近角色，非法定等價對映。中國醫療機構：2020通知第十八項要求醫療護理員在醫務人員指導下提供生活照護、輔助活動，嚴禁從事醫療護理專業技術工作；2025免陪照護試點不是這項機構範圍禁令的唯一依據。機構授權與技能等級均不能解除該禁令；居家等其他場景須另核服務範圍。本輪未取得精確全國職業工資，不證明未釋出；205衛生專業技術人員不可作為護理員工資代理。"
-            ]
-          },
-          "id": "nursing-assistants.china-salary.career-snapshot-primary-locale.2",
-          "source_refs": [
-            "cn-medical-nursing-service-2025",
-            "cn-medical-nursing-standard",
-            "onet-summary"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "2025企業職業中類414健康、體育和休閒服務人員：P10/25/50/75/90為3.00/3.77/5.00/6.77/9.91萬元/年；醫療護理員4-14-01-02歸屬該中類，但統計包括其他職業、限企業樣本，不是護理員工資。NBS2025衛生和社會工作非私營146266、私營75631元/年為行業均值，統計物件和中位/平均不同，不合並。"
-            ]
-          },
-          "id": "nursing-assistants.china-salary.career-snapshot-primary-locale.3",
-          "source_refs": [
-            "mohrss-wage",
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "本輪已核2025企業薪酬調查與NBS2025行業工資，仍未取得醫療護理員精確全國工資；414僅寬參考，205不可作代理。"
-            ]
-          },
-          "id": "nursing-assistants.china-salary.career-snapshot-primary-locale.4",
-          "source_refs": [
-            "cn-medical-nursing-service-2025",
-            "cn-medical-nursing-standard",
-            "onet-summary"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "求職時應以真實崗位所在城市、機構型別（醫院、護理院、醫養結合機構）、班次與用工方式補充核對，不能把行業均值當作個人收入。"
-            ]
-          },
-          "id": "nursing-assistants.china-salary.career-snapshot-primary-locale.5",
-          "source_refs": [
-            "nbs-wages-boundary"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -11973,7 +11630,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "OEWS全國職業工資不等於單個班次報價或個人到手收入；本頁未逐項列出僱主加班、夜班與福利安排，須看實際崗位條件。"
+              "OEWS全國職業工資不等於單個班次報價或個人到手收入；本頁未逐項列出僱主加班、夜班與福利安排，須看實際職務條件。"
             ]
           },
           "id": "nursing-assistants.us-salary.career-snapshot-secondary-locale.5",
@@ -11987,7 +11644,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "護理員的實際收入需按機構型別、州別、班次（含夜班與週末）、用工方式與工會安排核對；美國數字不能換算為中國大陸個人收入，分位區間也不能讀成職級序列。"
+              "核對交接紀錄的版本、責任與適用範圍。"
             ]
           },
           "id": "nursing-assistants.us-salary.career-snapshot-secondary-locale.6",
@@ -12009,8 +11666,8 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "entries": [
-              "SRC可探索助人、具體協助與有序記錄偏好。",
-              "用ABC核對記錄，不把助人興趣當護理許可。"
+              "SRC可探索助人、具體協助與有序紀錄偏好。",
+              "用ABC核對紀錄，不把助人興趣當護理許可。"
             ]
           },
           "id": "nursing-assistants.fit.riasec-fit-block.1",
@@ -12025,7 +11682,7 @@
           "data": {
             "entries": [
               "大五維度可討論盡責、合作與情緒穩定的自我觀察。",
-              "與長期記錄和帶教反饋核對，不按分數錄用。",
+              "與長期紀錄和帶教反饋核對，不按分數錄用。",
               "先做紙面探索；真實現場須具備資格與帶教。"
             ]
           },
@@ -12056,7 +11713,7 @@
           "data": {
             "entries": [
               "九型敘事可用於反思衝突時自己的應對動機。",
-              "不是臨床或能力測試。"
+              "不是臨牀或能力測試。"
             ]
           },
           "id": "nursing-assistants.fit.riasec-fit-block.4",
@@ -12100,7 +11757,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "SRC是興趣活動偏好；記錄核對、及時交接、監督下訓練表現和體力崗位條件才是需核的工作證據。人格或型別不決定錄用，紙面練習不證明照護操作勝任。"
+              "SRC是興趣活動偏好；紀錄核對、及時交接、監督下訓練表現和體力職務條件纔是需核的工作證據。人格或型別不決定錄用，紙面練習不證明照護操作勝任。"
             ]
           },
           "id": "nursing-assistants.fit.riasec-fit-block.7",
@@ -12136,7 +11793,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "美國31-1131在持證護理人員指導下工作；認證護理助理CNA、給藥助理CMA依州別、實際任務與僱主要求核對，目錄或培訓不等於授權，不能移植中國。 中國醫療護理員4-14-01-02是相近角色供比較，不是美國31-1131法定等價對映。2024國家職業標準規定生活照護與醫務人員指導下的部分輔助工作、五個技能等級；等級不能替代護士許可權。2025醫院免陪照護試點明確醫療護理員不屬於衛生專業技術人員，提供生活照護，不得從事醫療護理專業技術性工作或替代醫務人員；該試點要求不被擴寫為所有場景的統一準入法。實際崗位核對所在地及機構規則，不把美國給藥、導尿任務外推中國。 風險清單為編輯整理；具體流程以機構訓練與授權為準。"
+              "核對交接紀錄的版本、責任與適用範圍。"
             ]
           },
           "id": "nursing-assistants.risk.career-risk-cards.1",
@@ -12150,7 +11807,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "主要風險包括生活協助及轉運損傷、異常上報延誤、感染暴露和記錄交接缺失。美國給藥任務須先核具體合法許可權，雙人核對依機構規程；中國醫療機構：2020通知第十八項要求醫療護理員在醫務人員指導下提供生活照護、輔助活動，嚴禁從事醫療護理專業技術工作；2025免陪照護試點不是這項機構範圍禁令的唯一依據。機構授權與技能等級均不能解除該禁令；居家等其他場景須另核服務範圍。"
+              "核對交接紀錄的版本、責任與適用範圍。"
             ]
           },
           "id": "nursing-assistants.risk.career-risk-cards.2",
@@ -12164,7 +11821,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "證據範圍｜風險項來自 O*NET 31-1131.00 的任務與工作情境（75% 每天暴露於疾病或感染、74% 每天佩戴常規防護裝備、63% 精確性極其重要、44% 錯誤後果極其嚴重、71% 對他人健康與安全負非常高責任、38% 每天面臨時間壓力），以及中國《醫療護理員培訓大綱（試行）》與《醫療護理員國家職業標準（2024版）》關於安全急救與照護規範的要求。"
+              "核對交接紀錄的版本、責任與適用範圍。"
             ]
           },
           "id": "nursing-assistants.risk.career-risk-cards.3",
@@ -12178,7 +11835,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "受影響為承擔生活協助、觀察交接的護理員及協作護士、物件和機構；新入職及忙碌班次的核對是編輯關注點，沒有省略頻率排名證據。"
+              "受影響為承擔生活協助、觀察交接的護理員及協作護士、物件和機構；新到職及忙碌班次的核對是編輯關注點，沒有省略頻率排名證據。"
             ]
           },
           "id": "nursing-assistants.risk.career-risk-cards.4",
@@ -12192,7 +11849,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "延遲上報、跌倒和轉運不當可能傷害患者，感染與記錄缺失影響職業健康和連續照護。美國獲准給藥失誤另屬任務風險；中國醫療護理員不實施醫療護理技術工作。"
+              "核對交接紀錄的版本、責任與適用範圍。"
             ]
           },
           "id": "nursing-assistants.risk.career-risk-cards.5",
@@ -12214,13 +11871,11 @@
           "copy_key": "career.item.recruitment-sample",
           "data": {
             "paragraphs": [
-              "招聘核對框架（編輯整理，非在招職位）：核對象、生活協助範圍、培訓/認證、監督與班次、記錄交接。美國31-1131在持證護理人員指導下工作；認證護理助理CNA、給藥助理CMA依州別、實際任務與僱主要求核對，目錄或培訓不等於授權，不能移植中國。 中國醫療護理員4-14-01-02是相近角色供比較，不是美國31-1131法定等價對映。2024國家職業標準規定生活照護與醫務人員指導下的部分輔助工作、五個技能等級；等級不能替代護士許可權。2025醫院免陪照護試點明確醫療護理員不屬於衛生專業技術人員，提供生活照護，不得從事醫療護理專業技術性工作或替代醫務人員；該試點要求不被擴寫為所有場景的統一準入法。實際崗位核對所在地及機構規則，不把美國給藥、導尿任務外推中國。"
+              "核對交接紀錄的版本、責任與適用範圍。"
             ]
           },
           "id": "nursing-assistants.path.recruitment-sample.1",
           "source_refs": [
-            "cn-medical-nursing-service-2025",
-            "cn-medical-nursing-standard",
             "onet-summary"
           ],
           "type": "notice"
@@ -12230,7 +11885,7 @@
           "copy_key": "career.item.recruitment-signals",
           "data": {
             "paragraphs": [
-              "招聘訊號：範圍判斷 / 能說明護理員與註冊護士、醫療助理的責任與監督邊界；工作樣本 / 能交付與生活照護、觀察記錄、移動轉運相關的可複核記錄；風險意識 / 能識別跌倒、感染與上報失敗條件並按流程升級；溝通 / 能與患者、家屬與護士準確交接。"
+              "招募訊號：範圍判斷 / 能說明護理員與註冊護士、醫療助理的責任與監督邊界；工作樣本 / 能交付與生活照護、觀察紀錄、移動轉運相關的可複核紀錄；風險意識 / 能識別跌倒、感染與上報失敗條件並按流程升級；溝通 / 能與患者、家屬與護士準確交接。"
             ]
           },
           "id": "nursing-assistants.path.recruitment-signals.2",
@@ -12238,20 +11893,6 @@
             "source-pack-onet-localtraining"
           ],
           "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.entry-work-sample-data",
-          "data": {
-            "paragraphs": [
-              "60分鐘完全虛構紙面ABC包，不接觸患者或真實健康資料。A：物件編號Q12，飲食禁忌、移動協助計劃和崗位授權均未給。B：08:00飲水記錄100毫升、09:00記錄150毫升，彙總卻寫300毫升；另一頁編號Q21。C：09:05主訴“頭暈，想自己站起”，護士接收確認未給。提交原始記錄清單、數量及編號差異、未知事項與及時交接草案；不補量、不制定喂水或移動方案、不診斷或給藥。 參考：已給兩筆合計250毫升，與300相差50毫升，原因未知不能補寫第三筆；Q12/Q21不一致不能自行認定同一人。主訴按09:05原話記錄，護士接收確認與飲食/移動限制未知。紙面草案標明須及時按機構流程交有許可權醫務人員核驗，不能說已接收或安全；真實異常應及時報告，不能等七日計劃結束。"
-            ]
-          },
-          "id": "nursing-assistants.path.entry-work-sample-data.3",
-          "source_refs": [
-            "source-pack-onet-localtraining"
-          ],
-          "type": "notice"
         },
         {
           "availability": "available",
@@ -12267,44 +11908,44 @@
             "column_labels": [
               "階段",
               "任務",
-              "許可權邊界",
+              "權限邊界",
               "證明材料",
               "下一步"
             ],
             "rows": [
               [
                 "受監督學習階段",
-                "先核ABC紙面記錄，再核合規訓練與帶教計劃",
+                "先核ABC紙面紀錄，再核合規訓練與帶教計劃",
                 "不獨立給藥或處置",
-                "學習記錄與帶教評價",
-                "完成培訓與能力評估"
+                "學習紀錄與帶教評價",
+                "完成訓練與能力評估"
               ],
               [
                 "基礎照護階段",
                 "完成所需訓練並在機構授權與監督下開展生活協助",
                 "按機構流程與護士指示執行",
-                "照護記錄與生命體徵記錄",
+                "照護紀錄與生命體徵紀錄",
                 "參與複雜患者照護"
               ],
               [
                 "觀察與上報階段",
                 "識別並報告症狀與生命體徵異常",
                 "超出範圍須報告護士",
-                "觀察記錄與上報記錄",
-                "參與質量與安全改進"
+                "觀察紀錄與上報紀錄",
+                "參與品質與安全改進"
               ],
               [
-                "帶教與質量階段",
+                "帶教與品質階段",
                 "帶教新同事並參與感染控制與安全改進",
                 "不替代護士的護理判斷",
-                "帶教與質控記錄",
+                "帶教與質控紀錄",
                 "參與流程與規範建設"
               ],
               [
                 "專科方向階段",
                 "在老年、康復或安寧療護方向深化照護能力",
-                "按機構授權與培訓等級執行",
-                "專科照護與培訓記錄",
+                "按機構授權與訓練等級執行",
+                "專科照護與訓練紀錄",
                 "參與專科流程建設"
               ]
             ]
@@ -12314,68 +11955,6 @@
             "source-pack-onet-localtraining"
           ],
           "type": "table"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.seven-day-trial",
-          "data": {
-            "entries": [
-              {
-                "id": "nursing-assistants.d1",
-                "values": [
-                  "第1天",
-                  "20分鐘讀ABC，標Q12/Q21與生活協助許可權未知。"
-                ]
-              },
-              {
-                "id": "nursing-assistants.d2",
-                "values": [
-                  "第2天",
-                  "20分鐘保留兩筆100/150毫升原始時間與來源，合計250。"
-                ]
-              },
-              {
-                "id": "nursing-assistants.d3",
-                "values": [
-                  "第3天",
-                  "20分鐘核300彙總差50，不補第三筆。"
-                ]
-              },
-              {
-                "id": "nursing-assistants.d4",
-                "values": [
-                  "第4天",
-                  "20分鐘列身份、飲食禁忌與移動計劃的未知和應核負責人。"
-                ]
-              },
-              {
-                "id": "nursing-assistants.d5",
-                "values": [
-                  "第5天",
-                  "20分鐘記錄09:05原話及須及時交接事項，不診斷。"
-                ]
-              },
-              {
-                "id": "nursing-assistants.d6",
-                "values": [
-                  "第6天",
-                  "20分鐘寫護士接收狀態未知，區分擬交接、已傳送和已確認。"
-                ]
-              },
-              {
-                "id": "nursing-assistants.d7",
-                "values": [
-                  "第7天",
-                  "20分鐘對照參考復盤250/50、編號、主訴、確認狀態；真實異常及時報告不等到第七天。"
-                ]
-              }
-            ]
-          },
-          "id": "nursing-assistants.path.seven-day-trial.5",
-          "source_refs": [
-            "source-pack-onet-localtraining"
-          ],
-          "type": "timeline"
         },
         {
           "availability": "available",
@@ -12395,8 +11974,8 @@
             ],
             "rows": [
               [
-                "彙總300與兩筆記錄",
-                "計算250、差50，保留原記錄",
+                "彙總300與兩筆紀錄",
+                "計算250、差50，保留原紀錄",
                 "不知道原因，不補量",
                 "數量核對草案"
               ],
@@ -12431,13 +12010,11 @@
           "copy_key": "career.item.credential-boundary",
           "data": {
             "paragraphs": [
-              "美國31-1131在持證護理人員指導下工作；認證護理助理CNA、給藥助理CMA依州別、實際任務與僱主要求核對，目錄或培訓不等於授權，不能移植中國。 中國醫療護理員4-14-01-02是相近角色供比較，不是美國31-1131法定等價對映。2024國家職業標準規定生活照護與醫務人員指導下的部分輔助工作、五個技能等級；等級不能替代護士許可權。2025醫院免陪照護試點明確醫療護理員不屬於衛生專業技術人員，提供生活照護，不得從事醫療護理專業技術性工作或替代醫務人員；該試點要求不被擴寫為所有場景的統一準入法。實際崗位核對所在地及機構規則，不把美國給藥、導尿任務外推中國。 培訓、技能等級、機構授權和簽字責任分別核對。 中國醫療機構：2020通知第十八項要求醫療護理員在醫務人員指導下提供生活照護、輔助活動，嚴禁從事醫療護理專業技術工作；2025免陪照護試點不是這項機構範圍禁令的唯一依據。機構授權與技能等級均不能解除該禁令；居家等其他場景須另核服務範圍。"
+              "核對交接紀錄的版本、責任與適用範圍。"
             ]
           },
           "id": "nursing-assistants.path.credential-boundary.7",
           "source_refs": [
-            "cn-medical-nursing-service-2025",
-            "cn-medical-nursing-standard",
             "onet-summary"
           ],
           "type": "notice"
@@ -12450,9 +12027,9 @@
               {
                 "id": "nursing-assistants.portfolio.one",
                 "values": [
-                  "記錄核對草案",
+                  "紀錄核對草案",
                   "ABC兩筆250與彙總差50、Q12/Q21不一致",
-                  "留原始記錄、差異和未知原因，不偽造執行"
+                  "留原始紀錄、差異和未知原因，不偽造執行"
                 ]
               },
               {
@@ -12476,7 +12053,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "能力進階應從受監督學習生活照護與觀察記錄開始，在完成培訓與能力評估後承擔基礎照護，隨後學習識別與上報異常，最後進入帶教、感染控制與安全改進；每一步的前提是培訓考核、機構授權與監督要求。"
+              "能力進階應從受監督學習生活照護與觀察紀錄開始，在完成訓練與能力評估後承擔基礎照護，隨後學習識別與上報異常，最後進入帶教、感染控制與安全改進；每一步的前提是訓練考評、機構授權與監督要求。"
             ]
           },
           "id": "nursing-assistants.path.career-path-block.9",
@@ -12503,31 +12080,31 @@
               "證明材料",
               "核驗方",
               "核驗條件",
-              "許可權邊界",
+              "權限邊界",
               "責任方",
               "下一步"
             ],
             "rows": [
               [
-                "護理或照護相關培訓（中國大陸）",
+                "核對交接紀錄的版本、責任與適用範圍。",
                 "醫療護理員五級能力的基礎",
-                "由培訓機構與醫療機構按《醫療護理員培訓大綱（試行）》組織",
+                "由訓練機構與醫療機構按《醫療護理員訓練大綱（試行）》組織",
                 "2019大綱以患者為主不少於120學時：理論40、實踐80；其他物件另核",
-                "培訓合格不等於獨立執業或處方許可權",
-                "培訓機構與醫療機構",
-                "核對培訓與考核要求"
+                "訓練合格不等於獨立執業或處方權限",
+                "訓練機構與醫療機構",
+                "核對訓練與考評要求"
               ],
               [
-                "醫療護理員職業技能等級（中國大陸）",
+                "核對交接紀錄的版本、責任與適用範圍。",
                 "分級從事生活照護與部分輔助工作的依據",
                 "由評價機構按《醫療護理員國家職業標準（2024版）》認定",
-                "按所申報等級的具體條件和考核要求核對",
-                "等級不等於獨立診療或處方許可權",
-                "人社部門與評價機構",
-                "核對等級與崗位要求"
+                "按所申報等級的具體條件和考評要求核對",
+                "等級不等於獨立診療或處方權限",
+                "核對交接紀錄的版本、責任與適用範圍。",
+                "核對等級與職務要求"
               ],
               [
-                "護士執業註冊（中國大陸）",
+                "核對交接紀錄的版本、責任與適用範圍。",
                 "從事護理活動的前提（護理員不屬此列）",
                 "由衛生健康主管部門註冊併發證",
                 "另核現行護士註冊條件與有效範圍",
@@ -12537,10 +12114,10 @@
               ],
               [
                 "認證護理助理認證（美國）",
-                "部分州對護理員崗位的認證要求",
+                "部分州對護理員職務的認證要求",
                 "由州護理委員會或授權機構組織",
-                "按州批准的培訓與能力評估核對",
-                "認證不等於獨立執業許可權",
+                "按州批准的訓練與能力評估核對",
+                "認證不等於獨立執業權限",
                 "州護理委員會與僱主",
                 "核對州別認證要求"
               ],
@@ -12554,10 +12131,10 @@
                 "核對給藥授權範圍"
               ],
               [
-                "機構崗位授權與監督要求",
+                "機構職務授權與監督要求",
                 "決定可執行的任務範圍與班次",
-                "由僱主按認證與崗位需要授權",
-                "按崗位說明、考核與排班記錄核對",
+                "由僱主按認證與職務需要授權",
+                "按職務說明、考評與排班紀錄核對",
                 "授權範圍不得外推",
                 "僱主與護理單元負責人",
                 "核對授權檔案與監督安排"
@@ -12574,15 +12151,37 @@
           "availability": "available",
           "copy_key": "career.item.entry-work-sample-data",
           "data": {
-            "paragraphs": [
-              "只看虛構記錄。班次表顯示午餐未完成，接班者只看到托盤已收。區分直接觀察與推斷，把已知情況和待核點報告給負責護士。"
+            "entries": [
+              {
+                "id": "materials",
+                "values": [
+                  "題目資料",
+                  "合成清單記換牀單、補毛巾、追問未回覆的護理事項。沒有個人健康資訊。"
+                ]
+              },
+              {
+                "id": "task",
+                "values": [
+                  "任務",
+                  "分可以準備的項目和送值班人複核的項目。"
+                ]
+              }
             ]
           },
-          "id": "nursing-assistants.path.work-sample-draft-20261110.1",
-          "source_refs": [
-            "onet-details"
-          ],
-          "title": "記錄生活照護異常",
+          "id": "nursing-assistants.path.entry-work-sample-data.1",
+          "title": "先把生活照顧分成兩欄",
+          "type": "cards"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "牀單及毛巾可依當班分工處理；護理事項只記已回報及責任窗口，不自行處理。留原時點和待追蹤狀態。"
+            ]
+          },
+          "id": "nursing-assistants.path.entry-work-sample-data.2",
+          "title": "紙面樣答",
           "type": "notice"
         }
       ]
@@ -12598,7 +12197,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "美國31-1131：2025就業1,505,900人，2035預計1,544,900人，2025—2035增長3%（平均水平），年均空缺196,200個，含增長與替換需求；不是即時招聘、淨新增或AI因果估計。"
+              "美國31-1131：2025就業1,505,900人，2035預計1,544,900人，2025—2035增長3%（平均水平），年均空缺196,200個，含增長與替換需求；不是即時招募、淨新增或AI因果估計。"
             ]
           },
           "id": "nursing-assistants.market-signals.market-signal-card.1",
@@ -12640,7 +12239,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "Job Zone3為中等準備，不是低門檻；就業2025、預測2025—2035、工資2025分別閱讀。培訓、體力、班次與生活照護範圍按崗位核。"
+              "Job Zone3為中等準備，不是低門檻；就業2025、預測2025—2035、工資2025分別閱讀。訓練、體力、班次與生活照護範圍按職務核。"
             ]
           },
           "id": "nursing-assistants.market-signals.market-signal-card.4",
@@ -12654,7 +12253,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "宏觀預測不是個人錄用保證；行業分佈不說明具體機構的排班或崗位授權；美國資料不能換算為中國大陸個人收入或就業機會。"
+              "核對交接紀錄的版本、責任與適用範圍。"
             ]
           },
           "id": "nursing-assistants.market-signals.market-signal-card.5",
@@ -12677,7 +12276,7 @@
           "data": {
             "entries": [
               {
-                "answer": "按 O*NET 31-1131.00，護理員在持證護理人員指導下提供或協助基礎照護：協助沐浴、穿衣、儀容整理、如廁與進食飲水；觀察症狀並按醫護指示記錄體溫、血壓、脈搏與呼吸；記錄攝入排出量並報告變化；協助下床、站立、行走與患者轉運；更換床單並清潔消毒患者區域；並可能在指導下給藥或完成其他健康相關任務。",
+                "answer": "按 O*NET 31-1131.00，護理員在持證護理人員指導下提供或協助基礎照護：協助沐浴、穿衣、儀容整理、如廁與進食飲水；觀察症狀並按醫護指示紀錄體溫、血壓、脈搏與呼吸；紀錄攝入排出量並報告變化；協助下牀、站立、行走與患者轉運；更換牀單並清潔消毒患者區域；並可能在指導下給藥或完成其他健康相關任務。",
                 "id": "nursing-assistants.faq.1",
                 "question": "護理員每天做什麼？",
                 "question_key": "career.faq.nursing-assistants.daily-work",
@@ -12686,18 +12285,13 @@
                 ]
               },
               {
-                "answer": "美國註冊護士與護理員的教育、判斷責任和監督關係不同；醫療助理另核門診職責。中國醫療護理員4-14-01-02是相近角色供比較，不是美國31-1131法定等價對映。2024國家職業標準規定生活照護與醫務人員指導下的部分輔助工作、五個技能等級；等級不能替代護士許可權。2025醫院免陪照護試點明確醫療護理員不屬於衛生專業技術人員，提供生活照護，不得從事醫療護理專業技術性工作或替代醫務人員；該試點要求不被擴寫為所有場景的統一準入法。實際崗位核對所在地及機構規則，不把美國給藥、導尿任務外推中國。",
+                "answer": "標明資料由誰提供、哪些欄位待查，以及下次何時由誰確認。",
                 "id": "nursing-assistants.faq.2",
-                "question": "和註冊護士、醫療助理有什麼區別？",
-                "question_key": "career.faq.nursing-assistants.role-comparison",
-                "source_refs": [
-                  "onet-details",
-                  "cn-medical-nursing-standard",
-                  "cn-medical-nursing-service-2025"
-                ]
+                "question": "交接時怎樣標記未完成事項？",
+                "question_key": "career.faq.nursing-assistants.role-comparison"
               },
               {
-                "answer": "可觀察的適配訊號包括：願意在高體力消耗（持續站立與行走）與感染暴露下保持耐心、能準確測量生命體徵並如實上報、能在衝突或不配合情境中保持冷靜，並願意在監督下按流程工作。興趣程式碼 SRC 只描述活動偏好，不能替代真實工作表現與帶教評價。",
+                "answer": "可觀察的適配訊號包括：願意在高體力消耗（持續站立與行走）與感染暴露下保持耐心、能準確測量生命體徵並如實上報、能在衝突或不配合情境中保持冷靜，並願意在監督下按流程工作。興趣代碼 SRC 只描述活動偏好，不能替代真實工作表現與帶教評價。",
                 "id": "nursing-assistants.faq.3",
                 "question": "哪些訊號說明我可能適合這個職業？",
                 "question_key": "career.faq.nursing-assistants.fit",
@@ -12706,7 +12300,7 @@
                 ]
               },
               {
-                "answer": "現有證據不支援替代結論：O*NET 未提供本職業的生成式 AI 採用率，其 Hot Technologies 僅列出僱主提及軟體（Microsoft Excel/Office 各 1%、Epic Systems 1% 等）。餵食、沐浴、轉運、觀察與上報仍須由受訓人員在現場完成，工具輸出必須人工複核後才能進入照護記錄。",
+                "answer": "現有證據不支援替代結論：O*NET 未提供本職業的生成式 AI 採用率，其 Hot Technologies 僅列出僱主提及軟體（Microsoft Excel/Office 各 1%、Epic Systems 1% 等）。餵食、沐浴、轉運、觀察與上報仍須由受訓人員在現場完成，工具輸出必須人工複核後才能進入照護紀錄。",
                 "id": "nursing-assistants.faq.4",
                 "question": "AI 會取代護理員嗎？",
                 "question_key": "career.faq.nursing-assistants.ai-impact",
@@ -12715,44 +12309,42 @@
                 ]
               },
               {
-                "answer": "證據不足：當前已核中國職業標準、2019培訓通知、2025醫院免陪照護試點、人社部2024企業薪酬調查和統計局2025行業工資，未取得醫療護理員精確全國職業工資分佈；未取得不證明沒有釋出。205衛生專業技術人員不適合作為醫療護理員工資代理，行業均值也不是職業中位數。 NBS2025非私營146,266、私營75,631元/年僅行業背景。",
+                "answer": "表 3 工業及服務業月均 34,230 元、全年均 44.5 萬元；表 18 醫療保健及社會工作服務業月均 34,255 元、全年均 44.7 萬元。公表健康照顧羣組包含看護及月子照護，未拆醫院助理、居家服務或各種輪值津貼。",
                 "id": "nursing-assistants.faq.5",
-                "question": "中國大陸的薪資怎麼理解？",
+                "question": "臺灣職類薪資調查列了哪些數字？",
                 "question_key": "career.faq.nursing-assistants.china-pay",
                 "source_refs": [
-                  "cn-medical-nursing-service-2025",
-                  "nbs-wages"
+                  "tw-b1-pay-3",
+                  "tw-b1-pay-18"
                 ]
               },
               {
-                "answer": "2025美國31-1131年薪中位42,260美元、小時20.32，年薪P10—90為33,940—51,980美元；全國分佈不等於個人到手收入或單一僱主班次、加班福利條件，不換算中國個人收入。",
+                "answer": "用同縣市、相近職級和工時比固定給付，另外確認輪值與年終。",
                 "id": "nursing-assistants.faq.6",
-                "question": "美國的薪資怎麼理解？",
+                "question": "比較錄取待遇時先核對什麼？",
                 "question_key": "career.faq.nursing-assistants.us-pay",
                 "source_refs": [
-                  "onet-wages"
+                  "tw-b1-pay-3",
+                  "tw-b1-pay-18"
                 ]
               },
               {
-                "answer": "美國O*NET JobZone3中等準備，教育39%高中、24%中學後非學位證書、12%部分大學無學位；這不是統一準入。美國31-1131在持證護理人員指導下工作；認證護理助理CNA、給藥助理CMA依州別、實際任務與僱主要求核對，目錄或培訓不等於授權，不能移植中國。 中國2019大綱以患者為主120學時以上，理論40、實踐80，其他物件另核；技能等級依2024申報條件。",
+                "answer": "先對照職類與產業欄頭，再確認統計涵蓋的工作範圍。",
                 "id": "nursing-assistants.faq.7",
-                "question": "需要什麼學歷和訓練？",
+                "question": "勞動部的發表職類怎麼讀？",
                 "question_key": "career.faq.nursing-assistants.education-path",
                 "source_refs": [
-                  "onet-summary",
-                  "cn-medical-nursing-standard",
-                  "cn-medical-nursing-training"
+                  "tw-b1-pay-3",
+                  "tw-b1-pay-18"
                 ]
               },
               {
-                "answer": "風險包括觀察交接延誤、轉運損傷、感染暴露和記錄遺漏；美國醫療輔助任務另核州別授權。中國醫療護理員4-14-01-02是相近角色供比較，不是美國31-1131法定等價對映。2024國家職業標準規定生活照護與醫務人員指導下的部分輔助工作、五個技能等級；等級不能替代護士許可權。2025醫院免陪照護試點明確醫療護理員不屬於衛生專業技術人員，提供生活照護，不得從事醫療護理專業技術性工作或替代醫務人員；該試點要求不被擴寫為所有場景的統一準入法。實際崗位核對所在地及機構規則，不把美國給藥、導尿任務外推中國。",
+                "answer": "依職缺場域查照顧服務員訓練、技術士或適用長照人員登錄；護理職責仍由有資格人員承擔。本題只整理一般交接。",
                 "id": "nursing-assistants.faq.8",
-                "question": "主要風險和資格邊界是什麼？",
+                "question": "臺灣入行與執業資格如何核對？",
                 "question_key": "career.faq.nursing-assistants.risk-boundary",
                 "source_refs": [
-                  "onet-details",
-                  "cn-medical-nursing-standard",
-                  "cn-medical-nursing-service-2025"
+                  "tw-b1-law"
                 ]
               }
             ]
@@ -12768,7 +12360,7 @@
           "copy_key": "career.item.boundary-notice",
           "data": {
             "paragraphs": [
-              "证据按市场、职业和期间使用；学习者只做ABC纸面记录。真实照护由受训且有授权人员依机构规则与监督执行，美国任务不外推中国。"
+              "核對交接紀錄的版本、責任與適用範圍。"
             ]
           },
           "id": "nursing-assistants.sources.boundary-notice.2",
@@ -12791,37 +12383,37 @@
           "data": {
             "entries": [
               {
-                "entity": "护理员",
+                "entity": "護理員",
                 "id": "navigation-1",
                 "relation": "career.section",
                 "url": "/zh/tests/holland-career-interest-test-riasec"
               },
               {
-                "entity": "护理员",
+                "entity": "護理員",
                 "id": "navigation-2",
                 "relation": "career.section",
                 "url": "/en/tests/mbti-personality-test-16-personality-types"
               },
               {
-                "entity": "护理员",
+                "entity": "護理員",
                 "id": "navigation-3",
                 "relation": "career.section",
                 "url": "/en/tests/big-five-personality-test-ocean-model"
               },
               {
-                "entity": "护理员",
+                "entity": "護理員",
                 "id": "navigation-4",
                 "relation": "career.section",
                 "url": "/zh/tests/mbti-personality-test-16-personality-types"
               },
               {
-                "entity": "护理员",
+                "entity": "護理員",
                 "id": "navigation-5",
                 "relation": "career.section",
                 "url": "/zh/tests/big-five-personality-test-ocean-model"
               },
               {
-                "entity": "护理员",
+                "entity": "護理員",
                 "id": "navigation-6",
                 "relation": "career.section",
                 "url": "/zh/career/jobs/nursing-assistants"
@@ -12848,7 +12440,7 @@
                 "accessed_at": "2026-09-26",
                 "details": [
                   "按本頁列出的 O*NET 31-1131.00 任務逐項標註「工具可輔助」「人的控制點」與「不得自動放行」，用於任務層分析。",
-                  "本量表是編輯評分，不是採用率、自動化機率、崗位消失預測或監管結論。"
+                  "本量表是編輯評分，不是採用率、自動化機率、職務消失預測或監管結論。"
                 ],
                 "evidence_type": "internal task rubric",
                 "id": "internal-rubric",
@@ -12863,90 +12455,12 @@
               {
                 "accessed_at": "2026-09-26",
                 "details": [
-                  "衛生和社會工作行業門類：城鎮非私營單位 146,266 元/年、城鎮私營單位 75,631 元/年（2025）。",
-                  "統計範圍為城鎮地域內就業人數 5 人及以上的法人單位，調查物件不含個體工商戶和自由職業者；行業門類均值未單列本職業。"
-                ],
-                "evidence_type": "official industry wage statistics",
-                "id": "nbs-wages",
-                "limitation": "行業門類平均工資，不能當作護理員職業中位數、起薪或個人收入。",
-                "market": "CN",
-                "name": "2025年城鎮單位就業人員年平均工資情況",
-                "period": "2025 年資料，2026-05-15 釋出；accessed 2026-09-26",
-                "publisher": "國家統計局",
-                "scope": "industry_proxy",
-                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
-              },
-              {
-                "accessed_at": "2026-09-26",
-                "details": [
-                  "2025企業職業中類414健康、體育和休閒服務人員：P10/25/50/75/90為3.00/3.77/5.00/6.77/9.91萬元/年；醫療護理員4-14-01-02歸屬該中類，但統計包括其他職業、限企業樣本，不是護理員工資。"
-                ],
-                "evidence_type": "official enterprise wage survey",
-                "id": "mohrss-wage",
-                "limitation": "414企業職業中類，僅寬參考；非醫療護理員精確工資，不覆蓋所有公立醫療機構用工。",
-                "market": "CN",
-                "name": "企業薪酬調查資訊（2025年）",
-                "period": "2025年，2026-07-08釋出；核對2026-10-11",
-                "publisher": "中華人民共和國人力資源和社會保障部",
-                "scope": "industry_proxy",
-                "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/laodongguanxi_/fwyd/202607/t20260708_579822.html"
-              },
-              {
-                "accessed_at": "2026-09-26",
-                "details": [
-                  "醫療護理員五級/初級工至一級/高階技師；按目標等級核具體申報條件與考核方式，不能把某一條條件或綜合評審擴寫為所有等級統一要求。",
-                  "職業定義為生活照護和醫務人員指導下部分輔助工作；技能等級不授予護士專業技術許可權，須另核具體崗位規則。"
-                ],
-                "evidence_type": "national occupational standard",
-                "id": "cn-medical-nursing-standard",
-                "limitation": "標準規定職業等級與考核要求，不授予獨立診療或處方許可權；具體實施由各地與機構按其規程組織。",
-                "market": "CN",
-                "name": "《醫療護理員國家職業標準（2024版）》（職業編碼 4-14-01-02）",
-                "period": "2024 年頒佈；accessed 2026-09-26",
-                "publisher": "人力資源社會保障部、國家衛生健康委員會",
-                "scope": "exact",
-                "url": "https://www.mohrss.gov.cn/xxgk2020/fdzdgknr/rcrs_4225/jnrc/202403/W020240308639144257793.pdf"
-              },
-              {
-                "accessed_at": "2026-09-26",
-                "details": [
-                  "按服務物件分為三類培訓大綱；以患者為主要服務物件者培訓總時間不少於 120 學時（理論不少於 40 學時、實踐不少於 80 學時），以老年患者為主要服務物件者不少於 150 學時。",
-                  "內容覆蓋法律法規、生活照護、消毒隔離、溝通、安全與急救（含心肺復甦）、生命體徵正常值、基本康復鍛鍊與安寧療護。"
-                ],
-                "evidence_type": "national training guideline",
-                "id": "cn-medical-nursing-training",
-                "limitation": "培訓大綱規定培訓內容與學時，不授予執業資格或處方許可權；具體實施由各地與機構組織。",
-                "market": "CN",
-                "name": "《醫療護理員培訓大綱（試行）》（國衛醫發〔2019〕49號）",
-                "period": "2019-07-26印發，官網2019-08-26釋出；核對2026-10-01",
-                "publisher": "國家衛生健康委員會等",
-                "scope": "exact",
-                "url": "https://www.nhc.gov.cn/yzygj/c100068/201908/1e8142327ed04a7f895bf3732f856c36.shtml"
-              },
-              {
-                "accessed_at": "2026-09-26",
-                "details": [
-                  "試點醫療護理員不屬衛生專業技術人員，協助生活照護，不從事醫療護理專業技術工作或替代醫務人員。"
-                ],
-                "evidence_type": "departmental service reference",
-                "id": "cn-medical-nursing-service-2025",
-                "limitation": "為服務參考內容，不改變國家職業標準與執業許可權。",
-                "market": "CN",
-                "name": "《醫院免陪照護服務試點工作方案》及附件生活照護參考（國衛辦醫政發〔2025〕7號）",
-                "period": "2025-04-22印發，2025-05-27公開；試點2025-06至2027-06；核對2026-10-01",
-                "publisher": "國家衛生健康委員會",
-                "scope": "contextual",
-                "url": "https://app.www.gov.cn/govdata/gov/202505/27/529909/article.html"
-              },
-              {
-                "accessed_at": "2026-09-26",
-                "details": [
-                  "官方定義與 33 項任務，覆蓋日常生活照護、觀察與記錄、移動與轉運、溝通與上報、飲食支援與在指導下的醫療輔助。",
+                  "官方定義與 33 項任務，覆蓋日常生活照護、觀察與紀錄、移動與轉運、溝通與上報、飲食支援與在指導下的醫療輔助。",
                   "已核情境：75%每天感染暴露、74%每天常規PPE、63%精確性極其重要、44%錯誤後果極嚴重、71%健康安全責任非常高、38%每天時間壓力；受訪選項非事故率。"
                 ],
                 "evidence_type": "official occupation details",
                 "id": "onet-details",
-                "limitation": "美國職業範圍，不建立中國大陸職業對映或許可結論。",
+                "limitation": "依臺灣主管機關與任用單位核對實際工作範圍。",
                 "market": "US",
                 "name": "O*NET OnLine 31-1131.00 詳細職業檔案（任務與工作情境）",
                 "period": "O*NET 2026 職業檔案；accessed 2026-09-26",
@@ -12957,7 +12471,7 @@
               {
                 "accessed_at": "2026-09-26",
                 "details": [
-                  "興趣程式碼 SRC（社會型、現實型、常規型）；Job Zone 3（SVP 6.0 至低於 7.0）；教育調查顯示 39% 高中或同等學歷、24% 中學後非學位證書、12% 部分大學教育。",
+                  "興趣代碼 SRC（社會型、現實型、常規型）；Job Zone 3（SVP 6.0 至低於 7.0）；教育調查顯示 39% 高中或同等學歷、24% 中學後非學位證書、12% 部分大學教育。",
                   "工作風格以樂觀、真誠、同理心、自控、社交傾向、合作、誠信、注重細節與可靠為主。"
                 ],
                 "evidence_type": "official occupation summary",
@@ -12977,7 +12491,7 @@
                 ],
                 "evidence_type": "official employment projection",
                 "id": "onet-trends",
-                "limitation": "宏觀預測，不是個人錄用機率；頁面未給出崗位與地區的結構變化。",
+                "limitation": "宏觀預測，不是個人錄用機率；頁面未給出職務與地區的結構變化。",
                 "market": "US",
                 "name": "O*NET National Employment Trends 31-1131.00",
                 "period": "2024 年就業與 2024—2034 年預測；accessed 2026-09-26",
@@ -13010,7 +12524,7 @@
                 "limitation": "僱主職位提及比例不證明熟練度、生成式 AI 採用率或自動化程度。",
                 "market": "US",
                 "name": "O*NET Employer-Based Hot Technologies 31-1131.00",
-                "period": "2025全年美國Lightcast唯一招聘帖技能提及；核對2026-10-01",
+                "period": "2025全年美國Lightcast唯一招募帖技能提及；核對2026-10-01",
                 "publisher": "O*NET OnLine, U.S. Department of Labor",
                 "scope": "exact",
                 "url": "https://www.onetonline.org/link/hot_tech/31-1131.00"
@@ -13037,7 +12551,7 @@
                 ],
                 "evidence_type": "official industry distribution",
                 "id": "onet-industry",
-                "limitation": "行業分佈不說明具體機構的科室配置、排班或崗位授權。",
+                "limitation": "行業分佈不說明具體機構的科室配置、排班或職務授權。",
                 "market": "US",
                 "name": "Industries: 31-1131.00 Nursing Assistants",
                 "period": "O*NET 行業分佈；accessed 2026-09-26",
@@ -13048,14 +12562,14 @@
               {
                 "accessed_at": "2026-09-26",
                 "details": [
-                  "頁面為按州或郵編檢索護理員培訓與學徒專案的入口；O*NET 列出 Nurse Assistant、Nurse Assistant Certified 等經美國勞工部批准的學徒機會。"
+                  "頁面為按州或郵編檢索護理員訓練與學徒專案的入口；O*NET 列出 Nurse Assistant、Nurse Assistant Certified 等經美國勞工部批准的學徒機會。"
                 ],
                 "evidence_type": "official training discovery",
                 "id": "onet-training",
                 "limitation": "專案清單不等於認證或許可。",
                 "market": "US",
                 "name": "National Training: 31-1131.00 Nursing Assistants",
-                "period": "O*NET 培訓檢索頁；accessed 2026-09-26",
+                "period": "O*NET 訓練檢索頁；accessed 2026-09-26",
                 "publisher": "O*NET OnLine, U.S. Department of Labor",
                 "scope": "exact",
                 "url": "https://www.onetonline.org/link/localtraining/31-1131.00"
@@ -13067,7 +12581,7 @@
                 ],
                 "evidence_type": "official custom occupation profile",
                 "id": "source-pack-onet-custom",
-                "limitation": "僅用於所列 O*NET 職業與美國市場；不建立中國大陸職業對映或法定資格。",
+                "limitation": "依臺灣主管機關與任用單位核對實際工作範圍。",
                 "market": "US",
                 "name": "O*NET OnLine 31-1131.00 自定義檔案",
                 "period": "current page; accessed 2026-09-26",
@@ -13082,7 +12596,7 @@
                 ],
                 "evidence_type": "official occupation details",
                 "id": "source-pack-onet-details",
-                "limitation": "僅用於所列 O*NET 職業與美國市場；不含中國資格或工資結論。",
+                "limitation": "臺灣數字以本頁勞動部職類薪資表為準。",
                 "market": "US",
                 "name": "O*NET OnLine 31-1131.00 任務與工作情境（與 onet-details 為同一頁面）",
                 "period": "current page; accessed 2026-09-26",
@@ -13112,7 +12626,7 @@
                 ],
                 "evidence_type": "official industry distribution",
                 "id": "source-pack-onet-industry",
-                "limitation": "行業分佈不說明具體機構的科室配置、排班或崗位授權。",
+                "limitation": "行業分佈不說明具體機構的科室配置、排班或職務授權。",
                 "market": "US",
                 "name": "Industries: 31-1131.00 Nursing Assistants",
                 "period": "current page; accessed 2026-09-26",
@@ -13127,7 +12641,7 @@
                 ],
                 "evidence_type": "official credential directory",
                 "id": "source-pack-onet-localcert",
-                "limitation": "認證查詢入口不授予執業許可權；實際授權還須滿足州法規與僱主要求。",
+                "limitation": "認證查詢入口不授予執業權限；實際授權還須滿足州法規與僱主要求。",
                 "market": "US",
                 "name": "National Certifications: 31-1131.00 Nursing Assistants",
                 "period": "current page; accessed 2026-09-26",
@@ -13138,7 +12652,7 @@
               {
                 "accessed_at": "2026-09-26",
                 "details": [
-                  "與 onet-training 登記的是同一個 O*NET 頁面；為按州或郵編檢索護理員培訓與學徒專案的入口。"
+                  "與 onet-training 登記的是同一個 O*NET 頁面；為按州或郵編檢索護理員訓練與學徒專案的入口。"
                 ],
                 "evidence_type": "official training discovery",
                 "id": "source-pack-onet-localtraining",
@@ -13168,7 +12682,7 @@
               {
                 "accessed_at": "2026-09-26",
                 "details": [
-                  "與 onet-summary 登記的是同一個 O*NET 頁面；本條對應興趣程式碼、工作風格與教育構成章節。"
+                  "與 onet-summary 登記的是同一個 O*NET 頁面；本條對應興趣代碼、工作風格與教育構成章節。"
                 ],
                 "evidence_type": "official occupation summary",
                 "id": "source-pack-onet-summary",
@@ -13181,43 +12695,13 @@
                 "url": "https://www.onetonline.org/link/summary/31-1131.00"
               },
               {
-                "accessed_at": "2026-09-26",
-                "details": [
-                  "衛生和社會工作行業平均是背景，非醫療護理員職業工資；本頁有界核查未取得精確全國職業工資，不能證明未釋出。"
-                ],
-                "evidence_type": "official industry wage statistics",
-                "id": "nbs-wages-boundary",
-                "limitation": "行業門類平均工資不能當作護理員職業中位數、分位數或個人收入。",
-                "market": "CN",
-                "name": "2025年城鎮單位就業人員年平均工資情況（行業門類口徑說明）",
-                "period": "2025 年資料，2026-05-15 釋出；accessed 2026-09-26",
-                "publisher": "國家統計局",
-                "scope": "industry_proxy",
-                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
-              },
-              {
-                "accessed_at": "2026-10-11",
-                "details": [
-                  "中國醫療機構：2020通知第十八項要求醫療護理員在醫務人員指導下提供生活照護、輔助活動，嚴禁從事醫療護理專業技術工作；2025免陪照護試點不是這項機構範圍禁令的唯一依據。機構授權與技能等級均不能解除該禁令；居家等其他場景須另核服務範圍。"
-                ],
-                "evidence_type": "official regulation",
-                "id": "cn-nursing-notice-2020",
-                "limitation": "醫療機構管理範圍，不直接判定居家服務的全部職責。",
-                "market": "CN",
-                "name": "關於進一步加強醫療機構護理工作的通知",
-                "period": "2020通知第十八項；核對2026-10-11",
-                "publisher": "國家衛生健康委辦公廳",
-                "scope": "contextual",
-                "url": "https://www.nhc.gov.cn/yzygj/c100068/202009/281be87a5b9d447eba1b75597f4f4a9a.shtml"
-              },
-              {
                 "accessed_at": "2026-10-12",
                 "details": [
                   "31-1131：2025就業1505.9千、2035就業1544.9千、增長2.6%（O*NET取整3%）、年均196.2千空缺。"
                 ],
                 "evidence_type": "official employment projection",
                 "id": "bls-ep-current",
-                "limitation": "精確SOC職業總量；不是即時招聘、個人錄用率或AI因果結果。與凍結O*NET/舊BLS文章登記為不同官方原文，不復制凍結記錄。",
+                "limitation": "精確SOC職業總量；不是即時招募、個人錄用率或AI因果結果。與凍結O*NET/舊BLS文章登記為不同官方原文，不復制凍結紀錄。",
                 "market": "US",
                 "name": "BLS2025—2035職業就業預測（精確職業）",
                 "period": "2025就業與2025—2035預測；核對2026-10-12",
@@ -13228,19 +12712,47 @@
               {
                 "details": [
                   "三項代表核心任務等權的模型影響指數，非實際工時佔比或失業機率。floor((0+50+0)/3+0.5)=17; fermatmind-ai-impact-v1; 2026-10-18.",
-                  "檔位：0幾乎無影響；25準備或記錄輔助；50實質輔助；75大部分資訊產出可由AI形成並複核；100所選任務近乎全可由AI完成且可獨立驗證。",
+                  "檔位：0幾乎無影響；25準備或紀錄輔助；50實質輔助；75大部分資訊產出可由AI形成並複核；100所選任務近乎全可由AI完成且可獨立驗證。",
                   "協助完成沐浴、穿衣、如廁與進食飲水 — 0/100; weight=1/3; display.ai_impact_table.task_rows.0[0]",
-                  "按醫護指示測量並記錄生命體徵與攝入排出量 — 50/100; weight=1/3; display.ai_impact_table.task_rows.1[0]",
-                  "使用輪椅、擔架或可移動床轉運患者 — 0/100; weight=1/3; display.ai_impact_table.task_rows.2[0]"
+                  "按醫護指示測量並紀錄生命體徵與攝入排出量 — 50/100; weight=1/3; display.ai_impact_table.task_rows.1[0]",
+                  "使用輪椅、擔架或可移動牀轉運患者 — 0/100; weight=1/3; display.ai_impact_table.task_rows.2[0]"
                 ],
                 "evidence_type": "編輯模型估算方法",
                 "id": "source-fermatmind-ai-rubric",
-                "limitation": "依據本頁既有職業職責與AI任務分析作檔位判斷；不代表採用率、實測效果、崗位消失或個人失業機率，也不是斯坦福或其他外部機構官方分數；未使用實際工時權重，不假定未來機器人部署。",
+                "limitation": "依據本頁既有職業職責與AI任務分析作檔位判斷；不代表採用率、實測效果、職務消失或個人失業機率，也不是斯坦福或其他外部機構官方分數；未使用實際工時權重，不假定未來機器人部署。",
                 "name": "FermatMind AI影響度估算方法 v1",
                 "period": "2026-10-18",
                 "publisher": "FermatMind / 費馬測試",
                 "scope": "本職業三項代表核心任務",
                 "url": "#career-ai-assessment-method"
+              },
+              {
+                "details": [
+                  "114 年 7 月平均經常性薪資；113 年全年平均薪資所得"
+                ],
+                "id": "tw-b1-pay-3",
+                "name": "勞動部職類別薪資調查表 3｜工業及服務業",
+                "url": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods"
+              },
+              {
+                "details": [
+                  "114 年 7 月平均經常性薪資；113 年全年平均薪資所得"
+                ],
+                "id": "tw-b1-pay-18",
+                "name": "勞動部職類別薪資調查表 18｜醫療保健及社會工作服務業",
+                "url": "https://statdb.mol.gov.tw/html/s3/svy14/1435018.ods"
+              },
+              {
+                "details": [],
+                "id": "tw-b1-law",
+                "name": "照顧服務員資格訓練計畫",
+                "url": "https://www.mohw.gov.tw/dl-79325-4de89afb-2148-4e0f-8c57-56a0093e25ea.html"
+              },
+              {
+                "details": [],
+                "id": "tw-b1-class",
+                "name": "主計總處｜職業標準分類",
+                "url": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf"
               }
             ]
           },
@@ -13333,24 +12845,24 @@
               "copy_key": "career.item.adjacent-career-comparison-table",
               "type": "prose"
             },
-            "核心工作与产出": "護理評估與執行醫囑；護理記錄與健康教育",
+            "核心工作与产出": "護理評估與執行醫囑；護理紀錄與健康教育",
             "职业方向": "註冊護士"
           },
           {
             "关键区别": "在註冊護士或醫生監督下工作，獨立範圍有限",
-            "更适合什么选择": "希望做臨床護理但尚未準備註冊護士學歷與執照",
+            "更适合什么选择": "希望做臨牀護理但尚未準備註冊護士學歷與執照",
             "核心工作与产出": "在註冊護士或醫生監督下提供護理並可能給藥",
             "职业方向": "執業護士與職業護士"
           },
           {
             "关键区别": "居家健康助理與個人照護任務範圍有差異，依訓練、監督和當地規則核對。",
             "更适合什么选择": "希望居家場景、與固定服務物件長期相處",
-            "核心工作与产出": "居家健康或個人生活協助；須分別核任務、訓練、監督與記錄。",
+            "核心工作与产出": "居家健康或個人生活協助；須分別核任務、訓練、監督與紀錄。",
             "职业方向": "居家健康助理與個人護理員"
           },
           {
             "关键区别": "以門診流程與行政事務為主，非住院照護",
-            "更适合什么选择": "希望在門診環境兼顧臨床與行政",
+            "更适合什么选择": "希望在門診環境兼顧臨牀與行政",
             "核心工作与产出": "門診診療流程協助、登記與檔案管理",
             "职业方向": "醫療助理"
           },
@@ -13362,7 +12874,7 @@
           },
           {
             "关键区别": "以轉運與環境保障為主，照護內容更窄",
-            "更适合什么选择": "希望比較轉運與保障職責；體力和風險須核實際崗位。",
+            "更适合什么选择": "希望比較轉運與保障職責；體力和風險須核實際職務。",
             "核心工作与产出": "患者轉運、裝置與環境保障",
             "职业方向": "護工"
           }
@@ -13428,7 +12940,7 @@
             }
           }
         ],
-        "answer": "數字工具可輔助記錄、交班草稿與學習；實際照護和異常上報仍須受訓人員負責。美國給藥任務另核州規則與授權；中國醫療機構：2020通知第十八項要求醫療護理員在醫務人員指導下提供生活照護、輔助活動，嚴禁從事醫療護理專業技術工作；2025免陪照護試點不是這項機構範圍禁令的唯一依據。機構授權與技能等級均不能解除該禁令；居家等其他場景須另核服務範圍。 AI影響度 17% 為編輯估算。三項代表核心任務等權的模型影響指數，非實際工時佔比或失業機率。floor((0+50+0)/3+0.5)=17; fermatmind-ai-impact-v1; 2026-10-18. 三項任務、檔位和來源見本頁FermatMind方法來源記錄。",
+        "answer": "核對交接紀錄的版本、責任與適用範圍。",
         "authority_links": [
           {
             "来源": "O*NET 31-1131.00 詳細職業檔案（任務與工作情境）",
@@ -13483,42 +12995,42 @@
           {
             "AI主要改变": "生命體徵與攝入排出資料可被自動彙總並提示異常值。",
             "仍由人负责": "測量準確性、異常判斷與及時上報。",
-            "方向": "觀察與記錄"
+            "方向": "觀察與紀錄"
           },
           {
             "AI主要改变": "給藥提醒與核對清單可數字化。",
-            "仍由人负责": "按州規則、培訓與機構規程核對授權、藥物和記錄；需雙人核對的任務依具體制度執行，不能統一擴寫。",
-            "方向": "美國獲准給藥任務"
+            "仍由人负责": "按州規則、訓練與機構規程核對授權、藥物和紀錄；需雙人核對的任務依具體制度執行，不能統一擴寫。",
+            "方向": "美國獲準給藥任務"
           }
         ],
-        "evidence_intro": "下列官方資料支援美國任務、軟體招聘提及和統計；工具能力及工作變化是編輯假設，不是AI採用或崗位替代研究。",
+        "evidence_intro": "下列官方資料支援美國任務、軟體招募提及和統計；工具能力及工作變化是編輯假設，不是AI採用或職務替代研究。",
         "evidence_rows": [
           {
             "使用限制": "提及比例不證明熟練度、生成式 AI 採用率或自動化程度。",
             "来源": "O*NET Employer-Based Hot Technologies 31-1131.00",
             "研究对象": "僱主職位提及的軟體與佔比",
-            "结论": "2025全年美國招聘提及：Excel、Office、Epic各1%；Outlook、Word、MEDITECH低於1%，Spark比例不可得。",
+            "结论": "2025全年美國招募提及：Excel、Office、Epic各1%；Outlook、Word、MEDITECH低於1%，Spark比例不可得。",
             "链接": "https://www.onetonline.org/link/hot_tech/31-1131.00"
           },
           {
-            "使用限制": "美國職業範圍，不建立中國大陸職業對映或許可結論。",
+            "使用限制": "依臺灣主管機關與任用單位核對實際工作範圍。",
             "来源": "O*NET 31-1131.00 詳細職業檔案（任務與工作情境）",
             "研究对象": "33 項官方任務與工作情境",
-            "结论": "任務以生活照護、觀察記錄、移動轉運與在指導下的醫療輔助為主。",
+            "结论": "任務以生活照護、觀察紀錄、移動轉運與在指導下的醫療輔助為主。",
             "链接": "https://www.onetonline.org/link/details/31-1131.00"
           },
           {
             "使用限制": "美國學歷與興趣口徑，不含執照、認證或許可結論。",
             "来源": "O*NET 31-1131.00 概要",
-            "研究对象": "興趣程式碼、工作風格與 Job Zone",
-            "结论": "興趣程式碼 SRC（社會型、現實型、常規型），Job Zone 3（SVP 6.0 至低於 7.0）。",
+            "研究对象": "興趣代碼、工作風格與 Job Zone",
+            "结论": "興趣代碼 SRC（社會型、現實型、常規型），Job Zone 3（SVP 6.0 至低於 7.0）。",
             "链接": "https://www.onetonline.org/link/summary/31-1131.00"
           },
           {
-            "使用限制": "宏觀預測，不是個人錄用機率；頁面未給出崗位與地區的結構變化。",
+            "使用限制": "宏觀預測，不是個人錄用機率；頁面未給出職務與地區的結構變化。",
             "来源": "O*NET National Employment Trends 31-1131.00",
             "研究对象": "2025就業與2025—2035預測",
-            "结论": "美國31-1131：2025就業1,505,900人，2035預計1,544,900人，2025—2035增長3%（平均水平），年均空缺196,200個，含增長與替換需求；不是即時招聘、淨新增或AI因果估計。",
+            "结论": "美國31-1131：2025就業1,505,900人，2035預計1,544,900人，2025—2035增長3%（平均水平），年均空缺196,200個，含增長與替換需求；不是即時招募、淨新增或AI因果估計。",
             "链接": "https://www.onetonline.org/link/localtrends/31-1131.00"
           },
           {
@@ -13541,7 +13053,7 @@
           },
           {
             "含义": "本頁已核資料未提供本職業AI替代、裁員或淨新增的因果結果；未取得不等於不存在其他研究。",
-            "概念": "有沒有崗位結果證據"
+            "概念": "有沒有職務結果證據"
           }
         ],
         "questions": [
@@ -13552,47 +13064,47 @@
             "问题": "AI 會取代護理員嗎？"
           },
           {
-            "回答": "不能。生命體徵測量、症狀觀察與異常上報需要現場判斷與責任簽字，工具輸出必須人工複核後才能進入照護記錄。",
+            "回答": "不能。生命體徵測量、症狀觀察與異常上報需要現場判斷與責任簽字，工具輸出必須人工複核後才能進入照護紀錄。",
             "来源": "O*NET 31-1131.00 詳細職業檔案",
             "链接": "https://www.onetonline.org/link/details/31-1131.00",
             "问题": "工具能替代護理員的觀察與上報嗎？"
           },
           {
-            "回答": "官方來源未顯示本職業以生成式 AI 為核心工具；僱主提及軟體集中在辦公與臨床資訊系統（Excel、Office、Epic Systems 等）。",
+            "回答": "官方來源未顯示本職業以生成式 AI 為核心工具；僱主提及軟體集中在辦公與臨牀資訊系統（Excel、Office、Epic Systems 等）。",
             "来源": "O*NET Employer-Based Hot Technologies 31-1131.00",
             "链接": "https://www.onetonline.org/link/hot_tech/31-1131.00",
             "问题": "護理員需要使用生成式 AI 嗎？"
           },
           {
-            "回答": "美國31-1131：2025就業1,505,900人，2035預計1,544,900人，2025—2035增長3%（平均水平），年均空缺196,200個，含增長與替換需求；不是即時招聘、淨新增或AI因果估計。",
+            "回答": "美國31-1131：2025就業1,505,900人，2035預計1,544,900人，2025—2035增長3%（平均水平），年均空缺196,200個，含增長與替換需求；不是即時招募、淨新增或AI因果估計。",
             "来源": "O*NET National Employment Trends 31-1131.00",
             "链接": "https://www.onetonline.org/link/localtrends/31-1131.00",
             "问题": "自動化會影響護理員的就業規模嗎？"
           },
           {
-            "回答": "可用於排班整理、照護清單草稿、交班摘要與學習複習；涉及給藥、轉運與記錄放行的內容必須人工複核。",
+            "回答": "可用於排班整理、照護清單草稿、交班摘要與學習複習；涉及給藥、轉運與紀錄放行的內容必須人工複核。",
             "来源": "O*NET 31-1131.00 詳細職業檔案",
             "链接": "https://www.onetonline.org/link/details/31-1131.00",
             "问题": "哪些護理員工作可以用工具輔助？"
           },
           {
-            "回答": "美國31-1131：2025就業1,505,900人，2035預計1,544,900人，2025—2035增長3%（平均水平），年均空缺196,200個，含增長與替換需求；不是即時招聘、淨新增或AI因果估計。本輪未取得本職業AI替代或裁員因果結果，不能斷言不存在其他研究。",
+            "回答": "美國31-1131：2025就業1,505,900人，2035預計1,544,900人，2025—2035增長3%（平均水平），年均空缺196,200個，含增長與替換需求；不是即時招募、淨新增或AI因果估計。本輪未取得本職業AI替代或裁員因果結果，不能斷言不存在其他研究。",
             "来源": "O*NET National Employment Trends 31-1131.00",
             "链接": "https://www.onetonline.org/link/localtrends/31-1131.00",
             "问题": "護理員有官方的 AI 替代結論嗎？"
           },
           {
-            "回答": "核輸入、具體許可權、監督與機構複核制度，保留原始資料並及時上報異常；不能把雙人核對寫成所有任務統一法定門檻。中國醫療機構：2020通知第十八項要求醫療護理員在醫務人員指導下提供生活照護、輔助活動，嚴禁從事醫療護理專業技術工作；2025免陪照護試點不是這項機構範圍禁令的唯一依據。機構授權與技能等級均不能解除該禁令；居家等其他場景須另核服務範圍。",
+            "回答": "核對交接紀錄的版本、責任與適用範圍。",
             "来源": "O*NET 31-1131.00 詳細職業檔案",
             "链接": "https://www.onetonline.org/link/details/31-1131.00",
             "问题": "護理員使用工具的責任邊界是什麼？"
           }
         ],
-        "responsibility_intro": "以下為學習者ABC紙面責任鏈；真實照護另依培訓、法域及機構授權。美國醫療輔助任務不能外推中國。",
+        "responsibility_intro": "核對交接紀錄的版本、責任與適用範圍。",
         "responsibility_steps": [
           {
             "步骤": "核輸入",
-            "说明": "僅讀ABC原記錄與來源，標Q12/Q21不一致。"
+            "说明": "僅讀ABC原紀錄與來源，標Q12/Q21不一致。"
           },
           {
             "步骤": "核數量",
@@ -13604,11 +13116,11 @@
           },
           {
             "步骤": "擬及時交接",
-            "说明": "09:05原話、時間和待核項；真實異常依機構流程及時報告。"
+            "说明": "09:05原話、時間和待覈項；真實異常依機構流程及時報告。"
           },
           {
             "步骤": "核狀態",
-            "说明": "擬交接不等於已接收；不籤真實記錄、不宣稱安全。"
+            "说明": "擬交接不等於已接收；不籤真實紀錄、不宣稱安全。"
           }
         ],
         "risk_rows": [
@@ -13620,7 +13132,7 @@
           {
             "为什么重要": "跌倒可能造成骨折或顱內損傷。",
             "控制方式": "由受訓授權人員按機構移動計劃與協助安排執行；學習者只標缺失計劃交核驗。",
-            "风险": "患者跌倒與墜床"
+            "风险": "患者跌倒與墜牀"
           },
           {
             "为什么重要": "不當搬運會同時傷害患者與護理員自身。",
@@ -13629,7 +13141,7 @@
           },
           {
             "为什么重要": "給藥或操作錯誤會造成直接傷害。",
-            "控制方式": "美國核給藥任務的合法許可權與機構複核制度；中國醫療護理員不實施醫療護理技術工作。",
+            "控制方式": "核對交接紀錄的版本、責任與適用範圍。",
             "风险": "給藥與操作核對失誤"
           },
           {
@@ -13647,13 +13159,13 @@
           },
           {
             "人的控制点": "測量準確性、異常判據與及時上報。",
-            "任务": "按醫護指示測量並記錄生命體徵與攝入排出量",
-            "工作方向": "觀察與記錄",
+            "任务": "按醫護指示測量並紀錄生命體徵與攝入排出量",
+            "工作方向": "觀察與紀錄",
             "当前变化": "編輯假設：資料可被自動彙總並提示異常值。"
           },
           {
             "人的控制点": "體位、器械使用與患者安全。",
-            "任务": "使用輪椅、擔架或可移動床轉運患者",
+            "任务": "使用輪椅、擔架或可移動牀轉運患者",
             "工作方向": "移動與轉運",
             "当前变化": "編輯假設：轉運排程可被工具最佳化。"
           },
@@ -13671,13 +13183,13 @@
           },
           {
             "人的控制点": "核具體任務許可、監督與複核規程；雙人核對是否必需依實際制度。",
-            "任务": "美國在合法培訓、州規則與機構授權範圍內完成相關醫療輔助；中國醫療護理員不得藉此實施技術工作。",
+            "任务": "核對交接紀錄的版本、責任與適用範圍。",
             "工作方向": "醫療輔助",
             "当前变化": "編輯假設：給藥提醒與核對清單可數字化。"
           },
           {
             "人的控制点": "感染控制規範與暴露防護。",
-            "任务": "更換床單並清潔消毒患者區域",
+            "任务": "更換牀單並清潔消毒患者區域",
             "工作方向": "環境與感染控制",
             "当前变化": "編輯假設：消毒流程與耗材管理可被工具追蹤。"
           }
@@ -13685,7 +13197,7 @@
         "transition": "從護理員轉向相鄰職業，優先比較可遷移的照護與溝通能力，再補齊目標方向特有的教育、資格與授權要求。"
       },
       "breadcrumb": {
-        "label": "護理員",
+        "label": "照顧服務員與病房照護助理",
         "slug": "nursing-assistants"
       },
       "career_path_block": {
@@ -13706,7 +13218,7 @@
             "stage": "受監督學習階段"
           },
           {
-            "description": "完成所需培訓與考核，在機構授權、監督和實際移動/飲食計劃下進行生活協助；不是獨立全部任務許可權。",
+            "description": "完成所需訓練與考評，在機構授權、監督和實際移動/飲食計劃下進行生活協助；不是獨立全部任務權限。",
             "stage": "基礎照護階段"
           },
           {
@@ -13715,42 +13227,38 @@
           },
           {
             "description": "帶教新同事並參與感染控制與安全改進，不替代護士的護理判斷。",
-            "stage": "帶教與質量階段"
+            "stage": "帶教與品質階段"
           }
         ],
-        "direct_answer": "護理員的進入路徑是完成護理員培訓並通過能力評估，再按機構授權與監督要求承擔照護；工具不能替代資格與現場操作責任。",
-        "entry_heading": "入門方向與準備證據",
+        "direct_answer": "整理一頁交班時點與待追蹤欄，查應徵的機構與受僱型態。",
+        "entry_heading": "入行練習和職務資格",
         "heading": "職業路徑與準備",
         "locale_requirements": {
-          "credential_boundary": "培訓、技能等級、機構授權和合法任務許可分別核對；中國醫療機構：2020通知第十八項要求醫療護理員在醫務人員指導下提供生活照護、輔助活動，嚴禁從事醫療護理專業技術工作；2025免陪照護試點不是這項機構範圍禁令的唯一依據。機構授權與技能等級均不能解除該禁令；居家等其他場景須另核服務範圍。",
-          "jurisdiction": "美國州主管機構可能包括護理委員會或其他部門，按實際CNA/CMA任務核；中國機構依培訓、評價與衛生管理規定落實，不能把主管部門全歸為人社。",
-          "summary": "美國31-1131在持證護理人員指導下工作；認證護理助理CNA、給藥助理CMA依州別、實際任務與僱主要求核對，目錄或培訓不等於授權，不能移植中國。 中國醫療護理員4-14-01-02是相近角色供比較，不是美國31-1131法定等價對映。2024國家職業標準規定生活照護與醫務人員指導下的部分輔助工作、五個技能等級；等級不能替代護士許可權。2025醫院免陪照護試點明確醫療護理員不屬於衛生專業技術人員，提供生活照護，不得從事醫療護理專業技術性工作或替代醫務人員；該試點要求不被擴寫為所有場景的統一準入法。實際崗位核對所在地及機構規則，不把美國給藥、導尿任務外推中國。 中國醫療機構：2020通知第十八項要求醫療護理員在醫務人員指導下提供生活照護、輔助活動，嚴禁從事醫療護理專業技術工作；2025免陪照護試點不是這項機構範圍禁令的唯一依據。機構授權與技能等級均不能解除該禁令；居家等其他場景須另核服務範圍。"
+          "credential_boundary": "依職缺場域查照顧服務員訓練、技術士或適用長照人員登錄；護理職責仍由有資格人員承擔。本題只整理一般交接。",
+          "jurisdiction": "臺灣",
+          "summary": "依職缺與適用規章核對。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": "https://www.nhc.gov.cn/yzygj/c100068/202009/281be87a5b9d447eba1b75597f4f4a9a.shtml",
-            "id": "bls",
-            "label": "2020醫療機構護理通知",
-            "scope": "第十八項生活照護與輔助活動邊界"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+            "id": "tw-b1-pay-3",
+            "label": "勞動部職類別薪資調查表 3｜工業及服務業"
           },
           {
-            "href": "https://www.onetonline.org/link/summary/31-1131.00",
-            "id": "nasa",
-            "label": "O*NET 31-1131.00 概要",
-            "scope": "職業範圍、來源口徑與資格邊界"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435018.ods",
+            "id": "tw-b1-pay-18",
+            "label": "勞動部職類別薪資調查表 18｜醫療保健及社會工作服務業"
           },
           {
-            "href": "https://www.onetonline.org/link/localtraining/31-1131.00",
-            "id": "onet-training",
-            "label": "O*NET National Training 31-1131.00",
-            "scope": "職業範圍、來源口徑與資格邊界"
+            "href": "https://www.mohw.gov.tw/dl-79325-4de89afb-2148-4e0f-8c57-56a0093e25ea.html",
+            "id": "tw-b1-law",
+            "label": "照顧服務員資格訓練計畫"
           },
           {
-            "href": "https://www.mohrss.gov.cn/xxgk2020/fdzdgknr/rcrs_4225/jnrc/202403/W020240308639144257793.pdf",
-            "id": "faa",
-            "label": "《醫療護理員國家職業標準（2024版）》",
-            "scope": "職業範圍、來源口徑與資格邊界"
+            "href": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf",
+            "id": "tw-b1-class",
+            "label": "主計總處｜職業標準分類"
           }
         ],
         "tracks": [
@@ -13758,66 +13266,66 @@
             "id": "office-support",
             "stages": [
               {
-                "credentials": "完成護理員培訓並通過能力評估。",
+                "credentials": "完成護理員訓練並通過能力評估。",
                 "next_moves": "在帶教下參與複雜患者照護。",
-                "readiness_evidence": "培訓考核與帶教評價記錄。",
-                "responsibility": "先做ABC紙面記錄核對；真實照護學習須符合目標崗位訓練和帶教要求。",
+                "readiness_evidence": "訓練考評與帶教評價紀錄。",
+                "responsibility": "先做ABC紙面紀錄核對；真實照護學習須符合目標職務訓練和帶教要求。",
                 "role": "受監督學習階段"
               },
               {
-                "credentials": "機構崗位授權與排班記錄。",
+                "credentials": "機構職務授權與排班紀錄。",
                 "next_moves": "學習異常識別與上報。",
-                "readiness_evidence": "照護記錄與生命體徵記錄。",
+                "readiness_evidence": "照護紀錄與生命體徵紀錄。",
                 "responsibility": "在合規訓練、授權與監督下按明確計劃進行該方向生活協助。",
                 "role": "基礎照護階段"
               },
               {
-                "credentials": "按機構要求完成在職培訓。",
-                "next_moves": "參與質量與安全改進。",
-                "readiness_evidence": "觀察記錄與上報記錄。",
+                "credentials": "按機構要求完成在職訓練。",
+                "next_moves": "參與品質與安全改進。",
+                "readiness_evidence": "觀察紀錄與上報紀錄。",
                 "responsibility": "識別並報告症狀與生命體徵異常。",
                 "role": "觀察與上報階段"
               },
               {
-                "credentials": "機構崗位授權與帶教資格。",
+                "credentials": "機構職務授權與帶教資格。",
                 "next_moves": "參與流程與規範建設。",
-                "readiness_evidence": "帶教與質控記錄。",
+                "readiness_evidence": "帶教與質控紀錄。",
                 "responsibility": "帶教新同事並參與感染控制與安全改進。",
-                "role": "帶教與質量階段"
+                "role": "帶教與品質階段"
               }
             ],
-            "title": "臨床護理機構方向"
+            "title": "臨牀護理機構方向"
           },
           {
             "id": "supplier-cost",
             "stages": [
               {
-                "credentials": "完成醫療護理員培訓並按大綱完成學時考核。",
+                "credentials": "完成醫療護理員訓練並按大綱完成學時考評。",
                 "next_moves": "在帶教下學習老年照護要點。",
-                "readiness_evidence": "培訓記錄與帶教評價。",
-                "responsibility": "先做ABC紙面記錄核對；真實照護學習須符合目標崗位訓練和帶教要求。",
+                "readiness_evidence": "訓練紀錄與帶教評價。",
+                "responsibility": "先做ABC紙面紀錄核對；真實照護學習須符合目標職務訓練和帶教要求。",
                 "role": "受監督學習階段"
               },
               {
-                "credentials": "醫療護理員職業技能等級與機構崗位授權。",
+                "credentials": "醫療護理員職業技能等級與機構職務授權。",
                 "next_moves": "學習壓力性損傷與跌倒預防。",
-                "readiness_evidence": "照護記錄與安全核查記錄。",
+                "readiness_evidence": "照護紀錄與安全覈查紀錄。",
                 "responsibility": "在合規訓練、授權與監督下按明確計劃進行該方向生活協助。",
                 "role": "基礎照護階段"
               },
               {
-                "credentials": "按機構要求完成在職培訓。",
-                "next_moves": "參與照護質量改進。",
-                "readiness_evidence": "觀察記錄與交接記錄。",
+                "credentials": "按機構要求完成在職訓練。",
+                "next_moves": "參與照護品質改進。",
+                "readiness_evidence": "觀察紀錄與交接紀錄。",
                 "responsibility": "識別皮膚、進食與活動能力變化並上報。",
                 "role": "觀察與上報階段"
               },
               {
-                "credentials": "機構崗位授權與帶教資格。",
+                "credentials": "機構職務授權與帶教資格。",
                 "next_moves": "參與長期照護流程建設。",
-                "readiness_evidence": "帶教與質控記錄。",
+                "readiness_evidence": "帶教與質控紀錄。",
                 "responsibility": "帶教照護團隊並參與感染控制。",
-                "role": "帶教與質量階段"
+                "role": "帶教與品質階段"
               }
             ],
             "title": "長期照護與醫養結合方向"
@@ -13826,35 +13334,35 @@
             "id": "records-information",
             "stages": [
               {
-                "credentials": "完成醫療護理員或護理員培訓。",
+                "credentials": "完成醫療護理員或護理員訓練。",
                 "next_moves": "在帶教下學習居家照護流程。",
-                "readiness_evidence": "培訓記錄與帶教評價。",
-                "responsibility": "先做ABC紙面記錄核對；真實照護學習須符合目標崗位訓練和帶教要求。",
+                "readiness_evidence": "訓練紀錄與帶教評價。",
+                "responsibility": "先做ABC紙面紀錄核對；真實照護學習須符合目標職務訓練和帶教要求。",
                 "role": "受監督學習階段"
               },
               {
-                "credentials": "機構或服務方崗位授權。",
+                "credentials": "機構或服務方職務授權。",
                 "next_moves": "學習家屬溝通與安全評估。",
-                "readiness_evidence": "照護記錄與家屬溝通記錄。",
+                "readiness_evidence": "照護紀錄與家屬溝通紀錄。",
                 "responsibility": "在合規訓練、授權與監督下按明確計劃進行該方向生活協助。",
                 "role": "基礎照護階段"
               },
               {
-                "credentials": "按服務方要求完成在職培訓。",
-                "next_moves": "參與居家安全與質量改進。",
-                "readiness_evidence": "觀察記錄與上報記錄。",
+                "credentials": "按服務方要求完成在職訓練。",
+                "next_moves": "參與居家安全與品質改進。",
+                "readiness_evidence": "觀察紀錄與上報紀錄。",
                 "responsibility": "識別居家環境風險與健康變化並上報。",
                 "role": "觀察與上報階段"
               },
               {
                 "credentials": "服務方授權與帶教資格。",
                 "next_moves": "參與居家照護規範建設。",
-                "readiness_evidence": "帶教與質控記錄。",
+                "readiness_evidence": "帶教與質控紀錄。",
                 "responsibility": "帶教新同事並參與居家照護規範建設。",
-                "role": "帶教與質量階段"
+                "role": "帶教與品質階段"
               }
             ],
-            "title": "居家與社群生活協助（須另核職業範圍）"
+            "title": "居家與社羣生活協助（須另核職業範圍）"
           }
         ]
       },
@@ -13870,12 +13378,12 @@
               "type": "prose"
             },
             "key": "qa3",
-            "question": "這個職業的官方身份和核心產出是什麼？",
+            "question": "這個職業的官方身分和核心產出是什麼？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "官方身份",
+                  "label": "官方身分",
                   "secondary_value": {
                     "$item": "nursing-assistants.profile.work-context-block.3",
                     "block": "profile",
@@ -13891,7 +13399,7 @@
                 },
                 {
                   "alternate_value": null,
-                  "label": "主要工作物件",
+                  "label": "主要工作對象",
                   "secondary_value": {
                     "$item": "nursing-assistants.profile.onet-structured-fields-block.5",
                     "block": "profile",
@@ -13920,7 +13428,7 @@
             }
           },
           {
-            "answer": "護理員在持證護理人員指導下完成生活照護、觀察記錄與轉運，核心產出是可複核的照護執行與交班記錄。",
+            "answer": "護理員在持證護理人員指導下完成生活照護、觀察紀錄與轉運，核心產出是可複核的照護執行與交班紀錄。",
             "key": "qa2",
             "question": "護理員每天的核心任務有哪些？",
             "table": {
@@ -13933,15 +13441,15 @@
                 },
                 {
                   "alternate_value": null,
-                  "label": "健康觀察與記錄",
+                  "label": "健康觀察與紀錄",
                   "secondary_value": "O*NET 31-1131.00 任務",
-                  "value": "按醫護指示測量並記錄體溫、血壓、脈搏與呼吸，記錄攝入排出量"
+                  "value": "按醫護指示測量並紀錄體溫、血壓、脈搏與呼吸，紀錄攝入排出量"
                 },
                 {
                   "alternate_value": null,
                   "label": "移動與轉運",
                   "secondary_value": "O*NET 31-1131.00 任務",
-                  "value": "使用輪椅、擔架或可移動床轉運患者，協助上下床與檢查臺"
+                  "value": "使用輪椅、擔架或可移動牀轉運患者，協助上下牀與檢查臺"
                 },
                 {
                   "alternate_value": null,
@@ -13965,13 +13473,13 @@
                   "alternate_value": null,
                   "label": "環境與消毒",
                   "secondary_value": "O*NET 31-1131.00 任務",
-                  "value": "更換床單並清潔消毒患者區域，補充衛生用品"
+                  "value": "更換牀單並清潔消毒患者區域，補充衛生用品"
                 }
               ]
             }
           },
           {
-            "answer": "工具只能輔助資訊整理；核對輸入、在監督下執行、雙人核對、記錄留檔與異常升級仍須由受訓人員承擔。",
+            "answer": "工具只能輔助資訊整理；核對輸入、在監督下執行、雙人核對、紀錄留檔與異常升級仍須由受訓人員承擔。",
             "key": "qa1",
             "question": "護理員使用工具時的責任邊界是什麼？",
             "table": {
@@ -13979,7 +13487,7 @@
                 {
                   "alternate_value": null,
                   "label": "01",
-                  "secondary_value": "確認照護物件、身份與護理指示的來源與完整性。",
+                  "secondary_value": "確認照護物件、身分與護理指示的來源與完整性。",
                   "value": "01 核對輸入"
                 },
                 {
@@ -14004,7 +13512,7 @@
                   "alternate_value": null,
                   "label": "05",
                   "secondary_value": "保留原始觀察資料、操作與上報依據，確保可追溯。",
-                  "value": "05 記錄留檔"
+                  "value": "05 紀錄留檔"
                 },
                 {
                   "alternate_value": null,
@@ -14043,7 +13551,7 @@
           "copy_key": "career.item.career-risk-cards",
           "type": "prose"
         },
-        "heading": "護理員的照護交接與許可權風險",
+        "heading": "護理員的照護交接與權限風險",
         "risks": [
           {
             "affected_roles": {
@@ -14076,18 +13584,18 @@
             ],
             "id": "record-version",
             "mitigation": "受訓授權人員依機構移動計劃和協助安排核對；ABC缺計劃只交醫務人員核驗。",
-            "scenario": "患者跌倒與墜床",
-            "title": "患者跌倒與墜床"
+            "scenario": "患者跌倒與墜牀",
+            "title": "患者跌倒與墜牀"
           },
           {
-            "affected_roles": "美國實際有給藥或輔助操作授權的人員；不能移植中國醫療護理員",
+            "affected_roles": "核對交接紀錄的版本、責任與適用範圍。",
             "consequence": "給藥或操作錯誤造成直接傷害。",
             "evidence_refs": [
               "onet-details",
               "source-pack-onet-custom"
             ],
             "id": "personal-data",
-            "mitigation": "先核州允許的具體任務、合規培訓、認證及機構監督；需雙人核對時按制度執行，不能從一般任務目錄取得許可。",
+            "mitigation": "先核州允許的具體任務、合規訓練、認證及機構監督；需雙人核對時按制度執行，不能從一般任務目錄取得許可。",
             "scenario": "給藥與操作核對失誤",
             "title": "給藥與操作核對失誤"
           },
@@ -14104,16 +13612,16 @@
             "title": "感染與體液暴露"
           },
           {
-            "affected_roles": "承擔記錄與交班的護理員",
+            "affected_roles": "承擔紀錄與交班的護理員",
             "consequence": "照護連續性下降，影響責任追溯。",
             "evidence_refs": [
               "onet-details",
               "source-pack-onet-custom"
             ],
             "id": "single-coverage",
-            "mitigation": "結構化記錄、交班核對與質控抽查。",
-            "scenario": "記錄與交班缺失",
-            "title": "記錄與交班缺失"
+            "mitigation": "結構化紀錄、交班核對與質控抽查。",
+            "scenario": "紀錄與交班缺失",
+            "title": "紀錄與交班缺失"
           },
           {
             "affected_roles": "在護士指導下工作的護理員",
@@ -14123,7 +13631,7 @@
               "onet-scope"
             ],
             "id": "delivery-acceptance",
-            "mitigation": "中國醫療機構：2020通知第十八項要求醫療護理員在醫務人員指導下提供生活照護、輔助活動，嚴禁從事醫療護理專業技術工作；2025免陪照護試點不是這項機構範圍禁令的唯一依據。機構授權與技能等級均不能解除該禁令；居家等其他場景須另核服務範圍。",
+            "mitigation": "核對交接紀錄的版本、責任與適用範圍。",
             "scenario": "超範圍操作",
             "title": "超範圍操作"
           }
@@ -14131,171 +13639,104 @@
         "schema_version": "career.work_risk.v1",
         "source_links": [
           {
-            "href": "https://www.onetonline.org/link/details/31-1131.00",
-            "id": "onet-details",
-            "label": "O*NET美國護理員任務與工作情境",
-            "scope": "美國任務描述，非中國法定許可權或統一雙人核對規定"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+            "id": "tw-b1-pay-3",
+            "label": "勞動部職類別薪資調查表 3｜工業及服務業"
           },
           {
-            "href": "https://www.onetonline.org/link/details/31-1131.00",
-            "id": "source-pack-onet-custom",
-            "label": "O*NET美國護理員任務與工作情境",
-            "scope": "美國任務描述，非中國法定許可權或統一雙人核對規定"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435018.ods",
+            "id": "tw-b1-pay-18",
+            "label": "勞動部職類別薪資調查表 18｜醫療保健及社會工作服務業"
           },
           {
-            "href": "https://www.onetonline.org/link/details/31-1131.00",
-            "id": "onet-context",
-            "label": "O*NET美國護理員任務與工作情境",
-            "scope": "美國任務描述，非中國法定許可權或統一雙人核對規定"
+            "href": "https://www.mohw.gov.tw/dl-79325-4de89afb-2148-4e0f-8c57-56a0093e25ea.html",
+            "id": "tw-b1-law",
+            "label": "照顧服務員資格訓練計畫"
           },
           {
-            "href": "https://www.onetonline.org/link/details/31-1131.00",
-            "id": "onet-tasks",
-            "label": "O*NET美國護理員任務與工作情境",
-            "scope": "美國任務描述，非中國法定許可權或統一雙人核對規定"
-          },
-          {
-            "href": "https://www.nhc.gov.cn/yzygj/c100068/202009/281be87a5b9d447eba1b75597f4f4a9a.shtml",
-            "id": "onet-scope",
-            "label": "國家衛生健康委2020護理通知",
-            "scope": "醫療機構輔助服務人員範圍，第十八項"
+            "href": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf",
+            "id": "tw-b1-class",
+            "label": "主計總處｜職業標準分類"
           }
         ]
       },
       "career_snapshot_primary_locale": {
+        "callout": "公表健康照顧羣組包含看護及月子照護，未拆醫院助理、居家服務或各種輪值津貼。",
         "salary": {
           "bls_table": [
             {
-              "指标": "本職業精確全國工資",
-              "数值": "未取得",
-              "说明": "有界核查，不證明未釋出。"
+              "fact_ref": "tw-pay-b1-3",
+              "指标": "表 3｜工業及服務業",
+              "数值": "每月 34,230 元；全年 44.5 萬元",
+              "说明": "健康照顧人員(含看護、月子照護)，月底全時受僱 58,654 人。"
             },
             {
-              "指标": "414職業中類寬參考",
-              "数值": "中位5.00萬元/年（2025）",
-              "说明": "10—90分位3.00—9.91萬元/年，企業健康體育休閒多職業，非護理員工資；205不可作代理。"
-            },
-            {
-              "指标": "2025行業背景",
-              "数值": "146,266 / 75,631元/年",
-              "说明": "衛生和社會工作非私營/私營單位行業均值，非職業中位數。"
+              "fact_ref": "tw-pay-b1-18",
+              "指标": "表 18｜醫療保健及社會工作服務業",
+              "数值": "每月 34,255 元；全年 44.7 萬元",
+              "说明": "健康照顧人員(含看護、月子照護)，月底全時受僱 55,477 人。"
             }
           ],
-          "china_ai_row": {
-            "$join": [
-              "美國31-1131在持證護理人員指導下工作；認證護理助理CNA、給藥助理CMA依州別、實際任務與僱主要求核對，目錄或培訓不等於授權，不能移植中國。",
-              "本頁工具輔助為編輯假設，不能批准照護或技術工作。"
-            ],
-            "separator": "；"
-          },
-          "china_class_row": {
-            "$item": "nursing-assistants.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
+          "china_ai_row": "公表未分列工具對待遇的影響。",
+          "china_class_row": "健康照顧人員(含看護、月子照護)",
           "china_edu_table": [
             {
-              "学历段": "照護或護理相關培訓",
-              "岗位方向": "醫療護理員五級能力的基礎",
-              "说明": "按《醫療護理員培訓大綱（試行）》組織，以患者為主要服務物件者不少於 120 學時。"
+              "学历段": "準備",
+              "岗位方向": "職務規範",
+              "说明": "先核對招募條件及應備文件。"
             },
             {
-              "学历段": "醫療護理員職業技能等級",
-              "岗位方向": "分級從事生活照護與部分輔助工作的依據",
-              "说明": "2024標準五級/初級工至一級/高階技師；按各等級申報條件核對，不是所有崗位統一逐級門檻，更非護士許可。"
+              "学历段": "入門",
+              "岗位方向": "訓練",
+              "说明": "問清楚哪些工作有人督導。"
             },
             {
-              "学历段": "認證護理助理認證（美國）",
-              "岗位方向": "部分州對護理員崗位的認證要求",
-              "说明": "按州批准的培訓與能力評估核對，不等同獨立執業許可權。"
+              "学历段": "在職",
+              "岗位方向": "交接",
+              "说明": "要能讀回操作紀錄與審定版本。"
             },
             {
-              "学历段": "給藥助理認證（美國）",
-              "岗位方向": "在部分州允許承擔給藥任務的前提",
-              "说明": "按州法規與機構授權核對，授權範圍不得外推。"
+              "学历段": "進階",
+              "岗位方向": "複核",
+              "说明": "適用執業資格依案另行核對。"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "醫院與住院病區",
-              "需求": "需核對科室授權、排班與照護範圍。"
+              "行业": "全體工業及服務業",
+              "需求": "可看錶 3 的發表職類。"
             },
             {
-              "行业": "護理院與長期照護機構",
-              "需求": "需核對照護強度、班次與用工方式。"
+              "行业": "醫療保健及社會工作服務業",
+              "需求": "比對表 18 的對應職類。"
             },
             {
-              "行业": "醫養結合與居家照護",
-              "需求": "需核對上門服務、家屬溝通與責任交接要求。"
+              "行业": "個別用人單位",
+              "需求": "另確認值勤、津貼與獎金條件。"
             }
           ],
-          "china_intl": "2025年城鎮單位就業人員年平均工資情況｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
-          "china_name_row": {
-            "$item": "nursing-assistants.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "可用公開職責與技能資訊做職業探索，但不能據此推導個人薪資。",
-          "china_open_note": "如需薪資判斷，應回到具體城市、機構型別、崗位級別和公開招聘條件核對。",
-          "china_ref": "人社部2025企業薪酬調查｜https://www.mohrss.gov.cn/SYrlzyhshbzb/laodongguanxi_/fwyd/202607/t20260708_579822.html",
-          "china_salary_note": {
-            "$join": [
-              "以下數字是行業背景，未取得精確護理員全國職業工資。",
-              {
-                "$item": "nursing-assistants.china-salary.career-snapshot-primary-locale.4",
-                "block": "china-salary",
-                "copy_key": "career.item.career-snapshot-primary-locale",
-                "type": "prose"
-              },
-              {
-                "$item": "nursing-assistants.china-salary.career-snapshot-primary-locale.5",
-                "block": "china-salary",
-                "copy_key": "career.item.career-snapshot-primary-locale",
-                "type": "prose"
-              }
-            ],
-            "separator": "；"
-          },
+          "china_intl": "美國調查方法另參考 BLS OEWS｜https://www.bls.gov/oes/",
+          "china_name_row": "臺灣薪資調查比較",
+          "china_open": "職缺條件向招募單位確認。",
+          "china_ref": "勞動部薪資原表｜https://statdb.mol.gov.tw/html/s3/svy14/i0000081435000.htm",
+          "china_salary_note": "月欄是 114 年 7 月平均經常性薪資，年欄是 113 年全年在職者平均所得，均為新臺幣。",
           "china_salary_table": [
             {
-              "城市/区间": "醫療護理員全國職業工資",
-              "月薪参考": "未取得，不代填月薪"
+              "城市/区间": "表 3｜工業及服務業",
+              "月薪参考": "34,230 元"
             },
             {
-              "城市/区间": "414職業中類寬參考（企業）",
-              "月薪参考": "中位年5萬元÷12≈4167元/月，僅算術等值，非護理員月薪"
+              "城市/区间": "表 18｜醫療保健及社會工作服務業",
+              "月薪参考": "34,255 元"
             },
             {
-              "城市/区间": "衛生和社會工作行業背景",
-              "月薪参考": "2025非私營146,266、私營75,631元/年；非月薪"
+              "城市/区间": "同地相近職級",
+              "月薪参考": "按書面待遇及每月固定津貼比較。"
             }
           ],
-          "china_soc_row": {
-            "$join": [
-              {
-                "$item": "nursing-assistants.china-salary.career-snapshot-primary-locale.2",
-                "block": "china-salary",
-                "copy_key": "career.item.career-snapshot-primary-locale",
-                "type": "prose"
-              }
-            ],
-            "separator": "；"
-          },
-          "sources_note": "2020醫療機構護理通知、2024技能標準、2019培訓；2025企業414與NBS行業參考",
-          "ui": {
-            "ai_heading": "工具與責任邊界",
-            "driver_heading": "影響因素",
-            "official_heading": "中國工資資料狀態",
-            "scenario_caption": "精確工資缺口、414企業職業中類寬參考與行業均值分開閱讀，不作個人報價。",
-            "scenario_heading": "場景化判斷",
-            "scenario_interpretation_label": "解釋",
-            "scenario_role_label": "崗位方向",
-            "scenario_value_label": "資料狀態"
-          },
-          "us_growth": "平均（3%，2025—2035）",
-          "us_median": "$42,260"
+          "china_soc_row": "依主計總處分類，使用實際工作內容核對。",
+          "us_growth": "美國就業預測見下方獨立資料。",
+          "us_median": "美國薪資統計與臺灣表列分開閱讀。"
         }
       },
       "career_snapshot_secondary_locale": {
@@ -14329,7 +13770,7 @@
           {
             "指标": "就業人數",
             "数值": "1,505,900 人（2025）",
-            "说明": "O*NET/BLS 2024 年精確職業就業規模，不是當前招聘數量｜https://www.onetonline.org/link/localtrends/31-1131.00"
+            "说明": "O*NET/BLS 2024 年精確職業就業規模，不是當前招募數量｜https://www.onetonline.org/link/localtrends/31-1131.00"
           },
           {
             "指标": "就業前景 2025—2035",
@@ -14337,15 +13778,15 @@
             "说明": "2025—2035 年精確職業就業預測，O*NET 標註為 Bright Outlook｜https://www.onetonline.org/link/localtrends/31-1131.00"
           },
           {
-            "指标": "就業崗位空缺（2025—2035 年均）",
+            "指标": "就業職務空缺（2025—2035 年均）",
             "数值": "196,200 個/年",
             "说明": "預測期年均空缺，含增長與替換需求；不等於個人錄用機率｜https://www.onetonline.org/link/localtrends/31-1131.00"
           }
         ],
-        "boundary": "美國資料只適用於 nursing-assistants 31-1131.00 的標註期間；不外推中國，也不構成個人收入或錄用保證。",
+        "boundary": "核對交接紀錄的版本、責任與適用範圍。",
         "direct_answer": {
           "$join": [
-            "護理員的美國中位年薪與分位來自 2025 BLS OEWS 全國調查，可單獨引用但不能換算為中國大陸個人收入。",
+            "臺灣數字以本頁勞動部職類薪資表為準。",
             {
               "$item": "nursing-assistants.us-salary.career-snapshot-secondary-locale.1",
               "block": "us-salary",
@@ -14361,38 +13802,38 @@
             "factor": "機構型別與班次"
           },
           {
-            "answer": "核對州級認證（如 CNA/CMA）與僱主授權對崗位與報酬的影響。",
+            "answer": "核對州級認證（如 CNA/CMA）與僱主授權對職務與報酬的影響。",
             "factor": "州別與認證要求"
           },
           {
-            "answer": "核對培訓、能力評估與可複核照護記錄的實際要求。",
+            "answer": "核對訓練、能力評估與可複核照護紀錄的實際要求。",
             "factor": "資格與經驗"
           }
         ],
         "factors_heading": "影響實際報價的因素",
-        "growth": "平均（3%，2025—2035，精确职业口径）",
+        "growth": "平均（3%，2025—2035，精確職業口徑）",
         "heading": "護理員的美國薪資與就業資料邊界",
-        "industry_heading": "崗位核對場景（編輯歸納）",
-        "industry_period": "查询2026-10-01；场景为编辑归纳",
+        "industry_heading": "職務核對場景（編輯歸納）",
+        "industry_period": "查詢2026-10-01；場景爲編輯歸納",
         "industry_rows": [
           {
             "industry": "醫院",
-            "median": "需核對具體崗位",
+            "median": "需核對具體職務",
             "note": "科室、排班與授權範圍可能不同。"
           },
           {
             "industry": "護理院與長期照護機構",
-            "median": "需核對具體崗位",
+            "median": "需核對具體職務",
             "note": "照護強度、班次與用工方式可能不同。"
           },
           {
             "industry": "服務機構與轉運協助",
-            "median": "需核對具體崗位",
+            "median": "需核對具體職務",
             "note": "上門服務與責任交接安排可能不同。"
           },
           {
             "industry": "其他僱主與地區",
-            "median": "需核對具體崗位",
+            "median": "需核對具體職務",
             "note": "州別認證、經驗與福利會改變實際條件。"
           }
         ],
@@ -14430,7 +13871,7 @@
             "question": "分位數如何使用？"
           },
           {
-            "answer": "它是職業就業存量，不是當前招聘數量。",
+            "answer": "它是職業就業存量，不是當前招募數量。",
             "question": "就業人數代表什麼？"
           },
           {
@@ -14502,7 +13943,7 @@
           }
         ]
       },
-      "definition_block": "護理員在持證護理人員指導下提供或協助基礎照護，包括觀察健康狀況、餵食、沐浴、穿衣、儀容整理、如廁與患者移動，並可能在指導下給藥及完成其他健康相關任務。 以上為美國31-1131職責，給藥與輔助技術任務須核州規則及具體授權；中國醫療機構：2020通知第十八項要求醫療護理員在醫務人員指導下提供生活照護、輔助活動，嚴禁從事醫療護理專業技術工作；2025免陪照護試點不是這項機構範圍禁令的唯一依據。機構授權與技能等級均不能解除該禁令；居家等其他場景須另核服務範圍。",
+      "definition_block": "照顧服務員與病房助理協助生活照顧、非醫療環境整理及交班，受僱場域與專業照護分工決定可做的工作。",
       "faq_block": {
         "items": {
           "$item": "nursing-assistants.sources.faq-block.1",
@@ -14518,39 +13959,23 @@
           "copy_key": "career.item.fit-decision-checklist",
           "type": "prose"
         },
-        "summary": "先驗證能否在高體力消耗與感染暴露下堅持生活照護與準確上報，再判斷是否值得投入培訓與崗位考核。",
-        "title": "護理員"
+        "summary": "先認識病房和居家兩種班別，再問需受過哪些訓練及由誰督導。",
+        "title": "喜歡生活照顧和固定交班嗎？"
       },
       "fit_decision_checklist": {
         "boundary": {
-          "$item": "nursing-assistants.quick-decision.fermat-decision-card.1",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "how": {
-          "$join": [
-            {
-              "$item": "nursing-assistants.quick-decision.fit-decision-checklist.3",
-              "block": "quick-decision",
-              "copy_key": "career.item.fit-decision-checklist",
-              "type": "prose"
-            },
-            "參考：已給兩筆合計250毫升，與300相差50毫升，原因未知不能補寫第三筆；Q12/Q21不一致不能自行認定同一人。主訴按09:05原話記錄，護士接收確認與飲食/移動限制未知。紙面草案標明須及時按機構流程交有許可權醫務人員核驗，不能說已接收或安全；真實異常應及時報告，不能等七日計劃結束。"
-          ],
-          "separator": "；"
-        },
-        "suit": {
           "$item": "nursing-assistants.quick-decision.fit-decision-checklist.2",
           "block": "quick-decision",
           "copy_key": "career.item.fermat-decision-card",
           "type": "prose"
-        }
+        },
+        "how": "整理一頁交班時點與待追蹤欄，查應徵的機構與受僱型態。",
+        "suit": "看見非自己職責的問題會找值班人，而非默默留在待辦。"
       },
       "hero": {
-        "h1": "护理员",
-        "quick_answer": "护理员（O*NET 31-1131.00）在持证护理人员指导下提供喂食、沐浴、穿衣、如厕与患者转运等基础照护并记录生命体征；美国通常须完成州批准的护理员培训并通过能力评估，中国大陆按《医疗护理员国家职业标准（2024版）》分级并在护士指导下工作。",
-        "title": "护理员"
+        "h1": "照顧服務員與病房照護助理",
+        "quick_answer": "你若享受幫人把日常過得更順，能接受定時交班與反覆清點，可先多看照服現場。",
+        "title": "照顧服務員與病房照護助理"
       },
       "market_signal_card": {
         "context_links": [
@@ -14604,9 +14029,9 @@
           {
             "geography": "美國全國",
             "horizon": "2025",
-            "interpretation": "2025職業存量，年均空缺含增長與替換，不是當期招聘數量。",
-            "limitation": "宏觀預測，不是個人錄用機率；頁面未給出崗位與地區的結構變化。",
-            "metric": "美國在崗人數",
+            "interpretation": "2025職業存量，年均空缺含增長與替換，不是當期招募數量。",
+            "limitation": "宏觀預測，不是個人錄用機率；頁面未給出職務與地區的結構變化。",
+            "metric": "美國在職人數",
             "occupation_scope": "精確職業 31-1131.00（美國）",
             "source_id": "bls",
             "value": "1,505,900 人"
@@ -14615,7 +14040,7 @@
             "geography": "美國全國",
             "horizon": "2025—2035",
             "interpretation": "含增長與離職退休等替換需求，不是淨新增。",
-            "limitation": "宏觀年均預測，不是錄用機率或即時招聘數。",
+            "limitation": "宏觀年均預測，不是錄用機率或即時招募數。",
             "metric": "美國年均職位空缺",
             "occupation_scope": "精確職業31-1131",
             "source_id": "ep",
@@ -14625,78 +14050,74 @@
         "schema_version": "career.outlook_transitions.v1",
         "source_links": [
           {
-            "href": "https://www.onetonline.org/link/localtrends/31-1131.00",
-            "id": "bls",
-            "label": "O*NET：美國就業預測",
-            "scope": "2025職業就業、2025—2035增長和年均空缺"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+            "id": "tw-b1-pay-3",
+            "label": "勞動部職類別薪資調查表 3｜工業及服務業"
           },
           {
-            "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
-            "id": "ep",
-            "label": "BLS2025—2035職業預測31-1131",
-            "scope": "BLS2.6%精確增長，O*NET取整3%；2025存量與年均空缺"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435018.ods",
+            "id": "tw-b1-pay-18",
+            "label": "勞動部職類別薪資調查表 18｜醫療保健及社會工作服務業"
           },
           {
-            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
-            "id": "nbs",
-            "label": "國家統計局 2025 年城鎮單位就業人員年平均工資情況",
-            "scope": "行業門類代理口徑（衛生和社會工作）"
+            "href": "https://www.mohw.gov.tw/dl-79325-4de89afb-2148-4e0f-8c57-56a0093e25ea.html",
+            "id": "tw-b1-law",
+            "label": "照顧服務員資格訓練計畫"
           },
           {
-            "href": "https://www.onetonline.org/link/details/31-1131.00",
-            "id": "onet",
-            "label": "O*NET 31-1131.00 詳細職業檔案",
-            "scope": "精確職業任務與工作情境"
+            "href": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf",
+            "id": "tw-b1-class",
+            "label": "主計總處｜職業標準分類"
           }
         ],
         "transitions": [
           {
             "capability_gaps": "缺少註冊護士學歷與執照，需補教育與資格考試。",
-            "shared_capabilities": "觀察記錄與溝通是待核遷移線索；不證明目標護理判斷、給藥或急救許可權。",
+            "shared_capabilities": "觀察紀錄與溝通是待覈遷移線索；不證明目標護理判斷、給藥或急救權限。",
             "target_href": "/zh/career/jobs/registered-nurses",
             "target_slug": "registered-nurses",
             "target_title": "註冊護士",
-            "transition_distance": "編輯比較方向：須按目標崗位核教育、訓練和許可權，無自動轉崗距離結論。"
+            "transition_distance": "編輯比較方向：須按目標職務核教育、訓練和權限，無自動轉崗距離結論。"
           },
           {
-            "capability_gaps": "美國LPN/LVN須核專門教育、州執照與具體監督範圍，不能以中國護士或APRN名稱替代。",
-            "shared_capabilities": "觀察記錄與溝通是待核遷移線索；不證明目標護理判斷、給藥或急救許可權。",
+            "capability_gaps": "依臺灣主管機關與任用單位核對實際工作範圍。",
+            "shared_capabilities": "觀察紀錄與溝通是待覈遷移線索；不證明目標護理判斷、給藥或急救權限。",
             "target_href": "/zh/career/jobs/licensed-practical-and-licensed-vocational-nurses",
             "target_slug": "licensed-practical-and-licensed-vocational-nurses",
             "target_title": "執業護士與職業護士",
-            "transition_distance": "編輯比較方向：須按目標崗位核教育、訓練和許可權，無自動轉崗距離結論。"
+            "transition_distance": "編輯比較方向：須按目標職務核教育、訓練和權限，無自動轉崗距離結論。"
           },
           {
             "capability_gaps": "分別核居家健康與個人照護的任務、訓練、監督和服務物件。",
-            "shared_capabilities": "生活照護與溝通是待核遷移線索，須另核居家健康與個人照護差異。",
+            "shared_capabilities": "生活照護與溝通是待覈遷移線索，須另核居家健康與個人照護差異。",
             "target_href": "/zh/career/jobs/home-health-aides-and-personal-care-aides",
             "target_slug": "home-health-aides-and-personal-care-aides",
             "target_title": "居家健康助理與個人護理員",
-            "transition_distance": "編輯比較方向：須按目標崗位核教育、訓練和許可權，無自動轉崗距離結論。"
+            "transition_distance": "編輯比較方向：須按目標職務核教育、訓練和權限，無自動轉崗距離結論。"
           },
           {
-            "capability_gaps": "不含機構臨床任務，報酬與用工方式差異較大。",
+            "capability_gaps": "不含機構臨牀任務，報酬與用工方式差異較大。",
             "shared_capabilities": "個人生活照護與陪伴能力重疊。",
             "target_href": "/zh/career/jobs/personal-care-aides",
             "target_slug": "personal-care-aides",
             "target_title": "個人護理員",
-            "transition_distance": "編輯比較方向：須按目標崗位核教育、訓練和許可權，無自動轉崗距離結論。"
+            "transition_distance": "編輯比較方向：須按目標職務核教育、訓練和權限，無自動轉崗距離結論。"
           },
           {
             "capability_gaps": "需補門診流程與行政技能，非住院照護。",
-            "shared_capabilities": "溝通與記錄習慣可部分遷移。",
+            "shared_capabilities": "溝通與紀錄習慣可部分遷移。",
             "target_href": "/zh/career/jobs/medical-assistants",
             "target_slug": "medical-assistants",
             "target_title": "醫療助理",
-            "transition_distance": "編輯比較方向：須按目標崗位核教育、訓練和許可權，無自動轉崗距離結論。"
+            "transition_distance": "編輯比較方向：須按目標職務核教育、訓練和權限，無自動轉崗距離結論。"
           },
           {
-            "capability_gaps": "需補院前急救培訓與州級認證。",
-            "shared_capabilities": "觀察記錄與溝通是待核遷移線索；不證明目標護理判斷、給藥或急救許可權。",
+            "capability_gaps": "需補院前急救訓練與州級認證。",
+            "shared_capabilities": "觀察紀錄與溝通是待覈遷移線索；不證明目標護理判斷、給藥或急救權限。",
             "target_href": "/zh/career/jobs/emergency-medical-technicians",
             "target_slug": "emergency-medical-technicians",
             "target_title": "急診醫療技術員",
-            "transition_distance": "編輯比較方向：須按目標崗位核教育、訓練和許可權，無自動轉崗距離結論。"
+            "transition_distance": "編輯比較方向：須按目標職務核教育、訓練和權限，無自動轉崗距離結論。"
           },
           {
             "capability_gaps": "照護內容更窄，需補環境與保障流程。",
@@ -14704,15 +14125,15 @@
             "target_href": "/zh/career/jobs/orderlies",
             "target_slug": "orderlies",
             "target_title": "護工",
-            "transition_distance": "編輯比較方向：須按目標崗位核教育、訓練和許可權，無自動轉崗距離結論。"
+            "transition_distance": "編輯比較方向：須按目標職務核教育、訓練和權限，無自動轉崗距離結論。"
           },
           {
-            "capability_gaps": "需補管理與質量改進能力，通常要求更高學歷。",
+            "capability_gaps": "需補管理與品質改進能力，通常要求更高學歷。",
             "shared_capabilities": "一線照護經驗有助於理解運營需求。",
             "target_href": "/zh/career/jobs/medical-and-health-services-managers",
             "target_slug": "medical-and-health-services-managers",
             "target_title": "醫療與健康服務經理",
-            "transition_distance": "編輯比較方向：須按目標崗位核教育、訓練和許可權，無自動轉崗距離結論。"
+            "transition_distance": "編輯比較方向：須按目標職務核教育、訓練和權限，無自動轉崗距離結論。"
           }
         ]
       },
@@ -14722,7 +14143,7 @@
         "rows": [
           {
             "alternate_value": null,
-            "label": "興趣程式碼",
+            "label": "興趣代碼",
             "secondary_value": null,
             "value": "SRC（社會型、現實型、常規型）"
           },
@@ -14764,7 +14185,7 @@
                   "copy_key": "career.item.personality-fit-block",
                   "type": "prose"
                 },
-                "SRC可探索助人、具體協助與有序記錄偏好。 用ABC核對記錄，不把助人興趣當護理許可。"
+                "SRC可探索助人、具體協助與有序紀錄偏好。 用ABC核對紀錄，不把助人興趣當護理許可。"
               ],
               "separator": "；"
             },
@@ -14785,16 +14206,16 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "list"
             },
-            "watchout": "興趣程式碼只描述活動偏好，不能替代帶教評價與真實工作樣本。"
+            "watchout": "興趣代碼只描述活動偏好，不能替代帶教評價與真實工作樣本。"
           },
           {
-            "answer": "大五維度可討論盡責、合作與情緒穩定的自我觀察。 與長期記錄和帶教反饋核對，不按分數錄用。",
+            "answer": "大五維度可討論盡責、合作與情緒穩定的自我觀察。 與長期紀錄和帶教反饋核對，不按分數錄用。",
             "cta_href": "/zh/tests/big-five-personality-test-ocean-model",
             "cta_label": "做一次大五人格測評",
             "evidence_level": "探索性證據，不構成錄用或能力結論。",
             "id": "big-five",
             "label": "大五人格測評（Big Five）",
-            "question": "大五能驗證持續記錄習慣嗎？",
+            "question": "大五能驗證持續紀錄習慣嗎？",
             "signals": {
               "$item": "nursing-assistants.fit.personality-fit-block.2",
               "block": "fit",
@@ -14820,7 +14241,7 @@
             "watchout": "MBTI 不是職業選拔工具。"
           },
           {
-            "answer": "九型敘事可用於反思衝突時自己的應對動機。 不是臨床或能力測試。",
+            "answer": "九型敘事可用於反思衝突時自己的應對動機。 不是臨牀或能力測試。",
             "cta_href": "/zh/tests/holland-career-interest-test-riasec",
             "cta_label": "先做職業興趣探索（RIASEC）",
             "evidence_level": "探索性證據，不構成錄用或能力結論。",
@@ -14833,7 +14254,7 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "list"
             },
-            "watchout": "九型人格不是臨床或能力測評。"
+            "watchout": "九型人格不是臨牀或能力測評。"
           },
           {
             "answer": "此處只討論編號、時間與數量核對的工作要求。 ABC算250與差50不能證明IQ或醫療勝任。",
@@ -14868,12 +14289,12 @@
             "watchout": "情緒智力不能替代壓力承受與自控的持續評估。"
           }
         ],
-        "boundary": "本頁測評用於職業探索，不能代替訓練、資格、帶教評價或機構授權。中國醫療機構：2020通知第十八項要求醫療護理員在醫務人員指導下提供生活照護、輔助活動，嚴禁從事醫療護理專業技術工作；2025免陪照護試點不是這項機構範圍禁令的唯一依據。機構授權與技能等級均不能解除該禁令；居家等其他場景須另核服務範圍。",
+        "boundary": "依臺灣主管機關與任用單位核對實際工作範圍。",
         "direct_answer": "護理員的核心價值在於在高體力消耗與感染暴露下完成生活照護並準確上報觀察結果；工具不能替代現場照護、核對與異常上報的專業判斷。",
         "directions": [
           {
             "direction": "註冊護士",
-            "fit_signals": "希望比較護理判斷責任；護理員紙面記錄不能證明註冊護士臨床評估能力。",
+            "fit_signals": "希望比較護理判斷責任；護理員紙面紀錄不能證明註冊護士臨牀評估能力。",
             "target": {
               "href": "/zh/career/jobs/registered-nurses",
               "slug": "registered-nurses",
@@ -14899,7 +14320,7 @@
               "slug": "home-health-aides-and-personal-care-aides",
               "title": "居家健康助理與個人護理員"
             },
-            "watchouts": "居家健康與個人照護範圍不同；核服務方、資格與監督，不按場所作技術許可權結論。"
+            "watchouts": "居家健康與個人照護範圍不同；核服務方、資格與監督，不按場所作技術權限結論。"
           },
           {
             "direction": "醫療助理",
@@ -14919,11 +14340,11 @@
               "slug": "emergency-medical-technicians",
               "title": "急診醫療技術員"
             },
-            "watchouts": "需專門培訓與州級認證。"
+            "watchouts": "需專門訓練與州級認證。"
           },
           {
             "direction": "醫療與健康服務經理",
-            "fit_signals": "醫療運營、排班與質量管理。",
+            "fit_signals": "醫療運營、排班與品質管理。",
             "target": {
               "href": "/zh/career/jobs/medical-and-health-services-managers",
               "slug": "medical-and-health-services-managers",
@@ -14936,10 +14357,10 @@
         "questions": [
           {
             "answer": "不能。SRC 只描述活動偏好，適配還取決於訓練表現、帶教反饋與真實工作樣本。",
-            "question": "興趣程式碼能決定我適合做護理員嗎？"
+            "question": "興趣代碼能決定我適合做護理員嗎？"
           },
           {
-            "answer": "本頁測評只用於自我探索，不構成選拔標準；錄用條件以官方資格與崗位要求為準。",
+            "answer": "本頁測評只用於自我探索，不構成選拔標準；錄用條件以官方資格與職務要求為準。",
             "question": "人格測評會被僱主用來篩選嗎？"
           },
           {
@@ -14947,7 +14368,7 @@
             "question": "做護理員需要怎樣的能力與工作方式？"
           },
           {
-            "answer": "該職業通常在持證護理人員指導下工作，拒不接受複核與指導會與崗位要求衝突，需要謹慎評估。",
+            "answer": "該職業通常在持證護理人員指導下工作，拒不接受複核與指導會與職務要求衝突，需要謹慎評估。",
             "question": "不喜歡被監督的人適合做護理員嗎？"
           },
           {
@@ -14960,14 +14381,14 @@
           },
           {
             "answer": "現有證據只支援任務層輔助：餵食、沐浴、轉運、觀察與上報仍須由受訓人員在現場完成，官方來源未給出替代結論。",
-            "question": "AI 會減少護理員崗位嗎？"
+            "question": "AI 會減少護理員職務嗎？"
           },
           {
-            "answer": "中國醫療護理員4-14-01-02是相近角色供比較，不是美國31-1131法定等價對映。2024國家職業標準規定生活照護與醫務人員指導下的部分輔助工作、五個技能等級；等級不能替代護士許可權。2025醫院免陪照護試點明確醫療護理員不屬於衛生專業技術人員，提供生活照護，不得從事醫療護理專業技術性工作或替代醫務人員；該試點要求不被擴寫為所有場景的統一準入法。實際崗位核對所在地及機構規則，不把美國給藥、導尿任務外推中國。 中國醫療機構：2020通知第十八項要求醫療護理員在醫務人員指導下提供生活照護、輔助活動，嚴禁從事醫療護理專業技術工作；2025免陪照護試點不是這項機構範圍禁令的唯一依據。機構授權與技能等級均不能解除該禁令；居家等其他場景須另核服務範圍。",
-            "question": "在中國大陸做護理員需要什麼？"
+            "answer": "核對交接紀錄的版本、責任與適用範圍。",
+            "question": "核對交接紀錄的版本、責任與適用範圍。"
           },
           {
-            "answer": "通常須完成州批准的護理員培訓並通過能力評估，部分州要求認證護理助理（CNA）或給藥助理（CMA）等認證。",
+            "answer": "通常須完成州批准的護理員訓練並通過能力評估，部分州要求認證護理助理（CNA）或給藥助理（CMA）等認證。",
             "question": "在美國做護理員需要什麼？"
           },
           {
@@ -14978,19 +14399,19 @@
         "schema_version": "career.fit_decision_center.v1",
         "signals": [
           {
-            "body": "你能在高體力消耗與感染暴露下保持照護與記錄習慣，並能在異常時準確上報。",
+            "body": "你能在高體力消耗與感染暴露下保持照護與紀錄習慣，並能在異常時準確上報。",
             "id": "fit",
             "label": "適合訊號",
             "tone": "positive"
           },
           {
-            "body": "你難以接受每天接觸疾病感染、血液體液與異味，或傾向省略記錄、延遲上報。",
+            "body": "你難以接受每天接觸疾病感染、血液體液與異味，或傾向省略紀錄、延遲上報。",
             "id": "caution",
             "label": "謹慎訊號",
             "tone": "caution"
           },
           {
-            "body": "60分鐘完全虛構紙面ABC包，不接觸患者或真實健康資料。A：物件編號Q12，飲食禁忌、移動協助計劃和崗位授權均未給。B：08:00飲水記錄100毫升、09:00記錄150毫升，彙總卻寫300毫升；另一頁編號Q21。C：09:05主訴“頭暈，想自己站起”，護士接收確認未給。提交原始記錄清單、數量及編號差異、未知事項與及時交接草案；不補量、不制定喂水或移動方案、不診斷或給藥。 參考：已給兩筆合計250毫升，與300相差50毫升，原因未知不能補寫第三筆；Q12/Q21不一致不能自行認定同一人。主訴按09:05原話記錄，護士接收確認與飲食/移動限制未知。紙面草案標明須及時按機構流程交有許可權醫務人員核驗，不能說已接收或安全；真實異常應及時報告，不能等七日計劃結束。",
+            "body": "相關判斷依本頁前述的工作與交接情境。",
             "id": "experiment",
             "label": "低成本體驗",
             "tone": "action"
@@ -14998,29 +14419,29 @@
         ],
         "source_links": [
           {
-            "href": "https://www.onetonline.org/link/details/31-1131.00#Interests",
-            "label": "O*NET：興趣與工作風格",
-            "usage": "用於興趣程式碼與工作風格。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+            "id": "tw-b1-pay-3",
+            "label": "勞動部職類別薪資調查表 3｜工業及服務業"
           },
           {
-            "href": "https://www.onetonline.org/link/details/31-1131.00#Education",
-            "label": "O*NET：教育與準備程度",
-            "usage": "用於教育構成與 Job Zone。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435018.ods",
+            "id": "tw-b1-pay-18",
+            "label": "勞動部職類別薪資調查表 18｜醫療保健及社會工作服務業"
           },
           {
-            "href": "https://www.onetonline.org/link/details/31-1131.00#WorkContext",
-            "label": "O*NET：工作情境",
-            "usage": "用於工作情境與暴露比例。"
+            "href": "https://www.mohw.gov.tw/dl-79325-4de89afb-2148-4e0f-8c57-56a0093e25ea.html",
+            "id": "tw-b1-law",
+            "label": "照顧服務員資格訓練計畫"
           },
           {
-            "href": "https://www.onetonline.org/link/details/31-1131.00",
-            "label": "O*NET：職業身份、任務與統計",
-            "usage": "用於職業身份、任務與統計口徑。"
+            "href": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf",
+            "id": "tw-b1-class",
+            "label": "主計總處｜職業標準分類"
           }
         ]
       },
       "primary_cta": {
-        "entry_surface": "护理员职业档案：任务、薪资、准入与边界",
+        "entry_surface": "career_job_detail",
         "href": {
           "$link": "nursing-assistants.navigation.links.1",
           "block": "navigation",
@@ -15029,10 +14450,10 @@
           "field": "url"
         },
         "label": "檢視護理員職業檔案",
-        "source_page_type": "职业档案页",
+        "source_page_type": "career_job_detail",
         "subject_key": "nursing-assistants",
-        "subject_kind": "职业",
-        "target_action": "查看职业画像与决策边界",
+        "subject_kind": "career_job",
+        "target_action": "start_riasec_test",
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": {
@@ -15055,8 +14476,8 @@
             "copy_key": "career.item.boundary-notice",
             "type": "prose"
           },
-          "source": "O*NET OnLine / U.S. Bureau of Labor Statistics / 人社部 / 國家統計局",
-          "updated_at": "本轮核对2026-10-11；共享受保护来源保原访问记录"
+          "source": "核對交接紀錄的版本、責任與適用範圍。",
+          "updated_at": "本輪核對2026-10-11；共享受保護來源保原訪問紀錄"
         },
         "note": "證據只支援護理員在標註市場和期間內的範圍性判斷，不構成個人收入、錄用或適配保證。",
         "secondary_links": [
@@ -15102,18 +14523,88 @@
           }
         ]
       },
-      "work_context_block": "工作場景以醫院、護理院與長期照護機構為主；O*NET 顯示 89% 工作日程規律、62% 每週工作 40 小時、52% 持續或幾乎持續站立、62% 持續或幾乎持續行走、75% 每天暴露於疾病或感染、74% 每天佩戴常規防護裝備。"
+      "work_context_block": "衛生福利部、照顧服務員資格訓練計畫、照顧服務員單一級技術士、長期照顧服務法、護理人員法、照護交班、值班護理師、感染管制、生活照顧。面談可展示無個資的生活照顧清單，標出家屬詢問及護理事項由不同人接。"
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
+      "interface.ai_impact.actions.heading": "不同族羣應該如何應對？",
+      "interface.ai_impact.differences.change_label": "AI 主要改變",
+      "interface.ai_impact.differences.heading": "不同工作方向受到的影響為什麼不同？",
+      "interface.ai_impact.differences.human_responsibility_label": "仍由人負責",
+      "interface.ai_impact.evidence.conclusion_label": "主要結論",
       "interface.ai_impact.evidence.heading": "這些證據支援什麼判斷？",
+      "interface.ai_impact.evidence.limitation_label": "使用限制",
+      "interface.ai_impact.evidence.source_link_label": "檢視來源 ↗",
+      "interface.ai_impact.evidence.study_scope_label": "研究對象",
+      "interface.ai_impact.heading": "AI 對職業的影響",
+      "interface.ai_impact.method_cards_label": "AI 影響判斷層次",
+      "interface.ai_impact.questions.heading": "關於 AI 與職業發展的常見問題",
+      "interface.ai_impact.questions.source_label": "來源：",
+      "interface.ai_impact.questions.source_link_label": "原始資料 ↗",
+      "interface.ai_impact.responsibility.heading": "AI 進入專業流程後，責任鏈不能斷",
+      "interface.ai_impact.risks.control_label": "控制方式：",
+      "interface.ai_impact.risks.heading": "使用 AI 的專業風險",
+      "interface.ai_impact.sources.heading": "權威來源與使用邊界",
+      "interface.ai_impact.tasks.caption": "職業任務受到人工智慧影響的比較",
+      "interface.ai_impact.tasks.change_header": "當前變化",
+      "interface.ai_impact.tasks.direction_header": "工作方向",
+      "interface.ai_impact.tasks.heading": "任務影響矩陣",
+      "interface.ai_impact.tasks.human_control_header": "人的控制點",
+      "interface.ai_impact.tasks.task_header": "任務",
+      "interface.china_salary.section_label": "臺灣數字以本頁勞動部職類薪資表為準。",
+      "interface.china_salary.sources_label": "臺灣數字以本頁勞動部職類薪資表為準。",
+      "interface.direction_comparison.conclusion_heading": "怎麼選",
+      "interface.direction_comparison.evidence_label": "職業方向比較依據",
+      "interface.direction_comparison.table.caption": "職業方向、工作產出與選擇條件比較",
+      "interface.direction_comparison.table.choice_header": "更適合什麼選擇",
+      "interface.direction_comparison.table.direction_header": "職業方向",
+      "interface.direction_comparison.table.distinction_header": "關鍵區別",
+      "interface.direction_comparison.table.work_output_header": "核心工作與產出",
+      "interface.fit.assessment_misuse_label": "別這樣用：",
+      "interface.fit.assessments_heading": "不要用一個測試替你決定職業",
+      "interface.fit.direction_caution_label": "注意：",
+      "interface.fit.direction_match_label": "更匹配：",
       "interface.fit.directions_heading": "相鄰方向與比較維度",
-      "interface.fit.interest_code_heading": "興趣程式碼與工作風格（O*NET）",
+      "interface.fit.interest_baseline_label": "O*NET 職業興趣基線",
+      "interface.fit.interest_code_heading": "興趣代碼與工作風格（O*NET）",
+      "interface.fit.interest_experience_heading": "這類工作的興趣體驗",
+      "interface.fit.questions_heading": "職業適配常見問題",
+      "interface.fit.related_career_label": "檢視相關職業：",
+      "interface.navigation.desktop_heading": "職業檔案",
+      "interface.navigation.mobile_heading": "目錄",
+      "interface.outlook.capability_gaps_label": "需補足",
+      "interface.outlook.detail_link_label": "檢視職業詳情",
+      "interface.outlook.evidence_heading": "三類資料，三種不同口徑",
+      "interface.outlook.evidence_limitation_label": "不能說明",
+      "interface.outlook.shared_capabilities_label": "可遷移",
+      "interface.outlook.transitions_heading": "現有能力可以遷移到哪裡？",
+      "interface.outlook.transitions_intro": "這些是能力鄰近關係，不代表自動晉升或無需補課。",
+      "interface.path.competence_ladder_heading": "能力階梯：晉升看什麼證據？",
+      "interface.path.credential_boundary_label": "資格邊界",
+      "interface.path.next_step_label": "下一步",
+      "interface.path.promotion_evidence_label": "晉升證據",
+      "interface.path.responsibilities_label": "典型職責",
+      "interface.profile.comparison.dimension_header": "維度",
+      "interface.profile.comparison.primary_header": "主要方向",
+      "interface.profile.comparison.secondary_header": "比較方向",
+      "interface.profile.responsibilities_heading": "核心工作",
+      "interface.quick_decision.caution_heading": "哪些情況應慎重考慮照顧服務員與病房照護助理？",
+      "interface.quick_decision.experiment_heading": "如何用紙筆試做評估自己是否適合？",
+      "interface.quick_decision.suit_heading": "哪些工作習慣有助於適應照顧服務員與病房照護助理？",
+      "interface.risk.affected_roles_label": "主要職務",
+      "interface.risk.consequence_label": "可能後果",
+      "interface.risk.evidence_label": "依據",
+      "interface.risk.mitigation_label": "降低風險",
+      "interface.risk.scenario_label": "典型場景",
+      "interface.sources.heading": "資料來源",
+      "interface.sources.limitation_label": "使用限制",
+      "interface.sources.original_source_link_label": "檢視原始資料",
       "interface.us_salary.industry.industry_header": "行業",
       "interface.us_salary.industry.interpretation_header": "說明",
       "interface.us_salary.section_label": "美國工資與就業",
       "interface.us_salary.sources_label": "來源：2025 BLS OEWS（經 O*NET 轉發）"
     },
+    "locale": "zh-TW",
     "native_items": [
       {
         "block": "path",
@@ -15121,13 +14612,6 @@
         "id": "nursing-assistants.path.entry-role-comparison.10",
         "location": "entry_decisions",
         "type": "table"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.entry-work-sample-data",
-        "id": "nursing-assistants.path.entry-work-sample-data.3",
-        "location": "entry_decisions",
-        "type": "notice"
       },
       {
         "block": "path",
@@ -15142,13 +14626,6 @@
         "id": "nursing-assistants.path.interview-probation.4",
         "location": "entry_decisions",
         "type": "table"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.seven-day-trial",
-        "id": "nursing-assistants.path.seven-day-trial.5",
-        "location": "entry_decisions",
-        "type": "timeline"
       },
       {
         "block": "path",
@@ -15181,7 +14658,14 @@
       {
         "block": "path",
         "copy_key": "career.item.entry-work-sample-data",
-        "id": "nursing-assistants.path.work-sample-draft-20261110.1",
+        "id": "nursing-assistants.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "nursing-assistants.path.entry-work-sample-data.2",
         "location": "entry_decisions",
         "type": "notice"
       }
@@ -15195,13 +14679,13 @@
     },
     "section_titles": {
       "ai-impact": "AI影響度",
-      "china-salary": "中國大陸薪資參考",
+      "china-salary": "臺灣職類薪資",
       "direction-comparison": "職業方向比較",
-      "fit": "職業適配指南",
+      "fit": "工作適合度指南",
       "market-signals": "職業前景與相關職業轉向",
-      "navigation": "下一步与相关入口",
+      "navigation": "下一步與相關入口",
       "path": "入行、資格與職業發展",
-      "profile": "職業畫像",
+      "profile": "職務概況",
       "quick-decision": "快速判斷",
       "risk": "工作壓力、風險與職業邊界",
       "source-register": "資料來源",
@@ -15215,70 +14699,70 @@
         "derivation": null,
         "display_value": "O*NET 31-1131.00",
         "fact_id": "occupation-identity",
-        "market": "美国",
-        "measure": "职业代码与身份",
-        "occupation_scope": "Nursing Assistants 31-1131.00（美国在持证护理人员指导下的基础照护角色）",
-        "period": "O*NET 2026 职业档案；访问 2026-09-26",
+        "market": "美國",
+        "measure": "職業代碼與身分",
+        "occupation_scope": "Nursing Assistants 31-1131.00（美國在持證護理人員指導下的基礎照護角色）",
+        "period": "O*NET 2026 職業檔案；訪問 2026-09-26",
         "source_refs": [
           "onet-details"
         ]
       },
       {
         "derivation": null,
-        "display_value": "在持证护理人员指导下提供基础照护：观察健康状况、喂食、沐浴、穿衣、仪容整理、如厕与患者转运，并可能在指导下给药",
+        "display_value": "在持證護理人員指導下提供基礎照護：觀察健康狀況、餵食、沐浴、穿衣、儀容整理、如廁與患者轉運，並可能在指導下給藥",
         "fact_id": "tasks",
-        "market": "美国",
-        "measure": "核心任务范围",
-        "occupation_scope": "精确职业 31-1131.00",
-        "period": "O*NET 2026 职业档案；访问 2026-09-26",
+        "market": "美國",
+        "measure": "核心任務範圍",
+        "occupation_scope": "精確職業 31-1131.00",
+        "period": "O*NET 2026 職業檔案；訪問 2026-09-26",
         "source_refs": [
           "onet-details"
         ]
       },
       {
         "derivation": null,
-        "display_value": "可追溯的照护记录：生命体征与摄入排出记录、患者观察与主诉报告、移动与转运记录、饮食与清洁照护记录",
+        "display_value": "可追溯的照護紀錄：生命體徵與攝入排出紀錄、患者觀察與主訴報告、移動與轉運紀錄、飲食與清潔照護紀錄",
         "fact_id": "outputs",
-        "market": "美国",
-        "measure": "核心产出",
-        "occupation_scope": "精确职业 31-1131.00",
-        "period": "O*NET 2026 职业档案；访问 2026-09-26",
+        "market": "美國",
+        "measure": "核心產出",
+        "occupation_scope": "精確職業 31-1131.00",
+        "period": "O*NET 2026 職業檔案；訪問 2026-09-26",
         "source_refs": [
           "onet-details"
         ]
       },
       {
         "derivation": null,
-        "display_value": "SRC（社会型、现实型、常规型）",
+        "display_value": "SRC（社會型、現實型、常規型）",
         "fact_id": "interest-code",
-        "market": "美国",
-        "measure": "RIASEC 兴趣代码",
-        "occupation_scope": "精确职业 31-1131.00",
-        "period": "O*NET 2026 职业档案；访问 2026-09-26",
+        "market": "美國",
+        "measure": "RIASEC 興趣代碼",
+        "occupation_scope": "精確職業 31-1131.00",
+        "period": "O*NET 2026 職業檔案；訪問 2026-09-26",
         "source_refs": [
           "onet-summary"
         ]
       },
       {
         "derivation": null,
-        "display_value": "Job Zone 3：中等准备，SVP 6.0 至低于 7.0",
+        "display_value": "Job Zone 3：中等準備，SVP 6.0 至低於 7.0",
         "fact_id": "job-zone",
-        "market": "美国",
-        "measure": "典型入门准备",
-        "occupation_scope": "精确职业 31-1131.00",
-        "period": "O*NET 2026 职业档案；访问 2026-09-26",
+        "market": "美國",
+        "measure": "典型入門準備",
+        "occupation_scope": "精確職業 31-1131.00",
+        "period": "O*NET 2026 職業檔案；訪問 2026-09-26",
         "source_refs": [
           "onet-summary"
         ]
       },
       {
         "derivation": null,
-        "display_value": "39% 高中或同等学历；24% 中学后非学位证书；12% 部分大学教育（无学位）",
+        "display_value": "39% 高中或同等學歷；24% 中學後非學位證書；12% 部分大學教育（無學位）",
         "fact_id": "education-profile",
-        "market": "美国",
-        "measure": "新入职教育需求调查",
-        "occupation_scope": "精确职业 31-1131.00 教育调查",
-        "period": "O*NET 2026 教育调查；访问 2026-09-26",
+        "market": "美國",
+        "measure": "新到職教育需求調查",
+        "occupation_scope": "精確職業 31-1131.00 教育調查",
+        "period": "O*NET 2026 教育調查；訪問 2026-09-26",
         "source_refs": [
           "onet-summary"
         ]
@@ -15287,22 +14771,22 @@
         "derivation": null,
         "display_value": "42,260 美元/年",
         "fact_id": "us-pay",
-        "market": "美国",
-        "measure": "年薪中位数",
-        "occupation_scope": "精确职业 31-1131.00",
-        "period": "2025 BLS OEWS，经 O*NET 转发；访问 2026-09-26",
+        "market": "美國",
+        "measure": "年薪中位數",
+        "occupation_scope": "精確職業 31-1131.00",
+        "period": "2025 BLS OEWS，經 O*NET 轉發；訪問 2026-09-26",
         "source_refs": [
           "onet-wages"
         ]
       },
       {
         "derivation": null,
-        "display_value": "20.32 美元/小时",
+        "display_value": "20.32 美元/小時",
         "fact_id": "us-hourly-pay",
-        "market": "美国",
-        "measure": "时薪中位数",
-        "occupation_scope": "精确职业 31-1131.00",
-        "period": "2025 BLS OEWS，经 O*NET 转发；访问 2026-09-26",
+        "market": "美國",
+        "measure": "時薪中位數",
+        "occupation_scope": "精確職業 31-1131.00",
+        "period": "2025 BLS OEWS，經 O*NET 轉發；訪問 2026-09-26",
         "source_refs": [
           "onet-wages"
         ]
@@ -15311,10 +14795,10 @@
         "derivation": null,
         "display_value": "33,940—51,980 美元/年（第 10—90 分位）",
         "fact_id": "us-pay-range",
-        "market": "美国",
-        "measure": "年薪分位区间",
-        "occupation_scope": "精确职业 31-1131.00",
-        "period": "2025 BLS OEWS，经 O*NET 转发；访问 2026-09-26",
+        "market": "美國",
+        "measure": "年薪分位區間",
+        "occupation_scope": "精確職業 31-1131.00",
+        "period": "2025 BLS OEWS，經 O*NET 轉發；訪問 2026-09-26",
         "source_refs": [
           "onet-wages"
         ]
@@ -15323,22 +14807,22 @@
         "derivation": null,
         "display_value": "1,441,500 人（2024）",
         "fact_id": "us-employment-2024",
-        "market": "美国",
-        "measure": "就业存量",
-        "occupation_scope": "精确职业 31-1131.00",
-        "period": "2024 年就业，经 O*NET 转发；访问 2026-09-26",
+        "market": "美國",
+        "measure": "就業存量",
+        "occupation_scope": "精確職業 31-1131.00",
+        "period": "2024 年就業，經 O*NET 轉發；訪問 2026-09-26",
         "source_refs": [
           "onet-trends"
         ]
       },
       {
         "derivation": null,
-        "display_value": "1,544,900 人（2035 预计）",
+        "display_value": "1,544,900 人（2035 預計）",
         "fact_id": "us-employment-2034",
-        "market": "美国",
-        "measure": "预测就业存量",
-        "occupation_scope": "精确职业 31-1131.00",
-        "period": "2025就业、2025—2035预测；核对2026-10-11",
+        "market": "美國",
+        "measure": "預測就業存量",
+        "occupation_scope": "精確職業 31-1131.00",
+        "period": "2025就業、2025—2035預測；核對2026-10-11",
         "source_refs": [
           "bls-ep-current"
         ]
@@ -15347,10 +14831,10 @@
         "derivation": null,
         "display_value": "低於平均（2%，2024—2034）",
         "fact_id": "us-outlook",
-        "market": "美国",
-        "measure": "就业预测",
-        "occupation_scope": "精确职业 31-1131.00；Bright Outlook",
-        "period": "BLS 2024—2034 预测，经 O*NET 转发；访问 2026-09-26",
+        "market": "美國",
+        "measure": "就業預測",
+        "occupation_scope": "精確職業 31-1131.00；Bright Outlook",
+        "period": "BLS 2024—2034 預測，經 O*NET 轉發；訪問 2026-09-26",
         "source_refs": [
           "onet-trends"
         ]
@@ -15359,71 +14843,46 @@
         "derivation": null,
         "display_value": "204,100 個（2024—2034 年均）",
         "fact_id": "us-openings",
-        "market": "美国",
-        "measure": "预计职位空缺",
-        "occupation_scope": "精确职业 31-1131.00；含增长与替换需求",
-        "period": "BLS 2024—2034 预测，经 O*NET 转发；访问 2026-09-26",
+        "market": "美國",
+        "measure": "預計職位空缺",
+        "occupation_scope": "精確職業 31-1131.00；含增長與替換需求",
+        "period": "BLS 2024—2034 預測，經 O*NET 轉發；訪問 2026-09-26",
         "source_refs": [
           "onet-trends"
         ]
       },
       {
         "derivation": null,
-        "display_value": "Health Care and Social Assistance 约为主要行业",
+        "display_value": "Health Care and Social Assistance 約爲主要行業",
         "fact_id": "us-industry-distribution",
-        "market": "美国",
-        "measure": "行业分布",
-        "occupation_scope": "精确职业 31-1131.00",
-        "period": "O*NET 行业页；访问 2026-09-26",
+        "market": "美國",
+        "measure": "行業分佈",
+        "occupation_scope": "精確職業 31-1131.00",
+        "period": "O*NET 行業頁；訪問 2026-09-26",
         "source_refs": [
           "onet-industry"
         ]
       },
       {
         "derivation": null,
-        "display_value": "O*NET 工作情境：75% 每天暴露于疾病或感染、74% 每天佩戴常规防护装备、63% 认为精确性极其重要、44% 认为错误后果极其严重、71% 对他人的健康与安全负非常高责任",
+        "display_value": "O*NET 工作情境：75% 每天暴露於疾病或感染、74% 每天佩戴常規防護裝備、63% 認爲精確性極其重要、44% 認爲錯誤後果極其嚴重、71% 對他人的健康與安全負非常高責任",
         "fact_id": "care-context",
-        "market": "美国",
-        "measure": "照护暴露与体力情境",
-        "occupation_scope": "精确职业 31-1131.00",
-        "period": "O*NET 2026 职业档案；访问 2026-09-26",
+        "market": "美國",
+        "measure": "照護暴露與體力情境",
+        "occupation_scope": "精確職業 31-1131.00",
+        "period": "O*NET 2026 職業檔案；訪問 2026-09-26",
         "source_refs": [
           "onet-details"
         ]
       },
       {
         "derivation": null,
-        "display_value": "2025企业职业中类414健康、体育和休闲服务人员：P10/25/50/75/90为3.00/3.77/5.00/6.77/9.91万元/年；医疗护理员4-14-01-02归属该中类，但统计包括其他职业、限企业样本，不是护理员工资。",
-        "fact_id": "cn-industry-wage",
-        "market": "中国大陆",
-        "measure": "分类核对与工资缺口",
-        "occupation_scope": "企业职业中类414健康、体育和休闲服务人员；非护理员单列",
-        "period": "2025年；核对2026-10-11",
-        "source_refs": [
-          "mohrss-wage",
-          "cn-medical-nursing-service-2025"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "146,266 元/年（2025 非私营单位卫生和社会工作行业均值）",
-        "fact_id": "cn-industry-wage-health",
-        "market": "中国大陆",
-        "measure": "行业门类平均工资（背景）",
-        "occupation_scope": "卫生和社会工作行业门类均值，非本职业精确口径",
-        "period": "2025 年数据；访问 2026-09-26",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "美国该职业在持证护理人员指导下工作，可能需要认证护理助理（CNA）或给药助理（CMA）等州级认证；具体由州与雇主规定",
+        "display_value": "美國該職業在持證護理人員指導下工作，可能需要認證護理助理（CNA）或給藥助理（CMA）等州級認證；具體由州與僱主規定",
         "fact_id": "credential-us",
-        "market": "美国",
-        "measure": "美国资格与授权路径",
-        "occupation_scope": "精确职业 31-1131.00 相关认证与雇主规定",
-        "period": "O*NET 2026 职业档案；访问 2026-09-26",
+        "market": "美國",
+        "measure": "美國資格與授權路徑",
+        "occupation_scope": "精確職業 31-1131.00 相關認證與僱主規定",
+        "period": "O*NET 2026 職業檔案；訪問 2026-09-26",
         "source_refs": [
           "onet-cert",
           "onet-summary"
@@ -15431,40 +14890,50 @@
       },
       {
         "derivation": null,
-        "display_value": "中国医疗护理员4-14-01-02是相近角色供比较，不是美国31-1131法定等价映射。2024国家职业标准规定生活照护与医务人员指导下的部分辅助工作、五个技能等级；等级不能替代护士权限。2025医院免陪照护试点明确医疗护理员不属于卫生专业技术人员，提供生活照护，不得从事医疗护理专业技术性工作或替代医务人员；该试点要求不被扩写为所有场景的统一准入法。实际岗位核对所在地及机构规则，不把美国给药、导尿任务外推中国。",
-        "fact_id": "credential-cn",
-        "market": "中国大陆",
-        "measure": "中国资格与权限路径",
-        "occupation_scope": "医疗护理员国家职业标准与培训大纲",
-        "period": "2024 版标准；访问 2026-09-26",
-        "source_refs": [
-          "cn-medical-nursing-standard",
-          "cn-medical-nursing-service-2025"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "美国31-1131工资和趋势为精确口径；中国当前有界核查未取得精确职业工资，行业均值仅背景。",
+        "display_value": "臺灣數字以本頁勞動部職類薪資表為準。",
         "fact_id": "data-boundary",
-        "market": "美国",
-        "measure": "数据与口径边界",
-        "occupation_scope": "精确职业口径与代理口径",
-        "period": "2025 BLS OEWS / 2025—2035 预测；访问 2026-09-26",
+        "market": "美國",
+        "measure": "資料與口徑邊界",
+        "occupation_scope": "精確職業口徑與代理口徑",
+        "period": "2025 BLS OEWS / 2025—2035 預測；訪問 2026-09-26",
         "source_refs": [
-          "onet-wages",
-          "mohrss-wage"
+          "onet-wages"
         ]
       },
       {
         "derivation": "三項代表核心任務等權的模型影響指數，非實際工時佔比或失業機率。floor((0+50+0)/3+0.5)=17; fermatmind-ai-impact-v1; 2026-10-18.",
         "display_value": "17%",
         "fact_id": "fermatmind-ai-impact-estimate",
-        "market": "不限定单一地区；依赖具体组织场景",
-        "measure": "AI影响度（编辑估算）",
-        "occupation_scope": "护理员",
-        "period": "2026-10-18 评估；2026年前后工具能力边界",
+        "market": "不限定單一地區；依賴具體組織場景",
+        "measure": "AI影響度（編輯估算）",
+        "occupation_scope": "護理員",
+        "period": "2026-10-18 評估；2026年前後工具能力邊界",
         "source_refs": [
           "source-fermatmind-ai-rubric"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "每月 34,230 元；全年 44.5 萬元",
+        "fact_id": "tw-pay-b1-3",
+        "market": "臺灣",
+        "measure": "平均經常性薪資及平均全年薪資所得",
+        "occupation_scope": "健康照顧人員(含看護、月子照護)；工業及服務業",
+        "period": "114 年 7 月及 113 年全年",
+        "source_refs": [
+          "tw-b1-pay-3"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "每月 34,255 元；全年 44.7 萬元",
+        "fact_id": "tw-pay-b1-18",
+        "market": "臺灣",
+        "measure": "平均經常性薪資及平均全年薪資所得",
+        "occupation_scope": "健康照顧人員(含看護、月子照護)；醫療保健及社會工作服務業",
+        "period": "114 年 7 月及 113 年全年",
+        "source_refs": [
+          "tw-b1-pay-18"
         ]
       }
     ]
@@ -15477,9 +14946,9 @@
       "label": "AI影響度"
     },
     "badges": [
-      "日常生活照護與患者轉運",
-      "生命體徵記錄與照護交班",
-      "在持證護理人員指導下工作"
+      "臺灣職務指南",
+      "勞動部職類別薪資",
+      "離線紙本練習"
     ],
     "metrics": [
       {
@@ -15498,7 +14967,7 @@
         "availability": "available",
         "fact_ref": "us-employment-2024",
         "key": "us_employment",
-        "label": "美國在崗人數"
+        "label": "美國在職人數"
       },
       {
         "availability": "available",
@@ -15510,7 +14979,7 @@
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "中國大陸薪資參考"
+        "label": "臺灣薪資見職類調查"
       }
     ]
   },
@@ -15518,17 +14987,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "護理員（O*NET 31-1131.00）在持證護理人員指導下提供餵食、沐浴、穿衣、如廁與患者轉運等基礎照護並記錄生命體徵；本頁只依據 O*NET、BLS、人社部與國家統計局等官方來源說明職業範圍、任務、中美准入差異與工資統計口徑與邊界。"
+      "text": "從病房及長照場域認識臺灣照顧服務員的生活照顧與回報責任。用紙面題區分可協助事項，再查照服訓練、專業權責及勞動部公表的薪資範圍。"
     },
     "title": {
       "availability": "available",
-      "text": "護理員（Nursing Assistants）職業畫像｜任務、薪資、准入與邊界"
+      "text": "臺灣照顧服務員工作：生活照顧與病房交班"
     }
   },
-  "source_content_sha256": "6cb09e44963f418b30744eb827a389756f305a500a0560b68f303a0b64761a6c",
+  "source_content_sha256": "a089fed8039b8d86e6fc4ce04461f4c5b17a6848cceece9bbef804706c2d0abd",
   "subject": {
     "canonical_slug": "nursing-assistants",
-    "name": "護理員",
-    "summary": "護理員（O*NET-SOC 31-1131.00，Nursing Assistants）在持證護理人員的指導下提供或協助基礎照護，包括觀察健康狀況、餵食、沐浴、穿衣、儀容整理、如廁與患者轉運等，工作場所為醫療機構或護理機構，並可能在指導下給藥及完成其他健康相關任務。本頁只用官方來源說明職業範圍、任務、中美准入差異與統計口徑。"
+    "name": "照顧服務員與病房照護助理",
+    "summary": "照顧服務員與病房助理協助生活照顧、非醫療環境整理及交班，受僱場域與專業照護分工決定可做的工作。"
   }
 }

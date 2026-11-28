@@ -102,6 +102,25 @@ final class CareerFilePageReaderTest extends TestCase
             ->assertJsonStructure(['career_page' => ['display' => ['components' => [$primary]]]]);
     }
 
+    public function test_english_detail_projects_a_single_boundary_as_a_list_without_changing_source(): void
+    {
+        $this->publication(true);
+        $slug = 'insurance-sales-agents';
+        $source = app(CareerPageProjector::class)->read($slug, 'en');
+        $boundary = $source['display']['components']['boundary_notice'];
+        self::assertIsString($boundary);
+
+        for ($read = 0; $read < 2; $read++) {
+            $this->getJson('/api/v0.5/career/jobs/'.$slug.'?locale=en&projection_contract=career.detail.page.v1')
+                ->assertOk()
+                ->assertJsonPath('career_page.source_content_sha256', $source['source_content_sha256'])
+                ->assertJsonPath('career_page.display.components.boundary_notice', [$boundary]);
+        }
+
+        $cached = PublicProjectionCache::get(CareerFilePageReader::cacheKey($source));
+        self::assertSame($source, app(CareerJobDetailCanonicalCacheReader::class)->decode($cached));
+    }
+
     public function test_current_bilingual_occupation_classification_overrides_stale_crosswalks_and_labels_combinations(): void
     {
         $this->publication(true);

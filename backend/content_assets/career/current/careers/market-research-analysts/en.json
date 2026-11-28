@@ -2,16 +2,7 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
-      "fact:cn-business-nonprivate-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-business-private-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-national-nonprivate-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-wage-gap": {
+      "fact:b2-wage-0": {
         "status": "pending_mapping"
       },
       "fact:fermatmind-ai-impact-estimate": {
@@ -45,24 +36,6 @@
         "status": "pending_mapping"
       },
       "item:market-research-analysts.ai-impact.ai-impact-table.6": {
-        "status": "pending_mapping"
-      },
-      "item:market-research-analysts.ai-impact.ai-impact-table.7": {
-        "status": "pending_mapping"
-      },
-      "item:market-research-analysts.ai-impact.ai-impact-table.8": {
-        "status": "pending_mapping"
-      },
-      "item:market-research-analysts.china-salary.career-snapshot-primary-locale.1": {
-        "status": "pending_mapping"
-      },
-      "item:market-research-analysts.china-salary.career-snapshot-primary-locale.2": {
-        "status": "pending_mapping"
-      },
-      "item:market-research-analysts.china-salary.career-snapshot-primary-locale.3": {
-        "status": "pending_mapping"
-      },
-      "item:market-research-analysts.china-salary.career-snapshot-primary-locale.4": {
         "status": "pending_mapping"
       },
       "item:market-research-analysts.direction-comparison.adjacent-career-comparison-table.1": {
@@ -125,15 +98,6 @@
       "item:market-research-analysts.path.career-path-block.1": {
         "status": "pending_mapping"
       },
-      "item:market-research-analysts.path.career-path-block.2": {
-        "status": "pending_mapping"
-      },
-      "item:market-research-analysts.path.career-path-block.3": {
-        "status": "pending_mapping"
-      },
-      "item:market-research-analysts.path.career-path-block.4": {
-        "status": "pending_mapping"
-      },
       "item:market-research-analysts.path.career-path-block.5": {
         "status": "pending_mapping"
       },
@@ -146,13 +110,16 @@
       "item:market-research-analysts.path.career-path-block.8": {
         "status": "pending_mapping"
       },
+      "item:market-research-analysts.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:market-research-analysts.path.entry-work-sample-data.2": {
+        "status": "pending_mapping"
+      },
       "item:market-research-analysts.profile.career-quick-answers-block.8": {
         "status": "pending_mapping"
       },
       "item:market-research-analysts.profile.career-quick-answers-block.9": {
-        "status": "pending_mapping"
-      },
-      "item:market-research-analysts.profile.definition-block.1": {
         "status": "pending_mapping"
       },
       "item:market-research-analysts.profile.definition-block.10": {
@@ -170,22 +137,7 @@
       "item:market-research-analysts.profile.responsibilities-block.4": {
         "status": "pending_mapping"
       },
-      "item:market-research-analysts.profile.work-context-block.5": {
-        "status": "pending_mapping"
-      },
       "item:market-research-analysts.profile.work-context-block.6": {
-        "status": "pending_mapping"
-      },
-      "item:market-research-analysts.quick-decision.fermat-decision-card.1": {
-        "status": "pending_mapping"
-      },
-      "item:market-research-analysts.quick-decision.fermat-decision-card.2": {
-        "status": "pending_mapping"
-      },
-      "item:market-research-analysts.quick-decision.fermat-decision-card.3": {
-        "status": "pending_mapping"
-      },
-      "item:market-research-analysts.quick-decision.fermat-decision-card.4": {
         "status": "pending_mapping"
       },
       "item:market-research-analysts.risk.career-risk-cards.1": {
@@ -210,12 +162,6 @@
         "status": "pending_mapping"
       },
       "item:market-research-analysts.sources.faq.1": {
-        "status": "pending_mapping"
-      },
-      "item:market-research-analysts.us-salary.career-snapshot-secondary-locale.1": {
-        "status": "pending_mapping"
-      },
-      "item:market-research-analysts.us-salary.career-snapshot-secondary-locale.2": {
         "status": "pending_mapping"
       },
       "item:market-research-analysts.us-salary.career-snapshot-secondary-locale.3": {
@@ -7198,68 +7144,11 @@
   },
   "blocks": [
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.quick-decision",
       "id": "quick-decision",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "The following judgments concern market research analysts and marketing specialists' research and marketing practices. They do not predict hiring, qualification, authorization, or contract outcomes."
-            ]
-          },
-          "id": "market-research-analysts.quick-decision.fermat-decision-card.1",
-          "source_refs": [
-            "onet-summary"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "The core work of market research analysts and marketing specialists is to use data to support market and marketing decisions: define research questions and target markets, design surveys, interviews, or experiments and collect primary and secondary data, gather information on competitors, prices, sales, and distribution methods, analyze data and web metrics, assess marketing campaign and channel effectiveness, develop positioning, pricing, and promotion recommendations, prepare reports and forecasts, and potentially use search marketing strategies to improve search engine rankings and target-market visibility."
-            ]
-          },
-          "id": "market-research-analysts.quick-decision.fermat-decision-card.2",
-          "source_refs": [
-            "onet-tasks"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "Entirely fictional task package: provide fictional market and sales data, including 1 research-goal and sample brief, 1 set of channel and sales metrics, and 1 pricing or positioning question to answer. Within 60 minutes, write a research design, data scope and analysis framework, two recommendations with trade-off rationales, validation methods, and risks. Do not use real company, client, or personal information."
-            ]
-          },
-          "id": "market-research-analysts.quick-decision.fermat-decision-card.3",
-          "source_refs": [
-            "onet-tasks"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "Sample output and reflection: check whether the research question and scope were defined first, sample and data sources were explained, facts were distinguished from assumptions, and comparable recommendations and trade-offs were provided. Then ask yourself whether you can balance business goals and data evidence, explain conclusions to nontechnical colleagues, and accept responsibility for the evidence and consequences of recommendations."
-            ]
-          },
-          "id": "market-research-analysts.quick-decision.fermat-decision-card.4",
-          "source_refs": [
-            "onet-tasks"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7267,20 +7156,6 @@
       "copy_key": "career.block.profile",
       "id": "profile",
       "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.definition-block",
-          "data": {
-            "paragraphs": [
-              "Market research analysts frame research questions, collect customer or competitor evidence, and explain what the data supports. The U.S. figures use occupation 13-1161, which also covers marketing specialists."
-            ]
-          },
-          "id": "market-research-analysts.profile.definition-block.1",
-          "source_refs": [
-            "onet-summary"
-          ],
-          "type": "prose"
-        },
         {
           "availability": "available",
           "copy_key": "career.item.responsibilities-block",
@@ -7328,20 +7203,6 @@
           "copy_key": "career.item.work-context-block",
           "data": {
             "paragraphs": [
-              "Key judgments: whether research questions and goals are clear, samples and data scope are reliable, analytical conclusions support recommendations, recommendations account for business constraints and compliance, and conclusions exceed authorization or professional boundaries."
-            ]
-          },
-          "id": "market-research-analysts.profile.work-context-block.5",
-          "source_refs": [
-            "onet-context"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.work-context-block",
-          "data": {
-            "paragraphs": [
               "Environment and pace: primarily controlled indoor settings, with extensive email and meeting communication, prolonged data processing and report writing, and an emphasis on precision. Work involves deadlines and multiple stakeholder demands; pressure may rise when business moves quickly."
             ]
           },
@@ -7357,7 +7218,7 @@
           "copy_key": "career.item.onet-structured-fields-block",
           "data": {
             "paragraphs": [
-              "Research inputs: occupational identity, tasks, work activities, work context, skills and knowledge, interest code, education, and Job Zone for O*NET 13-1161.00. Wage, employment, and industry data on that page cover this occupation. Research conclusions do not establish mainland China's qualification, wage, or employment scope."
+              "Check the review owner and disposition."
             ]
           },
           "id": "market-research-analysts.profile.onet-structured-fields-block.7",
@@ -7372,7 +7233,7 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "Use public or fictional data. State the research question, sample, comparison method and limitations. Separate the finding from a proposed action."
+              "Use public or sample data. State the research question, sample, comparison method and limitations. Separate the finding from a proposed action."
             ]
           },
           "id": "market-research-analysts.profile.career-quick-answers-block.8",
@@ -7602,7 +7463,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "First conduct an offline exercise using entirely fictional market and sales data. Write the research design, analysis framework, recommendations, and validation boundaries without relying on unverified automated analysis to replace research judgment."
+              "First conduct an offline exercise using entirely sample market and sales data. Write the research design, analysis framework, recommendations, and validation boundaries without relying on unverified automated analysis to replace research judgment."
             ]
           },
           "id": "market-research-analysts.ai-impact.ai-impact-table.6",
@@ -7610,114 +7471,15 @@
             "internal-rubric"
           ],
           "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.ai-impact-table",
-          "data": {
-            "paragraphs": [
-              "Editorial hypothesis: assistance with organization and drafting depends on data permissions, task validation, and human review. Software skills do not equal generative AI adoption."
-            ]
-          },
-          "id": "market-research-analysts.ai-impact.ai-impact-table.7",
-          "source_refs": [
-            "internal-rubric"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.ai-impact-table",
-          "data": {
-            "paragraphs": [
-              "Use research scope, data quality, and permissions as the basis and retain original records. AI-generated samples must not be labeled as human surveys; disclose generation methods and limitations."
-            ]
-          },
-          "id": "market-research-analysts.ai-impact.ai-impact-table.8",
-          "source_refs": [
-            "aapor-code"
-          ],
-          "type": "prose"
         }
       ]
     },
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.china-salary",
       "id": "china-salary",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "Insufficient evidence: this research did not obtain a Chinese occupational wage distribution safely matching 13-1161.00. Leasing and business services urban-unit averages provide only corresponding employer-industry context. They do not prove that no public materials publish such data or cover all market research industries or individual businesses."
-            ]
-          },
-          "fact_refs": [
-            "cn-business-nonprivate-wage"
-          ],
-          "id": "market-research-analysts.china-salary.career-snapshot-primary-locale.1",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "Scope: National Bureau of Statistics 2025 average annual wages for leasing and business services employees are {{fact:cn-business-nonprivate-wage}} in urban non-private units and {{fact:cn-business-private-wage}} in urban private units; the nationwide total for urban non-private units is {{fact:cn-national-nonprivate-wage}}. All are industry measures, not this occupation's median or starting pay."
-            ]
-          },
-          "fact_refs": [
-            "cn-business-nonprivate-wage",
-            "cn-business-private-wage",
-            "cn-national-nonprivate-wage"
-          ],
-          "id": "market-research-analysts.china-salary.career-snapshot-primary-locale.2",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "Category boundary: the Ministry of Human Resources and Social Security publishes enterprise compensation survey information by occupation / position, which can be used to look up market and business service pay. This page did not obtain an entry matching O*NET 13-1161.00 exactly, so it is not used as a nationwide occupational median. Refer to competent authority publications for specifics."
-            ]
-          },
-          "fact_refs": [
-            "cn-wage-gap"
-          ],
-          "id": "market-research-analysts.china-salary.career-snapshot-primary-locale.3",
-          "source_refs": [
-            "mohrss-wage"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "Insufficient evidence: no nationwide occupational median wage, reference period, or statistical scope was obtained for market research analysts and marketing specialists in mainland China. This page displays only an industry proxy labeled as such; neither proxy figures nor US figures fill the gap."
-            ]
-          },
-          "fact_refs": [
-            "cn-wage-gap"
-          ],
-          "id": "market-research-analysts.china-salary.career-snapshot-primary-locale.4",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7725,44 +7487,6 @@
       "copy_key": "career.block.us-salary",
       "id": "us-salary",
       "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "data": {
-            "paragraphs": [
-              "US wage and employment scope for market research analysts and marketing specialists, occupation 13-1161.00"
-            ]
-          },
-          "fact_refs": [
-            "us-wage-median"
-          ],
-          "id": "market-research-analysts.us-salary.career-snapshot-secondary-locale.1",
-          "source_refs": [
-            "onet-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "data": {
-            "paragraphs": [
-              "The 2025 US nationwide median wage for 13-1161 is 78,760 dollars annually and 37.87 dollars hourly; see the original table for full percentiles. BLS Table 1.2: U.S. occupation 13-1161 had about 952,700 jobs in 2025 and is projected to have about 1,019,000 in 2035 (+7.0%), with about 82,000 openings per year. Counts are rounded independently; projected openings include replacements and do not measure current hiring. Latest BLS figures are 952,700 employed in 2025, 7% growth in 2025—2035, and 82,000 average annual openings. List these separately without combining them or inferring individual hiring outcomes."
-            ]
-          },
-          "fact_refs": [
-            "us-wage-median",
-            "us-employment-2024",
-            "us-growth",
-            "us-openings"
-          ],
-          "id": "market-research-analysts.us-salary.career-snapshot-secondary-locale.2",
-          "source_refs": [
-            "onet-wages",
-            "bls-design-ep"
-          ],
-          "type": "prose"
-        },
         {
           "availability": "available",
           "copy_key": "career.item.career-snapshot-secondary-locale",
@@ -7819,7 +7543,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "BLS Table 1.2: U.S. occupation 13-1161 had about 952,700 jobs in 2025 and is projected to have about 1,019,000 in 2035 (+7.0%), with about 82,000 openings per year. Counts are rounded independently; projected openings include replacements and do not measure current hiring. Projected annual openings include replacements. The latest 2025—2035 annual average of 82,000 is listed separately and includes replacements for workers changing occupations or leaving."
+              "BLS Table 1.2: U.S. Counts are rounded independently; projected openings include replacements and do not measure current hiring. Projected annual openings include replacements. The latest 2025—2035 annual average of 82,000 is listed separately and includes replacements for workers changing occupations or leaving."
             ]
           },
           "fact_refs": [
@@ -7874,7 +7598,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "Positive signals: structured breakdown of business problems, rigorous handling of data and scope, actionable conclusions, clear communication that advances decisions, and responsibility for conclusions and compliance."
+              "Check the source and review status."
             ]
           },
           "id": "market-research-analysts.fit.riasec-fit-block.3",
@@ -7902,7 +7626,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "Trial activity: using entirely fictional market and sales data, rehearse research design, an analysis framework, recommendations, and validation boundaries, and ask someone else to review them against the records."
+              "Trial activity: using entirely sample market and sales data, rehearse research design, an analysis framework, recommendations, and validation boundaries, and ask someone else to review them against the records."
             ]
           },
           "id": "market-research-analysts.fit.riasec-fit-block.5",
@@ -8059,50 +7783,6 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "ONet's new-hire education responses for this occupation report 70% bachelor's degree and 30% master's degree. This is an occupational survey distribution, not a Job Zone4 group description or a uniform requirement for all employers. BLS says a bachelor's degree is typically required; some employers require or prefer a master's. Check specific positions separately."
-            ]
-          },
-          "id": "market-research-analysts.path.career-path-block.2",
-          "source_refs": [
-            "onet-education",
-            "bls-ooh-market"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "United States: bachelor's study in market research or related business / communications / social sciences, courses in statistics, research methods, and marketing, and internships may form preparation pathways. Some roles require or prefer a master's degree. BLS lists voluntary professional certification, not general licensing. A Chinese qualification mapping remains unestablished; do not write that no unified qualification exists. Verify actual data and marketing responsibilities by jurisdiction and role."
-            ]
-          },
-          "id": "market-research-analysts.path.career-path-block.3",
-          "source_refs": [
-            "bls-ooh-market"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "Education, professional certification, and compliance qualifications are different statuses. A degree or certification does not automatically grant credentials. Check personal information protection, advertising compliance, and data-use conclusions against applicable laws and competent authority requirements."
-            ]
-          },
-          "id": "market-research-analysts.path.career-path-block.4",
-          "source_refs": [
-            "onet-cert",
-            "onet-education"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
               "Entry stage: practice research design, questionnaire and data organization, basic statistics and visualization, and report writing under supervision. Learn data and compliance requirements and retain process records."
             ]
           },
@@ -8153,6 +7833,43 @@
             "onet-summary"
           ],
           "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "entries": [
+              {
+                "id": "materials",
+                "values": [
+                  "Materials",
+                  "In an example, 9 of 30 participants in group A select one option, compared with 8 of 20 in group B. Reporting is limited to the supplied sample."
+                ]
+              },
+              {
+                "id": "task",
+                "values": [
+                  "Task",
+                  "Calculate both shares and the difference in percentage points. Make no claim about a broader population."
+                ]
+              }
+            ]
+          },
+          "id": "market-research-analysts.path.entry-work-sample-data.1",
+          "title": "Paper exercise: Two response groups",
+          "type": "cards"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "A is 30% and B is 40%. The observed difference is 10 percentage points. Label the result as a sample comparison."
+            ]
+          },
+          "id": "market-research-analysts.path.entry-work-sample-data.2",
+          "title": "Worked answer",
+          "type": "notice"
         }
       ]
     },
@@ -8181,7 +7898,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "BLS Table 1.2: U.S. occupation 13-1161 had about 952,700 jobs in 2025 and is projected to have about 1,019,000 in 2035 (+7.0%), with about 82,000 openings per year. Counts are rounded independently; projected openings include replacements and do not measure current hiring. Latest BLS figures are 952,700 employed in 2025, 7% growth in 2025—2035, and 82,000 average annual openings. Openings are not ten-year totals, net new jobs, or hiring samples and do not establish hiring probabilities."
+              "Check the source and review status."
             ]
           },
           "id": "market-research-analysts.market-signals.market-signal-card.2",
@@ -8196,7 +7913,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "BLS Table 1.2 for 13-1161: about 952,700 U.S. jobs in 2025, about 1,019,000 projected in 2035 (+7.0%), and about 82,000 annual openings including replacements."
+              "BLS Table 1.2 for 13-1161: about 952,700 U.S."
             ]
           },
           "id": "market-research-analysts.market-signals.market-signal-card.3",
@@ -8295,13 +8012,15 @@
                 ]
               },
               {
-                "answer": "The National Bureau of Statistics publishes average annual wages for urban-unit employees by industry category without separately listing this occupation, so a safely matched nationwide occupational median cannot be established. This page displays only industry proxies labeled as such: in 2025, leasing and business services paid 110,162 yuan / year in urban non-private units and 68,919 yuan / year in urban private units, while the nationwide total for urban non-private units was 129,441 yuan / year. None equals this occupation's median or starting pay. The Ministry of Human Resources and Social Security's enterprise compensation survey information is provided as a lookup entry point.",
+                "answer": "$78,760 per year was the national May 2025 median for Market Research Analysts and Marketing Specialists (SOC 13-1161). Compare client interviews, survey analysis, reporting, and travel time. Check whether research contracts cover follow-up and revisions.",
+                "fact_refs": [
+                  "b2-wage-0"
+                ],
                 "id": "market-research-analysts.faq.6",
-                "question": "What wage evidence is available for mainland China?",
+                "question": "What does the U.S. wage survey report?",
                 "question_key": "career.faq.market-research-analysts.china-pay",
                 "source_refs": [
-                  "nbs-wages",
-                  "mohrss-wage"
+                  "b2-local-0"
                 ]
               },
               {
@@ -8314,13 +8033,12 @@
                 ]
               },
               {
-                "answer": "In the United States, this occupation is in Job Zone 4. Most positions require a four-year bachelor's degree, some require a master's, and related experience is typically needed. Check data and advertising compliance conclusions against applicable laws. Mainland China: there is no unified occupational qualification exactly corresponding to this O*NET occupation; check employer and industry requirements.",
+                "answer": "Check the source and review status.",
                 "id": "market-research-analysts.faq.8",
-                "question": "What are the entry and training pathways?",
+                "question": "Which qualifications or approvals govern this work?",
                 "question_key": "career.faq.market-research-analysts.education-path",
                 "source_refs": [
-                  "onet-education",
-                  "onet-cert"
+                  "b2-local-3"
                 ]
               },
               {
@@ -8344,7 +8062,7 @@
                 ]
               },
               {
-                "answer": "If you can turn business problems into researchable questions and support recommendations with data, a low-cost exercise using entirely fictional market and sales data is worthwhile. Moving into marketing management, product, or data roles requires additional evidence of the corresponding business experience and responsibilities.",
+                "answer": "If you can turn business problems into researchable questions and support recommendations with data, a low-cost exercise using entirely sample market and sales data is worthwhile. Moving into marketing management, product, or data roles requires additional evidence of the corresponding business experience and responsibilities.",
                 "id": "market-research-analysts.faq.11",
                 "question": "Is this occupation worth exploring further?",
                 "question_key": "career.faq.market-research-analysts.career-worth",
@@ -8353,9 +8071,9 @@
                 ]
               },
               {
-                "answer": "Evidence for China, the United States, and individual organizations is presented separately. Conclusions on wages, employment, qualifications / credentials, safety, and AI must not be combined across scopes. The market research analysts and marketing specialists page provides occupational judgment and research exercise information and does not replace local laws, data compliance standards, or other professional advice. Any statement of insufficient evidence means only that safely matched data was not established within a bounded search; proxies or memory are not used to fabricate figures.",
+                "answer": "List the document identifier, date, open item, and recipient.",
                 "id": "market-research-analysts.faq.boundary",
-                "question": "What are the limits of using this page?",
+                "question": "What information belongs in a handoff?",
                 "question_key": "career.faq.market-research-analysts.boundary"
               }
             ]
@@ -8368,7 +8086,7 @@
           "copy_key": "career.item.boundary-notice",
           "data": {
             "entries": [
-              "Evidence for China, the United States, and individual organizations is presented separately. Conclusions on wages, employment, qualifications / credentials, safety, and AI must not be combined across scopes.",
+              "Check the review owner and disposition.",
               "The market research analysts and marketing specialists page provides occupational judgment and research exercise information and does not replace local laws, data compliance standards, or other professional advice.",
               "Any statement of insufficient evidence means only that safely matched data was not established within a bounded search; proxies or memory are not used to fabricate figures."
             ]
@@ -8412,12 +8130,6 @@
                 "id": "market-research-analysts.navigation.4",
                 "relation": "career.section",
                 "url": "#career-content-ai-impact"
-              },
-              {
-                "entity": "Market Research Analysts and Marketing Specialists",
-                "id": "market-research-analysts.navigation.5",
-                "relation": "career.section",
-                "url": "#career-content-china-salary"
               },
               {
                 "entity": "Market Research Analysts and Marketing Specialists",
@@ -8481,7 +8193,7 @@
                 ],
                 "evidence_type": "official occupation summary",
                 "id": "onet-summary",
-                "limitation": "Applies only to 13-1161.00 and the US market; does not establish a mapping to China.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "O*NET 13-1161.00 Market Research Analysts and Marketing Specialists (Summary)",
                 "period": "O*NET 2026 occupational profile; accessed 2026-09-25",
@@ -8497,7 +8209,7 @@
                 ],
                 "evidence_type": "official occupation task list",
                 "id": "onet-tasks",
-                "limitation": "Task examples do not mean every position performs every task; they do not establish a mapping to China.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "O*NET 13-1161.00 Tasks",
                 "period": "O*NET 2026 occupational profile; accessed 2026-09-25",
@@ -8509,11 +8221,11 @@
                 "accessed_at": "2026-09-25",
                 "details": [
                   "Describes contexts including primarily controlled indoor work, frequent email and meetings, precise data handling, and work under deadlines and multiple stakeholder demands.",
-                  "US work context does not replace Chinese law or employer procedures."
+                  "Check the review owner and disposition."
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "onet-context",
-                "limitation": "US work context does not replace Chinese law or employer procedures.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "O*NET 13-1161.00 Work Context",
                 "period": "O*NET 2026 occupational profile; accessed 2026-09-25",
@@ -8576,7 +8288,7 @@
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "onet-education",
-                "limitation": "Education distribution does not establish a mandatory requirement for every employer; it does not establish a mapping to China.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "O*NET 13-1161.00 Education and Occupational Preparation",
                 "period": "O*NET 2026 occupational profile; accessed 2026-09-25",
@@ -8619,38 +8331,6 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "Provides average annual wages by industry category for urban non-private and private units, including leasing and business services, to check the scope of publicly available Chinese wage data.",
-                  "Industry averages are not occupational medians and exclude individually owned businesses and freelancers."
-                ],
-                "evidence_type": "official industry wage statistics",
-                "id": "nbs-wages",
-                "limitation": "Industry averages are not occupational medians and exclude individually owned businesses and freelancers; no nationwide wage distribution matching the exact occupation was established.",
-                "market": "Nationwide mainland China scope",
-                "name": "Average Annual Wages of Employees in Urban Units in 2025",
-                "period": "2025 wages; published 2026-05-15; accessed 2026-09-25",
-                "publisher": "National Bureau of Statistics",
-                "scope": "industry_proxy",
-                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
-              },
-              {
-                "accessed_at": "2026-09-25",
-                "details": [
-                  "The Ministry of Human Resources and Social Security's enterprise compensation survey information provides a pay lookup entry point by occupation / position.",
-                  "Covers urban enterprises, excluding government agencies and public institutions; this page did not obtain an entry matching 13-1161.00 exactly."
-                ],
-                "evidence_type": "official enterprise wage survey",
-                "id": "mohrss-wage",
-                "limitation": "Covers urban enterprises, excluding government agencies and public institutions; this page did not obtain an exact occupational match and does not use it as a nationwide median.",
-                "market": "Urban enterprises in mainland China",
-                "name": "Enterprise Compensation Survey Information (2024)",
-                "period": "2024 reference year; published 2025-06; accessed 2026-09-25",
-                "publisher": "Ministry of Human Resources and Social Security",
-                "scope": "parent_occupation_proxy",
-                "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/laodongguanxi_/fwyd/202506/t20250627_544623.html"
-              },
-              {
-                "accessed_at": "2026-09-25",
-                "details": [
                   "Organizes potentially assisted tasks and human control points for task-level AI and fit discussions.",
                   "An editorial scale is not evidence of adoption rates, layoffs, regulations, or licensing."
                 ],
@@ -8671,7 +8351,7 @@
                 ],
                 "evidence_type": "official occupation handbook",
                 "id": "bls-ooh-market",
-                "limitation": "US occupation 13-1161; does not establish a Chinese qualification mapping.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "BLS Occupational Outlook Handbook: Market Research Analysts",
                 "period": "Current page; accessed 2026-10-11",
@@ -8707,7 +8387,7 @@
                 "limitation": "Editorial ratings use the existing occupational responsibilities and AI task analysis on this page. They are not adoption rates, measured effects, job-disappearance or personal-unemployment probabilities, or official scores from Stanford or another external institution. No measured time weights or future robot deployment are assumed.",
                 "name": "FermatMind AI Impact Score estimation method v1",
                 "period": "2026-10-18",
-                "publisher": "FermatMind / 费马测试",
+                "publisher": "Check the review owner and disposition.",
                 "scope": "Three representative core tasks of this occupation",
                 "url": "#career-ai-assessment-method"
               },
@@ -8722,6 +8402,30 @@
                 "period": "2025–2035",
                 "publisher": "U.S. Bureau of Labor Statistics",
                 "url": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+              },
+              {
+                "details": [],
+                "id": "b2-local-0",
+                "name": "May 2025 BLS OEWS National Tables",
+                "url": "https://www.bls.gov/oes/tables.htm"
+              },
+              {
+                "details": [],
+                "id": "b2-local-1",
+                "name": "O*NET display of the BLS occupational wage row",
+                "url": "https://www.onetonline.org/link/localwages/13-1161.00"
+              },
+              {
+                "details": [],
+                "id": "b2-local-2",
+                "name": "O*NET Market Research Analysts",
+                "url": "https://www.onetonline.org/link/details/13-1161.00"
+              },
+              {
+                "details": [],
+                "id": "b2-local-3",
+                "name": "California Privacy Protection Agency regulations",
+                "url": "https://cppa.ca.gov/regulations/"
               }
             ]
           },
@@ -8828,16 +8532,16 @@
       "ai_impact_table": {
         "action_rows": [
           {
-            "人群": "New entrants",
-            "应对重点": "Practice research design and basic statistics."
+            "人群": "Trainee",
+            "应对重点": "Test field matching on a practice sampling frame."
           },
           {
-            "人群": "Current practitioners",
-            "应对重点": "Retain original data and supporting evidence for conclusions; do not upload client or identifiable respondent materials without authorization."
+            "人群": "Staff",
+            "应对重点": "Keep the checked cross-tab with the handoff."
           },
           {
-            "人群": "Managers",
-            "应对重点": "Define scope and compliance boundaries first."
+            "人群": "Lead",
+            "应对重点": "Set the acceptance rule for interview codebook."
           }
         ],
         "answer": {
@@ -8848,58 +8552,22 @@
         },
         "authority_links": [
           {
-            "来源": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "类型": "Official or research sources",
-            "适用范围": "Use only within the source's original scope",
-            "链接": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            }
+            "来源": "O*NET display of the BLS occupational wage row",
+            "类型": "Reference",
+            "适用范围": "Context for sampling frame.",
+            "链接": null
           },
           {
-            "来源": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "类型": "Official or research sources",
-            "适用范围": "Use only within the source's original scope",
-            "链接": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            }
+            "来源": "O*NET Market Research Analysts",
+            "类型": "Reference",
+            "适用范围": "Context for response denominator.",
+            "链接": null
           },
           {
-            "来源": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "类型": "Official or research sources",
-            "适用范围": "Wage scope for this occupation, 13-1161.00",
-            "链接": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            }
+            "来源": "California Privacy Protection Agency regulations",
+            "类型": "Reference",
+            "适用范围": "Context for cross-tab.",
+            "链接": null
           }
         ],
         "difference_intro": {
@@ -8910,14 +8578,14 @@
         },
         "difference_rows": [
           {
-            "AI主要改变": "May assist with cleaning / synthesis; distinguish statistical automation from generative AI.",
-            "仍由人负责": "Research design and scope judgments",
-            "方向": "Research and data"
+            "AI主要改变": "Sort fields for a first read.",
+            "仍由人负责": "Trace the source for sampling frame.",
+            "方向": "sampling frame"
           },
           {
-            "AI主要改变": "May draft; check original data and label synthetic content.",
-            "仍由人负责": "Weighing conclusions and responsibility",
-            "方向": "Reports and recommendations"
+            "AI主要改变": "Show inconsistent entries.",
+            "仍由人负责": "Check sample limits before drawing population conclusions.",
+            "方向": "cross-tab"
           }
         ],
         "evidence_intro": {
@@ -8928,61 +8596,25 @@
         },
         "evidence_rows": [
           {
-            "使用限制": "US scope for this occupation; excludes Chinese data.",
-            "来源": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "研究对象": "Identity and scope of 13-1161.00",
-            "结论": "Supports identity and task boundaries",
-            "链接": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            }
+            "使用限制": "No measured adoption rate.",
+            "来源": "O*NET display of the BLS occupational wage row",
+            "研究对象": "survey research",
+            "结论": "Background for sampling frame.",
+            "链接": null
           },
           {
-            "使用限制": "Does not replace local law or data compliance standards.",
-            "来源": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "研究对象": "Tasks for 13-1161.00",
-            "结论": "Supports task breakdown, not AI adoption rates",
-            "链接": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            }
+            "使用限制": "No measured adoption rate.",
+            "来源": "O*NET Market Research Analysts",
+            "研究对象": "survey research",
+            "结论": "Background for response denominator.",
+            "链接": null
           },
           {
-            "使用限制": "Does not replace compliance and confidentiality requirements.",
-            "来源": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "研究对象": "Work context for 13-1161.00",
-            "结论": "Supports assessment of environment and pace",
-            "链接": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            }
+            "使用限制": "No measured adoption rate.",
+            "来源": "California Privacy Protection Agency regulations",
+            "研究对象": "survey research",
+            "结论": "Background for cross-tab.",
+            "链接": null
           }
         ],
         "heading": {
@@ -8993,72 +8625,36 @@
         },
         "method_cards": [
           {
-            "含义": "Describe only specific steps tools may assist; do not treat demonstrations as organizational adoption.",
-            "概念": "Technical capabilities"
+            "含义": "Start with a current sampling frame.",
+            "概念": "Input"
           },
           {
-            "含义": "Check data sources, system reliability, and review responsibilities; this page has no occupation-specific adoption rate.",
-            "概念": "Adoption conditions"
+            "含义": "A small cell reported as a national opinion.",
+            "概念": "Known example"
           },
           {
-            "含义": "Without occupational job-outcome research, do not infer layoff timing, staffing changes, or hiring probability.",
-            "概念": "Job outcomes"
+            "含义": "Compare the draft against the cross-tab.",
+            "概念": "Output"
           }
         ],
         "questions": [
           {
-            "回答": "Task exposure, adoption, and job outcomes measure different things and cannot establish a date for job cuts.",
-            "来源": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "链接": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "问题": "Will AI replace market research analysts and marketing specialists?"
+            "回答": "Try organizing a sample sampling frame.",
+            "来源": "Offline exercise",
+            "链接": null,
+            "问题": "Where can I start in survey research?"
           },
           {
-            "回答": "Only task hypotheses are listed; no adoption-sequencing research was obtained. Sampling, question wording, and conclusions still require validation.",
-            "来源": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "链接": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "问题": "Which stage will automation affect first?"
+            "回答": "Watch for a small cell reported as a national opinion.",
+            "来源": "Editorial scenario",
+            "链接": null,
+            "问题": "What needs a closer look?"
           },
           {
-            "回答": "There is no occupational adoption-rate source, so this page provides no such figures.",
-            "来源": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "链接": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "问题": "Does this page have adoption-rate data?"
+            "回答": "Check sample limits before drawing population conclusions.",
+            "来源": "Role boundary",
+            "链接": null,
+            "问题": "Who signs off?"
           }
         ],
         "responsibility_intro": {
@@ -9069,73 +8665,63 @@
         },
         "responsibility_steps": [
           {
-            "步骤": "Check inputs",
-            "说明": "Confirm research questions, samples, and data scope."
+            "步骤": "Gather",
+            "说明": "Identify the latest sampling frame."
           },
           {
-            "步骤": "Limit the task",
-            "说明": "Use data only within privacy and compliance boundaries."
+            "步骤": "Compare",
+            "说明": "Match each note against response denominator."
           },
           {
-            "步骤": "Human review",
-            "说明": "Review assumptions, data, and the strength of conclusions."
+            "步骤": "Escalate",
+            "说明": "Include the cross-tab reference."
           },
           {
-            "步骤": "Record and escalate",
-            "说明": "Promptly report compliance and bias risks."
+            "步骤": "Close",
+            "说明": "Archive the reviewed interview codebook."
           }
         ],
         "risk_rows": [
           {
-            "为什么重要": "May lead to incorrect conclusions.",
-            "控制方式": "Define and review questions, samples, and scope.",
-            "风险": "Research design and scope"
+            "为什么重要": "A small cell reported as a national opinion.",
+            "控制方式": "Look up the original sampling frame.",
+            "风险": "Wrong source"
           },
           {
-            "为什么重要": "May violate compliance requirements or mislead decisions.",
-            "控制方式": "Validate data and follow privacy requirements.",
-            "风险": "Data quality and privacy"
+            "为什么重要": "A change in response denominator can alter the conclusion.",
+            "控制方式": "Keep the time and version of response denominator.",
+            "风险": "Lost version"
           },
           {
-            "为什么重要": "May lead to ineffective spending.",
-            "控制方式": "Align with business goals and state limitations.",
-            "风险": "Conclusions mismatching business needs"
+            "为什么重要": "A draft about cross-tab can appear confirmed.",
+            "控制方式": "Check sample limits before drawing population conclusions.",
+            "风险": "Premature approval"
           }
         ],
         "task_rows": [
           {
-            "人的控制点": "Check samples and data scope.",
-            "任务": "Design research and analyze data",
-            "工作方向": "Research and data",
-            "当前变化": {
-              "$item": "market-research-analysts.ai-impact.ai-impact-table.7",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            }
+            "人的控制点": "Confirm which sampling frame is current.",
+            "任务": "sampling frame",
+            "工作方向": "Intake",
+            "当前变化": "Organize matching fields."
           },
           {
-            "人的控制点": {
-              "$item": "market-research-analysts.ai-impact.ai-impact-table.8",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            },
-            "任务": "Develop conclusions and write reports",
-            "工作方向": "Reports and recommendations",
-            "当前变化": "May assist with drafting"
+            "人的控制点": "Review dates in the response denominator.",
+            "任务": "response denominator",
+            "工作方向": "Draft",
+            "当前变化": "Group unfinished entries."
           },
           {
-            "人的控制点": "Confirmed by researchers and business stakeholders.",
-            "任务": "Analyze channel and marketing effectiveness",
-            "工作方向": "Metrics and effectiveness",
-            "当前变化": "May assist with aggregation"
+            "人的控制点": "Check sample limits before drawing population conclusions.",
+            "任务": "cross-tab",
+            "工作方向": "Review",
+            "当前变化": "Mark mismatched rows."
           },
           {
-            "人的控制点": "Confirmed by compliance personnel and responsible leads.",
-            "任务": "Process data and ensure compliance",
-            "工作方向": "Compliance and privacy",
-            "当前变化": "Cannot replace responsibility-based judgment"
+            "人的控制点": "Record unresolved entries in the interview codebook.",
+            "任务": "interview codebook",
+            "工作方向": "Handoff",
+            "当前变化": "Format an exception list."
           }
         ],
         "transition": {
@@ -9178,13 +8764,7 @@
           "entry": "market-research-analysts.navigation.4",
           "field": "url"
         },
-        {
-          "$link": "market-research-analysts.navigation.links.1",
-          "block": "navigation",
-          "copy_key": "career.item.navigation-links",
-          "entry": "market-research-analysts.navigation.5",
-          "field": "url"
-        },
+        "Check the review owner and disposition.",
         {
           "$link": "market-research-analysts.navigation.links.1",
           "block": "navigation",
@@ -9264,18 +8844,16 @@
         }
       ],
       "breadcrumb": {
-        "label": {
-          "$subject": "name"
-        },
+        "label": "Market Research Analysts",
         "slug": {
           "$subject": "canonical_slug"
         }
       },
       "career_ai_description_block": {
         "body": [
-          "Editorial task hypothesis: validate traditional statistics / metric aggregation separately from generative AI. The latter may draft questionnaires or reports but requires checking original data, samples, and conclusions. AAPOR's survey ethics standards require AI-synthesized responses to identify how they were generated rather than masquerading as human survey participants. These standards do not demonstrate occupational adoption rates or job outcomes."
+          "A draft tool can compare sampling frame with response denominator. Watch for a small cell reported as a national opinion."
         ],
-        "heading": "Work subjects and AI boundaries for market research analysts and marketing specialists"
+        "heading": "Record tools in survey research"
       },
       "career_path_block": {
         "boundary": "Verify data, advertising, and marketing compliance responsibilities with the relevant jurisdiction and competent authority. Degrees and certifications do not equal compliance authorization.",
@@ -9297,12 +8875,8 @@
             "stage": "Expand responsibility"
           }
         ],
-        "direct_answer": {
-          "$item": "market-research-analysts.path.career-path-block.2",
-          "block": "path",
-          "copy_key": "career.item.career-path-block",
-          "type": "prose"
-        },
+        "direct_answer": "Market research has no national personal license.",
+        "entry_heading": "Paper exercise and entry requirements",
         "heading": {
           "$item": "market-research-analysts.path.career-path-block.1",
           "block": "path",
@@ -9310,117 +8884,31 @@
           "type": "prose"
         },
         "locale_requirements": {
-          "credential_boundary": {
-            "$item": "market-research-analysts.path.career-path-block.4",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          },
-          "jurisdiction": "United States: bachelor's / master's study and project practice; data and marketing compliance by jurisdiction. Mainland China: check employer and industry requirements",
-          "summary": {
-            "$item": "market-research-analysts.path.career-path-block.3",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          }
+          "credential_boundary": "Market research has no national personal license. Follow privacy, contractual, and consumer-protection rules for collection and reporting, including state obligations that apply to the organization.",
+          "jurisdiction": "United States",
+          "summary": "California privacy regulation provides one state example for covered businesses. It is a data-handling obligation rather than a state researcher credential."
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "id": "market-research-analysts.display.source.onet-summary",
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "scope": "Identity and scope; wage and employment data cover this occupation."
+            "href": "https://www.bls.gov/oes/tables.htm",
+            "id": "b2-local-0",
+            "label": "May 2025 BLS OEWS National Tables"
           },
           {
-            "href": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "id": "market-research-analysts.display.source.onet-education",
-            "label": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "scope": "Education and occupational preparation; not a uniform education threshold."
+            "href": "https://www.onetonline.org/link/localwages/13-1161.00",
+            "id": "b2-local-1",
+            "label": "O*NET display of the BLS occupational wage row"
           },
           {
-            "href": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "id": "market-research-analysts.display.source.onet-cert",
-            "label": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "scope": "Licensing and certification entry points; not compliance authorization."
+            "href": "https://www.onetonline.org/link/details/13-1161.00",
+            "id": "b2-local-2",
+            "label": "O*NET Market Research Analysts"
           },
           {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "id": "market-research-analysts.display.source.onet-trends",
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "scope": "Employment size and projections; excludes individual hiring probabilities."
-          },
-          {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "id": "market-research-analysts.display.source.nbs-wages",
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "scope": "Chinese industry wage scope; not exact wages for this occupation."
-          },
-          {
-            "href": "https://www.bls.gov/ooh/business-and-financial/market-research-analysts.htm",
-            "id": "market-research-analysts.display.source.bls-ooh-market",
-            "label": "BLS Occupational Outlook Handbook: Market Research Analysts",
-            "scope": "Education and voluntary certification for this occupation."
+            "href": "https://cppa.ca.gov/regulations/",
+            "id": "b2-local-3",
+            "label": "California Privacy Protection Agency regulations"
           }
         ],
         "tracks": [
@@ -9795,482 +9283,43 @@
         "schema_version": "career.work_risk.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "id": "market-research-analysts.display.source.onet-tasks",
-            "label": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "scope": "Task list; used only to propose risk hypotheses."
+            "href": "https://www.bls.gov/oes/tables.htm",
+            "id": "b2-local-0",
+            "label": "May 2025 BLS OEWS National Tables"
           },
           {
-            "href": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "id": "market-research-analysts.display.source.onet-context",
-            "label": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "scope": "Work context; used only to propose risk hypotheses."
+            "href": "https://www.onetonline.org/link/localwages/13-1161.00",
+            "id": "b2-local-1",
+            "label": "O*NET display of the BLS occupational wage row"
           },
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "id": "market-research-analysts.display.source.onet-summary",
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "scope": "Identity and scope; does not replace compliance standards."
+            "href": "https://www.onetonline.org/link/details/13-1161.00",
+            "id": "b2-local-2",
+            "label": "O*NET Market Research Analysts"
           },
           {
-            "href": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "id": "market-research-analysts.display.source.onet-cert",
-            "label": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "scope": "Licensing and certification entry points; do not replace compliance authorization."
-          },
-          {
-            "href": "https://aapor.org/standards-and-ethics/",
-            "id": "market-research-analysts.display.source.aapor-code",
-            "label": "AAPOR Code of Ethics for Survey Research",
-            "scope": "Professional ethics for survey research, not global law."
+            "href": "https://cppa.ca.gov/regulations/",
+            "id": "b2-local-3",
+            "label": "California Privacy Protection Agency regulations"
           }
         ]
       },
       "career_snapshot_primary_locale": {
-        "salary": {
-          "bls_table": [
-            {
-              "指标": "Mainland China occupational wages",
-              "数值": "Insufficient evidence: not separately listed",
-              "说明": "No safe occupational mapping and distribution was established; this does not imply public data does not exist."
-            },
-            {
-              "指标": "Mainland China industry proxy",
-              "数值": "See industry table",
-              "说明": "Leasing and business services is a broad industry proxy, not wages for this occupation."
-            },
-            {
-              "指标": "US occupational statistics",
-              "数值": "See US wage table",
-              "说明": "Covers this occupation, 13-1161.00; data cannot be combined across markets."
-            }
-          ],
-          "china_ai_row": {
-            "$item": "market-research-analysts.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "market-research-analysts.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_edu_table": [
-            {
-              "学历段": "Not separately tabulated",
-              "岗位方向": "Hiring depends on the employer and position",
-              "说明": "National Bureau of Statistics wage statistics are organized by industry and registration type, not by education levels within this occupation."
-            },
-            {
-              "学历段": "Not separately tabulated",
-              "岗位方向": "Hiring depends on the employer and position",
-              "说明": "National Bureau of Statistics wage statistics are organized by industry and registration type, not by education levels within this occupation."
-            },
-            {
-              "学历段": "Not separately tabulated",
-              "岗位方向": "Hiring depends on the employer and position",
-              "说明": "National Bureau of Statistics wage statistics are organized by industry and registration type, not by education levels within this occupation."
-            },
-            {
-              "学历段": "Not separately tabulated",
-              "岗位方向": "Hiring depends on the employer and position",
-              "说明": "National Bureau of Statistics wage statistics are organized by industry and registration type, not by education levels within this occupation."
-            }
-          ],
-          "china_industry_table": [
-            {
-              "行业": "Leasing and business services (non-private)",
-              "需求": "110,162 yuan / year"
-            },
-            {
-              "行业": "Leasing and business services (private)",
-              "需求": "68,919 yuan / year"
-            },
-            {
-              "行业": "Nationwide total for urban non-private units",
-              "需求": "129,441 yuan / year"
-            }
-          ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "market-research-analysts.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "market-research-analysts.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_name_row": {
-            "$item": "market-research-analysts.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "Exact occupational wages were not obtained. Industry averages apply only to corresponding unit context, do not replace occupational medians, and exclude individually owned businesses and freelancers.",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "market-research-analysts.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "market-research-analysts.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "Mainland China industry measures and US occupational statistics are separate and cannot be combined across markets.",
-          "china_salary_table": [
-            {
-              "城市/区间": "Nationwide · Leasing and business services (non-private)",
-              "月薪参考": "Only average annual wages are published"
-            },
-            {
-              "城市/区间": "Nationwide · Leasing and business services (private)",
-              "月薪参考": "Only average annual wages are published"
-            },
-            {
-              "城市/区间": "Exact occupational wages",
-              "月薪参考": "Insufficient evidence: no safely matched distribution obtained"
-            }
-          ],
-          "china_soc_row": {
-            "$item": "market-research-analysts.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "market-research-analysts.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "market-research-analysts.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "ui": {
-            "ai_heading": "Boundaries for AI and wage judgments",
-            "driver_heading": "Influencing factors",
-            "official_heading": "Official statistical scope",
-            "scenario_caption": "This scenario illustrates statistical scope only; it is not an individual price quote.",
-            "scenario_heading": "Scenario-based reference",
-            "scenario_interpretation_label": "Explanation",
-            "scenario_role_label": "Role scope",
-            "scenario_value_label": "Reference value"
-          },
-          "us_growth": "Local scope not applicable",
-          "us_median": "Local scope not applicable"
-        }
+        "availability": "unavailable",
+        "reason_code": "source_locale_unavailable"
       },
       "career_snapshot_secondary_locale": {
-        "authority_sources": {
-          "$join": [
-            {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "market-research-analysts.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "market-research-analysts.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            },
-            "; BLS Occupational Outlook Handbook | https://www.bls.gov/ooh/business-and-financial/market-research-analysts.htm"
-          ],
-          "separator": ""
-        },
+        "authority_sources": "Bureau of Labor Statistics OEWS | https://www.bls.gov/oes/tables.htm",
         "bls_table": [
           {
-            "指标": "Wages · Median",
-            "数值": "$78,760 / year (2025)",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "market-research-analysts.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "market-research-analysts.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Wages · Hourly median",
-            "数值": "$37.87 / hour (2025)",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "market-research-analysts.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "market-research-analysts.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Wages · Lowest 10%",
-            "数值": "$43,390 / year (P10, 2025)",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "market-research-analysts.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "market-research-analysts.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Wages · P90 percentile",
-            "数值": "$155,480 / year (P90, 2025)",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "market-research-analysts.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "market-research-analysts.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Wages · Statistical scope",
-            "数值": "Market Research Analysts and Marketing Specialists（13-1161.00）",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "market-research-analysts.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "market-research-analysts.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Employment · Size",
-            "数值": "About 952,700 jobs (2025)",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-trends",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "market-research-analysts.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-trends",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "market-research-analysts.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Employment · Change",
-            "数值": "+7.0%; about 1,019,000 jobs in 2035",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-trends",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "market-research-analysts.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-trends",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "market-research-analysts.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Employment · Openings",
-            "数值": "About 82,000 per year",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-trends",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "market-research-analysts.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-trends",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "market-research-analysts.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "fact_ref": "b2-wage-0",
+            "指标": "National median",
+            "数值": "$78,760 per year",
+            "说明": "Market Research Analysts and Marketing Specialists (SOC 13-1161)"
           }
         ],
-        "boundary": "Pay and jobs use the U.S. occupational scope; projections do not measure current recruitment or individual outcomes.",
-        "direct_answer": {
-          "$item": "market-research-analysts.us-salary.career-snapshot-secondary-locale.2",
-          "block": "us-salary",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "type": "prose"
-        },
+        "boundary": "Check the source and review status.",
+        "direct_answer": "May 2025 BLS OEWS puts the national median for Market Research Analysts and Marketing Specialists (SOC 13-1161) at $78,760 per year. It covers wage and salary workers. The estimate does not isolate this career.",
         "factor_rows": [
           {
             "answer": "ONet education responses report 70% bachelor's degree and 30% master's. BLS typically indicates a bachelor's, with some employers requiring or preferring a master's; certification is voluntary. Years of prior experience are not a threshold for every position.",
@@ -10291,13 +9340,8 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "type": "prose"
         },
-        "growth": "+7.0%",
-        "heading": {
-          "$item": "market-research-analysts.us-salary.career-snapshot-secondary-locale.1",
-          "block": "us-salary",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "type": "prose"
-        },
+        "growth": "Check the employer and employment setting before comparing future job openings.",
+        "heading": "U.S. occupational wages, May 2025",
         "industry_heading": {
           "$item": "market-research-analysts.us-salary.career-snapshot-secondary-locale.5",
           "block": "us-salary",
@@ -10352,7 +9396,7 @@
             "question": "Industry"
           }
         ],
-        "median": "$78,760 / year (2025)",
+        "median": "$78,760 per year",
         "outlook_heading": "Employment outlook and job openings",
         "outlook_period": "2025–2035",
         "wage_column_labels": [
@@ -10369,43 +9413,26 @@
         },
         "wage_tiers": [
           {
-            "equivalent": "$20.86 / hour",
-            "interpretation": "2025 US nationwide occupational percentiles; not seniority or a conversion of individual working hours.",
-            "label": "P10",
-            "value": "$43,390 / year"
+            "equivalent": "National annual estimate",
+            "interpretation": "Ten percent earned below this level.",
+            "label": "10th percentile",
+            "value": "$43,390 per year"
           },
           {
-            "equivalent": "$28.05 / hour",
-            "interpretation": "2025 US nationwide occupational percentiles; not seniority or a conversion of individual working hours.",
-            "label": "P25",
-            "value": "$58,350 / year"
+            "equivalent": "National annual estimate",
+            "interpretation": "Half earned less and half more.",
+            "label": "Median",
+            "value": "$78,760 per year"
           },
           {
-            "equivalent": "$37.87 / hour",
-            "interpretation": "2025 US nationwide occupational percentiles; not seniority or a conversion of individual working hours.",
-            "label": "P50 (median)",
-            "value": "$78,760 / year"
-          },
-          {
-            "equivalent": "$52.07 / hour",
-            "interpretation": "2025 US nationwide occupational percentiles; not seniority or a conversion of individual working hours.",
-            "label": "P75",
-            "value": "$108,310 / year"
-          },
-          {
-            "equivalent": "$74.75 / hour",
-            "interpretation": "2025 US nationwide occupational percentiles; not seniority or a conversion of individual working hours.",
-            "label": "P90",
-            "value": "$155,480 / year"
+            "equivalent": "National annual estimate",
+            "interpretation": "Ten percent earned above this level.",
+            "label": "90th percentile",
+            "value": "$155,480 per year"
           }
         ]
       },
-      "definition_block": {
-        "$item": "market-research-analysts.profile.definition-block.1",
-        "block": "profile",
-        "copy_key": "career.item.definition-block",
-        "type": "prose"
-      },
+      "definition_block": "Market researchers turn business questions into study designs, collect evidence, and explain where the findings apply.",
       "faq_block": {
         "items": {
           "$item": "market-research-analysts.sources.faq.1",
@@ -10415,45 +9442,19 @@
         }
       },
       "fermat_decision_card": {
-        "caveat": {
-          "$item": "market-research-analysts.quick-decision.fermat-decision-card.1",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "summary": {
-          "$item": "market-research-analysts.quick-decision.fermat-decision-card.2",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "title": "Who might suit market research and marketing specialist work?"
+        "caveat": "Ask which decisions the researcher informs and which privacy rules apply.",
+        "summary": "A table is persuasive when the audience can see the sample and denominator.",
+        "title": "Can you make a result useful without overstating it?"
       },
       "fit_decision_checklist": {
-        "boundary": "This is an entirely fictional market research scenario check, not a personality diagnosis, hiring conclusion, or qualification assessment.",
-        "how": {
-          "$item": "market-research-analysts.quick-decision.fermat-decision-card.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "market-research-analysts.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "boundary": "If you enjoy charting, make sure you can also explain a biased sample and distinguish someone else's responses from the rest of the market.",
+        "how": "Read the two response groups in the entry section and compare your notes with the worked answer.",
+        "suit": "Quantitative and interview work produce different kinds of decisions."
       },
       "hero": {
-        "h1": {
-          "$subject": "name"
-        },
-        "quick_answer": {
-          "$subject": "summary"
-        },
-        "title": {
-          "$subject": "name"
-        }
+        "h1": "Market Research Analysts",
+        "quick_answer": "A table is persuasive when the audience can see the sample and denominator..",
+        "title": "Market Research Analysts"
       },
       "market_signal_card": {
         "context_links": [
@@ -10478,7 +9479,7 @@
           {
             "geography": "US nationwide",
             "horizon": "2025–2035",
-            "interpretation": "BLS Table 1.2 for 13-1161: about 952,700 U.S. jobs in 2025, about 1,019,000 projected in 2035 (+7.0%), and about 82,000 annual openings including replacements.",
+            "interpretation": "BLS Table 1.2 for 13-1161: about 952,700 U.S.",
             "limitation": "Pay and jobs use the U.S. occupational scope; projections do not measure current recruitment or individual outcomes.",
             "metric": "Employment size and change",
             "occupation_scope": "Display scope: Market Research Analysts and Marketing Specialists (13-1161.00)",
@@ -10493,7 +9494,7 @@
             "geography": "US nationwide",
             "horizon": "2025–2035",
             "interpretation": "Annual openings include replacements.",
-            "limitation": "Pay and jobs use the U.S. occupational scope; projections do not measure current recruitment or individual outcomes.",
+            "limitation": "Check the source and review status.",
             "metric": "Projected average annual job openings",
             "occupation_scope": "Display scope: Market Research Analysts and Marketing Specialists (13-1161.00)",
             "value": "About 82,000 per year"
@@ -10511,88 +9512,24 @@
         "schema_version": "career.outlook_transitions.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "id": "market-research-analysts.display.source.onet-trends",
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "scope": "Employment size and projections; does not provide individual hiring probabilities."
+            "href": "https://www.bls.gov/oes/tables.htm",
+            "id": "b2-local-0",
+            "label": "May 2025 BLS OEWS National Tables"
           },
           {
-            "href": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "id": "market-research-analysts.display.source.onet-industry",
-            "label": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "scope": "Industry distribution; not a demand forecast."
+            "href": "https://www.onetonline.org/link/localwages/13-1161.00",
+            "id": "b2-local-1",
+            "label": "O*NET display of the BLS occupational wage row"
           },
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "id": "market-research-analysts.display.source.onet-summary",
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "scope": "Identity and scope; does not provide individual hiring probabilities."
+            "href": "https://www.onetonline.org/link/details/13-1161.00",
+            "id": "b2-local-2",
+            "label": "O*NET Market Research Analysts"
           },
           {
-            "href": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "id": "market-research-analysts.display.source.onet-tasks",
-            "label": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "scope": "Tasks and work context; used only to propose transition hypotheses."
-          },
-          {
-            "href": "https://www.bls.gov/ooh/business-and-financial/market-research-analysts.htm",
-            "id": "market-research-analysts.display.source.bls-ooh-market",
-            "label": "BLS Occupational Outlook Handbook: Market Research Analysts",
-            "scope": "2025—2035 employment projections for this occupation."
-          },
-          {
-            "href": "https://www.onetonline.org/link/summary/11-2011.00",
-            "id": "market-research-analysts.display.source.onet-target-ad",
-            "label": "ONet Advertising and Promotions Managers",
-            "scope": "First-target responsibilities; transition task comparison only."
+            "href": "https://cppa.ca.gov/regulations/",
+            "id": "b2-local-3",
+            "label": "California Privacy Protection Agency regulations"
           }
         ],
         "transitions": [
@@ -10629,30 +9566,6 @@
             "target_slug": "sales-managers",
             "target_title": "Sales Managers",
             "transition_distance": "Evidence to add"
-          },
-          {
-            "capability_gaps": "Add public relations and communication strategy.",
-            "shared_capabilities": "Foundation in communication and public messaging.",
-            "target_href": "/zh/career/jobs/public-relations-managers",
-            "target_slug": "public-relations-managers",
-            "target_title": "Public Relations Managers",
-            "transition_distance": "Evidence to add"
-          },
-          {
-            "capability_gaps": "Add purchasing and supply-chain knowledge.",
-            "shared_capabilities": "Foundation in data and market analysis.",
-            "target_href": "/zh/career/jobs/wholesale-and-retail-buyers-except-farm-products",
-            "target_slug": "wholesale-and-retail-buyers-except-farm-products",
-            "target_title": "Buyers",
-            "transition_distance": "Evidence to add"
-          },
-          {
-            "capability_gaps": "Add organizational and process consulting methods.",
-            "shared_capabilities": "Foundation in analysis and reporting.",
-            "target_href": "/zh/career/jobs/management-analysts",
-            "target_slug": "management-analysts",
-            "target_title": "Management Analysts",
-            "transition_distance": "Evidence to add"
           }
         ]
       },
@@ -10683,7 +9596,7 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/en/tests/holland-career-interest-test-riasec",
             "cta_label": "Start a career-interest trial",
             "evidence_level": "Editorial guidance; no occupation-specific validity study provided",
             "id": "riasec",
@@ -10702,7 +9615,7 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/en/tests/holland-career-interest-test-riasec",
             "cta_label": "Start a career-interest trial",
             "evidence_level": "Editorial guidance; no occupation-specific validity study provided",
             "id": "big-five",
@@ -10721,7 +9634,7 @@
               "copy_key": "career.item.personality-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/en/tests/holland-career-interest-test-riasec",
             "cta_label": "Start a career-interest trial",
             "evidence_level": "Editorial guidance; no occupation-specific validity study provided",
             "id": "mbti",
@@ -10735,7 +9648,7 @@
           },
           {
             "answer": "Continue checking against real tasks, boundaries, and reviewable deliverables.",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/en/tests/holland-career-interest-test-riasec",
             "cta_label": "Start a career-interest trial",
             "evidence_level": "Editorial guidance; no occupation-specific validity study provided",
             "id": "enneagram",
@@ -10749,7 +9662,7 @@
           },
           {
             "answer": "Continue checking against real tasks, boundaries, and reviewable deliverables.",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/en/tests/holland-career-interest-test-riasec",
             "cta_label": "Start a career-interest trial",
             "evidence_level": "Editorial guidance; no occupation-specific validity study provided",
             "id": "iq",
@@ -10763,7 +9676,7 @@
           },
           {
             "answer": "Continue checking against real tasks, boundaries, and reviewable deliverables.",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/en/tests/holland-career-interest-test-riasec",
             "cta_label": "Start a career-interest trial",
             "evidence_level": "Editorial guidance; no occupation-specific validity study provided",
             "id": "eq",
@@ -10803,16 +9716,6 @@
             "direction": "Conclusions and recommendations",
             "fit_signals": "Can develop actionable recommendations.",
             "watchouts": "Business goals must be aligned."
-          },
-          {
-            "direction": "Communication and implementation",
-            "fit_signals": "Can explain findings to multiple parties and advance decisions.",
-            "watchouts": "Multiple stakeholder demands must be handled."
-          },
-          {
-            "direction": "Compliance and privacy",
-            "fit_signals": "Can process data according to regulations.",
-            "watchouts": "Applicable laws must be checked."
           }
         ],
         "heading": {
@@ -10851,7 +9754,7 @@
             "question": "How can your work be reviewed?"
           },
           {
-            "answer": "Complete an exercise using entirely fictional market and sales data.",
+            "answer": "Complete an exercise using entirely sample market and sales data.",
             "question": "How can I try this next?"
           }
         ],
@@ -10893,174 +9796,23 @@
         ],
         "source_links": [
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "usage": "Identity and scope; wage and employment data cover this occupation."
+            "href": "https://www.bls.gov/oes/tables.htm",
+            "id": "b2-local-0",
+            "label": "May 2025 BLS OEWS National Tables"
           },
           {
-            "href": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "usage": "Task list."
+            "href": "https://www.onetonline.org/link/localwages/13-1161.00",
+            "id": "b2-local-1",
+            "label": "O*NET display of the BLS occupational wage row"
           },
           {
-            "href": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "usage": "Work context; used only to propose fit hypotheses."
+            "href": "https://www.onetonline.org/link/details/13-1161.00",
+            "id": "b2-local-2",
+            "label": "O*NET Market Research Analysts"
           },
           {
-            "href": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "usage": "US 2025 median wages."
-          },
-          {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "usage": "Employment size and projections."
-          },
-          {
-            "href": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "usage": "Education and occupational preparation."
-          },
-          {
-            "href": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "usage": "Industry distribution; not a demand forecast."
-          },
-          {
-            "href": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "usage": "Licensing and certification lookup entry points; not authorization to practice."
-          },
-          {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "usage": "Chinese industry wage scope."
-          },
-          {
-            "href": {
-              "$source": "mohrss-wage",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "mohrss-wage",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "usage": "Chinese position-pay lookup entry point."
+            "href": "https://www.onetonline.org/link/summary/13-1161.00",
+            "label": "O*NET 13-1161.00 Market Research Analysts and Marketing Specialists (Summary)"
           }
         ]
       },
@@ -11141,21 +9893,16 @@
             "item": "market-research-analysts.source-register.published.1"
           }
         },
-        "note": "Pay and jobs use the U.S. occupational scope; projections do not measure current recruitment or individual outcomes."
+        "note": "Check the source and review status."
       },
-      "work_context_block": {
-        "$item": "market-research-analysts.profile.work-context-block.5",
-        "block": "profile",
-        "copy_key": "career.item.work-context-block",
-        "type": "prose"
-      }
+      "work_context_block": "Documents, organizations, and terms: AAPOR, questionnaire design, sampling frame, focus group, cross-tab, weighting, confidence interval, respondent privacy."
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
       "interface.fit.directions_heading": "Which market research and marketing direction might suit you best?",
       "interface.fit.interest_code_heading": "How to understand the ECI interest code"
     },
-    "locale": "zh-CN",
+    "locale": "en",
     "native_items": [
       {
         "block": "source-register",
@@ -11163,12 +9910,26 @@
         "id": "market-research-analysts.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "market-research-analysts.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "market-research-analysts.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/en/career/jobs/market-research-analysts",
     "section_titles": {
       "ai-impact": "AI Impact Score",
-      "china-salary": "Mainland China wages",
+      "china-salary": "Check the review owner and disposition.",
       "direction-comparison": "Comparison with adjacent occupations",
       "fit": "Fit signals",
       "market-signals": "Market signals",
@@ -11233,54 +9994,6 @@
         ]
       },
       {
-        "derivation": null,
-        "display_value": "110,162 yuan / year",
-        "fact_id": "cn-business-nonprivate-wage",
-        "market": "Nationwide urban-unit scope in mainland China: leasing and business services industry category, not this occupation",
-        "measure": "Average annual wages of employees in urban non-private units by industry category",
-        "occupation_scope": "Leasing and business services (industry scope, not this occupation)",
-        "period": "2025 wages; published 2026-05-15; accessed 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "68,919 yuan / year",
-        "fact_id": "cn-business-private-wage",
-        "market": "Nationwide urban-unit scope in mainland China: leasing and business services industry category, not this occupation",
-        "measure": "Average annual wages of employees in urban private units by industry category",
-        "occupation_scope": "Leasing and business services (industry scope, not this occupation)",
-        "period": "2025 wages; published 2026-05-15; accessed 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "129,441 yuan / year",
-        "fact_id": "cn-national-nonprivate-wage",
-        "market": "Nationwide mainland China scope",
-        "measure": "Average annual wages of employees in urban non-private units, all industries combined",
-        "occupation_scope": "Nationwide total for urban non-private units, not this occupation",
-        "period": "2025 wages; published 2026-05-15; accessed 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "Insufficient evidence: no nationwide occupational median wage was obtained for market research analysts and marketing specialists in mainland China under the 2025 official public statistical scope",
-        "fact_id": "cn-wage-gap",
-        "market": "Nationwide mainland China scope",
-        "measure": "occupation wage availability",
-        "occupation_scope": "no exact CN mapping for O*NET 13-1161.00",
-        "period": "2025 annual wage; published 2026-05-15; accessed 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
         "derivation": "Model impact index for three equally weighted representative core tasks; not a measured share of working time or a job-loss probability. floor((75+75+75)/3+0.5)=75; fermatmind-ai-impact-v1; 2026-10-18.",
         "display_value": "75%",
         "fact_id": "fermatmind-ai-impact-estimate",
@@ -11290,6 +10003,19 @@
         "period": "Assessed 2026-10-18; tool capabilities around 2026",
         "source_refs": [
           "source-fermatmind-ai-rubric"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "$78,760 per year",
+        "fact_id": "b2-wage-0",
+        "market": "United States",
+        "measure": "Median occupational wage",
+        "occupation_scope": "Market Research Analysts and Marketing Specialists (SOC 13-1161)",
+        "period": "May 2025",
+        "source_refs": [
+          "b2-local-0",
+          "b2-local-1"
         ]
       }
     ]
@@ -11302,16 +10028,16 @@
       "label": "AI Impact Score"
     },
     "badges": [
-      "Market and consumer research",
-      "Data and metric analysis",
-      "Marketing plans and recommendations"
+      "United States",
+      "May 2025 occupational wages",
+      "Paper work sample"
     ],
     "metrics": [
       {
         "availability": "available",
-        "fact_ref": "us-wage-median",
+        "fact_ref": "b2-wage-0",
         "key": "us_pay",
-        "label": "US wage reference"
+        "label": "U.S. wage median, May 2025"
       },
       {
         "availability": "available",
@@ -11335,7 +10061,7 @@
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "Mainland China wage reference"
+        "label": "U.S. wage reference"
       }
     ]
   },
@@ -11343,17 +10069,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "Learn how market research analysts design a study and communicate evidence, uncertainty and next steps."
+      "text": "Explore how U.S. market researchers design samples, analyze interviews, and explain uncertainty. Try comparing response shares from a short example."
     },
     "title": {
       "availability": "available",
-      "text": "Market Research Analyst: Questions, Samples and Findings"
+      "text": "Market Research Work: Surveys, Interviews, and Analysis"
     }
   },
-  "source_content_sha256": "7b5b7fb3c123e30bf777902a1d932eb3eb564dcdea3820639b6e34d6cc51ead4",
+  "source_content_sha256": "d3a97d07a5ca24c1651eb79afc14d5a81e16644823286d0db37ab70f56a70e19",
   "subject": {
     "canonical_slug": "market-research-analysts",
-    "name": "Market Research Analyst",
-    "summary": "Market research analysts frame research questions, collect customer or competitor evidence, and explain what the data supports. The U.S. figures use occupation 13-1161, which also covers marketing specialists."
+    "name": "Market Research Analysts",
+    "summary": "Market researchers turn business questions into study designs, collect evidence, and explain where the findings apply. Quantitative and interview work produce different kinds of decisions."
   }
 }

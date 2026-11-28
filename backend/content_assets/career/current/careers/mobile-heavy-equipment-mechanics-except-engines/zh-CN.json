@@ -2,6 +2,12 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
+      "fact:b2-wage-0": {
+        "status": "pending_mapping"
+      },
+      "fact:b2-wage-1": {
+        "status": "pending_mapping"
+      },
       "fact:fermatmind-ai-impact-estimate": {
         "status": "pending_mapping"
       },
@@ -42,21 +48,6 @@
         "status": "pending_mapping"
       },
       "item:mobile-heavy-equipment-mechanics-except-engines.ai-impact.ai-impact-table.8": {
-        "status": "pending_mapping"
-      },
-      "item:mobile-heavy-equipment-mechanics-except-engines.china-salary.career-snapshot-primary-locale.1": {
-        "status": "mapped"
-      },
-      "item:mobile-heavy-equipment-mechanics-except-engines.china-salary.career-snapshot-primary-locale.2": {
-        "status": "pending_mapping"
-      },
-      "item:mobile-heavy-equipment-mechanics-except-engines.china-salary.career-snapshot-primary-locale.3": {
-        "status": "pending_mapping"
-      },
-      "item:mobile-heavy-equipment-mechanics-except-engines.china-salary.career-snapshot-primary-locale.4": {
-        "status": "pending_mapping"
-      },
-      "item:mobile-heavy-equipment-mechanics-except-engines.china-salary.career-snapshot-primary-locale.5": {
         "status": "pending_mapping"
       },
       "item:mobile-heavy-equipment-mechanics-except-engines.direction-comparison.adjacent-career-comparison-table.1": {
@@ -119,31 +110,10 @@
       "item:mobile-heavy-equipment-mechanics-except-engines.path.career-path-block.9": {
         "status": "mapped"
       },
-      "item:mobile-heavy-equipment-mechanics-except-engines.path.credential-boundary.8": {
-        "status": "mapped"
-      },
-      "item:mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7": {
-        "status": "mapped"
-      },
-      "item:mobile-heavy-equipment-mechanics-except-engines.path.employer-evidence.3": {
-        "status": "mapped"
-      },
-      "item:mobile-heavy-equipment-mechanics-except-engines.path.entry-portfolio.4": {
+      "item:mobile-heavy-equipment-mechanics-except-engines.path.entry-work-sample-data.1": {
         "status": "pending_mapping"
       },
-      "item:mobile-heavy-equipment-mechanics-except-engines.path.entry-role-comparison.2": {
-        "status": "mapped"
-      },
-      "item:mobile-heavy-equipment-mechanics-except-engines.path.interview-probation.5": {
-        "status": "mapped"
-      },
-      "item:mobile-heavy-equipment-mechanics-except-engines.path.recruitment-sample.1": {
-        "status": "pending_mapping"
-      },
-      "item:mobile-heavy-equipment-mechanics-except-engines.path.seven-day-trial.6": {
-        "status": "mapped"
-      },
-      "item:mobile-heavy-equipment-mechanics-except-engines.path.work-sample-draft-20261110.1": {
+      "item:mobile-heavy-equipment-mechanics-except-engines.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
       "item:mobile-heavy-equipment-mechanics-except-engines.profile.career-quick-answers-block.4": {
@@ -167,17 +137,8 @@
       "item:mobile-heavy-equipment-mechanics-except-engines.profile.work-context-block.8": {
         "status": "pending_mapping"
       },
-      "item:mobile-heavy-equipment-mechanics-except-engines.quick-decision.fermat-decision-card.1": {
-        "status": "mapped"
-      },
-      "item:mobile-heavy-equipment-mechanics-except-engines.quick-decision.fermat-decision-card.4": {
-        "status": "pending_mapping"
-      },
       "item:mobile-heavy-equipment-mechanics-except-engines.quick-decision.fit-decision-checklist.2": {
         "status": "pending_mapping"
-      },
-      "item:mobile-heavy-equipment-mechanics-except-engines.quick-decision.fit-decision-checklist.3": {
-        "status": "mapped"
       },
       "item:mobile-heavy-equipment-mechanics-except-engines.risk.career-risk-cards.1": {
         "status": "mapped"
@@ -201,7 +162,7 @@
         "status": "pending_mapping"
       },
       "item:mobile-heavy-equipment-mechanics-except-engines.sources.faq-block.1": {
-        "status": "mapped"
+        "status": "pending_mapping"
       },
       "item:mobile-heavy-equipment-mechanics-except-engines.us-salary.career-snapshot-secondary-locale.1": {
         "status": "mapped"
@@ -3539,16 +3500,8 @@
         "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.01.explanation": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.china-salary.career-snapshot-primary-locale.1",
-          "path": [
-            "data",
-            "paragraphs",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.01.headers.explanation": {
         "ref": null,
@@ -3631,18 +3584,8 @@
         "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.03.metric": {
-        "ref": {
-          "path": [
-            "components",
-            "career_snapshot_primary_locale",
-            "salary",
-            "bls_table",
-            2,
-            "指标"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.03.value": {
         "ref": null,
@@ -4643,16 +4586,8 @@
         "status": "mapped"
       },
       "entry_decisions.credential-boundary.paragraphs.01": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-boundary.8",
-          "path": [
-            "data",
-            "paragraphs",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-boundary.paragraphs.02": {
         "ref": null,
@@ -4699,650 +4634,200 @@
         "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.01.audience": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7",
-          "path": [
-            "data",
-            "rows",
-            0,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.01.conditions": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7",
-          "path": [
-            "data",
-            "rows",
-            0,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.01.credential": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7",
-          "path": [
-            "data",
-            "rows",
-            0,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.01.investment": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7",
-          "path": [
-            "data",
-            "rows",
-            0,
-            5
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.01.job_value": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7",
-          "path": [
-            "data",
-            "rows",
-            0,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.01.limitation": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7",
-          "path": [
-            "data",
-            "rows",
-            0,
-            6
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.01.universal_entry_requirement": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7",
-          "path": [
-            "data",
-            "rows",
-            0,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.02.audience": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7",
-          "path": [
-            "data",
-            "rows",
-            1,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.02.conditions": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7",
-          "path": [
-            "data",
-            "rows",
-            1,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.02.credential": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7",
-          "path": [
-            "data",
-            "rows",
-            1,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.02.investment": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7",
-          "path": [
-            "data",
-            "rows",
-            1,
-            5
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.02.job_value": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7",
-          "path": [
-            "data",
-            "rows",
-            1,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.02.limitation": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7",
-          "path": [
-            "data",
-            "rows",
-            1,
-            6
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.02.universal_entry_requirement": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7",
-          "path": [
-            "data",
-            "rows",
-            1,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.03.audience": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7",
-          "path": [
-            "data",
-            "rows",
-            2,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.03.conditions": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7",
-          "path": [
-            "data",
-            "rows",
-            2,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.03.credential": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7",
-          "path": [
-            "data",
-            "rows",
-            2,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.03.investment": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7",
-          "path": [
-            "data",
-            "rows",
-            2,
-            5
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.03.job_value": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7",
-          "path": [
-            "data",
-            "rows",
-            2,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.03.limitation": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7",
-          "path": [
-            "data",
-            "rows",
-            2,
-            6
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.03.universal_entry_requirement": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7",
-          "path": [
-            "data",
-            "rows",
-            2,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.04.audience": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7",
-          "path": [
-            "data",
-            "rows",
-            3,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.04.conditions": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7",
-          "path": [
-            "data",
-            "rows",
-            3,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.04.credential": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7",
-          "path": [
-            "data",
-            "rows",
-            3,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.04.investment": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7",
-          "path": [
-            "data",
-            "rows",
-            3,
-            5
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.04.job_value": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7",
-          "path": [
-            "data",
-            "rows",
-            3,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.04.limitation": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7",
-          "path": [
-            "data",
-            "rows",
-            3,
-            6
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.04.universal_entry_requirement": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7",
-          "path": [
-            "data",
-            "rows",
-            3,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.05.audience": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7",
-          "path": [
-            "data",
-            "rows",
-            4,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.05.conditions": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7",
-          "path": [
-            "data",
-            "rows",
-            4,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.05.credential": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7",
-          "path": [
-            "data",
-            "rows",
-            4,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.05.investment": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7",
-          "path": [
-            "data",
-            "rows",
-            4,
-            5
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.05.job_value": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7",
-          "path": [
-            "data",
-            "rows",
-            4,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.05.limitation": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7",
-          "path": [
-            "data",
-            "rows",
-            4,
-            6
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.05.universal_entry_requirement": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7",
-          "path": [
-            "data",
-            "rows",
-            4,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.06.audience": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7",
-          "path": [
-            "data",
-            "rows",
-            5,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.06.conditions": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7",
-          "path": [
-            "data",
-            "rows",
-            5,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.06.credential": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7",
-          "path": [
-            "data",
-            "rows",
-            5,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.06.investment": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7",
-          "path": [
-            "data",
-            "rows",
-            5,
-            5
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.06.job_value": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7",
-          "path": [
-            "data",
-            "rows",
-            5,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.06.limitation": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7",
-          "path": [
-            "data",
-            "rows",
-            5,
-            6
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.06.universal_entry_requirement": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7",
-          "path": [
-            "data",
-            "rows",
-            5,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.title": {
         "ref": null,
         "status": "unfilled"
       },
       "entry_decisions.employer-evidence.entries.01.description.01": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.employer-evidence.3",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "mobile-heavy-equipment-mechanics-except-engines.employer-evidence.1"
-            },
-            "values",
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.employer-evidence.entries.01.title": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.employer-evidence.3",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "mobile-heavy-equipment-mechanics-except-engines.employer-evidence.1"
-            },
-            "values",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.employer-evidence.entries.02.description.01": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.employer-evidence.3",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "mobile-heavy-equipment-mechanics-except-engines.employer-evidence.2"
-            },
-            "values",
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.employer-evidence.entries.02.title": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.employer-evidence.3",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "mobile-heavy-equipment-mechanics-except-engines.employer-evidence.2"
-            },
-            "values",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.employer-evidence.entries.03.description.01": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.employer-evidence.3",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "mobile-heavy-equipment-mechanics-except-engines.employer-evidence.3"
-            },
-            "values",
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.employer-evidence.entries.03.title": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.employer-evidence.3",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "mobile-heavy-equipment-mechanics-except-engines.employer-evidence.3"
-            },
-            "values",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.employer-evidence.entries.04.description.01": {
         "ref": null,
@@ -5357,68 +4842,20 @@
         "status": "unfilled"
       },
       "entry_decisions.entry-portfolio.entries.01.description.01": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.entry-portfolio.4",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "mobile-heavy-equipment-mechanics-except-engines.portfolio.one"
-            },
-            "values",
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-portfolio.entries.01.title": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.entry-portfolio.4",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "mobile-heavy-equipment-mechanics-except-engines.portfolio.one"
-            },
-            "values",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-portfolio.entries.02.description.01": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.entry-portfolio.4",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "mobile-heavy-equipment-mechanics-except-engines.portfolio.two"
-            },
-            "values",
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-portfolio.entries.02.title": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.entry-portfolio.4",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "mobile-heavy-equipment-mechanics-except-engines.portfolio.two"
-            },
-            "values",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-portfolio.entries.03.description.01": {
         "ref": null,
@@ -5461,329 +4898,104 @@
         "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.01.distinction": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.entry-role-comparison.2",
-          "path": [
-            "data",
-            "rows",
-            0,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.01.employer_evidence": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.entry-role-comparison.2",
-          "path": [
-            "data",
-            "rows",
-            0,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.01.initial_tasks": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.entry-role-comparison.2",
-          "path": [
-            "data",
-            "rows",
-            0,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.01.no_experience_proof": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.entry-role-comparison.2",
-          "path": [
-            "data",
-            "rows",
-            0,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.01.role": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.entry-role-comparison.2",
-          "path": [
-            "data",
-            "rows",
-            0,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.02.distinction": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.entry-role-comparison.2",
-          "path": [
-            "data",
-            "rows",
-            1,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.02.employer_evidence": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.entry-role-comparison.2",
-          "path": [
-            "data",
-            "rows",
-            1,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.02.initial_tasks": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.entry-role-comparison.2",
-          "path": [
-            "data",
-            "rows",
-            1,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.02.no_experience_proof": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.entry-role-comparison.2",
-          "path": [
-            "data",
-            "rows",
-            1,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.02.role": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.entry-role-comparison.2",
-          "path": [
-            "data",
-            "rows",
-            1,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.03.distinction": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.entry-role-comparison.2",
-          "path": [
-            "data",
-            "rows",
-            2,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.03.employer_evidence": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.entry-role-comparison.2",
-          "path": [
-            "data",
-            "rows",
-            2,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.03.initial_tasks": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.entry-role-comparison.2",
-          "path": [
-            "data",
-            "rows",
-            2,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.03.no_experience_proof": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.entry-role-comparison.2",
-          "path": [
-            "data",
-            "rows",
-            2,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.03.role": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.entry-role-comparison.2",
-          "path": [
-            "data",
-            "rows",
-            2,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.04.distinction": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.entry-role-comparison.2",
-          "path": [
-            "data",
-            "rows",
-            3,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.04.employer_evidence": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.entry-role-comparison.2",
-          "path": [
-            "data",
-            "rows",
-            3,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.04.initial_tasks": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.entry-role-comparison.2",
-          "path": [
-            "data",
-            "rows",
-            3,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.04.no_experience_proof": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.entry-role-comparison.2",
-          "path": [
-            "data",
-            "rows",
-            3,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.04.role": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.entry-role-comparison.2",
-          "path": [
-            "data",
-            "rows",
-            3,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.05.distinction": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.entry-role-comparison.2",
-          "path": [
-            "data",
-            "rows",
-            4,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.05.employer_evidence": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.entry-role-comparison.2",
-          "path": [
-            "data",
-            "rows",
-            4,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.05.initial_tasks": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.entry-role-comparison.2",
-          "path": [
-            "data",
-            "rows",
-            4,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.05.no_experience_proof": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.entry-role-comparison.2",
-          "path": [
-            "data",
-            "rows",
-            4,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.05.role": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.entry-role-comparison.2",
-          "path": [
-            "data",
-            "rows",
-            4,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.title": {
         "ref": null,
@@ -5854,212 +5066,68 @@
         "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.01.boundary": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.interview-probation.5",
-          "path": [
-            "data",
-            "rows",
-            0,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.01.observed_evidence": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.interview-probation.5",
-          "path": [
-            "data",
-            "rows",
-            0,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.01.possible_check": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.interview-probation.5",
-          "path": [
-            "data",
-            "rows",
-            0,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.01.stage": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.interview-probation.5",
-          "path": [
-            "data",
-            "rows",
-            0,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.02.boundary": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.interview-probation.5",
-          "path": [
-            "data",
-            "rows",
-            1,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.02.observed_evidence": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.interview-probation.5",
-          "path": [
-            "data",
-            "rows",
-            1,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.02.possible_check": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.interview-probation.5",
-          "path": [
-            "data",
-            "rows",
-            1,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.02.stage": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.interview-probation.5",
-          "path": [
-            "data",
-            "rows",
-            1,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.03.boundary": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.interview-probation.5",
-          "path": [
-            "data",
-            "rows",
-            2,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.03.observed_evidence": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.interview-probation.5",
-          "path": [
-            "data",
-            "rows",
-            2,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.03.possible_check": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.interview-probation.5",
-          "path": [
-            "data",
-            "rows",
-            2,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.03.stage": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.interview-probation.5",
-          "path": [
-            "data",
-            "rows",
-            2,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.04.boundary": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.interview-probation.5",
-          "path": [
-            "data",
-            "rows",
-            3,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.04.observed_evidence": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.interview-probation.5",
-          "path": [
-            "data",
-            "rows",
-            3,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.04.possible_check": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.interview-probation.5",
-          "path": [
-            "data",
-            "rows",
-            3,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.04.stage": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.interview-probation.5",
-          "path": [
-            "data",
-            "rows",
-            3,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.title": {
         "ref": null,
@@ -6098,100 +5166,28 @@
         "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.01.description.01": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.seven-day-trial.6",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "mobile-heavy-equipment-mechanics-except-engines.trial.day1"
-            },
-            "values",
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.01.title": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.seven-day-trial.6",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "mobile-heavy-equipment-mechanics-except-engines.trial.day1"
-            },
-            "values",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.02.description.01": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.seven-day-trial.6",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "mobile-heavy-equipment-mechanics-except-engines.trial.day3"
-            },
-            "values",
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.02.title": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.seven-day-trial.6",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "mobile-heavy-equipment-mechanics-except-engines.trial.day3"
-            },
-            "values",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.03.description.01": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.seven-day-trial.6",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "mobile-heavy-equipment-mechanics-except-engines.trial.day7"
-            },
-            "values",
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.03.title": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.seven-day-trial.6",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "mobile-heavy-equipment-mechanics-except-engines.trial.day7"
-            },
-            "values",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.04.description.01": {
         "ref": null,
@@ -6486,16 +5482,8 @@
         "status": "unfilled"
       },
       "fermat_decision_card.caveat": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.quick-decision.fermat-decision-card.1",
-          "path": [
-            "data",
-            "paragraphs",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "fermat_decision_card.summary": {
         "ref": null,
@@ -6513,16 +5501,8 @@
         "status": "mapped"
       },
       "fit_decision_checklist.boundary": {
-        "ref": {
-          "id": "mobile-heavy-equipment-mechanics-except-engines.quick-decision.fit-decision-checklist.3",
-          "path": [
-            "data",
-            "paragraphs",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "fit_decision_checklist.how": {
         "ref": null,
@@ -12166,52 +11146,10 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "边界：本页只覆盖 O*NET 49-3042.00（Mobile Heavy Equipment Mechanics, Except Engines），用于职业探索；真实的设备维修、液压与电气作业、举升与安全放行须回到雇主流程与所在地法规。"
-            ]
-          },
-          "id": "mobile-heavy-equipment-mechanics-except-engines.quick-decision.fermat-decision-card.1",
-          "source_refs": [
-            "onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "怎么判断：用一份完全虚构的设备故障记录，检查自己能否写出排查步骤、所需工具与零件、液压与电气安全检查、结果复核和记录要求，并保留可复核记录。"
+              "如果你偏爱迅速拆换零件，先体验等到机型、件号和工作授权一致后才出库，这也是减少返工的关键环节。"
             ]
           },
           "id": "mobile-heavy-equipment-mechanics-except-engines.quick-decision.fit-decision-checklist.2",
-          "source_refs": [
-            "onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "适合什么：愿意围绕机械、液压、电气与气动系统做诊断与维修，能按手册与制造商规格复核，并在不确定时先停机再升级。"
-            ]
-          },
-          "id": "mobile-heavy-equipment-mechanics-except-engines.quick-decision.fit-decision-checklist.3",
-          "source_refs": [
-            "onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "注意：人格标签与兴趣代码不能决定适配或资格；本页练习不构成设备维修、举升、焊接或安全授权，也不使用真实设备或雇主资料。"
-            ]
-          },
-          "id": "mobile-heavy-equipment-mechanics-except-engines.quick-decision.fermat-decision-card.4",
           "source_refs": [
             "onet-details"
           ],
@@ -12529,82 +11467,11 @@
       ]
     },
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.china-salary",
       "id": "china-salary",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "中国大陆没有与 O*NET 49-3042.00 完全同口径的全国职业工资；制造业平均工资只能作行业代理，不能当作个人工资。"
-            ]
-          },
-          "id": "mobile-heavy-equipment-mechanics-except-engines.china-salary.career-snapshot-primary-locale.1",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "2025 年中国大陆城镇非私营单位制造业年平均工资为 113,594 元/年（国家统计局口径）。"
-            ]
-          },
-          "id": "mobile-heavy-equipment-mechanics-except-engines.china-salary.career-snapshot-primary-locale.2",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "2025 年中国大陆城镇私营单位制造业年平均工资为 76,055 元/年；两种单位口径不可混用。"
-            ]
-          },
-          "id": "mobile-heavy-equipment-mechanics-except-engines.china-salary.career-snapshot-primary-locale.3",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "实际待遇还取决于地区、设备类型（工程机械、矿山或林业）、驻场与出差、班次和经验，应核对真实合同与当地规则。"
-            ]
-          },
-          "id": "mobile-heavy-equipment-mechanics-except-engines.china-salary.career-snapshot-primary-locale.4",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "美国 O*NET/BLS 工资不能换算或跨法域外推为中国大陆个人收入。"
-            ]
-          },
-          "id": "mobile-heavy-equipment-mechanics-except-engines.china-salary.career-snapshot-primary-locale.5",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -12911,305 +11778,6 @@
       "items": [
         {
           "availability": "available",
-          "copy_key": "career.item.recruitment-sample",
-          "data": {
-            "paragraphs": [
-              "移动重型设备机械师入门样本只用公开或模拟数据，展示任务理解、排查、维修与交付，不携带真实设备、雇主或客户敏感资料。"
-            ]
-          },
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.recruitment-sample.1",
-          "source_refs": [
-            "onet-cert"
-          ],
-          "type": "notice"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.entry-role-comparison",
-          "data": {
-            "column_keys": [
-              "career.column.stage",
-              "career.column.task",
-              "career.column.boundary",
-              "career.column.evidence",
-              "career.column.next"
-            ],
-            "rows": [
-              [
-                "监督学习",
-                "在带教下完成保养、部件更换与记录",
-                "不得独立做安全放行或大修结论",
-                "保养与更换记录、带教反馈",
-                "扩展到独立排查"
-              ],
-              [
-                "常见任务考核",
-                "独立完成常见故障诊断与维修",
-                "复杂大修与安全放行须复核",
-                "诊断与维修记录",
-                "扩展到总成大修"
-              ],
-              [
-                "复杂系统协作",
-                "负责液压、电气与传动系统维修",
-                "涉及安全放行由责任人确认",
-                "维修与检测记录",
-                "扩展到现场服务"
-              ],
-              [
-                "获准质量与带教",
-                "主导疑难诊断与维修质量",
-                "资格与授权由雇主确认",
-                "技术规范与质量记录",
-                "扩展到带教与流程"
-              ],
-              [
-                "获准规范与评审",
-                "在授权范围内主导规范与带教",
-                "不得替代雇主安全职能",
-                "规范与带教记录",
-                "按规则扩展授权"
-              ]
-            ]
-          },
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.entry-role-comparison.2",
-          "source_refs": [
-            "onet-cert"
-          ],
-          "type": "table"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.employer-evidence",
-          "data": {
-            "entries": [
-              {
-                "id": "mobile-heavy-equipment-mechanics-except-engines.employer-evidence.1",
-                "values": [
-                  "故障排查样例",
-                  "能从现象追到原因"
-                ]
-              },
-              {
-                "id": "mobile-heavy-equipment-mechanics-except-engines.employer-evidence.2",
-                "values": [
-                  "维修与检测记录",
-                  "达到制造商规格"
-                ]
-              },
-              {
-                "id": "mobile-heavy-equipment-mechanics-except-engines.employer-evidence.3",
-                "values": [
-                  "安全与交接说明",
-                  "边界和升级清楚"
-                ]
-              }
-            ]
-          },
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.employer-evidence.3",
-          "source_refs": [
-            "onet-cert"
-          ],
-          "type": "cards"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.entry-portfolio",
-          "data": {
-            "entries": [
-              {
-                "id": "mobile-heavy-equipment-mechanics-except-engines.portfolio.one",
-                "values": [
-                  "移动重型设备机械师",
-                  "公开或模拟故障记录",
-                  "排查与维修记录"
-                ]
-              },
-              {
-                "id": "mobile-heavy-equipment-mechanics-except-engines.portfolio.two",
-                "values": [
-                  "移动重型设备机械师",
-                  "液压或电气异常场景",
-                  "升级与复盘"
-                ]
-              }
-            ]
-          },
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.entry-portfolio.4",
-          "source_refs": [
-            "onet-cert"
-          ],
-          "type": "cards"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.interview-probation",
-          "data": {
-            "column_keys": [
-              "career.column.scenario",
-              "career.column.action",
-              "career.column.review",
-              "career.column.evidence"
-            ],
-            "rows": [
-              [
-                "现象不完整",
-                "缩小范围并补检测数据",
-                "由面试方确认排查逻辑",
-                "排查与检测记录"
-              ],
-              [
-                "工具或手册不一致",
-                "核对版本与规格",
-                "复核对象、版本与方法",
-                "版本与规格说明"
-              ],
-              [
-                "超出授权",
-                "停机并升级",
-                "由负责人确认授权边界",
-                "升级与交接记录"
-              ],
-              [
-                "试机异常",
-                "复核维修与安全项",
-                "由导师复核技术与安全",
-                "维修与试机记录"
-              ]
-            ]
-          },
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.interview-probation.5",
-          "source_refs": [
-            "onet-cert"
-          ],
-          "type": "table"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.seven-day-trial",
-          "data": {
-            "entries": [
-              {
-                "id": "mobile-heavy-equipment-mechanics-except-engines.trial.day1",
-                "values": [
-                  "第1天",
-                  "定义故障对象与输出"
-                ]
-              },
-              {
-                "id": "mobile-heavy-equipment-mechanics-except-engines.trial.day3",
-                "values": [
-                  "第3天",
-                  "完成模拟排查与检查"
-                ]
-              },
-              {
-                "id": "mobile-heavy-equipment-mechanics-except-engines.trial.day7",
-                "values": [
-                  "第7天",
-                  "复盘错误与改进"
-                ]
-              }
-            ]
-          },
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.seven-day-trial.6",
-          "source_refs": [
-            "onet-cert"
-          ],
-          "type": "timeline"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.credential-decision",
-          "data": {
-            "column_keys": [
-              "career.column.state",
-              "career.column.proof",
-              "career.column.authority",
-              "career.column.condition",
-              "career.column.gap",
-              "career.column.owner",
-              "career.column.next"
-            ],
-            "rows": [
-              [
-                "教育或训练",
-                "BLS典型高中/GED及长期在岗训练；岗位可偏好职业教育",
-                "用人单位",
-                "按岗位核验",
-                "训练不等同许可或授权",
-                "用人单位",
-                "核对训练范围"
-              ],
-              [
-                "认证或证书",
-                "相关认证仅按岗位/机构核偏好与适用性，不作统一必需",
-                "行业认证机构",
-                "按证书规则核验",
-                "认证不等同执照",
-                "认证机构",
-                "核对适用性"
-              ],
-              [
-                "雇主授权",
-                "特定组织内维修与放行责任",
-                "雇主",
-                "按组织规则核验",
-                "授权不跨组织有效",
-                "雇主",
-                "核对范围"
-              ],
-              [
-                "设备安全要求",
-                "按法规实施安全作业",
-                "安全监管机构",
-                "按规则核验",
-                "要求不等同个人授权",
-                "主管部门",
-                "核对适用范围"
-              ],
-              [
-                "专业方向",
-                "选定液压、电气或传动方向",
-                "用人单位",
-                "按岗位核验",
-                "方向不等同全部职责",
-                "用人单位",
-                "核对职责范围"
-              ],
-              [
-                "安全与记录要求",
-                "维修、检测与试机记录",
-                "用人单位",
-                "按制度核验",
-                "要求不等同授权",
-                "用人单位",
-                "核对适用范围"
-              ]
-            ]
-          },
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7",
-          "source_refs": [
-            "onet-cert"
-          ],
-          "type": "table"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.credential-boundary",
-          "data": {
-            "paragraphs": [
-              "移动重型设备机械师的教育、培训、认证、许可证、雇主任命和签字权必须分别核对；中国或所在地规则优先。"
-            ]
-          },
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-boundary.8",
-          "source_refs": [
-            "onet-cert"
-          ],
-          "type": "notice"
-        },
-        {
-          "availability": "available",
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
@@ -13226,15 +11794,37 @@
           "availability": "available",
           "copy_key": "career.item.entry-work-sample-data",
           "data": {
-            "paragraphs": [
-              "只看虚构记录。挖掘机 H3 报液压动作变慢，交接单另附一张未标机号的漏油照片。把已记录的症状与待确认的照片分开，写给维修负责人的待核项。"
+            "entries": [
+              {
+                "id": "materials",
+                "values": [
+                  "题目资料",
+                  "工单 H-42 对应机型 X3。目录要求 X3 用部件号 R18，X4 用 R81。仓库预留标签写 R81，设备验收栏尚未打开。"
+                ]
+              },
+              {
+                "id": "task",
+                "values": [
+                  "任务",
+                  "给仓库写一条复核备注，注明正确的资料对应关系。"
+                ]
+              }
             ]
           },
-          "id": "mobile-heavy-equipment-mechanics-except-engines.path.work-sample-draft-20261110.1",
-          "source_refs": [
-            "onet-details"
-          ],
-          "title": "写移动重型设备维修交接",
+          "id": "mobile-heavy-equipment-mechanics-except-engines.path.entry-work-sample-data.1",
+          "title": "离线练习｜配件关联",
+          "type": "cards"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "H-42 的 X3 对应 R18。R81 适用于 X4，现有预留需要复核。保留原标签，交库管及工单负责人确认。不接触设备。"
+            ]
+          },
+          "id": "mobile-heavy-equipment-mechanics-except-engines.path.entry-work-sample-data.2",
+          "title": "纸面样答",
           "type": "notice"
         }
       ]
@@ -13398,6 +11988,15 @@
                 "question_key": "career.faq.mobile-heavy-equipment-mechanics-except-engines.credential",
                 "source_refs": [
                   "onet-cert"
+                ]
+              },
+              {
+                "answer": "国家统计局 2025 年表 2、表 5 显示，制造业年平均工资为非私营 113594 元、私营 76055 元。职业级全国工资待查。适用于工程机械制造雇主背景。外勤维修另按服务合同核驻场、夜间抢修、出差与工时计酬。",
+                "id": "mobile-heavy-equipment-mechanics-except-engines.faq.b2-pay",
+                "question": "国家统计局的行业工资可以怎么参考？",
+                "question_key": "career.faq.mobile-heavy-equipment-mechanics-except-engines.b2-pay",
+                "source_refs": [
+                  "b2-local-0"
                 ]
               }
             ]
@@ -13745,6 +12344,24 @@
                 "publisher": "FermatMind / 费马测试",
                 "scope": "本职业三项代表核心任务",
                 "url": "#career-ai-assessment-method"
+              },
+              {
+                "details": [],
+                "id": "b2-local-0",
+                "name": "国家统计局｜2025年城镇单位平均工资表 2、表 5",
+                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
+              },
+              {
+                "details": [],
+                "id": "b2-local-1",
+                "name": "人力资源社会保障部｜工程机械维修工国家职业技能标准",
+                "url": "https://chinajob.mohrss.gov.cn/upload/resources/jnbzpdf/4ccc6a76ab911f4041391c.pdf"
+              },
+              {
+                "details": [],
+                "id": "b2-local-2",
+                "name": "应急管理部等｜特种作业目录",
+                "url": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/t20260526_604988.shtml"
               }
             ]
           },
@@ -13995,7 +12612,7 @@
             "方向": "设备管理"
           }
         ],
-        "evidence_intro": "证据不足：未取得本职业生成式AI采用率、可靠效果或岗位因果；任务、软件与总体预测不能替代。",
+        "evidence_intro": "口径说明：未取得本职业生成式AI采用率、可靠效果或岗位因果；任务、软件与总体预测不能替代。",
         "evidence_rows": [
           {
             "使用限制": "只支持相应任务、情境或统计口径，不证明AI效果",
@@ -14189,7 +12806,7 @@
         "transition": "按目标任务与权限比较相邻方向，不把原职业经验当转岗资格。"
       },
       "breadcrumb": {
-        "label": "移动重型设备机械师",
+        "label": "移动重型设备维修技师",
         "slug": "mobile-heavy-equipment-mechanics-except-engines"
       },
       "career_path_block": {
@@ -14217,39 +12834,35 @@
             "stage": "规范与带教"
           }
         ],
-        "direct_answer": "BLS49-3042典型入门为高中或同等学历、长期在岗训练；O*NET新人学历调查含职业证书，JobZone3是准备分组，不能推统一必需证书、学徒或免执照。",
-        "entry_heading": "从基础训练到获准维修职责",
+        "direct_answer": "一般维修岗位按雇主和工种要求安排。",
+        "entry_heading": "入行练习与岗位资格",
         "heading": "移动重型设备机械师的入行、资格与职业发展路径",
         "locale_requirements": {
-          "credential_boundary": "职业证书、行业认证与雇主授权不是同一状态；取得证书不等于可独立签字或负责设备安全放行。",
-          "jurisdiction": "本页采用美国 O*NET/BLS 口径说明职业事实；中国大陆的岗位、执业与安全规则以当地主管部门与用人单位为准。",
-          "summary": "BLS49-3042典型入门为高中或同等学历、长期在岗训练；O*NET新人学历调查含职业证书，JobZone3是准备分组，不能推统一必需证书、学徒或免执照。具体设备、驾驶、焊接和安全投运权限按法域及雇主核。"
+          "credential_boundary": "一般维修岗位按雇主和工种要求安排。设备涉及特种设备管理，或任务包含目录内电工、焊接等作业时，按实际设备、单位和项目核对应资质与持证。",
+          "jurisdiction": "中国大陆",
+          "summary": "按岗位性质核适用资格和责任人。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm",
-            "id": "bls",
-            "label": "典型入门教育和训练",
-            "scope": "按49-3042美国职业背景解释，中国与实际任务资格另核"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": "https://www.onetonline.org/link/summary/49-3042.00#Education",
-            "id": "nasa",
-            "label": "新人学历调查",
-            "scope": "按49-3042美国职业背景解释，中国与实际任务资格另核"
+            "href": "https://chinajob.mohrss.gov.cn/upload/resources/jnbzpdf/4ccc6a76ab911f4041391c.pdf",
+            "id": "b2-local-1",
+            "label": "人力资源社会保障部｜工程机械维修工国家职业技能标准"
           },
           {
-            "href": "https://www.osha.gov/control-hazardous-energy",
-            "id": "onet-training",
-            "label": "美国危险能量控制",
-            "scope": "按49-3042美国职业背景解释，中国与实际任务资格另核"
+            "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/t20260526_604988.shtml",
+            "id": "b2-local-2",
+            "label": "应急管理部等｜特种作业目录"
           },
           {
-            "href": "https://www.onetonline.org/link/summary/49-3042.00#Tasks",
-            "id": "faa",
-            "label": "任务与投运边界",
-            "scope": "按49-3042美国职业背景解释，中国与实际任务资格另核"
+            "href": "https://www.stats.gov.cn/english/PressRelease/202605/t20260518_1963740.html",
+            "id": "nbs-wages",
+            "label": "2025年城镇单位就业人员年平均工资情况"
           }
         ],
         "tracks": [
@@ -14630,159 +13243,104 @@
         "schema_version": "career.work_risk.v1",
         "source_links": [
           {
-            "href": "https://www.onetonline.org/link/summary/49-3042.00#Tasks",
-            "id": "onet",
-            "label": "职业任务",
-            "scope": "美国任务/安全背景；具体设备、法域及授权另核"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": "https://www.osha.gov/control-hazardous-energy",
-            "id": "bls",
-            "label": "美国危险能量控制",
-            "scope": "美国任务/安全背景；具体设备、法域及授权另核"
+            "href": "https://chinajob.mohrss.gov.cn/upload/resources/jnbzpdf/4ccc6a76ab911f4041391c.pdf",
+            "id": "b2-local-1",
+            "label": "人力资源社会保障部｜工程机械维修工国家职业技能标准"
           },
           {
-            "href": "https://www.osha.gov/machine-guarding",
-            "id": "facilities",
-            "label": "美国机器防护",
-            "scope": "美国任务/安全背景；具体设备、法域及授权另核"
+            "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/t20260526_604988.shtml",
+            "id": "b2-local-2",
+            "label": "应急管理部等｜特种作业目录"
           },
           {
-            "href": "https://www.onetonline.org/link/summary/49-3042.00#WorkContext",
-            "id": "privacy",
-            "label": "职业工作情境",
-            "scope": "美国任务/安全背景；具体设备、法域及授权另核"
-          },
-          {
-            "href": "https://www.onetonline.org/link/summary/49-3042.00",
-            "id": "onet",
-            "label": "职业范围",
-            "scope": "美国任务/安全背景；具体设备、法域及授权另核"
+            "href": "https://www.stats.gov.cn/english/PressRelease/202605/t20260518_1963740.html",
+            "id": "nbs-wages",
+            "label": "2025年城镇单位就业人员年平均工资情况"
           }
         ]
       },
       "career_snapshot_primary_locale": {
+        "callout": "下表为人民币年平均工资。",
         "salary": {
           "bls_table": [
             {
-              "指标": "中国职业工资数据",
-              "数值": "未提供",
-              "说明": "未取得与该职业精确对应的全国工资分布。"
+              "fact_ref": "b2-wage-0",
+              "指标": "制造业·城镇非私营单位",
+              "数值": "113594 元/年",
+              "说明": "国家统计局行业背景"
             },
             {
-              "指标": "行业平均工资",
-              "数值": "113,594/76,055元/年",
-              "说明": "2025制造业非私营/私营行业税前年均｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
-            },
-            {
-              "指标": "统一起薪",
-              "数值": "未提供",
-              "说明": "没有同范围、同地区、同岗位的可比数据。"
+              "fact_ref": "b2-wage-1",
+              "指标": "制造业·城镇私营单位",
+              "数值": "76055 元/年",
+              "说明": "国家统计局行业背景"
             }
           ],
-          "china_ai_row": {
-            "$item": "mobile-heavy-equipment-mechanics-except-engines.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "mobile-heavy-equipment-mechanics-except-engines.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
+          "china_ai_row": "行业统计未单列工具使用情况。",
+          "china_class_row": "按用人单位行业理解统计。",
           "china_edu_table": [
             {
-              "学历段": "基础训练",
-              "岗位方向": "设备维护与技术支持",
-              "说明": "按雇主、设备类型和授权要求核对。"
+              "学历段": "招聘条件",
+              "岗位方向": "移动重型设备维修技师",
+              "说明": "查用人单位要求的学历、经历和工作内容。"
             },
             {
-              "学历段": "相关专业",
-              "岗位方向": "工程机械与重型车辆维修",
-              "说明": "学历不是执业授权或结果放行的替代。"
+              "学历段": "任职资格",
+              "岗位方向": "移动重型设备维修技师",
+              "说明": "按入行区的岗位权限核对是否需要证书。"
             },
             {
-              "学历段": "经验阶段",
-              "岗位方向": "现场服务与故障诊断",
-              "说明": "用可复核工作样本证明能力边界。"
+              "学历段": "上岗培训",
+              "岗位方向": "移动重型设备维修技师",
+              "说明": "问清培训、实习和带教安排。"
             },
             {
-              "学历段": "进阶阶段",
-              "岗位方向": "质量、校准与责任交接",
-              "说明": "具体要求以机构流程和所在地规则为准。"
+              "学历段": "独立承担",
+              "岗位方向": "移动重型设备维修技师",
+              "说明": "查哪些交付需要具备资格的人员复核。"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "建筑与工程机械",
-              "需求": "需核对设备范围、驻场与授权链。"
+              "行业": "单位行业",
+              "需求": "核对用人单位主要业务所属行业门类。"
             },
             {
-              "行业": "采矿、林业与农业设备",
-              "需求": "需核对厂商培训、现场服务与记录要求。"
+              "行业": "统计对象",
+              "需求": "区分城镇非私营和城镇私营单位。"
             },
             {
-              "行业": "设备租赁与经销商服务",
-              "需求": "需核对合同边界、出差与责任交接。"
+              "行业": "录用条件",
+              "需求": "比较工作地点、工时及书面报酬。"
             }
           ],
-          "china_intl": "美国任务参考｜https://www.onetonline.org/link/summary/49-3042.00",
-          "china_name_row": {
-            "$item": "mobile-heavy-equipment-mechanics-except-engines.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "可用公开职责与技能信息做职业探索，但不能据此推导中国市场工资。",
-          "china_open_note": "如需薪资判断，应回到具体城市、雇主、岗位级别和公开招聘条件核对。",
-          "china_ref": "制造业行业年均｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
-          "china_salary_note": {
-            "$join": [
-              "中国精确职业工资和统一起薪未取得；2025制造业113594/76055非私营/私营税前年均只匹配制造业雇主。建筑、矿山、批发/租赁维修岗位不能自动套用。",
-              {
-                "$item": "mobile-heavy-equipment-mechanics-except-engines.china-salary.career-snapshot-primary-locale.5",
-                "block": "china-salary",
-                "copy_key": "career.item.career-snapshot-primary-locale",
-                "type": "prose"
-              }
-            ],
-            "separator": "；"
-          },
+          "china_intl": "其他市场另见对应来源。",
+          "china_name_row": "中国大陆城镇单位工资背景",
+          "china_open": "按书面招聘核对实际岗位待遇。",
+          "china_ref": "国家统计局行业工资表｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "china_salary_note": "适用于工程机械制造雇主背景。外勤维修另按服务合同核驻场、夜间抢修、出差与工时计酬。",
           "china_salary_table": [
             {
-              "城市/区间": "制造业非私营雇主",
-              "月薪参考": "113594元/年；非职业工资"
+              "城市/区间": "制造业·城镇非私营单位",
+              "年工资参照（行业/岗位大类）": "113594 元/年"
             },
             {
-              "城市/区间": "制造业私营雇主",
-              "月薪参考": "76055元/年；非职业工资"
+              "城市/区间": "制造业·城镇私营单位",
+              "年工资参照（行业/岗位大类）": "76055 元/年"
             },
             {
-              "城市/区间": "建筑/矿山/租赁/经销维修",
-              "月薪参考": "另核雇主行业，不套制造均值"
+              "城市/区间": "本职业全国工资",
+              "年工资参照（行业/岗位大类）": "待查"
             }
           ],
-          "china_soc_row": {
-            "$item": "mobile-heavy-equipment-mechanics-except-engines.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": "2025年城镇单位就业人员年平均工资情况｜https://www.stats.gov.cn/english/PressRelease/202605/t20260518_1963740.html",
-          "ui": {
-            "ai_heading": "工具与责任边界",
-            "driver_heading": "影响因素",
-            "official_heading": "中国工资数据状态",
-            "scenario_caption": "不以不可得的精确数字替代证据。",
-            "scenario_heading": "场景化判断",
-            "scenario_interpretation_label": "解释",
-            "scenario_role_label": "岗位方向",
-            "scenario_value_label": "行业年薪参考"
-          },
-          "us_growth": "+7%（2025—2035）",
-          "us_median": "不适用本地口径"
+          "china_soc_row": "岗位分类按实际职责核对。",
+          "us_growth": "其他市场的就业数据单列。",
+          "us_median": "其他市场的数据不用于换算。"
         }
       },
       "career_snapshot_secondary_locale": {
@@ -14989,7 +13547,7 @@
           }
         ]
       },
-      "definition_block": "移动重型设备机械师（O*NET 49-3042.00）诊断、调整、修理或大修用于建筑、伐木与采矿的移动式机械、液压与气动设备，如起重机、推土机、平地机与输送机。",
+      "definition_block": "移动重型设备维修岗位处理工程机械的机械、液压和电气辅助系统记录。",
       "faq_block": {
         "items": {
           "$item": "mobile-heavy-equipment-mechanics-except-engines.sources.faq-block.1",
@@ -14999,39 +13557,24 @@
         }
       },
       "fermat_decision_card": {
-        "caveat": {
-          "$item": "mobile-heavy-equipment-mechanics-except-engines.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "summary": "适合愿意围绕机械、液压、电气与气动系统做诊断与维修、能按手册与制造商规格复核、并在不确定时先停机再升级的人。",
-        "title": "移动重型设备机械师适合什么样的人？"
+        "caveat": "设备隔离与实际作业权限必须由现场负责人核实。",
+        "summary": "重型设备维修需要先核机型和件号，再安排合适的检修窗口。",
+        "title": "发现预留配件和工单不一致时，你会怎么查？"
       },
       "fit_decision_checklist": {
         "boundary": {
-          "$item": "mobile-heavy-equipment-mechanics-except-engines.quick-decision.fermat-decision-card.1",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "how": {
           "$item": "mobile-heavy-equipment-mechanics-except-engines.quick-decision.fit-decision-checklist.2",
           "block": "quick-decision",
           "copy_key": "career.item.fermat-decision-card",
           "type": "prose"
         },
-        "suit": {
-          "$item": "mobile-heavy-equipment-mechanics-except-engines.quick-decision.fit-decision-checklist.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "how": "先在入行区完成「离线练习｜配件关联」，再对照样答检查你的交接记录。",
+        "suit": "接修先分清设备编号、故障描述与所需配件，返还前留存复核和待查项目。"
       },
       "hero": {
-        "h1": "移动重型设备机械师",
-        "quick_answer": "移动重型设备机械师诊断、调整、修理或大修用于建筑、伐木与采矿的移动式机械、液压与气动设备，如起重机、推土机、平地机与输送机。",
-        "title": "移动重型设备机械师"
+        "h1": "移动重型设备维修技师",
+        "quick_answer": "以「离线练习｜配件关联」观察日常工作方式。",
+        "title": "移动重型设备维修技师"
       },
       "market_signal_card": {
         "context_links": [
@@ -15106,28 +13649,24 @@
         "schema_version": "career.outlook_transitions.v1",
         "source_links": [
           {
-            "href": "https://www.onetonline.org/link/localwages/49-3042.00",
-            "id": "bls",
-            "label": "2025全国工资",
-            "scope": "按实际职业/行业、市场及期间使用"
-          },
-          {
-            "href": "https://www.onetonline.org/link/localtrends/49-3042.00",
-            "id": "ep",
-            "label": "2025—2035就业预测",
-            "scope": "按实际职业/行业、市场及期间使用"
-          },
-          {
             "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
-            "id": "nbs",
-            "label": "2025中国行业工资",
-            "scope": "按实际职业/行业、市场及期间使用"
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": "https://www.onetonline.org/link/summary/49-3042.00",
-            "id": "onet",
-            "label": "职业任务",
-            "scope": "按实际职业/行业、市场及期间使用"
+            "href": "https://chinajob.mohrss.gov.cn/upload/resources/jnbzpdf/4ccc6a76ab911f4041391c.pdf",
+            "id": "b2-local-1",
+            "label": "人力资源社会保障部｜工程机械维修工国家职业技能标准"
+          },
+          {
+            "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/t20260526_604988.shtml",
+            "id": "b2-local-2",
+            "label": "应急管理部等｜特种作业目录"
+          },
+          {
+            "href": "https://www.stats.gov.cn/english/PressRelease/202605/t20260518_1963740.html",
+            "id": "nbs-wages",
+            "label": "2025年城镇单位就业人员年平均工资情况"
           }
         ],
         "transitions": [
@@ -15473,49 +14012,28 @@
         ],
         "source_links": [
           {
-            "href": "https://www.onetonline.org/link/summary/47-2073.00",
-            "label": "施工设备操作员｜47-2073.00",
-            "usage": "目标职责参考；迁移性为编辑比较，不证明转岗资格"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": "https://www.onetonline.org/link/summary/47-5022.00",
-            "label": "露天矿挖掘装载拉铲操作员｜47-5022.00",
-            "usage": "目标职责参考；迁移性为编辑比较，不证明转岗资格"
+            "href": "https://chinajob.mohrss.gov.cn/upload/resources/jnbzpdf/4ccc6a76ab911f4041391c.pdf",
+            "id": "b2-local-1",
+            "label": "人力资源社会保障部｜工程机械维修工国家职业技能标准"
           },
           {
-            "href": "https://www.onetonline.org/link/summary/49-2092.00",
-            "label": "电机电动工具修理工｜49-2092.00",
-            "usage": "目标职责参考；迁移性为编辑比较，不证明转岗资格"
+            "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/t20260526_604988.shtml",
+            "id": "b2-local-2",
+            "label": "应急管理部等｜特种作业目录"
           },
           {
-            "href": "https://www.onetonline.org/link/summary/49-3023.00",
-            "label": "汽车维修技师｜49-3023.00",
-            "usage": "目标职责参考；迁移性为编辑比较，不证明转岗资格"
-          },
-          {
-            "href": "https://www.onetonline.org/link/summary/49-3031.00",
-            "label": "公交卡车及柴油机维修工｜49-3031.00",
-            "usage": "目标职责参考；迁移性为编辑比较，不证明转岗资格"
-          },
-          {
-            "href": "https://www.onetonline.org/link/summary/49-9044.00",
-            "label": "机械安装工｜49-9044.00",
-            "usage": "目标职责参考；迁移性为编辑比较，不证明转岗资格"
-          },
-          {
-            "href": "https://www.onetonline.org/link/summary/49-9041.00",
-            "label": "工业机械维修工｜49-9041.00",
-            "usage": "目标职责参考；迁移性为编辑比较，不证明转岗资格"
-          },
-          {
-            "href": "https://www.onetonline.org/link/summary/41-4012.00",
-            "label": "非技术及科学产品批发制造销售代表｜41-4012.00",
-            "usage": "目标职责参考；迁移性为编辑比较，不证明转岗资格"
+            "href": "https://www.stats.gov.cn/english/PressRelease/202605/t20260518_1963740.html",
+            "label": "2025年城镇单位就业人员年平均工资情况"
           }
         ]
       },
       "primary_cta": {
-        "entry_surface": "移动重型设备机械师围绕移动机械、液压与气动设备开展工作：故障诊断与排查、拆装与总成维修、电气与液压系统修理、维护与零件管理、试机与记录交接。",
+        "entry_surface": "career_job_detail",
         "href": {
           "$link": "mobile-heavy-equipment-mechanics-except-engines.navigation.links.1",
           "block": "navigation",
@@ -15524,10 +14042,10 @@
           "field": "url"
         },
         "label": "测我的职业兴趣是否适合移动重型设备机械师",
-        "source_page_type": "职业任务、工作情境与安全来源档案",
+        "source_page_type": "career_job_detail",
         "subject_key": "mobile-heavy-equipment-mechanics-except-engines",
-        "subject_kind": "重型设备维修与维护岗位",
-        "target_action": "用真实任务核对故障排查、维修与安全边界",
+        "subject_kind": "career_job",
+        "target_action": "start_riasec_test",
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": {
@@ -15597,10 +14115,11 @@
           }
         ]
       },
-      "work_context_block": "工作情境（O*NET 工作情境调查）：以车间与工地现场相结合为特征，100% 的受访者每天穿戴常用防护或安全装备，80% 每天在非环境受控的室内工作，71% 每天接触危险设备，50% 每周工作超过 40 小时。"
+      "work_context_block": "工作材料与制度：工程机械、液压系统、行走机构、传动系统、设备维保、检修工单、配件目录、能源隔离。"
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
+      "interface.china_salary.section_label": "中国大陆行业工资",
       "interface.fit.directions_heading": "可观察的适配方向与谨慎条件",
       "interface.fit.interest_code_heading": "O*NET 兴趣代码",
       "interface.us_salary.industry.industry_header": "行业分布",
@@ -15608,63 +14127,8 @@
       "interface.us_salary.section_label": "美国薪资参考",
       "interface.us_salary.sources_label": "工资与就业来源"
     },
+    "locale": "zh-CN",
     "native_items": [
-      {
-        "block": "path",
-        "copy_key": "career.item.entry-role-comparison",
-        "id": "mobile-heavy-equipment-mechanics-except-engines.path.entry-role-comparison.2",
-        "location": "entry_decisions",
-        "type": "table"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.employer-evidence",
-        "id": "mobile-heavy-equipment-mechanics-except-engines.path.employer-evidence.3",
-        "location": "entry_decisions",
-        "type": "cards"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.entry-portfolio",
-        "id": "mobile-heavy-equipment-mechanics-except-engines.path.entry-portfolio.4",
-        "location": "entry_decisions",
-        "type": "cards"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.interview-probation",
-        "id": "mobile-heavy-equipment-mechanics-except-engines.path.interview-probation.5",
-        "location": "entry_decisions",
-        "type": "table"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.seven-day-trial",
-        "id": "mobile-heavy-equipment-mechanics-except-engines.path.seven-day-trial.6",
-        "location": "entry_decisions",
-        "type": "timeline"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.credential-decision",
-        "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-decision.7",
-        "location": "entry_decisions",
-        "type": "table"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.credential-boundary",
-        "id": "mobile-heavy-equipment-mechanics-except-engines.path.credential-boundary.8",
-        "location": "entry_decisions",
-        "type": "notice"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.recruitment-sample",
-        "id": "mobile-heavy-equipment-mechanics-except-engines.path.recruitment-sample.1",
-        "location": "entry_decisions",
-        "type": "notice"
-      },
       {
         "block": "source-register",
         "copy_key": "career.item.published-sources",
@@ -15675,7 +14139,14 @@
       {
         "block": "path",
         "copy_key": "career.item.entry-work-sample-data",
-        "id": "mobile-heavy-equipment-mechanics-except-engines.path.work-sample-draft-20261110.1",
+        "id": "mobile-heavy-equipment-mechanics-except-engines.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "mobile-heavy-equipment-mechanics-except-engines.path.entry-work-sample-data.2",
         "location": "entry_decisions",
         "type": "notice"
       }
@@ -15689,7 +14160,7 @@
     },
     "section_titles": {
       "ai-impact": "AI影响度",
-      "china-salary": "中国大陆薪资参考",
+      "china-salary": "中国大陆行业工资",
       "direction-comparison": "职业方向比较",
       "fit": "职业适配指南",
       "market-signals": "职业前景与相关职业转向",
@@ -15776,6 +14247,30 @@
         "source_refs": [
           "source-fermatmind-ai-rubric"
         ]
+      },
+      {
+        "derivation": null,
+        "display_value": "113594 元/年",
+        "fact_id": "b2-wage-0",
+        "market": "中国大陆",
+        "measure": "2025年城镇单位分行业年平均工资",
+        "occupation_scope": "制造业·城镇非私营单位",
+        "period": "2025 年度",
+        "source_refs": [
+          "b2-local-0"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "76055 元/年",
+        "fact_id": "b2-wage-1",
+        "market": "中国大陆",
+        "measure": "2025年城镇单位分行业年平均工资",
+        "occupation_scope": "制造业·城镇私营单位",
+        "period": "2025 年度",
+        "source_refs": [
+          "b2-local-0"
+        ]
       }
     ]
   },
@@ -15787,9 +14282,9 @@
       "label": "AI影响度"
     },
     "badges": [
-      "诊断与故障排查",
-      "液压与气动维修",
-      "安全作业与记录交接"
+      "中国大陆岗位参考",
+      "城镇单位工资",
+      "离线练习"
     ],
     "metrics": [
       {
@@ -15820,7 +14315,7 @@
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "中国大陆薪资参考"
+        "label": "本地行业工资见下文"
       }
     ]
   },
@@ -15828,17 +14323,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "移动重型设备机械师（O*NET 49-3042.00）诊断、调整、修理或大修起重机、推土机、平地机等移动式机械、液压与气动设备。美国 BLS 2025 年中位年薪 65,510 美元，2024 年就业约 188,700 人。含工作情境、安全风险与入行路径。"
+      "text": "从工程机械液压、行走和传动系统到机型件号及试机记录，了解维修班组怎样交接。查看大陆相关行业工资，并用离线配件清单练习做维修复核。"
     },
     "title": {
       "availability": "available",
-      "text": "移动重型设备机械师：工作内容、美国工资与安全 | 费马测试"
+      "text": "重型设备维修技师的工单、配件与检修交接"
     }
   },
-  "source_content_sha256": "f57e6456db779a867a6497930f41b34a1ddac0e7232932f70d718e68fd6d4f08",
+  "source_content_sha256": "f2b87f74d6a756ead5652d4eb0eda9249136a73a8162ae6f3bab0c9a4be0ed2c",
   "subject": {
     "canonical_slug": "mobile-heavy-equipment-mechanics-except-engines",
-    "name": "移动重型设备机械师",
-    "summary": "移动重型设备机械师（O*NET 49-3042.00）诊断、调整、修理或大修用于建筑、伐木与采矿的移动式机械、液压与气动设备，如起重机、推土机、平地机与输送机。"
+    "name": "移动重型设备维修技师",
+    "summary": "移动重型设备维修岗位处理工程机械的机械、液压和电气辅助系统记录。接修先分清设备编号、故障描述与所需配件，返还前留存复核和待查项目。"
   }
 }

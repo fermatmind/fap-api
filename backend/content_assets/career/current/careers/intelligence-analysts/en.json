@@ -2,10 +2,7 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
-      "fact:cn-wage-nonprivate": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-wage-private": {
+      "fact:b2-wage-0": {
         "status": "pending_mapping"
       },
       "fact:credential-boundary": {
@@ -51,24 +48,6 @@
         "status": "pending_mapping"
       },
       "item:intelligence-analysts.ai-impact.ai-impact-table.6": {
-        "status": "pending_mapping"
-      },
-      "item:intelligence-analysts.ai-impact.ai-impact-table.7": {
-        "status": "pending_mapping"
-      },
-      "item:intelligence-analysts.ai-impact.ai-impact-table.8": {
-        "status": "pending_mapping"
-      },
-      "item:intelligence-analysts.china-salary.career-snapshot-primary-locale.1": {
-        "status": "pending_mapping"
-      },
-      "item:intelligence-analysts.china-salary.career-snapshot-primary-locale.2": {
-        "status": "pending_mapping"
-      },
-      "item:intelligence-analysts.china-salary.career-snapshot-primary-locale.3": {
-        "status": "pending_mapping"
-      },
-      "item:intelligence-analysts.china-salary.career-snapshot-primary-locale.4": {
         "status": "pending_mapping"
       },
       "item:intelligence-analysts.direction-comparison.adjacent-career-comparison-table.1": {
@@ -131,15 +110,6 @@
       "item:intelligence-analysts.path.career-path-block.1": {
         "status": "pending_mapping"
       },
-      "item:intelligence-analysts.path.career-path-block.2": {
-        "status": "pending_mapping"
-      },
-      "item:intelligence-analysts.path.career-path-block.3": {
-        "status": "pending_mapping"
-      },
-      "item:intelligence-analysts.path.career-path-block.4": {
-        "status": "pending_mapping"
-      },
       "item:intelligence-analysts.path.career-path-block.5": {
         "status": "pending_mapping"
       },
@@ -152,13 +122,16 @@
       "item:intelligence-analysts.path.career-path-block.8": {
         "status": "pending_mapping"
       },
+      "item:intelligence-analysts.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:intelligence-analysts.path.entry-work-sample-data.2": {
+        "status": "pending_mapping"
+      },
       "item:intelligence-analysts.profile.career-quick-answers-block.8": {
         "status": "pending_mapping"
       },
       "item:intelligence-analysts.profile.career-quick-answers-block.9": {
-        "status": "pending_mapping"
-      },
-      "item:intelligence-analysts.profile.definition-block.1": {
         "status": "pending_mapping"
       },
       "item:intelligence-analysts.profile.definition-block.10": {
@@ -170,22 +143,7 @@
       "item:intelligence-analysts.profile.responsibilities-block.2": {
         "status": "mapped"
       },
-      "item:intelligence-analysts.profile.work-context-block.5": {
-        "status": "pending_mapping"
-      },
       "item:intelligence-analysts.profile.work-context-block.6": {
-        "status": "pending_mapping"
-      },
-      "item:intelligence-analysts.quick-decision.fermat-decision-card.1": {
-        "status": "pending_mapping"
-      },
-      "item:intelligence-analysts.quick-decision.fermat-decision-card.2": {
-        "status": "pending_mapping"
-      },
-      "item:intelligence-analysts.quick-decision.fermat-decision-card.3": {
-        "status": "pending_mapping"
-      },
-      "item:intelligence-analysts.quick-decision.fermat-decision-card.4": {
         "status": "pending_mapping"
       },
       "item:intelligence-analysts.risk.career-risk-cards.1": {
@@ -210,12 +168,6 @@
         "status": "pending_mapping"
       },
       "item:intelligence-analysts.sources.faq.1": {
-        "status": "pending_mapping"
-      },
-      "item:intelligence-analysts.us-salary.career-snapshot-secondary-locale.1": {
-        "status": "pending_mapping"
-      },
-      "item:intelligence-analysts.us-salary.career-snapshot-secondary-locale.2": {
         "status": "pending_mapping"
       },
       "item:intelligence-analysts.us-salary.career-snapshot-secondary-locale.3": {
@@ -7254,72 +7206,11 @@
   },
   "blocks": [
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.quick-decision",
       "id": "quick-decision",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "U.S. wages and jobs are for the parent occupation. Mainland research examples cannot establish U.S. law enforcement eligibility."
-            ]
-          },
-          "id": "intelligence-analysts.quick-decision.fermat-decision-card.1",
-          "source_refs": [
-            "intel-bls-parent",
-            "onet-wages",
-            "intel-cas-wuhan",
-            "intel-cas-archive"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "Do you like checking original sources, versions and copies and leaving unknowns visible? Try IA-07 before choosing an employer or pathway."
-            ]
-          },
-          "id": "intelligence-analysts.quick-decision.fermat-decision-card.2",
-          "source_refs": [
-            "onet-details",
-            "intel-ia07"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "Try IA-07: compare three fictional notices, mark the copy and the update, then write one judgment and one open question."
-            ]
-          },
-          "id": "intelligence-analysts.quick-decision.fermat-decision-card.3",
-          "source_refs": [
-            "intel-ia07"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "Fit signals | Work activities in O*NET 33-3021.06 primarily involve communicating with supervisors and colleagues, using computers, obtaining information, analyzing data, processing information, and establishing and maintaining relationships. If you are willing to continually investigate sources and evidence, separate hypotheses from conclusions and record them accurately, and work steadily within confidentiality and authorization constraints, these daily requirements may align with your working style. Interest and personality tools are only for designing trials; they cannot determine hiring eligibility or performance."
-            ]
-          },
-          "id": "intelligence-analysts.quick-decision.fermat-decision-card.4",
-          "source_refs": [
-            "onet-details"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7327,23 +7218,6 @@
       "copy_key": "career.block.profile",
       "id": "profile",
       "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.definition-block",
-          "data": {
-            "paragraphs": [
-              "Intelligence analysts compare sources, distinguish established facts from uncertain judgments and brief authorized readers. U.S. law enforcement intelligence differs from mainland science and industry research. U.S. wages and projections cover the broader occupation only. Public mainland science intelligence roles include tracking research, analyzing trends and supporting research advice. U.S. law enforcement intelligence produces case or security assessments under agency authority. Both evaluate evidence, but access and operational duties differ."
-            ]
-          },
-          "id": "intelligence-analysts.profile.definition-block.1",
-          "source_refs": [
-            "onet-details",
-            "intel-fbi",
-            "intel-cas-wuhan",
-            "intel-cas-archive"
-          ],
-          "type": "prose"
-        },
         {
           "availability": "available",
           "copy_key": "career.item.responsibilities-block",
@@ -7360,20 +7234,6 @@
             "batch52-onet-core"
           ],
           "type": "list"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.work-context-block",
-          "data": {
-            "paragraphs": [
-              "Key judgments | In the O*NET work context survey, 100% of respondents reported using email daily and 87% reported working indoors in a controlled environment daily. For time pressure, 48% answered at least weekly but not daily, and 17% answered daily. The pace varies by employer and assignment."
-            ]
-          },
-          "id": "intelligence-analysts.profile.work-context-block.5",
-          "source_refs": [
-            "onet-details"
-          ],
-          "type": "prose"
         },
         {
           "availability": "available",
@@ -7539,7 +7399,6 @@
           },
           "id": "intelligence-analysts.direction-comparison.adjacent-career-comparison-table.4",
           "source_refs": [
-            "intel-cas-archive",
             "onet-details"
           ],
           "type": "prose"
@@ -7554,7 +7413,6 @@
           },
           "id": "intelligence-analysts.direction-comparison.adjacent-career-comparison-table.5",
           "source_refs": [
-            "intel-longgang",
             "onet-details"
           ],
           "type": "prose"
@@ -7587,7 +7445,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "We did not verify occupation-specific generative AI adoption or effects on time, quality, pay or jobs. Use fictional IA-07 to try summarizing and comparing sources. Check whether a tool counts a copy as independent or invents a Sunday answer. Real access, analysis and sharing follow authorized processes."
+              "Check the source and review status."
             ]
           },
           "id": "intelligence-analysts.ai-impact.ai-impact-table.2",
@@ -7651,125 +7509,18 @@
           "id": "intelligence-analysts.ai-impact.ai-impact-table.6",
           "source_refs": [
             "source-fermatmind-ai-rubric",
-            "intel-ia07",
-            "intel-pipl"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.ai-impact-table",
-          "data": {
-            "paragraphs": [
-              "Possible assistance: multi-source search and deduplication, classification of text and communication records, initial pattern and anomaly screening, and chart and report drafts. These outputs can be checked afterwards, but original sources and timeliness must still be revisited."
-            ]
-          },
-          "id": "intelligence-analysts.ai-impact.ai-impact-table.7",
-          "source_refs": [
-            "onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.ai-impact-table",
-          "data": {
-            "paragraphs": [
-              "Human control points: revisit original sources and records, review key judgments, and take responsibility for source reliability, cross-checking conclusions, gaps and alternative hypotheses, sharing, and action recommendations."
-            ]
-          },
-          "id": "intelligence-analysts.ai-impact.ai-impact-table.8",
-          "source_refs": [
-            "onet-details"
+            "intel-ia07"
           ],
           "type": "prose"
         }
       ]
     },
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.china-salary",
       "id": "china-salary",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "Mainland science intelligence and industry research are related roles. No wage series with an exact crosswalk to U.S. O*NET 33-3021.06 was verified."
-            ]
-          },
-          "fact_refs": [
-            "cn-wage-nonprivate"
-          ],
-          "id": "intelligence-analysts.china-salary.career-snapshot-primary-locale.1",
-          "source_refs": [
-            "intel-cas-wuhan",
-            "intel-cas-archive",
-            "nbs-wages",
-            "onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "Mainland science intelligence and industry research are related roles. No wage series with an exact crosswalk to U.S. O*NET 33-3021.06 was verified."
-            ]
-          },
-          "fact_refs": [
-            "cn-wage-private"
-          ],
-          "id": "intelligence-analysts.china-salary.career-snapshot-primary-locale.2",
-          "source_refs": [
-            "intel-cas-wuhan",
-            "intel-cas-archive",
-            "nbs-wages",
-            "onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "Mainland science intelligence and industry research are related roles. No wage series with an exact crosswalk to U.S. O*NET 33-3021.06 was verified."
-            ]
-          },
-          "fact_refs": [
-            "cn-wage-nonprivate"
-          ],
-          "id": "intelligence-analysts.china-salary.career-snapshot-primary-locale.3",
-          "source_refs": [
-            "intel-cas-wuhan",
-            "intel-cas-archive",
-            "nbs-wages",
-            "onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "AI and pay boundaries | Tools may be considered for information organization trials when authorized. Insufficient evidence: data on AI adoption, actual efficiency, and causal effects on pay in this occupation were not obtained; wages are not inferred from task exposure."
-            ]
-          },
-          "fact_refs": [
-            "cn-wage-private"
-          ],
-          "id": "intelligence-analysts.china-salary.career-snapshot-primary-locale.4",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7777,34 +7528,6 @@
       "copy_key": "career.block.us-salary",
       "id": "us-salary",
       "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "data": {
-            "paragraphs": [
-              "U.S. pay reference | O*NET 33-3021.06 national wage page, 2025 BLS OEWS, using Detectives and Criminal Investigators (a broader parent-category proxy, not precise intelligence analyst statistics); checked on 2026-10-11."
-            ]
-          },
-          "id": "intelligence-analysts.us-salary.career-snapshot-secondary-locale.1",
-          "source_refs": [
-            "onet-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "data": {
-            "paragraphs": [
-              "May 2025 OEWS median pay for parent SOC 33-3021 was USD 93,790 per year or USD 45.09 hourly. Annual P10/P25/P50/P75/P90 were USD 55,390/69,330/93,790/120,520/160,540. O*NET explicitly attributes the data to Detectives and Criminal Investigators; no analyst-only wage is shown."
-            ]
-          },
-          "id": "intelligence-analysts.us-salary.career-snapshot-secondary-locale.2",
-          "source_refs": [
-            "onet-wages"
-          ],
-          "type": "prose"
-        },
         {
           "availability": "available",
           "copy_key": "career.item.career-snapshot-secondary-locale",
@@ -7824,7 +7547,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "Interpretation | Query results and proxy definitions can only help explain pay scale and demand direction in a neighboring broad category; they cannot serve as an individual quote or be compared directly with mainland China or any other market."
+              "Check the review owner and disposition."
             ]
           },
           "id": "intelligence-analysts.us-salary.career-snapshot-secondary-locale.4",
@@ -7844,8 +7567,7 @@
           "id": "intelligence-analysts.us-salary.career-snapshot-secondary-locale.5",
           "source_refs": [
             "onet-wages",
-            "intel-fbi",
-            "nbs-wages"
+            "intel-fbi"
           ],
           "type": "prose"
         },
@@ -7890,7 +7612,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "Direct answer | Fit signals include continually investigating sources and evidence, separating hypotheses from conclusions, documenting accurately, and escalating uncertainty. Personality labels do not establish fit. Interest and personality tools can only help design trials; they cannot determine hiring eligibility, authorization, or performance."
+              "Check the source and review status."
             ]
           },
           "id": "intelligence-analysts.fit.riasec-fit-block.2",
@@ -8032,7 +7754,6 @@
           "id": "intelligence-analysts.risk.career-risk-cards.3",
           "source_refs": [
             "onet-details",
-            "intel-pipl",
             "intel-fbi"
           ],
           "type": "prose"
@@ -8048,7 +7769,6 @@
           "id": "intelligence-analysts.risk.career-risk-cards.4",
           "source_refs": [
             "onet-details",
-            "intel-pipl",
             "intel-fbi"
           ],
           "type": "prose"
@@ -8086,56 +7806,7 @@
           "id": "intelligence-analysts.path.career-path-block.1",
           "source_refs": [
             "onet-details",
-            "intel-fbi",
-            "intel-cas-wuhan",
-            "intel-cas-archive"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "Check the U.S. employer. FBI education and experience requirements vary by role and grade. Its public process includes reasoning and writing assessments, followed by background investigation and training after a conditional offer. FBI applicants must be U.S. citizens and must obtain and maintain Top Secret SCI clearance."
-            ]
-          },
-          "id": "intelligence-analysts.path.career-path-block.2",
-          "source_refs": [
-            "intel-fbi",
-            "intel-fbi-eligibility"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "Compare two mainland science intelligence notices. Research assistant: one energy science and technology intelligence post. The notice requires doctoral education and lists relevant backgrounds such as energy, electrical or chemical engineering and information analysis skills. It gives no pay figure. Closed notice for one strategic frontier science intelligence researcher: tracking information, analyzing trends and supporting research advice. It is a research role. These examples show duties and requirements, not U.S. law enforcement equivalence."
-            ]
-          },
-          "id": "intelligence-analysts.path.career-path-block.3",
-          "source_refs": [
-            "intel-cas-wuhan",
-            "intel-cas-archive"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "Employment, access, confidentiality and disclosure depend on employer rules and applicable law. Public science research differs from law enforcement intelligence in data access and operational authority."
-            ]
-          },
-          "id": "intelligence-analysts.path.career-path-block.4",
-          "source_refs": [
-            "intel-fbi",
-            "intel-cas-wuhan",
-            "intel-cas-archive",
-            "intel-pipl"
+            "intel-fbi"
           ],
           "type": "prose"
         },
@@ -8158,7 +7829,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "IA-07: a fictional library’s weekend schedule. A: Monday’s library notice says it opens Saturday at 10:00. B: Tuesday’s neighborhood bulletin copies A and repeats 10:00. C: Friday’s library update changes Saturday to 12:00 and says nothing about Sunday. Write the Saturday judgment, its basis, the number of independent publishers supporting it and what remains unknown."
+              "IA-07: a sample library’s weekend schedule. A: Monday’s library notice says it opens Saturday at 10:00. B: Tuesday’s neighborhood bulletin copies A and repeats 10:00. C: Friday’s library update changes Saturday to 12:00 and says nothing about Sunday. Write the Saturday judgment, its basis, the number of independent publishers supporting it and what remains unknown."
             ]
           },
           "id": "intelligence-analysts.path.career-path-block.6",
@@ -8191,11 +7862,46 @@
           },
           "id": "intelligence-analysts.path.career-path-block.8",
           "source_refs": [
-            "intel-fbi",
-            "intel-cas-wuhan",
-            "intel-cas-archive"
+            "intel-fbi"
           ],
           "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "entries": [
+              {
+                "id": "materials",
+                "values": [
+                  "Materials",
+                  "A mock brief cites one public bulletin, a trade newsletter that repeats it, and a separate dated incident summary from an unrelated source. No identities, accounts, or systems are involved."
+                ]
+              },
+              {
+                "id": "task",
+                "values": [
+                  "Task",
+                  "Count independent source records and write a note explaining the duplicate evidence."
+                ]
+              }
+            ]
+          },
+          "id": "intelligence-analysts.path.entry-work-sample-data.1",
+          "title": "Paper exercise: Source independence check",
+          "type": "cards"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "There are two independent records. Label the newsletter as derived from the bulletin and preserve its publication date. No target evaluation or collection is required."
+            ]
+          },
+          "id": "intelligence-analysts.path.entry-work-sample-data.2",
+          "title": "Worked answer",
+          "type": "notice"
         }
       ]
     },
@@ -8224,7 +7930,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "BLS projects U.S. parent SOC 33-3021 (Detectives and Criminal Investigators) from 120,500 jobs in 2025 to 120,700 in 2035, up about 200 (0.2%), with about 7,800 projected openings per year. These are not analyst-only projections or current vacancies."
+              "BLS projects U.S. These are not analyst-only projections or current vacancies."
             ]
           },
           "id": "intelligence-analysts.market-signals.market-signal-card.2",
@@ -8238,7 +7944,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "BLS projects U.S. parent SOC 33-3021 (Detectives and Criminal Investigators) from 120,500 jobs in 2025 to 120,700 in 2035, up about 200 (0.2%), with about 7,800 projected openings per year. These are not analyst-only projections or current vacancies."
+              "BLS projects U.S. These are not analyst-only projections or current vacancies."
             ]
           },
           "id": "intelligence-analysts.market-signals.market-signal-card.3",
@@ -8299,16 +8005,10 @@
                 ]
               },
               {
-                "answer": "Public mainland science intelligence roles include tracking research, analyzing trends and supporting research advice. U.S. law enforcement intelligence produces case or security assessments under agency authority. Both evaluate evidence, but access and operational duties differ.",
+                "answer": "List the document identifier, date, open item, and recipient.",
                 "id": "intelligence-analysts.faq.2",
-                "question": "How does this occupation differ from neighboring occupations?",
-                "question_key": "career.faq.intelligence-analysts.role-comparison",
-                "source_refs": [
-                  "onet-details",
-                  "intel-fbi",
-                  "intel-cas-wuhan",
-                  "intel-cas-archive"
-                ]
+                "question": "What information belongs in a handoff?",
+                "question_key": "career.faq.intelligence-analysts.role-comparison"
               },
               {
                 "answer": "Fit signals include continually investigating sources and evidence, separating hypotheses from conclusions, documenting accurately, and escalating uncertainty. Personality labels do not establish fit. Interest and personality tools can only help design trials; they cannot determine hiring eligibility or performance.",
@@ -8321,7 +8021,7 @@
                 ]
               },
               {
-                "answer": "We did not verify occupation-specific generative AI adoption or effects on time, quality, pay or jobs. Use fictional IA-07 to try summarizing and comparing sources. Check whether a tool counts a copy as independent or invents a Sunday answer. Real access, analysis and sharing follow authorized processes.",
+                "answer": "We did not verify occupation-specific generative AI adoption or effects on time, quality, pay or jobs. Use sample IA-07 to try summarizing and comparing sources. Check whether a tool counts a copy as independent or invents a Sunday answer. Real access, analysis and sharing follow authorized processes.",
                 "id": "intelligence-analysts.faq.4",
                 "question": "How will AI affect this occupation?",
                 "question_key": "career.faq.intelligence-analysts.ai-impact",
@@ -8341,14 +8041,12 @@
                 ]
               },
               {
-                "answer": "A mainland national wage distribution for this occupation was not verified. In 2025, urban scientific research and technical services averaged CNY 182,064 per year in non-private units and CNY 83,560 in private units. The two CAS research notices did not specify pay.",
+                "answer": "Check the source and review status.",
                 "id": "intelligence-analysts.faq.6",
-                "question": "What is the pay evidence for mainland China?",
+                "question": "Which qualifications or approvals govern this work?",
                 "question_key": "career.faq.intelligence-analysts.china-pay",
                 "source_refs": [
-                  "nbs-wages",
-                  "intel-cas-wuhan",
-                  "intel-cas-archive"
+                  "b2-local-3"
                 ]
               },
               {
@@ -8361,16 +8059,10 @@
                 ]
               },
               {
-                "answer": "Check the U.S. employer. FBI education and experience requirements vary by role and grade. Its public process includes reasoning and writing assessments, followed by background investigation and training after a conditional offer. FBI applicants must be U.S. citizens and must obtain and maintain Top Secret SCI clearance. Compare two mainland science intelligence notices. Research assistant: one energy science and technology intelligence post. The notice requires doctoral education and lists relevant backgrounds such as energy, electrical or chemical engineering and information analysis skills. It gives no pay figure. Closed notice for one strategic frontier science intelligence researcher: tracking information, analyzing trends and supporting research advice. It is a research role. These examples show duties and requirements, not U.S. law enforcement equivalence.",
+                "answer": "Analysts classify source reliability, separate observations from judgments, and write briefings. Government roles and business risk roles have different collection authority and access restrictions.",
                 "id": "intelligence-analysts.faq.8",
-                "question": "What are the entry and training routes?",
-                "question_key": "career.faq.intelligence-analysts.education-path",
-                "source_refs": [
-                  "intel-fbi",
-                  "intel-fbi-eligibility",
-                  "intel-cas-wuhan",
-                  "intel-cas-archive"
-                ]
+                "question": "What does this job involve on a shift?",
+                "question_key": "career.faq.intelligence-analysts.education-path"
               },
               {
                 "answer": "The main risks fall into four categories: sources and verification, conflating inferences and facts, confidentiality and disclosure, and personal and case information. Key controls are to document source and timeliness labels, cross-checking and gaps, authorization and minimum necessary sharing and disclosure, and case information handling requirements, and to stop immediately and report when sources, verification, or authorization conditions are insufficient.",
@@ -8397,19 +8089,25 @@
                 "question": "Is this occupation worth exploring further?",
                 "question_key": "career.faq.intelligence-analysts.career-worth",
                 "source_refs": [
-                  "intel-ia07",
-                  "intel-cas-wuhan",
-                  "intel-cas-archive"
+                  "intel-ia07"
                 ]
               },
               {
-                "answer": "Evidence for China, the United States, global contexts, and specific jurisdictions is stated separately; conclusions about pay, employment, qualifications, safety, and AI must not be combined across scopes. The intelligence analyst page provides career decision and safe trial information; it does not replace local legal, medical, financial, safety, professional practice, or other professional advice. Any statement of insufficient evidence means only that a bounded search did not establish reliable data; proxies or model memory must not be used to fabricate figures. This page covers only the precise O*NET / SOC occupation 33-3021.06, Intelligence Analysts.",
+                "answer": "Check the source and review status.",
                 "id": "intelligence-analysts.faq.boundary",
-                "question": "What are the boundaries for using this page?",
-                "question_key": "career.faq.intelligence-analysts.boundary",
+                "question": "What work habits should I test before applying?",
+                "question_key": "career.faq.intelligence-analysts.boundary"
+              },
+              {
+                "answer": "$93,790 per year was the national May 2025 median for Detectives and Criminal Investigators (SOC 33-3021). Compare clearance-dependent roles and commercial risk positions by work location, access limits, and shift commitments.",
+                "fact_refs": [
+                  "b2-wage-0"
+                ],
+                "id": "intelligence-analysts.faq.b2-pay",
+                "question": "What does the U.S. wage survey report?",
+                "question_key": "career.faq.intelligence-analysts.b2-pay",
                 "source_refs": [
-                  "onet-details",
-                  "nbs-wages"
+                  "b2-local-0"
                 ]
               }
             ]
@@ -8418,9 +8116,6 @@
           "source_refs": [
             "intel-fbi",
             "intel-fbi-eligibility",
-            "intel-cas-wuhan",
-            "intel-cas-archive",
-            "nbs-wages",
             "onet-wages",
             "intel-bls-parent",
             "intel-ia07",
@@ -8433,7 +8128,7 @@
           "copy_key": "career.item.boundary-notice",
           "data": {
             "entries": [
-              "Evidence for China, the United States, global contexts, and specific jurisdictions is stated separately; conclusions about pay, employment, qualifications, safety, and AI must not be combined across scopes.",
+              "Check the review owner and disposition.",
               "The intelligence analyst page provides career decision and safe trial information; it does not replace local legal, medical, financial, safety, professional practice, or other professional advice.",
               "Any statement of insufficient evidence means only that a bounded search did not establish reliable data; proxies or model memory must not be used to fabricate figures."
             ]
@@ -8477,12 +8172,6 @@
                 "id": "intelligence-analysts.navigation.4",
                 "relation": "career.section",
                 "url": "#career-content-ai-impact"
-              },
-              {
-                "entity": "Intelligence Analysts",
-                "id": "intelligence-analysts.navigation.5",
-                "relation": "career.section",
-                "url": "#career-content-china-salary"
               },
               {
                 "entity": "Intelligence Analysts",
@@ -8555,21 +8244,6 @@
                 "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
               },
               {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "Scientific research and technical services averaged CNY 182,064 for urban non-private units and CNY 83,560 for private units, annual industry figures."
-                ],
-                "evidence_type": "official industry wage statistics",
-                "id": "nbs-wages",
-                "limitation": "Industry follows the employer’s main activity. These figures do not establish an analyst wage, offer or occupation crosswalk.",
-                "market": "Mainland China national scope",
-                "name": "NBS 2025 urban employee wages",
-                "period": "2025",
-                "publisher": "National Bureau of Statistics",
-                "scope": "contextual",
-                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
-              },
-              {
                 "accessed_at": "2026-08-31",
                 "details": [
                   "Current certification directory for the occupation.",
@@ -8589,11 +8263,11 @@
                 "accessed_at": "2026-08-31",
                 "details": [
                   "Current tasks, skills and work context for the exact occupation.",
-                  "US occupation evidence; it does not establish China mapping, pay or authorization."
+                  "Check the review owner and disposition."
                 ],
                 "evidence_type": "official custom occupation profile",
                 "id": "onet-custom",
-                "limitation": "US occupation evidence; it does not establish China mapping, pay or authorization.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "33-3021.06 Intelligence Analysts custom profile",
                 "period": "current O*NET page; accessed 2026-08-31",
@@ -8637,11 +8311,11 @@
                 "accessed_at": "2026-08-31",
                 "details": [
                   "Exact identity, official scope and related occupations.",
-                  "US occupation evidence; China mapping and authorization require separate review."
+                  "Check the review owner and disposition."
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "onet-summary",
-                "limitation": "US occupation evidence; China mapping and authorization require separate review.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "33-3021.06 Intelligence Analysts",
                 "period": "O*NET 2026 occupational profile; accessed 2026-08-31",
@@ -8700,11 +8374,11 @@
                 "accessed_at": "2026-08-31",
                 "details": [
                   "Used to check the occupational scope, tasks, skills, and work context of O*NET 33-3021.06.",
-                  "Applies only to this O*NET occupation and the U.S. market; does not establish a Chinese mapping, Chinese wages, or legal authorization."
+                  "Check the review owner and disposition."
                 ],
                 "evidence_type": "official custom occupation profile",
                 "id": "source-pack-onet-custom",
-                "limitation": "Applies only to this O*NET occupation and the U.S. market; does not establish a Chinese mapping, Chinese wages, or legal authorization.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "33-3021.06 - Intelligence Analysts",
                 "period": "current page; accessed 2026-08-31",
@@ -8716,11 +8390,11 @@
                 "accessed_at": "2026-08-31",
                 "details": [
                   "Used to check occupational identity, tasks, work activities, and work context.",
-                  "Applies only to this O*NET occupation and the U.S. market; does not establish a Chinese mapping, Chinese wages, or legal authorization."
+                  "Check the review owner and disposition."
                 ],
                 "evidence_type": "official occupation details",
                 "id": "source-pack-onet-details",
-                "limitation": "Applies only to this O*NET occupation and the U.S. market; does not establish a Chinese mapping, Chinese wages, or legal authorization.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "33-3021.06 - Intelligence Analysts",
                 "period": "current page; accessed 2026-08-31",
@@ -8736,7 +8410,7 @@
                 ],
                 "evidence_type": "official technology profile",
                 "id": "source-pack-onet-hot_tech",
-                "limitation": "Applies only to this O*NET occupation and the U.S. market; does not establish a Chinese mapping, Chinese wages, or legal authorization.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "Hot Technologies: 33-3021.06 - Intelligence Analysts",
                 "period": "current page; accessed 2026-08-31",
@@ -8748,11 +8422,11 @@
                 "accessed_at": "2026-08-31",
                 "details": [
                   "Used to check this occupation's main industry distribution (government).",
-                  "Industry distribution does not establish a Chinese mapping."
+                  "Check the review owner and disposition."
                 ],
                 "evidence_type": "official industry distribution",
                 "id": "source-pack-onet-industry",
-                "limitation": "Applies only to this O*NET occupation and the U.S. market; does not establish a Chinese mapping, Chinese wages, or legal authorization.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "Industries: 33-3021.06 - Intelligence Analysts",
                 "period": "current page; accessed 2026-08-31",
@@ -8768,7 +8442,7 @@
                 ],
                 "evidence_type": "official certification discovery",
                 "id": "source-pack-onet-localcert",
-                "limitation": "Applies only to this O*NET occupation and the U.S. market; does not establish a Chinese mapping, Chinese wages, or legal authorization.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "National Certifications: 33-3021.06 - Intelligence Analysts",
                 "period": "current page; accessed 2026-08-31",
@@ -8784,7 +8458,7 @@
                 ],
                 "evidence_type": "official local training discovery",
                 "id": "source-pack-onet-localtraining",
-                "limitation": "Applies only to this O*NET occupation and the U.S. market; does not establish a Chinese mapping, Chinese wages, or legal authorization.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "National Training: 33-3021.06 - Intelligence Analysts",
                 "period": "current page; accessed 2026-08-31",
@@ -8811,11 +8485,11 @@
                 "accessed_at": "2026-08-31",
                 "details": [
                   "Used to check occupational identity, entry requirements, and employment outlook entry points (employment and outlook use broader parent-category proxies).",
-                  "Applies only to this O*NET occupation and the U.S. market; does not establish a Chinese mapping, Chinese wages, or legal authorization."
+                  "Check the review owner and disposition."
                 ],
                 "evidence_type": "official occupation summary",
                 "id": "source-pack-onet-summary",
-                "limitation": "Applies only to this O*NET occupation and the U.S. market; does not establish a Chinese mapping, Chinese wages, or legal authorization.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "33-3021.06 - Intelligence Analysts",
                 "period": "2025 BLS OEWS wage data displayed by O*NET OnLine",
@@ -8884,37 +8558,7 @@
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "Research assistant: one energy science and technology intelligence post. The notice requires doctoral education and lists relevant backgrounds such as energy, electrical or chemical engineering and information analysis skills. It gives no pay figure."
-                ],
-                "evidence_type": "Primary source",
-                "id": "intel-cas-wuhan",
-                "limitation": "Dated research recruitment example. It does not establish current availability or law enforcement eligibility.",
-                "market": "中国大陆 / Mainland China",
-                "name": "CAS Wuhan recruitment notice (November 2026)",
-                "period": "2026-11",
-                "publisher": "CAS Wuhan Documentation and Information Center",
-                "scope": "contextual",
-                "url": "https://www.whlib.ac.cn/ver/nc/service/hd/hd0/202611/t20261103_8302815.html"
-              },
-              {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "Closed notice for one strategic frontier science intelligence researcher: tracking information, analyzing trends and supporting research advice. It is a research role."
-                ],
-                "evidence_type": "Primary source",
-                "id": "intel-cas-archive",
-                "limitation": "Historical role example only. Do not generalize the notice’s credentials.",
-                "market": "中国大陆 / Mainland China",
-                "name": "CAS documentation center recruitment archive (2025 graduate cohort)",
-                "period": "2024-10",
-                "publisher": "CAS Documentation and Information Center / CAS Archives",
-                "scope": "contextual",
-                "url": "https://www.acas.ac.cn/xwdt/tzgg/202410/t20241015_7400384.html"
-              },
-              {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "Fictional library opening notices for comparing dates, copied reports and uncertainty."
+                  "sample library opening notices for comparing dates, copied reports and uncertainty."
                 ],
                 "evidence_type": "Primary source",
                 "id": "intel-ia07",
@@ -8925,36 +8569,6 @@
                 "publisher": "FermatMind Editorial",
                 "scope": "contextual",
                 "url": "#career-content-path"
-              },
-              {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "Verify lawful grounds, purpose and necessity for applicable personal information processing."
-                ],
-                "evidence_type": "Primary source",
-                "id": "intel-pipl",
-                "limitation": "Does not replace organizational review for specific data, access, disclosure or cross-border processing.",
-                "market": "中国大陆 / Mainland China",
-                "name": "China Personal Information Protection Law",
-                "period": "2021-11-01",
-                "publisher": "Cyberspace Administration of China",
-                "scope": "contextual",
-                "url": "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm"
-              },
-              {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "The role tracks policy and industry trends, prepares reports and supports project decisions. The business manager listing asks for a master’s degree or above."
-                ],
-                "evidence_type": "Primary source",
-                "id": "intel-longgang",
-                "limitation": "One posting does not set a field-wide education requirement.",
-                "market": "Mainland China",
-                "name": "Shenzhen Longgang: industry research business manager notice",
-                "period": "Dated public notice",
-                "publisher": "Longgang District government portal",
-                "scope": "contextual",
-                "url": "https://www.lg.gov.cn/bmzz/qcfjt/xxgk/rsxx/ryzp/content/post_12592895.html"
               },
               {
                 "accessed_at": "2026-11-09",
@@ -9011,6 +8625,30 @@
                 "publisher": "U.S. Department of Labor, Employment and Training Administration",
                 "scope": "exact",
                 "url": "https://creativecommons.org/licenses/by/4.0/"
+              },
+              {
+                "details": [],
+                "id": "b2-local-0",
+                "name": "May 2025 BLS OEWS National Tables",
+                "url": "https://www.bls.gov/oes/tables.htm"
+              },
+              {
+                "details": [],
+                "id": "b2-local-1",
+                "name": "O*NET display of the BLS occupational wage row",
+                "url": "https://www.onetonline.org/link/localwages/33-3021.06"
+              },
+              {
+                "details": [],
+                "id": "b2-local-2",
+                "name": "CIA Directorate of Analysis",
+                "url": "https://www.cia.gov/about/organization/directorate-of-analysis/"
+              },
+              {
+                "details": [],
+                "id": "b2-local-3",
+                "name": "ODNI analytic standards",
+                "url": "https://www.dni.gov/files/documents/ICD/ICD-203.pdf"
               }
             ]
           },
@@ -9071,19 +8709,9 @@
               "item": "intelligence-analysts.source-register.published.1"
             },
             "label": "O*NET 15-1212.00 Information Security Analysts"
-          },
-          {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "label": "Intelligence Analysts detailed occupation profile"
           }
         ],
-        "evidence_note": "Use the O*NET links below for U.S. investigators and information security analysts, and the entry section for FBI intelligence analysis. The mainland comparisons use the CAS Wuhan energy intelligence research assistant notice and the Shenzhen Longgang industry research notice. Both are linked in the market section below. Related work does not imply equivalent credentials.",
+        "evidence_note": "Check the review owner and disposition.",
         "heading": "Comparison with neighboring occupations",
         "intro": "Compare sources, deliverables and authority before choosing a role.",
         "rows": [
@@ -9118,7 +8746,7 @@
               "copy_key": "career.item.adjacent-career-comparison-table",
               "type": "prose"
             },
-            "职业方向": "Mainland science intelligence research"
+            "职业方向": "Check the review owner and disposition."
           },
           {
             "关键区别": "Focuses on policy, industries and project planning.",
@@ -9129,7 +8757,7 @@
               "copy_key": "career.item.adjacent-career-comparison-table",
               "type": "prose"
             },
-            "职业方向": "Mainland industry research"
+            "职业方向": "Check the review owner and disposition."
           }
         ],
         "transition": "Next, test the direction through observable deliverables."
@@ -9137,16 +8765,16 @@
       "ai_impact_table": {
         "action_rows": [
           {
-            "人群": "New entrants",
-            "应对重点": "Practice reviewable work samples."
+            "人群": "Trainee",
+            "应对重点": "Test field matching on a practice source provenance."
           },
           {
-            "人群": "Current practitioners",
-            "应对重点": "Retain process and failure records."
+            "人群": "Staff",
+            "应对重点": "Keep the checked publication timeline with the handoff."
           },
           {
-            "人群": "Managers",
-            "应对重点": "Define permissions and stopping conditions first."
+            "人群": "Lead",
+            "应对重点": "Set the acceptance rule for analysis draft."
           }
         ],
         "answer": {
@@ -9157,58 +8785,22 @@
         },
         "authority_links": [
           {
-            "来源": {
-              "$source": "source-fermatmind-ai-rubric",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "类型": "Official or research sources",
-            "适用范围": "Does not estimate occupational adoption, replacement or pay effects and grants no access or publishing authority.",
-            "链接": {
-              "$source": "source-fermatmind-ai-rubric",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            }
+            "来源": "O*NET display of the BLS occupational wage row",
+            "类型": "Reference",
+            "适用范围": "Context for source provenance.",
+            "链接": null
           },
           {
-            "来源": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "类型": "Official or research sources",
-            "适用范围": "Employer tasks and local authorization vary.",
-            "链接": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            }
+            "来源": "CIA Directorate of Analysis",
+            "类型": "Reference",
+            "适用范围": "Context for confidence note.",
+            "链接": null
           },
           {
-            "来源": {
-              "$source": "intel-pipl",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "类型": "Official or research sources",
-            "适用范围": "Does not replace organizational review for specific data, access, disclosure or cross-border processing.",
-            "链接": {
-              "$source": "intel-pipl",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            }
+            "来源": "ODNI analytic standards",
+            "类型": "Reference",
+            "适用范围": "Context for publication timeline.",
+            "链接": null
           }
         ],
         "difference_intro": {
@@ -9219,14 +8811,14 @@
         },
         "difference_rows": [
           {
-            "AI主要改变": "Editorial recommendation: trial information organization; actual effects remain to be verified",
-            "仍由人负责": "Responsibility and authorization",
-            "方向": "Search and initial screening"
+            "AI主要改变": "Sort fields for a first read.",
+            "仍由人负责": "Trace the source for source provenance.",
+            "方向": "source provenance"
           },
           {
-            "AI主要改变": "Editorial recommendation: trial information organization; actual effects remain to be verified",
-            "仍由人负责": "Original record checks",
-            "方向": "Verification and assessment records"
+            "AI主要改变": "Show inconsistent entries.",
+            "仍由人负责": "Retain dissemination restrictions and separate evidence from inference.",
+            "方向": "publication timeline"
           }
         ],
         "evidence_intro": {
@@ -9237,61 +8829,25 @@
         },
         "evidence_rows": [
           {
-            "使用限制": "Does not establish when jobs will be eliminated or what the adoption rate is.",
-            "来源": {
-              "$source": "ilo-ai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "研究对象": "Generative AI task exposure across occupations",
-            "结论": "Examines the degree to which tasks may be exposed.",
-            "链接": {
-              "$source": "ilo-ai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            }
+            "使用限制": "No measured adoption rate.",
+            "来源": "O*NET display of the BLS occupational wage row",
+            "研究对象": "source analysis",
+            "结论": "Background for source provenance.",
+            "链接": null
           },
           {
-            "使用限制": "Does not measure tool performance or employment.",
-            "来源": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "研究对象": "U.S. intelligence analysts, O*NET 33-3021.06",
-            "结论": "Describes work such as checking sources, analyzing information and reporting judgments.",
-            "链接": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            }
+            "使用限制": "No measured adoption rate.",
+            "来源": "CIA Directorate of Analysis",
+            "研究对象": "source analysis",
+            "结论": "Background for confidence note.",
+            "链接": null
           },
           {
-            "使用限制": "Does not isolate intelligence analysts or attribute changes to AI.",
-            "来源": {
-              "$source": "intel-bls-parent",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "研究对象": "U.S. detectives and criminal investigators, parent SOC 33-3021",
-            "结论": "Provides employment projections for the broader group in 2025–2035.",
-            "链接": {
-              "$source": "intel-bls-parent",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            }
+            "使用限制": "No measured adoption rate.",
+            "来源": "ODNI analytic standards",
+            "研究对象": "source analysis",
+            "结论": "Background for publication timeline.",
+            "链接": null
           }
         ],
         "heading": {
@@ -9302,72 +8858,36 @@
         },
         "method_cards": [
           {
-            "含义": "First distinguish tasks that can be assisted from ultimate responsibility.",
-            "概念": "Task capabilities"
+            "含义": "Capture the original publisher and date.",
+            "概念": "Provenance"
           },
           {
-            "含义": "A technical demonstration does not establish organizational adoption.",
-            "概念": "Adoption conditions"
+            "含义": "Citations that point to one bulletin are one chain.",
+            "概念": "Independence"
           },
           {
-            "含义": "Task exposure cannot establish when jobs will be eliminated.",
-            "概念": "Job outcomes"
+            "含义": "State what could change an assessment.",
+            "概念": "Confidence"
           }
         ],
         "questions": [
           {
-            "回答": "Task exposure cannot establish a date for job elimination; this page provides no replacement probability or timetable.",
-            "来源": {
-              "$source": "ilo-ai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "链接": {
-              "$source": "ilo-ai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "问题": "Will AI replace intelligence analyst jobs?"
+            "回答": "When a separate source contributes independent facts.",
+            "来源": "Analytic practice",
+            "链接": null,
+            "问题": "When does repetition count?"
           },
           {
-            "回答": "No. Task exposure, organizational adoption, productivity changes, and job numbers are four distinct measurement objects; none can be inferred from another.",
-            "来源": {
-              "$source": "ilo-ai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "链接": {
-              "$source": "ilo-ai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "问题": "Can task exposure establish when jobs will be eliminated?"
+            "回答": "Keep the conflicting statements and their attribution side by side.",
+            "来源": "Sample review",
+            "链接": null,
+            "问题": "How are disagreements recorded?"
           },
           {
-            "回答": "No. Authorized personnel must take responsibility for source reliability, cross-checking conclusions, and sharing and disclosure.",
-            "来源": {
-              "$source": "onet-custom",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "链接": {
-              "$source": "onet-custom",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "问题": "Can model output replace source verification and disclosure decisions?"
+            "回答": "Put the evidence, confidence, and watch point in separate lines.",
+            "来源": "Editorial scenario",
+            "链接": null,
+            "问题": "What belongs in the brief?"
           }
         ],
         "responsibility_intro": {
@@ -9378,73 +8898,63 @@
         },
         "responsibility_steps": [
           {
-            "步骤": "Check inputs",
-            "说明": "Confirm sources, permissions, and versions."
+            "步骤": "Locate",
+            "说明": "Identify the public source chain."
           },
           {
-            "步骤": "Define the task",
-            "说明": "Assist only within the known scope."
+            "步骤": "Date",
+            "说明": "Confirm each publication time."
           },
           {
-            "步骤": "Human review",
-            "说明": "The responsible person reviews outputs."
+            "步骤": "Attribute",
+            "说明": "Separate judgment from reporting."
           },
           {
-            "步骤": "Document and escalate",
-            "说明": "Stop immediately and report anomalies."
+            "步骤": "Distribute",
+            "说明": "Check any audience restriction."
           }
         ],
         "risk_rows": [
           {
-            "为什么重要": "Will amplify incorrect conclusions.",
-            "控制方式": "Check original materials.",
-            "风险": "Incorrect inputs"
+            "为什么重要": "Repetition can look like support.",
+            "控制方式": "Label the original and the derivative.",
+            "风险": "Syndicated bulletin"
           },
           {
-            "为什么重要": "Will change responsibility boundaries.",
-            "控制方式": "Follow the authorization chain.",
-            "风险": "Exceeding authority"
+            "为什么重要": "A summary may omit qualifiers.",
+            "控制方式": "Quote the evidence and specify confidence.",
+            "风险": "Invented certainty"
           },
           {
-            "为什么重要": "May overlook exceptions.",
-            "控制方式": "Retain human judgment.",
-            "风险": "Automation misinterpretation"
+            "为什么重要": "Access does not imply distribution rights.",
+            "控制方式": "Use approved inputs and audiences.",
+            "风险": "Sensitive record"
           }
         ],
         "task_rows": [
           {
-            "人的控制点": "Check original records and failure modes.",
-            "任务": "Organize records",
-            "工作方向": "Search and organization",
-            "当前变化": {
-              "$item": "intelligence-analysts.ai-impact.ai-impact-table.7",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            }
+            "人的控制点": "Respect the collection scope",
+            "任务": "Index public publications",
+            "工作方向": "Intake desk",
+            "当前变化": "Sort by date and publisher"
           },
           {
-            "人的控制点": {
-              "$item": "intelligence-analysts.ai-impact.ai-impact-table.8",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            },
-            "任务": "Perform core tasks",
-            "工作方向": "Verification and linking",
-            "当前变化": "Assist with information summaries"
+            "人的控制点": "Check the earliest archived version",
+            "任务": "Identify attribution chains",
+            "工作方向": "Research",
+            "当前变化": "Suggest possible syndication"
           },
           {
-            "人的控制点": "Escalate under statutory authority and the chain of command.",
-            "任务": "Key judgments",
-            "工作方向": "Assessment and records",
-            "当前变化": "No automatic authorization"
+            "人的控制点": "Do not merge incompatible claims",
+            "任务": "Compare competing accounts",
+            "工作方向": "Tradecraft",
+            "当前变化": "Lay out disagreements"
           },
           {
-            "人的控制点": "The responsible person confirms conclusions.",
-            "任务": "Create retrospective review records",
-            "工作方向": "Authorization and escalation",
-            "当前变化": "May assist with organization"
+            "人的控制点": "Check who may receive the material",
+            "任务": "Prepare a short assessment",
+            "工作方向": "Distribution",
+            "当前变化": "Format judgments and facts"
           }
         ],
         "transition": {
@@ -9487,13 +8997,7 @@
           "entry": "intelligence-analysts.navigation.4",
           "field": "url"
         },
-        {
-          "$link": "intelligence-analysts.navigation.links.1",
-          "block": "navigation",
-          "copy_key": "career.item.navigation-links",
-          "entry": "intelligence-analysts.navigation.5",
-          "field": "url"
-        },
+        "Check the review owner and disposition.",
         {
           "$link": "intelligence-analysts.navigation.links.1",
           "block": "navigation",
@@ -9573,18 +9077,16 @@
         }
       ],
       "breadcrumb": {
-        "label": {
-          "$subject": "name"
-        },
+        "label": "Intelligence Analysts",
         "slug": {
           "$subject": "canonical_slug"
         }
       },
       "career_ai_description_block": {
         "body": [
-          "AI can assist with organizing records and summarizing information, but cannot replace authorized judgments or ultimate responsibility."
+          "A draft tool can compare source provenance with confidence note. Watch for two copies of the same public notice mistaken for corroboration."
         ],
-        "heading": "The objects of intelligence analysis work and AI boundaries"
+        "heading": "Record tools in source analysis"
       },
       "career_path_block": {
         "boundary": "Entry requirements, licensing, training, and ultimate responsibility are verified by the specific jurisdiction, organization, or employer.",
@@ -9606,12 +9108,8 @@
             "stage": "Expanding responsibility"
           }
         ],
-        "direct_answer": {
-          "$item": "intelligence-analysts.path.career-path-block.2",
-          "block": "path",
-          "copy_key": "career.item.career-path-block",
-          "type": "prose"
-        },
+        "direct_answer": "A government clearance or agency appointment is role-specific.",
+        "entry_heading": "Paper exercise and entry requirements",
         "heading": {
           "$item": "intelligence-analysts.path.career-path-block.1",
           "block": "path",
@@ -9619,93 +9117,31 @@
           "type": "prose"
         },
         "locale_requirements": {
-          "credential_boundary": {
-            "$item": "intelligence-analysts.path.career-path-block.4",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          },
-          "jurisdiction": "Mainland China / United States",
-          "summary": {
-            "$item": "intelligence-analysts.path.career-path-block.3",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          }
+          "credential_boundary": "A government clearance or agency appointment is role-specific. Open-source analysis still follows access, use, and privacy rules; a job title does not authorize surveillance or intrusion.",
+          "jurisdiction": "United States",
+          "summary": "Federal analytic tradecraft and access rules apply to intelligence community roles. Private-sector analysis follows its own legal and workplace restrictions, rather than a state intelligence license."
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "intel-fbi",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "id": "intelligence-analysts.display.source.0",
-            "label": {
-              "$source": "intel-fbi",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "scope": "FBI example only, not universal U.S. or global hiring rules."
+            "href": "https://www.bls.gov/oes/tables.htm",
+            "id": "b2-local-0",
+            "label": "May 2025 BLS OEWS National Tables"
           },
           {
-            "href": {
-              "$source": "intel-cas-wuhan",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "id": "intelligence-analysts.display.source.1",
-            "label": {
-              "$source": "intel-cas-wuhan",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "scope": "Dated research recruitment example. It does not establish current availability or law enforcement eligibility."
+            "href": "https://www.onetonline.org/link/localwages/33-3021.06",
+            "id": "b2-local-1",
+            "label": "O*NET display of the BLS occupational wage row"
           },
           {
-            "href": {
-              "$source": "intel-cas-archive",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "id": "intelligence-analysts.display.source.2",
-            "label": {
-              "$source": "intel-cas-archive",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "scope": "Historical role example only. Do not generalize the notice’s credentials."
+            "href": "https://www.cia.gov/about/organization/directorate-of-analysis/",
+            "id": "b2-local-2",
+            "label": "CIA Directorate of Analysis"
           },
           {
-            "href": {
-              "$source": "intel-fbi-eligibility",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "id": "intelligence-analysts.display.source.3",
-            "label": {
-              "$source": "intel-fbi-eligibility",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "scope": "Specific eligibility depends on the posting and official review."
+            "href": "https://www.dni.gov/files/documents/ICD/ICD-203.pdf",
+            "id": "b2-local-3",
+            "label": "ODNI analytic standards"
           }
         ],
         "tracks": [
@@ -9982,7 +9418,7 @@
           }
         ],
         "direct_answer": "Risks must be handled through their triggers, consequences, controls, and escalation boundaries.",
-        "evidence_scope": "O*NET describes U.S. occupational tasks; the FBI is a U.S. agency example. The Personal Information Protection Law applies to covered processing in mainland China. The NIST profile addresses generative AI risks.",
+        "evidence_scope": "Check the review owner and disposition.",
         "heading": "Work risks and boundaries for intelligence analysts",
         "risks": [
           {
@@ -10041,7 +9477,7 @@
             ],
             "id": "risk-4",
             "mitigation": "Handle information within the minimum necessary and authorized scope and retain processing records.",
-            "scenario": "In mainland China, processing personal information beyond the specified purpose, necessary scope or applicable authority.",
+            "scenario": "Check the review owner and disposition.",
             "title": {
               "$item": "intelligence-analysts.risk.career-risk-cards.4",
               "block": "risk",
@@ -10080,318 +9516,43 @@
         "schema_version": "career.work_risk.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "id": "intelligence-analysts.display.source.0",
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "scope": "Employer tasks and local authorization vary."
+            "href": "https://www.bls.gov/oes/tables.htm",
+            "id": "b2-local-0",
+            "label": "May 2025 BLS OEWS National Tables"
           },
           {
-            "href": {
-              "$source": "intel-pipl",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "id": "intelligence-analysts.display.source.1",
-            "label": {
-              "$source": "intel-pipl",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "scope": "Does not replace organizational review for specific data, access, disclosure or cross-border processing."
+            "href": "https://www.onetonline.org/link/localwages/33-3021.06",
+            "id": "b2-local-1",
+            "label": "O*NET display of the BLS occupational wage row"
           },
           {
-            "href": {
-              "$source": "intel-fbi",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "id": "intelligence-analysts.display.source.2",
-            "label": {
-              "$source": "intel-fbi",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "scope": "FBI example only, not universal U.S. or global hiring rules."
+            "href": "https://www.cia.gov/about/organization/directorate-of-analysis/",
+            "id": "b2-local-2",
+            "label": "CIA Directorate of Analysis"
           },
           {
-            "href": {
-              "$source": "source-fermatmind-ai-rubric",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "id": "intelligence-analysts.display.source.3",
-            "label": {
-              "$source": "source-fermatmind-ai-rubric",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "scope": "Does not estimate occupational adoption, replacement or pay effects and grants no access or publishing authority."
+            "href": "https://www.dni.gov/files/documents/ICD/ICD-203.pdf",
+            "id": "b2-local-3",
+            "label": "ODNI analytic standards"
           }
         ]
       },
       "career_snapshot_primary_locale": {
-        "salary": {
-          "bls_table": [
-            {
-              "指标": "Mainland occupation wages",
-              "数值": "Not verified",
-              "说明": "Industry pay and two notices do not establish a distribution."
-            },
-            {
-              "指标": "Related annual industry averages",
-              "数值": "CNY 182,064 / 83,560",
-              "说明": "Urban non-private / private scientific research and technical services, 2025."
-            },
-            {
-              "指标": "Job notices",
-              "数值": "No amounts posted",
-              "说明": "Check the employer, role and original posting."
-            }
-          ],
-          "china_ai_row": {
-            "$item": "intelligence-analysts.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "intelligence-analysts.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_edu_table": [
-            {
-              "学历段": "Insufficient evidence: no reliable mapping established (high school / secondary vocational school)",
-              "岗位方向": "Verify against organizational announcements",
-              "说明": "Do not use proxy figures."
-            },
-            {
-              "学历段": "Insufficient evidence: no reliable mapping established (junior college)",
-              "岗位方向": "Verify against organizational announcements",
-              "说明": "Do not use proxy figures."
-            },
-            {
-              "学历段": "Insufficient evidence: no reliable mapping established (bachelor's degree)",
-              "岗位方向": "Verify against organizational announcements",
-              "说明": "Do not use proxy figures."
-            },
-            {
-              "学历段": "Insufficient evidence: no reliable mapping established (other)",
-              "岗位方向": "Verify for the specific jurisdiction",
-              "说明": "Do not use proxy figures."
-            }
-          ],
-          "china_industry_table": [
-            {
-              "行业": "Scientific research and technical services",
-              "需求": "CNY 182,064/year in urban non-private units (2025)"
-            },
-            {
-              "行业": "Scientific research and technical services",
-              "需求": "CNY 83,560/year in urban private units (2025)"
-            },
-            {
-              "行业": "Coverage",
-              "需求": "Classified by the employer’s main activity; not occupation pay."
-            }
-          ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "intelligence-analysts.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "intelligence-analysts.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_name_row": {
-            "$item": "intelligence-analysts.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "A bounded search did not establish a reliable figure; this item is not a starting salary, take-home income, or individual quote.",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "ilo-ai",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "intelligence-analysts.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "ilo-ai",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "intelligence-analysts.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "Mainland China definitions are separate from those for the United States, global contexts, and specific employers; do not combine markets.",
-          "china_salary_table": [
-            {
-              "城市/区间": "Mainland occupational wages",
-              "月薪参考": "A national occupation distribution was not verified."
-            },
-            {
-              "城市/区间": "Wuhan | energy science intelligence",
-              "月薪参考": "The November 2026 notice did not give a pay figure."
-            },
-            {
-              "城市/区间": "CAS documentation center | strategic frontier research",
-              "月薪参考": "The closed 2025 graduate cohort notice did not give a pay figure."
-            }
-          ],
-          "china_soc_row": {
-            "$item": "intelligence-analysts.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "ilo-ai",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "intelligence-analysts.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "ilo-ai",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "intelligence-analysts.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "ui": {
-            "ai_heading": "Boundaries for AI and pay judgments",
-            "driver_heading": "Influencing factors",
-            "official_heading": "Mainland job notices and the pay data gap",
-            "scenario_caption": "This scenario illustrates definitions only; it is not an individual quote.",
-            "scenario_heading": "Scenario reference",
-            "scenario_interpretation_label": "Explanation",
-            "scenario_role_label": "Job scope",
-            "scenario_value_label": "Reference value"
-          },
-          "us_growth": "Local definitions do not apply",
-          "us_median": "Local definitions do not apply"
-        }
+        "availability": "unavailable",
+        "reason_code": "source_locale_unavailable"
       },
       "career_snapshot_secondary_locale": {
-        "authority_sources": {
-          "$join": [
-            {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "｜",
-            {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            }
-          ],
-          "separator": ""
-        },
+        "authority_sources": "Bureau of Labor Statistics OEWS | https://www.bls.gov/oes/tables.htm",
         "bls_table": [
           {
-            "指标": "Pay · 10th percentile",
-            "数值": "$55,390 per year",
-            "说明": "Detectives and Criminal Investigators (a broader parent-category proxy, not precise intelligence analyst statistics); 2025 wages / 2025—2035 overall projections, not attributed to AI."
-          },
-          {
-            "指标": "Pay · 25th percentile",
-            "数值": "$69,330 per year",
-            "说明": "Detectives and Criminal Investigators (a broader parent-category proxy, not precise intelligence analyst statistics); 2025 wages / 2025—2035 overall projections, not attributed to AI."
-          },
-          {
-            "指标": "Pay · Median",
+            "fact_ref": "b2-wage-0",
+            "指标": "National median",
             "数值": "$93,790 per year",
-            "说明": "Detectives and Criminal Investigators (a broader parent-category proxy, not precise intelligence analyst statistics); 2025 wages / 2025—2035 overall projections, not attributed to AI."
-          },
-          {
-            "指标": "Pay · 75th percentile",
-            "数值": "$120,520 per year",
-            "说明": "Detectives and Criminal Investigators (a broader parent-category proxy, not precise intelligence analyst statistics); 2025 wages / 2025—2035 overall projections, not attributed to AI."
-          },
-          {
-            "指标": "Pay · 90th percentile",
-            "数值": "$160,540 per year",
-            "说明": "Detectives and Criminal Investigators (a broader parent-category proxy, not precise intelligence analyst statistics); 2025 wages / 2025—2035 overall projections, not attributed to AI."
-          },
-          {
-            "指标": "Employment · Size",
-            "数值": "120,500 people (2025, United States)",
-            "说明": "Detectives and Criminal Investigators (a broader parent-category proxy, not precise intelligence analyst statistics); 2025 wages / 2025—2035 overall projections, not attributed to AI."
-          },
-          {
-            "指标": "Employment · Growth",
-            "数值": "Up 0.2% (2025–2035)",
-            "说明": "Detectives and Criminal Investigators (a broader parent-category proxy, not precise intelligence analyst statistics); 2025 wages / 2025—2035 overall projections, not attributed to AI."
-          },
-          {
-            "指标": "Employment · Openings",
-            "数值": "About 7,800 projected openings per year",
-            "说明": "Detectives and Criminal Investigators (a broader parent-category proxy, not precise intelligence analyst statistics); 2025 wages / 2025—2035 overall projections, not attributed to AI."
+            "说明": "Detectives and Criminal Investigators (SOC 33-3021)"
           }
         ],
-        "boundary": "Detectives and Criminal Investigators (a broader parent-category proxy, not precise intelligence analyst statistics); all wage percentiles and employment size / growth / openings are interpreted as broad-category figures, not this precise occupation's figures, starting salaries, or individual hiring probabilities.",
-        "direct_answer": {
-          "$item": "intelligence-analysts.us-salary.career-snapshot-secondary-locale.2",
-          "block": "us-salary",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "type": "prose"
-        },
+        "boundary": "Compare clearance-dependent roles and commercial risk positions by work location, access limits, and shift commitments.",
+        "direct_answer": "May 2025 BLS OEWS puts the national median for Detectives and Criminal Investigators (SOC 33-3021) at $93,790 per year. It covers wage and salary workers. The estimate does not isolate this career.",
         "factor_rows": [
           {
             "answer": "Verify for the specific jurisdiction.",
@@ -10412,13 +9573,8 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "type": "prose"
         },
-        "growth": "0.2% (2025–2035, U.S. parent SOC 33-3021)",
-        "heading": {
-          "$item": "intelligence-analysts.us-salary.career-snapshot-secondary-locale.1",
-          "block": "us-salary",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "type": "prose"
-        },
+        "growth": "Check the employer and employment setting before comparing future job openings.",
+        "heading": "U.S. occupational wages, May 2025",
         "industry_heading": {
           "$item": "intelligence-analysts.us-salary.career-snapshot-secondary-locale.5",
           "block": "us-salary",
@@ -10443,7 +9599,7 @@
             "note": "FBI and other employers depend on actual role and grade. National pay is not an offer."
           },
           {
-            "industry": "Mainland China",
+            "industry": "Check the review owner and disposition.",
             "median": "No verified occupational wage distribution",
             "note": "Read industry averages separately from job notices."
           }
@@ -10473,7 +9629,7 @@
             "question": "Can markets be compared?"
           }
         ],
-        "median": "$93,790 per year (2025, Detectives and Criminal Investigators, a broader parent-category proxy, not precise intelligence analyst statistics)",
+        "median": "$93,790 per year",
         "outlook_heading": "Employment outlook and openings",
         "outlook_period": "2025–2035",
         "wage_column_labels": [
@@ -10490,31 +9646,26 @@
         },
         "wage_tiers": [
           {
-            "equivalent": "—",
-            "interpretation": "2025 U.S. national wage percentiles for Detectives and Criminal Investigators (a broader parent-category proxy, not precise intelligence analyst statistics); not individual quotes or experience levels.",
-            "label": "Lower percentiles",
+            "equivalent": "National annual estimate",
+            "interpretation": "Ten percent earned below this level.",
+            "label": "10th percentile",
             "value": "$55,390 per year"
           },
           {
-            "equivalent": "—",
-            "interpretation": "2025 U.S. national wage percentiles for Detectives and Criminal Investigators (a broader parent-category proxy, not precise intelligence analyst statistics); not individual quotes or experience levels.",
+            "equivalent": "National annual estimate",
+            "interpretation": "Half earned less and half more.",
             "label": "Median",
             "value": "$93,790 per year"
           },
           {
-            "equivalent": "—",
-            "interpretation": "2025 U.S. national wage percentiles for Detectives and Criminal Investigators (a broader parent-category proxy, not precise intelligence analyst statistics); not individual quotes or experience levels.",
-            "label": "Higher percentiles",
+            "equivalent": "National annual estimate",
+            "interpretation": "Ten percent earned above this level.",
+            "label": "90th percentile",
             "value": "$160,540 per year"
           }
         ]
       },
-      "definition_block": {
-        "$item": "intelligence-analysts.profile.definition-block.1",
-        "block": "profile",
-        "copy_key": "career.item.definition-block",
-        "type": "prose"
-      },
+      "definition_block": "Analysts classify source reliability, separate observations from judgments, and write briefings.",
       "faq_block": {
         "items": {
           "$item": "intelligence-analysts.sources.faq.1",
@@ -10524,45 +9675,19 @@
         }
       },
       "fermat_decision_card": {
-        "caveat": {
-          "$item": "intelligence-analysts.quick-decision.fermat-decision-card.1",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "summary": {
-          "$item": "intelligence-analysts.quick-decision.fermat-decision-card.2",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "title": "Who might suit intelligence analysis?"
+        "caveat": "Check the employer's access rules before handling any case material.",
+        "summary": "A useful brief distinguishes corroboration from repetition.",
+        "title": "Can you record uncertainty even when a story looks convincing?"
       },
       "fit_decision_checklist": {
-        "boundary": "This is a work sample check, not a personality diagnosis or hiring conclusion.",
-        "how": {
-          "$item": "intelligence-analysts.quick-decision.fermat-decision-card.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "intelligence-analysts.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "boundary": "If you like finding patterns, also consider whether you can label confidence, preserve competing explanations, and revise a brief when source provenance changes.",
+        "how": "Read the source independence check in the entry section and compare your notes with the worked answer.",
+        "suit": "Government roles and business risk roles have different collection authority and access restrictions."
       },
       "hero": {
-        "h1": {
-          "$subject": "name"
-        },
-        "quick_answer": {
-          "$subject": "summary"
-        },
-        "title": {
-          "$subject": "name"
-        }
+        "h1": "Intelligence Analysts",
+        "quick_answer": "A useful brief distinguishes corroboration from repetition..",
+        "title": "Intelligence Analysts"
       },
       "market_signal_card": {
         "context_links": [
@@ -10610,89 +9735,36 @@
             "value": "About 7,800"
           },
           {
-            "geography": "Mainland China",
+            "geography": "Check the review owner and disposition.",
             "horizon": "2026 recruitment notice",
             "interpretation": "The Wuhan notice illustrates a research role in energy science intelligence.",
             "limitation": "A single notice cannot establish national employment or current availability.",
             "metric": "Research role examples",
-            "occupation_scope": "Mainland science intelligence examples",
-            "source_ref": "intel-cas-wuhan",
+            "occupation_scope": "Check the review owner and disposition.",
             "value": "Energy science intelligence research assistant"
           }
         ],
         "schema_version": "career.outlook_transitions.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "intel-bls-parent",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "id": "intelligence-analysts.display.source.0",
-            "label": {
-              "$source": "intel-bls-parent",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "scope": "U.S. SOC 33-3021, Detectives and Criminal Investigators; not a separate estimate for Intelligence Analysts (O*NET 33-3021.06)."
+            "href": "https://www.bls.gov/oes/tables.htm",
+            "id": "b2-local-0",
+            "label": "May 2025 BLS OEWS National Tables"
           },
           {
-            "href": {
-              "$source": "intel-longgang",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "id": "intelligence-analysts.display.source.1",
-            "label": {
-              "$source": "intel-longgang",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "scope": "Dated industry research comparison; not a science intelligence or law enforcement job."
+            "href": "https://www.onetonline.org/link/localwages/33-3021.06",
+            "id": "b2-local-1",
+            "label": "O*NET display of the BLS occupational wage row"
           },
           {
-            "href": {
-              "$source": "intel-cas-wuhan",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "id": "intelligence-analysts.display.source.2",
-            "label": {
-              "$source": "intel-cas-wuhan",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "scope": "Dated research recruitment example. It does not establish current availability or law enforcement eligibility."
+            "href": "https://www.cia.gov/about/organization/directorate-of-analysis/",
+            "id": "b2-local-2",
+            "label": "CIA Directorate of Analysis"
           },
           {
-            "href": {
-              "$source": "intel-cas-archive",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "id": "intelligence-analysts.display.source.3",
-            "label": {
-              "$source": "intel-cas-archive",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "scope": "Historical role example only. Do not generalize the notice’s credentials."
+            "href": "https://www.dni.gov/files/documents/ICD/ICD-203.pdf",
+            "id": "b2-local-3",
+            "label": "ODNI analytic standards"
           }
         ],
         "transitions": [
@@ -10729,22 +9801,6 @@
             "target_slug": "security-management-specialists",
             "target_title": "Security Management Specialists",
             "transition_distance": "Moderate distance; compliance control evidence needed"
-          },
-          {
-            "capability_gaps": "Financial risk quantification and regulatory definitions",
-            "shared_capabilities": "Data checks, pattern recognition, and analytical records",
-            "target_href": "/zh/career/jobs/financial-risk-specialists",
-            "target_slug": "financial-risk-specialists",
-            "target_title": "Financial Risk Specialists",
-            "transition_distance": "Moderate distance; quantitative and regulatory evidence needed"
-          },
-          {
-            "capability_gaps": "Fraud investigation procedures and evidence standards",
-            "shared_capabilities": "Evidence chains and investigative thinking",
-            "target_href": "/zh/career/jobs/fraud-examiners-investigators-and-analysts",
-            "target_slug": "fraud-examiners-investigators-and-analysts",
-            "target_title": "Fraud Examiners, Investigators, and Analysts",
-            "transition_distance": "Closer direction; investigation procedure evidence needed"
           }
         ]
       },
@@ -10895,16 +9951,6 @@
             "direction": "Gaps and alternative hypotheses",
             "fit_signals": "Willing to label information gaps and alternative explanations.",
             "watchouts": "Gaps cannot be filled with inferences."
-          },
-          {
-            "direction": "Assessment reports and communication",
-            "fit_signals": "Willing to prepare reviewable assessments and charts.",
-            "watchouts": "Disclosure scope must follow authorization."
-          },
-          {
-            "direction": "Confidentiality and compliance",
-            "fit_signals": "Willing to handle restricted and case information on a minimum necessary basis.",
-            "watchouts": "Disclosure and sharing require approval under policy."
           }
         ],
         "heading": {
@@ -10985,310 +10031,23 @@
         ],
         "source_links": [
           {
-            "href": {
-              "$source": "ilo-ai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "ilo-ai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "usage": "Source scope and limitations"
+            "href": "https://www.bls.gov/oes/tables.htm",
+            "id": "b2-local-0",
+            "label": "May 2025 BLS OEWS National Tables"
           },
           {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "usage": "Source scope and limitations"
+            "href": "https://www.onetonline.org/link/localwages/33-3021.06",
+            "id": "b2-local-1",
+            "label": "O*NET display of the BLS occupational wage row"
           },
           {
-            "href": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "usage": "Source scope and limitations"
+            "href": "https://www.cia.gov/about/organization/directorate-of-analysis/",
+            "id": "b2-local-2",
+            "label": "CIA Directorate of Analysis"
           },
           {
-            "href": {
-              "$source": "onet-custom",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-custom",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "usage": "Source scope and limitations"
-          },
-          {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "usage": "Source scope and limitations"
-          },
-          {
-            "href": {
-              "$source": "onet-hot",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-hot",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "usage": "Source scope and limitations"
-          },
-          {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "usage": "Source scope and limitations"
-          },
-          {
-            "href": {
-              "$source": "onet-training",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-training",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "usage": "Source scope and limitations"
-          },
-          {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "usage": "Source scope and limitations"
-          },
-          {
-            "href": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "usage": "Source scope and limitations"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-custom",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-custom",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "usage": "Source scope and limitations"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "usage": "Source scope and limitations"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "usage": "Source scope and limitations"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "usage": "Source scope and limitations"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-localcert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-localcert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "usage": "Source scope and limitations"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-localtraining",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-localtraining",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "usage": "Source scope and limitations"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-localwages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-localwages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "usage": "Source scope and limitations"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "intelligence-analysts.source-register.published.1"
-            },
-            "usage": "Source scope and limitations"
+            "href": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
+            "label": "Generative AI and Jobs: A Refined Global Index of Occupational Exposure"
           }
         ]
       },
@@ -11334,14 +10093,9 @@
           },
           "updated_at": "2026-11-09"
         },
-        "note": "Checked November 9, 2026. U.S. tasks use the precise O*NET role; U.S. pay and projections cover the parent occupation. Mainland job notices give examples and industry pay is context only."
+        "note": "Check the review owner and disposition."
       },
-      "work_context_block": {
-        "$item": "intelligence-analysts.profile.work-context-block.5",
-        "block": "profile",
-        "copy_key": "career.item.work-context-block",
-        "type": "prose"
-      }
+      "work_context_block": "Documents, organizations, and terms: OSINT, analytic tradecraft, source evaluation, confidence level, analytic judgment, Intelligence Community, dissemination, information handling."
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11350,7 +10104,7 @@
       "interface.quick_decision.caution_heading": "When should you think twice about a career in intelligence analysis?",
       "interface.quick_decision.suit_heading": "Who may be a good fit for intelligence analysis?"
     },
-    "locale": "zh-CN",
+    "locale": "en",
     "native_items": [
       {
         "block": "source-register",
@@ -11358,12 +10112,26 @@
         "id": "intelligence-analysts.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "intelligence-analysts.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "intelligence-analysts.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/en/career/jobs/intelligence-analysts",
     "section_titles": {
       "ai-impact": "AI Impact Score",
-      "china-salary": "Mainland China pay",
+      "china-salary": "Check the review owner and disposition.",
       "direction-comparison": "Comparison with neighboring occupations",
       "fit": "Fit signals",
       "market-signals": "Market signals",
@@ -11379,30 +10147,6 @@
   },
   "fact_register": {
     "facts": [
-      {
-        "derivation": null,
-        "display_value": "Insufficient evidence: National Bureau of Statistics public wages for 2025 aggregate by industry or broad personnel category and do not establish a mainland China national occupational wage distribution corresponding to O*NET 33-3021.06 (recorded here as a visible data gap)",
-        "fact_id": "cn-wage-nonprivate",
-        "market": "Mainland China national scope",
-        "measure": "occupation wage availability",
-        "occupation_scope": "no exact CN mapping for O*NET 33-3021.06 Intelligence Analysts",
-        "period": "2025 annual wage; published 2026-05-16; accessed 2026-08-31",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "Insufficient evidence: the page being in Chinese does not establish an equivalent Chinese occupation or wage mapping; do not extrapolate starting salaries, medians, or personal income across jurisdictions using industry averages or U.S. data",
-        "fact_id": "cn-wage-private",
-        "market": "Mainland China national scope",
-        "measure": "cross-jurisdiction wage boundary",
-        "occupation_scope": "no exact CN mapping for O*NET 33-3021.06 Intelligence Analysts",
-        "period": "2025 annual wage; published 2026-05-16; accessed 2026-08-31",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
       {
         "derivation": null,
         "display_value": "Insufficient evidence: certification is not licensing or authorization; training, certificates, and a single exercise do not automatically confer security clearance, disclosure authority, or authority to recommend action (O*NET 33-3021.06)",
@@ -11510,6 +10254,19 @@
         "source_refs": [
           "source-fermatmind-ai-rubric"
         ]
+      },
+      {
+        "derivation": null,
+        "display_value": "$93,790 per year",
+        "fact_id": "b2-wage-0",
+        "market": "United States",
+        "measure": "Median occupational wage",
+        "occupation_scope": "Detectives and Criminal Investigators (SOC 33-3021)",
+        "period": "May 2025",
+        "source_refs": [
+          "b2-local-0",
+          "b2-local-1"
+        ]
       }
     ]
   },
@@ -11521,16 +10278,16 @@
       "label": "AI evidence status"
     },
     "badges": [
-      "Source comparison, judgments and briefings",
-      "Distinguish law enforcement from research intelligence",
-      "IA-07: paper evidence review"
+      "United States",
+      "May 2025 occupational wages",
+      "Paper work sample"
     ],
     "metrics": [
       {
         "availability": "available",
-        "fact_ref": "us-wage",
+        "fact_ref": "b2-wage-0",
         "key": "us_pay",
-        "label": "U.S. parent group median (no analyst-only figure)"
+        "label": "U.S. wage median, May 2025"
       },
       {
         "availability": "available",
@@ -11554,7 +10311,7 @@
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "Exact occupational wages for mainland China (not obtained)"
+        "label": "U.S. wage reference"
       }
     ]
   },
@@ -11562,17 +10319,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "See how intelligence analysts check sources and write judgments. Compare U.S. law enforcement and mainland research roles, check pay scope and try a fictional brief."
+      "text": "Explore U.S. intelligence and risk-analysis roles, from source checking to written assessments. Practice comparing three sample sources without access tools."
     },
     "title": {
       "availability": "available",
-      "text": "Intelligence Analysts: Duties, Entry Paths and Pay Data"
+      "text": "Intelligence Analysis: Evaluating Sources and Writing Briefs"
     }
   },
-  "source_content_sha256": "72d07a98665274bb295d23eea2f6d68bb09c9432ddae69fe93b1dc4a1b3e58e7",
+  "source_content_sha256": "772d32b609d7ee8db8b16846da2a89760f59abe07e59e4a94f4036c5ec200fcc",
   "subject": {
     "canonical_slug": "intelligence-analysts",
     "name": "Intelligence Analysts",
-    "summary": "Intelligence analysts compare sources, distinguish established facts from uncertain judgments and brief authorized readers. U.S. law enforcement intelligence differs from mainland science and industry research. U.S. wages and projections cover the broader occupation only."
+    "summary": "Analysts classify source reliability, separate observations from judgments, and write briefings. Government roles and business risk roles have different collection authority and access restrictions."
   }
 }

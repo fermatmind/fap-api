@@ -5,6 +5,12 @@
       "fact:adjacent-boundary": {
         "status": "pending_mapping"
       },
+      "fact:b2-wage-0": {
+        "status": "pending_mapping"
+      },
+      "fact:b2-wage-1": {
+        "status": "pending_mapping"
+      },
       "fact:cn-wage-nonprivate": {
         "status": "pending_mapping"
       },
@@ -68,18 +74,6 @@
       "item:motion-picture-projectionists.ai-impact.ai-impact-table.8": {
         "status": "pending_mapping"
       },
-      "item:motion-picture-projectionists.china-salary.career-snapshot-primary-locale.1": {
-        "status": "mapped"
-      },
-      "item:motion-picture-projectionists.china-salary.career-snapshot-primary-locale.2": {
-        "status": "pending_mapping"
-      },
-      "item:motion-picture-projectionists.china-salary.career-snapshot-primary-locale.3": {
-        "status": "pending_mapping"
-      },
-      "item:motion-picture-projectionists.china-salary.career-snapshot-primary-locale.4": {
-        "status": "pending_mapping"
-      },
       "item:motion-picture-projectionists.direction-comparison.adjacent-career-comparison-table.1": {
         "status": "mapped"
       },
@@ -140,40 +134,10 @@
       "item:motion-picture-projectionists.path.career-path-block.9": {
         "status": "mapped"
       },
-      "item:motion-picture-projectionists.path.credential-decision.12": {
-        "status": "mapped"
-      },
-      "item:motion-picture-projectionists.path.entry-role-comparison.10": {
-        "status": "mapped"
-      },
-      "item:motion-picture-projectionists.path.interview-probation.11": {
-        "status": "mapped"
-      },
-      "item:motion-picture-projectionists.path.recruitment-sample.1": {
+      "item:motion-picture-projectionists.path.entry-work-sample-data.1": {
         "status": "pending_mapping"
       },
-      "item:motion-picture-projectionists.path.recruitment-sample.2": {
-        "status": "pending_mapping"
-      },
-      "item:motion-picture-projectionists.path.recruitment-sample.3": {
-        "status": "pending_mapping"
-      },
-      "item:motion-picture-projectionists.path.recruitment-sample.4": {
-        "status": "pending_mapping"
-      },
-      "item:motion-picture-projectionists.path.recruitment-sample.5": {
-        "status": "pending_mapping"
-      },
-      "item:motion-picture-projectionists.path.recruitment-sample.6": {
-        "status": "pending_mapping"
-      },
-      "item:motion-picture-projectionists.path.recruitment-sample.7": {
-        "status": "pending_mapping"
-      },
-      "item:motion-picture-projectionists.path.recruitment-sample.8": {
-        "status": "pending_mapping"
-      },
-      "item:motion-picture-projectionists.path.work-sample-draft-20261110.1": {
+      "item:motion-picture-projectionists.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
       "item:motion-picture-projectionists.profile.definition-block.1": {
@@ -200,18 +164,6 @@
       "item:motion-picture-projectionists.profile.definition-block.8": {
         "status": "pending_mapping"
       },
-      "item:motion-picture-projectionists.quick-decision.fermat-decision-card.1": {
-        "status": "mapped"
-      },
-      "item:motion-picture-projectionists.quick-decision.fermat-decision-card.2": {
-        "status": "pending_mapping"
-      },
-      "item:motion-picture-projectionists.quick-decision.fermat-decision-card.3": {
-        "status": "mapped"
-      },
-      "item:motion-picture-projectionists.quick-decision.fermat-decision-card.4": {
-        "status": "pending_mapping"
-      },
       "item:motion-picture-projectionists.risk.career-risk-cards.1": {
         "status": "mapped"
       },
@@ -234,7 +186,7 @@
         "status": "pending_mapping"
       },
       "item:motion-picture-projectionists.sources.faq-block.1": {
-        "status": "mapped"
+        "status": "pending_mapping"
       },
       "item:motion-picture-projectionists.us-salary.career-snapshot-secondary-locale.1": {
         "status": "mapped"
@@ -3572,16 +3524,8 @@
         "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.01.explanation": {
-        "ref": {
-          "id": "motion-picture-projectionists.china-salary.career-snapshot-primary-locale.1",
-          "path": [
-            "data",
-            "paragraphs",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.01.headers.explanation": {
         "ref": null,
@@ -3664,18 +3608,8 @@
         "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.03.metric": {
-        "ref": {
-          "path": [
-            "components",
-            "career_snapshot_primary_locale",
-            "salary",
-            "bls_table",
-            2,
-            "指标"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.03.value": {
         "ref": null,
@@ -4724,550 +4658,172 @@
         "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.01.audience": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            0,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.01.conditions": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            0,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.01.credential": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            0,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.01.investment": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            0,
-            5
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.01.job_value": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            0,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.01.limitation": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            0,
-            6
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.01.universal_entry_requirement": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            0,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.02.audience": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            1,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.02.conditions": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            1,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.02.credential": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            1,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.02.investment": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            1,
-            5
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.02.job_value": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            1,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.02.limitation": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            1,
-            6
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.02.universal_entry_requirement": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            1,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.03.audience": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            2,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.03.conditions": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            2,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.03.credential": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            2,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.03.investment": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            2,
-            5
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.03.job_value": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            2,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.03.limitation": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            2,
-            6
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.03.universal_entry_requirement": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            2,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.04.audience": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            3,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.04.conditions": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            3,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.04.credential": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            3,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.04.investment": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            3,
-            5
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.04.job_value": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            3,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.04.limitation": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            3,
-            6
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.04.universal_entry_requirement": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            3,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.05.audience": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            4,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.05.conditions": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            4,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.05.credential": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            4,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.05.investment": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            4,
-            5
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.05.job_value": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            4,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.05.limitation": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            4,
-            6
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.05.universal_entry_requirement": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            4,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.06.audience": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            5,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.06.conditions": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            5,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.06.credential": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            5,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.06.investment": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            5,
-            5
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.06.job_value": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            5,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.06.limitation": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            5,
-            6
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.06.universal_entry_requirement": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            5,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.title": {
         "ref": null,
@@ -5366,329 +4922,104 @@
         "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.01.distinction": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            0,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.01.employer_evidence": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            0,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.01.initial_tasks": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            0,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.01.no_experience_proof": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            0,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.01.role": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            0,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.02.distinction": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            1,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.02.employer_evidence": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            1,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.02.initial_tasks": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            1,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.02.no_experience_proof": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            1,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.02.role": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            1,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.03.distinction": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            2,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.03.employer_evidence": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            2,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.03.initial_tasks": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            2,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.03.no_experience_proof": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            2,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.03.role": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            2,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.04.distinction": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            3,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.04.employer_evidence": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            3,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.04.initial_tasks": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            3,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.04.no_experience_proof": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            3,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.04.role": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            3,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.05.distinction": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            4,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.05.employer_evidence": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            4,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.05.initial_tasks": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            4,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.05.no_experience_proof": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            4,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.05.role": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            4,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.title": {
         "ref": null,
@@ -5759,212 +5090,68 @@
         "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.01.boundary": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.interview-probation.11",
-          "path": [
-            "data",
-            "rows",
-            0,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.01.observed_evidence": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.interview-probation.11",
-          "path": [
-            "data",
-            "rows",
-            0,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.01.possible_check": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.interview-probation.11",
-          "path": [
-            "data",
-            "rows",
-            0,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.01.stage": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.interview-probation.11",
-          "path": [
-            "data",
-            "rows",
-            0,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.02.boundary": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.interview-probation.11",
-          "path": [
-            "data",
-            "rows",
-            1,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.02.observed_evidence": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.interview-probation.11",
-          "path": [
-            "data",
-            "rows",
-            1,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.02.possible_check": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.interview-probation.11",
-          "path": [
-            "data",
-            "rows",
-            1,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.02.stage": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.interview-probation.11",
-          "path": [
-            "data",
-            "rows",
-            1,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.03.boundary": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.interview-probation.11",
-          "path": [
-            "data",
-            "rows",
-            2,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.03.observed_evidence": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.interview-probation.11",
-          "path": [
-            "data",
-            "rows",
-            2,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.03.possible_check": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.interview-probation.11",
-          "path": [
-            "data",
-            "rows",
-            2,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.03.stage": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.interview-probation.11",
-          "path": [
-            "data",
-            "rows",
-            2,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.04.boundary": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.interview-probation.11",
-          "path": [
-            "data",
-            "rows",
-            3,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.04.observed_evidence": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.interview-probation.11",
-          "path": [
-            "data",
-            "rows",
-            3,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.04.possible_check": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.interview-probation.11",
-          "path": [
-            "data",
-            "rows",
-            3,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.04.stage": {
-        "ref": {
-          "id": "motion-picture-projectionists.path.interview-probation.11",
-          "path": [
-            "data",
-            "rows",
-            3,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.title": {
         "ref": null,
@@ -6319,16 +5506,8 @@
         "status": "unfilled"
       },
       "fermat_decision_card.caveat": {
-        "ref": {
-          "id": "motion-picture-projectionists.quick-decision.fermat-decision-card.1",
-          "path": [
-            "data",
-            "paragraphs",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "fermat_decision_card.summary": {
         "ref": null,
@@ -6346,16 +5525,8 @@
         "status": "mapped"
       },
       "fit_decision_checklist.boundary": {
-        "ref": {
-          "id": "motion-picture-projectionists.quick-decision.fermat-decision-card.3",
-          "path": [
-            "data",
-            "paragraphs",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "fit_decision_checklist.how": {
         "ref": null,
@@ -11278,69 +10449,11 @@
   },
   "blocks": [
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.quick-decision",
       "id": "quick-decision",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "范围与边界：本页只覆盖 O*NET-SOC 39-3021.00 电影放映员（设置并操作电影放映与声音重放设备），不含为活动搭建音视频系统的音频视频技术员、安装与修理视听设备的视听设备安装与维修工、以灯光设计为主的灯光技术员；设备操作、电气作业与影厅安全须按影院授权与所在地法规执行。"
-            ]
-          },
-          "id": "motion-picture-projectionists.quick-decision.fermat-decision-card.1",
-          "source_refs": [
-            "source-pack-onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "怎么判断：用一份完全虚构的放映排期与设备点检表，核对能否写出放映前检查项、调校步骤、运行监控要点、故障处理顺序与交接内容，并列出三处确认点；只做纸面推演，不操作真实放映设备。"
-            ]
-          },
-          "id": "motion-picture-projectionists.quick-decision.fermat-decision-card.2",
-          "source_refs": [
-            "source-pack-onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "适合什么：愿意按清单反复检查设备与影厅状态、能长时间专注监控画面与声音、对参数偏差与音画异常敏感，并在故障发生时先按流程处置；注意：不愿做重复检查与记录、播放中容易分心，或倾向跳过安全步骤强行处理时，可先比较相邻方向。"
-            ]
-          },
-          "id": "motion-picture-projectionists.quick-decision.fermat-decision-card.3",
-          "source_refs": [
-            "source-pack-onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "注意：以下均为编辑设计的纸面推演，不接触真实放映设备与密钥，也不构成设备操作、电气作业或放映安全授权；任何涉及设备维护、用电与安全的判断须回到厂商要求、影院流程与所在地规则。"
-            ]
-          },
-          "id": "motion-picture-projectionists.quick-decision.fermat-decision-card.4",
-          "source_refs": [
-            "source-pack-onet-details",
-            "nist-ai-rmf"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -11653,7 +10766,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "先补齐放映设备基础、数字内容与密钥管理常识与安全规程，用完全虚构的排期与点检表做纸面推演。"
+              "先补齐放映设备基础、数字内容与密钥管理常识与安全规程，用完全合成的排期与点检表做纸面推演。"
             ]
           },
           "id": "motion-picture-projectionists.ai-impact.ai-impact-table.8",
@@ -11665,68 +10778,11 @@
       ]
     },
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.china-salary",
       "id": "china-salary",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "证据不足：本次未取得中国大陆电影放映员全国工资分布；NBS2025文化体育娱乐业129447元/年非私营、64015元/年私营仅行业均值，非职业工资。"
-            ]
-          },
-          "id": "motion-picture-projectionists.china-salary.career-snapshot-primary-locale.1",
-          "source_refs": [
-            "mohrss-wage"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "口径对照：国家统计局按行业门类公布城镇单位就业人员平均工资，未单列电影放映相关职业。"
-            ]
-          },
-          "id": "motion-picture-projectionists.china-salary.career-snapshot-primary-locale.2",
-          "source_refs": [
-            "mohrss-wage"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "可核对参照：2025 年城镇非私营单位文化、体育和娱乐业年平均工资 129,447 元/年（名义增长 2.7%）、城镇私营单位同门类 64,015 元/年（名义增长 3.8%）；统计范围为城镇 5 人及以上法人单位，不含个体工商户与自由职业者。"
-            ]
-          },
-          "id": "motion-picture-projectionists.china-salary.career-snapshot-primary-locale.3",
-          "source_refs": [
-            "mohrss-wage"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "证据不足：本次未取得中国大陆电影放映员全国工资分布；NBS2025文化体育娱乐业129447元/年非私营、64015元/年私营仅行业均值，非职业工资。"
-            ]
-          },
-          "id": "motion-picture-projectionists.china-salary.career-snapshot-primary-locale.4",
-          "source_refs": [
-            "mohrss-wage"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -12016,7 +11072,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "编辑风险情境：可能停映、质量投诉、设备损坏与交接异常；证据不足：未取得本职业事故、退款、疲劳健康或版权处罚发生率，不从Tasks推因果或法定后果。"
+              "编辑风险情境：可能停映、质量投诉、设备损坏与交接异常；口径说明：未取得本职业事故、退款、疲劳健康或版权处罚发生率，不从Tasks推因果或法定后果。"
             ]
           },
           "id": "motion-picture-projectionists.risk.career-risk-cards.5",
@@ -12035,119 +11091,6 @@
       "items": [
         {
           "availability": "available",
-          "copy_key": "career.item.recruitment-sample",
-          "data": {
-            "paragraphs": [
-              "入门样本边界：本页的放映岗位样本为编辑整理，用于说明任务构成；不含真实影院设备参数、密钥信息或机构内部数据。"
-            ]
-          },
-          "id": "motion-picture-projectionists.path.recruitment-sample.1",
-          "source_refs": [
-            "source-pack-onet-localtraining"
-          ],
-          "type": "notice"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.recruitment-sample",
-          "data": {
-            "paragraphs": [
-              "放映操作样本：按排期完成影厅与设备检查、内容与密钥就绪、启动放映并调校画面与声音，放映中持续监控并在异常时按流程处置。"
-            ]
-          },
-          "id": "motion-picture-projectionists.path.recruitment-sample.2",
-          "source_refs": [
-            "source-pack-onet-localtraining"
-          ],
-          "type": "notice"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.recruitment-sample",
-          "data": {
-            "paragraphs": [
-              "设备维护样本：按周期完成灯泡更换、镜头清洁与机械润滑，记录备件与设备状态，判断小修范围或上报大修。"
-            ]
-          },
-          "id": "motion-picture-projectionists.path.recruitment-sample.3",
-          "source_refs": [
-            "source-pack-onet-localtraining"
-          ],
-          "type": "notice"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.recruitment-sample",
-          "data": {
-            "paragraphs": [
-              "内容与密钥样本：下载数字密钥解锁影片、把影片与广告预告片导入服务器或放映设备并试播确认。"
-            ]
-          },
-          "id": "motion-picture-projectionists.path.recruitment-sample.4",
-          "source_refs": [
-            "source-pack-onet-localtraining"
-          ],
-          "type": "notice"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.recruitment-sample",
-          "data": {
-            "paragraphs": [
-              "编辑岗位核对建议：确认学历、晚班周末、设备型号、培训和维护权限；未取得真实招聘样本，不能称招聘中的常见要求。"
-            ]
-          },
-          "id": "motion-picture-projectionists.path.recruitment-sample.5",
-          "source_refs": [
-            "source-pack-onet-localtraining"
-          ],
-          "type": "notice"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.recruitment-sample",
-          "data": {
-            "paragraphs": [
-              "面试或试岗可能出现的场景：设备点检发现异常、密钥无法解锁、画面焦点偏移或声音异常、需要同时照看多个影厅。"
-            ]
-          },
-          "id": "motion-picture-projectionists.path.recruitment-sample.6",
-          "source_refs": [
-            "source-pack-onet-localtraining"
-          ],
-          "type": "notice"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.recruitment-sample",
-          "data": {
-            "paragraphs": [
-              "不能从招聘样本推断的事：招聘要求不等于资格认证或安全授权，也不代表该岗位一定包含全部放映任务。"
-            ]
-          },
-          "id": "motion-picture-projectionists.path.recruitment-sample.7",
-          "source_refs": [
-            "source-pack-onet-localtraining",
-            "source-pack-onet-localcert"
-          ],
-          "type": "notice"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.recruitment-sample",
-          "data": {
-            "paragraphs": [
-              "使用方式：把样本当成核对清单，逐项确认自己能承担的任务与需要补足的能力，并在实际面试中向雇主确认设备型号与培训安排。"
-            ]
-          },
-          "id": "motion-picture-projectionists.path.recruitment-sample.8",
-          "source_refs": [
-            "source-pack-onet-localtraining"
-          ],
-          "type": "notice"
-        },
-        {
-          "availability": "available",
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
@@ -12162,192 +11105,39 @@
         },
         {
           "availability": "available",
-          "copy_key": "career.item.entry-role-comparison",
+          "copy_key": "career.item.entry-work-sample-data",
           "data": {
-            "column_keys": [
-              "career.column.stage",
-              "career.column.task",
-              "career.column.boundary",
-              "career.column.evidence",
-              "career.column.next"
-            ],
-            "rows": [
-              [
-                "入门协作",
-                "在带教下完成影厅与设备检查、协助开闭场并记录",
-                "不得独立处理密钥与设备维护",
-                "检查记录与带教反馈",
-                "扩展到独立放映与调校"
-              ],
-              [
-                "独立放映",
-                "独立完成检查调校、内容与密钥导入与运行监控",
-                "设备维护须在授权与安全条件下进行",
-                "放映记录与质量反馈",
-                "扩展到多影厅与高峰排期"
-              ],
-              [
-                "维护负责",
-                "完成周期维护、判断小修范围或上报大修",
-                "涉及电气与高温部件的作业须按规程且经授权",
-                "维护记录与检修记录",
-                "扩展到预防性维护计划"
-              ],
-              [
-                "值班负责",
-                "负责高峰排期下的多影厅放映与故障处置并带教",
-                "不替代影院经营与安全签署责任",
-                "值班记录与复盘记录",
-                "按规则扩展授权范围"
-              ],
-              [
-                "标准与带教",
-                "维护放映质量与检查标准、组织培训与复盘",
-                "不替代厂商维护要求与安全合规责任",
-                "标准文件与培训记录",
-                "按规则扩展授权范围"
-              ]
+            "entries": [
+              {
+                "id": "materials",
+                "values": [
+                  "题目资料",
+                  "19:20 场次排普通话版 P2。库内 P1 标普通话，P2 标粤语；场次表上的授权状态还未确认。"
+                ]
+              },
+              {
+                "id": "task",
+                "values": [
+                  "任务",
+                  "把冲突写入交班单，不运行软件或播放片源。"
+                ]
+              }
             ]
           },
-          "id": "motion-picture-projectionists.path.entry-role-comparison.10",
-          "source_refs": [
-            "source-pack-onet-localtraining"
-          ],
-          "type": "table"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.interview-probation",
-          "data": {
-            "column_keys": [
-              "career.column.scenario",
-              "career.column.action",
-              "career.column.review",
-              "career.column.evidence"
-            ],
-            "rows": [
-              [
-                "设备点检发现异常",
-                "判断是否影响放映并按流程处理或上报",
-                "由面试方确认判断依据与留痕要求",
-                "点检记录与处理记录"
-              ],
-              [
-                "密钥无法解锁内容",
-                "核对密钥有效期与内容版本并联系对应责任人",
-                "由面试方确认核对路径与上报方式",
-                "核对记录与处理结果"
-              ],
-              [
-                "放映中画面或声音异常",
-                "按流程调整或切换到备用方案并记录",
-                "由面试方确认处置顺序与判断标准",
-                "处置记录与质量反馈"
-              ],
-              [
-                "需要同时照看多个影厅",
-                "按优先级安排监控与切换并保留记录",
-                "由面试方确认排程方式与责任边界",
-                "排程与切换记录"
-              ]
-            ]
-          },
-          "id": "motion-picture-projectionists.path.interview-probation.11",
-          "source_refs": [
-            "source-pack-onet-localtraining"
-          ],
-          "type": "table"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.credential-decision",
-          "data": {
-            "column_keys": [
-              "career.column.state",
-              "career.column.proof",
-              "career.column.authority",
-              "career.column.condition",
-              "career.column.gap",
-              "career.column.owner",
-              "career.column.next"
-            ],
-            "rows": [
-              [
-                "学历",
-                "美国新聘学历调查回答，非中国统一学历要求",
-                "用人单位",
-                "按岗位核验",
-                "学历不等同设备操作或安全授权",
-                "用人单位",
-                "核对岗位要求"
-              ],
-              [
-                "职业训练",
-                "按设备与岗位核训练；组级数天至一年非统一期限",
-                "用人单位与设备厂商",
-                "按岗位要求",
-                "培训内容与设备型号相关，需按实际设备核对",
-                "用人单位",
-                "核对训练范围"
-              ],
-              [
-                "职业认证",
-                "O*NET 全国认证目录在本职业下未列出条目",
-                "—",
-                "不适用",
-                "目录未列条目不等于无认证、无训练或无需作业许可",
-                "用人单位",
-                "核对是否要求厂商培训"
-              ],
-              [
-                "设备操作授权",
-                "按影院规定的设备与作业类型授权",
-                "用人单位",
-                "按设备与流程",
-                "授权范围限定设备类型与作业条件",
-                "用人单位",
-                "核对授权范围"
-              ],
-              [
-                "安全与电气作业",
-                "涉及用电、高温部件与机械维护的安全规程",
-                "用人单位与主管部门",
-                "按法域与流程",
-                "不满足安全条件时不得作业",
-                "用人单位",
-                "核对安全要求"
-              ],
-              [
-                "经验证据",
-                "可复核的放映记录、检修记录与质量反馈",
-                "用人单位",
-                "按岗位核验",
-                "经验不等于资格认证",
-                "用人单位",
-                "准备产出与记录"
-              ]
-            ]
-          },
-          "id": "motion-picture-projectionists.path.credential-decision.12",
-          "source_refs": [
-            "source-pack-onet-localtraining",
-            "source-pack-onet-localcert"
-          ],
-          "type": "table"
+          "id": "motion-picture-projectionists.path.entry-work-sample-data.1",
+          "title": "离线练习｜审排清单",
+          "type": "cards"
         },
         {
           "availability": "available",
           "copy_key": "career.item.entry-work-sample-data",
           "data": {
             "paragraphs": [
-              "只看虚构记录。场次表写字幕版，设备清单列无字幕版，测试记录未标文件版本。写给放映主管一条清晰的交接提示。"
+              "P2 的语言标签与排片不一致，授权栏同时未确认。联系排片和片源经手人核对正确版本及授权，当前维持待核。"
             ]
           },
-          "id": "motion-picture-projectionists.path.work-sample-draft-20261110.1",
-          "source_refs": [
-            "source-pack-onet-details"
-          ],
-          "title": "核放映排期和节目版本",
+          "id": "motion-picture-projectionists.path.entry-work-sample-data.2",
+          "title": "纸面样答",
           "type": "notice"
         }
       ]
@@ -12470,21 +11260,21 @@
                 ]
               },
               {
-                "answer": "中国大陆没有与 O*NET-SOC 39-3021.00 同口径的全国职业工资；本页使用 2025 年文化、体育和娱乐业（非私营 129,447 元/年、私营 64,015 元/年）作行业代理，不能当作本职业或个人工资。",
+                "answer": "电影院单位口径仅作参照，另核夜场、跨厅值守与设备管理是否计入排班和附加报酬。职业级全国工资仍待查。",
                 "id": "motion-picture-projectionists.faq.4",
-                "question": "中国大陆的工资数据怎么理解？",
+                "question": "这里的行业工资和本岗位待遇可以直接比较吗？",
                 "question_key": "career.faq.motion-picture-projectionists.4",
                 "source_refs": [
-                  "mohrss-wage"
+                  "b2-local-0"
                 ]
               },
               {
-                "answer": "O*NET 按 39-3021.00 精确职业展示的 2025 BLS OEWS 全国中位时薪 18.40 美元、中位年薪 38,270 美元，第 10—90 百分位为 23,390—88,310 美元/年；该分布上端与中位差距较大，分位不代表资历层级，也不是起薪或个人报价，更不能换算成中国大陆收入。",
+                "answer": "公报统计单位就业人员报酬。当前岗位数量需要另外查阅招募信息。",
                 "id": "motion-picture-projectionists.faq.5",
-                "question": "美国工资数据代表什么？",
+                "question": "工资公报能说明当前有多少空缺吗？",
                 "question_key": "career.faq.motion-picture-projectionists.5",
                 "source_refs": [
-                  "source-pack-onet-localwages"
+                  "b2-local-0"
                 ]
               },
               {
@@ -12498,13 +11288,12 @@
                 ]
               },
               {
-                "answer": "O*NET 将本职业列为准备层级 1—2，通常要求高中文凭或同等学历，在岗培训从数天到一年不等；O*NET 全国认证目录与全国训练目录在本职业下均未列出条目。设备操作授权与安全训练以影院规定和所在地要求为准，培训经历不能替代授权。",
+                "answer": "影院经营按电影产业促进法及所在地管理要求核许可。放映员依单位培训和内容授权工作，技术标准用于系统与质量核验，不能替代合法片源和放映许可。",
                 "id": "motion-picture-projectionists.faq.7",
-                "question": "入行需要什么训练和资格？",
+                "question": "在中国大陆做电影放映员，要核对哪些上岗条件？",
                 "question_key": "career.faq.motion-picture-projectionists.7",
                 "source_refs": [
-                  "source-pack-onet-localcert",
-                  "source-pack-onet-localtraining"
+                  "b2-local-1"
                 ]
               },
               {
@@ -12515,6 +11304,15 @@
                 "source_refs": [
                   "source-pack-onet-details",
                   "source-pack-onet-summary"
+                ]
+              },
+              {
+                "answer": "国家统计局 2025 年表 2、表 5 显示，文化、体育和娱乐业年平均工资为非私营 129447 元、私营 64015 元。职业级全国工资待查。电影院单位口径仅作参照，另核夜场、跨厅值守与设备管理是否计入排班和附加报酬。",
+                "id": "motion-picture-projectionists.faq.b2-pay",
+                "question": "国家统计局的行业工资可以怎么参考？",
+                "question_key": "career.faq.motion-picture-projectionists.b2-pay",
+                "source_refs": [
+                  "b2-local-0"
                 ]
               }
             ]
@@ -12790,6 +11588,24 @@
                 "publisher": "FermatMind / 费马测试",
                 "scope": "本职业三项代表核心任务",
                 "url": "#career-ai-assessment-method"
+              },
+              {
+                "details": [],
+                "id": "b2-local-0",
+                "name": "国家统计局｜2025年城镇单位平均工资表 2、表 5",
+                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
+              },
+              {
+                "details": [],
+                "id": "b2-local-1",
+                "name": "国家电影局｜电影产业促进法",
+                "url": "https://www.chinafilm.gov.cn/xxgk/zcfg/flfg/201611/t20161107_1460.html"
+              },
+              {
+                "details": [],
+                "id": "b2-local-2",
+                "name": "国家电影局｜数字影院放映用投影机系统技术标准",
+                "url": "https://www.chinafilm.gov.cn/xwzx/gzdt/202502/t20250218_884967.html"
               }
             ]
           },
@@ -13092,7 +11908,7 @@
             "概念": "采用证据：实际是否在用"
           },
           {
-            "含义": "证据不足：本次未取得本职业生成式AI实际采用、效率或净就业结果。任务辅助是编辑分析，不能预言重组与取消岗位哪种更可能；总体就业预测非AI归因。",
+            "含义": "口径说明：本次未取得本职业生成式AI实际采用、效率或净就业结果。任务辅助是编辑分析，不能预言重组与取消岗位哪种更可能；总体就业预测非AI归因。",
             "概念": "岗位结果：任务如何重组"
           }
         ],
@@ -13265,39 +12081,35 @@
             "stage": "值班与标准负责"
           }
         ],
-        "direct_answer": "进入本职业通常从影院在岗带教或设备操作培训开始，通过带教逐步掌握放映前检查与调校、内容与密钥导入、运行监控与故障处理；设备操作与电气作业须按影院授权与安全规程进行，具体资格以用人单位与所在地规则核验。",
-        "entry_heading": "从在岗带教与设备训练到独立负责放映与维护",
+        "direct_answer": "影院经营按电影产业促进法及所在地管理要求核许可。",
+        "entry_heading": "入行练习与岗位资格",
         "heading": "电影放映员的入行、资格与职业发展路径",
         "locale_requirements": {
-          "credential_boundary": "学历、在岗带教、厂商培训与机构授权分别核。O*NET当前认证和训练目录无条目，不证明不存在其他项目，也不证明任何法域无需作业许可。",
-          "jurisdiction": "本页采用美国 O*NET/BLS 口径说明职业事实；中国大陆的岗位设置、设备安全与影厅运营要求以当地主管部门与用人单位为准。",
-          "summary": "Job Zone1—2职业组概况，新聘学历61%高中/20%低于高中/10%学士；组级数天至一年非岗位统一期限。当前全国认证/训练目录无条目，只说明目录检索结果。中国学历与安全要求需核当地机构。"
+          "credential_boundary": "影院经营按电影产业促进法及所在地管理要求核许可。放映员依单位培训和内容授权工作，技术标准用于系统与质量核验，不能替代合法片源和放映许可。",
+          "jurisdiction": "中国大陆",
+          "summary": "按岗位性质核适用资格和责任人。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": "https://www.onetonline.org/link/details/39-3021.00",
-            "id": "source-pack-onet-details",
-            "label": "O*NET 39-3021.00 职业档案",
-            "scope": "职业范围与准备要求"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": "https://www.onetonline.org/link/localtraining/39-3021.00",
-            "id": "source-pack-onet-localtraining",
-            "label": "O*NET National Training 39-3021.00",
-            "scope": "训练项目（本职业无条目）"
+            "href": "https://www.chinafilm.gov.cn/xxgk/zcfg/flfg/201611/t20161107_1460.html",
+            "id": "b2-local-1",
+            "label": "国家电影局｜电影产业促进法"
           },
           {
-            "href": "https://www.onetonline.org/link/localcert/39-3021.00",
-            "id": "source-pack-onet-localcert",
-            "label": "O*NET National Certifications 39-3021.00",
-            "scope": "认证目录（本职业无条目）"
+            "href": "https://www.chinafilm.gov.cn/xwzx/gzdt/202502/t20250218_884967.html",
+            "id": "b2-local-2",
+            "label": "国家电影局｜数字影院放映用投影机系统技术标准"
           },
           {
-            "href": "https://www.onetonline.org/link/industry/39-3021.00",
-            "id": "source-pack-onet-industry",
-            "label": "O*NET Industries 39-3021.00",
-            "scope": "行业分布与雇主场景"
+            "href": "https://www.stats.gov.cn/english/PressRelease/202605/t20260518_1963740.html",
+            "id": "mohrss-wage",
+            "label": "2025年城镇单位就业人员年平均工资情况"
           }
         ],
         "tracks": [
@@ -13683,148 +12495,104 @@
         "schema_version": "career.work_risk.v1",
         "source_links": [
           {
-            "href": "https://www.onetonline.org/link/details/39-3021.00",
-            "id": "source-pack-onet-details",
-            "label": "O*NET 39-3021.00 职业档案",
-            "scope": "职业范围、任务与工作情境"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": "https://www.onetonline.org/link/summary/39-3021.00",
-            "id": "source-pack-onet-summary",
-            "label": "O*NET 39-3021.00 概要",
-            "scope": "就业与变化口径"
+            "href": "https://www.chinafilm.gov.cn/xxgk/zcfg/flfg/201611/t20161107_1460.html",
+            "id": "b2-local-1",
+            "label": "国家电影局｜电影产业促进法"
           },
           {
-            "href": "https://www.onetonline.org/link/industry/39-3021.00",
-            "id": "source-pack-onet-industry",
-            "label": "O*NET Industries 39-3021.00",
-            "scope": "行业分布与雇主场景"
-          },
-          {
-            "href": "https://www.onetonline.org/link/localcert/39-3021.00",
-            "id": "source-pack-onet-localcert",
-            "label": "O*NET National Certifications 39-3021.00",
-            "scope": "认证目录与资格边界"
+            "href": "https://www.chinafilm.gov.cn/xwzx/gzdt/202502/t20250218_884967.html",
+            "id": "b2-local-2",
+            "label": "国家电影局｜数字影院放映用投影机系统技术标准"
           },
           {
             "href": "https://www.stats.gov.cn/english/PressRelease/202605/t20260518_1963740.html",
             "id": "mohrss-wage",
-            "label": "国家统计局 2025 年城镇单位就业人员年平均工资情况",
-            "scope": "中国行业代理工资口径"
+            "label": "2025年城镇单位就业人员年平均工资情况"
           }
         ]
       },
       "career_snapshot_primary_locale": {
+        "callout": "下表为人民币年平均工资。",
         "salary": {
           "bls_table": [
             {
-              "指标": "中国职业工资数据",
-              "数值": "未提供精确职业值",
-              "说明": "未取得与 O*NET-SOC 39-3021.00 精确对应的全国职业工资。"
+              "fact_ref": "b2-wage-0",
+              "指标": "文化、体育和娱乐业·城镇非私营单位",
+              "数值": "129447 元/年",
+              "说明": "国家统计局行业背景"
             },
             {
-              "指标": "行业代理（非私营）",
-              "数值": "129,447 元/年（2025）",
-              "说明": "国家统计局 2025 年文化、体育和娱乐业门类平均，属行业代理。"
-            },
-            {
-              "指标": "行业代理（私营）",
-              "数值": "64,015 元/年（2025）",
-              "说明": "同一门类的城镇私营单位平均，口径不同不可与非私营混用。"
+              "fact_ref": "b2-wage-1",
+              "指标": "文化、体育和娱乐业·城镇私营单位",
+              "数值": "64015 元/年",
+              "说明": "国家统计局行业背景"
             }
           ],
-          "china_ai_row": {
-            "$item": "motion-picture-projectionists.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "motion-picture-projectionists.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
+          "china_ai_row": "行业统计未单列工具使用情况。",
+          "china_class_row": "按用人单位行业理解统计。",
           "china_edu_table": [
             {
-              "学历段": "基础训练",
-              "岗位方向": "影院放映协助与设备点检",
-              "说明": "美国O*NET新聘学历回答以高中61%最多，不构成中国学历条件；中国具体岗位另核。"
+              "学历段": "招聘条件",
+              "岗位方向": "电影放映员",
+              "说明": "查用人单位要求的学历、经历和工作内容。"
             },
             {
-              "学历段": "相关专业",
-              "岗位方向": "电子、视听或影视技术相关训练",
-              "说明": "专业训练不等于设备操作或电气作业授权。"
+              "学历段": "任职资格",
+              "岗位方向": "电影放映员",
+              "说明": "按入行区的岗位权限核对是否需要证书。"
             },
             {
-              "学历段": "经验阶段",
-              "岗位方向": "数字放映与故障处理经验",
-              "说明": "用可复核的放映记录与检修记录证明能力。"
+              "学历段": "上岗培训",
+              "岗位方向": "电影放映员",
+              "说明": "问清培训、实习和带教安排。"
             },
             {
-              "学历段": "进阶阶段",
-              "岗位方向": "值班负责与放映标准维护",
-              "说明": "具体要求以用人单位流程和所在地规则为准。"
+              "学历段": "独立承担",
+              "岗位方向": "电影放映员",
+              "说明": "查哪些交付需要具备资格的人员复核。"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "电影院线与影城",
-              "需求": "需核对排班制度、设备型号与安全操作要求。"
+              "行业": "单位行业",
+              "需求": "核对用人单位主要业务所属行业门类。"
             },
             {
-              "行业": "文化场馆与演艺场所",
-              "需求": "需核对多功能厅技术需求、活动排期与值班安排。"
+              "行业": "统计对象",
+              "需求": "区分城镇非私营和城镇私营单位。"
             },
             {
-              "行业": "视听设备服务",
-              "需求": "需核对设备安装调试、维护与故障响应要求。"
+              "行业": "录用条件",
+              "需求": "比较工作地点、工时及书面报酬。"
             }
           ],
-          "china_intl": "美国O*NET39-3021工资｜https://www.onetonline.org/link/localwages/39-3021.00",
-          "china_name_row": {
-            "$item": "motion-picture-projectionists.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "可用公开职责与技能信息做职业探索，但不能据此推导中国大陆个人薪资。",
-          "china_open_note": "如需薪资判断，应回到具体城市、影院或机构、岗位级别与公开合同条件核对。",
-          "china_ref": "国家统计局2025行业工资｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
-          "china_salary_note": "证据不足：未取得中国大陆本职业全国工资；NBS2025文化体育娱乐业均值仅行业参考，不推中位数或个人报价。",
+          "china_intl": "其他市场另见对应来源。",
+          "china_name_row": "中国大陆城镇单位工资背景",
+          "china_open": "按书面招聘核对实际岗位待遇。",
+          "china_ref": "国家统计局行业工资表｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "china_salary_note": "电影院单位口径仅作参照，另核夜场、跨厅值守与设备管理是否计入排班和附加报酬。",
           "china_salary_table": [
             {
-              "城市/区间": "职业精确工资",
-              "月薪参考": "未取得，不代填"
+              "城市/区间": "文化、体育和娱乐业·城镇非私营单位",
+              "年工资参照（行业/岗位大类）": "129447 元/年"
             },
             {
-              "城市/区间": "行业代理（非私营文化、体育和娱乐业）",
-              "月薪参考": "129,447 元/年（2025，非私营）"
+              "城市/区间": "文化、体育和娱乐业·城镇私营单位",
+              "年工资参照（行业/岗位大类）": "64015 元/年"
             },
             {
-              "城市/区间": "行业代理（私营文化、体育和娱乐业）",
-              "月薪参考": "64,015 元/年（2025，私营）"
+              "城市/区间": "本职业全国工资",
+              "年工资参照（行业/岗位大类）": "待查"
             }
           ],
-          "china_soc_row": {
-            "$item": "motion-picture-projectionists.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": "美国2025工资与就业、2025—2035预测；中国NBS2025行业均值。",
-          "ui": {
-            "ai_heading": "工具与责任边界",
-            "driver_heading": "影响实际待遇的因素",
-            "official_heading": "中国大陆薪资参考与统计口径",
-            "scenario_caption": "准备方向，非学历分组工资",
-            "scenario_heading": "岗位准备参考",
-            "scenario_interpretation_label": "解释",
-            "scenario_role_label": "统计口径",
-            "scenario_value_label": "准备方向"
-          },
-          "us_growth": "下降（-1%或更低类别）（2025—2035）",
-          "us_median": "18.40 美元/小时（38,270 美元/年，2025）"
+          "china_soc_row": "岗位分类按实际职责核对。",
+          "us_growth": "其他市场的就业数据单列。",
+          "us_median": "其他市场的数据不用于换算。"
         }
       },
       "career_snapshot_secondary_locale": {
@@ -13906,22 +12674,22 @@
         "industry_rows": [
           {
             "industry": "信息业",
-            "median": "证据不足：未取得该场景同年职业工资",
+            "median": "口径说明：未取得该场景同年职业工资",
             "note": "当前2025就业分布信息业71%，不是该行业工资。"
           },
           {
             "industry": "艺术、娱乐与休闲",
-            "median": "证据不足：未取得该场景同年职业工资",
+            "median": "口径说明：未取得该场景同年职业工资",
             "note": "当前2025艺术娱乐休闲16%就业份额；并不证明具体文化场馆或演出岗位比例。"
           },
           {
             "industry": "电影院线与影城",
-            "median": "证据不足：未取得该场景同年职业工资",
+            "median": "口径说明：未取得该场景同年职业工资",
             "note": "设备型号、排班制度与放映厅数量差异较大，需按岗位核对。"
           },
           {
             "industry": "其他雇主与地区",
-            "median": "证据不足：未取得该场景同年职业工资",
+            "median": "口径说明：未取得该场景同年职业工资",
             "note": "地点、经验、班次与设备类型会改变实际条件。"
           }
         ],
@@ -14031,7 +12799,7 @@
           }
         ]
       },
-      "definition_block": "电影放映员（O*NET-SOC 39-3021.00）的官方定义是：设置并操作电影放映与相关声音重放设备；范围不含为活动搭建与操作音视频系统的音频视频技术员、安装与修理视听设备的视听设备安装与维修工，也不含以灯光设计与控制为主的灯光技术员。",
+      "definition_block": "电影放映岗位把排片、节目包版本、放映权限与设备日志对齐。",
       "faq_block": {
         "items": {
           "$item": "motion-picture-projectionists.sources.faq-block.1",
@@ -14041,38 +12809,18 @@
         }
       },
       "fermat_decision_card": {
-        "caveat": {
-          "$item": "motion-picture-projectionists.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "summary": "用一份完全虚构的放映排期与设备点检表做纸面推演，核对检查、调校、监控与故障处理步骤；纸面推演不构成设备操作、电气作业或放映安全授权。",
-        "title": "电影放映员"
+        "caveat": "影院按合法经营和播放授权安排，测试日志不能代替授权。",
+        "summary": "放映质量与版本、授权状态及交班日志都有关。",
+        "title": "两套影片版本到场，你能为每场核到正确片源吗？"
       },
       "fit_decision_checklist": {
-        "boundary": {
-          "$item": "motion-picture-projectionists.quick-decision.fermat-decision-card.1",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "how": {
-          "$item": "motion-picture-projectionists.quick-decision.fermat-decision-card.2",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "motion-picture-projectionists.quick-decision.fermat-decision-card.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "boundary": "喜欢放映设备也要接受重复核对。先体验同一影片不同语言版本到场后，能否用排片表说明待处理项。",
+        "how": "先在入行区完成「离线练习｜审排清单」，再对照样答检查你的交接记录。",
+        "suit": "遇到版本不一致时，值班员要让影院排片和技术人员知道哪一场受到影响。"
       },
       "hero": {
         "h1": "电影放映员",
-        "quick_answer": "电影放映员（O*NET 39-3021.00）设置并操作电影放映与相关声音重放设备：放映前检查投映设备、幕帘与银幕控制是否正常；调整画面尺寸、照度与焦点以及音量与音调；启动放映机、打开遮光板并把画面投到银幕上；监控放映运行以保证画面与声音质量达标；按排期开闭影厅、为多个影厅同时放映；导入数字内容并下载解锁数字影片的密钥；执行更换氙灯、清洁放映机与镜头、润滑机械等定期维护；处理小修或上报大修，并填写放映检查记录与值班日志。",
+        "quick_answer": "以「离线练习｜审排清单」观察日常工作方式。",
         "title": "电影放映员"
       },
       "market_signal_card": {
@@ -14148,28 +12896,24 @@
         "schema_version": "career.outlook_transitions.v1",
         "source_links": [
           {
-            "href": "https://www.onetonline.org/link/localwages/39-3021.00",
-            "id": "bls",
-            "label": "O*NET National Wages 39-3021.00（BLS OEWS 2025）",
-            "scope": "职业范围、来源口径与责任边界"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": "https://www.onetonline.org/link/details/39-3021.00#WagesEmployment",
-            "id": "ep",
-            "label": "O*NET 39-3021.00 就业趋势（BLS 预测）",
-            "scope": "职业范围、来源口径与责任边界"
+            "href": "https://www.chinafilm.gov.cn/xxgk/zcfg/flfg/201611/t20161107_1460.html",
+            "id": "b2-local-1",
+            "label": "国家电影局｜电影产业促进法"
           },
           {
-            "href": "https://www.onetonline.org/link/summary/39-3021.00",
-            "id": "nbs",
-            "label": "O*NET 39-3021.00 概要",
-            "scope": "职业范围、来源口径与责任边界"
+            "href": "https://www.chinafilm.gov.cn/xwzx/gzdt/202502/t20250218_884967.html",
+            "id": "b2-local-2",
+            "label": "国家电影局｜数字影院放映用投影机系统技术标准"
           },
           {
-            "href": "https://www.onetonline.org/link/details/39-3021.00",
-            "id": "onet",
-            "label": "O*NET 39-3021.00 职业档案",
-            "scope": "职业范围、来源口径与责任边界"
+            "href": "https://www.stats.gov.cn/english/PressRelease/202605/t20260518_1963740.html",
+            "id": "mohrss-wage",
+            "label": "2025年城镇单位就业人员年平均工资情况"
           }
         ],
         "transitions": [
@@ -14484,7 +13228,7 @@
             "question": "设备维护有安全风险吗？"
           },
           {
-            "answer": "用完全虚构的排期与点检表做纸面推演与流程演练，保留检查项、调校参数与故障处理记录，不操作真实放映设备。",
+            "answer": "用完全合成的排期与点检表做纸面推演与流程演练，保留检查项、调校参数与故障处理记录，不操作真实放映设备。",
             "question": "如何积累可复核的技术证据？"
           },
           {
@@ -14507,7 +13251,7 @@
             "tone": "caution"
           },
           {
-            "body": "用一份完全虚构的放映排期与设备点检表完成纸面推演，写出检查项、调校步骤、监控要点与故障处理顺序。",
+            "body": "用一份完全合成的放映排期与设备点检表完成纸面推演，写出检查项、调校步骤、监控要点与故障处理顺序。",
             "id": "experiment",
             "label": "低成本试验",
             "tone": "action"
@@ -14515,49 +13259,28 @@
         ],
         "source_links": [
           {
-            "href": "https://www.onetonline.org/link/details/39-3021.00",
-            "label": "O*NET 39-3021.00 职业档案",
-            "usage": "职业任务、工作情境与兴趣代码"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": "https://www.onetonline.org/link/summary/39-3021.00",
-            "label": "O*NET 39-3021.00 概要",
-            "usage": "就业规模与变化口径"
+            "href": "https://www.chinafilm.gov.cn/xxgk/zcfg/flfg/201611/t20161107_1460.html",
+            "id": "b2-local-1",
+            "label": "国家电影局｜电影产业促进法"
           },
           {
-            "href": "https://www.onetonline.org/link/localwages/39-3021.00",
-            "label": "National Wages 39-3021.00",
-            "usage": "工资中位数与分位"
-          },
-          {
-            "href": "https://www.onetonline.org/link/hot_tech/39-3021.00",
-            "label": "Hot Technologies 39-3021.00",
-            "usage": "常见软件技术，不等于采用率"
-          },
-          {
-            "href": "https://www.onetonline.org/link/industry/39-3021.00",
-            "label": "Industries: 39-3021.00",
-            "usage": "行业分布信号"
-          },
-          {
-            "href": "https://www.onetonline.org/link/localcert/39-3021.00",
-            "label": "National Certifications 39-3021.00",
-            "usage": "认证目录（本职业无条目）"
-          },
-          {
-            "href": "https://www.onetonline.org/link/localtraining/39-3021.00",
-            "label": "National Training 39-3021.00",
-            "usage": "训练项目（本职业无条目）"
+            "href": "https://www.chinafilm.gov.cn/xwzx/gzdt/202502/t20250218_884967.html",
+            "id": "b2-local-2",
+            "label": "国家电影局｜数字影院放映用投影机系统技术标准"
           },
           {
             "href": "https://www.stats.gov.cn/english/PressRelease/202605/t20260518_1963740.html",
-            "label": "国家统计局 2025 年城镇单位就业人员年平均工资情况",
-            "usage": "中国行业代理工资口径"
+            "label": "2025年城镇单位就业人员年平均工资情况"
           }
         ]
       },
       "primary_cta": {
-        "entry_surface": "电影放映员围绕放映前检查与调校、运行监控与放映、数字内容导入、维护检修与记录交接完成可检查的职业闭环。",
+        "entry_surface": "career_job_detail",
         "href": {
           "$link": "motion-picture-projectionists.navigation.links.1",
           "block": "navigation",
@@ -14566,10 +13289,10 @@
           "field": "url"
         },
         "label": "测我的职业兴趣是否适合电影放映员",
-        "source_page_type": "官方职业任务、工作情境与工资统计档案",
+        "source_page_type": "career_job_detail",
         "subject_key": "motion-picture-projectionists",
-        "subject_kind": "影院放映与视听设备操作岗位",
-        "target_action": "用真实任务核对放映检查、运行监控与维护边界",
+        "subject_kind": "career_job",
+        "target_action": "start_riasec_test",
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": {
@@ -14639,10 +13362,11 @@
           }
         ]
       },
-      "work_context_block": "工作情境（O*NET 工作情境调查）：83% 的受访者每天在环境可控的室内工作；53% 每天进行面对面讨论，27% 每周一次以上；59% 认为精确性极其重要、24% 认为非常重要；32% 表示有较大决策自由、40% 有一些自由、25% 表示自由有限；41% 每天使用电话、36% 每天使用电子邮件；45% 每天需要做出影响他人或机构声誉的决定；35% 每天面临严格时限；36% 认为与团队协作极其重要；39% 认为其决定对同事或机构结果非常重要。"
+      "work_context_block": "工作材料与制度：国家电影局、电影放映经营许可、数字影院、数字电影包、DCP、KDM、排片单、放映日志。"
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
+      "interface.china_salary.section_label": "中国大陆行业工资",
       "interface.fit.directions_heading": "相关方向与比较维度",
       "interface.fit.interest_code_heading": "兴趣代码与适配信号",
       "interface.us_salary.industry.industry_header": "行业",
@@ -14650,35 +13374,8 @@
       "interface.us_salary.section_label": "美国薪资与就业",
       "interface.us_salary.sources_label": "来源与口径"
     },
+    "locale": "zh-CN",
     "native_items": [
-      {
-        "block": "path",
-        "copy_key": "career.item.entry-role-comparison",
-        "id": "motion-picture-projectionists.path.entry-role-comparison.10",
-        "location": "entry_decisions",
-        "type": "table"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.interview-probation",
-        "id": "motion-picture-projectionists.path.interview-probation.11",
-        "location": "entry_decisions",
-        "type": "table"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.credential-decision",
-        "id": "motion-picture-projectionists.path.credential-decision.12",
-        "location": "entry_decisions",
-        "type": "table"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.recruitment-sample",
-        "id": "motion-picture-projectionists.path.recruitment-sample.1",
-        "location": "entry_decisions",
-        "type": "notice"
-      },
       {
         "block": "source-register",
         "copy_key": "career.item.published-sources",
@@ -14688,57 +13385,15 @@
       },
       {
         "block": "path",
-        "copy_key": "career.item.recruitment-sample",
-        "id": "motion-picture-projectionists.path.recruitment-sample.2",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "motion-picture-projectionists.path.entry-work-sample-data.1",
         "location": "entry_decisions",
-        "type": "notice"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.recruitment-sample",
-        "id": "motion-picture-projectionists.path.recruitment-sample.3",
-        "location": "entry_decisions",
-        "type": "notice"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.recruitment-sample",
-        "id": "motion-picture-projectionists.path.recruitment-sample.4",
-        "location": "entry_decisions",
-        "type": "notice"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.recruitment-sample",
-        "id": "motion-picture-projectionists.path.recruitment-sample.5",
-        "location": "entry_decisions",
-        "type": "notice"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.recruitment-sample",
-        "id": "motion-picture-projectionists.path.recruitment-sample.6",
-        "location": "entry_decisions",
-        "type": "notice"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.recruitment-sample",
-        "id": "motion-picture-projectionists.path.recruitment-sample.7",
-        "location": "entry_decisions",
-        "type": "notice"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.recruitment-sample",
-        "id": "motion-picture-projectionists.path.recruitment-sample.8",
-        "location": "entry_decisions",
-        "type": "notice"
+        "type": "cards"
       },
       {
         "block": "path",
         "copy_key": "career.item.entry-work-sample-data",
-        "id": "motion-picture-projectionists.path.work-sample-draft-20261110.1",
+        "id": "motion-picture-projectionists.path.entry-work-sample-data.2",
         "location": "entry_decisions",
         "type": "notice"
       }
@@ -14752,7 +13407,7 @@
     },
     "section_titles": {
       "ai-impact": "AI影响度",
-      "china-salary": "中国大陆薪资参考",
+      "china-salary": "中国大陆行业工资",
       "direction-comparison": "职业方向比较",
       "fit": "职业适配指南",
       "market-signals": "职业前景与相关职业转向",
@@ -14937,6 +13592,30 @@
         "source_refs": [
           "source-fermatmind-ai-rubric"
         ]
+      },
+      {
+        "derivation": null,
+        "display_value": "129447 元/年",
+        "fact_id": "b2-wage-0",
+        "market": "中国大陆",
+        "measure": "2025年城镇单位分行业年平均工资",
+        "occupation_scope": "文化、体育和娱乐业·城镇非私营单位",
+        "period": "2025 年度",
+        "source_refs": [
+          "b2-local-0"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "64015 元/年",
+        "fact_id": "b2-wage-1",
+        "market": "中国大陆",
+        "measure": "2025年城镇单位分行业年平均工资",
+        "occupation_scope": "文化、体育和娱乐业·城镇私营单位",
+        "period": "2025 年度",
+        "source_refs": [
+          "b2-local-0"
+        ]
       }
     ]
   },
@@ -14948,9 +13627,9 @@
       "label": "AI影响度"
     },
     "badges": [
-      "放映前检查与调校",
-      "运行监控与放映",
-      "维护检修与记录"
+      "中国大陆岗位参考",
+      "城镇单位工资",
+      "离线练习"
     ],
     "metrics": [
       {
@@ -14978,10 +13657,10 @@
         "label": "美国年均职位空缺"
       },
       {
-        "availability": "available",
-        "fact_ref": "cn-wage-nonprivate",
+        "availability": "missing",
+        "fact_ref": null,
         "key": "china_pay",
-        "label": "中国大陆薪资参考"
+        "label": "本地行业工资见下文"
       }
     ]
   },
@@ -14989,17 +13668,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "电影放映员（O*NET 39-3021.00）设置并操作电影放映与声音重放设备，监控画面与声音质量、执行设备维护与小修。本页说明官方任务与工作情境、美国 BLS 2025 年工资中位数 38,270 美元与 2024—2034 年下降 4%、中国大陆文化、体育和娱乐业代理工资、AI 任务边界、适配信号与入行路径。"
+      "text": "了解数字影院放映员如何确认节目包、场次授权、版本和画面检查，区分岗位训练与影院经营许可。用示例排片表核对放映资料状态及差异。"
     },
     "title": {
       "availability": "available",
-      "text": "电影放映员"
+      "text": "影院放映员开映前要检查哪些片源与场次资料"
     }
   },
-  "source_content_sha256": "b25e30eddf536cff03ec2f46c716b5e16a5f5c95176ba5009758875a95d5caec",
+  "source_content_sha256": "d11a3a6c16353a993ecb13799afdaf00a92a566ae3050ff8020e474d696b12a4",
   "subject": {
     "canonical_slug": "motion-picture-projectionists",
     "name": "电影放映员",
-    "summary": "电影放映员（O*NET-SOC 39-3021.00）设置并操作电影放映与相关声音重放设备：放映前检查投映设备与银幕幕帘控制、调整画面尺寸与焦点以及音量与音调；启动放映机并监控画面与声音质量，同时为多个影厅放映；导入数字内容与解锁密钥、执行灯泡更换与镜头清洁等定期维护、处理小修并记录放映与检修情况。"
+    "summary": "电影放映岗位把排片、节目包版本、放映权限与设备日志对齐。遇到版本不一致时，值班员要让影院排片和技术人员知道哪一场受到影响。"
   }
 }

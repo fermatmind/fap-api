@@ -2,6 +2,12 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
+      "fact:b2-wage-0": {
+        "status": "pending_mapping"
+      },
+      "fact:b2-wage-1": {
+        "status": "pending_mapping"
+      },
       "fact:cn-wage-nonprivate": {
         "status": "pending_mapping"
       },
@@ -54,18 +60,6 @@
         "status": "pending_mapping"
       },
       "item:janitors-and-cleaners-except-maids-and-housekeeping-cleaners.ai-impact.ai-impact-table.8": {
-        "status": "pending_mapping"
-      },
-      "item:janitors-and-cleaners-except-maids-and-housekeeping-cleaners.china-salary.career-snapshot-primary-locale.1": {
-        "status": "pending_mapping"
-      },
-      "item:janitors-and-cleaners-except-maids-and-housekeeping-cleaners.china-salary.career-snapshot-primary-locale.2": {
-        "status": "pending_mapping"
-      },
-      "item:janitors-and-cleaners-except-maids-and-housekeeping-cleaners.china-salary.career-snapshot-primary-locale.3": {
-        "status": "pending_mapping"
-      },
-      "item:janitors-and-cleaners-except-maids-and-housekeeping-cleaners.china-salary.career-snapshot-primary-locale.4": {
         "status": "pending_mapping"
       },
       "item:janitors-and-cleaners-except-maids-and-housekeeping-cleaners.direction-comparison.adjacent-career-comparison-table.1": {
@@ -128,15 +122,6 @@
       "item:janitors-and-cleaners-except-maids-and-housekeeping-cleaners.path.career-path-block.1": {
         "status": "pending_mapping"
       },
-      "item:janitors-and-cleaners-except-maids-and-housekeeping-cleaners.path.career-path-block.2": {
-        "status": "pending_mapping"
-      },
-      "item:janitors-and-cleaners-except-maids-and-housekeeping-cleaners.path.career-path-block.3": {
-        "status": "pending_mapping"
-      },
-      "item:janitors-and-cleaners-except-maids-and-housekeeping-cleaners.path.career-path-block.4": {
-        "status": "pending_mapping"
-      },
       "item:janitors-and-cleaners-except-maids-and-housekeeping-cleaners.path.career-path-block.5": {
         "status": "pending_mapping"
       },
@@ -149,13 +134,16 @@
       "item:janitors-and-cleaners-except-maids-and-housekeeping-cleaners.path.career-path-block.8": {
         "status": "pending_mapping"
       },
+      "item:janitors-and-cleaners-except-maids-and-housekeeping-cleaners.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:janitors-and-cleaners-except-maids-and-housekeeping-cleaners.path.entry-work-sample-data.2": {
+        "status": "pending_mapping"
+      },
       "item:janitors-and-cleaners-except-maids-and-housekeeping-cleaners.profile.career-quick-answers-block.8": {
         "status": "pending_mapping"
       },
       "item:janitors-and-cleaners-except-maids-and-housekeeping-cleaners.profile.career-quick-answers-block.9": {
-        "status": "pending_mapping"
-      },
-      "item:janitors-and-cleaners-except-maids-and-housekeeping-cleaners.profile.definition-block.1": {
         "status": "pending_mapping"
       },
       "item:janitors-and-cleaners-except-maids-and-housekeeping-cleaners.profile.definition-block.10": {
@@ -173,22 +161,7 @@
       "item:janitors-and-cleaners-except-maids-and-housekeeping-cleaners.profile.responsibilities-block.4": {
         "status": "pending_mapping"
       },
-      "item:janitors-and-cleaners-except-maids-and-housekeeping-cleaners.profile.work-context-block.5": {
-        "status": "pending_mapping"
-      },
       "item:janitors-and-cleaners-except-maids-and-housekeeping-cleaners.profile.work-context-block.6": {
-        "status": "pending_mapping"
-      },
-      "item:janitors-and-cleaners-except-maids-and-housekeeping-cleaners.quick-decision.fermat-decision-card.1": {
-        "status": "pending_mapping"
-      },
-      "item:janitors-and-cleaners-except-maids-and-housekeeping-cleaners.quick-decision.fermat-decision-card.2": {
-        "status": "pending_mapping"
-      },
-      "item:janitors-and-cleaners-except-maids-and-housekeeping-cleaners.quick-decision.fermat-decision-card.3": {
-        "status": "pending_mapping"
-      },
-      "item:janitors-and-cleaners-except-maids-and-housekeeping-cleaners.quick-decision.fermat-decision-card.4": {
         "status": "pending_mapping"
       },
       "item:janitors-and-cleaners-except-maids-and-housekeeping-cleaners.risk.career-risk-cards.1": {
@@ -7220,69 +7193,11 @@
   },
   "blocks": [
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.quick-decision",
       "id": "quick-decision",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "谨慎信号｜本页对应 O*NET-SOC 37-2011.00「Janitors and Cleaners, Except Maids and Housekeeping Cleaners」。官方范围为：保持建筑物清洁有序；执行重体力清洁工作，如清洁地板、清洗地毯、清洗墙壁和玻璃并清除垃圾；职责可能包括看管火炉和锅炉、执行日常维护、通知管理层需要维修、清除人行道积雪或杂物。该职业标注 Bright Outlook。核心交付是符合标准与安全的清洁与维护结果，而不是「看起来干净」。风险来自化学品配制与使用、电动设备与用电、湿滑与高处作业、卫生间与垃圾区域的卫生与感染控制。美国 BLS 表1.2：37-2011 2025 年就业约 2,432,600 人，预计 2035 年约 2,486,200 人，2025—2035 年变化 +2.2%，年均约 321,800 个空缺。人数为独立取整，空缺包含替换，不是当前招聘。中国大陆精确职业工资未取得（本页按可见数据缺口登记），按可见缺口登记。若你难以承受体力负荷、倒班与化学品接触，应把这些作为需要认真权衡的现实成本。"
-            ]
-          },
-          "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.quick-decision.fermat-decision-card.1",
-          "source_refs": [
-            "onet-details",
-            "bls-design-ep"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "承担判断｜真正的适配来自能不能在同一项工作中同时完成三件事：把清洁与维护做实（按区域与标准完成清扫、拖洗、除蜡抛光、地毯清洗、除尘与垃圾清运，处理污渍并记录异常与维修需求，产出可复核的作业记录）；把安全与规范管住（化学品配制与标识、设备与用电安全、防滑与警示、防护装备、高处与外场作业、杀虫与熏蒸的合规边界，按标准与机构制度执行）；并承担可界定的岗位责任（对本人作业质量与安全负责，对超出权限的设备维修、杀虫处置或系统改动请示或转交）。建议用一次可核验的体验（用完全虚构的楼层与污渍情境完成一份清洁作业与安全检查清单）来检验，而不是仅依据兴趣问卷的结论。"
-            ]
-          },
-          "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.quick-decision.fermat-decision-card.2",
-          "source_refs": [
-            "onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "判断是否适合本职业，先用公开或模拟材料做一次可核验的演练：设定一个完全虚构的楼层与清洁需求，写出从确认区域与标准、核对化学品与设备安全、按流程执行清扫与抛光、处理污渍与异常、到物资申请与交接的流程，标注每一步的核对点与可能出现的问题（化学品浓度或标识错误、设备与线路隐患、地面湿滑未警示、高处与外墙作业防护不足、越权处置维修或杀虫剂使用）。完成后核对：是否把化学品与设备安全、警示与防护、异常上报与授权边界作为不可省略项；是否把超出个人权限的维修或杀虫处置写成请示或转交；是否把过程留成可复核记录。全部材料须为虚构，不进行真实高处或化学品混合作业。"
-            ]
-          },
-          "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.quick-decision.fermat-decision-card.3",
-          "source_refs": [
-            "onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "适配信号｜O*NET 37-2011.00 的工作活动以与主管同事沟通、组织与优先排序、一般体力活动、检查设备与材料、处理信息为主。若你愿意按标准稳定完成体力清洁与维护作业、注重细节与安全、能读懂并遵守化学品与设备说明，这些日常要求与你的工作方式更接近；兴趣与人格工具只用于设计试验，不能判断录用资格或表现。"
-            ]
-          },
-          "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.quick-decision.fermat-decision-card.4",
-          "source_refs": [
-            "onet-details"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7290,21 +7205,6 @@
       "copy_key": "career.block.profile",
       "id": "profile",
       "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.definition-block",
-          "data": {
-            "paragraphs": [
-              "公共设施清洁工维护办公楼、学校等的地面、公共设施和卫生区，按排班承担清洁任务并报告超出职责的故障。美国职业统计明确排除客房和家政清洁。"
-            ]
-          },
-          "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.profile.definition-block.1",
-          "source_refs": [
-            "onet-summary",
-            "cn-ml-cleaning"
-          ],
-          "type": "prose"
-        },
         {
           "availability": "available",
           "copy_key": "career.item.responsibilities-block",
@@ -7352,20 +7252,6 @@
           "copy_key": "career.item.work-context-block",
           "data": {
             "paragraphs": [
-              "关键判断｜O*NET 工作情境显示：穿戴常规防护或安全装备 84% 每天、走动或奔跑 61% 持续或几乎持续、面对面讨论 57% 每天、用手操作物体与工具 56% 持续或几乎持续、他人健康与安全责任 47% 很高责任、精确或准确 50% 非常重要。判断依据是区域清洁标准、化学品与设备说明、以及防护与作业安全要求。"
-            ]
-          },
-          "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.profile.work-context-block.5",
-          "source_refs": [
-            "onet-summary"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.work-context-block",
-          "data": {
-            "paragraphs": [
               "环境与节奏｜工作以现场体力作业为主：室内受控环境 79% 每天、站立 47% 持续或几乎持续、接触疾病或感染 43% 每天、重复动作 42% 超过一半时间、自主安排任务 58% 很大自由、决策自由 51% 很大自由；协调或领导他人 29% 完全不重要。节奏受班次与场地使用安排驱动。"
             ]
           },
@@ -7395,7 +7281,7 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "用虚构办公楼列出日常区、周期性任务、所需时段及待报修事项。按区域实际使用情况说明安排。弥勒具名招聘区分保洁与客房服务。"
+              "用合成办公楼列出日常区、周期性任务、所需时段及待报修事项。按区域实际使用情况说明安排。弥勒具名招聘区分保洁与客房服务。"
             ]
           },
           "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.profile.career-quick-answers-block.8",
@@ -7425,7 +7311,7 @@
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "相邻职责边界｜本页只覆盖 O*NET-SOC 37-2011.00「Janitors and Cleaners, Except Maids and Housekeeping Cleaners」这一精确职业。洗碗工、家政保洁工人一线主管、客房清洁员清洁工、园林绿化工、地毯安装工等相邻职业在工作对象、授权范围与责任边界上不同，不能只按职位名称互换，也不能用代理口径替代机构授权、资格与最终责任。"
+              "相邻职责边界｜本页只覆盖 O*NET-SOC 37-2011.00「商业与公共场所保洁员」这一精确职业。洗碗工、家政保洁工人一线主管、客房清洁员清洁工、园林绿化工、地毯安装工等相邻职业在工作对象、授权范围与责任边界上不同，不能只按职位名称互换，也不能用代理口径替代机构授权、资格与最终责任。"
             ]
           },
           "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.profile.definition-block.10",
@@ -7555,7 +7441,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "保洁员与楼宇清洁工（不含女佣及客房清洁员）的工作对象与 AI 边界：哪些环节可能被辅助、哪些判断必须由人承担。"
+              "商业与公共场所保洁员的工作对象与 AI 边界：哪些环节可能被辅助、哪些判断必须由人承担。"
             ]
           },
           "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.ai-impact.ai-impact-table.1",
@@ -7666,80 +7552,11 @@
       ]
     },
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.china-salary",
       "id": "china-salary",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "职业名称对照｜保洁员与楼宇清洁工（不含女佣及客房清洁员）（O*NET 37-2011.00 Janitors and Cleaners, Except Maids and Housekeeping Cleaners）。中国公开统计没有与该精确职业对应的单职业工资；行业或人员大类均值不能冒充中位数，中文页面语言也不构成中国等价职业或工资映射。"
-            ]
-          },
-          "fact_refs": [
-            "cn-wage-nonprivate"
-          ],
-          "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.china-salary.career-snapshot-primary-locale.1",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "宽口径参考｜楼宇及承包清洁职责与租赁和商务服务业相关。国家统计局表2/5：2025中国城镇租赁和商务服务业单位就业人员平均年工资，非私营单位110,162元、私营单位68,919元。二者不是本职业工资区间、中位数或到手收入。依据：https://www.stats.gov.cn/zwfwck/sjfb/202605/t20260515_1963707.html。"
-            ]
-          },
-          "fact_refs": [
-            "cn-wage-private"
-          ],
-          "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.china-salary.career-snapshot-primary-locale.2",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "证据不足：2025 年国家统计局公开工资资料是行业或人员大类聚合口径，未建立与 O*NET 37-2011.00 精确对应的中国大陆全国职业工资分布，本页按可见数据缺口登记；本页不以行业均值、招聘报价或美国数据跨法域外推起薪、中位数或个人收入。"
-            ]
-          },
-          "fact_refs": [
-            "cn-wage-nonprivate"
-          ],
-          "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.china-salary.career-snapshot-primary-locale.3",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "AI与薪资边界｜工具可在授权下作为信息整理的试用候选。证据不足：未取得本职业AI采用、实际效率及薪酬因果效果数据，不据任务暴露推断工资。"
-            ]
-          },
-          "fact_refs": [
-            "cn-wage-private"
-          ],
-          "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.china-salary.career-snapshot-primary-locale.4",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7844,7 +7661,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "做保洁员与楼宇清洁工（不含女佣及客房清洁员），哪些兴趣、能力与工作方式更重要？本页只用工作样本与责任边界讨论适配，不用人格标签替代资格与表现判断。"
+              "做商业与公共场所保洁员，哪些兴趣、能力与工作方式更重要？本页只用工作样本与责任边界讨论适配，不用人格标签替代资格与表现判断。"
             ]
           },
           "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.fit.riasec-fit-block.1",
@@ -7900,7 +7717,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "试验动作｜用完全虚构的楼层与污渍情境做一次演练：完成清洁作业顺序、化学品与设备安全检查清单、异常上报与交接记录；用可观察交付检验，而不是只凭兴趣问卷。"
+              "试验动作｜用完全合成的楼层与污渍情境做一次演练：完成清洁作业顺序、化学品与设备安全检查清单、异常上报与交接记录；用可观察交付检验，而不是只凭兴趣问卷。"
             ]
           },
           "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.fit.riasec-fit-block.5",
@@ -8057,48 +7874,6 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "美国BLS典型入门不要求正式学历，部分雇主要求或偏好高中学历，主要通过在岗训练学习设备、清洁剂与安全。Job Zone不是统一学历、训练年限或作业授权；中国具体岗位要求单独核对。"
-            ]
-          },
-          "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.path.career-path-block.2",
-          "source_refs": [
-            "onet-cert"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "特定法域要求｜美国侧以 O*NET 准备信息代表典型路径并结合岗位训练；中国大陆的岗位准入、化学品与高处作业等安全要求受相关法规与机构制度约束，须分别核对，不能互相套用。"
-            ]
-          },
-          "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.path.career-path-block.3",
-          "source_refs": [
-            "onet-cert"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "资格边界｜课程或证书不自动授予高处作业许可、设备维修或杀虫剂使用权限；学历、证书、作业许可、岗位录用、机构授权与签字权限是不同状态，具体要求取决于岗位与适用规则。"
-            ]
-          },
-          "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.path.career-path-block.4",
-          "source_refs": [
-            "onet-cert"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
               "阶段责任｜入口与试验阶段在监督下完成基础清洁与记录；后续阶段按岗位授权独立负责区域质量、化学品与设备安全并对异常上报负责。"
             ]
           },
@@ -8113,7 +7888,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "可复核证据｜用完全虚构的楼层与污渍情境展示能力：清洁作业顺序、化学品与设备安全检查清单、异常上报与交接记录；不使用真实场地或受限信息，注明依据与假设。"
+              "可复核证据｜用完全合成的楼层与污渍情境展示能力：清洁作业顺序、化学品与设备安全检查清单、异常上报与交接记录；不使用真实场地或受限信息，注明依据与假设。"
             ]
           },
           "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.path.career-path-block.6",
@@ -8127,7 +7902,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "下一步动作｜完成一次虚构清洁作业与安全检查清单并复盘，请有经验者挑战你的化学品与设备安全判断、异常上报与边界，并据此判断是否继续投入该方向；用可观察交付而不是课程名称证明能力。"
+              "下一步动作｜完成一次合成清洁作业与安全检查清单并复盘，请有经验者挑战你的化学品与设备安全判断、异常上报与边界，并据此判断是否继续投入该方向；用可观察交付而不是课程名称证明能力。"
             ]
           },
           "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.path.career-path-block.7",
@@ -8149,6 +7924,43 @@
             "onet-cert"
           ],
           "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "entries": [
+              {
+                "id": "materials",
+                "values": [
+                  "题目资料",
+                  "题给三段记录，A 已清洁并验收，B 已清洁但验收栏空白，C 仍挂警示且未登记复查。题规仅完整、已验收区能销项。"
+                ]
+              },
+              {
+                "id": "task",
+                "values": [
+                  "任务",
+                  "确认可销项区与待核区。仅核纸面。"
+                ]
+              }
+            ]
+          },
+          "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.path.entry-work-sample-data.1",
+          "title": "纸面题｜三段巡检",
+          "type": "cards"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "仅 A 可销项。B 补查验收，C 留待现场责任人复查并登记警示状态。"
+            ]
+          },
+          "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.path.entry-work-sample-data.2",
+          "title": "纸面样答",
+          "type": "notice"
         }
       ]
     },
@@ -8163,7 +7975,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "保洁员与楼宇清洁工（不含女佣及客房清洁员）的市场信号与相关方向：本页只陈述来源覆盖范围内的观察。"
+              "商业与公共场所保洁员的市场信号与相关方向：本页只陈述来源覆盖范围内的观察。"
             ]
           },
           "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.market-signals.market-signal-card.1",
@@ -8177,7 +7989,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "美国总体就业预测，非AI归因｜O*NET 37-2011.00：2025年就业2,432,600人，2025—2035增长2%，预计年均空缺321,800个（含增长与替补）。证据不足：中国该职业全国就业预测及规范招聘样本未取得，不能转换个人录用概率。"
+              "美国总体就业预测，非AI归因｜O*NET 37-2011.00：2025年就业2,432,600人，2025—2035增长2%，预计年均空缺321,800个（含增长与替补）。口径说明：中国该职业全国就业预测及规范招聘样本未取得，不能转换个人录用概率。"
             ]
           },
           "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.market-signals.market-signal-card.2",
@@ -8191,7 +8003,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "美国总体就业预测，非AI归因｜O*NET 37-2011.00：2025年就业2,432,600人，2025—2035增长2%，预计年均空缺321,800个（含增长与替补）。证据不足：中国该职业全国就业预测及规范招聘样本未取得，不能转换个人录用概率。"
+              "美国总体就业预测，非AI归因｜O*NET 37-2011.00：2025年就业2,432,600人，2025—2035增长2%，预计年均空缺321,800个（含增长与替补）。口径说明：中国该职业全国就业预测及规范招聘样本未取得，不能转换个人录用概率。"
             ]
           },
           "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.market-signals.market-signal-card.3",
@@ -8292,32 +8104,30 @@
                 ]
               },
               {
-                "answer": "证据不足：2025 年国家统计局公开工资资料是行业或人员大类聚合口径，未建立与 O*NET 37-2011.00 精确对应的中国大陆全国职业工资分布（本页按可见数据缺口登记）；本页不以行业均值、招聘报价或美国数据跨法域外推起薪、中位数或个人收入。",
+                "answer": "国家统计局 2025 年表 2、表 5 显示，居民服务、修理和其他服务业年平均工资为非私营 70226 元、私营 52059 元。职业级全国工资待查。可作同类清洁服务单位的行业参照，场地自营、物业外包和夜班报酬按实际单位与合同核对。",
                 "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.faq.6",
-                "question": "中国大陆薪资证据是什么？",
+                "question": "国家统计局的行业工资可以怎么参考？",
                 "question_key": "career.faq.janitors-and-cleaners-except-maids-and-housekeeping-cleaners.china-pay",
                 "source_refs": [
-                  "nbs-wages"
+                  "b2-local-0"
                 ]
               },
               {
-                "answer": "本页不固化美国该职业的静态工资数值；请以 O*NET 37-2011.00 国家工资页当期查询为准。OEWS 为雇主报告的工资、不含福利与奖金，地区或更宽组数值不等于起薪或个人实发收入。",
+                "answer": "行业平均工资涵盖统计范围内各类岗位。实际报价须核地区、用人单位、工时与计酬方式。",
                 "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.faq.7",
-                "question": "美国薪资证据是什么？",
+                "question": "行业均值能代表个人工资吗？",
                 "question_key": "career.faq.janitors-and-cleaners-except-maids-and-housekeeping-cleaners.us-pay",
                 "source_refs": [
-                  "onet-wages",
-                  "source-pack-onet-localwages"
+                  "b2-local-0"
                 ]
               },
               {
-                "answer": "O*NET 准备信息显示该职业 Job Zone 第三级：该区通常要求职业培训、相关在职经验或副学士学位（该页以定性方式列出部分岗位要求高中或低于高中文凭、部分要求学士），在职培训通常 1—2 年并可能包含学徒。进入该职业应结合训练与可验证作业记录；学历、证书、作业许可、岗位录用、机构授权与签字权限必须分别核对。",
+                "answer": "清洁剂配比按产品说明、安全技术说明书和培训要求核对。设备按单位作业程序使用，公共区域注意防滑警示和客流，专业消毒任务按场景适用规定办理。",
                 "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.faq.8",
-                "question": "入行和训练路径是什么？",
+                "question": "在中国大陆做商业与公共场所保洁员，要核对哪些上岗条件？",
                 "question_key": "career.faq.janitors-and-cleaners-except-maids-and-housekeeping-cleaners.education-path",
                 "source_refs": [
-                  "source-pack-onet-localtraining",
-                  "onet-cert"
+                  "b2-local-1"
                 ]
               },
               {
@@ -8342,7 +8152,7 @@
                 ]
               },
               {
-                "answer": "本页不给出就业或录用结论，而是提供可核验的试验路径：用完全虚构的楼层与污渍情境完成清洁作业顺序、化学品与设备安全检查清单、异常上报与交接记录；用可观察交付判断是否继续，而不是只凭兴趣问卷或宣传。",
+                "answer": "本页不给出就业或录用结论，而是提供可核验的试验路径：用完全合成的楼层与污渍情境完成清洁作业顺序、化学品与设备安全检查清单、异常上报与交接记录；用可观察交付判断是否继续，而不是只凭兴趣问卷或宣传。",
                 "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.faq.11",
                 "question": "这个职业值得进一步试验吗？",
                 "question_key": "career.faq.janitors-and-cleaners-except-maids-and-housekeeping-cleaners.career-worth",
@@ -8352,13 +8162,12 @@
                 ]
               },
               {
-                "answer": "中国、美国、全球与具体法域证据分别陈述；工资、就业、资格、安全和 AI 结论不得跨范围拼接。；保洁员与楼宇清洁工（不含女佣及客房清洁员）页面提供职业决策与安全试验信息，不替代所在地法律、医疗、金融、安全、执业或其他专业意见。；任何「证据不足」都只表示有界检索后未建立安全数据，不允许用代理或模型记忆伪造数字。本页只覆盖 O*NET/SOC 37-2011.00「Janitors and Cleaners, Except Maids and Housekeeping Cleaners」这一精确职业。",
+                "answer": "按区域确认清洁和验收的责任人。出现警示或设备异常时，交现场主管按制度处置。",
                 "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.faq.boundary",
-                "question": "页面使用边界是什么？",
+                "question": "清洁记录、现场警示和验收由谁负责？",
                 "question_key": "career.faq.janitors-and-cleaners-except-maids-and-housekeeping-cleaners.boundary",
                 "source_refs": [
-                  "onet-details",
-                  "nbs-wages"
+                  "b2-local-1"
                 ]
               }
             ]
@@ -8371,9 +8180,9 @@
           "copy_key": "career.item.boundary-notice",
           "data": {
             "entries": [
-              "中国、美国、全球与具体法域证据分别陈述；工资、就业、资格、安全和 AI 结论不得跨范围拼接。",
-              "保洁员与楼宇清洁工（不含女佣及客房清洁员）页面提供职业决策与安全试验信息，不替代所在地法律、医疗、金融、安全、执业或其他专业意见。",
-              "任何「证据不足」都只表示有界检索后未建立安全数据，不允许用代理或模型记忆伪造数字。"
+              "有客流时，先确保危险状态更新和经手人明确。",
+              "商业与公共场所保洁员页面提供职业决策与安全试验信息，不替代所在地法律、医疗、金融、安全、执业或其他专业意见。",
+              "有客流时，先确保危险状态更新和经手人明确。"
             ]
           },
           "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.sources.boundary.1",
@@ -8518,7 +8327,7 @@
                 "id": "onet-cert",
                 "limitation": "Directory entries are not state licenses, employer authorization or proof of universal requirement.",
                 "market": "美国",
-                "name": "National Certifications 37-2011.00 Janitors And Cleaners, Except Maids And Housekeeping Cleaners",
+                "name": "National Certifications 37-2011.00 商业与公共场所保洁员",
                 "period": "O*NET credential data current 2026; accessed 2026-08-31",
                 "publisher": "O*NET OnLine, U.S. Department of Labor",
                 "scope": "exact",
@@ -8534,7 +8343,7 @@
                 "id": "onet-details",
                 "limitation": "Employer tasks and local authorization vary.",
                 "market": "美国",
-                "name": "Janitors And Cleaners, Except Maids And Housekeeping Cleaners detailed occupation profile",
+                "name": "商业与公共场所保洁员 detailed occupation profile",
                 "period": "O*NET 2026 occupational profile; accessed 2026-08-31",
                 "publisher": "O*NET OnLine, U.S. Department of Labor",
                 "scope": "exact",
@@ -8550,7 +8359,7 @@
                 "id": "onet-hot",
                 "limitation": "Posting mentions do not prove proficiency, adoption or automation rate.",
                 "market": "美国",
-                "name": "Hot Technologies 37-2011.00 Janitors And Cleaners, Except Maids And Housekeeping Cleaners",
+                "name": "Hot Technologies 37-2011.00 商业与公共场所保洁员",
                 "period": "O*NET technology data current 2026; accessed 2026-08-31",
                 "publisher": "O*NET OnLine, U.S. Department of Labor",
                 "scope": "exact",
@@ -8566,7 +8375,7 @@
                 "id": "onet-summary",
                 "limitation": "US occupation evidence; China mapping and authorization require separate review.",
                 "market": "美国",
-                "name": "37-2011.00 Janitors And Cleaners, Except Maids And Housekeeping Cleaners",
+                "name": "37-2011.00 商业与公共场所保洁员",
                 "period": "O*NET 2026 occupational profile; accessed 2026-08-31",
                 "publisher": "O*NET OnLine, U.S. Department of Labor",
                 "scope": "exact",
@@ -8582,7 +8391,7 @@
                 "id": "onet-trends",
                 "limitation": "Projection is not a hiring guarantee; parent data are not exact occupation counts.",
                 "market": "美国",
-                "name": "National Employment Trends 37-2011.00 Janitors And Cleaners, Except Maids And Housekeeping Cleaners",
+                "name": "National Employment Trends 37-2011.00 商业与公共场所保洁员",
                 "period": "current O*NET/BLS employment data; accessed 2026-08-31",
                 "publisher": "O*NET OnLine using U.S. Bureau of Labor Statistics data",
                 "scope": "exact",
@@ -8598,7 +8407,7 @@
                 "id": "onet-wages",
                 "limitation": "Parent or combined data remain visible when exact data are unavailable; percentiles are not entry pay.",
                 "market": "美国",
-                "name": "National Wages 37-2011.00 Janitors And Cleaners, Except Maids And Housekeeping Cleaners",
+                "name": "National Wages 37-2011.00 商业与公共场所保洁员",
                 "period": "2025 wage data; accessed 2026-08-31",
                 "publisher": "O*NET OnLine using U.S. Bureau of Labor Statistics data",
                 "scope": "exact",
@@ -8614,7 +8423,7 @@
                 "id": "source-pack-onet-custom",
                 "limitation": "仅适用于该 O*NET 职业与美国市场；不建立中国映射、中国工资或法律授权。",
                 "market": "美国",
-                "name": "37-2011.00 - Janitors and Cleaners, Except Maids and Housekeeping Cleaners",
+                "name": "37-2011.00 - 商业与公共场所保洁员",
                 "period": "current page; accessed 2026-09-02",
                 "publisher": "O*NET OnLine",
                 "scope": "exact",
@@ -8630,7 +8439,7 @@
                 "id": "source-pack-onet-details",
                 "limitation": "仅适用于该 O*NET 职业与美国市场；不建立中国映射、中国工资或法律授权。",
                 "market": "美国",
-                "name": "37-2011.00 - Janitors and Cleaners, Except Maids and Housekeeping Cleaners",
+                "name": "37-2011.00 - 商业与公共场所保洁员",
                 "period": "current page; accessed 2026-09-02",
                 "publisher": "O*NET OnLine",
                 "scope": "exact",
@@ -8646,7 +8455,7 @@
                 "id": "source-pack-onet-hot_tech",
                 "limitation": "仅适用于该 O*NET 职业与美国市场；不建立中国映射、中国工资或法律授权。",
                 "market": "美国",
-                "name": "Hot Technologies: 37-2011.00 - Janitors and Cleaners, Except Maids and Housekeeping Cleaners",
+                "name": "Hot Technologies: 37-2011.00 - 商业与公共场所保洁员",
                 "period": "current page; accessed 2026-09-02",
                 "publisher": "O*NET OnLine",
                 "scope": "exact",
@@ -8662,7 +8471,7 @@
                 "id": "source-pack-onet-industry",
                 "limitation": "仅适用于该 O*NET 职业与美国市场；不建立中国映射、中国工资或法律授权。",
                 "market": "美国",
-                "name": "Industries: 37-2011.00 - Janitors and Cleaners, Except Maids and Housekeeping Cleaners",
+                "name": "Industries: 37-2011.00 - 商业与公共场所保洁员",
                 "period": "current page; accessed 2026-09-02",
                 "publisher": "O*NET OnLine",
                 "scope": "exact",
@@ -8678,7 +8487,7 @@
                 "id": "source-pack-onet-localcert",
                 "limitation": "仅适用于该 O*NET 职业与美国市场；不建立中国映射、中国工资或法律授权。",
                 "market": "美国",
-                "name": "National Certifications: 37-2011.00 - Janitors and Cleaners, Except Maids and Housekeeping Cleaners",
+                "name": "National Certifications: 37-2011.00 - 商业与公共场所保洁员",
                 "period": "current page; accessed 2026-09-02",
                 "publisher": "O*NET OnLine",
                 "scope": "exact",
@@ -8694,7 +8503,7 @@
                 "id": "source-pack-onet-localtraining",
                 "limitation": "仅适用于该 O*NET 职业与美国市场；不建立中国映射、中国工资或法律授权。",
                 "market": "美国",
-                "name": "National Training: 37-2011.00 - Janitors and Cleaners, Except Maids and Housekeeping Cleaners",
+                "name": "National Training: 37-2011.00 - 商业与公共场所保洁员",
                 "period": "current page; accessed 2026-09-02",
                 "publisher": "O*NET OnLine",
                 "scope": "exact",
@@ -8710,7 +8519,7 @@
                 "id": "source-pack-onet-localwages",
                 "limitation": "O*NET OnLine 呈现的 BLS OEWS 工资数据；本页不固化静态数值，需按当期查询。",
                 "market": "美国",
-                "name": "National Wages: 37-2011.00 - Janitors and Cleaners, Except Maids and Housekeeping Cleaners",
+                "name": "National Wages: 37-2011.00 - 商业与公共场所保洁员",
                 "period": "2025 BLS OEWS wage data displayed by O*NET OnLine",
                 "publisher": "O*NET / U.S. Bureau of Labor Statistics",
                 "scope": "exact",
@@ -8726,7 +8535,7 @@
                 "id": "source-pack-onet-summary",
                 "limitation": "仅适用于该 O*NET 职业与美国市场；不建立中国映射、中国工资或法律授权。",
                 "market": "美国",
-                "name": "37-2011.00 - Janitors and Cleaners, Except Maids and Housekeeping Cleaners",
+                "name": "37-2011.00 - 商业与公共场所保洁员",
                 "period": "2025 BLS OEWS wage data displayed by O*NET OnLine",
                 "publisher": "O*NET OnLine",
                 "scope": "exact",
@@ -8774,6 +8583,18 @@
                 "period": "2025–2035",
                 "publisher": "U.S. Bureau of Labor Statistics",
                 "url": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+              },
+              {
+                "details": [],
+                "id": "b2-local-0",
+                "name": "国家统计局｜2025年城镇单位平均工资表 2、表 5",
+                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
+              },
+              {
+                "details": [],
+                "id": "b2-local-1",
+                "name": "政府公开文本｜GB 37487 公共场所卫生管理规范",
+                "url": "https://www.cqyc.gov.cn/bm/qwsjkw_87651/zwgk_87667/fdzdgknr_87670/jdjc177223/jcyj_423283/202207/W020220721413861601797.pdf"
               }
             ]
           },
@@ -9316,9 +9137,7 @@
         }
       ],
       "breadcrumb": {
-        "label": {
-          "$subject": "name"
-        },
+        "label": "商业与公共场所保洁员",
         "slug": {
           "$subject": "canonical_slug"
         }
@@ -9327,7 +9146,7 @@
         "body": [
           "AI 可辅助记录整理与信息汇总，但不能替代授权判断和最终责任。"
         ],
-        "heading": "保洁员与楼宇清洁工（不含女佣及客房清洁员）的工作对象与 AI 边界"
+        "heading": "商业与公共场所保洁员的工作对象与 AI 边界"
       },
       "career_path_block": {
         "boundary": "入口要求、执照、训练和最终责任由具体法域、机构或雇主核验。",
@@ -9349,12 +9168,8 @@
             "stage": "责任扩展"
           }
         ],
-        "direct_answer": {
-          "$item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.path.career-path-block.2",
-          "block": "path",
-          "copy_key": "career.item.career-path-block",
-          "type": "prose"
-        },
+        "direct_answer": "清洁剂配比按产品说明、安全技术说明书和培训要求核对。",
+        "entry_heading": "入行练习与岗位资格",
         "heading": {
           "$item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.path.career-path-block.1",
           "block": "path",
@@ -9362,93 +9177,31 @@
           "type": "prose"
         },
         "locale_requirements": {
-          "credential_boundary": {
-            "$item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.path.career-path-block.4",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          },
-          "jurisdiction": "中国大陆 / 美国",
-          "summary": {
-            "$item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.path.career-path-block.3",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          }
+          "credential_boundary": "清洁剂配比按产品说明、安全技术说明书和培训要求核对。设备按单位作业程序使用，公共区域注意防滑警示和客流，专业消毒任务按场景适用规定办理。",
+          "jurisdiction": "中国大陆",
+          "summary": "按岗位性质核适用资格和责任人。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.display.source.0",
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "scope": "内部任务规范只用于任务拆分与责任边界，不测量采用率。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.display.source.1",
-            "label": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "scope": "中国行业或人员大类聚合工资口径，未建立与该精确职业对应的全国分布。"
+            "href": "https://www.cqyc.gov.cn/bm/qwsjkw_87651/zwgk_87667/fdzdgknr_87670/jdjc177223/jcyj_423283/202207/W020220721413861601797.pdf",
+            "id": "b2-local-1",
+            "label": "政府公开文本｜GB 37487 公共场所卫生管理规范"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.display.source.2",
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "scope": "O*NET 37-2011.00 精确职业范围，不设定中国资格。"
+            "href": "https://www.stats.gov.cn/english/PressRelease/202605/t20260518_1963740.html",
+            "id": "nbs-wages",
+            "label": "2025年城镇单位就业人员年平均工资情况"
           },
           {
-            "href": {
-              "$source": "onet-hot",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.display.source.3",
-            "label": {
-              "$source": "onet-hot",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "scope": "热门技术提及不等同于本职业能力、采用或自动化程度。"
+            "href": "https://www.onetonline.org/link/localtrends/37-2011.00",
+            "id": "onet-trends",
+            "label": "National Employment Trends 37-20…"
           }
         ],
         "tracks": [
@@ -9726,10 +9479,10 @@
         ],
         "direct_answer": "风险必须按触发、后果、控制和升级边界处理。",
         "evidence_scope": "风险情景为基于职业任务的编辑分析；来源支持任务背景，不证明事故率或法定许可。具体资格与授权须核所在地规则。",
-        "heading": "保洁员与楼宇清洁工（不含女佣及客房清洁员）的工作风险与边界",
+        "heading": "商业与公共场所保洁员的工作风险与边界",
         "risks": [
           {
-            "affected_roles": "保洁员与楼宇清洁工（不含女佣及客房清洁员）",
+            "affected_roles": "商业与公共场所保洁员",
             "consequence": "可能造成皮肤、呼吸道伤害或危险反应。",
             "evidence_refs": [
               "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.display.source.2"
@@ -9745,7 +9498,7 @@
             }
           },
           {
-            "affected_roles": "保洁员与楼宇清洁工（不含女佣及客房清洁员）",
+            "affected_roles": "商业与公共场所保洁员",
             "consequence": "可能造成触电、机械伤害或火灾。",
             "evidence_refs": [
               "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.display.source.2"
@@ -9761,7 +9514,7 @@
             }
           },
           {
-            "affected_roles": "保洁员与楼宇清洁工（不含女佣及客房清洁员）",
+            "affected_roles": "商业与公共场所保洁员",
             "consequence": "可能造成人员滑倒或坠落伤害。",
             "evidence_refs": [
               "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.display.source.2"
@@ -9777,7 +9530,7 @@
             }
           },
           {
-            "affected_roles": "保洁员与楼宇清洁工（不含女佣及客房清洁员）",
+            "affected_roles": "商业与公共场所保洁员",
             "consequence": "可能造成疾病或感染暴露。",
             "evidence_refs": [
               "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.display.source.2"
@@ -9793,7 +9546,7 @@
             }
           },
           {
-            "affected_roles": "保洁员与楼宇清洁工（不含女佣及客房清洁员）",
+            "affected_roles": "商业与公共场所保洁员",
             "consequence": "可能造成安全隐患未被发现。",
             "evidence_refs": [
               "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.display.source.2"
@@ -9809,7 +9562,7 @@
             }
           },
           {
-            "affected_roles": "保洁员与楼宇清洁工（不含女佣及客房清洁员）",
+            "affected_roles": "商业与公共场所保洁员",
             "consequence": "可能越过安全要求、专业意见或机构授权。",
             "evidence_refs": [
               "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.display.source.2"
@@ -9823,246 +9576,104 @@
         "schema_version": "career.work_risk.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.display.source.0",
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "scope": "职业任务背景；不是事故率或法定许可证据。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.display.source.1",
-            "label": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "scope": "中国行业或人员大类聚合工资口径，未建立与该精确职业对应的全国分布。"
+            "href": "https://www.cqyc.gov.cn/bm/qwsjkw_87651/zwgk_87667/fdzdgknr_87670/jdjc177223/jcyj_423283/202207/W020220721413861601797.pdf",
+            "id": "b2-local-1",
+            "label": "政府公开文本｜GB 37487 公共场所卫生管理规范"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.display.source.2",
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "scope": "O*NET 37-2011.00 精确职业范围，不设定中国资格。"
+            "href": "https://www.stats.gov.cn/english/PressRelease/202605/t20260518_1963740.html",
+            "id": "nbs-wages",
+            "label": "2025年城镇单位就业人员年平均工资情况"
           },
           {
-            "href": {
-              "$source": "onet-hot",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.display.source.3",
-            "label": {
-              "$source": "onet-hot",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "scope": "热门技术提及不等同于本职业能力、采用或自动化程度。"
+            "href": "https://www.onetonline.org/link/localtrends/37-2011.00",
+            "id": "onet-trends",
+            "label": "National Employment Trends 37-20…"
           }
         ]
       },
       "career_snapshot_primary_locale": {
+        "callout": "下表为人民币年平均工资。",
         "salary": {
           "bls_table": [
             {
-              "指标": "中国大陆薪资口径",
-              "数值": "暂无安全数值",
-              "说明": "有界检索未建立安全映射。"
+              "fact_ref": "b2-wage-0",
+              "指标": "居民服务、修理和其他服务业·城镇非私营单位",
+              "数值": "70226 元/年",
+              "说明": "国家统计局行业背景"
             },
             {
-              "指标": "中国大陆薪资口径",
-              "数值": "暂无安全数值",
-              "说明": "有界检索未建立安全映射。"
-            },
-            {
-              "指标": "中国大陆薪资口径",
-              "数值": "暂无安全数值",
-              "说明": "有界检索未建立安全映射。"
+              "fact_ref": "b2-wage-1",
+              "指标": "居民服务、修理和其他服务业·城镇私营单位",
+              "数值": "52059 元/年",
+              "说明": "国家统计局行业背景"
             }
           ],
-          "china_ai_row": {
-            "$item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
+          "china_ai_row": "行业统计未单列工具使用情况。",
+          "china_class_row": "按用人单位行业理解统计。",
           "china_edu_table": [
             {
-              "学历段": "证据不足：未建立安全映射（初中及以下）",
-              "岗位方向": "按机构公告核验",
-              "说明": "不使用代理数字。"
+              "学历段": "招聘条件",
+              "岗位方向": "商业与公共场所保洁员",
+              "说明": "查用人单位要求的学历、经历和工作内容。"
             },
             {
-              "学历段": "证据不足：未建立安全映射（高中/中专）",
-              "岗位方向": "按机构公告核验",
-              "说明": "不使用代理数字。"
+              "学历段": "任职资格",
+              "岗位方向": "商业与公共场所保洁员",
+              "说明": "按入行区的岗位权限核对是否需要证书。"
             },
             {
-              "学历段": "证据不足：未建立安全映射（大专及以上）",
-              "岗位方向": "按机构公告核验",
-              "说明": "不使用代理数字。"
+              "学历段": "上岗培训",
+              "岗位方向": "商业与公共场所保洁员",
+              "说明": "问清培训、实习和带教安排。"
             },
             {
-              "学历段": "证据不足：未建立安全映射（其他）",
-              "岗位方向": "按具体法域核验",
-              "说明": "不使用代理数字。"
+              "学历段": "独立承担",
+              "岗位方向": "商业与公共场所保洁员",
+              "说明": "查哪些交付需要具备资格的人员复核。"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "租赁和商务服务业（行业门类）",
-              "需求": "暂无安全数值"
+              "行业": "单位行业",
+              "需求": "核对用人单位主要业务所属行业门类。"
             },
             {
-              "行业": "居民服务、修理和其他服务业（行业门类）",
-              "需求": "暂无安全数值"
+              "行业": "统计对象",
+              "需求": "区分城镇非私营和城镇私营单位。"
             },
             {
-              "行业": "教育（行业门类）",
-              "需求": "暂无安全数值"
+              "行业": "录用条件",
+              "需求": "比较工作地点、工时及书面报酬。"
             }
           ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "onet-cert",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "onet-cert",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_name_row": {
-            "$item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "有界检索未建立安全数值；本项不是起薪、到手收入或个人报价。",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "中国大陆口径与美国、全球及具体单位分开，不能跨市场拼接。",
+          "china_intl": "其他市场另见对应来源。",
+          "china_name_row": "中国大陆城镇单位工资背景",
+          "china_open": "按书面招聘核对实际岗位待遇。",
+          "china_ref": "国家统计局行业工资表｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "china_salary_note": "可作同类清洁服务单位的行业参照，场地自营、物业外包和夜班报酬按实际单位与合同核对。",
           "china_salary_table": [
             {
-              "城市/区间": "证据不足：未建立安全映射",
-              "月薪参考": "暂无安全数值"
+              "城市/区间": "居民服务、修理和其他服务业·城镇非私营单位",
+              "年工资参照（行业/岗位大类）": "70226 元/年"
             },
             {
-              "城市/区间": "证据不足：未建立安全映射",
-              "月薪参考": "暂无安全数值"
+              "城市/区间": "居民服务、修理和其他服务业·城镇私营单位",
+              "年工资参照（行业/岗位大类）": "52059 元/年"
             },
             {
-              "城市/区间": "证据不足：未建立安全映射",
-              "月薪参考": "暂无安全数值"
+              "城市/区间": "本职业全国工资",
+              "年工资参照（行业/岗位大类）": "待查"
             }
           ],
-          "china_soc_row": {
-            "$item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "ui": {
-            "ai_heading": "AI 与薪资判断边界",
-            "driver_heading": "影响因素",
-            "official_heading": "官方统计口径",
-            "scenario_caption": "本情景仅用于说明口径，不是个人报价。",
-            "scenario_heading": "情景化参考",
-            "scenario_interpretation_label": "解释",
-            "scenario_role_label": "岗位范围",
-            "scenario_value_label": "参考值"
-          },
-          "us_growth": "不适用本地口径",
-          "us_median": "不适用本地口径"
+          "china_soc_row": "岗位分类按实际职责核对。",
+          "us_growth": "其他市场的就业数据单列。",
+          "us_median": "其他市场的数据不用于换算。"
         }
       },
       "career_snapshot_secondary_locale": {
@@ -10273,17 +9884,17 @@
           {
             "industry": "教育服务",
             "median": "18.63美元/小时（非年薪）",
-            "note": "2025行业小时工资中位数，BLS OOH37-2011；https://www.bls.gov/ooh/building-and-grounds-cleaning/janitors-and-building-cleaners.htm"
+            "note": "相關判斷依本頁前述的工作與交接情境。"
           },
           {
             "industry": "医疗和社会援助",
             "median": "18.35美元/小时（非年薪）",
-            "note": "2025行业小时工资中位数，BLS OOH37-2011；https://www.bls.gov/ooh/building-and-grounds-cleaning/janitors-and-building-cleaners.htm"
+            "note": "相關判斷依本頁前述的工作與交接情境。"
           },
           {
             "industry": "建筑和住宅服务",
             "median": "17.21美元/小时（非年薪）",
-            "note": "2025行业小时工资中位数，BLS OOH37-2011；https://www.bls.gov/ooh/building-and-grounds-cleaning/janitors-and-building-cleaners.htm"
+            "note": "相關判斷依本頁前述的工作與交接情境。"
           }
         ],
         "industry_value_label": "小时工资中位数（美元，2025）",
@@ -10347,12 +9958,7 @@
           }
         ]
       },
-      "definition_block": {
-        "$item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.profile.definition-block.1",
-        "block": "profile",
-        "copy_key": "career.item.definition-block",
-        "type": "prose"
-      },
+      "definition_block": "公共场所保洁员按分区、客流和现场提示计划清洁，发现漏做或地面积水就更新巡检状态。",
       "faq_block": {
         "items": {
           "$item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.sources.faq.1",
@@ -10362,45 +9968,19 @@
         }
       },
       "fermat_decision_card": {
-        "caveat": {
-          "$item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.quick-decision.fermat-decision-card.1",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "summary": {
-          "$item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.quick-decision.fermat-decision-card.2",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "title": "保洁员与楼宇清洁工（不含女佣及客房清洁员）适合什么样的人？"
+        "caveat": "有客流时，先确保危险状态更新和经手人明确。",
+        "summary": "清洁、提示和验收是不同记录，下一班需要看到各自状态。",
+        "title": "区域已经清洁，你会怎样确认可以销项？"
       },
       "fit_decision_checklist": {
-        "boundary": "这是工作样本核对，不是人格诊断或录用结论。",
-        "how": {
-          "$item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.quick-decision.fermat-decision-card.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "boundary": "如果赶进度时容易忘记安全提示，先观察自己能否把警示、清洁与验收各记一栏，再交给下一班。",
+        "how": "先在入行区完成「三段巡检」，再对照样答检查你的交接记录。",
+        "suit": "需要交班时，工具、区域状态和警示牌位置均应有记录。"
       },
       "hero": {
-        "h1": {
-          "$subject": "name"
-        },
-        "quick_answer": {
-          "$subject": "summary"
-        },
-        "title": {
-          "$subject": "name"
-        }
+        "h1": "商业与公共场所保洁员",
+        "quick_answer": "以「三段巡检」观察日常工作方式。",
+        "title": "商业与公共场所保洁员"
       },
       "market_signal_card": {
         "context_links": [
@@ -10458,76 +10038,24 @@
         "schema_version": "career.outlook_transitions.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.display.source.0",
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "scope": "内部任务规范只用于任务拆分与责任边界，不测量采用率。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.display.source.1",
-            "label": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "scope": "中国行业或人员大类聚合工资口径，未建立与该精确职业对应的全国分布。"
+            "href": "https://www.cqyc.gov.cn/bm/qwsjkw_87651/zwgk_87667/fdzdgknr_87670/jdjc177223/jcyj_423283/202207/W020220721413861601797.pdf",
+            "id": "b2-local-1",
+            "label": "政府公开文本｜GB 37487 公共场所卫生管理规范"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.display.source.2",
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "scope": "O*NET 37-2011.00 精确职业范围，不设定中国资格。"
+            "href": "https://www.stats.gov.cn/english/PressRelease/202605/t20260518_1963740.html",
+            "id": "nbs-wages",
+            "label": "2025年城镇单位就业人员年平均工资情况"
           },
           {
-            "href": {
-              "$source": "onet-hot",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.display.source.3",
-            "label": {
-              "$source": "onet-hot",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "scope": "热门技术提及不等同于本职业能力、采用或自动化程度。"
+            "href": "https://www.onetonline.org/link/localtrends/37-2011.00",
+            "id": "onet-trends",
+            "label": "National Employment Trends 37-20…"
           }
         ],
         "transitions": [
@@ -10828,259 +10356,22 @@
         ],
         "source_links": [
           {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
+            "href": "https://www.cqyc.gov.cn/bm/qwsjkw_87651/zwgk_87667/fdzdgknr_87670/jdjc177223/jcyj_423283/202207/W020220721413861601797.pdf",
+            "id": "b2-local-1",
+            "label": "政府公开文本｜GB 37487 公共场所卫生管理规范"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
+            "href": "https://www.stats.gov.cn/english/PressRelease/202605/t20260518_1963740.html",
+            "label": "2025年城镇单位就业人员年平均工资情况"
           },
           {
-            "href": {
-              "$source": "onet-hot",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-hot",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
-          },
-          {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
-          },
-          {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
-          },
-          {
-            "href": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-custom",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-custom",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-localcert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-localcert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-localtraining",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-localtraining",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-localwages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-localwages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
+            "href": "https://www.onetonline.org/link/localtrends/37-2011.00",
+            "label": "National Employment Trends 37-20…"
           }
         ]
       },
@@ -11163,12 +10454,7 @@
         },
         "note": "2026-10-11作者核对｜O*NET 37-2011.00提供职业任务与准备背景，国家工资页的2025分位为28,640 / 32,240 / 36,840 / 44,060 / 50,270美元/年；就业为2025基期、2025—2035预测。NBS表2/5只支持中国租赁和商务服务业行业平均年工资，不能替代本职业。AI分析是任务级编辑判断。共享登记、Hero和FAQ保留原口径，未宣称全页一致。"
       },
-      "work_context_block": {
-        "$item": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.profile.work-context-block.5",
-        "block": "profile",
-        "copy_key": "career.item.work-context-block",
-        "type": "prose"
-      }
+      "work_context_block": "工作材料与制度：商业保洁、公共区域、区域消杀、清洁剂、安全技术说明书、SDS、洗地机、防滑警示、巡检表。"
     },
     "contract_version": "career.detail.display.v1",
     "locale": "zh-CN",
@@ -11179,12 +10465,26 @@
         "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/zh/career/jobs/janitors-and-cleaners-except-maids-and-housekeeping-cleaners",
     "section_titles": {
       "ai-impact": "AI影响度",
-      "china-salary": "中国大陆薪资",
+      "china-salary": "中国大陆行业工资",
       "direction-comparison": "相邻职业比较",
       "fit": "适配信号",
       "market-signals": "市场信号",
@@ -11202,11 +10502,11 @@
     "facts": [
       {
         "derivation": null,
-        "display_value": "证据不足：2025 年国家统计局公开工资为行业或人员大类聚合口径，未建立与 O*NET 37-2011.00 对应的中国大陆全国职业工资分布（本页按可见数据缺口登记）",
+        "display_value": "口径说明：2025 年国家统计局公开工资为行业或人员大类聚合口径，未建立与 O*NET 37-2011.00 对应的中国大陆全国职业工资分布（本页按可见数据缺口登记）",
         "fact_id": "cn-wage-nonprivate",
         "market": "中国大陆全国口径",
         "measure": "occupation wage availability",
-        "occupation_scope": "no exact CN mapping for O*NET 37-2011.00 Janitors And Cleaners, Except Maids And Housekeeping Cleaners",
+        "occupation_scope": "no exact CN mapping for O*NET 37-2011.00 商业与公共场所保洁员",
         "period": "2025 annual wage; published 2026-05-16; accessed 2026-08-31",
         "source_refs": [
           "nbs-wages"
@@ -11214,11 +10514,11 @@
       },
       {
         "derivation": null,
-        "display_value": "证据不足：中文页面语言不构成中国等价职业或工资映射，不得用行业均值或美国数据跨法域外推起薪、中位数或个人收入",
+        "display_value": "口径说明：中文页面语言不构成中国等价职业或工资映射，不得用行业均值或美国数据跨法域外推起薪、中位数或个人收入",
         "fact_id": "cn-wage-private",
         "market": "中国大陆全国口径",
         "measure": "cross-jurisdiction wage boundary",
-        "occupation_scope": "no exact CN mapping for O*NET 37-2011.00 Janitors And Cleaners, Except Maids And Housekeeping Cleaners",
+        "occupation_scope": "no exact CN mapping for O*NET 37-2011.00 商业与公共场所保洁员",
         "period": "2025 annual wage; published 2026-05-16; accessed 2026-08-31",
         "source_refs": [
           "nbs-wages"
@@ -11226,11 +10526,11 @@
       },
       {
         "derivation": null,
-        "display_value": "证据不足：认证不等于许可或授权；培训、证书与一次演练不自动产生高处作业许可、设备维修权或录用结果（O*NET 37-2011.00）",
+        "display_value": "口径说明：认证不等于许可或授权；培训、证书与一次演练不自动产生高处作业许可、设备维修权或录用结果（O*NET 37-2011.00）",
         "fact_id": "credential-boundary",
         "market": "美国",
         "measure": "qualification boundary",
-        "occupation_scope": "Janitors And Cleaners, Except Maids And Housekeeping Cleaners",
+        "occupation_scope": "商业与公共场所保洁员",
         "period": "O*NET credential data current 2026; accessed 2026-08-31",
         "source_refs": [
           "onet-cert"
@@ -11242,7 +10542,7 @@
         "fact_id": "employment-projection",
         "market": "美国",
         "measure": "employment projection measure",
-        "occupation_scope": "Janitors And Cleaners, Except Maids And Housekeeping Cleaners page; scope preserved",
+        "occupation_scope": "商业与公共场所保洁员 page; scope preserved",
         "period": "2025–2035",
         "source_refs": [
           "bls-design-ep"
@@ -11250,11 +10550,11 @@
       },
       {
         "derivation": null,
-        "display_value": "O*NET 37-2011.00（Janitors and Cleaners, Except Maids and Housekeeping Cleaners 精确职业）",
+        "display_value": "O*NET 37-2011.00（商业与公共场所保洁员 精确职业）",
         "fact_id": "occupation-identity",
         "market": "美国",
         "measure": "official occupation code",
-        "occupation_scope": "Janitors And Cleaners, Except Maids And Housekeeping Cleaners exact occupation",
+        "occupation_scope": "商业与公共场所保洁员 exact occupation",
         "period": "O*NET 2026 occupational profile; accessed 2026-08-31",
         "source_refs": [
           "onet-details"
@@ -11262,11 +10562,11 @@
       },
       {
         "derivation": null,
-        "display_value": "证据不足：本页不固化美国该职业静态工资数值，请以 O*NET 37-2011.00 国家工资页当期查询为准",
+        "display_value": "口径说明：本页不固化美国该职业静态工资数值，请以 O*NET 37-2011.00 国家工资页当期查询为准",
         "fact_id": "us-wage",
         "market": "美国",
         "measure": "annual wage measure",
-        "occupation_scope": "Janitors And Cleaners, Except Maids And Housekeeping Cleaners page; scope preserved",
+        "occupation_scope": "商业与公共场所保洁员 page; scope preserved",
         "period": "2025 wage data; accessed 2026-08-31",
         "source_refs": [
           "onet-wages"
@@ -11319,6 +10619,30 @@
         "source_refs": [
           "source-fermatmind-ai-rubric"
         ]
+      },
+      {
+        "derivation": null,
+        "display_value": "70226 元/年",
+        "fact_id": "b2-wage-0",
+        "market": "中国大陆",
+        "measure": "2025年城镇单位分行业年平均工资",
+        "occupation_scope": "居民服务、修理和其他服务业·城镇非私营单位",
+        "period": "2025 年度",
+        "source_refs": [
+          "b2-local-0"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "52059 元/年",
+        "fact_id": "b2-wage-1",
+        "market": "中国大陆",
+        "measure": "2025年城镇单位分行业年平均工资",
+        "occupation_scope": "居民服务、修理和其他服务业·城镇私营单位",
+        "period": "2025 年度",
+        "source_refs": [
+          "b2-local-0"
+        ]
       }
     ]
   },
@@ -11330,9 +10654,9 @@
       "label": "AI影响度"
     },
     "badges": [
-      "保洁员与楼宇清洁工（不含女佣及客房清洁员） · 化学品、设备与作业安全边界",
-      "来源范围 · 统计口径 · 人工复核",
-      "美国工资不固化 · 中国大陆缺口按证据保留"
+      "中国大陆岗位参考",
+      "城镇单位工资",
+      "离线练习"
     ],
     "metrics": [
       {
@@ -11363,7 +10687,7 @@
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "中国大陆精确职业工资（未取得）"
+        "label": "本地行业工资见下文"
       }
     ]
   },
@@ -11371,17 +10695,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "了解设施清洁的日常与周期任务、异常上报以及与维修岗位的分界。"
+      "text": "从商场、公区和办公区域清洁，到湿滑警示和洗地设备交接，了解保洁员要核对的记录、安全要求及相关行业工资。用一张示例巡检表查缺项。"
     },
     "title": {
       "availability": "available",
-      "text": "公共设施清洁工做什么：分区清洁、深度任务与报修"
+      "text": "商业与公共场所保洁员的分区、巡检与防护"
     }
   },
-  "source_content_sha256": "92b7fdf2c9cd87cd8987f4033a331e52295a54c87b2b123898400278ad5f1ab3",
+  "source_content_sha256": "f7108917ed6c488903b0dc2a3ea911f6b9532f166cc4f4581ce8b793f7cb1c0a",
   "subject": {
     "canonical_slug": "janitors-and-cleaners-except-maids-and-housekeeping-cleaners",
-    "name": "公共设施清洁工",
-    "summary": "公共设施清洁工维护办公楼、学校等的地面、公共设施和卫生区，按排班承担清洁任务并报告超出职责的故障。美国职业统计明确排除客房和家政清洁。"
+    "name": "商业与公共场所保洁员",
+    "summary": "公共场所保洁员按分区、客流和现场提示计划清洁，发现漏做或地面积水就更新巡检状态。需要交班时，工具、区域状态和警示牌位置均应有记录。"
   }
 }

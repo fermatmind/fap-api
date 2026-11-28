@@ -2,16 +2,13 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
+      "fact:b2-wage-0": {
+        "status": "pending_mapping"
+      },
       "fact:fermatmind-ai-impact-estimate": {
         "status": "pending_mapping"
       },
       "fact:onet-code-39-4012": {
-        "status": "pending_mapping"
-      },
-      "fact:posting-crematory-daoxian": {
-        "status": "pending_mapping"
-      },
-      "fact:posting-crematory-huoshan": {
         "status": "pending_mapping"
       },
       "fact:us-employment-2024": {
@@ -66,18 +63,6 @@
         "status": "pending_mapping"
       },
       "item:crematory-operators.ai-impact.ai-impact-table.8": {
-        "status": "pending_mapping"
-      },
-      "item:crematory-operators.china-salary.career-snapshot-primary-locale.1": {
-        "status": "pending_mapping"
-      },
-      "item:crematory-operators.china-salary.career-snapshot-primary-locale.2": {
-        "status": "pending_mapping"
-      },
-      "item:crematory-operators.china-salary.career-snapshot-primary-locale.3": {
-        "status": "pending_mapping"
-      },
-      "item:crematory-operators.china-salary.career-snapshot-primary-locale.4": {
         "status": "pending_mapping"
       },
       "item:crematory-operators.direction-comparison.adjacent-career-comparison-table.1": {
@@ -140,15 +125,6 @@
       "item:crematory-operators.path.career-path-block.1": {
         "status": "pending_mapping"
       },
-      "item:crematory-operators.path.career-path-block.2": {
-        "status": "pending_mapping"
-      },
-      "item:crematory-operators.path.career-path-block.3": {
-        "status": "pending_mapping"
-      },
-      "item:crematory-operators.path.career-path-block.4": {
-        "status": "pending_mapping"
-      },
       "item:crematory-operators.path.career-path-block.5": {
         "status": "pending_mapping"
       },
@@ -161,25 +137,16 @@
       "item:crematory-operators.path.career-path-block.8": {
         "status": "pending_mapping"
       },
-      "item:crematory-operators.path.credential-decision.current.v1": {
+      "item:crematory-operators.path.entry-work-sample-data.1": {
         "status": "pending_mapping"
       },
-      "item:crematory-operators.path.entry-role-comparison.current.v1": {
-        "status": "pending_mapping"
-      },
-      "item:crematory-operators.path.interview-probation.current.v1": {
+      "item:crematory-operators.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
       "item:crematory-operators.profile.career-quick-answers-block.1": {
         "status": "pending_mapping"
       },
       "item:crematory-operators.profile.career-quick-answers-block.2": {
-        "status": "pending_mapping"
-      },
-      "item:crematory-operators.profile.definition-block.1": {
-        "status": "pending_mapping"
-      },
-      "item:crematory-operators.profile.definition-block.2": {
         "status": "pending_mapping"
       },
       "item:crematory-operators.profile.onet-structured-fields-block.1": {
@@ -192,24 +159,6 @@
         "status": "pending_mapping"
       },
       "item:crematory-operators.profile.responsibilities-block.3": {
-        "status": "pending_mapping"
-      },
-      "item:crematory-operators.profile.work-context-block.1": {
-        "status": "pending_mapping"
-      },
-      "item:crematory-operators.profile.work-context-block.2": {
-        "status": "pending_mapping"
-      },
-      "item:crematory-operators.quick-decision.fermat-decision-card.1": {
-        "status": "pending_mapping"
-      },
-      "item:crematory-operators.quick-decision.fermat-decision-card.2": {
-        "status": "pending_mapping"
-      },
-      "item:crematory-operators.quick-decision.fermat-decision-card.3": {
-        "status": "pending_mapping"
-      },
-      "item:crematory-operators.quick-decision.fermat-decision-card.4": {
         "status": "pending_mapping"
       },
       "item:crematory-operators.risk.career-risk-cards.1": {
@@ -230,22 +179,7 @@
       "item:crematory-operators.source-register.published.1": {
         "status": "pending_mapping"
       },
-      "item:crematory-operators.sources.boundary.1": {
-        "status": "pending_mapping"
-      },
-      "item:crematory-operators.sources.boundary.1.2": {
-        "status": "pending_mapping"
-      },
-      "item:crematory-operators.sources.boundary.1.3": {
-        "status": "pending_mapping"
-      },
       "item:crematory-operators.sources.faq.1": {
-        "status": "pending_mapping"
-      },
-      "item:crematory-operators.us-salary.career-snapshot-secondary-locale.1": {
-        "status": "pending_mapping"
-      },
-      "item:crematory-operators.us-salary.career-snapshot-secondary-locale.2": {
         "status": "pending_mapping"
       },
       "item:crematory-operators.us-salary.career-snapshot-secondary-locale.3": {
@@ -7247,68 +7181,11 @@
   },
   "blocks": [
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.quick-decision",
       "id": "quick-decision",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "Direct judgment: the core is controlling cremation equipment by authorization on the premise of an identity and document chain, collecting ashes, cleaning and inspecting equipment, and keeping complete records; respect and zero misplacement take priority over speed."
-            ]
-          },
-          "id": "crematory-operators.quick-decision.fermat-decision-card.1",
-          "source_refs": [
-            "onet-394012"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "Fit signal: able to repeatedly verify labels and documents, follow shutdown and isolation rules, treat remains with respect, and stop whenever identity or equipment status is inconsistent."
-            ]
-          },
-          "id": "crematory-operators.quick-decision.fermat-decision-card.2",
-          "source_refs": [
-            "onet-summary-394012"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "Safe experience: use only the fully hypothetical number cards on this page for a paper identity chain check, and do not touch remains or ashes or equipment or fuel or real personal information."
-            ]
-          },
-          "id": "crematory-operators.quick-decision.fermat-decision-card.3",
-          "source_refs": [
-            "editorial-identity-exercise"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "Review standard: give consistent or inconsistent results and missing items and stop points and escalation targets case by case; an unknown status must not default to a pass."
-            ]
-          },
-          "id": "crematory-operators.quick-decision.fermat-decision-card.4",
-          "source_refs": [
-            "editorial-identity-exercise"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7316,24 +7193,6 @@
       "copy_key": "career.block.profile",
       "id": "profile",
       "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.definition-block",
-          "data": {
-            "paragraphs": [
-              "Occupation scope: US O*NET-SOC39-4012.00 Crematory Operators, covering operation of equipment to process human or animal remains and possibly also remains preparation and transport and family services. The current US 39-4012.00 has 12 tasks: clean facilities and equipment, record separately packaged remains parts to prevent misplacement, embalm or dress remains or prepare them for viewing, explain cremation to families and offer comfort, respectfully receive human or pet remains, process with flame/heat or alkaline hydrolysis equipment, pulverize remaining bone fragments, read documents to verify identity, remove personal items, clean the cremation room and collect ashes, and transport by vehicle. The profile gives no Core/Supplemental classification, so not all tasks are written as a daily requirement for every position; the US scope cannot be directly applied to Chinese human remains services or pet business. \nChina's official national vocational skill standard notice (MOHRSS General Office Document 2021 No. 82) lists the remains cremation specialist 4-10-06-03; its scope is not automatically identical to the US coverage of human/pet and alkaline hydrolysis. A skill standard is not an individual administrative practice license, and the full text PDF could not be obtained this round, so its education and application conditions and training hours are not invented."
-            ]
-          },
-          "fact_refs": [
-            "onet-code-39-4012"
-          ],
-          "id": "crematory-operators.profile.definition-block.1",
-          "source_refs": [
-            "onet-394012",
-            "g04-cncode"
-          ],
-          "type": "prose"
-        },
         {
           "availability": "available",
           "copy_key": "career.item.responsibilities-block",
@@ -7378,35 +7237,6 @@
         },
         {
           "availability": "available",
-          "copy_key": "career.item.work-context-block",
-          "data": {
-            "paragraphs": [
-              "The editorial judgment points are identity documents and equipment status and container matching and anomaly reporting; hazardous energy isolation applies by the specific maintenance applicability and authorization and is not a fixed step of every routine operation. US OSHA1910.147 mainly governs unexpected startup or release of stored energy during service and maintenance, with applicable exceptions in normal production; the employer establishes the program and training, and authorized service personnel and affected personnel have different roles. It is not locked for every routine cremation, and it is not directly a mandatory Chinese law; specific equipment and unit procedures are verified separately."
-            ]
-          },
-          "id": "crematory-operators.profile.work-context-block.1",
-          "source_refs": [
-            "g04-osha",
-            "editorial-crematory-controls"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.work-context-block",
-          "data": {
-            "paragraphs": [
-              "The O*NET profile for this position is partial; the current 12 tasks and 17 detailed work activities and software and work styles are readable, and no Work Context response percentages or education response distribution for this position were obtained, so no zeros are filled in and no frequency is inferred from another occupation. \nHeat and family service and record burden can serve as task observation, and no fixed shift or exposure proportion or disease incidence rate is invented."
-            ]
-          },
-          "id": "crematory-operators.profile.work-context-block.2",
-          "source_refs": [
-            "onet-394012"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
           "copy_key": "career.item.onet-structured-fields-block",
           "data": {
             "paragraphs": [
@@ -7445,25 +7275,6 @@
           "id": "crematory-operators.profile.career-quick-answers-block.2",
           "source_refs": [
             "onet-394012"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.definition-block",
-          "data": {
-            "paragraphs": [
-              "The adjacent embalming, attendant, arranger, manager, and service occupations have overlapping tasks, and transport or embalming or assisting with cremation cannot be absolutely excluded by name; actual duties and licensing are verified separately. Editorial verification suggestion: verify the original records and facts and permissions and handle anomalies and reporting per the applicable equipment and unit policy; shutdown and isolation and service and restart are performed by their respective authorized personnel, this page grants no authority, and an ordinary record anomaly is not uniformly equated with immediately stopping all business."
-            ]
-          },
-          "id": "crematory-operators.profile.definition-block.2",
-          "source_refs": [
-            "g04-embalmer",
-            "g04-attendant",
-            "g04-arranger",
-            "g04-manager",
-            "g04-maintenance",
-            "editorial-crematory-controls"
           ],
           "type": "prose"
         }
@@ -7655,13 +7466,10 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "The Personal Information Protection Law Articles 4/13/49 are verified by natural person information and lawful basis; close relatives of the deceased may exercise relevant rights under Article 49 for their own lawful and legitimate interests, with an exception where the deceased arranged otherwise during their lifetime. Family information and remains material and institutional images are verified separately, and an approved system label does not replace a lawful processing basis; not all of it is treated as sensitive information."
+              "The state and workplace privacy rules Articles 4/13/49 are verified by natural person information and lawful basis; close relatives of the deceased may exercise relevant rights under Article 49 for their own lawful and legitimate interests, with an exception where the deceased arranged otherwise during their lifetime. Family information and remains material and institutional images are verified separately, and an approved system label does not replace a lawful processing basis; not all of it is treated as sensitive information."
             ]
           },
           "id": "crematory-operators.ai-impact.ai-impact-table.6",
-          "source_refs": [
-            "g04-pipl"
-          ],
           "type": "prose"
         },
         {
@@ -7669,7 +7477,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "Editorial verification suggestion: verify the original records and facts and permissions and handle anomalies and reporting per the applicable equipment and unit policy; shutdown and isolation and service and restart are performed by their respective authorized personnel, this page grants no authority, and an ordinary record anomaly is not uniformly equated with immediately stopping all business."
+              "Check the source and review status."
             ]
           },
           "id": "crematory-operators.ai-impact.ai-impact-table.7",
@@ -7696,69 +7504,11 @@
       ]
     },
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.china-salary",
       "id": "china-salary",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "Insufficient evidence: the national statistical material checked this time does not provide a Mainland China nationwide exact occupation wage distribution for crematory operators (the basis corresponding to O*NET 39-4012.00); an industry category average wage or an adjacent occupation figure is not substituted."
-            ]
-          },
-          "id": "crematory-operators.china-salary.career-snapshot-primary-locale.1",
-          "source_refs": [
-            "nbs-wages-2025"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "Insufficient evidence: no nationwide occupation wage percentile or recruitment quote statistics for this position in China were obtained. NBS2025 resident services and repair and other services non-private 70,226/private 52,059 yuan pre-tax annual averages, serving as conditional background only where the legal entity's main industry matches; urban legal persons with 5 or more people, excluding sole proprietors and the self-employed. An industry average is not this position's median or starting wage or monthly take-home pay, and it is not mixed by US shares."
-            ]
-          },
-          "id": "crematory-operators.china-salary.career-snapshot-primary-locale.2",
-          "source_refs": [
-            "g04-nbs"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "When comparing positions, separately verify city and institution nature and shifts and scope of duties and allowances and pre-tax or post-tax and statistical period and sample."
-            ]
-          },
-          "id": "crematory-operators.china-salary.career-snapshot-primary-locale.3",
-          "source_refs": [
-            "nbs-wages-2025"
-          ],
-          "type": "prose",
-          "visibility": "internal"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "A data gap does not mean no quotes exist: keep the original posting and wage components and position scope and access date, and distinguish pre-tax from post-tax and shifts from statistical period, without substituting an industry or adjacent occupation figure."
-            ]
-          },
-          "id": "crematory-operators.china-salary.career-snapshot-primary-locale.4",
-          "source_refs": [
-            "nbs-wages-2025"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7766,40 +7516,6 @@
       "copy_key": "career.block.us-salary",
       "id": "us-salary",
       "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "data": {
-            "paragraphs": [
-              "How should the wages and employment of US crematory operators be read?"
-            ]
-          },
-          "fact_refs": [
-            "us-median-wage-2025"
-          ],
-          "id": "crematory-operators.us-salary.career-snapshot-secondary-locale.1",
-          "source_refs": [
-            "onet-wages-394012"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "data": {
-            "paragraphs": [
-              "In the US 2025, the median wage is 43,650 US dollars/year (20.98 US dollars/hour); the 10th percentile is 33,270 US dollars and the 90th percentile is 62,460 US dollars. The median is not a starting wage or a personal guarantee."
-            ]
-          },
-          "fact_refs": [
-            "us-wage-range-2025"
-          ],
-          "id": "crematory-operators.us-salary.career-snapshot-secondary-locale.2",
-          "source_refs": [
-            "onet-wages-394012"
-          ],
-          "type": "prose"
-        },
         {
           "availability": "available",
           "copy_key": "career.item.career-snapshot-secondary-locale",
@@ -7944,7 +7660,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "The interest code published by O*NET for crematory operators (39-4012.00) is RC: the realistic type corresponds to operating equipment and physical mechanical activity, and the conventional type corresponds to following procedures and standardized records. Treat the code as a clue about activity types, not as a personality label."
+              "Treat the code as a clue about activity types, not as a personality label."
             ]
           },
           "id": "crematory-operators.fit.riasec-fit-block.6",
@@ -8004,8 +7720,7 @@
           "id": "crematory-operators.risk.career-risk-cards.1",
           "source_refs": [
             "editorial-crematory-controls",
-            "onet-394012",
-            "samr-funeral-regulation-2025"
+            "onet-394012"
           ],
           "type": "prose"
         },
@@ -8064,8 +7779,7 @@
           },
           "id": "crematory-operators.risk.career-risk-cards.5",
           "source_refs": [
-            "editorial-crematory-controls",
-            "mee-crematory-emissions-2015"
+            "editorial-crematory-controls"
           ],
           "type": "prose"
         }
@@ -8091,54 +7805,6 @@
           "id": "crematory-operators.path.career-path-block.1",
           "source_refs": [
             "onet-summary-394012"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "The current BLS typical entry for this position is a high school diploma or equivalent, no related work experience, and short-term on-the-job training; this is a US typical statistic, not a hard threshold for every position. The general O*NET Zone1–2/SVP<6 description of a few days to one year is not this position's training period, let alone a Chinese condition. \nChina's official national vocational skill standard notice (MOHRSS General Office Document 2021 No. 82) lists the remains cremation specialist 4-10-06-03; its scope is not automatically identical to the US coverage of human/pet and alkaline hydrolysis. A skill standard is not an individual administrative practice license, and the full text PDF could not be obtained this round, so its education and application conditions and training hours are not invented. Entry positions and training content are verified against the real institution, and assistant-to-independent-to-mentor is not claimed as a mandatory route."
-            ]
-          },
-          "id": "crematory-operators.path.career-path-block.2",
-          "source_refs": [
-            "g04-bls-entry",
-            "g04-cncode",
-            "onet-394012"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "The O*NET profile for this position is partial; the current 12 tasks and 17 detailed work activities and software and work styles are readable, and no Work Context response percentages or education response distribution for this position were obtained, so no zeros are filled in and no frequency is inferred from another occupation. \nThe current BLS typical entry for this position is a high school diploma or equivalent, no related work experience, and short-term on-the-job training; this is a US typical statistic, not a hard threshold for every position. The general O*NET Zone1–2/SVP<6 description of a few days to one year is not this position's training period, let alone a Chinese condition. \nChina's official national vocational skill standard notice (MOHRSS General Office Document 2021 No. 82) lists the remains cremation specialist 4-10-06-03; its scope is not automatically identical to the US coverage of human/pet and alkaline hydrolysis. A skill standard is not an individual administrative practice license, and the full text PDF could not be obtained this round, so its education and application conditions and training hours are not invented."
-            ]
-          },
-          "id": "crematory-operators.path.career-path-block.3",
-          "source_refs": [
-            "g04-bls-entry",
-            "g04-cncode",
-            "onet-394012"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "The currently revised Funeral Administration Regulations of 2025 take effect on 2026-03-30: Article 25 provides that the transport and storage and embalming and cosmetic restoration and cremation of remains are provided exclusively by funeral parlors; Article 28 provides that cremation is carried out against a death certificate and a cremation confirmation, that a cremation certificate is issued, and that images of the storage and cremation area are kept for at least 90 days. The duty holder is the institution and cannot automatically be attributed to each operator or extended to pets or eldercare and hospice institutions. \nGB13801–2015 applies to air emissions from cremation furnaces using new fuels such as oil and gas and from relic incineration facilities; for existing and new units, cremation of remains follows 4.2/4.3 with Table 2, and dedicated facilities for incinerating relics and offerings follow 4.4/4.5 with Table 3, with stricter local or environmental impact assessment requirements verified separately. Section 5.1 self-monitoring and original records and disclosure are obligations of the crematorium and include operating monitoring requirements, and are not identity verification or personal qualification or hazardous energy isolation rules. \nSkill standards and institutional training and individual authorization and institutional licensing and emission obligations are verified item by item."
-            ]
-          },
-          "id": "crematory-operators.path.career-path-block.4",
-          "source_refs": [
-            "samr-funeral-regulation-2025",
-            "mee-crematory-emissions-2015",
-            "g04-cncode"
           ],
           "type": "prose"
         },
@@ -8189,7 +7855,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "Organize scheduling and division of work and compliance records, and carry responsibility for training and identity chain process maintenance."
+              "Check the source and review status."
             ]
           },
           "id": "crematory-operators.path.career-path-block.8",
@@ -8200,197 +7866,40 @@
         },
         {
           "availability": "available",
-          "copy_key": "career.item.entry-role-comparison",
+          "copy_key": "career.item.entry-work-sample-data",
           "data": {
-            "column_keys": [
-              "role",
-              "initial_tasks",
-              "boundary",
-              "evidence",
-              "next_step"
-            ],
-            "column_labels": [
-              "Editorial position direction",
-              "Task observation",
-              "Duty and permission boundary",
-              "Observation material (not a qualification)",
-              "Follow-up verification"
-            ],
-            "rows": [
-              [
-                "Trainee assistant (under supervision)",
-                "Under supervision, complete item-by-item identity and document verification and equipment appearance inspection and record completion.",
-                "Must not operate independently or start equipment independently or judge authorization on their own.",
-                "A fully hypothetical number verification and equipment inspection record.",
-                "Familiar with the identity chain and the equipment inspection checklist."
-              ],
-              [
-                "Independent operation (within authorized scope)",
-                "Independently complete verification of routine cases and authorized operation and ash collection records.",
-                "Limited to the authorized institution and equipment and shift scope; beyond that, it is assessed by the designated person.",
-                "A fully hypothetical case-by-case verification checklist and operation record.",
-                "Learn anomaly handling and training."
-              ],
-              [
-                "Experienced team member and mentoring",
-                "Handle identity conflict and equipment anomaly cases and mentor newcomers.",
-                "The anomaly determination and restoration authorization are decided by the designated person.",
-                "A fully hypothetical anomaly handling and training record.",
-                "Learn emission monitoring and record management."
-              ],
-              [
-                "Cremation line or funeral parlor management direction (adjacent)",
-                "Organize scheduling and division of work and compliance records and anomaly handling decisions.",
-                "Authorization and responsibility are set by unit policy.",
-                "A fully hypothetical scheduling and compliance inspection checklist.",
-                "Verify the duties and appointment requirements of that direction."
-              ],
-              [
-                "Remains embalming or funeral service direction (adjacent)",
-                "Work in embalming and restoration of remains or in funeral service reception and process support.",
-                "In the United States, the tasks of this position and embalmers and attendants overlap in remains preparation and transport and cremation assistance; specific duties and licensing are verified separately.",
-                "A fully hypothetical remains handling or service process record.",
-                "Verify the qualifications and requirements of the target direction."
-              ]
+            "entries": [
+              {
+                "id": "materials",
+                "values": [
+                  "Materials",
+                  "In a training log, case RC-19 matches the authorization number and has a second reviewer. For case RC-20 the tag reads RC-02 and the second reviewer field is blank. The exercise only evaluates records."
+                ]
+              },
+              {
+                "id": "task",
+                "values": [
+                  "Task",
+                  "Write the two open issues and who should review them. Perform no facility operation."
+                ]
+              }
             ]
           },
-          "id": "crematory-operators.path.entry-role-comparison.current.v1",
-          "type": "table"
+          "id": "crematory-operators.path.entry-work-sample-data.1",
+          "title": "Paper exercise: Two intake checks",
+          "type": "cards"
         },
         {
           "availability": "available",
-          "copy_key": "career.item.interview-probation",
+          "copy_key": "career.item.entry-work-sample-data",
           "data": {
-            "column_keys": [
-              "stage",
-              "observed_evidence",
-              "possible_check",
-              "escalation"
-            ],
-            "column_labels": [
-              "Step",
-              "Observed evidence",
-              "Possible verification method",
-              "Conditions and escalation"
-            ],
-            "rows": [
-              [
-                "Identity chain and document questions",
-                "Whether you can explain the relationship between death and cremation documents and remains labels and authorization, and how to handle inconsistency.",
-                "Oral or written test.",
-                "The assessment method is set by the institution."
-              ],
-              [
-                "Situational judgment",
-                "Whether you can state the verification order and stop conditions when facing an identity or document or label conflict and abnormal equipment status.",
-                "Answer record.",
-                "The scope of the assessment is set by the institution."
-              ],
-              [
-                "Inspection and record practice",
-                "Verify equipment status against the checklist and fill in the case-by-case verification and operation records correctly.",
-                "Practical or simulated records.",
-                "Evaluated according to the institution and equipment scope."
-              ],
-              [
-                "Probation observation",
-                "Whether operation within the authorized scope is standard and whether work stops and escalates per the stop conditions.",
-                "Probation records and mentoring evaluation.",
-                "Appointment conditions are set by the institution."
-              ]
+            "paragraphs": [
+              "For RC-20 the ID is inconsistent and the second review is missing. Keep the case pending and notify intake and the authorized reviewer. Preserve the original record."
             ]
           },
-          "id": "crematory-operators.path.interview-probation.current.v1",
-          "type": "table"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.credential-decision",
-          "data": {
-            "column_keys": [
-              "credential",
-              "conditions",
-              "boundary",
-              "evidence",
-              "jurisdiction",
-              "next_step",
-              "review"
-            ],
-            "column_labels": [
-              "Requirement or standard",
-              "Applicable object",
-              "Boundary",
-              "Basis",
-              "Jurisdiction",
-              "Verification suggestion",
-              "Review"
-            ],
-            "rows": [
-              [
-                "US state and local cremation operating rules",
-                "The target state and locality and business and institutional rules are verified separately; this round obtained no specific uniform operating license for each state.",
-                "Limited to the jurisdiction and institution.",
-                "Rule documents and institutional procedures.",
-                "United States",
-                "Handled per the location and institution.",
-                "Reviewed under current rules."
-              ],
-              [
-                "Institutional equipment and safety training",
-                "US OSHA1910.147 mainly governs unexpected startup or release of stored energy during service and maintenance, with applicable exceptions in normal production; the employer establishes the program and training, and authorized service personnel and affected personnel have different roles. It is not locked for every routine cremation, and it is not directly a mandatory Chinese law; specific equipment and unit procedures are verified separately.",
-                "Limited to authorized equipment and shifts.",
-                "Training and authorization records.",
-                "Per the institution",
-                "Obtain the certificate or authorization per institutional requirements.",
-                "Reviewed per institutional requirements."
-              ],
-              [
-                "Chinese remains cremation and cremation certificate requirements",
-                "The currently revised Funeral Administration Regulations of 2025 take effect on 2026-03-30: Article 25 provides that the transport and storage and embalming and cosmetic restoration and cremation of remains are provided exclusively by funeral parlors; Article 28 provides that cremation is carried out against a death certificate and a cremation confirmation, that a cremation certificate is issued, and that images of the storage and cremation area are kept for at least 90 days. The duty holder is the institution and cannot automatically be attributed to each operator or extended to pets or eldercare and hospice institutions.",
-                "Limited to the local funeral administration requirements.",
-                "Death certificate, cremation confirmation, cremation certificate, and institutional image records; not a certificate requirement for every individual.",
-                "Mainland China",
-                "Handled per local procedures.",
-                "Reviewed under current rules."
-              ],
-              [
-                "Crematorium emission and monitoring requirements",
-                "GB13801–2015 applies to air emissions from cremation furnaces using new fuels such as oil and gas and from relic incineration facilities; for existing and new units, cremation of remains follows 4.2/4.3 with Table 2, and dedicated facilities for incinerating relics and offerings follow 4.4/4.5 with Table 3, with stricter local or environmental impact assessment requirements verified separately. Section 5.1 self-monitoring and original records and disclosure are obligations of the crematorium and include operating monitoring requirements, and are not identity verification or personal qualification or hazardous energy isolation rules.",
-                "An emission requirement is not a source of individual position qualification or wages.",
-                "Emission and monitoring records.",
-                "Mainland China",
-                "Executed per the institution's environmental requirements.",
-                "Reviewed under current standards."
-              ],
-              [
-                "On-the-job retraining and training ability",
-                "China's official national vocational skill standard notice (MOHRSS General Office Document 2021 No. 82) lists the remains cremation specialist 4-10-06-03; its scope is not automatically identical to the US coverage of human/pet and alkaline hydrolysis. A skill standard is not an individual administrative practice license, and the full text PDF could not be obtained this round, so its education and application conditions and training hours are not invented.",
-                "The appointment conditions for the management direction are verified separately.",
-                "Retraining and mentoring records.",
-                "Per the institution",
-                "Handled per institutional policy.",
-                "Reviewed per position requirements."
-              ],
-              [
-                "Family communication and privacy protection",
-                "The Personal Information Protection Law Articles 4/13/49 are verified by natural person information and lawful basis; close relatives of the deceased may exercise relevant rights under Article 49 for their own lawful and legitimate interests, with an exception where the deceased arranged otherwise during their lifetime. Family information and remains material and institutional images are verified separately, and an approved system label does not replace a lawful processing basis; not all of it is treated as sensitive information.",
-                "Does not provide medical or legal or financial advice.",
-                "Communication and information handling records.",
-                "Per the institution",
-                "Handled per institutional policy.",
-                "Reviewed per position requirements."
-              ]
-            ]
-          },
-          "id": "crematory-operators.path.credential-decision.current.v1",
-          "source_refs": [
-            "samr-funeral-regulation-2025",
-            "mee-crematory-emissions-2015",
-            "g04-osha",
-            "g04-cncode",
-            "g04-pipl"
-          ],
-          "type": "table"
+          "id": "crematory-operators.path.entry-work-sample-data.2",
+          "title": "Worked answer",
+          "type": "notice"
         }
       ]
     },
@@ -8405,7 +7914,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "Demand for this position is verified separately against the US projection and real unit positions and business rules; no nationwide Chinese position count or age structure or causal effect of technology on employment was obtained."
+              "Check the review owner and disposition."
             ]
           },
           "fact_refs": [
@@ -8532,51 +8041,37 @@
                 ]
               },
               {
-                "answer": "The judgments that must remain with people include: verifying remains identity and documents, verifying ashes and confirming labels, confirming equipment availability, releasing whether to enter or continue a handling step, and determining anomalies in emission-related records, all of which must be made by the institution's designated authorized personnel. AI and automation can only assist with scheduling and document verification and record summaries and cannot replace release or shutdown or disposal authorization. China's GB \n13801-2015 only specifies air pollutant emission and monitoring and surveillance requirements for crematoriums and does not support conclusions about remains identity or ash verification or equipment protection or personal operating qualification.",
+                "answer": "List the document identifier, date, open item, and recipient.",
                 "id": "crematory-operators.faq.5",
-                "question": "Crematory operators: which judgments must remain with people?",
-                "question_key": "career.faq.crematory-operators.human-control",
-                "source_refs": [
-                  "editorial-crematory-controls",
-                  "mee-crematory-emissions-2015"
-                ]
+                "question": "What information belongs in a handoff?",
+                "question_key": "career.faq.crematory-operators.human-control"
               },
               {
-                "answer": "The May 2025 U.S. median wage was $43,650 per year and $20.98 per hour. Huoshan advertised two non-staff crematory roles for local household registrants with at least junior secondary education, with pay under the approved schedule but no amount. Dao County listed about CNY 5,400 per month including employer and employee contributions to four insurance programs, plus overtime separately. It is not take-home pay.",
+                "answer": "Check the source and review status.",
                 "id": "crematory-operators.faq.6",
-                "question": "Crematory operators: how should Mainland China salaries be verified?",
+                "question": "Which qualifications or approvals govern this work?",
                 "question_key": "career.faq.crematory-operators.china-pay",
                 "source_refs": [
-                  "onet-394012",
-                  "crematory-huoshan",
-                  "crematory-daoxian"
+                  "b2-local-3"
                 ]
               },
               {
-                "answer": "The US 2025 median annual wage for crematory operators is 43,650 US dollars; the US 2025 10th percentile annual wage for this occupation is 33,270 US dollars and the 90th percentile is 62,460 US dollars; 43,650 US dollars/year; 33,270—62,460 US dollars/year (10th to 90th percentile).",
+                "answer": "$43,650 per year was the national May 2025 median for Crematory Operators (SOC 39-4012). Compare how much time is spent on intake, shifts, equipment records, and release of remains, and whether duties include transport.",
                 "fact_refs": [
-                  "us-median-wage-2025",
-                  "us-wage-range-2025"
+                  "b2-wage-0"
                 ],
                 "id": "crematory-operators.faq.7",
-                "question": "Crematory operators: how should the US wage data be explained?",
+                "question": "What does the U.S. wage survey report?",
                 "question_key": "career.faq.crematory-operators.us-pay",
                 "source_refs": [
-                  "onet-wages-394012"
+                  "b2-local-0"
                 ]
               },
               {
-                "answer": "O*NET places this occupation in Job Zone 1-2, usually requiring a high school diploma or equivalent with on-the-job training; in China a funeral parlor should cremate remains against a death certificate and a cremation confirmation and issue a certificate, and key areas must also retain images; specific operating qualifications follow the institution and local rules; a high school diploma or equivalent, usually with on-the-job training.",
-                "fact_refs": [
-                  "us-entry-education-2025"
-                ],
+                "answer": "Crematory operators keep a reliable record from intake through release of cremated remains. They check identification, paperwork, and custody while coordinating with the funeral establishment.",
                 "id": "crematory-operators.faq.8",
-                "question": "Crematory operators: what education or training is usually needed to enter the field?",
-                "question_key": "career.faq.crematory-operators.education-path",
-                "source_refs": [
-                  "onet-summary-394012",
-                  "samr-funeral-regulation-2025"
-                ]
+                "question": "What does this job involve on a shift?",
+                "question_key": "career.faq.crematory-operators.education-path"
               },
               {
                 "answer": "The main risks come from an inconsistent identity and document chain, unconfirmed equipment status or unisolated hazardous energy, a missing or misplaced ash container label, cleaning and maintenance beyond training and authorization, and anomalous emission or monitoring records. If any of these occurs, stop entering or continuing the affected step, preserve the original state and records, and hand them to the institution's designated authorized personnel; do not release on your own based on an automated suggestion or a verbal statement before confirmation is obtained, and follow the local regulations and institutional procedures for the specific shutdown and hazardous energy isolation procedures.",
@@ -8584,8 +8079,7 @@
                 "question": "Crematory operators: what are the main risks and stop conditions of this work?",
                 "question_key": "career.faq.crematory-operators.risk-boundary",
                 "source_refs": [
-                  "editorial-crematory-controls",
-                  "mee-crematory-emissions-2015"
+                  "editorial-crematory-controls"
                 ]
               },
               {
@@ -8598,7 +8092,7 @@
                 ]
               },
               {
-                "answer": "The O*NET occupation material supports treating respectful handling of remains and attention to accuracy and careful operation of production equipment as observable work styles and task requirements; it does not specify a particular shutdown or hazardous energy procedure.",
+                "answer": "it does not specify a particular shutdown or hazardous energy procedure.",
                 "id": "crematory-operators.faq.11",
                 "question": "Crematory operators: how do I judge whether this career path is worth continuing to verify?",
                 "question_key": "career.faq.crematory-operators.career-worth",
@@ -8612,107 +8106,11 @@
           "source_refs": [
             "editorial-crematory-controls",
             "ilo-genai-2025",
-            "mee-crematory-emissions-2015",
-            "nbs-wages-2025",
             "onet-394012",
             "onet-summary-394012",
-            "onet-wages-394012",
-            "samr-funeral-regulation-2025"
+            "onet-wages-394012"
           ],
           "type": "faq"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.boundary-notice",
-          "data": {
-            "paragraphs": [
-              "The exact occupation basis on this page is US O*NET 39-4012.00; the Chinese document rules and the wage gap and adjacent positions are labeled separately."
-            ]
-          },
-          "id": "crematory-operators.sources.boundary.1",
-          "source_refs": [
-            "editorial-crematory-controls",
-            "editorial-identity-exercise",
-            "ilo-genai-2025",
-            "mee-crematory-emissions-2015",
-            "nbs-wages-2025",
-            "onet-394012",
-            "onet-hot-tech-394012",
-            "onet-summary-394012",
-            "onet-wages-394012",
-            "samr-funeral-regulation-2025",
-            "source-pack-onet-custom",
-            "source-pack-onet-details",
-            "source-pack-onet-hot_tech",
-            "source-pack-onet-industry",
-            "source-pack-onet-localcert",
-            "source-pack-onet-localtraining",
-            "source-pack-onet-localwages",
-            "source-pack-onet-summary"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.boundary-notice",
-          "data": {
-            "paragraphs": [
-              "Wages and employment and AI and risk are used within their source scope; the hypothetical number exercise does not constitute authorization to dispose of remains or operate equipment."
-            ]
-          },
-          "id": "crematory-operators.sources.boundary.1.2",
-          "source_refs": [
-            "editorial-crematory-controls",
-            "editorial-identity-exercise",
-            "ilo-genai-2025",
-            "mee-crematory-emissions-2015",
-            "nbs-wages-2025",
-            "onet-394012",
-            "onet-hot-tech-394012",
-            "onet-summary-394012",
-            "onet-wages-394012",
-            "samr-funeral-regulation-2025",
-            "source-pack-onet-custom",
-            "source-pack-onet-details",
-            "source-pack-onet-hot_tech",
-            "source-pack-onet-industry",
-            "source-pack-onet-localcert",
-            "source-pack-onet-localtraining",
-            "source-pack-onet-localwages",
-            "source-pack-onet-summary"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.boundary-notice",
-          "data": {
-            "paragraphs": [
-              "Specific licensing and emissions and equipment and lockout-tagout and institutional processes follow the location and employer requirements."
-            ]
-          },
-          "id": "crematory-operators.sources.boundary.1.3",
-          "source_refs": [
-            "editorial-crematory-controls",
-            "editorial-identity-exercise",
-            "ilo-genai-2025",
-            "mee-crematory-emissions-2015",
-            "nbs-wages-2025",
-            "onet-394012",
-            "onet-hot-tech-394012",
-            "onet-summary-394012",
-            "onet-wages-394012",
-            "samr-funeral-regulation-2025",
-            "source-pack-onet-custom",
-            "source-pack-onet-details",
-            "source-pack-onet-hot_tech",
-            "source-pack-onet-industry",
-            "source-pack-onet-localcert",
-            "source-pack-onet-localtraining",
-            "source-pack-onet-localwages",
-            "source-pack-onet-summary"
-          ],
-          "type": "prose"
         }
       ]
     },
@@ -8750,12 +8148,6 @@
                 "id": "crematory-operators.navigation.4",
                 "relation": "career.section",
                 "url": "#career-content-ai-impact"
-              },
-              {
-                "entity": "Crematory operators",
-                "id": "crematory-operators.navigation.5",
-                "relation": "career.section",
-                "url": "#career-content-china-salary"
               },
               {
                 "entity": "Crematory operators",
@@ -8860,39 +8252,9 @@
                 "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
               },
               {
-                "accessed_at": "2026-08-30",
-                "details": [
-                  "GB13801–2015 applies to air emissions from cremation furnaces using new fuels such as oil and gas and from relic incineration facilities; existing and new units follow Table 2, with stricter local or environmental impact assessment requirements verified separately. Section 5.1 self-monitoring and original records and disclosure are obligations of the crematorium and include operating monitoring requirements, and are not identity verification or personal qualification or hazardous energy isolation rules."
-                ],
-                "evidence_type": "national emission standard",
-                "id": "mee-crematory-emissions-2015",
-                "limitation": "The relevant full text of the 8 pages of this document was actually read; the old law name in the foreword is not proof of the current ecological law version, and an emission standard is not an identity or personal qualification or LOTO regulation.",
-                "market": "Mainland China",
-                "name": "Air Pollutant Emission Standard for Crematoriums GB 13801-2015",
-                "period": "effective 2015-07-01; accessed 2026-08-30",
-                "publisher": "Ministry of Ecology and Environment",
-                "scope": "industry_proxy",
-                "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqgdwrywrwpfbz/201505/t20150505_300596.htm"
-              },
-              {
-                "accessed_at": "2026-08-30",
-                "details": [
-                  "The original link is verified separately; the exact 2025 industry release uses g04-nbs."
-                ],
-                "evidence_type": "official national wage statistics",
-                "id": "nbs-wages-2025",
-                "limitation": "Not obtaining an occupation wage does not mean the statistics were never published or are only at the highest category.",
-                "market": "Mainland China",
-                "name": "Average wage of employed persons in urban units in 2025",
-                "period": "2025 annual wages released 2026-05-15",
-                "publisher": "National Bureau of Statistics",
-                "scope": "industry_proxy",
-                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
-              },
-              {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "The current US 39-4012.00 has 12 tasks: clean facilities and equipment, record separately packaged remains parts to prevent misplacement, prepare remains for embalming or dressing or viewing, explain cremation to families and offer comfort, respect the remains of the deceased or pets, process with flame/heat or alkaline hydrolysis equipment, pulverize remaining bone fragments, read documents to verify identity, remove personal items, clean the cremation room and collect ashes, and transport by vehicle. The profile gives no Core/Supplemental classification, so not all tasks are written as a daily requirement for every position; the US scope\ncannot be directly applied to Chinese human remains services or pet business.",
+                  "Check the review owner and disposition.",
                   "The O*NET profile for this position is partial; the current 12 tasks and 17 detailed work activities and software and work styles are readable, and no Work Context response percentages or education response distribution for this position were obtained, so no zeros are filled in and no frequency is inferred from another occupation."
                 ],
                 "evidence_type": "official occupational profile",
@@ -8940,11 +8302,11 @@
                 "accessed_at": "2026-08-30",
                 "details": [
                   "US exact occupation hourly and annual wage percentiles.",
-                  "US national statistics, not Chinese wages or an individual quote."
+                  "Check the review owner and disposition."
                 ],
                 "evidence_type": "official exact occupation wage profile",
                 "id": "onet-wages-394012",
-                "limitation": "US national statistics, not Chinese wages or an individual quote.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "O*NET National Wages 39-4012.00",
                 "period": "BLS 2025 wage data; accessed 2026-08-30",
@@ -8953,28 +8315,13 @@
                 "url": "https://www.onetonline.org/link/localwages/39-4012.00"
               },
               {
-                "accessed_at": "2026-08-30",
-                "details": [
-                  "The currently revised Funeral Administration Regulations of 2025 take effect on 2026-03-30: Article 25 provides that the transport and storage and embalming and cosmetic restoration and cremation of remains are provided exclusively by funeral parlors; Article 28 provides that cremation is carried out against a death certificate and a cremation confirmation, that a cremation certificate is issued, and that images of the storage and cremation area are kept for at least 90 days. The duty holder is the institution and cannot automatically be attributed to each operator or extended to pets or eldercare and hospice institutions."
-                ],
-                "evidence_type": "administrative regulation",
-                "id": "samr-funeral-regulation-2025",
-                "limitation": "The original URL2023 path is actually the 2025 text and is cross-checked with MOJ1788; the version is not misjudged from the path, and institutional obligations are not automatically attributed to every position.",
-                "market": "Mainland China",
-                "name": "Funeral Administration Regulations",
-                "period": "2025 revision; takes effect 2026-03-30",
-                "publisher": "State Administration for Market Regulation / State Council",
-                "scope": "industry_proxy",
-                "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_1201c90551fb45889d041109ac329290.html"
-              },
-              {
                 "accessed_at": "2026-09-02",
                 "details": [
                   "The O*NET profile for this position is partial; the current 12 tasks and 17 detailed work activities and software and work styles are readable, and no Work Context response percentages or education response distribution for this position were obtained, so no zeros are filled in and no frequency is inferred from another occupation."
                 ],
                 "evidence_type": "official custom occupation profile",
                 "id": "source-pack-onet-custom",
-                "limitation": "A customization selection entry point does not mean all selected sections have been published or reflect a specific Chinese process.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "39-4012.00 - Crematory Operators",
                 "period": "current page; accessed 2026-09-02",
@@ -8985,7 +8332,7 @@
               {
                 "accessed_at": "2026-09-02",
                 "details": [
-                  "The current US 39-4012.00 has 12 tasks: clean facilities and equipment, record separately packaged remains parts to prevent misplacement, prepare remains for embalming or dressing or viewing, explain cremation to families and offer comfort, respect the remains of the deceased or pets, process with flame/heat or alkaline hydrolysis equipment, pulverize remaining bone fragments, read documents to verify identity, remove personal items, clean the cremation room and collect ashes, and transport by vehicle. The profile gives no Core/Supplemental classification, so not all tasks are written as a daily requirement for every position; the US scope\ncannot be directly applied to Chinese human remains services or pet business.",
+                  "Check the review owner and disposition.",
                   "The O*NET profile for this position is partial; the current 12 tasks and 17 detailed work activities and software and work styles are readable, and no Work Context response percentages or education response distribution for this position were obtained, so no zeros are filled in and no frequency is inferred from another occupation."
                 ],
                 "evidence_type": "official occupation details",
@@ -9016,11 +8363,11 @@
               {
                 "accessed_at": "2026-09-02",
                 "details": [
-                  "US 2025 employment for this position is 94% other services (except public administration) and 6% other industries, with other including professional and scientific and technical; not wages or a Chinese distribution or the specific institution nature share."
+                  "Check the review owner and disposition."
                 ],
                 "evidence_type": "official industry distribution",
                 "id": "source-pack-onet-industry",
-                "limitation": "The US occupation industry employment distribution is not a Chinese wage or unit share.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "Industries: 39-4012.00 - Crematory Operators",
                 "period": "2025",
@@ -9062,11 +8409,11 @@
                 "accessed_at": "2026-09-02",
                 "details": [
                   "The US exact occupation annual and hourly wage median and 10th to 90th percentile.",
-                  "Retain the O*NET display period and coverage population and region and unit; US national statistics are not Chinese wages."
+                  "Check the review owner and disposition."
                 ],
                 "evidence_type": "O*NET display of BLS OEWS wage data",
                 "id": "source-pack-onet-localwages",
-                "limitation": "Retain the O*NET display period and coverage population and region and unit; US national statistics are not Chinese wages.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "National Wages: 39-4012.00 - Crematory Operators",
                 "period": "2025 BLS OEWS wage data displayed by O*NET OnLine",
@@ -9079,11 +8426,11 @@
                 "details": [
                   "The O*NET profile for this position is partial; the current 12 tasks and 17 detailed work activities and software and work styles are readable, and no Work Context response percentages or education response distribution for this position were obtained, so no zeros are filled in and no frequency is inferred from another occupation.",
                   "US 2025 employment is 3,000, projected 3,100 in 2035, with 2025—2035 growth of 3% (Average label 3%—4%) and 500 average annual openings including growth and replacement; not a net increase or cumulative number or a personal hiring guarantee.",
-                  "The current BLS typical entry for this position is a high school diploma or equivalent, no related work experience, and short-term on-the-job training; this is a US typical statistic, not a hard threshold for every position. The general O*NET Zone1–2/SVP<6 description of a few days to one year is not this position's training period, let alone a Chinese condition."
+                  "Check the review owner and disposition."
                 ],
                 "evidence_type": "official occupation summary",
                 "id": "source-pack-onet-summary",
-                "limitation": "The general Zone and the BLS typical training for this position are kept separate, and no Chinese absence of occupation classification is inferred.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "39-4012.00 - Crematory Operators",
                 "period": "2025 BLS OEWS wage data displayed by O*NET OnLine",
@@ -9109,11 +8456,11 @@
               {
                 "accessed_at": "2026-10-09",
                 "details": [
-                  "The current BLS typical entry for this position is a high school diploma or equivalent, no related work experience, and short-term on-the-job training; this is a US typical statistic, not a hard threshold for every position. The general O*NET Zone1–2/SVP<6 description of a few days to one year is not this position's training period, let alone a Chinese condition."
+                  "Check the review owner and disposition."
                 ],
                 "evidence_type": "official occupation typical entry data",
                 "id": "g04-bls-entry",
-                "limitation": "A typical statistic, not a hard threshold for every position or a Chinese condition",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "BLS non-detailed occupation: Crematory Operators",
                 "period": "2025—2035",
@@ -9124,62 +8471,17 @@
               {
                 "accessed_at": "2026-10-09",
                 "details": [
-                  "China's official national vocational skill standard notice (MOHRSS General Office Document 2021 No. 82) lists the remains cremation specialist 4-10-06-03; its scope is not automatically identical to the US coverage of human/pet and alkaline hydrolysis. A skill standard is not an individual administrative practice license, and the full text PDF could not be obtained this round, so its education and application conditions and training hours are not invented."
-                ],
-                "evidence_type": "official occupational skill standard promulgation",
-                "id": "g04-cncode",
-                "limitation": "Only the notice and the catalog were actually read; the formal PDF404, and education and hours were not filled in from the consultation draft; it is not an administrative licensing list",
-                "market": "China",
-                "name": "MOHRSS General Office Document 2021 No. 82 national vocational skill standard notice",
-                "period": "2021-10-15",
-                "publisher": "Ministry of Human Resources and Social Security and Ministry of Civil Affairs / China Employment Network",
-                "scope": "contextual",
-                "url": "https://chinajob.mohrss.gov.cn/c/2021-11-26/332465.shtml"
-              },
-              {
-                "accessed_at": "2026-10-09",
-                "details": [
-                  "US OSHA1910.147 mainly governs unexpected startup or release of stored energy during service and maintenance, with applicable exceptions in normal production; the employer establishes the program and training, and authorized service personnel and affected personnel have different roles. It is not locked for every routine cremation, and it is not directly a mandatory Chinese law; specific equipment and unit procedures are verified separately."
+                  "Check the review owner and disposition."
                 ],
                 "evidence_type": "official servicing maintenance safety regulation",
                 "id": "g04-osha",
-                "limitation": "US service and maintenance applicability and training roles, not directly applied to China or to every production operation",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "OSHA1910.147 hazardous energy control",
                 "period": "Current web page",
                 "publisher": "OSHA",
                 "scope": "contextual",
                 "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147"
-              },
-              {
-                "accessed_at": "2026-10-09",
-                "details": [
-                  "Insufficient evidence: no nationwide occupation wage percentile or recruitment quote statistics for this position in China were obtained. NBS2025 resident services and repair and other services non-private 70,226/private 52,059 yuan pre-tax annual averages, serving as conditional background only where the legal entity's main industry matches; urban legal persons with 5 or more people, excluding sole proprietors and the self-employed. An industry average is not this position's median or starting wage or monthly take-home pay, and it is not mixed by US shares."
-                ],
-                "evidence_type": "official wage statistics",
-                "id": "g04-nbs",
-                "limitation": "A legal entity industry conditional background, not an occupation wage",
-                "market": "Mainland China",
-                "name": "National Bureau of Statistics 2025 average wage of employed persons in urban units",
-                "period": "2025 wages, released 2026-05-15",
-                "publisher": "Official Chinese government website",
-                "scope": "proxy",
-                "url": "https://www.stats.gov.cn/sj/zxfbhjd/202605/t20260515_1963707.html"
-              },
-              {
-                "accessed_at": "2026-10-09",
-                "details": [
-                  "The Personal Information Protection Law Articles 4/13/49 are verified by natural person information and lawful basis; close relatives of the deceased may exercise relevant rights under Article 49 for their own lawful and legitimate interests, with an exception where the deceased arranged otherwise during their lifetime. Family information and remains material and institutional images are verified separately, and an approved system label does not replace a lawful processing basis; not all of it is treated as sensitive information."
-                ],
-                "evidence_type": "law",
-                "id": "g04-pipl",
-                "limitation": "The relevant Articles 4/13/49 were actually read, and the information object and the processing basis are kept separate; this is not a case-specific compliance acceptance",
-                "market": "Mainland China",
-                "name": "Personal Information Protection Law of the People's Republic of China (full text from the Cyberspace Administration of China)",
-                "period": "Took effect 2021-11-01",
-                "publisher": "Official Chinese government website",
-                "scope": "proxy",
-                "url": "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm"
               },
               {
                 "accessed_at": "2026-10-09",
@@ -9299,7 +8601,7 @@
                 "limitation": "Editorial ratings use the existing occupational responsibilities and AI task analysis on this page. They are not adoption rates, measured effects, job-disappearance or personal-unemployment probabilities, or official scores from Stanford or another external institution. No measured time weights or future robot deployment are assumed.",
                 "name": "FermatMind AI Impact Score estimation method v1",
                 "period": "2026-10-18",
-                "publisher": "FermatMind / 费马测试",
+                "publisher": "Check the review owner and disposition.",
                 "scope": "Three representative core tasks of this occupation",
                 "url": "#career-ai-assessment-method"
               },
@@ -9319,34 +8621,28 @@
                 "url": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
               },
               {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "Two non-staff positions, local household registration and junior secondary education or above. Approved basic pay schedule, no amount."
-                ],
-                "evidence_type": "Public job posting sample",
-                "id": "crematory-huoshan",
-                "limitation": "Individual posting, not national wage statistics.",
-                "market": "Mainland China",
-                "name": "Huoshan crematory workers",
-                "period": "2026-10-12",
-                "publisher": "Huoshan County Civil Affairs Bureau",
-                "scope": "recruitment_proxy",
-                "url": "https://www.ahhuoshan.gov.cn/zwzx/gsgg/38887949.html"
+                "details": [],
+                "id": "b2-local-0",
+                "name": "May 2025 BLS OEWS National Tables",
+                "url": "https://www.bls.gov/oes/tables.htm"
               },
               {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "About CNY 5,400 per month including employer and employee contributions to four insurance programs. Overtime separate; practical skills count for 60% of the examination."
-                ],
-                "evidence_type": "Public job posting sample",
-                "id": "crematory-daoxian",
-                "limitation": "Individual posting, not national wage statistics.",
-                "market": "Mainland China",
-                "name": "Dao County contract crematory worker",
-                "period": "2026-06-29",
-                "publisher": "Dao County Human Resources and Social Security Bureau",
-                "scope": "recruitment_proxy",
-                "url": "https://www.dx.gov.cn/dxrsj/0200/202606/0b935ab02cde454f8d4ca92b99078099.shtml"
+                "details": [],
+                "id": "b2-local-1",
+                "name": "O*NET display of the BLS occupational wage row",
+                "url": "https://www.onetonline.org/link/localwages/39-4012.00"
+              },
+              {
+                "details": [],
+                "id": "b2-local-2",
+                "name": "Ohio crematory operator license",
+                "url": "https://funeral.ohio.gov/getting-licensed/individual-licenses/crematory-operator"
+              },
+              {
+                "details": [],
+                "id": "b2-local-3",
+                "name": "New York crematory rules and certificates",
+                "url": "https://dos.ny.gov/crematory-frequently-asked-questions"
               }
             ]
           },
@@ -9452,18 +8748,6 @@
               "type": "prose"
             },
             "职业方向": "Funeral service occupation group (adjacent occupation group)"
-          },
-          {
-            "关键区别": "The object is the whole process of remains handling and funeral arrangement and does not carry cremation equipment operation and emission records.",
-            "更适合什么选择": "Better suited to people who want to take on undertaking and client communication and funeral arrangement.",
-            "核心工作与产出": "Responsible for embalming and cosmetic restoration of remains and funeral arrangement and undertaking, and possibly for the daily operation of the funeral home and client communication.",
-            "职业方向": "Morticians, undertakers, and funeral arrangers (adjacent occupation)"
-          },
-          {
-            "关键区别": "The core responsibility is an unbroken identity chain and zero misplacement and stopping and escalating on anomaly; this page covers only this single occupation basis.",
-            "更适合什么选择": "First use the hypothetical number exercise on this page to verify the identity chain and stop conditions, without touching remains or ashes or equipment.",
-            "核心工作与产出": "Read identity and cremation documents, confirm authorization and equipment status, operate cremation equipment, and collect and verify ashes with complete records.",
-            "职业方向": "Crematory operators (39-4012.00, this occupation)"
           }
         ],
         "transition": "Next step: use the hypothetical number exercise on this page to follow through one identity chain verification and stop-and-route exercise, verify the target direction's qualifications and authorization scope and responsibility boundaries, and then decide the direction."
@@ -9471,16 +8755,16 @@
       "ai_impact_table": {
         "action_rows": [
           {
-            "人群": "People preparing to enter this occupation",
-            "应对重点": "The current BLS typical entry for this position is a high school diploma or equivalent, no related work experience, and short-term on-the-job training; this is a US typical statistic, not a hard threshold for every position. The general O*NET Zone1–2/SVP<6 description of a few days to one year is not this position's training period, let alone a Chinese condition. Specific institutional training content and operating authorization are verified separately and cannot be replaced by assistive tools; a Chinese occupation standard notice is not a uniform entry threshold."
+            "人群": "Trainee",
+            "应对重点": "Test field matching on a practice authorization file."
           },
           {
-            "人群": "Practicing operators",
-            "应对重点": "Treat tool output as a lead, keep independent judgment about identity and equipment and authorization, and keep a truthful trail."
+            "人群": "Staff",
+            "应对重点": "Keep the checked custody log with the handoff."
           },
           {
-            "人群": "The institution and the person in charge",
-            "应对重点": "Clarify the tool use boundary and human review points and the responsibility chain, and write the stop and isolation conditions into the procedure."
+            "人群": "Lead",
+            "应对重点": "Set the acceptance rule for release record."
           }
         ],
         "answer": {
@@ -9491,299 +8775,156 @@
         },
         "authority_links": [
           {
-            "来源": {
-              "$source": "onet-394012",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "类型": "Official or research sources",
-            "适用范围": "Supports only the occupation identity and tasks and work boundaries within the source scope",
-            "链接": {
-              "$source": "onet-394012",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            }
+            "来源": "O*NET display of the BLS occupational wage row",
+            "类型": "Reference",
+            "适用范围": "Context for authorization file.",
+            "链接": null
           },
           {
-            "来源": {
-              "$source": "onet-summary-394012",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "类型": "Official or research sources",
-            "适用范围": "Supports only the occupation identity and tasks and work boundaries within the source scope",
-            "链接": {
-              "$source": "onet-summary-394012",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            }
+            "来源": "Ohio crematory operator license",
+            "类型": "Reference",
+            "适用范围": "Context for intake tag.",
+            "链接": null
           },
           {
-            "来源": {
-              "$source": "onet-wages-394012",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "类型": "Official or research sources",
-            "适用范围": "Supports only the occupation identity and tasks and work boundaries within the source scope",
-            "链接": {
-              "$source": "onet-wages-394012",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            }
+            "来源": "New York crematory rules and certificates",
+            "类型": "Reference",
+            "适用范围": "Context for custody log.",
+            "链接": null
           }
         ],
-        "difference_intro": "The following are editorial trial and verification suggestions, and no effect experiment for this position has been obtained.",
+        "difference_intro": "Review text and records in disposition records.",
         "difference_rows": [
           {
-            "AI主要改变": "Editorial trial candidate: document search and field comparison and scheduling drafts, with effects to be verified.",
-            "仍由人负责": "Confirm the on-site facts of identity and authorization and document consistency.",
-            "方向": "Information search and organization"
+            "AI主要改变": "Sort fields for a first read.",
+            "仍由人负责": "Trace the source for authorization file.",
+            "方向": "authorization file"
           },
           {
-            "AI主要改变": "Editorial trial candidate: summarize logs and verify the original equipment records, with effects to be verified.",
-            "仍由人负责": "Equipment availability and isolation and restoration authorization are still decided by responsible personnel.",
-            "方向": "Records and archiving"
-          },
-          {
-            "AI主要改变": "Editorial trial candidate: label search and record verification, with effects to be verified.",
-            "仍由人负责": "Ashes and container labels must be controlled by the on-site identity chain and must not be guessed by a model.",
-            "方向": "Ashes and label management"
+            "AI主要改变": "Show inconsistent entries.",
+            "仍由人负责": "Keep identification and dispositions with authorized staff.",
+            "方向": "custody log"
           }
         ],
-        "evidence_intro": "Task and style, software recruitment words, and wage projections are separated below, and none of them measures AI effects.",
+        "evidence_intro": "Review text and records in disposition records.",
         "evidence_rows": [
           {
-            "使用限制": "The O*NET profile for this position is partial; the current 12 tasks and 17 detailed work activities and software and work styles are readable, and no Work Context response percentages or education response distribution for this position were obtained, so no zeros are filled in and no frequency is inferred from another occupation.",
-            "来源": {
-              "$source": "onet-394012",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "研究对象": "O*NET 39-4012.00 tasks and detailed work activities",
-            "结论": "The current US 39-4012.00 has 12 tasks: clean facilities and equipment, record separately packaged remains parts to prevent misplacement, prepare remains for embalming or dressing or viewing, explain cremation to families and offer comfort, respect the remains of the deceased or pets, process with flame/heat or alkaline hydrolysis equipment, pulverize remaining bone fragments, read documents to verify identity, remove personal items, clean the cremation room and collect ashes, and transport by vehicle. The profile gives no Core/Supplemental classification, so not all tasks are written as a daily requirement for every position; the US scope\ncannot be directly applied to Chinese human remains services or pet business.",
-            "链接": {
-              "$source": "onet-394012",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            }
+            "使用限制": "No measured adoption rate.",
+            "来源": "O*NET display of the BLS occupational wage row",
+            "研究对象": "disposition records",
+            "结论": "Background for authorization file.",
+            "链接": null
           },
           {
-            "使用限制": "It is an official occupation profile, does not regulate tool adoption, and is not equivalent to a Chinese qualification.",
-            "来源": {
-              "$join": [
-                {
-                  "$source": "onet-394012",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "crematory-operators.source-register.published.1"
-                },
-                {
-                  "$source": "onet-hot-tech-394012",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "crematory-operators.source-register.published.1"
-                }
-              ],
-              "separator": "；"
-            },
-            "研究对象": "O*NET 39-4012.00 work styles and software skills",
-            "结论": "details lists 17 work styles, with attention to detail 92, dependability 88, and integrity 85 as 0–100 impact scores rather than percentages or ability or a hiring threshold. 2025 Lightcast US recruitment technology words for this position Office4%; Excel and Word give no percentage and 0 is not filled in. The software directory also includes Mortware/HMIS \nAdvantage and Office and Excel and Word, and the directory does not prove adoption rates or generative AI effects.",
-            "链接": {
-              "$join": [
-                {
-                  "$source": "onet-394012",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "crematory-operators.source-register.published.1"
-                },
-                {
-                  "$source": "onet-hot-tech-394012",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "crematory-operators.source-register.published.1"
-                }
-              ],
-              "separator": "；"
-            }
+            "使用限制": "No measured adoption rate.",
+            "来源": "Ohio crematory operator license",
+            "研究对象": "disposition records",
+            "结论": "Background for intake tag.",
+            "链接": null
           },
           {
-            "使用限制": "It is an occupation total statistic and does not include causal data on tool adoption.",
-            "来源": {
-              "$source": "g04-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "研究对象": "BLS2025—2035 employment projection (cited separately from the 2025 OEWS wages)",
-            "结论": "US 2025 employment is 3,000, projected 3,100 in 2035, with 2025—2035 growth of 3% (Average label 3%—4%) and 500 average annual openings including growth and replacement; not a net increase or cumulative number or a personal hiring guarantee. The 2025 median wage of 43,650 US dollars/year is supported by the independent wage page.",
-            "链接": {
-              "$source": "g04-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            }
+            "使用限制": "No measured adoption rate.",
+            "来源": "New York crematory rules and certificates",
+            "研究对象": "disposition records",
+            "结论": "Background for custody log.",
+            "链接": null
           }
         ],
         "heading": "How will AI affect the tasks of crematory operators?",
         "method_cards": [
           {
-            "含义": "Organize scheduling drafts, compare document fields, and summarize equipment records and maintenance logs.",
-            "概念": "Tasks AI can assist with"
+            "含义": "Start with a current authorization file.",
+            "概念": "Input"
           },
           {
-            "含义": "A technology demonstration does not equal on-site adoption, which depends on training and responsibility and compliance requirements.",
-            "概念": "Organizational adoption"
+            "含义": "A mismatched intake id treated as resolved.",
+            "概念": "Known example"
           },
           {
-            "含义": "Causal changes in headcount or income cannot be inferred from task exposure.",
-            "概念": "Position and income outcomes"
+            "含义": "Compare the draft against the custody log.",
+            "概念": "Output"
           }
         ],
         "questions": [
           {
-            "回答": "This round obtained no replacement effect or elimination date for this position; tasks and projections do not prove AI causation.",
-            "来源": {
-              "$source": "ilo-genai-2025",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "链接": {
-              "$source": "ilo-genai-2025",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "问题": "Will AI directly replace crematory operators?"
+            "回答": "Try organizing a sample authorization file.",
+            "来源": "Offline exercise",
+            "链接": null,
+            "问题": "Where can I start in disposition records?"
           },
           {
-            "回答": "Scheduling and field comparison and log summaries and label search can be listed as editorial trial candidates; this round obtained no generative AI adoption or efficiency or replacement or wage causation for this position. Existing control and management software is not evidence of generative AI; automation authority comes from the actual policy and legal relationship, and model output itself cannot approve a case or an on-site operation.",
-            "来源": {
-              "$source": "editorial-crematory-controls",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
+            "回答": "Watch for a mismatched intake ID treated as resolved.",
+            "来源": "Editorial scenario",
             "链接": null,
-            "问题": "Which tasks can AI assist with first?"
+            "问题": "What needs a closer look?"
           },
           {
-            "回答": "The specific automation functions and permissions are verified separately, and the editorial suggestion returns to controlled documents and on-site facts; editorial verification suggestion: verify the original records and facts and permissions and handle anomalies and reporting per the applicable equipment and unit policy; shutdown and isolation and service and restart are performed by their respective authorized personnel, this page grants no authority, and an ordinary record anomaly is not uniformly equated with immediately stopping all business.",
-            "来源": {
-              "$source": "editorial-crematory-controls",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
+            "回答": "Keep identification and dispositions with authorized staff.",
+            "来源": "Role boundary",
             "链接": null,
-            "问题": "Which judgments cannot be carried by a tool?"
+            "问题": "Who signs off?"
           }
         ],
-        "responsibility_intro": "The human-machine division of work is verified against the real legal relationship and policy, and software does not create authorization by itself.",
+        "responsibility_intro": "Review text and records in disposition records.",
         "responsibility_steps": [
           {
-            "步骤": "Verify inputs",
-            "说明": "Confirm that identity and documents and scheduling and container labels come from controlled sources."
+            "步骤": "Gather",
+            "说明": "Identify the latest authorization file."
           },
           {
-            "步骤": "Limit the scope",
-            "说明": "Assist only within the known document and equipment status scope and do not generate cremation or remains disposal authorization."
+            "步骤": "Compare",
+            "说明": "Match each note against intake tag."
           },
           {
-            "步骤": "Human review",
-            "说明": "The editorial verification suggestion is to check documents and equipment and labels; maintenance isolation follows the actual applicability and personnel authority and cannot be uniformly applied to every case."
+            "步骤": "Escalate",
+            "说明": "Include the custody log reference."
           },
           {
-            "步骤": "Records and escalation",
-            "说明": "Keep the input scope and record versions and human-verified items; stop and escalate on conflict or omission."
+            "步骤": "Close",
+            "说明": "Archive the reviewed release record."
           }
         ],
         "risk_rows": [
           {
-            "为什么重要": "A tool cannot confirm real identity or equipment status or authorization, and misuse amplifies risk.",
-            "控制方式": "Tool output is only assistance; cremation and remains disposal authorization returns to controlled documents and responsible personnel.",
-            "风险": "Tool output treated as authorization"
+            "为什么重要": "A mismatched intake id treated as resolved.",
+            "控制方式": "Look up the original authorization file.",
+            "风险": "Wrong source"
           },
           {
-            "为什么重要": "An incorrect document may cause a wrong action or misplacement, though it is not stated to occur for certain.",
-            "控制方式": "Verify the document version and source and stop the affected conclusions on conflict.",
-            "风险": "Outdated or incorrect input documents"
+            "为什么重要": "A change in intake tag can alter the conclusion.",
+            "控制方式": "Keep the time and version of intake tag.",
+            "风险": "Lost version"
           },
           {
-            "为什么重要": "A tool suggestion cannot automatically transfer legal liability; the responsibility of the organization and personnel and providers is verified by the real legal relationship and contract.",
-            "控制方式": "Keep the human review points and authorization chain, and escalate anomalies per procedure.",
-            "风险": "Blurred responsibility chain"
+            "为什么重要": "A draft about custody log can appear confirmed.",
+            "控制方式": "Keep identification and dispositions with authorized staff.",
+            "风险": "Premature approval"
           }
         ],
         "task_rows": [
           {
-            "人的控制点": "Identity and authorization and document consistency must still return to the controlled original records case by case.",
-            "任务": "Verify identity and cremation documents",
-            "工作方向": "Document and information organization",
-            "当前变化": "Editorial candidate: compare against the original documents to flag identity and confirmation field conflicts; no effect experiment was obtained."
+            "人的控制点": "Confirm which authorization file is current.",
+            "任务": "authorization file",
+            "工作方向": "Intake",
+            "当前变化": "Organize matching fields."
           },
           {
-            "人的控制点": "Equipment status and operation records must be confirmed by on-site personnel with a written trail.",
-            "任务": "Scheduling and record organization",
-            "工作方向": "Scheduling and records",
-            "当前变化": "Editorial candidate: scheduling and log organization; no adoption or efficiency data was obtained."
+            "人的控制点": "Review dates in the intake tag.",
+            "任务": "intake tag",
+            "工作方向": "Draft",
+            "当前变化": "Group unfinished entries."
           },
           {
-            "人的控制点": "Whether equipment is available and whether it is isolated is judged on site by responsible personnel.",
-            "任务": "Verify equipment availability",
-            "工作方向": "Equipment status",
-            "当前变化": "Editorial candidate: a maintenance due reminder must exist in the actual system and the original records must be checked."
+            "人的控制点": "Keep identification and dispositions with authorized staff.",
+            "任务": "custody log",
+            "工作方向": "Review",
+            "当前变化": "Mark mismatched rows."
           },
           {
-            "人的控制点": "Ashes and container labels must be controlled by the on-site identity chain and must not be guessed by a model.",
-            "任务": "Collect and verify ash labels",
-            "工作方向": "Ashes and labels",
-            "当前变化": "Editorial candidate: search labels and separately packaged records, and ownership must not be guessed."
-          },
-          {
-            "人的控制点": "Personal and family information may only enter approved systems and be used on a minimum necessity basis.",
-            "任务": "Handle personal and family information",
-            "工作方向": "Information protection",
-            "当前变化": "Editorial candidate: information search within the approved purpose and scope, with the processing basis verified separately."
-          },
-          {
-            "人的控制点": "Shutdown and isolation and restoration authorization are decided by on-site authorized personnel.",
-            "任务": "Shutdown, isolation, and escalation",
-            "工作方向": "Anomaly handling",
-            "当前变化": "Editorial candidate: summarize anomaly reports and handle them per real authority."
-          },
-          {
-            "人的控制点": "A position elimination date or income change cannot be inferred from task exposure.",
-            "任务": "Judge adoption and replacement impact",
-            "工作方向": "Task change judgment",
-            "当前变化": "Insufficient evidence: this round obtained no adoption or replacement timing or wage causation for this position."
+            "人的控制点": "Record unresolved entries in the release record.",
+            "任务": "release record",
+            "工作方向": "Handoff",
+            "当前变化": "Format an exception list."
           }
         ],
         "transition": {
@@ -9823,13 +8964,7 @@
           "entry": "crematory-operators.navigation.4",
           "field": "url"
         },
-        {
-          "$link": "crematory-operators.navigation.links.1",
-          "block": "navigation",
-          "copy_key": "career.item.navigation-links",
-          "entry": "crematory-operators.navigation.5",
-          "field": "url"
-        },
+        "Check the review owner and disposition.",
         {
           "$link": "crematory-operators.navigation.links.1",
           "block": "navigation",
@@ -9874,18 +9009,16 @@
         }
       ],
       "breadcrumb": {
-        "label": {
-          "$subject": "name"
-        },
+        "label": "Crematory Operators",
         "slug": {
           "$subject": "canonical_slug"
         }
       },
       "career_ai_description_block": {
         "body": [
-          "AI can assist with scheduling and document comparison and equipment record organization, but cannot replace identity confirmation or authorization judgment or final responsibility."
+          "A draft tool can compare authorization file with intake tag. Watch for a mismatched intake ID treated as resolved."
         ],
-        "heading": "The work object of crematory operators and the AI boundary"
+        "heading": "Record tools in disposition records"
       },
       "career_path_block": {
         "boundary": "Entry requirements and authorization and final responsibility are verified by the specific jurisdiction or institution or employer; the exercises on this page are fully hypothetical paper material and do not constitute remains disposal or equipment operation or emission compliance authorization.",
@@ -9907,12 +9040,8 @@
             "stage": "Training and process management"
           }
         ],
-        "direct_answer": {
-          "$item": "crematory-operators.path.career-path-block.2",
-          "block": "path",
-          "copy_key": "career.item.career-path-block",
-          "type": "prose"
-        },
+        "direct_answer": "State rules can regulate the facility, the operator, or both.",
+        "entry_heading": "Paper exercise and entry requirements",
         "heading": {
           "$item": "crematory-operators.path.career-path-block.1",
           "block": "path",
@@ -9920,165 +9049,31 @@
           "type": "prose"
         },
         "locale_requirements": {
-          "credential_boundary": {
-            "$item": "crematory-operators.path.career-path-block.4",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          },
-          "jurisdiction": "The currently revised Funeral Administration Regulations of 2025 take effect on 2026-03-30: Article 25 provides that the transport and storage and embalming and cosmetic restoration and cremation of remains are provided exclusively by funeral parlors; Article 28 provides that cremation is carried out against a death certificate and a cremation confirmation, that a cremation certificate is issued, and that images of the storage and cremation area are kept for at least 90 days. The duty holder is the institution and cannot automatically be attributed to each operator or extended to pets or eldercare and hospice institutions. \nGB13801–2015 applies to air emissions from cremation furnaces using new fuels such as oil and gas and from relic incineration facilities; for existing and new units, cremation of remains follows 4.2/4.3 with Table 2, and dedicated facilities for incinerating relics and offerings follow 4.4/4.5 with Table 3, with stricter local or environmental impact assessment requirements verified separately. Section 5.1 self-monitoring and original records and disclosure are obligations of the crematorium and include operating monitoring requirements, and are not identity verification or personal qualification or hazardous energy isolation rules.",
-          "summary": {
-            "$item": "crematory-operators.path.career-path-block.3",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          }
+          "credential_boundary": "State rules can regulate the facility, the operator, or both. Check who can authorize disposition and what records are required. An environmental permit is a separate facility obligation.",
+          "jurisdiction": "United States",
+          "summary": "Ohio has an individual crematory operator license. New York's crematory rules provide a separate operator certification and facility example."
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-394012",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "onet-394012",
-            "label": {
-              "$source": "onet-394012",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "Use only within the object and market and period and occupation basis explicitly stated by that source."
+            "href": "https://www.bls.gov/oes/tables.htm",
+            "id": "b2-local-0",
+            "label": "May 2025 BLS OEWS National Tables"
           },
           {
-            "href": {
-              "$source": "source-pack-onet-localcert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "source-pack-onet-localcert",
-            "label": {
-              "$source": "source-pack-onet-localcert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "Use only within the object and market and period and occupation basis explicitly stated by that source."
+            "href": "https://www.onetonline.org/link/localwages/39-4012.00",
+            "id": "b2-local-1",
+            "label": "O*NET display of the BLS occupational wage row"
           },
           {
-            "href": {
-              "$source": "source-pack-onet-localtraining",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "source-pack-onet-localtraining",
-            "label": {
-              "$source": "source-pack-onet-localtraining",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "Use only within the object and market and period and occupation basis explicitly stated by that source."
+            "href": "https://funeral.ohio.gov/getting-licensed/individual-licenses/crematory-operator",
+            "id": "b2-local-2",
+            "label": "Ohio crematory operator license"
           },
           {
-            "href": {
-              "$source": "samr-funeral-regulation-2025",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "samr-funeral-regulation-2025",
-            "label": {
-              "$source": "samr-funeral-regulation-2025",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "Use only within the object and market and period and occupation basis explicitly stated by that source."
-          },
-          {
-            "href": {
-              "$source": "g04-bls-entry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "g04-bls-entry",
-            "label": {
-              "$source": "g04-bls-entry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "A typical statistic, not a hard threshold for every position or a Chinese condition"
-          },
-          {
-            "href": {
-              "$source": "g04-cncode",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "g04-cncode",
-            "label": {
-              "$source": "g04-cncode",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "Only the notice and the catalog were actually read; the formal PDF404, and education and hours were not filled in from the consultation draft; it is not an administrative licensing list"
-          },
-          {
-            "href": {
-              "$source": "g04-osha",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "g04-osha",
-            "label": {
-              "$source": "g04-osha",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "US service and maintenance applicability and training roles, not directly applied to China or to every production operation"
-          },
-          {
-            "href": {
-              "$source": "g04-manager",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "g04-manager",
-            "label": {
-              "$source": "g04-manager",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "Overlapping tasks do not mean personal licensing is interchangeable; the editorial transition gap does not prove time or a success rate"
+            "href": "https://dos.ny.gov/crematory-frequently-asked-questions",
+            "id": "b2-local-3",
+            "label": "New York crematory rules and certificates"
           }
         ],
         "tracks": [
@@ -10257,7 +9252,7 @@
                   "alternate_value": null,
                   "label": "Loop",
                   "secondary_value": null,
-                  "value": "The identity, document, equipment, work, ashes, and handover checks below are an editorially organized verification work area, not an official uniform order or machine operating procedure; in practice follow the authorized institution and equipment process."
+                  "value": "in practice follow the authorized institution and equipment process."
                 },
                 {
                   "alternate_value": null,
@@ -10299,7 +9294,7 @@
             }
           },
           {
-            "answer": "The currently revised Funeral Administration Regulations of 2025 take effect on 2026-03-30: Article 25 provides that the transport and storage and embalming and cosmetic restoration and cremation of remains are provided exclusively by funeral parlors; Article 28 provides that cremation is carried out against a death certificate and a cremation confirmation, that a cremation certificate is issued, and that images of the storage and cremation area are kept for at least 90 days. The duty holder is the institution and cannot automatically be attributed to each operator or extended to pets or eldercare and hospice institutions. \nUS OSHA1910.147 mainly governs unexpected startup or release of stored energy during service and maintenance, with applicable exceptions in normal production; the employer establishes the program and training, and authorized service personnel and affected personnel have different roles. It is not locked for every routine cremation, and it is not directly a mandatory Chinese law; specific equipment and unit procedures are verified separately. \nChina's official national vocational skill standard notice (MOHRSS General Office Document 2021 No. 82) lists the remains cremation specialist 4-10-06-03; its scope is not automatically identical to the US coverage of human/pet and alkaline hydrolysis. A skill standard is not an individual administrative practice license, and the full text PDF could not be obtained this round, so its education and application conditions and training hours are not invented.",
+            "answer": "Check the review owner and disposition.",
             "key": "qa1",
             "question": "What are the qualification and authorization boundaries?",
             "table": {
@@ -10318,7 +9313,7 @@
                 },
                 {
                   "alternate_value": null,
-                  "label": "China",
+                  "label": "Check the review owner and disposition.",
                   "secondary_value": null,
                   "value": "The Funeral Administration Regulations and local procedures"
                 },
@@ -10354,19 +9349,18 @@
             "label": "View occupation risks"
           }
         ],
-        "direct_answer": "The following are editorial risk scenarios based on remains and equipment and record tasks; they may be serious but no accident or disease incidence rate was obtained, and it is not stated that every error is irreversible. Editorial verification suggestion: verify the original records and facts and permissions and handle anomalies and reporting per the applicable equipment and unit policy; shutdown and isolation and service and restart are performed by their respective authorized personnel, this page grants no authority, and an ordinary record anomaly is not uniformly equated with immediately stopping all business.",
-        "evidence_scope": "The O*NET profile for this position is partial; the current 12 tasks and 17 detailed work activities and software and work styles are readable, and no Work Context response percentages or education response distribution for this position were obtained, so no zeros are filled in and no frequency is inferred from another occupation. Identity documents use the current regulations and emissions use GB13801; US service isolation uses the corresponding OSHA scope, and the specific control is an editorial suggestion.",
+        "direct_answer": "The following are editorial risk scenarios based on remains and equipment and record tasks; they may be serious but no accident or disease incidence rate was obtained, and it is not stated that every error is irreversible.",
+        "evidence_scope": "The O*NET profile for this position is partial; Identity documents use the current regulations and emissions use GB13801; US service isolation uses the corresponding OSHA scope, and the specific control is an editorial suggestion.",
         "heading": "Risks and control points for crematory operators",
         "risks": [
           {
             "affected_roles": "Crematory operators",
             "consequence": "An identity or document conflict may cause wrong disposal and harm to family rights; whether it is irreversible depends on the real event, and no incidence rate was obtained.",
             "evidence_refs": [
-              "onet-394012",
-              "samr-funeral-regulation-2025"
+              "onet-394012"
             ],
             "id": "risk-1",
-            "mitigation": "The currently revised Funeral Administration Regulations of 2025 take effect on 2026-03-30: Article 25 provides that the transport and storage and embalming and cosmetic restoration and cremation of remains are provided exclusively by funeral parlors; Article 28 provides that cremation is carried out against a death certificate and a cremation confirmation, that a cremation certificate is issued, and that images of the storage and cremation area are kept for at least 90 days. The duty holder is the institution and cannot automatically be attributed to each operator or extended to pets or eldercare and hospice institutions. \nEditorial verification suggestion: verify the original records and facts and permissions and handle anomalies and reporting per the applicable equipment and unit policy; shutdown and isolation and service and restart are performed by their respective authorized personnel, this page grants no authority, and an ordinary record anomaly is not uniformly equated with immediately stopping all business.",
+            "mitigation": "The currently revised Funeral Administration Regulations of 2025 take effect on 2026-03-30: Article 25 provides that the transport and storage and embalming and cosmetic restoration and cremation of remains are provided exclusively by funeral parlors; Article 28 provides that cremation is carried out against a death certificate and a cremation confirmation, that a cremation certificate is issued, and that images of the storage and cremation area are kept for at least 90 days. The duty holder is the institution and cannot automatically be attributed to each operator or extended to pets or eldercare and hospice institutions.",
             "scenario": "The remains label or death or cremation document is inconsistent with the authorization, or memory is used instead of item-by-item verification.",
             "title": {
               "$item": "crematory-operators.risk.career-risk-cards.1",
@@ -10384,7 +9378,7 @@
               "editorial-crematory-controls"
             ],
             "id": "risk-2",
-            "mitigation": "US OSHA1910.147 mainly governs unexpected startup or release of stored energy during service and maintenance, with applicable exceptions in normal production; the employer establishes the program and training, and authorized service personnel and affected personnel have different roles. It is not locked for every routine cremation, and it is not directly a mandatory Chinese law; specific equipment and unit procedures are verified separately.",
+            "mitigation": "Check the review owner and disposition.",
             "scenario": "Equipment availability is not confirmed per institutional records, or hazardous energy is not isolated during cleaning or service.",
             "title": {
               "$item": "crematory-operators.risk.career-risk-cards.2",
@@ -10432,11 +9426,10 @@
             "affected_roles": "Crematory operators",
             "consequence": "May create institutional emission or monitoring non-compliance; the standard this round does not prove that personal qualification automatically lapses.",
             "evidence_refs": [
-              "mee-crematory-emissions-2015",
               "editorial-crematory-controls"
             ],
             "id": "risk-5",
-            "mitigation": "GB13801–2015 applies to air emissions from cremation furnaces using new fuels such as oil and gas and from relic incineration facilities; for existing and new units, cremation of remains follows 4.2/4.3 with Table 2, and dedicated facilities for incinerating relics and offerings follow 4.4/4.5 with Table 3, with stricter local or environmental impact assessment requirements verified separately. Section 5.1 self-monitoring and original records and disclosure are obligations of the crematorium and include operating monitoring requirements, and are not identity verification or personal qualification or hazardous energy isolation rules. \nEditorial verification suggestion: verify the original records and facts and permissions and handle anomalies and reporting per the applicable equipment and unit policy; shutdown and isolation and service and restart are performed by their respective authorized personnel, this page grants no authority, and an ordinary record anomaly is not uniformly equated with immediately stopping all business.",
+            "mitigation": "GB13801–2015 applies to air emissions from cremation furnaces using new fuels such as oil and gas and from relic incineration facilities; for existing and new units, cremation of remains follows 4.2/4.3 with Table 2, and dedicated facilities for incinerating relics and offerings follow 4.4/4.5 with Table 3, with stricter local or environmental impact assessment requirements verified separately. Section 5.1 self-monitoring and original records and disclosure are obligations of the crematorium and include operating monitoring requirements, and are not identity verification or personal qualification or hazardous energy isolation rules.",
             "scenario": "Crematorium emission or monitoring records exceed the applicable requirements or are missing or contradictory.",
             "title": {
               "$item": "crematory-operators.risk.career-risk-cards.5",
@@ -10452,7 +9445,7 @@
               "editorial-crematory-controls"
             ],
             "id": "risk-boundary",
-            "mitigation": "Editorial verification suggestion: verify the original records and facts and permissions and handle anomalies and reporting per the applicable equipment and unit policy; shutdown and isolation and service and restart are performed by their respective authorized personnel, this page grants no authority, and an ordinary record anomaly is not uniformly equated with immediately stopping all business.",
+            "mitigation": "Check the source and review status.",
             "scenario": "Encountering a task beyond the authorized scope.",
             "title": "Responsibility boundary"
           }
@@ -10460,440 +9453,43 @@
         "schema_version": "career.work_risk.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-394012",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "onet-394012",
-            "label": {
-              "$source": "onet-394012",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "Use only within the object and market and period and occupation basis explicitly stated by that source."
+            "href": "https://www.bls.gov/oes/tables.htm",
+            "id": "b2-local-0",
+            "label": "May 2025 BLS OEWS National Tables"
           },
           {
-            "href": {
-              "$source": "mee-crematory-emissions-2015",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "mee-crematory-emissions-2015",
-            "label": {
-              "$source": "mee-crematory-emissions-2015",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "Use only within the object and market and period and occupation basis explicitly stated by that source."
+            "href": "https://www.onetonline.org/link/localwages/39-4012.00",
+            "id": "b2-local-1",
+            "label": "O*NET display of the BLS occupational wage row"
           },
           {
-            "href": {
-              "$source": "samr-funeral-regulation-2025",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "samr-funeral-regulation-2025",
-            "label": {
-              "$source": "samr-funeral-regulation-2025",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "Use only within the object and market and period and occupation basis explicitly stated by that source."
+            "href": "https://funeral.ohio.gov/getting-licensed/individual-licenses/crematory-operator",
+            "id": "b2-local-2",
+            "label": "Ohio crematory operator license"
           },
           {
-            "href": {
-              "$source": "onet-summary-394012",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "onet-summary-394012",
-            "label": {
-              "$source": "onet-summary-394012",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "Use only within the object and market and period and occupation basis explicitly stated by that source."
-          },
-          {
-            "href": {
-              "$source": "g04-osha",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "g04-osha",
-            "label": {
-              "$source": "g04-osha",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "US service and maintenance applicability and training roles, not directly applied to China or to every production operation"
-          },
-          {
-            "href": {
-              "$source": "g04-pipl",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "g04-pipl",
-            "label": {
-              "$source": "g04-pipl",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "The relevant Articles 4/13/49 were actually read, and the information object and the processing basis are kept separate; this is not a case-specific compliance acceptance"
+            "href": "https://dos.ny.gov/crematory-frequently-asked-questions",
+            "id": "b2-local-3",
+            "label": "New York crematory rules and certificates"
           }
         ]
       },
       "career_snapshot_primary_locale": {
-        "salary": {
-          "bls_table": [
-            {
-              "指标": "Mainland China salary basis",
-              "数值": "Insufficient evidence: no separately listed figure for this occupation in Mainland China was obtained",
-              "说明": "This round obtained National Bureau of Statistics industry averages and did not obtain the nationwide occupation wage for this position; no inference is made that the official side is at the highest level of detail or has never published."
-            }
-          ],
-          "china_ai_row": {
-            "$item": "crematory-operators.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": "China's official national vocational skill standard notice (MOHRSS General Office Document 2021 No. 82) lists the remains cremation specialist 4-10-06-03; its scope is not automatically identical to the US coverage of human/pet and alkaline hydrolysis. A skill standard is not an individual administrative practice license, and the full text PDF could not be obtained this round, so its education and application conditions and training hours are not invented.",
-          "china_edu_table": [
-            {
-              "学历段": "Basic material and equipment knowledge (editorial observation)",
-              "岗位方向": "Funeral parlor cremation equipment operator position",
-              "说明": "No uniform Chinese entry education was obtained; the US high school typical statistic is not applied to China."
-            },
-            {
-              "学历段": "Formal vocational skill standards and courses (full text to be checked separately)",
-              "岗位方向": "Funeral services and cremation operations position",
-              "说明": "China's official national vocational skill standard notice (MOHRSS General Office Document 2021 No. 82) lists the remains cremation specialist 4-10-06-03; its scope is not automatically identical to the US coverage of human/pet and alkaline hydrolysis. A skill standard is not an individual administrative practice license, and the full text PDF could not be obtained this round, so its education and application conditions and training hours are not invented."
-            },
-            {
-              "学历段": "Equipment inspection and anomaly collaboration (editorial direction)",
-              "岗位方向": "Experienced cremation line team member",
-              "说明": "Equipment and emission requirements are verified against the location and institution."
-            },
-            {
-              "学历段": "Training and management (editorial direction)",
-              "岗位方向": "Cremation line and funeral parlor management direction",
-              "说明": "Appointment conditions are set by the unit."
-            }
-          ],
-          "china_industry_table": [
-            {
-              "备注": "The currently revised Funeral Administration Regulations of 2025 take effect on 2026-03-30: Article 25 provides that the transport and storage and embalming and cosmetic restoration and cremation of remains are provided exclusively by funeral parlors; Article 28 provides that cremation is carried out against a death certificate and a cremation confirmation, that a cremation certificate is issued, and that images of the storage and cremation area are kept for at least 90 days. The duty holder is the institution and cannot automatically be attributed to each operator or extended to pets or eldercare and hospice institutions. The nationwide position share was not obtained.",
-              "行业": "Funeral parlors and funeral service institutions",
-              "需求": "Insufficient evidence: no occupation-level demand figure was obtained"
-            },
-            {
-              "备注": "An eldercare or hospice institution does not obtain authority to cremate human remains merely because the service object is related; it is verified under the rules for exclusive funeral parlor services.",
-              "行业": "Eldercare and hospice collaboration objects (not automatic cremation service providers)",
-              "需求": "Insufficient evidence: no occupation-level demand figure was obtained"
-            },
-            {
-              "备注": "The US profile includes pets and is not directly applied to China's human funeral regulations; the admission requirements and nationwide share for Chinese pet business were not obtained this round.",
-              "行业": "Pet funeral services",
-              "需求": "Insufficient evidence: no occupation-level demand figure was obtained"
-            }
-          ],
-          "china_intl": "The Chinese and US occupation bases are not automatically equated.",
-          "china_name_row": {
-            "$item": "crematory-operators.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "This round actually consulted the NBS2025 industry averages and the vocational standard notice and the current regulations; the nationwide wage and recruitment quote distribution for this position were not obtained.",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "g04-nbs",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "crematory-operators.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "g04-nbs",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "crematory-operators.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": {
-            "$item": "crematory-operators.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_salary_table": [
-            {
-              "城市/区间": "Mainland China (nationwide occupation-level basis)",
-              "月薪参考": "Insufficient evidence: no figure was obtained on this basis"
-            },
-            {
-              "城市/区间": "Mainland China (industry average proxy basis)",
-              "月薪参考": "Not applicable (an industry average is not used to replace an occupation wage)"
-            },
-            {
-              "城市/区间": "Mainland China job postings",
-              "月薪参考": "Huoshan advertised two non-staff crematory roles for local household registrants with at least junior secondary education, with pay under the approved schedule but no amount. Dao County listed about CNY 5,400 per month including employer and employee contributions to four insurance programs, plus overtime separately. It is not take-home pay."
-            }
-          ],
-          "china_soc_row": "China's official national vocational skill standard notice (MOHRSS General Office Document 2021 No. 82) lists the remains cremation specialist 4-10-06-03; its scope is not automatically identical to the US coverage of human/pet and alkaline hydrolysis. A skill standard is not an individual administrative practice license, and the full text PDF could not be obtained this round, so its education and application conditions and training hours are not invented.",
-          "fact_refs": [
-            "posting-crematory-huoshan",
-            "posting-crematory-daoxian"
-          ],
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "onet-wages-394012",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "crematory-operators.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "onet-wages-394012",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "crematory-operators.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "ui": {
-            "ai_heading": "Will AI or automation affect crematory operators' wages?",
-            "driver_heading": "How does cremation work arrange shifts and cycles?",
-            "official_heading": "Official statistics, industry context and job postings",
-            "scenario_caption": "Editorial preparation observation; not a Chinese uniform education or wage statistic",
-            "scenario_heading": "How should preparation ability and job direction be verified?",
-            "scenario_interpretation_label": "Notes and verification suggestions",
-            "scenario_role_label": "Preparation observation direction",
-            "scenario_value_label": "Job direction"
-          },
-          "us_growth": "US 2025 employment is 3,000, projected 3,100 in 2035, with 2025—2035 growth of 3% (Average label 3%—4%) and 500 average annual openings including growth and replacement; not a net increase or cumulative number or a personal hiring guarantee.",
-          "us_median": "43,650 US dollars/year (2025)"
-        }
+        "availability": "unavailable",
+        "reason_code": "source_locale_unavailable"
       },
       "career_snapshot_secondary_locale": {
-        "authority_sources": {
-          "$join": [
-            {
-              "$source": "onet-wages-394012",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "｜",
-            {
-              "$source": "onet-wages-394012",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            }
-          ],
-          "separator": ""
-        },
+        "authority_sources": "Bureau of Labor Statistics OEWS | https://www.bls.gov/oes/tables.htm",
         "bls_table": [
           {
-            "指标": "US median wage",
-            "数值": "43,650 US dollars/year (20.98 US dollars/hour, 2025)",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages-394012",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "crematory-operators.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages-394012",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "crematory-operators.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "US lower wage",
-            "数值": "33,270 US dollars/year (10th percentile, 2025)",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages-394012",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "crematory-operators.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages-394012",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "crematory-operators.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "US upper wage",
-            "数值": "62,460 US dollars/year (90th percentile, 2025)",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages-394012",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "crematory-operators.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages-394012",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "crematory-operators.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "US wage unit",
-            "数值": "Annual / hourly (OEWS basis)",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages-394012",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "crematory-operators.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages-394012",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "crematory-operators.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "US wage period",
-            "数值": "2025",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages-394012",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "crematory-operators.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages-394012",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "crematory-operators.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "US employment size",
-            "数值": "3,000 people (2025 base-period employment)",
-            "说明": {
-              "$source": "g04-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            }
-          },
-          {
-            "指标": "US employment growth",
-            "数值": "Growth 3% (2025—2035; 3,000→3,100)",
-            "说明": {
-              "$source": "g04-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            }
-          },
-          {
-            "指标": "US job openings",
-            "数值": "About 500 per year (2025—2035, including growth and replacement)",
-            "说明": {
-              "$source": "g04-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            }
+            "fact_ref": "b2-wage-0",
+            "指标": "National median",
+            "数值": "$43,650 per year",
+            "说明": "Crematory Operators (SOC 39-4012)"
           }
         ],
-        "boundary": "US statistics do not represent Chinese occupation wages or employment outcomes.",
-        "direct_answer": {
-          "$item": "crematory-operators.us-salary.career-snapshot-secondary-locale.2",
-          "block": "us-salary",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "type": "prose"
-        },
+        "boundary": "Check the source and review status.",
+        "direct_answer": "May 2025 BLS OEWS puts the national median for Crematory Operators (SOC 39-4012) at $43,650 per year. It covers wage and salary workers.",
         "factor_rows": [
           {
             "answer": "The institution and region and employment type and real policy can be used to verify actual quotes; this round obtained no pay causation for this position.",
@@ -10914,13 +9510,8 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "type": "prose"
         },
-        "growth": "US 2025 employment is 3,000, projected 3,100 in 2035, with 2025—2035 growth of 3% (Average label 3%—4%) and 500 average annual openings including growth and replacement; not a net increase or cumulative number or a personal hiring guarantee.",
-        "heading": {
-          "$item": "crematory-operators.us-salary.career-snapshot-secondary-locale.1",
-          "block": "us-salary",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "type": "prose"
-        },
+        "growth": "Check the employer and employment setting before comparing future job openings.",
+        "heading": "U.S. occupational wages, May 2025",
         "industry_heading": {
           "$item": "crematory-operators.us-salary.career-snapshot-secondary-locale.5",
           "block": "us-salary",
@@ -10975,7 +9566,7 @@
             "question": "Does a growing projection mean it is easy to enter the field?"
           }
         ],
-        "median": "43,650 US dollars/year (2025)",
+        "median": "$43,650 per year",
         "outlook_heading": "Employment outlook",
         "outlook_period": "BLS2025—2035 projection",
         "wage_column_labels": [
@@ -10992,42 +9583,26 @@
         },
         "wage_tiers": [
           {
-            "equivalent": "The official annual value is already disclosed; the 2080 standard is not an individual's actual hours",
-            "interpretation": "A statistical position, not an entry-level starting wage.",
-            "label": "Lower wage position (10th percentile)",
-            "value": "33,270 US dollars/year"
+            "equivalent": "National annual estimate",
+            "interpretation": "Ten percent earned below this level.",
+            "label": "10th percentile",
+            "value": "$33,270 per year"
           },
           {
-            "equivalent": "Not equal to fixed monthly income",
-            "interpretation": "The distribution midpoint, not an average starting wage.",
-            "label": "Median wage position",
-            "value": "43,650 US dollars/year"
+            "equivalent": "National annual estimate",
+            "interpretation": "Half earned less and half more.",
+            "label": "Median",
+            "value": "$43,650 per year"
           },
           {
-            "equivalent": "Does not mean sustained high income all year",
-            "interpretation": "The 90th percentile is a distribution position and does not prove wage causation by institution or region or duty.",
-            "label": "Higher wage position (90th percentile)",
-            "value": "62,460 US dollars/year"
+            "equivalent": "National annual estimate",
+            "interpretation": "Ten percent earned above this level.",
+            "label": "90th percentile",
+            "value": "$62,460 per year"
           }
         ]
       },
-      "definition_block": {
-        "$join": [
-          {
-            "$item": "crematory-operators.profile.definition-block.1",
-            "block": "profile",
-            "copy_key": "career.item.definition-block",
-            "type": "prose"
-          },
-          {
-            "$item": "crematory-operators.profile.definition-block.2",
-            "block": "profile",
-            "copy_key": "career.item.definition-block",
-            "type": "prose"
-          }
-        ],
-        "separator": "\n"
-      },
+      "definition_block": "Crematory operators keep a reliable record from intake through release of cremated remains.",
       "faq_block": {
         "items": {
           "$item": "crematory-operators.sources.faq.1",
@@ -11037,45 +9612,19 @@
         }
       },
       "fermat_decision_card": {
-        "caveat": {
-          "$item": "crematory-operators.quick-decision.fermat-decision-card.1",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "summary": {
-          "$item": "crematory-operators.quick-decision.fermat-decision-card.2",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "title": "What kind of person suits crematory operations?"
+        "caveat": "Compare who holds the facility and individual approvals before enrolling in training.",
+        "summary": "Identification and authorization work only when each transfer remains easy to trace.",
+        "title": "Can you pause a handoff when a time-sensitive record is incomplete?"
       },
       "fit_decision_checklist": {
-        "boundary": "This is a work sample verification, not a personality diagnosis or a hiring conclusion.",
-        "how": {
-          "$item": "crematory-operators.quick-decision.fermat-decision-card.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "crematory-operators.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "boundary": "If routine appeals to you, ask how you would manage a family deadline when identification or authorization still needs verification.",
+        "how": "Read the two intake checks in the entry section and compare your notes with the worked answer.",
+        "suit": "They check identification, paperwork, and custody while coordinating with the funeral establishment."
       },
       "hero": {
-        "h1": {
-          "$subject": "name"
-        },
-        "quick_answer": {
-          "$subject": "summary"
-        },
-        "title": {
-          "$subject": "name"
-        }
+        "h1": "Crematory Operators",
+        "quick_answer": "Identification and authorization work only when each transfer remains easy to trace..",
+        "title": "Crematory Operators"
       },
       "market_signal_card": {
         "context_links": [
@@ -11128,184 +9677,24 @@
         "schema_version": "career.outlook_transitions.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-summary-394012",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "onet-summary-394012",
-            "label": {
-              "$source": "onet-summary-394012",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "Use only within the object and market and period and occupation basis explicitly stated by that source."
+            "href": "https://www.bls.gov/oes/tables.htm",
+            "id": "b2-local-0",
+            "label": "May 2025 BLS OEWS National Tables"
           },
           {
-            "href": {
-              "$source": "onet-394012",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "onet-394012",
-            "label": {
-              "$source": "onet-394012",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "Use only within the object and market and period and occupation basis explicitly stated by that source."
+            "href": "https://www.onetonline.org/link/localwages/39-4012.00",
+            "id": "b2-local-1",
+            "label": "O*NET display of the BLS occupational wage row"
           },
           {
-            "href": {
-              "$source": "ilo-genai-2025",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "ilo-genai-2025",
-            "label": {
-              "$source": "ilo-genai-2025",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "Use only within the object and market and period and occupation basis explicitly stated by that source."
+            "href": "https://funeral.ohio.gov/getting-licensed/individual-licenses/crematory-operator",
+            "id": "b2-local-2",
+            "label": "Ohio crematory operator license"
           },
           {
-            "href": {
-              "$source": "source-pack-onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "source-pack-onet-industry",
-            "label": {
-              "$source": "source-pack-onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "Use only within the object and market and period and occupation basis explicitly stated by that source."
-          },
-          {
-            "href": {
-              "$source": "g04-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "g04-trends",
-            "label": {
-              "$source": "g04-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "Not an actual AI effect or a personal hiring guarantee"
-          },
-          {
-            "href": {
-              "$source": "g04-embalmer",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "g04-embalmer",
-            "label": {
-              "$source": "g04-embalmer",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "Overlapping tasks do not mean personal licensing is interchangeable; the editorial transition gap does not prove time or a success rate"
-          },
-          {
-            "href": {
-              "$source": "g04-attendant",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "g04-attendant",
-            "label": {
-              "$source": "g04-attendant",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "Overlapping tasks do not mean personal licensing is interchangeable; the editorial transition gap does not prove time or a success rate"
-          },
-          {
-            "href": {
-              "$source": "g04-arranger",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "g04-arranger",
-            "label": {
-              "$source": "g04-arranger",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "Overlapping tasks do not mean personal licensing is interchangeable; the editorial transition gap does not prove time or a success rate"
-          },
-          {
-            "href": {
-              "$source": "g04-hazmat",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "g04-hazmat",
-            "label": {
-              "$source": "g04-hazmat",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "Overlapping tasks do not mean personal licensing is interchangeable; the editorial transition gap does not prove time or a success rate"
-          },
-          {
-            "href": {
-              "$source": "g04-maintenance",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "g04-maintenance",
-            "label": {
-              "$source": "g04-maintenance",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "Overlapping tasks do not mean personal licensing is interchangeable; the editorial transition gap does not prove time or a success rate"
+            "href": "https://dos.ny.gov/crematory-frequently-asked-questions",
+            "id": "b2-local-3",
+            "label": "New York crematory rules and certificates"
           }
         ],
         "transitions": [
@@ -11337,30 +9726,6 @@
             "target_slug": "funeral-service-occupations",
             "target_title": "Morticians, undertakers, and funeral arrangers (adjacent occupation)",
             "transition_distance": "Distance note: from equipment operation to funeral arrangement and undertaking. Editorial direction comparison; no transfer duration or success rate was obtained."
-          },
-          {
-            "capability_gaps": "To be added: embalming and cosmetic restoration of remains and funeral arrangement.",
-            "shared_capabilities": "Shared abilities: norms and respect in handling remains.",
-            "target_href": "/en/career/jobs/morticians-undertakers-and-funeral-arrangers",
-            "target_slug": "morticians-undertakers-and-funeral-arrangers",
-            "target_title": "Morticians, undertakers, and funeral arrangers (adjacent occupation)",
-            "transition_distance": "Distance note: from cremation operation to remains handling and funeral arrangement. Editorial direction comparison; no transfer duration or success rate was obtained."
-          },
-          {
-            "capability_gaps": "To be added: hazardous material identification and removal and regulations.",
-            "shared_capabilities": "Shared abilities: protection and isolation and procedure compliance.",
-            "target_href": "/en/career/jobs/hazardous-materials-removal-workers",
-            "target_slug": "hazardous-materials-removal-workers",
-            "target_title": "Hazardous materials removal workers (adjacent occupation)",
-            "transition_distance": "Distance note: from cremation equipment operation to hazardous materials removal. Editorial direction comparison; no transfer duration or success rate was obtained."
-          },
-          {
-            "capability_gaps": "To be added: mechanical diagnosis and repair and tool use.",
-            "shared_capabilities": "Shared abilities: equipment inspection and maintenance awareness.",
-            "target_href": "/en/career/jobs/maintenance-workers-machinery",
-            "target_slug": "maintenance-workers-machinery",
-            "target_title": "Maintenance workers, machinery (adjacent occupation)",
-            "transition_distance": "Distance note: from operating equipment to diagnosing and repairing equipment. Editorial direction comparison; no transfer duration or success rate was obtained."
           }
         ]
       },
@@ -11574,16 +9939,6 @@
               }
             },
             "watchouts": "47-5022.00 includes mining and backfilling and on-site material movement and so on; the specific environment and authorization and equipment are verified separately, and mechanical experience is not automatically interchangeable."
-          },
-          {
-            "direction": "Long-term training and certification",
-            "fit_signals": "Shared abilities: continuous learning and safety habits.",
-            "watchouts": "Qualifications and authorization and equipment type are verified separately by jurisdiction and institution and employer."
-          },
-          {
-            "direction": "Emissions and compliance deepening",
-            "fit_signals": "Shared abilities: record habits and compliance awareness.",
-            "watchouts": "Emission and monitoring requirements are verified against the location and institution and standards and are not a source of individual position qualification."
           }
         ],
         "heading": {
@@ -11607,7 +9962,7 @@
             "question": "Can you strictly verify identity and documents item by item?"
           },
           {
-            "answer": "US OSHA1910.147 mainly governs unexpected startup or release of stored energy during service and maintenance, with applicable exceptions in normal production; the employer establishes the program and training, and authorized service personnel and affected personnel have different roles. It is not locked for every routine cremation, and it is not directly a mandatory Chinese law; specific equipment and unit procedures are verified separately.",
+            "answer": "Check the review owner and disposition.",
             "question": "Can you work per the inspection and isolation procedures?"
           },
           {
@@ -11623,7 +9978,7 @@
             "question": "Can you accept review and correction?"
           },
           {
-            "answer": "China's official national vocational skill standard notice (MOHRSS General Office Document 2021 No. 82) lists the remains cremation specialist 4-10-06-03; its scope is not automatically identical to the US coverage of human/pet and alkaline hydrolysis. A skill standard is not an individual administrative practice license, and the full text PDF could not be obtained this round, so its education and application conditions and training hours are not invented. \nThe currently revised Funeral Administration Regulations of 2025 take effect on 2026-03-30: Article 25 provides that the transport and storage and embalming and cosmetic restoration and cremation of remains are provided exclusively by funeral parlors; Article 28 provides that cremation is carried out against a death certificate and a cremation confirmation, that a cremation certificate is issued, and that images of the storage and cremation area are kept for at least 90 days. The duty holder is the institution and cannot automatically be attributed to each operator or extended to pets or eldercare and hospice institutions.",
+            "answer": "Check the review owner and disposition.",
             "question": "Can you fill in qualifications per jurisdiction and institution?"
           },
           {
@@ -11669,162 +10024,23 @@
         ],
         "source_links": [
           {
-            "href": {
-              "$source": "onet-394012",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-394012",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "usage": "Supports only the occupation and market and period and work boundaries explicitly stated by that source."
+            "href": "https://www.bls.gov/oes/tables.htm",
+            "id": "b2-local-0",
+            "label": "May 2025 BLS OEWS National Tables"
           },
           {
-            "href": {
-              "$source": "mee-crematory-emissions-2015",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "label": {
-              "$source": "mee-crematory-emissions-2015",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "usage": "Supports only the occupation and market and period and work boundaries explicitly stated by that source."
+            "href": "https://www.onetonline.org/link/localwages/39-4012.00",
+            "id": "b2-local-1",
+            "label": "O*NET display of the BLS occupational wage row"
           },
           {
-            "href": {
-              "$source": "samr-funeral-regulation-2025",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "label": {
-              "$source": "samr-funeral-regulation-2025",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "usage": "Supports only the occupation and market and period and work boundaries explicitly stated by that source."
+            "href": "https://funeral.ohio.gov/getting-licensed/individual-licenses/crematory-operator",
+            "id": "b2-local-2",
+            "label": "Ohio crematory operator license"
           },
           {
-            "href": {
-              "$source": "onet-summary-394012",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-summary-394012",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "usage": "Supports only the occupation and market and period and work boundaries explicitly stated by that source."
-          },
-          {
-            "href": {
-              "$source": "g04-cncode",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "g04-cncode",
-            "label": {
-              "$source": "g04-cncode",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "Only the notice and the catalog were actually read; the formal PDF404, and education and hours were not filled in from the consultation draft; it is not an administrative licensing list"
-          },
-          {
-            "href": {
-              "$source": "g04-embalmer",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "g04-embalmer",
-            "label": {
-              "$source": "g04-embalmer",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "Overlapping tasks do not mean personal licensing is interchangeable; the editorial transition gap does not prove time or a success rate"
-          },
-          {
-            "href": {
-              "$source": "g04-attendant",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "g04-attendant",
-            "label": {
-              "$source": "g04-attendant",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "Overlapping tasks do not mean personal licensing is interchangeable; the editorial transition gap does not prove time or a success rate"
-          },
-          {
-            "href": {
-              "$source": "g04-arranger",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "g04-arranger",
-            "label": {
-              "$source": "g04-arranger",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "Overlapping tasks do not mean personal licensing is interchangeable; the editorial transition gap does not prove time or a success rate"
-          },
-          {
-            "href": {
-              "$source": "g04-excavator",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "id": "g04-excavator",
-            "label": {
-              "$source": "g04-excavator",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "crematory-operators.source-register.published.1"
-            },
-            "scope": "Overlapping tasks do not mean personal licensing is interchangeable; the editorial transition gap does not prove time or a success rate"
+            "href": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
+            "label": "Generative AI and jobs: A 2025 update"
           }
         ]
       },
@@ -11884,7 +10100,7 @@
       "source_card": {
         "eeat_signals": {
           "author": "FermatMind research workflow",
-          "source": "Primary material: the current US 12 tasks and 17 detailed activities and styles and software and the 2025 wages and industry recruitment words and 2025—2035 employment; the current Chinese regulations and vocational standard notice and GB13801 and National Bureau of Statistics industry averages and personal information protection; and the US OSHA service applicability. Tasks are not AI effects, a standard is not a personal license, and an institutional obligation is not each person's duty.",
+          "source": "Check the review owner and disposition.",
           "updated_at": "Verification: 2026-10-09 (this round only the nine modules; retained content such as the protected Hero/FAQ was not signed off)"
         },
         "note": "Source scope and limits and statistical period are verified separately against the original evidence.",
@@ -11911,47 +10127,13 @@
           }
         ]
       },
-      "work_context_block": {
-        "$join": [
-          {
-            "$item": "crematory-operators.profile.work-context-block.1",
-            "block": "profile",
-            "copy_key": "career.item.work-context-block",
-            "type": "prose"
-          },
-          {
-            "$item": "crematory-operators.profile.work-context-block.2",
-            "block": "profile",
-            "copy_key": "career.item.work-context-block",
-            "type": "prose"
-          },
-          {
-            "$item": "crematory-operators.sources.boundary.1",
-            "block": "sources",
-            "copy_key": "career.item.boundary-notice",
-            "type": "prose"
-          },
-          {
-            "$item": "crematory-operators.sources.boundary.1.2",
-            "block": "sources",
-            "copy_key": "career.item.boundary-notice",
-            "type": "prose"
-          },
-          {
-            "$item": "crematory-operators.sources.boundary.1.3",
-            "block": "sources",
-            "copy_key": "career.item.boundary-notice",
-            "type": "prose"
-          }
-        ],
-        "separator": "\n"
-      }
+      "work_context_block": "Documents, organizations, and terms: cremation authorization, chain of custody, identification disk, crematory operator, air permit, disposition permit, attestation, funeral establishment."
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
       "interface.fit.directions_heading": "Which crematory operator direction are you more likely suited to?"
     },
-    "locale": "zh-CN",
+    "locale": "en",
     "native_items": [
       {
         "block": "source-register",
@@ -11962,30 +10144,23 @@
       },
       {
         "block": "path",
-        "copy_key": "career.item.entry-role-comparison",
-        "id": "crematory-operators.path.entry-role-comparison.current.v1",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "crematory-operators.path.entry-work-sample-data.1",
         "location": "entry_decisions",
-        "type": "table"
+        "type": "cards"
       },
       {
         "block": "path",
-        "copy_key": "career.item.interview-probation",
-        "id": "crematory-operators.path.interview-probation.current.v1",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "crematory-operators.path.entry-work-sample-data.2",
         "location": "entry_decisions",
-        "type": "table"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.credential-decision",
-        "id": "crematory-operators.path.credential-decision.current.v1",
-        "location": "entry_decisions",
-        "type": "table"
+        "type": "notice"
       }
     ],
     "path": "/en/career/jobs/crematory-operators",
     "section_titles": {
       "ai-impact": "AI Impact Score",
-      "china-salary": "Mainland China salary reference",
+      "china-salary": "Check the review owner and disposition.",
       "direction-comparison": "Occupation direction comparison",
       "fit": "Occupation fit guide",
       "market-signals": "Career prospects and related occupation transitions",
@@ -12123,7 +10298,7 @@
       },
       {
         "derivation": null,
-        "display_value": "The current BLS typical entry for this position is a high school diploma or equivalent, no related work experience, and short-term on-the-job training; this is a US typical statistic, not a hard threshold for every position. The general O*NET Zone1–2/SVP<6 description of a few days to one year is not this position's training period, let alone a Chinese condition.",
+        "display_value": "Check the review owner and disposition.",
         "fact_id": "us-entry-education-2025-g04-current",
         "market": "United States",
         "measure": "typical entry-level education",
@@ -12147,26 +10322,15 @@
       },
       {
         "derivation": null,
-        "display_value": "Two non-staff positions, local household registration and junior secondary education or above. Approved basic pay schedule, no amount.",
-        "fact_id": "posting-crematory-huoshan",
-        "market": "Mainland China",
-        "measure": "Job posting sample",
-        "occupation_scope": "Huoshan crematory workers",
-        "period": "2026-10-12",
+        "display_value": "$43,650 per year",
+        "fact_id": "b2-wage-0",
+        "market": "United States",
+        "measure": "Median occupational wage",
+        "occupation_scope": "Crematory Operators (SOC 39-4012)",
+        "period": "May 2025",
         "source_refs": [
-          "crematory-huoshan"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "About CNY 5,400 per month including employer and employee contributions to four insurance programs. Overtime separate; practical skills count for 60% of the examination.",
-        "fact_id": "posting-crematory-daoxian",
-        "market": "Mainland China",
-        "measure": "Job posting sample",
-        "occupation_scope": "Dao County contract crematory worker",
-        "period": "2026-06-29",
-        "source_refs": [
-          "crematory-daoxian"
+          "b2-local-0",
+          "b2-local-1"
         ]
       }
     ]
@@ -12179,16 +10343,16 @@
       "label": "AI Impact Score"
     },
     "badges": [
-      "Personal services · funeral services and crematory operations",
-      "O*NET-SOC 39-4012.00 · single occupation basis (the BLS employment projection is published through the O*NET employment trends page) · review boundary",
-      "Verify identity and documents · check equipment status · operate per authorization · collect and verify ashes · records and handover"
+      "United States",
+      "May 2025 occupational wages",
+      "Paper work sample"
     ],
     "metrics": [
       {
         "availability": "available",
-        "fact_ref": "us-median-wage-2025",
+        "fact_ref": "b2-wage-0",
         "key": "us_pay",
-        "label": "US median wage (2025, 43,650 US dollars/year; 20.98 US dollars/hour)"
+        "label": "U.S. wage median, May 2025"
       },
       {
         "availability": "available",
@@ -12212,7 +10376,7 @@
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "Mainland China salary reference (occupation-level gap, see the China salary section)"
+        "label": "U.S. wage reference"
       }
     ]
   },
@@ -12220,17 +10384,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "See how crematory operators verify identity, run equipment and document handoffs. Compare two Chinese postings and U.S. wages and outlook."
+      "text": "Learn how U.S. crematory operators handle authorization checks, tracking and family-facing handoffs, with an offline records exercise and state examples."
     },
     "title": {
       "availability": "available",
-      "text": "Crematory operators"
+      "text": "Crematory Operator Duties, Training, and Careful Handoffs"
     }
   },
-  "source_content_sha256": "bc5a2c42ffb349588cc2bdc338b8079228a28fbfc24355747de5bbd7c2219a75",
+  "source_content_sha256": "645fe5ba3656162dba508ec84b7382fc858f2e30bc548186aec85a2eaa948783",
   "subject": {
     "canonical_slug": "crematory-operators",
-    "name": "Crematory operators",
-    "summary": "Verify identity, permissions and handoff records under the facility’s procedures, operate and monitor the cremation equipment, record exceptions, and identify and transfer the remains. The facility assigns operating, approval and family-service responsibilities separately."
+    "name": "Crematory Operators",
+    "summary": "Crematory operators keep a reliable record from intake through release of cremated remains. They check identification, paperwork, and custody while coordinating with the funeral establishment."
   }
 }

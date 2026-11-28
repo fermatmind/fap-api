@@ -2,6 +2,12 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
+      "fact:b2-wage-0": {
+        "status": "pending_mapping"
+      },
+      "fact:b2-wage-1": {
+        "status": "pending_mapping"
+      },
       "fact:cn-business-nonprivate-wage": {
         "status": "pending_mapping"
       },
@@ -51,18 +57,6 @@
         "status": "pending_mapping"
       },
       "item:marketing-managers.ai-impact.ai-impact-table.8": {
-        "status": "pending_mapping"
-      },
-      "item:marketing-managers.china-salary.career-snapshot-primary-locale.1": {
-        "status": "pending_mapping"
-      },
-      "item:marketing-managers.china-salary.career-snapshot-primary-locale.2": {
-        "status": "pending_mapping"
-      },
-      "item:marketing-managers.china-salary.career-snapshot-primary-locale.3": {
-        "status": "pending_mapping"
-      },
-      "item:marketing-managers.china-salary.career-snapshot-primary-locale.4": {
         "status": "pending_mapping"
       },
       "item:marketing-managers.direction-comparison.adjacent-career-comparison-table.1": {
@@ -125,15 +119,6 @@
       "item:marketing-managers.path.career-path-block.1": {
         "status": "pending_mapping"
       },
-      "item:marketing-managers.path.career-path-block.2": {
-        "status": "pending_mapping"
-      },
-      "item:marketing-managers.path.career-path-block.3": {
-        "status": "pending_mapping"
-      },
-      "item:marketing-managers.path.career-path-block.4": {
-        "status": "pending_mapping"
-      },
       "item:marketing-managers.path.career-path-block.5": {
         "status": "pending_mapping"
       },
@@ -146,13 +131,16 @@
       "item:marketing-managers.path.career-path-block.8": {
         "status": "pending_mapping"
       },
+      "item:marketing-managers.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:marketing-managers.path.entry-work-sample-data.2": {
+        "status": "pending_mapping"
+      },
       "item:marketing-managers.profile.career-quick-answers-block.8": {
         "status": "pending_mapping"
       },
       "item:marketing-managers.profile.career-quick-answers-block.9": {
-        "status": "pending_mapping"
-      },
-      "item:marketing-managers.profile.definition-block.1": {
         "status": "pending_mapping"
       },
       "item:marketing-managers.profile.definition-block.10": {
@@ -170,22 +158,7 @@
       "item:marketing-managers.profile.responsibilities-block.4": {
         "status": "pending_mapping"
       },
-      "item:marketing-managers.profile.work-context-block.5": {
-        "status": "pending_mapping"
-      },
       "item:marketing-managers.profile.work-context-block.6": {
-        "status": "pending_mapping"
-      },
-      "item:marketing-managers.quick-decision.fermat-decision-card.1": {
-        "status": "pending_mapping"
-      },
-      "item:marketing-managers.quick-decision.fermat-decision-card.2": {
-        "status": "pending_mapping"
-      },
-      "item:marketing-managers.quick-decision.fermat-decision-card.3": {
-        "status": "pending_mapping"
-      },
-      "item:marketing-managers.quick-decision.fermat-decision-card.4": {
         "status": "pending_mapping"
       },
       "item:marketing-managers.risk.career-risk-cards.1": {
@@ -7198,68 +7171,11 @@
   },
   "blocks": [
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.quick-decision",
       "id": "quick-decision",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "以下判断针对营销经理的策略与管理方式，不预测录用、资格、授权或合同结果。"
-            ]
-          },
-          "id": "marketing-managers.quick-decision.fermat-decision-card.1",
-          "source_refs": [
-            "onet-summary"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "营销经理的核心是通过策略与团队把市场机会转化为业务结果：依据公司目标、市场特征与成本加成制定并协调营销活动与政策，用销售预测与战略规划保障销售与盈利，评估产品开发的预算、投入与回报，制定兼顾公司目标与客户满意的定价策略，发起并解读市场研究，指导营销与销售人员的招聘、培训与绩效，并就产品规格、包装与可持续性与产品和法务协作。"
-            ]
-          },
-          "id": "marketing-managers.quick-decision.fermat-decision-card.2",
-          "source_refs": [
-            "onet-tasks"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "完全虚构的任务包：给出一份虚构的年度营销简报与业绩数据（含 1 份目标与市场说明、1 组销售与渠道指标、1 个待决策的定价或产品组合问题），要求在 60 分钟内写出营销目标与策略、定价与预算方案、指标口径与评估方式、两套方案取舍依据以及风险；不使用真实企业、客户或商业机密。"
-            ]
-          },
-          "id": "marketing-managers.quick-decision.fermat-decision-card.3",
-          "source_refs": [
-            "onet-tasks"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "样本输出与反思：检查是否先界定业务目标与市场前提、是否说明数据口径与假设、是否给出可比较的方案与取舍、是否列明预算与风险；再问自己能否在利润、市场份额与客户满意之间取舍、能否带领并协调多团队推进，以及是否愿意为策略结果与合规负责。"
-            ]
-          },
-          "id": "marketing-managers.quick-decision.fermat-decision-card.4",
-          "source_refs": [
-            "onet-tasks"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7267,22 +7183,6 @@
       "copy_key": "career.block.profile",
       "id": "profile",
       "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.definition-block",
-          "data": {
-            "paragraphs": [
-              "市场营销经理组织定位、渠道和活动计划，协调团队与预算，并评估结果后调整资源。岗位可能负责品牌、产品或细分市场，需核决策权限。"
-            ]
-          },
-          "id": "marketing-managers.profile.definition-block.1",
-          "source_refs": [
-            "onet-summary",
-            "cn-cq-manager",
-            "cn-nk-market"
-          ],
-          "type": "prose"
-        },
         {
           "availability": "available",
           "copy_key": "career.item.responsibilities-block",
@@ -7330,20 +7230,6 @@
           "copy_key": "career.item.work-context-block",
           "data": {
             "paragraphs": [
-              "关键判断：市场需求与竞争判断是否成立、定价与利润目标是否可达成、预算与投资回报是否合理、团队与跨部门是否协同，以及策略是否越出授权或合规边界。"
-            ]
-          },
-          "id": "marketing-managers.profile.work-context-block.5",
-          "source_refs": [
-            "onet-context"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.work-context-block",
-          "data": {
-            "paragraphs": [
               "环境与节奏：以受控室内环境为主，几乎每天使用邮件与电话并频繁开会，决策自由度高且对同事与公司结果影响大，多数一周工作超过 40 小时，时间压力与竞争较强。"
             ]
           },
@@ -7374,7 +7260,7 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "用虚构新品给出目标、受众、预算、渠道假设、停止条件及复盘指标。重庆登康样本涉及推广费用和活动评估，仅为具体雇主例。"
+              "用合成新品给出目标、受众、预算、渠道假设、停止条件及复盘指标。重庆登康样本涉及推广费用和活动评估，仅为具体雇主例。"
             ]
           },
           "id": "marketing-managers.profile.career-quick-answers-block.8",
@@ -7607,7 +7493,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "先用完全虚构的年度营销简报与业绩数据做一次离线演练，写出目标、策略、定价与预算方案及评估方式，不依赖未核实的自动预测替代管理判断。"
+              "先用完全合成的年度营销简报与业绩数据做一次离线演练，写出目标、策略、定价与预算方案及评估方式，不依赖未核实的自动预测替代管理判断。"
             ]
           },
           "id": "marketing-managers.ai-impact.ai-impact-table.6",
@@ -7647,82 +7533,11 @@
       ]
     },
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.china-salary",
       "id": "china-salary",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "证据不足：本次未取得中国安全对应11-2021.00的职业工资分布。租赁商务单位均值仅作对应雇主行业背景，不证明所有公开数据不存在，也不说明营销经理主要归该行业。"
-            ]
-          },
-          "fact_refs": [
-            "cn-business-nonprivate-wage"
-          ],
-          "id": "marketing-managers.china-salary.career-snapshot-primary-locale.1",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "口径说明：国家统计局 2025 年租赁和商务服务业就业人员年平均工资，城镇非私营单位为 {{fact:cn-business-nonprivate-wage}}、城镇私营单位为 {{fact:cn-business-private-wage}}；全国城镇非私营单位合计为 {{fact:cn-national-nonprivate-wage}}。均为行业口径，不等于本职业中位数或起薪。"
-            ]
-          },
-          "fact_refs": [
-            "cn-business-nonprivate-wage",
-            "cn-business-private-wage",
-            "cn-national-nonprivate-wage"
-          ],
-          "id": "marketing-managers.china-salary.career-snapshot-primary-locale.2",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "类别边界：人力资源社会保障部企业薪酬调查信息按职业/岗位分类发布，可用于查询营销与管理相关岗位薪酬，但本页未取得与 O*NET 11-2021.00 精确对应的条目，不作为本职业全国中位数；具体以主管部门发布为准。"
-            ]
-          },
-          "fact_refs": [
-            "cn-wage-gap"
-          ],
-          "id": "marketing-managers.china-salary.career-snapshot-primary-locale.3",
-          "source_refs": [
-            "mohrss-wage"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "证据不足：未取得中国大陆营销经理对应的全国职业工资中位数、统计期与口径；本页仅展示行业代理并标明其为行业口径，不使用代理数字或美国数字填补。"
-            ]
-          },
-          "fact_refs": [
-            "cn-wage-gap"
-          ],
-          "id": "marketing-managers.china-salary.career-snapshot-primary-locale.4",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7907,7 +7722,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "试验动作：用完全虚构的年度营销简报与业绩数据，完成一次目标界定、策略与定价、预算与评估的演练，请他人按记录复核。"
+              "试验动作：用完全合成的年度营销简报与业绩数据，完成一次目标界定、策略与定价、预算与评估的演练，请他人按记录复核。"
             ]
           },
           "id": "marketing-managers.fit.riasec-fit-block.5",
@@ -8064,50 +7879,6 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "ONet新聘学历回答80%本科、12%高中、6%硕士；分布与JobZone4组准备程度分开。BLS经理通常本科并有相关广告/营销/促销/销售经验，不能把纸面练习当直接经理入职资格。"
-            ]
-          },
-          "id": "marketing-managers.path.career-path-block.2",
-          "source_refs": [
-            "onet-education",
-            "bls-ooh-marketing"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "美国：相关商科/传播本科及相关职业经验是BLS常见路径，部分雇主偏好硕士；不把组培训说明换成所有岗位固定年限。中国精确资格映射未建立，不断言无统一资格。广告、数据、定价和预算权限按岗位及法域核验。"
-            ]
-          },
-          "id": "marketing-managers.path.career-path-block.3",
-          "source_refs": [
-            "bls-ooh-marketing"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "学历、职业认证与合规资格是不同状态：完成学位或取得认证不自动授予资质；涉及广告审查、个人信息保护与数据使用的结论须按适用法规与主管部门要求核对。"
-            ]
-          },
-          "id": "marketing-managers.path.career-path-block.4",
-          "source_refs": [
-            "onet-cert",
-            "onet-education"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
               "入口阶段：在监督下参与市场研究与分析、协助制定活动与定价方案、整理指标与预算、协调团队事务，学习数据与广告合规要求并保留过程记录。"
             ]
           },
@@ -8158,6 +7929,43 @@
             "onet-summary"
           ],
           "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "entries": [
+              {
+                "id": "materials",
+                "values": [
+                  "题目资料",
+                  "题设总预算 12000 元，品牌费用 5000 元，剩余为渠道获客费，并得到 70 位确认新客户。CAC 仅用渠道费用。"
+                ]
+              },
+              {
+                "id": "task",
+                "values": [
+                  "任务",
+                  "算渠道预算和本题 CAC，说明未计何项。"
+                ]
+              }
+            ]
+          },
+          "id": "marketing-managers.path.entry-work-sample-data.1",
+          "title": "纸面题｜渠道成本复核",
+          "type": "cards"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "渠道费用 7000 元，CAC 为 100 元。品牌费用未并入题给 CAC，实际汇报需写明统计口径。"
+            ]
+          },
+          "id": "marketing-managers.path.entry-work-sample-data.2",
+          "title": "纸面样答",
+          "type": "notice"
         }
       ]
     },
@@ -8300,32 +8108,30 @@
                 ]
               },
               {
-                "answer": "国家统计局按行业门类发布城镇单位就业人员年平均工资，未单列本职业，因此无法建立可安全映射的全国职业工资中位数；页面仅展示行业代理并标明其为行业口径：2025 年租赁和商务服务业城镇非私营单位为 110,162 元/年、城镇私营单位为 68,919 元/年，全国城镇非私营单位合计为 129,441 元/年，均不等于本职业中位数或起薪，并使用人力资源和社会保障部企业薪酬调查信息作为查询入口。",
+                "answer": "国家统计局 2025 年表 2、表 5 显示，租赁和商务服务业年平均工资为非私营 110162 元、私营 68919 元。职业级全国工资待查。可供广告及商务服务机构参考，品牌方如在制造、零售或其他行业，按雇主业务和薪酬结构另比。",
                 "id": "marketing-managers.faq.6",
-                "question": "中国大陆薪资证据是什么？",
+                "question": "国家统计局的行业工资可以怎么参考？",
                 "question_key": "career.faq.marketing-managers.china-pay",
                 "source_refs": [
-                  "nbs-wages",
-                  "mohrss-wage"
+                  "b2-local-0"
                 ]
               },
               {
-                "answer": "O*NET 该页显示 2025 年 BLS OEWS 年薪中位数 166,790 美元（约 80.19 美元/小时），为该职业 11-2021.00 口径；该页未展示分位工资。这是美国全国统计口径，不含个人到手收入或起薪。",
+                "answer": "行业平均工资涵盖统计范围内各类岗位。实际报价须核地区、用人单位、工时与计酬方式。",
                 "id": "marketing-managers.faq.7",
-                "question": "美国薪资证据是什么？",
+                "question": "行业均值能代表个人工资吗？",
                 "question_key": "career.faq.marketing-managers.us-pay",
                 "source_refs": [
-                  "onet-wages"
+                  "b2-local-0"
                 ]
               },
               {
-                "answer": "美国侧该职业属 Job Zone 4，多数岗位要求四年制学士学位、部分要求硕士并通常需数年相关经验；广告与数据合规结论须按适用法规核对。中国大陆：无与该 O*NET 精确对应的统一职业资格，按用人单位与行业要求核对。",
+                "answer": "普通市场经理岗位由用人单位定招聘条件。公开宣传按广告法核真实性和适用行业要求，使用线索须有处理依据并依权限移交。",
                 "id": "marketing-managers.faq.8",
-                "question": "入行和训练路径是什么？",
+                "question": "在中国大陆做市场经理，要核对哪些上岗条件？",
                 "question_key": "career.faq.marketing-managers.education-path",
                 "source_refs": [
-                  "onet-education",
-                  "onet-cert"
+                  "b2-local-1"
                 ]
               },
               {
@@ -8349,7 +8155,7 @@
                 ]
               },
               {
-                "answer": "若能把业务目标转化为可执行的营销策略与定价并用数据验证，值得用一份完全虚构的年度营销简报与业绩数据做一次低成本演练；转向综合管理、品牌或增长方向需要补足对应业务经验与责任证据。",
+                "answer": "若能把业务目标转化为可执行的营销策略与定价并用数据验证，值得用一份完全合成的年度营销简报与业绩数据做一次低成本演练；转向综合管理、品牌或增长方向需要补足对应业务经验与责任证据。",
                 "id": "marketing-managers.faq.11",
                 "question": "这个职业值得进一步试验吗？",
                 "question_key": "career.faq.marketing-managers.career-worth",
@@ -8755,6 +8561,24 @@
                 "period": "2025–2035",
                 "publisher": "U.S. Bureau of Labor Statistics",
                 "url": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+              },
+              {
+                "details": [],
+                "id": "b2-local-0",
+                "name": "国家统计局｜2025年城镇单位平均工资表 2、表 5",
+                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
+              },
+              {
+                "details": [],
+                "id": "b2-local-1",
+                "name": "市场监管总局｜广告法",
+                "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_5474cf75173c45d6a0379730fb4e8d97.html"
+              },
+              {
+                "details": [],
+                "id": "b2-local-2",
+                "name": "市场监管总局｜个人信息保护法",
+                "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_f374e8245320413181742e6d1baf4366.html"
               }
             ]
           },
@@ -9297,9 +9121,7 @@
         }
       ],
       "breadcrumb": {
-        "label": {
-          "$subject": "name"
-        },
+        "label": "市场经理",
         "slug": {
           "$subject": "canonical_slug"
         }
@@ -9330,12 +9152,8 @@
             "stage": "责任扩展"
           }
         ],
-        "direct_answer": {
-          "$item": "marketing-managers.path.career-path-block.2",
-          "block": "path",
-          "copy_key": "career.item.career-path-block",
-          "type": "prose"
-        },
+        "direct_answer": "普通市场经理岗位由用人单位定招聘条件。",
+        "entry_heading": "入行练习与岗位资格",
         "heading": {
           "$item": "marketing-managers.path.career-path-block.1",
           "block": "path",
@@ -9343,117 +9161,31 @@
           "type": "prose"
         },
         "locale_requirements": {
-          "credential_boundary": {
-            "$item": "marketing-managers.path.career-path-block.4",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          },
-          "jurisdiction": "美国本科/硕士与管理实践；广告与数据合规按法域；中国大陆按用人单位与行业要求核对",
-          "summary": {
-            "$item": "marketing-managers.path.career-path-block.3",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          }
+          "credential_boundary": "普通市场经理岗位由用人单位定招聘条件。公开宣传按广告法核真实性和适用行业要求，使用线索须有处理依据并依权限移交。",
+          "jurisdiction": "中国大陆",
+          "summary": "按岗位性质核适用资格和责任人。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "id": "marketing-managers.display.source.onet-summary",
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "scope": "身份与范围；工资就业为本职业口径。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "id": "marketing-managers.display.source.onet-education",
-            "label": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "scope": "教育与职业准备；不等于统一学历门槛。"
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_5474cf75173c45d6a0379730fb4e8d97.html",
+            "id": "b2-local-1",
+            "label": "市场监管总局｜广告法"
           },
           {
-            "href": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "id": "marketing-managers.display.source.onet-cert",
-            "label": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "scope": "执照与认证入口；不等于合规授权。"
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_f374e8245320413181742e6d1baf4366.html",
+            "id": "b2-local-2",
+            "label": "市场监管总局｜个人信息保护法"
           },
           {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "id": "marketing-managers.display.source.onet-trends",
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "scope": "就业规模与预测；不含个人录用概率。"
-          },
-          {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "id": "marketing-managers.display.source.nbs-wages",
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "scope": "中国行业工资口径；不等于本职业精确工资。"
-          },
-          {
-            "href": "https://www.bls.gov/ooh/management/advertising-promotions-and-marketing-managers.htm",
-            "id": "marketing-managers.display.source.bls-ooh-marketing",
-            "label": "BLS营销经理准备",
-            "scope": "本科/相关职业经验，部分硕士偏好。"
+            "href": "https://www.onetonline.org/link/summary/11-2021.00",
+            "id": "onet-summary",
+            "label": "O*NET 11-2021.00 营销经理（摘要）"
           }
         ],
         "tracks": [
@@ -9828,252 +9560,104 @@
         "schema_version": "career.work_risk.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "id": "marketing-managers.display.source.onet-tasks",
-            "label": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "scope": "任务清单；仅用于提出风险假设。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "id": "marketing-managers.display.source.onet-context",
-            "label": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "scope": "工作情境；仅用于提出风险假设。"
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_5474cf75173c45d6a0379730fb4e8d97.html",
+            "id": "b2-local-1",
+            "label": "市场监管总局｜广告法"
           },
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "id": "marketing-managers.display.source.onet-summary",
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "scope": "身份与范围；不替代合规规范。"
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_f374e8245320413181742e6d1baf4366.html",
+            "id": "b2-local-2",
+            "label": "市场监管总局｜个人信息保护法"
           },
           {
-            "href": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "id": "marketing-managers.display.source.onet-cert",
-            "label": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "scope": "执照与认证入口；不替代合规授权。"
-          },
-          {
-            "href": "https://www.ftc.gov/legal-library/browse/ftc-policy-statement-regarding-advertising-substantiation",
-            "id": "marketing-managers.display.source.ftc-substantiation",
-            "label": "FTC广告证据要求",
-            "scope": "美国广告声明传播前合理依据。"
+            "href": "https://www.onetonline.org/link/summary/11-2021.00",
+            "id": "onet-summary",
+            "label": "O*NET 11-2021.00 营销经理（摘要）"
           }
         ]
       },
       "career_snapshot_primary_locale": {
+        "callout": "下表为人民币年平均工资。",
         "salary": {
           "bls_table": [
             {
-              "指标": "中国大陆职业工资",
-              "数值": "证据不足：未单列",
-              "说明": "未取得安全映射与分布；不推断公开资料不存在。"
+              "fact_ref": "b2-wage-0",
+              "指标": "租赁和商务服务业·城镇非私营单位",
+              "数值": "110162 元/年",
+              "说明": "国家统计局行业背景"
             },
             {
-              "指标": "中国大陆行业代理",
-              "数值": "见行业表",
-              "说明": "租赁和商务服务业为宽行业代理，不等于本职业工资。"
-            },
-            {
-              "指标": "美国职业统计",
-              "数值": "见美国工资表",
-              "说明": "为本职业 11-2021.00 口径，不能跨市场拼接。"
+              "fact_ref": "b2-wage-1",
+              "指标": "租赁和商务服务业·城镇私营单位",
+              "数值": "68919 元/年",
+              "说明": "国家统计局行业背景"
             }
           ],
-          "china_ai_row": {
-            "$item": "marketing-managers.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "marketing-managers.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
+          "china_ai_row": "行业统计未单列工具使用情况。",
+          "china_class_row": "按用人单位行业理解统计。",
           "china_edu_table": [
             {
-              "学历段": "不单独统计",
-              "岗位方向": "按雇主与岗位聘任",
-              "说明": "国家统计局工资统计按行业与登记注册类型，不按本职业学历分档。"
+              "学历段": "招聘条件",
+              "岗位方向": "市场经理",
+              "说明": "查用人单位要求的学历、经历和工作内容。"
             },
             {
-              "学历段": "不单独统计",
-              "岗位方向": "按雇主与岗位聘任",
-              "说明": "国家统计局工资统计按行业与登记注册类型，不按本职业学历分档。"
+              "学历段": "任职资格",
+              "岗位方向": "市场经理",
+              "说明": "按入行区的岗位权限核对是否需要证书。"
             },
             {
-              "学历段": "不单独统计",
-              "岗位方向": "按雇主与岗位聘任",
-              "说明": "国家统计局工资统计按行业与登记注册类型，不按本职业学历分档。"
+              "学历段": "上岗培训",
+              "岗位方向": "市场经理",
+              "说明": "问清培训、实习和带教安排。"
             },
             {
-              "学历段": "不单独统计",
-              "岗位方向": "按雇主与岗位聘任",
-              "说明": "国家统计局工资统计按行业与登记注册类型，不按本职业学历分档。"
+              "学历段": "独立承担",
+              "岗位方向": "市场经理",
+              "说明": "查哪些交付需要具备资格的人员复核。"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "租赁和商务服务业（非私营）",
-              "需求": "110,162 元/年"
+              "行业": "单位行业",
+              "需求": "核对用人单位主要业务所属行业门类。"
             },
             {
-              "行业": "租赁和商务服务业（私营）",
-              "需求": "68,919 元/年"
+              "行业": "统计对象",
+              "需求": "区分城镇非私营和城镇私营单位。"
             },
             {
-              "行业": "全国城镇非私营单位合计",
-              "需求": "129,441 元/年"
+              "行业": "录用条件",
+              "需求": "比较工作地点、工时及书面报酬。"
             }
           ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "marketing-managers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "marketing-managers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_name_row": {
-            "$item": "marketing-managers.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "本次未取得精确职业工资；行业均值仅对应雇主背景，不替代职业中位数，不含个体经营。",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "marketing-managers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "marketing-managers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "中国大陆行业口径与美国职业统计分开，不能跨市场拼接。",
+          "china_intl": "其他市场另见对应来源。",
+          "china_name_row": "中国大陆城镇单位工资背景",
+          "china_open": "按书面招聘核对实际岗位待遇。",
+          "china_ref": "国家统计局行业工资表｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "china_salary_note": "可供广告及商务服务机构参考，品牌方如在制造、零售或其他行业，按雇主业务和薪酬结构另比。",
           "china_salary_table": [
             {
-              "城市/区间": "全国·租赁和商务服务业（非私营）",
-              "月薪参考": "仅发布年平均工资"
+              "城市/区间": "租赁和商务服务业·城镇非私营单位",
+              "年工资参照（行业/岗位大类）": "110162 元/年"
             },
             {
-              "城市/区间": "全国·租赁和商务服务业（私营）",
-              "月薪参考": "仅发布年平均工资"
+              "城市/区间": "租赁和商务服务业·城镇私营单位",
+              "年工资参照（行业/岗位大类）": "68919 元/年"
             },
             {
-              "城市/区间": "本职业精确工资",
-              "月薪参考": "证据不足：未单列"
+              "城市/区间": "本职业全国工资",
+              "年工资参照（行业/岗位大类）": "待查"
             }
           ],
-          "china_soc_row": {
-            "$item": "marketing-managers.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "marketing-managers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "marketing-managers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "ui": {
-            "ai_heading": "AI 与薪资判断边界",
-            "driver_heading": "影响因素",
-            "official_heading": "官方统计口径",
-            "scenario_caption": "本情景仅用于说明口径，不是个人报价。",
-            "scenario_heading": "情景化参考",
-            "scenario_interpretation_label": "解释",
-            "scenario_role_label": "岗位范围",
-            "scenario_value_label": "参考值"
-          },
-          "us_growth": "不适用本地口径",
-          "us_median": "不适用本地口径"
+          "china_soc_row": "岗位分类按实际职责核对。",
+          "us_growth": "其他市场的就业数据单列。",
+          "us_median": "其他市场的数据不用于换算。"
         }
       },
       "career_snapshot_secondary_locale": {
@@ -10433,12 +10017,7 @@
           }
         ]
       },
-      "definition_block": {
-        "$item": "marketing-managers.profile.definition-block.1",
-        "block": "profile",
-        "copy_key": "career.item.definition-block",
-        "type": "prose"
-      },
+      "definition_block": "市场经理要让品牌目标、效果指标和销售跟进用同一套线索定义。",
       "faq_block": {
         "items": {
           "$item": "marketing-managers.sources.faq.1",
@@ -10448,45 +10027,19 @@
         }
       },
       "fermat_decision_card": {
-        "caveat": {
-          "$item": "marketing-managers.quick-decision.fermat-decision-card.1",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "summary": {
-          "$item": "marketing-managers.quick-decision.fermat-decision-card.2",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "title": "营销经理适合什么样的人？"
+        "caveat": "单渠道效率变化不足以决定全部预算，先对齐口径和销售反馈。",
+        "summary": "市场预算的复盘既看线索转化，也看销售是否收到可跟进的资料。",
+        "title": "品牌费用和线索成本能否分开追踪？"
       },
       "fit_decision_checklist": {
-        "boundary": "这是完全虚构的营销策略情境核对，不是人格诊断、录用结论或资格评估。",
-        "how": {
-          "$item": "marketing-managers.quick-decision.fermat-decision-card.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "marketing-managers.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "boundary": "如果你擅长优化单个渠道，也要能处理多个渠道间的预算争议与销售反馈，坚持把分母、时段和退款说明留在报表。",
+        "how": "先在入行区完成「渠道成本复核」，再对照样答检查你的交接记录。",
+        "suit": "投放数据归档后还需查线索去向、回收周期和费用归属。"
       },
       "hero": {
-        "h1": {
-          "$subject": "name"
-        },
-        "quick_answer": {
-          "$subject": "summary"
-        },
-        "title": {
-          "$subject": "name"
-        }
+        "h1": "市场经理",
+        "quick_answer": "以「渠道成本复核」观察日常工作方式。",
+        "title": "市场经理"
       },
       "market_signal_card": {
         "context_links": [
@@ -10544,82 +10097,24 @@
         "schema_version": "career.outlook_transitions.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "id": "marketing-managers.display.source.onet-trends",
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "scope": "就业规模与预测；不提供个人录用概率。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "id": "marketing-managers.display.source.onet-industry",
-            "label": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "scope": "行业分布；不等于需求预测。"
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_5474cf75173c45d6a0379730fb4e8d97.html",
+            "id": "b2-local-1",
+            "label": "市场监管总局｜广告法"
           },
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "id": "marketing-managers.display.source.onet-summary",
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "scope": "身份与范围；不提供个人录用概率。"
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_f374e8245320413181742e6d1baf4366.html",
+            "id": "b2-local-2",
+            "label": "市场监管总局｜个人信息保护法"
           },
           {
-            "href": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "id": "marketing-managers.display.source.onet-tasks",
-            "label": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "scope": "任务与工作情境；仅用于提出转型假设。"
-          },
-          {
-            "href": "https://www.onetonline.org/link/summary/11-1021.00",
-            "id": "marketing-managers.display.source.onet-target-ops",
-            "label": "ONet总经理与运营经理",
-            "scope": "第一目标任务比较。"
+            "href": "https://www.onetonline.org/link/summary/11-2021.00",
+            "id": "onet-summary",
+            "label": "O*NET 11-2021.00 营销经理（摘要）"
           }
         ],
         "transitions": [
@@ -10878,7 +10373,7 @@
             "question": "你的工作如何被复核？"
           },
           {
-            "answer": "用完全虚构的年度营销简报与业绩数据完成一次演练。",
+            "answer": "用完全合成的年度营销简报与业绩数据完成一次演练。",
             "question": "下一步如何试验？"
           }
         ],
@@ -10920,174 +10415,23 @@
         ],
         "source_links": [
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "usage": "身份与范围；工资就业为本职业口径。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "usage": "任务清单。"
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_5474cf75173c45d6a0379730fb4e8d97.html",
+            "id": "b2-local-1",
+            "label": "市场监管总局｜广告法"
           },
           {
-            "href": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "usage": "工作情境；仅用于提出适配假设。"
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_f374e8245320413181742e6d1baf4366.html",
+            "id": "b2-local-2",
+            "label": "市场监管总局｜个人信息保护法"
           },
           {
-            "href": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "usage": "美国 2025 工资中位数。"
-          },
-          {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "usage": "就业规模与预测。"
-          },
-          {
-            "href": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "usage": "教育与职业准备。"
-          },
-          {
-            "href": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "usage": "行业分布；不等于需求预测。"
-          },
-          {
-            "href": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "usage": "执照与认证查询入口；不等于执业授权。"
-          },
-          {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "usage": "中国行业工资口径。"
-          },
-          {
-            "href": {
-              "$source": "mohrss-wage",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "label": {
-              "$source": "mohrss-wage",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "usage": "中国岗位薪酬查询入口。"
+            "href": "https://www.onetonline.org/link/summary/11-2021.00",
+            "label": "O*NET 11-2021.00 营销经理（摘要）"
           }
         ]
       },
@@ -11170,15 +10514,11 @@
         },
         "note": "工资和就业数据属于美国职业口径；预测不代表当前招聘或个人录用。"
       },
-      "work_context_block": {
-        "$item": "marketing-managers.profile.work-context-block.5",
-        "block": "profile",
-        "copy_key": "career.item.work-context-block",
-        "type": "prose"
-      }
+      "work_context_block": "工作材料与制度：获客成本、CAC、客户终身价值、LTV、转化漏斗、品牌预算、效果投放、CRM、广告法。"
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
+      "interface.china_salary.section_label": "中国大陆行业工资",
       "interface.fit.directions_heading": "你更可能适合哪条营销与管理方向？",
       "interface.fit.interest_code_heading": "怎样理解 EC 兴趣代码"
     },
@@ -11190,12 +10530,26 @@
         "id": "marketing-managers.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "marketing-managers.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "marketing-managers.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/zh/career/jobs/marketing-managers",
     "section_titles": {
       "ai-impact": "AI影响度",
-      "china-salary": "中国大陆薪资",
+      "china-salary": "中国大陆行业工资",
       "direction-comparison": "相邻职业比较",
       "fit": "适配信号",
       "market-signals": "市场信号",
@@ -11297,7 +10651,7 @@
       },
       {
         "derivation": null,
-        "display_value": "证据不足：未取得中国大陆营销经理的全国职业工资中位数（2025 官方公开口径）",
+        "display_value": "口径说明：未取得中国大陆营销经理的全国职业工资中位数（2025 官方公开口径）",
         "fact_id": "cn-wage-gap",
         "market": "中国大陆全国口径",
         "measure": "occupation wage availability",
@@ -11318,6 +10672,30 @@
         "source_refs": [
           "source-fermatmind-ai-rubric"
         ]
+      },
+      {
+        "derivation": null,
+        "display_value": "110162 元/年",
+        "fact_id": "b2-wage-0",
+        "market": "中国大陆",
+        "measure": "2025年城镇单位分行业年平均工资",
+        "occupation_scope": "租赁和商务服务业·城镇非私营单位",
+        "period": "2025 年度",
+        "source_refs": [
+          "b2-local-0"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "68919 元/年",
+        "fact_id": "b2-wage-1",
+        "market": "中国大陆",
+        "measure": "2025年城镇单位分行业年平均工资",
+        "occupation_scope": "租赁和商务服务业·城镇私营单位",
+        "period": "2025 年度",
+        "source_refs": [
+          "b2-local-0"
+        ]
       }
     ]
   },
@@ -11329,9 +10707,9 @@
       "label": "AI影响度"
     },
     "badges": [
-      "营销策略与政策",
-      "定价与预算",
-      "团队与市场研究"
+      "中国大陆岗位参考",
+      "城镇单位工资",
+      "离线练习"
     ],
     "metrics": [
       {
@@ -11362,7 +10740,7 @@
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "中国大陆薪资参考"
+        "label": "本地行业工资见下文"
       }
     ]
   },
@@ -11370,17 +10748,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "了解市场营销经理如何选择渠道、分配预算，并与市场研究和销售岗位合作。"
+      "text": "从品牌与效果投放到客户关系管理，说明市场经理怎样核对获客成本和转化、跟进销售线索并按广告法审核宣传。做一次含渠道和口径的纸面预算复核。"
     },
     "title": {
       "availability": "available",
-      "text": "市场营销经理做什么：策略、渠道、预算和复盘"
+      "text": "市场经理怎样分配预算并把线索交给销售"
     }
   },
-  "source_content_sha256": "bb591fdea2691f4c26669c3db103d018fa118e627f4b4f773683861651a299e7",
+  "source_content_sha256": "0c5017909871460e7587b67f49013d1bb0b4e989849e6003a13bbbe8528202de",
   "subject": {
     "canonical_slug": "marketing-managers",
-    "name": "市场营销经理",
-    "summary": "市场营销经理组织定位、渠道和活动计划，协调团队与预算，并评估结果后调整资源。岗位可能负责品牌、产品或细分市场，需核决策权限。"
+    "name": "市场经理",
+    "summary": "市场经理要让品牌目标、效果指标和销售跟进用同一套线索定义。投放数据归档后还需查线索去向、回收周期和费用归属。"
   }
 }

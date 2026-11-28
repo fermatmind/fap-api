@@ -2,6 +2,12 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
+      "fact:b2-wage-0": {
+        "status": "pending_mapping"
+      },
+      "fact:b2-wage-1": {
+        "status": "pending_mapping"
+      },
       "fact:employment": {
         "status": "pending_mapping"
       },
@@ -68,18 +74,6 @@
       "item:electrical-and-electronics-engineering-technicians.ai-impact.ai-impact-table.8": {
         "status": "pending_mapping"
       },
-      "item:electrical-and-electronics-engineering-technicians.china-salary.career-snapshot-primary-locale.1": {
-        "status": "pending_mapping"
-      },
-      "item:electrical-and-electronics-engineering-technicians.china-salary.career-snapshot-primary-locale.2": {
-        "status": "pending_mapping"
-      },
-      "item:electrical-and-electronics-engineering-technicians.china-salary.career-snapshot-primary-locale.3": {
-        "status": "pending_mapping"
-      },
-      "item:electrical-and-electronics-engineering-technicians.china-salary.career-snapshot-primary-locale.4": {
-        "status": "pending_mapping"
-      },
       "item:electrical-and-electronics-engineering-technicians.direction-comparison.adjacent-career-comparison-table.1": {
         "status": "pending_mapping"
       },
@@ -140,15 +134,6 @@
       "item:electrical-and-electronics-engineering-technicians.path.career-path-block.1": {
         "status": "pending_mapping"
       },
-      "item:electrical-and-electronics-engineering-technicians.path.career-path-block.2": {
-        "status": "pending_mapping"
-      },
-      "item:electrical-and-electronics-engineering-technicians.path.career-path-block.3": {
-        "status": "pending_mapping"
-      },
-      "item:electrical-and-electronics-engineering-technicians.path.career-path-block.4": {
-        "status": "pending_mapping"
-      },
       "item:electrical-and-electronics-engineering-technicians.path.career-path-block.5": {
         "status": "pending_mapping"
       },
@@ -161,34 +146,16 @@
       "item:electrical-and-electronics-engineering-technicians.path.career-path-block.8": {
         "status": "pending_mapping"
       },
-      "item:electrical-and-electronics-engineering-technicians.path.credential-decision.current.v1": {
-        "status": "pending_mapping"
-      },
-      "item:electrical-and-electronics-engineering-technicians.path.entry-role-comparison.current.v1": {
-        "status": "pending_mapping"
-      },
       "item:electrical-and-electronics-engineering-technicians.path.entry-work-sample-data.1": {
         "status": "pending_mapping"
       },
-      "item:electrical-and-electronics-engineering-technicians.path.interview-probation.current.v1": {
-        "status": "pending_mapping"
-      },
-      "item:electrical-and-electronics-engineering-technicians.path.seven-day-decision.1": {
-        "status": "pending_mapping"
-      },
-      "item:electrical-and-electronics-engineering-technicians.path.seven-day-trial.1": {
+      "item:electrical-and-electronics-engineering-technicians.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
       "item:electrical-and-electronics-engineering-technicians.profile.career-quick-answers-block.1": {
         "status": "pending_mapping"
       },
       "item:electrical-and-electronics-engineering-technicians.profile.career-quick-answers-block.2": {
-        "status": "pending_mapping"
-      },
-      "item:electrical-and-electronics-engineering-technicians.profile.definition-block.1": {
-        "status": "pending_mapping"
-      },
-      "item:electrical-and-electronics-engineering-technicians.profile.definition-block.2": {
         "status": "pending_mapping"
       },
       "item:electrical-and-electronics-engineering-technicians.profile.onet-structured-fields-block.1": {
@@ -201,24 +168,6 @@
         "status": "pending_mapping"
       },
       "item:electrical-and-electronics-engineering-technicians.profile.responsibilities-block.3": {
-        "status": "pending_mapping"
-      },
-      "item:electrical-and-electronics-engineering-technicians.profile.work-context-block.1": {
-        "status": "pending_mapping"
-      },
-      "item:electrical-and-electronics-engineering-technicians.profile.work-context-block.2": {
-        "status": "pending_mapping"
-      },
-      "item:electrical-and-electronics-engineering-technicians.quick-decision.fermat-decision-card.1": {
-        "status": "pending_mapping"
-      },
-      "item:electrical-and-electronics-engineering-technicians.quick-decision.fermat-decision-card.2": {
-        "status": "pending_mapping"
-      },
-      "item:electrical-and-electronics-engineering-technicians.quick-decision.fermat-decision-card.3": {
-        "status": "pending_mapping"
-      },
-      "item:electrical-and-electronics-engineering-technicians.quick-decision.fermat-decision-card.4": {
         "status": "pending_mapping"
       },
       "item:electrical-and-electronics-engineering-technicians.risk.career-risk-cards.1": {
@@ -237,15 +186,6 @@
         "status": "pending_mapping"
       },
       "item:electrical-and-electronics-engineering-technicians.source-register.published.1": {
-        "status": "pending_mapping"
-      },
-      "item:electrical-and-electronics-engineering-technicians.sources.boundary.1": {
-        "status": "pending_mapping"
-      },
-      "item:electrical-and-electronics-engineering-technicians.sources.boundary.1.2": {
-        "status": "pending_mapping"
-      },
-      "item:electrical-and-electronics-engineering-technicians.sources.boundary.1.3": {
         "status": "pending_mapping"
       },
       "item:electrical-and-electronics-engineering-technicians.sources.faq.1": {
@@ -7256,70 +7196,11 @@
   },
   "blocks": [
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.quick-decision",
       "id": "quick-decision",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "直接判断：这份工作不是“会看电路就行”，而是把对象、版本、工程指令、仪器条件、原始读数、偏差、变更、复测与验收状态闭环。"
-            ]
-          },
-          "id": "electrical-and-electronics-engineering-technicians.quick-decision.fermat-decision-card.1",
-          "source_refs": [
-            "ed-fit",
-            "ed-work"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "可观察信号：核对象版本；保留每个读数；不让平均值掩盖越界；电气状态、仪器、指令或授权不明时停止升级。"
-            ]
-          },
-          "id": "electrical-and-electronics-engineering-technicians.quick-decision.fermat-decision-card.2",
-          "source_refs": [
-            "ed-fit",
-            "ed-risk"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "60分钟虚构纸面样本：规格4.90—5.10V，读数5.02、5.08、5.18V；资产E-204，图纸E-240；身份一致且每次读数合格才通过。不得接触真实电路、仪器或设备。"
-            ]
-          },
-          "id": "electrical-and-electronics-engineering-technicians.quick-decision.fermat-decision-card.3",
-          "source_refs": [
-            "ed-sim"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "按下方题面独立写完交接。 第七天到「常见问题与资料来源」打开「电气测试记录参考答案（完成第六天后再打开）」。"
-            ]
-          },
-          "id": "electrical-and-electronics-engineering-technicians.quick-decision.fermat-decision-card.4",
-          "source_refs": [
-            "ed-sim"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7327,20 +7208,6 @@
       "copy_key": "career.block.profile",
       "id": "profile",
       "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.definition-block",
-          "data": {
-            "paragraphs": [
-              "职业边界：O*NET 17-3023.00，通常在工程人员指导下实施电气电子设计支持、构建、测试、维护、调整和记录。"
-            ]
-          },
-          "id": "electrical-and-electronics-engineering-technicians.profile.definition-block.1",
-          "source_refs": [
-            "onet-target"
-          ],
-          "type": "prose"
-        },
         {
           "availability": "available",
           "copy_key": "career.item.responsibilities-block",
@@ -7385,34 +7252,6 @@
         },
         {
           "availability": "available",
-          "copy_key": "career.item.work-context-block",
-          "data": {
-            "paragraphs": [
-              "完整流程：核对象版本—确认指令方案—核仪器条件—授权执行—记录读数—对照规格—隔离偏差—授权变更—复测验收。"
-            ]
-          },
-          "id": "electrical-and-electronics-engineering-technicians.profile.work-context-block.1",
-          "source_refs": [
-            "ed-work"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.work-context-block",
-          "data": {
-            "paragraphs": [
-              "美国工作情境：90%每天邮件、74%每天面对面沟通、71%每天受控室内、85%典型每周40小时；部分岗位另涉现场与防护。调查反馈不是具体单位班次或个人适配保证。"
-            ]
-          },
-          "id": "electrical-and-electronics-engineering-technicians.profile.work-context-block.2",
-          "source_refs": [
-            "onet-target"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
           "copy_key": "career.item.onet-structured-fields-block",
           "data": {
             "paragraphs": [
@@ -7450,25 +7289,6 @@
           "id": "electrical-and-electronics-engineering-technicians.profile.career-quick-answers-block.2",
           "source_refs": [
             "ed-output"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.definition-block",
-          "data": {
-            "paragraphs": [
-              "相邻边界：工程师偏研究设计与工程责任；本职业通常在工程人员指导下实施、测试、维护和形成可复核记录。"
-            ]
-          },
-          "id": "electrical-and-electronics-engineering-technicians.profile.definition-block.2",
-          "source_refs": [
-            "onet-electrical",
-            "onet-electronics",
-            "onet-hardware",
-            "onet-mechanical",
-            "onet-mechatronics",
-            "onet-target"
           ],
           "type": "prose"
         }
@@ -7728,68 +7548,11 @@
       ]
     },
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.china-salary",
       "id": "china-salary",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "本轮未取得与17-3023精确对应的中国全国工资分布；可按实际行业参考宽口径均值，不能代填技术员职业中位。"
-            ]
-          },
-          "id": "electrical-and-electronics-engineering-technicians.china-salary.career-snapshot-primary-locale.1",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "证据不足：本页所核国家统计局资料未取得与 O*NET 17-3023.00 精确对应的中国大陆全国单职业工资分位，仅到行业与宽泛岗位大类口径。统计时期：国家统计局2025资料按行业和宽泛岗位大类发布，不能替代精确职业中位数。"
-            ]
-          },
-          "id": "electrical-and-electronics-engineering-technicians.china-salary.career-snapshot-primary-locale.2",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "计量口径：年薪、月薪、时薪、加班、津贴和奖金不可混用。"
-            ]
-          },
-          "id": "electrical-and-electronics-engineering-technicians.china-salary.career-snapshot-primary-locale.3",
-          "source_refs": [
-            "ed-market"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "求职用法：统一地区、行业、班次、学历经验、出差、防护、仪器责任、加班和福利。"
-            ]
-          },
-          "id": "electrical-and-electronics-engineering-technicians.china-salary.career-snapshot-primary-locale.4",
-          "source_refs": [
-            "ed-market"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -8107,50 +7870,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "雇主证据：核实学历经验、测试设备培训、电气安全、能源控制、工程变更、复工和验收权限。"
-            ]
-          },
-          "id": "electrical-and-electronics-engineering-technicians.path.career-path-block.2",
-          "source_refs": [
-            "ed-path"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "按下方题面独立写完交接。 第七天到「常见问题与资料来源」打开「电气测试记录参考答案（完成第六天后再打开）」。"
-            ]
-          },
-          "id": "electrical-and-electronics-engineering-technicians.path.career-path-block.3",
-          "source_refs": [
-            "ed-path",
-            "ed-sim"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "按下方题面独立写完交接。 第七天到「常见问题与资料来源」打开「电气测试记录参考答案（完成第六天后再打开）」。"
-            ]
-          },
-          "id": "electrical-and-electronics-engineering-technicians.path.career-path-block.4",
-          "source_refs": [
-            "ed-sim"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "按下方题面独立写完交接。 第七天到「常见问题与资料来源」打开「电气测试记录参考答案（完成第六天后再打开）」。"
+              "本页纸面题见入行区。"
             ]
           },
           "id": "electrical-and-electronics-engineering-technicians.path.career-path-block.5",
@@ -8211,276 +7931,40 @@
         },
         {
           "availability": "available",
-          "copy_key": "career.item.entry-role-comparison",
-          "data": {
-            "column_keys": [
-              "role",
-              "initial_tasks",
-              "boundary",
-              "evidence",
-              "next_step"
-            ],
-            "rows": [
-              [
-                "受监督测试助理",
-                "设置仪器、按工程指令测试并逐次记录读数。",
-                "不独立放行或代表工程判断。",
-                "测试记录、偏差单与带教评语。",
-                "独立完成常规测试并受复核。"
-              ],
-              [
-                "电气与电子技术员",
-                "按图纸与指令组装、测试与维护电路或元件。",
-                "修改与变更需工程指令与授权。",
-                "图纸版本、变更单与复测记录。",
-                "承担受监督排故与维护。"
-              ],
-              [
-                "现场测试与维护技师",
-                "现场调试、排故与维护并记录状态。",
-                "带电与能源控制按作业许可执行。",
-                "作业许可、能源控制与复测记录。",
-                "承担权限内变更与交接。"
-              ],
-              [
-                "质量与验证技师",
-                "按接受准则验证并处理偏差与复测。",
-                "质量判定与放行按岗位授权。",
-                "接受准则、偏差处理与验证记录。",
-                "承担验证方案与复核责任。"
-              ],
-              [
-                "团队或项目协调",
-                "协调测试、装配与维护任务并复核交付。",
-                "责任与放行边界按单位制度核验。",
-                "任务分派、复核与升级记录。",
-                "向工程或技术管理方向发展。"
-              ]
-            ]
-          },
-          "id": "electrical-and-electronics-engineering-technicians.path.entry-role-comparison.current.v1",
-          "type": "table"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.interview-probation",
-          "data": {
-            "column_keys": [
-              "stage",
-              "observed_evidence",
-              "possible_check",
-              "escalation"
-            ],
-            "rows": [
-              [
-                "面试",
-                "能否说明对象与版本核对、测量条件与接受准则。",
-                "核对工程输入理解、单位与逐次读数意识。",
-                "条件不符时由雇主与岗位判断，不由本人认定。"
-              ],
-              [
-                "技术评估或作品复核",
-                "能否按图纸与准则完成纸面测试记录并处理越界项。",
-                "核对数据完整性、单位、条件与偏差处理。",
-                "未通过时不得独立测试或放行。"
-              ],
-              [
-                "试用与带教期",
-                "在监督下完成常规组装、测试与记录。",
-                "核对安全程序、能源控制与记录规范。",
-                "越权或错误立即停止并复训。"
-              ],
-              [
-                "独立承担期",
-                "独立完成测试与维护并按流程交付。",
-                "核对复测、变更与验收交接授权。",
-                "出现安全或质量越权按单位制度处理。"
-              ]
-            ]
-          },
-          "id": "electrical-and-electronics-engineering-technicians.path.interview-probation.current.v1",
-          "type": "table"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.credential-decision",
-          "data": {
-            "column_keys": [
-              "credential",
-              "conditions",
-              "boundary",
-              "evidence",
-              "jurisdiction",
-              "next_step",
-              "review"
-            ],
-            "rows": [
-              [
-                "副学士学位（相关领域）",
-                "电气、电子、自动化或机电类两年制学位",
-                "美国典型入口，非普遍必备：部分岗位可高中，部分偏好本科；具体核雇主。",
-                "学位与课程记录",
-                "按工作地与雇主核验",
-                "核对目标岗位学历要求",
-                "由雇主确认"
-              ],
-              [
-                "大专（高职）学历",
-                "中国大陆电气、电子或自动化类高职专业",
-                "视岗位：未取得中国本职业全国学历分布，不能据岗位称谓泛化。",
-                "学历与课程记录",
-                "按工作地与雇主核验",
-                "核对目标岗位学历要求",
-                "由雇主确认"
-              ],
-              [
-                "雇主测试设备训练",
-                "测试仪器、可编程控制器与自动化工具",
-                "方向相关：影响测试与维护能力",
-                "培训与考核记录",
-                "按雇主核验",
-                "核对目标设备培训要求",
-                "由雇主确认"
-              ],
-              [
-                "电气安全与能源控制授权",
-                "1910.147适用的美国机器设备维护危险能源控制；电气暴露须另核Subpart S。",
-                "适用场景必须遵守雇主能源控制程序和训练；条文有范围与例外，非所有接线/带电作业通用资格。",
-                "授权与作业许可记录",
-                "按工作地与法域核验",
-                "核对目标岗位授权范围",
-                "由雇主确认"
-              ],
-              [
-                "质量判定与放行权限",
-                "接受准则判定、变更与验收放行",
-                "须核履职授权；内部授权不是全国统一资格证，不等于无需授权。",
-                "判定与放行审批记录",
-                "按单位制度核验",
-                "核对目标岗位放行权限",
-                "由单位确认"
-              ],
-              [
-                "职业资格（中国大陆）",
-                "实际作业属于目录所列特种作业时，核相应特种作业操作证。",
-                "视实际作业：2026-06-01施行规定要求目录内作业培训、考核、持证；符合9条可免培训但非免考或免证。",
-                "操作证、考试及有效性记录；按现行换证要求核。",
-                "按工作地与主管部门核验",
-                "核对目标岗位持证要求",
-                "由主管部门与雇主确认"
-              ]
-            ]
-          },
-          "id": "electrical-and-electronics-engineering-technicians.path.credential-decision.current.v1",
-          "type": "table"
-        },
-        {
-          "availability": "available",
           "copy_key": "career.item.entry-work-sample-data",
           "data": {
             "entries": [
               {
-                "id": "exercise-materials",
+                "id": "materials",
                 "values": [
-                  "题面记录",
-                  "虚构测试记录 E-204，测试计划只接受 4.90–5.10 V 内的单次读数，且图纸编号须一致。",
-                  "三次读数为 5.02 V、5.08 V、5.18 V。",
-                  "测试记录设备编号 E-204，附图写 E-240。",
-                  "工程复核人核对图纸和结果。题面只给纸面记录。"
+                  "题目资料",
+                  "题设记录三栏必填：板号、测量工位、复核人。甲三栏齐。乙无工位，丙无复核人。"
                 ]
               },
               {
-                "id": "exercise-task",
+                "id": "task",
                 "values": [
-                  "交件要求",
-                  "交一页测试交接。记录三次读数、每项偏差、处置状态和接手人。"
-                ]
-              },
-              {
-                "id": "exercise-approach",
-                "values": [
-                  "先独立完成",
-                  "第七天到「常见问题与资料来源」打开「电气测试记录参考答案（完成第六天后再打开）」。"
+                  "任务",
+                  "算待核数量并列缺项。不连接或操作任何仪器。"
                 ]
               }
             ]
           },
           "id": "electrical-and-electronics-engineering-technicians.path.entry-work-sample-data.1",
-          "title": "纸面交接练习",
+          "title": "纸面题｜台账复核",
           "type": "cards"
         },
         {
           "availability": "available",
-          "copy_key": "career.item.seven-day-trial",
+          "copy_key": "career.item.entry-work-sample-data",
           "data": {
-            "entries": [
-              {
-                "id": "day-1",
-                "values": [
-                  "第 1 天",
-                  "抄录设备号与测试要求。"
-                ]
-              },
-              {
-                "id": "day-2",
-                "values": [
-                  "第 2 天",
-                  "逐条记读数和单位。"
-                ]
-              },
-              {
-                "id": "day-3",
-                "values": [
-                  "第 3 天",
-                  "逐条与限值核对。"
-                ]
-              },
-              {
-                "id": "day-4",
-                "values": [
-                  "第 4 天",
-                  "核测试单和图纸的设备号。"
-                ]
-              },
-              {
-                "id": "day-5",
-                "values": [
-                  "第 5 天",
-                  "拟一份给复核人的交接。"
-                ]
-              },
-              {
-                "id": "day-6",
-                "values": [
-                  "第 6 天",
-                  "完成独立交件。"
-                ]
-              },
-              {
-                "id": "day-7",
-                "values": [
-                  "第 7 天",
-                  "第七天到「常见问题与资料来源」打开「电气测试记录参考答案（完成第六天后再打开）」。 写下一处修订。"
-                ]
-              }
+            "paragraphs": [
+              "待核 2 份。乙找测量员确认工位，丙找复核责任人查原始记录。原表保留待核标记。"
             ]
           },
-          "id": "electrical-and-electronics-engineering-technicians.path.seven-day-trial.1",
-          "title": "七天纸面练习",
-          "type": "timeline"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.seven-day-decision",
-          "data": {
-            "entries": [
-              "第六天独立交件。",
-              "第七天按折叠参考自核，留下修订记录。"
-            ]
-          },
-          "id": "electrical-and-electronics-engineering-technicians.path.seven-day-decision.1",
-          "title": "练习结项",
-          "type": "list"
+          "id": "electrical-and-electronics-engineering-technicians.path.entry-work-sample-data.2",
+          "title": "纸面样答",
+          "type": "notice"
         }
       ]
     },
@@ -8621,31 +8105,30 @@
                 ]
               },
               {
-                "answer": "丰顺公告列产品测试技术员 2 人，5,500–7,500 元/月，了解测试原理优先，需接受白夜倒班。 安康第七批公告列实验室测试技术员 5 人，4,500–6,000 元/月，大专，负责照明产品性能和可靠性测试以及样品和结果记录。 两份历史公告各有条件。大陆对应职业的工资中位数仍缺可比资料。",
+                "answer": "国家统计局 2025 年表 2、表 5 显示，制造业年平均工资为非私营 113594 元、私营 76055 元。职业级全国工资待查。用于电子制造与装调单位的行业背景。设备检修服务或研发机构按雇主行业另查。",
                 "id": "electrical-and-electronics-engineering-technicians.faq.6",
-                "question": "电气与电子工程技师与技术员：中国大陆薪资应如何核对？",
+                "question": "国家统计局的行业工资可以怎么参考？",
                 "question_key": "career.faq.electrical-and-electronics-engineering-technicians.china-pay",
                 "source_refs": [
-                  "a34-fengshun",
-                  "a34-ankang"
+                  "b2-local-0"
                 ]
               },
               {
-                "answer": "美国 17-3023 的 2025 年 5 月年工资中位数为 78,190 美元。",
+                "answer": "公报统计单位就业人员报酬。当前岗位数量需要另外查阅招募信息。",
                 "id": "electrical-and-electronics-engineering-technicians.faq.7",
-                "question": "电气与电子工程技师与技术员：美国工资数据应如何解释？",
+                "question": "工资公报能说明当前有多少空缺吗？",
                 "question_key": "career.faq.electrical-and-electronics-engineering-technicians.us-pay",
                 "source_refs": [
-                  "a34-bls"
+                  "b2-local-0"
                 ]
               },
               {
-                "answer": "入门先练图纸版本核对、虚构测试记录、单位与条件、接受准则、偏差单和交接摘要，不接触真实电路、仪器或设备；真实接线、通电测试、维修调校、危险能源控制、质量判定、复工和工程放行是不同训练与权限，须由雇主逐项核验。",
+                "answer": "实际承担目录内低压电工作业须持适用特种作业操作证，现行目录也认可有效高压电工作业证用于低压任务。PCB 装配和单纯记录质检按实际工种核职责。",
                 "id": "electrical-and-electronics-engineering-technicians.faq.8",
-                "question": "电气与电子工程技师与技术员：入行通常需要什么教育或训练？",
+                "question": "在中国大陆做电气电子工程技术员，要核对哪些上岗条件？",
                 "question_key": "career.faq.electrical-and-electronics-engineering-technicians.education-path",
                 "source_refs": [
-                  "ed-path"
+                  "b2-local-1"
                 ]
               },
               {
@@ -8676,12 +8159,6 @@
                   "ed-fit",
                   "ed-market"
                 ]
-              },
-              {
-                "answer": "5.18 V 超出上限 0.08 V。单次超限不能用平均值抵消。E-204 和 E-240 不能视为同一设备。先保留原记录并暂缓结项，交工程复核人核编号和超限。自核四项：读数和单位、超限差值、编号冲突、状态和接手人。每项完整记一项。",
-                "id": "electrical-and-electronics-engineering-technicians.faq.12",
-                "question": "电气测试记录参考答案（完成第六天后再打开）",
-                "question_key": "career.faq.electrical-and-electronics-engineering-technicians.12"
               }
             ]
           },
@@ -8703,93 +8180,6 @@
             "onet-target"
           ],
           "type": "faq"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.boundary-notice",
-          "data": {
-            "paragraphs": [
-              "O*NET职业事实、美国统计、eCFR条件式安全边界、中国行业代理和编辑建议分别陈述。"
-            ]
-          },
-          "id": "electrical-and-electronics-engineering-technicians.sources.boundary.1",
-          "source_refs": [
-            "ecfr-loto",
-            "ed-ai",
-            "ed-fit",
-            "ed-market",
-            "ed-output",
-            "ed-path",
-            "ed-risk",
-            "ed-sim",
-            "ed-work",
-            "nbs-wages",
-            "onet-electrical",
-            "onet-electronics",
-            "onet-hardware",
-            "onet-mechanical",
-            "onet-mechatronics",
-            "onet-target"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.boundary-notice",
-          "data": {
-            "paragraphs": [
-              "本页只供职业决策和虚构纸面核算，不构成真实接线、带电测试、维修调校、能源隔离或工程放行指导。"
-            ]
-          },
-          "id": "electrical-and-electronics-engineering-technicians.sources.boundary.1.2",
-          "source_refs": [
-            "ecfr-loto",
-            "ed-ai",
-            "ed-fit",
-            "ed-market",
-            "ed-output",
-            "ed-path",
-            "ed-risk",
-            "ed-sim",
-            "ed-work",
-            "nbs-wages",
-            "onet-electrical",
-            "onet-electronics",
-            "onet-hardware",
-            "onet-mechanical",
-            "onet-mechatronics",
-            "onet-target"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.boundary-notice",
-          "data": {
-            "paragraphs": [
-              "本轮未取得中国精确职业工资；行业代理与职业分布分别使用。"
-            ]
-          },
-          "id": "electrical-and-electronics-engineering-technicians.sources.boundary.1.3",
-          "source_refs": [
-            "ecfr-loto",
-            "ed-ai",
-            "ed-fit",
-            "ed-market",
-            "ed-output",
-            "ed-path",
-            "ed-risk",
-            "ed-sim",
-            "ed-work",
-            "nbs-wages",
-            "onet-electrical",
-            "onet-electronics",
-            "onet-hardware",
-            "onet-mechanical",
-            "onet-mechatronics",
-            "onet-target"
-          ],
-          "type": "prose"
         }
       ]
     },
@@ -9010,7 +8400,7 @@
                 "id": "ed-sim",
                 "limitation": "不构成真实带电测试、接线、维修、调校、能源隔离或工程放行指导。",
                 "market": "全球",
-                "name": "虚构低压记录练习",
+                "name": "合成低压记录练习",
                 "period": "current task analysis; reviewed 2026-09-06",
                 "publisher": "FermatMind editorial review",
                 "scope": "editorial_synthesis",
@@ -9283,6 +8673,18 @@
                 "publisher": "安康市人力资源和社会保障局",
                 "scope": "recruitment_proxy",
                 "url": "https://rsj.ankang.gov.cn/Content-2942059.html"
+              },
+              {
+                "details": [],
+                "id": "b2-local-0",
+                "name": "国家统计局｜2025年城镇单位平均工资表 2、表 5",
+                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
+              },
+              {
+                "details": [],
+                "id": "b2-local-1",
+                "name": "应急管理部等｜2026年《特种作业目录》",
+                "url": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/t20260526_604988.shtml"
               }
             ]
           },
@@ -9841,9 +9243,7 @@
         }
       ],
       "breadcrumb": {
-        "label": {
-          "$subject": "name"
-        },
+        "label": "电气电子工程技术员",
         "slug": {
           "$subject": "canonical_slug"
         }
@@ -9874,12 +9274,8 @@
             "stage": "变更与验收交接"
           }
         ],
-        "direct_answer": {
-          "$item": "electrical-and-electronics-engineering-technicians.path.career-path-block.2",
-          "block": "path",
-          "copy_key": "career.item.career-path-block",
-          "type": "prose"
-        },
+        "direct_answer": "实际承担目录内低压电工作业须持适用特种作业操作证，现行目录也认可有效高压电工作业证用于低压任务。",
+        "entry_heading": "入行练习与岗位资格",
         "heading": {
           "$item": "electrical-and-electronics-engineering-technicians.path.career-path-block.1",
           "block": "path",
@@ -9887,93 +9283,31 @@
           "type": "prose"
         },
         "locale_requirements": {
-          "credential_boundary": {
-            "$item": "electrical-and-electronics-engineering-technicians.path.career-path-block.4",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          },
-          "jurisdiction": "学历、雇主训练、电气安全与能源控制授权按工作地、机构和雇主核验；美国机器维护场景另见 29 CFR 1910.147。",
-          "summary": {
-            "$item": "electrical-and-electronics-engineering-technicians.path.career-path-block.3",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          }
+          "credential_boundary": "实际承担目录内低压电工作业须持适用特种作业操作证，现行目录也认可有效高压电工作业证用于低压任务。PCB 装配和单纯记录质检按实际工种核职责。",
+          "jurisdiction": "中国大陆",
+          "summary": "按岗位性质核适用资格和责任人。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-target",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-            },
-            "id": "onet-target",
-            "label": {
-              "$source": "onet-target",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-            },
-            "scope": "仅按该来源明确陈述的对象、市场、时期和职业口径使用。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-            },
-            "id": "bls-ooh",
-            "label": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-            },
-            "scope": "仅按该来源明确陈述的对象、市场、时期和职业口径使用。"
+            "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/t20260526_604988.shtml",
+            "id": "b2-local-1",
+            "label": "应急管理部等｜2026年《特种作业目录》"
           },
           {
-            "href": {
-              "$source": "ecfr-loto",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-            },
+            "href": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-J/section-1910.147",
             "id": "ecfr-loto",
-            "label": {
-              "$source": "ecfr-loto",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-            },
-            "scope": "仅用于美国机器维护场景的能源控制边界。"
+            "label": "29 CFR 1910.147 - Control of hazardous energy"
           },
           {
-            "href": {
-              "$source": "osha-loto",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-            },
-            "id": "osha-loto",
-            "label": {
-              "$source": "osha-loto",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-            },
-            "scope": "仅用于美国机器维护场景的危险能量控制边界。"
+            "href": "https://www.onetonline.org/link/summary/17-2071.00",
+            "id": "onet-electrical",
+            "label": "17-2071.00 - Electrical Engineers"
           }
         ],
         "tracks": [
@@ -10352,224 +9686,104 @@
         "schema_version": "career.work_risk.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "ecfr-loto",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-            },
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
+          },
+          {
+            "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/t20260526_604988.shtml",
+            "id": "b2-local-1",
+            "label": "应急管理部等｜2026年《特种作业目录》"
+          },
+          {
+            "href": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-J/section-1910.147",
             "id": "ecfr-loto",
-            "label": {
-              "$source": "ecfr-loto",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-            },
-            "scope": "仅按该来源明确陈述的对象、市场、时期和职业口径使用。"
+            "label": "29 CFR 1910.147 - Control of hazardous energy"
           },
           {
-            "href": {
-              "$source": "osha-loto",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-            },
-            "id": "osha-loto",
-            "label": {
-              "$source": "osha-loto",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-            },
-            "scope": "仅用于美国机器维护场景的危险能量控制边界。"
-          },
-          {
-            "href": {
-              "$source": "onet-target",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-            },
-            "id": "onet-target",
-            "label": {
-              "$source": "onet-target",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-            },
-            "scope": "仅按该来源明确陈述的对象、市场、时期和职业口径使用。"
-          },
-          {
-            "href": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-            },
-            "id": "bls-ooh",
-            "label": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-            },
-            "scope": "仅按该来源明确陈述的对象、市场、时期和职业口径使用。"
+            "href": "https://www.onetonline.org/link/summary/17-2071.00",
+            "id": "onet-electrical",
+            "label": "17-2071.00 - Electrical Engineers"
           }
         ]
       },
       "career_snapshot_primary_locale": {
+        "callout": "下表为人民币年平均工资。",
         "salary": {
           "bls_table": [
             {
-              "指标": "中国大陆薪资口径",
-              "数值": "证据不足：未取得与 17-3023.00 精确对应的全国单职业口径",
-              "说明": "现有官方来源为行业与人员大类聚合，未建立与 17-3023.00 精确对应的全国职业工资分布。"
+              "fact_ref": "b2-wage-0",
+              "指标": "制造业·城镇非私营单位",
+              "数值": "113594 元/年",
+              "说明": "国家统计局行业背景"
+            },
+            {
+              "fact_ref": "b2-wage-1",
+              "指标": "制造业·城镇私营单位",
+              "数值": "76055 元/年",
+              "说明": "国家统计局行业背景"
             }
           ],
-          "china_ai_row": {
-            "$item": "electrical-and-electronics-engineering-technicians.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "electrical-and-electronics-engineering-technicians.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
+          "china_ai_row": "行业统计未单列工具使用情况。",
+          "china_class_row": "按用人单位行业理解统计。",
           "china_edu_table": [
             {
-              "学历段": "入口要求",
-              "岗位方向": "技术员与技师岗位",
-              "说明": "学历、专业与经验按具体岗位核；未取得中国全国本职业学历分布，不概括统一高职或本科要求。"
+              "学历段": "招聘条件",
+              "岗位方向": "电气电子工程技术员",
+              "说明": "查用人单位要求的学历、经历和工作内容。"
             },
             {
-              "学历段": "在职训练",
-              "岗位方向": "测试与仪器",
-              "说明": "图纸识读、测试仪器、可编程控制器与自动化工具随岗位和设备深化。"
+              "学历段": "任职资格",
+              "岗位方向": "电气电子工程技术员",
+              "说明": "按入行区的岗位权限核对是否需要证书。"
             },
             {
-              "学历段": "安全与授权",
-              "岗位方向": "单位制度",
-              "说明": "带电作业、能源隔离与复工授权按单位安全制度与作业许可核验。"
+              "学历段": "上岗培训",
+              "岗位方向": "电气电子工程技术员",
+              "说明": "问清培训、实习和带教安排。"
             },
             {
-              "学历段": "职业级工资口径",
-              "岗位方向": "全国单职业",
-              "说明": "证据不足：未取得全国单职业口径。"
+              "学历段": "独立承担",
+              "岗位方向": "电气电子工程技术员",
+              "说明": "查哪些交付需要具备资格的人员复核。"
             }
           ],
           "china_industry_table": [
             {
-              "备注": "涵盖不同制造职业；不是电气设备子行业或技术员工资中位。",
-              "行业": "制造业（宽口径，2025全国）",
-              "需求": "非私营113,594／私营76,055元/年（税前均值）"
+              "行业": "单位行业",
+              "需求": "核对用人单位主要业务所属行业门类。"
             },
             {
-              "备注": "岗位与地区差异明显。",
-              "行业": "电子设备与计算机通信制造",
-              "需求": "证据不足：未取得全国单职业口径"
+              "行业": "统计对象",
+              "需求": "区分城镇非私营和城镇私营单位。"
             },
             {
-              "备注": "设计服务场景宽口径代理，非技术员职业工资或到手收入。",
-              "行业": "科学研究和技术服务业（2025全国）",
-              "需求": "非私营182,064／私营83,560元/年（税前均值）"
+              "行业": "录用条件",
+              "需求": "比较工作地点、工时及书面报酬。"
             }
           ],
-          "china_intl": "中国与美国职业口径不作自动等同。",
-          "china_name_row": {
-            "$item": "electrical-and-electronics-engineering-technicians.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "证据不足：未取得全国单职业口径",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "中国职业分布未取得；所列制造和技术服务行业税前年均工资为宽口径代理，非个人到手或职业中位。",
+          "china_intl": "其他市场另见对应来源。",
+          "china_name_row": "中国大陆城镇单位工资背景",
+          "china_open": "按书面招聘核对实际岗位待遇。",
+          "china_ref": "国家统计局行业工资表｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "china_salary_note": "用于电子制造与装调单位的行业背景。设备检修服务或研发机构按雇主行业另查。",
           "china_salary_table": [
             {
-              "城市/区间": "全国单职业",
-              "月薪参考": "证据不足：未取得全国单职业口径"
+              "城市/区间": "制造业·城镇非私营单位",
+              "年工资参照（行业/岗位大类）": "113594 元/年"
             },
             {
-              "城市/区间": "行业平均工资（不可替代）",
-              "月薪参考": "证据不足：不以行业均值替代职业工资"
+              "城市/区间": "制造业·城镇私营单位",
+              "年工资参照（行业/岗位大类）": "76055 元/年"
             },
             {
-              "城市/区间": "大陆招聘样本",
-              "月薪参考": "丰顺公告列产品测试技术员 2 人，5,500–7,500 元/月，了解测试原理优先，需接受白夜倒班。 安康第七批公告列实验室测试技术员 5 人，4,500–6,000 元/月，大专，负责照明产品性能和可靠性测试以及样品和结果记录。"
+              "城市/区间": "本职业全国工资",
+              "年工资参照（行业/岗位大类）": "待查"
             }
           ],
-          "china_soc_row": {
-            "$item": "electrical-and-electronics-engineering-technicians.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "fact_refs": [
-            "posting-a34-fengshun",
-            "posting-a34-ankang"
-          ],
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "onet-target",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "onet-target",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "ui": {
-            "ai_heading": "AI 会直接改变本职业的收入吗？",
-            "driver_heading": "核对中国大陆同类岗位报酬时应看什么？",
-            "official_heading": "中国大陆公开口径与统计缺口",
-            "scenario_caption": "未取得全国单职业精确工资，不以行业平均值或招聘报价替代。",
-            "scenario_heading": "中国大陆同类岗位的口径能直接比较吗？",
-            "scenario_interpretation_label": "适用范围与缺口",
-            "scenario_role_label": "岗位或范围",
-            "scenario_value_label": "计酬与披露情况"
-          },
-          "us_growth": "美国预测见美国薪资参考板块。",
-          "us_median": "美国工资见美国薪资参考板块。"
+          "china_soc_row": "岗位分类按实际职责核对。",
+          "us_growth": "其他市场的就业数据单列。",
+          "us_median": "其他市场的数据不用于换算。"
         }
       },
       "career_snapshot_secondary_locale": {
@@ -10621,170 +9835,37 @@
           {
             "指标": "美国薪资低位",
             "数值": "49,510 美元/年（第 10 百分位，2025 年 5 月）",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "統計來源見本區原表連結。"
           },
           {
             "指标": "美国薪资高位",
             "数值": "115,700 美元/年（第 90 百分位，2025 年 5 月）",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "統計來源見本區原表連結。"
           },
           {
             "指标": "美国薪资单位",
             "数值": "美元/年；美元/时",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "統計來源見本區原表連結。"
           },
           {
             "指标": "美国薪资时期",
             "数值": "2025 年 5 月",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "統計來源見本區原表連結。"
           },
           {
             "指标": "美国就业规模",
             "数值": "约 96,900 人（2025 年）",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "bls-ooh",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "bls-ooh",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "統計來源見本區原表連結。"
           },
           {
             "指标": "美国就业增长（2025—2035）",
             "数值": "2.4%（慢于平均）",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "bls-ooh",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "bls-ooh",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "統計來源見本區原表連結。"
           },
           {
             "指标": "美国就业空缺（2025—2035）",
             "数值": "约 8,100 个/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "bls-ooh",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "bls-ooh",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "統計來源見本區原表連結。"
           }
         ],
         "boundary": "美国统计不代表中国职业工资或就业结果。",
@@ -10911,23 +9992,7 @@
           }
         ]
       },
-      "definition_block": {
-        "$join": [
-          {
-            "$item": "electrical-and-electronics-engineering-technicians.profile.definition-block.1",
-            "block": "profile",
-            "copy_key": "career.item.definition-block",
-            "type": "prose"
-          },
-          {
-            "$item": "electrical-and-electronics-engineering-technicians.profile.definition-block.2",
-            "block": "profile",
-            "copy_key": "career.item.definition-block",
-            "type": "prose"
-          }
-        ],
-        "separator": "\n"
-      },
+      "definition_block": "电气电子技术员在试制、检验和设备调试中核对电路板编号、测量条件与设备日志。",
       "faq_block": {
         "items": {
           "$item": "electrical-and-electronics-engineering-technicians.sources.faq.1",
@@ -10937,45 +10002,19 @@
         }
       },
       "fermat_decision_card": {
-        "caveat": {
-          "$item": "electrical-and-electronics-engineering-technicians.quick-decision.fermat-decision-card.1",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "summary": {
-          "$item": "electrical-and-electronics-engineering-technicians.quick-decision.fermat-decision-card.2",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "title": "电气与电子工程技师与技术员适合什么样的人？"
+        "caveat": "任务涉及带电或低压电工作业时，按授权边界和适用证书分工。",
+        "summary": "功能调试依赖一致的条件，也依赖能把测试结果追到板号的人。",
+        "title": "波形异常时，你会先核对工况和版本吗？"
       },
       "fit_decision_checklist": {
-        "boundary": "这是工作样本核对，不是人格诊断或录用结论。",
-        "how": {
-          "$item": "electrical-and-electronics-engineering-technicians.quick-decision.fermat-decision-card.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "electrical-and-electronics-engineering-technicians.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "boundary": "若你喜欢焊接和调试，也要能在接线或任务不明时停下来，查图纸版次、隔离状态和谁有权继续。",
+        "how": "先在入行区完成「台账复核」，再对照样答检查你的交接记录。",
+        "suit": "测试失常后要把元件、仪器或工装的待查项分开记录。"
       },
       "hero": {
-        "h1": {
-          "$subject": "name"
-        },
-        "quick_answer": {
-          "$subject": "summary"
-        },
-        "title": {
-          "$subject": "name"
-        }
+        "h1": "电气电子工程技术员",
+        "quick_answer": "以「台账复核」观察日常工作方式。",
+        "title": "电气电子工程技术员"
       },
       "market_signal_card": {
         "context_links": [
@@ -11036,76 +10075,24 @@
         "schema_version": "career.outlook_transitions.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "ecfr-loto",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-            },
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
+          },
+          {
+            "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/t20260526_604988.shtml",
+            "id": "b2-local-1",
+            "label": "应急管理部等｜2026年《特种作业目录》"
+          },
+          {
+            "href": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-J/section-1910.147",
             "id": "ecfr-loto",
-            "label": {
-              "$source": "ecfr-loto",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-            },
-            "scope": "仅按该来源明确陈述的对象、市场、时期和职业口径使用。"
+            "label": "29 CFR 1910.147 - Control of hazardous energy"
           },
           {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-            },
-            "id": "nbs-wages",
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-            },
-            "scope": "仅按该来源明确陈述的对象、市场、时期和职业口径使用。"
-          },
-          {
-            "href": {
-              "$source": "onet-electrical",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-            },
+            "href": "https://www.onetonline.org/link/summary/17-2071.00",
             "id": "onet-electrical",
-            "label": {
-              "$source": "onet-electrical",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-            },
-            "scope": "仅按该来源明确陈述的对象、市场、时期和职业口径使用。"
-          },
-          {
-            "href": {
-              "$source": "onet-electronics",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-            },
-            "id": "onet-electronics",
-            "label": {
-              "$source": "onet-electronics",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-            },
-            "scope": "仅按该来源明确陈述的对象、市场、时期和职业口径使用。"
+            "label": "17-2071.00 - Electrical Engineers"
           }
         ],
         "transitions": [
@@ -11491,72 +10478,22 @@
         ],
         "source_links": [
           {
-            "href": {
-              "$source": "ecfr-loto",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-            },
-            "label": {
-              "$source": "ecfr-loto",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-            },
-            "usage": "仅支持该来源明确的职业、市场、时期和工作边界。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-            },
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-            },
-            "usage": "仅支持该来源明确的职业、市场、时期和工作边界。"
+            "href": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/t20260526_604988.shtml",
+            "id": "b2-local-1",
+            "label": "应急管理部等｜2026年《特种作业目录》"
           },
           {
-            "href": {
-              "$source": "onet-electrical",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-electrical",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-            },
-            "usage": "仅支持该来源明确的职业、市场、时期和工作边界。"
+            "href": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-J/section-1910.147",
+            "label": "29 CFR 1910.147 - Control of hazardous energy"
           },
           {
-            "href": {
-              "$source": "onet-electronics",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-electronics",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "electrical-and-electronics-engineering-technicians.source-register.published.1"
-            },
-            "usage": "仅支持该来源明确的职业、市场、时期和工作边界。"
+            "href": "https://www.onetonline.org/link/summary/17-2071.00",
+            "label": "17-2071.00 - Electrical Engineers"
           }
         ]
       },
@@ -11633,41 +10570,7 @@
         },
         "note": "来源范围、限制与统计时期按原始证据核对：美国工资为 2025 年 5 月、展望为 2025—2035 年；中国大陆为行业与人员大类口径，未取得精确职业分位。"
       },
-      "work_context_block": {
-        "$join": [
-          {
-            "$item": "electrical-and-electronics-engineering-technicians.profile.work-context-block.1",
-            "block": "profile",
-            "copy_key": "career.item.work-context-block",
-            "type": "prose"
-          },
-          {
-            "$item": "electrical-and-electronics-engineering-technicians.profile.work-context-block.2",
-            "block": "profile",
-            "copy_key": "career.item.work-context-block",
-            "type": "prose"
-          },
-          {
-            "$item": "electrical-and-electronics-engineering-technicians.sources.boundary.1",
-            "block": "sources",
-            "copy_key": "career.item.boundary-notice",
-            "type": "prose"
-          },
-          {
-            "$item": "electrical-and-electronics-engineering-technicians.sources.boundary.1.2",
-            "block": "sources",
-            "copy_key": "career.item.boundary-notice",
-            "type": "prose"
-          },
-          {
-            "$item": "electrical-and-electronics-engineering-technicians.sources.boundary.1.3",
-            "block": "sources",
-            "copy_key": "career.item.boundary-notice",
-            "type": "prose"
-          }
-        ],
-        "separator": "\n"
-      }
+      "work_context_block": "工作材料与制度：应急管理部、低压电工作业、特种作业操作证、示波器、万用表、印制电路板、老化试验、设备调试。"
     },
     "contract_version": "career.detail.display.v1",
     "locale": "zh-CN",
@@ -11681,27 +10584,6 @@
       },
       {
         "block": "path",
-        "copy_key": "career.item.entry-role-comparison",
-        "id": "electrical-and-electronics-engineering-technicians.path.entry-role-comparison.current.v1",
-        "location": "entry_decisions",
-        "type": "table"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.interview-probation",
-        "id": "electrical-and-electronics-engineering-technicians.path.interview-probation.current.v1",
-        "location": "entry_decisions",
-        "type": "table"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.credential-decision",
-        "id": "electrical-and-electronics-engineering-technicians.path.credential-decision.current.v1",
-        "location": "entry_decisions",
-        "type": "table"
-      },
-      {
-        "block": "path",
         "copy_key": "career.item.entry-work-sample-data",
         "id": "electrical-and-electronics-engineering-technicians.path.entry-work-sample-data.1",
         "location": "entry_decisions",
@@ -11709,23 +10591,16 @@
       },
       {
         "block": "path",
-        "copy_key": "career.item.seven-day-trial",
-        "id": "electrical-and-electronics-engineering-technicians.path.seven-day-trial.1",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "electrical-and-electronics-engineering-technicians.path.entry-work-sample-data.2",
         "location": "entry_decisions",
-        "type": "timeline"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.seven-day-decision",
-        "id": "electrical-and-electronics-engineering-technicians.path.seven-day-decision.1",
-        "location": "entry_decisions",
-        "type": "list"
+        "type": "notice"
       }
     ],
     "path": "/zh/career/jobs/electrical-and-electronics-engineering-technicians",
     "section_titles": {
       "ai-impact": "AI影响度",
-      "china-salary": "中国大陆薪资参考",
+      "china-salary": "中国大陆行业工资",
       "direction-comparison": "职业方向比较",
       "fit": "职业适配指南",
       "market-signals": "职业前景与相关职业转向",
@@ -11908,6 +10783,30 @@
         "source_refs": [
           "a34-ankang"
         ]
+      },
+      {
+        "derivation": null,
+        "display_value": "113594 元/年",
+        "fact_id": "b2-wage-0",
+        "market": "中国大陆",
+        "measure": "2025年城镇单位分行业年平均工资",
+        "occupation_scope": "制造业·城镇非私营单位",
+        "period": "2025 年度",
+        "source_refs": [
+          "b2-local-0"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "76055 元/年",
+        "fact_id": "b2-wage-1",
+        "market": "中国大陆",
+        "measure": "2025年城镇单位分行业年平均工资",
+        "occupation_scope": "制造业·城镇私营单位",
+        "period": "2025 年度",
+        "source_refs": [
+          "b2-local-0"
+        ]
       }
     ]
   },
@@ -11919,9 +10818,9 @@
       "label": "AI影响度"
     },
     "badges": [
-      "工程输入、组装测试、维护排故与记录 · O*NET 17-3023.00",
-      "2025 年 5 月美国工资数据 · 中位年薪 78,190 美元（时薪 37.59 美元）",
-      "Job Zone Three · 兴趣代码 RIC · 2025—2035 年增长 2.4%（慢于平均）"
+      "中国大陆岗位参考",
+      "城镇单位工资",
+      "离线练习"
     ],
     "metrics": [
       {
@@ -11952,7 +10851,7 @@
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "中国大陆薪资参考（证据不足）"
+        "label": "本地行业工资见下文"
       }
     ]
   },
@@ -11960,17 +10859,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "了解电气电子工程技术员如何核图纸版本和测量读数，比较招聘公告，再做一页纸面测试交接。"
+      "text": "从印制电路板焊接记录到示波器波形、万用表读数和老化台账，了解国内电气电子技术员的分工、安全资格及制造业工资口径。做一次离线测试单复核。"
     },
     "title": {
       "availability": "available",
-      "text": "电气与电子工程技师与技术员"
+      "text": "电气电子技术员怎样核对测试记录与上岗资格"
     }
   },
-  "source_content_sha256": "58db6691f9f4f484e32532c4ecd4cce6aa1f77da3b7f91c72a0af5f1e7768186",
+  "source_content_sha256": "3435c572d8177877fd722e6d4db8696c9a5f222c137ed8f711a7119788cbc397",
   "subject": {
     "canonical_slug": "electrical-and-electronics-engineering-technicians",
-    "name": "电气与电子工程技师与技术员",
-    "summary": "按工程要求检查图纸版本和测试条件，记录电气电子设备的测量结果，并把偏差及复核事项交给工程人员。"
+    "name": "电气电子工程技术员",
+    "summary": "电气电子技术员在试制、检验和设备调试中核对电路板编号、测量条件与设备日志。测试失常后要把元件、仪器或工装的待查项分开记录。"
   }
 }

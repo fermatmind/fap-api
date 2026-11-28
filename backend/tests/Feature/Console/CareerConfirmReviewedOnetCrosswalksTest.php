@@ -74,42 +74,60 @@ final class CareerConfirmReviewedOnetCrosswalksTest extends TestCase
 
     public function test_batch_three_binds_the_live_body_and_confirms_only_matching_rows(): void
     {
-        $path = database_path('data/career_onet_crosswalk_review_batch3_wave1_20261128.json');
-        $report = json_decode(file_get_contents($path), true, flags: JSON_THROW_ON_ERROR);
-        $this->bindHistoricalManifest($report['career_manifest_sha256']);
-        $rows = array_values(array_filter($report['rows'], static fn (array $row): bool => $row['status'] === 'review_pass'));
-        $eligible = $this->occupation($rows[0]['slug'], $rows[0]['onet']);
-        $changed = $this->occupation($rows[1]['slug'], $rows[1]['onet']);
+        $original = json_decode(file_get_contents(database_path('data/career_onet_crosswalk_review_batch3_wave1_20261128.json')), true, flags: JSON_THROW_ON_ERROR);
+        $authority = app(CareerContentV3CanonicalReader::class)->authority();
+        $report = $original;
+        $report['career_manifest_sha256'] = $authority['manifest']['aggregate_sha256'];
+        $reviewed = [];
+        foreach ($report['rows'] as &$row) {
+            if ($row['status'] !== 'review_pass') {
+                continue;
+            }
+
+            $entry = $authority['entries'][$row['slug']];
+            // Positive fixtures can reuse unchanged evidence only.
+            if ($row['body_fingerprints']['en'] !== $entry['en']['source_content_sha256']
+                || $row['body_fingerprints']['zh-CN'] !== $entry['zh-CN']['source_content_sha256']) {
+                $row['status'] = 'hold';
+
+                continue;
+            }
+            $reviewed[] = $row;
+        }
+        unset($row);
+        $report['review_pass'] = count($reviewed);
+        $eligible = $this->occupation($reviewed[0]['slug'], $reviewed[0]['onet']);
+        $changed = $this->occupation($reviewed[1]['slug'], $reviewed[1]['onet']);
         $changed->update(['confidence_score' => 0.4]);
-        $args = ['--report' => $path, '--sha256' => hash_file('sha256', $path)];
 
-        $this->assertSame(0, Artisan::call('career:confirm-reviewed-onet-crosswalks', $args));
-        $receipt = json_decode(Artisan::output(), true, flags: JSON_THROW_ON_ERROR);
-        $this->assertSame([$rows[0]['slug']], $receipt['changed_or_planned']);
-        $this->assertSame('live_mapping_status_differs', $receipt['held'][$rows[1]['slug']]);
-        $this->assertSame('directory_candidate', $eligible->fresh()->mapping_type);
-
-        $this->assertSame(0, Artisan::call('career:confirm-reviewed-onet-crosswalks', $args + ['--apply' => true]));
-        $this->assertSame('direct_match', $eligible->fresh()->mapping_type);
-        $this->assertSame('directory_candidate', $changed->fresh()->mapping_type);
-
-        $this->assertSame(0, Artisan::call('career:confirm-reviewed-onet-crosswalks', $args + ['--apply' => true]));
-        $receipt = json_decode(Artisan::output(), true, flags: JSON_THROW_ON_ERROR);
-        $this->assertSame([], $receipt['changed_or_planned']);
-        $this->assertSame([$rows[0]['slug']], $receipt['already_confirmed_slugs']);
-
-        $historical = json_decode(file_get_contents(database_path('data/career_onet_crosswalk_review_batch3_20261111.json')), true, flags: JSON_THROW_ON_ERROR);
-        $historical['career_manifest_sha256'] = $report['career_manifest_sha256'];
-        $stale = tempnam(sys_get_temp_dir(), 'career-stale-body');
+        $path = tempnam(sys_get_temp_dir(), 'career-batch-three-');
         try {
-            file_put_contents($stale, json_encode($historical, JSON_THROW_ON_ERROR));
+            file_put_contents($path, json_encode($report, JSON_THROW_ON_ERROR));
+            $args = ['--report' => $path, '--sha256' => hash_file('sha256', $path)];
+            $this->assertSame(0, Artisan::call('career:confirm-reviewed-onet-crosswalks', $args));
+            $receipt = json_decode(Artisan::output(), true, flags: JSON_THROW_ON_ERROR);
+            $this->assertSame([$reviewed[0]['slug']], $receipt['changed_or_planned']);
+            $this->assertSame('live_mapping_status_differs', $receipt['held'][$reviewed[1]['slug']]);
+            $this->assertSame('directory_candidate', $eligible->fresh()->mapping_type);
+
+            $this->assertSame(0, Artisan::call('career:confirm-reviewed-onet-crosswalks', $args + ['--apply' => true]));
+            $this->assertSame('direct_match', $eligible->fresh()->mapping_type);
+            $this->assertSame('directory_candidate', $changed->fresh()->mapping_type);
+
+            $this->assertSame(0, Artisan::call('career:confirm-reviewed-onet-crosswalks', $args + ['--apply' => true]));
+            $receipt = json_decode(Artisan::output(), true, flags: JSON_THROW_ON_ERROR);
+            $this->assertSame([], $receipt['changed_or_planned']);
+            $this->assertSame([$reviewed[0]['slug']], $receipt['already_confirmed_slugs']);
+
+            $original['career_manifest_sha256'] = $report['career_manifest_sha256'];
+            file_put_contents($path, json_encode($original, JSON_THROW_ON_ERROR));
             $this->assertSame(1, Artisan::call('career:confirm-reviewed-onet-crosswalks', [
-                '--report' => $stale,
-                '--sha256' => hash_file('sha256', $stale),
+                '--report' => $path,
+                '--sha256' => hash_file('sha256', $path),
             ]));
             $this->assertStringContainsString('Invalid mapping evidence', Artisan::output());
         } finally {
-            unlink($stale);
+            unlink($path);
         }
     }
 
@@ -155,27 +173,21 @@ final class CareerConfirmReviewedOnetCrosswalksTest extends TestCase
         $this->assertSame(6, $receipt['already_confirmed']);
     }
 
-    public function test_second_batch_five_report_binds_current_dual_locale_evidence(): void
+    public function test_second_batch_five_requires_fresh_evidence_for_updated_pages(): void
     {
         $path = database_path('data/career_onet_crosswalk_review_batch51_wave2_20261111.json');
         $report = json_decode(file_get_contents($path), true, flags: JSON_THROW_ON_ERROR);
         $this->bindHistoricalManifest($report['career_manifest_sha256']);
-        $rows = $report['rows'];
-        $selected = array_map(fn (array $row) => $this->occupation($row['slug'], $row['onet']), $rows);
-        $args = ['--report' => $path, '--sha256' => hash_file('sha256', $path)];
+        $selected = array_map(fn (array $row) => $this->occupation($row['slug'], $row['onet']), $report['rows']);
 
-        $this->assertSame(0, Artisan::call('career:confirm-reviewed-onet-crosswalks', $args));
-        $receipt = json_decode(Artisan::output(), true, flags: JSON_THROW_ON_ERROR);
-        $this->assertSame(6, $receipt['selected']);
-        $this->assertCount(6, $receipt['changed_or_planned']);
-        $this->assertSame([], $receipt['held']);
+        $this->assertSame(1, Artisan::call('career:confirm-reviewed-onet-crosswalks', [
+            '--report' => $path,
+            '--sha256' => hash_file('sha256', $path),
+            '--apply' => true,
+        ]));
+        $this->assertStringContainsString('Invalid mapping evidence for motion-picture-projectionists.', Artisan::output());
         foreach ($selected as $item) {
             $this->assertSame('directory_candidate', $item->fresh()->mapping_type);
-        }
-
-        $this->assertSame(0, Artisan::call('career:confirm-reviewed-onet-crosswalks', $args + ['--apply' => true]));
-        foreach ($selected as $item) {
-            $this->assertSame('direct_match', $item->fresh()->mapping_type);
         }
     }
 

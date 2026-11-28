@@ -43,7 +43,8 @@ final class CareerPageDisplayResolverTest extends TestCase
             }
         }
         self::assertCount(22, $page['display']['components']);
-        self::assertCount(10, $page['display']['components']['faq_block']['items']);
+        self::assertCount(11, $page['display']['components']['faq_block']['items']);
+        self::assertSame($source['display']['components']['definition_block'], $page['display']['components']['definition_block']);
         self::assertCount(4, $page['display']['components']['source_card']['secondary_links']);
         self::assertArrayNotHasKey('display', $page['content']);
         self::assertStringNotContainsString('"$item"', json_encode($page['display']));
@@ -87,14 +88,14 @@ final class CareerPageDisplayResolverTest extends TestCase
 
     public function test_editing_one_formal_file_field_updates_display_without_database_or_frontend_copy(): void
     {
-        $source = $this->source();
+        $source = $this->source('actors');
         $reference = $source['display']['components']['definition_block']['$item'];
         foreach ($source['blocks'] as &$block) {
             foreach ($block['items'] as &$item) {
                 if ($item['id'] === $reference) {
                     $item['data']['paragraphs'][0] = 'Single-file content edit';
                 }
-                if ($item['id'] === 'faq-block-1') {
+                if ($item['type'] === 'faq') {
                     $item['data']['entries'][0]['question'] = 'Single-file question edit?';
                 }
             }
@@ -108,7 +109,7 @@ final class CareerPageDisplayResolverTest extends TestCase
 
     public function test_same_file_composition_keeps_original_text_and_identity(): void
     {
-        $source = $this->source();
+        $source = $this->source('actors');
         $before = $this->project($source)['display']['components']['definition_block'];
         $reference = $source['display']['components']['definition_block'];
         $source['display']['components']['definition_block'] = ['$join' => ['工作定义', $reference], 'separator' => '｜'];
@@ -119,7 +120,7 @@ final class CareerPageDisplayResolverTest extends TestCase
     public function test_composition_cannot_hide_missing_duplicate_or_non_text_content(): void
     {
         foreach (['missing', 'duplicate', 'non_text', 'unknown_key', 'separator'] as $case) {
-            $source = $this->source();
+            $source = $this->source('actors');
             $ref = $source['display']['components']['definition_block'];
             $join = ['$join' => [$ref], 'separator' => ''];
             if ($case === 'missing') {
@@ -245,7 +246,7 @@ final class CareerPageDisplayResolverTest extends TestCase
 
     public function test_missing_reference_fails_instead_of_dropping_body(): void
     {
-        $source = $this->source();
+        $source = $this->source('actors');
         $source['display']['components']['definition_block']['$item'] = 'unknown';
         $this->expectException(CareerCurrentAuthorityPackageFailure::class);
         $this->project($source);
@@ -253,7 +254,7 @@ final class CareerPageDisplayResolverTest extends TestCase
 
     public function test_duplicate_reference_fails_instead_of_repeating_body(): void
     {
-        $source = $this->source();
+        $source = $this->source('actors');
         $source['display']['components']['hero']['quick_answer'] = $source['display']['components']['definition_block'];
         $this->expectException(CareerCurrentAuthorityPackageFailure::class);
         $this->project($source);

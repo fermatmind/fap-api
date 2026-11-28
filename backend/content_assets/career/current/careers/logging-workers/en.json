@@ -2,16 +2,7 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
-      "fact:cn-agri-nonprivate-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-agri-private-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-national-nonprivate-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-wage-gap": {
+      "fact:b2-wage-0": {
         "status": "pending_mapping"
       },
       "fact:us-employment-2024": {
@@ -57,24 +48,6 @@
         "status": "pending_mapping"
       },
       "item:logging-workers.ai-impact.ai-impact-table.6": {
-        "status": "pending_mapping"
-      },
-      "item:logging-workers.ai-impact.ai-impact-table.7": {
-        "status": "pending_mapping"
-      },
-      "item:logging-workers.ai-impact.ai-impact-table.8": {
-        "status": "pending_mapping"
-      },
-      "item:logging-workers.china-salary.career-snapshot-primary-locale.1": {
-        "status": "pending_mapping"
-      },
-      "item:logging-workers.china-salary.career-snapshot-primary-locale.2": {
-        "status": "pending_mapping"
-      },
-      "item:logging-workers.china-salary.career-snapshot-primary-locale.3": {
-        "status": "pending_mapping"
-      },
-      "item:logging-workers.china-salary.career-snapshot-primary-locale.4": {
         "status": "pending_mapping"
       },
       "item:logging-workers.direction-comparison.adjacent-career-comparison-table.1": {
@@ -137,15 +110,6 @@
       "item:logging-workers.path.career-path-block.1": {
         "status": "pending_mapping"
       },
-      "item:logging-workers.path.career-path-block.2": {
-        "status": "pending_mapping"
-      },
-      "item:logging-workers.path.career-path-block.3": {
-        "status": "pending_mapping"
-      },
-      "item:logging-workers.path.career-path-block.4": {
-        "status": "pending_mapping"
-      },
       "item:logging-workers.path.career-path-block.5": {
         "status": "pending_mapping"
       },
@@ -161,16 +125,13 @@
       "item:logging-workers.path.entry-work-sample-data.1": {
         "status": "pending_mapping"
       },
-      "item:logging-workers.path.recruitment-sample.1": {
+      "item:logging-workers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
       "item:logging-workers.profile.career-quick-answers-block.8": {
         "status": "pending_mapping"
       },
       "item:logging-workers.profile.career-quick-answers-block.9": {
-        "status": "pending_mapping"
-      },
-      "item:logging-workers.profile.definition-block.1": {
         "status": "pending_mapping"
       },
       "item:logging-workers.profile.definition-block.10": {
@@ -188,22 +149,7 @@
       "item:logging-workers.profile.responsibilities-block.4": {
         "status": "pending_mapping"
       },
-      "item:logging-workers.profile.work-context-block.5": {
-        "status": "pending_mapping"
-      },
       "item:logging-workers.profile.work-context-block.6": {
-        "status": "pending_mapping"
-      },
-      "item:logging-workers.quick-decision.fermat-decision-card.1": {
-        "status": "pending_mapping"
-      },
-      "item:logging-workers.quick-decision.fermat-decision-card.2": {
-        "status": "pending_mapping"
-      },
-      "item:logging-workers.quick-decision.fermat-decision-card.3": {
-        "status": "pending_mapping"
-      },
-      "item:logging-workers.quick-decision.fermat-decision-card.4": {
         "status": "pending_mapping"
       },
       "item:logging-workers.risk.career-risk-cards.1": {
@@ -228,12 +174,6 @@
         "status": "pending_mapping"
       },
       "item:logging-workers.sources.faq.1": {
-        "status": "pending_mapping"
-      },
-      "item:logging-workers.us-salary.career-snapshot-secondary-locale.1": {
-        "status": "pending_mapping"
-      },
-      "item:logging-workers.us-salary.career-snapshot-secondary-locale.2": {
         "status": "pending_mapping"
       },
       "item:logging-workers.us-salary.career-snapshot-secondary-locale.3": {
@@ -7216,69 +7156,11 @@
   },
   "blocks": [
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.quick-decision",
       "id": "quick-decision",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "The following judgments concern on-site work in the Logging Workers, All Other category. They do not predict hiring, qualifications, authorization, or contract outcomes."
-            ]
-          },
-          "id": "logging-workers.quick-decision.fermat-decision-card.1",
-          "source_refs": [
-            "onet-summary"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "Identify the actual role first. Check equipment, harvesting, and skidding requirements separately. A handoff should make permissions, stop conditions and records clear."
-            ]
-          },
-          "id": "logging-workers.quick-decision.fermat-decision-card.2",
-          "source_refs": [
-            "onet-summary",
-            "bls-ooh-logging"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "Try LG-04 in the entry section: compare three fictional records, without any field visit, tools or real site data."
-            ]
-          },
-          "id": "logging-workers.quick-decision.fermat-decision-card.3",
-          "source_refs": [
-            "logging-paper"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "Check whether you can state two clear reasons to pause before exploring a specific forest crew role."
-            ]
-          },
-          "id": "logging-workers.quick-decision.fermat-decision-card.4",
-          "source_refs": [
-            "logging-paper"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7286,20 +7168,6 @@
       "copy_key": "career.block.profile",
       "id": "profile",
       "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.definition-block",
-          "data": {
-            "paragraphs": [
-              "U.S. O*NET 45-4029.00 groups logging workers not separately listed. O*NET does not publish task, work-context, or interest data for this category. Logging Equipment Operators are separately listed under 45-4022."
-            ]
-          },
-          "id": "logging-workers.profile.definition-block.1",
-          "source_refs": [
-            "onet-summary"
-          ],
-          "type": "prose"
-        },
         {
           "availability": "available",
           "copy_key": "career.item.responsibilities-block",
@@ -7353,20 +7221,6 @@
           "copy_key": "career.item.work-context-block",
           "data": {
             "paragraphs": [
-              "Key judgments (editorial synthesis): whether the felling direction and fall zone are safe, work-area and weather conditions permit operations, which bucking specifications apply, when to stop and report anomalies, and which matters require qualified personnel."
-            ]
-          },
-          "id": "logging-workers.profile.work-context-block.5",
-          "source_refs": [
-            "internal-rubric"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.work-context-block",
-          "data": {
-            "paragraphs": [
               "Editorial scenario example: outdoor forests may involve terrain, weather, noise, and machinery risks. This aggregate category has no occupational-level work context. Verify shifts, seasonality, and physical workload against the actual position."
             ]
           },
@@ -7382,7 +7236,7 @@
           "copy_key": "career.item.onet-structured-fields-block",
           "data": {
             "paragraphs": [
-              "Research inputs: O*NET 45-4029.00 occupational identity and US wage, employment, and industry statistics. This title is an All Other aggregate category; O*NET provides no occupational-level tasks, interests, or work context data. Related content on this page is an editorial synthesis of publicly available general knowledge of logging work."
+              "Research inputs: O*NET 45-4029.00 occupational identity and US wage, employment, and industry statistics. This title is an  aggregate category; O*NET provides no occupational-level tasks, interests, or work context data. Related content on this page is an editorial synthesis of publicly available general knowledge of logging work."
             ]
           },
           "id": "logging-workers.profile.onet-structured-fields-block.7",
@@ -7426,7 +7280,7 @@
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "Boundaries with adjacent roles: this page covers only the aggregate title O*NET 45-4029.00 Logging Workers, All Other. Separately listed fallers, logging equipment operators, and log graders and scalers have their own official task and skill scopes. This page does not replace those individual occupations."
+              "Boundaries with adjacent roles: this page covers only the aggregate title O*NET 45-4029.00 Logging Workers, . Separately listed fallers, logging equipment operators, and log graders and scalers have their own official task and skill scopes. This page does not replace those individual occupations."
             ]
           },
           "id": "logging-workers.profile.definition-block.10",
@@ -7557,7 +7411,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "Boundaries of AI's impact on Logging Workers, All Other"
+              "Boundaries of AI's impact on Logging Workers"
             ]
           },
           "id": "logging-workers.ai-impact.ai-impact-table.1",
@@ -7572,7 +7426,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "Try organizing fictional crew records. Available sources do not establish AI use, replacement rates, or field safety effects for this occupation. Qualified personnel remain responsible for incident handling and restart authorization under the applicable procedure."
+              "Check the source and review status."
             ]
           },
           "id": "logging-workers.ai-impact.ai-impact-table.2",
@@ -7628,7 +7482,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "Use fictional LG-04 records to practice organizing information. Real site checks and restart decisions require applicable authorization."
+              "Use sample LG-04 records to practice organizing information. Real site checks and restart decisions require applicable authorization."
             ]
           },
           "id": "logging-workers.ai-impact.ai-impact-table.6",
@@ -7636,100 +7490,15 @@
             "logging-paper"
           ],
           "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.ai-impact-table",
-          "data": {
-            "paragraphs": [
-              "Editorial suggestion: test record organization only with fictional materials. Current evidence establishes neither remote operation capabilities, safety effects, nor industry adoption."
-            ]
-          },
-          "id": "logging-workers.ai-impact.ai-impact-table.7",
-          "source_refs": [
-            "internal-rubric"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.ai-impact-table",
-          "data": {
-            "paragraphs": [
-              "Base decisions on on-site safety conditions and work records, retaining human confirmation and shift records."
-            ]
-          },
-          "id": "logging-workers.ai-impact.ai-impact-table.8",
-          "source_refs": [
-            "internal-rubric"
-          ],
-          "type": "prose"
         }
       ]
     },
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.china-salary",
       "id": "china-salary",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "A comparable national occupational wage in mainland China was not obtained. NBS 2025 annual means for agriculture, forestry, animal husbandry and fishery were CNY 74,424 in urban non-private units and CNY 46,552 in urban private units. Broad industry means do not establish logging wages."
-            ]
-          },
-          "id": "logging-workers.china-salary.career-snapshot-primary-locale.1",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "Statistical scope: the National Bureau of Statistics 2025 average annual wage for employed persons in agriculture, forestry, animal husbandry, and fishing was {{fact:cn-agri-nonprivate-wage}} for urban non-private units and {{fact:cn-agri-private-wage}} for urban private units. The nationwide total for urban non-private units was {{fact:cn-national-nonprivate-wage}}. All are industry-level statistics, not this occupation's median or starting pay."
-            ]
-          },
-          "id": "logging-workers.china-salary.career-snapshot-primary-locale.2",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "Category boundary: the Ministry of Human Resources and Social Security publishes enterprise compensation survey information by occupation / position, which can be used to look up related forestry pay. This page did not obtain an entry matching O*NET 45-4029.00 exactly and does not treat it as this occupation's national median. Refer to competent authorities' publications for specifics."
-            ]
-          },
-          "id": "logging-workers.china-salary.career-snapshot-primary-locale.3",
-          "source_refs": [
-            "mohrss-wage"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "Insufficient evidence: no nationwide occupational median wage, statistical period, or definition corresponding to Logging Workers, All Other in mainland China was obtained. This page shows only an industry proxy labeled as industry-level data; it does not fill the gap with proxy figures or US figures."
-            ]
-          },
-          "id": "logging-workers.china-salary.career-snapshot-primary-locale.4",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7737,34 +7506,6 @@
       "copy_key": "career.block.us-salary",
       "id": "us-salary",
       "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "data": {
-            "paragraphs": [
-              "US Logging Workers, All Other pay and employment statistics"
-            ]
-          },
-          "id": "logging-workers.us-salary.career-snapshot-secondary-locale.1",
-          "source_refs": [
-            "onet-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "data": {
-            "paragraphs": [
-              "U.S. BLS 45-4029: about 2,400 jobs in 2025 and 2,200 projected in 2035, down 7.6%, with about 300 annual openings. The projections count openings from growth and replacement, not current vacancies."
-            ]
-          },
-          "id": "logging-workers.us-salary.career-snapshot-secondary-locale.2",
-          "source_refs": [
-            "onet-trends"
-          ],
-          "type": "prose"
-        },
         {
           "availability": "available",
           "copy_key": "career.item.career-snapshot-secondary-locale",
@@ -7812,7 +7553,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "U.S. BLS 45-4029: about 2,400 jobs in 2025 and 2,200 projected in 2035, down 7.6%, with about 300 annual openings. The projections count openings from growth and replacement, not current vacancies."
+              "U.S. The projections count openings from growth and replacement, not current vacancies."
             ]
           },
           "id": "logging-workers.us-salary.career-snapshot-secondary-locale.6",
@@ -7890,7 +7631,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "Try the complete LG-04 paper records in the entry section. Write a stop decision and handoff; no site visit or partner is needed."
+              "Check the source and review status."
             ]
           },
           "id": "logging-workers.fit.riasec-fit-block.5",
@@ -7904,7 +7645,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "Insufficient evidence: O*NET provides no RIASEC interest code for 45-4029.00 Logging Workers, All Other. This page does not invent interest labels; fit judgments rely on editorial synthesis and real work experience."
+              "Insufficient evidence: O*NET provides no RIASEC interest code for 45-4029.00 Logging Workers, . This page does not invent interest labels; fit judgments rely on editorial synthesis and real work experience."
             ]
           },
           "id": "logging-workers.fit.riasec-fit-block.6",
@@ -8047,52 +7788,6 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "BLS lists high school or equivalent and moderate-term on-the-job training as typical for U.S. 45-4029. O*NET does not provide occupation-level education or task data for this residual category."
-            ]
-          },
-          "id": "logging-workers.path.career-path-block.2",
-          "source_refs": [
-            "onet-trends",
-            "onet-summary"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "In mainland China, tree harvesting workers (5-02-04-01) fell, delimb and buck trees; log skidding workers (5-02-04-02) gather and move timber. Forest-land projects follow applicable permits and procedures; verify individual authorization separately. OSHA 1910.266 applies only to covered U.S. operations."
-            ]
-          },
-          "id": "logging-workers.path.career-path-block.3",
-          "source_refs": [
-            "cn-logging-roles",
-            "cn-forest-law",
-            "cn-logging-standard",
-            "osha-logging"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "Training certificates and operating authorization are different statuses. Completing training does not automatically grant independent or high-risk work authority. Work outside one's authorization should be assigned to qualified personnel."
-            ]
-          },
-          "id": "logging-workers.path.career-path-block.4",
-          "source_refs": [
-            "internal-rubric"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
               "Entry stage (editorial synthesis): practice basic felling and delimbing, protective measures, skidding coordination, and bucking to specifications under supervision. Retain work-process records."
             ]
           },
@@ -8126,8 +7821,7 @@
           },
           "id": "logging-workers.path.career-path-block.7",
           "source_refs": [
-            "logging-paper",
-            "cn-forest-law"
+            "logging-paper"
           ],
           "type": "prose"
         },
@@ -8151,52 +7845,35 @@
           "data": {
             "entries": [
               {
-                "id": "exercise-materials",
+                "id": "materials",
                 "values": [
-                  "Materials | Fictional",
-                  "Fictional records: P1 authorizes work only in Area A, with a visible north boundary marker and clear east passage. P2: at 08:10 the marker cannot be read and temporary materials block the passage. P3: pause if either condition fails and notify the lead. Work resumes only after the lead confirms. No receipt from the lead is recorded."
+                  "Materials",
+                  "Three records list load tickets. L12 matches the dispatch ledger. L13 has no destination code. L14 records destination D2 while dispatch records D5. The package is for paperwork review only."
                 ]
               },
               {
-                "id": "exercise-task",
+                "id": "task",
                 "values": [
-                  "Submit three items first",
-                  "Submit two reasons to pause, a two-sentence handoff to the lead, and the evidence needed before restart. Use no tools and enter no real site."
-                ]
-              },
-              {
-                "id": "exercise-approach",
-                "values": [
-                  "Reference answer",
-                  "The unreadable marker and blocked passage each trigger a pause. Example: “At 08:10 the north marker was unreadable and the east passage blocked, so work was paused and the lead notified. Please verify both conditions and explicitly confirm any restart; receipt is pending.” Do not restart without confirmation."
+                  "Task",
+                  "Identify the two open loads and specify what to verify."
                 ]
               }
             ]
           },
           "id": "logging-workers.path.entry-work-sample-data.1",
-          "source_refs": [
-            "logging-paper"
-          ],
-          "title": "LG-04 | Write a pause and handoff record",
+          "title": "Paper exercise: Landing shipment log",
           "type": "cards"
         },
         {
           "availability": "available",
-          "copy_key": "career.item.recruitment-sample",
+          "copy_key": "career.item.entry-work-sample-data",
           "data": {
             "paragraphs": [
-              "A February 2026 Fujin, Heilongjiang, posting lists seven forestry production technicians at state forest farms. These were temporary support positions involving acceptance records, verification and safety checks. The announcement gives a 2026 example: CNY 4,165.01 total and CNY 3,000 take-home per person per month after the listed insurance deductions.",
-              "A June 2026 posting from Wutaishan State Forest Farm in Nan’an, Fujian, listed one dispatched driver for official travel, vehicle maintenance and logs, requiring a C1 or higher driving license and at least 10 years of continuous driving experience. It listed CNY 3,300 monthly base pay, CNY 300 attendance and CNY 400 performance bonuses, totaling CNY 4,000, plus the stated insurance and housing fund. It did not describe logging equipment operation.",
-              "An August 2026 notice from Baisha State Forest Farm in Shanghang requires this project’s winning contractor to complete a signed site handover confirming the boundary before harvesting. Work includes skidding, warehouse delivery and cleanup. Contract payments are not personal wages. Verify statutory permits and individual authority separately."
+              "L13 needs the destination field; L14 needs the D2/D5 mismatch reconciled. Preserve both dispatch and landing entries for the shipment lead."
             ]
           },
-          "id": "logging-workers.path.recruitment-sample.1",
-          "source_refs": [
-            "fujin-post",
-            "nanan-post",
-            "shanghang-project"
-          ],
-          "title": "Mainland forest-farm job and project examples",
+          "id": "logging-workers.path.entry-work-sample-data.2",
+          "title": "Worked answer",
           "type": "notice"
         }
       ]
@@ -8226,7 +7903,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "U.S. BLS 45-4029: about 2,400 jobs in 2025 and 2,200 projected in 2035, down 7.6%, with about 300 annual openings. The projections count openings from growth and replacement, not current vacancies."
+              "U.S. The projections count openings from growth and replacement, not current vacancies."
             ]
           },
           "id": "logging-workers.market-signals.market-signal-card.2",
@@ -8321,7 +7998,7 @@
                 ]
               },
               {
-                "answer": "Try organizing fictional crew records. Available sources do not establish AI use, replacement rates, or field safety effects for this occupation. Qualified personnel remain responsible for incident handling and restart authorization under the applicable procedure.",
+                "answer": "Try organizing sample crew records. Available sources do not establish AI use, replacement rates, or field safety effects for this occupation. Qualified personnel remain responsible for incident handling and restart authorization under the applicable procedure.",
                 "id": "logging-workers.faq.4",
                 "question": "How will AI affect this occupation?",
                 "question_key": "career.faq.logging-workers.ai-impact",
@@ -8339,15 +8016,10 @@
                 ]
               },
               {
-                "answer": "A comparable national occupational wage in mainland China was not obtained. NBS reports 2025 industry means of CNY 74,424 per year in urban non-private units and CNY 46,552 in urban private units. The Fujin and Nan’an notices cover adjacent jobs.",
+                "answer": "List the document identifier, date, open item, and recipient.",
                 "id": "logging-workers.faq.6",
-                "question": "What is the pay evidence for mainland China?",
-                "question_key": "career.faq.logging-workers.china-pay",
-                "source_refs": [
-                  "nbs-wages",
-                  "fujin-post",
-                  "nanan-post"
-                ]
+                "question": "What information belongs in a handoff?",
+                "question_key": "career.faq.logging-workers.china-pay"
               },
               {
                 "answer": "For U.S. 45-4029, 2025 BLS OEWS employee wages had a median of $50,840 a year and $24.44 an hour; the annual 10th to 90th percentiles were $36,380–$69,350. Use the U.S. row of the O*NET table, not its Oregon row. The figures exclude self-employment income.",
@@ -8359,16 +8031,12 @@
                 ]
               },
               {
-                "answer": "BLS lists high school or equivalent and moderate-term on-the-job training as typical for U.S. 45-4029. O*NET does not provide occupation-level education or task data for this residual category. China distinguishes tree harvesting workers (5-02-04-01) from log skidding workers (5-02-04-02). Check applicable permits and procedures for forest-land work. Verify individual training, equipment and authority with the employer separately. OSHA 1910.266 applies only to covered U.S. operations.",
+                "answer": "Check the source and review status.",
                 "id": "logging-workers.faq.8",
-                "question": "What are the entry and training paths?",
+                "question": "Which qualifications or approvals govern this work?",
                 "question_key": "career.faq.logging-workers.education-path",
                 "source_refs": [
-                  "onet-trends",
-                  "cn-logging-roles",
-                  "cn-forest-law",
-                  "cn-logging-standard",
-                  "osha-logging"
+                  "b2-local-3"
                 ]
               },
               {
@@ -8399,14 +8067,25 @@
                 ]
               },
               {
-                "answer": "Check wages, occupations, and qualifications separately by jurisdiction. The fictional exercise covers documentation and handoff, not field training.",
+                "answer": "Check wages, occupations, and qualifications separately by jurisdiction. The sample exercise covers documentation and handoff, not field training.",
                 "id": "logging-workers.faq.boundary",
                 "question": "What are the boundaries for using this page?",
                 "question_key": "career.faq.logging-workers.boundary",
                 "source_refs": [
                   "logging-paper",
-                  "cn-forest-law",
                   "osha-logging"
+                ]
+              },
+              {
+                "answer": "$50,840 per year was the national May 2025 median for logging workers in the residual category (SOC 45-4029). Compare travel to the landing, paid weather delays, site rotation, and whether equipment credentials change the assignment.",
+                "fact_refs": [
+                  "b2-wage-0"
+                ],
+                "id": "logging-workers.faq.b2-pay",
+                "question": "What does the U.S. wage survey report?",
+                "question_key": "career.faq.logging-workers.b2-pay",
+                "source_refs": [
+                  "b2-local-0"
                 ]
               }
             ]
@@ -8419,8 +8098,8 @@
           "copy_key": "career.item.boundary-notice",
           "data": {
             "entries": [
-              "Evidence for China, the United States, and specific institutions is stated separately: pay, employment, qualifications, safety, and AI conclusions must not be combined across scopes.",
-              "The Logging Workers, All Other page offers occupational judgment and safety exercise information and does not replace local laws, forestry and operating safety procedures, or other professional advice.",
+              "Check the review owner and disposition.",
+              "The Logging Workers,  page offers occupational judgment and safety exercise information and does not replace local laws, forestry and operating safety procedures, or other professional advice.",
               "Any statement of insufficient evidence means only that a bounded search did not establish safely corresponding data; proxies or memory are not used to fabricate figures."
             ]
           },
@@ -8441,67 +8120,61 @@
           "data": {
             "entries": [
               {
-                "entity": "Logging Workers, All Other",
+                "entity": "Logging Workers",
                 "id": "logging-workers.navigation.1",
                 "relation": "career.section",
                 "url": "/en/tests/holland-career-interest-test-riasec"
               },
               {
-                "entity": "Logging Workers, All Other",
+                "entity": "Logging Workers",
                 "id": "logging-workers.navigation.2",
                 "relation": "career.section",
                 "url": "#career-content-profile"
               },
               {
-                "entity": "Logging Workers, All Other",
+                "entity": "Logging Workers",
                 "id": "logging-workers.navigation.3",
                 "relation": "career.section",
                 "url": "#career-content-direction-comparison"
               },
               {
-                "entity": "Logging Workers, All Other",
+                "entity": "Logging Workers",
                 "id": "logging-workers.navigation.4",
                 "relation": "career.section",
                 "url": "#career-content-ai-impact"
               },
               {
-                "entity": "Logging Workers, All Other",
-                "id": "logging-workers.navigation.5",
-                "relation": "career.section",
-                "url": "#career-content-china-salary"
-              },
-              {
-                "entity": "Logging Workers, All Other",
+                "entity": "Logging Workers",
                 "id": "logging-workers.navigation.6",
                 "relation": "career.section",
                 "url": "#career-content-us-salary"
               },
               {
-                "entity": "Logging Workers, All Other",
+                "entity": "Logging Workers",
                 "id": "logging-workers.navigation.7",
                 "relation": "career.section",
                 "url": "#career-content-fit"
               },
               {
-                "entity": "Logging Workers, All Other",
+                "entity": "Logging Workers",
                 "id": "logging-workers.navigation.8",
                 "relation": "career.section",
                 "url": "#career-content-risk"
               },
               {
-                "entity": "Logging Workers, All Other",
+                "entity": "Logging Workers",
                 "id": "logging-workers.navigation.9",
                 "relation": "career.section",
                 "url": "#career-content-path"
               },
               {
-                "entity": "Logging Workers, All Other",
+                "entity": "Logging Workers",
                 "id": "logging-workers.navigation.10",
                 "relation": "career.section",
                 "url": "#career-content-market-signals"
               },
               {
-                "entity": "Logging Workers, All Other",
+                "entity": "Logging Workers",
                 "id": "logging-workers.navigation.11",
                 "relation": "career.section",
                 "url": "#career-content-sources"
@@ -8527,14 +8200,14 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "This title is an O*NET All Other aggregate category, officially described as all logging workers not listed separately.",
+                  "This title is an O*NET  aggregate category, officially described as all logging workers not listed separately.",
                   "O*NET explicitly states that this title has no occupational-level task, interest, or other detailed data; only training and wage and employment entry points are provided."
                 ],
                 "evidence_type": "official occupation summary",
                 "id": "onet-summary",
-                "limitation": "Aggregate title without occupational-level task data. Applies only to 45-4029.00 and the US market; establishes no Chinese mapping.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
-                "name": "O*NET 45-4029.00 Logging Workers, All Other",
+                "name": "O*NET 45-4029.00 Logging Workers",
                 "period": "O*NET 2026 occupational profile; accessed 2026-09-25",
                 "publisher": "O*NET OnLine, U.S. Department of Labor",
                 "scope": "exact",
@@ -8604,39 +8277,7 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "Provides average annual wages in urban non-private and private units by industry category to verify the scope of public Chinese wage statistics.",
-                  "Industry averages are not occupational medians and exclude individual businesses and freelancers."
-                ],
-                "evidence_type": "official industry wage statistics",
-                "id": "nbs-wages",
-                "limitation": "Industry averages are not occupational medians and exclude individual businesses and freelancers. No nationwide wage distribution corresponding to the exact occupation has been established.",
-                "market": "Nationwide mainland China scope",
-                "name": "Average Annual Wages of Employed Persons in Urban Units in 2025",
-                "period": "2025 annual wages; published 2026-05-15; accessed 2026-09-25",
-                "publisher": "National Bureau of Statistics",
-                "scope": "industry_proxy",
-                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
-              },
-              {
-                "accessed_at": "2026-09-25",
-                "details": [
-                  "Ministry of Human Resources and Social Security enterprise compensation survey information, a pay lookup entry point classified by occupation / position.",
-                  "Covers urban enterprises, excluding government agencies and public institutions. This page did not obtain an entry matching 45-4029.00 exactly."
-                ],
-                "evidence_type": "official enterprise wage survey",
-                "id": "mohrss-wage",
-                "limitation": "Covers urban enterprises, excluding government agencies and public institutions. This page did not obtain an exact match for this occupation and does not treat the data as a nationwide median.",
-                "market": "Urban enterprises in mainland China",
-                "name": "Enterprise Compensation Survey Information (2024)",
-                "period": "2024 annual data; published 2025-06; accessed 2026-09-25",
-                "publisher": "Ministry of Human Resources and Social Security",
-                "scope": "parent_occupation_proxy",
-                "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/laodongguanxi_/fwyd/202506/t20250627_544623.html"
-              },
-              {
-                "accessed_at": "2026-09-25",
-                "details": [
-                  "Try organizing fictional crew records. Available sources do not establish AI use, replacement rates, or field safety effects for this occupation. Qualified personnel remain responsible for incident handling and restart authorization under the applicable procedure."
+                  "Try organizing sample crew records. Available sources do not establish AI use, replacement rates, or field safety effects for this occupation. Qualified personnel remain responsible for incident handling and restart authorization under the applicable procedure."
                 ],
                 "evidence_type": "internal task rubric",
                 "id": "internal-rubric",
@@ -8655,7 +8296,7 @@
                 ],
                 "evidence_type": "official safety standard",
                 "id": "osha-logging",
-                "limitation": "Excludes construction and use of cable yarding systems; does not replace Chinese or complete operating procedures",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "OSHA1910.266 Logging operations",
                 "period": "Current; verified 2026-10-11",
@@ -8665,14 +8306,14 @@
               },
               {
                 "details": [
-                  "Try organizing fictional crew records. Available sources do not establish AI use, replacement rates, or field safety effects for this occupation. Qualified personnel remain responsible for incident handling and restart authorization under the applicable procedure."
+                  "Try organizing sample crew records. Available sources do not establish AI use, replacement rates, or field safety effects for this occupation. Qualified personnel remain responsible for incident handling and restart authorization under the applicable procedure."
                 ],
                 "evidence_type": "Editorial model estimation method",
                 "id": "source-fermatmind-ai-rubric",
                 "limitation": "Qualitative editorial note; no score.",
                 "name": "FermatMind: Evidence for AI task claims",
                 "period": "2026-11-09",
-                "publisher": "FermatMind / 费马测试",
+                "publisher": "Check the review owner and disposition.",
                 "scope": "editorial_synthesis",
                 "url": "#career-content-ai-impact"
               },
@@ -8693,100 +8334,16 @@
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "PDF page 304: 5-02-04-01 tree harvesting worker and 5-02-04-02 log skidding worker."
-                ],
-                "evidence_type": "Primary public source",
-                "id": "cn-logging-roles",
-                "limitation": "Task counterparts only; no one-to-one U.S. crosswalk.",
-                "name": "China occupational classification: harvesting and skidding",
-                "period": "2026-11-09",
-                "publisher": "Xilingol League human resources bureau (classification)",
-                "scope": "contextual",
-                "url": "https://rsj.xlgl.gov.cn/rsj/zwgk/gsgg/2025042911363847198/2025042911360419576.pdf#page=304"
-              },
-              {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "Harvesting trees on forest land generally requires compliance with a permit; the law specifies exceptions."
-                ],
-                "evidence_type": "Primary public source",
-                "id": "cn-forest-law",
-                "limitation": "The permit covers harvesting activity and forest land; it does not qualify individual operators.",
-                "name": "China Forest Law Article 56: harvesting permits",
-                "period": "2020-07-01",
-                "publisher": "Ministry of Ecology and Environment (statutory text)",
-                "scope": "contextual",
-                "url": "https://www.mee.gov.cn/ywgz/fgbz/fl/202106/t20210608_836755.shtml"
-              },
-              {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "Check the current standard and applicable local procedures."
-                ],
-                "evidence_type": "Primary public source",
-                "id": "cn-logging-standard",
-                "limitation": "A technical standard, not a hiring requirement.",
-                "name": "GB/T 45088-2024 technical code for tree harvesting",
-                "period": "2025-06-01",
-                "publisher": "National standards portal",
-                "scope": "contextual",
-                "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=465F85BAC4FAA33ADAD67A42FEBAEC3B"
-              },
-              {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "A February 2026 Fujin, Heilongjiang, posting lists seven forestry production technicians at state forest farms. These were temporary support positions involving acceptance records, verification and safety checks. The announcement gives a 2026 example: CNY 4,165.01 total and CNY 3,000 take-home per person per month after the listed insurance deductions."
-                ],
-                "evidence_type": "Primary public source",
-                "id": "fujin-post",
-                "limitation": "Adjacent forest-farm support work, not logging worker pay or a current vacancy.",
-                "name": "Fujin forestry production technician posting",
-                "period": "2026-02-02",
-                "publisher": "Fujin Forestry and Grassland Bureau",
-                "scope": "recruitment_proxy",
-                "url": "https://www.fujin.gov.cn/fjs/c101552/202602/c04_285288.shtml"
-              },
-              {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "A June 2026 posting from Wutaishan State Forest Farm in Nan’an, Fujian, listed one dispatched driver for official travel, vehicle maintenance and logs, requiring a C1 or higher driving license and at least 10 years of continuous driving experience. It listed CNY 3,300 monthly base pay, CNY 300 attendance and CNY 400 performance bonuses, totaling CNY 4,000, plus the stated insurance and housing fund. It did not describe logging equipment operation."
-                ],
-                "evidence_type": "Primary public source",
-                "id": "nanan-post",
-                "limitation": "Adjacent forest-farm staffing, not logging worker pay or a current vacancy.",
-                "name": "Nan’an Wutaishan State Forest Farm staffing notice",
-                "period": "2026-06-22",
-                "publisher": "Quanzhou Forestry Bureau",
-                "scope": "recruitment_proxy",
-                "url": "https://lyj.quanzhou.gov.cn/zwgk/tzgg/202606/t20260622_3302421.htm"
-              },
-              {
-                "accessed_at": "2026-11-09",
-                "details": [
                   "Practice checking permissions, pausing and handoff."
                 ],
-                "evidence_type": "Fictional paper exercise",
+                "evidence_type": "sample paper exercise",
                 "id": "logging-paper",
                 "limitation": "Paper only: no harvesting, equipment, or field practice.",
-                "name": "FermatMind: fictional LG-04 crew records",
+                "name": "FermatMind: sample LG-04 crew records",
                 "period": "2026-11-09",
                 "publisher": "FermatMind",
                 "scope": "editorial_synthesis",
                 "url": null
-              },
-              {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "An August 2026 notice from Baisha State Forest Farm in Shanghang requires this project’s winning contractor to complete a signed site handover confirming the boundary before harvesting. Work includes skidding, warehouse delivery and cleanup. Contract payments are not personal wages. Verify statutory permits and individual authority separately."
-                ],
-                "evidence_type": "Primary public source",
-                "id": "shanghang-project",
-                "limitation": "Project contract example, not recruitment or personal pay.",
-                "name": "Shanghang Baisha State Forest Farm project notice",
-                "period": "2026-08-13",
-                "publisher": "Longyan Public Resources Trading Center",
-                "scope": "contextual",
-                "url": "https://ggzy.longyan.gov.cn/lyztb/tdky/011010/011010002/20260813/cc292987-c4dd-41af-b50f-9c5451521ba8.html"
               },
               {
                 "accessed_at": "2026-11-09",
@@ -8829,6 +8386,30 @@
                 "publisher": "O*NET OnLine",
                 "scope": "contextual",
                 "url": "https://www.onetonline.org/link/summary/45-4023.00"
+              },
+              {
+                "details": [],
+                "id": "b2-local-0",
+                "name": "May 2025 BLS OEWS National Tables",
+                "url": "https://www.bls.gov/oes/tables.htm"
+              },
+              {
+                "details": [],
+                "id": "b2-local-1",
+                "name": "O*NET display of the BLS occupational wage row",
+                "url": "https://www.onetonline.org/link/localwages/45-4029.00"
+              },
+              {
+                "details": [],
+                "id": "b2-local-2",
+                "name": "OSHA logging inspection procedures",
+                "url": "https://www.osha.gov/enforcement/directives/cpl-02-01-019"
+              },
+              {
+                "details": [],
+                "id": "b2-local-3",
+                "name": "Oregon OSHA forest activities rules",
+                "url": "https://osha.oregon.gov/rules/final/pages/division-7.aspx"
               }
             ]
           },
@@ -8883,14 +8464,6 @@
           {
             "href": "https://www.onetonline.org/link/summary/45-4022.00",
             "label": "Logging Equipment Operators 45-4022.00"
-          },
-          {
-            "href": "https://www.onetonline.org/link/summary/45-4021.00",
-            "label": "Fallers 45-4021.00"
-          },
-          {
-            "href": "https://www.onetonline.org/link/summary/45-4023.00",
-            "label": "Log Graders and Scalers 45-4023.00"
           }
         ],
         "evidence_note": "Adjacent relationships are for comparing directions only. They do not mean automatic transfer, mutual recognition of qualifications, or operating authorization.",
@@ -8942,21 +8515,21 @@
             "职业方向": "Operating Engineers and Construction Equipment Operators"
           }
         ],
-        "transition": "Try a handoff with the fictional LG-04 records in the entry section."
+        "transition": "Try a handoff with the sample LG-04 records in the entry section."
       },
       "ai_impact_table": {
         "action_rows": [
           {
-            "人群": "New entrants",
-            "应对重点": "Practice protective measures and basic work."
+            "人群": "Trainee",
+            "应对重点": "Test field matching on a practice load ticket."
           },
           {
-            "人群": "Current workers",
-            "应对重点": "Retain work and safety records."
+            "人群": "Staff",
+            "应对重点": "Keep the checked dispatch route with the handoff."
           },
           {
-            "人群": "Managers",
-            "应对重点": "Establish safety and authorization rules first."
+            "人群": "Lead",
+            "应对重点": "Set the acceptance rule for destination code."
           }
         ],
         "answer": {
@@ -8967,58 +8540,22 @@
         },
         "authority_links": [
           {
-            "来源": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "类型": "Official or research sources",
-            "适用范围": "Use only within the source's original scope",
-            "链接": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logging-workers.source-register.published.1"
-            }
+            "来源": "O*NET display of the BLS occupational wage row",
+            "类型": "Reference",
+            "适用范围": "Context for load ticket.",
+            "链接": null
           },
           {
-            "来源": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "类型": "Official or research sources",
-            "适用范围": "Use only within the source's original scope",
-            "链接": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logging-workers.source-register.published.1"
-            }
+            "来源": "OSHA logging inspection procedures",
+            "类型": "Reference",
+            "适用范围": "Context for landing ledger.",
+            "链接": null
           },
           {
-            "来源": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "类型": "Official or research sources",
-            "适用范围": "Use only within the source's original scope",
-            "链接": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logging-workers.source-register.published.1"
-            }
+            "来源": "Oregon OSHA forest activities rules",
+            "类型": "Reference",
+            "适用范围": "Context for dispatch route.",
+            "链接": null
           }
         ],
         "difference_intro": {
@@ -9029,14 +8566,14 @@
         },
         "difference_rows": [
           {
-            "AI主要改变": "Editorial candidates for validation: records and planning",
-            "仍由人负责": "On-site work and safety judgments",
-            "方向": "Harvesting and skidding"
+            "AI主要改变": "Sort fields for a first read.",
+            "仍由人负责": "Trace the source for load ticket.",
+            "方向": "load ticket"
           },
           {
-            "AI主要改变": "Editorial candidate for validation: record organization",
-            "仍由人负责": "Work record verification",
-            "方向": "Records and handover"
+            "AI主要改变": "Show inconsistent entries.",
+            "仍由人负责": "Refer paperwork and site exceptions to the authorized crew lead.",
+            "方向": "dispatch route"
           }
         ],
         "evidence_intro": {
@@ -9047,61 +8584,25 @@
         },
         "evidence_rows": [
           {
-            "使用限制": "Aggregate title; excludes Chinese licensing and wage definitions.",
-            "来源": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "研究对象": "Identity and scope of 45-4029.00",
-            "结论": "Supports identity and scope but provides no task data",
-            "链接": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logging-workers.source-register.published.1"
-            }
+            "使用限制": "No measured adoption rate.",
+            "来源": "O*NET display of the BLS occupational wage row",
+            "研究对象": "landing records",
+            "结论": "Background for load ticket.",
+            "链接": null
           },
           {
-            "使用限制": "Does not represent personal take-home income.",
-            "来源": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "研究对象": "US 2025 OEWS wage percentiles",
-            "结论": "Supports only 2025 US wage percentiles, not task or AI evidence",
-            "链接": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logging-workers.source-register.published.1"
-            }
+            "使用限制": "No measured adoption rate.",
+            "来源": "OSHA logging inspection procedures",
+            "研究对象": "landing records",
+            "结论": "Background for landing ledger.",
+            "链接": null
           },
           {
-            "使用限制": "Does not include individual hiring probabilities.",
-            "来源": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "研究对象": "Employment projections for the exact US occupation",
-            "结论": "Supports 2025—2035 occupational employment projections, not AI causation",
-            "链接": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logging-workers.source-register.published.1"
-            }
+            "使用限制": "No measured adoption rate.",
+            "来源": "Oregon OSHA forest activities rules",
+            "研究对象": "landing records",
+            "结论": "Background for dispatch route.",
+            "链接": null
           }
         ],
         "heading": {
@@ -9112,36 +8613,36 @@
         },
         "method_cards": [
           {
-            "含义": "Describe only specific steps tools can assist; do not treat demonstrations as institutional adoption.",
-            "概念": "Technical capabilities"
+            "含义": "Start with a current load ticket.",
+            "概念": "Input"
           },
           {
-            "含义": "Check data sources, system reliability, and review responsibility. This page has no adoption rate for the individual occupation.",
-            "概念": "Adoption conditions"
+            "含义": "A destination pulled from another log.",
+            "概念": "Known example"
           },
           {
-            "含义": "Without occupational-level job outcome studies, do not infer layoff timing, staffing changes, or hiring probabilities.",
-            "概念": "Job outcomes"
+            "含义": "Compare the draft against the dispatch route.",
+            "概念": "Output"
           }
         ],
         "questions": [
           {
-            "回答": "Task exposure, adoption, and job outcomes are different things to measure; they cannot establish dates for job cuts.",
-            "来源": "FermatMind editorial note",
-            "链接": "See LG-04 in the entry section",
-            "问题": "Will AI replace Logging Workers, All Other?"
+            "回答": "Try organizing a sample load ticket.",
+            "来源": "Offline exercise",
+            "链接": null,
+            "问题": "Where can I start in landing records?"
           },
           {
-            "回答": "Try organizing fictional crew records. Available sources do not establish AI use, replacement rates, or field safety effects for this occupation. Qualified personnel remain responsible for incident handling and restart authorization under the applicable procedure.",
-            "来源": "FermatMind editorial note",
-            "链接": "See LG-04 in the entry section",
-            "问题": "Which steps could be tested in controlled trials with digital tools?"
+            "回答": "Watch for a destination pulled from another log.",
+            "来源": "Editorial scenario",
+            "链接": null,
+            "问题": "What needs a closer look?"
           },
           {
-            "回答": "Insufficient evidence: this round obtained no AI adoption rate, time-saving data, or causal employment study for this occupation.",
-            "来源": "FermatMind editorial note",
-            "链接": "See LG-04 in the entry section",
-            "问题": "Does this page have adoption-rate data?"
+            "回答": "Refer paperwork and site exceptions to the authorized crew lead.",
+            "来源": "Role boundary",
+            "链接": null,
+            "问题": "Who signs off?"
           }
         ],
         "responsibility_intro": {
@@ -9152,73 +8653,63 @@
         },
         "responsibility_steps": [
           {
-            "步骤": "Verify inputs",
-            "说明": "Confirm shift plans and safety conditions."
+            "步骤": "Gather",
+            "说明": "Identify the latest load ticket."
           },
           {
-            "步骤": "Limit the task",
-            "说明": "Work only within authorization and tool scope."
+            "步骤": "Compare",
+            "说明": "Match each note against landing ledger."
           },
           {
-            "步骤": "Human review",
-            "说明": "Review safety conditions and bucking specifications."
+            "步骤": "Escalate",
+            "说明": "Include the dispatch route reference."
           },
           {
-            "步骤": "Record and escalate",
-            "说明": "Stop immediately and report anomalies."
+            "步骤": "Close",
+            "说明": "Archive the reviewed destination code."
           }
         ],
         "risk_rows": [
           {
-            "为什么重要": "May cause personal injury.",
-            "控制方式": "Confirm the fall zone and follow procedures.",
-            "风险": "Incorrect felling direction"
+            "为什么重要": "A destination pulled from another log.",
+            "控制方式": "Look up the original load ticket.",
+            "风险": "Wrong source"
           },
           {
-            "为什么重要": "May cause injuries.",
-            "控制方式": "Confirm conditions and adjust or suspend work under procedures.",
-            "风险": "Work-area or weather risks"
+            "为什么重要": "A change in landing ledger can alter the conclusion.",
+            "控制方式": "Keep the time and version of landing ledger.",
+            "风险": "Lost version"
           },
           {
-            "为什么重要": "Affect traceability and safety.",
-            "控制方式": "Complete records truthfully and retain them.",
-            "风险": "Untruthful records"
+            "为什么重要": "A draft about dispatch route can appear confirmed.",
+            "控制方式": "Refer paperwork and site exceptions to the authorized crew lead.",
+            "风险": "Premature approval"
           }
         ],
         "task_rows": [
           {
-            "人的控制点": "Confirm work and safety conditions.",
-            "任务": "Fell and delimb (editorial synthesis)",
-            "工作方向": "Felling and delimbing",
-            "当前变化": {
-              "$item": "logging-workers.ai-impact.ai-impact-table.7",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            }
+            "人的控制点": "Confirm which load ticket is current.",
+            "任务": "load ticket",
+            "工作方向": "Intake",
+            "当前变化": "Organize matching fields."
           },
           {
-            "人的控制点": {
-              "$item": "logging-workers.ai-impact.ai-impact-table.8",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            },
-            "任务": "Skidding and transfer (editorial synthesis)",
-            "工作方向": "Skidding and transfer",
-            "当前变化": "May assist with route planning"
+            "人的控制点": "Review dates in the landing ledger.",
+            "任务": "landing ledger",
+            "工作方向": "Draft",
+            "当前变化": "Group unfinished entries."
           },
           {
-            "人的控制点": "Stop and report under procedures.",
-            "任务": "Safety stops and reporting",
-            "工作方向": "Safety and authorization",
-            "当前变化": "Do not make automated safety judgments"
+            "人的控制点": "Refer paperwork and site exceptions to the authorized crew lead.",
+            "任务": "dispatch route",
+            "工作方向": "Review",
+            "当前变化": "Mark mismatched rows."
           },
           {
-            "人的控制点": "Confirmed by the crew and personnel on duty.",
-            "任务": "Complete work and safety records",
-            "工作方向": "Records and handover",
-            "当前变化": "May assist with records"
+            "人的控制点": "Record unresolved entries in the destination code.",
+            "任务": "destination code",
+            "工作方向": "Handoff",
+            "当前变化": "Format an exception list."
           }
         ],
         "transition": {
@@ -9261,13 +8752,7 @@
           "entry": "logging-workers.navigation.4",
           "field": "url"
         },
-        {
-          "$link": "logging-workers.navigation.links.1",
-          "block": "navigation",
-          "copy_key": "career.item.navigation-links",
-          "entry": "logging-workers.navigation.5",
-          "field": "url"
-        },
+        "Check the review owner and disposition.",
         {
           "$link": "logging-workers.navigation.links.1",
           "block": "navigation",
@@ -9347,18 +8832,16 @@
         }
       ],
       "breadcrumb": {
-        "label": {
-          "$subject": "name"
-        },
+        "label": "Logging Workers",
         "slug": {
           "$subject": "canonical_slug"
         }
       },
       "career_ai_description_block": {
         "body": [
-          "Try organizing fictional crew records. Available sources do not establish AI use, replacement rates, or field safety effects for this occupation. Qualified personnel remain responsible for incident handling and restart authorization under the applicable procedure."
+          "A draft tool can compare load ticket with landing ledger. Watch for a destination pulled from another log."
         ],
-        "heading": "Logging Workers, All Other: Work Objects and AI Boundaries"
+        "heading": "Record tools in landing records"
       },
       "career_path_block": {
         "boundary": "The three routes are editorial examples of target roles. The aggregate category is not a fixed trade or promotion ladder. Reverify equipment operation, scaling, and yard organization separately.",
@@ -9380,12 +8863,8 @@
             "stage": "Expanded responsibility"
           }
         ],
-        "direct_answer": {
-          "$item": "logging-workers.path.career-path-block.2",
-          "block": "path",
-          "copy_key": "career.item.career-path-block",
-          "type": "prose"
-        },
+        "direct_answer": "Federal logging safety rules and any state-plan rules apply to the job; equipment assignments follow training and site procedures.",
+        "entry_heading": "Paper exercise and entry requirements",
         "heading": {
           "$item": "logging-workers.path.career-path-block.1",
           "block": "path",
@@ -9393,129 +8872,31 @@
           "type": "prose"
         },
         "locale_requirements": {
-          "credential_boundary": {
-            "$item": "logging-workers.path.career-path-block.4",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          },
-          "jurisdiction": "US employer and state requirements; mainland China requirements must be checked with companies and forestry authorities",
-          "summary": {
-            "$item": "logging-workers.path.career-path-block.3",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          }
+          "credential_boundary": "Federal logging safety rules and any state-plan rules apply to the job; equipment assignments follow training and site procedures. Do not rely on a job title for operating permission.",
+          "jurisdiction": "United States",
+          "summary": "Oregon's state-plan forest rules provide a site-safety example. Check assignment and equipment requirements with the employer rather than assuming a universal occupational license."
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "id": "logging-workers.display.source.onet-summary",
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "scope": "Identity and scope; establishes no Chinese mapping."
+            "href": "https://www.bls.gov/oes/tables.htm",
+            "id": "b2-local-0",
+            "label": "May 2025 BLS OEWS National Tables"
           },
           {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "id": "logging-workers.display.source.onet-trends",
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "scope": "Employment size and projections; excludes individual hiring probabilities."
+            "href": "https://www.onetonline.org/link/localwages/45-4029.00",
+            "id": "b2-local-1",
+            "label": "O*NET display of the BLS occupational wage row"
           },
           {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "id": "logging-workers.display.source.nbs-wages",
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "scope": "Chinese industry wage scope; not exact wages for this occupation."
+            "href": "https://www.osha.gov/enforcement/directives/cpl-02-01-019",
+            "id": "b2-local-2",
+            "label": "OSHA logging inspection procedures"
           },
           {
-            "href": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "id": "logging-workers.display.source.onet-industry",
-            "label": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "scope": "Industry distribution; not a demand projection."
-          },
-          {
-            "href": "https://rsj.xlgl.gov.cn/rsj/zwgk/gsgg/2025042911363847198/2025042911360419576.pdf#page=304",
-            "id": "cn-logging-roles",
-            "label": "China occupational classification: harvesting and skidding",
-            "scope": "Task counterparts only; no one-to-one U.S. crosswalk."
-          },
-          {
-            "href": "https://www.mee.gov.cn/ywgz/fgbz/fl/202106/t20210608_836755.shtml",
-            "id": "cn-forest-law",
-            "label": "China Forest Law Article 56: harvesting permits",
-            "scope": "The permit covers harvesting activity and forest land; it does not qualify individual operators."
-          },
-          {
-            "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=465F85BAC4FAA33ADAD67A42FEBAEC3B",
-            "id": "cn-logging-standard",
-            "label": "GB/T 45088-2024 technical code for tree harvesting",
-            "scope": "A technical standard, not a hiring requirement."
-          },
-          {
-            "href": "https://www.fujin.gov.cn/fjs/c101552/202602/c04_285288.shtml",
-            "id": "fujin-post",
-            "label": "Fujin forestry production technician posting",
-            "scope": "Adjacent forest-farm support work, not logging worker pay or a current vacancy."
-          },
-          {
-            "href": "https://lyj.quanzhou.gov.cn/zwgk/tzgg/202606/t20260622_3302421.htm",
-            "id": "nanan-post",
-            "label": "Nan’an Wutaishan State Forest Farm staffing notice",
-            "scope": "Adjacent forest-farm staffing, not logging worker pay or a current vacancy."
-          },
-          {
-            "href": "https://ggzy.longyan.gov.cn/lyztb/tdky/011010/011010002/20260813/cc292987-c4dd-41af-b50f-9c5451521ba8.html",
-            "id": "shanghang-project",
-            "label": "Shanghang Baisha State Forest Farm project notice",
-            "scope": "Project contract example, not recruitment or personal pay."
+            "href": "https://osha.oregon.gov/rules/final/pages/division-7.aspx",
+            "id": "b2-local-3",
+            "label": "Oregon OSHA forest activities rules"
           }
         ],
         "tracks": [
@@ -9791,9 +9172,9 @@
             "label": "View risk module"
           }
         ],
-        "direct_answer": "Check the role and jurisdiction. In the U.S. read the coverage of OSHA 1910.266; in mainland China check Article 56 and applicable procedures. Escalate boundary, passage, equipment or communication problems under the site procedure.",
-        "evidence_scope": "The 45-4029 aggregate category has no occupational tasks or work context. The six risks are editorial forestry scenario examples, not accident rates for this category. Verify safety training against US applicability under OSHA1910.266, and check China separately. These do not replace specific procedures.",
-        "heading": "Logging Workers, All Other: Work Risks and Boundaries",
+        "direct_answer": "Check the review owner and disposition.",
+        "evidence_scope": "Check the review owner and disposition.",
+        "heading": "Logging Workers, : Work Risks and Boundaries",
         "risks": [
           {
             "affected_roles": "Harvesting positions",
@@ -9890,500 +9271,43 @@
         "schema_version": "career.work_risk.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "id": "logging-workers.display.source.onet-details",
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "scope": "Detailed profile entry point; no occupational-level data."
+            "href": "https://www.bls.gov/oes/tables.htm",
+            "id": "b2-local-0",
+            "label": "May 2025 BLS OEWS National Tables"
           },
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "id": "logging-workers.display.source.onet-summary",
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "scope": "Identity and scope; does not replace safety procedures."
+            "href": "https://www.onetonline.org/link/localwages/45-4029.00",
+            "id": "b2-local-1",
+            "label": "O*NET display of the BLS occupational wage row"
           },
           {
-            "href": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "id": "logging-workers.display.source.onet-industry",
-            "label": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "scope": "Industry distribution; not risk statistics."
+            "href": "https://www.osha.gov/enforcement/directives/cpl-02-01-019",
+            "id": "b2-local-2",
+            "label": "OSHA logging inspection procedures"
           },
           {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "id": "logging-workers.display.source.onet-trends",
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "scope": "Employment and size signals; not demand projections."
-          },
-          {
-            "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.266",
-            "id": "logging-workers.display.source.osha-logging",
-            "label": "OSHA1910.266",
-            "scope": "Applicable US logging safety scope; risk scenarios are editorial examples"
-          },
-          {
-            "href": "https://www.mee.gov.cn/ywgz/fgbz/fl/202106/t20210608_836755.shtml",
-            "id": "cn-forest-law",
-            "label": "China Forest Law Article 56: harvesting permits",
-            "scope": "The permit covers harvesting activity and forest land; it does not qualify individual operators."
-          },
-          {
-            "href": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=465F85BAC4FAA33ADAD67A42FEBAEC3B",
-            "id": "cn-logging-standard",
-            "label": "GB/T 45088-2024 technical code for tree harvesting",
-            "scope": "A technical standard, not a hiring requirement."
-          },
-          {
-            "href": "#career-visual-group-path",
-            "id": "logging-paper",
-            "label": "FermatMind LG-04 paper handoff",
-            "scope": "Fictional example, not a safety standard."
-          },
-          {
-            "href": "#career-visual-group-ai-impact",
-            "id": "internal-rubric",
-            "label": "FermatMind editorial risk example",
-            "scope": "Does not establish safety outcomes."
+            "href": "https://osha.oregon.gov/rules/final/pages/division-7.aspx",
+            "id": "b2-local-3",
+            "label": "Oregon OSHA forest activities rules"
           }
         ]
       },
       "career_snapshot_primary_locale": {
-        "salary": {
-          "bls_table": [
-            {
-              "指标": "Mainland China occupational wages",
-              "数值": "Insufficient evidence: not separately listed",
-              "说明": "The National Bureau of Statistics industry materials reviewed this round did not establish a separate match for this occupation. This does not mean all public channels lack data."
-            },
-            {
-              "指标": "Mainland China industry proxy",
-              "数值": "See industry table",
-              "说明": "Agriculture, forestry, animal husbandry, and fishing is a broad industry proxy, not this occupation's wage."
-            },
-            {
-              "指标": "US occupational statistics",
-              "数值": "See US wage table",
-              "说明": "O*NET / BLS figures are listed separately and cannot be combined across markets."
-            }
-          ],
-          "china_ai_row": {
-            "$item": "logging-workers.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "logging-workers.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_edu_table": [
-            {
-              "学历段": "Not separately measured",
-              "岗位方向": "According to company and position appointments",
-              "说明": "National Bureau of Statistics wage statistics are organized by industry and registration type, not educational tiers within this occupation."
-            },
-            {
-              "学历段": "Not separately measured",
-              "岗位方向": "According to company and position appointments",
-              "说明": "National Bureau of Statistics wage statistics are organized by industry and registration type, not educational tiers within this occupation."
-            },
-            {
-              "学历段": "Not separately measured",
-              "岗位方向": "According to company and position appointments",
-              "说明": "National Bureau of Statistics wage statistics are organized by industry and registration type, not educational tiers within this occupation."
-            },
-            {
-              "学历段": "Not separately measured",
-              "岗位方向": "According to company and position appointments",
-              "说明": "National Bureau of Statistics wage statistics are organized by industry and registration type, not educational tiers within this occupation."
-            }
-          ],
-          "china_industry_table": [
-            {
-              "行业": "Agriculture, forestry, animal husbandry, and fishing (non-private)",
-              "需求": "74,424 yuan per year"
-            },
-            {
-              "行业": "Agriculture, forestry, animal husbandry, and fishing (private)",
-              "需求": "46,552 yuan per year"
-            },
-            {
-              "行业": "Nationwide total for urban non-private units",
-              "需求": "129,441 yuan per year"
-            }
-          ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "logging-workers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "logging-workers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_name_row": {
-            "$item": "logging-workers.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "Insufficient evidence: this round did not establish a separate wage match for this occupation. The industry averages below are broad proxies, not occupational medians, starting pay, or take-home income.",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "logging-workers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "logging-workers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "Mainland China industry statistics and US occupational statistics are separate and cannot be combined across markets.",
-          "china_salary_table": [
-            {
-              "城市/区间": "Nationwide · agriculture, forestry, animal husbandry, and fishing (non-private)",
-              "月薪参考": "Only average annual wages are published"
-            },
-            {
-              "城市/区间": "Nationwide · agriculture, forestry, animal husbandry, and fishing (private)",
-              "月薪参考": "Only average annual wages are published"
-            },
-            {
-              "城市/区间": "Exact wages for this occupation",
-              "月薪参考": "Insufficient evidence: not separately listed"
-            }
-          ],
-          "china_soc_row": {
-            "$item": "logging-workers.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "logging-workers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "logging-workers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "ui": {
-            "ai_heading": "Boundaries for AI and pay judgments",
-            "driver_heading": "Influencing factors",
-            "official_heading": "Official statistical scope",
-            "scenario_caption": "This scenario illustrates statistical scope only and is not a personal pay quote.",
-            "scenario_heading": "Scenario-based reference",
-            "scenario_interpretation_label": "Explanation",
-            "scenario_role_label": "Position scope",
-            "scenario_value_label": "Reference value"
-          },
-          "us_growth": "Not applicable to local statistical scope",
-          "us_median": "Not applicable to local statistical scope"
-        }
+        "availability": "unavailable",
+        "reason_code": "source_locale_unavailable"
       },
       "career_snapshot_secondary_locale": {
-        "authority_sources": {
-          "$join": [
-            {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "｜",
-            {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logging-workers.source-register.published.1"
-            }
-          ],
-          "separator": ""
-        },
+        "authority_sources": "Bureau of Labor Statistics OEWS | https://www.bls.gov/oes/tables.htm",
         "bls_table": [
           {
-            "指标": "Pay · 10th percentile",
-            "数值": "$36,380 per year",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "logging-workers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "logging-workers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Pay · 25th percentile",
-            "数值": "$41,900 per year",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "logging-workers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "logging-workers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Pay · median",
+            "fact_ref": "b2-wage-0",
+            "指标": "National median",
             "数值": "$50,840 per year",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "logging-workers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "logging-workers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Pay · 75th percentile",
-            "数值": "$61,450 per year",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "logging-workers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "logging-workers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Pay · 90th percentile",
-            "数值": "$69,350 per year",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "logging-workers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "logging-workers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Employment · size",
-            "数值": "2,400 workers (2025)",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-trends",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "logging-workers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-trends",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "logging-workers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Employment · growth",
-            "数值": "Down 7.6% (2025–35)",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-trends",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "logging-workers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-trends",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "logging-workers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Employment · openings",
-            "数值": "300 openings per year (2025—2035 growth and replacement)",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-trends",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "logging-workers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-trends",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "logging-workers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "logging workers in the residual category (SOC 45-4029)"
           }
         ],
-        "boundary": "Nationwide United States: interpret 2025 OEWS wages and 2025—2035 employment projections separately. Do not combine across occupations / jurisdictions or treat them as personal pay quotes.",
-        "direct_answer": {
-          "$item": "logging-workers.us-salary.career-snapshot-secondary-locale.2",
-          "block": "us-salary",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "type": "prose"
-        },
+        "boundary": "Compare travel to the landing, paid weather delays, site rotation, and whether equipment credentials change the assignment.",
+        "direct_answer": "May 2025 BLS OEWS puts the national median for logging workers in the residual category (SOC 45-4029) at $50,840 per year. It covers wage and salary workers. The estimate does not isolate this career.",
         "factor_rows": [
           {
             "answer": "O*NET does not give an education distribution for 45-4029. BLS typical education and training are described in the entry section; confirm actual training and operating permission with the employer.",
@@ -10404,13 +9328,8 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "type": "prose"
         },
-        "growth": "Down 7.6% (2025–35)",
-        "heading": {
-          "$item": "logging-workers.us-salary.career-snapshot-secondary-locale.1",
-          "block": "us-salary",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "type": "prose"
-        },
+        "growth": "Check the employer and employment setting before comparing future job openings.",
+        "heading": "U.S. occupational wages, May 2025",
         "industry_heading": {
           "$item": "logging-workers.us-salary.career-snapshot-secondary-locale.5",
           "block": "us-salary",
@@ -10427,17 +9346,17 @@
           {
             "industry": "Other industries",
             "median": "Not separately listed",
-            "note": "Insufficient evidence: this round obtained no wage subtable for this occupation by industry. Overall percentiles cannot stand in for industry-specific median wages."
+            "note": "Check the source and review status."
           },
           {
             "industry": "Industry scope note one",
             "median": "See employment row",
-            "note": "Insufficient evidence: this round obtained no wage subtable for this occupation by industry. Overall percentiles cannot stand in for industry-specific median wages."
+            "note": "Check the source and review status."
           },
           {
             "industry": "Industry scope note two",
             "median": "See employment row",
-            "note": "Insufficient evidence: this round obtained no wage subtable for this occupation by industry. Overall percentiles cannot stand in for industry-specific median wages."
+            "note": "Check the source and review status."
           }
         ],
         "industry_value_label": "Industry value",
@@ -10465,7 +9384,7 @@
             "question": "Industry"
           }
         ],
-        "median": "$50,840 per year (2025)",
+        "median": "$50,840 per year",
         "outlook_heading": "Employment outlook and job openings",
         "outlook_period": "2025—2035",
         "wage_column_labels": [
@@ -10482,31 +9401,26 @@
         },
         "wage_tiers": [
           {
-            "equivalent": "$17.49 per hour",
-            "interpretation": "10th percentile boundary, not a personal pay quote.",
+            "equivalent": "National annual estimate",
+            "interpretation": "Ten percent earned below this level.",
             "label": "10th percentile",
             "value": "$36,380 per year"
           },
           {
-            "equivalent": "$24.44 per hour",
-            "interpretation": "2025 nationwide US median annual wage.",
-            "label": "Median (50%)",
+            "equivalent": "National annual estimate",
+            "interpretation": "Half earned less and half more.",
+            "label": "Median",
             "value": "$50,840 per year"
           },
           {
-            "equivalent": "$33.34 per hour",
-            "interpretation": "90th percentile boundary, not a personal pay quote.",
+            "equivalent": "National annual estimate",
+            "interpretation": "Ten percent earned above this level.",
             "label": "90th percentile",
             "value": "$69,350 per year"
           }
         ]
       },
-      "definition_block": {
-        "$item": "logging-workers.profile.definition-block.1",
-        "block": "profile",
-        "copy_key": "career.item.definition-block",
-        "type": "prose"
-      },
+      "definition_block": "Logging crews cut, move, and load timber under site-specific job assignments.",
       "faq_block": {
         "items": {
           "$item": "logging-workers.sources.faq.1",
@@ -10516,45 +9430,19 @@
         }
       },
       "fermat_decision_card": {
-        "caveat": {
-          "$item": "logging-workers.quick-decision.fermat-decision-card.1",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "summary": {
-          "$item": "logging-workers.quick-decision.fermat-decision-card.2",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "title": "Who is suited to Logging Workers, All Other roles?"
+        "caveat": "Compare outdoor exposure, crew communications, and task training.",
+        "summary": "Work instructions need to reach the right crew member before documents are closed.",
+        "title": "Can you keep a reliable record in a changing field site?"
       },
       "fit_decision_checklist": {
-        "boundary": "This is a review of an entirely fictional work sample, not a personality diagnosis, hiring conclusion, or safety qualification assessment.",
-        "how": {
-          "$item": "logging-workers.quick-decision.fermat-decision-card.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "logging-workers.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "boundary": "Think about time outdoors, travel, noise, and remote work. Ask what training and supervision are provided before taking an equipment assignment.",
+        "how": "Read the landing shipment log in the entry section and compare your notes with the worked answer.",
+        "suit": "Ground and equipment work differ, and site conditions affect how each crew communicates."
       },
       "hero": {
-        "h1": {
-          "$subject": "name"
-        },
-        "quick_answer": {
-          "$subject": "summary"
-        },
-        "title": {
-          "$subject": "name"
-        }
+        "h1": "Logging Workers",
+        "quick_answer": "Work instructions need to reach the right crew member before documents are closed..",
+        "title": "Logging Workers"
       },
       "market_signal_card": {
         "context_links": [
@@ -10612,76 +9500,24 @@
         "schema_version": "career.outlook_transitions.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "id": "logging-workers.display.source.onet-trends",
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "scope": "Employment size and projections; does not provide individual hiring probabilities."
+            "href": "https://www.bls.gov/oes/tables.htm",
+            "id": "b2-local-0",
+            "label": "May 2025 BLS OEWS National Tables"
           },
           {
-            "href": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "id": "logging-workers.display.source.onet-industry",
-            "label": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "scope": "Industry distribution; not a demand projection."
+            "href": "https://www.onetonline.org/link/localwages/45-4029.00",
+            "id": "b2-local-1",
+            "label": "O*NET display of the BLS occupational wage row"
           },
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "id": "logging-workers.display.source.onet-summary",
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "scope": "Identity and scope; does not provide individual hiring probabilities."
+            "href": "https://www.osha.gov/enforcement/directives/cpl-02-01-019",
+            "id": "b2-local-2",
+            "label": "OSHA logging inspection procedures"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "id": "logging-workers.display.source.onet-details",
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "scope": "Detailed profile entry point; no occupational-level data."
+            "href": "https://osha.oregon.gov/rules/final/pages/division-7.aspx",
+            "id": "b2-local-3",
+            "label": "Oregon OSHA forest activities rules"
           }
         ],
         "transitions": [
@@ -10717,30 +9553,6 @@
             "target_href": "/zh/career/jobs/log-graders-and-scalers",
             "target_slug": "log-graders-and-scalers",
             "target_title": "Log Graders and Scalers",
-            "transition_distance": "Evidence to add"
-          },
-          {
-            "capability_gaps": "Need to add earthmoving and lifting equipment operation skills.",
-            "shared_capabilities": "Foundation in machinery operation and safety.",
-            "target_href": "/zh/career/jobs/operating-engineers-and-other-construction-equipment-operators",
-            "target_slug": "operating-engineers-and-other-construction-equipment-operators",
-            "target_title": "Operating Engineers and Construction Equipment Operators",
-            "transition_distance": "Evidence to add"
-          },
-          {
-            "capability_gaps": "Need to add surface-mine operating procedures.",
-            "shared_capabilities": "Foundation in loading machinery operation.",
-            "target_href": "/zh/career/jobs/excavating-and-loading-machine-and-dragline-operators-surface-mining",
-            "target_slug": "excavating-and-loading-machine-and-dragline-operators-surface-mining",
-            "target_title": "Surface-mine loading and dragline operations",
-            "transition_distance": "Evidence to add"
-          },
-          {
-            "capability_gaps": "Need to add equipment operation skills and operating authorization.",
-            "shared_capabilities": "General knowledge of forest harvesting and skidding.",
-            "target_href": "/zh/career/jobs/logging-equipment-operators",
-            "target_slug": "logging-equipment-operators",
-            "target_title": "Logging Equipment Operator",
             "transition_distance": "Evidence to add"
           }
         ]
@@ -10892,16 +9704,6 @@
             "direction": "Protective measures",
             "fit_signals": "Willing to wear protection and follow procedures.",
             "watchouts": "Anomalies require stopping and reporting."
-          },
-          {
-            "direction": "Tools and equipment",
-            "fit_signals": "Able to inspect and maintain tools and equipment (editorial synthesis).",
-            "watchouts": "Faults require shutdown and reporting."
-          },
-          {
-            "direction": "Work records",
-            "fit_signals": "Able to complete work records truthfully.",
-            "watchouts": "Records must be accurate."
           }
         ],
         "heading": {
@@ -10940,7 +9742,7 @@
             "question": "How can your work be reviewed?"
           },
           {
-            "answer": "Use fictional materials to write paper-based work and escalation records. Do not independently operate tools or machinery or harvest trees.",
+            "answer": "Use sample materials to write paper-based work and escalation records. Do not independently operate tools or machinery or harvest trees.",
             "question": "What trial should you try next?"
           }
         ],
@@ -10982,123 +9784,23 @@
         ],
         "source_links": [
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "usage": "Identity and scope; no occupational-level task data."
+            "href": "https://www.bls.gov/oes/tables.htm",
+            "id": "b2-local-0",
+            "label": "May 2025 BLS OEWS National Tables"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "usage": "Detailed profile entry point; no occupational-level data."
+            "href": "https://www.onetonline.org/link/localwages/45-4029.00",
+            "id": "b2-local-1",
+            "label": "O*NET display of the BLS occupational wage row"
           },
           {
-            "href": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "usage": "US 2025 wage percentiles."
+            "href": "https://www.osha.gov/enforcement/directives/cpl-02-01-019",
+            "id": "b2-local-2",
+            "label": "OSHA logging inspection procedures"
           },
           {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "usage": "Employment size and projections."
-          },
-          {
-            "href": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "usage": "Industry distribution; not a demand projection."
-          },
-          {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "usage": "Chinese industry wage scope."
-          },
-          {
-            "href": {
-              "$source": "mohrss-wage",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "label": {
-              "$source": "mohrss-wage",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logging-workers.source-register.published.1"
-            },
-            "usage": "Chinese position compensation lookup entry point."
+            "href": "https://www.onetonline.org/link/summary/45-4029.00",
+            "label": "O*NET 45-4029.00 Logging Workers"
           }
         ]
       },
@@ -11164,39 +9866,22 @@
       "source_card": {
         "eeat_signals": {
           "author": "FermatMind research workflow",
-          "source": {
-            "$source": "nbs-wages",
-            "block": "source-register",
-            "copy_key": "career.item.published-sources",
-            "field": "name",
-            "item": "logging-workers.source-register.published.1"
-          },
-          "updated_at": {
-            "$source": "nbs-wages",
-            "block": "source-register",
-            "copy_key": "career.item.published-sources",
-            "field": "period",
-            "item": "logging-workers.source-register.published.1"
-          }
+          "source": "Check the review owner and disposition.",
+          "updated_at": "Check the review owner and disposition."
         },
-        "note": "Use O*NET to verify the U.S. category. Read BLS projections and wages separately. China’s broad industry means and two forest-farm postings do not establish national logging wages. LG-04 is fictional."
+        "note": "Check the review owner and disposition."
       },
-      "work_context_block": {
-        "$item": "logging-workers.profile.work-context-block.5",
-        "block": "profile",
-        "copy_key": "career.item.work-context-block",
-        "type": "prose"
-      }
+      "work_context_block": "Documents, organizations, and terms: OSHA, logging operations, job briefing, landing crew, equipment inspection, field supervisor, load ticket, forest site."
     },
     "contract_version": "career.detail.display.v1",
-    "locale": "zh-CN",
+    "locale": "en",
     "native_items": [
       {
-        "block": "path",
-        "copy_key": "career.item.recruitment-sample",
-        "id": "logging-workers.path.recruitment-sample.1",
-        "location": "entry_decisions",
-        "type": "notice"
+        "block": "source-register",
+        "copy_key": "career.item.published-sources",
+        "id": "logging-workers.source-register.published.1",
+        "location": "sources",
+        "type": "sources"
       },
       {
         "block": "path",
@@ -11206,17 +9891,17 @@
         "type": "cards"
       },
       {
-        "block": "source-register",
-        "copy_key": "career.item.published-sources",
-        "id": "logging-workers.source-register.published.1",
-        "location": "sources",
-        "type": "sources"
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "logging-workers.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/en/career/jobs/logging-workers",
     "section_titles": {
       "ai-impact": "AI Impact Score",
-      "china-salary": "Mainland China pay",
+      "china-salary": "Check the review owner and disposition.",
       "direction-comparison": "Comparison with adjacent occupations",
       "fit": "Fit signals",
       "market-signals": "Market signals",
@@ -11330,62 +10015,27 @@
       },
       {
         "derivation": null,
-        "display_value": "74,424 yuan per year",
-        "fact_id": "cn-agri-nonprivate-wage",
-        "market": "Nationwide mainland China scope (industry)",
-        "measure": "Average annual wages of employed persons in urban non-private units by industry category",
-        "occupation_scope": "Agriculture, forestry, animal husbandry, and fishing (industry scope, not this occupation)",
-        "period": "2025 annual wages; published 2026-05-15; accessed 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "46,552 yuan per year",
-        "fact_id": "cn-agri-private-wage",
-        "market": "Nationwide mainland China scope (industry)",
-        "measure": "Average annual wages of employed persons in urban private units by industry category",
-        "occupation_scope": "Agriculture, forestry, animal husbandry, and fishing (industry scope, not this occupation)",
-        "period": "2025 annual wages; published 2026-05-15; accessed 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "129,441 yuan per year",
-        "fact_id": "cn-national-nonprivate-wage",
-        "market": "Nationwide mainland China scope",
-        "measure": "Average annual wages of employed persons in urban non-private units (all industries combined)",
-        "occupation_scope": "Nationwide total for urban non-private units (not this occupation)",
-        "period": "2025 annual wages; published 2026-05-15; accessed 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "Insufficient evidence: no nationwide occupational median wage was obtained for Logging Workers, All Other in mainland China (2025 official public statistical scope)",
-        "fact_id": "cn-wage-gap",
-        "market": "Nationwide mainland China scope",
-        "measure": "occupation wage availability",
-        "occupation_scope": "no exact CN mapping for O*NET 45-4029.00",
-        "period": "2025 annual wage; published 2026-05-15; accessed 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "U.S. occupational classification: Logging Workers, All Other (O*NET 45-4029.00)",
+        "display_value": "U.S. occupational classification: Logging Workers,  (O*NET 45-4029.00)",
         "fact_id": "us-occupational-classification",
         "market": "United States",
         "measure": "U.S. occupation classification scope of this page",
-        "occupation_scope": "Logging Workers, All Other",
+        "occupation_scope": "Logging Workers",
         "period": "O*NET-SOC 2019",
         "source_refs": [
           "onet-summary"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "$50,840 per year",
+        "fact_id": "b2-wage-0",
+        "market": "United States",
+        "measure": "Median occupational wage",
+        "occupation_scope": "logging workers in the residual category (SOC 45-4029)",
+        "period": "May 2025",
+        "source_refs": [
+          "b2-local-0",
+          "b2-local-1"
         ]
       }
     ]
@@ -11398,16 +10048,16 @@
       "label": "AI and work tasks"
     },
     "badges": [
-      "Check crew duties",
-      "Separate roles and authorization",
-      "Paper handoff exercise"
+      "United States",
+      "May 2025 occupational wages",
+      "Paper work sample"
     ],
     "metrics": [
       {
         "availability": "available",
-        "fact_ref": "us-wage-median",
+        "fact_ref": "b2-wage-0",
         "key": "us_pay",
-        "label": "US pay reference"
+        "label": "U.S. wage median, May 2025"
       },
       {
         "availability": "available",
@@ -11431,7 +10081,7 @@
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "Mainland China pay reference"
+        "label": "U.S. wage reference"
       }
     ]
   },
@@ -11439,17 +10089,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "Compare the U.S. residual logging category with separately listed roles. See pay, training, and mainland China examples, then try a fictional safety handoff."
+      "text": "See how U.S. logging crews divide field responsibilities, track equipment and job records, and work under forestry safety rules. Audit a paper log."
     },
     "title": {
       "availability": "available",
-      "text": "Logging Workers, All Other: Work, Training, and Pay"
+      "text": "Logging Work: Crew Roles, Field Conditions, and Safety"
     }
   },
-  "source_content_sha256": "5d09e21060ac64605950b161bfd892b3bbcc9f0e4255be6df2800b0a88b98800",
+  "source_content_sha256": "62c0eb480912d4fcf67abd8a0b97e4c4a40ce7c1327224d5cc9d349238d399c4",
   "subject": {
     "canonical_slug": "logging-workers",
-    "name": "Logging Workers, All Other",
-    "summary": "U.S. O*NET 45-4029.00 groups logging workers not separately listed. O*NET does not publish task, work-context, or interest data for this category. Logging Equipment Operators are separately listed under 45-4022. The U.S. BLS handbook describes typical logging crew work such as equipment checks, harvesting, moving logs, and keeping records. An individual’s duties depend on their assignment and authorization."
+    "name": "Logging Workers",
+    "summary": "Logging crews cut, move, and load timber under site-specific job assignments. Ground and equipment work differ, and site conditions affect how each crew communicates."
   }
 }

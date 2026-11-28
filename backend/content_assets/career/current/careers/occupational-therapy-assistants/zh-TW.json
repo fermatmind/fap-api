@@ -2,12 +2,6 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
-      "fact:cn-health-nonprivate-2025": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-health-private-2025": {
-        "status": "pending_mapping"
-      },
       "fact:fermatmind-ai-impact-estimate": {
         "status": "pending_mapping"
       },
@@ -15,6 +9,12 @@
         "status": "mapped"
       },
       "fact:official-scope": {
+        "status": "pending_mapping"
+      },
+      "fact:tw-pay-b1-18": {
+        "status": "pending_mapping"
+      },
+      "fact:tw-pay-b1-3": {
         "status": "pending_mapping"
       },
       "fact:us-annual-2025": {
@@ -51,18 +51,6 @@
         "status": "pending_mapping"
       },
       "item:occupational-therapy-assistants.ai-impact.ai-impact-table.8": {
-        "status": "pending_mapping"
-      },
-      "item:occupational-therapy-assistants.china-salary.career-snapshot-primary-locale.1": {
-        "status": "mapped"
-      },
-      "item:occupational-therapy-assistants.china-salary.career-snapshot-primary-locale.2": {
-        "status": "pending_mapping"
-      },
-      "item:occupational-therapy-assistants.china-salary.career-snapshot-primary-locale.3": {
-        "status": "pending_mapping"
-      },
-      "item:occupational-therapy-assistants.china-salary.career-snapshot-primary-locale.4": {
         "status": "pending_mapping"
       },
       "item:occupational-therapy-assistants.direction-comparison.adjacent-career-comparison-table.1": {
@@ -140,7 +128,10 @@
       "item:occupational-therapy-assistants.path.entry-role-comparison.4": {
         "status": "pending_mapping"
       },
-      "item:occupational-therapy-assistants.path.entry-work-sample-data.3": {
+      "item:occupational-therapy-assistants.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:occupational-therapy-assistants.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
       "item:occupational-therapy-assistants.path.interview-probation.7": {
@@ -150,12 +141,6 @@
         "status": "pending_mapping"
       },
       "item:occupational-therapy-assistants.path.recruitment-signals.2": {
-        "status": "pending_mapping"
-      },
-      "item:occupational-therapy-assistants.path.seven-day-decision.9": {
-        "status": "pending_mapping"
-      },
-      "item:occupational-therapy-assistants.path.seven-day-trial.8": {
         "status": "pending_mapping"
       },
       "item:occupational-therapy-assistants.profile.career-quick-answers-block.7": {
@@ -173,16 +158,7 @@
       "item:occupational-therapy-assistants.profile.work-context-block.6": {
         "status": "mapped"
       },
-      "item:occupational-therapy-assistants.quick-decision.fermat-decision-card.1": {
-        "status": "mapped"
-      },
       "item:occupational-therapy-assistants.quick-decision.fermat-decision-card.2": {
-        "status": "pending_mapping"
-      },
-      "item:occupational-therapy-assistants.quick-decision.fit-decision-checklist.3": {
-        "status": "mapped"
-      },
-      "item:occupational-therapy-assistants.quick-decision.fit-decision-checklist.4": {
         "status": "pending_mapping"
       },
       "item:occupational-therapy-assistants.risk.career-risk-cards.1": {
@@ -3545,16 +3521,8 @@
         "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.01.explanation": {
-        "ref": {
-          "id": "occupational-therapy-assistants.china-salary.career-snapshot-primary-locale.1",
-          "path": [
-            "data",
-            "paragraphs",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.01.headers.explanation": {
         "ref": null,
@@ -3637,18 +3605,8 @@
         "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.03.metric": {
-        "ref": {
-          "path": [
-            "components",
-            "career_snapshot_primary_locale",
-            "salary",
-            "bls_table",
-            2,
-            "指标"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.03.value": {
         "ref": null,
@@ -6000,16 +5958,8 @@
         "status": "unfilled"
       },
       "entry_decisions.seven-day-decision.entries.01": {
-        "ref": {
-          "id": "occupational-therapy-assistants.path.seven-day-decision.9",
-          "path": [
-            "data",
-            "entries",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-decision.entries.02": {
         "ref": null,
@@ -6040,36 +5990,12 @@
         "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.01.description.01": {
-        "ref": {
-          "id": "occupational-therapy-assistants.path.seven-day-trial.8",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "path-8-1"
-            },
-            "values",
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.01.title": {
-        "ref": {
-          "id": "occupational-therapy-assistants.path.seven-day-trial.8",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "path-8-1"
-            },
-            "values",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.02.description.01": {
         "ref": null,
@@ -6380,16 +6306,8 @@
         "status": "unfilled"
       },
       "fermat_decision_card.caveat": {
-        "ref": {
-          "id": "occupational-therapy-assistants.quick-decision.fermat-decision-card.1",
-          "path": [
-            "data",
-            "paragraphs",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "fermat_decision_card.summary": {
         "ref": null,
@@ -6407,16 +6325,8 @@
         "status": "mapped"
       },
       "fit_decision_checklist.boundary": {
-        "ref": {
-          "id": "occupational-therapy-assistants.quick-decision.fit-decision-checklist.3",
-          "path": [
-            "data",
-            "paragraphs",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "fit_decision_checklist.how": {
         "ref": null,
@@ -9774,69 +9684,24 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.03.accessed_at": {
-        "ref": {
-          "id": "occupational-therapy-assistants.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages"
-            },
-            "accessed_at"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.03.details.01": {
-        "ref": {
-          "id": "occupational-therapy-assistants.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages"
-            },
-            "details",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.03.details.02": {
         "ref": null,
         "status": "unfilled"
       },
       "sources.published-sources.entries.03.evidence_type": {
-        "ref": {
-          "id": "occupational-therapy-assistants.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages"
-            },
-            "evidence_type"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.03.limitation": {
-        "ref": {
-          "id": "occupational-therapy-assistants.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages"
-            },
-            "limitation"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.03.market": {
         "ref": {
@@ -9852,79 +9717,24 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.03.name": {
-        "ref": {
-          "id": "occupational-therapy-assistants.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages"
-            },
-            "name"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.03.period": {
-        "ref": {
-          "id": "occupational-therapy-assistants.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages"
-            },
-            "period"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.03.publisher": {
-        "ref": {
-          "id": "occupational-therapy-assistants.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages"
-            },
-            "publisher"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.03.scope": {
-        "ref": {
-          "id": "occupational-therapy-assistants.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages"
-            },
-            "scope"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.03.url": {
-        "ref": {
-          "id": "occupational-therapy-assistants.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages"
-            },
-            "url"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.04.accessed_at": {
         "ref": {
@@ -12044,52 +11854,10 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "若對幫助他人參與日常生活、反覆觀察和準確記錄感興趣，可繼續瞭解美國OTA。興趣不等於治療能力或執業資格。"
-            ]
-          },
-          "id": "occupational-therapy-assistants.quick-decision.fermat-decision-card.1",
-          "source_refs": [
-            "onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "紙面記錄題只幫助觀察自己是否願意核來源、保留未知和修訂摘要；不能驗證轉移患者、體力負荷或長期職業適配。"
+              "紙面紀錄題只幫助觀察自己是否願意核來源、保留未知和修訂摘要；不能驗證轉移患者、體力負荷或長期職業適配。"
             ]
           },
           "id": "occupational-therapy-assistants.quick-decision.fermat-decision-card.2",
-          "source_refs": [
-            "onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "若對近距離照護、患者隱私、體力負荷或教育投入有顧慮，先讀崗位和專案要求；需要觀察機會時核機構許可及安排。正式臨床fieldwork屬於專案訓練，不是普通紙面探索的前提。"
-            ]
-          },
-          "id": "occupational-therapy-assistants.quick-decision.fit-decision-checklist.3",
-          "source_refs": [
-            "onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "虛構記錄核對題OT-A1：原件A為OT-A1/v1，提示次數2，完成情況未記錄，器具未註明。待核摘要B寫“獨立完成，0次提示，使用紐扣鉤，無風險”。只比較記錄，不評動作或治療安全：列四處差異/缺證，寫出原件版本和待核實問題。參考：0次與2次不符；獨立完成、紐扣鉤、無風險均無原件支援；保留完成情況和器具未知，不推斷能力或安全。沒有真實患者、治療方案或專業反饋。"
-            ]
-          },
-          "id": "occupational-therapy-assistants.quick-decision.fit-decision-checklist.4",
           "source_refs": [
             "onet-details"
           ],
@@ -12108,7 +11876,7 @@
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "本頁介紹美國O*NET 31-2011.00作業治療助理（OTA）。美國任務資料包括在作業治療師指導下參與活動選擇、日常能力觀察評價、計劃實施與反饋調整；具體評估、計劃、簽署和監督許可權按目標州及機構核驗，任務清單不授予許可權。"
+              "本頁介紹美國O*NET 31-2011.00作業治療助理（OTA）。美國任務資料包括在職能治療師指導下參與活動選擇、日常能力觀察評價、計劃實施與反饋調整；具體評估、計劃、簽署和監督權限按目標州及機構核驗，任務清單不授予權限。"
             ]
           },
           "id": "occupational-therapy-assistants.profile.definition-block.1",
@@ -12124,7 +11892,7 @@
             "entries": [
               "核治療師計劃、當事人目標和安全限制。",
               "指導當事人練動作與生活技能。",
-              "記錄目標完成情況與異常。",
+              "紀錄目標完成情況與異常。",
               "向治療師反饋並按指示調整實施。 保護病歷隱私並完成團隊交接。"
             ]
           },
@@ -12153,7 +11921,7 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "治療前核計劃和禁忌，治療中指導與觀察，治療後記錄反應並交治療師複評。"
+              "治療前核計劃和禁忌，治療中指導與觀察，治療後紀錄反應並交治療師複評。"
             ]
           },
           "id": "occupational-therapy-assistants.profile.career-quick-answers-block.7",
@@ -12167,7 +11935,7 @@
           "copy_key": "career.item.onet-structured-fields-block",
           "data": {
             "paragraphs": [
-              "助理與輔助員的任務會有交集；BLS區分助理參與治療與輔助員例行支援，O*NET同時列出助理參與觀察評價、活動選擇和計劃調整。工作名稱或任務清單不能替代州和機構許可權。"
+              "助理與輔助員的任務會有交集；BLS區分助理參與治療與輔助員例行支援，O*NET同時列出助理參與觀察評價、活動選擇和計劃調整。工作名稱或任務清單不能替代州和機構權限。"
             ]
           },
           "id": "occupational-therapy-assistants.profile.onet-structured-fields-block.8",
@@ -12190,7 +11958,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "比較美國OTA、輔助員與治療師時，先看任務、教育和監督關係；不以“助理只執行、治療師獨佔全部評估計劃”概括所有崗位。"
+              "比較美國OTA、輔助員與治療師時，先看任務、教育和監督關係；不以“助理只執行、治療師獨佔全部評估計劃”概括所有職務。"
             ]
           },
           "id": "occupational-therapy-assistants.direction-comparison.adjacent-career-comparison-table.1",
@@ -12209,7 +11977,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "BLS/O*NET美國31-2011任務支援比較；中國崗位和州許可需各自核實。"
+              "依臺灣主管機關與任用單位核對實際工作範圍。"
             ]
           },
           "id": "occupational-therapy-assistants.direction-comparison.adjacent-career-comparison-table.2",
@@ -12237,7 +12005,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "BLS將輔助員概括為準備場地、器材和其他例行支援，助理參與治療活動和記錄；O*NET任務存在交集，具體分工按州及機構核驗。"
+              "BLS將輔助員概括為準備場地、器材和其他例行支援，助理參與治療活動和紀錄；O*NET任務存在交集，具體分工按州及機構核驗。"
             ]
           },
           "id": "occupational-therapy-assistants.direction-comparison.adjacent-career-comparison-table.4",
@@ -12251,7 +12019,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "若更想深入評估、目標和治療方案職責，比較作業治療師的另一套教育與許可路徑；不據興趣推定已有職責許可權。"
+              "若更想深入評估、目標和治療方案職責，比較職能治療師的另一套教育與許可路徑；不據興趣推定已有職責權限。"
             ]
           },
           "id": "occupational-therapy-assistants.direction-comparison.adjacent-career-comparison-table.5",
@@ -12287,7 +12055,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "虛構記錄核對題OT-A1：原件A為OT-A1/v1，提示次數2，完成情況未記錄，器具未註明。待核摘要B寫“獨立完成，0次提示，使用紐扣鉤，無風險”。只比較記錄，不評動作或治療安全：列四處差異/缺證，寫出原件版本和待核實問題。參考：0次與2次不符；獨立完成、紐扣鉤、無風險均無原件支援；保留完成情況和器具未知，不推斷能力或安全。沒有真實患者、治療方案或專業反饋。"
+              "合成紀錄核對題OT-A1：原件A為OT-A1/v1，提示次數2，完成情況未紀錄，器具未註明。待覈摘要B寫“獨立完成，0次提示，使用紐扣鉤，無風險”。只比較紀錄，不評動作或治療安全：列四處差異/缺證，寫出原件版本和待覈實問題。參考：0次與2次不符；獨立完成、紐扣鉤、無風險均無原件支援；保留完成情況和器具未知，不推斷能力或安全。沒有真實患者、治療方案或專業反饋。"
             ]
           },
           "id": "occupational-therapy-assistants.ai-impact.ai-impact-table.2",
@@ -12301,7 +12069,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "在崗助理"
+              "在職助理"
             ]
           },
           "id": "occupational-therapy-assistants.ai-impact.ai-impact-table.3",
@@ -12315,7 +12083,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "只在完整虛構記錄OT-A1上比較草稿與原件；真實病歷須另核法律、機構與訪問條件，去標識化或工具獲准本身不等於全部處理授權。"
+              "只在完整合成紀錄OT-A1上比較草稿與原件；真實病歷須另核法律、機構與訪問條件，去標識化或工具獲準本身不等於全部處理授權。"
             ]
           },
           "id": "occupational-therapy-assistants.ai-impact.ai-impact-table.4",
@@ -12329,7 +12097,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "臨床帶教者"
+              "臨牀帶教者"
             ]
           },
           "id": "occupational-therapy-assistants.ai-impact.ai-impact-table.5",
@@ -12343,7 +12111,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "核學員觀察、病歷許可權和不適升級。"
+              "核學員觀察、病歷權限和不適升級。"
             ]
           },
           "id": "occupational-therapy-assistants.ai-impact.ai-impact-table.6",
@@ -12371,7 +12139,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "先定資料許可權、複核人和錯誤報告流程。"
+              "先定資料權限、複核人和錯誤報告流程。"
             ]
           },
           "id": "occupational-therapy-assistants.ai-impact.ai-impact-table.8",
@@ -12383,72 +12151,11 @@
       ]
     },
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.china-salary",
       "id": "china-salary",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "證據不足：中國作業治療助理全國職業工資中位數仍未取得。另列2025衛生和社會工作行業年稅前年均：城鎮非私營146,266元、私營75,631元，僅醫療康復僱主方向寬背景，含其他崗位，非助理工資、起薪或個人區間；學校及其他僱主另核。"
-            ]
-          },
-          "id": "occupational-therapy-assistants.china-salary.career-snapshot-primary-locale.1",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "大陸康復作業治療教育、作業治療科服務及康復技師崗位可作任務對照，不等同美國OTA等級。2026衛生資格考試目錄107、209、381均為康復醫學治療技術的相應級別；按當地當年報名與機構崗位條件核驗，不能單憑證書推定治療許可權。"
-            ]
-          },
-          "id": "occupational-therapy-assistants.china-salary.career-snapshot-primary-locale.2",
-          "source_refs": [
-            "nbs-wages",
-            "review-cn-exam",
-            "review-cn-program",
-            "review-cn-department",
-            "review-cn-job"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "證據不足：未取得全國同口徑作業治療助理工資分佈和統一起薪；本頁不將美國年薪換算中國月薪。"
-            ]
-          },
-          "id": "occupational-therapy-assistants.china-salary.career-snapshot-primary-locale.3",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "真實活動訓練、病歷記錄和患者轉移須由機構按專業資格與崗位授權安排，紙面案例不授予許可權。"
-            ]
-          },
-          "id": "occupational-therapy-assistants.china-salary.career-snapshot-primary-locale.4",
-          "source_refs": [
-            "internal-ai-rubric"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -12503,7 +12210,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "BLS 2025年在崗助理約52,200人，輔助員約4,400人；不能把組合56,600當助理。"
+              "BLS 2025年在職助理約52,200人，輔助員約4,400人；不能把組合56,600當助理。"
             ]
           },
           "id": "occupational-therapy-assistants.us-salary.career-snapshot-secondary-locale.4",
@@ -12557,7 +12264,7 @@
           "data": {
             "entries": [
               "願反覆陪當事人練活動並客觀觀察進展，不以人格型別決定勝任。",
-              "記錄你願意繼續瞭解的活動與顧慮；紙面題、問卷和資料觀察均不能證明臨床勝任或授予許可權。"
+              "紀錄你願意繼續瞭解的活動與顧慮；紙面題、問卷和資料觀察均不能證明臨牀勝任或授予權限。"
             ]
           },
           "id": "occupational-therapy-assistants.fit.riasec-fit-block.1",
@@ -12572,7 +12279,7 @@
           "data": {
             "entries": [
               "願意傾聽目標、清楚說明已知與未知，並向團隊提出核實問題。",
-              "記錄你願意繼續瞭解的活動與顧慮；紙面題、問卷和資料觀察均不能證明臨床勝任或授予許可權。"
+              "紀錄你願意繼續瞭解的活動與顧慮；紙面題、問卷和資料觀察均不能證明臨牀勝任或授予權限。"
             ]
           },
           "id": "occupational-therapy-assistants.fit.riasec-fit-block.2",
@@ -12600,7 +12307,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "entries": [
-              "興趣測評是探索線索，臨床資格和訓練另核。"
+              "興趣測評是探索線索，臨牀資格和訓練另核。"
             ]
           },
           "id": "occupational-therapy-assistants.fit.personality-fit-block.4",
@@ -12614,7 +12321,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "entries": [
-              "願意核具體崗位的接觸、負荷、班次和監督條件，並記錄興趣與顧慮。"
+              "願意核具體職務的接觸、負荷、班次和監督條件，並紀錄興趣與顧慮。"
             ]
           },
           "id": "occupational-therapy-assistants.fit.personality-fit-block.5",
@@ -12629,7 +12336,7 @@
           "data": {
             "entries": [
               "願意保留未知、修訂無依據斷言，並說明題目不能驗證哪些能力。",
-              "記錄你願意繼續瞭解的活動與顧慮；紙面題、問卷和資料觀察均不能證明臨床勝任或授予許可權。"
+              "紀錄你願意繼續瞭解的活動與顧慮；紙面題、問卷和資料觀察均不能證明臨牀勝任或授予權限。"
             ]
           },
           "id": "occupational-therapy-assistants.fit.personality-fit-block.6",
@@ -12643,7 +12350,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "RIASEC問卷提供活動興趣反思線索，不預測本人的臨床勝任、入學錄用或職業長期適配。可結合任務資料判斷哪些活動願意進一步瞭解。"
+              "RIASEC問卷提供活動興趣反思線索，不預測本人的臨牀勝任、入學錄用或職業長期適配。可結合任務資料判斷哪些活動願意進一步瞭解。"
             ]
           },
           "id": "occupational-therapy-assistants.fit.personality-fit-block.7",
@@ -12657,7 +12364,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "本頁未建立量表分數對該職業個人表現的預測效度；OT-A1只核對給定記錄，七天反思不是臨床能力、體力或安全測驗。"
+              "本頁未建立量表分數對該職業個人表現的預測效度；OT-A1只核對給定紀錄，七天反思不是臨牀能力、體力或安全測驗。"
             ]
           },
           "id": "occupational-therapy-assistants.fit.personality-fit-block.8",
@@ -12679,7 +12386,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "真實訓練依州許可、治療師計劃和機構監督；紙面案例不授予患者評估或治療許可權。"
+              "真實訓練依州許可、治療師計劃和機構監督；紙面案例不授予患者評估或治療權限。"
             ]
           },
           "id": "occupational-therapy-assistants.risk.career-risk-cards.1",
@@ -12693,7 +12400,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "跌倒、目標偏離、器具不適配、隱私和漏記是需要向團隊核實的風險方向；具體處置按適用計劃、明確判據及機構安排，不把此表當臨床操作規程。"
+              "跌倒、目標偏離、器具不適配、隱私和漏記是需要向團隊核實的風險方向；具體處置按適用計劃、明確判據及機構安排，不把此表當臨牀操作規程。"
             ]
           },
           "id": "occupational-therapy-assistants.risk.career-risk-cards.2",
@@ -12757,7 +12464,7 @@
           "copy_key": "career.item.recruitment-sample",
           "data": {
             "paragraphs": [
-              "先了解任務、認可課程和目標機構的觀察安排。下列OT-A1純屬編輯虛構，只核對資料，不是臨床能力測試、實習證明或真實招聘樣本。"
+              "先了解任務、認可課程和目標機構的觀察安排。下列OT-A1純屬編輯合成，只核對資料，不是臨牀能力測試、實習證明或真實招募樣本。"
             ]
           },
           "id": "occupational-therapy-assistants.path.recruitment-sample.1",
@@ -12772,7 +12479,7 @@
           "copy_key": "career.item.recruitment-signals",
           "data": {
             "paragraphs": [
-              "美國：從AOTA專案與州許可入口、ACOTE專案名錄、NBCOT資格核課程、fieldwork、考試及目標州要求；副學士為常見路徑，也有認可本科路徑。大陸另查康復醫學治療技術職稱考試及具體機構崗位；二者不等價。"
+              "依臺灣主管機關與任用單位核對實際工作範圍。"
             ]
           },
           "id": "occupational-therapy-assistants.path.recruitment-signals.2",
@@ -12783,23 +12490,8 @@
             "nbcot-cota-eligibility",
             "review-oted-faq"
           ],
-          "title": "申請與崗位條件核對",
+          "title": "申請與職務條件核對",
           "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.entry-work-sample-data",
-          "data": {
-            "paragraphs": [
-              "虛構記錄核對題OT-A1：原件A為OT-A1/v1，提示次數2，完成情況未記錄，器具未註明。待核摘要B寫“獨立完成，0次提示，使用紐扣鉤，無風險”。只比較記錄，不評動作或治療安全：列四處差異/缺證，寫出原件版本和待核實問題。參考：0次與2次不符；獨立完成、紐扣鉤、無風險均無原件支援；保留完成情況和器具未知，不推斷能力或安全。沒有真實患者、治療方案或專業反饋。"
-            ]
-          },
-          "id": "occupational-therapy-assistants.path.entry-work-sample-data.3",
-          "source_refs": [
-            "onet-education"
-          ],
-          "title": "虛構OT-A1原件、草稿與參考",
-          "type": "notice"
         },
         {
           "availability": "available",
@@ -12825,19 +12517,19 @@
                 "讀任務及OT-A1原件/摘要，只做紙面核對。",
                 "不開展患者活動、選器具或判斷治療安全。",
                 "原件版本和四項核對表。",
-                "能否區分興趣、訓練和許可權？"
+                "能否區分興趣、訓練和權限？"
               ],
               [
                 "專案比較",
                 "從AOTA和ACOTE找OTA專案，核學位、狀態、fieldwork與費用。",
                 "認可不等於學校排名或保證入學。",
-                "專案官網和認可狀態記錄。",
+                "專案官網和認可狀態紀錄。",
                 "副學士或本科的條件是否適合自己？"
               ],
               [
                 "正式fieldwork",
                 "僅在已入讀專案和接收機構安排下學習。",
-                "按學生許可權、監督及資料規則執行。",
+                "按學生權限、監督及資料規則執行。",
                 "專案要求、合格帶教者的反饋。",
                 "哪些任務須監督與複核？"
               ],
@@ -12849,11 +12541,11 @@
                 "資格、認證、許可是否分別滿足？"
               ],
               [
-                "具體崗位",
-                "核機構實際分工、監督、簽署與記錄許可權。",
-                "不憑職位名或紙面題擴大臨床職責。",
-                "崗位要求與機構安排。",
-                "需要哪項訓練或許可權才能承擔任務？"
+                "具體職務",
+                "核機構實際分工、監督、簽署與紀錄權限。",
+                "不憑職位名或紙面題擴大臨牀職責。",
+                "職務要求與機構安排。",
+                "需要哪項訓練或權限才能承擔任務？"
               ]
             ]
           },
@@ -12865,7 +12557,7 @@
             "nbcot-cota-eligibility",
             "review-oted-faq"
           ],
-          "title": "瞭解、申請、訓練與崗位階段",
+          "title": "瞭解、申請、訓練與職務階段",
           "type": "table"
         },
         {
@@ -12876,8 +12568,8 @@
               {
                 "id": "occupational-therapy-assistants.employer-evidence.1",
                 "values": [
-                  "專案與崗位核對",
-                  "教育、fieldwork、考試與州許可分開查；實際僱主另核職責、監督、班次及文書要求，不將同一清單當所有地區統一招聘門檻。"
+                  "專案與職務核對",
+                  "教育、fieldwork、考試與州許可分開查；實際僱主另核職責、監督、班次及文書要求，不將同一清單當所有地區統一招募門檻。"
                 ]
               }
             ]
@@ -12890,7 +12582,7 @@
             "nbcot-cota-eligibility",
             "review-oted-faq"
           ],
-          "title": "核專案和崗位時看什麼",
+          "title": "核專案和職務時看什麼",
           "type": "cards"
         },
         {
@@ -12911,7 +12603,7 @@
           "source_refs": [
             "onet-education"
           ],
-          "title": "記錄核對作品",
+          "title": "紀錄核對作品",
           "type": "cards"
         },
         {
@@ -12934,8 +12626,8 @@
               [
                 "第1天",
                 "讀OTA、aide和OT的任務區別。",
-                "分職業資料與執業許可權。",
-                "三類任務與待核條件。"
+                "分職業資料與執業權限。",
+                "三類任務與待覈條件。"
               ],
               [
                 "第2—3天",
@@ -12951,8 +12643,8 @@
               ],
               [
                 "第6—7天",
-                "對照本頁參考修訂摘要，再記錄個人興趣。",
-                "區分記錄核對興趣與臨床勝任；查專案條件。",
+                "對照本頁參考修訂摘要，再紀錄個人興趣。",
+                "區分紀錄核對興趣與臨牀勝任；查專案條件。",
                 "修訂痕跡、興趣反思及下一步資料入口。"
               ]
             ]
@@ -12963,42 +12655,6 @@
           ],
           "title": "七天紙面安排",
           "type": "table"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.seven-day-trial",
-          "data": {
-            "entries": [
-              {
-                "id": "path-8-1",
-                "values": [
-                  "七天紙面反思",
-                  "可拆成上述四階段，不設完成時長或得分門檻；參考只檢驗給定記錄的一致性，不驗證臨床適配。"
-                ]
-              }
-            ]
-          },
-          "id": "occupational-therapy-assistants.path.seven-day-trial.8",
-          "source_refs": [
-            "onet-education"
-          ],
-          "title": "七天興趣反思",
-          "type": "timeline"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.seven-day-decision",
-          "data": {
-            "entries": [
-              "是否願意繼續核來源和保留未知？教育時間、費用、fieldwork和目標州條件有哪些實際約束？若仍感興趣，先查認可專案；若計劃申請大陸崗位，另讀專業技術資格和機構條件。"
-            ]
-          },
-          "id": "occupational-therapy-assistants.path.seven-day-decision.9",
-          "source_refs": [
-            "onet-education"
-          ],
-          "title": "繼續探索前的決定",
-          "type": "list"
         },
         {
           "availability": "available",
@@ -13019,7 +12675,7 @@
               "學歷或資格",
               "條件",
               "限制",
-              "適用人群",
+              "適用族羣",
               "下一步"
             ],
             "rows": [
@@ -13052,16 +12708,16 @@
               ],
               [
                 "機構授權",
-                "核治療師監督與病歷許可權。",
+                "核治療師監督與病歷權限。",
                 "僱主賦予的職責。",
-                "培訓與簽署流程。",
-                "州執照不自動擴大僱主許可權。",
-                "新入職助理。",
+                "訓練與簽署流程。",
+                "州執照不自動擴大僱主權限。",
+                "新到職助理。",
                 "核內部監督流程。"
               ],
               [
-                "轉作業治療師",
-                "核OT學位及臨床訓練。",
+                "轉職能治療師",
+                "核OT學位及臨牀訓練。",
                 "治療師教育與執照。",
                 "認可專案及州要求。",
                 "助理經驗不替代OT教育。",
@@ -13069,12 +12725,12 @@
                 "核專案和許可。"
               ],
               [
-                "大陸相關崗位",
+                "核對交接紀錄的版本、責任與適用範圍。",
                 "查2026衛生資格考試專業目錄及機構要求。",
                 "康復醫學治療技術107/209/381相應級別專業技術資格。",
-                "學歷、經歷、職稱與實際崗位逐項核。",
-                "不等同美國OTA/COTA；證書不自動決定治療許可權。",
-                "大陸求職者。",
+                "學歷、經歷、職稱與實際職務逐項核。",
+                "不等同美國OTA/COTA；證書不自動決定治療權限。",
+                "核對交接紀錄的版本、責任與適用範圍。",
                 "用當地當年條件和機構原文逐項確認。"
               ]
             ]
@@ -13085,12 +12741,9 @@
             "review-aota-path",
             "review-acote",
             "nbcot-cota-eligibility",
-            "review-oted-faq",
-            "review-cn-exam",
-            "review-cn-program",
-            "review-cn-job"
+            "review-oted-faq"
           ],
-          "title": "教育、認證、許可與大陸對應",
+          "title": "臺灣職務與資料",
           "type": "table"
         },
         {
@@ -13098,7 +12751,7 @@
           "copy_key": "career.item.credential-boundary",
           "data": {
             "paragraphs": [
-              "美國認可教育、fieldwork、NBCOT資格/認證、州許可與機構分工分別核。NBCOT OTED是OTR路徑，不把境外OT學歷或WFOT認可直接當COTA考試資格。大陸職稱考試及崗位另核。"
+              "依臺灣主管機關與任用單位核對實際工作範圍。"
             ]
           },
           "id": "occupational-therapy-assistants.path.credential-boundary.11",
@@ -13109,7 +12762,7 @@
             "nbcot-cota-eligibility",
             "review-oted-faq"
           ],
-          "title": "資格與許可權邊界",
+          "title": "資格與權限邊界",
           "type": "notice"
         },
         {
@@ -13117,7 +12770,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "進階可以深耕老年、兒童或居家場景；轉為作業治療師需另修相應教育、臨床訓練和許可。"
+              "進階可以深耕老年、兒童或居家場景；轉為職能治療師需另修相應教育、臨牀訓練和許可。"
             ]
           },
           "id": "occupational-therapy-assistants.path.career-path-block.12",
@@ -13128,8 +12781,45 @@
             "nbcot-cota-eligibility",
             "review-oted-faq"
           ],
-          "title": "继续教育与另一职业路径",
+          "title": "繼續教育與另一職業路徑",
           "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "entries": [
+              {
+                "id": "materials",
+                "values": [
+                  "題目資料",
+                  "教具箱 T1 應備卡片 8 張、收件牌 2 枚。實收卡片 7 張、牌 2 枚，袋上缺分類標。"
+                ]
+              },
+              {
+                "id": "task",
+                "values": [
+                  "任務",
+                  "列兩個要補欄，寫哪一項完整。"
+                ]
+              }
+            ]
+          },
+          "id": "occupational-therapy-assistants.path.entry-work-sample-data.1",
+          "title": "核對活動箱內的件數",
+          "type": "cards"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "牌 2 枚齊；卡片少 1 張，外袋缺分類標。將差異交主管，不更改活動處方或個案用材。"
+            ]
+          },
+          "id": "occupational-therapy-assistants.path.entry-work-sample-data.2",
+          "title": "紙面樣答",
+          "type": "notice"
         }
       ]
     },
@@ -13144,7 +12834,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "美國作業治療助理2025就業52,200人；2025—2035總體預測增長21.5%、年均8,100空缺含替補，非當前招聘或AI因果；組合8,600不可代入。"
+              "美國作業治療助理2025就業52,200人；2025—2035總體預測增長21.5%、年均8,100空缺含替補，非當前招募或AI因果；組合8,600不可代入。"
             ]
           },
           "id": "occupational-therapy-assistants.market-signals.market-signal-card.1",
@@ -13186,7 +12876,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "單項總體淨增加約11,200人與年均8,100含替補空缺分清，不是AI替代人數、當前招聘或個人錄用失業機率。"
+              "單項總體淨增加約11,200人與年均8,100含替補空缺分清，不是AI替代人數、當前招募或個人錄用失業機率。"
             ]
           },
           "id": "occupational-therapy-assistants.market-signals.market-signal-card.4",
@@ -13200,7 +12890,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "證據不足：本次所核資料未取得中國助理同口徑全國預測；美國輔助員及組合職業資料不能代替助理。"
+              "核對交接紀錄的版本、責任與適用範圍。"
             ]
           },
           "id": "occupational-therapy-assistants.market-signals.market-signal-card.5",
@@ -13223,7 +12913,7 @@
           "data": {
             "entries": [
               {
-                "answer": "在治療師指導下實施活動訓練、觀察反應、記錄進展並向治療師反饋。",
+                "answer": "在治療師指導下實施活動訓練、觀察反應、紀錄進展並向治療師反饋。",
                 "id": "occupational-therapy-assistants.faq.1",
                 "question": "作業治療助理做什麼？",
                 "question_key": "career.faq.occupational-therapy-assistants.1",
@@ -13241,18 +12931,16 @@
                 ]
               },
               {
-                "answer": "BLS稱通常需認可副學士專案及實習、州許可；NBCOT考試資格和州執照另核。",
+                "answer": "應經職能治療師考試、領證和執業登記，才能按法規執行職能治療師業務。一般助理職稱不能比照美國 OTA 以此執業。紙上題只核材料。",
                 "id": "occupational-therapy-assistants.faq.3",
-                "question": "美國入行需什麼教育與許可？",
+                "question": "臺灣入行與執業資格如何核對？",
                 "question_key": "career.faq.occupational-therapy-assistants.3",
                 "source_refs": [
-                  "bls-ota-2025",
-                  "nbcot-cota-eligibility",
-                  "review-aota-path"
+                  "tw-b1-law"
                 ]
               },
               {
-                "answer": "本頁介紹美國O*NET 31-2011.00作業治療助理（OTA）。美國任務資料包括在作業治療師指導下參與活動選擇、日常能力觀察評價、計劃實施與反饋調整；具體評估、計劃、簽署和監督許可權按目標州及機構核驗，任務清單不授予許可權。",
+                "answer": "本頁介紹美國O*NET 31-2011.00作業治療助理（OTA）。美國任務資料包括在職能治療師指導下參與活動選擇、日常能力觀察評價、計劃實施與反饋調整；具體評估、計劃、簽署和監督權限按目標州及機構核驗，任務清單不授予權限。",
                 "id": "occupational-therapy-assistants.faq.4",
                 "question": "助理能獨立制定治療計劃嗎？",
                 "question_key": "career.faq.occupational-therapy-assistants.4",
@@ -13261,37 +12949,38 @@
                 ]
               },
               {
-                "answer": "只在完整虛構記錄OT-A1上比較草稿與原件；真實病歷須另核法律、機構與訪問條件，去標識化或工具獲准本身不等於全部處理授權。",
+                "answer": "只在完整合成紀錄OT-A1上比較草稿與原件；真實病歷須另核法律、機構與訪問條件，去標識化或工具獲準本身不等於全部處理授權。",
                 "id": "occupational-therapy-assistants.faq.5",
-                "question": "AI可以輔助哪些記錄？",
+                "question": "AI可以輔助哪些紀錄？",
                 "question_key": "career.faq.occupational-therapy-assistants.5",
                 "source_refs": [
                   "onet-details"
                 ]
               },
               {
-                "answer": "證據不足：中國作業治療助理全國職業工資及起薪仍未取得；2025衛生和社會工作行業年稅前年均非私營146,266元、私營75,631元僅醫療康復僱主方向寬背景，含其他崗位，非助理工資或個人區間，學校及其他僱主另核。",
+                "answer": "表 3 工業及服務業月均 39,005 元、全年均 54.2 萬元；表 18 醫療保健及社會工作服務業月均 39,005 元、全年均 54.2 萬元。薪資列同時包括物理與職能相關技術羣組，未單列一般支援人員或專業治療師薪資。",
                 "id": "occupational-therapy-assistants.faq.6",
-                "question": "中國作業治療助理工資是多少？",
+                "question": "臺灣職類薪資調查列了哪些數字？",
                 "question_key": "career.faq.occupational-therapy-assistants.6",
                 "source_refs": [
-                  "nbs-2025-wages"
+                  "tw-b1-pay-3",
+                  "tw-b1-pay-18"
                 ]
               },
               {
-                "answer": "美國助理2025年薪中位72,300美元，就業52,200人。2025—2035總體增長21.5%，十年淨增約11,200人；年均8,100空缺含增長及替補，是另一指標。均非AI因果，不推個人錄用或失業機率。",
+                "answer": "用同縣市、相近職級和工時比固定給付，另外確認輪值與年終。",
                 "id": "occupational-therapy-assistants.faq.7",
-                "question": "美國2025工資與就業如何？",
+                "question": "比較錄取待遇時先核對什麼？",
                 "question_key": "career.faq.occupational-therapy-assistants.7",
                 "source_refs": [
-                  "bls-ota-2025",
-                  "bls-ep-2025"
+                  "tw-b1-pay-3",
+                  "tw-b1-pay-18"
                 ]
               },
               {
-                "answer": "虛構記錄核對題OT-A1：原件A為OT-A1/v1，提示次數2，完成情況未記錄，器具未註明。待核摘要B寫“獨立完成，0次提示，使用紐扣鉤，無風險”。只比較記錄，不評動作或治療安全：列四處差異/缺證，寫出原件版本和待核實問題。參考：0次與2次不符；獨立完成、紐扣鉤、無風險均無原件支援；保留完成情況和器具未知，不推斷能力或安全。沒有真實患者、治療方案或專業反饋。",
+                "answer": "合成紀錄核對題OT-A1：原件A為OT-A1/v1，提示次數2，完成情況未紀錄，器具未註明。待覈摘要B寫“獨立完成，0次提示，使用紐扣鉤，無風險”。只比較紀錄，不評動作或治療安全：列四處差異/缺證，寫出原件版本和待覈實問題。參考：0次與2次不符；獨立完成、紐扣鉤、無風險均無原件支援；保留完成情況和器具未知，不推斷能力或安全。沒有真實患者、治療方案或專業反饋。",
                 "id": "occupational-therapy-assistants.faq.8",
-                "question": "怎樣用虛構案例體驗工作？",
+                "question": "怎樣用合成案例體驗工作？",
                 "question_key": "career.faq.occupational-therapy-assistants.8",
                 "source_refs": [
                   "onet-details"
@@ -13310,7 +12999,7 @@
           "copy_key": "career.item.boundary-notice",
           "data": {
             "paragraphs": [
-              "中國與美國資料分欄，不能互相改寫。；AI 推演不等於真實採用證據。；紙面練習不構成真實執業或安全授權。"
+              "核對交接紀錄的版本、責任與適用範圍。"
             ]
           },
           "id": "occupational-therapy-assistants.sources.boundary-notice.2",
@@ -13333,37 +13022,37 @@
           "data": {
             "entries": [
               {
-                "entity": "RIASEC职业兴趣测评",
+                "entity": "RIASEC職業興趣測評",
                 "id": "navigation-1",
                 "relation": "career.section",
                 "url": "/zh/tests/holland-career-interest-test-riasec"
               },
               {
-                "entity": "MBTI偏好测评",
+                "entity": "MBTI偏好測評",
                 "id": "navigation-2",
                 "relation": "career.section",
                 "url": "/en/tests/mbti-personality-test-16-personality-types"
               },
               {
-                "entity": "大五人格测评",
+                "entity": "大五人格測評",
                 "id": "navigation-3",
                 "relation": "career.section",
                 "url": "/en/tests/big-five-personality-test-ocean-model"
               },
               {
-                "entity": "MBTI偏好测评",
+                "entity": "MBTI偏好測評",
                 "id": "navigation-4",
                 "relation": "career.section",
                 "url": "/zh/tests/mbti-personality-test-16-personality-types"
               },
               {
-                "entity": "大五人格测评",
+                "entity": "大五人格測評",
                 "id": "navigation-5",
                 "relation": "career.section",
                 "url": "/zh/tests/big-five-personality-test-ocean-model"
               },
               {
-                "entity": "作业治疗助理职业资料",
+                "entity": "作業治療助理職業資料",
                 "id": "navigation-6",
                 "relation": "career.section",
                 "url": "/zh/career/jobs/occupational-therapy-assistants"
@@ -13389,11 +13078,11 @@
               {
                 "accessed_at": "2026-08-31",
                 "details": [
-                  "本頁未建立本職業任務級AI效果的可核驗定量依據。可用完整虛構記錄試驗草稿比對並逐欄位核原件，不據此證明臨床能力、採用率或節時。"
+                  "本頁未建立本職業任務級AI效果的可核驗定量依據。可用完整合成紀錄試驗草稿比對並逐欄位核原件，不據此證明臨牀能力、採用率或節時。"
                 ],
                 "evidence_type": "versioned internal task rubric",
                 "id": "internal-ai-rubric",
-                "limitation": "不支援臨床效果、節時、採納率、替代率或個人適配。",
+                "limitation": "不支援臨牀效果、節時、採納率、替代率或個人適配。",
                 "market": "GLOBAL",
                 "name": "費馬任務級AI證據狀態：原編輯分數已撤回",
                 "period": "2026-11-09",
@@ -13417,29 +13106,13 @@
                 "url": "https://www.mynextmove.org/profile/summary/31-2011.00"
               },
               {
-                "accessed_at": "2026-10-02",
-                "details": [
-                  "表2/5衛生和社會工作城鎮非私營146266、私營75631元年稅前年均，兩人口分列。",
-                  "作者僅醫療康復僱主方向匹配，含其他崗位非作業治療助理工資，學校及其他僱主另核。"
-                ],
-                "evidence_type": "official wage statistics",
-                "id": "nbs-wages",
-                "limitation": "統計範圍為城鎮地區就業人數5人及以上的法人單位，不含個體工商戶和自由職業者；兩類單位均值非個人區間，不代填職業工資起薪或取得臨床許可權。",
-                "market": "CN",
-                "name": "2025年城鎮單位就業人員年平均工資情況",
-                "period": "2025年工資；2026-05-15釋出",
-                "publisher": "國家統計局",
-                "scope": "industry_proxy",
-                "url": "https://www.stats.gov.cn/zwfwck/sjfb/202605/t20260515_1963707.html"
-              },
-              {
                 "accessed_at": "2026-08-31",
                 "details": [
-                  "美國工作情境不替代中國安全法規。"
+                  "依臺灣主管機關與任用單位核對實際工作範圍。"
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "onet-context",
-                "limitation": "美國工作情境不替代中國安全法規。",
+                "limitation": "依臺灣主管機關與任用單位核對實際工作範圍。",
                 "market": "US",
                 "name": "Occupational Therapy Assistants work context",
                 "period": "O*NET 2026 occupational profile; accessed 2026-08-31",
@@ -13450,11 +13123,11 @@
               {
                 "accessed_at": "2026-08-31",
                 "details": [
-                  "美國職業定義不建立中國准入或工資口徑。"
+                  "臺灣數字以本頁勞動部職類薪資表為準。"
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "onet-details",
-                "limitation": "美國職業定義不建立中國准入或工資口徑。",
+                "limitation": "臺灣數字以本頁勞動部職類薪資表為準。",
                 "market": "US",
                 "name": "Occupational Therapy Assistants 31-2011.00",
                 "period": "O*NET 2026 occupational profile; accessed 2026-08-31",
@@ -13510,11 +13183,11 @@
               {
                 "accessed_at": "2026-08-31",
                 "details": [
-                  "任務樣本不代表每個崗位執行全部任務。"
+                  "任務樣本不代表每個職務執行全部任務。"
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "onet-tasks",
-                "limitation": "任務樣本不代表每個崗位執行全部任務。",
+                "limitation": "任務樣本不代表每個職務執行全部任務。",
                 "market": "US",
                 "name": "Occupational Therapy Assistants tasks",
                 "period": "O*NET 2026 occupational profile; accessed 2026-08-31",
@@ -13525,11 +13198,11 @@
               {
                 "accessed_at": "2026-08-31",
                 "details": [
-                  "美國統計不能外推中國；中位數不是起薪。"
+                  "臺灣數字以本頁勞動部職類薪資表為準。"
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "onet-wages",
-                "limitation": "美國統計不能外推中國；中位數不是起薪。",
+                "limitation": "臺灣數字以本頁勞動部職類薪資表為準。",
                 "market": "US",
                 "name": "Occupational Therapy Assistants wages and trends",
                 "period": "2025 wages; 2025—2035 projections; reviewed 2026-11-09",
@@ -13673,29 +13346,13 @@
                 "url": "https://www.bls.gov/ooh/healthcare/occupational-therapy-assistants-and-aides.htm"
               },
               {
-                "accessed_at": "2026-10-02",
-                "details": [
-                  "表2/5衛生和社會工作城鎮非私營146266、私營75631元年稅前年均，兩人口分列。",
-                  "作者僅醫療康復僱主方向匹配，含其他崗位非作業治療助理工資，學校及其他僱主另核。"
-                ],
-                "evidence_type": "official statistics",
-                "id": "nbs-2025-wages",
-                "limitation": "統計範圍為城鎮地區就業人數5人及以上的法人單位，不含個體工商戶和自由職業者；兩類單位均值非個人區間，不代填職業工資起薪或取得臨床許可權。",
-                "market": "中國大陸",
-                "name": "2025年城鎮單位就業人員年平均工資情況",
-                "period": "2025年工資；2026-05-15釋出",
-                "publisher": "國家統計局",
-                "scope": "industry_proxy",
-                "url": "https://www.stats.gov.cn/zwfwck/sjfb/202605/t20260515_1963707.html"
-              },
-              {
                 "accessed_at": "2026-09-26",
                 "details": [
                   "COTA考試資格與州執照分開。"
                 ],
                 "evidence_type": "certification authority",
                 "id": "nbcot-cota-eligibility",
-                "limitation": "認證不自動等於任一州執照或中國資格。",
+                "limitation": "依臺灣主管機關與任用單位核對實際工作範圍。",
                 "market": "US",
                 "name": "NBCOT Certification Eligibility",
                 "period": "current eligibility; accessed 2026-09-26",
@@ -13710,7 +13367,7 @@
                 ],
                 "evidence_type": "official employment projection",
                 "id": "bls-ep-2025",
-                "limitation": "非輔助員或組合；總體預測非AI採用替代個人失業，空缺非淨新增或中國需求。",
+                "limitation": "核對交接紀錄的版本、責任與適用範圍。",
                 "market": "US",
                 "name": "BLS表1.2：31-2011助理單項總體就業預測",
                 "period": "2025基期；2025—2035預測",
@@ -13720,15 +13377,15 @@
               },
               {
                 "details": [
-                  "本頁未建立本職業任務級AI效果的可核驗定量依據。可用完整虛構記錄試驗草稿比對並逐欄位核原件，不據此證明臨床能力、採用率或節時。"
+                  "本頁未建立本職業任務級AI效果的可核驗定量依據。可用完整合成紀錄試驗草稿比對並逐欄位核原件，不據此證明臨牀能力、採用率或節時。"
                 ],
                 "evidence_type": "編輯模型估算方法",
                 "id": "source-fermatmind-ai-rubric",
-                "limitation": "不支援臨床效果、節時、採納率、替代率或個人適配。",
+                "limitation": "不支援臨牀效果、節時、採納率、替代率或個人適配。",
                 "name": "費馬任務級AI證據狀態：原編輯分數已撤回",
                 "period": "2026-11-09",
                 "publisher": "FermatMind / 費馬測試",
-                "scope": "虛構記錄核對；定量缺證",
+                "scope": "合成紀錄核對；定量缺證",
                 "url": "#career-ai-assessment-method"
               },
               {
@@ -13738,7 +13395,7 @@
                 ],
                 "evidence_type": "primary public source",
                 "id": "review-aota-path",
-                "limitation": "僅支援所列物件、期間和法域；不等於個體許可權或效果證明。",
+                "limitation": "僅支援所列物件、期間和法域；不等於個體權限或效果證明。",
                 "market": "US",
                 "name": "AOTA: Become an occupational therapy practitioner",
                 "period": "current page; reviewed 2026-11-09",
@@ -13753,7 +13410,7 @@
                 ],
                 "evidence_type": "primary public source",
                 "id": "review-acote",
-                "limitation": "僅支援所列物件、期間和法域；不等於個體許可權或效果證明。",
+                "limitation": "僅支援所列物件、期間和法域；不等於個體權限或效果證明。",
                 "market": "US",
                 "name": "ACOTE About",
                 "period": "current page; reviewed 2026-11-09",
@@ -13768,7 +13425,7 @@
                 ],
                 "evidence_type": "primary public source",
                 "id": "review-oted-faq",
-                "limitation": "僅支援所列物件、期間和法域；不等於個體許可權或效果證明。",
+                "limitation": "僅支援所列物件、期間和法域；不等於個體權限或效果證明。",
                 "market": "US",
                 "name": "NBCOT OTED FAQ",
                 "period": "current page; reviewed 2026-11-09",
@@ -13779,182 +13436,150 @@
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "2026考試條件及專業目錄107/209/381；不是美國OTA同等執照。"
-                ],
-                "evidence_type": "primary public source",
-                "id": "review-cn-exam",
-                "limitation": "僅支援所列物件、期間和法域；不等於個體許可權或效果證明。",
-                "market": "CN",
-                "name": "關於2026年度衛生專業技術資格考試有關問題的通知",
-                "period": "2026 examination; notice2025-11-24",
-                "publisher": "國家衛生健康委人才交流服務中心",
-                "scope": "2026考試條件及專業目錄107/209/381；不是美國OTA同等執照。",
-                "url": "https://www.21wecan.com/wsrcw/c100193/202511/1002724.shtml"
-              },
-              {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "該校標準四年理學學士培養；不證明全國統一門檻或缺口量。"
-                ],
-                "evidence_type": "primary public source",
-                "id": "review-cn-program",
-                "limitation": "僅支援所列物件、期間和法域；不等於個體許可權或效果證明。",
-                "market": "CN",
-                "name": "康復作業治療專業介紹",
-                "period": "2026-04-17",
-                "publisher": "山東中醫藥大學康復醫學院",
-                "scope": "該校標準四年理學學士培養；不證明全國統一門檻或缺口量。",
-                "url": "https://kfyxy.sdutcm.edu.cn/info/1013/2170.htm"
-              },
-              {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "主要科室正文155—174：服務和日常活動目標，非全部人員的執業許可權。"
-                ],
-                "evidence_type": "primary public source",
-                "id": "review-cn-department",
-                "limitation": "僅支援所列物件、期間和法域；不等於個體許可權或效果證明。",
-                "market": "CN",
-                "name": "作業治療科（OT）",
-                "period": "current departmental page; reviewed2026-11-09",
-                "publisher": "中國康復研究中心",
-                "scope": "主要科室正文155—174：服務和日常活動目標，非全部人員的執業許可權。",
-                "url": "https://crrc.com.cn/Html/Departments/Main/Index_189.html"
-              },
-              {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "一崗綜合PT/OT/ST歷史樣本：專科及以上、康復技師及以上、3年以上相關經驗；7月10日截止，無工資金額。"
-                ],
-                "evidence_type": "primary public source",
-                "id": "review-cn-job",
-                "limitation": "僅支援所列物件、期間和法域；不等於個體許可權或效果證明。",
-                "market": "CN",
-                "name": "北京交通大學醫院招聘中醫理療康復技師",
-                "period": "notice2026-06-24; closed2026-07-10",
-                "publisher": "北京交通大學醫院",
-                "scope": "一崗綜合PT/OT/ST歷史樣本：專科及以上、康復技師及以上、3年以上相關經驗；7月10日截止，無工資金額。",
-                "url": "https://xyy.bjtu.edu.cn/tzgg/2272e820d2f14f6dbbe1c93703a6e8c7.htm"
-              },
-              {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "已讀該職業指定任務行約125—150；非州許可規則或大陸對應。"
+                  "依臺灣主管機關與任用單位核對實際工作範圍。"
                 ],
                 "evidence_type": "primary public source",
                 "id": "review-neighbor-31-2012",
-                "limitation": "僅支援所列物件、期間和法域；不等於個體許可權或效果證明。",
+                "limitation": "僅支援所列物件、期間和法域；不等於個體權限或效果證明。",
                 "market": "US",
                 "name": "O*NET 31-2012.00 Occupational Therapy Aides",
                 "period": "current page; reviewed 2026-11-09",
                 "publisher": "O*NET",
-                "scope": "已讀該職業指定任務行約125—150；非州許可規則或大陸對應。",
+                "scope": "依臺灣主管機關與任用單位核對實際工作範圍。",
                 "url": "https://www.onetonline.org/link/details/31-2012.00"
               },
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "已讀該職業指定任務行約125—150；非州許可規則或大陸對應。"
+                  "依臺灣主管機關與任用單位核對實際工作範圍。"
                 ],
                 "evidence_type": "primary public source",
                 "id": "review-neighbor-29-1122",
-                "limitation": "僅支援所列物件、期間和法域；不等於個體許可權或效果證明。",
+                "limitation": "僅支援所列物件、期間和法域；不等於個體權限或效果證明。",
                 "market": "US",
                 "name": "O*NET 29-1122.00 Occupational Therapists",
                 "period": "current page; reviewed 2026-11-09",
                 "publisher": "O*NET",
-                "scope": "已讀該職業指定任務行約125—150；非州許可規則或大陸對應。",
+                "scope": "依臺灣主管機關與任用單位核對實際工作範圍。",
                 "url": "https://www.onetonline.org/link/details/29-1122.00"
               },
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "已讀該職業指定任務行約125—150；非州許可規則或大陸對應。"
+                  "依臺灣主管機關與任用單位核對實際工作範圍。"
                 ],
                 "evidence_type": "primary public source",
                 "id": "review-neighbor-31-2021",
-                "limitation": "僅支援所列物件、期間和法域；不等於個體許可權或效果證明。",
+                "limitation": "僅支援所列物件、期間和法域；不等於個體權限或效果證明。",
                 "market": "US",
                 "name": "O*NET 31-2021.00 Physical Therapist Assistants",
                 "period": "current page; reviewed 2026-11-09",
                 "publisher": "O*NET",
-                "scope": "已讀該職業指定任務行約125—150；非州許可規則或大陸對應。",
+                "scope": "依臺灣主管機關與任用單位核對實際工作範圍。",
                 "url": "https://www.onetonline.org/link/details/31-2021.00"
               },
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "已讀該職業指定任務行約125—150；非州許可規則或大陸對應。"
+                  "依臺灣主管機關與任用單位核對實際工作範圍。"
                 ],
                 "evidence_type": "primary public source",
                 "id": "review-neighbor-29-1127",
-                "limitation": "僅支援所列物件、期間和法域；不等於個體許可權或效果證明。",
+                "limitation": "僅支援所列物件、期間和法域；不等於個體權限或效果證明。",
                 "market": "US",
                 "name": "O*NET 29-1127.00 Speech-Language Pathologists",
                 "period": "current page; reviewed 2026-11-09",
                 "publisher": "O*NET",
-                "scope": "已讀該職業指定任務行約125—150；非州許可規則或大陸對應。",
+                "scope": "依臺灣主管機關與任用單位核對實際工作範圍。",
                 "url": "https://www.onetonline.org/link/details/29-1127.00"
               },
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "已讀該職業指定任務行約125—150；非州許可規則或大陸對應。"
+                  "依臺灣主管機關與任用單位核對實際工作範圍。"
                 ],
                 "evidence_type": "primary public source",
                 "id": "review-neighbor-21-1015",
-                "limitation": "僅支援所列物件、期間和法域；不等於個體許可權或效果證明。",
+                "limitation": "僅支援所列物件、期間和法域；不等於個體權限或效果證明。",
                 "market": "US",
                 "name": "O*NET 21-1015.00 Rehabilitation Counselors",
                 "period": "current page; reviewed 2026-11-09",
                 "publisher": "O*NET",
-                "scope": "已讀該職業指定任務行約125—150；非州許可規則或大陸對應。",
+                "scope": "依臺灣主管機關與任用單位核對實際工作範圍。",
                 "url": "https://www.onetonline.org/link/details/21-1015.00"
               },
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "已讀該職業指定任務行約125—150；非州許可規則或大陸對應。"
+                  "依臺灣主管機關與任用單位核對實際工作範圍。"
                 ],
                 "evidence_type": "primary public source",
                 "id": "review-neighbor-29-1125",
-                "limitation": "僅支援所列物件、期間和法域；不等於個體許可權或效果證明。",
+                "limitation": "僅支援所列物件、期間和法域；不等於個體權限或效果證明。",
                 "market": "US",
                 "name": "O*NET 29-1125.00 Recreational Therapists",
                 "period": "current page; reviewed 2026-11-09",
                 "publisher": "O*NET",
-                "scope": "已讀該職業指定任務行約125—150；非州許可規則或大陸對應。",
+                "scope": "依臺灣主管機關與任用單位核對實際工作範圍。",
                 "url": "https://www.onetonline.org/link/details/29-1125.00"
               },
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "已讀該職業指定任務行約125—150；非州許可規則或大陸對應。"
+                  "依臺灣主管機關與任用單位核對實際工作範圍。"
                 ],
                 "evidence_type": "primary public source",
                 "id": "review-neighbor-31-9092",
-                "limitation": "僅支援所列物件、期間和法域；不等於個體許可權或效果證明。",
+                "limitation": "僅支援所列物件、期間和法域；不等於個體權限或效果證明。",
                 "market": "US",
                 "name": "O*NET 31-9092.00 Medical Assistants",
                 "period": "current page; reviewed 2026-11-09",
                 "publisher": "O*NET",
-                "scope": "已讀該職業指定任務行約125—150；非州許可規則或大陸對應。",
+                "scope": "依臺灣主管機關與任用單位核對實際工作範圍。",
                 "url": "https://www.onetonline.org/link/details/31-9092.00"
               },
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "已讀該職業指定任務行約125—150；非州許可規則或大陸對應。"
+                  "依臺灣主管機關與任用單位核對實際工作範圍。"
                 ],
                 "evidence_type": "primary public source",
                 "id": "review-neighbor-31-1131",
-                "limitation": "僅支援所列物件、期間和法域；不等於個體許可權或效果證明。",
+                "limitation": "僅支援所列物件、期間和法域；不等於個體權限或效果證明。",
                 "market": "US",
                 "name": "O*NET 31-1131.00 Nursing Assistants",
                 "period": "current page; reviewed 2026-11-09",
                 "publisher": "O*NET",
-                "scope": "已讀該職業指定任務行約125—150；非州許可規則或大陸對應。",
+                "scope": "依臺灣主管機關與任用單位核對實際工作範圍。",
                 "url": "https://www.onetonline.org/link/details/31-1131.00"
+              },
+              {
+                "details": [
+                  "114 年 7 月平均經常性薪資；113 年全年平均薪資所得"
+                ],
+                "id": "tw-b1-pay-3",
+                "name": "勞動部職類別薪資調查表 3｜工業及服務業",
+                "url": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods"
+              },
+              {
+                "details": [
+                  "114 年 7 月平均經常性薪資；113 年全年平均薪資所得"
+                ],
+                "id": "tw-b1-pay-18",
+                "name": "勞動部職類別薪資調查表 18｜醫療保健及社會工作服務業",
+                "url": "https://statdb.mol.gov.tw/html/s3/svy14/1435018.ods"
+              },
+              {
+                "details": [],
+                "id": "tw-b1-law",
+                "name": "職能治療師法",
+                "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020039"
+              },
+              {
+                "details": [],
+                "id": "tw-b1-class",
+                "name": "主計總處｜職業標準分類",
+                "url": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf"
               }
             ]
           },
@@ -14047,20 +13672,20 @@
               "copy_key": "career.item.adjacent-career-comparison-table",
               "type": "prose"
             },
-            "核心工作与产出": "按治療師計劃實施活動並記錄",
+            "核心工作与产出": "按治療師計劃實施活動並紀錄",
             "职业方向": "作業治療助理"
           },
           {
-            "关键区别": "BLS以例行支援為主；任務可有交集，許可權另核",
+            "关键区别": "BLS以例行支援為主；任務可有交集，權限另核",
             "更适合什么选择": "喜歡現場組織",
             "核心工作与产出": "器材準備、清潔、迎送及表單",
             "职业方向": "作業治療輔助員"
           },
           {
             "关键区别": "更深入評估與方案職責；具體分工按州和機構核",
-            "更适合什么选择": "喜歡臨床判斷",
-            "核心工作与产出": "評估、計劃、干預與複評",
-            "职业方向": "作業治療師"
+            "更适合什么选择": "喜歡臨牀判斷",
+            "核心工作与产出": "評估、計劃、幹預與複評",
+            "职业方向": "職能治療師"
           },
           {
             "关键区别": "更偏運動、疼痛與體能",
@@ -14142,7 +13767,7 @@
             }
           }
         ],
-        "answer": "本頁未建立本職業任務級AI效果的可核驗定量依據。可用完整虛構記錄試驗草稿比對並逐欄位核原件，不據此證明臨床能力、採用率或節時。",
+        "answer": "本頁未建立本職業任務級AI效果的可核驗定量依據。可用完整合成紀錄試驗草稿比對並逐欄位核原件，不據此證明臨牀能力、採用率或節時。",
         "authority_links": [
           {
             "来源": "BLS職責",
@@ -14187,38 +13812,38 @@
             "链接": "https://www.bls.gov/ooh/healthcare/occupational-therapy-assistants-and-aides.htm"
           }
         ],
-        "difference_intro": "以下僅是OT-A1虛構資料上的資訊核對試驗設想，未測速度、準確性、採用率或臨床效果；不產生真實活動、器具或治療建議。",
+        "difference_intro": "以下僅是OT-A1合成資料上的資訊核對試驗設想，未測速度、準確性、採用率或臨牀效果；不產生真實活動、器具或治療建議。",
         "difference_rows": [
           {
             "AI主要改变": "試驗草擬欄位比較表，效果未核。",
             "仍由人负责": "核真實觀察與病歷。",
-            "方向": "進展記錄"
+            "方向": "進展紀錄"
           },
           {
-            "AI主要改变": "在虛構案例上提出待核問題草稿。",
+            "AI主要改变": "在合成案例上提出待覈問題草稿。",
             "仍由人负责": "不從草稿產生治療步驟、器具選擇或安全閾值。",
             "方向": "活動訓練"
           },
           {
-            "AI主要改变": "試驗草擬待核問題，不冒充已溝通。",
+            "AI主要改变": "試驗草擬待覈問題，不冒充已溝通。",
             "仍由人负责": "與治療師核計劃變化和轉介。",
             "方向": "團隊溝通"
           }
         ],
-        "evidence_intro": "BLS/O*NET描述助理在治療師指導下實施活動、記錄反饋；這些職業資料不測量AI採用率或替代率。 另列BLS單項總體預測，非AI歸因。",
+        "evidence_intro": "BLS/O*NET描述助理在治療師指導下實施活動、紀錄反饋；這些職業資料不測量AI採用率或替代率。 另列BLS單項總體預測，非AI歸因。",
         "evidence_rows": [
           {
             "使用限制": "職業描述，不測AI效果。",
             "来源": "BLS助理職責",
             "研究对象": "美國31-2011",
-            "结论": "助理協助實施活動並記錄進展。",
+            "结论": "助理協助實施活動並紀錄進展。",
             "链接": "https://www.bls.gov/ooh/healthcare/occupational-therapy-assistants-and-aides.htm"
           },
           {
             "使用限制": "任務頻率不等於AI可自動化率。",
             "来源": "O*NET任務",
             "研究对象": "美國31-2011.00",
-            "结论": "包含指導日常活動、觀察、記錄及團隊溝通。",
+            "结论": "包含指導日常活動、觀察、紀錄及團隊溝通。",
             "链接": "https://www.onetonline.org/link/details/31-2011.00"
           },
           {
@@ -14267,7 +13892,7 @@
             "问题": "AI能替助理實施治療嗎？"
           },
           {
-            "回答": "本練習只用虛構資料；真實病歷須先核適用法律、訪問許可權、機構批准及資料處理安排，不能僅憑此頁決定上傳。",
+            "回答": "本練習只用合成資料；真實病歷須先核適用法律、訪問權限、機構批准及資料處理安排，不能僅憑此頁決定上傳。",
             "来源": "O*NET任務",
             "链接": "https://www.onetonline.org/link/details/31-2011.00",
             "问题": "能上傳真實病歷嗎？"
@@ -14279,35 +13904,35 @@
             "问题": "能自動調整目標嗎？"
           },
           {
-            "回答": "對實際觀察和原始記錄逐項檢查。",
+            "回答": "對實際觀察和原始紀錄逐項檢查。",
             "来源": "O*NET任務",
             "链接": "https://www.onetonline.org/link/details/31-2011.00",
-            "问题": "怎樣核記錄草稿？"
+            "问题": "怎樣核紀錄草稿？"
           },
           {
             "回答": "來源不支援助理替代率。",
             "来源": "BLS展望",
             "链接": "https://www.bls.gov/ooh/healthcare/occupational-therapy-assistants-and-aides.htm",
-            "问题": "AI會減少多少崗位？"
+            "问题": "AI會減少多少職務？"
           },
           {
-            "回答": "有許可權治療團隊現場核當事人及環境。",
+            "回答": "有權限治療團隊現場核當事人及環境。",
             "来源": "BLS職責",
             "链接": "https://www.bls.gov/ooh/healthcare/occupational-therapy-assistants-and-aides.htm",
             "问题": "誰判斷輔具適配？"
           },
           {
-            "回答": "本頁不是臨床處置指南；真實情況按適用計劃、明確判據和機構報告安排由有許可權團隊處理，普通讀者不擬處置步驟。",
+            "回答": "本頁不是臨牀處置指南；真實情況按適用計劃、明確判據和機構報告安排由有權限團隊處理，普通讀者不擬處置步驟。",
             "来源": "O*NET任務",
             "链接": "https://www.onetonline.org/link/details/31-2011.00",
             "问题": "患者不適時怎麼辦？"
           }
         ],
-        "responsibility_intro": "以下是虛構記錄核對試驗，不是患者訓練或臨床工具部署。",
+        "responsibility_intro": "以下是合成紀錄核對試驗，不是患者訓練或臨牀工具部署。",
         "responsibility_steps": [
           {
             "步骤": "限定輸入",
-            "说明": "只用完整虛構OT-A1原件和摘要B。"
+            "说明": "只用完整合成OT-A1原件和摘要B。"
           },
           {
             "步骤": "核原件",
@@ -14339,7 +13964,7 @@
           },
           {
             "为什么重要": "真實健康資料敏感。",
-            "控制方式": "用獲准系統與許可權。",
+            "控制方式": "用獲準系統與權限。",
             "风险": "病歷洩露"
           },
           {
@@ -14349,7 +13974,7 @@
           },
           {
             "为什么重要": "疼痛或疲勞會影響後續。",
-            "控制方式": "及時記錄與交接。",
+            "控制方式": "及時紀錄與交接。",
             "风险": "漏記異常"
           }
         ],
@@ -14368,7 +13993,7 @@
           },
           {
             "人的控制点": "保留未知，不判功能表現",
-            "任务": "標出“未記錄”與“獨立完成”",
+            "任务": "標出“未紀錄”與“獨立完成”",
             "工作方向": "完成情況",
             "当前变化": "試驗查詢無來源斷言"
           },
@@ -14385,7 +14010,7 @@
             "当前变化": "試驗查詢過強結論"
           },
           {
-            "人的控制点": "逐欄位核原件；不生成臨床處置",
+            "人的控制点": "逐欄位核原件；不生成臨牀處置",
             "任务": "將無依據斷言改為未知",
             "工作方向": "摘要修訂",
             "当前变化": "試驗草擬資料摘要"
@@ -14397,10 +14022,10 @@
             "当前变化": "試驗整理問題單"
           }
         ],
-        "transition": "需要比較更深入評估與方案職責時，另讀作業治療師教育及許可；不把任務差異當全部崗位的統一排他規則。"
+        "transition": "需要比較更深入評估與方案職責時，另讀職能治療師教育及許可；不把任務差異當全部職務的統一排他規則。"
       },
       "breadcrumb": {
-        "label": "作業治療助理",
+        "label": "職能治療支援人員",
         "slug": "occupational-therapy-assistants"
       },
       "career_path_block": {
@@ -14433,39 +14058,35 @@
             "stage": "繼續教育與進階"
           }
         ],
-        "direct_answer": "美國：從AOTA專案與州許可入口、ACOTE專案名錄、NBCOT資格核課程、fieldwork、考試及目標州要求；副學士為常見路徑，也有認可本科路徑。大陸另查康復醫學治療技術職稱考試及具體機構崗位；二者不等價。",
-        "entry_heading": "從課程到受監督治療實施",
+        "direct_answer": "試做不含治療指示的教具點收單，再看招募所需資格。",
+        "entry_heading": "入行練習和職務資格",
         "heading": "作業治療助理入行與進階",
         "locale_requirements": {
-          "credential_boundary": "本頁介紹美國O*NET 31-2011.00作業治療助理（OTA）。美國任務資料包括在作業治療師指導下參與活動選擇、日常能力觀察評價、計劃實施與反饋調整；具體評估、計劃、簽署和監督許可權按目標州及機構核驗，任務清單不授予許可權。",
-          "jurisdiction": "美國各州、NBCOT認證與中國康復崗位分別核。",
-          "summary": "美國助理通常認可副學士專案、實習、考試和州許可；NBCOT COTA資格不自動等於州執照。"
+          "credential_boundary": "應經職能治療師考試、領證和執業登記，才能按法規執行職能治療師業務。一般助理職稱不能比照美國 OTA 以此執業。紙上題只核材料。",
+          "jurisdiction": "臺灣",
+          "summary": "依職缺與適用規章核對。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": "https://www.aota.org/career/become-an-ot-ota/",
-            "id": "bls",
-            "label": "AOTA專案、fieldwork與州許可入口",
-            "scope": "讀該頁Find a school、Fieldwork和State licensure，再核具體條件。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+            "id": "tw-b1-pay-3",
+            "label": "勞動部職類別薪資調查表 3｜工業及服務業"
           },
           {
-            "href": "https://acoteonline.org/about/",
-            "id": "nasa",
-            "label": "ACOTE專案認證與名錄入口",
-            "scope": "區分OTA Associate/Baccalaureate及OT專案；認證不等於排名。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435018.ods",
+            "id": "tw-b1-pay-18",
+            "label": "勞動部職類別薪資調查表 18｜醫療保健及社會工作服務業"
           },
           {
-            "href": "https://www.bls.gov/ooh/healthcare/occupational-therapy-assistants-and-aides.htm",
-            "id": "onet-training",
-            "label": "BLS教育及助理/輔助員區別",
-            "scope": "美國常見路徑，不是全國或中國統一執業許可。"
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020039",
+            "id": "tw-b1-law",
+            "label": "職能治療師法"
           },
           {
-            "href": "https://www.nbcot.org/get-certified/eligibility",
-            "id": "faa",
-            "label": "NBCOT考試資格",
-            "scope": "分別看COTA與OTR；OTED對應OTR，非境外OT轉COTA。"
+            "href": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf",
+            "id": "tw-b1-class",
+            "label": "主計總處｜職業標準分類"
           }
         ],
         "tracks": [
@@ -14473,103 +14094,103 @@
             "id": "office-support",
             "stages": [
               {
-                "credentials": "先核學校申請與觀察安排，無臨床許可權推定。",
+                "credentials": "先核學校申請與觀察安排，無臨牀權限推定。",
                 "next_moves": "判斷是否繼續瞭解，並列課程/費用/時間問題。",
                 "readiness_evidence": "OT-A1來源核對、未知項及專案比較表。",
-                "responsibility": "閱讀臨床或護理機構場景的作業治療活動與記錄資料，只比較任務與學習條件，不實施患者訓練。",
+                "responsibility": "閱讀臨牀或護理機構場景的作業治療活動與紀錄資料，只比較任務與學習條件，不實施患者訓練。",
                 "role": "觀察學習"
               },
               {
-                "credentials": "按專案入讀、接收機構、學生許可權和監督條件。",
+                "credentials": "按專案入讀、接收機構、學生權限和監督條件。",
                 "next_moves": "按反饋補學具體技能，不用紙面題替代fieldwork。",
                 "readiness_evidence": "帶教者實際反饋；資料按機構規則管理。",
-                "responsibility": "僅在正式專案和接收機構安排下學習OTA基礎活動、觀察與記錄；不是學習護理職業或承擔帶教職責。",
+                "responsibility": "僅在正式專案和接收機構安排下學習OTA基礎活動、觀察與紀錄；不是學習護理職業或承擔帶教職責。",
                 "role": "受監督實施"
               },
               {
                 "credentials": "核目標州有效許可、具體職責和機構監督安排。",
-                "next_moves": "核崗位變化是否需要額外訓練或許可權。",
-                "readiness_evidence": "實際授權範圍內的記錄與團隊複核。",
-                "responsibility": "在具體OTA崗位積累獲准的活動、記錄與團隊反饋；職責按州、監督和機構安排核。",
+                "next_moves": "核職務變化是否需要額外訓練或權限。",
+                "readiness_evidence": "實際授權範圍內的紀錄與團隊複核。",
+                "responsibility": "在具體OTA職務積累獲準的活動、紀錄與團隊反饋；職責按州、監督和機構安排核。",
                 "role": "熟練執行"
               },
               {
                 "credentials": "額外職責與帶教條件需另核，不自動晉級。",
                 "next_moves": "比較繼續教育；轉OT另核認可教育及許可。",
-                "readiness_evidence": "在獲准材料上記錄問題、反饋和修訂結果。",
-                "responsibility": "有相應經驗並經機構安排後，參與獲准的記錄質量或帶教改進；帶教職責與要求另核。",
+                "readiness_evidence": "在獲準材料上紀錄問題、反饋和修訂結果。",
+                "responsibility": "有相應經驗並經機構安排後，參與獲準的紀錄品質或帶教改進；帶教職責與要求另核。",
                 "role": "帶教與改進"
               }
             ],
-            "title": "臨床與護理機構場景"
+            "title": "臨牀與護理機構場景"
           },
           {
             "id": "supplier-cost",
             "stages": [
               {
-                "credentials": "先核學校申請與觀察安排，無臨床許可權推定。",
+                "credentials": "先核學校申請與觀察安排，無臨牀權限推定。",
                 "next_moves": "判斷是否繼續瞭解，並列課程/費用/時間問題。",
                 "readiness_evidence": "OT-A1來源核對、未知項及專案比較表。",
-                "responsibility": "讀任務、專案及學校與社群場景資料，不實施患者訓練。",
+                "responsibility": "讀任務、專案及學校與社羣場景資料，不實施患者訓練。",
                 "role": "觀察學習"
               },
               {
-                "credentials": "按專案入讀、接收機構、學生許可權和監督條件。",
+                "credentials": "按專案入讀、接收機構、學生權限和監督條件。",
                 "next_moves": "按反饋補學具體技能，不用紙面題替代fieldwork。",
                 "readiness_evidence": "帶教者實際反饋；資料按機構規則管理。",
-                "responsibility": "僅在正式專案安排中學習學校與社群相關任務。",
+                "responsibility": "僅在正式專案安排中學習學校與社羣相關任務。",
                 "role": "受監督實施"
               },
               {
                 "credentials": "核目標州有效許可、具體職責和機構監督安排。",
-                "next_moves": "核崗位變化是否需要額外訓練或許可權。",
-                "readiness_evidence": "實際授權範圍內的記錄與團隊複核。",
-                "responsibility": "在具體OTA崗位承擔獲准的學校與社群活動與記錄。",
+                "next_moves": "核職務變化是否需要額外訓練或權限。",
+                "readiness_evidence": "實際授權範圍內的紀錄與團隊複核。",
+                "responsibility": "在具體OTA職務承擔獲準的學校與社羣活動與紀錄。",
                 "role": "熟練執行"
               },
               {
                 "credentials": "額外職責與帶教條件需另核，不自動晉級。",
                 "next_moves": "比較繼續教育；轉OT另核認可教育及許可。",
-                "readiness_evidence": "在獲准材料上記錄問題、反饋和修訂結果。",
-                "responsibility": "按機構分工參與學校與社群記錄質量或帶教改進。",
+                "readiness_evidence": "在獲準材料上紀錄問題、反饋和修訂結果。",
+                "responsibility": "按機構分工參與學校與社羣紀錄品質或帶教改進。",
                 "role": "帶教與改進"
               }
             ],
-            "title": "學校與社群"
+            "title": "學校與社羣"
           },
           {
             "id": "records-information",
             "stages": [
               {
-                "credentials": "先核學校申請與觀察安排，無臨床許可權推定。",
+                "credentials": "先核學校申請與觀察安排，無臨牀權限推定。",
                 "next_moves": "判斷是否繼續瞭解，並列課程/費用/時間問題。",
                 "readiness_evidence": "OT-A1來源核對、未知項及專案比較表。",
-                "responsibility": "閱讀OTA記錄質量與繼續教育資料，只比較任務與學習條件，不實施患者訓練。",
+                "responsibility": "閱讀OTA紀錄品質與繼續教育資料，只比較任務與學習條件，不實施患者訓練。",
                 "role": "觀察學習"
               },
               {
-                "credentials": "按專案入讀、接收機構、學生許可權和監督條件。",
+                "credentials": "按專案入讀、接收機構、學生權限和監督條件。",
                 "next_moves": "按反饋補學具體技能，不用紙面題替代fieldwork。",
                 "readiness_evidence": "帶教者實際反饋；資料按機構規則管理。",
-                "responsibility": "僅在正式專案和接收機構安排下學習OTA基礎活動、觀察與記錄；不是學習護理職業或承擔帶教職責。",
+                "responsibility": "僅在正式專案和接收機構安排下學習OTA基礎活動、觀察與紀錄；不是學習護理職業或承擔帶教職責。",
                 "role": "受監督實施"
               },
               {
                 "credentials": "核目標州有效許可、具體職責和機構監督安排。",
-                "next_moves": "核崗位變化是否需要額外訓練或許可權。",
-                "readiness_evidence": "實際授權範圍內的記錄與團隊複核。",
-                "responsibility": "在具體OTA崗位積累獲准的活動、記錄與團隊反饋；職責按州、監督和機構安排核。",
+                "next_moves": "核職務變化是否需要額外訓練或權限。",
+                "readiness_evidence": "實際授權範圍內的紀錄與團隊複核。",
+                "responsibility": "在具體OTA職務積累獲準的活動、紀錄與團隊反饋；職責按州、監督和機構安排核。",
                 "role": "熟練執行"
               },
               {
                 "credentials": "額外職責與帶教條件需另核，不自動晉級。",
                 "next_moves": "比較繼續教育；轉OT另核認可教育及許可。",
-                "readiness_evidence": "在獲准材料上記錄問題、反饋和修訂結果。",
-                "responsibility": "有相應經驗並經機構安排後，參與獲准的記錄質量或帶教改進；帶教職責與要求另核。",
+                "readiness_evidence": "在獲準材料上紀錄問題、反饋和修訂結果。",
+                "responsibility": "有相應經驗並經機構安排後，參與獲準的紀錄品質或帶教改進；帶教職責與要求另核。",
                 "role": "帶教與改進"
               }
             ],
-            "title": "OTA記錄質量與繼續教育"
+            "title": "OTA紀錄品質與繼續教育"
           }
         ]
       },
@@ -14606,26 +14227,26 @@
                 },
                 {
                   "alternate_value": null,
-                  "label": "崗位邊界",
+                  "label": "職務邊界",
                   "secondary_value": {
                     "$item": "occupational-therapy-assistants.profile.onet-structured-fields-block.8",
                     "block": "profile",
                     "copy_key": "career.item.onet-structured-fields-block",
                     "type": "prose"
                   },
-                  "value": "核目標崗位的活動選擇、觀察評價、計劃參與及簽署要求。"
+                  "value": "核目標職務的活動選擇、觀察評價、計劃參與及簽署要求。"
                 },
                 {
                   "alternate_value": null,
-                  "label": "記錄與反饋",
+                  "label": "紀錄與反饋",
                   "secondary_value": null,
-                  "value": "記錄實際表現與未知項，向治療師報告變化；不將摘要推斷寫成已觀察事實。"
+                  "value": "紀錄實際表現與未知項，向治療師報告變化；不將摘要推斷寫成已觀察事實。"
                 }
               ]
             }
           },
           {
-            "answer": "需要傾聽、活動指導、觀察、記錄和風險升級能力；能否勝任還取決於認可教育、實習、許可和監督。",
+            "answer": "需要傾聽、活動指導、觀察、紀錄和風險升級能力；能否勝任還取決於認可教育、實習、許可和監督。",
             "key": "qa2",
             "question": "需要什麼能力？",
             "table": {
@@ -14640,7 +14261,7 @@
                   "alternate_value": null,
                   "label": "觀察能力",
                   "secondary_value": "區分觀察與推斷。",
-                  "value": "記錄動作、疲勞、疼痛和參與變化。"
+                  "value": "紀錄動作、疲勞、疼痛和參與變化。"
                 },
                 {
                   "alternate_value": null,
@@ -14656,9 +14277,9 @@
                 },
                 {
                   "alternate_value": null,
-                  "label": "文書記錄",
+                  "label": "文書紀錄",
                   "secondary_value": "真實病歷只在授權系統處理。",
-                  "value": "進展記錄準確且保護隱私。"
+                  "value": "進展紀錄準確且保護隱私。"
                 },
                 {
                   "alternate_value": null,
@@ -14676,7 +14297,7 @@
             }
           },
           {
-            "answer": "美國通常需認可OTA課程和臨床實習，再核NBCOT COTA考試資格及目標州執照；中國崗位按本地招聘和規則。",
+            "answer": "依臺灣主管機關與任用單位核對實際工作範圍。",
             "key": "qa1",
             "question": "怎樣入行？",
             "table": {
@@ -14691,7 +14312,7 @@
                   "alternate_value": null,
                   "label": "實習",
                   "secondary_value": "真實患者服務按專案監督。",
-                  "value": "臨床實踐是訓練關鍵部分。"
+                  "value": "臨牀實踐是訓練關鍵部分。"
                 },
                 {
                   "alternate_value": null,
@@ -14708,14 +14329,14 @@
                 {
                   "alternate_value": null,
                   "label": "僱主授權",
-                  "secondary_value": "執照不自動擴大機構許可權。",
+                  "secondary_value": "執照不自動擴大機構權限。",
                   "value": "核治療師監督、文書和患者安全流程。"
                 },
                 {
                   "alternate_value": null,
-                  "label": "中國崗位",
+                  "label": "臺灣職務與資料",
                   "secondary_value": "不把美國OTA資格直接套用。",
-                  "value": "按當地康復治療崗位要求核。"
+                  "value": "按當地康復治療職務要求核。"
                 }
               ]
             }
@@ -14780,7 +14401,7 @@
               "privacy"
             ],
             "id": "record-version",
-            "mitigation": "記錄反饋，由治療師審定調整。",
+            "mitigation": "紀錄反饋，由治療師審定調整。",
             "scenario": "自行更改訓練目標。",
             "title": "目標偏離"
           },
@@ -14792,7 +14413,7 @@
               "privacy"
             ],
             "id": "personal-data",
-            "mitigation": "先由有許可權人員核適配要求和安排，不以本頁建議自行試用。",
+            "mitigation": "先由有權限人員核適配要求和安排，不以本頁建議自行試用。",
             "scenario": "未核尺寸和環境就教使用。",
             "title": "輔具不適配"
           },
@@ -14804,7 +14425,7 @@
               "onet"
             ],
             "id": "technical-boundary",
-            "mitigation": "使用獲准系統和最少必要許可權。",
+            "mitigation": "使用獲準系統和最少必要權限。",
             "scenario": "用未授權工具處理患者資料。",
             "title": "病歷隱私"
           },
@@ -14816,19 +14437,19 @@
               "bls"
             ],
             "id": "single-coverage",
-            "mitigation": "及時記錄、交接和升級。",
+            "mitigation": "及時紀錄、交接和升級。",
             "scenario": "訓練後未記疼痛、疲勞或效果。",
             "title": "漏記變化"
           },
           {
             "affected_roles": "當事人、助理、監督治療師及機構",
-            "consequence": "未經授權的計劃結論可能導致錯誤干預和責任不清。",
+            "consequence": "未經授權的計劃結論可能導致錯誤幹預和責任不清。",
             "evidence_refs": [
               "onet",
               "onet"
             ],
             "id": "delivery-acceptance",
-            "mitigation": "按州法、監督與機構許可權複核。",
+            "mitigation": "按州法、監督與機構權限複核。",
             "scenario": "將草稿當成治療計劃結論。",
             "title": "越權簽署"
           }
@@ -14836,158 +14457,104 @@
         "schema_version": "career.work_risk.v1",
         "source_links": [
           {
-            "href": "https://www.bls.gov/ooh/healthcare/occupational-therapy-assistants-and-aides.htm",
-            "id": "onet",
-            "label": "BLS職責",
-            "scope": "美國職業職責和工作環境；風險場景/後果為編輯提示，不是事故頻率、隱私法規或目標州授權證明。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+            "id": "tw-b1-pay-3",
+            "label": "勞動部職類別薪資調查表 3｜工業及服務業"
           },
           {
-            "href": "https://www.onetonline.org/link/details/31-2011.00",
-            "id": "bls",
-            "label": "O*NET任務",
-            "scope": "美國職業職責和工作環境；風險場景/後果為編輯提示，不是事故頻率、隱私法規或目標州授權證明。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435018.ods",
+            "id": "tw-b1-pay-18",
+            "label": "勞動部職類別薪資調查表 18｜醫療保健及社會工作服務業"
           },
           {
-            "href": "https://www.bls.gov/ooh/healthcare/occupational-therapy-assistants-and-aides.htm",
-            "id": "facilities",
-            "label": "BLS環境",
-            "scope": "美國職業職責和工作環境；風險場景/後果為編輯提示，不是事故頻率、隱私法規或目標州授權證明。"
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020039",
+            "id": "tw-b1-law",
+            "label": "職能治療師法"
           },
           {
-            "href": "https://www.onetonline.org/link/details/31-2011.00",
-            "id": "privacy",
-            "label": "O*NET工作活動",
-            "scope": "美國職業職責和工作環境；風險場景/後果為編輯提示，不是事故頻率、隱私法規或目標州授權證明。"
-          },
-          {
-            "href": "https://www.bls.gov/ooh/healthcare/occupational-therapy-assistants-and-aides.htm",
-            "id": "onet",
-            "label": "BLS教育許可",
-            "scope": "美國職業職責和工作環境；風險場景/後果為編輯提示，不是事故頻率、隱私法規或目標州授權證明。"
+            "href": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf",
+            "id": "tw-b1-class",
+            "label": "主計總處｜職業標準分類"
           }
         ]
       },
       "career_snapshot_primary_locale": {
+        "callout": "薪資列同時包括物理與職能相關技術羣組，未單列一般支援人員或專業治療師薪資。",
         "salary": {
           "bls_table": [
             {
-              "指标": "中國職業工資資料",
-              "数值": "未提供",
-              "说明": "未取得與該職業精確對應的全國工資分佈。"
+              "fact_ref": "tw-pay-b1-3",
+              "指标": "表 3｜工業及服務業",
+              "数值": "每月 39,005 元；全年 54.2 萬元",
+              "说明": "物理、職能(復健)治療技術員，月底全時受僱 1,941 人。"
             },
             {
-              "指标": "行業平均工資",
-              "数值": "不替代職業工資",
-              "说明": "行業平均不能直接當作職業中位數。"
-            },
-            {
-              "指标": "統一起薪",
-              "数值": "未提供",
-              "说明": "沒有同範圍、同地區、同崗位的可比資料。"
-            },
-            {
-              "指标": "2025衛生和社會工作：城鎮非私營",
-              "数值": "146,266元/年（稅前）",
-              "说明": "醫療康復僱主方向寬行業背景，含其他崗位，非助理職業工資。"
-            },
-            {
-              "指标": "2025衛生和社會工作：城鎮私營",
-              "数值": "75,631元/年（稅前）",
-              "说明": "兩人口分列不合成個人區間，學校及其他僱主另核。"
+              "fact_ref": "tw-pay-b1-18",
+              "指标": "表 18｜醫療保健及社會工作服務業",
+              "数值": "每月 39,005 元；全年 54.2 萬元",
+              "说明": "物理、職能(復健)治療技術員，月底全時受僱 1,941 人。"
             }
           ],
-          "china_ai_row": {
-            "$item": "occupational-therapy-assistants.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "occupational-therapy-assistants.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
+          "china_ai_row": "公表未分列工具對待遇的影響。",
+          "china_class_row": "物理、職能(復健)治療技術員",
           "china_edu_table": [
             {
-              "学历段": "相關專業學習",
-              "岗位方向": "康復與作業治療",
-              "说明": "山東中醫藥大學2026專業介紹：康復作業治療標準學制4年、理學學士；為該校路徑，不是全國統一OTA要求。"
+              "学历段": "準備",
+              "岗位方向": "職務規範",
+              "说明": "先核對招募條件及應備文件。"
             },
             {
-              "学历段": "臨床實習",
-              "岗位方向": "活動訓練與記錄",
-              "说明": "中國康復研究中心OT科介紹日常生活活動目標和科室服務，不代表每位崗位人員都能實施全部專案。"
+              "学历段": "入門",
+              "岗位方向": "訓練",
+              "说明": "問清楚哪些工作有人督導。"
             },
             {
-              "学历段": "機構入職",
-              "岗位方向": "治療協作",
-              "说明": "北交大醫院2026-06-24一崗要求專科及以上相關專業、康復技師及以上資格、3年以上相關經驗；PT/OT/ST綜合崗，7月10日已截止，無可用工資金額。"
+              "学历段": "在職",
+              "岗位方向": "交接",
+              "说明": "要能讀回操作紀錄與審定版本。"
             },
             {
-              "学历段": "持續教育",
-              "岗位方向": "效果複評與安全",
-              "说明": "2026專業技術資格目錄107/209/381；考試級別、資格、機構職責分別核，不對應美國OTA執照。"
+              "学历段": "進階",
+              "岗位方向": "複核",
+              "说明": "適用執業資格依案另行核對。"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "醫院康復科",
-              "需求": "核團隊分工和病歷職責。"
+              "行业": "全體工業及服務業",
+              "需求": "可看錶 3 的發表職類。"
             },
             {
-              "行业": "康復門診",
-              "需求": "核訓練實施、患者溝通與場地。"
+              "行业": "醫療保健及社會工作服務業",
+              "需求": "比對表 18 的對應職類。"
             },
             {
-              "行业": "社群康復",
-              "需求": "核居家環境、轉介和監督。"
+              "行业": "個別用人單位",
+              "需求": "另確認值勤、津貼與獎金條件。"
             }
           ],
-          "china_intl": "2026衛生專業技術資格考試目錄｜https://www.21wecan.com/wsrcw/c100193/202511/1002724.shtml",
-          "china_name_row": "中國工資：醫療康復行業背景與助理缺口",
-          "china_open": "大陸康復作業治療教育、作業治療科服務及康復技師崗位可作任務對照，不等同美國OTA等級。2026衛生資格考試目錄107、209、381均為康復醫學治療技術的相應級別；按當地當年報名與機構崗位條件核驗，不能單憑證書推定治療許可權。",
-          "china_open_note": "真實活動訓練、病歷記錄及患者轉移須符合機構授權、隱私和監督要求。",
-          "china_ref": "2025年城鎮單位就業人員年平均工資情況｜https://www.stats.gov.cn/zwfwck/sjfb/202605/t20260515_1963707.html",
-          "china_salary_note": "2025行業年稅前年均和中國助理職業工資缺口分列；統計範圍為城鎮地區就業人數5人及以上的法人單位，不含個體工商戶和自由職業者。私營與非私營均值不構成個人收入區間；學校及其他僱主另核，不代填職業工資起薪或賦治療許可權。",
+          "china_intl": "美國調查方法另參考 BLS OEWS｜https://www.bls.gov/oes/",
+          "china_name_row": "臺灣薪資調查比較",
+          "china_open": "職缺條件向招募單位確認。",
+          "china_ref": "勞動部薪資原表｜https://statdb.mol.gov.tw/html/s3/svy14/i0000081435000.htm",
+          "china_salary_note": "月欄是 114 年 7 月平均經常性薪資，年欄是 113 年全年在職者平均所得，均為新臺幣。",
           "china_salary_table": [
             {
-              "城市/区间": "中國資料狀態",
-              "月薪参考": {
-                "$item": "occupational-therapy-assistants.china-salary.career-snapshot-primary-locale.1",
-                "block": "china-salary",
-                "copy_key": "career.item.career-snapshot-primary-locale",
-                "type": "prose"
-              }
+              "城市/区间": "表 3｜工業及服務業",
+              "月薪参考": "39,005 元"
             },
             {
-              "城市/区间": "公開來源覆蓋",
-              "月薪参考": "不足以支援該職業的精確工資"
+              "城市/区间": "表 18｜醫療保健及社會工作服務業",
+              "月薪参考": "39,005 元"
             },
             {
-              "城市/区间": "使用邊界",
-              "月薪参考": "不得用其他職業或泛崗位數字替代"
+              "城市/区间": "同地相近職級",
+              "月薪参考": "按書面待遇及每月固定津貼比較。"
             }
           ],
-          "china_soc_row": {
-            "$item": "occupational-therapy-assistants.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": "2025年城鎮單位就業人員年平均工資情況｜https://www.stats.gov.cn/zwfwck/sjfb/202605/t20260515_1963707.html",
-          "ui": {
-            "ai_heading": "工具與責任邊界",
-            "driver_heading": "影響因素",
-            "official_heading": "中國工資資料狀態",
-            "scenario_caption": "不以不可得的精確數字替代證據。",
-            "scenario_heading": "場景化判斷",
-            "scenario_interpretation_label": "解釋",
-            "scenario_role_label": "崗位方向",
-            "scenario_value_label": "資料狀態"
-          },
-          "us_growth": "21.5%",
-          "us_median": "$72,300"
+          "china_soc_row": "依主計總處分類，使用實際工作內容核對。",
+          "us_growth": "美國就業預測見下方獨立資料。",
+          "us_median": "美國薪資統計與臺灣表列分開閱讀。"
         }
       },
       "career_snapshot_secondary_locale": {
@@ -15029,12 +14596,12 @@
             "说明": "31-2011單項總體預測，OOH21%為舍入，非AI歸因。"
           },
           {
-            "指标": "就業崗位空缺（平均年度）",
+            "指标": "就業職務空缺（平均年度）",
             "数值": "8,100/年",
             "说明": "31-2011單項年均含替補空缺，非淨增11200或組合8600。"
           }
         ],
-        "boundary": "美國31-2011助理單項；輔助員31-2012和組合職業不得代替助理。工資分位不是起薪或中國工資。",
+        "boundary": "臺灣數字以本頁勞動部職類薪資表為準。",
         "direct_answer": {
           "$join": [
             "美國助理2025年薪中位72,300美元、就業52,200人；2025—2035總體增長21.5%、年均8,100空缺含替補，非AI歸因。",
@@ -15049,7 +14616,7 @@
         },
         "factor_rows": [
           {
-            "answer": "核目標州執照、治療師監督及機構許可權。",
+            "answer": "核目標州執照、治療師監督及機構權限。",
             "factor": "許可和監督"
           },
           {
@@ -15057,14 +14624,14 @@
             "factor": "場景與工時"
           },
           {
-            "answer": "治療活動、患者轉移和記錄責任影響報價。",
+            "answer": "治療活動、患者轉移和紀錄責任影響報價。",
             "factor": "訓練和職責"
           }
         ],
         "factors_heading": "影響實際報價的因素",
         "growth": "21.5%",
         "heading": "美國作業治療助理：2025工資與就業",
-        "industry_heading": "行業與崗位差異",
+        "industry_heading": "行業與職務差異",
         "industry_period": "2025年5月",
         "industry_rows": [
           {
@@ -15092,8 +14659,8 @@
         "interpretation_heading": "如何解讀",
         "interpretation_rows": [
           {
-            "answer": "中位數是該調查覆蓋人群的工資分佈中點，不是統一起薪、個人實發收入或合同報價。",
-            "question": "中位工資是入職報價嗎？"
+            "answer": "中位數是該調查覆蓋族羣的工資分佈中點，不是統一起薪、個人實發收入或契約報價。",
+            "question": "中位工資是到職報價嗎？"
           },
           {
             "answer": {
@@ -15132,8 +14699,8 @@
             "question": "組合職業空缺屬於助理嗎？"
           },
           {
-            "answer": "不能。崗位對映、許可、工時和地區不同。",
-            "question": "中國崗位能按美元換算嗎？"
+            "answer": "不能。職務對映、許可、工時和地區不同。",
+            "question": "核對交接紀錄的版本、責任與適用範圍。"
           }
         ],
         "median": "$72,300",
@@ -15166,7 +14733,7 @@
           },
           {
             "equivalent": "不推算個人月薪",
-            "interpretation": "中位數是該調查覆蓋人群的工資分佈中點，不是統一起薪、個人實發收入或合同報價。",
+            "interpretation": "中位數是該調查覆蓋族羣的工資分佈中點，不是統一起薪、個人實發收入或契約報價。",
             "label": "中位數",
             "value": "$72,300"
           },
@@ -15189,7 +14756,7 @@
           }
         ]
       },
-      "definition_block": "本頁介紹美國O*NET 31-2011.00作業治療助理（OTA）。美國任務資料包括在作業治療師指導下參與活動選擇、日常能力觀察評價、計劃實施與反饋調整；具體評估、計劃、簽署和監督許可權按目標州及機構核驗，任務清單不授予許可權。",
+      "definition_block": "職能治療部門的支援工作可能整理活動材料、環境、預約和掛帳。若職缺涉及治療業務，須分清依法執業的具法定資格的職能治療師與一般行政助理。",
       "faq_block": {
         "items": {
           "$item": "occupational-therapy-assistants.sources.faq-block.1",
@@ -15205,33 +14772,18 @@
           "copy_key": "career.item.fermat-decision-card",
           "type": "prose"
         },
-        "summary": "先分清美國OTA與輔助員、作業治療師的路徑，再用給定記錄核對題了解任務興趣；大陸教育、職稱和崗位另列核驗。",
-        "title": "作業治療助理"
+        "summary": "行政或材料準備可先試紙面點收；有治療責任的職缺要查對應法定資格。",
+        "title": "先分教具支援及專業治療"
       },
       "fit_decision_checklist": {
-        "boundary": {
-          "$item": "occupational-therapy-assistants.quick-decision.fit-decision-checklist.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "how": {
-          "$item": "occupational-therapy-assistants.quick-decision.fit-decision-checklist.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "occupational-therapy-assistants.quick-decision.fermat-decision-card.1",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        }
+        "boundary": "整理輔具或活動材料不授個案評估、修改治療目標或教病人自行操作的權限。",
+        "how": "試做不含治療指示的教具點收單，再看招募所需資格。",
+        "suit": "能照主管安排把教具點收完整，有缺件時先查而非自行替換個案用品。"
       },
       "hero": {
-        "h1": "作业治疗助理",
-        "quick_answer": "本页介绍美国O*NET 31-2011.00作业治疗助理（OTA）。美国任务资料包括在作业治疗师指导下参与活动选择、日常能力观察评价、计划实施与反馈调整；具体评估、计划、签署和监督权限按目标州及机构核验，任务清单不授予权限。",
-        "title": "作业治疗助理"
+        "h1": "職能治療支援人員",
+        "quick_answer": "如果喜歡準備活動和配合跨組交接，先問職缺是否全是行政或含法定業務。",
+        "title": "職能治療支援人員"
       },
       "market_signal_card": {
         "context_links": [
@@ -15277,7 +14829,7 @@
               "copy_key": "career.item.market-signal-card",
               "type": "prose"
             },
-            "metric": "2025在崗人數",
+            "metric": "2025在職人數",
             "occupation_scope": "美國SOC 31-2011助理",
             "source_id": "ep",
             "value": "約52,200"
@@ -15286,7 +14838,7 @@
             "geography": "美國",
             "horizon": "2025—2035年",
             "interpretation": "31-2011總體預測非AI因果，淨增11200與年均8100含替補空缺分清。",
-            "limitation": "總體預測，不是當前招聘、AI因果或個人錄用保證。",
+            "limitation": "總體預測，不是當前招募、AI因果或個人錄用保證。",
             "metric": "2025—2035增長",
             "occupation_scope": "美國BLS助理單項",
             "source_id": "ep",
@@ -15295,7 +14847,7 @@
           {
             "geography": "美國",
             "horizon": "2025—2035年",
-            "interpretation": "含新增及替補，不由組合8600拆分，非淨增11200或中國需求。",
+            "interpretation": "核對交接紀錄的版本、責任與適用範圍。",
             "limitation": "非AI採用、替代或個人失業機率。",
             "metric": "年均空缺",
             "occupation_scope": "美國31-2011單項；2025—2035",
@@ -15306,58 +14858,54 @@
         "schema_version": "career.outlook_transitions.v1",
         "source_links": [
           {
-            "href": "https://www.bls.gov/ooh/healthcare/occupational-therapy-assistants-and-aides.htm",
-            "id": "bls",
-            "label": "BLS助理分項",
-            "scope": "美國助理職責和就業口徑"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+            "id": "tw-b1-pay-3",
+            "label": "勞動部職類別薪資調查表 3｜工業及服務業"
           },
           {
-            "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
-            "id": "ep",
-            "label": "BLS表1.2助理單項",
-            "scope": "31-2011；2025—2035總體預測"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435018.ods",
+            "id": "tw-b1-pay-18",
+            "label": "勞動部職類別薪資調查表 18｜醫療保健及社會工作服務業"
           },
           {
-            "href": "https://www.onetonline.org/link/details/31-2012.00",
-            "id": "nbs",
-            "label": "相鄰職業O*NET任務",
-            "scope": "僅對應職業已讀任務，不授予跨職業許可權。"
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020039",
+            "id": "tw-b1-law",
+            "label": "職能治療師法"
           },
           {
-            "href": "https://www.onetonline.org/link/details/31-2021.00",
-            "id": "onet",
-            "label": "相鄰職業O*NET任務",
-            "scope": "僅對應職業已讀任務，不授予跨職業許可權。"
+            "href": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf",
+            "id": "tw-b1-class",
+            "label": "主計總處｜職業標準分類"
           }
         ],
         "transitions": [
           {
             "capability_gaps": "評估、目標和治療方案職責；另核OT認可教育與許可。",
-            "shared_capabilities": "部分溝通、觀察和記錄經驗可能相關，不能替代目標職業訓練。",
+            "shared_capabilities": "部分溝通、觀察和紀錄經驗可能相關，不能替代目標職業訓練。",
             "target_href": "/zh/career/jobs/occupational-therapists",
             "target_slug": "occupational-therapists",
-            "target_title": "作業治療師",
+            "target_title": "職能治療師",
             "transition_distance": "需核另一職業的教育、許可與實踐範圍。"
           },
           {
-            "capability_gaps": "工作區、器材、接待與例行支援；按實際崗位核條件。",
-            "shared_capabilities": "部分溝通、觀察和記錄經驗可能相關，不能替代目標職業訓練。",
+            "capability_gaps": "工作區、器材、接待與例行支援；按實際職務核條件。",
+            "shared_capabilities": "部分溝通、觀察和紀錄經驗可能相關，不能替代目標職業訓練。",
             "target_href": "/zh/career/jobs/occupational-therapy-aides",
             "target_slug": "occupational-therapy-aides",
             "target_title": "作業治療輔助員",
             "transition_distance": "需核另一職業的教育、許可與實踐範圍。"
           },
           {
-            "capability_gaps": "物理治療活動、活動能力記錄及PT協作；另核教育和許可。",
-            "shared_capabilities": "部分溝通、觀察和記錄經驗可能相關，不能替代目標職業訓練。",
+            "capability_gaps": "物理治療活動、活動能力紀錄及PT協作；另核教育和許可。",
+            "shared_capabilities": "部分溝通、觀察和紀錄經驗可能相關，不能替代目標職業訓練。",
             "target_href": "/zh/career/jobs/physical-therapist-assistants",
             "target_slug": "physical-therapist-assistants",
             "target_title": "物理治療助理",
             "transition_distance": "需核另一職業的教育、許可與實踐範圍。"
           },
           {
-            "capability_gaps": "溝通/吞嚥評估、干預及記錄；另核專業訓練與許可權。",
-            "shared_capabilities": "部分溝通、觀察和記錄經驗可能相關，不能替代目標職業訓練。",
+            "capability_gaps": "溝通/吞嚥評估、幹預及紀錄；另核專業訓練與權限。",
+            "shared_capabilities": "部分溝通、觀察和紀錄經驗可能相關，不能替代目標職業訓練。",
             "target_href": "/zh/career/jobs/speech-language-pathologists",
             "target_slug": "speech-language-pathologists",
             "target_title": "言語語言病理師",
@@ -15365,23 +14913,23 @@
           },
           {
             "capability_gaps": "職業障礙、服務計劃、資源與安置任務。",
-            "shared_capabilities": "部分溝通、觀察和記錄經驗可能相關，不能替代目標職業訓練。",
+            "shared_capabilities": "部分溝通、觀察和紀錄經驗可能相關，不能替代目標職業訓練。",
             "target_href": "/zh/career/jobs/rehabilitation-counselors",
             "target_slug": "rehabilitation-counselors",
             "target_title": "康復諮詢師",
             "transition_distance": "需核另一職業的教育、許可與實踐範圍。"
           },
           {
-            "capability_gaps": "需求評估、休閒活動治療計劃及參與記錄。",
-            "shared_capabilities": "部分溝通、觀察和記錄經驗可能相關，不能替代目標職業訓練。",
+            "capability_gaps": "需求評估、休閒活動治療計劃及參與紀錄。",
+            "shared_capabilities": "部分溝通、觀察和紀錄經驗可能相關，不能替代目標職業訓練。",
             "target_href": "/zh/career/jobs/recreational-therapists",
             "target_slug": "recreational-therapists",
             "target_title": "休閒治療師",
             "transition_distance": "需核另一職業的教育、許可與實踐範圍。"
           },
           {
-            "capability_gaps": "行政和臨床支援均存在，具體任務與許可權另核。",
-            "shared_capabilities": "部分溝通、觀察和記錄經驗可能相關，不能替代目標職業訓練。",
+            "capability_gaps": "行政和臨牀支援均存在，具體任務與權限另核。",
+            "shared_capabilities": "部分溝通、觀察和紀錄經驗可能相關，不能替代目標職業訓練。",
             "target_href": "/zh/career/jobs/medical-assistants",
             "target_slug": "medical-assistants",
             "target_title": "醫療助理",
@@ -15389,7 +14937,7 @@
           },
           {
             "capability_gaps": "日常照護、轉移、觀察並向護理人員報告；資格另核。",
-            "shared_capabilities": "部分溝通、觀察和記錄經驗可能相關，不能替代目標職業訓練。",
+            "shared_capabilities": "部分溝通、觀察和紀錄經驗可能相關，不能替代目標職業訓練。",
             "target_href": "/zh/career/jobs/nursing-assistants",
             "target_slug": "nursing-assistants",
             "target_title": "護理助理",
@@ -15411,7 +14959,7 @@
             "alternate_value": null,
             "label": "任務",
             "secondary_value": null,
-            "value": "實施或協助治療活動，觀察與記錄進展。"
+            "value": "實施或協助治療活動，觀察與紀錄進展。"
           },
           {
             "alternate_value": null,
@@ -15479,12 +15027,12 @@
             "watchout": "量表結果不等於入學、執照或僱主授權。"
           },
           {
-            "answer": "在OT-A1中區分原件與推斷，記錄是否願意做細緻核對；不據完成情況推定觀察患者的能力。",
+            "answer": "在OT-A1中區分原件與推斷，紀錄是否願意做細緻核對；不據完成情況推定觀察患者的能力。",
             "cta_href": "/zh/tests/mbti-personality-test-16-personality-types",
             "cta_label": "檢視 MBTI 型別測評",
             "evidence_level": "編輯職業探索建議；沒有本頁個體預測效度驗證",
             "id": "mbti",
-            "label": "記錄核對興趣",
+            "label": "紀錄核對興趣",
             "question": "這項反思能幫助瞭解什麼興趣或工作偏好？",
             "signals": {
               "$item": "occupational-therapy-assistants.fit.personality-fit-block.3",
@@ -15495,7 +15043,7 @@
             "watchout": "量表結果不等於入學、執照或僱主授權。"
           },
           {
-            "answer": "反思是否重視他人目標和持續支援；興趣問卷不能判定臨床價值取捨或執業資格。",
+            "answer": "反思是否重視他人目標和持續支援；興趣問卷不能判定臨牀價值取捨或執業資格。",
             "cta_href": "/zh/tests/enneagram-personality-test-nine-types",
             "cta_label": "檢視九型人格測評",
             "evidence_level": "編輯職業探索建議；沒有本頁個體預測效度驗證",
@@ -15511,7 +15059,7 @@
             "watchout": "量表結果不等於入學、執照或僱主授權。"
           },
           {
-            "answer": "列出對醫院、學校、護理或居家場景的興趣與顧慮，隨後核具體崗位班次、接觸和負荷；問卷不驗證體力。",
+            "answer": "列出對醫院、學校、護理或居家場景的興趣與顧慮，隨後核具體職務班次、接觸和負荷；問卷不驗證體力。",
             "cta_href": "/zh/tests/iq-test-intelligence-quotient-assessment",
             "cta_label": "檢視認知推理測評",
             "evidence_level": "編輯職業探索建議；沒有本頁個體預測效度驗證",
@@ -15527,12 +15075,12 @@
             "watchout": "量表結果不等於入學、執照或僱主授權。"
           },
           {
-            "answer": "只用OT-A1的完整輸入和參考，觀察自己是否願意核記錄和保留未知；不作患者活動或治療方案。",
+            "answer": "只用OT-A1的完整輸入和參考，觀察自己是否願意核紀錄和保留未知；不作患者活動或治療方案。",
             "cta_href": "/zh/tests/eq-test-emotional-intelligence-assessment",
             "cta_label": "檢視情緒能力測評",
             "evidence_level": "編輯職業探索建議；沒有本頁個體預測效度驗證",
             "id": "eq",
-            "label": "虛構案例",
+            "label": "合成案例",
             "question": "這項反思能幫助瞭解什麼興趣或工作偏好？",
             "signals": {
               "$item": "occupational-therapy-assistants.fit.personality-fit-block.6",
@@ -15543,16 +15091,16 @@
             "watchout": "量表結果不等於入學、執照或僱主授權。"
           }
         ],
-        "boundary": "測評只供探索，不證明臨床勝任；美國認可課程、實習、考試、州許可和機構授權分別核。",
-        "direct_answer": "先分別瞭解日常活動支援、記錄與團隊溝通的興趣，以及教育投入、工作接觸和監督條件。興趣線索與實際能力、法定條件及機構評估分開。",
+        "boundary": "測評只供探索，不證明臨牀勝任；美國認可課程、實習、考試、州許可和機構授權分別核。",
+        "direct_answer": "先分別瞭解日常活動支援、紀錄與團隊溝通的興趣，以及教育投入、工作接觸和監督條件。興趣線索與實際能力、法定條件及機構評估分開。",
         "directions": [
           {
-            "direction": "作業治療師",
+            "direction": "職能治療師",
             "fit_signals": "想承擔評估和計劃責任。",
             "target": {
               "href": "/zh/career/jobs/occupational-therapists",
               "slug": "occupational-therapists",
-              "title": "作業治療師"
+              "title": "職能治療師"
             },
             "watchouts": "需另核職業教育與許可，不憑標題互換。"
           },
@@ -15610,43 +15158,43 @@
         "heading": "作業治療助理適合誰？",
         "questions": [
           {
-            "answer": "先寫一項想進一步瞭解的活動及一個顧慮；用OT-A1僅核記錄一致性，再查具體專案或崗位。沒有患者訓練或真實專業反饋時，不推斷臨床能力。",
+            "answer": "先寫一項想進一步瞭解的活動及一個顧慮；用OT-A1僅核紀錄一致性，再查具體專案或職務。沒有患者訓練或真實專業反饋時，不推斷臨牀能力。",
             "question": "我願意長期陪同練日常活動嗎？"
           },
           {
-            "answer": "先寫一項想進一步瞭解的活動及一個顧慮；用OT-A1僅核記錄一致性，再查具體專案或崗位。沒有患者訓練或真實專業反饋時，不推斷臨床能力。",
+            "answer": "先寫一項想進一步瞭解的活動及一個顧慮；用OT-A1僅核紀錄一致性，再查具體專案或職務。沒有患者訓練或真實專業反饋時，不推斷臨牀能力。",
             "question": "我能觀察而非猜測動作嗎？"
           },
           {
-            "answer": "先寫一項想進一步瞭解的活動及一個顧慮；用OT-A1僅核記錄一致性，再查具體專案或崗位。沒有患者訓練或真實專業反饋時，不推斷臨床能力。",
+            "answer": "先寫一項想進一步瞭解的活動及一個顧慮；用OT-A1僅核紀錄一致性，再查具體專案或職務。沒有患者訓練或真實專業反饋時，不推斷臨牀能力。",
             "question": "我能按治療師計劃執行嗎？"
           },
           {
-            "answer": "先寫一項想進一步瞭解的活動及一個顧慮；用OT-A1僅核記錄一致性，再查具體專案或崗位。沒有患者訓練或真實專業反饋時，不推斷臨床能力。",
-            "question": "我願準確記錄進展嗎？"
+            "answer": "先寫一項想進一步瞭解的活動及一個顧慮；用OT-A1僅核紀錄一致性，再查具體專案或職務。沒有患者訓練或真實專業反饋時，不推斷臨牀能力。",
+            "question": "我願準確紀錄進展嗎？"
           },
           {
-            "answer": "先寫一項想進一步瞭解的活動及一個顧慮；用OT-A1僅核記錄一致性，再查具體專案或崗位。沒有患者訓練或真實專業反饋時，不推斷臨床能力。",
+            "answer": "先寫一項想進一步瞭解的活動及一個顧慮；用OT-A1僅核紀錄一致性，再查具體專案或職務。沒有患者訓練或真實專業反饋時，不推斷臨牀能力。",
             "question": "我能處理患者挫折與不適嗎？"
           },
           {
-            "answer": "先寫一項想進一步瞭解的活動及一個顧慮；用OT-A1僅核記錄一致性，再查具體專案或崗位。沒有患者訓練或真實專業反饋時，不推斷臨床能力。",
+            "answer": "先寫一項想進一步瞭解的活動及一個顧慮；用OT-A1僅核紀錄一致性，再查具體專案或職務。沒有患者訓練或真實專業反饋時，不推斷臨牀能力。",
             "question": "我能遵守隱私和院感嗎？"
           },
           {
-            "answer": "先寫一項想進一步瞭解的活動及一個顧慮；用OT-A1僅核記錄一致性，再查具體專案或崗位。沒有患者訓練或真實專業反饋時，不推斷臨床能力。",
+            "answer": "先寫一項想進一步瞭解的活動及一個顧慮；用OT-A1僅核紀錄一致性，再查具體專案或職務。沒有患者訓練或真實專業反饋時，不推斷臨牀能力。",
             "question": "我接受近距離和體力工作嗎？"
           },
           {
-            "answer": "先寫一項想進一步瞭解的活動及一個顧慮；用OT-A1僅核記錄一致性，再查具體專案或崗位。沒有患者訓練或真實專業反饋時，不推斷臨床能力。",
+            "answer": "先寫一項想進一步瞭解的活動及一個顧慮；用OT-A1僅核紀錄一致性，再查具體專案或職務。沒有患者訓練或真實專業反饋時，不推斷臨牀能力。",
             "question": "我願意學習適用判據和團隊報告要求嗎？"
           },
           {
-            "answer": "先寫一項想進一步瞭解的活動及一個顧慮；用OT-A1僅核記錄一致性，再查具體專案或崗位。沒有患者訓練或真實專業反饋時，不推斷臨床能力。",
+            "answer": "先寫一項想進一步瞭解的活動及一個顧慮；用OT-A1僅核紀錄一致性，再查具體專案或職務。沒有患者訓練或真實專業反饋時，不推斷臨牀能力。",
             "question": "我願與跨專業團隊溝通嗎？"
           },
           {
-            "answer": "先寫一項想進一步瞭解的活動及一個顧慮；用OT-A1僅核記錄一致性，再查具體專案或崗位。沒有患者訓練或真實專業反饋時，不推斷臨床能力。",
+            "answer": "先寫一項想進一步瞭解的活動及一個顧慮；用OT-A1僅核紀錄一致性，再查具體專案或職務。沒有患者訓練或真實專業反饋時，不推斷臨牀能力。",
             "question": "我能投入課程、實習和許可路徑嗎？"
           }
         ],
@@ -15659,13 +15207,13 @@
             "tone": "positive"
           },
           {
-            "body": "近距離照護、負荷或教育投入有顧慮時，先核具體崗位/專案條件。",
+            "body": "近距離照護、負荷或教育投入有顧慮時，先核具體職務/專案條件。",
             "id": "caution",
-            "label": "觀察記錄",
+            "label": "觀察紀錄",
             "tone": "caution"
           },
           {
-            "body": "完成下方OT-A1四項記錄核對，寫出未知項及下一步資料問題。",
+            "body": "完成下方OT-A1四項紀錄核對，寫出未知項及下一步資料問題。",
             "id": "experiment",
             "label": "守監督邊界",
             "tone": "action"
@@ -15673,49 +15221,29 @@
         ],
         "source_links": [
           {
-            "href": "https://www.onetonline.org/link/details/31-2011.00",
-            "label": "O*NET作業治療助理",
-            "usage": "職業任務與能力；量表解釋為編輯建議。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+            "id": "tw-b1-pay-3",
+            "label": "勞動部職類別薪資調查表 3｜工業及服務業"
           },
           {
-            "href": "https://www.onetonline.org/link/details/31-2011.00",
-            "label": "O*NET作業治療助理",
-            "usage": "職業任務與能力；量表解釋為編輯建議。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435018.ods",
+            "id": "tw-b1-pay-18",
+            "label": "勞動部職類別薪資調查表 18｜醫療保健及社會工作服務業"
           },
           {
-            "href": "https://www.onetonline.org/link/details/31-2011.00",
-            "label": "O*NET作業治療助理",
-            "usage": "職業任務與能力；量表解釋為編輯建議。"
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020039",
+            "id": "tw-b1-law",
+            "label": "職能治療師法"
           },
           {
-            "href": "https://www.onetonline.org/link/details/31-2011.00",
-            "label": "O*NET作業治療助理",
-            "usage": "職業任務與能力；量表解釋為編輯建議。"
-          },
-          {
-            "href": "https://www.onetonline.org/link/details/31-2011.00",
-            "label": "O*NET作業治療助理",
-            "usage": "職業任務與能力；量表解釋為編輯建議。"
-          },
-          {
-            "href": "https://www.onetonline.org/link/details/31-2011.00",
-            "label": "O*NET作業治療助理",
-            "usage": "職業任務與能力；量表解釋為編輯建議。"
-          },
-          {
-            "href": "https://www.onetonline.org/link/details/31-2011.00",
-            "label": "O*NET作業治療助理",
-            "usage": "職業任務與能力；量表解釋為編輯建議。"
-          },
-          {
-            "href": "https://www.onetonline.org/link/details/31-2011.00",
-            "label": "O*NET作業治療助理",
-            "usage": "職業任務與能力；量表解釋為編輯建議。"
+            "href": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf",
+            "id": "tw-b1-class",
+            "label": "主計總處｜職業標準分類"
           }
         ]
       },
       "primary_cta": {
-        "entry_surface": "职业资料与兴趣测评入口",
+        "entry_surface": "career_job_detail",
         "href": {
           "$link": "occupational-therapy-assistants.navigation.links.1",
           "block": "navigation",
@@ -15724,10 +15252,10 @@
           "field": "url"
         },
         "label": "探索你的職業活動興趣",
-        "source_page_type": "职业资料页",
+        "source_page_type": "career_job_detail",
         "subject_key": "occupational-therapy-assistants",
-        "subject_kind": "作业治疗助理",
-        "target_action": "用RIASEC反思活动兴趣，不测试临床能力",
+        "subject_kind": "career_job",
+        "target_action": "start_riasec_test",
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": {
@@ -15737,16 +15265,16 @@
         "type": "list"
       },
       "riasec_fit_block": {
-        "fit_interest": "能按治療計劃指導訓練、記錄客觀進展，並在異常時求助治療師。",
+        "fit_interest": "能按治療計劃指導訓練、紀錄客觀進展，並在異常時求助治療師。",
         "interest": "喜歡與當事人一起練實際生活活動，耐心觀察小步變化。",
         "riasec": "O*NET職業興趣環境中的社會型S、常規型C和現實型R可用於探索任務偏好；不是個體治療能力或許可證明。",
-        "riasec_short": "S/C/R：助人、流程記錄與實際活動。"
+        "riasec_short": "S/C/R：助人、流程紀錄與實際活動。"
       },
       "source_card": {
         "eeat_signals": {
-          "author": "费马测试编辑部",
-          "source": "BLS/O*NET美國職責、工資和預測；AOTA/ACOTE/NBCOT教育資格；國家統計局行業均值；大陸考試目錄及學校、科室、歷史崗位原頁。",
-          "updated_at": "2026-11-09；统计期、法域及原证范围分别列示。"
+          "author": "費馬測試編輯部",
+          "source": "臺灣數字以本頁勞動部職類薪資表為準。",
+          "updated_at": "2026-11-09；統計期、法域及原證範圍分別列示。"
         },
         "note": {
           "$join": [
@@ -15803,17 +15331,88 @@
           }
         ]
       },
-      "work_context_block": "常在診所、護理機構、醫院、學校或居家服務中與當事人近距離工作，需重視感染控制、轉移安全和記錄。"
+      "work_context_block": "衛生福利部、考選部、職能治療師法、職能治療師、職能治療所、執業登記、復健部門、輔具交接、環境整理。可用活動教具的通用點收表練習，不自行決定個人輔具或治療內容。"
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
+      "interface.ai_impact.actions.heading": "不同族羣應該如何應對？",
+      "interface.ai_impact.differences.change_label": "AI 主要改變",
+      "interface.ai_impact.differences.heading": "不同工作方向受到的影響為什麼不同？",
+      "interface.ai_impact.differences.human_responsibility_label": "仍由人負責",
+      "interface.ai_impact.evidence.conclusion_label": "主要結論",
+      "interface.ai_impact.evidence.heading": "為什麼就業證據會得出不同結論？",
+      "interface.ai_impact.evidence.limitation_label": "使用限制",
+      "interface.ai_impact.evidence.source_link_label": "檢視來源 ↗",
+      "interface.ai_impact.evidence.study_scope_label": "研究對象",
+      "interface.ai_impact.heading": "AI 對職業的影響",
+      "interface.ai_impact.method_cards_label": "AI 影響判斷層次",
+      "interface.ai_impact.questions.heading": "關於 AI 與職業發展的常見問題",
+      "interface.ai_impact.questions.source_label": "來源：",
+      "interface.ai_impact.questions.source_link_label": "原始資料 ↗",
+      "interface.ai_impact.responsibility.heading": "AI 進入專業流程後，責任鏈不能斷",
+      "interface.ai_impact.risks.control_label": "控制方式：",
+      "interface.ai_impact.risks.heading": "使用 AI 的專業風險",
+      "interface.ai_impact.sources.heading": "權威來源與使用邊界",
+      "interface.ai_impact.tasks.caption": "職業任務受到人工智慧影響的比較",
+      "interface.ai_impact.tasks.change_header": "當前變化",
+      "interface.ai_impact.tasks.direction_header": "工作方向",
+      "interface.ai_impact.tasks.heading": "任務影響矩陣",
+      "interface.ai_impact.tasks.human_control_header": "人的控制點",
+      "interface.ai_impact.tasks.task_header": "任務",
+      "interface.china_salary.section_label": "臺灣數字以本頁勞動部職類薪資表為準。",
+      "interface.china_salary.sources_label": "臺灣數字以本頁勞動部職類薪資表為準。",
+      "interface.direction_comparison.conclusion_heading": "怎麼選",
+      "interface.direction_comparison.evidence_label": "職業方向比較依據",
+      "interface.direction_comparison.table.caption": "職業方向、工作產出與選擇條件比較",
+      "interface.direction_comparison.table.choice_header": "更適合什麼選擇",
+      "interface.direction_comparison.table.direction_header": "職業方向",
+      "interface.direction_comparison.table.distinction_header": "關鍵區別",
+      "interface.direction_comparison.table.work_output_header": "核心工作與產出",
+      "interface.fit.assessment_misuse_label": "別這樣用：",
+      "interface.fit.assessments_heading": "不要用一個測試替你決定職業",
+      "interface.fit.direction_caution_label": "注意：",
+      "interface.fit.direction_match_label": "更匹配：",
       "interface.fit.directions_heading": "可探索的相鄰方向",
+      "interface.fit.interest_baseline_label": "O*NET 職業興趣基線",
       "interface.fit.interest_code_heading": "興趣傾向",
+      "interface.fit.interest_experience_heading": "這類工作的興趣體驗",
+      "interface.fit.questions_heading": "職業適配常見問題",
+      "interface.fit.related_career_label": "檢視相關職業：",
+      "interface.navigation.desktop_heading": "職業檔案",
+      "interface.navigation.mobile_heading": "目錄",
+      "interface.outlook.capability_gaps_label": "需補足",
+      "interface.outlook.detail_link_label": "檢視職業詳情",
+      "interface.outlook.evidence_heading": "三類資料，三種不同口徑",
+      "interface.outlook.evidence_limitation_label": "不能說明",
+      "interface.outlook.shared_capabilities_label": "可遷移",
+      "interface.outlook.transitions_heading": "現有能力可以遷移到哪裡？",
+      "interface.outlook.transitions_intro": "這些是能力鄰近關係，不代表自動晉升或無需補課。",
+      "interface.path.competence_ladder_heading": "能力階梯：晉升看什麼證據？",
+      "interface.path.credential_boundary_label": "資格邊界",
+      "interface.path.next_step_label": "下一步",
+      "interface.path.promotion_evidence_label": "晉升證據",
+      "interface.path.responsibilities_label": "典型職責",
+      "interface.profile.comparison.dimension_header": "維度",
+      "interface.profile.comparison.primary_header": "主要方向",
+      "interface.profile.comparison.secondary_header": "比較方向",
+      "interface.profile.responsibilities_heading": "核心工作",
+      "interface.quick_decision.caution_heading": "哪些情況應慎重考慮職能治療支援人員？",
+      "interface.quick_decision.experiment_heading": "如何用紙筆試做評估自己是否適合？",
+      "interface.quick_decision.suit_heading": "哪些工作習慣有助於適應職能治療支援人員？",
+      "interface.risk.affected_roles_label": "主要職務",
+      "interface.risk.consequence_label": "可能後果",
+      "interface.risk.evidence_label": "依據",
+      "interface.risk.mitigation_label": "降低風險",
+      "interface.risk.scenario_label": "典型場景",
+      "interface.sources.heading": "資料來源",
+      "interface.sources.limitation_label": "使用限制",
+      "interface.sources.original_source_link_label": "檢視原始資料",
       "interface.us_salary.industry.industry_header": "行業",
       "interface.us_salary.industry.interpretation_header": "如何解讀",
       "interface.us_salary.section_label": "美國工資",
       "interface.us_salary.sources_label": "資料來源"
     },
+    "locale": "zh-TW",
     "native_items": [
       {
         "block": "path",
@@ -15831,13 +15430,6 @@
       },
       {
         "block": "path",
-        "copy_key": "career.item.entry-work-sample-data",
-        "id": "occupational-therapy-assistants.path.entry-work-sample-data.3",
-        "location": "entry_decisions",
-        "type": "notice"
-      },
-      {
-        "block": "path",
         "copy_key": "career.item.entry-portfolio",
         "id": "occupational-therapy-assistants.path.entry-portfolio.6",
         "location": "entry_decisions",
@@ -15849,20 +15441,6 @@
         "id": "occupational-therapy-assistants.path.interview-probation.7",
         "location": "entry_decisions",
         "type": "table"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.seven-day-trial",
-        "id": "occupational-therapy-assistants.path.seven-day-trial.8",
-        "location": "entry_decisions",
-        "type": "timeline"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.seven-day-decision",
-        "id": "occupational-therapy-assistants.path.seven-day-decision.9",
-        "location": "entry_decisions",
-        "type": "list"
       },
       {
         "block": "path",
@@ -15891,6 +15469,20 @@
         "id": "occupational-therapy-assistants.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "occupational-therapy-assistants.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "occupational-therapy-assistants.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": {
@@ -15902,13 +15494,13 @@
     },
     "section_titles": {
       "ai-impact": "AI影響度",
-      "china-salary": "中國大陸薪資參考",
+      "china-salary": "臺灣職類薪資",
       "direction-comparison": "職業方向比較",
-      "fit": "職業適配指南",
+      "fit": "工作適合度指南",
       "market-signals": "職業前景與相關職業轉向",
-      "navigation": "下一步与相关入口",
+      "navigation": "下一步與相關入口",
       "path": "入行、資格與職業發展",
-      "profile": "職業畫像",
+      "profile": "職務概況",
       "quick-decision": "快速判斷",
       "risk": "工作壓力、風險與職業邊界",
       "source-register": "資料來源",
@@ -15922,8 +15514,8 @@
         "derivation": null,
         "display_value": "31-2011.00",
         "fact_id": "official-code",
-        "market": "美国",
-        "measure": "O*NET-SOC 职业代码",
+        "market": "美國",
+        "measure": "O*NET-SOC 職業代碼",
         "occupation_scope": "O*NET 31-2011.00 Occupational Therapy Assistants",
         "period": "O*NET 2026 occupational profile; accessed 2026-08-31",
         "source_refs": [
@@ -15932,10 +15524,10 @@
       },
       {
         "derivation": null,
-        "display_value": "官方职责范围已冻结",
+        "display_value": "官方職責範圍已凍結",
         "fact_id": "official-scope",
-        "market": "美国",
-        "measure": "职业身份范围",
+        "market": "美國",
+        "measure": "職業身分範圍",
         "occupation_scope": "O*NET 31-2011.00 Occupational Therapy Assistants",
         "period": "O*NET 2026 occupational profile; accessed 2026-08-31",
         "source_refs": [
@@ -15946,7 +15538,7 @@
         "derivation": null,
         "display_value": "72,300美元/年",
         "fact_id": "us-annual-2025",
-        "market": "美国",
+        "market": "美國",
         "measure": "annual median wage",
         "occupation_scope": "O*NET 31-2011.00 Occupational Therapy Assistants",
         "period": "2025年5月",
@@ -15958,7 +15550,7 @@
         "derivation": null,
         "display_value": "52,200人",
         "fact_id": "us-employment-2024",
-        "market": "美国",
+        "market": "美國",
         "measure": "employment",
         "occupation_scope": "O*NET 31-2011.00 Occupational Therapy Assistants",
         "period": "2025年",
@@ -15970,60 +15562,60 @@
         "derivation": null,
         "display_value": "21.5%",
         "fact_id": "us-growth-2024-2034",
-        "market": "美国",
+        "market": "美國",
         "measure": "projected employment growth",
-        "occupation_scope": "31-2011助理单项总体预测，非AI归因",
+        "occupation_scope": "31-2011助理單項總體預測，非AI歸因",
         "period": "2025—2035年",
         "source_refs": [
           "bls-ep-2025"
         ]
       },
       {
-        "derivation": "官方8.1千人乘1000，非由组合8.6千拆分。",
+        "derivation": "官方8.1千人乘1000，非由組合8.6千拆分。",
         "display_value": "8,100/年",
         "fact_id": "us-openings-2024-2034",
-        "market": "美国",
-        "measure": "年均空缺（含替补），非净新增",
-        "occupation_scope": "31-2011助理单项，非31-2010组合",
+        "market": "美國",
+        "measure": "年均空缺（含替補），非淨新增",
+        "occupation_scope": "31-2011助理單項，非31-2010組合",
         "period": "2025—2035年",
         "source_refs": [
           "bls-ep-2025"
         ]
       },
       {
-        "derivation": null,
-        "display_value": "146,266元/年（稅前）",
-        "fact_id": "cn-health-nonprivate-2025",
-        "market": "中国大陆",
-        "measure": "城镇非私营单位卫生和社会工作行业年平均工资",
-        "occupation_scope": "仅医疗康复雇主方向宽行业背景，含其他岗位非助理职业工资；学校及其他雇主另核",
-        "period": "2025年",
-        "source_refs": [
-          "nbs-2025-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "75,631元/年（税前）",
-        "fact_id": "cn-health-private-2025",
-        "market": "中国大陆",
-        "measure": "城镇私营单位卫生和社会工作行业年平均工资",
-        "occupation_scope": "仅医疗康复雇主方向宽行业背景，含其他岗位非助理职业工资；学校及其他雇主另核",
-        "period": "2025年",
-        "source_refs": [
-          "nbs-2025-wages"
-        ]
-      },
-      {
-        "derivation": "原42%编辑分数撤回：25/25/75档位缺少任务效果依据；不编造替代分数。",
-        "display_value": "暂无已核定量估计",
+        "derivation": "原42%編輯分數撤回：25/25/75檔位缺少任務效果依據；不編造替代分數。",
+        "display_value": "暫無已審定量估計",
         "fact_id": "fermatmind-ai-impact-estimate",
-        "market": "不限定单一地区；依赖具体组织场景",
-        "measure": "任务级AI证据状态",
-        "occupation_scope": "作业治疗助理",
+        "market": "不限定單一地區；依賴具體組織場景",
+        "measure": "任務級AI證據狀態",
+        "occupation_scope": "作業治療助理",
         "period": "2026-11-09",
         "source_refs": [
           "source-fermatmind-ai-rubric"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "每月 39,005 元；全年 54.2 萬元",
+        "fact_id": "tw-pay-b1-3",
+        "market": "臺灣",
+        "measure": "平均經常性薪資及平均全年薪資所得",
+        "occupation_scope": "物理、職能(復健)治療技術員；工業及服務業",
+        "period": "114 年 7 月及 113 年全年",
+        "source_refs": [
+          "tw-b1-pay-3"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "每月 39,005 元；全年 54.2 萬元",
+        "fact_id": "tw-pay-b1-18",
+        "market": "臺灣",
+        "measure": "平均經常性薪資及平均全年薪資所得",
+        "occupation_scope": "物理、職能(復健)治療技術員；醫療保健及社會工作服務業",
+        "period": "114 年 7 月及 113 年全年",
+        "source_refs": [
+          "tw-b1-pay-18"
         ]
       }
     ]
@@ -16036,9 +15628,9 @@
       "label": "AI影響度"
     },
     "badges": [
-      "作業治療助理 · O*NET 31-2011.00",
-      "在治療師指導下實施活動訓練",
-      "與輔助員的職責和資格不同"
+      "臺灣職務指南",
+      "勞動部職類別薪資",
+      "離線紙本練習"
     ],
     "metrics": [
       {
@@ -16057,7 +15649,7 @@
         "availability": "available",
         "fact_ref": "us-employment-2024",
         "key": "us_employment",
-        "label": "美國在崗人數"
+        "label": "美國在職人數"
       },
       {
         "availability": "available",
@@ -16066,10 +15658,10 @@
         "label": "助理年均空缺（含替補）"
       },
       {
-        "availability": "available",
-        "fact_ref": "cn-health-nonprivate-2025",
+        "availability": "missing",
+        "fact_ref": null,
         "key": "china_pay",
-        "label": "醫療康復行業寬參考·非私營"
+        "label": "臺灣薪資見職類調查"
       }
     ]
   },
@@ -16077,17 +15669,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "瞭解作業治療助理如何實施活動訓練、記錄進展，以及美國2025工資與就業、NBCOT考試資格、州執照和中國崗位邊界。"
+      "text": "看臺灣職能治療部門的材料點交和行政支援，分清依法執業的治療師與一般行政助理。紙上題只核教具件數，並說明公表統計的薪資範圍。"
     },
     "title": {
       "availability": "available",
-      "text": "作業治療助理：職責、工資、認證與入行"
+      "text": "職能治療支援能做哪些事？臺灣部門分工"
     }
   },
-  "source_content_sha256": "f4c28e97df24c320ebd9dc0daa3fc137f1c32eba13cd22cd0fdfca5a93bafcee",
+  "source_content_sha256": "38d7c05a4044802a9c15b8851fa2e94ace98b17a2940b4b8db4aca897fe1e322",
   "subject": {
     "canonical_slug": "occupational-therapy-assistants",
-    "name": "作業治療助理",
-    "summary": "作業治療助理在作業治療師指導下實施活動訓練、觀察參與者反應、記錄進展並反饋以調整計劃；教育、認證和州許可按所在地核。"
+    "name": "職能治療支援人員",
+    "summary": "職能治療部門的支援工作可能整理活動材料、環境、預約和掛帳。若職缺涉及治療業務，須分清依法執業的具法定資格的職能治療師與一般行政助理。"
   }
 }

@@ -78,6 +78,18 @@ final class CareerAccountantsZhFactsTest extends TestCase
 
                 continue;
             }
+            $localReferenceHosts = [
+                'b2-local-0' => 'www.stats.gov.cn',
+                'b2-local-1' => 'kjs.mof.gov.cn',
+                'b2-local-2' => 'kjs.mof.gov.cn',
+            ];
+            if (isset($localReferenceHosts[$source['id']])) {
+                self::assertNotSame('', trim($source['name']));
+                self::assertStringStartsWith('https://', $source['url']);
+                self::assertSame($localReferenceHosts[$source['id']], parse_url($source['url'], PHP_URL_HOST));
+
+                continue;
+            }
             foreach (['publisher', 'market', 'period', 'evidence_type', 'scope', 'limitation', 'accessed_at'] as $field) {
                 self::assertIsString($source[$field] ?? null, "{$source['id']} 缺少 {$field}");
                 self::assertNotSame('', trim($source[$field]), "{$source['id']} 的 {$field} 为空");

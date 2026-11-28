@@ -2,6 +2,12 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
+      "fact:b2-wage-0": {
+        "status": "pending_mapping"
+      },
+      "fact:b2-wage-1": {
+        "status": "pending_mapping"
+      },
       "fact:cn-business-nonprivate-wage": {
         "status": "pending_mapping"
       },
@@ -51,18 +57,6 @@
         "status": "pending_mapping"
       },
       "item:market-research-analysts.ai-impact.ai-impact-table.8": {
-        "status": "pending_mapping"
-      },
-      "item:market-research-analysts.china-salary.career-snapshot-primary-locale.1": {
-        "status": "pending_mapping"
-      },
-      "item:market-research-analysts.china-salary.career-snapshot-primary-locale.2": {
-        "status": "pending_mapping"
-      },
-      "item:market-research-analysts.china-salary.career-snapshot-primary-locale.3": {
-        "status": "pending_mapping"
-      },
-      "item:market-research-analysts.china-salary.career-snapshot-primary-locale.4": {
         "status": "pending_mapping"
       },
       "item:market-research-analysts.direction-comparison.adjacent-career-comparison-table.1": {
@@ -125,15 +119,6 @@
       "item:market-research-analysts.path.career-path-block.1": {
         "status": "pending_mapping"
       },
-      "item:market-research-analysts.path.career-path-block.2": {
-        "status": "pending_mapping"
-      },
-      "item:market-research-analysts.path.career-path-block.3": {
-        "status": "pending_mapping"
-      },
-      "item:market-research-analysts.path.career-path-block.4": {
-        "status": "pending_mapping"
-      },
       "item:market-research-analysts.path.career-path-block.5": {
         "status": "pending_mapping"
       },
@@ -146,13 +131,16 @@
       "item:market-research-analysts.path.career-path-block.8": {
         "status": "pending_mapping"
       },
+      "item:market-research-analysts.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:market-research-analysts.path.entry-work-sample-data.2": {
+        "status": "pending_mapping"
+      },
       "item:market-research-analysts.profile.career-quick-answers-block.8": {
         "status": "pending_mapping"
       },
       "item:market-research-analysts.profile.career-quick-answers-block.9": {
-        "status": "pending_mapping"
-      },
-      "item:market-research-analysts.profile.definition-block.1": {
         "status": "pending_mapping"
       },
       "item:market-research-analysts.profile.definition-block.10": {
@@ -170,22 +158,7 @@
       "item:market-research-analysts.profile.responsibilities-block.4": {
         "status": "pending_mapping"
       },
-      "item:market-research-analysts.profile.work-context-block.5": {
-        "status": "pending_mapping"
-      },
       "item:market-research-analysts.profile.work-context-block.6": {
-        "status": "pending_mapping"
-      },
-      "item:market-research-analysts.quick-decision.fermat-decision-card.1": {
-        "status": "pending_mapping"
-      },
-      "item:market-research-analysts.quick-decision.fermat-decision-card.2": {
-        "status": "pending_mapping"
-      },
-      "item:market-research-analysts.quick-decision.fermat-decision-card.3": {
-        "status": "pending_mapping"
-      },
-      "item:market-research-analysts.quick-decision.fermat-decision-card.4": {
         "status": "pending_mapping"
       },
       "item:market-research-analysts.risk.career-risk-cards.1": {
@@ -7198,68 +7171,11 @@
   },
   "blocks": [
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.quick-decision",
       "id": "quick-decision",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "以下判断针对市场研究分析师与营销专员的研究与营销方式，不预测录用、资格、授权或合同结果。"
-            ]
-          },
-          "id": "market-research-analysts.quick-decision.fermat-decision-card.1",
-          "source_refs": [
-            "onet-summary"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "市场研究分析师与营销专员的核心是用数据支持市场与营销决策：界定研究问题与目标市场，设计问卷、访谈或实验并收集一手与二手数据，收集竞争者、价格、销售与分销方法信息，分析数据与网络指标，评估营销活动与渠道效果，形成定位、定价与推广建议，编制报告与预测，并可能采用搜索营销策略提升搜索引擎排名与目标市场可见度。"
-            ]
-          },
-          "id": "market-research-analysts.quick-decision.fermat-decision-card.2",
-          "source_refs": [
-            "onet-tasks"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "完全虚构的任务包：给出一份虚构的市场与销售数据（含 1 份调研目标与样本说明、1 组渠道与销售指标、1 个待回答的定价或定位问题），要求在 60 分钟内写出研究设计、数据口径与分析框架、两条建议与取舍依据、验证方式与风险；不使用真实企业、客户或个人信息。"
-            ]
-          },
-          "id": "market-research-analysts.quick-decision.fermat-decision-card.3",
-          "source_refs": [
-            "onet-tasks"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "样本输出与反思：检查是否先界定研究问题与口径、是否说明样本与数据来源、是否区分事实与假设、是否给出可比较的建议与取舍；再问自己能否在业务目标与数据证据之间取舍、能否向非技术同事解释结论，以及是否愿意为建议的证据与后果负责。"
-            ]
-          },
-          "id": "market-research-analysts.quick-decision.fermat-decision-card.4",
-          "source_refs": [
-            "onet-tasks"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7267,22 +7183,6 @@
       "copy_key": "career.block.profile",
       "id": "profile",
       "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.definition-block",
-          "data": {
-            "paragraphs": [
-              "市场研究分析师明确市场问题，收集用户、竞品或行业资料，分析数据并写出证据和限制。这里的美国统计采用市场研究与营销专员合并职业行 13-1161。"
-            ]
-          },
-          "id": "market-research-analysts.profile.definition-block.1",
-          "source_refs": [
-            "onet-summary",
-            "cn-nk-market",
-            "cn-nk-insight"
-          ],
-          "type": "prose"
-        },
         {
           "availability": "available",
           "copy_key": "career.item.responsibilities-block",
@@ -7330,20 +7230,6 @@
           "copy_key": "career.item.work-context-block",
           "data": {
             "paragraphs": [
-              "关键判断：研究问题与目标是否清晰、样本与数据口径是否可靠、分析结论是否支持建议、建议是否兼顾业务约束与合规，以及结论是否越出授权或专业边界。"
-            ]
-          },
-          "id": "market-research-analysts.profile.work-context-block.5",
-          "source_refs": [
-            "onet-context"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.work-context-block",
-          "data": {
-            "paragraphs": [
               "环境与节奏：以受控室内环境为主，需大量邮件与会议沟通、长时间数据处理与报告撰写，强调精确；在截止期限与多方需求下工作，业务节奏快时压力较大。"
             ]
           },
@@ -7374,7 +7260,7 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "用公开或虚构数据写研究问题、样本、对比口径、主要发现和不能下的结论。千年舟招聘包含行业、竞品与用户研究，可作岗位例。"
+              "用公开或合成数据写研究问题、样本、对比口径、主要发现和不能下的结论。千年舟招聘包含行业、竞品与用户研究，可作岗位例。"
             ]
           },
           "id": "market-research-analysts.profile.career-quick-answers-block.8",
@@ -7607,7 +7493,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "先用完全虚构的市场与销售数据做一次离线演练，写出研究设计、分析框架、建议与验证边界，不依赖未核实的自动分析替代研究判断。"
+              "先用完全合成的市场与销售数据做一次离线演练，写出研究设计、分析框架、建议与验证边界，不依赖未核实的自动分析替代研究判断。"
             ]
           },
           "id": "market-research-analysts.ai-impact.ai-impact-table.6",
@@ -7647,82 +7533,11 @@
       ]
     },
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.china-salary",
       "id": "china-salary",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "证据不足：本次未取得安全对应13-1161.00的中国职业工资分布。租赁商务服务城镇单位均值仅作相应雇主行业背景，不证明所有公开资料均未发布，不涵盖所有市场研究行业或个体经营。"
-            ]
-          },
-          "fact_refs": [
-            "cn-business-nonprivate-wage"
-          ],
-          "id": "market-research-analysts.china-salary.career-snapshot-primary-locale.1",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "口径说明：国家统计局 2025 年租赁和商务服务业就业人员年平均工资，城镇非私营单位为 {{fact:cn-business-nonprivate-wage}}、城镇私营单位为 {{fact:cn-business-private-wage}}；全国城镇非私营单位合计为 {{fact:cn-national-nonprivate-wage}}。均为行业口径，不等于本职业中位数或起薪。"
-            ]
-          },
-          "fact_refs": [
-            "cn-business-nonprivate-wage",
-            "cn-business-private-wage",
-            "cn-national-nonprivate-wage"
-          ],
-          "id": "market-research-analysts.china-salary.career-snapshot-primary-locale.2",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "类别边界：人力资源社会保障部企业薪酬调查信息按职业/岗位分类发布，可用于查询市场与商务服务相关岗位薪酬，但本页未取得与 O*NET 13-1161.00 精确对应的条目，不作为本职业全国中位数；具体以主管部门发布为准。"
-            ]
-          },
-          "fact_refs": [
-            "cn-wage-gap"
-          ],
-          "id": "market-research-analysts.china-salary.career-snapshot-primary-locale.3",
-          "source_refs": [
-            "mohrss-wage"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "证据不足：未取得中国大陆市场研究分析师与营销专员对应的全国职业工资中位数、统计期与口径；本页仅展示行业代理并标明其为行业口径，不使用代理数字或美国数字填补。"
-            ]
-          },
-          "fact_refs": [
-            "cn-wage-gap"
-          ],
-          "id": "market-research-analysts.china-salary.career-snapshot-primary-locale.4",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7907,7 +7722,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "试验动作：用完全虚构的市场与销售数据，完成一次研究设计、分析框架、建议与验证边界的演练，请他人按记录复核。"
+              "试验动作：用完全合成的市场与销售数据，完成一次研究设计、分析框架、建议与验证边界的演练，请他人按记录复核。"
             ]
           },
           "id": "market-research-analysts.fit.riasec-fit-block.5",
@@ -8064,50 +7879,6 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "ONet本职业新聘学历回答70%本科、30%硕士；这是职业调查分布，不是Job Zone4组说明或所有雇主统一门槛。BLS通常要求本科，部分雇主要求或偏好硕士，具体岗位另核。"
-            ]
-          },
-          "id": "market-research-analysts.path.career-path-block.2",
-          "source_refs": [
-            "onet-education",
-            "bls-ooh-market"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "美国：市场研究及相关商科/传播/社会科学本科，统计、研究方法和营销课程及实习可构成准备；部分岗位要求或偏好硕士。BLS所列职业认证为自愿，不是普遍执照。中国精确资格映射未建立，不写“无统一资格”；真实数据及营销责任按法域与岗位核验。"
-            ]
-          },
-          "id": "market-research-analysts.path.career-path-block.3",
-          "source_refs": [
-            "bls-ooh-market"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "学历、职业认证与合规资格是不同状态：完成学位或取得认证不自动授予资质；涉及个人信息保护、广告合规与数据使用的结论须按适用法规与主管部门要求核对。"
-            ]
-          },
-          "id": "market-research-analysts.path.career-path-block.4",
-          "source_refs": [
-            "onet-cert",
-            "onet-education"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
               "入口阶段：在监督下练习研究设计、问卷与数据整理、基础统计与可视化、报告撰写，学习数据与合规要求并保留过程记录。"
             ]
           },
@@ -8158,6 +7929,43 @@
             "onet-summary"
           ],
           "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "entries": [
+              {
+                "id": "materials",
+                "values": [
+                  "题目资料",
+                  "示例甲组 40 人，12 人选 X；乙组 20 人，8 人选 X。题设只报告样本内比例。"
+                ]
+              },
+              {
+                "id": "task",
+                "values": [
+                  "任务",
+                  "算两组各自比例和百分点差。"
+                ]
+              }
+            ]
+          },
+          "id": "market-research-analysts.path.entry-work-sample-data.1",
+          "title": "纸面题｜分组占比",
+          "type": "cards"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "甲 30%、乙 40%，乙高 10 个百分点。此结果限于题设样本。"
+            ]
+          },
+          "id": "market-research-analysts.path.entry-work-sample-data.2",
+          "title": "纸面样答",
+          "type": "notice"
         }
       ]
     },
@@ -8186,7 +7994,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "美国 BLS 表1.2：13-1161 2025 年就业约 952,700 人，预计 2035 年约 1,019,000 人，2025—2035 年变化 +7.0%，年均约 82,000 个空缺。人数为独立取整，空缺包含替换，不是当前招聘。空缺非十年合计、净增或招聘样本，不推导录用概率。"
+              "人数为独立取整，空缺包含替换，不是当前招聘。空缺非十年合计、净增或招聘样本，不推导录用概率。"
             ]
           },
           "id": "market-research-analysts.market-signals.market-signal-card.2",
@@ -8300,32 +8108,30 @@
                 ]
               },
               {
-                "answer": "国家统计局按行业门类发布城镇单位就业人员年平均工资，未单列本职业，因此无法建立可安全映射的全国职业工资中位数；页面仅展示行业代理并标明其为行业口径：2025 年租赁和商务服务业城镇非私营单位为 110,162 元/年、城镇私营单位为 68,919 元/年，全国城镇非私营单位合计为 129,441 元/年，均不等于本职业中位数或起薪，并使用人力资源和社会保障部企业薪酬调查信息作为查询入口。",
+                "answer": "国家统计局 2025 年表 2、表 5 显示，租赁和商务服务业年平均工资为非私营 110162 元、私营 68919 元。职业级全国工资待查。市场调查和商务咨询公司可按单位实际归类参照，企业内部岗位另看雇主行业和研究职责。",
                 "id": "market-research-analysts.faq.6",
-                "question": "中国大陆薪资证据是什么？",
+                "question": "国家统计局的行业工资可以怎么参考？",
                 "question_key": "career.faq.market-research-analysts.china-pay",
                 "source_refs": [
-                  "nbs-wages",
-                  "mohrss-wage"
+                  "b2-local-0"
                 ]
               },
               {
-                "answer": "O*NET 该页显示 2025 年 BLS OEWS 年薪中位数 78,760 美元（约 37.87 美元/小时），为该职业 13-1161.00 口径；该页未展示分位工资。这是美国全国统计口径，不含个人到手收入或起薪。",
+                "answer": "行业平均工资涵盖统计范围内各类岗位。实际报价须核地区、用人单位、工时与计酬方式。",
                 "id": "market-research-analysts.faq.7",
-                "question": "美国薪资证据是什么？",
+                "question": "行业均值能代表个人工资吗？",
                 "question_key": "career.faq.market-research-analysts.us-pay",
                 "source_refs": [
-                  "onet-wages"
+                  "b2-local-0"
                 ]
               },
               {
-                "answer": "美国侧该职业属 Job Zone 4，多数岗位要求四年制学士学位、部分要求硕士并通常需相关经验；涉及数据与广告合规的结论须按适用法规核对。中国大陆：无与该 O*NET 精确对应的统一职业资格，按用人单位与行业要求核对。",
+                "answer": "岗位按用人单位的项目和工具要求招聘。访谈、问卷及样本转交按个人信息保护法核处理依据、必要范围、保存期限和权限，报告按使用场景处理识别风险。",
                 "id": "market-research-analysts.faq.8",
-                "question": "入行和训练路径是什么？",
+                "question": "在中国大陆做市场研究分析师，要核对哪些上岗条件？",
                 "question_key": "career.faq.market-research-analysts.education-path",
                 "source_refs": [
-                  "onet-education",
-                  "onet-cert"
+                  "b2-local-1"
                 ]
               },
               {
@@ -8339,7 +8145,7 @@
                 ]
               },
               {
-                "answer": "美国 BLS 表1.2：13-1161 2025 年就业约 952,700 人，预计 2035 年约 1,019,000 人，2025—2035 年变化 +7.0%，年均约 82,000 个空缺。人数为独立取整，空缺包含替换，不是当前招聘。",
+                "answer": "人数为独立取整，空缺包含替换，不是当前招聘。",
                 "id": "market-research-analysts.faq.10",
                 "question": "市场信号应如何理解？",
                 "question_key": "career.faq.market-research-analysts.outlook-transition",
@@ -8349,7 +8155,7 @@
                 ]
               },
               {
-                "answer": "若能把业务问题转化为可研究的问题并用数据支持建议，值得用一份完全虚构的市场与销售数据做一次低成本演练；转向营销经理、产品或数据方向需要补足对应业务经验与责任证据。",
+                "answer": "若能把业务问题转化为可研究的问题并用数据支持建议，值得用一份完全合成的市场与销售数据做一次低成本演练；转向营销经理、产品或数据方向需要补足对应业务经验与责任证据。",
                 "id": "market-research-analysts.faq.11",
                 "question": "这个职业值得进一步试验吗？",
                 "question_key": "career.faq.market-research-analysts.career-worth",
@@ -8755,6 +8561,24 @@
                 "period": "2025–2035",
                 "publisher": "U.S. Bureau of Labor Statistics",
                 "url": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+              },
+              {
+                "details": [],
+                "id": "b2-local-0",
+                "name": "国家统计局｜2025年城镇单位平均工资表 2、表 5",
+                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
+              },
+              {
+                "details": [],
+                "id": "b2-local-1",
+                "name": "市场监管总局｜个人信息保护法",
+                "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_f374e8245320413181742e6d1baf4366.html"
+              },
+              {
+                "details": [],
+                "id": "b2-local-2",
+                "name": "国家统计局｜抽样调查",
+                "url": "https://www.stats.gov.cn/zs/tjws/tjdc/202301/t20230101_1903786.html"
               }
             ]
           },
@@ -9297,9 +9121,7 @@
         }
       ],
       "breadcrumb": {
-        "label": {
-          "$subject": "name"
-        },
+        "label": "市场研究分析师",
         "slug": {
           "$subject": "canonical_slug"
         }
@@ -9330,12 +9152,8 @@
             "stage": "责任扩展"
           }
         ],
-        "direct_answer": {
-          "$item": "market-research-analysts.path.career-path-block.2",
-          "block": "path",
-          "copy_key": "career.item.career-path-block",
-          "type": "prose"
-        },
+        "direct_answer": "岗位按用人单位的项目和工具要求招聘。",
+        "entry_heading": "入行练习与岗位资格",
         "heading": {
           "$item": "market-research-analysts.path.career-path-block.1",
           "block": "path",
@@ -9343,117 +9161,31 @@
           "type": "prose"
         },
         "locale_requirements": {
-          "credential_boundary": {
-            "$item": "market-research-analysts.path.career-path-block.4",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          },
-          "jurisdiction": "美国本科/硕士与项目实践；数据与营销合规按法域；中国大陆按用人单位与行业要求核对",
-          "summary": {
-            "$item": "market-research-analysts.path.career-path-block.3",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          }
+          "credential_boundary": "岗位按用人单位的项目和工具要求招聘。访谈、问卷及样本转交按个人信息保护法核处理依据、必要范围、保存期限和权限，报告按使用场景处理识别风险。",
+          "jurisdiction": "中国大陆",
+          "summary": "按岗位性质核适用资格和责任人。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "id": "market-research-analysts.display.source.onet-summary",
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "scope": "身份与范围；工资就业为本职业口径。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "id": "market-research-analysts.display.source.onet-education",
-            "label": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "scope": "教育与职业准备；不等于统一学历门槛。"
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_f374e8245320413181742e6d1baf4366.html",
+            "id": "b2-local-1",
+            "label": "市场监管总局｜个人信息保护法"
           },
           {
-            "href": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "id": "market-research-analysts.display.source.onet-cert",
-            "label": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "scope": "执照与认证入口；不等于合规授权。"
+            "href": "https://www.stats.gov.cn/zs/tjws/tjdc/202301/t20230101_1903786.html",
+            "id": "b2-local-2",
+            "label": "国家统计局｜抽样调查"
           },
           {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "id": "market-research-analysts.display.source.onet-trends",
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "scope": "就业规模与预测；不含个人录用概率。"
-          },
-          {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "id": "market-research-analysts.display.source.nbs-wages",
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "scope": "中国行业工资口径；不等于本职业精确工资。"
-          },
-          {
-            "href": "https://www.bls.gov/ooh/business-and-financial/market-research-analysts.htm",
-            "id": "market-research-analysts.display.source.bls-ooh-market",
-            "label": "BLS市场研究分析师职业手册",
-            "scope": "本职业教育与自愿认证。"
+            "href": "https://www.onetonline.org/link/summary/13-1161.00",
+            "id": "onet-summary",
+            "label": "O*NET 13-1161.00 市场研究分析师与营销专员（摘要…"
           }
         ],
         "tracks": [
@@ -9828,252 +9560,104 @@
         "schema_version": "career.work_risk.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "id": "market-research-analysts.display.source.onet-tasks",
-            "label": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "scope": "任务清单；仅用于提出风险假设。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "id": "market-research-analysts.display.source.onet-context",
-            "label": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "scope": "工作情境；仅用于提出风险假设。"
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_f374e8245320413181742e6d1baf4366.html",
+            "id": "b2-local-1",
+            "label": "市场监管总局｜个人信息保护法"
           },
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "id": "market-research-analysts.display.source.onet-summary",
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "scope": "身份与范围；不替代合规规范。"
+            "href": "https://www.stats.gov.cn/zs/tjws/tjdc/202301/t20230101_1903786.html",
+            "id": "b2-local-2",
+            "label": "国家统计局｜抽样调查"
           },
           {
-            "href": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "id": "market-research-analysts.display.source.onet-cert",
-            "label": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "scope": "执照与认证入口；不替代合规授权。"
-          },
-          {
-            "href": "https://aapor.org/standards-and-ethics/",
-            "id": "market-research-analysts.display.source.aapor-code",
-            "label": "AAPOR调查伦理规范",
-            "scope": "调查研究职业伦理；不是全球法律。"
+            "href": "https://www.onetonline.org/link/summary/13-1161.00",
+            "id": "onet-summary",
+            "label": "O*NET 13-1161.00 市场研究分析师与营销专员（摘要…"
           }
         ]
       },
       "career_snapshot_primary_locale": {
+        "callout": "下表为人民币年平均工资。",
         "salary": {
           "bls_table": [
             {
-              "指标": "中国大陆职业工资",
-              "数值": "证据不足：未单列",
-              "说明": "未建立安全职业映射与分布；不推断公开数据不存在。"
+              "fact_ref": "b2-wage-0",
+              "指标": "租赁和商务服务业·城镇非私营单位",
+              "数值": "110162 元/年",
+              "说明": "国家统计局行业背景"
             },
             {
-              "指标": "中国大陆行业代理",
-              "数值": "见行业表",
-              "说明": "租赁和商务服务业为宽行业代理，不等于本职业工资。"
-            },
-            {
-              "指标": "美国职业统计",
-              "数值": "见美国工资表",
-              "说明": "为本职业 13-1161.00 口径，不能跨市场拼接。"
+              "fact_ref": "b2-wage-1",
+              "指标": "租赁和商务服务业·城镇私营单位",
+              "数值": "68919 元/年",
+              "说明": "国家统计局行业背景"
             }
           ],
-          "china_ai_row": {
-            "$item": "market-research-analysts.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "market-research-analysts.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
+          "china_ai_row": "行业统计未单列工具使用情况。",
+          "china_class_row": "按用人单位行业理解统计。",
           "china_edu_table": [
             {
-              "学历段": "不单独统计",
-              "岗位方向": "按雇主与岗位聘任",
-              "说明": "国家统计局工资统计按行业与登记注册类型，不按本职业学历分档。"
+              "学历段": "招聘条件",
+              "岗位方向": "市场研究分析师",
+              "说明": "查用人单位要求的学历、经历和工作内容。"
             },
             {
-              "学历段": "不单独统计",
-              "岗位方向": "按雇主与岗位聘任",
-              "说明": "国家统计局工资统计按行业与登记注册类型，不按本职业学历分档。"
+              "学历段": "任职资格",
+              "岗位方向": "市场研究分析师",
+              "说明": "按入行区的岗位权限核对是否需要证书。"
             },
             {
-              "学历段": "不单独统计",
-              "岗位方向": "按雇主与岗位聘任",
-              "说明": "国家统计局工资统计按行业与登记注册类型，不按本职业学历分档。"
+              "学历段": "上岗培训",
+              "岗位方向": "市场研究分析师",
+              "说明": "问清培训、实习和带教安排。"
             },
             {
-              "学历段": "不单独统计",
-              "岗位方向": "按雇主与岗位聘任",
-              "说明": "国家统计局工资统计按行业与登记注册类型，不按本职业学历分档。"
+              "学历段": "独立承担",
+              "岗位方向": "市场研究分析师",
+              "说明": "查哪些交付需要具备资格的人员复核。"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "租赁和商务服务业（非私营）",
-              "需求": "110,162 元/年"
+              "行业": "单位行业",
+              "需求": "核对用人单位主要业务所属行业门类。"
             },
             {
-              "行业": "租赁和商务服务业（私营）",
-              "需求": "68,919 元/年"
+              "行业": "统计对象",
+              "需求": "区分城镇非私营和城镇私营单位。"
             },
             {
-              "行业": "全国城镇非私营单位合计",
-              "需求": "129,441 元/年"
+              "行业": "录用条件",
+              "需求": "比较工作地点、工时及书面报酬。"
             }
           ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "market-research-analysts.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "market-research-analysts.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_name_row": {
-            "$item": "market-research-analysts.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "本次未取得精确职业工资；行业均值仅适用对应单位背景，不替代职业中位数，不含个体工商户与自由职业者。",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "market-research-analysts.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "market-research-analysts.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "中国大陆行业口径与美国职业统计分开，不能跨市场拼接。",
+          "china_intl": "其他市场另见对应来源。",
+          "china_name_row": "中国大陆城镇单位工资背景",
+          "china_open": "按书面招聘核对实际岗位待遇。",
+          "china_ref": "国家统计局行业工资表｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "china_salary_note": "市场调查和商务咨询公司可按单位实际归类参照，企业内部岗位另看雇主行业和研究职责。",
           "china_salary_table": [
             {
-              "城市/区间": "全国·租赁和商务服务业（非私营）",
-              "月薪参考": "仅发布年平均工资"
+              "城市/区间": "租赁和商务服务业·城镇非私营单位",
+              "年工资参照（行业/岗位大类）": "110162 元/年"
             },
             {
-              "城市/区间": "全国·租赁和商务服务业（私营）",
-              "月薪参考": "仅发布年平均工资"
+              "城市/区间": "租赁和商务服务业·城镇私营单位",
+              "年工资参照（行业/岗位大类）": "68919 元/年"
             },
             {
-              "城市/区间": "本职业精确工资",
-              "月薪参考": "证据不足：未取得安全对应分布"
+              "城市/区间": "本职业全国工资",
+              "年工资参照（行业/岗位大类）": "待查"
             }
           ],
-          "china_soc_row": {
-            "$item": "market-research-analysts.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "market-research-analysts.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "market-research-analysts.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "ui": {
-            "ai_heading": "AI 与薪资判断边界",
-            "driver_heading": "影响因素",
-            "official_heading": "官方统计口径",
-            "scenario_caption": "本情景仅用于说明口径，不是个人报价。",
-            "scenario_heading": "情景化参考",
-            "scenario_interpretation_label": "解释",
-            "scenario_role_label": "岗位范围",
-            "scenario_value_label": "参考值"
-          },
-          "us_growth": "不适用本地口径",
-          "us_median": "不适用本地口径"
+          "china_soc_row": "岗位分类按实际职责核对。",
+          "us_growth": "其他市场的就业数据单列。",
+          "us_median": "其他市场的数据不用于换算。"
         }
       },
       "career_snapshot_secondary_locale": {
@@ -10433,12 +10017,7 @@
           }
         ]
       },
-      "definition_block": {
-        "$item": "market-research-analysts.profile.definition-block.1",
-        "block": "profile",
-        "copy_key": "career.item.definition-block",
-        "type": "prose"
-      },
+      "definition_block": "分析师先确定谁是目标人群、哪些样本能进入分析，再把开放访谈和交叉表做成可解释的结论。",
       "faq_block": {
         "items": {
           "$item": "market-research-analysts.sources.faq.1",
@@ -10448,45 +10027,19 @@
         }
       },
       "fermat_decision_card": {
-        "caveat": {
-          "$item": "market-research-analysts.quick-decision.fermat-decision-card.1",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "summary": {
-          "$item": "market-research-analysts.quick-decision.fermat-decision-card.2",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "title": "市场研究分析师与营销专员适合什么样的人？"
+        "caveat": "处理可识别个人的资料前要核处理依据和访问权限。",
+        "summary": "问卷、访谈和交叉表的论证受样本框、分母和缺失值影响。",
+        "title": "样本比例差异能解释到什么范围？"
       },
       "fit_decision_checklist": {
-        "boundary": "这是完全虚构的市场研究情境核对，不是人格诊断、录用结论或资格评估。",
-        "how": {
-          "$item": "market-research-analysts.quick-decision.fermat-decision-card.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "market-research-analysts.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "boundary": "如果你容易从少量显眼的访谈外推市场，先练习核样本框、分母与缺失样本，说明结果只适用于谁。",
+        "how": "先在入行区完成「分组占比」，再对照样答检查你的交接记录。",
+        "suit": "问题顺序和缺失值处理都要记录。"
       },
       "hero": {
-        "h1": {
-          "$subject": "name"
-        },
-        "quick_answer": {
-          "$subject": "summary"
-        },
-        "title": {
-          "$subject": "name"
-        }
+        "h1": "市场研究分析师",
+        "quick_answer": "以「分组占比」观察日常工作方式。",
+        "title": "市场研究分析师"
       },
       "market_signal_card": {
         "context_links": [
@@ -10544,88 +10097,24 @@
         "schema_version": "career.outlook_transitions.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "id": "market-research-analysts.display.source.onet-trends",
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "scope": "就业规模与预测；不提供个人录用概率。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "id": "market-research-analysts.display.source.onet-industry",
-            "label": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "scope": "行业分布；不等于需求预测。"
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_f374e8245320413181742e6d1baf4366.html",
+            "id": "b2-local-1",
+            "label": "市场监管总局｜个人信息保护法"
           },
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "id": "market-research-analysts.display.source.onet-summary",
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "scope": "身份与范围；不提供个人录用概率。"
+            "href": "https://www.stats.gov.cn/zs/tjws/tjdc/202301/t20230101_1903786.html",
+            "id": "b2-local-2",
+            "label": "国家统计局｜抽样调查"
           },
           {
-            "href": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "id": "market-research-analysts.display.source.onet-tasks",
-            "label": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "scope": "任务与工作情境；仅用于提出转型假设。"
-          },
-          {
-            "href": "https://www.bls.gov/ooh/business-and-financial/market-research-analysts.htm",
-            "id": "market-research-analysts.display.source.bls-ooh-market",
-            "label": "BLS市场研究分析师职业手册",
-            "scope": "2025—2035本职业就业预测。"
-          },
-          {
-            "href": "https://www.onetonline.org/link/summary/11-2011.00",
-            "id": "market-research-analysts.display.source.onet-target-ad",
-            "label": "ONet广告与促销经理",
-            "scope": "第一目标职责；仅转型任务比较。"
+            "href": "https://www.onetonline.org/link/summary/13-1161.00",
+            "id": "onet-summary",
+            "label": "O*NET 13-1161.00 市场研究分析师与营销专员（摘要…"
           }
         ],
         "transitions": [
@@ -10884,7 +10373,7 @@
             "question": "你的工作如何被复核？"
           },
           {
-            "answer": "用完全虚构的市场与销售数据完成一次演练。",
+            "answer": "用完全合成的市场与销售数据完成一次演练。",
             "question": "下一步如何试验？"
           }
         ],
@@ -10926,174 +10415,23 @@
         ],
         "source_links": [
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "usage": "身份与范围；工资就业为本职业口径。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "usage": "任务清单。"
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_f374e8245320413181742e6d1baf4366.html",
+            "id": "b2-local-1",
+            "label": "市场监管总局｜个人信息保护法"
           },
           {
-            "href": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "usage": "工作情境；仅用于提出适配假设。"
+            "href": "https://www.stats.gov.cn/zs/tjws/tjdc/202301/t20230101_1903786.html",
+            "id": "b2-local-2",
+            "label": "国家统计局｜抽样调查"
           },
           {
-            "href": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "usage": "美国 2025 工资中位数。"
-          },
-          {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "usage": "就业规模与预测。"
-          },
-          {
-            "href": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "usage": "教育与职业准备。"
-          },
-          {
-            "href": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "usage": "行业分布；不等于需求预测。"
-          },
-          {
-            "href": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "usage": "执照与认证查询入口；不等于执业授权。"
-          },
-          {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "usage": "中国行业工资口径。"
-          },
-          {
-            "href": {
-              "$source": "mohrss-wage",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "label": {
-              "$source": "mohrss-wage",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "market-research-analysts.source-register.published.1"
-            },
-            "usage": "中国岗位薪酬查询入口。"
+            "href": "https://www.onetonline.org/link/summary/13-1161.00",
+            "label": "O*NET 13-1161.00 市场研究分析师与营销专员（摘要…"
           }
         ]
       },
@@ -11176,15 +10514,11 @@
         },
         "note": "工资和就业数据属于美国职业口径；预测不代表当前招聘或个人录用。"
       },
-      "work_context_block": {
-        "$item": "market-research-analysts.profile.work-context-block.5",
-        "block": "profile",
-        "copy_key": "career.item.work-context-block",
-        "type": "prose"
-      }
+      "work_context_block": "工作材料与制度：抽样方案、问卷信度、问卷效度、深度访谈、焦点小组、SPSS、Python、交叉分析、个人信息保护法。"
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
+      "interface.china_salary.section_label": "中国大陆行业工资",
       "interface.fit.directions_heading": "你更可能适合哪条市场研究与营销方向？",
       "interface.fit.interest_code_heading": "怎样理解 ECI 兴趣代码"
     },
@@ -11196,12 +10530,26 @@
         "id": "market-research-analysts.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "market-research-analysts.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "market-research-analysts.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/zh/career/jobs/market-research-analysts",
     "section_titles": {
       "ai-impact": "AI影响度",
-      "china-salary": "中国大陆薪资",
+      "china-salary": "中国大陆行业工资",
       "direction-comparison": "相邻职业比较",
       "fit": "适配信号",
       "market-signals": "市场信号",
@@ -11303,7 +10651,7 @@
       },
       {
         "derivation": null,
-        "display_value": "证据不足：未取得中国大陆市场研究分析师与营销专员的全国职业工资中位数（2025 官方公开口径）",
+        "display_value": "口径说明：未取得中国大陆市场研究分析师与营销专员的全国职业工资中位数（2025 官方公开口径）",
         "fact_id": "cn-wage-gap",
         "market": "中国大陆全国口径",
         "measure": "occupation wage availability",
@@ -11324,6 +10672,30 @@
         "source_refs": [
           "source-fermatmind-ai-rubric"
         ]
+      },
+      {
+        "derivation": null,
+        "display_value": "110162 元/年",
+        "fact_id": "b2-wage-0",
+        "market": "中国大陆",
+        "measure": "2025年城镇单位分行业年平均工资",
+        "occupation_scope": "租赁和商务服务业·城镇非私营单位",
+        "period": "2025 年度",
+        "source_refs": [
+          "b2-local-0"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "68919 元/年",
+        "fact_id": "b2-wage-1",
+        "market": "中国大陆",
+        "measure": "2025年城镇单位分行业年平均工资",
+        "occupation_scope": "租赁和商务服务业·城镇私营单位",
+        "period": "2025 年度",
+        "source_refs": [
+          "b2-local-0"
+        ]
       }
     ]
   },
@@ -11335,9 +10707,9 @@
       "label": "AI影响度"
     },
     "badges": [
-      "市场与消费者研究",
-      "数据与指标分析",
-      "营销方案与建议"
+      "中国大陆岗位参考",
+      "城镇单位工资",
+      "离线练习"
     ],
     "metrics": [
       {
@@ -11368,7 +10740,7 @@
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "中国大陆薪资参考"
+        "label": "本地行业工资见下文"
       }
     ]
   },
@@ -11376,17 +10748,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "了解市场研究分析师怎样设计研究、解释样本限制和交接分析结论。"
+      "text": "从问卷抽样、信效度到焦点小组和交叉表，了解国内市场研究分析师怎样验证样本并保护个人信息。用一张合成分组表复算两个样本占比。"
     },
     "title": {
       "availability": "available",
-      "text": "市场研究分析师做什么：研究问题、样本与洞察报告"
+      "text": "市场研究分析师如何抽样、访谈和解释结果"
     }
   },
-  "source_content_sha256": "289dce8b23fdf21ffe37b0bc246034bf7cd37d95d6da998d734e45efbf84acd7",
+  "source_content_sha256": "146ac9741bdec97c55f5d0e2ccbaac679f3d3dec6113074804067a3defa09201",
   "subject": {
     "canonical_slug": "market-research-analysts",
     "name": "市场研究分析师",
-    "summary": "市场研究分析师明确市场问题，收集用户、竞品或行业资料，分析数据并写出证据和限制。这里的美国统计采用市场研究与营销专员合并职业行 13-1161。"
+    "summary": "分析师先确定谁是目标人群、哪些样本能进入分析，再把开放访谈和交叉表做成可解释的结论。问题顺序和缺失值处理都要记录。"
   }
 }

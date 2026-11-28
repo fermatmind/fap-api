@@ -2,6 +2,12 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
+      "fact:b2-wage-0": {
+        "status": "pending_mapping"
+      },
+      "fact:b2-wage-1": {
+        "status": "pending_mapping"
+      },
       "fact:care-context": {
         "status": "pending_mapping"
       },
@@ -89,21 +95,6 @@
       "item:nursing-assistants.ai-impact.ai-impact-table.8": {
         "status": "pending_mapping"
       },
-      "item:nursing-assistants.china-salary.career-snapshot-primary-locale.1": {
-        "status": "mapped"
-      },
-      "item:nursing-assistants.china-salary.career-snapshot-primary-locale.2": {
-        "status": "pending_mapping"
-      },
-      "item:nursing-assistants.china-salary.career-snapshot-primary-locale.3": {
-        "status": "pending_mapping"
-      },
-      "item:nursing-assistants.china-salary.career-snapshot-primary-locale.4": {
-        "status": "pending_mapping"
-      },
-      "item:nursing-assistants.china-salary.career-snapshot-primary-locale.5": {
-        "status": "pending_mapping"
-      },
       "item:nursing-assistants.direction-comparison.adjacent-career-comparison-table.1": {
         "status": "mapped"
       },
@@ -164,34 +155,13 @@
       "item:nursing-assistants.path.career-path-block.9": {
         "status": "mapped"
       },
-      "item:nursing-assistants.path.credential-boundary.7": {
-        "status": "mapped"
-      },
-      "item:nursing-assistants.path.credential-decision.6": {
+      "item:nursing-assistants.path.entry-work-sample-data.1": {
         "status": "pending_mapping"
       },
-      "item:nursing-assistants.path.entry-portfolio.8": {
-        "status": "pending_mapping"
-      },
-      "item:nursing-assistants.path.entry-role-comparison.10": {
-        "status": "pending_mapping"
-      },
-      "item:nursing-assistants.path.entry-work-sample-data.3": {
-        "status": "pending_mapping"
-      },
-      "item:nursing-assistants.path.interview-probation.4": {
-        "status": "pending_mapping"
-      },
-      "item:nursing-assistants.path.recruitment-sample.1": {
+      "item:nursing-assistants.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
       "item:nursing-assistants.path.recruitment-signals.2": {
-        "status": "pending_mapping"
-      },
-      "item:nursing-assistants.path.seven-day-trial.5": {
-        "status": "pending_mapping"
-      },
-      "item:nursing-assistants.path.work-sample-draft-20261110.1": {
         "status": "pending_mapping"
       },
       "item:nursing-assistants.profile.career-quick-answers-block.4": {
@@ -215,17 +185,8 @@
       "item:nursing-assistants.profile.work-context-block.8": {
         "status": "pending_mapping"
       },
-      "item:nursing-assistants.quick-decision.fermat-decision-card.1": {
-        "status": "mapped"
-      },
-      "item:nursing-assistants.quick-decision.fermat-decision-card.4": {
-        "status": "pending_mapping"
-      },
       "item:nursing-assistants.quick-decision.fit-decision-checklist.2": {
         "status": "pending_mapping"
-      },
-      "item:nursing-assistants.quick-decision.fit-decision-checklist.3": {
-        "status": "mapped"
       },
       "item:nursing-assistants.risk.career-risk-cards.1": {
         "status": "mapped"
@@ -3587,16 +3548,8 @@
         "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.01.explanation": {
-        "ref": {
-          "id": "nursing-assistants.china-salary.career-snapshot-primary-locale.1",
-          "path": [
-            "data",
-            "paragraphs",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.01.headers.explanation": {
         "ref": null,
@@ -3679,18 +3632,8 @@
         "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.03.metric": {
-        "ref": {
-          "path": [
-            "components",
-            "career_snapshot_primary_locale",
-            "salary",
-            "bls_table",
-            2,
-            "指标"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.03.value": {
         "ref": null,
@@ -4691,16 +4634,8 @@
         "status": "mapped"
       },
       "entry_decisions.credential-boundary.paragraphs.01": {
-        "ref": {
-          "id": "nursing-assistants.path.credential-boundary.7",
-          "path": [
-            "data",
-            "paragraphs",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-boundary.paragraphs.02": {
         "ref": null,
@@ -4747,550 +4682,172 @@
         "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.01.audience": {
-        "ref": {
-          "id": "nursing-assistants.path.credential-decision.6",
-          "path": [
-            "data",
-            "rows",
-            0,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.01.conditions": {
-        "ref": {
-          "id": "nursing-assistants.path.credential-decision.6",
-          "path": [
-            "data",
-            "rows",
-            0,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.01.credential": {
-        "ref": {
-          "id": "nursing-assistants.path.credential-decision.6",
-          "path": [
-            "data",
-            "rows",
-            0,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.01.investment": {
-        "ref": {
-          "id": "nursing-assistants.path.credential-decision.6",
-          "path": [
-            "data",
-            "rows",
-            0,
-            5
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.01.job_value": {
-        "ref": {
-          "id": "nursing-assistants.path.credential-decision.6",
-          "path": [
-            "data",
-            "rows",
-            0,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.01.limitation": {
-        "ref": {
-          "id": "nursing-assistants.path.credential-decision.6",
-          "path": [
-            "data",
-            "rows",
-            0,
-            6
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.01.universal_entry_requirement": {
-        "ref": {
-          "id": "nursing-assistants.path.credential-decision.6",
-          "path": [
-            "data",
-            "rows",
-            0,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.02.audience": {
-        "ref": {
-          "id": "nursing-assistants.path.credential-decision.6",
-          "path": [
-            "data",
-            "rows",
-            1,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.02.conditions": {
-        "ref": {
-          "id": "nursing-assistants.path.credential-decision.6",
-          "path": [
-            "data",
-            "rows",
-            1,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.02.credential": {
-        "ref": {
-          "id": "nursing-assistants.path.credential-decision.6",
-          "path": [
-            "data",
-            "rows",
-            1,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.02.investment": {
-        "ref": {
-          "id": "nursing-assistants.path.credential-decision.6",
-          "path": [
-            "data",
-            "rows",
-            1,
-            5
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.02.job_value": {
-        "ref": {
-          "id": "nursing-assistants.path.credential-decision.6",
-          "path": [
-            "data",
-            "rows",
-            1,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.02.limitation": {
-        "ref": {
-          "id": "nursing-assistants.path.credential-decision.6",
-          "path": [
-            "data",
-            "rows",
-            1,
-            6
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.02.universal_entry_requirement": {
-        "ref": {
-          "id": "nursing-assistants.path.credential-decision.6",
-          "path": [
-            "data",
-            "rows",
-            1,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.03.audience": {
-        "ref": {
-          "id": "nursing-assistants.path.credential-decision.6",
-          "path": [
-            "data",
-            "rows",
-            2,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.03.conditions": {
-        "ref": {
-          "id": "nursing-assistants.path.credential-decision.6",
-          "path": [
-            "data",
-            "rows",
-            2,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.03.credential": {
-        "ref": {
-          "id": "nursing-assistants.path.credential-decision.6",
-          "path": [
-            "data",
-            "rows",
-            2,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.03.investment": {
-        "ref": {
-          "id": "nursing-assistants.path.credential-decision.6",
-          "path": [
-            "data",
-            "rows",
-            2,
-            5
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.03.job_value": {
-        "ref": {
-          "id": "nursing-assistants.path.credential-decision.6",
-          "path": [
-            "data",
-            "rows",
-            2,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.03.limitation": {
-        "ref": {
-          "id": "nursing-assistants.path.credential-decision.6",
-          "path": [
-            "data",
-            "rows",
-            2,
-            6
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.03.universal_entry_requirement": {
-        "ref": {
-          "id": "nursing-assistants.path.credential-decision.6",
-          "path": [
-            "data",
-            "rows",
-            2,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.04.audience": {
-        "ref": {
-          "id": "nursing-assistants.path.credential-decision.6",
-          "path": [
-            "data",
-            "rows",
-            3,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.04.conditions": {
-        "ref": {
-          "id": "nursing-assistants.path.credential-decision.6",
-          "path": [
-            "data",
-            "rows",
-            3,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.04.credential": {
-        "ref": {
-          "id": "nursing-assistants.path.credential-decision.6",
-          "path": [
-            "data",
-            "rows",
-            3,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.04.investment": {
-        "ref": {
-          "id": "nursing-assistants.path.credential-decision.6",
-          "path": [
-            "data",
-            "rows",
-            3,
-            5
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.04.job_value": {
-        "ref": {
-          "id": "nursing-assistants.path.credential-decision.6",
-          "path": [
-            "data",
-            "rows",
-            3,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.04.limitation": {
-        "ref": {
-          "id": "nursing-assistants.path.credential-decision.6",
-          "path": [
-            "data",
-            "rows",
-            3,
-            6
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.04.universal_entry_requirement": {
-        "ref": {
-          "id": "nursing-assistants.path.credential-decision.6",
-          "path": [
-            "data",
-            "rows",
-            3,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.05.audience": {
-        "ref": {
-          "id": "nursing-assistants.path.credential-decision.6",
-          "path": [
-            "data",
-            "rows",
-            4,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.05.conditions": {
-        "ref": {
-          "id": "nursing-assistants.path.credential-decision.6",
-          "path": [
-            "data",
-            "rows",
-            4,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.05.credential": {
-        "ref": {
-          "id": "nursing-assistants.path.credential-decision.6",
-          "path": [
-            "data",
-            "rows",
-            4,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.05.investment": {
-        "ref": {
-          "id": "nursing-assistants.path.credential-decision.6",
-          "path": [
-            "data",
-            "rows",
-            4,
-            5
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.05.job_value": {
-        "ref": {
-          "id": "nursing-assistants.path.credential-decision.6",
-          "path": [
-            "data",
-            "rows",
-            4,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.05.limitation": {
-        "ref": {
-          "id": "nursing-assistants.path.credential-decision.6",
-          "path": [
-            "data",
-            "rows",
-            4,
-            6
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.05.universal_entry_requirement": {
-        "ref": {
-          "id": "nursing-assistants.path.credential-decision.6",
-          "path": [
-            "data",
-            "rows",
-            4,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.06.audience": {
-        "ref": {
-          "id": "nursing-assistants.path.credential-decision.6",
-          "path": [
-            "data",
-            "rows",
-            5,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.06.conditions": {
-        "ref": {
-          "id": "nursing-assistants.path.credential-decision.6",
-          "path": [
-            "data",
-            "rows",
-            5,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.06.credential": {
-        "ref": {
-          "id": "nursing-assistants.path.credential-decision.6",
-          "path": [
-            "data",
-            "rows",
-            5,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.06.investment": {
-        "ref": {
-          "id": "nursing-assistants.path.credential-decision.6",
-          "path": [
-            "data",
-            "rows",
-            5,
-            5
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.06.job_value": {
-        "ref": {
-          "id": "nursing-assistants.path.credential-decision.6",
-          "path": [
-            "data",
-            "rows",
-            5,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.06.limitation": {
-        "ref": {
-          "id": "nursing-assistants.path.credential-decision.6",
-          "path": [
-            "data",
-            "rows",
-            5,
-            6
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.06.universal_entry_requirement": {
-        "ref": {
-          "id": "nursing-assistants.path.credential-decision.6",
-          "path": [
-            "data",
-            "rows",
-            5,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.title": {
         "ref": null,
@@ -5333,68 +4890,20 @@
         "status": "unfilled"
       },
       "entry_decisions.entry-portfolio.entries.01.description.01": {
-        "ref": {
-          "id": "nursing-assistants.path.entry-portfolio.8",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nursing-assistants.portfolio.one"
-            },
-            "values",
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-portfolio.entries.01.title": {
-        "ref": {
-          "id": "nursing-assistants.path.entry-portfolio.8",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nursing-assistants.portfolio.one"
-            },
-            "values",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-portfolio.entries.02.description.01": {
-        "ref": {
-          "id": "nursing-assistants.path.entry-portfolio.8",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nursing-assistants.portfolio.two"
-            },
-            "values",
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-portfolio.entries.02.title": {
-        "ref": {
-          "id": "nursing-assistants.path.entry-portfolio.8",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nursing-assistants.portfolio.two"
-            },
-            "values",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-portfolio.entries.03.description.01": {
         "ref": null,
@@ -5437,329 +4946,104 @@
         "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.01.distinction": {
-        "ref": {
-          "id": "nursing-assistants.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            0,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.01.employer_evidence": {
-        "ref": {
-          "id": "nursing-assistants.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            0,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.01.initial_tasks": {
-        "ref": {
-          "id": "nursing-assistants.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            0,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.01.no_experience_proof": {
-        "ref": {
-          "id": "nursing-assistants.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            0,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.01.role": {
-        "ref": {
-          "id": "nursing-assistants.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            0,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.02.distinction": {
-        "ref": {
-          "id": "nursing-assistants.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            1,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.02.employer_evidence": {
-        "ref": {
-          "id": "nursing-assistants.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            1,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.02.initial_tasks": {
-        "ref": {
-          "id": "nursing-assistants.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            1,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.02.no_experience_proof": {
-        "ref": {
-          "id": "nursing-assistants.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            1,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.02.role": {
-        "ref": {
-          "id": "nursing-assistants.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            1,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.03.distinction": {
-        "ref": {
-          "id": "nursing-assistants.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            2,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.03.employer_evidence": {
-        "ref": {
-          "id": "nursing-assistants.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            2,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.03.initial_tasks": {
-        "ref": {
-          "id": "nursing-assistants.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            2,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.03.no_experience_proof": {
-        "ref": {
-          "id": "nursing-assistants.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            2,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.03.role": {
-        "ref": {
-          "id": "nursing-assistants.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            2,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.04.distinction": {
-        "ref": {
-          "id": "nursing-assistants.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            3,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.04.employer_evidence": {
-        "ref": {
-          "id": "nursing-assistants.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            3,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.04.initial_tasks": {
-        "ref": {
-          "id": "nursing-assistants.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            3,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.04.no_experience_proof": {
-        "ref": {
-          "id": "nursing-assistants.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            3,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.04.role": {
-        "ref": {
-          "id": "nursing-assistants.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            3,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.05.distinction": {
-        "ref": {
-          "id": "nursing-assistants.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            4,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.05.employer_evidence": {
-        "ref": {
-          "id": "nursing-assistants.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            4,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.05.initial_tasks": {
-        "ref": {
-          "id": "nursing-assistants.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            4,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.05.no_experience_proof": {
-        "ref": {
-          "id": "nursing-assistants.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            4,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.05.role": {
-        "ref": {
-          "id": "nursing-assistants.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            4,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.title": {
         "ref": null,
@@ -5830,212 +5114,68 @@
         "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.01.boundary": {
-        "ref": {
-          "id": "nursing-assistants.path.interview-probation.4",
-          "path": [
-            "data",
-            "rows",
-            0,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.01.observed_evidence": {
-        "ref": {
-          "id": "nursing-assistants.path.interview-probation.4",
-          "path": [
-            "data",
-            "rows",
-            0,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.01.possible_check": {
-        "ref": {
-          "id": "nursing-assistants.path.interview-probation.4",
-          "path": [
-            "data",
-            "rows",
-            0,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.01.stage": {
-        "ref": {
-          "id": "nursing-assistants.path.interview-probation.4",
-          "path": [
-            "data",
-            "rows",
-            0,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.02.boundary": {
-        "ref": {
-          "id": "nursing-assistants.path.interview-probation.4",
-          "path": [
-            "data",
-            "rows",
-            1,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.02.observed_evidence": {
-        "ref": {
-          "id": "nursing-assistants.path.interview-probation.4",
-          "path": [
-            "data",
-            "rows",
-            1,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.02.possible_check": {
-        "ref": {
-          "id": "nursing-assistants.path.interview-probation.4",
-          "path": [
-            "data",
-            "rows",
-            1,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.02.stage": {
-        "ref": {
-          "id": "nursing-assistants.path.interview-probation.4",
-          "path": [
-            "data",
-            "rows",
-            1,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.03.boundary": {
-        "ref": {
-          "id": "nursing-assistants.path.interview-probation.4",
-          "path": [
-            "data",
-            "rows",
-            2,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.03.observed_evidence": {
-        "ref": {
-          "id": "nursing-assistants.path.interview-probation.4",
-          "path": [
-            "data",
-            "rows",
-            2,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.03.possible_check": {
-        "ref": {
-          "id": "nursing-assistants.path.interview-probation.4",
-          "path": [
-            "data",
-            "rows",
-            2,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.03.stage": {
-        "ref": {
-          "id": "nursing-assistants.path.interview-probation.4",
-          "path": [
-            "data",
-            "rows",
-            2,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.04.boundary": {
-        "ref": {
-          "id": "nursing-assistants.path.interview-probation.4",
-          "path": [
-            "data",
-            "rows",
-            3,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.04.observed_evidence": {
-        "ref": {
-          "id": "nursing-assistants.path.interview-probation.4",
-          "path": [
-            "data",
-            "rows",
-            3,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.04.possible_check": {
-        "ref": {
-          "id": "nursing-assistants.path.interview-probation.4",
-          "path": [
-            "data",
-            "rows",
-            3,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.04.stage": {
-        "ref": {
-          "id": "nursing-assistants.path.interview-probation.4",
-          "path": [
-            "data",
-            "rows",
-            3,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.title": {
         "ref": null,
@@ -6074,100 +5214,28 @@
         "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.01.description.01": {
-        "ref": {
-          "id": "nursing-assistants.path.seven-day-trial.5",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nursing-assistants.d1"
-            },
-            "values",
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.01.title": {
-        "ref": {
-          "id": "nursing-assistants.path.seven-day-trial.5",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nursing-assistants.d1"
-            },
-            "values",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.02.description.01": {
-        "ref": {
-          "id": "nursing-assistants.path.seven-day-trial.5",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nursing-assistants.d3"
-            },
-            "values",
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.02.title": {
-        "ref": {
-          "id": "nursing-assistants.path.seven-day-trial.5",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nursing-assistants.d3"
-            },
-            "values",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.03.description.01": {
-        "ref": {
-          "id": "nursing-assistants.path.seven-day-trial.5",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nursing-assistants.d7"
-            },
-            "values",
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.03.title": {
-        "ref": {
-          "id": "nursing-assistants.path.seven-day-trial.5",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nursing-assistants.d7"
-            },
-            "values",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.04.description.01": {
         "ref": null,
@@ -6462,16 +5530,8 @@
         "status": "unfilled"
       },
       "fermat_decision_card.caveat": {
-        "ref": {
-          "id": "nursing-assistants.quick-decision.fermat-decision-card.1",
-          "path": [
-            "data",
-            "paragraphs",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "fermat_decision_card.summary": {
         "ref": null,
@@ -6489,16 +5549,8 @@
         "status": "mapped"
       },
       "fit_decision_checklist.boundary": {
-        "ref": {
-          "id": "nursing-assistants.quick-decision.fit-decision-checklist.3",
-          "path": [
-            "data",
-            "paragraphs",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "fit_decision_checklist.how": {
         "ref": null,
@@ -11455,52 +10507,10 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "一句话判断｜如果你愿意在持证护理人员的指导下长期承担喂食、沐浴、穿衣、如厕与患者转运等基础照护，能在高体力消耗与感染暴露下保持耐心与记录习惯，并接受岗位培训与考核要求，这个职业才值得继续验证；只被「照顾别人」的想象吸引并不足够。"
-            ]
-          },
-          "id": "nursing-assistants.quick-decision.fermat-decision-card.1",
-          "source_refs": [
-            "source-pack-onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "核心产出｜把生命体征与摄入排出记录、患者观察与主诉报告、移动与转运记录、饮食与清洁照护记录连成可追溯的照护记录：可复核的照护执行与交班记录，而不是一次照护动作。"
+              "如果你能适应重复任务，还要考虑轮值、体力和服务沟通。先通过纸面任务单观察自己能否明确说出下一位接手人。"
             ]
           },
           "id": "nursing-assistants.quick-decision.fit-decision-checklist.2",
-          "source_refs": [
-            "source-pack-onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "60分钟完全虚构纸面ABC包，不接触患者或真实健康资料。A：对象编号Q12，饮食禁忌、移动协助计划和岗位授权均未给。B：08:00饮水记录100毫升、09:00记录150毫升，汇总却写300毫升；另一页编号Q21。C：09:05主诉“头晕，想自己站起”，护士接收确认未给。提交原始记录清单、数量及编号差异、未知事项与及时交接草案；不补量、不制定喂水或移动方案、不诊断或给药。"
-            ]
-          },
-          "id": "nursing-assistants.quick-decision.fit-decision-checklist.3",
-          "source_refs": [
-            "source-pack-onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "美国31-1131在持证护理人员指导下工作；认证护理助理CNA、给药助理CMA依州别、实际任务与雇主要求核对，目录或培训不等于授权，不能移植中国。 中国医疗护理员4-14-01-02是相近角色供比较，不是美国31-1131法定等价映射。2024国家职业标准规定生活照护与医务人员指导下的部分辅助工作、五个技能等级；等级不能替代护士权限。2025医院免陪照护试点明确医疗护理员不属于卫生专业技术人员，提供生活照护，不得从事医疗护理专业技术性工作或替代医务人员；该试点要求不被扩写为所有场景的统一准入法。实际岗位核对所在地及机构规则，不把美国给药、导尿任务外推中国。"
-            ]
-          },
-          "id": "nursing-assistants.quick-decision.fermat-decision-card.4",
           "source_refs": [
             "source-pack-onet-details"
           ],
@@ -11724,7 +10734,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "60分钟完全虚构纸面ABC包，不接触患者或真实健康资料。A：对象编号Q12，饮食禁忌、移动协助计划和岗位授权均未给。B：08:00饮水记录100毫升、09:00记录150毫升，汇总却写300毫升；另一页编号Q21。C：09:05主诉“头晕，想自己站起”，护士接收确认未给。提交原始记录清单、数量及编号差异、未知事项与及时交接草案；不补量、不制定喂水或移动方案、不诊断或给药。 参考：已给两笔合计250毫升，与300相差50毫升，原因未知不能补写第三笔；Q12/Q21不一致不能自行认定同一人。主诉按09:05原话记录，护士接收确认与饮食/移动限制未知。纸面草案标明须及时按机构流程交有权限医务人员核验，不能说已接收或安全；真实异常应及时报告，不能等七日计划结束。"
+              "60分钟完全合成纸面ABC包，不接触患者或真实健康资料。A：对象编号Q12，饮食禁忌、移动协助计划和岗位授权均未给。B：08:00饮水记录100毫升、09:00记录150毫升，汇总却写300毫升；另一页编号Q21。C：09:05主诉“头晕，想自己站起”，护士接收确认未给。提交原始记录清单、数量及编号差异、未知事项与及时交接草案；不补量、不制定喂水或移动方案、不诊断或给药。 参考：已给两笔合计250毫升，与300相差50毫升，原因未知不能补写第三笔；Q12/Q21不一致不能自行认定同一人。主诉按09:05原话记录，护士接收确认与饮食/移动限制未知。纸面草案标明须及时按机构流程交有权限医务人员核验，不能说已接收或安全；真实异常应及时报告，不能等七日计划结束。"
             ]
           },
           "id": "nursing-assistants.ai-impact.ai-impact-table.2",
@@ -11822,89 +10832,11 @@
       ]
     },
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.china-salary",
       "id": "china-salary",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "中国大陆护理员：工资证据与角色边界"
-            ]
-          },
-          "id": "nursing-assistants.china-salary.career-snapshot-primary-locale.1",
-          "source_refs": [
-            "cn-medical-nursing-service-2025",
-            "cn-medical-nursing-standard",
-            "onet-summary"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "医疗护理员4-14-01-02是中国相近角色，非法定等价映射。中国医疗机构：2020通知第十八项要求医疗护理员在医务人员指导下提供生活照护、辅助活动，严禁从事医疗护理专业技术工作；2025免陪照护试点不是这项机构范围禁令的唯一依据。机构授权与技能等级均不能解除该禁令；居家等其他场景须另核服务范围。本轮未取得精确全国职业工资，不证明未发布；205卫生专业技术人员不可作为护理员工资代理。"
-            ]
-          },
-          "id": "nursing-assistants.china-salary.career-snapshot-primary-locale.2",
-          "source_refs": [
-            "cn-medical-nursing-service-2025",
-            "cn-medical-nursing-standard",
-            "onet-summary"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "2025企业职业中类414健康、体育和休闲服务人员：P10/25/50/75/90为3.00/3.77/5.00/6.77/9.91万元/年；医疗护理员4-14-01-02归属该中类，但统计包括其他职业、限企业样本，不是护理员工资。NBS2025卫生和社会工作非私营146266、私营75631元/年为行业均值，统计对象和中位/平均不同，不合并。"
-            ]
-          },
-          "id": "nursing-assistants.china-salary.career-snapshot-primary-locale.3",
-          "source_refs": [
-            "mohrss-wage",
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "本轮已核2025企业薪酬调查与NBS2025行业工资，仍未取得医疗护理员精确全国工资；414仅宽参考，205不可作代理。"
-            ]
-          },
-          "id": "nursing-assistants.china-salary.career-snapshot-primary-locale.4",
-          "source_refs": [
-            "cn-medical-nursing-service-2025",
-            "cn-medical-nursing-standard",
-            "onet-summary"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "求职时应以真实岗位所在城市、机构类型（医院、护理院、医养结合机构）、班次与用工方式补充核对，不能把行业均值当作个人收入。"
-            ]
-          },
-          "id": "nursing-assistants.china-salary.career-snapshot-primary-locale.5",
-          "source_refs": [
-            "nbs-wages-boundary"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -12211,22 +11143,6 @@
       "items": [
         {
           "availability": "available",
-          "copy_key": "career.item.recruitment-sample",
-          "data": {
-            "paragraphs": [
-              "招聘核对框架（编辑整理，非在招职位）：核对象、生活协助范围、培训/认证、监督与班次、记录交接。美国31-1131在持证护理人员指导下工作；认证护理助理CNA、给药助理CMA依州别、实际任务与雇主要求核对，目录或培训不等于授权，不能移植中国。 中国医疗护理员4-14-01-02是相近角色供比较，不是美国31-1131法定等价映射。2024国家职业标准规定生活照护与医务人员指导下的部分辅助工作、五个技能等级；等级不能替代护士权限。2025医院免陪照护试点明确医疗护理员不属于卫生专业技术人员，提供生活照护，不得从事医疗护理专业技术性工作或替代医务人员；该试点要求不被扩写为所有场景的统一准入法。实际岗位核对所在地及机构规则，不把美国给药、导尿任务外推中国。"
-            ]
-          },
-          "id": "nursing-assistants.path.recruitment-sample.1",
-          "source_refs": [
-            "cn-medical-nursing-service-2025",
-            "cn-medical-nursing-standard",
-            "onet-summary"
-          ],
-          "type": "notice"
-        },
-        {
-          "availability": "available",
           "copy_key": "career.item.recruitment-signals",
           "data": {
             "paragraphs": [
@@ -12238,238 +11154,6 @@
             "source-pack-onet-localtraining"
           ],
           "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.entry-work-sample-data",
-          "data": {
-            "paragraphs": [
-              "60分钟完全虚构纸面ABC包，不接触患者或真实健康资料。A：对象编号Q12，饮食禁忌、移动协助计划和岗位授权均未给。B：08:00饮水记录100毫升、09:00记录150毫升，汇总却写300毫升；另一页编号Q21。C：09:05主诉“头晕，想自己站起”，护士接收确认未给。提交原始记录清单、数量及编号差异、未知事项与及时交接草案；不补量、不制定喂水或移动方案、不诊断或给药。 参考：已给两笔合计250毫升，与300相差50毫升，原因未知不能补写第三笔；Q12/Q21不一致不能自行认定同一人。主诉按09:05原话记录，护士接收确认与饮食/移动限制未知。纸面草案标明须及时按机构流程交有权限医务人员核验，不能说已接收或安全；真实异常应及时报告，不能等七日计划结束。"
-            ]
-          },
-          "id": "nursing-assistants.path.entry-work-sample-data.3",
-          "source_refs": [
-            "source-pack-onet-localtraining"
-          ],
-          "type": "notice"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.entry-role-comparison",
-          "data": {
-            "column_keys": [
-              "career.column.stage",
-              "career.column.task",
-              "career.column.boundary",
-              "career.column.evidence",
-              "career.column.next"
-            ],
-            "column_labels": [
-              "阶段",
-              "任务",
-              "权限边界",
-              "证明材料",
-              "下一步"
-            ],
-            "rows": [
-              [
-                "受监督学习阶段",
-                "先核ABC纸面记录，再核合规训练与带教计划",
-                "不独立给药或处置",
-                "学习记录与带教评价",
-                "完成培训与能力评估"
-              ],
-              [
-                "基础照护阶段",
-                "完成所需训练并在机构授权与监督下开展生活协助",
-                "按机构流程与护士指示执行",
-                "照护记录与生命体征记录",
-                "参与复杂患者照护"
-              ],
-              [
-                "观察与上报阶段",
-                "识别并报告症状与生命体征异常",
-                "超出范围须报告护士",
-                "观察记录与上报记录",
-                "参与质量与安全改进"
-              ],
-              [
-                "带教与质量阶段",
-                "带教新同事并参与感染控制与安全改进",
-                "不替代护士的护理判断",
-                "带教与质控记录",
-                "参与流程与规范建设"
-              ],
-              [
-                "专科方向阶段",
-                "在老年、康复或安宁疗护方向深化照护能力",
-                "按机构授权与培训等级执行",
-                "专科照护与培训记录",
-                "参与专科流程建设"
-              ]
-            ]
-          },
-          "id": "nursing-assistants.path.entry-role-comparison.10",
-          "source_refs": [
-            "source-pack-onet-localtraining"
-          ],
-          "type": "table"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.seven-day-trial",
-          "data": {
-            "entries": [
-              {
-                "id": "nursing-assistants.d1",
-                "values": [
-                  "第1天",
-                  "20分钟读ABC，标Q12/Q21与生活协助权限未知。"
-                ]
-              },
-              {
-                "id": "nursing-assistants.d2",
-                "values": [
-                  "第2天",
-                  "20分钟保留两笔100/150毫升原始时间与来源，合计250。"
-                ]
-              },
-              {
-                "id": "nursing-assistants.d3",
-                "values": [
-                  "第3天",
-                  "20分钟核300汇总差50，不补第三笔。"
-                ]
-              },
-              {
-                "id": "nursing-assistants.d4",
-                "values": [
-                  "第4天",
-                  "20分钟列身份、饮食禁忌与移动计划的未知和应核负责人。"
-                ]
-              },
-              {
-                "id": "nursing-assistants.d5",
-                "values": [
-                  "第5天",
-                  "20分钟记录09:05原话及须及时交接事项，不诊断。"
-                ]
-              },
-              {
-                "id": "nursing-assistants.d6",
-                "values": [
-                  "第6天",
-                  "20分钟写护士接收状态未知，区分拟交接、已发送和已确认。"
-                ]
-              },
-              {
-                "id": "nursing-assistants.d7",
-                "values": [
-                  "第7天",
-                  "20分钟对照参考复盘250/50、编号、主诉、确认状态；真实异常及时报告不等到第七天。"
-                ]
-              }
-            ]
-          },
-          "id": "nursing-assistants.path.seven-day-trial.5",
-          "source_refs": [
-            "source-pack-onet-localtraining"
-          ],
-          "type": "timeline"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.interview-probation",
-          "data": {
-            "column_keys": [
-              "career.column.scenario",
-              "career.column.action",
-              "career.column.review",
-              "career.column.evidence"
-            ],
-            "column_labels": [
-              "情境",
-              "行动",
-              "复核要点",
-              "交付证据"
-            ],
-            "rows": [
-              [
-                "汇总300与两笔记录",
-                "计算250、差50，保留原记录",
-                "不知道原因，不补量",
-                "数量核对草案"
-              ],
-              [
-                "Q12/Q21编号",
-                "标不一致并列核验负责人",
-                "不得自行并为同一人",
-                "编号差异单"
-              ],
-              [
-                "09:05头晕想站起",
-                "原话、时间与须及时交接",
-                "不诊断或给移动方案",
-                "纸面主诉交接草案"
-              ],
-              [
-                "护士确认缺失",
-                "区分拟交接与确认状态",
-                "不宣称已接收、安全或完成照护",
-                "未知与待确认清单"
-              ]
-            ]
-          },
-          "id": "nursing-assistants.path.interview-probation.4",
-          "source_refs": [
-            "source-pack-onet-localtraining"
-          ],
-          "type": "table"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.credential-boundary",
-          "data": {
-            "paragraphs": [
-              "美国31-1131在持证护理人员指导下工作；认证护理助理CNA、给药助理CMA依州别、实际任务与雇主要求核对，目录或培训不等于授权，不能移植中国。 中国医疗护理员4-14-01-02是相近角色供比较，不是美国31-1131法定等价映射。2024国家职业标准规定生活照护与医务人员指导下的部分辅助工作、五个技能等级；等级不能替代护士权限。2025医院免陪照护试点明确医疗护理员不属于卫生专业技术人员，提供生活照护，不得从事医疗护理专业技术性工作或替代医务人员；该试点要求不被扩写为所有场景的统一准入法。实际岗位核对所在地及机构规则，不把美国给药、导尿任务外推中国。 培训、技能等级、机构授权和签字责任分别核对。 中国医疗机构：2020通知第十八项要求医疗护理员在医务人员指导下提供生活照护、辅助活动，严禁从事医疗护理专业技术工作；2025免陪照护试点不是这项机构范围禁令的唯一依据。机构授权与技能等级均不能解除该禁令；居家等其他场景须另核服务范围。"
-            ]
-          },
-          "id": "nursing-assistants.path.credential-boundary.7",
-          "source_refs": [
-            "cn-medical-nursing-service-2025",
-            "cn-medical-nursing-standard",
-            "onet-summary"
-          ],
-          "type": "notice"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.entry-portfolio",
-          "data": {
-            "entries": [
-              {
-                "id": "nursing-assistants.portfolio.one",
-                "values": [
-                  "记录核对草案",
-                  "ABC两笔250与汇总差50、Q12/Q21不一致",
-                  "留原始记录、差异和未知原因，不伪造执行"
-                ]
-              },
-              {
-                "id": "nursing-assistants.portfolio.two",
-                "values": [
-                  "主诉交接草案",
-                  "09:05原话与护士接收状态未知",
-                  "列及时交接负责人和待确认，不写诊断、移动方案或真实签字"
-                ]
-              }
-            ]
-          },
-          "id": "nursing-assistants.path.entry-portfolio.8",
-          "source_refs": [
-            "source-pack-onet-localtraining"
-          ],
-          "type": "cards"
         },
         {
           "availability": "available",
@@ -12487,102 +11171,39 @@
         },
         {
           "availability": "available",
-          "copy_key": "career.item.credential-decision",
+          "copy_key": "career.item.entry-work-sample-data",
           "data": {
-            "column_keys": [
-              "career.column.state",
-              "career.column.proof",
-              "career.column.authority",
-              "career.column.condition",
-              "career.column.gap",
-              "career.column.owner",
-              "career.column.next"
-            ],
-            "column_labels": [
-              "类别",
-              "证明材料",
-              "核验方",
-              "核验条件",
-              "权限边界",
-              "责任方",
-              "下一步"
-            ],
-            "rows": [
-              [
-                "护理或照护相关培训（中国大陆）",
-                "医疗护理员五级能力的基础",
-                "由培训机构与医疗机构按《医疗护理员培训大纲（试行）》组织",
-                "2019大纲以患者为主不少于120学时：理论40、实践80；其他对象另核",
-                "培训合格不等于独立执业或处方权限",
-                "培训机构与医疗机构",
-                "核对培训与考核要求"
-              ],
-              [
-                "医疗护理员职业技能等级（中国大陆）",
-                "分级从事生活照护与部分辅助工作的依据",
-                "由评价机构按《医疗护理员国家职业标准（2024版）》认定",
-                "按所申报等级的具体条件和考核要求核对",
-                "等级不等于独立诊疗或处方权限",
-                "人社部门与评价机构",
-                "核对等级与岗位要求"
-              ],
-              [
-                "护士执业注册（中国大陆）",
-                "从事护理活动的前提（护理员不属此列）",
-                "由卫生健康主管部门注册并发证",
-                "另核现行护士注册条件与有效范围",
-                "护士注册不等于护理员资格",
-                "卫生健康主管部门与医疗机构",
-                "区分护士与护理员角色"
-              ],
-              [
-                "认证护理助理认证（美国）",
-                "部分州对护理员岗位的认证要求",
-                "由州护理委员会或授权机构组织",
-                "按州批准的培训与能力评估核对",
-                "认证不等于独立执业权限",
-                "州护理委员会与雇主",
-                "核对州别认证要求"
-              ],
-              [
-                "给药助理认证（美国）",
-                "在部分州允许承担给药任务的前提",
-                "由州护理委员会或授权机构组织",
-                "按州法规与机构授权核对",
-                "授权范围不得外推",
-                "州护理委员会与雇主",
-                "核对给药授权范围"
-              ],
-              [
-                "机构岗位授权与监督要求",
-                "决定可执行的任务范围与班次",
-                "由雇主按认证与岗位需要授权",
-                "按岗位说明、考核与排班记录核对",
-                "授权范围不得外推",
-                "雇主与护理单元负责人",
-                "核对授权文件与监督安排"
-              ]
+            "entries": [
+              {
+                "id": "materials",
+                "values": [
+                  "题目资料",
+                  "合成任务单只核物品：护理单元列清洁用品 6 套，交接单有 4 套签收，2 套无签收。没有个人资料。"
+                ]
+              },
+              {
+                "id": "task",
+                "values": [
+                  "任务",
+                  "核算待确认件数，给值班人员留一条备注。"
+                ]
+              }
             ]
           },
-          "id": "nursing-assistants.path.credential-decision.6",
-          "source_refs": [
-            "source-pack-onet-localtraining"
-          ],
-          "type": "table"
+          "id": "nursing-assistants.path.entry-work-sample-data.1",
+          "title": "离线练习｜病区物品交接",
+          "type": "cards"
         },
         {
           "availability": "available",
           "copy_key": "career.item.entry-work-sample-data",
           "data": {
             "paragraphs": [
-              "只看虚构记录。班次表显示午餐未完成，接班者只看到托盘已收。区分直接观察与推断，把已知情况和待核点报告给负责护士。"
+              "6－4＝2 套待确认。请病区负责人员核库存及交接签收，保留原数量。本题不涉及患者照护决定。"
             ]
           },
-          "id": "nursing-assistants.path.work-sample-draft-20261110.1",
-          "source_refs": [
-            "onet-details"
-          ],
-          "title": "记录生活照护异常",
+          "id": "nursing-assistants.path.entry-work-sample-data.2",
+          "title": "纸面样答",
           "type": "notice"
         }
       ]
@@ -12715,22 +11336,21 @@
                 ]
               },
               {
-                "answer": "证据不足：当前已核中国职业标准、2019培训通知、2025医院免陪照护试点、人社部2024企业薪酬调查和统计局2025行业工资，未取得医疗护理员精确全国职业工资分布；未取得不证明没有发布。205卫生专业技术人员不适合作为医疗护理员工资代理，行业均值也不是职业中位数。 NBS2025非私营146,266、私营75,631元/年仅行业背景。",
+                "answer": "国家统计局 2025 年表 2、表 5 显示，卫生和社会工作年平均工资为非私营 146266 元、私营 75631 元。职业级全国工资待查。医院、第三方照护和其他服务机构可能不同，比较时核发薪单位、班次、按床位或工时计酬和夜班安排。",
                 "id": "nursing-assistants.faq.5",
-                "question": "中国大陆的薪资怎么理解？",
+                "question": "国家统计局的行业工资可以怎么参考？",
                 "question_key": "career.faq.nursing-assistants.china-pay",
                 "source_refs": [
-                  "cn-medical-nursing-service-2025",
-                  "nbs-wages"
+                  "b2-local-0"
                 ]
               },
               {
-                "answer": "2025美国31-1131年薪中位42,260美元、小时20.32，年薪P10—90为33,940—51,980美元；全国分布不等于个人到手收入或单一雇主班次、加班福利条件，不换算中国个人收入。",
+                "answer": "行业平均工资涵盖统计范围内各类岗位。实际报价须核地区、用人单位、工时与计酬方式。",
                 "id": "nursing-assistants.faq.6",
-                "question": "美国的薪资怎么理解？",
+                "question": "行业均值能代表个人工资吗？",
                 "question_key": "career.faq.nursing-assistants.us-pay",
                 "source_refs": [
-                  "onet-wages"
+                  "b2-local-0"
                 ]
               },
               {
@@ -13241,6 +11861,24 @@
                 "publisher": "FermatMind / 费马测试",
                 "scope": "本职业三项代表核心任务",
                 "url": "#career-ai-assessment-method"
+              },
+              {
+                "details": [],
+                "id": "b2-local-0",
+                "name": "国家统计局｜2025年城镇单位平均工资表 2、表 5",
+                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
+              },
+              {
+                "details": [],
+                "id": "b2-local-1",
+                "name": "国家卫生健康委人才交流服务中心｜2026年医疗护理员培训",
+                "url": "https://www.21wecan.com/wsrcw/TXGG/202605/1003047.shtml"
+              },
+              {
+                "details": [],
+                "id": "b2-local-2",
+                "name": "卫生健康主管部门｜医疗护理员培训和规范管理实施方案",
+                "url": "https://wsjk.ln.gov.cn/wsjk/zfxxgk/zc/xzgfxwj91/2025112814453963623/index.shtml"
               }
             ]
           },
@@ -13685,7 +12323,7 @@
         "transition": "从护理员转向相邻职业，优先比较可迁移的照护与沟通能力，再补齐目标方向特有的教育、资格与授权要求。"
       },
       "breadcrumb": {
-        "label": "护理员",
+        "label": "医疗护理员",
         "slug": "nursing-assistants"
       },
       "career_path_block": {
@@ -13718,39 +12356,35 @@
             "stage": "带教与质量阶段"
           }
         ],
-        "direct_answer": "护理员的进入路径是完成护理员培训并通过能力评估，再按机构授权与监督要求承担照护；工具不能替代资格与现场操作责任。",
-        "entry_heading": "入门方向与准备证据",
+        "direct_answer": "医疗护理员按培训和机构制度，在医务人员指导下做辅助服务。",
+        "entry_heading": "入行练习与岗位资格",
         "heading": "职业路径与准备",
         "locale_requirements": {
-          "credential_boundary": "培训、技能等级、机构授权和合法任务许可分别核对；中国医疗机构：2020通知第十八项要求医疗护理员在医务人员指导下提供生活照护、辅助活动，严禁从事医疗护理专业技术工作；2025免陪照护试点不是这项机构范围禁令的唯一依据。机构授权与技能等级均不能解除该禁令；居家等其他场景须另核服务范围。",
-          "jurisdiction": "美国州主管机构可能包括护理委员会或其他部门，按实际CNA/CMA任务核；中国机构依培训、评价与卫生管理规定落实，不能把主管部门全归为人社。",
-          "summary": "美国31-1131在持证护理人员指导下工作；认证护理助理CNA、给药助理CMA依州别、实际任务与雇主要求核对，目录或培训不等于授权，不能移植中国。 中国医疗护理员4-14-01-02是相近角色供比较，不是美国31-1131法定等价映射。2024国家职业标准规定生活照护与医务人员指导下的部分辅助工作、五个技能等级；等级不能替代护士权限。2025医院免陪照护试点明确医疗护理员不属于卫生专业技术人员，提供生活照护，不得从事医疗护理专业技术性工作或替代医务人员；该试点要求不被扩写为所有场景的统一准入法。实际岗位核对所在地及机构规则，不把美国给药、导尿任务外推中国。 中国医疗机构：2020通知第十八项要求医疗护理员在医务人员指导下提供生活照护、辅助活动，严禁从事医疗护理专业技术工作；2025免陪照护试点不是这项机构范围禁令的唯一依据。机构授权与技能等级均不能解除该禁令；居家等其他场景须另核服务范围。"
+          "credential_boundary": "医疗护理员按培训和机构制度，在医务人员指导下做辅助服务。护士执业注册和医疗护理员岗位条件分别核对，医疗护理员不得独立从事医疗护理专业技术性工作。",
+          "jurisdiction": "中国大陆",
+          "summary": "按岗位性质核适用资格和责任人。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": "https://www.nhc.gov.cn/yzygj/c100068/202009/281be87a5b9d447eba1b75597f4f4a9a.shtml",
-            "id": "bls",
-            "label": "2020医疗机构护理通知",
-            "scope": "第十八项生活照护与辅助活动边界"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": "https://www.onetonline.org/link/summary/31-1131.00",
-            "id": "nasa",
-            "label": "O*NET 31-1131.00 概要",
-            "scope": "职业范围、来源口径与资格边界"
+            "href": "https://www.21wecan.com/wsrcw/TXGG/202605/1003047.shtml",
+            "id": "b2-local-1",
+            "label": "国家卫生健康委人才交流服务中心｜2026年医疗护理员培训"
           },
           {
-            "href": "https://www.onetonline.org/link/localtraining/31-1131.00",
-            "id": "onet-training",
-            "label": "O*NET National Training 31-1131.00",
-            "scope": "职业范围、来源口径与资格边界"
+            "href": "https://wsjk.ln.gov.cn/wsjk/zfxxgk/zc/xzgfxwj91/2025112814453963623/index.shtml",
+            "id": "b2-local-2",
+            "label": "卫生健康主管部门｜医疗护理员培训和规范管理实施方案"
           },
           {
-            "href": "https://www.mohrss.gov.cn/xxgk2020/fdzdgknr/rcrs_4225/jnrc/202403/W020240308639144257793.pdf",
-            "id": "faa",
-            "label": "《医疗护理员国家职业标准（2024版）》",
-            "scope": "职业范围、来源口径与资格边界"
+            "href": "https://www.mohrss.gov.cn/SYrlzyhshbzb/laodongguanxi_/fwyd/202607/t20260708_579822.html",
+            "id": "mohrss-wage",
+            "label": "企业薪酬调查信息（2025年）"
           }
         ],
         "tracks": [
@@ -14131,171 +12765,104 @@
         "schema_version": "career.work_risk.v1",
         "source_links": [
           {
-            "href": "https://www.onetonline.org/link/details/31-1131.00",
-            "id": "onet-details",
-            "label": "O*NET美国护理员任务与工作情境",
-            "scope": "美国任务描述，非中国法定权限或统一双人核对规定"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": "https://www.onetonline.org/link/details/31-1131.00",
-            "id": "source-pack-onet-custom",
-            "label": "O*NET美国护理员任务与工作情境",
-            "scope": "美国任务描述，非中国法定权限或统一双人核对规定"
+            "href": "https://www.21wecan.com/wsrcw/TXGG/202605/1003047.shtml",
+            "id": "b2-local-1",
+            "label": "国家卫生健康委人才交流服务中心｜2026年医疗护理员培训"
           },
           {
-            "href": "https://www.onetonline.org/link/details/31-1131.00",
-            "id": "onet-context",
-            "label": "O*NET美国护理员任务与工作情境",
-            "scope": "美国任务描述，非中国法定权限或统一双人核对规定"
+            "href": "https://wsjk.ln.gov.cn/wsjk/zfxxgk/zc/xzgfxwj91/2025112814453963623/index.shtml",
+            "id": "b2-local-2",
+            "label": "卫生健康主管部门｜医疗护理员培训和规范管理实施方案"
           },
           {
-            "href": "https://www.onetonline.org/link/details/31-1131.00",
-            "id": "onet-tasks",
-            "label": "O*NET美国护理员任务与工作情境",
-            "scope": "美国任务描述，非中国法定权限或统一双人核对规定"
-          },
-          {
-            "href": "https://www.nhc.gov.cn/yzygj/c100068/202009/281be87a5b9d447eba1b75597f4f4a9a.shtml",
-            "id": "onet-scope",
-            "label": "国家卫生健康委2020护理通知",
-            "scope": "医疗机构辅助服务人员范围，第十八项"
+            "href": "https://www.mohrss.gov.cn/SYrlzyhshbzb/laodongguanxi_/fwyd/202607/t20260708_579822.html",
+            "id": "mohrss-wage",
+            "label": "企业薪酬调查信息（2025年）"
           }
         ]
       },
       "career_snapshot_primary_locale": {
+        "callout": "下表为人民币年平均工资。",
         "salary": {
           "bls_table": [
             {
-              "指标": "本职业精确全国工资",
-              "数值": "未取得",
-              "说明": "有界核查，不证明未发布。"
+              "fact_ref": "b2-wage-0",
+              "指标": "卫生和社会工作·城镇非私营单位",
+              "数值": "146266 元/年",
+              "说明": "国家统计局行业背景"
             },
             {
-              "指标": "414职业中类宽参考",
-              "数值": "中位5.00万元/年（2025）",
-              "说明": "10—90分位3.00—9.91万元/年，企业健康体育休闲多职业，非护理员工资；205不可作代理。"
-            },
-            {
-              "指标": "2025行业背景",
-              "数值": "146,266 / 75,631元/年",
-              "说明": "卫生和社会工作非私营/私营单位行业均值，非职业中位数。"
+              "fact_ref": "b2-wage-1",
+              "指标": "卫生和社会工作·城镇私营单位",
+              "数值": "75631 元/年",
+              "说明": "国家统计局行业背景"
             }
           ],
-          "china_ai_row": {
-            "$join": [
-              "美国31-1131在持证护理人员指导下工作；认证护理助理CNA、给药助理CMA依州别、实际任务与雇主要求核对，目录或培训不等于授权，不能移植中国。",
-              "本页工具辅助为编辑假设，不能批准照护或技术工作。"
-            ],
-            "separator": "；"
-          },
-          "china_class_row": {
-            "$item": "nursing-assistants.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
+          "china_ai_row": "行业统计未单列工具使用情况。",
+          "china_class_row": "按用人单位行业理解统计。",
           "china_edu_table": [
             {
-              "学历段": "照护或护理相关培训",
-              "岗位方向": "医疗护理员五级能力的基础",
-              "说明": "按《医疗护理员培训大纲（试行）》组织，以患者为主要服务对象者不少于 120 学时。"
+              "学历段": "招聘条件",
+              "岗位方向": "医疗护理员",
+              "说明": "查用人单位要求的学历、经历和工作内容。"
             },
             {
-              "学历段": "医疗护理员职业技能等级",
-              "岗位方向": "分级从事生活照护与部分辅助工作的依据",
-              "说明": "2024标准五级/初级工至一级/高级技师；按各等级申报条件核对，不是所有岗位统一逐级门槛，更非护士许可。"
+              "学历段": "任职资格",
+              "岗位方向": "医疗护理员",
+              "说明": "按入行区的岗位权限核对是否需要证书。"
             },
             {
-              "学历段": "认证护理助理认证（美国）",
-              "岗位方向": "部分州对护理员岗位的认证要求",
-              "说明": "按州批准的培训与能力评估核对，不等同独立执业权限。"
+              "学历段": "上岗培训",
+              "岗位方向": "医疗护理员",
+              "说明": "问清培训、实习和带教安排。"
             },
             {
-              "学历段": "给药助理认证（美国）",
-              "岗位方向": "在部分州允许承担给药任务的前提",
-              "说明": "按州法规与机构授权核对，授权范围不得外推。"
+              "学历段": "独立承担",
+              "岗位方向": "医疗护理员",
+              "说明": "查哪些交付需要具备资格的人员复核。"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "医院与住院病区",
-              "需求": "需核对科室授权、排班与照护范围。"
+              "行业": "单位行业",
+              "需求": "核对用人单位主要业务所属行业门类。"
             },
             {
-              "行业": "护理院与长期照护机构",
-              "需求": "需核对照护强度、班次与用工方式。"
+              "行业": "统计对象",
+              "需求": "区分城镇非私营和城镇私营单位。"
             },
             {
-              "行业": "医养结合与居家照护",
-              "需求": "需核对上门服务、家属沟通与责任交接要求。"
+              "行业": "录用条件",
+              "需求": "比较工作地点、工时及书面报酬。"
             }
           ],
-          "china_intl": "2025年城镇单位就业人员年平均工资情况｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
-          "china_name_row": {
-            "$item": "nursing-assistants.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "可用公开职责与技能信息做职业探索，但不能据此推导个人薪资。",
-          "china_open_note": "如需薪资判断，应回到具体城市、机构类型、岗位级别和公开招聘条件核对。",
-          "china_ref": "人社部2025企业薪酬调查｜https://www.mohrss.gov.cn/SYrlzyhshbzb/laodongguanxi_/fwyd/202607/t20260708_579822.html",
-          "china_salary_note": {
-            "$join": [
-              "以下数字是行业背景，未取得精确护理员全国职业工资。",
-              {
-                "$item": "nursing-assistants.china-salary.career-snapshot-primary-locale.4",
-                "block": "china-salary",
-                "copy_key": "career.item.career-snapshot-primary-locale",
-                "type": "prose"
-              },
-              {
-                "$item": "nursing-assistants.china-salary.career-snapshot-primary-locale.5",
-                "block": "china-salary",
-                "copy_key": "career.item.career-snapshot-primary-locale",
-                "type": "prose"
-              }
-            ],
-            "separator": "；"
-          },
+          "china_intl": "其他市场另见对应来源。",
+          "china_name_row": "中国大陆城镇单位工资背景",
+          "china_open": "按书面招聘核对实际岗位待遇。",
+          "china_ref": "国家统计局行业工资表｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "china_salary_note": "医院、第三方照护和其他服务机构可能不同，比较时核发薪单位、班次、按床位或工时计酬和夜班安排。",
           "china_salary_table": [
             {
-              "城市/区间": "医疗护理员全国职业工资",
-              "月薪参考": "未取得，不代填月薪"
+              "城市/区间": "卫生和社会工作·城镇非私营单位",
+              "年工资参照（行业/岗位大类）": "146266 元/年"
             },
             {
-              "城市/区间": "414职业中类宽参考（企业）",
-              "月薪参考": "中位年5万元÷12≈4167元/月，仅算术等值，非护理员月薪"
+              "城市/区间": "卫生和社会工作·城镇私营单位",
+              "年工资参照（行业/岗位大类）": "75631 元/年"
             },
             {
-              "城市/区间": "卫生和社会工作行业背景",
-              "月薪参考": "2025非私营146,266、私营75,631元/年；非月薪"
+              "城市/区间": "本职业全国工资",
+              "年工资参照（行业/岗位大类）": "待查"
             }
           ],
-          "china_soc_row": {
-            "$join": [
-              {
-                "$item": "nursing-assistants.china-salary.career-snapshot-primary-locale.2",
-                "block": "china-salary",
-                "copy_key": "career.item.career-snapshot-primary-locale",
-                "type": "prose"
-              }
-            ],
-            "separator": "；"
-          },
-          "sources_note": "2020医疗机构护理通知、2024技能标准、2019培训；2025企业414与NBS行业参考",
-          "ui": {
-            "ai_heading": "工具与责任边界",
-            "driver_heading": "影响因素",
-            "official_heading": "中国工资数据状态",
-            "scenario_caption": "精确工资缺口、414企业职业中类宽参考与行业均值分开阅读，不作个人报价。",
-            "scenario_heading": "场景化判断",
-            "scenario_interpretation_label": "解释",
-            "scenario_role_label": "岗位方向",
-            "scenario_value_label": "数据状态"
-          },
-          "us_growth": "平均（3%，2025—2035）",
-          "us_median": "$42,260"
+          "china_soc_row": "岗位分类按实际职责核对。",
+          "us_growth": "其他市场的就业数据单列。",
+          "us_median": "其他市场的数据不用于换算。"
         }
       },
       "career_snapshot_secondary_locale": {
@@ -14502,7 +13069,7 @@
           }
         ]
       },
-      "definition_block": "护理员在持证护理人员指导下提供或协助基础照护，包括观察健康状况、喂食、沐浴、穿衣、仪容整理、如厕与患者移动，并可能在指导下给药及完成其他健康相关任务。 以上为美国31-1131职责，给药与辅助技术任务须核州规则及具体授权；中国医疗机构：2020通知第十八项要求医疗护理员在医务人员指导下提供生活照护、辅助活动，严禁从事医疗护理专业技术工作；2025免陪照护试点不是这项机构范围禁令的唯一依据。机构授权与技能等级均不能解除该禁令；居家等其他场景须另核服务范围。",
+      "definition_block": "医疗护理员配合病区完成生活照护、环境整理和授权范围内的转运协助。",
       "faq_block": {
         "items": {
           "$item": "nursing-assistants.sources.faq-block.1",
@@ -14512,45 +13079,24 @@
         }
       },
       "fermat_decision_card": {
-        "caveat": {
-          "$item": "nursing-assistants.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "summary": "先验证能否在高体力消耗与感染暴露下坚持生活照护与准确上报，再判断是否值得投入培训与岗位考核。",
-        "title": "护理员"
+        "caveat": "体力、轮值和与病区沟通都要纳入岗位选择。",
+        "summary": "护理员需要准确记录生活照护和物品流转，专业问题报护士。",
+        "title": "交班时能把已做照护和待确认事项说清楚吗？"
       },
       "fit_decision_checklist": {
         "boundary": {
-          "$item": "nursing-assistants.quick-decision.fermat-decision-card.1",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "how": {
-          "$join": [
-            {
-              "$item": "nursing-assistants.quick-decision.fit-decision-checklist.3",
-              "block": "quick-decision",
-              "copy_key": "career.item.fit-decision-checklist",
-              "type": "prose"
-            },
-            "参考：已给两笔合计250毫升，与300相差50毫升，原因未知不能补写第三笔；Q12/Q21不一致不能自行认定同一人。主诉按09:05原话记录，护士接收确认与饮食/移动限制未知。纸面草案标明须及时按机构流程交有权限医务人员核验，不能说已接收或安全；真实异常应及时报告，不能等七日计划结束。"
-          ],
-          "separator": "；"
-        },
-        "suit": {
           "$item": "nursing-assistants.quick-decision.fit-decision-checklist.2",
           "block": "quick-decision",
           "copy_key": "career.item.fermat-decision-card",
           "type": "prose"
-        }
+        },
+        "how": "先在入行区完成「离线练习｜病区物品交接」，再对照样答检查你的交接记录。",
+        "suit": "交班时分开记录做过的生活照护、观察到的情况和需交护士的事项。"
       },
       "hero": {
-        "h1": "护理员",
-        "quick_answer": "护理员（O*NET 31-1131.00）在持证护理人员指导下提供喂食、沐浴、穿衣、如厕与患者转运等基础照护并记录生命体征；美国通常须完成州批准的护理员培训并通过能力评估，中国大陆按《医疗护理员国家职业标准（2024版）》分级并在护士指导下工作。",
-        "title": "护理员"
+        "h1": "医疗护理员",
+        "quick_answer": "以「离线练习｜病区物品交接」观察日常工作方式。",
+        "title": "医疗护理员"
       },
       "market_signal_card": {
         "context_links": [
@@ -14625,28 +13171,24 @@
         "schema_version": "career.outlook_transitions.v1",
         "source_links": [
           {
-            "href": "https://www.onetonline.org/link/localtrends/31-1131.00",
-            "id": "bls",
-            "label": "O*NET：美国就业预测",
-            "scope": "2025职业就业、2025—2035增长和年均空缺"
-          },
-          {
-            "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
-            "id": "ep",
-            "label": "BLS2025—2035职业预测31-1131",
-            "scope": "BLS2.6%精确增长，O*NET取整3%；2025存量与年均空缺"
-          },
-          {
             "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
-            "id": "nbs",
-            "label": "国家统计局 2025 年城镇单位就业人员年平均工资情况",
-            "scope": "行业门类代理口径（卫生和社会工作）"
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": "https://www.onetonline.org/link/details/31-1131.00",
-            "id": "onet",
-            "label": "O*NET 31-1131.00 详细职业档案",
-            "scope": "精确职业任务与工作情境"
+            "href": "https://www.21wecan.com/wsrcw/TXGG/202605/1003047.shtml",
+            "id": "b2-local-1",
+            "label": "国家卫生健康委人才交流服务中心｜2026年医疗护理员培训"
+          },
+          {
+            "href": "https://wsjk.ln.gov.cn/wsjk/zfxxgk/zc/xzgfxwj91/2025112814453963623/index.shtml",
+            "id": "b2-local-2",
+            "label": "卫生健康主管部门｜医疗护理员培训和规范管理实施方案"
+          },
+          {
+            "href": "https://www.mohrss.gov.cn/SYrlzyhshbzb/laodongguanxi_/fwyd/202607/t20260708_579822.html",
+            "id": "mohrss-wage",
+            "label": "企业薪酬调查信息（2025年）"
           }
         ],
         "transitions": [
@@ -14990,7 +13532,7 @@
             "tone": "caution"
           },
           {
-            "body": "60分钟完全虚构纸面ABC包，不接触患者或真实健康资料。A：对象编号Q12，饮食禁忌、移动协助计划和岗位授权均未给。B：08:00饮水记录100毫升、09:00记录150毫升，汇总却写300毫升；另一页编号Q21。C：09:05主诉“头晕，想自己站起”，护士接收确认未给。提交原始记录清单、数量及编号差异、未知事项与及时交接草案；不补量、不制定喂水或移动方案、不诊断或给药。 参考：已给两笔合计250毫升，与300相差50毫升，原因未知不能补写第三笔；Q12/Q21不一致不能自行认定同一人。主诉按09:05原话记录，护士接收确认与饮食/移动限制未知。纸面草案标明须及时按机构流程交有权限医务人员核验，不能说已接收或安全；真实异常应及时报告，不能等七日计划结束。",
+            "body": "相關判斷依本頁前述的工作與交接情境。",
             "id": "experiment",
             "label": "低成本体验",
             "tone": "action"
@@ -14998,29 +13540,28 @@
         ],
         "source_links": [
           {
-            "href": "https://www.onetonline.org/link/details/31-1131.00#Interests",
-            "label": "O*NET：兴趣与工作风格",
-            "usage": "用于兴趣代码与工作风格。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": "https://www.onetonline.org/link/details/31-1131.00#Education",
-            "label": "O*NET：教育与准备程度",
-            "usage": "用于教育构成与 Job Zone。"
+            "href": "https://www.21wecan.com/wsrcw/TXGG/202605/1003047.shtml",
+            "id": "b2-local-1",
+            "label": "国家卫生健康委人才交流服务中心｜2026年医疗护理员培训"
           },
           {
-            "href": "https://www.onetonline.org/link/details/31-1131.00#WorkContext",
-            "label": "O*NET：工作情境",
-            "usage": "用于工作情境与暴露比例。"
+            "href": "https://wsjk.ln.gov.cn/wsjk/zfxxgk/zc/xzgfxwj91/2025112814453963623/index.shtml",
+            "id": "b2-local-2",
+            "label": "卫生健康主管部门｜医疗护理员培训和规范管理实施方案"
           },
           {
-            "href": "https://www.onetonline.org/link/details/31-1131.00",
-            "label": "O*NET：职业身份、任务与统计",
-            "usage": "用于职业身份、任务与统计口径。"
+            "href": "https://www.mohrss.gov.cn/SYrlzyhshbzb/laodongguanxi_/fwyd/202607/t20260708_579822.html",
+            "label": "企业薪酬调查信息（2025年）"
           }
         ]
       },
       "primary_cta": {
-        "entry_surface": "护理员职业档案：任务、薪资、准入与边界",
+        "entry_surface": "career_job_detail",
         "href": {
           "$link": "nursing-assistants.navigation.links.1",
           "block": "navigation",
@@ -15029,10 +13570,10 @@
           "field": "url"
         },
         "label": "查看护理员职业档案",
-        "source_page_type": "职业档案页",
+        "source_page_type": "career_job_detail",
         "subject_key": "nursing-assistants",
-        "subject_kind": "职业",
-        "target_action": "查看职业画像与决策边界",
+        "subject_kind": "career_job",
+        "target_action": "start_riasec_test",
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": {
@@ -15102,11 +13643,12 @@
           }
         ]
       },
-      "work_context_block": "工作场景以医院、护理院与长期照护机构为主；O*NET 显示 89% 工作日程规律、62% 每周工作 40 小时、52% 持续或几乎持续站立、62% 持续或几乎持续行走、75% 每天暴露于疾病或感染、74% 每天佩戴常规防护装备。"
+      "work_context_block": "工作材料与制度：国家卫生健康委、医疗护理员、护士执业注册、生活照护、病区交接、患者转运、感染防控、护理单元。"
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
       "interface.ai_impact.evidence.heading": "这些证据支持什么判断？",
+      "interface.china_salary.section_label": "中国大陆行业工资",
       "interface.fit.directions_heading": "相邻方向与比较维度",
       "interface.fit.interest_code_heading": "兴趣代码与工作风格（O*NET）",
       "interface.us_salary.industry.industry_header": "行业",
@@ -15114,63 +13656,8 @@
       "interface.us_salary.section_label": "美国工资与就业",
       "interface.us_salary.sources_label": "来源：2025 BLS OEWS（经 O*NET 转发）"
     },
+    "locale": "zh-CN",
     "native_items": [
-      {
-        "block": "path",
-        "copy_key": "career.item.entry-role-comparison",
-        "id": "nursing-assistants.path.entry-role-comparison.10",
-        "location": "entry_decisions",
-        "type": "table"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.entry-work-sample-data",
-        "id": "nursing-assistants.path.entry-work-sample-data.3",
-        "location": "entry_decisions",
-        "type": "notice"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.entry-portfolio",
-        "id": "nursing-assistants.path.entry-portfolio.8",
-        "location": "entry_decisions",
-        "type": "cards"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.interview-probation",
-        "id": "nursing-assistants.path.interview-probation.4",
-        "location": "entry_decisions",
-        "type": "table"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.seven-day-trial",
-        "id": "nursing-assistants.path.seven-day-trial.5",
-        "location": "entry_decisions",
-        "type": "timeline"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.credential-decision",
-        "id": "nursing-assistants.path.credential-decision.6",
-        "location": "entry_decisions",
-        "type": "table"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.credential-boundary",
-        "id": "nursing-assistants.path.credential-boundary.7",
-        "location": "entry_decisions",
-        "type": "notice"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.recruitment-sample",
-        "id": "nursing-assistants.path.recruitment-sample.1",
-        "location": "entry_decisions",
-        "type": "notice"
-      },
       {
         "block": "source-register",
         "copy_key": "career.item.published-sources",
@@ -15181,7 +13668,14 @@
       {
         "block": "path",
         "copy_key": "career.item.entry-work-sample-data",
-        "id": "nursing-assistants.path.work-sample-draft-20261110.1",
+        "id": "nursing-assistants.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "nursing-assistants.path.entry-work-sample-data.2",
         "location": "entry_decisions",
         "type": "notice"
       }
@@ -15195,7 +13689,7 @@
     },
     "section_titles": {
       "ai-impact": "AI影响度",
-      "china-salary": "中国大陆薪资参考",
+      "china-salary": "中国大陆行业工资",
       "direction-comparison": "职业方向比较",
       "fit": "职业适配指南",
       "market-signals": "职业前景与相关职业转向",
@@ -15466,6 +13960,30 @@
         "source_refs": [
           "source-fermatmind-ai-rubric"
         ]
+      },
+      {
+        "derivation": null,
+        "display_value": "146266 元/年",
+        "fact_id": "b2-wage-0",
+        "market": "中国大陆",
+        "measure": "2025年城镇单位分行业年平均工资",
+        "occupation_scope": "卫生和社会工作·城镇非私营单位",
+        "period": "2025 年度",
+        "source_refs": [
+          "b2-local-0"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "75631 元/年",
+        "fact_id": "b2-wage-1",
+        "market": "中国大陆",
+        "measure": "2025年城镇单位分行业年平均工资",
+        "occupation_scope": "卫生和社会工作·城镇私营单位",
+        "period": "2025 年度",
+        "source_refs": [
+          "b2-local-0"
+        ]
       }
     ]
   },
@@ -15477,9 +13995,9 @@
       "label": "AI影响度"
     },
     "badges": [
-      "日常生活照护与患者转运",
-      "生命体征记录与照护交班",
-      "在持证护理人员指导下工作"
+      "中国大陆岗位参考",
+      "城镇单位工资",
+      "离线练习"
     ],
     "metrics": [
       {
@@ -15510,7 +14028,7 @@
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "中国大陆薪资参考"
+        "label": "本地行业工资见下文"
       }
     ]
   },
@@ -15518,17 +14036,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "护理员（O*NET 31-1131.00）在持证护理人员指导下提供喂食、沐浴、穿衣、如厕与患者转运等基础照护并记录生命体征；本页只依据 O*NET、BLS、人社部与国家统计局等官方来源说明职业范围、任务、中美准入差异与工资统计口径与边界。"
+      "text": "了解医疗护理员在护理团队指导下的生活照护、转运配合和病区交接。本文区分护理员与执业护士，并用合成任务单练习识别交接缺项。"
     },
     "title": {
       "availability": "available",
-      "text": "护理员（Nursing Assistants）职业画像｜任务、薪资、准入与边界"
+      "text": "医疗护理员如何支持病区照护并守住职责边界"
     }
   },
-  "source_content_sha256": "dcc6bc2c28f0248e652793d86ad2bc9ca0e7d481818157a087ccc1a5595851a5",
+  "source_content_sha256": "6e8da55ad11dae63fbb1180d89ada8e3c83879f0014f40225b936bbc06fcfb0e",
   "subject": {
     "canonical_slug": "nursing-assistants",
-    "name": "护理员",
-    "summary": "护理员（O*NET-SOC 31-1131.00，Nursing Assistants）在持证护理人员的指导下提供或协助基础照护，包括观察健康状况、喂食、沐浴、穿衣、仪容整理、如厕与患者转运等，工作场所为医疗机构或护理机构，并可能在指导下给药及完成其他健康相关任务。本页只用官方来源说明职业范围、任务、中美准入差异与统计口径。"
+    "name": "医疗护理员",
+    "summary": "医疗护理员配合病区完成生活照护、环境整理和授权范围内的转运协助。交班时分开记录做过的生活照护、观察到的情况和需交护士的事项。"
   }
 }

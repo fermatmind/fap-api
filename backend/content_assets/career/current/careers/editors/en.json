@@ -5,6 +5,9 @@
       "fact:adjacent-boundary": {
         "status": "pending_mapping"
       },
+      "fact:b2-wage-0": {
+        "status": "pending_mapping"
+      },
       "fact:entry-boundary": {
         "status": "pending_mapping"
       },
@@ -18,12 +21,6 @@
         "status": "pending_mapping"
       },
       "fact:occupation-workflow": {
-        "status": "pending_mapping"
-      },
-      "fact:posting-a35-fltrp": {
-        "status": "pending_mapping"
-      },
-      "fact:posting-a35-sjtu": {
         "status": "pending_mapping"
       },
       "item:editors.ai-impact.ai-impact-table.1": {
@@ -44,24 +41,6 @@
       "item:editors.ai-impact.ai-impact-table.6": {
         "status": "pending_mapping"
       },
-      "item:editors.ai-impact.ai-impact-table.7": {
-        "status": "pending_mapping"
-      },
-      "item:editors.ai-impact.ai-impact-table.8": {
-        "status": "pending_mapping"
-      },
-      "item:editors.china-salary.career-snapshot-primary-locale.1": {
-        "status": "pending_mapping"
-      },
-      "item:editors.china-salary.career-snapshot-primary-locale.2": {
-        "status": "pending_mapping"
-      },
-      "item:editors.china-salary.career-snapshot-primary-locale.3": {
-        "status": "pending_mapping"
-      },
-      "item:editors.china-salary.career-snapshot-primary-locale.4": {
-        "status": "pending_mapping"
-      },
       "item:editors.direction-comparison.adjacent-career-comparison-table.1": {
         "status": "pending_mapping"
       },
@@ -71,16 +50,10 @@
       "item:editors.direction-comparison.adjacent-career-comparison-table.3": {
         "status": "pending_mapping"
       },
-      "item:editors.direction-comparison.adjacent-career-comparison-table.4": {
-        "status": "pending_mapping"
-      },
       "item:editors.direction-comparison.adjacent-career-comparison-table.5": {
         "status": "pending_mapping"
       },
       "item:editors.direction-comparison.document-management-specialists": {
-        "status": "pending_mapping"
-      },
-      "item:editors.direction-comparison.library-science-teachers-postsecondary": {
         "status": "pending_mapping"
       },
       "item:editors.direction-comparison.management-analysts": {
@@ -137,15 +110,6 @@
       "item:editors.path.career-path-block.1": {
         "status": "pending_mapping"
       },
-      "item:editors.path.career-path-block.2": {
-        "status": "pending_mapping"
-      },
-      "item:editors.path.career-path-block.3": {
-        "status": "pending_mapping"
-      },
-      "item:editors.path.career-path-block.4": {
-        "status": "pending_mapping"
-      },
       "item:editors.path.career-path-block.5": {
         "status": "pending_mapping"
       },
@@ -158,31 +122,16 @@
       "item:editors.path.career-path-block.8": {
         "status": "pending_mapping"
       },
-      "item:editors.path.credential-decision.current.v1": {
-        "status": "pending_mapping"
-      },
-      "item:editors.path.entry-role-comparison.current.v1": {
-        "status": "pending_mapping"
-      },
       "item:editors.path.entry-work-sample-data.1": {
         "status": "pending_mapping"
       },
-      "item:editors.path.interview-probation.current.v1": {
-        "status": "pending_mapping"
-      },
-      "item:editors.path.seven-day-trial.1": {
+      "item:editors.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
       "item:editors.profile.career-quick-answers-block.1": {
         "status": "pending_mapping"
       },
       "item:editors.profile.career-quick-answers-block.2": {
-        "status": "pending_mapping"
-      },
-      "item:editors.profile.definition-block.1": {
-        "status": "pending_mapping"
-      },
-      "item:editors.profile.definition-block.2": {
         "status": "pending_mapping"
       },
       "item:editors.profile.onet-structured-fields-block.1": {
@@ -195,24 +144,6 @@
         "status": "pending_mapping"
       },
       "item:editors.profile.responsibilities-block.3": {
-        "status": "pending_mapping"
-      },
-      "item:editors.profile.work-context-block.1": {
-        "status": "pending_mapping"
-      },
-      "item:editors.profile.work-context-block.2": {
-        "status": "pending_mapping"
-      },
-      "item:editors.quick-decision.fermat-decision-card.1": {
-        "status": "pending_mapping"
-      },
-      "item:editors.quick-decision.fermat-decision-card.2": {
-        "status": "pending_mapping"
-      },
-      "item:editors.quick-decision.fermat-decision-card.3": {
-        "status": "pending_mapping"
-      },
-      "item:editors.quick-decision.fermat-decision-card.4": {
         "status": "pending_mapping"
       },
       "item:editors.risk.career-risk-cards.1": {
@@ -233,22 +164,7 @@
       "item:editors.source-register.published.1": {
         "status": "pending_mapping"
       },
-      "item:editors.sources.boundary.1": {
-        "status": "pending_mapping"
-      },
-      "item:editors.sources.boundary.1.2": {
-        "status": "pending_mapping"
-      },
-      "item:editors.sources.boundary.1.3": {
-        "status": "pending_mapping"
-      },
       "item:editors.sources.faq.1": {
-        "status": "pending_mapping"
-      },
-      "item:editors.us-salary.career-snapshot-secondary-locale.1": {
-        "status": "pending_mapping"
-      },
-      "item:editors.us-salary.career-snapshot-secondary-locale.2": {
         "status": "pending_mapping"
       },
       "item:editors.us-salary.career-snapshot-secondary-locale.3": {
@@ -7250,68 +7166,11 @@
   },
   "blocks": [
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.quick-decision",
       "id": "quick-decision",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "First judge whether you are willing to repeatedly verify sources, wording, logic, style, and versions, rather than only making the text read smoothly."
-            ]
-          },
-          "id": "editors.quick-decision.fermat-decision-card.1",
-          "source_refs": [
-            "editorial"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "Positive signal: able to separate facts, quotations, inferences, opinions, and items to be verified."
-            ]
-          },
-          "id": "editors.quick-decision.fermat-decision-card.2",
-          "source_refs": [
-            "editorial"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "Caution signal: filling in sources from impression, overriding the author's intent, or treating a draft as final before approval."
-            ]
-          },
-          "id": "editors.quick-decision.fermat-decision-card.3",
-          "source_refs": [
-            "editorial"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "Use the fictional manuscript below to check a number, a date and a permission. On day seven, open “Manuscript review reference (open after day six)” under FAQs and sources."
-            ]
-          },
-          "id": "editors.quick-decision.fermat-decision-card.4",
-          "source_refs": [
-            "editorial"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7319,20 +7178,6 @@
       "copy_key": "career.block.profile",
       "id": "profile",
       "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.definition-block",
-          "data": {
-            "paragraphs": [
-              "Occupational definition: plan, coordinate, revise, or edit written material and may review publication proposals and drafts."
-            ]
-          },
-          "id": "editors.profile.definition-block.1",
-          "source_refs": [
-            "onet-details"
-          ],
-          "type": "prose"
-        },
         {
           "availability": "available",
           "copy_key": "career.item.responsibilities-block",
@@ -7378,45 +7223,16 @@
           "id": "editors.profile.responsibilities-block.3",
           "source_refs": [
             "onet-details",
-            "r5-editor",
-            "r5-copyright"
+            "r5-editor"
           ],
           "type": "list"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.work-context-block",
-          "data": {
-            "paragraphs": [
-              "BLS lists correcting errors, rewriting, fact checking, evaluating submissions, collaborating with authors, assigning layout, and approving final drafts."
-            ]
-          },
-          "id": "editors.profile.work-context-block.1",
-          "source_refs": [
-            "bls-work"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.work-context-block",
-          "data": {
-            "paragraphs": [
-              "The work is often done in an office or remotely, and multiple projects and deadlines create pressure."
-            ]
-          },
-          "id": "editors.profile.work-context-block.2",
-          "source_refs": [
-            "bls-work"
-          ],
-          "type": "prose"
         },
         {
           "availability": "available",
           "copy_key": "career.item.onet-structured-fields-block",
           "data": {
             "paragraphs": [
-              "The U.S. O*NET22 tasks include fact checking, original writing, proofreading, readability, publication production, and some copyright licensing arrangements; the division of labor differs by position. The U.S. BLS typical requirement is a bachelor's in communications/journalism/English or a related field plus writing and proofreading experience, and other backgrounds with strong writing may also enter; specialty content may require relevant experience. The O*NET new-hire feedback is 69% bachelor's, 16% some college no degree, and 12% two-year associate degree (the three listed total 97%), which is not a Chinese recruitment proportion; the BLS 'less than 5 years of related work' is a statistical typical classification and does not mean a uniform requirement of 5 years or that other experience is unnecessary."
+              "Check the review owner and disposition."
             ]
           },
           "id": "editors.profile.onet-structured-fields-block.1",
@@ -7445,31 +7261,12 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "Editorial deliverable verification suggestion: confirm the audience and purpose and the input manuscript and version, record substantive changes, fact/citation and permission verification, author feedback, and open items, and then verify whether the final version, actual approval, and release authorization connect traceably. For Chinese designated publishing position qualifications, see the qualification Q&A and paths separately, and the qualification section cannot replace the work loop; the real organizational process must still be verified separately."
+              "Check the review owner and disposition."
             ]
           },
           "id": "editors.profile.career-quick-answers-block.2",
           "source_refs": [
-            "r5-ooh-current",
-            "r5-qual",
-            "r5-copyright",
-            "r5-cn-pipl"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.definition-block",
-          "data": {
-            "paragraphs": [
-              "Editors mainly plan, review, and revise published content; authors mainly create original work, and technical writers mainly technical material; editorial tasks also include writing headlines, stories, and articles, distinguished by actual main duties, and this cannot be interpreted as editors never writing."
-            ]
-          },
-          "id": "editors.profile.definition-block.2",
-          "source_refs": [
-            "onet-details",
-            "onet-writers",
-            "onet-tech"
+            "r5-ooh-current"
           ],
           "type": "prose"
         }
@@ -7509,12 +7306,6 @@
                 "id": "editors.parity.adjacent.4",
                 "relation": "adjacent-career",
                 "url": "/en/career/jobs/document-management-specialists"
-              },
-              {
-                "entity": "library-science-teachers-postsecondary",
-                "id": "editors.parity.adjacent.5",
-                "relation": "adjacent-career",
-                "url": "/en/career/jobs/library-science-teachers-postsecondary"
               }
             ]
           },
@@ -7551,22 +7342,6 @@
             ]
           },
           "id": "editors.direction-comparison.adjacent-career-comparison-table.3",
-          "source_refs": [
-            "onet-details",
-            "onet-tech",
-            "onet-writers"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.adjacent-career-comparison-table",
-          "data": {
-            "paragraphs": [
-              "Writers and authors: create and prepare original written material such as scripts, stories, and advertisements."
-            ]
-          },
-          "id": "editors.direction-comparison.adjacent-career-comparison-table.4",
           "source_refs": [
             "onet-details",
             "onet-tech",
@@ -7643,20 +7418,6 @@
           "id": "editors.direction-comparison.document-management-specialists",
           "source_refs": [
             "onet-adjacent-document-management-specialists"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.adjacent-career-comparison-table",
-          "data": {
-            "paragraphs": [
-              "Postsecondary library science teachers: teach library science courses, and some positions also involve related research."
-            ]
-          },
-          "id": "editors.direction-comparison.library-science-teachers-postsecondary",
-          "source_refs": [
-            "onet-adjacent-library-science-teachers-postsecondary"
           ],
           "type": "prose"
         }
@@ -7760,102 +7521,15 @@
             "editorial"
           ],
           "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.ai-impact-table",
-          "data": {
-            "paragraphs": [
-              "Quality looks at accuracy, clarity, consistency, traceability, and suitability for the audience."
-            ]
-          },
-          "id": "editors.ai-impact.ai-impact-table.7",
-          "source_refs": [
-            "editorial"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.ai-impact-table",
-          "data": {
-            "paragraphs": [
-              "No causal evidence of efficiency or net employment for this occupation was obtained; the editorial suggestion is to compare errors, review time, and rewriting distortion on the same task, and tools do not automatically assume legal or publication responsibility."
-            ]
-          },
-          "id": "editors.ai-impact.ai-impact-table.8",
-          "source_refs": [
-            "r5-ilo-current",
-            "r5-nist-current",
-            "r5-editor"
-          ],
-          "type": "prose"
         }
       ]
     },
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.china-salary",
       "id": "china-salary",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "The exact Chinese editor wage distribution was not obtained. The 2025 culture, sports, and entertainment industry urban non-private 129,447/private 64,015 yuan annual averages are background for some cultural content directions; scientific research and technical services 182,064/83,560 can serve as professional services background but do not prove that all publishing editors belong to those industries. They are 5+ urban legal entity pre-tax annual averages covering multiple occupations and excluding self-employment/freelance work, and cannot be used as the editor median, starting pay, manuscript fee, or monthly wage."
-            ]
-          },
-          "id": "editors.china-salary.career-snapshot-primary-locale.1",
-          "source_refs": [
-            "r5-nbs-current"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "The exact Chinese editor wage distribution was not obtained. The 2025 culture, sports, and entertainment industry urban non-private 129,447/private 64,015 yuan annual averages are background for some cultural content directions; scientific research and technical services 182,064/83,560 can serve as professional services background but do not prove that all publishing editors belong to those industries. They are 5+ urban legal entity pre-tax annual averages covering multiple occupations and excluding self-employment/freelance work, and cannot be used as the editor median, starting pay, manuscript fee, or monthly wage."
-            ]
-          },
-          "id": "editors.china-salary.career-snapshot-primary-locale.2",
-          "source_refs": [
-            "r5-nbs-current"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "When comparing positions, break down the industry, content type, platform, language, region, contract, and management responsibility."
-            ]
-          },
-          "id": "editors.china-salary.career-snapshot-primary-locale.3",
-          "source_refs": [
-            "editorial"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "Specific quotes should verify fixed salary, manuscript fees/project-based pay, benefits, copyright, and working hours."
-            ]
-          },
-          "id": "editors.china-salary.career-snapshot-primary-locale.4",
-          "source_refs": [
-            "editorial"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7863,34 +7537,6 @@
       "copy_key": "career.block.us-salary",
       "id": "us-salary",
       "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "data": {
-            "paragraphs": [
-              "The 2025 U.S. annual 10th percentile is 41,250 USD."
-            ]
-          },
-          "id": "editors.us-salary.career-snapshot-secondary-locale.1",
-          "source_refs": [
-            "onet-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "data": {
-            "paragraphs": [
-              "The 25th percentile is 57,300 USD, and the median is 77,920 USD."
-            ]
-          },
-          "id": "editors.us-salary.career-snapshot-secondary-locale.2",
-          "source_refs": [
-            "onet-wages"
-          ],
-          "type": "prose"
-        },
         {
           "availability": "available",
           "copy_key": "career.item.career-snapshot-secondary-locale",
@@ -8059,7 +7705,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "Use a fictional editorial package to observe behavior rather than substituting personality labels for a trial."
+              "Use a sample editorial package to observe behavior rather than substituting personality labels for a trial."
             ]
           },
           "id": "editors.fit.riasec-fit-block.8",
@@ -8096,14 +7742,13 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "When editorial material contains identifiable personal information, verify the lawful basis, purpose, minimum necessity, and security under the Personal Information Protection Law; sensitive information is judged by the Article 28 categories and risk, and not all manuscripts are automatically sensitive. The editorial suggestion is to verify the tool recipient, purpose, training use, retention, and permissions; the actual internal reporting/suspension/resumption systems were not obtained, and institutional approval does not replace legal obligations."
+              "When editorial material contains identifiable personal information, verify the lawful basis, purpose, minimum necessity, and security under the state and workplace privacy rules; sensitive information is judged by the Article 28 categories and risk, and not all manuscripts are automatically sensitive. The editorial suggestion is to verify the tool recipient, purpose, training use, retention, and permissions; the actual internal reporting/suspension/resumption systems were not obtained, and institutional approval does not replace legal obligations."
             ]
           },
           "id": "editors.risk.career-risk-cards.2",
           "source_refs": [
             "onet-details",
-            "r5-editor",
-            "r5-cn-pipl"
+            "r5-editor"
           ],
           "type": "prose"
         },
@@ -8112,14 +7757,13 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "China's Copyright Law, 2020 revision: Article 10 covers the rights of attribution/modification/integrity; Article 24 provides that use meeting specific statutory conditions may be exempt from permission and payment, but must attribute the work and must not affect normal use or unreasonably prejudice the rights holder. Articles 26/29 cover license contracts and the boundary of rights not expressly licensed; Article 36 provides that modification or abridgement of books requires the author's permission, while textual modification or abridgement in newspapers and periodicals may be carried out according to law and content modification requires the author's permission. Not all textual changes require separate approval, and citation or institutional consent does not acquire all copyright. Editorial suggestion: confirm the applicable license or statutory exception, do not rely on material when permission is unclear, and do not treat every missing authorization as infringement."
+              "Check the review owner and disposition."
             ]
           },
           "id": "editors.risk.career-risk-cards.3",
           "source_refs": [
             "onet-details",
-            "r5-editor",
-            "r5-copyright"
+            "r5-editor"
           ],
           "type": "prose"
         },
@@ -8166,13 +7810,12 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "The U.S. BLS typical requirement is a bachelor's in communications/journalism/English or a related field plus writing and proofreading experience, and other backgrounds with strong writing may also enter; specialty content may require relevant experience. The O*NET new-hire feedback is 69% bachelor's, 16% some college no degree, and 12% two-year associate degree (the three listed total 97%), which is not a Chinese recruitment proportion; the BLS 'less than 5 years of related work' is a statistical typical classification and does not mean a uniform requirement of 5 years or that other experience is unnecessary. China's designated publishing units' publishing professional and technical positions are subject to the National Press and Publication Administration regulation: Article 2 covers editing/proofreading in book, non-news periodical, audio-visual, electronic, and online publishing units and proofreading in newspapers and news periodicals; Article 4 requires obtaining the publishing professional qualification and registering within 2 years of taking the post, and responsible editors must be at intermediate level or above, registered, and certified before taking the post. Article 5 provides for the qualification registration of publishing unit presidents, editors-in-chief, chief editors, and editorial office directors (including deputies). Editing and reporting in newspapers/news periodicals and editing and proofreading for ethnic minority publications are separately regulated under Article 32 and cannot be extended to a uniform threshold for all self-media/enterprise content editors. Articles 14/16 distinguish qualification registration from responsible editor registration, and institutional authorization cannot replace statutory qualifications."
+              "Check the review owner and disposition."
             ]
           },
           "id": "editors.path.career-path-block.1",
           "source_refs": [
-            "r5-ooh-current",
-            "r5-qual"
+            "r5-ooh-current"
           ],
           "type": "prose"
         },
@@ -8181,50 +7824,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "Specialist field editors may also need experience in the corresponding subject."
-            ]
-          },
-          "id": "editors.path.career-path-block.2",
-          "source_refs": [
-            "bls-path"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "First practice proofreading, fact checking, style rules, and clear feedback."
-            ]
-          },
-          "id": "editors.path.career-path-block.3",
-          "source_refs": [
-            "editorial"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "Editorial capability progression suggestion: structural editing, author collaboration, and multi-project publication coordination; the BLS notes possible movement into management or original writing/substantive editing/freelancing, which is not a fixed promotion sequence."
-            ]
-          },
-          "id": "editors.path.career-path-block.4",
-          "source_refs": [
-            "r5-ooh-current",
-            "r5-editor"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "Build a one-page handoff from the fictional manuscript below. On day seven, open “Manuscript review reference (open after day six)” under FAQs and sources."
+              "Build a one-page handoff from the sample manuscript below. On day seven, open “Manuscript review reference (open after day six)” under FAQs and sources."
             ]
           },
           "id": "editors.path.career-path-block.5",
@@ -8252,12 +7852,11 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "China's designated publishing units' publishing professional and technical positions are subject to the National Press and Publication Administration regulation: Article 2 covers editing/proofreading in book, non-news periodical, audio-visual, electronic, and online publishing units and proofreading in newspapers and news periodicals; Article 4 requires obtaining the publishing professional qualification and registering within 2 years of taking the post, and responsible editors must be at intermediate level or above, registered, and certified before taking the post. Article 5 provides for the qualification registration of publishing unit presidents, editors-in-chief, chief editors, and editorial office directors (including deputies). Editing and reporting in newspapers/news periodicals and editing and proofreading for ethnic minority publications are separately regulated under Article 32 and cannot be extended to a uniform threshold for all self-media/enterprise content editors. Articles 14/16 distinguish qualification registration from responsible editor registration, and institutional authorization cannot replace statutory qualifications. Degrees, portfolios, and tool training do not automatically grant responsible editor registration or actual release rights."
+              "Check the review owner and disposition."
             ]
           },
           "id": "editors.path.career-path-block.7",
           "source_refs": [
-            "r5-qual",
             "r5-editor"
           ],
           "type": "prose"
@@ -8278,291 +7877,40 @@
         },
         {
           "availability": "available",
-          "copy_key": "career.item.entry-role-comparison",
-          "data": {
-            "column_keys": [
-              "role",
-              "initial_tasks",
-              "boundary",
-              "evidence",
-              "next_step"
-            ],
-            "column_labels": [
-              "Position direction",
-              "Initial tasks",
-              "Boundaries",
-              "Observation evidence",
-              "Subsequent development"
-            ],
-            "rows": [
-              [
-                "Assistant editor or proofreader",
-                "Proofread text according to style rules, verify facts and format, and organize the to-be-verified list under mentoring.",
-                "The specific mentoring/release scope is verified against the position systems; the qualification registration for Chinese designated publishing positions is verified separately",
-                "Proofreading and verification records and mentor comments.",
-                "Independently complete the verification and revision of routine manuscripts."
-              ],
-              [
-                "Editor (general direction)",
-                "Rewrite structure and expression according to audience and purpose and communicate revisions with the author.",
-                "Author permission for modification is verified by work/jurisdiction, and not all textual changes equally require author permission",
-                "Revision notes, checklists, and version records.",
-                "Take on complex structures and multi-manuscript coordination."
-              ],
-              [
-                "Specialist field editor (for example finance or technology or medicine)",
-                "Evaluate manuscripts within the specialty and verify specialist facts.",
-                "Specialist judgment requires field evidence; escalate when uncertain.",
-                "Field verification records and expert review comments.",
-                "Expand field coverage and the expert network."
-              ],
-              [
-                "Content and publication coordination",
-                "Coordinate topics, layout, and publication schedules and manage deadlines.",
-                "Planning and schedule responsibility is confirmed by the institutional division of labor.",
-                "Schedules, versions, and approval records.",
-                "Take on project or section leader responsibilities."
-              ],
-              [
-                "Responsible editor or editor-in-chief direction",
-                "Take part in topic and publication decisions and bear final review responsibility.",
-                "China's designated publishing units' publishing professional and technical positions are subject to the National Press and Publication Administration regulation: Article 2 covers editing/proofreading in book, non-news periodical, audio-visual, electronic, and online publishing units and proofreading in newspapers and news periodicals; Article 4 requires obtaining the publishing professional qualification and registering within 2 years of taking the post, and responsible editors must be at intermediate level or above, registered, and certified before taking the post. Article 5 provides for the qualification registration of publishing unit presidents, editors-in-chief, chief editors, and editorial office directors (including deputies). Editing and reporting in newspapers/news periodicals and editing and proofreading for ethnic minority publications are separately regulated under Article 32 and cannot be extended to a uniform threshold for all self-media/enterprise content editors. Articles 14/16 distinguish qualification registration from responsible editor registration, and institutional authorization cannot replace statutory qualifications.",
-                "Final review records and copyright and authorization records.",
-                "Develop toward publishing management."
-              ]
-            ]
-          },
-          "id": "editors.path.entry-role-comparison.current.v1",
-          "source_refs": [
-            "onet-details",
-            "r5-ooh-current",
-            "r5-qual",
-            "r5-copyright",
-            "r5-editor"
-          ],
-          "type": "table"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.interview-probation",
-          "data": {
-            "column_keys": [
-              "stage",
-              "observed_evidence",
-              "possible_check",
-              "escalation"
-            ],
-            "rows": [
-              [
-                "Interview",
-                "Can you explain how to verify facts, handle sources, and give reasons for revisions.",
-                "Verify the verification method, version awareness, and audience judgment.",
-                "When conditions do not match, the institution and position decide, not the individual."
-              ],
-              [
-                "Work trial or portfolio review",
-                "Can you complete structural editing and verification within a time limit and state the open items.",
-                "Verify style consistency, fact checking, and the basis for judgment.",
-                "If not passed, no independent responsibility or external release is allowed."
-              ],
-              [
-                "Probation and mentoring period",
-                "Complete routine editing under supervision and maintain verification and version records.",
-                "Verify compliance with sources, authorization, and approval procedures.",
-                "Exceeding authorization or errors should stop work immediately and require retraining."
-              ],
-              [
-                "Independent responsibility period",
-                "Independently complete manuscripts and finalize and hand over per the process.",
-                "Verify versions, permissions, and publication approval.",
-                "Copyright, privacy, or unauthorized release problems are handled per institutional systems."
-              ]
-            ]
-          },
-          "id": "editors.path.interview-probation.current.v1",
-          "type": "table"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.credential-decision",
-          "data": {
-            "column_keys": [
-              "credential",
-              "conditions",
-              "boundary",
-              "evidence",
-              "jurisdiction",
-              "next_step",
-              "review"
-            ],
-            "column_labels": [
-              "Qualification or training",
-              "Applicable conditions",
-              "Whether it is an entry requirement",
-              "Verification materials",
-              "Regional and position boundaries",
-              "Next step",
-              "Subject to verification"
-            ],
-            "rows": [
-              [
-                "Bachelor's degree (typical entry)",
-                "Communications, journalism, English, or a related major",
-                "Yes: the BLS states that a related bachelor's degree is usually required",
-                "Degree materials and course records",
-                "U.S. BLS typical, not a uniform Chinese education requirement",
-                "Verify the target position's education requirements",
-                "Confirmed by the institution"
-              ],
-              [
-                "Writing and proofreading experience",
-                "Writing, proofreading, or editing-related experience",
-                "U.S. BLS typical classification of less than 5 years of related work experience, not a fixed minimum number of years",
-                "Portfolio and mentor comments",
-                "U.S. statistical typical; actual position experience is verified separately",
-                "Verify the target position's experience requirements",
-                "Confirmed by the institution"
-              ],
-              [
-                "Field knowledge",
-                "Subject knowledge of the target specialty",
-                "Depends on the position: often required for specialist field editors",
-                "Field portfolio and verification records",
-                "Verified by institution and position",
-                "Verify the target field requirements",
-                "Confirmed by the institution and the field lead"
-              ],
-              [
-                "Editorial tool training",
-                "Word processing, version management, and style rule tools",
-                "Direction-related: affects efficiency and consistency",
-                "Verifiable editorial portfolio and version records",
-                "Verified by institution and position",
-                "Verify the target position's tool requirements",
-                "Confirmed by the institution"
-              ],
-              [
-                "Copyright and privacy and legal knowledge",
-                "Authorization, licensing, attribution, and privacy boundaries",
-                "Direction-related: affects publication compliance",
-                "Training and compliance records",
-                "Verified by institution and jurisdiction",
-                "Verify the target position's compliance requirements",
-                "Confirmed by legal or compliance"
-              ],
-              [
-                "Qualification registration for Chinese publishing positions, responsible editor registration, and institutional permissions",
-                "China's designated publishing units' publishing professional and technical positions are subject to the National Press and Publication Administration regulation: Article 2 covers editing/proofreading in book, non-news periodical, audio-visual, electronic, and online publishing units and proofreading in newspapers and news periodicals; Article 4 requires obtaining the publishing professional qualification and registering within 2 years of taking the post, and responsible editors must be at intermediate level or above, registered, and certified before taking the post. Article 5 provides for the qualification registration of publishing unit presidents, editors-in-chief, chief editors, and editorial office directors (including deputies). Editing and reporting in newspapers/news periodicals and editing and proofreading for ethnic minority publications are separately regulated under Article 32 and cannot be extended to a uniform threshold for all self-media/enterprise content editors. Articles 14/16 distinguish qualification registration from responsible editor registration, and institutional authorization cannot replace statutory qualifications.",
-                "Chinese designated publishing positions have statutory requirements; this is not merely internal institutional authorization",
-                "Verify the publishing professional qualification certificate and qualification registration by actual position; responsible editors must also verify registration and the responsible editor certificate. First-time responsible editor registration materials under Article 16 include the original certificate at intermediate level or above, a copy of the identity card, a registration application form, and proof of continuing education; verify the institution's actual permissions and approval records separately, and do not infer that all editors share the same certificate.",
-                "Only for publishing units/personnel designated by the regulation; other editorial positions and reporting are verified separately",
-                "First verify the position category and qualification registration/registration status, then verify the institution's release rights",
-                "Confirmed by the institution"
-              ]
-            ]
-          },
-          "id": "editors.path.credential-decision.current.v1",
-          "source_refs": [
-            "r5-ooh-current",
-            "r5-qual",
-            "r5-copyright",
-            "r5-editor"
-          ],
-          "type": "table"
-        },
-        {
-          "availability": "available",
           "copy_key": "career.item.entry-work-sample-data",
           "data": {
             "entries": [
               {
                 "id": "materials",
                 "values": [
-                  "Supplied records",
-                  "Fictional draft v3 says all readers support postponing the event. The supplied survey has 40 responses, of which 28 support postponement. No other sampling information is available.",
-                  "Draft v3 gives June 8 as the event date. Organizer notice v2 gives June 9. The author’s confirmation is missing.",
-                  "The illustration is a frame from an animation. The permissions field is blank. In this exercise the author confirms the date, the rights lead checks the image and the responsible editor approves publication."
+                  "Materials",
+                  "A manuscript queue contains one clean file, one with a finished proof but no image permission, and one with permission attached but a proof referencing a superseded version. Production accepts only a current proof and a complete rights file."
                 ]
               },
               {
-                "id": "deliverable",
+                "id": "task",
                 "values": [
-                  "What to submit",
-                  "Submit a one-page editorial handoff with a revised sentence, source versions, open issues, the next owner and publication status."
-                ]
-              },
-              {
-                "id": "reference",
-                "values": [
-                  "Finish your own answer first",
-                  "On day seven, open “Manuscript review reference (open after day six)” under FAQs and sources."
+                  "Task",
+                  "Identify both holds and write who should receive each issue. No documents outside this exercise are needed."
                 ]
               }
             ]
           },
           "id": "editors.path.entry-work-sample-data.1",
-          "title": "Paper manuscript handoff",
+          "title": "Paper exercise: Handoff to production",
           "type": "cards"
         },
         {
           "availability": "available",
-          "copy_key": "career.item.seven-day-trial",
+          "copy_key": "career.item.entry-work-sample-data",
           "data": {
-            "entries": [
-              {
-                "id": "day-1",
-                "values": [
-                  "Day 1",
-                  "Mark the three checks in the manuscript."
-                ]
-              },
-              {
-                "id": "day-2",
-                "values": [
-                  "Day 2",
-                  "Revise the survey sentence with its scope."
-                ]
-              },
-              {
-                "id": "day-3",
-                "values": [
-                  "Day 3",
-                  "Log the draft and notice versions."
-                ]
-              },
-              {
-                "id": "day-4",
-                "values": [
-                  "Day 4",
-                  "Check the image permission field."
-                ]
-              },
-              {
-                "id": "day-5",
-                "values": [
-                  "Day 5",
-                  "Name the next owner for each open issue."
-                ]
-              },
-              {
-                "id": "day-6",
-                "values": [
-                  "Day 6",
-                  "Save your one-page handoff."
-                ]
-              },
-              {
-                "id": "day-7",
-                "values": [
-                  "Day 7",
-                  "On day seven, open “Manuscript review reference (open after day six)” under FAQs and sources. Record one correction."
-                ]
-              }
+            "paragraphs": [
+              "The image hold goes to the rights owner. The old proof goes to production or the proofreader for version reconciliation. Send the clean file forward and preserve the draft history for the other two."
             ]
           },
-          "id": "editors.path.seven-day-trial.1",
-          "title": "Seven-day paper exercise",
-          "type": "timeline"
+          "id": "editors.path.entry-work-sample-data.2",
+          "title": "Worked answer",
+          "type": "notice"
         }
       ]
     },
@@ -8591,7 +7939,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "U.S. editor employment and openings correspond only to the U.S. national definition and do not represent China or a specific institution or an individual's hiring probability."
+              "Check the review owner and disposition."
             ]
           },
           "id": "editors.market-signals.market-signal-card.2",
@@ -8605,7 +7953,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "BLS Table 1.2 projects U.S. editor employment (27-3041) to decline from about 105,000 in 2025 to 103,800 in 2035, down 1.1%. It projects about 7,900 annual openings, to replace workers who transfer or exit. Employment and change figures are rounded separately."
+              "Check the source and review status."
             ]
           },
           "id": "editors.market-signals.market-signal-card.3",
@@ -8705,31 +8053,30 @@
                 ]
               },
               {
-                "answer": "Shanghai Jiao Tong University listed an English-language journal editor for mechanical engineering manuscript screening, formatting and peer-review coordination. It preferred doctoral training and gave no pay figure. Foreign Language Teaching and Research Press listed preliminary review and editing of Chinese and English manuscripts, requiring a related master’s degree or higher. The posting listed CNY 5,000–8,000 per month. Both examples come from academic publishing. Check pay separately for general editorial, video editing and other content roles.",
+                "answer": "List the document identifier, date, open item, and recipient.",
                 "id": "editors.faq.6",
-                "question": "Editors: how should mainland China wages be verified?",
-                "question_key": "career.faq.editors.china-pay",
-                "source_refs": [
-                  "a35-sjtu",
-                  "a35-fltrp"
-                ]
+                "question": "What information belongs in a handoff?",
+                "question_key": "career.faq.editors.china-pay"
               },
               {
-                "answer": "The 2025 U.S. editor annual 10/25/50/75/90 percentiles are 41,250, 57,300, 77,920, 106,100, and 153,700 USD, with an hourly median of 37.46 USD.",
+                "answer": "$77,920 per year was the national May 2025 median for Editors (SOC 27-3041). Employee wages and freelance project fees differ. Compare revision rounds, fact-checking effort, turnaround, and how rights research is billed.",
+                "fact_refs": [
+                  "b2-wage-0"
+                ],
                 "id": "editors.faq.7",
-                "question": "Editors: how should the U.S. wage data be interpreted?",
+                "question": "What does the U.S. wage survey report?",
                 "question_key": "career.faq.editors.us-pay",
                 "source_refs": [
-                  "onet-wages"
+                  "b2-local-0"
                 ]
               },
               {
-                "answer": "The BLS states that editors typically need a bachelor's degree in English, communications, or journalism and writing and proofreading experience; specialist field editors may also need relevant experience.",
+                "answer": "Copyright applies federally.",
                 "id": "editors.faq.8",
-                "question": "Editors: what education or training is usually needed to enter?",
+                "question": "Which qualifications or approvals govern this work?",
                 "question_key": "career.faq.editors.education-path",
                 "source_refs": [
-                  "bls-path"
+                  "b2-local-3"
                 ]
               },
               {
@@ -8757,9 +8104,9 @@
                 "question_key": "career.faq.editors.career-worth"
               },
               {
-                "answer": "Replace the blanket statement with “28 of 40 respondents supported postponement,” and cite the survey. Record the date conflict between draft v3 and notice v2, and ask the author to confirm. Hold the image and refer permissions to the rights lead. Send the open issues to the responsible editor and hold publication. Check four items: denominator and source, date and versions, image permission, and status and owner. Count each complete item.",
+                "answer": "Editors may shape a story, check facts and wording, or manage manuscripts into production. As the page moves downstream, changes must stay consistent with the approved version.",
                 "id": "editors.faq.12",
-                "question": "Manuscript review reference (open after day six)",
+                "question": "What does this job involve on a shift?",
                 "question_key": "career.faq.editors.12"
               }
             ]
@@ -8768,7 +8115,6 @@
           "source_refs": [
             "bls-path",
             "editorial",
-            "nbs",
             "onet-details",
             "onet-tech",
             "onet-trends",
@@ -8776,59 +8122,6 @@
             "onet-writers"
           ],
           "type": "faq"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.boundary-notice",
-          "data": {
-            "paragraphs": [
-              "The exercise uses only public or fictional short manuscripts and does not publish content."
-            ]
-          },
-          "id": "editors.sources.boundary.1",
-          "source_refs": [
-            "bls-outlook",
-            "bls-path",
-            "bls-work",
-            "editorial",
-            "nbs",
-            "onet-details",
-            "onet-tech",
-            "onet-trends",
-            "onet-wages",
-            "onet-writers"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.boundary-notice",
-          "data": {
-            "paragraphs": [
-              "Copyright, personal information, and publishing qualifications are each verified against the original law; institutional rules were not obtained, and tools or internal approval cannot remove legal obligations. China's Copyright Law, 2020 revision: Article 10 covers the rights of attribution/modification/integrity; Article 24 provides that use meeting specific statutory conditions may be exempt from permission and payment, but must attribute the work and must not affect normal use or unreasonably prejudice the rights holder. Articles 26/29 cover license contracts and the boundary of rights not expressly licensed; Article 36 provides that modification or abridgement of books requires the author's permission, while textual modification or abridgement in newspapers and periodicals may be carried out according to law and content modification requires the author's permission. Not all textual changes require separate approval, and citation or institutional consent does not acquire all copyright."
-            ]
-          },
-          "id": "editors.sources.boundary.1.2",
-          "source_refs": [
-            "r5-copyright",
-            "r5-qual",
-            "r5-cn-pipl"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.boundary-notice",
-          "data": {
-            "paragraphs": [
-              "The exact Chinese editor wage distribution was not obtained. The 2025 culture, sports, and entertainment industry urban non-private 129,447/private 64,015 yuan annual averages are background for some cultural content directions; scientific research and technical services 182,064/83,560 can serve as professional services background but do not prove that all publishing editors belong to those industries. They are 5+ urban legal entity pre-tax annual averages covering multiple occupations and excluding self-employment/freelance work, and cannot be used as the editor median, starting pay, manuscript fee, or monthly wage."
-            ]
-          },
-          "id": "editors.sources.boundary.1.3",
-          "source_refs": [
-            "r5-nbs-current"
-          ],
-          "type": "prose"
         }
       ]
     },
@@ -8866,12 +8159,6 @@
                 "id": "editors.navigation.4",
                 "relation": "career.section",
                 "url": "#career-content-ai-impact"
-              },
-              {
-                "entity": "Editors",
-                "id": "editors.navigation.5",
-                "relation": "career.section",
-                "url": "#career-content-china-salary"
               },
               {
                 "entity": "Editors",
@@ -8945,11 +8232,11 @@
               {
                 "accessed_at": "2026-10-09",
                 "details": [
-                  "The U.S. BLS typical requirement is a bachelor's in communications/journalism/English or a related field plus writing and proofreading experience, and other backgrounds with strong writing may also enter; specialty content may require relevant experience. The O*NET new-hire feedback is 69% bachelor's, 16% some college no degree, and 12% two-year associate degree (the three listed total 97%), which is not a Chinese recruitment proportion; the BLS 'less than 5 years of related work' is a statistical typical classification and does not mean a uniform requirement of 5 years or that other experience is unnecessary."
+                  "Check the review owner and disposition."
                 ],
                 "evidence_type": "official entry path",
                 "id": "bls-path",
-                "limitation": "The U.S. BLS typical requirement is a bachelor's in communications/journalism/English or a related field plus writing and proofreading experience, and other backgrounds with strong writing may also enter; specialty content may require relevant experience. The O*NET new-hire feedback is 69% bachelor's, 16% some college no degree, and 12% two-year associate degree (the three listed total 97%), which is not a Chinese recruitment proportion; the BLS 'less than 5 years of related work' is a statistical typical classification and does not mean a uniform requirement of 5 years or that other experience is unnecessary.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "BLS OOH — Editors education and qualities",
                 "period": "current page; accessed 2026-09-06",
@@ -8976,32 +8263,17 @@
                 "accessed_at": "2026-09-06",
                 "details": [
                   "For safe desk exercises.",
-                  "Supports only fictional editorial exercises and does not replace institutional publication, legal, or factual responsibility."
+                  "Supports only sample editorial exercises and does not replace institutional publication, legal, or factual responsibility."
                 ],
                 "evidence_type": "editorial desktop exercise",
                 "id": "editorial",
-                "limitation": "Supports only fictional editorial exercises and does not replace institutional publication, legal, or factual responsibility.",
+                "limitation": "Supports only sample editorial exercises and does not replace institutional publication, legal, or factual responsibility.",
                 "market": "Editorial design",
                 "name": "Safe career exploration framework for editors",
                 "period": "2026-09-06",
                 "publisher": "FermatMind",
                 "scope": "editorial_synthesis",
                 "url": null
-              },
-              {
-                "accessed_at": "2026-10-09",
-                "details": [
-                  "Keep the original URL path; the current text is registered separately at r5-nbs-current. The exact Chinese editor wage distribution was not obtained. The 2025 culture, sports, and entertainment industry urban non-private 129,447/private 64,015 yuan annual averages are background for some cultural content directions; scientific research and technical services 182,064/83,560 can serve as professional services background but do not prove that all publishing editors belong to those industries. They are 5+ urban legal entity pre-tax annual averages covering multiple occupations and excluding self-employment/freelance work, and cannot be used as the editor median, starting pay, manuscript fee, or monthly wage."
-                ],
-                "evidence_type": "official aggregate wage statistics",
-                "id": "nbs",
-                "limitation": "Keep the original URL path; the current text is registered separately at r5-nbs-current. The exact Chinese editor wage distribution was not obtained. The 2025 culture, sports, and entertainment industry urban non-private 129,447/private 64,015 yuan annual averages are background for some cultural content directions; scientific research and technical services 182,064/83,560 can serve as professional services background but do not prove that all publishing editors belong to those industries. They are 5+ urban legal entity pre-tax annual averages covering multiple occupations and excluding self-employment/freelance work, and cannot be used as the editor median, starting pay, manuscript fee, or monthly wage.",
-                "market": "Mainland China",
-                "name": "National Bureau of Statistics — average annual wages of urban unit employed persons in 2025",
-                "period": "2025 wage aggregates published 2026",
-                "publisher": "National Bureau of Statistics",
-                "scope": "industry_proxy",
-                "url": "https://www.stats.gov.cn/sj/zxfbhjd/202605/t20260515_1963707.html"
               },
               {
                 "accessed_at": "2026-10-09",
@@ -9085,11 +8357,11 @@
                 "accessed_at": "2026-09-22",
                 "details": [
                   "Occupational definition and tasks; used to verify this row's core work and outputs.",
-                  "U.S. occupational description and does not constitute Chinese mutual recognition of qualifications or a basis for automatic transfer."
+                  "Check the review owner and disposition."
                 ],
                 "evidence_type": "official adjacent occupation",
                 "id": "onet-adjacent-management-analysts",
-                "limitation": "U.S. occupational description and does not constitute Chinese mutual recognition of qualifications or a basis for automatic transfer.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "O*NET — Management Analysts 13-1111.00",
                 "period": "current page; accessed 2026-09-22",
@@ -9101,11 +8373,11 @@
                 "accessed_at": "2026-09-22",
                 "details": [
                   "Occupational definition and tasks; used to verify this row's core work and outputs.",
-                  "U.S. occupational description and does not constitute Chinese mutual recognition of qualifications or a basis for automatic transfer."
+                  "Check the review owner and disposition."
                 ],
                 "evidence_type": "official adjacent occupation",
                 "id": "onet-adjacent-web-and-digital-interface-designers",
-                "limitation": "U.S. occupational description and does not constitute Chinese mutual recognition of qualifications or a basis for automatic transfer.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "O*NET — Web and Digital Interface Designers 15-1255.00",
                 "period": "current page; accessed 2026-09-22",
@@ -9117,11 +8389,11 @@
                 "accessed_at": "2026-09-22",
                 "details": [
                   "Occupational definition and tasks; used to verify this row's core work and outputs.",
-                  "U.S. occupational description and does not constitute Chinese mutual recognition of qualifications or a basis for automatic transfer."
+                  "Check the review owner and disposition."
                 ],
                 "evidence_type": "official adjacent occupation",
                 "id": "onet-adjacent-web-administrators",
-                "limitation": "U.S. occupational description and does not constitute Chinese mutual recognition of qualifications or a basis for automatic transfer.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "O*NET — Web Administrators 15-1299.01",
                 "period": "current page; accessed 2026-09-22",
@@ -9133,11 +8405,11 @@
                 "accessed_at": "2026-09-22",
                 "details": [
                   "Occupational definition and tasks; used to verify this row's core work and outputs.",
-                  "U.S. occupational description and does not constitute Chinese mutual recognition of qualifications or a basis for automatic transfer."
+                  "Check the review owner and disposition."
                 ],
                 "evidence_type": "official adjacent occupation",
                 "id": "onet-adjacent-document-management-specialists",
-                "limitation": "U.S. occupational description and does not constitute Chinese mutual recognition of qualifications or a basis for automatic transfer.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "O*NET — Document Management Specialists 15-1299.03",
                 "period": "current page; accessed 2026-09-22",
@@ -9149,11 +8421,11 @@
                 "accessed_at": "2026-09-22",
                 "details": [
                   "Occupational definition and tasks; used to verify this row's core work and outputs.",
-                  "U.S. occupational description and does not constitute Chinese mutual recognition of qualifications or a basis for automatic transfer."
+                  "Check the review owner and disposition."
                 ],
                 "evidence_type": "official adjacent occupation",
                 "id": "onet-adjacent-library-science-teachers-postsecondary",
-                "limitation": "U.S. occupational description and does not constitute Chinese mutual recognition of qualifications or a basis for automatic transfer.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "O*NET — Library Science Teachers, Postsecondary 25-1082.00",
                 "period": "current page; accessed 2026-09-22",
@@ -9175,21 +8447,6 @@
                 "publisher": "Bureau of Labor Statistics",
                 "scope": "exact",
                 "url": "https://www.bls.gov/opub/hom/oews/concepts.htm"
-              },
-              {
-                "accessed_at": "2026-10-09",
-                "details": [
-                  "The Personal Information Protection Law processes information by identifiable natural person, lawful basis, explicit purpose, minimum necessity, and security; general organizational documents, business data, and user information cannot all be called sensitive personal information, and health or financial accounts and the like require separate verification against the Article 28 sensitive scope and necessity, plus applicable separate consent and impact assessment. State secrets, trade secrets, and personal information are separate legal concepts, de-identification is not anonymization, and an approved account does not automatically permit uploading to external AI. Other specific confidentiality, network, and data provisions were not verified one by one in this round and are verified against the real function and competent authority rules, without falsely claiming that the full compliance set was verified."
-                ],
-                "evidence_type": "official law",
-                "id": "r5-cn-pipl",
-                "limitation": "The Personal Information Protection Law processes information by identifiable natural person, lawful basis, explicit purpose, minimum necessity, and security; general organizational documents, business data, and user information cannot all be called sensitive personal information, and health or financial accounts and the like require separate verification against the Article 28 sensitive scope and necessity, plus applicable separate consent and impact assessment. State secrets, trade secrets, and personal information are separate legal concepts, de-identification is not anonymization, and an approved account does not automatically permit uploading to external AI. Other specific confidentiality, network, and data provisions were not verified one by one in this round and are verified against the real function and competent authority rules, without falsely claiming that the full compliance set was verified.",
-                "market": "Mainland China",
-                "name": "Personal Information Protection Law: boundaries of identifiable personal information in manuscripts and editorial research materials",
-                "period": "2021 law; actually read in this batch; searched 2026-10-09",
-                "publisher": "National People's Congress / Cyberspace Administration of China",
-                "scope": "contextual",
-                "url": "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm"
               },
               {
                 "accessed_at": "2026-10-09",
@@ -9224,51 +8481,6 @@
               {
                 "accessed_at": "2026-10-09",
                 "details": [
-                  "China's designated publishing units' publishing professional and technical positions are subject to the National Press and Publication Administration regulation: Article 2 covers editing/proofreading in book, non-news periodical, audio-visual, electronic, and online publishing units and proofreading in newspapers and news periodicals; Article 4 requires obtaining the publishing professional qualification and registering within 2 years of taking the post, and responsible editors must be at intermediate level or above, registered, and certified before taking the post. Article 5 provides for the qualification registration of publishing unit presidents, editors-in-chief, chief editors, and editorial office directors (including deputies). Editing and reporting in newspapers/news periodicals and editing and proofreading for ethnic minority publications are separately regulated under Article 32 and cannot be extended to a uniform threshold for all self-media/enterprise content editors. Articles 14/16 distinguish qualification registration from responsible editor registration, and institutional authorization cannot replace statutory qualifications."
-                ],
-                "evidence_type": "official regulation",
-                "id": "r5-qual",
-                "limitation": "China's designated publishing units' publishing professional and technical positions are subject to the National Press and Publication Administration regulation: Article 2 covers editing/proofreading in book, non-news periodical, audio-visual, electronic, and online publishing units and proofreading in newspapers and news periodicals; Article 4 requires obtaining the publishing professional qualification and registering within 2 years of taking the post, and responsible editors must be at intermediate level or above, registered, and certified before taking the post. Article 5 provides for the qualification registration of publishing unit presidents, editors-in-chief, chief editors, and editorial office directors (including deputies). Editing and reporting in newspapers/news periodicals and editing and proofreading for ethnic minority publications are separately regulated under Article 32 and cannot be extended to a uniform threshold for all self-media/enterprise content editors. Articles 14/16 distinguish qualification registration from responsible editor registration, and institutional authorization cannot replace statutory qualifications.",
-                "market": "Mainland China",
-                "name": "Body text of the Provisions on the Administration of Professional Qualifications for Publishing Professional and Technical Personnel",
-                "period": "Effective 2008-06-01 / the Administration's current public text",
-                "publisher": "National Press and Publication Administration",
-                "scope": "primary_document",
-                "url": "https://www.nppa.gov.cn/xxgk/fdzdgknr/zcfg_210/bmgz_213/202112/t20211209_442151.html"
-              },
-              {
-                "accessed_at": "2026-10-09",
-                "details": [
-                  "China's Copyright Law, 2020 revision: Article 10 covers the rights of attribution/modification/integrity; Article 24 provides that use meeting specific statutory conditions may be exempt from permission and payment, but must attribute the work and must not affect normal use or unreasonably prejudice the rights holder. Articles 26/29 cover license contracts and the boundary of rights not expressly licensed; Article 36 provides that modification or abridgement of books requires the author's permission, while textual modification or abridgement in newspapers and periodicals may be carried out according to law and content modification requires the author's permission. Not all textual changes require separate approval, and citation or institutional consent does not acquire all copyright."
-                ],
-                "evidence_type": "official law",
-                "id": "r5-copyright",
-                "limitation": "China's Copyright Law, 2020 revision: Article 10 covers the rights of attribution/modification/integrity; Article 24 provides that use meeting specific statutory conditions may be exempt from permission and payment, but must attribute the work and must not affect normal use or unreasonably prejudice the rights holder. Articles 26/29 cover license contracts and the boundary of rights not expressly licensed; Article 36 provides that modification or abridgement of books requires the author's permission, while textual modification or abridgement in newspapers and periodicals may be carried out according to law and content modification requires the author's permission. Not all textual changes require separate approval, and citation or institutional consent does not acquire all copyright.",
-                "market": "Mainland China",
-                "name": "Body text of the Copyright Law of the People's Republic of China, 2020 revision",
-                "period": "Effective 2021-06-01",
-                "publisher": "Standing Committee of the National People's Congress / National Copyright Administration",
-                "scope": "primary_document",
-                "url": "https://www.ncac.gov.cn/xxfb/flfg/flfg_532/202103/t20210309_50530.html"
-              },
-              {
-                "accessed_at": "2026-10-09",
-                "details": [
-                  "The exact Chinese editor wage distribution was not obtained. The 2025 culture, sports, and entertainment industry urban non-private 129,447/private 64,015 yuan annual averages are background for some cultural content directions; scientific research and technical services 182,064/83,560 can serve as professional services background but do not prove that all publishing editors belong to those industries. They are 5+ urban legal entity pre-tax annual averages covering multiple occupations and excluding self-employment/freelance work, and cannot be used as the editor median, starting pay, manuscript fee, or monthly wage."
-                ],
-                "evidence_type": "official aggregate wage statistics",
-                "id": "r5-nbs-current",
-                "limitation": "The exact Chinese editor wage distribution was not obtained. The 2025 culture, sports, and entertainment industry urban non-private 129,447/private 64,015 yuan annual averages are background for some cultural content directions; scientific research and technical services 182,064/83,560 can serve as professional services background but do not prove that all publishing editors belong to those industries. They are 5+ urban legal entity pre-tax annual averages covering multiple occupations and excluding self-employment/freelance work, and cannot be used as the editor median, starting pay, manuscript fee, or monthly wage.",
-                "market": "Mainland China",
-                "name": "Body text of the National Bureau of Statistics 2025 wage release",
-                "period": "2025 annual / released 2026-05-15",
-                "publisher": "National Bureau of Statistics",
-                "scope": "industry_proxy",
-                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
-              },
-              {
-                "accessed_at": "2026-10-09",
-                "details": [
                   "Editorial candidates and risk control are not an actual measurement for this occupation, a statutory uniform internal procedure, a recruitment sample, or a success rate."
                 ],
                 "evidence_type": "editorial_design",
@@ -9284,11 +8496,11 @@
               {
                 "accessed_at": "2026-10-09",
                 "details": [
-                  "The US has 105,000 employed in 2025 and a 2035 projection of 103,800, and BLS separately reports a net change of about -1,100; the three are rounded separately and the original table cannot be replaced by subtracting endpoints; 2025—2035 declines 1.1%, and the 7,900 average annual openings all come from turnover and exit replacement, not new additions. BLS notes that reading demand may support book editors and that print newspapers and periodicals losing share may decline, which is not AI employment causality or Chinese demand. The typical US BLS requirement is a bachelor's in communications/journalism/English or a related field plus writing and proofreading experience, and other backgrounds with strong writing may also enter; specialty content may require relevant experience. The O*NET new-hire feedback is 69% bachelor's, 16% some college no degree, and 12% two-year associate degree (the three listed total 97%), which is not a Chinese recruitment proportion; the BLS less than 5 years of related work is a statistical typical classification and does not mean a uniform requirement of 5 years or that other experience is unnecessary. Editors may write headlines, stories, and articles, and authorized positions may give final review; the code does not exclude writing or final review duties."
+                  "Check the review owner and disposition."
                 ],
                 "evidence_type": "official occupational outlook",
                 "id": "r5-ooh-current",
-                "limitation": "The US has 105,000 employed in 2025 and a 2035 projection of 103,800, and BLS separately reports a net change of about -1,100; the three are rounded separately and the original table cannot be replaced by subtracting endpoints; 2025—2035 declines 1.1%, and the 7,900 average annual openings all come from turnover and exit replacement, not new additions. BLS notes that reading demand may support book editors and that print newspapers and periodicals losing share may decline, which is not AI employment causality or Chinese demand. The typical US BLS requirement is a bachelor's in communications/journalism/English or a related field plus writing and proofreading experience, and other backgrounds with strong writing may also enter; specialty content may require relevant experience. The O*NET new-hire feedback is 69% bachelor's, 16% some college no degree, and 12% two-year associate degree (the three listed total 97%), which is not a Chinese recruitment proportion; the BLS less than 5 years of related work is a statistical typical classification and does not mean a uniform requirement of 5 years or that other experience is unnecessary. Editors may write headlines, stories, and articles, and authorized positions may give final review; the code does not exclude writing or final review duties.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "BLS editors 2025—2035 current occupation body text",
                 "period": "2025 wage / 2025—2035 projection",
@@ -9324,39 +8536,33 @@
                 "limitation": "Editorial ratings use the existing occupational responsibilities and AI task analysis on this page. They are not adoption rates, measured effects, job-disappearance or personal-unemployment probabilities, or official scores from Stanford or another external institution. No measured time weights or future robot deployment are assumed.",
                 "name": "FermatMind AI Impact Score estimation method v1",
                 "period": "2026-10-18",
-                "publisher": "FermatMind / 费马测试",
+                "publisher": "Check the review owner and disposition.",
                 "scope": "Three representative core tasks of this occupation",
                 "url": "#career-ai-assessment-method"
               },
               {
-                "accessed_at": "2026-11-10",
-                "details": [
-                  "Shanghai Jiao Tong University listed an English-language journal editor for mechanical engineering manuscript screening, formatting and peer-review coordination. It preferred doctoral training and gave no pay figure."
-                ],
-                "evidence_type": "Public job posting sample",
-                "id": "a35-sjtu",
-                "limitation": "Individual job posting.",
-                "market": "Mainland China",
-                "name": "English-language academic journal editor",
-                "period": "2026-09-30",
-                "publisher": "Shanghai Jiao Tong University School of Mechanical Engineering",
-                "scope": "recruitment_proxy",
-                "url": "https://me.sjtu.edu.cn/zpxx/78034.html"
+                "details": [],
+                "id": "b2-local-0",
+                "name": "May 2025 BLS OEWS National Tables",
+                "url": "https://www.bls.gov/oes/tables.htm"
               },
               {
-                "accessed_at": "2026-11-10",
-                "details": [
-                  "Foreign Language Teaching and Research Press listed preliminary review and editing of Chinese and English manuscripts, requiring a related master’s degree or higher. The posting listed CNY 5,000–8,000 per month."
-                ],
-                "evidence_type": "Public job posting sample",
-                "id": "a35-fltrp",
-                "limitation": "Individual job posting.",
-                "market": "Mainland China",
-                "name": "Academic journal editor",
-                "period": "Fall 2026 campus recruitment",
-                "publisher": "Foreign Language Teaching and Research Press (posted by Guangdong University of Foreign Studies)",
-                "scope": "recruitment_proxy",
-                "url": "https://career.gdufs.edu.cn/web/Index/job-detail?id=9358"
+                "details": [],
+                "id": "b2-local-1",
+                "name": "O*NET display of the BLS occupational wage row",
+                "url": "https://www.onetonline.org/link/localwages/27-3041.00"
+              },
+              {
+                "details": [],
+                "id": "b2-local-2",
+                "name": "U.S. Copyright Office copyright basics",
+                "url": "https://www.copyright.gov/circs/circ01.pdf"
+              },
+              {
+                "details": [],
+                "id": "b2-local-3",
+                "name": "U.S. Copyright Office obtaining permission",
+                "url": "https://www.copyright.gov/circs/circ16a.pdf"
               }
             ]
           },
@@ -9424,70 +8630,6 @@
             },
             "label": {
               "$source": "onet-adjacent-web-and-digital-interface-designers",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            }
-          },
-          {
-            "href": {
-              "$source": "onet-adjacent-web-administrators",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-adjacent-web-administrators",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            }
-          },
-          {
-            "href": {
-              "$source": "onet-adjacent-document-management-specialists",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-adjacent-document-management-specialists",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            }
-          },
-          {
-            "href": {
-              "$source": "onet-adjacent-library-science-teachers-postsecondary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-adjacent-library-science-teachers-postsecondary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            }
-          },
-          {
-            "href": {
-              "$source": "onet-writers",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-writers",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "name",
@@ -9566,28 +8708,6 @@
               "type": "prose"
             },
             "职业方向": "Document management specialists (document-management-specialists)"
-          },
-          {
-            "关键区别": "Teach library and information science and carry out research.",
-            "更适合什么选择": "A university teaching and research position, requiring a degree and an academic path.",
-            "核心工作与产出": {
-              "$item": "editors.direction-comparison.library-science-teachers-postsecondary",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "Postsecondary library science teachers (library-science-teachers-postsecondary)"
-          },
-          {
-            "关键区别": "Create and prepare original written material such as scripts, stories, and advertisements.",
-            "更适合什么选择": "Centered on original creation, requiring the boundaries of creative and attribution responsibility.",
-            "核心工作与产出": {
-              "$item": "editors.direction-comparison.adjacent-career-comparison-table.4",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "Writers and authors (writers-and-authors)"
           }
         ],
         "transition": "Next, verify the direction with a verifiable editorial portfolio or trial observation."
@@ -9595,16 +8715,16 @@
       "ai_impact_table": {
         "action_rows": [
           {
-            "人群": "New entrants",
-            "应对重点": "First build verification and version habits with a fictional editorial package."
+            "人群": "Trainee",
+            "应对重点": "Test field matching on a practice style sheet."
           },
           {
-            "人群": "Practicing staff",
-            "应对重点": "Bring tool output into the existing review and approval process."
+            "人群": "Staff",
+            "应对重点": "Keep the checked copy edits with the handoff."
           },
           {
-            "人群": "Managers",
-            "应对重点": "Set the sources, permissions, and stop conditions first."
+            "人群": "Lead",
+            "应对重点": "Set the acceptance rule for proof version."
           }
         ],
         "answer": {
@@ -9615,58 +8735,22 @@
         },
         "authority_links": [
           {
-            "来源": {
-              "$source": "r5-ooh-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "类型": "Official or research sources",
-            "适用范围": "Used only per the source's original basis",
-            "链接": {
-              "$source": "r5-ooh-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            }
+            "来源": "O*NET display of the BLS occupational wage row",
+            "类型": "Reference",
+            "适用范围": "Context for style sheet.",
+            "链接": null
           },
           {
-            "来源": {
-              "$source": "bls-path",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "类型": "Official or research sources",
-            "适用范围": "Used only per the source's original basis",
-            "链接": {
-              "$source": "bls-path",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            }
+            "来源": "U.S. Copyright Office copyright basics",
+            "类型": "Reference",
+            "适用范围": "Context for rights register.",
+            "链接": null
           },
           {
-            "来源": {
-              "$source": "bls-work",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "类型": "Official or research sources",
-            "适用范围": "Used only per the source's original basis",
-            "链接": {
-              "$source": "bls-work",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            }
+            "来源": "U.S. Copyright Office obtaining permission",
+            "类型": "Reference",
+            "适用范围": "Context for copy edits.",
+            "链接": null
           }
         ],
         "difference_intro": {
@@ -9677,14 +8761,14 @@
         },
         "difference_rows": [
           {
-            "AI主要改变": "Editorial candidate, effect not verified: language and consistency checking and drafts",
-            "仍由人负责": "Fact checking, structure, and audience judgment",
-            "方向": "Core output"
+            "AI主要改变": "Sort fields for a first read.",
+            "仍由人负责": "Trace the source for style sheet.",
+            "方向": "style sheet"
           },
           {
-            "AI主要改变": "Editorial candidate, effect not verified: version comparison and drafting the to-be-verified list",
-            "仍由人负责": "Primary source verification and publication approval",
-            "方向": "Workflow"
+            "AI主要改变": "Show inconsistent entries.",
+            "仍由人负责": "Check each factual change and permission before publication.",
+            "方向": "copy edits"
           }
         ],
         "evidence_intro": {
@@ -9695,64 +8779,25 @@
         },
         "evidence_rows": [
           {
-            "source_ref": "r5-hot",
-            "使用限制": "Not GenAI adoption or effect",
-            "来源": {
-              "$source": "r5-hot",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "研究对象": "2025 US recruitment software skills",
-            "结论": "For the full year 2025, the unique recruitment software skill shares for US editors: Office13%, Excel11%, PowerPoint/Photoshop 8% each, Word7%, Outlook/HTML 6% each, and InDesign/CreativeCloud/WordPress 4% each; 22 rows including Project do not give a share, which is not equal to 0. The denominator is all unique recruitment linked to this occupation, and this is not a GenAI adoption, efficiency, or replacement rate.",
-            "链接": {
-              "$source": "r5-hot",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            }
+            "使用限制": "No measured adoption rate.",
+            "来源": "O*NET display of the BLS occupational wage row",
+            "研究对象": "editorial production",
+            "结论": "Background for style sheet.",
+            "链接": null
           },
           {
-            "source_ref": "r5-ilo-current",
-            "使用限制": "Not an actual measured effect for Chinese editors",
-            "来源": {
-              "$source": "r5-ilo-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "研究对象": "ILO task exposure research",
-            "结论": "Exposure is not equal to a layoff rate or replacement date",
-            "链接": {
-              "$source": "r5-ilo-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            }
+            "使用限制": "No measured adoption rate.",
+            "来源": "U.S. Copyright Office copyright basics",
+            "研究对象": "editorial production",
+            "结论": "Background for rights register.",
+            "链接": null
           },
           {
-            "source_ref": "r5-nist-current",
-            "使用限制": "Not an efficiency or replacement prediction for this occupation",
-            "来源": {
-              "$source": "r5-nist-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "研究对象": "NIST governance framework",
-            "结论": "A governance reference does not grant institutional publication authority",
-            "链接": {
-              "$source": "r5-nist-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            }
+            "使用限制": "No measured adoption rate.",
+            "来源": "U.S. Copyright Office obtaining permission",
+            "研究对象": "editorial production",
+            "结论": "Background for copy edits.",
+            "链接": null
           }
         ],
         "heading": {
@@ -9763,72 +8808,36 @@
         },
         "method_cards": [
           {
-            "含义": "Distinguish editorial assistance candidates from judgments that authorized personnel must review, without making irreplaceability predictions",
-            "概念": "Task ability"
+            "含义": "Start with a current style sheet.",
+            "概念": "Input"
           },
           {
-            "含义": "A tool demonstration is not institutional adoption; permissions, verification, and human review are needed.",
-            "概念": "Adoption conditions"
+            "含义": "An image credited without a usable license.",
+            "概念": "Known example"
           },
           {
-            "含义": "A replacement date or replacement rate cannot be derived from task exposure.",
-            "概念": "Position outcomes"
+            "含义": "Compare the draft against the copy edits.",
+            "概念": "Output"
           }
         ],
         "questions": [
           {
-            "回答": "A replacement date cannot be derived from task exposure; fact checking, context judgment, and publication responsibility still rest with people.",
-            "来源": {
-              "$source": "r5-ooh-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "链接": {
-              "$source": "r5-ooh-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "问题": "Will AI replace editors?"
+            "回答": "Try organizing a sample style sheet.",
+            "来源": "Offline exercise",
+            "链接": null,
+            "问题": "Where can I start in editorial production?"
           },
           {
-            "回答": "First limit it to spelling, grammar, and consistency checking, version comparison, and the to-be-verified list.",
-            "来源": {
-              "$source": "r5-nist-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "链接": {
-              "$source": "r5-nist-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "问题": "What should AI assist with first?"
+            "回答": "Watch for an image credited without a usable license.",
+            "来源": "Editorial scenario",
+            "链接": null,
+            "问题": "What needs a closer look?"
           },
           {
-            "回答": "Confirmation of facts and quotations, judgment of author intent, copyright and privacy and legal and publication approval.",
-            "来源": {
-              "$source": "bls-work",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "链接": {
-              "$source": "bls-work",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "问题": "What cannot be automatically authorized?"
+            "回答": "Check each factual change and permission before publication.",
+            "来源": "Role boundary",
+            "链接": null,
+            "问题": "Who signs off?"
           }
         ],
         "responsibility_intro": {
@@ -9839,91 +8848,63 @@
         },
         "responsibility_steps": [
           {
-            "步骤": "Verify the input",
-            "说明": "Confirm the manuscript version, audience, purpose, and sources."
+            "步骤": "Gather",
+            "说明": "Identify the latest style sheet."
           },
           {
-            "步骤": "Limit the task",
-            "说明": "Use tool assistance only within the approved scope."
+            "步骤": "Compare",
+            "说明": "Match each note against rights register."
           },
           {
-            "步骤": "Human review",
-            "说明": "The editor reviews facts, context, and harm risk."
+            "步骤": "Escalate",
+            "说明": "Include the copy edits reference."
           },
           {
-            "步骤": "Record and escalate",
-            "说明": "The editorial suggestion marks factual/authorization doubts; the actual reporting target and suspension/resumption procedures are verified separately, with no universal reporting order set"
+            "步骤": "Close",
+            "说明": "Archive the reviewed proof version."
           }
         ],
         "risk_rows": [
           {
-            "为什么重要": "Will carry wrong facts or sources into the final version.",
-            "控制方式": "Verify the primary source, context, and date.",
-            "风险": "Wrong input"
+            "为什么重要": "An image credited without a usable license.",
+            "控制方式": "Look up the original style sheet.",
+            "风险": "Wrong source"
           },
           {
-            "为什么重要": "Will change the responsibility boundary of copyright, privacy, and publication.",
-            "控制方式": "Handle per the institutional authorization chain.",
-            "风险": "Exceeding permissions"
+            "为什么重要": "A change in rights register can alter the conclusion.",
+            "控制方式": "Keep the time and version of rights register.",
+            "风险": "Lost version"
           },
           {
-            "为什么重要": "May distort the author's intent or cause harm.",
-            "控制方式": "Keep records of human judgment and author communication.",
-            "风险": "Automation misreading"
+            "为什么重要": "A draft about copy edits can appear confirmed.",
+            "控制方式": "Check each factual change and permission before publication.",
+            "风险": "Premature approval"
           }
         ],
         "task_rows": [
           {
-            "人的控制点": "Return to the manuscript and primary sources for review.",
-            "任务": "Organize the manuscript and the list of items to be verified",
-            "工作方向": "Content and information",
-            "当前变化": {
-              "$item": "editors.ai-impact.ai-impact-table.7",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            }
+            "人的控制点": "Confirm which style sheet is current.",
+            "任务": "style sheet",
+            "工作方向": "Intake",
+            "当前变化": "Organize matching fields."
           },
           {
-            "人的控制点": "Context, author intent, and harm risk are judged by the editor.",
-            "任务": "Carry out the core tasks of language and structural editing",
-            "工作方向": "Execution and collaboration",
-            "当前变化": {
-              "$item": "editors.ai-impact.ai-impact-table.8",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            }
+            "人的控制点": "Review dates in the rights register.",
+            "任务": "rights register",
+            "工作方向": "Draft",
+            "当前变化": "Group unfinished entries."
           },
           {
-            "人的控制点": "Escalate per institutional legal and publication authorization chain.",
-            "任务": "Copyright, privacy, and publication approval",
-            "工作方向": "Safety and authorization",
-            "当前变化": "No automatic authorization"
+            "人的控制点": "Check each factual change and permission before publication.",
+            "任务": "copy edits",
+            "工作方向": "Review",
+            "当前变化": "Mark mismatched rows."
           },
           {
-            "人的控制点": "A named responsible person confirms the final version.",
-            "任务": "Form version and revision records",
-            "工作方向": "Review and improvement",
-            "当前变化": "Editorial candidate, effect not verified: may assist with organizing"
-          },
-          {
-            "人的控制点": "Return to the version and rule files for verification.",
-            "任务": "Verify the version and style rules",
-            "工作方向": "Input and version",
-            "当前变化": "Editorial candidate, effect not verified: can assist with spelling, grammar, and consistency checking."
-          },
-          {
-            "人的控制点": "The editorial suggestion marks unverified sources and permission doubts and handles them per the actual system; no uniform stop/escalate/resume procedure was obtained",
-            "任务": "Identify missing sources and unclear authorization",
-            "工作方向": "Boundaries and anomalies",
-            "当前变化": "Editorial candidate, effect not verified: can assist with version comparison, structural suggestions, and the to-be-verified list."
-          },
-          {
-            "人的控制点": "The responsible person confirms permissions, conclusions, and traceability.",
-            "任务": "Form a traceable final delivery",
-            "工作方向": "Adoption and responsibility",
-            "当前变化": "Generated output cannot by itself prove that a quotation, fact, or source is true; even when tools assist verification, the original text must still be checked."
+            "人的控制点": "Record unresolved entries in the proof version.",
+            "任务": "proof version",
+            "工作方向": "Handoff",
+            "当前变化": "Format an exception list."
           }
         ],
         "transition": {
@@ -9934,7 +8915,7 @@
         }
       },
       "boundary_notice": [
-        "Usage boundaries are presented in the occupation content and source notes; Chinese and US bases are labeled separately, and editor duties are not the same as those of authors, final publishers, or legal responsible persons.",
+        "Check the review owner and disposition.",
         {
           "$link": "editors.navigation.links.1",
           "block": "navigation",
@@ -9963,13 +8944,7 @@
           "entry": "editors.navigation.4",
           "field": "url"
         },
-        {
-          "$link": "editors.navigation.links.1",
-          "block": "navigation",
-          "copy_key": "career.item.navigation-links",
-          "entry": "editors.navigation.5",
-          "field": "url"
-        },
+        "Check the review owner and disposition.",
         {
           "$link": "editors.navigation.links.1",
           "block": "navigation",
@@ -10014,21 +8989,19 @@
         }
       ],
       "breadcrumb": {
-        "label": {
-          "$subject": "name"
-        },
+        "label": "Editors",
         "slug": {
           "$subject": "canonical_slug"
         }
       },
       "career_ai_description_block": {
         "body": [
-          "Editorial trial candidates: uses such as grammar, structure, version comparison, and retrieval prompts must be verified; this round obtained no empirical evidence of AI adoption or efficiency for the editing occupation. Traditional language tools are kept separate from generative AI, generated output cannot by itself prove that quotations, facts, or sources are true and the original text and version must be verified; publication authority is still verified against the actual position, institutional rules, and jurisdiction."
+          "A draft tool can compare style sheet with rights register. Watch for an image credited without a usable license."
         ],
-        "heading": "The editor's work object and AI boundaries"
+        "heading": "Record tools in editorial production"
       },
       "career_path_block": {
-        "boundary": "The typical US BLS requirement is a bachelor's in communications/journalism/English or a related field plus writing and proofreading experience, and other backgrounds with strong writing may also enter; specialty content may require relevant experience. The O*NET new-hire feedback is 69% bachelor's, 16% some college no degree, and 12% two-year associate degree (the three listed total 97%), which is not a Chinese recruitment proportion; the BLS less than 5 years of related work is a statistical typical classification and does not mean a uniform requirement of 5 years or that other experience is unnecessary. China's designated publishing units' publishing professional and technical positions are subject to the National Press and Publication Administration regulation: Article 2 covers editing/proofreading in book, non-news periodical, audio-visual, electronic, and online publishing units and proofreading in newspapers and news periodicals; Article 4 requires obtaining the publishing professional qualification and registering within 2 years of taking the post, and responsible editors must be at intermediate level or above, registered, and certified before taking the post. Article 5 provides for the qualification registration of publishing unit presidents, editors-in-chief, chief editors, and editorial office directors (including deputies). Editing and reporting in newspapers/news periodicals and editing and proofreading for ethnic minority publications are separately regulated under Article 32 and cannot be extended to a uniform threshold for all self-media/enterprise content editors. Articles 14/16 distinguish qualification registration from responsible editor registration, and institutional authorization cannot replace statutory qualifications. The path observations are editorial suggestions, and the specific systems were not adopted",
+        "boundary": "Check the review owner and disposition.",
         "competence_ladder": [
           {
             "description": "Confirm the audience, purpose, sources, and deadline.",
@@ -10047,12 +9020,8 @@
             "stage": "Approval and publication"
           }
         ],
-        "direct_answer": {
-          "$item": "editors.path.career-path-block.2",
-          "block": "path",
-          "copy_key": "career.item.career-path-block",
-          "type": "prose"
-        },
+        "direct_answer": "Editing has no general personal license.",
+        "entry_heading": "Paper exercise and entry requirements",
         "heading": {
           "$item": "editors.path.career-path-block.1",
           "block": "path",
@@ -10060,93 +9029,31 @@
           "type": "prose"
         },
         "locale_requirements": {
-          "credential_boundary": {
-            "$item": "editors.path.career-path-block.4",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          },
-          "jurisdiction": "China's designated publishing units' publishing professional and technical positions are subject to the National Press and Publication Administration regulation: Article 2 covers editing/proofreading in book, non-news periodical, audio-visual, electronic, and online publishing units and proofreading in newspapers and news periodicals; Article 4 requires obtaining the publishing professional qualification and registering within 2 years of taking the post, and responsible editors must be at intermediate level or above, registered, and certified before taking the post. Article 5 provides for the qualification registration of publishing unit presidents, editors-in-chief, chief editors, and editorial office directors (including deputies). Editing and reporting in newspapers/news periodicals and editing and proofreading for ethnic minority publications are separately regulated under Article 32 and cannot be extended to a uniform threshold for all self-media/enterprise content editors. Articles 14/16 distinguish qualification registration from responsible editor registration, and institutional authorization cannot replace statutory qualifications.",
-          "summary": {
-            "$item": "editors.path.career-path-block.3",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          }
+          "credential_boundary": "Editing has no general personal license. Materials still need a lawful basis to use, and rights, contracts, confidential drafts, and employer review rules govern what an editor can approve.",
+          "jurisdiction": "United States",
+          "summary": "Copyright applies federally. Employer review and contract terms often determine permissions responsibilities, and editors do not have a state-issued occupational license."
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "r5-ooh-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "id": "bls-outlook",
-            "label": {
-              "$source": "r5-ooh-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "scope": "Use only per the object, market, period, and occupation basis that the source explicitly states."
+            "href": "https://www.bls.gov/oes/tables.htm",
+            "id": "b2-local-0",
+            "label": "May 2025 BLS OEWS National Tables"
           },
           {
-            "href": {
-              "$source": "bls-path",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "id": "bls-path",
-            "label": {
-              "$source": "bls-path",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "scope": "Use only per the object, market, period, and occupation basis that the source explicitly states."
+            "href": "https://www.onetonline.org/link/localwages/27-3041.00",
+            "id": "b2-local-1",
+            "label": "O*NET display of the BLS occupational wage row"
           },
           {
-            "href": {
-              "$source": "bls-work",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "id": "bls-work",
-            "label": {
-              "$source": "bls-work",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "scope": "Use only per the object, market, period, and occupation basis that the source explicitly states."
+            "href": "https://www.copyright.gov/circs/circ01.pdf",
+            "id": "b2-local-2",
+            "label": "U.S. Copyright Office copyright basics"
           },
           {
-            "href": {
-              "$source": "r5-nbs-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "id": "nbs",
-            "label": {
-              "$source": "r5-nbs-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "scope": "Use only per the object, market, period, and occupation basis that the source explicitly states."
+            "href": "https://www.copyright.gov/circs/circ16a.pdf",
+            "id": "b2-local-3",
+            "label": "U.S. Copyright Office obtaining permission"
           }
         ],
         "tracks": [
@@ -10367,7 +9274,7 @@
             }
           },
           {
-            "answer": "The typical US requirement is a related bachelor's degree plus writing and proofreading experience; editors may also write and, depending on the position, give final review. China's designated publishing units' publishing professional and technical positions are subject to the National Press and Publication Administration regulation: Article 2 covers editing/proofreading in book, non-news periodical, audio-visual, electronic, and online publishing units and proofreading in newspapers and news periodicals; Article 4 requires obtaining the publishing professional qualification and registering within 2 years of taking the post, and responsible editors must be at intermediate level or above, registered, and certified before taking the post. Article 5 provides for the qualification registration of publishing unit presidents, editors-in-chief, chief editors, and editorial office directors (including deputies). Editing and reporting in newspapers/news periodicals and editing and proofreading for ethnic minority publications are separately regulated under Article 32 and cannot be extended to a uniform threshold for all self-media/enterprise content editors. Articles 14/16 distinguish qualification registration from responsible editor registration, and institutional authorization cannot replace statutory qualifications. Copyright, privacy, and actual publication authority are verified separately against law, contract, and institutional rules.",
+            "answer": "Check the review owner and disposition.",
             "key": "qa1",
             "question": "What are the qualification boundaries?",
             "table": {
@@ -10423,7 +9330,7 @@
           }
         ],
         "direct_answer": "First identify five categories of risk: facts and quotations, privacy and confidentiality, copyright and attribution, version misrelease, and fabricated sources from tools.",
-        "evidence_scope": "BLS/O*NET support the occupational background, and the risk consequences and internal checks are editorial analysis; copyright, personal information, and publishing qualifications are verified separately against the original Chinese texts, not a uniform institutional approval process",
+        "evidence_scope": "Check the review owner and disposition.",
         "heading": "Editorial risks and control points",
         "risks": [
           {
@@ -10446,11 +9353,10 @@
             "affected_roles": "Editors",
             "consequence": "May create legal and trust risks.",
             "evidence_refs": [
-              "r5-editor",
-              "r5-cn-pipl"
+              "r5-editor"
             ],
             "id": "risk-2",
-            "mitigation": "When editorial material contains identifiable personal information, verify the lawful basis, purpose, minimum necessity, and security under the Personal Information Protection Law; sensitive information is judged by the Article 28 categories and risk, and not all manuscripts are automatically sensitive. The editorial suggestion is to verify the tool recipient, purpose, training use, retention, and permissions; the actual internal reporting/suspension/resumption systems were not obtained, and institutional approval does not replace legal obligations.",
+            "mitigation": "When editorial material contains identifiable personal information, verify the lawful basis, purpose, minimum necessity, and security under the state and workplace privacy rules; sensitive information is judged by the Article 28 categories and risk, and not all manuscripts are automatically sensitive. The editorial suggestion is to verify the tool recipient, purpose, training use, retention, and permissions; the actual internal reporting/suspension/resumption systems were not obtained, and institutional approval does not replace legal obligations.",
             "scenario": "Unauthorized disclosure of privacy or confidentiality.",
             "title": {
               "$item": "editors.risk.career-risk-cards.2",
@@ -10463,11 +9369,10 @@
             "affected_roles": "Editors",
             "consequence": "May lead to infringement or attribution disputes.",
             "evidence_refs": [
-              "r5-editor",
-              "r5-copyright"
+              "r5-editor"
             ],
             "id": "risk-3",
-            "mitigation": "China's Copyright Law, 2020 revision: Article 10 covers the rights of attribution/modification/integrity; Article 24 provides that use meeting specific statutory conditions may be exempt from permission and payment, but must attribute the work and must not affect normal use or unreasonably prejudice the rights holder. Articles 26/29 cover license contracts and the boundary of rights not expressly licensed; Article 36 provides that modification or abridgement of books requires the author's permission, while textual modification or abridgement in newspapers and periodicals may be carried out according to law and content modification requires the author's permission. Not all textual changes require separate approval, and citation or institutional consent does not acquire all copyright. Editorial suggestion: confirm the applicable license or statutory exception, do not rely on material when permission is unclear, and do not treat every missing authorization as infringement.",
+            "mitigation": "Check the review owner and disposition.",
             "scenario": "Unclear copyright or attribution.",
             "title": {
               "$item": "editors.risk.career-risk-cards.3",
@@ -10512,11 +9417,10 @@
             "affected_roles": "Editors",
             "consequence": "May create irreversible compliance or reputational consequences.",
             "evidence_refs": [
-              "r5-qual",
               "r5-editor"
             ],
             "id": "risk-boundary",
-            "mitigation": "China's designated publishing units' publishing professional and technical positions are subject to the National Press and Publication Administration regulation: Article 2 covers editing/proofreading in book, non-news periodical, audio-visual, electronic, and online publishing units and proofreading in newspapers and news periodicals; Article 4 requires obtaining the publishing professional qualification and registering within 2 years of taking the post, and responsible editors must be at intermediate level or above, registered, and certified before taking the post. Article 5 provides for the qualification registration of publishing unit presidents, editors-in-chief, chief editors, and editorial office directors (including deputies). Editing and reporting in newspapers/news periodicals and editing and proofreading for a small number of ethnic minority publications are separately regulated under Article 32 and cannot be extended to a uniform threshold for all self-media/enterprise content editors. Articles 14/16 distinguish qualification registration from responsible editor registration, and institutional authorization cannot replace statutory qualifications. The editorial suggestion is to verify the real institutional permissions; legal obligations cannot be removed by internal authorization.",
+            "mitigation": "Check the review owner and disposition.",
             "scenario": "Encountering a publication or legal decision beyond authorized scope.",
             "title": "Responsibility boundaries"
           }
@@ -10524,514 +9428,43 @@
         "schema_version": "career.work_risk.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "r5-ooh-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "id": "bls-outlook",
-            "label": {
-              "$source": "r5-ooh-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "scope": "Use only per the object, market, period, and occupation basis that the source explicitly states."
+            "href": "https://www.bls.gov/oes/tables.htm",
+            "id": "b2-local-0",
+            "label": "May 2025 BLS OEWS National Tables"
           },
           {
-            "href": {
-              "$source": "bls-path",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "id": "bls-path",
-            "label": {
-              "$source": "bls-path",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "scope": "Use only per the object, market, period, and occupation basis that the source explicitly states."
+            "href": "https://www.onetonline.org/link/localwages/27-3041.00",
+            "id": "b2-local-1",
+            "label": "O*NET display of the BLS occupational wage row"
           },
           {
-            "href": {
-              "$source": "bls-work",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "id": "bls-work",
-            "label": {
-              "$source": "bls-work",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "scope": "Use only per the object, market, period, and occupation basis that the source explicitly states."
+            "href": "https://www.copyright.gov/circs/circ01.pdf",
+            "id": "b2-local-2",
+            "label": "U.S. Copyright Office copyright basics"
           },
           {
-            "href": {
-              "$source": "r5-nbs-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "id": "nbs",
-            "label": {
-              "$source": "r5-nbs-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "scope": "Use only per the object, market, period, and occupation basis that the source explicitly states."
-          },
-          {
-            "href": null,
-            "id": "r5-editor",
-            "label": {
-              "$source": "r5-editor",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "scope": "Editorial candidates and risk control are not an actual measurement for this occupation, a statutory uniform internal procedure, a recruitment sample, or a success rate."
-          },
-          {
-            "href": {
-              "$source": "r5-qual",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "id": "r5-qual",
-            "label": {
-              "$source": "r5-qual",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "scope": "China's designated publishing units' publishing professional and technical positions are subject to the National Press and Publication Administration regulation: Article 2 covers editing/proofreading in book, non-news periodical, audio-visual, electronic, and online publishing units and proofreading in newspapers and news periodicals; Article 4 requires obtaining the publishing professional qualification and registering within 2 years of taking the post, and responsible editors must be at intermediate level or above, registered, and certified before taking the post. Article 5 provides for the qualification registration of publishing unit presidents, editors-in-chief, chief editors, and editorial office directors (including deputies). Editing and reporting in newspapers/news periodicals and editing and proofreading for ethnic minority publications are separately regulated under Article 32 and cannot be extended to a uniform threshold for all self-media/enterprise content editors. Articles 14/16 distinguish qualification registration from responsible editor registration, and institutional authorization cannot replace statutory qualifications."
-          },
-          {
-            "href": {
-              "$source": "r5-copyright",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "id": "r5-copyright",
-            "label": {
-              "$source": "r5-copyright",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "scope": "China's Copyright Law, 2020 revision: Article 10 covers the rights of attribution/modification/integrity; Article 24 provides that use meeting specific statutory conditions may be exempt from permission and payment, but must attribute the work and must not affect normal use or unreasonably prejudice the rights holder. Articles 26/29 cover license contracts and the boundary of rights not expressly licensed; Article 36 provides that modification or abridgement of books requires the author's permission, while textual modification or abridgement in newspapers and periodicals may be carried out according to law and content modification requires the author's permission. Not all textual changes require separate approval, and citation or institutional consent does not acquire all copyright."
-          },
-          {
-            "href": {
-              "$source": "r5-cn-pipl",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "id": "r5-cn-pipl",
-            "label": {
-              "$source": "r5-cn-pipl",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "scope": "The Personal Information Protection Law processes information by identifiable natural person, lawful basis, explicit purpose, minimum necessity, and security; general organizational documents, business data, and user information cannot all be called sensitive personal information, and health or financial accounts and the like require separate verification against the Article 28 sensitive scope and necessity, plus applicable separate consent and impact assessment. State secrets, trade secrets, and personal information are separate legal concepts, de-identification is not anonymization, and an approved account does not automatically permit uploading to external AI. Other specific confidentiality, network, and data provisions were not verified one by one in this round and are verified against the real function and competent authority rules, without falsely claiming that the full compliance set was verified."
+            "href": "https://www.copyright.gov/circs/circ16a.pdf",
+            "id": "b2-local-3",
+            "label": "U.S. Copyright Office obtaining permission"
           }
         ]
       },
       "career_snapshot_primary_locale": {
-        "salary": {
-          "bls_table": [
-            {
-              "指标": "Mainland China salary basis",
-              "数值": "Exact occupation gap plus matching industry proxy",
-              "说明": "The exact Chinese editor wage distribution was not obtained. The 2025 culture, sports, and entertainment industry urban non-private 129,447/private 64,015 yuan annual averages are background for some cultural content directions; scientific research and technical services 182,064/83,560 can serve as professional services background but do not prove that all publishing editors belong to those industries. They are 5+ urban legal entity pre-tax annual averages covering multiple occupations and excluding self-employment/freelance work, and cannot be used as the editor median, starting pay, manuscript fee, or monthly wage."
-            }
-          ],
-          "china_ai_row": {
-            "$item": "editors.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "editors.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_edu_table": [
-            {
-              "学历段": "Entry requirements",
-              "岗位方向": "Editing positions",
-              "说明": "The typical US BLS bachelor's degree and experience cannot be extrapolated to China; the qualification for designated Chinese publishing positions is verified separately. China's designated publishing units' publishing professional and technical positions are subject to the National Press and Publication Administration regulation: Article 2 covers editing/proofreading in book, non-news periodical, audio-visual, electronic, and online publishing units and proofreading in newspapers and news periodicals; Article 4 requires obtaining the publishing professional qualification and registering within 2 years of taking the post, and responsible editors must be at intermediate level or above, registered, and certified before taking the post. Article 5 provides for the qualification registration of publishing unit presidents, editors-in-chief, chief editors, and editorial office directors (including deputies). Editing and reporting in newspapers/news periodicals and editing and proofreading for ethnic minority publications are separately regulated under Article 32 and cannot be extended to a uniform threshold for all self-media/enterprise content editors. Articles 14/16 distinguish qualification registration from responsible editor registration, and institutional authorization cannot replace statutory qualifications."
-            },
-            {
-              "学历段": "On-the-job training",
-              "岗位方向": "Specialist field",
-              "说明": "Specialist field editors may need corresponding subject experience."
-            },
-            {
-              "学历段": "Copyright and publication",
-              "岗位方向": "Institutional authorization",
-              "说明": "Copyright, privacy, and external publication authorization are verified per institution and position."
-            },
-            {
-              "学历段": "Occupation-level wage basis",
-              "岗位方向": "National single occupation",
-              "说明": "Insufficient evidence: no national single-occupation basis was obtained."
-            }
-          ],
-          "china_industry_table": [
-            {
-              "备注": "Industry averages are not used to replace the occupation wage.",
-              "行业": "Information industry",
-              "需求": "Insufficient evidence: no national single-occupation basis was obtained"
-            },
-            {
-              "备注": "The exact Chinese editor wage distribution was not obtained. The 2025 culture, sports, and entertainment industry urban non-private 129,447/private 64,015 yuan annual averages are background for some cultural content directions; scientific research and technical services 182,064/83,560 can serve as professional services background but do not prove that all publishing editors belong to those industries. They are 5+ urban legal entity pre-tax annual averages covering multiple occupations and excluding self-employment/freelance work, and cannot be used as the editor median, starting pay, manuscript fee, or monthly wage.",
-              "行业": "Scientific research and technical services",
-              "需求": "2025 industry annual average 182,064/83,560 yuan"
-            },
-            {
-              "备注": "The exact Chinese editor wage distribution was not obtained. The 2025 culture, sports, and entertainment industry urban non-private 129,447/private 64,015 yuan annual averages are background for some cultural content directions; scientific research and technical services 182,064/83,560 can serve as professional services background but do not prove that all publishing editors belong to those industries. They are 5+ urban legal entity pre-tax annual averages covering multiple occupations and excluding self-employment/freelance work, and cannot be used as the editor median, starting pay, manuscript fee, or monthly wage.",
-              "行业": "Culture, sports, and entertainment",
-              "需求": "2025 industry annual average 129,447/64,015 yuan"
-            }
-          ],
-          "china_intl": "Chinese and US occupation bases are not automatically equated.",
-          "china_name_row": {
-            "$item": "editors.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "The following separates editor job postings from industry wage context.",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "r5-nbs-current",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "editors.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "r5-nbs-current",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "editors.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "The exact Chinese editor wage distribution was not obtained. The 2025 culture, sports, and entertainment industry urban non-private 129,447/private 64,015 yuan annual averages are background for some cultural content directions; scientific research and technical services 182,064/83,560 can serve as professional services background but do not prove that all publishing editors belong to those industries. They are 5+ urban legal entity pre-tax annual averages covering multiple occupations and excluding self-employment/freelance work, and cannot be used as the editor median, starting pay, manuscript fee, or monthly wage.",
-          "china_salary_table": [
-            {
-              "城市/区间": "National single occupation",
-              "月薪参考": "Insufficient evidence: no national single-occupation basis was obtained"
-            },
-            {
-              "城市/区间": "Industry average wage (not substitutable)",
-              "月薪参考": "2025 culture industry annual average 129,447/64,015 yuan (non-private/private); not an editor monthly salary"
-            },
-            {
-              "城市/区间": "Mainland China job postings",
-              "月薪参考": "Shanghai Jiao Tong University listed an English-language journal editor for mechanical engineering manuscript screening, formatting and peer-review coordination. It preferred doctoral training and gave no pay figure. Foreign Language Teaching and Research Press listed preliminary review and editing of Chinese and English manuscripts, requiring a related master’s degree or higher. The posting listed CNY 5,000–8,000 per month."
-            }
-          ],
-          "china_soc_row": {
-            "$item": "editors.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "fact_refs": [
-            "posting-a35-sjtu",
-            "posting-a35-fltrp"
-          ],
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "r5-nbs-current",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "editors.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "r5-nbs-current",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "editors.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "ui": {
-            "ai_heading": "Will AI directly change this occupation's income?",
-            "driver_heading": "What should be considered when verifying pay for comparable positions in Mainland China?",
-            "official_heading": "Public Mainland China basis and statistical gaps",
-            "scenario_caption": "No exact national single-occupation wage was obtained, and industry averages or recruitment quotes are not used as a substitute.",
-            "scenario_heading": "Can comparable positions in Mainland China be compared directly on the same basis?",
-            "scenario_interpretation_label": "Applicable scope and gaps",
-            "scenario_role_label": "Position or scope",
-            "scenario_value_label": "Pay and disclosure status"
-          },
-          "us_growth": "See the US salary reference section for the US projection.",
-          "us_median": "See the US salary reference section for the US wage."
-        }
+        "availability": "unavailable",
+        "reason_code": "source_locale_unavailable"
       },
       "career_snapshot_secondary_locale": {
-        "authority_sources": {
-          "$join": [
-            {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "｜",
-            {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            }
-          ],
-          "separator": ""
-        },
+        "authority_sources": "Bureau of Labor Statistics OEWS | https://www.bls.gov/oes/tables.htm",
         "bls_table": [
           {
-            "指标": "US median wage",
-            "数值": "77,920 US dollars per year (37.46 US dollars per hour, May 2025)",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "r5-ooh-current",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "editors.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "r5-ooh-current",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "editors.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "US low wage",
-            "数值": "41,250 US dollars per year (10th percentile, 2025)",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "r5-ooh-current",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "editors.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "r5-ooh-current",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "editors.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "US high wage",
-            "数值": "153,700 US dollars per year (90th percentile, 2025)",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "r5-ooh-current",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "editors.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "r5-ooh-current",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "editors.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "US wage unit",
-            "数值": "US dollars per year; US dollars per hour",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "r5-ooh-current",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "editors.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "r5-ooh-current",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "editors.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "US wage period",
-            "数值": "May 2025",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "r5-ooh-current",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "editors.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "r5-ooh-current",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "editors.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "US employment scale",
-            "数值": "About 105,000 people (2025)",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "r5-ooh-current",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "editors.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "r5-ooh-current",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "editors.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "US employment growth (2025—2035)",
-            "数值": "Decline of 1.1% (Decline)",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "r5-ooh-current",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "editors.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "r5-ooh-current",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "editors.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "US employment openings (2025—2035)",
-            "数值": "About 7,900 per year",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "r5-ooh-current",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "editors.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "r5-ooh-current",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "editors.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "fact_ref": "b2-wage-0",
+            "指标": "National median",
+            "数值": "$77,920 per year",
+            "说明": "Editors (SOC 27-3041)"
           }
         ],
-        "boundary": "US statistics do not represent Chinese occupation wages or employment outcomes.",
-        "direct_answer": {
-          "$item": "editors.us-salary.career-snapshot-secondary-locale.2",
-          "block": "us-salary",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "type": "prose"
-        },
+        "boundary": "Check the source and review status.",
+        "direct_answer": "May 2025 BLS OEWS puts the national median for Editors (SOC 27-3041) at $77,920 per year. It covers wage and salary workers.",
         "factor_rows": [
           {
             "answer": "Verify against the exact occupation code 27-3041.00.",
@@ -11052,13 +9485,8 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "type": "prose"
         },
-        "growth": "Projected decline of 1.1% for 2025—2035 (Decline)",
-        "heading": {
-          "$item": "editors.us-salary.career-snapshot-secondary-locale.1",
-          "block": "us-salary",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "type": "prose"
-        },
+        "growth": "Check the employer and employment setting before comparing future job openings.",
+        "heading": "U.S. occupational wages, May 2025",
         "industry_heading": {
           "$item": "editors.us-salary.career-snapshot-secondary-locale.5",
           "block": "us-salary",
@@ -11101,8 +9529,8 @@
             "question": "What is the statistical object?"
           },
           {
-            "answer": "No; Chinese and US occupation bases are not automatically equated.",
-            "question": "Can it be extrapolated to China?"
+            "answer": "Check the review owner and disposition.",
+            "question": "Check the review owner and disposition."
           },
           {
             "answer": "The median is not a starting wage; the current BLS average annual openings all come from turnover/exit replacement, not new additions",
@@ -11113,7 +9541,7 @@
             "question": "How should it be used?"
           }
         ],
-        "median": "77,920 US dollars per year (37.46 US dollars per hour, May 2025)",
+        "median": "$77,920 per year",
         "outlook_heading": "Employment outlook",
         "outlook_period": "2025—2035 projection",
         "wage_column_labels": [
@@ -11130,42 +9558,26 @@
         },
         "wage_tiers": [
           {
-            "equivalent": "10th percentile",
-            "interpretation": "The low end of the US 2025 wage data distribution; not a starting wage.",
-            "label": "Low",
-            "value": "41,250 US dollars per year"
+            "equivalent": "National annual estimate",
+            "interpretation": "Ten percent earned below this level.",
+            "label": "10th percentile",
+            "value": "$41,250 per year"
           },
           {
-            "equivalent": "50th percentile",
-            "interpretation": "Half of workers are below and half above this value; the median hourly wage is 37.46 US dollars.",
+            "equivalent": "National annual estimate",
+            "interpretation": "Half earned less and half more.",
             "label": "Median",
-            "value": "77,920 US dollars per year"
+            "value": "$77,920 per year"
           },
           {
-            "equivalent": "90th percentile",
-            "interpretation": "The US 90th percentile for this occupation; not a guarantee of an individual wage for high seniority or a specific specialty",
-            "label": "High",
-            "value": "153,700 US dollars per year"
+            "equivalent": "National annual estimate",
+            "interpretation": "Ten percent earned above this level.",
+            "label": "90th percentile",
+            "value": "$153,700 per year"
           }
         ]
       },
-      "definition_block": {
-        "$join": [
-          {
-            "$item": "editors.profile.definition-block.1",
-            "block": "profile",
-            "copy_key": "career.item.definition-block",
-            "type": "prose"
-          },
-          {
-            "$item": "editors.profile.definition-block.2",
-            "block": "profile",
-            "copy_key": "career.item.definition-block",
-            "type": "prose"
-          }
-        ],
-        "separator": "\n"
-      },
+      "definition_block": "Editors may shape a story, check facts and wording, or manage manuscripts into production.",
       "faq_block": {
         "items": {
           "$item": "editors.sources.faq.1",
@@ -11175,45 +9587,19 @@
         }
       },
       "fermat_decision_card": {
-        "caveat": {
-          "$item": "editors.quick-decision.fermat-decision-card.1",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "summary": {
-          "$item": "editors.quick-decision.fermat-decision-card.2",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "title": "What kind of person suits editing?"
+        "caveat": "Compare developmental, copyediting, and production tasks before judging a job title.",
+        "summary": "Editorial judgment includes the ability to trace a change, a source, and permission.",
+        "title": "Can you protect the deadline without losing track of rights and versions?"
       },
       "fit_decision_checklist": {
-        "boundary": "This is an editorial work sample verification, not a personality diagnosis or hiring conclusion.",
-        "how": {
-          "$item": "editors.quick-decision.fermat-decision-card.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "editors.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "boundary": "If you want mostly writing time, ask how much of this role goes to fact checks, rights requests, production deadlines, and follow-up with contributors.",
+        "how": "Read the handoff to production in the entry section and compare your notes with the worked answer.",
+        "suit": "As the page moves downstream, changes must stay consistent with the approved version."
       },
       "hero": {
-        "h1": {
-          "$subject": "name"
-        },
-        "quick_answer": {
-          "$subject": "summary"
-        },
-        "title": {
-          "$subject": "name"
-        }
+        "h1": "Editors",
+        "quick_answer": "Editorial judgment includes the ability to trace a change, a source, and permission..",
+        "title": "Editors"
       },
       "market_signal_card": {
         "context_links": [
@@ -11274,76 +9660,24 @@
         "schema_version": "career.outlook_transitions.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "r5-ooh-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "id": "bls-outlook",
-            "label": {
-              "$source": "r5-ooh-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "scope": "Use only per the object, market, period, and occupation basis that the source explicitly states."
+            "href": "https://www.bls.gov/oes/tables.htm",
+            "id": "b2-local-0",
+            "label": "May 2025 BLS OEWS National Tables"
           },
           {
-            "href": {
-              "$source": "bls-path",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "id": "bls-path",
-            "label": {
-              "$source": "bls-path",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "scope": "Use only per the object, market, period, and occupation basis that the source explicitly states."
+            "href": "https://www.onetonline.org/link/localwages/27-3041.00",
+            "id": "b2-local-1",
+            "label": "O*NET display of the BLS occupational wage row"
           },
           {
-            "href": {
-              "$source": "bls-work",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "id": "bls-work",
-            "label": {
-              "$source": "bls-work",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "scope": "Use only per the object, market, period, and occupation basis that the source explicitly states."
+            "href": "https://www.copyright.gov/circs/circ01.pdf",
+            "id": "b2-local-2",
+            "label": "U.S. Copyright Office copyright basics"
           },
           {
-            "href": {
-              "$source": "r5-nbs-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "id": "nbs",
-            "label": {
-              "$source": "r5-nbs-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "scope": "Use only per the object, market, period, and occupation basis that the source explicitly states."
+            "href": "https://www.copyright.gov/circs/circ16a.pdf",
+            "id": "b2-local-3",
+            "label": "U.S. Copyright Office obtaining permission"
           }
         ],
         "transitions": [
@@ -11373,33 +9707,6 @@
             "target_slug": "web-administrators",
             "target_title": "Web administrators: the difference from this occupation in content operations and permissions",
             "transition_distance": "Editorial comparison: medium, requiring systems and permission management; not an individual success rate or mutual recognition of qualifications"
-          },
-          {
-            "capability_gaps": "To be supplemented: enterprise document systems, metadata, and the retention and destruction lifecycle",
-            "shared_capabilities": "Transferable abilities an editor can verify: versions, retrieval, and standard records",
-            "source_id": "onet-adjacent-document-management-specialists",
-            "target_href": "/en/career/jobs/document-management-specialists",
-            "target_slug": "document-management-specialists",
-            "target_title": "Document management specialists: the difference from this occupation in document lifecycle management",
-            "transition_distance": "Editorial comparison: near, similar content but different compliance and metadata; not an individual success rate or mutual recognition of qualifications"
-          },
-          {
-            "capability_gaps": "To be supplemented: library science field research and university teaching training, and the actual qualification",
-            "shared_capabilities": "Transferable abilities an editor can verify: writing, information retrieval, and content organization",
-            "source_id": "onet-adjacent-library-science-teachers-postsecondary",
-            "target_href": "/en/career/jobs/library-science-teachers-postsecondary",
-            "target_slug": "library-science-teachers-postsecondary",
-            "target_title": "Postsecondary library science teachers: the difference from this occupation in teaching and research",
-            "transition_distance": "Editorial comparison: far, requiring a degree and an academic path; not an individual success rate or mutual recognition of qualifications"
-          },
-          {
-            "capability_gaps": "To be supplemented: original subject matter, narrative/style, copyright and attribution, and market development",
-            "shared_capabilities": "Transferable abilities an editor can verify: language expression, structural revision, and research",
-            "source_id": "onet-writers",
-            "target_href": "/en/career/jobs/writers-and-authors",
-            "target_slug": "writers-and-authors",
-            "target_title": "Writers and authors: the difference from this occupation in original creation and attribution responsibility",
-            "transition_distance": "Editorial comparison: near, similar wording but different outputs and responsibility; not an individual success rate or mutual recognition of qualifications"
           }
         ]
       },
@@ -11618,33 +9925,6 @@
               }
             },
             "watchouts": "Do not publish a draft as a final version."
-          },
-          {
-            "direction": "Copyright and privacy",
-            "fit_signals": "Whether authorization, privacy, and attribution boundaries can be identified.",
-            "target": {
-              "href": {
-                "$link": "editors.direction-comparison.adjacent-career-comparison-table.1",
-                "block": "direction-comparison",
-                "copy_key": "career.item.adjacent-career-comparison-table",
-                "entry": "editors.parity.adjacent.5",
-                "field": "url"
-              },
-              "slug": "library-science-teachers-postsecondary",
-              "title": {
-                "$link": "editors.direction-comparison.adjacent-career-comparison-table.1",
-                "block": "direction-comparison",
-                "copy_key": "career.item.adjacent-career-comparison-table",
-                "entry": "editors.parity.adjacent.5",
-                "field": "entity"
-              }
-            },
-            "watchouts": "Editorial check suggestion: first do not rely on material whose permission is unverified; verify the license, statutory exceptions, and applicable modification boundaries; the actual suspension or reporting procedure follows institutional rules and was not obtained this round."
-          },
-          {
-            "direction": "Long-term training",
-            "fit_signals": "Whether field knowledge and tools can be continuously added.",
-            "watchouts": "Qualifications and authorization are verified per institution."
           }
         ],
         "heading": {
@@ -11655,7 +9935,7 @@
         },
         "questions": [
           {
-            "answer": "Verify with a fictional editorial package exercise.",
+            "answer": "Verify with a sample editorial package exercise.",
             "question": "Can you steadily complete verifiable editorial work?"
           },
           {
@@ -11725,72 +10005,23 @@
         ],
         "source_links": [
           {
-            "href": {
-              "$source": "r5-ooh-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "label": {
-              "$source": "r5-ooh-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "usage": "Supports only the occupation, market, period, and work boundaries that this source explicitly covers."
+            "href": "https://www.bls.gov/oes/tables.htm",
+            "id": "b2-local-0",
+            "label": "May 2025 BLS OEWS National Tables"
           },
           {
-            "href": {
-              "$source": "bls-path",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "label": {
-              "$source": "bls-path",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "usage": "Supports only the occupation, market, period, and work boundaries that this source explicitly covers."
+            "href": "https://www.onetonline.org/link/localwages/27-3041.00",
+            "id": "b2-local-1",
+            "label": "O*NET display of the BLS occupational wage row"
           },
           {
-            "href": {
-              "$source": "bls-work",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "label": {
-              "$source": "bls-work",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "usage": "Supports only the occupation, market, period, and work boundaries that this source explicitly covers."
+            "href": "https://www.copyright.gov/circs/circ01.pdf",
+            "id": "b2-local-2",
+            "label": "U.S. Copyright Office copyright basics"
           },
           {
-            "href": {
-              "$source": "r5-nbs-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "label": {
-              "$source": "r5-nbs-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "usage": "Supports only the occupation, market, period, and work boundaries that this source explicitly covers."
+            "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+            "label": "BLS Table 1.2: U.S. editor employment projections"
           }
         ]
       },
@@ -11867,44 +10098,10 @@
         },
         "note": "Source scope, limits, and statistical periods are verified separately against the original evidence; data not obtained are visibly marked where relevant."
       },
-      "work_context_block": {
-        "$join": [
-          {
-            "$item": "editors.profile.work-context-block.1",
-            "block": "profile",
-            "copy_key": "career.item.work-context-block",
-            "type": "prose"
-          },
-          {
-            "$item": "editors.profile.work-context-block.2",
-            "block": "profile",
-            "copy_key": "career.item.work-context-block",
-            "type": "prose"
-          },
-          {
-            "$item": "editors.sources.boundary.1",
-            "block": "sources",
-            "copy_key": "career.item.boundary-notice",
-            "type": "prose"
-          },
-          {
-            "$item": "editors.sources.boundary.1.2",
-            "block": "sources",
-            "copy_key": "career.item.boundary-notice",
-            "type": "prose"
-          },
-          {
-            "$item": "editors.sources.boundary.1.3",
-            "block": "sources",
-            "copy_key": "career.item.boundary-notice",
-            "type": "prose"
-          }
-        ],
-        "separator": "\n"
-      }
+      "work_context_block": "Documents, organizations, and terms: U.S. Copyright Office, permissions, style sheet, copyediting, proofreading, AP Stylebook, Chicago Manual of Style, version history."
     },
     "contract_version": "career.detail.display.v1",
-    "locale": "zh-CN",
+    "locale": "en",
     "native_items": [
       {
         "block": "source-register",
@@ -11915,27 +10112,6 @@
       },
       {
         "block": "path",
-        "copy_key": "career.item.entry-role-comparison",
-        "id": "editors.path.entry-role-comparison.current.v1",
-        "location": "entry_decisions",
-        "type": "table"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.interview-probation",
-        "id": "editors.path.interview-probation.current.v1",
-        "location": "entry_decisions",
-        "type": "table"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.credential-decision",
-        "id": "editors.path.credential-decision.current.v1",
-        "location": "entry_decisions",
-        "type": "table"
-      },
-      {
-        "block": "path",
         "copy_key": "career.item.entry-work-sample-data",
         "id": "editors.path.entry-work-sample-data.1",
         "location": "entry_decisions",
@@ -11943,16 +10119,16 @@
       },
       {
         "block": "path",
-        "copy_key": "career.item.seven-day-trial",
-        "id": "editors.path.seven-day-trial.1",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "editors.path.entry-work-sample-data.2",
         "location": "entry_decisions",
-        "type": "timeline"
+        "type": "notice"
       }
     ],
     "path": "/en/career/jobs/editors",
     "section_titles": {
       "ai-impact": "AI Impact Score",
-      "china-salary": "Mainland China salary reference",
+      "china-salary": "Check the review owner and disposition.",
       "direction-comparison": "Occupation direction comparison",
       "fit": "Occupation fit guide",
       "market-signals": "Career outlook and transitions to related occupations",
@@ -12042,26 +10218,15 @@
       },
       {
         "derivation": null,
-        "display_value": "Shanghai Jiao Tong University listed an English-language journal editor for mechanical engineering manuscript screening, formatting and peer-review coordination. It preferred doctoral training and gave no pay figure.",
-        "fact_id": "posting-a35-sjtu",
-        "market": "Mainland China",
-        "measure": "Job posting sample",
-        "occupation_scope": "English-language academic journal editor",
-        "period": "2026-09-30",
+        "display_value": "$77,920 per year",
+        "fact_id": "b2-wage-0",
+        "market": "United States",
+        "measure": "Median occupational wage",
+        "occupation_scope": "Editors (SOC 27-3041)",
+        "period": "May 2025",
         "source_refs": [
-          "a35-sjtu"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "Foreign Language Teaching and Research Press listed preliminary review and editing of Chinese and English manuscripts, requiring a related master’s degree or higher. The posting listed CNY 5,000–8,000 per month.",
-        "fact_id": "posting-a35-fltrp",
-        "market": "Mainland China",
-        "measure": "Job posting sample",
-        "occupation_scope": "Academic journal editor",
-        "period": "Fall 2026 campus recruitment",
-        "source_refs": [
-          "a35-fltrp"
+          "b2-local-0",
+          "b2-local-1"
         ]
       }
     ]
@@ -12074,16 +10239,16 @@
       "label": "AI Impact Score"
     },
     "badges": [
-      "Content planning and review · fact checking and language editing · version and publication coordination",
-      "O*NET-SOC 27-3041.00 · May 2025 wage data",
-      "Job Zone Four · interest code ACE · decline of 1.1% for 2025—2035"
+      "United States",
+      "May 2025 occupational wages",
+      "Paper work sample"
     ],
     "metrics": [
       {
         "availability": "available",
-        "fact_ref": "adjacent-boundary",
+        "fact_ref": "b2-wage-0",
         "key": "us_pay",
-        "label": "US median annual wage (May 2025: 77,920 US dollars per year; median hourly 37.46 US dollars)"
+        "label": "U.S. wage median, May 2025"
       },
       {
         "availability": "available",
@@ -12107,7 +10272,7 @@
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "Mainland China salary reference (no national single-occupation basis obtained; see the Mainland China salary reference section)"
+        "label": "U.S. wage reference"
       }
     ]
   },
@@ -12115,17 +10280,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "See how editors verify facts, versions and publication permissions, compare job postings, and try a paper manuscript handoff."
+      "text": "Learn how U.S. editors move a manuscript from intake to publication, track revisions and rights, and make a decision from a short proofing exercise."
     },
     "title": {
       "availability": "available",
-      "text": "Editors"
+      "text": "From Manuscript to Proof: What Editors Check Before Release"
     }
   },
-  "source_content_sha256": "10014c753920339de88273ef4d80436208be4a22b4a6f306b28ac00755487893",
+  "source_content_sha256": "ba591ba5f90e973eee83136b2609697d6391988b57bae617e78710ddb90dc8e6",
   "subject": {
     "canonical_slug": "editors",
     "name": "Editors",
-    "summary": "Plan, review, and revise content to be published, verify facts, language, structure, style, and version, and coordinate authors and publication responsible persons."
+    "summary": "Editors may shape a story, check facts and wording, or manage manuscripts into production. As the page moves downstream, changes must stay consistent with the approved version."
   }
 }

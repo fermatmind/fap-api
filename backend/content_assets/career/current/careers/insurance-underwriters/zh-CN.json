@@ -5,6 +5,12 @@
       "fact:adjacent-boundary": {
         "status": "pending_mapping"
       },
+      "fact:b2-wage-0": {
+        "status": "pending_mapping"
+      },
+      "fact:b2-wage-1": {
+        "status": "pending_mapping"
+      },
       "fact:entry-boundary": {
         "status": "pending_mapping"
       },
@@ -54,18 +60,6 @@
         "status": "pending_mapping"
       },
       "item:insurance-underwriters.ai-impact.ai-impact-table.8": {
-        "status": "pending_mapping"
-      },
-      "item:insurance-underwriters.china-salary.career-snapshot-primary-locale.1": {
-        "status": "pending_mapping"
-      },
-      "item:insurance-underwriters.china-salary.career-snapshot-primary-locale.2": {
-        "status": "pending_mapping"
-      },
-      "item:insurance-underwriters.china-salary.career-snapshot-primary-locale.3": {
-        "status": "pending_mapping"
-      },
-      "item:insurance-underwriters.china-salary.career-snapshot-primary-locale.4": {
         "status": "pending_mapping"
       },
       "item:insurance-underwriters.direction-comparison.adjacent-career-comparison-table.1": {
@@ -128,15 +122,6 @@
       "item:insurance-underwriters.path.career-path-block.1": {
         "status": "pending_mapping"
       },
-      "item:insurance-underwriters.path.career-path-block.2": {
-        "status": "pending_mapping"
-      },
-      "item:insurance-underwriters.path.career-path-block.3": {
-        "status": "pending_mapping"
-      },
-      "item:insurance-underwriters.path.career-path-block.4": {
-        "status": "pending_mapping"
-      },
       "item:insurance-underwriters.path.career-path-block.5": {
         "status": "pending_mapping"
       },
@@ -149,13 +134,16 @@
       "item:insurance-underwriters.path.career-path-block.8": {
         "status": "pending_mapping"
       },
+      "item:insurance-underwriters.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:insurance-underwriters.path.entry-work-sample-data.2": {
+        "status": "pending_mapping"
+      },
       "item:insurance-underwriters.profile.career-quick-answers-block.8": {
         "status": "pending_mapping"
       },
       "item:insurance-underwriters.profile.career-quick-answers-block.9": {
-        "status": "pending_mapping"
-      },
-      "item:insurance-underwriters.profile.definition-block.1": {
         "status": "pending_mapping"
       },
       "item:insurance-underwriters.profile.definition-block.10": {
@@ -167,22 +155,7 @@
       "item:insurance-underwriters.profile.responsibilities-block.2": {
         "status": "mapped"
       },
-      "item:insurance-underwriters.profile.work-context-block.5": {
-        "status": "pending_mapping"
-      },
       "item:insurance-underwriters.profile.work-context-block.6": {
-        "status": "pending_mapping"
-      },
-      "item:insurance-underwriters.quick-decision.fermat-decision-card.1": {
-        "status": "pending_mapping"
-      },
-      "item:insurance-underwriters.quick-decision.fermat-decision-card.2": {
-        "status": "pending_mapping"
-      },
-      "item:insurance-underwriters.quick-decision.fermat-decision-card.3": {
-        "status": "pending_mapping"
-      },
-      "item:insurance-underwriters.quick-decision.fermat-decision-card.4": {
         "status": "pending_mapping"
       },
       "item:insurance-underwriters.risk.career-risk-cards.1": {
@@ -7227,69 +7200,11 @@
   },
   "blocks": [
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.quick-decision",
       "id": "quick-decision",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "谨慎信号｜本页对应 O*NET-SOC 13-2053.00「Insurance Underwriters」。官方范围为：审查个人保险申请，评估所涉风险程度，并决定是否接受申请；典型任务包括从健康、财务状况与价值、财产状况判断风险、拒绝过度风险、审查单一风险或相关风险组合的有效保额、对不合标准风险降值或加批注与费率、必要时授权再保险，并回答代理人关于承保范围的疑问。核心交付是可解释、可复核的承保决定与依据，而不是「把申请批掉」。风险来自风险信息不完整、费率与批注引用错误、超额或累积风险未识别、承保决定越权。美国 BLS 表1.2：13-2053 2025 年就业约 125,600 人，预计 2035 年约 120,800 人，2025—2035 年变化 −3.8%，年均约 6,800 个空缺。人数为独立取整，空缺包含替换，不是当前招聘。中国大陆精确职业工资未取得，按可见缺口登记。若你难以承受案头分析强度、时限压力与决定责任，应把这些作为需要认真权衡的现实成本。"
-            ]
-          },
-          "id": "insurance-underwriters.quick-decision.fermat-decision-card.1",
-          "source_refs": [
-            "mohrss-wage",
-            "bls-insurance-ep"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "承担判断｜真正的适配来自能不能在同一项工作中同时完成三件事：把风险与决定做实（审查申请与证明文件、评估健康与财务风险、核对保额与累积风险、按规则作出承保或降值加批注决定并记录，产出可复核的承保记录）；把规则与合规管住（费率与批注版本、再保险与授权层级、拒保与降值的依据与留痕、客户与医疗信息处理边界，按机构与法规执行）；并承担可界定的岗位责任（对本人承保决定与依据负责，对超授权或超自留额度的风险按流程请示或转交）。建议用一次可核验的体验（用完全虚构的申请资料完成一份风险评估与承保决定说明）来检验，而不是仅依据兴趣问卷的结论。"
-            ]
-          },
-          "id": "insurance-underwriters.quick-decision.fermat-decision-card.2",
-          "source_refs": [
-            "mohrss-wage"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "判断是否适合保险核保师，先用公开或模拟材料做一次可核验的演练：设定一个完全虚构的个人保险申请情境，写出从核对申请与证明文件、评估健康与财务风险、核对保额与累积风险、按规则决定接受或降值并指明批注与费率、到记录与答复代理人的流程，标注每一步的核对点与可能出现的问题（风险信息不完整或失真、费率与批注版本引用错误、单一与累积风险未识别、超授权作出承保或再保险决定、客户与医疗信息处理不当）。完成后核对：是否把风险证据、费率与批注版本、授权层级与信息处理边界作为不可省略项；是否把超授权或超自留额度的决定写成请示或转交；是否把过程留成可复核记录。全部材料须为虚构，不使用真实申请人、医疗或保单信息。"
-            ]
-          },
-          "id": "insurance-underwriters.quick-decision.fermat-decision-card.3",
-          "source_refs": [
-            "mohrss-wage"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "适配信号｜O*NET 13-2053.00 的工作活动以获取信息、决策与解决问题、分析数据、使用计算机、建立并维护人际关系为主。若你愿意围绕财务与健康风险持续核对与分析，能把假设、依据与结论准确记录，并在时限压力与决定责任下稳定推进，这些日常要求与你的工作方式更接近；兴趣与人格工具只用于设计试验，不能判断录用资格或表现。"
-            ]
-          },
-          "id": "insurance-underwriters.quick-decision.fermat-decision-card.4",
-          "source_refs": [
-            "mohrss-wage"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7297,21 +7212,6 @@
       "copy_key": "career.block.profile",
       "id": "profile",
       "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.definition-block",
-          "data": {
-            "paragraphs": [
-              "保险核保人员核对投保资料和风险特征，按政策、数据和授权判断是否承保、需补哪些信息或适用什么条件。核保与产品定价、销售和理赔协作，审批责任看权限。"
-            ]
-          },
-          "id": "insurance-underwriters.profile.definition-block.1",
-          "source_refs": [
-            "source-pack-onet-summary",
-            "cn-insurance-ac"
-          ],
-          "type": "prose"
-        },
         {
           "availability": "available",
           "copy_key": "career.item.responsibilities-block",
@@ -7328,20 +7228,6 @@
             "batch52-onet-core"
           ],
           "type": "list"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.work-context-block",
-          "data": {
-            "paragraphs": [
-              "关键判断｜O*NET 工作情境显示：电子邮件 100% 每天、久坐 93% 持续或几乎持续、电话交谈 90% 每天、室内受控环境 87% 每天、时间压力 60% 每天、决策频率 63% 每天、精确或准确 57% 极其重要。判断依据是申请与证明文件的证据、费率与批注规则的版本，以及承保授权与信息处理的合规要求。"
-            ]
-          },
-          "id": "insurance-underwriters.profile.work-context-block.5",
-          "source_refs": [
-            "source-pack-onet-details"
-          ],
-          "type": "prose"
         },
         {
           "availability": "available",
@@ -7377,7 +7263,7 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "用一个虚构投保申请区分已知事实、缺项、风险假设和升级条件，写清谁能批准。安诚财险校园招聘曾分列责任险核保和车险定价数据岗，说明这些职责可以分开。"
+              "用一个合成投保申请区分已知事实、缺项、风险假设和升级条件，写清谁能批准。安诚财险校园招聘曾分列责任险核保和车险定价数据岗，说明这些职责可以分开。"
             ]
           },
           "id": "insurance-underwriters.profile.career-quick-answers-block.8",
@@ -7648,68 +7534,11 @@
       ]
     },
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.china-salary",
       "id": "china-salary",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "职业名称对照｜保险核保师（美国 O*NET-SOC 13-2053.00 Insurance Underwriters）。中国公开统计没有与该精确职业对应的单职业工资；行业均值不能冒充中位数，中文页面语言也不构成中国等价职业或工资映射。"
-            ]
-          },
-          "id": "insurance-underwriters.china-salary.career-snapshot-primary-locale.1",
-          "source_refs": [
-            "mohrss-wage"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "宽口径参考｜保险申请风险核对及承保职责与金融业相关。国家统计局表2/5：2025中国城镇金融业单位就业人员平均年工资，非私营单位211,164元、私营单位140,451元。二者不是本职业工资区间、中位数或到手收入。依据：https://www.stats.gov.cn/zwfwck/sjfb/202605/t20260515_1963707.html。"
-            ]
-          },
-          "id": "insurance-underwriters.china-salary.career-snapshot-primary-locale.2",
-          "source_refs": [
-            "mohrss-wage"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "证据不足：本轮中国大陆官方工资入口未建立与美国 O*NET Insurance Underwriters（13-2053.00）一一对应的全国职业工资分布，因此不能生成精确中位数、分位数或稳定月薪；本页不以行业均值、招聘报价或美国数据代填。"
-            ]
-          },
-          "id": "insurance-underwriters.china-salary.career-snapshot-primary-locale.3",
-          "source_refs": [
-            "mohrss-wage"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "AI与薪资边界｜工具可在授权下作为信息整理的试用候选。证据不足：未取得本职业AI采用、实际效率及薪酬因果效果数据，不据任务暴露推断工资。"
-            ]
-          },
-          "id": "insurance-underwriters.china-salary.career-snapshot-primary-locale.4",
-          "source_refs": [
-            "mohrss-wage"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7870,7 +7699,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "试验动作｜用完全虚构的申请资料做一次演练：完成风险评估、承保或降值决定与依据、批注与费率引用、答复记录；用可观察交付检验，而不是只凭兴趣问卷。"
+              "试验动作｜用完全合成的申请资料做一次演练：完成风险评估、承保或降值决定与依据、批注与费率引用、答复记录；用可观察交付检验，而不是只凭兴趣问卷。"
             ]
           },
           "id": "insurance-underwriters.fit.riasec-fit-block.5",
@@ -8027,48 +7856,6 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "入行准备｜BLS OOH通常本科，部分副学士或高中学历且有保险经验者也可能符合岗位要求；O*NET教育表70%本科、10%高中、10%副学士为受访信息。新手在资深核保师监督下处理基础申请；课程/认证不授予承保签字或再保险权限。依据：https://www.bls.gov/ooh/business-and-financial/insurance-underwriters.htm。"
-            ]
-          },
-          "id": "insurance-underwriters.path.career-path-block.2",
-          "source_refs": [
-            "source-pack-onet-localcert"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "特定法域要求｜美国侧以 O*NET 准备信息代表典型路径并结合岗位训练；中国大陆的岗位准入、保险与个人信息保护要求受相关法规与机构制度约束，须分别核对，不能互相套用。"
-            ]
-          },
-          "id": "insurance-underwriters.path.career-path-block.3",
-          "source_refs": [
-            "source-pack-onet-localcert"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "资格边界｜课程、证书或培训不自动授予该职业的承保签字权限或再保险授权；学历、证书、岗位录用、机构授权、承保层级与签字责任是不同状态，具体要求取决于岗位与适用规则。"
-            ]
-          },
-          "id": "insurance-underwriters.path.career-path-block.4",
-          "source_refs": [
-            "source-pack-onet-localcert"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
               "阶段责任｜入口与试验阶段在监督与低额度授权内完成评估与记录；后续阶段按授权层级独立作出承保与降值决定并对依据与记录负责。"
             ]
           },
@@ -8083,7 +7870,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "可复核证据｜用完全虚构的申请资料展示能力：风险要素提取、评估依据、承保或降值决定、批注与费率引用、答复记录；不使用真实申请人、医疗或保单信息，注明依据与假设。"
+              "可复核证据｜用完全合成的申请资料展示能力：风险要素提取、评估依据、承保或降值决定、批注与费率引用、答复记录；不使用真实申请人、医疗或保单信息，注明依据与假设。"
             ]
           },
           "id": "insurance-underwriters.path.career-path-block.6",
@@ -8097,7 +7884,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "下一步动作｜完成一次虚构风险评估与承保决定任务包与复盘记录，请有经验者挑战你的风险判断、规则适用与授权边界，并据此判断是否继续投入该方向；用可观察交付而不是课程名称证明能力。"
+              "下一步动作｜完成一次合成风险评估与承保决定任务包与复盘记录，请有经验者挑战你的风险判断、规则适用与授权边界，并据此判断是否继续投入该方向；用可观察交付而不是课程名称证明能力。"
             ]
           },
           "id": "insurance-underwriters.path.career-path-block.7",
@@ -8119,6 +7906,43 @@
             "source-pack-onet-localcert"
           ],
           "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "entries": [
+              {
+                "id": "materials",
+                "values": [
+                  "题目资料",
+                  "合成台账有 3 条，甲齐备，乙缺授权人，丙缺转交记录。题设只判字段完整性。"
+                ]
+              },
+              {
+                "id": "task",
+                "values": [
+                  "任务",
+                  "算待核数并标出复核窗口。不提出承保建议。"
+                ]
+              }
+            ]
+          },
+          "id": "insurance-underwriters.path.entry-work-sample-data.1",
+          "title": "纸面题｜分保台账核验",
+          "type": "cards"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "乙、丙共 2 条。乙交核保主管核授权记录，丙交再保险经办核转交凭据。"
+            ]
+          },
+          "id": "insurance-underwriters.path.entry-work-sample-data.2",
+          "title": "纸面样答",
+          "type": "notice"
         }
       ]
     },
@@ -8148,7 +7972,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "美国总体就业预测，非AI归因｜O*NET 13-2053.00：2025年就业125,600人，2025—2035增长-4%，预计年均空缺6,800个（含增长与替补）。证据不足：中国该职业全国就业预测及规范招聘样本未取得，不能转换个人录用概率。"
+              "美国总体就业预测，非AI归因｜O*NET 13-2053.00：2025年就业125,600人，2025—2035增长-4%，预计年均空缺6,800个（含增长与替补）。口径说明：中国该职业全国就业预测及规范招聘样本未取得，不能转换个人录用概率。"
             ]
           },
           "id": "insurance-underwriters.market-signals.market-signal-card.2",
@@ -8162,7 +7986,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "美国总体就业预测，非AI归因｜O*NET 13-2053.00：2025年就业125,600人，2025—2035增长-4%，预计年均空缺6,800个（含增长与替补）。证据不足：中国该职业全国就业预测及规范招聘样本未取得，不能转换个人录用概率。"
+              "美国总体就业预测，非AI归因｜O*NET 13-2053.00：2025年就业125,600人，2025—2035增长-4%，预计年均空缺6,800个（含增长与替补）。口径说明：中国该职业全国就业预测及规范招聘样本未取得，不能转换个人录用概率。"
             ]
           },
           "id": "insurance-underwriters.market-signals.market-signal-card.3",
@@ -8263,32 +8087,30 @@
                 ]
               },
               {
-                "answer": "证据不足：本轮中国大陆官方工资入口未建立与 O*NET Insurance Underwriters（13-2053.00）一一对应的全国职业工资分布，因此不能生成精确中位数、分位数或稳定月薪；本页展示缺失而不使用行业均值、招聘报价或美国数据代填。",
+                "answer": "国家统计局 2025 年表 2、表 5 显示，金融业年平均工资为非私营 211164 元、私营 140451 元。职业级全国工资待查。金融业包含保险以外机构，专业险种、授权级别及驻地工资按实际招聘核对。",
                 "id": "insurance-underwriters.faq.6",
-                "question": "中国大陆薪资证据是什么？",
+                "question": "国家统计局的行业工资可以怎么参考？",
                 "question_key": "career.faq.insurance-underwriters.china-pay",
                 "source_refs": [
-                  "mohrss-wage"
+                  "b2-local-0"
                 ]
               },
               {
-                "answer": "按 O*NET 呈现的 BLS 2025 年数据（13-2053.00 精确职业）：中位时薪 39.12 美元、中位年薪 81,370 美元；O*NET 摘要页未列 10/25/75/90 分位，本页不发布。OEWS 为雇主报告的工资、不含福利与奖金，中位数不等于起薪或个人实发收入。",
+                "answer": "行业平均工资涵盖统计范围内各类岗位。实际报价须核地区、用人单位、工时与计酬方式。",
                 "id": "insurance-underwriters.faq.7",
-                "question": "美国薪资证据是什么？",
+                "question": "行业均值能代表个人工资吗？",
                 "question_key": "career.faq.insurance-underwriters.us-pay",
                 "source_refs": [
-                  "source-pack-onet-localwages",
-                  "source-pack-onet-summary"
+                  "b2-local-0"
                 ]
               },
               {
-                "answer": "O*NET 准备信息显示该职业 Job Zone 第四级：多数要求四年制学士学位（70% 回答学士学位、10% 回答高中文凭、10% 回答副学士或其他两年制学位）。O*NET 培训与认证页面可说明准备与认证发现路径，但认证、岗位录用与承保授权必须分别核对。",
+                "answer": "一般核保岗位未查到全国统一的个人执业准入证。健康险监管要求保险公司配备有相关专业知识的核保人员。行业培训证书与雇主签批权限分别核对，健康资料按个人信息保护规则处理。",
                 "id": "insurance-underwriters.faq.8",
-                "question": "入行和训练路径是什么？",
+                "question": "在中国大陆做保险核保专员，要核对哪些上岗条件？",
                 "question_key": "career.faq.insurance-underwriters.education-path",
                 "source_refs": [
-                  "source-pack-onet-localtraining",
-                  "source-pack-onet-localcert"
+                  "b2-local-1"
                 ]
               },
               {
@@ -8313,7 +8135,7 @@
                 ]
               },
               {
-                "answer": "本页不给出就业或录用结论，而是提供可核验的试验路径：用完全虚构的申请资料完成风险要素提取、评估依据、承保或降值决定、批注与费率引用与答复记录；用可观察交付判断是否继续，而不是只凭兴趣问卷或宣传。",
+                "answer": "本页不给出就业或录用结论，而是提供可核验的试验路径：用完全合成的申请资料完成风险要素提取、评估依据、承保或降值决定、批注与费率引用与答复记录；用可观察交付判断是否继续，而不是只凭兴趣问卷或宣传。",
                 "id": "insurance-underwriters.faq.11",
                 "question": "这个职业值得进一步试验吗？",
                 "question_key": "career.faq.insurance-underwriters.career-worth",
@@ -8323,13 +8145,12 @@
                 ]
               },
               {
-                "answer": "中国、美国、全球与具体法域证据分别陈述；工资、就业、资格、安全和 AI 结论不得跨范围拼接。；保险核保师页面提供职业决策与安全试验信息，不替代所在地法律、医疗、金融、安全、执业或其他专业意见。；任何「证据不足」都只表示有界检索后未建立安全数据，不允许用代理或模型记忆伪造数字。本页只覆盖 O*NET/SOC 13-2053.00「Insurance Underwriters」这一精确职业。",
+                "answer": "依单位的授权矩阵确认经手人和可用范围，按适用监管与个人信息保护要求走正式流程。",
                 "id": "insurance-underwriters.faq.boundary",
-                "question": "页面使用边界是什么？",
+                "question": "核保资料涉及健康信息时应交给谁？",
                 "question_key": "career.faq.insurance-underwriters.boundary",
                 "source_refs": [
-                  "source-pack-onet-details",
-                  "mohrss-wage"
+                  "b2-local-1"
                 ]
               }
             ]
@@ -8342,9 +8163,9 @@
           "copy_key": "career.item.boundary-notice",
           "data": {
             "entries": [
-              "中国、美国、全球与具体法域证据分别陈述；工资、就业、资格、安全和 AI 结论不得跨范围拼接。",
+              "涉及健康或身份信息时，业务用途和接手人的权限要同时核对。",
               "保险核保师页面提供职业决策与安全试验信息，不替代所在地法律、医疗、金融、安全、执业或其他专业意见。",
-              "任何「证据不足」都只表示有界检索后未建立安全数据，不允许用代理或模型记忆伪造数字。"
+              "涉及健康或身份信息时，业务用途和接手人的权限要同时核对。"
             ]
           },
           "id": "insurance-underwriters.sources.boundary.1",
@@ -8659,6 +8480,30 @@
                 "publisher": "美国劳工部就业与培训管理局",
                 "scope": "exact",
                 "url": "https://creativecommons.org/licenses/by/4.0/"
+              },
+              {
+                "details": [],
+                "id": "b2-local-0",
+                "name": "国家统计局｜2025年城镇单位平均工资表 2、表 5",
+                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
+              },
+              {
+                "details": [],
+                "id": "b2-local-1",
+                "name": "国家金融监督管理总局｜健康保险管理办法",
+                "url": "https://www.nfra.gov.cn/cn/view/pages/rulesDetail.html?docId=1027050"
+              },
+              {
+                "details": [],
+                "id": "b2-local-2",
+                "name": "人力资源社会保障部｜国家职业资格目录",
+                "url": "https://chinajob.mohrss.gov.cn/c/2021-12-03/333839.shtml"
+              },
+              {
+                "details": [],
+                "id": "b2-local-3",
+                "name": "市场监管总局｜个人信息保护法",
+                "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_f374e8245320413181742e6d1baf4366.html"
               }
             ]
           },
@@ -8884,7 +8729,7 @@
             }
           },
           {
-            "使用限制": "Use only for the stated O*NET occupation, US market and page subject. It does not establish a China mapping, China pay, or legal authorization.",
+            "使用限制": "相關判斷依本頁前述的工作與交接情境。",
             "来源": {
               "$source": "source-pack-onet-details",
               "block": "source-register",
@@ -8903,7 +8748,7 @@
             }
           },
           {
-            "使用限制": "Use only for the stated O*NET occupation, US market and page subject. It does not establish a China mapping, China pay, or legal authorization.",
+            "使用限制": "相關判斷依本頁前述的工作與交接情境。",
             "来源": {
               "$source": "source-pack-onet-hot_tech",
               "block": "source-register",
@@ -9201,9 +9046,7 @@
         }
       ],
       "breadcrumb": {
-        "label": {
-          "$subject": "name"
-        },
+        "label": "保险核保专员",
         "slug": {
           "$subject": "canonical_slug"
         }
@@ -9234,12 +9077,8 @@
             "stage": "责任扩展"
           }
         ],
-        "direct_answer": {
-          "$item": "insurance-underwriters.path.career-path-block.2",
-          "block": "path",
-          "copy_key": "career.item.career-path-block",
-          "type": "prose"
-        },
+        "direct_answer": "一般核保岗位未查到全国统一的个人执业准入证。",
+        "entry_heading": "入行练习与岗位资格",
         "heading": {
           "$item": "insurance-underwriters.path.career-path-block.1",
           "block": "path",
@@ -9247,93 +9086,31 @@
           "type": "prose"
         },
         "locale_requirements": {
-          "credential_boundary": {
-            "$item": "insurance-underwriters.path.career-path-block.4",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          },
-          "jurisdiction": "中国大陆 / 美国",
-          "summary": {
-            "$item": "insurance-underwriters.path.career-path-block.3",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          }
+          "credential_boundary": "一般核保岗位未查到全国统一的个人执业准入证。健康险监管要求保险公司配备有相关专业知识的核保人员。行业培训证书与雇主签批权限分别核对，健康资料按个人信息保护规则处理。",
+          "jurisdiction": "中国大陆",
+          "summary": "按岗位性质核适用资格和责任人。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "mohrss-wage",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-underwriters.source-register.published.1"
-            },
-            "id": "insurance-underwriters.display.source.0",
-            "label": {
-              "$source": "mohrss-wage",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-underwriters.source-register.published.1"
-            },
-            "scope": "中国人力资源和社会保障部工资口径，未建立与该精确职业一一对应的全国分布。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": {
-              "$source": "source-pack-onet-custom",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-underwriters.source-register.published.1"
-            },
-            "id": "insurance-underwriters.display.source.1",
-            "label": {
-              "$source": "source-pack-onet-custom",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-underwriters.source-register.published.1"
-            },
-            "scope": "O*NET 13-2053.00 精确职业范围，不设定中国资格。"
+            "href": "https://www.nfra.gov.cn/cn/view/pages/rulesDetail.html?docId=1027050",
+            "id": "b2-local-1",
+            "label": "国家金融监督管理总局｜健康保险管理办法"
           },
           {
-            "href": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-underwriters.source-register.published.1"
-            },
-            "id": "insurance-underwriters.display.source.2",
-            "label": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-underwriters.source-register.published.1"
-            },
-            "scope": "O*NET 培训与认证发现路径，不等同于承保授权。"
+            "href": "https://chinajob.mohrss.gov.cn/c/2021-12-03/333839.shtml",
+            "id": "b2-local-2",
+            "label": "人力资源社会保障部｜国家职业资格目录"
           },
           {
-            "href": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-underwriters.source-register.published.1"
-            },
-            "id": "insurance-underwriters.display.source.3",
-            "label": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-underwriters.source-register.published.1"
-            },
-            "scope": "热门技术提及不等同于本职业能力、采用或自动化程度。"
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_f374e8245320413181742e6d1baf4366.html",
+            "id": "b2-local-3",
+            "label": "市场监管总局｜个人信息保护法"
           }
         ],
         "tracks": [
@@ -9708,246 +9485,104 @@
         "schema_version": "career.work_risk.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "mohrss-wage",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-underwriters.source-register.published.1"
-            },
-            "id": "insurance-underwriters.display.source.0",
-            "label": {
-              "$source": "mohrss-wage",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-underwriters.source-register.published.1"
-            },
-            "scope": "中国人力资源和社会保障部工资口径，未建立与该精确职业一一对应的全国分布。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": {
-              "$source": "source-pack-onet-custom",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-underwriters.source-register.published.1"
-            },
-            "id": "insurance-underwriters.display.source.1",
-            "label": {
-              "$source": "source-pack-onet-custom",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-underwriters.source-register.published.1"
-            },
-            "scope": "O*NET 13-2053.00 精确职业范围，不设定中国资格。"
+            "href": "https://www.nfra.gov.cn/cn/view/pages/rulesDetail.html?docId=1027050",
+            "id": "b2-local-1",
+            "label": "国家金融监督管理总局｜健康保险管理办法"
           },
           {
-            "href": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-underwriters.source-register.published.1"
-            },
-            "id": "insurance-underwriters.display.source.2",
-            "label": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-underwriters.source-register.published.1"
-            },
-            "scope": "O*NET 培训与认证发现路径，不等同于承保授权。"
+            "href": "https://chinajob.mohrss.gov.cn/c/2021-12-03/333839.shtml",
+            "id": "b2-local-2",
+            "label": "人力资源社会保障部｜国家职业资格目录"
           },
           {
-            "href": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-underwriters.source-register.published.1"
-            },
-            "id": "insurance-underwriters.display.source.3",
-            "label": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-underwriters.source-register.published.1"
-            },
-            "scope": "热门技术提及不等同于本职业能力、采用或自动化程度。"
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_f374e8245320413181742e6d1baf4366.html",
+            "id": "b2-local-3",
+            "label": "市场监管总局｜个人信息保护法"
           }
         ]
       },
       "career_snapshot_primary_locale": {
+        "callout": "下表为人民币年平均工资。",
         "salary": {
           "bls_table": [
             {
-              "指标": "中国大陆薪资口径",
-              "数值": "暂无安全数值",
-              "说明": "有界检索未建立安全映射。"
+              "fact_ref": "b2-wage-0",
+              "指标": "金融业·城镇非私营单位",
+              "数值": "211164 元/年",
+              "说明": "国家统计局行业背景"
             },
             {
-              "指标": "中国大陆薪资口径",
-              "数值": "暂无安全数值",
-              "说明": "有界检索未建立安全映射。"
-            },
-            {
-              "指标": "中国大陆薪资口径",
-              "数值": "暂无安全数值",
-              "说明": "有界检索未建立安全映射。"
+              "fact_ref": "b2-wage-1",
+              "指标": "金融业·城镇私营单位",
+              "数值": "140451 元/年",
+              "说明": "国家统计局行业背景"
             }
           ],
-          "china_ai_row": {
-            "$item": "insurance-underwriters.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "insurance-underwriters.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
+          "china_ai_row": "行业统计未单列工具使用情况。",
+          "china_class_row": "按用人单位行业理解统计。",
           "china_edu_table": [
             {
-              "学历段": "证据不足：未建立安全映射（高中/中专）",
-              "岗位方向": "按机构公告核验",
-              "说明": "不使用代理数字。"
+              "学历段": "招聘条件",
+              "岗位方向": "保险核保专员",
+              "说明": "查用人单位要求的学历、经历和工作内容。"
             },
             {
-              "学历段": "证据不足：未建立安全映射（大专）",
-              "岗位方向": "按机构公告核验",
-              "说明": "不使用代理数字。"
+              "学历段": "任职资格",
+              "岗位方向": "保险核保专员",
+              "说明": "按入行区的岗位权限核对是否需要证书。"
             },
             {
-              "学历段": "证据不足：未建立安全映射（本科）",
-              "岗位方向": "按机构公告核验",
-              "说明": "不使用代理数字。"
+              "学历段": "上岗培训",
+              "岗位方向": "保险核保专员",
+              "说明": "问清培训、实习和带教安排。"
             },
             {
-              "学历段": "证据不足：未建立安全映射（其他）",
-              "岗位方向": "按具体法域核验",
-              "说明": "不使用代理数字。"
+              "学历段": "独立承担",
+              "岗位方向": "保险核保专员",
+              "说明": "查哪些交付需要具备资格的人员复核。"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "金融业（行业门类）",
-              "需求": "暂无安全数值"
+              "行业": "单位行业",
+              "需求": "核对用人单位主要业务所属行业门类。"
             },
             {
-              "行业": "信息传输、软件和信息技术服务业（行业门类）",
-              "需求": "暂无安全数值"
+              "行业": "统计对象",
+              "需求": "区分城镇非私营和城镇私营单位。"
             },
             {
-              "行业": "其他未单列行业",
-              "需求": "暂无安全数值"
+              "行业": "录用条件",
+              "需求": "比较工作地点、工时及书面报酬。"
             }
           ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "source-pack-onet-custom",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "insurance-underwriters.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "source-pack-onet-custom",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "insurance-underwriters.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_name_row": {
-            "$item": "insurance-underwriters.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "有界检索未建立安全数值；本项不是起薪、到手收入或个人报价。",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "insurance-underwriters.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "insurance-underwriters.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "中国大陆口径与美国、全球及具体单位分开，不能跨市场拼接。",
+          "china_intl": "其他市场另见对应来源。",
+          "china_name_row": "中国大陆城镇单位工资背景",
+          "china_open": "按书面招聘核对实际岗位待遇。",
+          "china_ref": "国家统计局行业工资表｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "china_salary_note": "金融业包含保险以外机构，专业险种、授权级别及驻地工资按实际招聘核对。",
           "china_salary_table": [
             {
-              "城市/区间": "证据不足：未建立安全映射",
-              "月薪参考": "暂无安全数值"
+              "城市/区间": "金融业·城镇非私营单位",
+              "年工资参照（行业/岗位大类）": "211164 元/年"
             },
             {
-              "城市/区间": "证据不足：未建立安全映射",
-              "月薪参考": "暂无安全数值"
+              "城市/区间": "金融业·城镇私营单位",
+              "年工资参照（行业/岗位大类）": "140451 元/年"
             },
             {
-              "城市/区间": "证据不足：未建立安全映射",
-              "月薪参考": "暂无安全数值"
+              "城市/区间": "本职业全国工资",
+              "年工资参照（行业/岗位大类）": "待查"
             }
           ],
-          "china_soc_row": {
-            "$item": "insurance-underwriters.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "insurance-underwriters.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "insurance-underwriters.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "ui": {
-            "ai_heading": "AI 与薪资判断边界",
-            "driver_heading": "影响因素",
-            "official_heading": "官方统计口径",
-            "scenario_caption": "本情景仅用于说明口径，不是个人报价。",
-            "scenario_heading": "情景化参考",
-            "scenario_interpretation_label": "解释",
-            "scenario_role_label": "岗位范围",
-            "scenario_value_label": "参考值"
-          },
-          "us_growth": "不适用本地口径",
-          "us_median": "不适用本地口径"
+          "china_soc_row": "岗位分类按实际职责核对。",
+          "us_growth": "其他市场的就业数据单列。",
+          "us_median": "其他市场的数据不用于换算。"
         }
       },
       "career_snapshot_secondary_locale": {
@@ -10232,12 +9867,7 @@
           }
         ]
       },
-      "definition_block": {
-        "$item": "insurance-underwriters.profile.definition-block.1",
-        "block": "profile",
-        "copy_key": "career.item.definition-block",
-        "type": "prose"
-      },
+      "definition_block": "核保人员先确认投保材料完整，再按产品和授权把待审风险因素写入流程。",
       "faq_block": {
         "items": {
           "$item": "insurance-underwriters.sources.faq.1",
@@ -10247,45 +9877,19 @@
         }
       },
       "fermat_decision_card": {
-        "caveat": {
-          "$item": "insurance-underwriters.quick-decision.fermat-decision-card.1",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "summary": {
-          "$item": "insurance-underwriters.quick-decision.fermat-decision-card.2",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "title": "保险核保师适合什么样的人？"
+        "caveat": "涉及健康或身份信息时，业务用途和接手人的权限要同时核对。",
+        "summary": "核保与再保险交接依赖同一记录能追查申请、审核和责任人。",
+        "title": "风险材料不齐时，你会标明待核和签批权限吗？"
       },
       "fit_decision_checklist": {
-        "boundary": "这是工作样本核对，不是人格诊断或录用结论。",
-        "how": {
-          "$item": "insurance-underwriters.quick-decision.fermat-decision-card.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "insurance-underwriters.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "boundary": "若你喜欢看到明确结果，却觉得复查授权或数据口径费时，先体验如何保留待核状态并把缺项交给对应人员。",
+        "how": "先在入行区完成「分保台账核验」，再对照样答检查你的交接记录。",
+        "suit": "需要再保险或上级审批时，要能追查分保记录和每次审批状态。"
       },
       "hero": {
-        "h1": {
-          "$subject": "name"
-        },
-        "quick_answer": {
-          "$subject": "summary"
-        },
-        "title": {
-          "$subject": "name"
-        }
+        "h1": "保险核保专员",
+        "quick_answer": "以「分保台账核验」观察日常工作方式。",
+        "title": "保险核保专员"
       },
       "market_signal_card": {
         "context_links": [
@@ -10343,76 +9947,24 @@
         "schema_version": "career.outlook_transitions.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "mohrss-wage",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-underwriters.source-register.published.1"
-            },
-            "id": "insurance-underwriters.display.source.0",
-            "label": {
-              "$source": "mohrss-wage",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-underwriters.source-register.published.1"
-            },
-            "scope": "中国人力资源和社会保障部工资口径，未建立与该精确职业一一对应的全国分布。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": {
-              "$source": "source-pack-onet-custom",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-underwriters.source-register.published.1"
-            },
-            "id": "insurance-underwriters.display.source.1",
-            "label": {
-              "$source": "source-pack-onet-custom",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-underwriters.source-register.published.1"
-            },
-            "scope": "O*NET 13-2053.00 精确职业范围，不设定中国资格。"
+            "href": "https://www.nfra.gov.cn/cn/view/pages/rulesDetail.html?docId=1027050",
+            "id": "b2-local-1",
+            "label": "国家金融监督管理总局｜健康保险管理办法"
           },
           {
-            "href": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-underwriters.source-register.published.1"
-            },
-            "id": "insurance-underwriters.display.source.2",
-            "label": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-underwriters.source-register.published.1"
-            },
-            "scope": "O*NET 培训与认证发现路径，不等同于承保授权。"
+            "href": "https://chinajob.mohrss.gov.cn/c/2021-12-03/333839.shtml",
+            "id": "b2-local-2",
+            "label": "人力资源社会保障部｜国家职业资格目录"
           },
           {
-            "href": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-underwriters.source-register.published.1"
-            },
-            "id": "insurance-underwriters.display.source.3",
-            "label": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-underwriters.source-register.published.1"
-            },
-            "scope": "热门技术提及不等同于本职业能力、采用或自动化程度。"
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_f374e8245320413181742e6d1baf4366.html",
+            "id": "b2-local-3",
+            "label": "市场监管总局｜个人信息保护法"
           }
         ],
         "transitions": [
@@ -10713,157 +10265,24 @@
         ],
         "source_links": [
           {
-            "href": {
-              "$source": "mohrss-wage",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-underwriters.source-register.published.1"
-            },
-            "label": {
-              "$source": "mohrss-wage",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-underwriters.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": {
-              "$source": "source-pack-onet-custom",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-underwriters.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-custom",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-underwriters.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
+            "href": "https://www.nfra.gov.cn/cn/view/pages/rulesDetail.html?docId=1027050",
+            "id": "b2-local-1",
+            "label": "国家金融监督管理总局｜健康保险管理办法"
           },
           {
-            "href": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-underwriters.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-underwriters.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
+            "href": "https://chinajob.mohrss.gov.cn/c/2021-12-03/333839.shtml",
+            "id": "b2-local-2",
+            "label": "人力资源社会保障部｜国家职业资格目录"
           },
           {
-            "href": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-underwriters.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-underwriters.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-underwriters.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-underwriters.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-localcert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-underwriters.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-localcert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-underwriters.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-localtraining",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-underwriters.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-localtraining",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-underwriters.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-localwages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-underwriters.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-localwages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-underwriters.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-underwriters.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-underwriters.source-register.published.1"
-            },
-            "usage": "来源范围与限制"
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_f374e8245320413181742e6d1baf4366.html",
+            "id": "b2-local-3",
+            "label": "市场监管总局｜个人信息保护法"
           }
         ]
       },
@@ -10917,12 +10336,7 @@
         },
         "note": "2026-10-11作者核对｜O*NET 13-2053.00提供职业任务与准备背景，国家工资页的2025分位为55,530 / 64,620 / 81,370 / 110,390 / 145,160美元/年；就业为2025基期、2025—2035预测。NBS表2/5只支持中国金融业行业平均年工资，不能替代本职业。AI分析是任务级编辑判断。共享登记、Hero和FAQ保留原口径，未宣称全页一致。 交接前核对BLS OOH Pay精确职业行业子表：https://www.bls.gov/ooh/business-and-financial/insurance-underwriters.htm，美国薪资行业行已更新。"
       },
-      "work_context_block": {
-        "$item": "insurance-underwriters.profile.work-context-block.5",
-        "block": "profile",
-        "copy_key": "career.item.work-context-block",
-        "type": "prose"
-      }
+      "work_context_block": "工作材料与制度：国家金融监督管理总局、健康保险、核保规则、健康告知、体检资料、风险分类、再保险、分保核定单。"
     },
     "contract_version": "career.detail.display.v1",
     "locale": "zh-CN",
@@ -10933,12 +10347,26 @@
         "id": "insurance-underwriters.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "insurance-underwriters.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "insurance-underwriters.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/zh/career/jobs/insurance-underwriters",
     "section_titles": {
       "ai-impact": "AI影响度",
-      "china-salary": "中国大陆薪资",
+      "china-salary": "中国大陆行业工资",
       "direction-comparison": "相邻职业比较",
       "fit": "适配信号",
       "market-signals": "市场信号",
@@ -11073,6 +10501,30 @@
         "source_refs": [
           "source-fermatmind-ai-rubric"
         ]
+      },
+      {
+        "derivation": null,
+        "display_value": "211164 元/年",
+        "fact_id": "b2-wage-0",
+        "market": "中国大陆",
+        "measure": "2025年城镇单位分行业年平均工资",
+        "occupation_scope": "金融业·城镇非私营单位",
+        "period": "2025 年度",
+        "source_refs": [
+          "b2-local-0"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "140451 元/年",
+        "fact_id": "b2-wage-1",
+        "market": "中国大陆",
+        "measure": "2025年城镇单位分行业年平均工资",
+        "occupation_scope": "金融业·城镇私营单位",
+        "period": "2025 年度",
+        "source_refs": [
+          "b2-local-0"
+        ]
       }
     ]
   },
@@ -11084,9 +10536,9 @@
       "label": "AI影响度"
     },
     "badges": [
-      "保险核保师 · 风险证据、授权与承保边界",
-      "来源范围 · 统计口径 · 人工复核",
-      "中国大陆精确职业工资缺口按证据保留"
+      "中国大陆岗位参考",
+      "城镇单位工资",
+      "离线练习"
     ],
     "metrics": [
       {
@@ -11117,7 +10569,7 @@
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "中国大陆精确职业工资（未取得）"
+        "label": "本地行业工资见下文"
       }
     ]
   },
@@ -11125,17 +10577,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "了解保险核保怎样评估风险、记录决定并区分产品定价、销售和理赔职责。"
+      "text": "从健康告知、资料核验到再保险交接，了解保险核保专员怎样按权限记录风险因素和复核意见。用合成台账练习查缺项，行业工资只作背景。"
     },
     "title": {
       "availability": "available",
-      "text": "保险核保做什么：风险资料、承保条件与入行"
+      "text": "保险核保专员如何审查资料并区分审批权限"
     }
   },
-  "source_content_sha256": "d967eedb078e50189b6f928f873daddc21e2563c71fb4a2fdd878a37433858c9",
+  "source_content_sha256": "4380cb58cc72db7dd95e6309ceca931c221dc67c6bc7eced7fe58203e389c7b3",
   "subject": {
     "canonical_slug": "insurance-underwriters",
-    "name": "保险核保人员",
-    "summary": "保险核保人员核对投保资料和风险特征，按政策、数据和授权判断是否承保、需补哪些信息或适用什么条件。核保与产品定价、销售和理赔协作，审批责任看权限。"
+    "name": "保险核保专员",
+    "summary": "核保人员先确认投保材料完整，再按产品和授权把待审风险因素写入流程。需要再保险或上级审批时，要能追查分保记录和每次审批状态。"
   }
 }

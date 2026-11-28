@@ -2,6 +2,12 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
+      "fact:b2-wage-0": {
+        "status": "pending_mapping"
+      },
+      "fact:b2-wage-1": {
+        "status": "pending_mapping"
+      },
       "fact:cn-wage-nonprivate": {
         "status": "pending_mapping"
       },
@@ -54,18 +60,6 @@
         "status": "pending_mapping"
       },
       "item:inspectors-testers-sorters-samplers-and-weighers.ai-impact.ai-impact-table.8": {
-        "status": "pending_mapping"
-      },
-      "item:inspectors-testers-sorters-samplers-and-weighers.china-salary.career-snapshot-primary-locale.1": {
-        "status": "pending_mapping"
-      },
-      "item:inspectors-testers-sorters-samplers-and-weighers.china-salary.career-snapshot-primary-locale.2": {
-        "status": "pending_mapping"
-      },
-      "item:inspectors-testers-sorters-samplers-and-weighers.china-salary.career-snapshot-primary-locale.3": {
-        "status": "pending_mapping"
-      },
-      "item:inspectors-testers-sorters-samplers-and-weighers.china-salary.career-snapshot-primary-locale.4": {
         "status": "pending_mapping"
       },
       "item:inspectors-testers-sorters-samplers-and-weighers.direction-comparison.adjacent-career-comparison-table.1": {
@@ -131,12 +125,6 @@
       "item:inspectors-testers-sorters-samplers-and-weighers.path.career-path-block.2": {
         "status": "pending_mapping"
       },
-      "item:inspectors-testers-sorters-samplers-and-weighers.path.career-path-block.3": {
-        "status": "pending_mapping"
-      },
-      "item:inspectors-testers-sorters-samplers-and-weighers.path.career-path-block.4": {
-        "status": "pending_mapping"
-      },
       "item:inspectors-testers-sorters-samplers-and-weighers.path.career-path-block.5": {
         "status": "pending_mapping"
       },
@@ -149,13 +137,16 @@
       "item:inspectors-testers-sorters-samplers-and-weighers.path.career-path-block.8": {
         "status": "pending_mapping"
       },
+      "item:inspectors-testers-sorters-samplers-and-weighers.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:inspectors-testers-sorters-samplers-and-weighers.path.entry-work-sample-data.2": {
+        "status": "pending_mapping"
+      },
       "item:inspectors-testers-sorters-samplers-and-weighers.profile.career-quick-answers-block.8": {
         "status": "pending_mapping"
       },
       "item:inspectors-testers-sorters-samplers-and-weighers.profile.career-quick-answers-block.9": {
-        "status": "pending_mapping"
-      },
-      "item:inspectors-testers-sorters-samplers-and-weighers.profile.definition-block.1": {
         "status": "pending_mapping"
       },
       "item:inspectors-testers-sorters-samplers-and-weighers.profile.definition-block.10": {
@@ -173,9 +164,6 @@
       "item:inspectors-testers-sorters-samplers-and-weighers.profile.responsibilities-block.4": {
         "status": "pending_mapping"
       },
-      "item:inspectors-testers-sorters-samplers-and-weighers.profile.work-context-block.5": {
-        "status": "pending_mapping"
-      },
       "item:inspectors-testers-sorters-samplers-and-weighers.profile.work-context-block.6": {
         "status": "pending_mapping"
       },
@@ -183,12 +171,6 @@
         "status": "pending_mapping"
       },
       "item:inspectors-testers-sorters-samplers-and-weighers.quick-decision.fermat-decision-card.2": {
-        "status": "pending_mapping"
-      },
-      "item:inspectors-testers-sorters-samplers-and-weighers.quick-decision.fermat-decision-card.3": {
-        "status": "pending_mapping"
-      },
-      "item:inspectors-testers-sorters-samplers-and-weighers.quick-decision.fermat-decision-card.4": {
         "status": "pending_mapping"
       },
       "item:inspectors-testers-sorters-samplers-and-weighers.risk.career-risk-cards.1": {
@@ -7225,38 +7207,10 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "承担判断｜真正的适配来自能不能在同一项工作中同时完成三件事：把检验做实（确认检验计划与规格、核对量具与校准状态、按抽样方案执行测量、判定并记录，产出可追溯的检验记录）；把规范与安全管住（判定规则与让步接收权限、不合格品隔离与标识、防护装备与危险环境要求，按机构与标准执行）；并承担可界定的岗位责任（对本人测量与判定负责，对超出授权的放行、让步接收或工艺变更请示或转交）。建议用一次可核验的体验（完成一份完全虚构的检验任务包与判定记录）来检验，而不是仅依据兴趣问卷的结论。"
+              "承担判断｜真正的适配来自能不能在同一项工作中同时完成三件事：把检验做实（确认检验计划与规格、核对量具与校准状态、按抽样方案执行测量、判定并记录，产出可追溯的检验记录）；把规范与安全管住（判定规则与让步接收权限、不合格品隔离与标识、防护装备与危险环境要求，按机构与标准执行）；并承担可界定的岗位责任（对本人测量与判定负责，对超出授权的放行、让步接收或工艺变更请示或转交）。建议用一次可核验的体验（完成一份完全合成的检验任务包与判定记录）来检验，而不是仅依据兴趣问卷的结论。"
             ]
           },
           "id": "inspectors-testers-sorters-samplers-and-weighers.quick-decision.fermat-decision-card.2",
-          "source_refs": [
-            "onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "见「入行、资格与职业发展」的纸面练习《Q 单：抽样结果与复核》。"
-            ]
-          },
-          "id": "inspectors-testers-sorters-samplers-and-weighers.quick-decision.fermat-decision-card.3",
-          "source_refs": [
-            "paper-exercise"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "适配信号｜O*NET 51-9061.00 的工作活动以监控过程与材料、检查设备与材料、识别对象与事件变化、与主管同事沟通、记录信息、获取信息为主。若你愿意围绕规格、量具与数据稳定执行检验、记录与核对，并在产线节拍与准确性压力下准确交接与升级，这些日常要求与你的工作方式更接近；兴趣与人格工具只用于设计试验，不能判断录用资格或表现。"
-            ]
-          },
-          "id": "inspectors-testers-sorters-samplers-and-weighers.quick-decision.fermat-decision-card.4",
           "source_refs": [
             "onet-details"
           ],
@@ -7270,20 +7224,6 @@
       "copy_key": "career.block.profile",
       "id": "profile",
       "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.definition-block",
-          "data": {
-            "paragraphs": [
-              "生产检验与测试员按图纸或检验规程检查材料和产品，记录尺寸、外观、抽样与判定结果，把不合格或待复核的批次交给相应负责人。"
-            ]
-          },
-          "id": "inspectors-testers-sorters-samplers-and-weighers.profile.definition-block.1",
-          "source_refs": [
-            "onet-details"
-          ],
-          "type": "prose"
-        },
         {
           "availability": "available",
           "copy_key": "career.item.responsibilities-block",
@@ -7325,20 +7265,6 @@
             "onet-summary"
           ],
           "type": "list"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.work-context-block",
-          "data": {
-            "paragraphs": [
-              "关键判断｜O*NET 工作情境显示：面对面讨论 91% 每天、穿戴常规防护或安全装备 93% 每天、接触污染物 69% 每天、室内非受控环境 66% 每天、精确或准确 60% 极其重要。判断依据是规格与抽样方案、量具与校准状态、以及判定、隔离与让步接收的授权与标准要求。"
-            ]
-          },
-          "id": "inspectors-testers-sorters-samplers-and-weighers.profile.work-context-block.5",
-          "source_refs": [
-            "onet-summary"
-          ],
-          "type": "prose"
         },
         {
           "availability": "available",
@@ -7645,80 +7571,11 @@
       ]
     },
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.china-salary",
       "id": "china-salary",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "职业名称对照｜检查员、测试员、分拣员、采样员、称重员（美国 O*NET-SOC 51-9061.00 Inspectors, Testers, Sorters, Samplers, And Weighers）。中国公开统计没有与该精确职业对应的单职业工资；行业均值不能冒充中位数，中文页面语言也不构成中国等价职业或工资映射。"
-            ]
-          },
-          "fact_refs": [
-            "cn-wage-nonprivate"
-          ],
-          "id": "inspectors-testers-sorters-samplers-and-weighers.china-salary.career-snapshot-primary-locale.1",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "职业范围｜本页的中国侧结论只限中国大陆市场与当前统计口径；公开统计按行业门类公布、不区分职业，本页不呈现职业级数值。"
-            ]
-          },
-          "fact_refs": [
-            "cn-wage-private"
-          ],
-          "id": "inspectors-testers-sorters-samplers-and-weighers.china-salary.career-snapshot-primary-locale.2",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "证据不足：中国大陆公开职业统计未建立与美国 O*NET-SOC 51-9061.00 精确对应的检查检验类职业全国职业工资分布；国家统计局按行业门类公布平均工资、不区分职业，本页不以行业均值、招聘报价或美国数据代填。"
-            ]
-          },
-          "fact_refs": [
-            "cn-wage-nonprivate"
-          ],
-          "id": "inspectors-testers-sorters-samplers-and-weighers.china-salary.career-snapshot-primary-locale.3",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "AI 与薪资判断边界｜机器视觉与 AI 可能辅助缺陷初筛与记录整理，但不改变该职业薪酬由所属机构、行业与岗位职责决定这一事实；本页不对该职业的 AI 暴露评分，也不据此推断薪资。"
-            ]
-          },
-          "fact_refs": [
-            "cn-wage-private"
-          ],
-          "id": "inspectors-testers-sorters-samplers-and-weighers.china-salary.career-snapshot-primary-locale.4",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7897,7 +7754,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "试验动作｜用完全虚构的检验任务包做一次演练：按规格与抽样方案测量、给出判定与不合格品处置记录、写一份量具状态与复核记录；用可观察交付检验，而不是只凭兴趣问卷。"
+              "试验动作｜用完全合成的检验任务包做一次演练：按规格与抽样方案测量、给出判定与不合格品处置记录、写一份量具状态与复核记录；用可观察交付检验，而不是只凭兴趣问卷。"
             ]
           },
           "id": "inspectors-testers-sorters-samplers-and-weighers.fit.riasec-fit-block.5",
@@ -8068,34 +7925,6 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "昆山具名招聘列出过程抽样、成品终检和不合格品控制，也提到量具维护。"
-            ]
-          },
-          "id": "inspectors-testers-sorters-samplers-and-weighers.path.career-path-block.3",
-          "source_refs": [
-            "cn-work-example"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "资格边界｜课程或证书不自动授予该职业的放行、签字或让步接收权限；学历、证书、许可（如适用）、岗位录用、机构授权与放行权限是不同状态，具体要求取决于岗位与适用规则。"
-            ]
-          },
-          "id": "inspectors-testers-sorters-samplers-and-weighers.path.career-path-block.4",
-          "source_refs": [
-            "onet-cert"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
               "编辑责任范围：理解规格须按具体岗位任务与授权，阶段名称不代表统一职级或自动批准权。"
             ]
           },
@@ -8110,7 +7939,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "纸面练习《Q 单：抽样结果与复核》。 虚构检验单 V2 规定宽度 9.8 至 10.2 mm，含两端。A 为 9.8，B 为 10.3，C 没有测量值，记录员把三件都标为合格。逐件判断并写复核交接。变式只将 B 改为 10.2 mm。"
+              "纸面练习《Q 单：抽样结果与复核》。 合成检验单 V2 规定宽度 9.8 至 10.2 mm，含两端。A 为 9.8，B 为 10.3，C 没有测量值，记录员把三件都标为合格。逐件判断并写复核交接。变式只将 B 改为 10.2 mm。"
             ]
           },
           "id": "inspectors-testers-sorters-samplers-and-weighers.path.career-path-block.6",
@@ -8146,6 +7975,43 @@
             "onet-cert"
           ],
           "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "entries": [
+              {
+                "id": "materials",
+                "values": [
+                  "题目资料",
+                  "题给上限 10.10 mm、下限 9.90 mm。三件记录为 10.03、10.13、9.97 mm。题规只要求记录超差件和通知。"
+                ]
+              },
+              {
+                "id": "task",
+                "values": [
+                  "任务",
+                  "计算超差件数，填写移交对象与复核栏。"
+                ]
+              }
+            ]
+          },
+          "id": "inspectors-testers-sorters-samplers-and-weighers.path.entry-work-sample-data.1",
+          "title": "纸面题：批记录判读",
+          "type": "cards"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "有 1 件超差，即 10.13 mm。保存全部数据和样件号，按题设送质量复核人处理，整批状态由授权人判断。"
+            ]
+          },
+          "id": "inspectors-testers-sorters-samplers-and-weighers.path.entry-work-sample-data.2",
+          "title": "纸面样答",
+          "type": "notice"
         }
       ]
     },
@@ -8289,31 +8155,30 @@
                 ]
               },
               {
-                "answer": "证据不足：中国统计表没有与 O*NET 51-9061.00 精确对应的检查检验类职业单职业工资，行业均值不能冒充中位数；本页展示缺失而不使用行业均值、招聘报价或美国数据代填。",
+                "answer": "国家统计局2025年城镇单位资料中，制造业年平均工资为非私营 113,594 元、私营 76,055 元。两个数字是行业背景，本职业没有可直接采用的全国工资中位数。",
                 "id": "inspectors-testers-sorters-samplers-and-weighers.faq.6",
-                "question": "中国大陆薪资证据是什么？",
+                "question": "国家统计局的行业工资可以怎么参考？",
                 "question_key": "career.faq.inspectors-testers-sorters-samplers-and-weighers.china-pay",
                 "source_refs": [
-                  "nbs-wages"
+                  "b2-local-0"
                 ]
               },
               {
-                "answer": "2025 年 5 月美国全国年薪中位数 48,570 美元，时薪中位数 23.35 美元。年薪第 10、25、50、75、90 分位依次为 35,510、39,890、48,570、61,440、77,860 美元。",
+                "answer": "行业平均工资涵盖统计范围内各类岗位。实际报价须核地区、用人单位、工时与计酬方式。",
                 "id": "inspectors-testers-sorters-samplers-and-weighers.faq.7",
-                "question": "美国薪资证据是什么？",
+                "question": "行业均值能代表个人工资吗？",
                 "question_key": "career.faq.inspectors-testers-sorters-samplers-and-weighers.us-pay",
                 "source_refs": [
-                  "onet-wages"
+                  "b2-local-0"
                 ]
               },
               {
-                "answer": "美国 BLS 将高中或同等学历和中期在岗训练列为典型路径。向雇主核实量具培训、抽样方法和最终放行权限。 昆山具名招聘列出过程抽样、成品终检和不合格品控制，也提到量具维护。",
+                "answer": "GB/T 2828.1 是推荐性计数抽样标准，以适用的合同或质量文件确定具体计划。ISO 9001 管理体系与个人技能、特殊检验业务许可分开判断。",
                 "id": "inspectors-testers-sorters-samplers-and-weighers.faq.8",
-                "question": "入行和训练路径是什么？",
+                "question": "这个岗位的技能和执业权限怎么核对？",
                 "question_key": "career.faq.inspectors-testers-sorters-samplers-and-weighers.education-path",
                 "source_refs": [
-                  "bls-ep-2025-2035",
-                  "cn-work-example"
+                  "b2-local-1"
                 ]
               },
               {
@@ -8336,7 +8201,7 @@
                 ]
               },
               {
-                "answer": "本页不给出就业或录用结论，而是提供可核验的试验路径：用完全虚构的检验任务包检验规格理解、测量判定、不合格品处置与记录；用可观察交付判断是否继续，而不是只凭兴趣问卷或宣传。",
+                "answer": "本页不给出就业或录用结论，而是提供可核验的试验路径：用完全合成的检验任务包检验规格理解、测量判定、不合格品处置与记录；用可观察交付判断是否继续，而不是只凭兴趣问卷或宣传。",
                 "id": "inspectors-testers-sorters-samplers-and-weighers.faq.11",
                 "question": "这个职业值得进一步试验吗？",
                 "question_key": "career.faq.inspectors-testers-sorters-samplers-and-weighers.career-worth",
@@ -8353,15 +8218,6 @@
                 "source_refs": [
                   "onet-details",
                   "nbs-wages"
-                ]
-              },
-              {
-                "answer": "原题 A 在界内、B 超差、C 待测。变式 A 和 B 在界内，C 仍待测。保留旧日志，交接待测项和更正依据。",
-                "id": "inspectors-testers-sorters-samplers-and-weighers.faq.paper-exercise",
-                "question": "纸面练习参考解（完成后打开）",
-                "question_key": "career.faq.inspectors-testers-sorters-samplers-and-weighers.paper-exercise",
-                "source_refs": [
-                  "paper-exercise"
                 ]
               }
             ]
@@ -8765,7 +8621,7 @@
               },
               {
                 "details": [
-                  "记录与结果均为虚构。"
+                  "记录与结果均为合成。"
                 ],
                 "id": "paper-exercise",
                 "limitation": "用于复核纸面记录。",
@@ -8775,6 +8631,30 @@
                 "publisher": "FermatMind",
                 "scope": "纸面练习",
                 "url": "#career-content-path"
+              },
+              {
+                "details": [],
+                "id": "b2-local-0",
+                "name": "国家统计局｜2025年城镇单位平均工资",
+                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
+              },
+              {
+                "details": [],
+                "id": "b2-local-1",
+                "name": "国家标准｜GB/T 2828.1-2012",
+                "url": "https://openstd.samr.gov.cn/bzgk/std/std_list?p.p1=0&p.p2=GB%2FT+2828.1+&p.p90=circulation_date&p.p91=desc"
+              },
+              {
+                "details": [],
+                "id": "b2-local-2",
+                "name": "ISO 9001 质量管理体系",
+                "url": "https://www.iso.org/standard/62085.html"
+              },
+              {
+                "details": [],
+                "id": "b2-local-3",
+                "name": "国家统计局｜单位就业人员平均工资定义",
+                "url": "https://www.stats.gov.cn/zs/tjws/zytjzbqs/dwjyry/202409/t20240910_1956362.html"
               }
             ]
           },
@@ -9209,9 +9089,7 @@
         }
       ],
       "breadcrumb": {
-        "label": {
-          "$subject": "name"
-        },
+        "label": "质量检验员",
         "slug": {
           "$subject": "canonical_slug"
         }
@@ -9248,6 +9126,7 @@
           "copy_key": "career.item.career-path-block",
           "type": "prose"
         },
+        "entry_heading": "入行练习与岗位资格",
         "heading": {
           "$item": "inspectors-testers-sorters-samplers-and-weighers.path.career-path-block.1",
           "block": "path",
@@ -9255,93 +9134,31 @@
           "type": "prose"
         },
         "locale_requirements": {
-          "credential_boundary": {
-            "$item": "inspectors-testers-sorters-samplers-and-weighers.path.career-path-block.4",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          },
-          "jurisdiction": "中国大陆 / 美国",
-          "summary": {
-            "$item": "inspectors-testers-sorters-samplers-and-weighers.path.career-path-block.3",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          }
+          "credential_boundary": "GB/T 2828.1 是推荐性计数抽样标准，以适用的合同或质量文件确定具体计划。ISO 9001 管理体系与个人技能、特殊检验业务许可分开判断。",
+          "jurisdiction": "中国大陆",
+          "summary": "按当地机构与岗位依法核对。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-            },
-            "id": "inspectors-testers-sorters-samplers-and-weighers.display.source.0",
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-            },
-            "scope": "按实际页面核：职业任务/证书搜索是准备线索，非统一许可证或放行权限；中国行业工资不提供训练条件。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资"
           },
           {
-            "href": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-            },
-            "id": "inspectors-testers-sorters-samplers-and-weighers.display.source.1",
-            "label": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-            },
-            "scope": "按实际页面核：职业任务/证书搜索是准备线索，非统一许可证或放行权限；中国行业工资不提供训练条件。"
+            "href": "https://openstd.samr.gov.cn/bzgk/std/std_list?p.p1=0&p.p2=GB%2FT+2828.1+&p.p90=circulation_date&p.p91=desc",
+            "id": "b2-local-1",
+            "label": "国家标准｜GB/T 2828.1-2012"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-            },
-            "id": "inspectors-testers-sorters-samplers-and-weighers.display.source.2",
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-            },
-            "scope": "按实际页面核：职业任务/证书搜索是准备线索，非统一许可证或放行权限；中国行业工资不提供训练条件。"
+            "href": "https://www.iso.org/standard/62085.html",
+            "id": "b2-local-2",
+            "label": "ISO 9001 质量管理体系"
           },
           {
-            "href": {
-              "$source": "onet-hot",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-            },
-            "id": "inspectors-testers-sorters-samplers-and-weighers.display.source.3",
-            "label": {
-              "$source": "onet-hot",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-            },
-            "scope": "按实际页面核：职业任务/证书搜索是准备线索，非统一许可证或放行权限；中国行业工资不提供训练条件。"
+            "href": "https://www.stats.gov.cn/zs/tjws/zytjzbqs/dwjyry/202409/t20240910_1956362.html",
+            "id": "b2-local-3",
+            "label": "国家统计局｜单位就业人员平均工资定义"
           }
         ],
         "tracks": [
@@ -9716,160 +9533,104 @@
         "schema_version": "career.work_risk.v1",
         "source_links": [
           {
-            "href": "https://fermatmind.com",
-            "id": "inspectors-testers-sorters-samplers-and-weighers.display.source.0",
-            "label": "FermatMind检验风险编辑分析",
-            "scope": "本页情景与控制建议，非外部质量标准。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资"
           },
           {
-            "href": "https://www.bls.gov/ooh/production/quality-control-inspectors.htm",
-            "id": "inspectors-testers-sorters-samplers-and-weighers.display.source.1",
-            "label": "BLS检验工作环境",
-            "scope": "噪声、设备与污染物暴露及防护描述，非中国许可。"
+            "href": "https://openstd.samr.gov.cn/bzgk/std/std_list?p.p1=0&p.p2=GB%2FT+2828.1+&p.p90=circulation_date&p.p91=desc",
+            "id": "b2-local-1",
+            "label": "国家标准｜GB/T 2828.1-2012"
           },
           {
-            "href": "https://www.onetonline.org/link/details/51-9061.00",
-            "id": "inspectors-testers-sorters-samplers-and-weighers.display.source.2",
-            "label": "O*NET51-9061精确任务",
-            "scope": "规格、量具、记录与通知任务，非完整技术控制规范。"
+            "href": "https://www.iso.org/standard/62085.html",
+            "id": "b2-local-2",
+            "label": "ISO 9001 质量管理体系"
           },
           {
-            "href": "https://www.osha.gov/machine-guarding",
-            "id": "inspectors-testers-sorters-samplers-and-weighers.display.source.3",
-            "label": "OSHA机械防护",
-            "scope": "美国设备机械伤害防护资料，按设备及法域核，不外推中国法规。"
+            "href": "https://www.stats.gov.cn/zs/tjws/zytjzbqs/dwjyry/202409/t20240910_1956362.html",
+            "id": "b2-local-3",
+            "label": "国家统计局｜单位就业人员平均工资定义"
           }
         ]
       },
       "career_snapshot_primary_locale": {
+        "callout": "下表为人民币年平均工资。",
         "salary": {
           "bls_table": [
             {
-              "指标": "中国大陆薪资口径",
-              "数值": "暂无安全数值",
-              "说明": "有界检索未建立安全映射。"
+              "fact_ref": "b2-wage-0",
+              "指标": "制造业城镇非私营单位",
+              "数值": "113,594 元/年",
+              "说明": "国家统计局行业背景"
             },
             {
-              "指标": "中国大陆薪资口径",
-              "数值": "暂无安全数值",
-              "说明": "有界检索未建立安全映射。"
-            },
-            {
-              "指标": "中国大陆薪资口径",
-              "数值": "暂无安全数值",
-              "说明": "有界检索未建立安全映射。"
+              "fact_ref": "b2-wage-1",
+              "指标": "制造业城镇私营单位",
+              "数值": "76,055 元/年",
+              "说明": "国家统计局行业背景"
             }
           ],
-          "china_ai_row": {
-            "$item": "inspectors-testers-sorters-samplers-and-weighers.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "inspectors-testers-sorters-samplers-and-weighers.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
+          "china_ai_row": "行业工资不能衡量工具使用对个人收入的影响。",
+          "china_class_row": "按用人单位行业理解统计。",
           "china_edu_table": [
             {
-              "学历段": "证据不足：未建立安全映射（高中/中专）",
-              "岗位方向": "按机构公告核验",
-              "说明": "不使用代理数字。"
+              "学历段": "入门",
+              "岗位方向": "质量检验员",
+              "说明": "核对征才条件。"
             },
             {
-              "学历段": "证据不足：未建立安全映射（大专）",
-              "岗位方向": "按机构公告核验",
-              "说明": "不使用代理数字。"
+              "学历段": "培训",
+              "岗位方向": "质量检验员",
+              "说明": "确认培训及督导安排。"
             },
             {
-              "学历段": "证据不足：未建立安全映射（本科）",
-              "岗位方向": "按机构公告核验",
-              "说明": "不使用代理数字。"
+              "学历段": "工作范围",
+              "岗位方向": "质量检验员",
+              "说明": "确认可同意的工作范围。"
             },
             {
-              "学历段": "证据不足：未建立安全映射（其他）",
-              "岗位方向": "按具体法域核验",
-              "说明": "不使用代理数字。"
+              "学历段": "复核",
+              "岗位方向": "质量检验员",
+              "说明": "询问雇主采认哪些纪录。"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "制造业（行业门类）",
-              "需求": "暂无安全数值"
+              "行业": "产业",
+              "需求": "对照用人单位的主要业务。"
             },
             {
-              "行业": "批发和零售业（行业门类）",
-              "需求": "暂无安全数值"
+              "行业": "职类",
+              "需求": "注意公表是否采较大的职类。"
             },
             {
-              "行业": "采矿业（行业门类）",
-              "需求": "暂无安全数值"
+              "行业": "地点",
+              "需求": "地点差异回到当地书面条件。"
             }
           ],
-          "china_intl": "国际任务定义：https://www.onetonline.org/link/details/51-9061.00，证书目录不是职业工资或中国对应证据。",
-          "china_name_row": {
-            "$item": "inspectors-testers-sorters-samplers-and-weighers.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "中国精确职业工资未取得。仅当雇主属制造业时，NBS2025非私营/私营平均年工资113,594/76,055元；全国行业全职业税前年均，非本职业中位/起薪/到手或需求。",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "中国大陆口径与美国、全球及具体单位分开，不能跨市场拼接。",
+          "china_intl": "其他市场另见对应来源。",
+          "china_name_row": "中国大陆城镇单位工资背景",
+          "china_open": "单个岗位待遇以书面条件核对。",
+          "china_ref": "本地薪资公表｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "china_salary_note": "行业均值不代表岗位起薪、工资中位数或个人到手收入。",
           "china_salary_table": [
             {
-              "城市/区间": "证据不足：未建立安全映射",
-              "月薪参考": "暂无安全数值"
+              "城市/区间": "制造业城镇非私营单位",
+              "月薪参考": "113,594 元/年"
             },
             {
-              "城市/区间": "证据不足：未建立安全映射",
-              "月薪参考": "暂无安全数值"
+              "城市/区间": "制造业城镇私营单位",
+              "月薪参考": "76,055 元/年"
             },
             {
-              "城市/区间": "证据不足：未建立安全映射",
-              "月薪参考": "暂无安全数值"
+              "城市/区间": "个人岗位",
+              "月薪参考": "查书面招聘及用工安排。"
             }
           ],
-          "china_soc_row": {
-            "$item": "inspectors-testers-sorters-samplers-and-weighers.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": "仅当雇主属制造业时，NBS2025非私营/私营平均年工资113,594/76,055元；全国行业全职业税前年均，非本职业中位/起薪/到手或需求。 来源：https://www.stats.gov.cn/english/PressRelease/202605/t20260518_1963740.html",
-          "ui": {
-            "ai_heading": "AI 与薪资判断边界",
-            "driver_heading": "影响因素",
-            "official_heading": "官方统计口径",
-            "scenario_caption": "本情景仅用于说明口径，不是个人报价。",
-            "scenario_heading": "情景化参考",
-            "scenario_interpretation_label": "解释",
-            "scenario_role_label": "岗位范围",
-            "scenario_value_label": "参考值"
-          },
-          "us_growth": "不适用本地口径",
-          "us_median": "不适用本地口径"
+          "china_soc_row": "岗位分类按实际职责核对。",
+          "us_growth": "其他市场的就业数据单列。",
+          "us_median": "其他市场的数据不用于换算。"
         }
       },
       "career_snapshot_secondary_locale": {
@@ -10040,12 +9801,7 @@
           }
         ]
       },
-      "definition_block": {
-        "$item": "inspectors-testers-sorters-samplers-and-weighers.profile.definition-block.1",
-        "block": "profile",
-        "copy_key": "career.item.definition-block",
-        "type": "prose"
-      },
+      "definition_block": "质量检验员按产品图样、已批准的抽样方案和记录模板检查来料、过程或出货样件。记录量具、批次、判定依据及不合格项，再交给有权处置的人员。",
       "faq_block": {
         "items": {
           "$item": "inspectors-testers-sorters-samplers-and-weighers.sources.faq.1",
@@ -10070,30 +9826,14 @@
         "title": "检查员、测试员、分拣员、采样员、称重员适合什么样的人？"
       },
       "fit_decision_checklist": {
-        "boundary": "这是工作样本核对，不是人格诊断或录用结论。",
-        "how": {
-          "$item": "inspectors-testers-sorters-samplers-and-weighers.quick-decision.fermat-decision-card.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "inspectors-testers-sorters-samplers-and-weighers.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "boundary": "若你测完只留合格结论，先试着写出量具、版本与抽样批次，让别人能还原判定依据。",
+        "how": "先完成入行区的纸面题，再核对样答。",
+        "suit": "先观察自己是否愿意逐项核对工作记录。"
       },
       "hero": {
-        "h1": {
-          "$subject": "name"
-        },
-        "quick_answer": {
-          "$subject": "summary"
-        },
-        "title": {
-          "$subject": "name"
-        }
+        "h1": "质量检验员",
+        "quick_answer": "先了解用人单位的任务、资格和交接方式。",
+        "title": "质量检验员"
       },
       "market_signal_card": {
         "context_links": [
@@ -10151,64 +9891,24 @@
         "schema_version": "career.outlook_transitions.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-            },
-            "id": "inspectors-testers-sorters-samplers-and-weighers.display.source.0",
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-            },
-            "scope": "中国行业平均工资不能替代本职业精确工资。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资"
           },
           {
-            "href": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-            },
-            "id": "inspectors-testers-sorters-samplers-and-weighers.display.source.1",
-            "label": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-            },
-            "scope": "O*NET 51-9061.00 精确职业证书检索入口，证书不等于放行或签字权限。"
+            "href": "https://openstd.samr.gov.cn/bzgk/std/std_list?p.p1=0&p.p2=GB%2FT+2828.1+&p.p90=circulation_date&p.p91=desc",
+            "id": "b2-local-1",
+            "label": "国家标准｜GB/T 2828.1-2012"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-            },
-            "id": "inspectors-testers-sorters-samplers-and-weighers.display.source.2",
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-            },
-            "scope": "O*NET 51-9061.00 精确职业范围，不设定中国资格。"
+            "href": "https://www.iso.org/standard/62085.html",
+            "id": "b2-local-2",
+            "label": "ISO 9001 质量管理体系"
           },
           {
-            "href": "https://www.bls.gov/ooh/production/quality-control-inspectors.htm",
-            "id": "inspectors-testers-sorters-samplers-and-weighers.display.source.3",
-            "label": "BLS Quality Control Inspectors",
-            "scope": "精确51-9061预测与工作环境/行业工资，非中国需求。"
+            "href": "https://www.stats.gov.cn/zs/tjws/zytjzbqs/dwjyry/202409/t20240910_1956362.html",
+            "id": "b2-local-3",
+            "label": "国家统计局｜单位就业人员平均工资定义"
           }
         ],
         "transitions": [
@@ -10509,259 +10209,24 @@
         ],
         "source_links": [
           {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-            },
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-            },
-            "usage": "仅按实际文档对象核职业/工资/治理/法律；均不建立本页人格量表职业绩效效度。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资"
           },
           {
-            "href": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-            },
-            "usage": "仅按实际文档对象核职业/工资/治理/法律；均不建立本页人格量表职业绩效效度。"
+            "href": "https://openstd.samr.gov.cn/bzgk/std/std_list?p.p1=0&p.p2=GB%2FT+2828.1+&p.p90=circulation_date&p.p91=desc",
+            "id": "b2-local-1",
+            "label": "国家标准｜GB/T 2828.1-2012"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-            },
-            "usage": "仅按实际文档对象核职业/工资/治理/法律；均不建立本页人格量表职业绩效效度。"
+            "href": "https://www.iso.org/standard/62085.html",
+            "id": "b2-local-2",
+            "label": "ISO 9001 质量管理体系"
           },
           {
-            "href": {
-              "$source": "onet-hot",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-hot",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-            },
-            "usage": "仅按实际文档对象核职业/工资/治理/法律；均不建立本页人格量表职业绩效效度。"
-          },
-          {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-            },
-            "usage": "仅按实际文档对象核职业/工资/治理/法律；均不建立本页人格量表职业绩效效度。"
-          },
-          {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-            },
-            "usage": "仅按实际文档对象核职业/工资/治理/法律；均不建立本页人格量表职业绩效效度。"
-          },
-          {
-            "href": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-            },
-            "usage": "仅按实际文档对象核职业/工资/治理/法律；均不建立本页人格量表职业绩效效度。"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-custom",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-custom",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-            },
-            "usage": "仅按实际文档对象核职业/工资/治理/法律；均不建立本页人格量表职业绩效效度。"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-            },
-            "usage": "仅按实际文档对象核职业/工资/治理/法律；均不建立本页人格量表职业绩效效度。"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-            },
-            "usage": "仅按实际文档对象核职业/工资/治理/法律；均不建立本页人格量表职业绩效效度。"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-            },
-            "usage": "仅按实际文档对象核职业/工资/治理/法律；均不建立本页人格量表职业绩效效度。"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-localcert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-localcert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-            },
-            "usage": "仅按实际文档对象核职业/工资/治理/法律；均不建立本页人格量表职业绩效效度。"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-localtraining",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-localtraining",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-            },
-            "usage": "仅按实际文档对象核职业/工资/治理/法律；均不建立本页人格量表职业绩效效度。"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-localwages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-localwages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-            },
-            "usage": "仅按实际文档对象核职业/工资/治理/法律；均不建立本页人格量表职业绩效效度。"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1"
-            },
-            "usage": "仅按实际文档对象核职业/工资/治理/法律；均不建立本页人格量表职业绩效效度。"
+            "href": "https://www.stats.gov.cn/zs/tjws/zytjzbqs/dwjyry/202409/t20240910_1956362.html",
+            "id": "b2-local-3",
+            "label": "国家统计局｜单位就业人员平均工资定义"
           }
         ]
       },
@@ -10832,12 +10297,7 @@
         },
         "note": "O*NET 提供任务信息，OEWS 提供工资，BLS 表 1.2 提供就业预测。"
       },
-      "work_context_block": {
-        "$item": "inspectors-testers-sorters-samplers-and-weighers.profile.work-context-block.5",
-        "block": "profile",
-        "copy_key": "career.item.work-context-block",
-        "type": "prose"
-      }
+      "work_context_block": "岗位工作用语：GB/T 2828.1、AQL、ISO 9001、游标卡尺、千分尺、三坐标、IQC、IPQC、OQC、NCR。来料检验侧重核批次和供方凭证，过程检验记录生产偏差，出货检验核对最终放行依据。面试时可以用不含企业信息的检验单说明如何追溯量具和样件，并请招聘方确认不合格品由谁评审。"
     },
     "contract_version": "career.detail.display.v1",
     "locale": "zh-CN",
@@ -10848,12 +10308,26 @@
         "id": "inspectors-testers-sorters-samplers-and-weighers.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "inspectors-testers-sorters-samplers-and-weighers.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "inspectors-testers-sorters-samplers-and-weighers.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/zh/career/jobs/inspectors-testers-sorters-samplers-and-weighers",
     "section_titles": {
       "ai-impact": "AI 与人工复核",
-      "china-salary": "中国大陆薪资",
+      "china-salary": "中国大陆行业工资",
       "direction-comparison": "相邻职业比较",
       "fit": "适配信号",
       "market-signals": "市场信号",
@@ -10988,6 +10462,30 @@
         "source_refs": [
           "bls-ep-2025-2035"
         ]
+      },
+      {
+        "derivation": null,
+        "display_value": "113,594 元/年",
+        "fact_id": "b2-wage-0",
+        "market": "中国大陆",
+        "measure": "行业年平均工资",
+        "occupation_scope": "制造业城镇非私营单位",
+        "period": "2025 年度",
+        "source_refs": [
+          "b2-local-0"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "76,055 元/年",
+        "fact_id": "b2-wage-1",
+        "market": "中国大陆",
+        "measure": "行业年平均工资",
+        "occupation_scope": "制造业城镇私营单位",
+        "period": "2025 年度",
+        "source_refs": [
+          "b2-local-0"
+        ]
       }
     ]
   },
@@ -10999,9 +10497,9 @@
       "label": "AI 与人工复核"
     },
     "badges": [
-      "生产检验与测试员",
-      "工资与就业采用不同原表",
-      "中国大陆职业工资分布缺证"
+      "中国大陆岗位参考",
+      "城镇单位工资",
+      "离线练习"
     ],
     "metrics": [
       {
@@ -11032,7 +10530,7 @@
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "中国大陆精确职业工资（未取得）"
+        "label": "本地行业工资见下文"
       }
     ]
   },
@@ -11040,17 +10538,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "了解生产检验与测试员的日常交付、美国工资分位与就业预测，并用纸面练习核对原始记录。"
+      "text": "从来料、过程到出货检验，了解质检员怎样按抽样计划、图样和量具记录结果。核对制造业工资口径与岗位技能要求，再用离线题练习填写异常单。"
     },
     "title": {
       "availability": "available",
-      "text": "生产检验与测试员做什么：任务、工资与入行"
+      "text": "质量检验员工作与工资｜抽样、量具和不合格品交接"
     }
   },
-  "source_content_sha256": "f16faf71a7a39ff97627551eb726afa39c79c66439eb1bc25860e524017fed67",
+  "source_content_sha256": "4d6561d96c5fa64fc7c05b2a0232df6bca6651cb614c7180ebd2614908fcc989",
   "subject": {
     "canonical_slug": "inspectors-testers-sorters-samplers-and-weighers",
-    "name": "生产检验与测试员",
-    "summary": "生产检验与测试员按图纸或检验规程检查材料和产品，记录尺寸、外观、抽样与判定结果，把不合格或待复核的批次交给相应负责人。"
+    "name": "质量检验员",
+    "summary": "质量检验员按产品图样、已批准的抽样方案和记录模板检查来料、过程或出货样件。记录量具、批次、判定依据及不合格项，再交给有权处置的人员。"
   }
 }

@@ -2,16 +2,10 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
-      "fact:cn-mfg-nonprivate-wage": {
+      "fact:tw-pay-b1-3": {
         "status": "pending_mapping"
       },
-      "fact:cn-mfg-private-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-national-nonprivate-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-wage-gap": {
+      "fact:tw-pay-b1-5": {
         "status": "pending_mapping"
       },
       "fact:us-employment-2025": {
@@ -48,18 +42,6 @@
         "status": "pending_mapping"
       },
       "item:machinists.ai-impact.ai-impact-table.8": {
-        "status": "pending_mapping"
-      },
-      "item:machinists.china-salary.career-snapshot-primary-locale.1": {
-        "status": "pending_mapping"
-      },
-      "item:machinists.china-salary.career-snapshot-primary-locale.2": {
-        "status": "pending_mapping"
-      },
-      "item:machinists.china-salary.career-snapshot-primary-locale.3": {
-        "status": "pending_mapping"
-      },
-      "item:machinists.china-salary.career-snapshot-primary-locale.4": {
         "status": "pending_mapping"
       },
       "item:machinists.direction-comparison.adjacent-career-comparison-table.1": {
@@ -122,15 +104,6 @@
       "item:machinists.path.career-path-block.1": {
         "status": "pending_mapping"
       },
-      "item:machinists.path.career-path-block.2": {
-        "status": "pending_mapping"
-      },
-      "item:machinists.path.career-path-block.3": {
-        "status": "pending_mapping"
-      },
-      "item:machinists.path.career-path-block.4": {
-        "status": "pending_mapping"
-      },
       "item:machinists.path.career-path-block.5": {
         "status": "pending_mapping"
       },
@@ -146,6 +119,9 @@
       "item:machinists.path.entry-work-sample-data.1": {
         "status": "pending_mapping"
       },
+      "item:machinists.path.entry-work-sample-data.2": {
+        "status": "pending_mapping"
+      },
       "item:machinists.path.recruitment-sample.1": {
         "status": "pending_mapping"
       },
@@ -153,9 +129,6 @@
         "status": "pending_mapping"
       },
       "item:machinists.profile.career-quick-answers-block.9": {
-        "status": "pending_mapping"
-      },
-      "item:machinists.profile.definition-block.1": {
         "status": "pending_mapping"
       },
       "item:machinists.profile.definition-block.10": {
@@ -173,9 +146,6 @@
       "item:machinists.profile.responsibilities-block.4": {
         "status": "pending_mapping"
       },
-      "item:machinists.profile.work-context-block.5": {
-        "status": "pending_mapping"
-      },
       "item:machinists.profile.work-context-block.6": {
         "status": "pending_mapping"
       },
@@ -183,12 +153,6 @@
         "status": "pending_mapping"
       },
       "item:machinists.quick-decision.fermat-decision-card.2": {
-        "status": "pending_mapping"
-      },
-      "item:machinists.quick-decision.fermat-decision-card.3": {
-        "status": "pending_mapping"
-      },
-      "item:machinists.quick-decision.fermat-decision-card.4": {
         "status": "pending_mapping"
       },
       "item:machinists.risk.career-risk-cards.1": {
@@ -7211,7 +7175,7 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "紙面試做只用於看你是否願意核圖紙版本、量具狀態與超差記錄。崗位授權、真實檢驗和放行另核。"
+              "紙面試做只用於看你是否願意核圖面版本、量具狀態與超差記錄。職務授權、真實檢驗和放行另核。"
             ]
           },
           "id": "machinists.quick-decision.fermat-decision-card.1",
@@ -7225,38 +7189,10 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "機械師的核心是按圖紙與工藝把金屬加工成合格精密零件：讀懂零件圖與工程資訊並確定加工方法與工序，計算尺寸與公差，用千分尺與游標卡尺等量具，設定並操作車床、銑床、刨床或磨床等機床，必要時編寫數控程式，監控進給與轉速，測量檢驗成品並對標規格，維護機床並裝配與找正夾具刀具。"
+              "機械師的核心是按圖面與工藝把金屬加工成合格精密零件：讀懂零件圖與工程資訊並確定加工方法與工序，計算尺寸與公差，用千分尺與遊標卡尺等量具，設定並操作車牀、銑牀、刨牀或磨牀等機牀，必要時編寫數控程式，監控進給與轉速，測量檢驗成品並對標規格，維護機牀並裝配與找正夾具刀具。"
             ]
           },
           "id": "machinists.quick-decision.fermat-decision-card.2",
-          "source_refs": [
-            "onet-tasks"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "在入行區做 M01：只根據虛構讀數核 A、B、C 三件的直徑和長度，再用 v2 重算。最後寫一條交接說明：哪份圖紙待確認、哪件超差、哪項不能放行。"
-            ]
-          },
-          "id": "machinists.quick-decision.fermat-decision-card.3",
-          "source_refs": [
-            "onet-tasks"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "適合願意讀圖、反覆測量、按證據記錄並在圖紙或量具不明確時暫停的人。興趣只用於決定是否繼續瞭解崗位。"
-            ]
-          },
-          "id": "machinists.quick-decision.fermat-decision-card.4",
           "source_refs": [
             "onet-tasks"
           ],
@@ -7272,25 +7208,10 @@
       "items": [
         {
           "availability": "available",
-          "copy_key": "career.item.definition-block",
-          "data": {
-            "paragraphs": [
-              "本頁的機械師對應美國 O*NET 51-4041.00。典型工作包括讀圖、設定機床、加工精密零件、量測公差和記錄偏差，也可能涉及數控程式設計和機床維護。美國工資與就業只按該職業單列；中國大陸招聘的車工、銑工可能做相近工序，按實際裝置和交付要求比較。"
-            ]
-          },
-          "id": "machinists.profile.definition-block.1",
-          "source_refs": [
-            "onet-details",
-            "cn-machining-class"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "投入物件：金屬材料與毛坯、零件圖與工程資訊、尺寸與公差要求、機床（車床、銑床、刨床、磨床等）與數控系統、夾具與切削刀具、量具（千分尺、游標卡尺等）與檢驗標準、工藝流程與檢驗記錄。"
+              "投入物件：金屬材料與毛坯、零件圖與工程資訊、尺寸與公差要求、機牀（車牀、銑牀、刨牀、磨牀等）與數控系統、夾具與切削刀具、量具（千分尺、遊標卡尺等）與檢驗標準、工藝流程與檢驗記錄。"
             ]
           },
           "id": "machinists.profile.responsibilities-block.2",
@@ -7304,7 +7225,7 @@
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "可檢查產出：按公差加工的零件、設定與找正記錄、數控程式、首件與過程檢驗記錄、合格與不合格判定及糾正記錄、機床維護記錄。"
+              "可檢查產出：按公差加工的零件、設定與找正記錄、數控程式、首件與過程檢驗記錄、合格與不合格判定及糾正記錄、機牀維護記錄。"
             ]
           },
           "id": "machinists.profile.responsibilities-block.3",
@@ -7318,7 +7239,7 @@
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "完整工作流程：讀懂圖紙與工藝要求 → 確定加工方法與工序順序 → 裝夾找正並設定機床與刀具 → 試切與首件檢驗 → 加工並監控進給轉速 → 測量檢驗並對標規格 → 維護機床並記錄檢驗與糾正結果。"
+              "完整工作流程：讀懂圖面與工藝要求 → 確定加工方法與工序順序 → 裝夾找正並設定機牀與刀具 → 試切與首件檢驗 → 加工並監控進給轉速 → 測量檢驗並對標規格 → 維護機牀並記錄檢驗與糾正結果。"
             ]
           },
           "id": "machinists.profile.responsibilities-block.4",
@@ -7332,21 +7253,7 @@
           "copy_key": "career.item.work-context-block",
           "data": {
             "paragraphs": [
-              "關鍵判斷：加工方法與工序是否合理、如何選擇基準與裝夾、公差與表面要求如何保證、首件與過程檢驗何時判定不合格、以及偏差出現時是調整引數、返修還是報廢。"
-            ]
-          },
-          "id": "machinists.profile.work-context-block.5",
-          "source_refs": [
-            "onet-context"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.work-context-block",
-          "data": {
-            "paragraphs": [
-              "环境与节奏：以机加工车间现场操作为主，多数受访者每天穿戴安全防护用品、持续用手操作工具与控件、站立作业，工作日程较固定；精确性极重要，节拍受设备速度影响，并存在时间压力、危险设备与噪音暴露。"
+              "環境與節奏：以機加工車間現場操作爲主，多數受訪者每天穿戴安全防護用品、持續用手操作工具與控件、站立作業，工作日程較固定；精確性極重要，節拍受設備速度影響，並存在時間壓力、危險設備與噪音暴露。"
             ]
           },
           "id": "machinists.profile.work-context-block.6",
@@ -7361,7 +7268,7 @@
           "copy_key": "career.item.onet-structured-fields-block",
           "data": {
             "paragraphs": [
-              "研究輸入：O*NET 51-4041.00 的職業身份、任務、工作活動、工作情境、技能與知識、興趣程式碼、教育與 Job Zone 資訊；該頁工資、就業與行業資料為本職業口徑，研究結論不據此推定中國大陸的資格、工資或就業口徑。"
+              "臺灣數字以本頁勞動部職類薪資表為準。"
             ]
           },
           "id": "machinists.profile.onet-structured-fields-block.7",
@@ -7376,7 +7283,7 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "先核對的內容：零件圖與公差要求、加工工藝與工序、裝夾與基準、量具與檢驗方法、機床與刀具狀態、安全防護要求，以及不合格處置與記錄要求。"
+              "先核對的內容：零件圖與公差要求、加工工藝與工序、裝夾與基準、量具與檢驗方法、機牀與刀具狀態、安全防護要求，以及不合格處置與記錄要求。"
             ]
           },
           "id": "machinists.profile.career-quick-answers-block.8",
@@ -7390,7 +7297,7 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "工作閉環：從讀懂圖紙與確定工藝開始，經過裝夾找正與機床設定、試切與首件檢驗、加工與過程監控，到測量檢驗與判定、維護記錄與糾正；任一首件或安全條件未確認前不批次加工。"
+              "工作閉環：從讀懂圖面與確定工藝開始，經過裝夾找正與機牀設定、試切與首件檢驗、加工與過程監控，到測量檢驗與判定、維護記錄與糾正；任一首件或安全條件未確認前不批次加工。"
             ]
           },
           "id": "machinists.profile.career-quick-answers-block.9",
@@ -7404,13 +7311,12 @@
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "美国 Machinists 51-4041 单列统计，但可能操作车床、铣床或磨床，也可能编程。中国大陆车工、铣工按设备和加工任务分列，职责有交集。"
+              "核對交接紀錄的版本、責任與適用範圍。"
             ]
           },
           "id": "machinists.profile.definition-block.10",
           "source_refs": [
-            "onet-details",
-            "cn-machining-class"
+            "onet-details"
           ],
           "type": "prose",
           "visibility": "internal"
@@ -7471,7 +7377,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "數控機床程式設計師負責編寫與最佳化數控程式及工藝檔案；機械師負責設定與操作機床、裝夾找正與精密檢驗，兩者常協作但授權與產出不同。"
+              "數控機牀程式設計師負責編寫與最佳化數控程式及工藝檔案；機械師負責設定與操作機牀、裝夾找正與精密檢驗，兩者常協作但授權與產出不同。"
             ]
           },
           "id": "machinists.direction-comparison.adjacent-career-comparison-table.2",
@@ -7499,12 +7405,11 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "中國大陸車工（6-18-01-01）用車床加工迴轉表面；銑工（6-18-01-02）用銑床加工平面、溝槽等。兩類均含數控工種。美國機械師可使用兩類裝置，不能把一條國內招聘直接換成美國職業統計。"
+              "核對交接紀錄的版本、責任與適用範圍。"
             ]
           },
           "id": "machinists.direction-comparison.adjacent-career-comparison-table.4",
           "source_refs": [
-            "cn-machining-class",
             "onet-tasks"
           ],
           "type": "prose"
@@ -7551,7 +7456,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "可用虛構讀數測試工具是否識別異常和版本衝突。CAM 不等於生成式 AI 採用證據。授權人員仍需核實際程式、圖紙、工藝、量具和首件；現有原證不足以給出機械師的 AI 採用率或替代率。"
+              "可用合成讀數測試工具是否識別異常和版本衝突。CAM 不等於生成式 AI 採用證據。授權人員仍需核實際程式、圖面、工藝、量具和首件；現有原證不足以給出機械師的 AI 採用率或替代率。"
             ]
           },
           "id": "machinists.ai-impact.ai-impact-table.2",
@@ -7565,7 +7470,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "職業來源說明該職業實際處理的任務與物件（圖紙與公差、機床與刀具、夾具與量具、數控程式與檢驗記錄）；工具能力、組織採用與崗位結果分別記錄，不用工資或就業資料替代 AI 證據。"
+              "職業來源說明該職業實際處理的任務與物件（圖面與公差、機牀與刀具、夾具與量具、數控程式與檢驗記錄）；工具能力、組織採用與職務結果分別記錄，不用工資或就業資料替代 AI 證據。"
             ]
           },
           "id": "machinists.ai-impact.ai-impact-table.3",
@@ -7579,7 +7484,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "編輯任務拆分：上述輔助步驟是待驗證候選。本輪未取得各環節自動化難度排序或實際採用效果，現場判斷和授權責任由崗位責任人確認。"
+              "編輯任務拆分：上述輔助步驟是待驗證候選。本輪未取得各環節自動化難度排序或實際採用效果，現場判斷和授權責任由職務責任人確認。"
             ]
           },
           "id": "machinists.ai-impact.ai-impact-table.4",
@@ -7593,7 +7498,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "人的控制點是確認圖紙與工藝、核對基準與量具、判定首件與過程檢驗結果，並對加工精度與檢驗記錄承擔責任。"
+              "人的控制點是確認圖面與工藝、核對基準與量具、判定首件與過程檢驗結果，並對加工精度與檢驗記錄承擔責任。"
             ]
           },
           "id": "machinists.ai-impact.ai-impact-table.5",
@@ -7607,7 +7512,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "先用作者虛構M01作離線尺寸比對與記錄演練；不編真實切削程式，圖紙基準/材料/量具校準未知不代首件確認。"
+              "先用作者合成M01作離線尺寸比對與記錄演練；不編真實切削程式，圖面基準/材料/量具校準未知不代首件確認。"
             ]
           },
           "id": "machinists.ai-impact.ai-impact-table.6",
@@ -7635,7 +7540,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "以圖紙、工藝與安全要求為準，保留人工判斷與記錄。"
+              "以圖面、工藝與安全要求為準，保留人工判斷與記錄。"
             ]
           },
           "id": "machinists.ai-impact.ai-impact-table.8",
@@ -7647,68 +7552,11 @@
       ]
     },
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.china-salary",
       "id": "china-salary",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "暫無可與美國 51-4041 直接比較的中國大陸全國職業工資中位數。下方行業平均和入行區兩則歷史報價分別閱讀。"
-            ]
-          },
-          "id": "machinists.china-salary.career-snapshot-primary-locale.1",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "國家統計局 2025 年全國城鎮製造業年平均工資：非私營單位 113,594 元，私營單位 76,055 元；全國城鎮非私營單位全行業合計為 129,441 元。以上均值不代表機械師的職業工資中位數或起薪。"
-            ]
-          },
-          "id": "machinists.china-salary.career-snapshot-primary-locale.2",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "類別邊界：人力資源社會保障部企業薪酬調查資訊按職業/崗位分類釋出，可用於查詢相關機械加工崗位薪酬，但本頁未取得與 O*NET 51-4041.00 精確對應的條目，不作為本職業全國中位數；具體以主管部門釋出為準。"
-            ]
-          },
-          "id": "machinists.china-salary.career-snapshot-primary-locale.3",
-          "source_refs": [
-            "mohrss-wage"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "證據不足：本頁所核國家統計局行業工資和人社企業薪酬資料未取得與51-4041.00精密機加工崗位安全對應的中國全國職業工資中位數；行業均值、相關崗位報價及美國數字不代填。"
-            ]
-          },
-          "id": "machinists.china-salary.career-snapshot-primary-locale.4",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7809,7 +7657,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "2025就業288,300人、2025—2035增長1%。年均空缺26,100包含替補，並非當前在招崗位或每年新增人數；不推導個人機會或AI因果。"
+              "2025就業288,300人、2025—2035增長1%。年均空缺26,100包含替補，並非當前在招職務或每年新增人數；不推導個人機會或AI因果。"
             ]
           },
           "fact_refs": [
@@ -7849,7 +7697,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "判斷是否適合，先看能否讀懂圖紙並耐心處理尺寸公差、能否長時間站立與專注操作、能否按規程測量檢驗並如實記錄，以及是否願意為加工精度與安全承擔責任；RIASEC 等工具只能提出假設，不能替代真實任務體驗。"
+              "判斷是否適合，先看能否讀懂圖面並耐心處理尺寸公差、能否長時間站立與專注操作、能否按規程測量檢驗並如實記錄，以及是否願意為加工精度與安全承擔責任；RIASEC 等工具只能提出假設，不能替代真實任務體驗。"
             ]
           },
           "id": "machinists.fit.riasec-fit-block.2",
@@ -7863,7 +7711,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "積極訊號：能讀懂圖紙與公差、能按基準與工藝排工序、能耐心測量與複核、能遵守安全與裝置規程。"
+              "積極訊號：能讀懂圖面與公差、能按基準與工藝排工序、能耐心測量與複核、能遵守安全與裝置規程。"
             ]
           },
           "id": "machinists.fit.riasec-fit-block.3",
@@ -7891,7 +7739,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "試驗動作：獨立完成M01的尺寸區間與三件比對，列Q1校準/材料/基準等未決項；他人核算可選，不以紙面在範圍代真實檢驗放行。"
+              "試驗動作：獨立完成M01的尺寸區間與三件比對，列Q1校準/材料/基準等未決項；他人覈算可選，不以紙面在範圍代真實檢驗放行。"
             ]
           },
           "id": "machinists.fit.riasec-fit-block.5",
@@ -7905,7 +7753,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "RIASEC 興趣程式碼為 RCI（現實型—常規型—研究型）：偏動手操作機床、按規程精確加工並分析工藝問題；相關標籤只描述活動偏好，不能決定勝任或資格。"
+              "RIASEC 興趣代碼為 RCI（現實型—常規型—研究型）：偏動手操作機牀、按規程精確加工並分析工藝問題；相關標籤只描述活動偏好，不能決定勝任或資格。"
             ]
           },
           "id": "machinists.fit.riasec-fit-block.6",
@@ -7919,7 +7767,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "本輪未取得機械師人格效度研究；結合M01紙面尺寸與未決項記錄觀察核驗習慣，不把紙面在範圍等同真實檢驗放行或安全適任。"
+              "本輪未取得機械師人格效度研究；結合M01紙面尺寸與未決項記錄觀察查驗習慣，不把紙面在範圍等同真實檢驗放行或安全適任。"
             ]
           },
           "id": "machinists.fit.riasec-fit-block.7",
@@ -7998,7 +7846,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "圖紙與工藝理解風險"
+              "圖面與工藝理解風險"
             ]
           },
           "id": "machinists.risk.career-risk-cards.4",
@@ -8049,51 +7897,6 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "BLS 的美國機械師單列給出典型入門口徑：高中或同等學歷、無需相關職業工作經驗，隨後接受長期在崗訓練。學徒制是可選路徑。申請前按崗位核裝置、訓練和獨立操作授權。"
-            ]
-          },
-          "id": "machinists.path.career-path-block.2",
-          "source_refs": [
-            "bls-ep",
-            "bls-ooh"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "中國大陸職業大典分列車工（6-18-01-01）和銑工（6-18-01-02），分別按車床與銑床加工任務劃分，都可包括數控工種。美國 Machinists 51-4041 範圍更寬，崗位內容按實際裝置和工序核。"
-            ]
-          },
-          "id": "machinists.path.career-path-block.3",
-          "source_refs": [
-            "cn-machining-class",
-            "onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "培訓記錄、技能證書、裝置操作授權和依法要求的特種作業證分別核驗；涉及何種作業先核真實任務與當地適用規則，不能由美國認證入口推出中國證種或全員要求。"
-            ]
-          },
-          "id": "machinists.path.career-path-block.4",
-          "source_refs": [
-            "onet-cert",
-            "onet-education"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
               "入口階段：在監督下練習讀圖、量具使用、簡單零件加工與首件檢驗記錄，學習工藝與安全規程並保留過程記錄。"
             ]
           },
@@ -8122,7 +7925,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "應聘時問清是車床、銑床還是加工中心，是否獨立程式設計、誰核首件、量具和異常歸誰。需要什麼證書、裝置授權或法規資格按崗位核，不能由單條招聘推出。"
+              "應聘時問清是車牀、銑牀還是加工中心，是否獨立程式設計、誰核首件、量具和異常歸誰。需要什麼證書、裝置授權或法規資格按職務核，不能由單條招募推出。"
             ]
           },
           "id": "machinists.path.career-path-block.7",
@@ -8136,7 +7939,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "向更高責任過渡：積累經驗後可負責複雜零件與數控程式設計、帶教新人並參與工藝改進，或轉向工具與模具製造、質量檢測與生產管理方向。"
+              "向更高責任過渡：積累經驗後可負責複雜零件與數控程式設計、帶教新人並參與工藝改進，或轉向工具與模具製造、品質檢測與生產管理方向。"
             ]
           },
           "id": "machinists.path.career-path-block.8",
@@ -8150,15 +7953,11 @@
           "copy_key": "career.item.recruitment-sample",
           "data": {
             "paragraphs": [
-              "常德高新區 2026-05-26 第十八期：湖南特力液壓數控車工 17 人，中專及以上，要求熟悉機床系統、會程式設計、能獨立操機。原報計件 7,000–11,000 元/月。",
-              "北京密雲 2026-04-08 招聘會資料：北京萃取應用技術研究所數控車工 2 人，要求大專。該崗位工資欄為 4,700–9,000，未標計薪週期，不換算為月薪。兩則是歷史樣本，不推全國工資、在招或統一門檻。"
+              "常德高新區 2026-05-26 第十八期：湖南特力液壓數控車工 17 人，中專及以上，要求熟悉機牀系統、會程式設計、能獨立操機。原報計件 7,000–11,000 元/月。",
+              "北京密雲 2026-04-08 招募會資料：北京萃取應用技術研究所數控車工 2 人，要求大專。該職務工資欄為 4,700–9,000，未標計薪週期，不換算為月薪。兩則是歷史樣本，不推全國工資、在招或統一門檻。"
             ]
           },
           "id": "machinists.path.recruitment-sample.1",
-          "source_refs": [
-            "changde-cnc",
-            "miyun-cnc"
-          ],
           "type": "notice"
         },
         {
@@ -8167,36 +7966,36 @@
           "data": {
             "entries": [
               {
-                "id": "exercise-materials",
+                "id": "materials",
                 "values": [
-                  "材料｜完全虛構",
-                  "v1：直徑 20.00±0.05 mm，長度 30.00±0.10 mm，含邊界。三個讀數（直徑、長度）：A 20.03／30.08，B 20.08／29.98，C 19.94／30.12。量具 Q1 只知編號，校準不明。",
-                  "v2 只將直徑改為 20.00±0.10 mm，長度不變。v2 尚未批准，材料、表面要求及實際工藝均未知。"
+                  "題目資料",
+                  "題設直徑上限 25.04 mm、下限 24.96 mm。A 表記 25.02 mm，B 表記 25.07 mm，B 沒填量具序號。"
                 ]
               },
               {
-                "id": "exercise-task",
+                "id": "task",
                 "values": [
-                  "先交四樣",
-                  "列已知和未知、兩版公差範圍與逐件結果、待核清單和一條交接。分別寫紙面比對結果與實際放行狀態。不使用裝置、不編真實程式。"
-                ]
-              },
-              {
-                "id": "exercise-approach",
-                "values": [
-                  "參考答案",
-                  "v1 直徑 19.95–20.05，長度 29.90–30.10 mm。A 兩項在範圍；B 直徑高 0.03 mm；C 直徑低 0.01 mm、長度高 0.02 mm。",
-                  "v2 直徑 19.90–20.10，三件直徑均在範圍；C 長度仍高 0.02 mm。交接：v2 未批准、Q1 校準待核；只記錄題內結果，不作實際放行。"
+                  "任務",
+                  "以題給範圍比對兩張表，記錄應追查欄位。勿操作機臺。"
                 ]
               }
             ]
           },
           "id": "machinists.path.entry-work-sample-data.1",
-          "source_refs": [
-            "source-fermatmind-ai-rubric"
-          ],
-          "title": "M01｜兩版圖紙的紙面核對",
+          "title": "紙面題｜首件表",
           "type": "cards"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "A 在題給範圍；B 超上限且缺量具序號。標記 B 待查並將量測表交檢驗人員複核。"
+            ]
+          },
+          "id": "machinists.path.entry-work-sample-data.2",
+          "title": "紙面樣答",
+          "type": "notice"
         }
       ]
     },
@@ -8225,7 +8024,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "BLS 精確職業 51-4041：2025 年約 288,300 人，2035 年約 291,200 人，增長 1.0%；年均約 26,100 個預測空缺來自增長和替補。與工具與模具製造工分列，也不是中國招聘資料。"
+              "核對交接紀錄的版本、責任與適用範圍。"
             ]
           },
           "id": "machinists.market-signals.market-signal-card.2",
@@ -8253,7 +8052,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "可遷移能力：圖紙與工藝理解、尺寸測量與檢驗、機床設定與操作、數控程式設計、精度問題分析與裝置維護。"
+              "可遷移能力：圖面與工藝理解、尺寸測量與檢驗、機牀設定與操作、數控程式設計、精度問題分析與裝置維護。"
             ]
           },
           "id": "machinists.market-signals.market-signal-card.4",
@@ -8267,7 +8066,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "轉數控機床程式設計師需補目標控制系統、程式校驗、工藝檔案、刀具路徑與首件協同；機床操作經驗不自動授予程式批准權。"
+              "轉數控機牀程式設計師需補目標控制系統、程式校驗、工藝檔案、刀具路徑與首件協同；機牀操作經驗不自動授予程式批准權。"
             ]
           },
           "id": "machinists.market-signals.market-signal-card.5",
@@ -8290,7 +8089,7 @@
           "data": {
             "entries": [
               {
-                "answer": "機械師在車間讀圖、設定機床、加工並量測零件，也可能編寫數控程式。BLS 手冊合述機械師與工具和模具製造工：許多人按常規時間全職工作；部分人上夜班和週末班，部分人每週工作超過 40 小時。具體班次問僱主。",
+                "answer": "機械師在車間讀圖、設定機牀、加工並量測零件，也可能編寫數控程式。BLS 手冊合述機械師與工具和模具製造工：許多人按常規時間全職工作；部分人上夜班和週末班，部分人每週工作超過 40 小時。具體班次問僱主。",
                 "id": "machinists.faq.1",
                 "question": "日常工作和工時如何？",
                 "question_key": "career.faq.machinists.daily-work",
@@ -8301,18 +8100,13 @@
                 ]
               },
               {
-                "answer": "機械師可能操作車床、銑床、磨床或程式設計。比較時看主要交付：是加工並量測零件、編制數控程式，還是製作專用工裝。中國大陸車工與銑工按裝置和工序分列。",
+                "answer": "標明資料由誰提供、哪些欄位待查，以及下次何時由誰確認。",
                 "id": "machinists.faq.2",
-                "question": "這個職業與相鄰職業如何區分？",
-                "question_key": "career.faq.machinists.role-comparison",
-                "source_refs": [
-                  "onet-summary",
-                  "onet-details",
-                  "cn-machining-class"
-                ]
+                "question": "交接時怎樣標記未完成事項？",
+                "question_key": "career.faq.machinists.role-comparison"
               },
               {
-                "answer": "可觀察訊號：能讀懂圖紙與公差、能按基準與工藝排工序、能耐心測量與複核、能遵守安全與裝置規程；O*NET 興趣程式碼 RCI 只描述活動偏好，不能決定勝任或資格。",
+                "answer": "可觀察訊號：能讀懂圖面與公差、能按基準與工藝排工序、能耐心測量與複核、能遵守安全與裝置規程；O*NET 興趣代碼 RCI 只描述活動偏好，不能決定勝任或資格。",
                 "id": "machinists.faq.3",
                 "question": "什麼訊號說明我可能適合？",
                 "question_key": "career.faq.machinists.fit",
@@ -8331,7 +8125,7 @@
                 ]
               },
               {
-                "answer": "必須由人負責的包括：確認圖紙與公差、選擇基準與工序、判定首件與過程檢驗結果、處置偏差與不合格，以及如實記錄加工與檢驗過程。",
+                "answer": "必須由人負責的包括：確認圖面與公差、選擇基準與工序、判定首件與過程檢驗結果、處置偏差與不合格，以及如實記錄加工與檢驗過程。",
                 "id": "machinists.faq.5",
                 "question": "哪些判斷必須由人負責？",
                 "question_key": "career.faq.machinists.human-control",
@@ -8340,37 +8134,36 @@
                 ]
               },
               {
-                "answer": "國家統計局 2025 年全國城鎮製造業年平均工資：非私營單位 113,594 元，私營單位 76,055 元；全國城鎮非私營單位全行業合計為 129,441 元。以上均值不代表機械師的職業工資中位數或起薪。 兩則歷史崗位報價見入行區。",
+                "answer": "表 3 工業及服務業月均 35,067 元、全年均 49.2 萬元；表 5 金屬製品製造業月均 33,929 元、全年均 43.4 萬元。按公表職類比較，月欄、年欄是不同期間。",
                 "id": "machinists.faq.6",
-                "question": "中國大陸薪資證據是什麼？",
+                "question": "臺灣職類薪資調查列了哪些數字？",
                 "question_key": "career.faq.machinists.china-pay",
                 "source_refs": [
-                  "nbs-wages",
-                  "mohrss-wage"
+                  "tw-b1-pay-3",
+                  "tw-b1-pay-5"
                 ]
               },
               {
-                "answer": "2025美國全國51-4041.00年薪第10/25/50/75/90分位為39,200/47,570/58,750/67,700/80,010美元，時薪對應18.85/22.87/28.24/32.55/38.47美元。 中位不是起薪，全國分位不是資歷等級。",
+                "answer": "用同縣市、相近職級和工時比固定給付，另外確認輪值與年終。",
                 "id": "machinists.faq.7",
-                "question": "美國薪資證據是什麼？",
+                "question": "比較錄取待遇時先核對什麼？",
                 "question_key": "career.faq.machinists.us-pay",
                 "source_refs": [
-                  "onet-wages"
+                  "tw-b1-pay-3",
+                  "tw-b1-pay-5"
                 ]
               },
               {
-                "answer": "BLS 的美國機械師單列給出典型入門口徑：高中或同等學歷、無需相關職業工作經驗，隨後接受長期在崗訓練。學徒制是可選路徑。申請前按崗位核裝置、訓練和獨立操作授權。 中國大陸側按崗位、裝置及當地適用規定核。",
+                "answer": "CNC 車牀或銑牀的技術士級別及報考條件以技能檢定公告為準。受訓、機臺授權與防護規範由僱主按作業場域查驗。",
                 "id": "machinists.faq.8",
-                "question": "入行和訓練路徑是什麼？",
+                "question": "臺灣入行與執業資格如何核對？",
                 "question_key": "career.faq.machinists.education-path",
                 "source_refs": [
-                  "bls-ep",
-                  "bls-ooh",
-                  "cn-machining-class"
+                  "tw-b1-law"
                 ]
               },
               {
-                "answer": "主要風險包括機械與刀具傷害、尺寸公差超差、裝夾找正失誤、圖紙與工藝理解偏差以及噪音與危險環境暴露；控制方式是確認圖紙與工藝、按基準裝夾並複核、按規程測量與防護，並在偏差時停止與上報；具體規則按僱主與適用法規核對。",
+                "answer": "主要風險包括機械與刀具傷害、尺寸公差超差、裝夾找正失誤、圖面與工藝理解偏差以及噪音與危險環境暴露；控制方式是確認圖面與工藝、按基準裝夾並複核、按規程測量與防護，並在偏差時停止與上報；具體規則按僱主與適用法規核對。",
                 "id": "machinists.faq.9",
                 "question": "主要風險和控制邊界是什麼？",
                 "question_key": "career.faq.machinists.risk-boundary",
@@ -8380,12 +8173,13 @@
                 ]
               },
               {
-                "answer": "BLS 精確職業 51-4041：2025 年約 288,300 人，2035 年約 291,200 人，增長 1.0%；年均約 26,100 個預測空缺來自增長和替補。與工具與模具製造工分列，也不是中國招聘資料。",
+                "answer": "先對照職類與產業欄頭，再確認統計涵蓋的工作範圍。",
                 "id": "machinists.faq.10",
-                "question": "市場訊號應如何理解？",
+                "question": "勞動部的發表職類怎麼讀？",
                 "question_key": "career.faq.machinists.outlook-transition",
                 "source_refs": [
-                  "bls-ep"
+                  "tw-b1-pay-3",
+                  "tw-b1-pay-5"
                 ]
               },
               {
@@ -8398,10 +8192,14 @@
                 ]
               },
               {
-                "answer": "中國、美國與具體機構口徑的證據分別陳述：工資、就業、資格、安全與 AI 結論不得跨範圍拼接。；機械師頁面提供職業判斷與工藝演練資訊，不替代所在地法律、安全規程或其他專業意見。；任何「證據不足」只表示在有界檢索後未建立安全對應的資料，不使用代理或記憶偽造數字。",
+                "answer": "按縣市和主要任務比較新近職缺，記下任用方式與工時。薪資表未統計職缺數。",
                 "id": "machinists.faq.boundary",
-                "question": "頁面使用邊界是什麼？",
-                "question_key": "career.faq.machinists.boundary"
+                "question": "怎樣判斷當地的職缺情況？",
+                "question_key": "career.faq.machinists.boundary",
+                "source_refs": [
+                  "tw-b1-pay-3",
+                  "tw-b1-pay-5"
+                ]
               }
             ]
           },
@@ -8413,7 +8211,7 @@
           "copy_key": "career.item.boundary-notice",
           "data": {
             "entries": [
-              "中國、美國與具體機構口徑的證據分別陳述：工資、就業、資格、安全與 AI 結論不得跨範圍拼接。",
+              "臺灣數字以本頁勞動部職類薪資表為準。",
               "機械師頁面提供職業判斷與工藝演練資訊，不替代所在地法律、安全規程或其他專業意見。",
               "任何「證據不足」只表示在有界檢索後未建立安全對應的資料，不使用代理或記憶偽造數字。"
             ]
@@ -8435,67 +8233,67 @@
           "data": {
             "entries": [
               {
-                "entity": "机械师",
+                "entity": "機械師",
                 "id": "machinists.navigation.1",
                 "relation": "career.section",
                 "url": "/zh/tests/holland-career-interest-test-riasec"
               },
               {
-                "entity": "机械师",
+                "entity": "機械師",
                 "id": "machinists.navigation.2",
                 "relation": "career.section",
                 "url": "#career-content-profile"
               },
               {
-                "entity": "机械师",
+                "entity": "機械師",
                 "id": "machinists.navigation.3",
                 "relation": "career.section",
                 "url": "#career-content-direction-comparison"
               },
               {
-                "entity": "机械师",
+                "entity": "機械師",
                 "id": "machinists.navigation.4",
                 "relation": "career.section",
                 "url": "#career-content-ai-impact"
               },
               {
-                "entity": "机械师",
+                "entity": "機械師",
                 "id": "machinists.navigation.5",
                 "relation": "career.section",
                 "url": "#career-content-china-salary"
               },
               {
-                "entity": "机械师",
+                "entity": "機械師",
                 "id": "machinists.navigation.6",
                 "relation": "career.section",
                 "url": "#career-content-us-salary"
               },
               {
-                "entity": "机械师",
+                "entity": "機械師",
                 "id": "machinists.navigation.7",
                 "relation": "career.section",
                 "url": "#career-content-fit"
               },
               {
-                "entity": "机械师",
+                "entity": "機械師",
                 "id": "machinists.navigation.8",
                 "relation": "career.section",
                 "url": "#career-content-risk"
               },
               {
-                "entity": "机械师",
+                "entity": "機械師",
                 "id": "machinists.navigation.9",
                 "relation": "career.section",
                 "url": "#career-content-path"
               },
               {
-                "entity": "机械师",
+                "entity": "機械師",
                 "id": "machinists.navigation.10",
                 "relation": "career.section",
                 "url": "#career-content-market-signals"
               },
               {
-                "entity": "机械师",
+                "entity": "機械師",
                 "id": "machinists.navigation.11",
                 "relation": "career.section",
                 "url": "#career-content-sources"
@@ -8521,12 +8319,12 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "提供 51-4041.00 的職業身份、官方描述、興趣程式碼、Job Zone、技能與知識。",
+                  "提供 51-4041.00 的職業身分、官方描述、興趣代碼、Job Zone、技能與知識。",
                   "該頁工資與就業資料為本職業（51-4041.00）口徑。"
                 ],
                 "evidence_type": "official occupation summary",
                 "id": "onet-summary",
-                "limitation": "僅用於 51-4041.00 與美國市場；不建立中國對映。",
+                "limitation": "核對交接紀錄的版本、責任與適用範圍。",
                 "market": "美國",
                 "name": "O*NET 51-4041.00 機械師（摘要）",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
@@ -8553,12 +8351,12 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "提供計算尺寸公差、加工零件、測量檢驗、設定與操作機床、編寫數控程式、閱讀圖紙、監控進給與轉速、維護機床、裝配與找正夾具等任務清單。",
-                  "任務樣本不代表每個崗位執行全部任務。"
+                  "提供計算尺寸公差、加工零件、測量檢驗、設定與操作機牀、編寫數控程式、閱讀圖面、監控進給與轉速、維護機牀、裝配與找正夾具等任務清單。",
+                  "任務樣本不代表每個職務執行全部任務。"
                 ],
                 "evidence_type": "official occupation task list",
                 "id": "onet-tasks",
-                "limitation": "任務樣本不代表每個崗位執行全部任務；不建立中國對映。",
+                "limitation": "核對交接紀錄的版本、責任與適用範圍。",
                 "market": "美國",
                 "name": "O*NET 51-4041.00 任務（Tasks）",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
@@ -8570,11 +8368,11 @@
                 "accessed_at": "2026-09-25",
                 "details": [
                   "描述防護裝備使用、手部操作、精確性要求、站立、裝置節拍、時間壓力、危險裝置與噪音等情境。",
-                  "美國工作情境不替代中國法律與僱主規程。"
+                  "核對交接紀錄的版本、責任與適用範圍。"
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "onet-context",
-                "limitation": "美國工作情境不替代中國法律與僱主規程。",
+                "limitation": "核對交接紀錄的版本、責任與適用範圍。",
                 "market": "美國",
                 "name": "O*NET 51-4041.00 工作情境（Work Context）",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
@@ -8601,7 +8399,7 @@
               {
                 "accessed_at": "2026-10-02",
                 "details": [
-                  "BLS 精確職業 51-4041：2025 年約 288,300 人，2035 年約 291,200 人，增長 1.0%；年均約 26,100 個預測空缺來自增長和替補。與工具與模具製造工分列，也不是中國招聘資料。",
+                  "核對交接紀錄的版本、責任與適用範圍。",
                   "預測不是錄用保證。"
                 ],
                 "evidence_type": "official employment data",
@@ -8638,7 +8436,7 @@
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "onet-education",
-                "limitation": "教育分佈不等於每個僱主的硬性要求；不建立中國對映。",
+                "limitation": "核對交接紀錄的版本、責任與適用範圍。",
                 "market": "美國",
                 "name": "O*NET 51-4041.00 教育與職業準備",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
@@ -8666,7 +8464,7 @@
                 "accessed_at": "2026-09-25",
                 "details": [
                   "按任務層面評估生成式 AI 的職業暴露，用於任務級討論。",
-                  "暴露指數不等於採用率、崗位結果或錄用機率。"
+                  "暴露指數不等於採用率、職務結果或錄用機率。"
                 ],
                 "evidence_type": "official research report",
                 "id": "ilo-genai",
@@ -8677,38 +8475,6 @@
                 "publisher": "International Labour Organization",
                 "scope": "market_signal",
                 "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
-              },
-              {
-                "accessed_at": "2026-09-25",
-                "details": [
-                  "提供城鎮非私營與私營單位分行業門類年平均工資，用於核對中國工資公開口徑。",
-                  "行業平均不是職業中位數，且不含個體工商戶與自由職業者。"
-                ],
-                "evidence_type": "official industry wage statistics",
-                "id": "nbs-wages",
-                "limitation": "行業平均不是職業中位數，且不含個體工商戶與自由職業者；未建立與精確職業對應的全國工資分佈。",
-                "market": "中國大陸全國口徑",
-                "name": "2025年城鎮單位就業人員年平均工資情況",
-                "period": "2025 年度工資；釋出 2026-05-15；查閱 2026-09-25",
-                "publisher": "國家統計局",
-                "scope": "industry_proxy",
-                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
-              },
-              {
-                "accessed_at": "2026-09-25",
-                "details": [
-                  "人力資源和社會保障部企業薪酬調查資訊，按職業/崗位分類的薪酬查詢入口。",
-                  "覆蓋城鎮企業，不含機關事業單位；本頁未取得與 51-4041.00 精確對應的條目。"
-                ],
-                "evidence_type": "official enterprise wage survey",
-                "id": "mohrss-wage",
-                "limitation": "覆蓋城鎮企業，不含機關事業單位；本頁未取得與本職業精確對應的條目，不作為全國中位數。",
-                "market": "中國大陸城鎮企業",
-                "name": "企業薪酬調查資訊（2024年）",
-                "period": "2024 年度；釋出 2025-06；查閱 2026-09-25",
-                "publisher": "人力資源和社會保障部",
-                "scope": "parent_occupation_proxy",
-                "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/laodongguanxi_/fwyd/202506/t20250627_544623.html"
               },
               {
                 "accessed_at": "2026-09-25",
@@ -8733,22 +8499,22 @@
                 ],
                 "evidence_type": "official safety standard",
                 "id": "osha-energy-control",
-                "limitation": "排除和例外另核，不覆蓋所有正常生產或中國，不代完整機床規程",
+                "limitation": "核對交接紀錄的版本、責任與適用範圍。",
                 "market": "美國",
                 "name": "OSHA1910.147 Control of hazardous energy",
-                "period": "當前，2026-10-11核查",
+                "period": "當前，2026-10-11覈查",
                 "publisher": "OSHA",
                 "scope": "美國受覆蓋裝置維修",
                 "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147"
               },
               {
                 "details": [
-                  "只核虛構讀數和交接。"
+                  "只核合成讀數和交接。"
                 ],
-                "evidence_type": "虛構紙面練習",
+                "evidence_type": "合成紙面練習",
                 "id": "source-fermatmind-ai-rubric",
-                "limitation": "不提供 AI 替代率或機床授權。",
-                "name": "FermatMind M01 虛構紙面練習",
+                "limitation": "不提供 AI 替代率或機牀授權。",
+                "name": "FermatMind M01 合成紙面練習",
                 "period": "2026-10-18",
                 "publisher": "FermatMind / 費馬測試",
                 "scope": "editorial_synthesis",
@@ -8757,11 +8523,11 @@
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "BLS 精確職業 51-4041：2025 年約 288,300 人，2035 年約 291,200 人，增長 1.0%；年均約 26,100 個預測空缺來自增長和替補。與工具與模具製造工分列，也不是中國招聘資料。"
+                  "核對交接紀錄的版本、責任與適用範圍。"
                 ],
                 "evidence_type": "official occupation detail",
                 "id": "bls-ep",
-                "limitation": "BLS 精確職業 51-4041：2025 年約 288,300 人，2035 年約 291,200 人，增長 1.0%；年均約 26,100 個預測空缺來自增長和替補。與工具與模具製造工分列，也不是中國招聘資料。",
+                "limitation": "核對交接紀錄的版本、責任與適用範圍。",
                 "market": "美國",
                 "name": "BLS 51-4041 職業預測",
                 "period": "2025–2035",
@@ -8787,62 +8553,51 @@
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "中國大陸職業大典分列車工（6-18-01-01）和銑工（6-18-01-02），分別按車床與銑床加工任務劃分，都可包括數控工種。美國 Machinists 51-4041 範圍更寬，崗位內容按實際裝置和工序核。"
-                ],
-                "evidence_type": "official occupation detail",
-                "id": "cn-machining-class",
-                "limitation": "中國大陸職業大典分列車工（6-18-01-01）和銑工（6-18-01-02），分別按車床與銑床加工任務劃分，都可包括數控工種。美國 Machinists 51-4041 範圍更寬，崗位內容按實際裝置和工序核。",
-                "market": "中國大陸",
-                "name": "《中華人民共和國職業分類大典（2022年版）》",
-                "period": "2022",
-                "publisher": "人社部等；廣元市人社局轉載 / MOHRSS et al., Guangyuan HRSS republication",
-                "scope": "exact",
-                "url": "https://srsj.cngy.gov.cn/Files/UploadFile/SiteFile/20160720104022026/2026/04/14/8a8384d8e7d34d90b1a8e191a4f585cb.pdf"
-              },
-              {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "常德高新區 2026-05-26 第十八期：湖南特力液壓數控車工 17 人，中專及以上，要求熟悉機床系統、會程式設計、能獨立操機。原報計件 7,000–11,000 元/月。"
-                ],
-                "evidence_type": "official occupation detail",
-                "id": "changde-cnc",
-                "limitation": "常德高新區 2026-05-26 第十八期：湖南特力液壓數控車工 17 人，中專及以上，要求熟悉機床系統、會程式設計、能獨立操機。原報計件 7,000–11,000 元/月。",
-                "market": "中國大陸",
-                "name": "常德高新區 2026 第十八期招聘",
-                "period": "2026-05-26",
-                "publisher": "常德高新區 / Changde High-Tech Zone",
-                "scope": "recruitment_proxy",
-                "url": "https://cdgxq.changde.gov.cn/slzq/gxdt__xxyw/gzdt/content_78204507"
-              },
-              {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "北京密雲 2026-04-08 招聘會資料：北京萃取應用技術研究所數控車工 2 人，要求大專。該崗位工資欄為 4,700–9,000，未標計薪週期，不換算為月薪。兩則是歷史樣本，不推全國工資、在招或統一門檻。"
-                ],
-                "evidence_type": "official occupation detail",
-                "id": "miyun-cnc",
-                "limitation": "北京密雲 2026-04-08 招聘會資料：北京萃取應用技術研究所數控車工 2 人，要求大專。該崗位工資欄為 4,700–9,000，未標計薪週期，不換算為月薪。兩則是歷史樣本，不推全國工資、在招或統一門檻。",
-                "market": "中國大陸",
-                "name": "密雲 2026-04-08 招聘會",
-                "period": "2026-04-08",
-                "publisher": "北京市密雲區人社局 / Miyun District HRSS",
-                "scope": "recruitment_proxy",
-                "url": "https://www.bjmy.gov.cn/zwgk/jy1/202604/t20260401_536390.html"
-              },
-              {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "美國機械防護要求，不是車間操作教學或中國法規。"
+                  "依臺灣主管機關與任用單位核對實際工作範圍。"
                 ],
                 "evidence_type": "official occupation detail",
                 "id": "osha-guarding",
-                "limitation": "美國機械防護要求，不是車間操作教學或中國法規。",
+                "limitation": "依臺灣主管機關與任用單位核對實際工作範圍。",
                 "market": "美國",
                 "name": "美國 OSHA 1910.212 機械防護",
                 "period": "Accessed 2026-11-09",
                 "publisher": "U.S. OSHA",
                 "scope": "contextual",
                 "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.212"
+              },
+              {
+                "details": [
+                  "114 年 7 月平均經常性薪資；113 年全年平均薪資所得"
+                ],
+                "id": "tw-b1-pay-3",
+                "name": "勞動部職類別薪資調查表 3｜工業及服務業",
+                "url": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods"
+              },
+              {
+                "details": [
+                  "114 年 7 月平均經常性薪資；113 年全年平均薪資所得"
+                ],
+                "id": "tw-b1-pay-5",
+                "name": "勞動部職類別薪資調查表 5｜金屬製品製造業",
+                "url": "https://statdb.mol.gov.tw/html/s3/svy14/1435005.ods"
+              },
+              {
+                "details": [],
+                "id": "tw-b1-class",
+                "name": "主計總處｜職業標準分類",
+                "url": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf"
+              },
+              {
+                "details": [],
+                "id": "tw-b1-law",
+                "name": "職業安全衛生設施規則",
+                "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009"
+              },
+              {
+                "details": [],
+                "id": "tw-b2-extra",
+                "name": "勞動部技能檢定中心",
+                "url": "https://www.wdasec.gov.tw/"
               }
             ]
           },
@@ -8897,7 +8652,7 @@
         ],
         "evidence_note": "相鄰關係只用於方向比較，不代表自動轉崗或資格互認。",
         "heading": "相鄰職業比較",
-        "intro": "以下按真實工作物件、核心交付與責任邊界比較機械師及其相鄰崗位，不按標題互換資格。",
+        "intro": "以下按真實工作對象、核心交付與責任邊界比較機械師及其相鄰職務，不按標題互換資格。",
         "rows": [
           {
             "关键区别": "負責數控程式設計與工藝檔案。",
@@ -8908,7 +8663,7 @@
               "copy_key": "career.item.adjacent-career-comparison-table",
               "type": "prose"
             },
-            "职业方向": "數控機床程式設計師"
+            "职业方向": "數控機牀程式設計師"
           },
           {
             "关键区别": "負責工裝、模具與專用工具。",
@@ -8922,7 +8677,7 @@
             "职业方向": "工具和模具製造工"
           },
           {
-            "关键区别": "車床常加工迴轉表面；銑床可加工平面與溝槽。",
+            "关键区别": "車牀常加工迴轉表面；銑牀可加工平面與溝槽。",
             "更适合什么选择": "看你想練哪類裝置、裝夾方法和檢驗任務。",
             "核心工作与产出": {
               "$item": "machinists.direction-comparison.adjacent-career-comparison-table.4",
@@ -8930,7 +8685,7 @@
               "copy_key": "career.item.adjacent-career-comparison-table",
               "type": "prose"
             },
-            "职业方向": "中國大陸車工與銑工"
+            "职业方向": "臺灣職務與資料"
           },
           {
             "关键区别": "負責焊接與連線工藝。",
@@ -9049,7 +8804,7 @@
         },
         "evidence_rows": [
           {
-            "使用限制": "為本職業美國口徑；不含中國資料。",
+            "使用限制": "核對交接紀錄的版本、責任與適用範圍。",
             "来源": {
               "$source": "onet-summary",
               "block": "source-register",
@@ -9057,8 +8812,8 @@
               "field": "name",
               "item": "machinists.source-register.published.1"
             },
-            "研究对象": "51-4041.00 的身份與範圍",
-            "结论": "支援身份與任務邊界",
+            "研究对象": "51-4041.00 的身分與範圍",
+            "结论": "支援身分與任務邊界",
             "链接": {
               "$source": "onet-summary",
               "block": "source-register",
@@ -9122,13 +8877,13 @@
             "概念": "採用條件"
           },
           {
-            "含义": "沒有職業級崗位結果研究就不推導裁員時間、編制變化或錄用機率。",
-            "概念": "崗位結果"
+            "含义": "沒有職業級職務結果研究就不推導裁員時間、編制變化或錄用機率。",
+            "概念": "職務結果"
           }
         ],
         "questions": [
           {
-            "回答": "任務暴露與採用、崗位結果是不同測量物件，不能據此推導裁撤日期。",
+            "回答": "任務暴露與採用、職務結果是不同測量物件，不能據此推導裁撤日期。",
             "来源": {
               "$source": "onet-context",
               "block": "source-register",
@@ -9146,7 +8901,7 @@
             "问题": "AI 會取代機械師嗎？"
           },
           {
-            "回答": "編輯試驗候選：只在虛構尺寸與檢驗記錄上做整理核驗，CAM與路徑工具不等於生成式AI採用。真實程式、裝夾、刀具路徑、首件和精度處置須由授權人員依據機床工藝複核；本頁M01不生成真實切削程式。",
+            "回答": "編輯試驗候選：只在合成尺寸與檢驗記錄上做整理核驗，CAM與路徑工具不等於生成式AI採用。真實程式、裝夾、刀具路徑、首件和精度處置須由授權人員依據機牀工藝複核；本頁M01不生成真實切削程式。",
             "来源": {
               "$source": "onet-details",
               "block": "source-register",
@@ -9164,7 +8919,7 @@
             "问题": "數字化工具可在哪些步驟做受控試驗？"
           },
           {
-            "回答": "證據不足：本輪未取得該職業AI採用率、節省工時或因果就業研究。",
+            "回答": "資料範圍：本輪未取得該職業AI採用率、節省工時或因果就業研究。",
             "来源": {
               "$source": "onet-details",
               "block": "source-register",
@@ -9179,7 +8934,7 @@
               "field": "url",
               "item": "machinists.source-register.published.1"
             },
-            "问题": "本頁有采用率資料嗎？"
+            "问题": "本頁有採用率資料嗎？"
           }
         ],
         "responsibility_intro": {
@@ -9191,7 +8946,7 @@
         "responsibility_steps": [
           {
             "步骤": "核對輸入",
-            "说明": "確認圖紙、公差與工藝要求。"
+            "说明": "確認圖面、公差與工藝要求。"
           },
           {
             "步骤": "限定任務",
@@ -9225,7 +8980,7 @@
         ],
         "task_rows": [
           {
-            "人的控制点": "核對圖紙、公差與工藝可行性。",
+            "人的控制点": "核對圖面、公差與工藝可行性。",
             "任务": "確定工藝與編寫數控程式",
             "工作方向": "工藝與程式設計",
             "当前变化": {
@@ -9242,7 +8997,7 @@
               "copy_key": "career.item.ai-impact-table",
               "type": "prose"
             },
-            "任务": "裝夾找正與機床加工",
+            "任务": "裝夾找正與機牀加工",
             "工作方向": "裝夾與加工",
             "当前变化": "可能輔助路徑最佳化"
           },
@@ -9253,8 +9008,8 @@
             "当前变化": "不作自動決定"
           },
           {
-            "人的控制点": "由工藝與質量負責人確認。",
-            "任务": "維護機床並記錄資料",
+            "人的控制点": "由工藝與品質負責人確認。",
+            "任务": "維護機牀並記錄資料",
             "工作方向": "維護與記錄",
             "当前变化": "可能輔助彙總"
           }
@@ -9385,24 +9140,22 @@
         }
       ],
       "breadcrumb": {
-        "label": {
-          "$subject": "name"
-        },
+        "label": "機械加工技術員",
         "slug": {
           "$subject": "canonical_slug"
         }
       },
       "career_ai_description_block": {
         "body": [
-          "編輯試驗候選：只在虛構尺寸與檢驗記錄上做整理核驗，CAM與路徑工具不等於生成式AI採用。真實程式、裝夾、刀具路徑、首件和精度處置須由授權人員依據機床工藝複核；本頁M01不生成真實切削程式。"
+          "編輯試驗候選：只在合成尺寸與檢驗記錄上做整理核驗，CAM與路徑工具不等於生成式AI採用。真實程式、裝夾、刀具路徑、首件和精度處置須由授權人員依據機牀工藝複核；本頁M01不生成真實切削程式。"
         ],
-        "heading": "機械師的工作物件與 AI 邊界"
+        "heading": "機械師的工作對象與 AI 邊界"
       },
       "career_path_block": {
         "boundary": "三路線為編輯目標非固定晉升：機加工、數控程式設計和工具模具工藝分別補資格與授權；紙面M01不證明真實加工能力。",
         "competence_ladder": [
           {
-            "description": "確認圖紙、公差與工藝要求。",
+            "description": "確認圖面、公差與工藝要求。",
             "stage": "核對輸入"
           },
           {
@@ -9418,13 +9171,8 @@
             "stage": "責任擴展"
           }
         ],
-        "direct_answer": {
-          "$item": "machinists.path.career-path-block.2",
-          "block": "path",
-          "copy_key": "career.item.career-path-block",
-          "type": "prose"
-        },
-        "entry_heading": "入行前試做和崗位核對",
+        "direct_answer": "先向用人單位確認入行職務的督導與核決範圍。",
+        "entry_heading": "入行練習和職務資格",
         "heading": {
           "$item": "machinists.path.career-path-block.1",
           "block": "path",
@@ -9432,129 +9180,36 @@
           "type": "prose"
         },
         "locale_requirements": {
-          "credential_boundary": {
-            "$item": "machinists.path.career-path-block.4",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          },
-          "jurisdiction": "美國學徒/職校與在崗培訓；中國大陸按僱主與法規要求核對",
-          "summary": {
-            "$item": "machinists.path.career-path-block.3",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          }
+          "credential_boundary": "CNC 車牀或銑牀的技術士級別及報考條件以技能檢定公告為準。受訓、機臺授權與防護規範由僱主按作業場域查驗。",
+          "jurisdiction": "臺灣",
+          "summary": "依職缺與適用規章核對。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "machinists.source-register.published.1"
-            },
-            "id": "machinists.display.source.onet-summary",
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "machinists.source-register.published.1"
-            },
-            "scope": "身份與範圍；工資就業為本職業口徑。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+            "id": "tw-b1-pay-3",
+            "label": "勞動部職類別薪資調查表 3｜工業及服務業"
           },
           {
-            "href": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "machinists.source-register.published.1"
-            },
-            "id": "machinists.display.source.onet-education",
-            "label": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "machinists.source-register.published.1"
-            },
-            "scope": "教育與職業準備；不等於統一學歷門檻。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435005.ods",
+            "id": "tw-b1-pay-5",
+            "label": "勞動部職類別薪資調查表 5｜金屬製品製造業"
           },
           {
-            "href": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "machinists.source-register.published.1"
-            },
-            "id": "machinists.display.source.onet-cert",
-            "label": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "machinists.source-register.published.1"
-            },
-            "scope": "認證查詢入口；不等於裝置操作授權。"
+            "href": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf",
+            "id": "tw-b1-class",
+            "label": "主計總處｜職業標準分類"
           },
           {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "machinists.source-register.published.1"
-            },
-            "id": "machinists.display.source.onet-trends",
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "machinists.source-register.published.1"
-            },
-            "scope": "就業規模與預測；不含個人錄用機率。"
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+            "id": "tw-b1-law",
+            "label": "職業安全衛生設施規則"
           },
           {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "machinists.source-register.published.1"
-            },
-            "id": "machinists.display.source.nbs-wages",
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "machinists.source-register.published.1"
-            },
-            "scope": "中國行業工資口徑；不等於本職業精確工資。"
-          },
-          {
-            "href": "https://srsj.cngy.gov.cn/Files/UploadFile/SiteFile/20160720104022026/2026/04/14/8a8384d8e7d34d90b1a8e191a4f585cb.pdf",
-            "id": "cn-machining-class",
-            "label": "大陸車工與銑工分類",
-            "scope": "中國大陸職業大典分列車工（6-18-01-01）和銑工（6-18-01-02），分別按車床與銑床加工任務劃分，都可包括數控工種。美國 Machinists 51-4041 範圍更寬，崗位內容按實際裝置和工序核。"
-          },
-          {
-            "href": "https://cdgxq.changde.gov.cn/slzq/gxdt__xxyw/gzdt/content_78204507",
-            "id": "changde-cnc",
-            "label": "常德招聘原公告",
-            "scope": "常德高新區 2026-05-26 第十八期：湖南特力液壓數控車工 17 人，中專及以上，要求熟悉機床系統、會程式設計、能獨立操機。原報計件 7,000–11,000 元/月。"
-          },
-          {
-            "href": "https://www.bjmy.gov.cn/zwgk/jy1/202604/t20260401_536390.html",
-            "id": "miyun-cnc",
-            "label": "密雲招聘原公告",
-            "scope": "北京密雲 2026-04-08 招聘會資料：北京萃取應用技術研究所數控車工 2 人，要求大專。該崗位工資欄為 4,700–9,000，未標計薪週期，不換算為月薪。兩則是歷史樣本，不推全國工資、在招或統一門檻。"
+            "href": "https://www.wdasec.gov.tw/",
+            "id": "tw-b2-extra",
+            "label": "勞動部技能檢定中心"
           }
         ],
         "tracks": [
@@ -9584,7 +9239,7 @@
                 "role": "學徒/受訓者"
               },
               {
-                "credentials": "按崗位與裝置要求核驗。",
+                "credentials": "按職務與裝置要求核驗。",
                 "next_moves": {
                   "$item": "machinists.path.career-path-block.8",
                   "block": "path",
@@ -9616,14 +9271,14 @@
             "id": "track-1",
             "stages": [
               {
-                "credentials": "按崗位要求核驗。",
+                "credentials": "按職務要求核驗。",
                 "next_moves": "補足數控與程式設計基礎。",
                 "readiness_evidence": "保留加工與檢驗記錄。",
-                "responsibility": "在監督下運算元控機床。",
+                "responsibility": "在監督下運算元控機牀。",
                 "role": "數控操作員"
               },
               {
-                "credentials": "按崗位與企業要求核驗。",
+                "credentials": "按職務與企業要求核驗。",
                 "next_moves": "補足工藝與建模知識。",
                 "readiness_evidence": "保留程式與首件記錄。",
                 "responsibility": "獨立編寫與最佳化程式。",
@@ -9652,12 +9307,12 @@
               {
                 "credentials": "目標工裝工藝與安全訓練核",
                 "next_moves": "補模具結構、裝配及精密計量",
-                "readiness_evidence": "圖紙版本、尺寸原值與學習記錄",
-                "responsibility": "在監督下核工裝圖紙、材料與檢驗記錄",
+                "readiness_evidence": "圖面版本、尺寸原值與學習記錄",
+                "responsibility": "在監督下核工裝圖面、材料與檢驗記錄",
                 "role": "工具模具助理"
               },
               {
-                "credentials": "目標機床和檢驗籤認許可權核",
+                "credentials": "目標機牀和檢驗籤認許可權核",
                 "next_moves": "補複雜模具修配與試模",
                 "readiness_evidence": "工裝製造、配合檢驗與試用記錄",
                 "responsibility": "在授權內加工裝配工裝並驗證配合",
@@ -9672,9 +9327,9 @@
               },
               {
                 "credentials": "企業工裝製造任用核",
-                "next_moves": "補跨工藝協同與質量改進",
-                "readiness_evidence": "計劃、工裝變更、質量復盤與帶教記錄",
-                "responsibility": "組織工裝製造修配計劃和質量複核",
+                "next_moves": "補跨工藝協同與品質改進",
+                "readiness_evidence": "計劃、工裝變更、品質復盤與帶教記錄",
+                "responsibility": "組織工裝製造修配計劃和品質複核",
                 "role": "工具模具製造負責人"
               }
             ],
@@ -9739,13 +9394,13 @@
                   "alternate_value": null,
                   "label": "步驟一",
                   "secondary_value": null,
-                  "value": "讀懂圖紙並確定工藝"
+                  "value": "讀懂圖面並確定工藝"
                 },
                 {
                   "alternate_value": null,
                   "label": "步驟二",
                   "secondary_value": null,
-                  "value": "裝夾找正並設定機床"
+                  "value": "裝夾找正並設定機牀"
                 },
                 {
                   "alternate_value": null,
@@ -9775,7 +9430,7 @@
             }
           },
           {
-            "answer": "BLS 的美國機械師單列給出典型入門口徑：高中或同等學歷、無需相關職業工作經驗，隨後接受長期在崗訓練。學徒制是可選路徑。申請前按崗位核裝置、訓練和獨立操作授權。",
+            "answer": "BLS 的美國機械師單列給出典型入門口徑：高中或同等學歷、無需相關職業工作經驗，隨後接受長期在崗訓練。學徒制是可選路徑。申請前按職務核裝置、訓練和獨立操作授權。",
             "key": "qa1",
             "question": "資格邊界是什麼？",
             "table": {
@@ -9784,7 +9439,7 @@
                   "alternate_value": null,
                   "label": "邊界",
                   "secondary_value": null,
-                  "value": "按崗位與安全規程核驗"
+                  "value": "按職務與安全規程核驗"
                 },
                 {
                   "alternate_value": null,
@@ -9808,7 +9463,7 @@
                   "alternate_value": null,
                   "label": "責任",
                   "secondary_value": null,
-                  "value": "由工藝與質量負責人確認"
+                  "value": "由工藝與品質負責人確認"
                 },
                 {
                   "alternate_value": null,
@@ -9823,7 +9478,7 @@
         "schema_version": "career.quick_answers.v1"
       },
       "career_risk_cards": {
-        "boundary": "最終工藝與質量處置由僱主規程、裝置要求與適用法規確定；本頁不替代安全規程或專業意見。",
+        "boundary": "最終工藝與品質處置由僱主規程、裝置要求與適用法規確定；本頁不替代安全規程或專業意見。",
         "context_links": [
           {
             "href": "#career-visual-group-risk",
@@ -9835,7 +9490,7 @@
         "heading": "機械師的工作風險與邊界",
         "risks": [
           {
-            "affected_roles": "機床操作崗位",
+            "affected_roles": "機牀操作職務",
             "consequence": "可能造成機械與刀具傷害。",
             "evidence_refs": [
               "osha-guarding"
@@ -9851,14 +9506,14 @@
             }
           },
           {
-            "affected_roles": "加工與檢驗崗位",
+            "affected_roles": "加工與檢驗職務",
             "consequence": "可能導致尺寸超差與報廢。",
             "evidence_refs": [
               "machinists.display.source.onet-tasks"
             ],
             "id": "risk-2",
             "mitigation": "核對基準、首件檢驗後再加工。",
-            "scenario": "未核對基準與引數即加工時。",
+            "scenario": "未核對基準與參數即加工時。",
             "title": {
               "$item": "machinists.risk.career-risk-cards.2",
               "block": "risk",
@@ -9867,7 +9522,7 @@
             }
           },
           {
-            "affected_roles": "裝夾與加工崗位",
+            "affected_roles": "裝夾與加工職務",
             "consequence": "可能造成偏差與安全隱患。",
             "evidence_refs": [
               "machinists.display.source.onet-tasks"
@@ -9883,14 +9538,14 @@
             }
           },
           {
-            "affected_roles": "工藝與程式設計崗位",
+            "affected_roles": "工藝與程式設計職務",
             "consequence": "可能批次加工錯誤。",
             "evidence_refs": [
               "machinists.display.source.onet-tasks"
             ],
             "id": "risk-4",
             "mitigation": "讀圖複核並與工藝確認。",
-            "scenario": "圖紙或工藝理解偏差時。",
+            "scenario": "圖面或工藝理解偏差時。",
             "title": {
               "$item": "machinists.risk.career-risk-cards.4",
               "block": "risk",
@@ -9899,7 +9554,7 @@
             }
           },
           {
-            "affected_roles": "現場作業崗位",
+            "affected_roles": "現場作業職務",
             "consequence": "可能造成人身傷害。",
             "evidence_refs": [
               "machinists.display.source.onet-context"
@@ -9915,7 +9570,7 @@
             }
           },
           {
-            "affected_roles": "機床操作崗位",
+            "affected_roles": "機牀操作職務",
             "consequence": "可能造成批次廢品與安全問題。",
             "evidence_refs": [
               "osha-energy-control",
@@ -9930,258 +9585,109 @@
         "schema_version": "career.work_risk.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "machinists.source-register.published.1"
-            },
-            "id": "machinists.display.source.onet-tasks",
-            "label": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "machinists.source-register.published.1"
-            },
-            "scope": "任務清單；僅用於提出風險假設。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+            "id": "tw-b1-pay-3",
+            "label": "勞動部職類別薪資調查表 3｜工業及服務業"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "machinists.source-register.published.1"
-            },
-            "id": "machinists.display.source.onet-details",
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "machinists.source-register.published.1"
-            },
-            "scope": "任務與工作情境；僅用於提出風險假設。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435005.ods",
+            "id": "tw-b1-pay-5",
+            "label": "勞動部職類別薪資調查表 5｜金屬製品製造業"
           },
           {
-            "href": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "machinists.source-register.published.1"
-            },
-            "id": "machinists.display.source.onet-context",
-            "label": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "machinists.source-register.published.1"
-            },
-            "scope": "工作情境；僅用於提出風險假設。"
+            "href": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf",
+            "id": "tw-b1-class",
+            "label": "主計總處｜職業標準分類"
           },
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "machinists.source-register.published.1"
-            },
-            "id": "machinists.display.source.onet-summary",
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "machinists.source-register.published.1"
-            },
-            "scope": "身份與範圍；不替代安全規程。"
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+            "id": "tw-b1-law",
+            "label": "職業安全衛生設施規則"
           },
           {
-            "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.212",
-            "id": "osha-guarding",
-            "label": "美國 OSHA 機械防護",
-            "scope": "限美國適用場所；核實際裝置和場地規則。"
-          },
-          {
-            "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147",
-            "id": "osha-energy-control",
-            "label": "美國 OSHA 危險能源控制",
-            "scope": "限該標準覆蓋且有意外啟動或儲能釋放危險的維修維護。"
+            "href": "https://www.wdasec.gov.tw/",
+            "id": "tw-b2-extra",
+            "label": "勞動部技能檢定中心"
           }
         ]
       },
       "career_snapshot_primary_locale": {
+        "callout": "發表職類可能涵蓋多種工作；比較錄取待遇時另核職級與工時。",
         "salary": {
           "bls_table": [
             {
-              "指标": "中國大陸職業工資",
-              "数值": "證據不足：所核資料未取得",
-              "说明": "本輪國家統計局行業資料未建立本職業單列對應；不表示所有公開渠道均無資料。"
+              "fact_ref": "tw-pay-b1-3",
+              "指标": "表 3｜工業及服務業",
+              "数值": "每月 35,067 元；全年 49.2 萬元",
+              "说明": "金屬工具機設定及操作人員，月底全時受僱 124,428 人。"
             },
             {
-              "指标": "中國大陸行業代理",
-              "数值": "見行業表",
-              "说明": "製造業為寬行業代理，不等於本職業工資。"
-            },
-            {
-              "指标": "美國職業統計",
-              "数值": "見美國工資表",
-              "说明": "為本職業 51-4041.00 口徑，不能跨市場拼接。"
+              "fact_ref": "tw-pay-b1-5",
+              "指标": "表 5｜金屬製品製造業",
+              "数值": "每月 33,929 元；全年 43.4 萬元",
+              "说明": "金屬工具機設定及操作人員，月底全時受僱 51,062 人。"
             }
           ],
-          "china_ai_row": {
-            "$item": "machinists.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "machinists.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
+          "china_ai_row": "公表未分列工具對待遇的影響。",
+          "china_class_row": "金屬工具機設定及操作人員",
           "china_edu_table": [
             {
-              "学历段": "不單獨統計",
-              "岗位方向": "按僱主與崗位聘任",
-              "说明": "國家統計局工資統計按行業與登記註冊型別，不按本職業學歷分檔。"
+              "学历段": "準備",
+              "岗位方向": "職務規範",
+              "说明": "先核對招募條件及應備文件。"
             },
             {
-              "学历段": "不單獨統計",
-              "岗位方向": "按僱主與崗位聘任",
-              "说明": "國家統計局工資統計按行業與登記註冊型別，不按本職業學歷分檔。"
+              "学历段": "入門",
+              "岗位方向": "訓練",
+              "说明": "問清楚哪些工作有人督導。"
             },
             {
-              "学历段": "不單獨統計",
-              "岗位方向": "按僱主與崗位聘任",
-              "说明": "國家統計局工資統計按行業與登記註冊型別，不按本職業學歷分檔。"
+              "学历段": "在職",
+              "岗位方向": "交接",
+              "说明": "要能讀回操作紀錄與審定版本。"
             },
             {
-              "学历段": "不單獨統計",
-              "岗位方向": "按僱主與崗位聘任",
-              "说明": "國家統計局工資統計按行業與登記註冊型別，不按本職業學歷分檔。"
+              "学历段": "進階",
+              "岗位方向": "複核",
+              "说明": "適用執業資格依案另行核對。"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "製造業（非私營）",
-              "需求": "113,594 元/年"
+              "行业": "全體工業及服務業",
+              "需求": "可看錶 3 的發表職類。"
             },
             {
-              "行业": "製造業（私營）",
-              "需求": "76,055 元/年"
+              "行业": "金屬製品製造業",
+              "需求": "比對表 5 的對應職類。"
             },
             {
-              "行业": "全國城鎮非私營單位（全行業合計）",
-              "需求": "129,441 元/年"
+              "行业": "個別用人單位",
+              "需求": "另確認值勤、津貼與獎金條件。"
             }
           ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "machinists.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "machinists.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_name_row": {
-            "$item": "machinists.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "證據不足：本輪未建立本職業單列工資對應；下列行業平均僅作寬口徑代理，非職業中位數、起薪或到手收入。",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "machinists.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "machinists.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "中國大陸行業口徑與美國職業統計分開，不能跨市場拼接。",
+          "china_intl": "美國調查方法另參考 BLS OEWS｜https://www.bls.gov/oes/",
+          "china_name_row": "臺灣薪資調查比較",
+          "china_open": "職缺條件向招募單位確認。",
+          "china_ref": "勞動部薪資原表｜https://statdb.mol.gov.tw/html/s3/svy14/i0000081435000.htm",
+          "china_salary_note": "月欄是 114 年 7 月平均經常性薪資，年欄是 113 年全年在職者平均所得，均為新臺幣。",
           "china_salary_table": [
             {
-              "城市/区间": "全國·製造業（非私營）",
-              "月薪参考": "僅釋出年平均工資"
+              "城市/区间": "表 3｜工業及服務業",
+              "月薪参考": "35,067 元"
             },
             {
-              "城市/区间": "全國·製造業（私營）",
-              "月薪参考": "僅釋出年平均工資"
+              "城市/区间": "表 5｜金屬製品製造業",
+              "月薪参考": "33,929 元"
             },
             {
-              "城市/区间": "本職業精確工資",
-              "月薪参考": "證據不足：所核資料未取得"
+              "城市/区间": "同地相近職級",
+              "月薪参考": "按書面待遇及每月固定津貼比較。"
             }
           ],
-          "china_soc_row": {
-            "$item": "machinists.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "machinists.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "machinists.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "ui": {
-            "ai_heading": "AI 與薪資判斷邊界",
-            "driver_heading": "影響因素",
-            "official_heading": "官方統計口徑",
-            "scenario_caption": "本情景僅用於說明口徑，不是個人報價。",
-            "scenario_heading": "情景化參考",
-            "scenario_interpretation_label": "解釋",
-            "scenario_role_label": "崗位範圍",
-            "scenario_value_label": "參考值"
-          },
-          "us_growth": "不适用本地口径",
-          "us_median": "不适用本地口径"
+          "china_soc_row": "依主計總處分類，使用實際工作內容核對。",
+          "us_growth": "美國就業預測見下方獨立資料。",
+          "us_median": "美國薪資統計與臺灣表列分開閱讀。"
         }
       },
       "career_snapshot_secondary_locale": {
@@ -10412,7 +9918,7 @@
             "factor": "資格"
           },
           {
-            "answer": "編輯建議：展示圖紙基準、量具狀態、工藝與首件記錄；沒有讀圖數控經驗優於證書的比較研究，技能證書和裝置授權分別核。",
+            "answer": "編輯建議：展示圖面基準、量具狀態、工藝與首件記錄；沒有讀圖數控經驗優於證書的比較研究，技能證書和裝置授權分別核。",
             "factor": "經驗"
           },
           {
@@ -10447,7 +9953,7 @@
             "note": "BLS 機械師單列"
           },
           {
-            "industry": "計算機和電子產品製造",
+            "industry": "電腦和電子產品製造",
             "median": "$60,790",
             "note": "BLS 機械師單列"
           },
@@ -10528,12 +10034,7 @@
           }
         ]
       },
-      "definition_block": {
-        "$item": "machinists.profile.definition-block.1",
-        "block": "profile",
-        "copy_key": "career.item.definition-block",
-        "type": "prose"
-      },
+      "definition_block": "機械加工技術員讀圖面、公差與工單，將首件量測和機臺版次留在同一份紀錄。採用不同量具時先問適用項目，讓品管能追查哪一件物料要複核。",
       "faq_block": {
         "items": {
           "$item": "machinists.sources.faq.1",
@@ -10558,30 +10059,14 @@
         "title": "機械師適合什麼樣的人？"
       },
       "fit_decision_checklist": {
-        "boundary": "若你不願重複核公差、記錄超差或發現防護異常就暫停，先做紙面題，再看是否願意接受監督訓練。",
-        "how": {
-          "$item": "machinists.quick-decision.fermat-decision-card.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "machinists.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "boundary": "若只看加工速度而容易省略量測環境與樣件編號，先試著讀回一張首件單，再確認異常要交給誰處理。",
+        "how": "先在入行區完成紙本題目，再比對樣答。",
+        "suit": "適合願意追查文件版本、核對證據和交接條件的人。"
       },
       "hero": {
-        "h1": {
-          "$subject": "name"
-        },
-        "quick_answer": {
-          "$subject": "summary"
-        },
-        "title": {
-          "$subject": "name"
-        }
+        "h1": "機械加工技術員",
+        "quick_answer": "從實際任務、書面交接和工作權限瞭解職務。",
+        "title": "機械加工技術員"
       },
       "market_signal_card": {
         "context_links": [
@@ -10642,88 +10127,29 @@
         "schema_version": "career.outlook_transitions.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "machinists.source-register.published.1"
-            },
-            "id": "machinists.display.source.onet-trends",
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "machinists.source-register.published.1"
-            },
-            "scope": "就業規模與預測；不提供個人錄用機率。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+            "id": "tw-b1-pay-3",
+            "label": "勞動部職類別薪資調查表 3｜工業及服務業"
           },
           {
-            "href": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "machinists.source-register.published.1"
-            },
-            "id": "machinists.display.source.onet-industry",
-            "label": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "machinists.source-register.published.1"
-            },
-            "scope": "行業分佈；不等於需求預測。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435005.ods",
+            "id": "tw-b1-pay-5",
+            "label": "勞動部職類別薪資調查表 5｜金屬製品製造業"
           },
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "machinists.source-register.published.1"
-            },
-            "id": "machinists.display.source.onet-summary",
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "machinists.source-register.published.1"
-            },
-            "scope": "身份與範圍；不提供個人錄用機率。"
+            "href": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf",
+            "id": "tw-b1-class",
+            "label": "主計總處｜職業標準分類"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "machinists.source-register.published.1"
-            },
-            "id": "machinists.display.source.onet-details",
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "machinists.source-register.published.1"
-            },
-            "scope": "任務與工作情境；僅用於提出轉型假設。"
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+            "id": "tw-b1-law",
+            "label": "職業安全衛生設施規則"
           },
           {
-            "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
-            "id": "bls-ep",
-            "label": "BLS 51-4041 職業預測",
-            "scope": "美國獨立職業 2025–2035，不是個人錄用機率。"
-          },
-          {
-            "href": "https://www.onetonline.org/link/localwages/51-4041.00",
-            "id": "onet-wages",
-            "label": "O*NET 美國全國工資（BLS OEWS）",
-            "scope": "2025 年受僱工資，不是起薪或到手收入。"
+            "href": "https://www.wdasec.gov.tw/",
+            "id": "tw-b2-extra",
+            "label": "勞動部技能檢定中心"
           }
         ],
         "transitions": [
@@ -10742,7 +10168,7 @@
             },
             "target_href": "/zh/career/jobs/computer-numerically-controlled-tool-programmers",
             "target_slug": "computer-numerically-controlled-tool-programmers",
-            "target_title": "數控機床程式設計師",
+            "target_title": "數控機牀程式設計師",
             "transition_distance": "需補證據"
           },
           {
@@ -10754,8 +10180,8 @@
             "transition_distance": "需補證據"
           },
           {
-            "capability_gaps": "需補目標車床設定、迴轉件工藝、裝夾與車削精度控制，按機型重核授權；不把轉車工寫成補其他機床。",
-            "shared_capabilities": "車床加工基礎。",
+            "capability_gaps": "需補目標車牀設定、迴轉件工藝、裝夾與車削精度控制，按機型重核授權；不把轉車工寫成補其他機牀。",
+            "shared_capabilities": "車牀加工基礎。",
             "target_href": "/zh/career/jobs/lathe-and-turning-machine-tool-setters-operators-and-tenders-metal-and-plastic",
             "target_slug": "lathe-and-turning-machine-tool-setters-operators-and-tenders-metal-and-plastic",
             "target_title": "車工",
@@ -10774,7 +10200,7 @@
             "shared_capabilities": "數控操作基礎。",
             "target_href": "/zh/career/jobs/computer-numerically-controlled-tool-operators",
             "target_slug": "computer-numerically-controlled-tool-operators",
-            "target_title": "數控機床操作員",
+            "target_title": "數控機牀操作員",
             "transition_distance": "需補證據"
           },
           {
@@ -10786,7 +10212,7 @@
             "transition_distance": "需補證據"
           },
           {
-            "capability_gaps": "需補足焊接與釺焊工藝、連線質量與相關特種作業授權。",
+            "capability_gaps": "需補足焊接與釺焊工藝、連線品質與相關特種作業授權。",
             "shared_capabilities": "金屬加工、尺寸測量與現場安全基礎。",
             "target_href": "/zh/career/jobs/welding-soldering-and-brazing-machine-setters-operators-and-tenders",
             "target_slug": "welding-soldering-and-brazing-machine-setters-operators-and-tenders",
@@ -10925,12 +10351,12 @@
         "directions": [
           {
             "direction": "讀圖與工藝",
-            "fit_signals": "能讀懂圖紙與公差。",
+            "fit_signals": "能讀懂圖面與公差。",
             "watchouts": "須核對基準與工序。"
           },
           {
-            "direction": "機床設定與操作",
-            "fit_signals": "能裝夾找正並設定機床。",
+            "direction": "機牀設定與操作",
+            "fit_signals": "能裝夾找正並設定機牀。",
             "watchouts": "須按規程與防護作業。"
           },
           {
@@ -10945,7 +10371,7 @@
           },
           {
             "direction": "裝置維護",
-            "fit_signals": "能按計劃維護機床。",
+            "fit_signals": "能按計劃維護機牀。",
             "watchouts": "須停機並按規程作業。"
           },
           {
@@ -10963,14 +10389,14 @@
         "questions": [
           {
             "answer": "用本頁工作樣本核對讀圖與工藝判斷。",
-            "question": "你能讀懂圖紙與公差嗎？"
+            "question": "你能讀懂圖面與公差嗎？"
           },
           {
-            "answer": "按崗位標準核對量具與檢驗要求。",
+            "answer": "按職務標準核對量具與檢驗要求。",
             "question": "你能耐心測量複核嗎？"
           },
           {
-            "answer": "先停止並核對基準與引數再處置。",
+            "answer": "先停止並核對基準與參數再處置。",
             "question": "發現超差你如何反應？"
           },
           {
@@ -10990,7 +10416,7 @@
             "question": "你的工作如何被複核？"
           },
           {
-            "answer": "用本頁M01輸入做尺寸區間、三件比對與v1/v2記錄；紙面在範圍不等真實放行，未給校準等先留待核。",
+            "answer": "用本頁M01輸入做尺寸區間、三件比對與v1/v2記錄；紙面在範圍不等真實放行，未給校準等先留待覈。",
             "question": "下一步如何試驗？"
           }
         ],
@@ -11032,174 +10458,29 @@
         ],
         "source_links": [
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "machinists.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "machinists.source-register.published.1"
-            },
-            "usage": "身份與範圍；工資就業為本職業口徑。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+            "id": "tw-b1-pay-3",
+            "label": "勞動部職類別薪資調查表 3｜工業及服務業"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "machinists.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "machinists.source-register.published.1"
-            },
-            "usage": "任務與工作情境。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435005.ods",
+            "id": "tw-b1-pay-5",
+            "label": "勞動部職類別薪資調查表 5｜金屬製品製造業"
           },
           {
-            "href": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "machinists.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "machinists.source-register.published.1"
-            },
-            "usage": "任務清單。"
+            "href": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf",
+            "id": "tw-b1-class",
+            "label": "主計總處｜職業標準分類"
           },
           {
-            "href": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "machinists.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "machinists.source-register.published.1"
-            },
-            "usage": "工作情境；僅用於提出適配假設。"
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+            "id": "tw-b1-law",
+            "label": "職業安全衛生設施規則"
           },
           {
-            "href": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "machinists.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "machinists.source-register.published.1"
-            },
-            "usage": "美國 2025 工資中位數。"
-          },
-          {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "machinists.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "machinists.source-register.published.1"
-            },
-            "usage": "就業規模與預測。"
-          },
-          {
-            "href": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "machinists.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "machinists.source-register.published.1"
-            },
-            "usage": "教育與職業準備。"
-          },
-          {
-            "href": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "machinists.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "machinists.source-register.published.1"
-            },
-            "usage": "行業分佈；不等於需求預測。"
-          },
-          {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "machinists.source-register.published.1"
-            },
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "machinists.source-register.published.1"
-            },
-            "usage": "中國行業工資口徑。"
-          },
-          {
-            "href": {
-              "$source": "mohrss-wage",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "machinists.source-register.published.1"
-            },
-            "label": {
-              "$source": "mohrss-wage",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "machinists.source-register.published.1"
-            },
-            "usage": "中國崗位薪酬查詢入口。"
+            "href": "https://www.wdasec.gov.tw/",
+            "id": "tw-b2-extra",
+            "label": "勞動部技能檢定中心"
           }
         ]
       },
@@ -11258,7 +10539,7 @@
       ],
       "riasec_fit_block": {
         "fit_interest": "活動偏好只能幫助設計試驗，不能判斷資格或表現。",
-        "interest": "先觀察真實讀圖、機床操作與檢驗中的興趣、壓力與體驗。",
+        "interest": "先觀察真實讀圖、機牀操作與檢驗中的興趣、壓力與體驗。",
         "riasec": "RCI（現實型—常規型—研究型）",
         "riasec_short": "不以單一程式碼決定職業。"
       },
@@ -11280,21 +10561,90 @@
             "item": "machinists.source-register.published.1"
           }
         },
-        "note": "美國全國工資、行業工資和就業預測分別看 OEWS、BLS《職業展望手冊》及 BLS 就業預測表。中國大陸行業工資和歷史招聘各有範圍。M01 為虛構練習；裝置操作、檢驗與放行按現場規程和授權。"
+        "note": "臺灣數字以本頁勞動部職類薪資表為準。"
       },
-      "work_context_block": {
-        "$item": "machinists.profile.work-context-block.5",
-        "block": "profile",
-        "copy_key": "career.item.work-context-block",
-        "type": "prose"
-      }
+      "work_context_block": "臺灣職務用語和工作情境：CNC 車牀、CNC 銑牀、G-code、GD&T、遊標卡尺、三次元量測、首件檢驗、工具機。勞動部金屬工具機設定及操作人員是職類參考。問錄取條件時可分編程、調機、換線、量測與值班。"
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
+      "interface.ai_impact.actions.heading": "不同族羣應該如何應對？",
+      "interface.ai_impact.differences.change_label": "AI 主要改變",
+      "interface.ai_impact.differences.heading": "不同工作方向受到的影響為什麼不同？",
+      "interface.ai_impact.differences.human_responsibility_label": "仍由人負責",
+      "interface.ai_impact.evidence.conclusion_label": "主要結論",
+      "interface.ai_impact.evidence.heading": "為什麼就業證據會得出不同結論？",
+      "interface.ai_impact.evidence.limitation_label": "使用限制",
+      "interface.ai_impact.evidence.source_link_label": "檢視來源 ↗",
+      "interface.ai_impact.evidence.study_scope_label": "研究對象",
+      "interface.ai_impact.heading": "AI 對職業的影響",
+      "interface.ai_impact.method_cards_label": "AI 影響判斷層次",
+      "interface.ai_impact.questions.heading": "關於 AI 與職業發展的常見問題",
+      "interface.ai_impact.questions.source_label": "來源：",
+      "interface.ai_impact.questions.source_link_label": "原始資料 ↗",
+      "interface.ai_impact.responsibility.heading": "AI 進入專業流程後，責任鏈不能斷",
+      "interface.ai_impact.risks.control_label": "控制方式：",
+      "interface.ai_impact.risks.heading": "使用 AI 的專業風險",
+      "interface.ai_impact.sources.heading": "權威來源與使用邊界",
+      "interface.ai_impact.tasks.caption": "職業任務受到人工智慧影響的比較",
+      "interface.ai_impact.tasks.change_header": "當前變化",
+      "interface.ai_impact.tasks.direction_header": "工作方向",
+      "interface.ai_impact.tasks.heading": "任務影響矩陣",
+      "interface.ai_impact.tasks.human_control_header": "人的控制點",
+      "interface.ai_impact.tasks.task_header": "任務",
+      "interface.china_salary.section_label": "臺灣數字以本頁勞動部職類薪資表為準。",
+      "interface.china_salary.sources_label": "臺灣數字以本頁勞動部職類薪資表為準。",
+      "interface.direction_comparison.conclusion_heading": "怎麼選",
+      "interface.direction_comparison.evidence_label": "職業方向比較依據",
+      "interface.direction_comparison.table.caption": "職業方向、工作產出與選擇條件比較",
+      "interface.direction_comparison.table.choice_header": "更適合什麼選擇",
+      "interface.direction_comparison.table.direction_header": "職業方向",
+      "interface.direction_comparison.table.distinction_header": "關鍵區別",
+      "interface.direction_comparison.table.work_output_header": "核心工作與產出",
+      "interface.fit.assessment_misuse_label": "別這樣用：",
+      "interface.fit.assessments_heading": "不要用一個測試替你決定職業",
+      "interface.fit.direction_caution_label": "注意：",
+      "interface.fit.direction_match_label": "更匹配：",
       "interface.fit.directions_heading": "你更可能適合哪條機械加工方向？",
-      "interface.fit.interest_code_heading": "怎樣理解 RCI 興趣程式碼"
+      "interface.fit.interest_baseline_label": "O*NET 職業興趣基線",
+      "interface.fit.interest_code_heading": "怎樣理解 RCI 興趣代碼",
+      "interface.fit.interest_experience_heading": "這類工作的興趣體驗",
+      "interface.fit.questions_heading": "職業適配常見問題",
+      "interface.fit.related_career_label": "檢視相關職業：",
+      "interface.navigation.desktop_heading": "職業檔案",
+      "interface.navigation.mobile_heading": "目錄",
+      "interface.outlook.capability_gaps_label": "需補足",
+      "interface.outlook.detail_link_label": "檢視職業詳情",
+      "interface.outlook.evidence_heading": "三類資料，三種不同口徑",
+      "interface.outlook.evidence_limitation_label": "不能說明",
+      "interface.outlook.shared_capabilities_label": "可遷移",
+      "interface.outlook.transitions_heading": "現有能力可以遷移到哪裡？",
+      "interface.outlook.transitions_intro": "這些是能力鄰近關係，不代表自動晉升或無需補課。",
+      "interface.path.competence_ladder_heading": "能力階梯：晉升看什麼證據？",
+      "interface.path.credential_boundary_label": "資格邊界",
+      "interface.path.next_step_label": "下一步",
+      "interface.path.promotion_evidence_label": "晉升證據",
+      "interface.path.responsibilities_label": "典型職責",
+      "interface.profile.comparison.dimension_header": "維度",
+      "interface.profile.comparison.primary_header": "主要方向",
+      "interface.profile.comparison.secondary_header": "比較方向",
+      "interface.profile.responsibilities_heading": "核心工作",
+      "interface.quick_decision.caution_heading": "哪些情況應慎重考慮機械加工技術員？",
+      "interface.quick_decision.experiment_heading": "如何用紙筆試做評估自己是否適合？",
+      "interface.quick_decision.suit_heading": "哪些工作習慣有助於適應機械加工技術員？",
+      "interface.risk.affected_roles_label": "主要職務",
+      "interface.risk.consequence_label": "可能後果",
+      "interface.risk.evidence_label": "依據",
+      "interface.risk.mitigation_label": "降低風險",
+      "interface.risk.scenario_label": "典型場景",
+      "interface.sources.heading": "資料來源",
+      "interface.sources.limitation_label": "使用限制",
+      "interface.sources.original_source_link_label": "檢視原始資料",
+      "interface.us_salary.industry.industry_header": "行業",
+      "interface.us_salary.industry.interpretation_header": "怎麼理解",
+      "interface.us_salary.section_label": "美國薪資參考",
+      "interface.us_salary.sources_label": "美國薪資和就業資料來源"
     },
-    "locale": "zh-CN",
+    "locale": "zh-TW",
     "native_items": [
       {
         "block": "source-register",
@@ -11316,16 +10666,23 @@
         "id": "machinists.path.entry-work-sample-data.1",
         "location": "entry_decisions",
         "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "machinists.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/zh-TW/career/jobs/machinists",
     "section_titles": {
       "ai-impact": "AI 與任務變化",
-      "china-salary": "中國大陸薪資",
+      "china-salary": "臺灣職類薪資",
       "direction-comparison": "相鄰職業比較",
       "fit": "適配訊號",
       "market-signals": "市場訊號",
-      "navigation": "页面导航",
+      "navigation": "頁面導航",
       "path": "入行路徑",
       "profile": "職業定義與職責",
       "quick-decision": "快速判斷",
@@ -11341,10 +10698,10 @@
         "derivation": null,
         "display_value": "58,750 美元/年",
         "fact_id": "us-wage-median",
-        "market": "美国",
-        "measure": "2025 年年薪中位数（约 28.24 美元/小时）",
-        "occupation_scope": "O*NET 展示口径：Machinists（51-4041.00）本职业",
-        "period": "2025 BLS OEWS；查阅 2026-09-25",
+        "market": "美國",
+        "measure": "2025 年年薪中位數（約 28.24 美元/小時）",
+        "occupation_scope": "O*NET 展示口徑：Machinists（51-4041.00）本職業",
+        "period": "2025 BLS OEWS；查閱 2026-09-25",
         "source_refs": [
           "onet-wages"
         ]
@@ -11353,33 +10710,33 @@
         "derivation": null,
         "display_value": "約 288,300 人",
         "fact_id": "us-employment-2025",
-        "market": "美国",
-        "measure": "2025 年就业基数",
-        "occupation_scope": "O*NET 展示口径：Machinists（51-4041.00）本职业",
+        "market": "美國",
+        "measure": "2025 年就業基數",
+        "occupation_scope": "O*NET 展示口徑：Machinists（51-4041.00）本職業",
         "period": "2025",
         "source_refs": [
           "bls-ep"
         ]
       },
       {
-        "derivation": "BLS 精确职业 51-4041：2025 年约 288,300 人，2035 年约 291,200 人，增长 1.0%；年均约 26,100 个预测空缺来自增长和替补。与工具与模具制造工分列，也不是中国招聘数据。",
+        "derivation": "核對交接紀錄的版本、責任與適用範圍。",
         "display_value": "預計增長 1.0%",
         "fact_id": "us-growth",
-        "market": "美国",
-        "measure": "2025–2035 就业预测",
-        "occupation_scope": "O*NET 展示口径：Machinists（51-4041.00）本职业",
+        "market": "美國",
+        "measure": "2025–2035 就業預測",
+        "occupation_scope": "O*NET 展示口徑：Machinists（51-4041.00）本職業",
         "period": "2025–2035",
         "source_refs": [
           "bls-ep"
         ]
       },
       {
-        "derivation": "BLS 精确职业 51-4041：2025 年约 288,300 人，2035 年约 291,200 人，增长 1.0%；年均约 26,100 个预测空缺来自增长和替补。与工具与模具制造工分列，也不是中国招聘数据。",
+        "derivation": "核對交接紀錄的版本、責任與適用範圍。",
         "display_value": "預計年均約 26,100 個空缺",
         "fact_id": "us-openings",
-        "market": "美国",
-        "measure": "2025–2035 年均空缺（增长与替补）",
-        "occupation_scope": "O*NET 展示口径：Machinists（51-4041.00）本职业",
+        "market": "美國",
+        "measure": "2025–2035 年均空缺（增長與替補）",
+        "occupation_scope": "O*NET 展示口徑：Machinists（51-4041.00）本職業",
         "period": "2025–2035",
         "source_refs": [
           "bls-ep"
@@ -11387,50 +10744,26 @@
       },
       {
         "derivation": null,
-        "display_value": "113,594 元/年",
-        "fact_id": "cn-mfg-nonprivate-wage",
-        "market": "中国大陆全国城镇单位口径（行业门类，非本职业）",
-        "measure": "城镇非私营单位分行业门类就业人员年平均工资",
-        "occupation_scope": "制造业（行业口径，非本职业）",
-        "period": "2025 年度工资；发布 2026-05-15；查阅 2026-09-25",
+        "display_value": "每月 35,067 元；全年 49.2 萬元",
+        "fact_id": "tw-pay-b1-3",
+        "market": "臺灣",
+        "measure": "平均經常性薪資及平均全年薪資所得",
+        "occupation_scope": "金屬工具機設定及操作人員；工業及服務業",
+        "period": "114 年 7 月及 113 年全年",
         "source_refs": [
-          "nbs-wages"
+          "tw-b1-pay-3"
         ]
       },
       {
         "derivation": null,
-        "display_value": "76,055 元/年",
-        "fact_id": "cn-mfg-private-wage",
-        "market": "中国大陆全国城镇单位口径（行业门类，非本职业）",
-        "measure": "城镇私营单位分行业门类就业人员年平均工资",
-        "occupation_scope": "制造业（行业口径，非本职业）",
-        "period": "2025 年度工资；发布 2026-05-15；查阅 2026-09-25",
+        "display_value": "每月 33,929 元；全年 43.4 萬元",
+        "fact_id": "tw-pay-b1-5",
+        "market": "臺灣",
+        "measure": "平均經常性薪資及平均全年薪資所得",
+        "occupation_scope": "金屬工具機設定及操作人員；金屬製品製造業",
+        "period": "114 年 7 月及 113 年全年",
         "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "129,441 元/年",
-        "fact_id": "cn-national-nonprivate-wage",
-        "market": "中国大陆全国口径",
-        "measure": "城镇非私营单位就业人员年平均工资（全行业合计）",
-        "occupation_scope": "全国城镇非私营单位合计（非本职业）",
-        "period": "2025 年度工资；发布 2026-05-15；查阅 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "证据不足：本页所核国家统计局行业工资和人社企业薪酬资料未取得与51-4041.00精密机加工岗位安全对应的中国全国职业工资中位数；行业均值、相关岗位报价及美国数字不代填。",
-        "fact_id": "cn-wage-gap",
-        "market": "中国大陆全国口径",
-        "measure": "occupation wage availability",
-        "occupation_scope": "no exact CN mapping for O*NET 51-4041.00",
-        "period": "2025 annual wage; published 2026-05-15; accessed 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
+          "tw-b1-pay-5"
         ]
       }
     ]
@@ -11443,9 +10776,9 @@
       "label": "AI 與任務變化"
     },
     "badges": [
-      "精密機加工",
-      "公差和首件檢驗",
-      "M01 紙面試做"
+      "臺灣職務指南",
+      "勞動部職類別薪資",
+      "離線紙本練習"
     ],
     "metrics": [
       {
@@ -11476,7 +10809,7 @@
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "中國大陸薪資參考"
+        "label": "臺灣薪資見職類調查"
       }
     ]
   },
@@ -11484,17 +10817,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "瞭解機械師的精密機加工、讀圖、公差與首件檢驗；對照大陸車工和銑工及美國工資，試做一份不接觸機床的紙面檢驗記錄。"
+      "text": "從讀圖、公差、CNC 車銑到首件量測，瞭解臺灣機械加工技術員工作。對照勞動部金屬工具機職類薪資與技能檢定，並用離線量測表練習標出超差與待複核項目。"
     },
     "title": {
       "availability": "available",
-      "text": "機械師職業判斷：工作、入行與風險邊界"
+      "text": "臺灣機械加工技術員工作與薪資｜CNC 與首件量測"
     }
   },
-  "source_content_sha256": "d63b599659b92627191c0657af4ad2539ec02d3b504937236c3f59157e665600",
+  "source_content_sha256": "9b8ad39fabd5d7860aeeeb2dc795948d3bd5310d17144fa4ec41d07ffc60fd18",
   "subject": {
     "canonical_slug": "machinists",
-    "name": "機械師",
-    "summary": "本頁的機械師是精密機加工崗位。工作從讀圖和確認公差開始，設定機床並加工，在首件與過程中測量尺寸，發現超差就保留記錄並轉交。中國大陸的車工、銑工按機床與工序分別招聘。"
+    "name": "機械加工技術員",
+    "summary": "機械加工技術員讀圖面、公差與工單，將首件量測和機臺版次留在同一份紀錄。採用不同量具時先問適用項目，讓品管能追查哪一件物料要複核。"
   }
 }

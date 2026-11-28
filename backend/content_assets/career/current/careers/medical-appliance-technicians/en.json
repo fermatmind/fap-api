@@ -2,6 +2,9 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
+      "fact:b2-wage-0": {
+        "status": "pending_mapping"
+      },
       "fact:fermatmind-ai-impact-estimate": {
         "status": "pending_mapping"
       },
@@ -47,24 +50,6 @@
       "item:medical-appliance-technicians.ai-impact.ai-impact-table.6": {
         "status": "pending_mapping"
       },
-      "item:medical-appliance-technicians.ai-impact.ai-impact-table.7": {
-        "status": "pending_mapping"
-      },
-      "item:medical-appliance-technicians.ai-impact.ai-impact-table.8": {
-        "status": "pending_mapping"
-      },
-      "item:medical-appliance-technicians.china-salary.career-snapshot-primary-locale.1": {
-        "status": "pending_mapping"
-      },
-      "item:medical-appliance-technicians.china-salary.career-snapshot-primary-locale.2": {
-        "status": "pending_mapping"
-      },
-      "item:medical-appliance-technicians.china-salary.career-snapshot-primary-locale.3": {
-        "status": "pending_mapping"
-      },
-      "item:medical-appliance-technicians.china-salary.career-snapshot-primary-locale.4": {
-        "status": "pending_mapping"
-      },
       "item:medical-appliance-technicians.direction-comparison.adjacent-career-comparison-table.1": {
         "status": "pending_mapping"
       },
@@ -78,6 +63,9 @@
         "status": "pending_mapping"
       },
       "item:medical-appliance-technicians.direction-comparison.adjacent-career-comparison-table.5": {
+        "status": "pending_mapping"
+      },
+      "item:medical-appliance-technicians.display.career_snapshot_secondary_locale.registered": {
         "status": "pending_mapping"
       },
       "item:medical-appliance-technicians.fit.riasec-fit-block.1": {
@@ -125,37 +113,22 @@
       "item:medical-appliance-technicians.path.career-path-block.1": {
         "status": "pending_mapping"
       },
-      "item:medical-appliance-technicians.path.career-path-block.2": {
-        "status": "pending_mapping"
-      },
-      "item:medical-appliance-technicians.path.career-path-block.3": {
-        "status": "pending_mapping"
-      },
-      "item:medical-appliance-technicians.path.career-path-block.4": {
-        "status": "pending_mapping"
-      },
-      "item:medical-appliance-technicians.path.career-path-block.5": {
-        "status": "pending_mapping"
-      },
-      "item:medical-appliance-technicians.path.career-path-block.6": {
-        "status": "pending_mapping"
-      },
       "item:medical-appliance-technicians.path.career-path-block.7": {
         "status": "pending_mapping"
       },
       "item:medical-appliance-technicians.path.career-path-block.8": {
         "status": "pending_mapping"
       },
+      "item:medical-appliance-technicians.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:medical-appliance-technicians.path.entry-work-sample-data.2": {
+        "status": "pending_mapping"
+      },
       "item:medical-appliance-technicians.profile.career-quick-answers-block.8": {
         "status": "pending_mapping"
       },
       "item:medical-appliance-technicians.profile.career-quick-answers-block.9": {
-        "status": "pending_mapping"
-      },
-      "item:medical-appliance-technicians.profile.definition-block.1": {
-        "status": "pending_mapping"
-      },
-      "item:medical-appliance-technicians.profile.definition-block.10": {
         "status": "pending_mapping"
       },
       "item:medical-appliance-technicians.profile.onet-structured-fields-block.7": {
@@ -168,24 +141,6 @@
         "status": "pending_mapping"
       },
       "item:medical-appliance-technicians.profile.responsibilities-block.4": {
-        "status": "pending_mapping"
-      },
-      "item:medical-appliance-technicians.profile.work-context-block.5": {
-        "status": "pending_mapping"
-      },
-      "item:medical-appliance-technicians.profile.work-context-block.6": {
-        "status": "pending_mapping"
-      },
-      "item:medical-appliance-technicians.quick-decision.fermat-decision-card.1": {
-        "status": "pending_mapping"
-      },
-      "item:medical-appliance-technicians.quick-decision.fermat-decision-card.2": {
-        "status": "pending_mapping"
-      },
-      "item:medical-appliance-technicians.quick-decision.fermat-decision-card.3": {
-        "status": "pending_mapping"
-      },
-      "item:medical-appliance-technicians.quick-decision.fermat-decision-card.4": {
         "status": "pending_mapping"
       },
       "item:medical-appliance-technicians.risk.career-risk-cards.1": {
@@ -210,24 +165,6 @@
         "status": "pending_mapping"
       },
       "item:medical-appliance-technicians.sources.faq.1": {
-        "status": "pending_mapping"
-      },
-      "item:medical-appliance-technicians.us-salary.career-snapshot-secondary-locale.1": {
-        "status": "pending_mapping"
-      },
-      "item:medical-appliance-technicians.us-salary.career-snapshot-secondary-locale.2": {
-        "status": "pending_mapping"
-      },
-      "item:medical-appliance-technicians.us-salary.career-snapshot-secondary-locale.3": {
-        "status": "pending_mapping"
-      },
-      "item:medical-appliance-technicians.us-salary.career-snapshot-secondary-locale.4": {
-        "status": "pending_mapping"
-      },
-      "item:medical-appliance-technicians.us-salary.career-snapshot-secondary-locale.5": {
-        "status": "pending_mapping"
-      },
-      "item:medical-appliance-technicians.us-salary.career-snapshot-secondary-locale.6": {
         "status": "pending_mapping"
       }
     },
@@ -7217,72 +7154,11 @@
   },
   "blocks": [
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.quick-decision",
       "id": "quick-decision",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "The following judgments concern medical appliance technicians' daily work making, repairing, and fitting orthotic, prosthetic, and other medical assistive devices according to prescriptions; they do not predict hiring, practice qualifications, independent clinical assessment, or final fitting responsibility."
-            ]
-          },
-          "id": "medical-appliance-technicians.quick-decision.fermat-decision-card.1",
-          "source_refs": [
-            "onet-details",
-            "source-pack-onet-summary"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "Medical appliance technicians turn prescriptions and measurements into traceable devices: interpreting prescriptions and specifications, measuring and making models or drawings, fabricating, assembling, and finishing devices, testing alignment and stability, adjusting fit and explaining use, recording work, and handling repairs. Work mainly takes place in controlled indoor workshops, requires high accuracy and manual operations, and involves exposure to dust, noise, or chemical materials."
-            ]
-          },
-          "id": "medical-appliance-technicians.quick-decision.fermat-decision-card.2",
-          "source_refs": [
-            "source-pack-onet-summary",
-            "onet-details",
-            "source-pack-onet-custom"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "60-minute paper work-order problem (editorially fictional, with no real prescriptions, patient data, material processing, or human fitting): drawing D2 specifies a simulated dimension of 40 fictional length units, with an inclusive exercise range of 39—41. Record P measures 39 with material A approved; Q measures 41 with material C pending review; R measures 42 with material A approved. Delivery approval G4 is pending review. Exercise rules require each item to meet the dimensional range and material approval conditions, plus approval of G4, before marking it deliverable. Calculate each item's difference from 40 and dimensional judgment, distinguish material and delivery states, preserve original values, and write unresolved items. The range is a game rule, not a device tolerance, human dimension, or clinical fitting standard. Do not hide individual failures with averages."
-            ]
-          },
-          "id": "medical-appliance-technicians.quick-decision.fermat-decision-card.3",
-          "source_refs": [
-            "onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "Reference solution: P differs by −1 and is at the lower endpoint; Q differs by +1 and is at the upper endpoint; R differs by +2 and exceeds the upper limit by 1. P meets dimension and material conditions; Q meets dimensions but material C is pending review; R meets the material condition but fails dimensions. G4 is pending review, so none can currently be marked deliverable. Do not change R's 42, add material approval for Q, or replace R with the P/Q average. Preserve D2, 39 / 41 / 42, material states, G4, failed/pending items, and confirmation recipients in the handover. Request dimensional rework, material approval, and delivery approval separately; do not independently prescribe real processing or clinical responses. Spend 10 minutes reading, 20 minutes calculating the table, 20 minutes writing the handover, and 10 minutes hiding answers, recalculating, and retaining corrections."
-            ]
-          },
-          "id": "medical-appliance-technicians.quick-decision.fermat-decision-card.4",
-          "source_refs": [
-            "onet-details",
-            "source-pack-onet-custom"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7290,20 +7166,6 @@
       "copy_key": "career.block.profile",
       "id": "profile",
       "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.definition-block",
-          "data": {
-            "paragraphs": [
-              "Medical appliance technicians make or repair devices such as orthoses and prostheses from work orders and specifications. They document fabrication and support adjustments within the team’s assignment. Clinical evaluation and approval depend on the workplace."
-            ]
-          },
-          "id": "medical-appliance-technicians.profile.definition-block.1",
-          "source_refs": [
-            "source-pack-onet-summary"
-          ],
-          "type": "prose"
-        },
         {
           "availability": "available",
           "copy_key": "career.item.responsibilities-block",
@@ -7348,40 +7210,10 @@
         },
         {
           "availability": "available",
-          "copy_key": "career.item.work-context-block",
-          "data": {
-            "paragraphs": [
-              "Key judgments: whether prescriptions and specifications are clear; whether critical dimensions and tolerances are met; whether materials and processes meet requirements; whether alignment and stability pass; whether deviations need rework or escalation; and which fitting conclusions and deliveries require authorized confirmation."
-            ]
-          },
-          "id": "medical-appliance-technicians.profile.work-context-block.5",
-          "source_refs": [
-            "onet-details",
-            "source-pack-onet-custom"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.work-context-block",
-          "data": {
-            "paragraphs": [
-              "US O*NET respondents: 100% work in controlled indoor environments daily, 99% have face-to-face discussions daily, 66% consider accuracy extremely important, 69% encounter contaminants daily, 77% perform manual operations continually or almost continually, 58% stand continually or almost continually, and 65% encounter uncomfortable noise daily. 83% report typical 40-hour weeks, and 50% face time pressure daily. Each percentage concerns a different question/option, not illness or injury probability, Chinese working-hour systems, or a uniform pace across roles."
-            ]
-          },
-          "id": "medical-appliance-technicians.profile.work-context-block.6",
-          "source_refs": [
-            "source-pack-onet-custom"
-          ],
-          "type": "prose",
-          "visibility": "public"
-        },
-        {
-          "availability": "available",
           "copy_key": "career.item.onet-structured-fields-block",
           "data": {
             "paragraphs": [
-              "Research inputs: O*NET51-9082.00 tasks, RIC, context, and preparation concern this occupation; current 2025 wages and 2025—2035 trends are checked separately. BLS combined dental/ophthalmic/appliance industry wages do not substitute for this occupation. US scope does not establish Chinese qualifications."
+              "Check the review owner and disposition."
             ]
           },
           "id": "medical-appliance-technicians.profile.onet-structured-fields-block.7",
@@ -7396,7 +7228,7 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "Ask who sets specifications, which tasks the workshop performs, and who reviews adjustments. Make a fictional handoff record without personal measurements."
+              "Ask who sets specifications, which tasks the workshop performs, and who reviews adjustments. Make a sample handoff record without personal measurements."
             ]
           },
           "id": "medical-appliance-technicians.profile.career-quick-answers-block.8",
@@ -7418,21 +7250,6 @@
             "source-pack-onet-summary"
           ],
           "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.definition-block",
-          "data": {
-            "paragraphs": [
-              "O*NET51-9082.00 tasks include measuring, making, repairing, fitting adjustments, and usage instructions. Orthotists and Prosthetists, 29-2091.00, are defined by device design, measurement, fitting, and adjustment; tasks overlap. Classifications, job titles, and paper work do not confer independent diagnosis, clinical prescription, or final fitting authority. Check local entry rules, actual duties, and organizational authorization separately; do not categorically exclude all fitting operations from technicians' duties."
-            ]
-          },
-          "id": "medical-appliance-technicians.profile.definition-block.10",
-          "source_refs": [
-            "source-pack-onet-summary"
-          ],
-          "type": "prose",
-          "visibility": "public"
         }
       ]
     },
@@ -7563,7 +7380,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "Editorial trial hypothesis: tools only organize this page's fictional D2 inspection table and handover drafts; humans recalculate −1 / +1 / +2 and check Q's material and G4 pending review. Do not use real patient data or generate clinical prescriptions, processing parameters, or fitting release conclusions. Official software lists include CAD/CAM, but Hot Technologies recruitment mentions do not establish generative AI adoption, performance, or automated manufacturing. AI Impact Score 17% is an editorial estimate. Model impact index for three equally weighted representative core tasks; not a measured share of working time or a job-loss probability. floor((0+50+0)/3+0.5)=17; fermatmind-ai-impact-v1; 2026-10-18.The three tasks, ratings and sources are listed in the FermatMind method source record on this page."
+              "Check the source and review status."
             ]
           },
           "id": "medical-appliance-technicians.ai-impact.ai-impact-table.2",
@@ -7577,7 +7394,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "O*NET software skill lists support tool signals; 2025 software recruitment mentions support demand signals; fictional table organization is only an unvalidated editorial hypothesis. Organizational adoption, process performance, and employment outcomes still require independent evidence."
+              "O*NET software skill lists support tool signals; 2025 software recruitment mentions support demand signals; sample table organization is only an unvalidated editorial hypothesis. Organizational adoption, process performance, and employment outcomes still require independent evidence."
             ]
           },
           "id": "medical-appliance-technicians.ai-impact.ai-impact-table.3",
@@ -7619,38 +7436,10 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "Fictional trials must check D2 endpoints, original 39 / 41 / 42, and material / G4 states. Real production tool uses separately require checks of performance, quality systems, privacy, and job authority."
+              "sample trials must check D2 endpoints, original 39 / 41 / 42, and material / G4 states. Real production tool uses separately require checks of performance, quality systems, privacy, and job authority."
             ]
           },
           "id": "medical-appliance-technicians.ai-impact.ai-impact-table.6",
-          "source_refs": [
-            "source-pack-onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.ai-impact-table",
-          "data": {
-            "paragraphs": [
-              "Editorial hypothesis: organize fictional dimension and material status tables."
-            ]
-          },
-          "id": "medical-appliance-technicians.ai-impact.ai-impact-table.7",
-          "source_refs": [
-            "source-pack-onet-hot_tech"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.ai-impact-table",
-          "data": {
-            "paragraphs": [
-              "Recalculate dimensions individually, retaining R's failure, Q's material, and G4's pending review, without automatic approval."
-            ]
-          },
-          "id": "medical-appliance-technicians.ai-impact.ai-impact-table.8",
           "source_refs": [
             "source-pack-onet-details"
           ],
@@ -7659,68 +7448,11 @@
       ]
     },
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.china-salary",
       "id": "china-salary",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "This page has not obtained a mainland China national occupational wage distribution precisely corresponding to O*NET51-9082.00. NBS2025 industry aggregates cannot substitute for this occupation's median, percentiles, or stable monthly pay. This does not establish that all public sources lack occupational wages."
-            ]
-          },
-          "id": "medical-appliance-technicians.china-salary.career-snapshot-primary-locale.1",
-          "source_refs": [
-            "nbs-wages-2025"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "Scope note: National Bureau of Statistics public wage data aggregate industries or broad personnel categories. Manufacturing average wages cannot replace this occupation's wages; no proxy figures are used before an exact mapping is established."
-            ]
-          },
-          "id": "medical-appliance-technicians.china-salary.career-snapshot-primary-locale.2",
-          "source_refs": [
-            "nbs-wages-2025"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "Category boundary: zh-CN is only the page language, not proof of an exact equivalent occupation in mainland China. Do not extrapolate starting pay, medians, or personal income across jurisdictions using industry averages or US wages."
-            ]
-          },
-          "id": "medical-appliance-technicians.china-salary.career-snapshot-primary-locale.3",
-          "source_refs": [
-            "nbs-wages-2025"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "Insufficient evidence: mainland China national occupational wages for medical appliance technicians were not obtained within this round's public scope. This page explicitly marks the gap and does not fill it with industry proxies or US figures."
-            ]
-          },
-          "id": "medical-appliance-technicians.china-salary.career-snapshot-primary-locale.4",
-          "source_refs": [
-            "nbs-wages-2025"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7733,92 +7465,10 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "US Occupation 51-9082.00: 2025 Wages and 2025—2035 Employment Projections; Current O*NET Growth of 4% Differs from BLS OOH's Occupational Row at 3%, Reported Separately"
+              "U.S. occupational wages, May 2025"
             ]
           },
-          "fact_refs": [
-            "us-wage-high"
-          ],
-          "id": "medical-appliance-technicians.us-salary.career-snapshot-secondary-locale.1",
-          "source_refs": [
-            "onet-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "data": {
-            "paragraphs": [
-              "BLS 2025 wage data: median annual wage USD 48,030 (approximately USD 23.09 per hour); 10th percentile USD 36,510 (USD 17.55 per hour), 25th percentile USD 42,210 (USD 20.29 per hour), 75th percentile USD 60,580 (USD 29.12 per hour), and 90th percentile USD 75,740 (USD 36.41 per hour). These concern this occupation. Percentiles are statistical positions and do not describe individual take-home income."
-            ]
-          },
-          "fact_refs": [
-            "us-wage-hourly"
-          ],
-          "id": "medical-appliance-technicians.us-salary.career-snapshot-secondary-locale.2",
-          "source_refs": [
-            "onet-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "data": {
-            "paragraphs": [
-              "Wage distribution positions: these figures describe a US statistical distribution. Percentiles do not represent seniority or experience levels and cannot be interpreted as entry-level pay or guaranteed income."
-            ]
-          },
-          "fact_refs": [
-            "us-wage-low"
-          ],
-          "id": "medical-appliance-technicians.us-salary.career-snapshot-secondary-locale.3",
-          "source_refs": [
-            "onet-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "data": {
-            "paragraphs": [
-              "Precise occupation-by-industry wages for 51-9082 were not obtained; BLS combined 51-9080 industry medians are not substituted. Current O*NET industry shares for this occupation are 52% manufacturing, 20% health care and social assistance, 12% wholesale trade, and 16% other industries including retail. These are employment shares, not wages."
-            ]
-          },
-          "id": "medical-appliance-technicians.us-salary.career-snapshot-secondary-locale.4",
-          "source_refs": [
-            "source-pack-onet-industry"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "data": {
-            "paragraphs": [
-              "Current O*NET occupational employment: 11,300 in 2025 to projected 11,700 in 2035, growth of 4% and 1,300 average annual openings. BLS OOH's occupational row for the same period gives growth of 3% and net increase of 400. The sources' growth percentages differ and remain separate. Openings include growth and replacement, not net growth, current vacancies, or hiring rates."
-            ]
-          },
-          "id": "medical-appliance-technicians.us-salary.career-snapshot-secondary-locale.5",
-          "source_refs": [
-            "bls-projections"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "data": {
-            "paragraphs": [
-              "How to interpret these figures: explain employment levels, growth rates, net changes, and annual openings separately; they cannot be combined into an individual employment guarantee. Industry and regional differences are substantial; do not extrapolate across regions."
-            ]
-          },
-          "id": "medical-appliance-technicians.us-salary.career-snapshot-secondary-locale.6",
-          "source_refs": [
-            "bls-projections"
-          ],
+          "id": "medical-appliance-technicians.display.career_snapshot_secondary_locale.registered",
           "type": "prose"
         }
       ]
@@ -8032,83 +7682,13 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "Practical entry point: entry-level medical appliance technician samples use only public or fictional data to demonstrate fabrication, measurement, and inspection judgments. First confirm the role's first-year tasks and supervision arrangements."
+              "Practical entry point: entry-level medical appliance technician samples use only public or sample data to demonstrate fabrication, measurement, and inspection judgments. First confirm the role's first-year tasks and supervision arrangements."
             ]
           },
           "id": "medical-appliance-technicians.path.career-path-block.1",
           "source_refs": [
             "onet-details",
             "source-pack-onet-localtraining"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "US Job Zone 1—2: typically high school or equivalent, with exceptions. Related on-the-job training may range from a few days to a year, depending on experience and tasks. This occupation lists 4 registered apprenticeship example titles, including orthotic/prosthetic technicians, not proof of local current recruitment or guaranteed hiring. Check Chinese education, training, and authorization against actual roles; US preparation does not establish them. O*NET51-9082.00 tasks include measuring, making, repairing, fitting adjustments, and usage instructions. Orthotists and Prosthetists, 29-2091.00, are defined by device design, measurement, fitting, and adjustment; tasks overlap. Classifications, job titles, and paper work do not confer independent diagnosis, clinical prescription, or final fitting authority. Check local entry rules, actual duties, and organizational authorization separately; do not categorically exclude all fitting operations from technicians' duties."
-            ]
-          },
-          "id": "medical-appliance-technicians.path.career-path-block.2",
-          "source_refs": [
-            "source-pack-onet-localcert"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "Editorial portfolio: the original D2 problem, individual differences for 39 / 41 / 42, separate dimension/material/approval judgments, failed and pending-item handover, and corrections. Career exploration only, not proof of real fabrication or clinical fitting skills."
-            ]
-          },
-          "id": "medical-appliance-technicians.path.career-path-block.3",
-          "source_refs": [
-            "source-pack-onet-localcert"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "Interviews and trials: demonstrate how you interpret prescriptions and specifications, review critical dimensions, handle deviations and repairs, and deliver within authorization."
-            ]
-          },
-          "id": "medical-appliance-technicians.path.career-path-block.4",
-          "source_refs": [
-            "source-pack-onet-localcert"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "Seven-day paper exploration, 30—60 minutes daily: Day 1, distinguish appliance fabrication from other roles. Day 2, separate dimension/material/approval conditions. Day 3, hide answers and calculate D2 independently. Day 4, write a handover for R's failure and pending Q/G4. Day 5, compare answers and retain corrections. Day 6, have a peer challenge endpoints/states using only the problem statement. Day 7, compile the original problem, two answer versions, and feedback, and write evidence for continuing, stopping, or changing direction. No real prescriptions or patient data, fabrication, human measurement, or fitting. Peers cannot approve appliance delivery."
-            ]
-          },
-          "id": "medical-appliance-technicians.path.career-path-block.5",
-          "source_refs": [
-            "source-pack-onet-localcert"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "Current 22 certifications and 33 national training programs cover orthotics/prosthetics and other specialties, all for candidate discovery only. Graduate counts are not available places or employment rates. The previous failed training-reading gap is resolved; enrollment, course fit, and job authority still require separate checks. The 4 apprenticeship example titles are not current hiring commitments."
-            ]
-          },
-          "id": "medical-appliance-technicians.path.career-path-block.6",
-          "source_refs": [
-            "source-pack-onet-localcert"
           ],
           "type": "prose"
         },
@@ -8139,6 +7719,43 @@
             "source-pack-onet-localcert"
           ],
           "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "entries": [
+              {
+                "id": "materials",
+                "values": [
+                  "Materials",
+                  "The practice packet lists brace ID P18 and material batch M6. A bench sheet names P81 but agrees on M6. The final review box is empty. No patient information or device specifications are provided."
+                ]
+              },
+              {
+                "id": "task",
+                "values": [
+                  "Task",
+                  "List both exceptions and the appropriate reviewer. Make no fitting or treatment decision."
+                ]
+              }
+            ]
+          },
+          "id": "medical-appliance-technicians.path.entry-work-sample-data.1",
+          "title": "Paper exercise: Device work-order file",
+          "type": "cards"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "P18/P81 is an ID conflict and the final review is missing. Keep the packet open and send it to the fabrication lead and authorized reviewer."
+            ]
+          },
+          "id": "medical-appliance-technicians.path.entry-work-sample-data.2",
+          "title": "Worked answer",
+          "type": "notice"
         }
       ]
     },
@@ -8233,13 +7850,10 @@
           "data": {
             "entries": [
               {
-                "answer": "US O*NET respondents: 100% work in controlled indoor environments daily, 99% have face-to-face discussions daily, 66% consider accuracy extremely important, 69% encounter contaminants daily, 77% perform manual operations continually or almost continually, 58% stand continually or almost continually, and 65% encounter uncomfortable noise daily. 83% report typical 40-hour weeks, and 50% face time pressure daily. Each percentage concerns a different question/option, not illness or injury probability, Chinese working-hour systems, or a uniform pace across roles.",
+                "answer": "Appliance technicians fabricate or repair devices from detailed work orders. A bench technician and the professional responsible for patient assessment or fitting have different duties.",
                 "id": "medical-appliance-technicians.faq.1",
-                "question": "What are the daily work and hours like?",
-                "question_key": "career.faq.medical-appliance-technicians.daily-work",
-                "source_refs": [
-                  "source-pack-onet-summary"
-                ]
+                "question": "What does this job involve on a shift?",
+                "question_key": "career.faq.medical-appliance-technicians.daily-work"
               },
               {
                 "answer": "Dental/ophthalmic/appliance is a combined statistical title containing this occupation; specific subcategories have different objects of work. O*NET51-9082.00 tasks include measuring, making, repairing, fitting adjustments, and usage instructions. Orthotists and Prosthetists, 29-2091.00, are defined by device design, measurement, fitting, and adjustment; tasks overlap. Classifications, job titles, and paper work do not confer independent diagnosis, clinical prescription, or final fitting authority. Check local entry rules, actual duties, and organizational authorization separately; do not categorically exclude all fitting operations from technicians' duties.",
@@ -8260,7 +7874,7 @@
                 ]
               },
               {
-                "answer": "Editorial trial hypothesis: tools only organize this page's fictional D2 inspection table and handover drafts; humans recalculate −1 / +1 / +2 and check Q's material and G4 pending review. Do not use real patient data or generate clinical prescriptions, processing parameters, or fitting release conclusions. Official software lists include CAD/CAM, but Hot Technologies recruitment mentions do not establish generative AI adoption, performance, or automated manufacturing.",
+                "answer": "Editorial trial hypothesis: tools only organize this page's sample D2 inspection table and handover drafts; humans recalculate −1 / +1 / +2 and check Q's material and G4 pending review. Do not use real patient data or generate clinical prescriptions, processing parameters, or fitting release conclusions. Official software lists include CAD/CAM, but Hot Technologies recruitment mentions do not establish generative AI adoption, performance, or automated manufacturing.",
                 "id": "medical-appliance-technicians.faq.4",
                 "question": "How will AI affect this occupation?",
                 "question_key": "career.faq.medical-appliance-technicians.ai-impact",
@@ -8269,7 +7883,7 @@
                 ]
               },
               {
-                "answer": "Verify real prescriptions, specifications, dimensions, materials, fitting, and delivery within job authority. O*NET51-9082.00 tasks include measuring, making, repairing, fitting adjustments, and usage instructions. Orthotists and Prosthetists, 29-2091.00, are defined by device design, measurement, fitting, and adjustment; tasks overlap. Classifications, job titles, and paper work do not confer independent diagnosis, clinical prescription, or final fitting authority. Check local entry rules, actual duties, and organizational authorization separately; do not categorically exclude all fitting operations from technicians' duties.",
+                "answer": "Check the source and review status.",
                 "id": "medical-appliance-technicians.faq.5",
                 "question": "Which judgments must remain human responsibilities?",
                 "question_key": "career.faq.medical-appliance-technicians.human-control",
@@ -8278,12 +7892,15 @@
                 ]
               },
               {
-                "answer": "This round's bounded search of National Bureau of Statistics public data did not obtain a mainland China national occupational wage distribution precisely corresponding to O*NET 51-9082.00. This page marks the gap and does not fill it with industry averages or US figures.",
+                "answer": "$48,030 per year was the national May 2025 median for Medical Appliance Technicians (SOC 51-9082). Compare fabrication, repairs, fitting support, and production deadlines; a licensed patient-facing job has different duties.",
+                "fact_refs": [
+                  "b2-wage-0"
+                ],
                 "id": "medical-appliance-technicians.faq.6",
-                "question": "What is the salary evidence for mainland China?",
+                "question": "What does the U.S. wage survey report?",
                 "question_key": "career.faq.medical-appliance-technicians.china-pay",
                 "source_refs": [
-                  "nbs-wages-2025"
+                  "b2-local-0"
                 ]
               },
               {
@@ -8296,12 +7913,12 @@
                 ]
               },
               {
-                "answer": "US Job Zone 1—2: typically high school or equivalent, with exceptions. Related on-the-job training may range from a few days to a year, depending on experience and tasks. This occupation lists 4 registered apprenticeship example titles, including orthotic/prosthetic technicians, not proof of local current recruitment or guaranteed hiring. Check Chinese education, training, and authorization against actual roles; US preparation does not establish them. O*NET51-9082.00 tasks include measuring, making, repairing, fitting adjustments, and usage instructions. Orthotists and Prosthetists, 29-2091.00, are defined by device design, measurement, fitting, and adjustment; tasks overlap. Classifications, job titles, and paper work do not confer independent diagnosis, clinical prescription, or final fitting authority. Check local entry rules, actual duties, and organizational authorization separately; do not categorically exclude all fitting operations from technicians' duties.",
+                "answer": "Check the source and review status.",
                 "id": "medical-appliance-technicians.faq.8",
-                "question": "What are the entry and training paths?",
+                "question": "Which qualifications or approvals govern this work?",
                 "question_key": "career.faq.medical-appliance-technicians.education-path",
                 "source_refs": [
-                  "onet-details"
+                  "b2-local-3"
                 ]
               },
               {
@@ -8333,9 +7950,9 @@
                 ]
               },
               {
-                "answer": "Evidence for China, the US, and specific institutions is presented separately: wage, employment, qualification, medical, and AI conclusions must not be combined across scopes. This page's US statistics concern occupation 51-9082.00. Medical appliance fabrication involves quality systems, material safety, and practice boundaries. This page provides occupational decision-making and research exercise information; it does not replace local law, process standards, medical requirements, or other professional advice. Any statement of insufficient evidence means only that a bounded search did not establish safely matching data; proxies or memory are not used to fabricate figures.",
+                "answer": "List the document identifier, date, open item, and recipient.",
                 "id": "medical-appliance-technicians.faq.12",
-                "question": "What are the boundaries for using this page?",
+                "question": "What information belongs in a handoff?",
                 "question_key": "career.faq.medical-appliance-technicians.boundary"
               }
             ]
@@ -8348,7 +7965,7 @@
           "copy_key": "career.item.boundary-notice",
           "data": {
             "entries": [
-              "Evidence for China, the US, and specific institutions is presented separately: wage, employment, qualification, medical, and AI conclusions must not be combined across scopes. This page's US statistics concern occupation 51-9082.00.",
+              "Check the review owner and disposition.",
               "Medical appliance fabrication involves quality systems, material safety, and practice boundaries. This page provides occupational decision-making and research exercise information; it does not replace local law, process standards, medical requirements, or other professional advice.",
               "Any statement of insufficient evidence means only that a bounded search did not establish safely matching data; proxies or memory are not used to fabricate figures."
             ]
@@ -8392,12 +8009,6 @@
                 "id": "medical-appliance-technicians.navigation.4",
                 "relation": "career.section",
                 "url": "#career-content-ai-impact"
-              },
-              {
-                "entity": "Medical Technicians",
-                "id": "medical-appliance-technicians.navigation.5",
-                "relation": "career.section",
-                "url": "#career-content-china-salary"
               },
               {
                 "entity": "Medical Technicians",
@@ -8488,7 +8099,7 @@
                 "accessed_at": "2026-10-03",
                 "details": [
                   "Applies to manufacturers of finished medical devices intended for commercial distribution, with statutory exemptions and record boundaries.",
-                  "Supports an overview of applicable US quality systems, not universal technician occupational licensure or Chinese law."
+                  "Check the review owner and disposition."
                 ],
                 "evidence_type": "official regulatory overview",
                 "id": "fda-qmsr",
@@ -8503,27 +8114,11 @@
               {
                 "accessed_at": "2026-10-03",
                 "details": [
-                  "Publishes average annual wages of employees in urban units by industry category.",
-                  "Industry averages are not occupational medians and exclude individual businesses and freelancers."
-                ],
-                "evidence_type": "official industry wage statistics",
-                "id": "nbs-wages-2025",
-                "limitation": "Industry averages are not occupational medians; no precise entry for this occupation was obtained.",
-                "market": "Mainland China national scope",
-                "name": "National Bureau of Statistics: Average Annual Wages of Employees in Urban Units (2025)",
-                "period": "2025 urban-unit industry wages; published 2026-05; accessed 2026-10-03",
-                "publisher": "National Bureau of Statistics",
-                "scope": "industry_proxy",
-                "url": "https://www.stats.gov.cn/english/PressRelease/202605/t20260518_1963740.html"
-              },
-              {
-                "accessed_at": "2026-10-03",
-                "details": [
                   "Task, RIC, JobZone1—2, apprenticeship example, and context claims were checked against the current summary. No complete details/custom rereading is claimed."
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "onet-details",
-                "limitation": "US occupational scope; no mapping to mainland China is presumed.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "O*NET 51-9082.00 Detailed Profile (Tasks, Skills, and Context)",
                 "period": "O*NET2026; claims checked against the current summary; accessed 2026-10-03",
@@ -8547,29 +8142,13 @@
                 "url": "https://www.onetonline.org/link/localwages/51-9082.00"
               },
               {
-                "accessed_at": "2026-09-25",
-                "details": [
-                  "Medical device regulation and compliance entry.",
-                  "Regulatory entry only; no occupational mapping is presumed."
-                ],
-                "evidence_type": "official regulatory entry",
-                "id": "samr-device",
-                "limitation": "Entry only; does not support specific occupational licenses, device classifications, or individual quality standards.",
-                "market": "Mainland China national scope",
-                "name": "National Medical Products Administration: Medical Device Regulation",
-                "period": "Regulatory entry, not verification of specific legal provisions this round",
-                "publisher": "National Medical Products Administration",
-                "scope": "contextual",
-                "url": "https://www.nmpa.gov.cn/"
-              },
-              {
                 "accessed_at": "2026-10-03",
                 "details": [
                   "Task, RIC, JobZone1—2, apprenticeship example, and context claims were checked against the current summary. No complete details/custom rereading is claimed."
                 ],
                 "evidence_type": "official custom occupation profile",
                 "id": "source-pack-onet-custom",
-                "limitation": "US work context does not replace Chinese law or employer requirements.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "O*NET 51-9082.00 Custom Profile (Work Context)",
                 "period": "O*NET2026; claims checked against the current summary; accessed 2026-10-03",
@@ -8787,7 +8366,7 @@
                 "limitation": "Editorial ratings use the existing occupational responsibilities and AI task analysis on this page. They are not adoption rates, measured effects, job-disappearance or personal-unemployment probabilities, or official scores from Stanford or another external institution. No measured time weights or future robot deployment are assumed.",
                 "name": "FermatMind AI Impact Score estimation method v1",
                 "period": "2026-10-18",
-                "publisher": "FermatMind / 费马测试",
+                "publisher": "Check the review owner and disposition.",
                 "scope": "Three representative core tasks of this occupation",
                 "url": "#career-ai-assessment-method"
               },
@@ -8802,6 +8381,30 @@
                 "period": "2025–2035",
                 "publisher": "U.S. Bureau of Labor Statistics",
                 "url": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+              },
+              {
+                "details": [],
+                "id": "b2-local-0",
+                "name": "May 2025 BLS OEWS National Tables",
+                "url": "https://www.bls.gov/oes/tables.htm"
+              },
+              {
+                "details": [],
+                "id": "b2-local-1",
+                "name": "O*NET display of the BLS occupational wage row",
+                "url": "https://www.onetonline.org/link/localwages/51-9082.00"
+              },
+              {
+                "details": [],
+                "id": "b2-local-2",
+                "name": "Florida prosthetist-orthotist license",
+                "url": "https://floridasorthotistsprosthetists.gov/prosthetist-orthotist/"
+              },
+              {
+                "details": [],
+                "id": "b2-local-3",
+                "name": "Ohio scope of practice",
+                "url": "https://otptat.ohio.gov/orthotics-prosthetics-and-pedorthics/scope-of-practice"
               }
             ]
           },
@@ -8862,56 +8465,6 @@
               "item": "medical-appliance-technicians.source-register.published.1"
             },
             "label": "BLS Combined Scope"
-          },
-          {
-            "href": {
-              "$source": "adj-dental",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "label": "O*NET Target Occupation Definition: Dental Laboratory Technicians"
-          },
-          {
-            "href": {
-              "$source": "adj-optical",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "label": "O*NET Target Occupation Definition: Ophthalmic Laboratory Technicians"
-          },
-          {
-            "href": {
-              "$source": "adj-calibration",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "label": "O*NET Target Occupation Definition: Calibration Technologists and Technicians"
-          },
-          {
-            "href": {
-              "$source": "adj-orthotic",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "label": "O*NET Target Occupation Definition: Orthotists and Prosthetists"
-          },
-          {
-            "href": {
-              "$source": "adj-repair",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "label": "O*NET Target Occupation Definition: Medical Equipment Repairers"
           }
         ],
         "evidence_note": "Adjacent relationships support directional comparison only, not automatic transfers or mutual recognition of qualifications.",
@@ -8968,16 +8521,16 @@
       "ai_impact_table": {
         "action_rows": [
           {
-            "人群": "New Entrants",
-            "应对重点": "First complete the D2 paper dimension/material/approval checks, without fabrication or human fitting."
+            "人群": "Trainee",
+            "应对重点": "Test field matching on a practice work order."
           },
           {
-            "人群": "Current Practitioners",
-            "应对重点": "Retain fabrication, inspection, and fitting records."
+            "人群": "Staff",
+            "应对重点": "Keep the checked material lot with the handoff."
           },
           {
-            "人群": "Managers",
-            "应对重点": "Define quality, safety, and authorization boundaries first."
+            "人群": "Lead",
+            "应对重点": "Set the acceptance rule for inspection record."
           }
         ],
         "answer": {
@@ -8988,58 +8541,22 @@
         },
         "authority_links": [
           {
-            "来源": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "类型": "Official Occupational Sources",
-            "适用范围": "Use only within each source's original scope",
-            "链接": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            }
+            "来源": "O*NET display of the BLS occupational wage row",
+            "类型": "Reference",
+            "适用范围": "Context for work order.",
+            "链接": null
           },
           {
-            "来源": {
-              "$source": "source-pack-onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "类型": "Official Occupational Sources",
-            "适用范围": "Use only within each source's original scope",
-            "链接": {
-              "$source": "source-pack-onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            }
+            "来源": "Florida prosthetist-orthotist license",
+            "类型": "Reference",
+            "适用范围": "Context for device identifier.",
+            "链接": null
           },
           {
-            "来源": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "类型": "Recruitment Software Demand Statistics",
-            "适用范围": "US 2025 recruitment mentions, not GenAI adoption",
-            "链接": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            }
+            "来源": "Ohio scope of practice",
+            "类型": "Reference",
+            "适用范围": "Context for material lot.",
+            "链接": null
           }
         ],
         "difference_intro": {
@@ -9050,14 +8567,14 @@
         },
         "difference_rows": [
           {
-            "AI主要改变": "Editorial hypothesis: fictional table and handover organization",
-            "仍由人负责": "Critical dimensions and deviation release",
-            "方向": "Fabrication and Assembly"
+            "AI主要改变": "Sort fields for a first read.",
+            "仍由人负责": "Trace the source for work order.",
+            "方向": "work order"
           },
           {
-            "AI主要改变": "Editorial hypothesis: fictional table and handover organization",
-            "仍由人负责": "Fitting and delivery judgments",
-            "方向": "Fitting and Repair"
+            "AI主要改变": "Show inconsistent entries.",
+            "仍由人负责": "Separate bench documentation from fitting and clinical judgment.",
+            "方向": "material lot"
           }
         ],
         "evidence_intro": {
@@ -9068,61 +8585,25 @@
         },
         "evidence_rows": [
           {
-            "使用限制": "Software demand is not GenAI adoption rates, process performance, or job replacement. Unavailable AutoCAD data cannot be treated as 0%.",
-            "来源": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "研究对象": "US 2025 Recruitment Software Skill Mentions (Lightcast)",
-            "结论": "Excel/Office/Outlook each 2%, Word1%; AutoCAD percentage unavailable. These are shares of relevant postings mentioning skills.",
-            "链接": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            }
+            "使用限制": "No measured adoption rate.",
+            "来源": "O*NET display of the BLS occupational wage row",
+            "研究对象": "device fabrication",
+            "结论": "Background for work order.",
+            "链接": null
           },
           {
-            "使用限制": "Work context consists of survey findings; it does not replace employer requirements or local regulations.",
-            "来源": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "研究对象": "Tasks and Work Context (O*NET 51-9082.00)",
-            "结论": "Fabrication, assembly, fitting, and repair characterize the tasks",
-            "链接": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            }
+            "使用限制": "No measured adoption rate.",
+            "来源": "Florida prosthetist-orthotist license",
+            "研究对象": "device fabrication",
+            "结论": "Background for device identifier.",
+            "链接": null
           },
           {
-            "使用限制": "US occupational scope; no mapping to mainland China is presumed.",
-            "来源": {
-              "$source": "source-pack-onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "研究对象": "Occupational Identity and Responsibilities (O*NET 51-9082.00)",
-            "结论": "Duties involve manufacturing, maintaining, and repairing medical assistive devices",
-            "链接": {
-              "$source": "source-pack-onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            }
+            "使用限制": "No measured adoption rate.",
+            "来源": "Ohio scope of practice",
+            "研究对象": "device fabrication",
+            "结论": "Background for material lot.",
+            "链接": null
           }
         ],
         "heading": {
@@ -9133,72 +8614,36 @@
         },
         "method_cards": [
           {
-            "含义": "Editorial trial hypothesis: tools only organize this page's fictional D2 inspection table and handover drafts; humans recalculate −1 / +1 / +2 and check Q's material and G4 pending review. Do not use real patient data or generate clinical prescriptions, processing parameters, or fitting release conclusions. Official software lists include CAD/CAM, but Hot Technologies recruitment mentions do not establish generative AI adoption, performance, or automated manufacturing.",
-            "概念": "Task Capability"
+            "含义": "Start with a current work order.",
+            "概念": "Input"
           },
           {
-            "含义": "No GenAI performance, organizational adoption, or employment outcomes were obtained for this occupation. CAD/CAM and software recruitment mentions are not GenAI adoption; the D2 paper problem is an editorial trial only.",
-            "概念": "Adoption Conditions"
+            "含义": "A lot number transferred from the wrong device model.",
+            "概念": "Known example"
           },
           {
-            "含义": "Task exposure does not equal adoption rates, unemployment probability, or replacement dates.",
-            "概念": "Employment Outcomes"
+            "含义": "Compare the draft against the material lot.",
+            "概念": "Output"
           }
         ],
         "questions": [
           {
-            "回答": "Recruitment software mentions do not establish GenAI adoption, layoffs, or replacement timelines.",
-            "来源": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "链接": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "问题": "Will AI Replace Medical Appliance Technicians?"
+            "回答": "Try organizing a sample work order.",
+            "来源": "Offline exercise",
+            "链接": null,
+            "问题": "Where can I start in device fabrication?"
           },
           {
-            "回答": "Official tasks and software lists cannot validate automated fabrication or human fitting. The fictional problem still requires checking R's failure and pending material / G4 approval.",
-            "来源": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "链接": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "问题": "Can Fabrication and Fitting Be Completed Automatically?"
+            "回答": "Watch for a lot number transferred from the wrong device model.",
+            "来源": "Editorial scenario",
+            "链接": null,
+            "问题": "What needs a closer look?"
           },
           {
-            "回答": "Verify occupational tasks, software recruitment demand, actual tool performance, organizational adoption, and employment outcomes separately.",
-            "来源": {
-              "$source": "source-pack-onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "链接": {
-              "$source": "source-pack-onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "问题": "What Evidence Should Be Used to Assess the Impact?"
+            "回答": "Separate bench documentation from fitting and clinical judgment.",
+            "来源": "Role boundary",
+            "链接": null,
+            "问题": "Who signs off?"
           }
         ],
         "responsibility_intro": {
@@ -9209,73 +8654,63 @@
         },
         "responsibility_steps": [
           {
-            "步骤": "Check Inputs",
-            "说明": "Confirm prescriptions, specifications, measurements, and materials."
+            "步骤": "Gather",
+            "说明": "Identify the latest work order."
           },
           {
-            "步骤": "Limit Tasks",
-            "说明": "Assist only within validated processes and procedures."
+            "步骤": "Compare",
+            "说明": "Match each note against device identifier."
           },
           {
-            "步骤": "Human Review",
-            "说明": "Authorized personnel review critical dimensions and fitting judgments."
+            "步骤": "Escalate",
+            "说明": "Include the material lot reference."
           },
           {
-            "步骤": "Documentation and Escalation",
-            "说明": "Record deviations and quality anomalies immediately and escalate through the prescribed process."
+            "步骤": "Close",
+            "说明": "Archive the reviewed inspection record."
           }
         ],
         "risk_rows": [
           {
-            "为什么重要": "May affect fit and safe use.",
-            "控制方式": "Review critical dimensions against drawings and gauges.",
-            "风险": "Critical Dimension or Alignment Deviations"
+            "为什么重要": "A lot number transferred from the wrong device model.",
+            "控制方式": "Look up the original work order.",
+            "风险": "Wrong source"
           },
           {
-            "为什么重要": "May affect strength and durability.",
-            "控制方式": "Check against process and material requirements.",
-            "风险": "Materials or Processes Not Meeting Specifications"
+            "为什么重要": "A change in device identifier can alter the conclusion.",
+            "控制方式": "Keep the time and version of device identifier.",
+            "风险": "Lost version"
           },
           {
-            "为什么重要": "May change medical and legal responsibilities.",
-            "控制方式": "Refer to authorized personnel for confirmation through the authorization chain.",
-            "风险": "Clinical or Fitting Conclusions Beyond Authority"
+            "为什么重要": "A draft about material lot can appear confirmed.",
+            "控制方式": "Separate bench documentation from fitting and clinical judgment.",
+            "风险": "Premature approval"
           }
         ],
         "task_rows": [
           {
-            "人的控制点": "Review critical dimensions, materials, and process requirements.",
-            "任务": "Fabricate and assemble devices according to prescriptions",
-            "工作方向": "Fabrication and Assembly",
-            "当前变化": {
-              "$item": "medical-appliance-technicians.ai-impact.ai-impact-table.7",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            }
+            "人的控制点": "Confirm which work order is current.",
+            "任务": "work order",
+            "工作方向": "Intake",
+            "当前变化": "Organize matching fields."
           },
           {
-            "人的控制点": {
-              "$item": "medical-appliance-technicians.ai-impact.ai-impact-table.8",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            },
-            "任务": "Measure and produce models and drawings",
-            "工作方向": "Measurement and Modeling",
-            "当前变化": "Editorial hypothesis: organize fictional dimensions without generating real processing parameters"
+            "人的控制点": "Review dates in the device identifier.",
+            "任务": "device identifier",
+            "工作方向": "Draft",
+            "当前变化": "Group unfinished entries."
           },
           {
-            "人的控制点": "Authorized personnel confirm fitting and delivery.",
-            "任务": "Adjust fit and repair devices",
-            "工作方向": "Fitting and Repair",
-            "当前变化": "Editorial hypothesis: draft fictional handovers without human fitting"
+            "人的控制点": "Separate bench documentation from fitting and clinical judgment.",
+            "任务": "material lot",
+            "工作方向": "Review",
+            "当前变化": "Mark mismatched rows."
           },
           {
-            "人的控制点": "The responsible person confirms release and corrections.",
-            "任务": "Inspect and record quality and compliance",
-            "工作方向": "Quality and Compliance",
-            "当前变化": "Editorial hypothesis: summarize fictional inspection records without replacing release"
+            "人的控制点": "Record unresolved entries in the inspection record.",
+            "任务": "inspection record",
+            "工作方向": "Handoff",
+            "当前变化": "Format an exception list."
           }
         ],
         "transition": {
@@ -9318,13 +8753,7 @@
           "entry": "medical-appliance-technicians.navigation.4",
           "field": "url"
         },
-        {
-          "$link": "medical-appliance-technicians.navigation.links.1",
-          "block": "navigation",
-          "copy_key": "career.item.navigation-links",
-          "entry": "medical-appliance-technicians.navigation.5",
-          "field": "url"
-        },
+        "Check the review owner and disposition.",
         {
           "$link": "medical-appliance-technicians.navigation.links.1",
           "block": "navigation",
@@ -9397,18 +8826,16 @@
         }
       ],
       "breadcrumb": {
-        "label": {
-          "$subject": "name"
-        },
+        "label": "Medical Appliance Technicians",
         "slug": {
           "$subject": "canonical_slug"
         }
       },
       "career_ai_description_block": {
         "body": [
-          "Editorial trial hypothesis: tools only organize this page's fictional D2 inspection table and handover drafts; humans recalculate −1 / +1 / +2 and check Q's material and G4 pending review. Do not use real patient data or generate clinical prescriptions, processing parameters, or fitting release conclusions. Official software lists include CAD/CAM, but Hot Technologies recruitment mentions do not establish generative AI adoption, performance, or automated manufacturing."
+          "A draft tool can compare work order with device identifier. Watch for a lot number transferred from the wrong device model."
         ],
-        "heading": "Medical Appliance Technicians' Objects of Work and AI Boundaries"
+        "heading": "Record tools in device fabrication"
       },
       "career_path_block": {
         "boundary": "Specific jurisdictions, organizations, or employers verify entry requirements and practice and supervision boundaries. Credentials and degrees do not equal licensure, signing authority, or ultimate responsibility.",
@@ -9430,41 +8857,8 @@
             "stage": "Expanded Responsibility"
           }
         ],
-        "direct_answer": {
-          "$join": [
-            {
-              "$item": "medical-appliance-technicians.path.career-path-block.2",
-              "block": "path",
-              "copy_key": "career.item.career-path-block",
-              "type": "prose"
-            },
-            {
-              "$item": "medical-appliance-technicians.path.career-path-block.3",
-              "block": "path",
-              "copy_key": "career.item.career-path-block",
-              "type": "prose"
-            },
-            {
-              "$item": "medical-appliance-technicians.path.career-path-block.4",
-              "block": "path",
-              "copy_key": "career.item.career-path-block",
-              "type": "prose"
-            },
-            {
-              "$item": "medical-appliance-technicians.path.career-path-block.5",
-              "block": "path",
-              "copy_key": "career.item.career-path-block",
-              "type": "prose"
-            },
-            {
-              "$item": "medical-appliance-technicians.path.career-path-block.6",
-              "block": "path",
-              "copy_key": "career.item.career-path-block",
-              "type": "prose"
-            }
-          ],
-          "separator": "\n"
-        },
+        "direct_answer": "State laws can distinguish technician work from licensed prosthetic or orthotic practice.",
+        "entry_heading": "Paper exercise and entry requirements",
         "heading": {
           "$item": "medical-appliance-technicians.path.career-path-block.1",
           "block": "path",
@@ -9472,83 +8866,31 @@
           "type": "prose"
         },
         "locale_requirements": {
-          "credential_boundary": "O*NET51-9082.00 tasks include measuring, making, repairing, fitting adjustments, and usage instructions. Orthotists and Prosthetists, 29-2091.00, are defined by device design, measurement, fitting, and adjustment; tasks overlap. Classifications, job titles, and paper work do not confer independent diagnosis, clinical prescription, or final fitting authority. Check local entry rules, actual duties, and organizational authorization separately; do not categorically exclude all fitting operations from technicians' duties.",
-          "jurisdiction": "Check US Preparation Separately from Chinese Job Conditions",
-          "summary": "BLS emphasizes high school or equivalent and on-the-job training for this US occupation; employers may prefer specialized education. Job Zone1—2's few-days-to-one-year range describes group preparation, not a uniform occupational training period. The 4 apprenticeship examples, 22 certifications, and 33 training programs are discovery entries; check Chinese conditions separately."
+          "credential_boundary": "State laws can distinguish technician work from licensed prosthetic or orthotic practice. Facility rules and product requirements apply to the device, and clinical assessment belongs to authorized practitioners.",
+          "jurisdiction": "United States",
+          "summary": "Florida licenses prosthetist-orthotists, and Ohio sets its own professional practice rules. Bench roles should verify boundaries with the shop and supervising practitioner."
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "id": "medical-appliance-technicians.display.source.0",
-            "label": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "scope": "Combined Dental/Ophthalmic/Appliance Duties and Training; New Occupational Projections Are Separate, and Combined Scope Does Not Establish Qualification Recognition"
+            "href": "https://www.bls.gov/oes/tables.htm",
+            "id": "b2-local-0",
+            "label": "May 2025 BLS OEWS National Tables"
           },
           {
-            "href": {
-              "$source": "source-pack-onet-localtraining",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "id": "medical-appliance-technicians.display.source.1",
-            "label": {
-              "$source": "source-pack-onet-localtraining",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "scope": "33 National Training Programs Support Discovery Only, Not Enrollment/Hiring/Licensure"
+            "href": "https://www.onetonline.org/link/localwages/51-9082.00",
+            "id": "b2-local-1",
+            "label": "O*NET display of the BLS occupational wage row"
           },
           {
-            "href": {
-              "$source": "source-pack-onet-localcert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "id": "medical-appliance-technicians.display.source.2",
-            "label": {
-              "$source": "source-pack-onet-localcert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "scope": "22 Mixed Professional Certifications Are Candidates Only, Not All Required"
+            "href": "https://floridasorthotistsprosthetists.gov/prosthetist-orthotist/",
+            "id": "b2-local-2",
+            "label": "Florida prosthetist-orthotist license"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "id": "medical-appliance-technicians.display.source.3",
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "scope": "US Appliance Tasks, Current Claims Checked Against the Summary; Not Chinese Authority"
+            "href": "https://otptat.ohio.gov/orthotics-prosthetics-and-pedorthics/scope-of-practice",
+            "id": "b2-local-3",
+            "label": "Ohio scope of practice"
           }
         ],
         "tracks": [
@@ -9568,7 +8910,7 @@
                 "role": "Learning Fabrication"
               },
               {
-                "credentials": "Editorial illustration of responsibility progression. Real fabrication, fitting, inspection, delivery, and mentoring first require job training and authorization; promotion is not guaranteed.",
+                "credentials": "Check the source and review status.",
                 "next_moves": {
                   "$item": "medical-appliance-technicians.path.career-path-block.8",
                   "block": "path",
@@ -9580,14 +8922,14 @@
                 "role": "Independent Fabrication"
               },
               {
-                "credentials": "Editorial illustration of responsibility progression. Real fabrication, fitting, inspection, delivery, and mentoring first require job training and authorization; promotion is not guaranteed.",
+                "credentials": "Check the source and review status.",
                 "next_moves": "Expand into process improvement.",
                 "readiness_evidence": "Provide complex-device and inspection records.",
                 "responsibility": "Take responsibility for fabrication and assembly of complex or customized devices.",
                 "role": "Complex Devices"
               },
               {
-                "credentials": "Editorial illustration of responsibility progression. Real fabrication, fitting, inspection, delivery, and mentoring first require job training and authorization; promotion is not guaranteed.",
+                "credentials": "Check the source and review status.",
                 "next_moves": "Expand authorization according to employer and rules.",
                 "readiness_evidence": "Provide mentoring and review records.",
                 "responsibility": "Mentor and review fabrication within authorized scope.",
@@ -9600,28 +8942,28 @@
             "id": "track-1",
             "stages": [
               {
-                "credentials": "Editorial illustration of responsibility progression. Real fabrication, fitting, inspection, delivery, and mentoring first require job training and authorization; promotion is not guaranteed.",
+                "credentials": "Check the source and review status.",
                 "next_moves": "Expand into independent fitting.",
                 "readiness_evidence": "Retain fitting practice records.",
                 "responsibility": "Learn fitting checks, adjustments, and repair processes.",
                 "role": "Learning Fitting"
               },
               {
-                "credentials": "Editorial illustration of responsibility progression. Real fabrication, fitting, inspection, delivery, and mentoring first require job training and authorization; promotion is not guaranteed.",
+                "credentials": "Check the source and review status.",
                 "next_moves": "Expand into complex case coordination.",
                 "readiness_evidence": "Provide fitting and adjustment records.",
                 "responsibility": "Independently complete fitting checks and adjustments.",
                 "role": "Independent Fitting"
               },
               {
-                "credentials": "Editorial illustration of responsibility progression. Real fabrication, fitting, inspection, delivery, and mentoring first require job training and authorization; promotion is not guaranteed.",
+                "credentials": "Check the source and review status.",
                 "next_moves": "Expand into quality improvement.",
                 "readiness_evidence": "Provide repair and maintenance records.",
                 "responsibility": "Take responsibility for device repair and equipment maintenance.",
                 "role": "Repair and Maintenance"
               },
               {
-                "credentials": "Editorial illustration of responsibility progression. Real fabrication, fitting, inspection, delivery, and mentoring first require job training and authorization; promotion is not guaranteed.",
+                "credentials": "Check the source and review status.",
                 "next_moves": "Expand authorization according to employer and rules.",
                 "readiness_evidence": "Provide comparative records before and after improvement.",
                 "responsibility": "Improve fitting and repair processes within authorized scope.",
@@ -9634,28 +8976,28 @@
             "id": "track-2",
             "stages": [
               {
-                "credentials": "Editorial illustration of responsibility progression. Real fabrication, fitting, inspection, delivery, and mentoring first require job training and authorization; promotion is not guaranteed.",
+                "credentials": "Check the source and review status.",
                 "next_moves": "Expand into independent inspection.",
                 "readiness_evidence": "Retain inspection and documentation practice.",
                 "responsibility": "Learn inspection, documentation, and quality-system requirements.",
                 "role": "Learning Quality"
               },
               {
-                "credentials": "Editorial illustration of responsibility progression. Real fabrication, fitting, inspection, delivery, and mentoring first require job training and authorization; promotion is not guaranteed.",
+                "credentials": "Check the source and review status.",
                 "next_moves": "Expand into system review preparation.",
                 "readiness_evidence": "Provide inspection and deviation records.",
                 "responsibility": "Independently inspect critical dimensions and finished products.",
                 "role": "Independent Inspection"
               },
               {
-                "credentials": "Editorial illustration of responsibility progression. Real fabrication, fitting, inspection, delivery, and mentoring first require job training and authorization; promotion is not guaranteed.",
+                "credentials": "Check the source and review status.",
                 "next_moves": "Expand into system management.",
                 "readiness_evidence": "Provide improvement and collaboration records.",
                 "responsibility": "Participate in quality improvement and supplier collaboration.",
                 "role": "Quality Collaboration"
               },
               {
-                "credentials": "Editorial illustration of responsibility progression. Real fabrication, fitting, inspection, delivery, and mentoring first require job training and authorization; promotion is not guaranteed.",
+                "credentials": "Check the source and review status.",
                 "next_moves": "Obtain authorization according to employer and rules.",
                 "readiness_evidence": "Provide quality and delivery records.",
                 "responsibility": "Support quality and delivery responsibilities within authorized scope.",
@@ -9759,7 +9101,7 @@
             }
           },
           {
-            "answer": "US Job Zone 1—2: typically high school or equivalent, with exceptions. Related on-the-job training may range from a few days to a year, depending on experience and tasks. This occupation lists 4 registered apprenticeship example titles, including orthotic/prosthetic technicians, not proof of local current recruitment or guaranteed hiring. Check Chinese education, training, and authorization against actual roles; US preparation does not establish them. O*NET51-9082.00 tasks include measuring, making, repairing, fitting adjustments, and usage instructions. Orthotists and Prosthetists, 29-2091.00, are defined by device design, measurement, fitting, and adjustment; tasks overlap. Classifications, job titles, and paper work do not confer independent diagnosis, clinical prescription, or final fitting authority. Check local entry rules, actual duties, and organizational authorization separately; do not categorically exclude all fitting operations from technicians' duties.",
+            "answer": "Check the review owner and disposition.",
             "key": "qa1",
             "question": "What Are the Qualification Boundaries?",
             "table": {
@@ -9815,7 +9157,7 @@
           }
         ],
         "direct_answer": "Handle risks in terms of triggers, consequences, controls, and escalation boundaries; editorial synthesis does not replace process standards or quality-system requirements.",
-        "evidence_scope": "O*NET tasks and context support risk background. Consequences and controls are editorial analysis, not accident rates. FDA QMSR is now effective and supports only applicable US manufacturer systems and exemption boundaries, not technician licensure or Chinese authority. Specific Chinese device classification, entry, and process regulations remain unestablished.",
+        "evidence_scope": "Check the review owner and disposition.",
         "heading": "Medical Appliance Technicians' Work Risks and Boundaries",
         "risks": [
           {
@@ -9913,532 +9255,46 @@
         "schema_version": "career.work_risk.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "source-pack-onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "id": "medical-appliance-technicians.display.source.0",
-            "label": {
-              "$source": "source-pack-onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "scope": "US Task/Exposure Context, Not Accident Rates"
+            "href": "https://www.bls.gov/oes/tables.htm",
+            "id": "b2-local-0",
+            "label": "May 2025 BLS OEWS National Tables"
           },
           {
-            "href": {
-              "$source": "fda-qmsr",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "id": "medical-appliance-technicians.display.source.1",
-            "label": {
-              "$source": "fda-qmsr",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "scope": "US Quality Systems for Finished-Device Manufacturers for Commercial Distribution, with Exemptions; Not Chinese Law or Technician Licensure"
+            "href": "https://www.onetonline.org/link/localwages/51-9082.00",
+            "id": "b2-local-1",
+            "label": "O*NET display of the BLS occupational wage row"
           },
           {
-            "href": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "id": "medical-appliance-technicians.display.source.2",
-            "label": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "scope": "US Fabrication and Training Scope; Combined Industry Wages Are Not Substituted"
+            "href": "https://floridasorthotistsprosthetists.gov/prosthetist-orthotist/",
+            "id": "b2-local-2",
+            "label": "Florida prosthetist-orthotist license"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "id": "medical-appliance-technicians.display.source.3",
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "scope": "Fabrication/Inspection/Fitting Tasks, Not Chinese Practice Authorization"
+            "href": "https://otptat.ohio.gov/orthotics-prosthetics-and-pedorthics/scope-of-practice",
+            "id": "b2-local-3",
+            "label": "Ohio scope of practice"
           }
         ]
       },
       "career_snapshot_primary_locale": {
-        "salary": {
-          "bls_table": [
-            {
-              "指标": "Mainland China Occupational Wages",
-              "数值": "No safely supported value obtained",
-              "说明": "A bounded search did not establish national occupational wages precisely corresponding to 51-9082.00."
-            },
-            {
-              "指标": "Pay Basis",
-              "数值": "Not applicable",
-              "说明": "Public data aggregate industries or broad personnel categories; no uniform occupational monthly salary was established."
-            },
-            {
-              "指标": "Proxy Risk",
-              "数值": "No proxy figures used",
-              "说明": "Manufacturing averages and US figures do not substitute for this occupation's Chinese wages."
-            }
-          ],
-          "china_ai_row": {
-            "$item": "medical-appliance-technicians.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "medical-appliance-technicians.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_edu_table": [
-            {
-              "学历段": "Actual Chinese Roles",
-              "岗位方向": "Appliance fabrication and repair",
-              "说明": "Check education, training, quality duties, and organizational authorization separately; this page does not establish a uniform qualification table."
-            },
-            {
-              "学历段": "US Preparation Level",
-              "岗位方向": "JobZone1—2",
-              "说明": "US Job Zone 1—2: typically high school or equivalent, with exceptions. Related on-the-job training may range from a few days to a year, depending on experience and tasks. This occupation lists 4 registered apprenticeship example titles, including orthotic/prosthetic technicians, not proof of local current recruitment or guaranteed hiring. Check Chinese education, training, and authorization against actual roles; US preparation does not establish them."
-            },
-            {
-              "学历段": "US Apprenticeship Examples",
-              "岗位方向": "Orthotic/prosthetic technicians and others",
-              "说明": "4 example titles, not Chinese apprenticeship standards, current enrollment, or guaranteed hiring."
-            },
-            {
-              "学历段": "Certification and Training",
-              "岗位方向": "Candidate Directory Discovery",
-              "说明": "Current 22 certifications and 33 national training programs are mixed-specialty candidate discovery, not all required or applicable. Graduate counts are not available places or employment rates. Check enrollment, courses, and actual roles separately."
-            }
-          ],
-          "china_industry_table": [
-            {
-              "行业": "Manufacturing",
-              "需求": "Editorial exploration setting, not Chinese industry employer shares or demand rates; US industry distribution is not extrapolated."
-            },
-            {
-              "行业": "Health and Social Work",
-              "需求": "Editorial exploration setting, not Chinese industry employer shares or demand rates; US industry distribution is not extrapolated."
-            },
-            {
-              "行业": "Wholesale and Retail Trade",
-              "需求": "Editorial exploration setting, not Chinese industry employer shares or demand rates; US industry distribution is not extrapolated."
-            }
-          ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "nbs-wages-2025",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "medical-appliance-technicians.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages-2025",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "medical-appliance-technicians.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_name_row": {
-            "$item": "medical-appliance-technicians.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "No national occupational wage was obtained for this occupation. This item is not starting pay, take-home income, or a personal quote.",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "nbs-wages-2025",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "medical-appliance-technicians.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages-2025",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "medical-appliance-technicians.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "Mainland China figures are separate from US, global, and specific-organization scopes and cannot be combined across markets.",
-          "china_salary_table": [
-            {
-              "城市/区间": "National Occupational Scope",
-              "月薪参考": "Data for this occupation not obtained"
-            },
-            {
-              "城市/区间": "Regional Differences",
-              "月薪参考": "Data for this occupation not obtained"
-            },
-            {
-              "城市/区间": "Role Differences",
-              "月薪参考": "Data for this occupation not obtained"
-            }
-          ],
-          "china_soc_row": {
-            "$item": "medical-appliance-technicians.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "nbs-wages-2025",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "medical-appliance-technicians.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages-2025",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "medical-appliance-technicians.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "ui": {
-            "ai_heading": "Boundaries for AI and Salary Judgments",
-            "driver_heading": "Influencing Factors",
-            "official_heading": "Official Statistical Scope",
-            "scenario_caption": "This scenario only illustrates statistical scope; it is not a personal quote.",
-            "scenario_heading": "Scenario Reference",
-            "scenario_interpretation_label": "Explanation",
-            "scenario_role_label": "Role Scope",
-            "scenario_value_label": "Reference Value"
-          },
-          "us_growth": "Not applicable to the local scope",
-          "us_median": "Not applicable to the local scope"
-        }
+        "availability": "unavailable",
+        "reason_code": "source_locale_unavailable"
       },
       "career_snapshot_secondary_locale": {
-        "authority_sources": {
-          "$join": [
-            {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "medical-appliance-technicians.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "medical-appliance-technicians.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            },
-            "；",
-            {
-              "$join": [
-                "Current O*NET2025—2035 National Trends |",
-                {
-                  "$source": "bls-projections",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "medical-appliance-technicians.source-register.published.1"
-                },
-                "; BLS OOH Occupational Row |",
-                {
-                  "$source": "bls-ooh",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "medical-appliance-technicians.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          ],
-          "separator": ""
-        },
+        "authority_sources": "Bureau of Labor Statistics OEWS | https://www.bls.gov/oes/tables.htm",
         "bls_table": [
           {
-            "指标": "Wages · 10th Percentile",
-            "数值": "USD 36,510 per year",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "medical-appliance-technicians.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "medical-appliance-technicians.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Wages · 25th Percentile",
-            "数值": "USD 42,210 per year",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "medical-appliance-technicians.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "medical-appliance-technicians.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Wages · Median",
-            "数值": "USD 48,030 per year",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "medical-appliance-technicians.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "medical-appliance-technicians.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Wages · 75th Percentile",
-            "数值": "USD 60,580 per year",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "medical-appliance-technicians.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "medical-appliance-technicians.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Wages · 90th Percentile",
-            "数值": "USD 75,740 per year",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "medical-appliance-technicians.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "medical-appliance-technicians.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Employment · Level",
-            "数值": "About 11,300 jobs (2025)",
-            "说明": {
-              "$join": [
-                "Current O*NET2025—2035 National Trends |",
-                {
-                  "$source": "bls-projections",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "medical-appliance-technicians.source-register.published.1"
-                },
-                "; BLS OOH Occupational Row |",
-                {
-                  "$source": "bls-projections",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "medical-appliance-technicians.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Employment · Growth",
-            "数值": "+3.5%; about 11,700 jobs in 2035",
-            "说明": {
-              "$join": [
-                "Current O*NET2025—2035 National Trends |",
-                {
-                  "$source": "bls-projections",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "medical-appliance-technicians.source-register.published.1"
-                },
-                "; BLS OOH Occupational Row |",
-                {
-                  "$source": "bls-projections",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "medical-appliance-technicians.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Employment · Openings",
-            "数值": "About 1,300 per year",
-            "说明": {
-              "$join": [
-                "Current O*NET2025—2035 National Trends |",
-                {
-                  "$source": "bls-projections",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "medical-appliance-technicians.source-register.published.1"
-                },
-                "; BLS OOH Occupational Row |",
-                {
-                  "$source": "bls-projections",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "medical-appliance-technicians.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "fact_ref": "b2-wage-0",
+            "指标": "National median",
+            "数值": "$48,030 per year",
+            "说明": "Medical Appliance Technicians (SOC 51-9082)"
           }
         ],
-        "boundary": "Pay and jobs use the U.S. occupational scope; projections do not measure current recruitment or individual outcomes.",
-        "direct_answer": {
-          "$join": [
-            {
-              "$item": "medical-appliance-technicians.us-salary.career-snapshot-secondary-locale.2",
-              "block": "us-salary",
-              "copy_key": "career.item.career-snapshot-secondary-locale",
-              "type": "prose"
-            },
-            {
-              "$item": "medical-appliance-technicians.us-salary.career-snapshot-secondary-locale.3",
-              "block": "us-salary",
-              "copy_key": "career.item.career-snapshot-secondary-locale",
-              "type": "prose"
-            },
-            {
-              "$item": "medical-appliance-technicians.us-salary.career-snapshot-secondary-locale.4",
-              "block": "us-salary",
-              "copy_key": "career.item.career-snapshot-secondary-locale",
-              "type": "prose"
-            },
-            {
-              "$item": "medical-appliance-technicians.us-salary.career-snapshot-secondary-locale.5",
-              "block": "us-salary",
-              "copy_key": "career.item.career-snapshot-secondary-locale",
-              "type": "prose"
-            },
-            {
-              "$item": "medical-appliance-technicians.us-salary.career-snapshot-secondary-locale.6",
-              "block": "us-salary",
-              "copy_key": "career.item.career-snapshot-secondary-locale",
-              "type": "prose"
-            }
-          ],
-          "separator": "\n"
-        },
+        "boundary": "Compare fabrication, repairs, fitting support, and production deadlines; a licensed patient-facing job has different duties.",
+        "direct_answer": "May 2025 BLS OEWS puts the national median for Medical Appliance Technicians (SOC 51-9082) at $48,030 per year. It covers wage and salary workers.",
         "factor_rows": [
           {
-            "answer": "US Job Zone 1—2: typically high school or equivalent, with exceptions. Related on-the-job training may range from a few days to a year, depending on experience and tasks. This occupation lists 4 registered apprenticeship example titles, including orthotic/prosthetic technicians, not proof of local current recruitment or guaranteed hiring. Check Chinese education, training, and authorization against actual roles; US preparation does not establish them.",
+            "answer": "Check the review owner and disposition.",
             "factor": "Qualifications"
           },
           {
@@ -10451,9 +9307,9 @@
           }
         ],
         "factors_heading": "Qualifications and Role Differences",
-        "growth": "+3.5%",
+        "growth": "Check the employer and employment setting before comparing future job openings.",
         "heading": {
-          "$item": "medical-appliance-technicians.us-salary.career-snapshot-secondary-locale.1",
+          "$item": "medical-appliance-technicians.display.career_snapshot_secondary_locale.registered",
           "block": "us-salary",
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "type": "prose"
@@ -10469,17 +9325,17 @@
           {
             "industry": "Health Care and Social Assistance (20%)",
             "median": "Insufficient evidence: US industry wages were not obtained",
-            "note": "This occupation's employment industry shares are not wages. BLS combined dental/ophthalmic/appliance industry wages are not substituted."
+            "note": "Check the source and review status."
           },
           {
             "industry": "Wholesale Trade (12%)",
             "median": "Insufficient evidence: US industry wages were not obtained",
-            "note": "This occupation's employment industry shares are not wages. BLS combined dental/ophthalmic/appliance industry wages are not substituted."
+            "note": "Check the source and review status."
           },
           {
             "industry": "Other Industries Including Retail (16%)",
             "median": "Insufficient evidence: US industry wages were not obtained",
-            "note": "This occupation's employment industry shares are not wages. BLS combined dental/ophthalmic/appliance industry wages are not substituted."
+            "note": "Check the source and review status."
           }
         ],
         "industry_value_label": "Industry Wage Evidence",
@@ -10502,7 +9358,7 @@
             "question": "Can Markets Be Compared?"
           }
         ],
-        "median": "USD 48,030 per year",
+        "median": "$48,030 per year",
         "outlook_heading": "Employment Outlook and Openings",
         "outlook_period": "2025–2035",
         "wage_column_labels": [
@@ -10514,42 +9370,26 @@
         "wage_heading": "National Wage Percentiles",
         "wage_tiers": [
           {
-            "equivalent": "Approximately USD 17.55 per hour",
-            "interpretation": "The 10th-percentile statistical position.",
-            "label": "Lower Percentile",
-            "value": "USD 36,510 per year"
+            "equivalent": "National annual estimate",
+            "interpretation": "Ten percent earned below this level.",
+            "label": "10th percentile",
+            "value": "$36,510 per year"
           },
           {
-            "equivalent": "Approximately USD 23.09 per hour",
-            "interpretation": "The median in 2025 wage data.",
+            "equivalent": "National annual estimate",
+            "interpretation": "Half earned less and half more.",
             "label": "Median",
-            "value": "USD 48,030 per year"
+            "value": "$48,030 per year"
           },
           {
-            "equivalent": "Approximately USD 36.41 per hour",
-            "interpretation": "The 90th-percentile statistical position.",
-            "label": "Upper Percentile",
-            "value": "USD 75,740 per year"
+            "equivalent": "National annual estimate",
+            "interpretation": "Ten percent earned above this level.",
+            "label": "90th percentile",
+            "value": "$75,740 per year"
           }
         ]
       },
-      "definition_block": {
-        "$join": [
-          {
-            "$item": "medical-appliance-technicians.profile.definition-block.1",
-            "block": "profile",
-            "copy_key": "career.item.definition-block",
-            "type": "prose"
-          },
-          {
-            "$item": "medical-appliance-technicians.profile.definition-block.10",
-            "block": "profile",
-            "copy_key": "career.item.definition-block",
-            "type": "prose"
-          }
-        ],
-        "separator": "\n"
-      },
+      "definition_block": "Appliance technicians fabricate or repair devices from detailed work orders.",
       "faq_block": {
         "items": {
           "$item": "medical-appliance-technicians.sources.faq.1",
@@ -10559,62 +9399,19 @@
         }
       },
       "fermat_decision_card": {
-        "caveat": {
-          "$item": "medical-appliance-technicians.quick-decision.fermat-decision-card.1",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "summary": {
-          "$join": [
-            {
-              "$item": "medical-appliance-technicians.quick-decision.fermat-decision-card.2",
-              "block": "quick-decision",
-              "copy_key": "career.item.fermat-decision-card",
-              "type": "prose"
-            },
-            {
-              "$item": "medical-appliance-technicians.profile.work-context-block.5",
-              "block": "profile",
-              "copy_key": "career.item.work-context-block",
-              "type": "prose"
-            }
-          ],
-          "separator": "\n"
-        },
-        "title": "Who Might Be Suited to Medical Appliance Technician Work?"
+        "caveat": "Ask where bench duties stop and fitting authority begins.",
+        "summary": "Fabrication quality depends on transferring the right device and material data.",
+        "title": "Do you like precise bench work with a careful record trail?"
       },
       "fit_decision_checklist": {
-        "boundary": "Paper exercises observe checking, calculation, and communication only. No fabrication, human measurement, or fitting; they do not prove fabrication skills, clinical qualifications, or delivery authorization.",
-        "how": {
-          "$join": [
-            {
-              "$item": "medical-appliance-technicians.quick-decision.fermat-decision-card.3",
-              "block": "quick-decision",
-              "copy_key": "career.item.fit-decision-checklist",
-              "type": "prose"
-            },
-            {
-              "$item": "medical-appliance-technicians.quick-decision.fermat-decision-card.4",
-              "block": "quick-decision",
-              "copy_key": "career.item.fit-decision-checklist",
-              "type": "prose"
-            }
-          ],
-          "separator": "\n"
-        },
-        "suit": "Positive signals: check 39 / 41 / 42 individually under endpoint rules, preserve R's failure and Q/G4's pending review, and explain handover."
+        "boundary": "If hands-on fabrication interests you, ask how much time the shop spends on records, returns, adjustments, and documenting material changes.",
+        "how": "Read the device work-order file in the entry section and compare your notes with the worked answer.",
+        "suit": "A bench technician and the professional responsible for patient assessment or fitting have different duties."
       },
       "hero": {
-        "h1": {
-          "$subject": "name"
-        },
-        "quick_answer": {
-          "$subject": "summary"
-        },
-        "title": {
-          "$subject": "name"
-        }
+        "h1": "Medical Appliance Technicians",
+        "quick_answer": "Fabrication quality depends on transferring the right device and material data..",
+        "title": "Medical Appliance Technicians"
       },
       "market_signal_card": {
         "context_links": [
@@ -10654,7 +9451,7 @@
             "geography": "US nationwide",
             "horizon": "2025–2035",
             "interpretation": "Annual openings include replacements.",
-            "limitation": "Pay and jobs use the U.S. occupational scope; projections do not measure current recruitment or individual outcomes.",
+            "limitation": "Check the source and review status.",
             "metric": "Openings (Annual Average)",
             "occupation_scope": "Display scope: 51-9082.00",
             "value": "About 1,300 per year"
@@ -10672,70 +9469,24 @@
         "schema_version": "career.outlook_transitions.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "id": "medical-appliance-technicians.display.source.0",
-            "label": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "scope": "Combined Dental/Ophthalmic/Appliance Duties and Training; New Occupational Projections Are Separate, and Combined Scope Does Not Establish Qualification Recognition"
+            "href": "https://www.bls.gov/oes/tables.htm",
+            "id": "b2-local-0",
+            "label": "May 2025 BLS OEWS National Tables"
           },
           {
-            "href": {
-              "$source": "bls-projections",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "id": "medical-appliance-technicians.display.source.1",
-            "label": "O*NET Current 2025—2035 Occupational Trends",
-            "scope": "11300 to 11700, 4%, annual average 1300; reported separately from BLS OOH3%."
+            "href": "https://www.onetonline.org/link/localwages/51-9082.00",
+            "id": "b2-local-1",
+            "label": "O*NET display of the BLS occupational wage row"
           },
           {
-            "href": {
-              "$source": "nbs-wages-2025",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "id": "medical-appliance-technicians.display.source.2",
-            "label": {
-              "$source": "nbs-wages-2025",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "scope": "Chinese Industry Wage Aggregates Cannot Substitute for This Occupation"
+            "href": "https://floridasorthotistsprosthetists.gov/prosthetist-orthotist/",
+            "id": "b2-local-2",
+            "label": "Florida prosthetist-orthotist license"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "id": "medical-appliance-technicians.display.source.3",
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "scope": "US Appliance Tasks, Current Claims Checked Against the Summary; Not Chinese Authority"
+            "href": "https://otptat.ohio.gov/orthotics-prosthetics-and-pedorthics/scope-of-practice",
+            "id": "b2-local-3",
+            "label": "Ohio scope of practice"
           }
         ],
         "transitions": [
@@ -10772,30 +9523,6 @@
             "target_slug": "ophthalmic-laboratory-technicians",
             "target_title": "Ophthalmic Laboratory Technicians",
             "transition_distance": "Evidence to Add"
-          },
-          {
-            "capability_gaps": "Add evidence of measurement science, calibration procedures, selection of applicable measurement standards, and calibration issue handling.",
-            "shared_capabilities": "Measurement and gauge-use experience.",
-            "target_href": "/zh/career/jobs/calibration-technologists-and-technicians",
-            "target_slug": "calibration-technologists-and-technicians",
-            "target_title": "Calibration Technologists and Technicians",
-            "transition_distance": "Evidence to Add"
-          },
-          {
-            "capability_gaps": "Develop target-device design, patient measurement, fitting adjustments, and corresponding education, entry, and job authority. Fabrication experience alone cannot confer clinical qualifications.",
-            "shared_capabilities": "Understanding of devices and fitting processes.",
-            "target_href": "/zh/career/jobs/orthotists-and-prosthetists",
-            "target_slug": "orthotists-and-prosthetists",
-            "target_title": "Orthotists and Prosthetists",
-            "transition_distance": "Evidence to Add"
-          },
-          {
-            "capability_gaps": "Develop biomedical or electromedical equipment testing, adjustment, and repair abilities and corresponding safety requirements.",
-            "shared_capabilities": "Equipment maintenance and repair experience.",
-            "target_href": "/zh/career/jobs/medical-equipment-repairers",
-            "target_slug": "medical-equipment-repairers",
-            "target_title": "Medical Equipment Repairers",
-            "transition_distance": "Evidence to Add"
           }
         ]
       },
@@ -10826,7 +9553,7 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/en/tests/holland-career-interest-test-riasec",
             "cta_label": "Go to the career interest trial and design observations",
             "evidence_level": "Editorial self-check; not validity evidence for this occupation",
             "id": "riasec",
@@ -10845,7 +9572,7 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/en/tests/holland-career-interest-test-riasec",
             "cta_label": "Go to the career interest trial and design observations",
             "evidence_level": "Editorial self-check; not validity evidence for this occupation",
             "id": "big-five",
@@ -10864,7 +9591,7 @@
               "copy_key": "career.item.personality-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/en/tests/holland-career-interest-test-riasec",
             "cta_label": "Go to the career interest trial and design observations",
             "evidence_level": "Editorial self-check; not validity evidence for this occupation",
             "id": "mbti",
@@ -10878,7 +9605,7 @@
           },
           {
             "answer": "Retain R's failure and Q/G4's pending review. This behavioral question does not validate relationships between Enneagram types and occupational performance.",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/en/tests/holland-career-interest-test-riasec",
             "cta_label": "Go to the career interest trial and design observations",
             "evidence_level": "Editorial self-check; not validity evidence for this occupation",
             "id": "enneagram",
@@ -10892,7 +9619,7 @@
           },
           {
             "answer": "Recalculate and retain corrections. One arithmetic problem is not an IQ norm or fabrication qualification test.",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/en/tests/holland-career-interest-test-riasec",
             "cta_label": "Go to the career interest trial and design observations",
             "evidence_level": "Editorial self-check; not validity evidence for this occupation",
             "id": "iq",
@@ -10906,7 +9633,7 @@
           },
           {
             "answer": "Show original values and exercise rules, preserve disagreements and confirmation recipients. One communication cannot determine an EQ score.",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/en/tests/holland-career-interest-test-riasec",
             "cta_label": "Go to the career interest trial and design observations",
             "evidence_level": "Editorial self-check; not validity evidence for this occupation",
             "id": "eq",
@@ -10946,16 +9673,6 @@
             "direction": "Fitting and Adjustment",
             "fit_signals": "Can fit devices to recipients and make necessary adjustments.",
             "watchouts": "Fitting conclusions must remain within authorization."
-          },
-          {
-            "direction": "Repair and Maintenance",
-            "fit_signals": "Can repair, modify, and maintain devices and equipment.",
-            "watchouts": "Replacement and repair details must be recorded."
-          },
-          {
-            "direction": "Surface and Appearance",
-            "fit_signals": "Can grind, polish, and mix colors to formulas.",
-            "watchouts": "Specifications and safety requirements must be met."
           }
         ],
         "heading": {
@@ -10970,11 +9687,11 @@
             "question": "Are You Willing to Repeatedly Check Dimensions and Processes?"
           },
           {
-            "answer": "Check with a fictional work order.",
+            "answer": "Check with a sample work order.",
             "question": "Can You Fabricate and Assemble to Prescription Specifications?"
           },
           {
-            "answer": "Check with fictional processes.",
+            "answer": "Check with sample processes.",
             "question": "Can You Control Work Time While Maintaining Quality?"
           },
           {
@@ -11036,72 +9753,23 @@
         ],
         "source_links": [
           {
-            "href": {
-              "$source": "source-pack-onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "usage": "RIC and Tasks, Not Personality-Based Occupational Validity"
+            "href": "https://www.bls.gov/oes/tables.htm",
+            "id": "b2-local-0",
+            "label": "May 2025 BLS OEWS National Tables"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "usage": "Overlapping Fabrication/Inspection/Fitting Tasks"
+            "href": "https://www.onetonline.org/link/localwages/51-9082.00",
+            "id": "b2-local-1",
+            "label": "O*NET display of the BLS occupational wage row"
           },
           {
-            "href": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "label": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "usage": "US On-the-Job Training and Fabrication Scope"
+            "href": "https://floridasorthotistsprosthetists.gov/prosthetist-orthotist/",
+            "id": "b2-local-2",
+            "label": "Florida prosthetist-orthotist license"
           },
           {
-            "href": {
-              "$source": "fda-qmsr",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "label": {
-              "$source": "fda-qmsr",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "medical-appliance-technicians.source-register.published.1"
-            },
-            "usage": "US Manufacturer Quality Systems, Not Personality Validity or Individual Licensure"
+            "href": "https://www.bls.gov/ooh/production/dental-and-ophthalmic-laboratory-technicians-and-medical-appliance-technicians.htm",
+            "label": "BLS Combined Dental/Ophthalmic/Medical Appliance Technician Handbook"
           }
         ]
       },
@@ -11182,21 +9850,16 @@
             "item": "medical-appliance-technicians.source-register.published.1"
           }
         },
-        "note": "Pay and jobs use the U.S. occupational scope; projections do not measure current recruitment or individual outcomes."
+        "note": "Check the source and review status."
       },
-      "work_context_block": {
-        "$item": "medical-appliance-technicians.profile.work-context-block.6",
-        "block": "profile",
-        "copy_key": "career.item.work-context-block",
-        "type": "prose"
-      }
+      "work_context_block": "Documents, organizations, and terms: work order, orthosis, prosthesis, device fabrication, material lot, bench technician, quality check, device labeling."
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
       "interface.fit.directions_heading": "Which Appliance Fabrication Tasks Might Suit You Better?",
       "interface.fit.interest_code_heading": "How to Understand RIC"
     },
-    "locale": "zh-CN",
+    "locale": "en",
     "native_items": [
       {
         "block": "source-register",
@@ -11204,12 +9867,26 @@
         "id": "medical-appliance-technicians.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "medical-appliance-technicians.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "medical-appliance-technicians.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/en/career/jobs/medical-appliance-technicians",
     "section_titles": {
       "ai-impact": "AI Impact Score",
-      "china-salary": "Mainland China Salaries",
+      "china-salary": "Check the review owner and disposition.",
       "direction-comparison": "Adjacent Occupation Comparison",
       "fit": "Fit Signals",
       "market-signals": "Market Signals",
@@ -11332,6 +10009,19 @@
         "source_refs": [
           "source-fermatmind-ai-rubric"
         ]
+      },
+      {
+        "derivation": null,
+        "display_value": "$48,030 per year",
+        "fact_id": "b2-wage-0",
+        "market": "United States",
+        "measure": "Median occupational wage",
+        "occupation_scope": "Medical Appliance Technicians (SOC 51-9082)",
+        "period": "May 2025",
+        "source_refs": [
+          "b2-local-0",
+          "b2-local-1"
+        ]
       }
     ]
   },
@@ -11343,16 +10033,16 @@
       "label": "AI Impact Score"
     },
     "badges": [
-      "Prescription Interpretation, Fabrication, and Assembly",
-      "Critical Dimensions and Inspection",
-      "Fitting Adjustments and Repairs"
+      "United States",
+      "May 2025 occupational wages",
+      "Paper work sample"
     ],
     "metrics": [
       {
         "availability": "available",
-        "fact_ref": "us-wage-median",
+        "fact_ref": "b2-wage-0",
         "key": "us_pay",
-        "label": "US Salary Reference"
+        "label": "U.S. wage median, May 2025"
       },
       {
         "availability": "available",
@@ -11376,7 +10066,7 @@
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "Mainland China Salary Reference"
+        "label": "U.S. wage reference"
       }
     ]
   },
@@ -11384,17 +10074,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "Learn how medical appliance technicians use specifications and hand off fabrication or repairs for review."
+      "text": "Learn how U.S. medical appliance technicians interpret work orders, document fabrication and repair, and coordinate with authorized fitters or clinicians."
     },
     "title": {
       "availability": "available",
-      "text": "Medical Appliance Technician: Fabrication, Assembly and Repairs"
+      "text": "Medical Appliance Technician Work: Fabrication and Checks"
     }
   },
-  "source_content_sha256": "98276917e2074b19bb0b31425b338dc9156b5f319ac586f545ac92424ff8e88a",
+  "source_content_sha256": "6c401c138a7fbc12cf197b2a1e6615a3928e58a2ac096b71dd0ca6d026c33190",
   "subject": {
     "canonical_slug": "medical-appliance-technicians",
-    "name": "Medical Appliance Technician",
-    "summary": "Medical appliance technicians make or repair devices such as orthoses and prostheses from work orders and specifications. They document fabrication and support adjustments within the team’s assignment. Clinical evaluation and approval depend on the workplace."
+    "name": "Medical Appliance Technicians",
+    "summary": "Appliance technicians fabricate or repair devices from detailed work orders. A bench technician and the professional responsible for patient assessment or fitting have different duties."
   }
 }

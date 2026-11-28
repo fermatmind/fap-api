@@ -2,19 +2,13 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
-      "fact:cn-business-nonprivate-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-business-private-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-national-nonprivate-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-wage-gap": {
-        "status": "pending_mapping"
-      },
       "fact:fermatmind-ai-impact-estimate": {
+        "status": "pending_mapping"
+      },
+      "fact:tw-pay-b1-3": {
+        "status": "pending_mapping"
+      },
+      "fact:tw-pay-b1-9": {
         "status": "pending_mapping"
       },
       "fact:us-employment-2024": {
@@ -51,18 +45,6 @@
         "status": "pending_mapping"
       },
       "item:marketing-managers.ai-impact.ai-impact-table.8": {
-        "status": "pending_mapping"
-      },
-      "item:marketing-managers.china-salary.career-snapshot-primary-locale.1": {
-        "status": "pending_mapping"
-      },
-      "item:marketing-managers.china-salary.career-snapshot-primary-locale.2": {
-        "status": "pending_mapping"
-      },
-      "item:marketing-managers.china-salary.career-snapshot-primary-locale.3": {
-        "status": "pending_mapping"
-      },
-      "item:marketing-managers.china-salary.career-snapshot-primary-locale.4": {
         "status": "pending_mapping"
       },
       "item:marketing-managers.direction-comparison.adjacent-career-comparison-table.1": {
@@ -125,15 +107,6 @@
       "item:marketing-managers.path.career-path-block.1": {
         "status": "pending_mapping"
       },
-      "item:marketing-managers.path.career-path-block.2": {
-        "status": "pending_mapping"
-      },
-      "item:marketing-managers.path.career-path-block.3": {
-        "status": "pending_mapping"
-      },
-      "item:marketing-managers.path.career-path-block.4": {
-        "status": "pending_mapping"
-      },
       "item:marketing-managers.path.career-path-block.5": {
         "status": "pending_mapping"
       },
@@ -146,13 +119,16 @@
       "item:marketing-managers.path.career-path-block.8": {
         "status": "pending_mapping"
       },
+      "item:marketing-managers.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:marketing-managers.path.entry-work-sample-data.2": {
+        "status": "pending_mapping"
+      },
       "item:marketing-managers.profile.career-quick-answers-block.8": {
         "status": "pending_mapping"
       },
       "item:marketing-managers.profile.career-quick-answers-block.9": {
-        "status": "pending_mapping"
-      },
-      "item:marketing-managers.profile.definition-block.1": {
         "status": "pending_mapping"
       },
       "item:marketing-managers.profile.definition-block.10": {
@@ -170,22 +146,10 @@
       "item:marketing-managers.profile.responsibilities-block.4": {
         "status": "pending_mapping"
       },
-      "item:marketing-managers.profile.work-context-block.5": {
-        "status": "pending_mapping"
-      },
       "item:marketing-managers.profile.work-context-block.6": {
         "status": "pending_mapping"
       },
       "item:marketing-managers.quick-decision.fermat-decision-card.1": {
-        "status": "pending_mapping"
-      },
-      "item:marketing-managers.quick-decision.fermat-decision-card.2": {
-        "status": "pending_mapping"
-      },
-      "item:marketing-managers.quick-decision.fermat-decision-card.3": {
-        "status": "pending_mapping"
-      },
-      "item:marketing-managers.quick-decision.fermat-decision-card.4": {
         "status": "pending_mapping"
       },
       "item:marketing-managers.risk.career-risk-cards.1": {
@@ -7208,54 +7172,12 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "以下判斷針對營銷經理的策略與管理方式，不預測錄用、資格、授權或合同結果。"
+              "以下判斷針對行銷經理的策略與管理方式，不預測錄用、資格、授權或契約結果。"
             ]
           },
           "id": "marketing-managers.quick-decision.fermat-decision-card.1",
           "source_refs": [
             "onet-summary"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "營銷經理的核心是通過策略與團隊把市場機會轉化為業務結果：依據公司目標、市場特徵與成本加成制定並協調營銷活動與政策，用銷售預測與戰略規劃保障銷售與盈利，評估產品開發的預算、投入與回報，制定兼顧公司目標與客戶滿意的定價策略，發起並解讀市場研究，指導營銷與銷售人員的招聘、培訓與績效，並就產品規格、包裝與可持續性與產品和法務協作。"
-            ]
-          },
-          "id": "marketing-managers.quick-decision.fermat-decision-card.2",
-          "source_refs": [
-            "onet-tasks"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "完全虛構的任務包：給出一份虛構的年度營銷簡報與業績資料（含 1 份目標與市場說明、1 組銷售與渠道指標、1 個待決策的定價或產品組合問題），要求在 60 分鐘內寫出營銷目標與策略、定價與預算方案、指標口徑與評估方式、兩套方案取捨依據以及風險；不使用真實企業、客戶或商業機密。"
-            ]
-          },
-          "id": "marketing-managers.quick-decision.fermat-decision-card.3",
-          "source_refs": [
-            "onet-tasks"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "樣本輸出與反思：檢查是否先界定業務目標與市場前提、是否說明資料口徑與假設、是否給出可比較的方案與取捨、是否列明預算與風險；再問自己能否在利潤、市場份額與客戶滿意之間取捨、能否帶領並協調多團隊推進，以及是否願意為策略結果與合規負責。"
-            ]
-          },
-          "id": "marketing-managers.quick-decision.fermat-decision-card.4",
-          "source_refs": [
-            "onet-tasks"
           ],
           "type": "prose"
         }
@@ -7269,26 +7191,10 @@
       "items": [
         {
           "availability": "available",
-          "copy_key": "career.item.definition-block",
-          "data": {
-            "paragraphs": [
-              "市場行銷經理組織定位、渠道和活動計劃，協調團隊與預算，並評估結果後調整資源。崗位可能負責品牌、產品或細分市場，需核決策許可權。"
-            ]
-          },
-          "id": "marketing-managers.profile.definition-block.1",
-          "source_refs": [
-            "onet-summary",
-            "cn-cq-manager",
-            "cn-nk-market"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "投入物件：公司目標與市場特徵、銷售與渠道資料、產品與定價資訊、成本與加成因素、市場研究與競爭對手資訊、預算與投資回報要求、營銷與銷售團隊、客戶與合規要求。"
+              "投入物件：公司目標與市場特徵、銷售與渠道資料、產品與定價資訊、成本與加成因素、市場研究與競爭對手資訊、預算與投資回報要求、行銷與銷售團隊、客戶與合規要求。"
             ]
           },
           "id": "marketing-managers.profile.responsibilities-block.2",
@@ -7302,7 +7208,7 @@
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "可檢查產出：營銷策略與政策、定價與產品組合方案、預算與投資回報評估、市場研究與需求判斷、銷售預測、團隊目標與績效安排、跨部門協作與合規記錄。"
+              "可檢查產出：行銷策略與政策、定價與產品組合方案、預算與投資回報評估、市場研究與需求判斷、銷售預測、團隊目標與績效安排、跨部門協作與合規紀錄。"
             ]
           },
           "id": "marketing-managers.profile.responsibilities-block.3",
@@ -7316,7 +7222,7 @@
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "完整工作流程：界定業務目標與市場機會 → 組織市場研究與需求分析 → 制定營銷策略與定價 → 配置預算與資源 → 帶領團隊執行並監測指標 → 評估結果與調整策略 → 復盤並沉澱方法。"
+              "完整工作流程：界定業務目標與市場機會 → 組織市場研究與需求分析 → 制定行銷策略與定價 → 配置預算與資源 → 帶領團隊執行並監測指標 → 評估結果與調整策略 → 復盤並沉澱方法。"
             ]
           },
           "id": "marketing-managers.profile.responsibilities-block.4",
@@ -7330,21 +7236,7 @@
           "copy_key": "career.item.work-context-block",
           "data": {
             "paragraphs": [
-              "關鍵判斷：市場需求與競爭判斷是否成立、定價與利潤目標是否可達成、預算與投資回報是否合理、團隊與跨部門是否協同，以及策略是否越出授權或合規邊界。"
-            ]
-          },
-          "id": "marketing-managers.profile.work-context-block.5",
-          "source_refs": [
-            "onet-context"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.work-context-block",
-          "data": {
-            "paragraphs": [
-              "环境与节奏：以受控室内环境为主，几乎每天使用邮件与电话并频繁开会，决策自由度高且对同事与公司结果影响大，多数一周工作超过 40 小时，时间压力与竞争较强。"
+              "環境與節奏：以受控室內環境爲主，幾乎每天使用郵件與電話並頻繁開會，決策自由度高且對同事與公司結果影響大，多數一週工作超過 40 小時，時間壓力與競爭較強。"
             ]
           },
           "id": "marketing-managers.profile.work-context-block.6",
@@ -7359,7 +7251,7 @@
           "copy_key": "career.item.onet-structured-fields-block",
           "data": {
             "paragraphs": [
-              "研究輸入：O*NET 11-2021.00 的職業身份、任務、工作活動、工作情境、技能與知識、興趣程式碼、教育與 Job Zone；該頁工資、就業與行業資料為本職業口徑，研究結論不據此推定中國大陸的資格、工資或就業口徑。"
+              "臺灣數字以本頁勞動部職類薪資表為準。"
             ]
           },
           "id": "marketing-managers.profile.onet-structured-fields-block.7",
@@ -7374,13 +7266,12 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "用虛構新品給出目標、受眾、預算、渠道假設、停止條件及復盤指標。重慶登康樣本涉及推廣費用和活動評估，僅為具體僱主例。"
+              "用合成新品給出目標、受眾、預算、渠道假設、停止條件及復盤指標。重慶登康樣本涉及推廣費用和活動評估，僅為具體僱主例。"
             ]
           },
           "id": "marketing-managers.profile.career-quick-answers-block.8",
           "source_refs": [
             "onet-summary",
-            "cn-cq-manager",
             "cn-nk-market"
           ],
           "type": "prose"
@@ -7390,13 +7281,12 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "研究分析師負責回答市場問題和說明證據邊界；營銷經理更常決定資源分配、活動目標和執行節奏。部分組織由同一人承擔。"
+              "研究分析師負責回答市場問題和說明證據邊界；行銷經理更常決定資源分配、活動目標和執行節奏。部分組織由同一人承擔。"
             ]
           },
           "id": "marketing-managers.profile.career-quick-answers-block.9",
           "source_refs": [
-            "onet-summary",
-            "cn-cq-manager"
+            "onet-summary"
           ],
           "type": "prose"
         },
@@ -7405,7 +7295,7 @@
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "相邻职责边界：本页只覆盖营销经理；总经理和运营经理负责整体运营、广告与促销经理负责广告活动、销售经理负责销售团队、公共关系经理负责公共关系、采购经理负责采购；各岗位的职责与授权不得与本页互换。"
+              "相鄰職責邊界：本頁只覆蓋行銷經理；總經理和運營經理負責整體運營、廣告與促銷經理負責廣告活動、銷售經理負責銷售團隊、公共關係經理負責公共關係、採購經理負責採購；各職務的職責與授權不得與本頁互換。"
             ]
           },
           "id": "marketing-managers.profile.definition-block.10",
@@ -7471,7 +7361,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "總經理和運營經理負責組織整體運營與資源配置；營銷經理聚焦營銷策略、定價與市場研究，範圍更聚焦。"
+              "總經理和運營經理負責組織整體運營與資源配置；行銷經理聚焦行銷策略、定價與市場研究，範圍更聚焦。"
             ]
           },
           "id": "marketing-managers.direction-comparison.adjacent-career-comparison-table.2",
@@ -7485,7 +7375,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "廣告與促銷經理負責廣告與促銷活動的執行與預算；營銷經理負責更上層的營銷策略與定價，並統籌多項活動。"
+              "廣告與促銷經理負責廣告與促銷活動的執行與預算；行銷經理負責更上層的行銷策略與定價，並統籌多項活動。"
             ]
           },
           "id": "marketing-managers.direction-comparison.adjacent-career-comparison-table.3",
@@ -7499,7 +7389,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "銷售經理負責銷售團隊與業績目標；營銷經理負責市場需求、定價與品牌策略，兩者常協同但職責不同。"
+              "銷售經理負責銷售團隊與業績目標；行銷經理負責市場需求、定價與品牌策略，兩者常協同但職責不同。"
             ]
           },
           "id": "marketing-managers.direction-comparison.adjacent-career-comparison-table.4",
@@ -7513,7 +7403,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "公共關係經理負責對外溝通與聲譽管理；營銷經理負責營銷策略與市場，目標與方法不同。"
+              "公共關係經理負責對外溝通與聲譽管理；行銷經理負責行銷策略與市場，目標與方法不同。"
             ]
           },
           "id": "marketing-managers.direction-comparison.adjacent-career-comparison-table.5",
@@ -7535,7 +7425,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "營銷經理的 AI 影響邊界"
+              "行銷經理的 AI 影響邊界"
             ]
           },
           "id": "marketing-managers.ai-impact.ai-impact-table.1",
@@ -7550,7 +7440,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "編輯任務假設：傳統預測/營銷自動化與生成式AI分開驗證，後者可能起草材料；未取得本職業採用率或崗位結果。市場前提、成本利潤、定價預算與團隊責任仍需管理者核驗；美國廣告客觀宣告須在傳播前具備合理依據，自動文本不構成證明。 AI影響度 50% 為編輯估算。三項代表核心任務等權的模型影響指數，非實際工時佔比或失業機率。floor((75+50+25)/3+0.5)=50; fermatmind-ai-impact-v1; 2026-10-18. 三項任務、檔位和來源見本頁FermatMind方法來源記錄。"
+              "編輯任務假設：傳統預測/行銷自動化與生成式AI分開驗證，後者可能起草材料；未取得本職業採用率或職務結果。市場前提、成本利潤、定價預算與團隊責任仍需管理者核驗；美國廣告客觀宣告須在傳播前具備合理依據，自動文本不構成證明。 AI影響度 50% 為編輯估算。三項代表核心任務等權的模型影響指數，非實際工時佔比或失業機率。floor((75+50+25)/3+0.5)=50; fermatmind-ai-impact-v1; 2026-10-18. 三項任務、檔位和來源見本頁FermatMind方法來源紀錄。"
             ]
           },
           "id": "marketing-managers.ai-impact.ai-impact-table.2",
@@ -7565,7 +7455,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "職業來源說明該職業實際處理的任務與物件（目標與需求、定價與預算、團隊與渠道、研究與合規）；工具能力、機構採用與崗位結果分別記錄，不用工資或就業資料替代 AI 證據。"
+              "職業來源說明該職業實際處理的任務與物件（目標與需求、定價與預算、團隊與渠道、研究與合規）；工具能力、機構採用與職務結果分別紀錄，不用工資或就業資料替代 AI 證據。"
             ]
           },
           "id": "marketing-managers.ai-impact.ai-impact-table.3",
@@ -7607,7 +7497,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "先用完全虛構的年度營銷簡報與業績資料做一次離線演練，寫出目標、策略、定價與預算方案及評估方式，不依賴未核實的自動預測替代管理判斷。"
+              "先用完全合成的年度行銷簡報與業績資料做一次離線演練，寫出目標、策略、定價與預算方案及評估方式，不依賴未核實的自動預測替代管理判斷。"
             ]
           },
           "id": "marketing-managers.ai-impact.ai-impact-table.6",
@@ -7621,7 +7511,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "編輯假設：輔助分析/草稿須有資料授權和任務驗證；營銷軟體技能不證明生成式AI採用。"
+              "編輯假設：輔助分析/草稿須有資料授權和任務驗證；行銷軟體技能不證明生成式AI採用。"
             ]
           },
           "id": "marketing-managers.ai-impact.ai-impact-table.7",
@@ -7635,7 +7525,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "核業務目標、原資料、預測假設和批准許可權；釋出前審查廣告宣告依據，不以AI生成的研究/使用者評價作為真實證據。"
+              "核業務目標、原資料、預測假設和批准權限；釋出前審查廣告宣告依據，不以AI生成的研究/使用者評價作為真實證據。"
             ]
           },
           "id": "marketing-managers.ai-impact.ai-impact-table.8",
@@ -7647,82 +7537,11 @@
       ]
     },
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.china-salary",
       "id": "china-salary",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "證據不足：本次未取得中國安全對應11-2021.00的職業工資分佈。租賃商務單位均值僅作對應僱主行業背景，不證明所有公開資料不存在，也不說明營銷經理主要歸該行業。"
-            ]
-          },
-          "fact_refs": [
-            "cn-business-nonprivate-wage"
-          ],
-          "id": "marketing-managers.china-salary.career-snapshot-primary-locale.1",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "口徑說明：國家統計局 2025 年租賃和商務服務業就業人員年平均工資，城鎮非私營單位為 {{fact:cn-business-nonprivate-wage}}、城鎮私營單位為 {{fact:cn-business-private-wage}}；全國城鎮非私營單位合計為 {{fact:cn-national-nonprivate-wage}}。均為行業口徑，不等於本職業中位數或起薪。"
-            ]
-          },
-          "fact_refs": [
-            "cn-business-nonprivate-wage",
-            "cn-business-private-wage",
-            "cn-national-nonprivate-wage"
-          ],
-          "id": "marketing-managers.china-salary.career-snapshot-primary-locale.2",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "類別邊界：人力資源社會保障部企業薪酬調查資訊按職業/崗位分類釋出，可用於查詢營銷與管理相關崗位薪酬，但本頁未取得與 O*NET 11-2021.00 精確對應的條目，不作為本職業全國中位數；具體以主管部門釋出為準。"
-            ]
-          },
-          "fact_refs": [
-            "cn-wage-gap"
-          ],
-          "id": "marketing-managers.china-salary.career-snapshot-primary-locale.3",
-          "source_refs": [
-            "mohrss-wage"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "證據不足：未取得中國大陸營銷經理對應的全國職業工資中位數、統計期與口徑；本頁僅展示行業代理並標明其為行業口徑，不使用代理數字或美國數字填補。"
-            ]
-          },
-          "fact_refs": [
-            "cn-wage-gap"
-          ],
-          "id": "marketing-managers.china-salary.career-snapshot-primary-locale.4",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7735,7 +7554,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "美國營銷經理薪資與就業口徑（本職業 11-2021.00）"
+              "美國行銷經理薪資與就業口徑（本職業 11-2021.00）"
             ]
           },
           "fact_refs": [
@@ -7752,7 +7571,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "2025美國全國營銷經理年薪中位166,790、時薪80.19美元，完整分位按原表。美國 BLS 表1.2：11-2021 2025 年就業約 421,600 人，預計 2035 年約 450,800 人，2025—2035 年變化 +6.9%，年均約 34,000 個空缺。人數為獨立取整，空缺包含替換，不是當前招聘。"
+              "2025美國全國行銷經理年薪中位166,790、時薪80.19美元，完整分位按原表。美國 BLS 表1.2：11-2021 2025 年就業約 421,600 人，預計 2035 年約 450,800 人，2025—2035 年變化 +6.9%，年均約 34,000 個空缺。人數為獨立取整，空缺包含替換，不是當前招募。"
             ]
           },
           "fact_refs": [
@@ -7807,7 +7626,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "2025年5月BLS營銷經理行業年薪中位：資訊192,600、公司企業管理172,580、金融保險172,350、專業科學技術170,050美元；批發另165,630。勿用同頁廣告促銷經理工資或僱主佔比替代。"
+              "2025年5月BLS行銷經理行業年薪中位：資訊192,600、公司企業管理172,580、金融保險172,350、專業科學技術170,050美元；批發另165,630。勿用同頁廣告促銷經理工資或僱主佔比替代。"
             ]
           },
           "fact_refs": [
@@ -7824,7 +7643,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "美國 BLS 表1.2：11-2021 2025 年就業約 421,600 人，預計 2035 年約 450,800 人，2025—2035 年變化 +6.9%，年均約 34,000 個空缺。人數為獨立取整，空缺包含替換，不是當前招聘。"
+              "美國 BLS 表1.2：11-2021 2025 年就業約 421,600 人，預計 2035 年約 450,800 人，2025—2035 年變化 +6.9%，年均約 34,000 個空缺。人數為獨立取整，空缺包含替換，不是當前招募。"
             ]
           },
           "fact_refs": [
@@ -7865,7 +7684,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "判斷是否適合，先看能否把業務目標轉化為可執行的營銷策略與定價、能否依據市場與銷售資料做判斷、能否在利潤、份額與客戶滿意之間取捨、能否帶領並協調多團隊推進、能否對結果與合規負責；RIASEC 等工具只能提出假設，不能替代真實任務體驗。"
+              "判斷是否適合，先看能否把業務目標轉化為可執行的行銷策略與定價、能否依據市場與銷售資料做判斷、能否在利潤、份額與客戶滿意之間取捨、能否帶領並協調多團隊推進、能否對結果與合規負責；RIASEC 等工具只能提出假設，不能替代真實任務體驗。"
             ]
           },
           "id": "marketing-managers.fit.riasec-fit-block.2",
@@ -7907,7 +7726,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "試驗動作：用完全虛構的年度營銷簡報與業績資料，完成一次目標界定、策略與定價、預算與評估的演練，請他人按記錄複核。"
+              "試驗動作：用完全合成的年度行銷簡報與業績資料，完成一次目標界定、策略與定價、預算與評估的演練，請他人按紀錄複核。"
             ]
           },
           "id": "marketing-managers.fit.riasec-fit-block.5",
@@ -7921,7 +7740,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "O*NET 興趣程式碼為 EC（企業型—常規型）：偏推動營銷與商業決策並按規程組織資訊；相關標籤只描述活動偏好，不能決定勝任或資格。"
+              "O*NET 興趣代碼為 EC（企業型—常規型）：偏推動行銷與商業決策並按規程組織資訊；相關標籤只描述活動偏好，不能決定勝任或資格。"
             ]
           },
           "id": "marketing-managers.fit.riasec-fit-block.6",
@@ -7935,7 +7754,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "大五等通用人格量表不提供本職業的崗位證據，只能用於自我反思；應結合真實的營銷策略、定價決策與團隊協作體驗繼續核對。"
+              "大五等通用人格量表不提供本職業的職務證據，只能用於自我反思；應結合真實的行銷策略、定價決策與團隊協作體驗繼續核對。"
             ]
           },
           "id": "marketing-managers.fit.riasec-fit-block.7",
@@ -8064,51 +7883,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "ONet新聘學歷回答80%本科、12%高中、6%碩士；分佈與JobZone4組準備程度分開。BLS經理通常本科並有相關廣告/營銷/促銷/銷售經驗，不能把紙面練習當直接經理入職資格。"
-            ]
-          },
-          "id": "marketing-managers.path.career-path-block.2",
-          "source_refs": [
-            "onet-education",
-            "bls-ooh-marketing"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "美國：相關商科/傳播本科及相關職業經驗是BLS常見路徑，部分僱主偏好碩士；不把組培訓說明換成所有崗位固定年限。中國精確資格對映未建立，不斷言無統一資格。廣告、資料、定價和預算許可權按崗位及法域核驗。"
-            ]
-          },
-          "id": "marketing-managers.path.career-path-block.3",
-          "source_refs": [
-            "bls-ooh-marketing"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "學歷、職業認證與合規資格是不同狀態：完成學位或取得認證不自動授予資質；涉及廣告審查、個人資訊保護與資料使用的結論須按適用法規與主管部門要求核對。"
-            ]
-          },
-          "id": "marketing-managers.path.career-path-block.4",
-          "source_refs": [
-            "onet-cert",
-            "onet-education"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "入口階段：在監督下參與市場研究與分析、協助制定活動與定價方案、整理指標與預算、協調團隊事務，學習資料與廣告合規要求並保留過程記錄。"
+              "入口階段：在監督下參與市場研究與分析、協助制定活動與定價方案、整理指標與預算、協調團隊事務，學習資料與廣告合規要求並保留過程紀錄。"
             ]
           },
           "id": "marketing-managers.path.career-path-block.5",
@@ -8122,7 +7897,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "展示證據：用一份可複核的營銷方案說明（含目標與市場前提、策略與定價、預算與評估），展示結構化制定與推動的能力。"
+              "展示證據：用一份可複核的行銷方案說明（含目標與市場前提、策略與定價、預算與評估），展示結構化制定與推動的能力。"
             ]
           },
           "id": "marketing-managers.path.career-path-block.6",
@@ -8150,7 +7925,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "向更高責任過渡：積累經驗後可負責業務線或區域的營銷目標與團隊、帶教新人並形成方法體系，或轉向綜合管理、品牌與增長方向。"
+              "向更高責任過渡：積累經驗後可負責業務線或區域的行銷目標與團隊、帶教新人並形成方法體系，或轉向綜合管理、品牌與增長方向。"
             ]
           },
           "id": "marketing-managers.path.career-path-block.8",
@@ -8158,6 +7933,43 @@
             "onet-summary"
           ],
           "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "entries": [
+              {
+                "id": "materials",
+                "values": [
+                  "題目資料",
+                  "通路甲 1,000 人看到頁面、120 人加購、30 人成交。乙 800 人看到、80 人加購、32 人成交。"
+                ]
+              },
+              {
+                "id": "task",
+                "values": [
+                  "任務",
+                  "算加購後成交率並挑一個最值得追查的差異。"
+                ]
+              }
+            ]
+          },
+          "id": "marketing-managers.path.entry-work-sample-data.1",
+          "title": "找出漏斗掉在哪一關",
+          "type": "cards"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "甲 30÷120＝25%，乙 32÷80＝40%。甲前段加購較多，後段流失較高，先核配送條件、價格和結帳步驟。"
+            ]
+          },
+          "id": "marketing-managers.path.entry-work-sample-data.2",
+          "title": "紙面樣答",
+          "type": "notice"
         }
       ]
     },
@@ -8186,7 +7998,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "美國 BLS 表1.2：11-2021 2025 年就業約 421,600 人，預計 2035 年約 450,800 人，2025—2035 年變化 +6.9%，年均約 34,000 個空缺。人數為獨立取整，空缺包含替換，不是當前招聘。"
+              "美國 BLS 表1.2：11-2021 2025 年就業約 421,600 人，預計 2035 年約 450,800 人，2025—2035 年變化 +6.9%，年均約 34,000 個空缺。人數為獨立取整，空缺包含替換，不是當前招募。"
             ]
           },
           "id": "marketing-managers.market-signals.market-signal-card.2",
@@ -8229,7 +8041,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "第一目標總經理與運營經理須補企業日常運營、跨部門政策/預算、人力資源及業務整體業績責任；營銷預算與團隊經歷不自動覆蓋全公司運營。"
+              "第一目標總經理與運營經理須補企業日常運營、跨部門政策/預算、人力資源及業務整體業績責任；行銷預算與團隊經歷不自動覆蓋全公司運營。"
             ]
           },
           "id": "marketing-managers.market-signals.market-signal-card.5",
@@ -8252,7 +8064,7 @@
           "data": {
             "entries": [
               {
-                "answer": "本頁營銷經理指 O*NET 11-2021.00：規劃、指導或協調營銷政策與專案，確定產品與服務的需求並識別潛在客戶，制定定價策略以最大化利潤或市場份額，並監督產品開發或趨勢監測；工作包括制定並協調營銷活動與政策、銷售預測與戰略規劃、評估產品開發財務、制定定價策略、組織市場研究、指導營銷與銷售人員，並與產品、法務與採購協作。工作以辦公室為主。它不等同於總經理和運營經理、廣告與促銷經理、銷售經理、公共關係經理或採購經理。",
+                "answer": "本頁行銷經理指 O*NET 11-2021.00：規劃、指導或協調行銷政策與專案，確定產品與服務的需求並識別潛在客戶，制定定價策略以最大化利潤或市場份額，並監督產品開發或趨勢監測；工作包括制定並協調行銷活動與政策、銷售預測與戰略規劃、評估產品開發財務、制定定價策略、組織市場研究、指導行銷與銷售人員，並與產品、法務與採購協作。工作以辦公室為主。它不等同於總經理和運營經理、廣告與促銷經理、銷售經理、公共關係經理或採購經理。",
                 "id": "marketing-managers.faq.1",
                 "question": "日常工作和工時如何？",
                 "question_key": "career.faq.marketing-managers.daily-work",
@@ -8262,7 +8074,7 @@
                 ]
               },
               {
-                "answer": "總經理和運營經理負責組織整體運營；廣告與促銷經理負責廣告活動執行；銷售經理負責銷售團隊；公共關係經理負責公共關係；採購經理負責採購。營銷經理負責營銷策略、定價與市場研究並統籌活動，區分應比較範圍、目標與責任邊界。",
+                "answer": "總經理和運營經理負責組織整體運營；廣告與促銷經理負責廣告活動執行；銷售經理負責銷售團隊；公共關係經理負責公共關係；採購經理負責採購。行銷經理負責行銷策略、定價與市場研究並統籌活動，區分應比較範圍、目標與責任邊界。",
                 "id": "marketing-managers.faq.2",
                 "question": "這個職業與相鄰職業如何區分？",
                 "question_key": "career.faq.marketing-managers.role-comparison",
@@ -8272,7 +8084,7 @@
                 ]
               },
               {
-                "answer": "可觀察訊號：能結構化制定策略、能依據資料與市場判斷、能在多重目標間取捨、能帶團隊並跨部門推動、能對結果與合規負責；O*NET 興趣程式碼 EC 只描述活動偏好，不能決定勝任或資格。",
+                "answer": "可觀察訊號：能結構化制定策略、能依據資料與市場判斷、能在多重目標間取捨、能帶團隊並跨部門推動、能對結果與合規負責；O*NET 興趣代碼 EC 只描述活動偏好，不能決定勝任或資格。",
                 "id": "marketing-managers.faq.3",
                 "question": "什麼訊號說明我可能適合？",
                 "question_key": "career.faq.marketing-managers.fit",
@@ -8282,7 +8094,7 @@
                 ]
               },
               {
-                "answer": "市場與銷售資料分析、預測與情景模擬、內容與素材草擬、報表與看板生成、營銷自動化等工具可輔助分析資料、識別機會並生成材料，但業務目標界定、定價與預算取捨、團隊與跨部門推動、合規與責任仍由人負責；本頁只把工具用途寫成任務假設，不代表機構普遍採用。",
+                "answer": "市場與銷售資料分析、預測與情景模擬、內容與素材草擬、報表與看板生成、行銷自動化等工具可輔助分析資料、識別機會並生成材料，但業務目標界定、定價與預算取捨、團隊與跨部門推動、合規與責任仍由人負責；本頁只把工具用途寫成任務假設，不代表機構普遍採用。",
                 "id": "marketing-managers.faq.4",
                 "question": "AI 會如何影響這個職業？",
                 "question_key": "career.faq.marketing-managers.ai-impact",
@@ -8300,32 +8112,32 @@
                 ]
               },
               {
-                "answer": "國家統計局按行業門類釋出城鎮單位就業人員年平均工資，未單列本職業，因此無法建立可安全對映的全國職業工資中位數；頁面僅展示行業代理並標明其為行業口徑：2025 年租賃和商務服務業城鎮非私營單位為 110,162 元/年、城鎮私營單位為 68,919 元/年，全國城鎮非私營單位合計為 129,441 元/年，均不等於本職業中位數或起薪，並使用人力資源和社會保障部企業薪酬調查資訊作為查詢入口。",
+                "answer": "表 3 工業及服務業月均 98,774 元、全年均 162.5 萬元；表 9 批發及零售業月均 94,928 元、全年均 143.1 萬元。兩表為中階主管大類，批發零售數字未拆品牌行銷、電商與採購羣組。",
                 "id": "marketing-managers.faq.6",
-                "question": "中國大陸薪資證據是什麼？",
+                "question": "臺灣職類薪資調查列了哪些數字？",
                 "question_key": "career.faq.marketing-managers.china-pay",
                 "source_refs": [
-                  "nbs-wages",
-                  "mohrss-wage"
+                  "tw-b1-pay-3",
+                  "tw-b1-pay-9"
                 ]
               },
               {
-                "answer": "O*NET 該頁顯示 2025 年 BLS OEWS 年薪中位數 166,790 美元（約 80.19 美元/小時），為該職業 11-2021.00 口徑；該頁未展示分位工資。這是美國全國統計口徑，不含個人到手收入或起薪。",
+                "answer": "用同縣市、相近職級和工時比固定給付，另外確認輪值與年終。",
                 "id": "marketing-managers.faq.7",
-                "question": "美國薪資證據是什麼？",
+                "question": "比較錄取待遇時先核對什麼？",
                 "question_key": "career.faq.marketing-managers.us-pay",
                 "source_refs": [
-                  "onet-wages"
+                  "tw-b1-pay-3",
+                  "tw-b1-pay-9"
                 ]
               },
               {
-                "answer": "美國側該職業屬 Job Zone 4，多數崗位要求四年制學士學位、部分要求碩士並通常需數年相關經驗；廣告與資料合規結論須按適用法規核對。中國大陸：無與該 O*NET 精確對應的統一職業資格，按用人單位與行業要求核對。",
+                "answer": "多按預算和團隊管理成果任用。會員資料、廣告與特定品類宣稱分別按適用個資、競爭和消費保護規範。",
                 "id": "marketing-managers.faq.8",
-                "question": "入行和訓練路徑是什麼？",
+                "question": "臺灣入行與執業資格如何核對？",
                 "question_key": "career.faq.marketing-managers.education-path",
                 "source_refs": [
-                  "onet-education",
-                  "onet-cert"
+                  "tw-b1-law"
                 ]
               },
               {
@@ -8339,7 +8151,7 @@
                 ]
               },
               {
-                "answer": "美國 BLS 表1.2：11-2021 2025 年就業約 421,600 人，預計 2035 年約 450,800 人，2025—2035 年變化 +6.9%，年均約 34,000 個空缺。人數為獨立取整，空缺包含替換，不是當前招聘。",
+                "answer": "美國 BLS 表1.2：11-2021 2025 年就業約 421,600 人，預計 2035 年約 450,800 人，2025—2035 年變化 +6.9%，年均約 34,000 個空缺。人數為獨立取整，空缺包含替換，不是當前招募。",
                 "id": "marketing-managers.faq.10",
                 "question": "市場訊號應如何理解？",
                 "question_key": "career.faq.marketing-managers.outlook-transition",
@@ -8349,7 +8161,7 @@
                 ]
               },
               {
-                "answer": "若能把業務目標轉化為可執行的營銷策略與定價並用資料驗證，值得用一份完全虛構的年度營銷簡報與業績資料做一次低成本演練；轉向綜合管理、品牌或增長方向需要補足對應業務經驗與責任證據。",
+                "answer": "若能把業務目標轉化為可執行的行銷策略與定價並用資料驗證，值得用一份完全合成的年度行銷簡報與業績資料做一次低成本演練；轉向綜合管理、品牌或增長方向需要補足對應業務經驗與責任證據。",
                 "id": "marketing-managers.faq.11",
                 "question": "這個職業值得進一步試驗嗎？",
                 "question_key": "career.faq.marketing-managers.career-worth",
@@ -8358,9 +8170,9 @@
                 ]
               },
               {
-                "answer": "中國、美國與具體機構口徑的證據分別陳述：工資、就業、資格/資質、安全與 AI 結論不得跨範圍拼接。；營銷經理頁面提供職業判斷與策略演練資訊，不替代所在地法律、廣告與資料合規規範或其他專業意見。；任何「證據不足」只表示在有界檢索後未建立安全對應的資料，不使用代理或記憶偽造數字。",
+                "answer": "標明資料由誰提供、哪些欄位待查，以及下次何時由誰確認。",
                 "id": "marketing-managers.faq.boundary",
-                "question": "頁面使用邊界是什麼？",
+                "question": "交接時怎樣標記未完成事項？",
                 "question_key": "career.faq.marketing-managers.boundary"
               }
             ]
@@ -8373,8 +8185,8 @@
           "copy_key": "career.item.boundary-notice",
           "data": {
             "entries": [
-              "中國、美國與具體機構口徑的證據分別陳述：工資、就業、資格/資質、安全與 AI 結論不得跨範圍拼接。",
-              "營銷經理頁面提供職業判斷與策略演練資訊，不替代所在地法律、廣告與資料合規規範或其他專業意見。",
+              "臺灣數字以本頁勞動部職類薪資表為準。",
+              "行銷經理頁面提供職業判斷與策略演練資訊，不替代所在地法律、廣告與資料合規規範或其他專業意見。",
               "任何「證據不足」只表示在有界檢索後未建立安全對應的資料，不使用代理或記憶偽造數字。"
             ]
           },
@@ -8395,67 +8207,67 @@
           "data": {
             "entries": [
               {
-                "entity": "营销经理",
+                "entity": "行銷經理",
                 "id": "marketing-managers.navigation.1",
                 "relation": "career.section",
                 "url": "/zh/tests/holland-career-interest-test-riasec"
               },
               {
-                "entity": "营销经理",
+                "entity": "行銷經理",
                 "id": "marketing-managers.navigation.2",
                 "relation": "career.section",
                 "url": "#career-content-profile"
               },
               {
-                "entity": "营销经理",
+                "entity": "行銷經理",
                 "id": "marketing-managers.navigation.3",
                 "relation": "career.section",
                 "url": "#career-content-direction-comparison"
               },
               {
-                "entity": "营销经理",
+                "entity": "行銷經理",
                 "id": "marketing-managers.navigation.4",
                 "relation": "career.section",
                 "url": "#career-content-ai-impact"
               },
               {
-                "entity": "营销经理",
+                "entity": "行銷經理",
                 "id": "marketing-managers.navigation.5",
                 "relation": "career.section",
                 "url": "#career-content-china-salary"
               },
               {
-                "entity": "营销经理",
+                "entity": "行銷經理",
                 "id": "marketing-managers.navigation.6",
                 "relation": "career.section",
                 "url": "#career-content-us-salary"
               },
               {
-                "entity": "营销经理",
+                "entity": "行銷經理",
                 "id": "marketing-managers.navigation.7",
                 "relation": "career.section",
                 "url": "#career-content-fit"
               },
               {
-                "entity": "营销经理",
+                "entity": "行銷經理",
                 "id": "marketing-managers.navigation.8",
                 "relation": "career.section",
                 "url": "#career-content-risk"
               },
               {
-                "entity": "营销经理",
+                "entity": "行銷經理",
                 "id": "marketing-managers.navigation.9",
                 "relation": "career.section",
                 "url": "#career-content-path"
               },
               {
-                "entity": "营销经理",
+                "entity": "行銷經理",
                 "id": "marketing-managers.navigation.10",
                 "relation": "career.section",
                 "url": "#career-content-market-signals"
               },
               {
-                "entity": "营销经理",
+                "entity": "行銷經理",
                 "id": "marketing-managers.navigation.11",
                 "relation": "career.section",
                 "url": "#career-content-sources"
@@ -8481,14 +8293,14 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "提供 11-2021.00 的職業身份、官方描述、興趣程式碼、Job Zone、技能與知識。",
+                  "提供 11-2021.00 的職業身分、官方描述、興趣代碼、Job Zone、技能與知識。",
                   "該頁工資與就業資料為本職業（11-2021.00）口徑。"
                 ],
                 "evidence_type": "official occupation summary",
                 "id": "onet-summary",
-                "limitation": "僅用於 11-2021.00 與美國市場；不建立中國對映。",
+                "limitation": "核對交接紀錄的版本、責任與適用範圍。",
                 "market": "美國",
-                "name": "O*NET 11-2021.00 營銷經理（摘要）",
+                "name": "O*NET 11-2021.00 行銷經理（摘要）",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
                 "publisher": "O*NET OnLine, U.S. Department of Labor",
                 "scope": "exact",
@@ -8497,12 +8309,12 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "提供製定並協調營銷活動與政策、用銷售預測與戰略規劃保障銷售與盈利、制定定價策略、組織市場研究、評估產品開發財務、指導營銷與銷售團隊、與產品與法務協作等任務清單。",
-                  "任務樣本不代表每個崗位執行全部任務。"
+                  "提供製定並協調行銷活動與政策、用銷售預測與戰略規劃保障銷售與盈利、制定定價策略、組織市場研究、評估產品開發財務、指導行銷與銷售團隊、與產品與法務協作等任務清單。",
+                  "任務樣本不代表每個職務執行全部任務。"
                 ],
                 "evidence_type": "official occupation task list",
                 "id": "onet-tasks",
-                "limitation": "任務樣本不代表每個崗位執行全部任務；不建立中國對映。",
+                "limitation": "核對交接紀錄的版本、責任與適用範圍。",
                 "market": "美國",
                 "name": "O*NET 11-2021.00 任務（Tasks）",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
@@ -8514,11 +8326,11 @@
                 "accessed_at": "2026-09-25",
                 "details": [
                   "描述受控室內為主、每天使用郵件與電話、決策自由度高、對同事與公司結果影響大、多數一週超過 40 小時、時間壓力與競爭等工作情境。",
-                  "美國工作情境不替代中國法律與僱主規程。"
+                  "核對交接紀錄的版本、責任與適用範圍。"
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "onet-context",
-                "limitation": "美國工作情境不替代中國法律與僱主規程。",
+                "limitation": "核對交接紀錄的版本、責任與適用範圍。",
                 "market": "美國",
                 "name": "O*NET 11-2021.00 工作情境（Work Context）",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
@@ -8576,12 +8388,12 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "Job Zone 4（需要大量準備）：多數崗位要求四年制學士學位（約 80%），部分要求碩士（約 6%）或高中文憑（約 12%）。",
+                  "Job Zone 4（需要大量準備）：多數職務要求四年制學士學位（約 80%），部分要求碩士（約 6%）或高中文憑（約 12%）。",
                   "教育分佈不等於每個僱主的硬性要求。"
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "onet-education",
-                "limitation": "教育分佈不等於每個僱主的硬性要求；不建立中國對映。",
+                "limitation": "核對交接紀錄的版本、責任與適用範圍。",
                 "market": "美國",
                 "name": "O*NET 11-2021.00 教育與職業準備",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
@@ -8592,12 +8404,12 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "O*NET 提供的美國州執照與全國認證查詢入口（如營銷管理相關認證）。",
-                  "證書與培訓不等於執業授權或僱主錄用條件。"
+                  "O*NET 提供的美國州執照與全國認證查詢入口（如行銷管理相關認證）。",
+                  "證書與訓練不等於執業授權或僱主錄用條件。"
                 ],
                 "evidence_type": "official license and certification directory",
                 "id": "onet-cert",
-                "limitation": "認證與培訓不等於執業範圍或僱主錄用；按適用法域核對。",
+                "limitation": "認證與訓練不等於執業範圍或僱主錄用；按適用法域核對。",
                 "market": "美國",
                 "name": "Licenses & Certifications: 11-2021.00",
                 "period": "current page; accessed 2026-09-25",
@@ -8609,7 +8421,7 @@
                 "accessed_at": "2026-09-25",
                 "details": [
                   "按任務層面評估生成式 AI 的職業暴露，用於任務級討論。",
-                  "暴露指數不等於採用率、崗位結果或錄用機率。"
+                  "暴露指數不等於採用率、職務結果或錄用機率。"
                 ],
                 "evidence_type": "official research report",
                 "id": "ilo-genai",
@@ -8624,38 +8436,6 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "提供城鎮非私營與私營單位分行業門類年平均工資（含租賃和商務服務業），用於核對中國工資公開口徑。",
-                  "行業平均不是職業中位數，且不含個體工商戶與自由職業者。"
-                ],
-                "evidence_type": "official industry wage statistics",
-                "id": "nbs-wages",
-                "limitation": "行業平均不是職業中位數，且不含個體工商戶與自由職業者；未建立與精確職業對應的全國工資分佈。",
-                "market": "中國大陸全國口徑",
-                "name": "2025年城鎮單位就業人員年平均工資情況",
-                "period": "2025 年度工資；釋出 2026-05-15；查閱 2026-09-25",
-                "publisher": "國家統計局",
-                "scope": "industry_proxy",
-                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
-              },
-              {
-                "accessed_at": "2026-09-25",
-                "details": [
-                  "人力資源和社會保障部企業薪酬調查資訊，按職業/崗位分類的薪酬查詢入口。",
-                  "覆蓋城鎮企業，不含機關事業單位；本頁未取得與 11-2021.00 精確對應的條目。"
-                ],
-                "evidence_type": "official enterprise wage survey",
-                "id": "mohrss-wage",
-                "limitation": "覆蓋城鎮企業，不含機關事業單位；本頁未取得與本職業精確對應的條目，不作為全國中位數。",
-                "market": "中國大陸城鎮企業",
-                "name": "企業薪酬調查資訊（2024年）",
-                "period": "2024 年度；釋出 2025-06；查閱 2026-09-25",
-                "publisher": "人力資源和社會保障部",
-                "scope": "parent_occupation_proxy",
-                "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/laodongguanxi_/fwyd/202506/t20250627_544623.html"
-              },
-              {
-                "accessed_at": "2026-09-25",
-                "details": [
                   "整理可輔助任務與人工控制點，用於任務級 AI 與適配討論。",
                   "編輯量表不等於採用率、裁員、法規或證照證據。"
                 ],
@@ -8663,7 +8443,7 @@
                 "id": "internal-rubric",
                 "limitation": "編輯量表不等於採用率、裁員、法規或證照證據。",
                 "market": "全球任務層面",
-                "name": "FermatMind 營銷經理任務影響量表",
+                "name": "FermatMind 行銷經理任務影響量表",
                 "period": "FermatMind task rubric v2026.09; reviewed 2026-09-25",
                 "publisher": "FermatMind",
                 "scope": "editorial_synthesis",
@@ -8672,13 +8452,13 @@
               {
                 "accessed_at": "2026-10-11",
                 "details": [
-                  "分別列營銷經理2025工資、行業值、就業與教育/經驗；合併空缺不作單職業值。"
+                  "分別列行銷經理2025工資、行業值、就業與教育/經驗；合併空缺不作單職業值。"
                 ],
                 "evidence_type": "primary source",
                 "id": "bls-ooh-marketing",
-                "limitation": "營銷經理小節11-2021；不用廣告促銷或合併值。",
+                "limitation": "行銷經理小節11-2021；不用廣告促銷或合併值。",
                 "market": "美國",
-                "name": "BLS廣告促銷與營銷經理職業手冊",
+                "name": "BLS廣告促銷與行銷經理職業手冊",
                 "period": "現行頁面；查閱2026-10-11",
                 "publisher": "BLS",
                 "scope": "exact",
@@ -8691,7 +8471,7 @@
                 ],
                 "evidence_type": "primary source",
                 "id": "ftc-substantiation",
-                "limitation": "美國FTC廣告證據要求，非中國規則或職業AI研究。",
+                "limitation": "核對交接紀錄的版本、責任與適用範圍。",
                 "market": "美國",
                 "name": "FTC廣告宣告證據政策",
                 "period": "現行頁面；查閱2026-10-11",
@@ -8702,14 +8482,14 @@
               {
                 "details": [
                   "三項代表核心任務等權的模型影響指數，非實際工時佔比或失業機率。floor((75+50+25)/3+0.5)=50; fermatmind-ai-impact-v1; 2026-10-18.",
-                  "檔位：0幾乎無影響；25準備或記錄輔助；50實質輔助；75大部分資訊產出可由AI形成並複核；100所選任務近乎全可由AI完成且可獨立驗證。",
+                  "檔位：0幾乎無影響；25準備或紀錄輔助；50實質輔助；75大部分資訊產出可由AI形成並複核；100所選任務近乎全可由AI完成且可獨立驗證。",
                   "分析市場與銷售資料 — 75/100; weight=1/3; display.ai_impact_table.task_rows.0[0]",
                   "制定定價與預算 — 50/100; weight=1/3; display.ai_impact_table.task_rows.2[0]",
                   "帶團隊並確保合規 — 25/100; weight=1/3; display.ai_impact_table.task_rows.3[0]"
                 ],
                 "evidence_type": "編輯模型估算方法",
                 "id": "source-fermatmind-ai-rubric",
-                "limitation": "依據本頁既有職業職責與AI任務分析作檔位判斷；不代表採用率、實測效果、崗位消失或個人失業機率，也不是斯坦福或其他外部機構官方分數；未使用實際工時權重，不假定未來機器人部署。",
+                "limitation": "依據本頁既有職業職責與AI任務分析作檔位判斷；不代表採用率、實測效果、職務消失或個人失業機率，也不是斯坦福或其他外部機構官方分數；未使用實際工時權重，不假定未來機器人部署。",
                 "name": "FermatMind AI影響度估算方法 v1",
                 "period": "2026-10-18",
                 "publisher": "FermatMind / 費馬測試",
@@ -8719,35 +8499,21 @@
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "具名崗位涉及產品營銷預算、渠道推廣、執行與評估。"
-                ],
-                "id": "cn-cq-manager",
-                "limitation": "特定產品營銷經理崗位，不代表行業通用職責。",
-                "market": "中國大陸",
-                "name": "重慶登康口腔招聘",
-                "period": "2026",
-                "publisher": "重慶市國資委",
-                "scope": "具名崗位或制度",
-                "url": "https://gzw.cq.gov.cn/gqzp/202602/t20260213_15441640.html"
-              },
-              {
-                "accessed_at": "2026-11-09",
-                "details": [
                   "列行業趨勢、競品、使用者需求和研究報告。"
                 ],
                 "id": "cn-nk-market",
                 "limitation": "僱主樣本，不能外推工具和門檻。",
-                "market": "中國大陸",
-                "name": "千年舟新材市場研究員招聘",
+                "market": "其他市場",
+                "name": "千年舟新材市場研究員招募",
                 "period": "2026",
                 "publisher": "南開大學就業網",
-                "scope": "具名崗位或制度",
+                "scope": "具名職務或制度",
                 "url": "https://career.nankai.edu.cn/correcruit/content/id/120431.html"
               },
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "美國 BLS 表1.2：11-2021 2025 年就業約 421,600 人，預計 2035 年約 450,800 人，2025—2035 年變化 +6.9%，年均約 34,000 個空缺。人數為獨立取整，空缺包含替換，不是當前招聘。"
+                  "美國 BLS 表1.2：11-2021 2025 年就業約 421,600 人，預計 2035 年約 450,800 人，2025—2035 年變化 +6.9%，年均約 34,000 個空缺。人數為獨立取整，空缺包含替換，不是當前招募。"
                 ],
                 "id": "bls-design-ep",
                 "market": "美國",
@@ -8755,6 +8521,34 @@
                 "period": "2025–2035",
                 "publisher": "U.S. Bureau of Labor Statistics",
                 "url": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+              },
+              {
+                "details": [
+                  "114 年 7 月平均經常性薪資；113 年全年平均薪資所得"
+                ],
+                "id": "tw-b1-pay-3",
+                "name": "勞動部職類別薪資調查表 3｜工業及服務業",
+                "url": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods"
+              },
+              {
+                "details": [
+                  "114 年 7 月平均經常性薪資；113 年全年平均薪資所得"
+                ],
+                "id": "tw-b1-pay-9",
+                "name": "勞動部職類別薪資調查表 9｜批發及零售業",
+                "url": "https://statdb.mol.gov.tw/html/s3/svy14/1435009.ods"
+              },
+              {
+                "details": [],
+                "id": "tw-b1-law",
+                "name": "公平交易法",
+                "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0150002"
+              },
+              {
+                "details": [],
+                "id": "tw-b1-class",
+                "name": "主計總處｜職業標準分類",
+                "url": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf"
               }
             ]
           },
@@ -8809,7 +8603,7 @@
         ],
         "evidence_note": "相鄰關係只用於方向比較，不代表自動轉崗或資格互認。",
         "heading": "相鄰職業比較",
-        "intro": "以下按真實範圍、核心交付與職責邊界比較營銷經理及其相鄰崗位，不按標題互換資格。",
+        "intro": "以下按真實範圍、核心交付與職責邊界比較行銷經理及其相鄰職務，不按標題互換資格。",
         "rows": [
           {
             "关键区别": "負責組織整體運營與資源。",
@@ -8865,7 +8659,7 @@
             "应对重点": "練習市場分析與定價基礎。"
           },
           {
-            "人群": "在崗者",
+            "人群": "在職者",
             "应对重点": "保留策略與結果依據。"
           },
           {
@@ -8961,7 +8755,7 @@
         },
         "evidence_rows": [
           {
-            "使用限制": "為本職業美國口徑；不含中國資料。",
+            "使用限制": "核對交接紀錄的版本、責任與適用範圍。",
             "来源": {
               "$source": "onet-summary",
               "block": "source-register",
@@ -8969,8 +8763,8 @@
               "field": "name",
               "item": "marketing-managers.source-register.published.1"
             },
-            "研究对象": "11-2021.00 的身份與範圍",
-            "结论": "支援身份與任務邊界",
+            "研究对象": "11-2021.00 的身分與範圍",
+            "结论": "支援身分與任務邊界",
             "链接": {
               "$source": "onet-summary",
               "block": "source-register",
@@ -9034,13 +8828,13 @@
             "概念": "採用條件"
           },
           {
-            "含义": "沒有職業級崗位結果研究就不推導裁員時間、編制變化或錄用機率。",
-            "概念": "崗位結果"
+            "含义": "沒有職業級職務結果研究就不推導裁員時間、編制變化或錄用機率。",
+            "概念": "職務結果"
           }
         ],
         "questions": [
           {
-            "回答": "任務暴露與採用、崗位結果是不同測量物件，不能據此推導裁撤日期。",
+            "回答": "任務暴露與採用、職務結果是不同測量物件，不能據此推導裁撤日期。",
             "来源": {
               "$source": "onet-tasks",
               "block": "source-register",
@@ -9055,10 +8849,10 @@
               "field": "url",
               "item": "marketing-managers.source-register.published.1"
             },
-            "问题": "AI 會取代營銷經理嗎？"
+            "问题": "AI 會取代行銷經理嗎？"
           },
           {
-            "回答": "僅列任務假設，未取得采用先後或崗位結果研究；真實任務與授權需人員核驗。",
+            "回答": "僅列任務假設，未取得采用先後或職務結果研究；真實任務與授權需人員核驗。",
             "来源": {
               "$source": "onet-tasks",
               "block": "source-register",
@@ -9091,7 +8885,7 @@
               "field": "url",
               "item": "marketing-managers.source-register.published.1"
             },
-            "问题": "本頁有采用率資料嗎？"
+            "问题": "本頁有採用率資料嗎？"
           }
         ],
         "responsibility_intro": {
@@ -9111,10 +8905,10 @@
           },
           {
             "步骤": "人工複核",
-            "说明": "複核定價、預算與合規。"
+            "说明": "複審定價、預算與合規。"
           },
           {
-            "步骤": "記錄升級",
+            "步骤": "紀錄升級",
             "说明": "越界與合規風險及時上報。"
           }
         ],
@@ -9126,7 +8920,7 @@
           },
           {
             "为什么重要": "可能影響盈利與客戶。",
-            "控制方式": "核算成本與加成並評估。",
+            "控制方式": "覈算成本與加成並評估。",
             "风险": "定價與利潤"
           },
           {
@@ -9159,7 +8953,7 @@
             "当前变化": "可能輔助草擬"
           },
           {
-            "人的控制点": "由營銷負責人確認。",
+            "人的控制点": "由行銷負責人確認。",
             "任务": "制定定價與預算",
             "工作方向": "定價與預算",
             "当前变化": "不作自動決定"
@@ -9297,18 +9091,16 @@
         }
       ],
       "breadcrumb": {
-        "label": {
-          "$subject": "name"
-        },
+        "label": "行銷經理",
         "slug": {
           "$subject": "canonical_slug"
         }
       },
       "career_ai_description_block": {
         "body": [
-          "編輯任務假設：傳統預測/營銷自動化與生成式AI分開驗證，後者可能起草材料；未取得本職業採用率或崗位結果。市場前提、成本利潤、定價預算與團隊責任仍需管理者核驗；美國廣告客觀宣告須在傳播前具備合理依據，自動文本不構成證明。"
+          "編輯任務假設：傳統預測/行銷自動化與生成式AI分開驗證，後者可能起草材料；未取得本職業採用率或職務結果。市場前提、成本利潤、定價預算與團隊責任仍需管理者核驗；美國廣告客觀宣告須在傳播前具備合理依據，自動文本不構成證明。"
         ],
-        "heading": "營銷經理的工作物件與 AI 邊界"
+        "heading": "行銷經理的工作對象與 AI 邊界"
       },
       "career_path_block": {
         "boundary": "廣告、資料與管理合規責任按具體法域與主管部門核驗；學位與認證不等於合規授權。",
@@ -9322,7 +9114,7 @@
             "stage": "過程控制"
           },
           {
-            "description": "形成可複核的策略與結果記錄。",
+            "description": "形成可複核的策略與結果紀錄。",
             "stage": "結果復盤"
           },
           {
@@ -9330,12 +9122,8 @@
             "stage": "責任擴展"
           }
         ],
-        "direct_answer": {
-          "$item": "marketing-managers.path.career-path-block.2",
-          "block": "path",
-          "copy_key": "career.item.career-path-block",
-          "type": "prose"
-        },
+        "direct_answer": "把會員漏斗的三段拆掉一層，說清要如何驗證流失原因。",
+        "entry_heading": "入行練習和職務資格",
         "heading": {
           "$item": "marketing-managers.path.career-path-block.1",
           "block": "path",
@@ -9343,117 +9131,31 @@
           "type": "prose"
         },
         "locale_requirements": {
-          "credential_boundary": {
-            "$item": "marketing-managers.path.career-path-block.4",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          },
-          "jurisdiction": "美國本科/碩士與管理實踐；廣告與資料合規按法域；中國大陸按用人單位與行業要求核對",
-          "summary": {
-            "$item": "marketing-managers.path.career-path-block.3",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          }
+          "credential_boundary": "多按預算和團隊管理成果任用。會員資料、廣告與特定品類宣稱分別按適用個資、競爭和消費保護規範。",
+          "jurisdiction": "臺灣",
+          "summary": "依職缺與適用規章核對。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "id": "marketing-managers.display.source.onet-summary",
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "scope": "身份與範圍；工資就業為本職業口徑。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+            "id": "tw-b1-pay-3",
+            "label": "勞動部職類別薪資調查表 3｜工業及服務業"
           },
           {
-            "href": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "id": "marketing-managers.display.source.onet-education",
-            "label": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "scope": "教育與職業準備；不等於統一學歷門檻。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435009.ods",
+            "id": "tw-b1-pay-9",
+            "label": "勞動部職類別薪資調查表 9｜批發及零售業"
           },
           {
-            "href": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "id": "marketing-managers.display.source.onet-cert",
-            "label": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "scope": "執照與認證入口；不等於合規授權。"
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0150002",
+            "id": "tw-b1-law",
+            "label": "公平交易法"
           },
           {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "id": "marketing-managers.display.source.onet-trends",
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "scope": "就業規模與預測；不含個人錄用機率。"
-          },
-          {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "id": "marketing-managers.display.source.nbs-wages",
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "scope": "中國行業工資口徑；不等於本職業精確工資。"
-          },
-          {
-            "href": "https://www.bls.gov/ooh/management/advertising-promotions-and-marketing-managers.htm",
-            "id": "marketing-managers.display.source.bls-ooh-marketing",
-            "label": "BLS營銷經理準備",
-            "scope": "本科/相關職業經驗，部分碩士偏好。"
+            "href": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf",
+            "id": "tw-b1-class",
+            "label": "主計總處｜職業標準分類"
           }
         ],
         "tracks": [
@@ -9480,7 +9182,7 @@
                   "copy_key": "career.item.career-path-block",
                   "type": "prose"
                 },
-                "role": "營銷專員/助理"
+                "role": "行銷專員/助理"
               },
               {
                 "credentials": "按僱主要求核驗。",
@@ -9490,26 +9192,26 @@
                   "copy_key": "career.item.career-path-block",
                   "type": "prose"
                 },
-                "readiness_evidence": "保留策略與結果記錄。",
+                "readiness_evidence": "保留策略與結果紀錄。",
                 "responsibility": "獨立負責策略、定價與團隊並接受複核。",
-                "role": "營銷經理"
+                "role": "行銷經理"
               },
               {
                 "credentials": "按僱主要求核驗。",
                 "next_moves": "補足業務線與帶教證據。",
-                "readiness_evidence": "保留業務與團隊記錄。",
+                "readiness_evidence": "保留業務與團隊紀錄。",
                 "responsibility": "負責業務線或區域目標與團隊。",
-                "role": "高階營銷經理"
+                "role": "高階行銷經理"
               },
               {
                 "credentials": "按僱主要求核驗。",
                 "next_moves": "補足戰略與治理證據。",
-                "readiness_evidence": "保留戰略與資源記錄。",
-                "responsibility": "負責營銷戰略與跨部門資源。",
-                "role": "營銷總監"
+                "readiness_evidence": "保留戰略與資源紀錄。",
+                "responsibility": "負責行銷戰略與跨部門資源。",
+                "role": "行銷總監"
               }
             ],
-            "title": "營銷策略與管理"
+            "title": "行銷策略與管理"
           },
           {
             "id": "track-1",
@@ -9517,28 +9219,28 @@
               {
                 "credentials": "按僱主要求核驗。",
                 "next_moves": "補足品牌與產品基礎。",
-                "readiness_evidence": "保留品牌與產品記錄。",
+                "readiness_evidence": "保留品牌與產品紀錄。",
                 "responsibility": "在監督下參與品牌與產品工作。",
                 "role": "品牌/產品助理"
               },
               {
                 "credentials": "按僱主要求核驗。",
                 "next_moves": "補足產品與市場證據。",
-                "readiness_evidence": "保留產品與結果記錄。",
+                "readiness_evidence": "保留產品與結果紀錄。",
                 "responsibility": "獨立負責品牌或產品線。",
                 "role": "品牌或產品經理"
               },
               {
                 "credentials": "按僱主要求核驗。",
                 "next_moves": "補足體系與協作證據。",
-                "readiness_evidence": "保留複雜產品記錄。",
+                "readiness_evidence": "保留複雜產品紀錄。",
                 "responsibility": "負責複雜產品與品類。",
                 "role": "高階品牌/產品經理"
               },
               {
                 "credentials": "按僱主要求核驗。",
                 "next_moves": "補足戰略與治理證據。",
-                "readiness_evidence": "保留戰略與團隊記錄。",
+                "readiness_evidence": "保留戰略與團隊紀錄。",
                 "responsibility": "負責戰略與團隊。",
                 "role": "品牌或產品總監"
               }
@@ -9551,28 +9253,28 @@
               {
                 "credentials": "按僱主要求核驗。",
                 "next_moves": "補足運營與資料基礎。",
-                "readiness_evidence": "保留運營與增長記錄。",
+                "readiness_evidence": "保留運營與增長紀錄。",
                 "responsibility": "在監督下參與運營與增長工作。",
                 "role": "運營/增長助理"
               },
               {
                 "credentials": "按僱主要求核驗。",
                 "next_moves": "補足體系與責任證據。",
-                "readiness_evidence": "保留專項與結果記錄。",
+                "readiness_evidence": "保留專項與結果紀錄。",
                 "responsibility": "獨立負責運營或增長專項。",
                 "role": "運營或增長經理"
               },
               {
                 "credentials": "按僱主要求核驗。",
                 "next_moves": "補足治理與推動證據。",
-                "readiness_evidence": "保留體系與目標記錄。",
+                "readiness_evidence": "保留體系與目標紀錄。",
                 "responsibility": "負責跨部門體系與目標。",
                 "role": "高階運營/增長負責人"
               },
               {
                 "credentials": "按僱主要求核驗。",
                 "next_moves": "補足戰略與治理證據。",
-                "readiness_evidence": "保留運營與團隊記錄。",
+                "readiness_evidence": "保留運營與團隊紀錄。",
                 "responsibility": "負責組織運營與團隊。",
                 "role": "總經理/運營總監"
               }
@@ -9625,7 +9327,7 @@
               "type": "prose"
             },
             "key": "qa2",
-            "question": "營銷經理和市場研究分析師怎麼分？",
+            "question": "行銷經理和市場研究分析師怎麼分？",
             "table": {
               "rows": [
                 {
@@ -9650,7 +9352,7 @@
                   "alternate_value": null,
                   "label": "步驟三",
                   "secondary_value": null,
-                  "value": "制定營銷策略與定價"
+                  "value": "制定行銷策略與定價"
                 },
                 {
                   "alternate_value": null,
@@ -9674,7 +9376,7 @@
             }
           },
           {
-            "answer": "美國側該職業屬 Job Zone 4，多數崗位要求四年制學士學位並通常需數年相關經驗；廣告與資料合規結論須按適用法規核對；本頁不判斷個人是否符合條件。",
+            "answer": "美國側該職業屬 Job Zone 4，多數職務要求四年制學士學位並通常需數年相關經驗；廣告與資料合規結論須按適用法規核對；本頁不判斷個人是否符合條件。",
             "key": "qa1",
             "question": "資格邊界是什麼？",
             "table": {
@@ -9701,19 +9403,19 @@
                   "alternate_value": null,
                   "label": "訓練",
                   "secondary_value": null,
-                  "value": "按學歷、經驗與職業培訓確認"
+                  "value": "按學歷、經驗與職業訓練確認"
                 },
                 {
                   "alternate_value": null,
                   "label": "責任",
                   "secondary_value": null,
-                  "value": "由營銷負責人與公司決策方確認"
+                  "value": "由行銷負責人與公司決策方確認"
                 },
                 {
                   "alternate_value": null,
                   "label": "證據",
                   "secondary_value": null,
-                  "value": "保留可複核記錄"
+                  "value": "保留可複核紀錄"
                 }
               ]
             }
@@ -9722,7 +9424,7 @@
         "schema_version": "career.quick_answers.v1"
       },
       "career_risk_cards": {
-        "boundary": "涉及廣告、資料與營銷合規的最終結論由具備相應職責的機構或人員承擔；本頁不替代專業意見或法律要求。",
+        "boundary": "涉及廣告、資料與行銷合規的最終結論由具備相應職責的機構或人員承擔；本頁不替代專業意見或法律要求。",
         "context_links": [
           {
             "href": "#career-visual-group-risk",
@@ -9731,10 +9433,10 @@
         ],
         "direct_answer": "風險必須按觸發、後果、控制和升級邊界處理。",
         "evidence_scope": "依據 O*NET 11-2021.00 的任務與工作情境，以及市場判斷、定價利潤、預算回報、團隊協作與合規邊界中的具體要求；具體規則按僱主與適用法規核對，不跨範圍外推。",
-        "heading": "營銷經理的工作風險與邊界",
+        "heading": "行銷經理的工作風險與邊界",
         "risks": [
           {
-            "affected_roles": "策略與研究崗位",
+            "affected_roles": "策略與研究職務",
             "consequence": "可能導致策略與投入失效。",
             "evidence_refs": [
               "marketing-managers.display.source.onet-tasks"
@@ -9750,13 +9452,13 @@
             }
           },
           {
-            "affected_roles": "定價與策略崗位",
+            "affected_roles": "定價與策略職務",
             "consequence": "可能影響盈利與客戶滿意。",
             "evidence_refs": [
               "marketing-managers.display.source.onet-tasks"
             ],
             "id": "risk-2",
-            "mitigation": "核算成本加成並評估客戶反應。",
+            "mitigation": "覈算成本加成並評估客戶反應。",
             "scenario": "定價或利潤目標失衡。",
             "title": {
               "$item": "marketing-managers.risk.career-risk-cards.2",
@@ -9766,13 +9468,13 @@
             }
           },
           {
-            "affected_roles": "預算與專案崗位",
+            "affected_roles": "預算與專案職務",
             "consequence": "可能導致資源浪費。",
             "evidence_refs": [
               "marketing-managers.display.source.onet-context"
             ],
             "id": "risk-3",
-            "mitigation": "核算預算、回報與風險。",
+            "mitigation": "覈算預算、回報與風險。",
             "scenario": "預算或投資回報估算不足。",
             "title": {
               "$item": "marketing-managers.risk.career-risk-cards.3",
@@ -9782,7 +9484,7 @@
             }
           },
           {
-            "affected_roles": "管理與協作崗位",
+            "affected_roles": "管理與協作職務",
             "consequence": "可能影響策略落地。",
             "evidence_refs": [
               "marketing-managers.display.source.onet-context"
@@ -9798,7 +9500,7 @@
             }
           },
           {
-            "affected_roles": "營銷與資料崗位",
+            "affected_roles": "行銷與資料職務",
             "consequence": "可能違反法規與品牌要求。",
             "evidence_refs": [
               "marketing-managers.display.source.ftc-substantiation"
@@ -9814,13 +9516,13 @@
             }
           },
           {
-            "affected_roles": "資料與策略崗位",
+            "affected_roles": "資料與策略職務",
             "consequence": "可能誤導決策與比較。",
             "evidence_refs": [
               "marketing-managers.display.source.onet-tasks"
             ],
             "id": "risk-6",
-            "mitigation": "先統一口徑並記錄差異。",
+            "mitigation": "先統一口徑並紀錄差異。",
             "scenario": "不同渠道或系統指標口徑不一致。",
             "title": "指標與口徑不一致"
           }
@@ -9828,252 +9530,104 @@
         "schema_version": "career.work_risk.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "id": "marketing-managers.display.source.onet-tasks",
-            "label": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "scope": "任務清單；僅用於提出風險假設。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+            "id": "tw-b1-pay-3",
+            "label": "勞動部職類別薪資調查表 3｜工業及服務業"
           },
           {
-            "href": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "id": "marketing-managers.display.source.onet-context",
-            "label": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "scope": "工作情境；僅用於提出風險假設。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435009.ods",
+            "id": "tw-b1-pay-9",
+            "label": "勞動部職類別薪資調查表 9｜批發及零售業"
           },
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "id": "marketing-managers.display.source.onet-summary",
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "scope": "身份與範圍；不替代合規規範。"
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0150002",
+            "id": "tw-b1-law",
+            "label": "公平交易法"
           },
           {
-            "href": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "id": "marketing-managers.display.source.onet-cert",
-            "label": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "scope": "執照與認證入口；不替代合規授權。"
-          },
-          {
-            "href": "https://www.ftc.gov/legal-library/browse/ftc-policy-statement-regarding-advertising-substantiation",
-            "id": "marketing-managers.display.source.ftc-substantiation",
-            "label": "FTC廣告證據要求",
-            "scope": "美國廣告宣告傳播前合理依據。"
+            "href": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf",
+            "id": "tw-b1-class",
+            "label": "主計總處｜職業標準分類"
           }
         ]
       },
       "career_snapshot_primary_locale": {
+        "callout": "兩表為中階主管大類，批發零售數字未拆品牌行銷、電商與採購羣組。",
         "salary": {
           "bls_table": [
             {
-              "指标": "中國大陸職業工資",
-              "数值": "證據不足：未單列",
-              "说明": "未取得安全對映與分佈；不推斷公開資料不存在。"
+              "fact_ref": "tw-pay-b1-3",
+              "指标": "表 3｜工業及服務業",
+              "数值": "每月 98,774 元；全年 162.5 萬元",
+              "说明": "中階主管(經理)，月底全時受僱 268,963 人。"
             },
             {
-              "指标": "中國大陸行業代理",
-              "数值": "見行業表",
-              "说明": "租賃和商務服務業為寬行業代理，不等於本職業工資。"
-            },
-            {
-              "指标": "美國職業統計",
-              "数值": "見美國工資表",
-              "说明": "為本職業 11-2021.00 口徑，不能跨市場拼接。"
+              "fact_ref": "tw-pay-b1-9",
+              "指标": "表 9｜批發及零售業",
+              "数值": "每月 94,928 元；全年 143.1 萬元",
+              "说明": "中階主管(經理)，月底全時受僱 77,139 人。"
             }
           ],
-          "china_ai_row": {
-            "$item": "marketing-managers.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "marketing-managers.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
+          "china_ai_row": "公表未分列工具對待遇的影響。",
+          "china_class_row": "中階主管(經理)",
           "china_edu_table": [
             {
-              "学历段": "不單獨統計",
-              "岗位方向": "按僱主與崗位聘任",
-              "说明": "國家統計局工資統計按行業與登記註冊型別，不按本職業學歷分檔。"
+              "学历段": "準備",
+              "岗位方向": "職務規範",
+              "说明": "先核對招募條件及應備文件。"
             },
             {
-              "学历段": "不單獨統計",
-              "岗位方向": "按僱主與崗位聘任",
-              "说明": "國家統計局工資統計按行業與登記註冊型別，不按本職業學歷分檔。"
+              "学历段": "入門",
+              "岗位方向": "訓練",
+              "说明": "問清楚哪些工作有人督導。"
             },
             {
-              "学历段": "不單獨統計",
-              "岗位方向": "按僱主與崗位聘任",
-              "说明": "國家統計局工資統計按行業與登記註冊型別，不按本職業學歷分檔。"
+              "学历段": "在職",
+              "岗位方向": "交接",
+              "说明": "要能讀回操作紀錄與審定版本。"
             },
             {
-              "学历段": "不單獨統計",
-              "岗位方向": "按僱主與崗位聘任",
-              "说明": "國家統計局工資統計按行業與登記註冊型別，不按本職業學歷分檔。"
+              "学历段": "進階",
+              "岗位方向": "複核",
+              "说明": "適用執業資格依案另行核對。"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "租賃和商務服務業（非私營）",
-              "需求": "110,162 元/年"
+              "行业": "全體工業及服務業",
+              "需求": "可看錶 3 的發表職類。"
             },
             {
-              "行业": "租賃和商務服務業（私營）",
-              "需求": "68,919 元/年"
+              "行业": "批發及零售業",
+              "需求": "比對表 9 的對應職類。"
             },
             {
-              "行业": "全國城鎮非私營單位合計",
-              "需求": "129,441 元/年"
+              "行业": "個別用人單位",
+              "需求": "另確認值勤、津貼與獎金條件。"
             }
           ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "marketing-managers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "marketing-managers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_name_row": {
-            "$item": "marketing-managers.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "本次未取得精確職業工資；行業均值僅對應僱主背景，不替代職業中位數，不含個體經營。",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "marketing-managers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "marketing-managers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "中國大陸行業口徑與美國職業統計分開，不能跨市場拼接。",
+          "china_intl": "美國調查方法另參考 BLS OEWS｜https://www.bls.gov/oes/",
+          "china_name_row": "臺灣薪資調查比較",
+          "china_open": "職缺條件向招募單位確認。",
+          "china_ref": "勞動部薪資原表｜https://statdb.mol.gov.tw/html/s3/svy14/i0000081435000.htm",
+          "china_salary_note": "月欄是 114 年 7 月平均經常性薪資，年欄是 113 年全年在職者平均所得，均為新臺幣。",
           "china_salary_table": [
             {
-              "城市/区间": "全國·租賃和商務服務業（非私營）",
-              "月薪参考": "僅釋出年平均工資"
+              "城市/区间": "表 3｜工業及服務業",
+              "月薪参考": "98,774 元"
             },
             {
-              "城市/区间": "全國·租賃和商務服務業（私營）",
-              "月薪参考": "僅釋出年平均工資"
+              "城市/区间": "表 9｜批發及零售業",
+              "月薪参考": "94,928 元"
             },
             {
-              "城市/区间": "本職業精確工資",
-              "月薪参考": "證據不足：未單列"
+              "城市/区间": "同地相近職級",
+              "月薪参考": "按書面待遇及每月固定津貼比較。"
             }
           ],
-          "china_soc_row": {
-            "$item": "marketing-managers.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "marketing-managers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "marketing-managers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "ui": {
-            "ai_heading": "AI 與薪資判斷邊界",
-            "driver_heading": "影響因素",
-            "official_heading": "官方統計口徑",
-            "scenario_caption": "本情景僅用於說明口徑，不是個人報價。",
-            "scenario_heading": "情景化參考",
-            "scenario_interpretation_label": "解釋",
-            "scenario_role_label": "崗位範圍",
-            "scenario_value_label": "參考值"
-          },
-          "us_growth": "不适用本地口径",
-          "us_median": "不适用本地口径"
+          "china_soc_row": "依主計總處分類，使用實際工作內容核對。",
+          "us_growth": "美國就業預測見下方獨立資料。",
+          "us_median": "美國薪資統計與臺灣表列分開閱讀。"
         }
       },
       "career_snapshot_secondary_locale": {
@@ -10297,7 +9851,7 @@
             }
           }
         ],
-        "boundary": "工資和就業資料屬於美國職業口徑；預測不代表當前招聘或個人錄用。",
+        "boundary": "工資和就業資料屬於美國職業口徑；預測不代表當前招募或個人錄用。",
         "direct_answer": {
           "$item": "marketing-managers.us-salary.career-snapshot-secondary-locale.2",
           "block": "us-salary",
@@ -10310,7 +9864,7 @@
             "factor": "資格"
           },
           {
-            "answer": "核策略、定價、預算與團隊責任記錄；未取得成果/證書錄用權重比較。",
+            "answer": "核策略、定價、預算與團隊責任紀錄；未取得成果/證書錄用權重比較。",
             "factor": "經驗"
           },
           {
@@ -10342,22 +9896,22 @@
           {
             "industry": "資訊業",
             "median": "$192,600/年",
-            "note": "2025年5月美國營銷經理11-2021；非個人收入承諾。"
+            "note": "2025年5月美國行銷經理11-2021；非個人收入承諾。"
           },
           {
             "industry": "公司與企業管理",
             "median": "$172,580/年",
-            "note": "2025年5月美國營銷經理11-2021；非個人收入承諾。"
+            "note": "2025年5月美國行銷經理11-2021；非個人收入承諾。"
           },
           {
             "industry": "金融與保險",
             "median": "$172,350/年",
-            "note": "2025年5月美國營銷經理11-2021；非個人收入承諾。"
+            "note": "2025年5月美國行銷經理11-2021；非個人收入承諾。"
           },
           {
             "industry": "專業科學技術服務",
             "median": "$170,050/年",
-            "note": "2025年5月美國營銷經理11-2021；非個人收入承諾。"
+            "note": "2025年5月美國行銷經理11-2021；非個人收入承諾。"
           }
         ],
         "industry_value_label": "年薪中位數（美元/年）",
@@ -10373,7 +9927,7 @@
             "question": "工資"
           },
           {
-            "answer": "2025 年就業規模，不等於當前招聘。",
+            "answer": "2025 年就業規模，不等於當前招募。",
             "question": "就業"
           },
           {
@@ -10381,7 +9935,7 @@
             "question": "展望"
           },
           {
-            "answer": "同頁只取營銷經理行業年薪中位，非廣告促銷經理工資或僱主佔比。",
+            "answer": "同頁只取行銷經理行業年薪中位，非廣告促銷經理工資或僱主佔比。",
             "question": "行業"
           }
         ],
@@ -10433,12 +9987,7 @@
           }
         ]
       },
-      "definition_block": {
-        "$item": "marketing-managers.profile.definition-block.1",
-        "block": "profile",
-        "copy_key": "career.item.definition-block",
-        "type": "prose"
-      },
+      "definition_block": "行銷經理協調商品、品牌、業務與通路預算，追蹤顧客從接觸到購買、回購及退貨的成果。",
       "faq_block": {
         "items": {
           "$item": "marketing-managers.sources.faq.1",
@@ -10454,39 +10003,18 @@
           "copy_key": "career.item.fermat-decision-card",
           "type": "prose"
         },
-        "summary": {
-          "$item": "marketing-managers.quick-decision.fermat-decision-card.2",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "title": "營銷經理適合什麼樣的人？"
+        "summary": "把轉換分母列給商品與電商同事，比只秀曝光圖更方便一起討論預算。",
+        "title": "先從掉單多的通路下手"
       },
       "fit_decision_checklist": {
-        "boundary": "這是完全虛構的營銷策略情境核對，不是人格診斷、錄用結論或資格評估。",
-        "how": {
-          "$item": "marketing-managers.quick-decision.fermat-decision-card.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "marketing-managers.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "boundary": "會員名單只依蒐集目的和授權使用，投放素材的主張要與實際交易條件一致。",
+        "how": "把會員漏斗的三段拆掉一層，說清要如何驗證流失原因。",
+        "suit": "有耐心拆通路比例，注意不同客羣的計算分母。"
       },
       "hero": {
-        "h1": {
-          "$subject": "name"
-        },
-        "quick_answer": {
-          "$subject": "summary"
-        },
-        "title": {
-          "$subject": "name"
-        }
+        "h1": "行銷經理",
+        "quick_answer": "想做跨團隊預算決定而非專做素材，應先練說清哪一段漏斗需要誰一起改。",
+        "title": "行銷經理"
       },
       "market_signal_card": {
         "context_links": [
@@ -10512,7 +10040,7 @@
             "geography": "美國全國",
             "horizon": "2025–2035",
             "interpretation": "美國 BLS 表1.2 11-2021：2025 年約 421,600 人，預計 2035 年約 450,800 人（+6.9%），年均約 34,000 個空缺。空缺包含替換。",
-            "limitation": "工資和就業資料屬於美國職業口徑；預測不代表當前招聘或個人錄用。",
+            "limitation": "工資和就業資料屬於美國職業口徑；預測不代表當前招募或個人錄用。",
             "metric": "就業規模與變化",
             "occupation_scope": "展示口徑：Marketing Managers（11-2021.00）",
             "value": {
@@ -10526,7 +10054,7 @@
             "geography": "美國全國",
             "horizon": "2025–2035",
             "interpretation": "年均空缺包含替換。",
-            "limitation": "工資和就業資料屬於美國職業口徑；預測不代表當前招聘或個人錄用。",
+            "limitation": "工資和就業資料屬於美國職業口徑；預測不代表當前招募或個人錄用。",
             "metric": "預測年均職位空缺",
             "occupation_scope": "展示口徑：Marketing Managers（11-2021.00）",
             "value": "年均約 34,000 個"
@@ -10544,82 +10072,24 @@
         "schema_version": "career.outlook_transitions.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "id": "marketing-managers.display.source.onet-trends",
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "scope": "就業規模與預測；不提供個人錄用機率。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+            "id": "tw-b1-pay-3",
+            "label": "勞動部職類別薪資調查表 3｜工業及服務業"
           },
           {
-            "href": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "id": "marketing-managers.display.source.onet-industry",
-            "label": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "scope": "行業分佈；不等於需求預測。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435009.ods",
+            "id": "tw-b1-pay-9",
+            "label": "勞動部職類別薪資調查表 9｜批發及零售業"
           },
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "id": "marketing-managers.display.source.onet-summary",
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "scope": "身份與範圍；不提供個人錄用機率。"
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0150002",
+            "id": "tw-b1-law",
+            "label": "公平交易法"
           },
           {
-            "href": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "id": "marketing-managers.display.source.onet-tasks",
-            "label": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "scope": "任務與工作情境；僅用於提出轉型假設。"
-          },
-          {
-            "href": "https://www.onetonline.org/link/summary/11-1021.00",
-            "id": "marketing-managers.display.source.onet-target-ops",
-            "label": "ONet總經理與運營經理",
-            "scope": "第一目標任務比較。"
+            "href": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf",
+            "id": "tw-b1-class",
+            "label": "主計總處｜職業標準分類"
           }
         ],
         "transitions": [
@@ -10643,7 +10113,7 @@
           },
           {
             "capability_gaps": "需補足廣告執行與預算管理。",
-            "shared_capabilities": "營銷與活動基礎。",
+            "shared_capabilities": "行銷與活動基礎。",
             "target_href": "/zh/career/jobs/advertising-and-promotions-managers",
             "target_slug": "advertising-and-promotions-managers",
             "target_title": "廣告與促銷經理",
@@ -10674,11 +10144,11 @@
             "transition_distance": "需補證據"
           },
           {
-            "capability_gaps": "目標為13-1161研究分析崗位，須核抽樣/問卷、統計方法與研究交付；不反向要求目標補本頁經理的定價/團隊管理。",
+            "capability_gaps": "目標為13-1161研究分析職務，須核抽樣/問卷、統計方法與研究交付；不反向要求目標補本頁經理的定價/團隊管理。",
             "shared_capabilities": "市場研究與分析基礎。",
             "target_href": "/zh/career/jobs/market-research-analysts-and-marketing-specialists",
             "target_slug": "market-research-analysts-and-marketing-specialists",
-            "target_title": "市場研究分析師與營銷專家",
+            "target_title": "市場研究分析師與行銷專家",
             "transition_distance": "需補證據"
           }
         ]
@@ -10718,7 +10188,7 @@
             "question": "用工作樣本核對，而不是用標籤替代判斷。",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
             "watchout": "不能據此推導錄用、資格或表現。"
           },
@@ -10737,7 +10207,7 @@
             "question": "用工作樣本核對，而不是用標籤替代判斷。",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
             "watchout": "不能據此推導錄用、資格或表現。"
           },
@@ -10756,7 +10226,7 @@
             "question": "用工作樣本核對，而不是用標籤替代判斷。",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
             "watchout": "不能據此推導錄用、資格或表現。"
           },
@@ -10770,7 +10240,7 @@
             "question": "用工作樣本核對，而不是用標籤替代判斷。",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
             "watchout": "不能據此推導錄用、資格或表現。"
           },
@@ -10784,7 +10254,7 @@
             "question": "用工作樣本核對，而不是用標籤替代判斷。",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
             "watchout": "不能據此推導錄用、資格或表現。"
           },
@@ -10798,7 +10268,7 @@
             "question": "用工作樣本核對，而不是用標籤替代判斷。",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
             "watchout": "不能據此推導錄用、資格或表現。"
           }
@@ -10863,7 +10333,7 @@
           },
           {
             "answer": "先核對來源並標註不確定。",
-            "question": "發現數據口徑存疑你會怎麼做？"
+            "question": "發現資料口徑存疑你會怎麼做？"
           },
           {
             "answer": "評估團隊與協作能力。",
@@ -10874,11 +10344,11 @@
             "question": "你能對結果與合規負責嗎？"
           },
           {
-            "answer": "用策略與結果記錄讓他人複核。",
+            "answer": "用策略與結果紀錄讓他人複核。",
             "question": "你的工作如何被複核？"
           },
           {
-            "answer": "用完全虛構的年度營銷簡報與業績資料完成一次演練。",
+            "answer": "用完全合成的年度行銷簡報與業績資料完成一次演練。",
             "question": "下一步如何試驗？"
           }
         ],
@@ -10920,174 +10390,24 @@
         ],
         "source_links": [
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "usage": "身份與範圍；工資就業為本職業口徑。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+            "id": "tw-b1-pay-3",
+            "label": "勞動部職類別薪資調查表 3｜工業及服務業"
           },
           {
-            "href": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "usage": "任務清單。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435009.ods",
+            "id": "tw-b1-pay-9",
+            "label": "勞動部職類別薪資調查表 9｜批發及零售業"
           },
           {
-            "href": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "usage": "工作情境；僅用於提出適配假設。"
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0150002",
+            "id": "tw-b1-law",
+            "label": "公平交易法"
           },
           {
-            "href": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "usage": "美國 2025 工資中位數。"
-          },
-          {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "usage": "就業規模與預測。"
-          },
-          {
-            "href": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "usage": "教育與職業準備。"
-          },
-          {
-            "href": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "usage": "行業分佈；不等於需求預測。"
-          },
-          {
-            "href": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "usage": "執照與認證查詢入口；不等於執業授權。"
-          },
-          {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "usage": "中國行業工資口徑。"
-          },
-          {
-            "href": {
-              "$source": "mohrss-wage",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "label": {
-              "$source": "mohrss-wage",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "marketing-managers.source-register.published.1"
-            },
-            "usage": "中國崗位薪酬查詢入口。"
+            "href": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf",
+            "id": "tw-b1-class",
+            "label": "主計總處｜職業標準分類"
           }
         ]
       },
@@ -11146,7 +10466,7 @@
       ],
       "riasec_fit_block": {
         "fit_interest": "活動偏好只能幫助設計試驗，不能判斷資格或表現。",
-        "interest": "先觀察真實的營銷策略、定價決策與團隊協作中的興趣、壓力與體驗。",
+        "interest": "先觀察真實的行銷策略、定價決策與團隊協作中的興趣、壓力與體驗。",
         "riasec": "EC（企業型—常規型）",
         "riasec_short": "不以單一程式碼決定職業。"
       },
@@ -11168,21 +10488,90 @@
             "item": "marketing-managers.source-register.published.1"
           }
         },
-        "note": "工資和就業資料屬於美國職業口徑；預測不代表當前招聘或個人錄用。"
+        "note": "工資和就業資料屬於美國職業口徑；預測不代表當前招募或個人錄用。"
       },
-      "work_context_block": {
-        "$item": "marketing-managers.profile.work-context-block.5",
-        "block": "profile",
-        "copy_key": "career.item.work-context-block",
-        "type": "prose"
-      }
+      "work_context_block": "公平交易委員會、公平交易法、消費者保護法、個人資料保護法、零售通路、品牌預算、獲客成本、會員資料、轉換率。求職可帶只含匯總數的會員漏斗及預算決策，不放可識別客戶資訊。"
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
-      "interface.fit.directions_heading": "你更可能適合哪條營銷與管理方向？",
-      "interface.fit.interest_code_heading": "怎樣理解 EC 興趣程式碼"
+      "interface.ai_impact.actions.heading": "不同族羣應該如何應對？",
+      "interface.ai_impact.differences.change_label": "AI 主要改變",
+      "interface.ai_impact.differences.heading": "不同工作方向受到的影響為什麼不同？",
+      "interface.ai_impact.differences.human_responsibility_label": "仍由人負責",
+      "interface.ai_impact.evidence.conclusion_label": "主要結論",
+      "interface.ai_impact.evidence.heading": "為什麼就業證據會得出不同結論？",
+      "interface.ai_impact.evidence.limitation_label": "使用限制",
+      "interface.ai_impact.evidence.source_link_label": "檢視來源 ↗",
+      "interface.ai_impact.evidence.study_scope_label": "研究對象",
+      "interface.ai_impact.heading": "AI 對職業的影響",
+      "interface.ai_impact.method_cards_label": "AI 影響判斷層次",
+      "interface.ai_impact.questions.heading": "關於 AI 與職業發展的常見問題",
+      "interface.ai_impact.questions.source_label": "來源：",
+      "interface.ai_impact.questions.source_link_label": "原始資料 ↗",
+      "interface.ai_impact.responsibility.heading": "AI 進入專業流程後，責任鏈不能斷",
+      "interface.ai_impact.risks.control_label": "控制方式：",
+      "interface.ai_impact.risks.heading": "使用 AI 的專業風險",
+      "interface.ai_impact.sources.heading": "權威來源與使用邊界",
+      "interface.ai_impact.tasks.caption": "職業任務受到人工智慧影響的比較",
+      "interface.ai_impact.tasks.change_header": "當前變化",
+      "interface.ai_impact.tasks.direction_header": "工作方向",
+      "interface.ai_impact.tasks.heading": "任務影響矩陣",
+      "interface.ai_impact.tasks.human_control_header": "人的控制點",
+      "interface.ai_impact.tasks.task_header": "任務",
+      "interface.china_salary.section_label": "臺灣數字以本頁勞動部職類薪資表為準。",
+      "interface.china_salary.sources_label": "臺灣數字以本頁勞動部職類薪資表為準。",
+      "interface.direction_comparison.conclusion_heading": "怎麼選",
+      "interface.direction_comparison.evidence_label": "職業方向比較依據",
+      "interface.direction_comparison.table.caption": "職業方向、工作產出與選擇條件比較",
+      "interface.direction_comparison.table.choice_header": "更適合什麼選擇",
+      "interface.direction_comparison.table.direction_header": "職業方向",
+      "interface.direction_comparison.table.distinction_header": "關鍵區別",
+      "interface.direction_comparison.table.work_output_header": "核心工作與產出",
+      "interface.fit.assessment_misuse_label": "別這樣用：",
+      "interface.fit.assessments_heading": "不要用一個測試替你決定職業",
+      "interface.fit.direction_caution_label": "注意：",
+      "interface.fit.direction_match_label": "更匹配：",
+      "interface.fit.directions_heading": "你更可能適合哪條行銷與管理方向？",
+      "interface.fit.interest_baseline_label": "O*NET 職業興趣基線",
+      "interface.fit.interest_code_heading": "怎樣理解 EC 興趣代碼",
+      "interface.fit.interest_experience_heading": "這類工作的興趣體驗",
+      "interface.fit.questions_heading": "職業適配常見問題",
+      "interface.fit.related_career_label": "檢視相關職業：",
+      "interface.navigation.desktop_heading": "職業檔案",
+      "interface.navigation.mobile_heading": "目錄",
+      "interface.outlook.capability_gaps_label": "需補足",
+      "interface.outlook.detail_link_label": "檢視職業詳情",
+      "interface.outlook.evidence_heading": "三類資料，三種不同口徑",
+      "interface.outlook.evidence_limitation_label": "不能說明",
+      "interface.outlook.shared_capabilities_label": "可遷移",
+      "interface.outlook.transitions_heading": "現有能力可以遷移到哪裡？",
+      "interface.outlook.transitions_intro": "這些是能力鄰近關係，不代表自動晉升或無需補課。",
+      "interface.path.competence_ladder_heading": "能力階梯：晉升看什麼證據？",
+      "interface.path.credential_boundary_label": "資格邊界",
+      "interface.path.next_step_label": "下一步",
+      "interface.path.promotion_evidence_label": "晉升證據",
+      "interface.path.responsibilities_label": "典型職責",
+      "interface.profile.comparison.dimension_header": "維度",
+      "interface.profile.comparison.primary_header": "主要方向",
+      "interface.profile.comparison.secondary_header": "比較方向",
+      "interface.profile.responsibilities_heading": "核心工作",
+      "interface.quick_decision.caution_heading": "哪些情況應慎重考慮行銷經理？",
+      "interface.quick_decision.experiment_heading": "如何用紙筆試做評估自己是否適合？",
+      "interface.quick_decision.suit_heading": "哪些工作習慣有助於適應行銷經理？",
+      "interface.risk.affected_roles_label": "主要職務",
+      "interface.risk.consequence_label": "可能後果",
+      "interface.risk.evidence_label": "依據",
+      "interface.risk.mitigation_label": "降低風險",
+      "interface.risk.scenario_label": "典型場景",
+      "interface.sources.heading": "資料來源",
+      "interface.sources.limitation_label": "使用限制",
+      "interface.sources.original_source_link_label": "檢視原始資料",
+      "interface.us_salary.industry.industry_header": "行業",
+      "interface.us_salary.industry.interpretation_header": "怎麼理解",
+      "interface.us_salary.section_label": "美國薪資參考",
+      "interface.us_salary.sources_label": "美國薪資和就業資料來源"
     },
-    "locale": "zh-CN",
+    "locale": "zh-TW",
     "native_items": [
       {
         "block": "source-register",
@@ -11190,16 +10579,30 @@
         "id": "marketing-managers.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "marketing-managers.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "marketing-managers.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/zh-TW/career/jobs/marketing-managers",
     "section_titles": {
       "ai-impact": "AI影響度",
-      "china-salary": "中國大陸薪資",
+      "china-salary": "臺灣職類薪資",
       "direction-comparison": "相鄰職業比較",
       "fit": "適配訊號",
       "market-signals": "市場訊號",
-      "navigation": "页面导航",
+      "navigation": "頁面導航",
       "path": "入行路徑",
       "profile": "職業定義與職責",
       "quick-decision": "快速判斷",
@@ -11215,108 +10618,84 @@
         "derivation": null,
         "display_value": "166,790 美元/年",
         "fact_id": "us-wage-median",
-        "market": "美国",
-        "measure": "2025 年年薪中位数（约 80.19 美元/小时）",
-        "occupation_scope": "O*NET 展示口径：Marketing Managers（11-2021.00）本职业",
-        "period": "2025 BLS OEWS；查阅 2026-09-25",
+        "market": "美國",
+        "measure": "2025 年年薪中位數（約 80.19 美元/小時）",
+        "occupation_scope": "O*NET 展示口徑：Marketing Managers（11-2021.00）本職業",
+        "period": "2025 BLS OEWS；查閱 2026-09-25",
         "source_refs": [
           "onet-wages"
         ]
       },
       {
-        "derivation": "美国 BLS 表1.2：11-2021 2025 年就业约 421,600 人，预计 2035 年约 450,800 人，2025—2035 年变化 +6.9%，年均约 34,000 个空缺。人数为独立取整，空缺包含替换，不是当前招聘。",
+        "derivation": "美國 BLS 表1.2：11-2021 2025 年就業約 421,600 人，預計 2035 年約 450,800 人，2025—2035 年變化 +6.9%，年均約 34,000 個空缺。人數爲獨立取整，空缺包含替換，不是當前招募。",
         "display_value": "約 421,600 人",
         "fact_id": "us-employment-2024",
-        "market": "美国",
-        "measure": "2024 年在岗人数",
-        "occupation_scope": "O*NET 展示口径：Marketing Managers（11-2021.00）本职业",
+        "market": "美國",
+        "measure": "2024 年在職人數",
+        "occupation_scope": "O*NET 展示口徑：Marketing Managers（11-2021.00）本職業",
         "period": "2025",
         "source_refs": [
           "bls-design-ep"
         ]
       },
       {
-        "derivation": "美国 BLS 表1.2：11-2021 2025 年就业约 421,600 人，预计 2035 年约 450,800 人，2025—2035 年变化 +6.9%，年均约 34,000 个空缺。人数为独立取整，空缺包含替换，不是当前招聘。",
+        "derivation": "美國 BLS 表1.2：11-2021 2025 年就業約 421,600 人，預計 2035 年約 450,800 人，2025—2035 年變化 +6.9%，年均約 34,000 個空缺。人數爲獨立取整，空缺包含替換，不是當前招募。",
         "display_value": "+6.9%",
         "fact_id": "us-growth",
-        "market": "美国",
-        "measure": "就业增长预测",
-        "occupation_scope": "O*NET 展示口径：Marketing Managers（11-2021.00）本职业",
+        "market": "美國",
+        "measure": "就業增長預測",
+        "occupation_scope": "O*NET 展示口徑：Marketing Managers（11-2021.00）本職業",
         "period": "2025–2035",
         "source_refs": [
           "bls-design-ep"
         ]
       },
       {
-        "derivation": "美国 BLS 表1.2：11-2021 2025 年就业约 421,600 人，预计 2035 年约 450,800 人，2025—2035 年变化 +6.9%，年均约 34,000 个空缺。人数为独立取整，空缺包含替换，不是当前招聘。",
+        "derivation": "美國 BLS 表1.2：11-2021 2025 年就業約 421,600 人，預計 2035 年約 450,800 人，2025—2035 年變化 +6.9%，年均約 34,000 個空缺。人數爲獨立取整，空缺包含替換，不是當前招募。",
         "display_value": "年均約 34,000 個",
         "fact_id": "us-openings",
-        "market": "美国",
-        "measure": "预计职位空缺（期间合计）",
-        "occupation_scope": "O*NET 展示口径：Marketing Managers（11-2021.00）本职业",
+        "market": "美國",
+        "measure": "預計職位空缺（期間合計）",
+        "occupation_scope": "O*NET 展示口徑：Marketing Managers（11-2021.00）本職業",
         "period": "2025–2035",
         "source_refs": [
           "bls-design-ep"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "110,162 元/年",
-        "fact_id": "cn-business-nonprivate-wage",
-        "market": "中国大陆全国城镇单位口径（行业门类 租赁和商务服务业，非本职业）",
-        "measure": "城镇非私营单位分行业门类就业人员年平均工资",
-        "occupation_scope": "租赁和商务服务业（行业口径，非本职业）",
-        "period": "2025 年度工资；发布 2026-05-15；查阅 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "68,919 元/年",
-        "fact_id": "cn-business-private-wage",
-        "market": "中国大陆全国城镇单位口径（行业门类 租赁和商务服务业，非本职业）",
-        "measure": "城镇私营单位分行业门类就业人员年平均工资",
-        "occupation_scope": "租赁和商务服务业（行业口径，非本职业）",
-        "period": "2025 年度工资；发布 2026-05-15；查阅 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "129,441 元/年",
-        "fact_id": "cn-national-nonprivate-wage",
-        "market": "中国大陆全国口径",
-        "measure": "城镇非私营单位就业人员年平均工资（全行业合计）",
-        "occupation_scope": "全国城镇非私营单位合计（非本职业）",
-        "period": "2025 年度工资；发布 2026-05-15；查阅 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "证据不足：未取得中国大陆营销经理的全国职业工资中位数（2025 官方公开口径）",
-        "fact_id": "cn-wage-gap",
-        "market": "中国大陆全国口径",
-        "measure": "occupation wage availability",
-        "occupation_scope": "no exact CN mapping for O*NET 11-2021.00",
-        "period": "2025 annual wage; published 2026-05-15; accessed 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
         ]
       },
       {
         "derivation": "三項代表核心任務等權的模型影響指數，非實際工時佔比或失業機率。floor((75+50+25)/3+0.5)=50; fermatmind-ai-impact-v1; 2026-10-18.",
         "display_value": "50%",
         "fact_id": "fermatmind-ai-impact-estimate",
-        "market": "不限定单一地区；依赖具体组织场景",
-        "measure": "AI影响度（编辑估算）",
-        "occupation_scope": "营销经理",
-        "period": "2026-10-18 评估；2026年前后工具能力边界",
+        "market": "不限定單一地區；依賴具體組織場景",
+        "measure": "AI影響度（編輯估算）",
+        "occupation_scope": "行銷經理",
+        "period": "2026-10-18 評估；2026年前後工具能力邊界",
         "source_refs": [
           "source-fermatmind-ai-rubric"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "每月 98,774 元；全年 162.5 萬元",
+        "fact_id": "tw-pay-b1-3",
+        "market": "臺灣",
+        "measure": "平均經常性薪資及平均全年薪資所得",
+        "occupation_scope": "中階主管(經理)；工業及服務業",
+        "period": "114 年 7 月及 113 年全年",
+        "source_refs": [
+          "tw-b1-pay-3"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "每月 94,928 元；全年 143.1 萬元",
+        "fact_id": "tw-pay-b1-9",
+        "market": "臺灣",
+        "measure": "平均經常性薪資及平均全年薪資所得",
+        "occupation_scope": "中階主管(經理)；批發及零售業",
+        "period": "114 年 7 月及 113 年全年",
+        "source_refs": [
+          "tw-b1-pay-9"
         ]
       }
     ]
@@ -11329,9 +10708,9 @@
       "label": "AI影響度"
     },
     "badges": [
-      "營銷策略與政策",
-      "定價與預算",
-      "團隊與市場研究"
+      "臺灣職務指南",
+      "勞動部職類別薪資",
+      "離線紙本練習"
     ],
     "metrics": [
       {
@@ -11362,7 +10741,7 @@
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "中國大陸薪資參考"
+        "label": "臺灣薪資見職類調查"
       }
     ]
   },
@@ -11370,17 +10749,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "瞭解市場行銷經理如何選擇渠道、分配預算，並與市場研究和銷售崗位合作。"
+      "text": "從加購到成交的掉單中找問題，認識臺灣行銷經理怎麼調整通路與團隊預算。用漏斗題檢查轉換，再看廣告、會員個資及通路經理類薪資。"
     },
     "title": {
       "availability": "available",
-      "text": "市場行銷經理做什麼：策略、渠道、預算和復盤"
+      "text": "行銷經理看哪段漏斗？臺灣通路與預算分工"
     }
   },
-  "source_content_sha256": "62c48884d2e27bf7d898966b911a1766fa9a8cdc1a0a6fcebcdbb7b9921c9c69",
+  "source_content_sha256": "9640466d34f5538d757c4c9b8d0834d046a6efea027d484332baacad412e42d3",
   "subject": {
     "canonical_slug": "marketing-managers",
-    "name": "市場行銷經理",
-    "summary": "市場行銷經理組織定位、渠道和活動計劃，協調團隊與預算，並評估結果後調整資源。崗位可能負責品牌、產品或細分市場，需核決策許可權。"
+    "name": "行銷經理",
+    "summary": "行銷經理協調商品、品牌、業務與通路預算，追蹤顧客從接觸到購買、回購及退貨的成果。"
   }
 }

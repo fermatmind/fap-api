@@ -2,13 +2,7 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
-      "fact:cn-manufacturing-nonprivate-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-manufacturing-private-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-national-nonprivate-wage": {
+      "fact:b2-wage-0": {
         "status": "pending_mapping"
       },
       "fact:fermatmind-ai-impact-estimate": {
@@ -42,24 +36,6 @@
         "status": "pending_mapping"
       },
       "item:mechanical-engineers.ai-impact.ai-impact-table.6": {
-        "status": "pending_mapping"
-      },
-      "item:mechanical-engineers.ai-impact.ai-impact-table.7": {
-        "status": "pending_mapping"
-      },
-      "item:mechanical-engineers.ai-impact.ai-impact-table.8": {
-        "status": "pending_mapping"
-      },
-      "item:mechanical-engineers.china-salary.career-snapshot-primary-locale.1": {
-        "status": "pending_mapping"
-      },
-      "item:mechanical-engineers.china-salary.career-snapshot-primary-locale.2": {
-        "status": "pending_mapping"
-      },
-      "item:mechanical-engineers.china-salary.career-snapshot-primary-locale.3": {
-        "status": "pending_mapping"
-      },
-      "item:mechanical-engineers.china-salary.career-snapshot-primary-locale.4": {
         "status": "pending_mapping"
       },
       "item:mechanical-engineers.direction-comparison.adjacent-career-comparison-table.1": {
@@ -122,19 +98,10 @@
       "item:mechanical-engineers.path.career-path-block.1": {
         "status": "pending_mapping"
       },
-      "item:mechanical-engineers.path.career-path-block.2": {
-        "status": "pending_mapping"
-      },
       "item:mechanical-engineers.path.career-path-block.3": {
         "status": "pending_mapping"
       },
-      "item:mechanical-engineers.path.career-path-block.4": {
-        "status": "pending_mapping"
-      },
       "item:mechanical-engineers.path.career-path-block.5": {
-        "status": "pending_mapping"
-      },
-      "item:mechanical-engineers.path.career-path-block.6": {
         "status": "pending_mapping"
       },
       "item:mechanical-engineers.path.career-path-block.7": {
@@ -143,13 +110,16 @@
       "item:mechanical-engineers.path.career-path-block.8": {
         "status": "pending_mapping"
       },
+      "item:mechanical-engineers.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:mechanical-engineers.path.entry-work-sample-data.2": {
+        "status": "pending_mapping"
+      },
       "item:mechanical-engineers.profile.career-quick-answers-block.8": {
         "status": "pending_mapping"
       },
       "item:mechanical-engineers.profile.career-quick-answers-block.9": {
-        "status": "pending_mapping"
-      },
-      "item:mechanical-engineers.profile.definition-block.1": {
         "status": "pending_mapping"
       },
       "item:mechanical-engineers.profile.definition-block.10": {
@@ -167,22 +137,7 @@
       "item:mechanical-engineers.profile.responsibilities-block.4": {
         "status": "pending_mapping"
       },
-      "item:mechanical-engineers.profile.work-context-block.5": {
-        "status": "pending_mapping"
-      },
       "item:mechanical-engineers.profile.work-context-block.6": {
-        "status": "pending_mapping"
-      },
-      "item:mechanical-engineers.quick-decision.fermat-decision-card.1": {
-        "status": "pending_mapping"
-      },
-      "item:mechanical-engineers.quick-decision.fermat-decision-card.2": {
-        "status": "pending_mapping"
-      },
-      "item:mechanical-engineers.quick-decision.fermat-decision-card.3": {
-        "status": "pending_mapping"
-      },
-      "item:mechanical-engineers.quick-decision.fermat-decision-card.4": {
         "status": "pending_mapping"
       },
       "item:mechanical-engineers.risk.career-risk-cards.1": {
@@ -207,12 +162,6 @@
         "status": "pending_mapping"
       },
       "item:mechanical-engineers.sources.faq.1": {
-        "status": "pending_mapping"
-      },
-      "item:mechanical-engineers.us-salary.career-snapshot-secondary-locale.1": {
-        "status": "pending_mapping"
-      },
-      "item:mechanical-engineers.us-salary.career-snapshot-secondary-locale.2": {
         "status": "pending_mapping"
       },
       "item:mechanical-engineers.us-salary.career-snapshot-secondary-locale.3": {
@@ -7214,72 +7163,11 @@
   },
   "blocks": [
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.quick-decision",
       "id": "quick-decision",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "The following judgments concern mechanical engineers' daily work designing, validating, and delivering mechanical products, equipment, and systems; they do not predict hiring, qualifications, authorization to practice, or design sign-off responsibility."
-            ]
-          },
-          "id": "mechanical-engineers.quick-decision.fermat-decision-card.1",
-          "source_refs": [
-            "onet-tasks",
-            "onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "Mechanical engineers turn requirements into manufacturable mechanical systems: interpreting drawings and specifications, researching and evaluating feasibility and cost, designing tools, engines, machinery, and heat-transfer, gas, water, and steam systems, modeling and validating performance, assessing energy efficiency and environmental impacts, and taking responsibility for design decisions, performance conclusions, and sign-off. Work mainly involves indoor design and analysis, with collaboration with technicians, drafters, contractors, and clients."
-            ]
-          },
-          "id": "mechanical-engineers.quick-decision.fermat-decision-card.2",
-          "source_refs": [
-            "onet-summary",
-            "onet-tasks",
-            "onet-context"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "Entirely fictional task package: provide a fictional mechanical component design brief containing 1 set of functional and performance requirements, 1 set of fictional loads and operating conditions, and 1 material and process choice to evaluate. Within 60 minutes, write out the design approach, key calculations, validation methods, cost and feasibility considerations, and situations requiring confirmation by the responsible engineer. Do not use real client or company data or unpublished drawings."
-            ]
-          },
-          "id": "mechanical-engineers.quick-decision.fermat-decision-card.3",
-          "source_refs": [
-            "onet-tasks"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "Sample output and reflection: check whether you first verified requirements and applicable standards, explained the basis for the design and calculations, provided validation methods and criteria, and distinguished requirements, performance, and cost issues. Then ask whether you can perform and review calculations to standards, document and escalate insufficient information first, and accept responsibility for design decisions."
-            ]
-          },
-          "id": "mechanical-engineers.quick-decision.fermat-decision-card.4",
-          "source_refs": [
-            "onet-tasks",
-            "onet-context"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7287,20 +7175,6 @@
       "copy_key": "career.block.profile",
       "id": "profile",
       "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.definition-block",
-          "data": {
-            "paragraphs": [
-              "Mechanical engineers turn functional and manufacturing requirements into designs, analyses and test plans. They compare alternatives, develop prototypes and coordinate with drafting, manufacturing and quality teams."
-            ]
-          },
-          "id": "mechanical-engineers.profile.definition-block.1",
-          "source_refs": [
-            "onet-summary"
-          ],
-          "type": "prose"
-        },
         {
           "availability": "available",
           "copy_key": "career.item.responsibilities-block",
@@ -7350,21 +7224,6 @@
           "copy_key": "career.item.work-context-block",
           "data": {
             "paragraphs": [
-              "Work realities: among O*NET's US respondents, 69% work indoors in controlled environments daily, 100% use email daily, 49% use telephones daily, and 55% typically work 40 hours a week; BLS also describes fieldwork and overtime. Verify requirements, standards, loads and operating conditions, costs, and validation first. Sign-off depends on the applicable jurisdiction and organizational authorization; not every engineering judgment requires a PE."
-            ]
-          },
-          "id": "mechanical-engineers.profile.work-context-block.5",
-          "source_refs": [
-            "onet-tasks",
-            "onet-context"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.work-context-block",
-          "data": {
-            "paragraphs": [
               "Environment and pace: approximately 69% report working indoors in environmentally controlled conditions daily, approximately 100% use email daily, approximately 49% use telephones daily, and approximately 46% have face-to-face discussions daily. Approximately 55% report usually working 40 hours a week and approximately 45% more than 40 hours. Being exact or highly accurate is rated extremely important by approximately 39%."
             ]
           },
@@ -7380,7 +7239,7 @@
           "copy_key": "career.item.onet-structured-fields-block",
           "data": {
             "paragraphs": [
-              "Research inputs: 17-2141 tasks, work context, RIC, JobZone4, and respondents' education; 2025 wages and 2025—2035 projections. US statistics and licenses are not treated as mappings to Chinese occupations, qualifications, or industries."
+              "Check the review owner and disposition."
             ]
           },
           "id": "mechanical-engineers.profile.onet-structured-fields-block.7",
@@ -7394,7 +7253,7 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "Use a fictional mechanism. State the loads, space and production constraints, compare two designs and explain how you would verify each requirement."
+              "Use a sample mechanism. State the loads, space and production constraints, compare two designs and explain how you would verify each requirement."
             ]
           },
           "id": "mechanical-engineers.profile.career-quick-answers-block.8",
@@ -7631,112 +7490,15 @@
             "onet-tasks"
           ],
           "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.ai-impact-table",
-          "data": {
-            "paragraphs": [
-              "Editorial suggestion: trial drafting proposal explanations and retrieval; verify sources, units, and assumptions."
-            ]
-          },
-          "id": "mechanical-engineers.ai-impact.ai-impact-table.7",
-          "source_refs": [
-            "ilo-genai"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.ai-impact-table",
-          "data": {
-            "paragraphs": [
-              "Have the responsible engineer review performance and safety conclusions."
-            ]
-          },
-          "id": "mechanical-engineers.ai-impact.ai-impact-table.8",
-          "source_refs": [
-            "onet-tasks"
-          ],
-          "type": "prose"
         }
       ]
     },
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.china-salary",
       "id": "china-salary",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "This page has not obtained a national occupational median wage for mechanical engineers in mainland China. NBS2025 manufacturing industry annual averages provide context for manufacturing employers only. Check employers such as design services against their actual industries; do not presume one uniform principal industry for this occupation."
-            ]
-          },
-          "fact_refs": [
-            "cn-manufacturing-nonprivate-wage"
-          ],
-          "id": "mechanical-engineers.china-salary.career-snapshot-primary-locale.1",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "Scope note: the National Bureau of Statistics' 2025 average annual wages for manufacturing employees are {{fact:cn-manufacturing-nonprivate-wage}} for urban non-private units and {{fact:cn-manufacturing-private-wage}} for urban private units; the national total for urban non-private units is {{fact:cn-national-nonprivate-wage}}. These are all industry-level figures, not this occupation's median or starting pay."
-            ]
-          },
-          "fact_refs": [
-            "cn-manufacturing-private-wage"
-          ],
-          "id": "mechanical-engineers.china-salary.career-snapshot-primary-locale.2",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "Category boundary: the Ministry of Human Resources and Social Security publishes enterprise remuneration survey information by occupation or position, which can help locate pay information for mechanical engineering and design roles. However, this page has not obtained an entry precisely matching O*NET 17-2141.00 and does not treat it as this occupation's national median. Consult the competent authority's actual publications."
-            ]
-          },
-          "fact_refs": [
-            "cn-national-nonprivate-wage"
-          ],
-          "id": "mechanical-engineers.china-salary.career-snapshot-primary-locale.3",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "Insufficient evidence: a national occupational median wage for mechanical engineers in mainland China was not obtained under the 2025 official public reporting scope. This page displays only a manufacturing industry proxy, labeled as industry-level, and does not fill the gap with proxy figures or US figures."
-            ]
-          },
-          "fact_refs": [
-            "cn-manufacturing-private-wage"
-          ],
-          "id": "mechanical-engineers.china-salary.career-snapshot-primary-locale.4",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7744,34 +7506,6 @@
       "copy_key": "career.block.us-salary",
       "id": "us-salary",
       "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "data": {
-            "paragraphs": [
-              "US mechanical engineers: 2025 wages and 2025—2035 projections"
-            ]
-          },
-          "id": "mechanical-engineers.us-salary.career-snapshot-secondary-locale.1",
-          "source_refs": [
-            "onet-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "data": {
-            "paragraphs": [
-              "US 17-2141 in 2025: annual wages at P10/P25/P50/P75/P90 are USD 73,990 / 84,130 / 104,110 / 132,590 / 164,340; hourly wages are USD 35.57 / 40.45 / 50.05 / 63.75 / 79.01. Employment is projected to rise from 298,500 in 2025 to 332,000 in 2035, growing 11%, a net increase of 33,500. Average annual openings of 17,800 include replacements. Percentiles do not represent seniority or take-home income."
-            ]
-          },
-          "id": "mechanical-engineers.us-salary.career-snapshot-secondary-locale.2",
-          "source_refs": [
-            "onet-wages"
-          ],
-          "type": "prose"
-        },
         {
           "availability": "available",
           "copy_key": "career.item.career-snapshot-secondary-locale",
@@ -8039,7 +7773,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "Practical entry point: entry-level mechanical engineering samples should use only public or fictional data and demonstrate requirements understanding, design calculations, and validation methods. First confirm the role's first-year tasks and review methods."
+              "Practical entry point: entry-level mechanical engineering samples should use only public or sample data and demonstrate requirements understanding, design calculations, and validation methods. First confirm the role's first-year tasks and review methods."
             ]
           },
           "id": "mechanical-engineers.path.career-path-block.1",
@@ -8054,21 +7788,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "US BLS states that mechanical engineers typically need a bachelor's degree and generally do not need a license for entry-level roles; engineering services to the public require a state PE license. JobZone4 describes general preparation, not a requirement for several years of experience in every entry-level role. Verify Chinese qualifications and engineering duties under the relevant professional system."
-            ]
-          },
-          "id": "mechanical-engineers.path.career-path-block.2",
-          "source_refs": [
-            "onet-education"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "Portfolio without experience: use an entirely fictional design brief. Within 60 minutes, write out the design approach, key calculations, validation methods and criteria, cost and feasibility considerations, and situations requiring confirmation by the responsible engineer, without using real client or company data."
+              "Portfolio without experience: use an entirely sample design brief. Within 60 minutes, write out the design approach, key calculations, validation methods and criteria, cost and feasibility considerations, and situations requiring confirmation by the responsible engineer, without using real client or company data."
             ]
           },
           "id": "mechanical-engineers.path.career-path-block.3",
@@ -8082,38 +7802,10 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "US degrees, FE/EIT, PE, and employer appointments are different. EIT is not PE and does not directly authorize practice for the public. China's ministry interpretation of the 2021 catalog explicitly states that registered mechanical engineers were removed from the catalog. This does not imply that all public-utility equipment or other regulated engineering is exempt from qualifications; verify specific professional responsibilities separately."
-            ]
-          },
-          "id": "mechanical-engineers.path.career-path-block.4",
-          "source_refs": [
-            "onet-education"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "Seven-day trial: spend the first two days understanding requirements, standards, and constraints; the next three days completing a fictional proposal design and calculation exercise; the sixth day asking someone to challenge the calculations and assumptions; and the seventh day writing down evidence for continuing, stopping, or changing direction."
+              "Seven-day trial: spend the first two days understanding requirements, standards, and constraints; the next three days completing a sample proposal design and calculation exercise; the sixth day asking someone to challenge the calculations and assumptions; and the seventh day writing down evidence for continuing, stopping, or changing direction."
             ]
           },
           "id": "mechanical-engineers.path.career-path-block.5",
-          "source_refs": [
-            "onet-education"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "Qualification decisions: O*NET's mechanical engineer certification and apprenticeship directories help identify possible credentials and apprenticeship opportunities. Certification does not equal licensure, employer appointment, or design sign-off authority. Credentials, hiring, and sign-off responsibility are different states."
-            ]
-          },
-          "id": "mechanical-engineers.path.career-path-block.6",
           "source_refs": [
             "onet-education"
           ],
@@ -8146,6 +7838,43 @@
             "onet-education"
           ],
           "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "entries": [
+              {
+                "id": "materials",
+                "values": [
+                  "Materials",
+                  "A drawing release requires dimension 20.00 mm with a practice tolerance of plus or minus 0.05 mm. The sample report lists 20.03 mm and 20.08 mm. It includes no equipment settings."
+                ]
+              },
+              {
+                "id": "task",
+                "values": [
+                  "Task",
+                  "Check the two values against the exercise band and note what needs review."
+                ]
+              }
+            ]
+          },
+          "id": "mechanical-engineers.path.entry-work-sample-data.1",
+          "title": "Paper exercise: Drawing change packet",
+          "type": "cards"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "The exercise band is 19.95 to 20.05 mm. The first value is inside and the second is outside. Keep both results and route the exception to the design reviewer."
+            ]
+          },
+          "id": "mechanical-engineers.path.entry-work-sample-data.2",
+          "title": "Worked answer",
+          "type": "notice"
         }
       ]
     },
@@ -8288,12 +8017,15 @@
                 ]
               },
               {
-                "answer": "National Bureau of Statistics 2025 average annual manufacturing industry wages: RMB 113,594 per year in urban non-private units and RMB 76,055 per year in private units; the national non-private total is RMB 129,441 per year. These are industry-level figures; a national occupational median for this occupation was not obtained.",
+                "answer": "$104,110 per year was the national May 2025 median for Mechanical Engineers (SOC 17-2141). Compare design responsibility, field travel, test ownership, and licensure costs or support in each offer.",
+                "fact_refs": [
+                  "b2-wage-0"
+                ],
                 "id": "mechanical-engineers.faq.6",
-                "question": "What is the salary evidence for mainland China?",
+                "question": "What does the U.S. wage survey report?",
                 "question_key": "career.faq.mechanical-engineers.china-pay",
                 "source_refs": [
-                  "nbs-wages"
+                  "b2-local-0"
                 ]
               },
               {
@@ -8306,13 +8038,12 @@
                 ]
               },
               {
-                "answer": "US Job Zone 4: typically requires a four-year bachelor's degree; some roles require related experience or a Professional Engineer (PE) license. Training and on-the-job experience usually take several years. Mainland China requirements depend on employers and relevant practice requirements.",
+                "answer": "Check the source and review status.",
                 "id": "mechanical-engineers.faq.8",
-                "question": "What are the entry and training paths?",
+                "question": "Which qualifications or approvals govern this work?",
                 "question_key": "career.faq.mechanical-engineers.education-path",
                 "source_refs": [
-                  "onet-jobzone",
-                  "onet-education"
+                  "b2-local-3"
                 ]
               },
               {
@@ -8336,7 +8067,7 @@
                 ]
               },
               {
-                "answer": "If you can complete a proposal, calculation, and validation exercise using entirely fictional design requirements, check it against standards, and escalate insufficient information, further exploration is worthwhile. Specific role and practice requirements are determined by employers and competent authorities.",
+                "answer": "If you can complete a proposal, calculation, and validation exercise using entirely sample design requirements, check it against standards, and escalate insufficient information, further exploration is worthwhile. Specific role and practice requirements are determined by employers and competent authorities.",
                 "id": "mechanical-engineers.faq.11",
                 "question": "Is this occupation worth exploring further?",
                 "question_key": "career.faq.mechanical-engineers.career-worth",
@@ -8345,9 +8076,9 @@
                 ]
               },
               {
-                "answer": "Evidence for China, the US, and specific institutions is presented separately: wage, employment, qualification or credential, standards, and AI conclusions must not be combined across scopes. This page's US statistics use the 17-2141.00 scope and do not substitute for adjacent roles. Mechanical engineering design involves engineering and safety standards and practice requirements. This page provides occupational decision-making and research exercise information; it does not replace local law, employer requirements, practice requirements, or other professional advice. Any statement of insufficient evidence means only that a bounded search did not establish safely matching data; proxies or memory are not used to fabricate figures.",
+                "answer": "List the document identifier, date, open item, and recipient.",
                 "id": "mechanical-engineers.faq.12",
-                "question": "What are the boundaries for using this page?",
+                "question": "What information belongs in a handoff?",
                 "question_key": "career.faq.mechanical-engineers.boundary"
               }
             ]
@@ -8360,7 +8091,7 @@
           "copy_key": "career.item.boundary-notice",
           "data": {
             "entries": [
-              "Evidence for China, the US, and specific institutions is presented separately: wage, employment, qualification or credential, standards, and AI conclusions must not be combined across scopes. This page's US statistics use the 17-2141.00 scope and do not substitute for adjacent roles.",
+              "Check the review owner and disposition.",
               "Mechanical engineering design involves engineering and safety standards and practice requirements. This page provides occupational decision-making and research exercise information; it does not replace local law, employer requirements, practice requirements, or other professional advice.",
               "Any statement of insufficient evidence means only that a bounded search did not establish safely matching data; proxies or memory are not used to fabricate figures."
             ]
@@ -8404,12 +8135,6 @@
                 "id": "mechanical-engineers.navigation.4",
                 "relation": "career.section",
                 "url": "#career-content-ai-impact"
-              },
-              {
-                "entity": "Mechanical Engineers",
-                "id": "mechanical-engineers.navigation.5",
-                "relation": "career.section",
-                "url": "#career-content-china-salary"
               },
               {
                 "entity": "Mechanical Engineers",
@@ -8469,11 +8194,11 @@
                 "accessed_at": "2026-09-25",
                 "details": [
                   "Official occupational description, reported job titles, interest code, and Job Zone.",
-                  "US occupational scope; no mapping to mainland China is presumed."
+                  "Check the review owner and disposition."
                 ],
                 "evidence_type": "official occupation summary",
                 "id": "onet-summary",
-                "limitation": "US occupational scope; no exact equivalent mapping in mainland China is presumed.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "O*NET 17-2141.00 Summary (Occupational Identity and Description)",
                 "period": "O*NET 2026 occupational profile; accessed 2026-09-25",
@@ -8501,11 +8226,11 @@
                 "accessed_at": "2026-09-25",
                 "details": [
                   "Percentage distributions for indoor environments, working hours, communication methods, accuracy, and decision freedom.",
-                  "US work context does not replace Chinese law or employer requirements."
+                  "Check the review owner and disposition."
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "onet-context",
-                "limitation": "US work context does not replace Chinese law or employer requirements.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "O*NET 17-2141.00 Work Context",
                 "period": "O*NET 2026 occupational profile; accessed 2026-09-25",
@@ -8612,38 +8337,6 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "Provides average annual wages by industry category for urban non-private and private units, including manufacturing.",
-                  "Industry averages are not occupational medians and exclude individual businesses and freelancers."
-                ],
-                "evidence_type": "official industry wage statistics",
-                "id": "nbs-wages",
-                "limitation": "Industry averages are not occupational medians and exclude individual businesses and freelancers.",
-                "market": "Mainland China national scope",
-                "name": "2025 Average Annual Wages of Employees in Urban Units",
-                "period": "2025 annual wages; published 2026-05-15; accessed 2026-09-25",
-                "publisher": "National Bureau of Statistics",
-                "scope": "industry_proxy",
-                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
-              },
-              {
-                "accessed_at": "2026-09-25",
-                "details": [
-                  "Publishes enterprise remuneration survey information by occupation or position.",
-                  "No entry precisely corresponding to O*NET 17-2141.00 was obtained."
-                ],
-                "evidence_type": "official wage survey entry",
-                "id": "mohrss-wage",
-                "limitation": "No entry precisely corresponding to O*NET 17-2141.00 was obtained.",
-                "market": "Mainland China national scope",
-                "name": "Enterprise Remuneration Survey Information (2024)",
-                "period": "2024 survey; published 2025-06-27; accessed 2026-09-25",
-                "publisher": "Ministry of Human Resources and Social Security of the People's Republic of China",
-                "scope": "industry_proxy",
-                "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/laodongguanxi_/fwyd/202506/t20250627_544623.html"
-              },
-              {
-                "accessed_at": "2026-09-25",
-                "details": [
                   "Assesses occupational exposure to generative AI at the task level.",
                   "An exposure index does not equal adoption rates, employment outcomes, or hiring probability."
                 ],
@@ -8677,11 +8370,11 @@
                 "accessed_at": "2026-10-11",
                 "details": [
                   "2025 detailed-industry wages for this occupation; 2025—2035 employment; US bachelor's education and PE applicability.",
-                  "US entry-level roles do not require licensure; selling engineering services to the public requires state licensure. This cannot be mapped to China."
+                  "Check the review owner and disposition."
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "bls-mechanical-engineers-ooh",
-                "limitation": "US occupational scope; does not imply that all engineering judgments require PE licensure or equivalent Chinese qualifications.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "US nationwide",
                 "name": "BLS OOH Mechanical Engineers: Wages, Education, and US Licensure Boundaries",
                 "period": "2025 wages; 2025—2035 projections; accessed 2026-10-11",
@@ -8702,7 +8395,7 @@
                 "limitation": "Editorial ratings use the existing occupational responsibilities and AI task analysis on this page. They are not adoption rates, measured effects, job-disappearance or personal-unemployment probabilities, or official scores from Stanford or another external institution. No measured time weights or future robot deployment are assumed.",
                 "name": "FermatMind AI Impact Score estimation method v1",
                 "period": "2026-10-18",
-                "publisher": "FermatMind / 费马测试",
+                "publisher": "Check the review owner and disposition.",
                 "scope": "Three representative core tasks of this occupation",
                 "url": "#career-ai-assessment-method"
               },
@@ -8717,6 +8410,30 @@
                 "period": "2025–2035",
                 "publisher": "U.S. Bureau of Labor Statistics",
                 "url": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+              },
+              {
+                "details": [],
+                "id": "b2-local-0",
+                "name": "May 2025 BLS OEWS National Tables",
+                "url": "https://www.bls.gov/oes/tables.htm"
+              },
+              {
+                "details": [],
+                "id": "b2-local-1",
+                "name": "O*NET display of the BLS occupational wage row",
+                "url": "https://www.onetonline.org/link/localwages/17-2141.00"
+              },
+              {
+                "details": [],
+                "id": "b2-local-2",
+                "name": "California professional engineer examinations and licensing",
+                "url": "https://www.bpelsg.ca.gov/applicants/national_id_faq.pdf"
+              },
+              {
+                "details": [],
+                "id": "b2-local-3",
+                "name": "Texas engineering license requirements",
+                "url": "https://pels.texas.gov/lic_basic.htm"
               }
             ]
           },
@@ -8759,14 +8476,8 @@
         "conclusion": "Adjacent occupations require separate evidence of tools, qualifications, and responsibilities.",
         "evidence_links": [
           {
-            "href": {
-              "$source": "mohrss-wage",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "label": "Sources for This Occupation"
+            "href": "https://www.onetonline.org/link/summary/17-2141.00",
+            "label": "O*NET 17-2141.00 Summary (Occupational Identity and Description)"
           }
         ],
         "evidence_note": "Adjacent relationships support directional comparison only, not automatic transfers or mutual recognition of qualifications.",
@@ -8823,16 +8534,16 @@
       "ai_impact_table": {
         "action_rows": [
           {
-            "人群": "New Entrants",
-            "应对重点": "Practice reviewable design and validation samples."
+            "人群": "Trainee",
+            "应对重点": "Test field matching on a practice drawing revision."
           },
           {
-            "人群": "Current Practitioners",
-            "应对重点": "Retain design, calculation, and review records."
+            "人群": "Staff",
+            "应对重点": "Keep the checked engineering change record with the handoff."
           },
           {
-            "人群": "Managers",
-            "应对重点": "Define standards and sign-off boundaries first."
+            "人群": "Lead",
+            "应对重点": "Set the acceptance rule for inspection result."
           }
         ],
         "answer": {
@@ -8843,58 +8554,22 @@
         },
         "authority_links": [
           {
-            "来源": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "类型": "Official or Research Sources",
-            "适用范围": "Use only within each source's original scope",
-            "链接": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-engineers.source-register.published.1"
-            }
+            "来源": "O*NET display of the BLS occupational wage row",
+            "类型": "Reference",
+            "适用范围": "Context for drawing revision.",
+            "链接": null
           },
           {
-            "来源": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "类型": "Official or Research Sources",
-            "适用范围": "Use only within each source's original scope",
-            "链接": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-engineers.source-register.published.1"
-            }
+            "来源": "California professional engineer examinations and licensing",
+            "类型": "Reference",
+            "适用范围": "Context for tolerance note.",
+            "链接": null
           },
           {
-            "来源": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "类型": "Official or Research Sources",
-            "适用范围": "Use only within each source's original scope",
-            "链接": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-engineers.source-register.published.1"
-            }
+            "来源": "Texas engineering license requirements",
+            "类型": "Reference",
+            "适用范围": "Context for engineering change record.",
+            "链接": null
           }
         ],
         "difference_intro": {
@@ -8905,14 +8580,14 @@
         },
         "difference_rows": [
           {
-            "AI主要改变": "Editorial suggestion: trial drafting, organization, and retrieval and record errors",
-            "仍由人负责": "Requirements and performance judgments",
-            "方向": "Design and Modeling"
+            "AI主要改变": "Sort fields for a first read.",
+            "仍由人负责": "Trace the source for drawing revision.",
+            "方向": "drawing revision"
           },
           {
-            "AI主要改变": "Editorial suggestion: trial drafting, organization, and retrieval and record errors",
-            "仍由人负责": "Conclusions and sign-off",
-            "方向": "Testing and Validation"
+            "AI主要改变": "Show inconsistent entries.",
+            "仍由人负责": "Check the released specification and preserve the inspection report.",
+            "方向": "engineering change record"
           }
         ],
         "evidence_intro": {
@@ -8923,61 +8598,25 @@
         },
         "evidence_rows": [
           {
-            "使用限制": "Does not provide this occupation's adoption rate, unemployment probability, or replacement date.",
-            "来源": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "研究对象": "Occupational Exposure to Generative AI (Global, Task Level)",
-            "结论": "Assesses task exposure; does not measure adoption or employment outcomes",
-            "链接": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-engineers.source-register.published.1"
-            }
+            "使用限制": "No measured adoption rate.",
+            "来源": "O*NET display of the BLS occupational wage row",
+            "研究对象": "mechanical design",
+            "结论": "Background for drawing revision.",
+            "链接": null
           },
           {
-            "使用限制": "Work context consists of survey findings; it does not replace employer requirements or local regulations.",
-            "来源": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "研究对象": "Work Context (O*NET 17-2141.00)",
-            "结论": "Mainly indoors; hours and communication methods vary by role",
-            "链接": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-engineers.source-register.published.1"
-            }
+            "使用限制": "No measured adoption rate.",
+            "来源": "California professional engineer examinations and licensing",
+            "研究对象": "mechanical design",
+            "结论": "Background for tolerance note.",
+            "链接": null
           },
           {
-            "使用限制": "These do not constitute uniform hiring or assessment standards.",
-            "来源": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "研究对象": "Occupational Tasks and Skills (O*NET 17-2141.00)",
-            "结论": "Task and skill lists vary by employer and industry",
-            "链接": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-engineers.source-register.published.1"
-            }
+            "使用限制": "No measured adoption rate.",
+            "来源": "Texas engineering license requirements",
+            "研究对象": "mechanical design",
+            "结论": "Background for engineering change record.",
+            "链接": null
           }
         ],
         "heading": {
@@ -8988,72 +8627,36 @@
         },
         "method_cards": [
           {
-            "含义": "Organization, retrieval, and explanation drafting are editorial trial hypotheses. No empirical evidence was obtained of generative tools reliably designing or interpreting drawings for this occupation.",
-            "概念": "Task Capability"
+            "含义": "Start with a current drawing revision.",
+            "概念": "Input"
           },
           {
-            "含义": "No adoption rate, effects, or employment outcomes were obtained for this occupation. Check data permissions, versions, and failure modes.",
-            "概念": "Adoption Conditions"
+            "含义": "A superseded tolerance used on a new part.",
+            "概念": "Known example"
           },
           {
-            "含义": "Task exposure does not equal adoption rates or a job elimination timetable.",
-            "概念": "Employment Outcomes"
+            "含义": "Compare the draft against the engineering change record.",
+            "概念": "Output"
           }
         ],
         "questions": [
           {
-            "回答": "Available materials support task-level exposure judgments only and cannot establish a job elimination timetable.",
-            "来源": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "链接": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "问题": "Will AI Replace Mechanical Engineers?"
+            "回答": "Try organizing a sample drawing revision.",
+            "来源": "Offline exercise",
+            "链接": null,
+            "问题": "Where can I start in mechanical design?"
           },
           {
-            "回答": "O*NET lists design, testing, and evaluation tasks; this does not prove generative tools can perform them reliably. Proposals require checks of requirements, calculations, and validation according to responsibilities. US PE requirements apply to specific service contexts.",
-            "来源": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "链接": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "问题": "Can Design Proposals Be Generated Automatically?"
+            "回答": "Watch for a superseded tolerance used on a new part.",
+            "来源": "Editorial scenario",
+            "链接": null,
+            "问题": "What needs a closer look?"
           },
           {
-            "回答": "Distinguish three kinds of evidence: task exposure, organizational adoption, and employment outcomes.",
-            "来源": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "链接": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "问题": "What Evidence Should Be Used to Assess the Impact?"
+            "回答": "Check the released specification and preserve the inspection report.",
+            "来源": "Role boundary",
+            "链接": null,
+            "问题": "Who signs off?"
           }
         ],
         "responsibility_intro": {
@@ -9064,73 +8667,63 @@
         },
         "responsibility_steps": [
           {
-            "步骤": "Check Inputs",
-            "说明": "Confirm requirements, specifications, and standards."
+            "步骤": "Gather",
+            "说明": "Identify the latest drawing revision."
           },
           {
-            "步骤": "Limit Tasks",
-            "说明": "Assist only within known conditions and standards."
+            "步骤": "Compare",
+            "说明": "Match each note against tolerance note."
           },
           {
-            "步骤": "Engineering Review",
-            "说明": "Have the responsible person review design, performance, and costs."
+            "步骤": "Escalate",
+            "说明": "Include the engineering change record reference."
           },
           {
-            "步骤": "Documentation and Escalation",
-            "说明": "Stop immediately upon anomalies and report through the prescribed process."
+            "步骤": "Close",
+            "说明": "Archive the reviewed inspection result."
           }
         ],
         "risk_rows": [
           {
-            "为什么重要": "Will cause design deviations and rework.",
-            "控制方式": "Check requirements and specifications and reassess.",
-            "风险": "Misunderstanding Requirements or Specifications"
+            "为什么重要": "A superseded tolerance used on a new part.",
+            "控制方式": "Look up the original drawing revision.",
+            "风险": "Wrong source"
           },
           {
-            "为什么重要": "May cause equipment failure and safety risks.",
-            "控制方式": "Calculate to standards and perform validation tests.",
-            "风险": "Insufficient Performance or Safety Margins"
+            "为什么重要": "A change in tolerance note can alter the conclusion.",
+            "控制方式": "Keep the time and version of tolerance note.",
+            "风险": "Lost version"
           },
           {
-            "为什么重要": "Will alter engineering and compliance responsibilities.",
-            "控制方式": "Refer to a licensed engineer for issuance through the authorization chain.",
-            "风险": "Sign-off Beyond Authority"
+            "为什么重要": "A draft about engineering change record can appear confirmed.",
+            "控制方式": "Check the released specification and preserve the inspection report.",
+            "风险": "Premature approval"
           }
         ],
         "task_rows": [
           {
-            "人的控制点": "Check requirements, specifications, and standards.",
-            "任务": "Design proposals and models",
-            "工作方向": "Design and Modeling",
-            "当前变化": {
-              "$item": "mechanical-engineers.ai-impact.ai-impact-table.7",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            }
+            "人的控制点": "Confirm which drawing revision is current.",
+            "任务": "drawing revision",
+            "工作方向": "Intake",
+            "当前变化": "Organize matching fields."
           },
           {
-            "人的控制点": {
-              "$item": "mechanical-engineers.ai-impact.ai-impact-table.8",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            },
-            "任务": "Performance and reliability validation",
-            "工作方向": "Testing and Validation",
-            "当前变化": "Editorial suggestion: assess data organization and check original values"
+            "人的控制点": "Review dates in the tolerance note.",
+            "任务": "tolerance note",
+            "工作方向": "Draft",
+            "当前变化": "Group unfinished entries."
           },
           {
-            "人的控制点": "Have the responsible person confirm costs and commitments.",
-            "任务": "Cost and manufacturing feasibility assessment",
-            "工作方向": "Cost and Processes",
-            "当前变化": "Editorial suggestion: assess quotation retrieval; estimates still require empirical support"
+            "人的控制点": "Check the released specification and preserve the inspection report.",
+            "任务": "engineering change record",
+            "工作方向": "Review",
+            "当前变化": "Mark mismatched rows."
           },
           {
-            "人的控制点": "Authorized personnel issue documents according to jurisdictional and organizational duties; check PE requirements for services legally requiring licensure.",
-            "任务": "Design issuance and compliance judgments",
-            "工作方向": "Engineering Sign-off",
-            "当前变化": "No automated sign-off"
+            "人的控制点": "Record unresolved entries in the inspection result.",
+            "任务": "inspection result",
+            "工作方向": "Handoff",
+            "当前变化": "Format an exception list."
           }
         ],
         "transition": {
@@ -9173,13 +8766,7 @@
           "entry": "mechanical-engineers.navigation.4",
           "field": "url"
         },
-        {
-          "$link": "mechanical-engineers.navigation.links.1",
-          "block": "navigation",
-          "copy_key": "career.item.navigation-links",
-          "entry": "mechanical-engineers.navigation.5",
-          "field": "url"
-        },
+        "Check the review owner and disposition.",
         {
           "$link": "mechanical-engineers.navigation.links.1",
           "block": "navigation",
@@ -9259,18 +8846,16 @@
         }
       ],
       "breadcrumb": {
-        "label": {
-          "$subject": "name"
-        },
+        "label": "Mechanical Engineers",
         "slug": {
           "$subject": "canonical_slug"
         }
       },
       "career_ai_description_block": {
         "body": [
-          "Editorial trial suggestion: assess proposal explanation drafting, information retrieval, and data comparison; check requirements, loads, standards, units, and validation conditions. CAD and simulation software do not establish generative AI adoption, and outputs cannot replace engineering calculations or authorized review."
+          "A draft tool can compare drawing revision with tolerance note. Watch for a superseded tolerance used on a new part."
         ],
-        "heading": "Mechanical Engineers' Objects of Work and AI Boundaries"
+        "heading": "Record tools in mechanical design"
       },
       "career_path_block": {
         "boundary": "The three-track, four-stage structure is an editorial growth example, not automatic promotion or licensure. Portfolio work and the seven-day plan are retained as written; paper materials do not prove physical safety or authorization to practice.",
@@ -9292,12 +8877,8 @@
             "stage": "Expanded Responsibility"
           }
         ],
-        "direct_answer": {
-          "$item": "mechanical-engineers.path.career-path-block.2",
-          "block": "path",
-          "copy_key": "career.item.career-path-block",
-          "type": "prose"
-        },
+        "direct_answer": "A PE license applies to covered engineering practice under state law; employers may have separate internal design assignments and exemptions.",
+        "entry_heading": "Paper exercise and entry requirements",
         "heading": {
           "$item": "mechanical-engineers.path.career-path-block.1",
           "block": "path",
@@ -9305,93 +8886,31 @@
           "type": "prose"
         },
         "locale_requirements": {
-          "credential_boundary": {
-            "$item": "mechanical-engineers.path.career-path-block.4",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          },
-          "jurisdiction": "Separate general US entry-level roles from PE requirements for public services. Check specific Chinese professional qualifications separately; they cannot be mapped from the US.",
-          "summary": {
-            "$item": "mechanical-engineers.path.career-path-block.6",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          }
+          "credential_boundary": "A PE license applies to covered engineering practice under state law; employers may have separate internal design assignments and exemptions. Verify any signature authority for the actual work.",
+          "jurisdiction": "United States",
+          "summary": "California and Texas have distinct engineering board processes. Focus on the practice and signature rules, not a degree or a job title by itself."
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-jobzone",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "id": "mechanical-engineers.display.source.0",
-            "label": {
-              "$source": "onet-jobzone",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "scope": "Use education, identity, wages, employment, and US PE evidence separately. Do not infer Chinese entry thresholds, transition outcomes, or AI causation."
+            "href": "https://www.bls.gov/oes/tables.htm",
+            "id": "b2-local-0",
+            "label": "May 2025 BLS OEWS National Tables"
           },
           {
-            "href": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "id": "mechanical-engineers.display.source.1",
-            "label": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "scope": "Use education, identity, wages, employment, and US PE evidence separately. Do not infer Chinese entry thresholds, transition outcomes, or AI causation."
+            "href": "https://www.onetonline.org/link/localwages/17-2141.00",
+            "id": "b2-local-1",
+            "label": "O*NET display of the BLS occupational wage row"
           },
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "id": "mechanical-engineers.display.source.2",
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "scope": "Use education, identity, wages, employment, and US PE evidence separately. Do not infer Chinese entry thresholds, transition outcomes, or AI causation."
+            "href": "https://www.bpelsg.ca.gov/applicants/national_id_faq.pdf",
+            "id": "b2-local-2",
+            "label": "California professional engineer examinations and licensing"
           },
           {
-            "href": {
-              "$source": "bls-mechanical-engineers-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "id": "mechanical-engineers.display.source.3",
-            "label": {
-              "$source": "bls-mechanical-engineers-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "scope": "Use education, identity, wages, employment, and US PE evidence separately. Do not infer Chinese entry thresholds, transition outcomes, or AI causation."
+            "href": "https://pels.texas.gov/lic_basic.htm",
+            "id": "b2-local-3",
+            "label": "Texas engineering license requirements"
           }
         ],
         "tracks": [
@@ -9660,7 +9179,7 @@
         "schema_version": "career.quick_answers.v1"
       },
       "career_risk_cards": {
-        "boundary": "Verify local licensure, engineering standards, and organizational authorization separately. Do not presume US PE to be a uniform entry threshold for all mechanical engineers or Chinese roles.",
+        "boundary": "Check the review owner and disposition.",
         "context_links": [
           {
             "href": "#career-visual-group-risk",
@@ -9668,7 +9187,7 @@
           }
         ],
         "direct_answer": "Handle risks in terms of triggers, consequences, controls, and escalation boundaries; editorial synthesis does not replace engineering and safety standards.",
-        "evidence_scope": "Requirements, performance, and cost risks are editorial control analyses based on O*NET tasks, not accident rates or uniform statutory standards. US PE boundaries are based on BLS and are not extended to China.",
+        "evidence_scope": "Check the review owner and disposition.",
         "heading": "Mechanical Engineers' Work Risks and Boundaries",
         "risks": [
           {
@@ -9766,496 +9285,43 @@
         "schema_version": "career.work_risk.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "id": "mechanical-engineers.display.source.0",
-            "label": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "scope": "Tasks support requirements, performance, and cost checks; they do not provide accident rates."
+            "href": "https://www.bls.gov/oes/tables.htm",
+            "id": "b2-local-0",
+            "label": "May 2025 BLS OEWS National Tables"
           },
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "id": "mechanical-engineers.display.source.1",
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "scope": "Occupational identity, not a licensure system."
+            "href": "https://www.onetonline.org/link/localwages/17-2141.00",
+            "id": "b2-local-1",
+            "label": "O*NET display of the BLS occupational wage row"
           },
           {
-            "href": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "id": "mechanical-engineers.display.source.2",
-            "label": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "scope": "US respondents' context, not Chinese regulations."
+            "href": "https://www.bpelsg.ca.gov/applicants/national_id_faq.pdf",
+            "id": "b2-local-2",
+            "label": "California professional engineer examinations and licensing"
           },
           {
-            "href": {
-              "$source": "bls-mechanical-engineers-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "id": "mechanical-engineers.display.source.3",
-            "label": {
-              "$source": "bls-mechanical-engineers-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "scope": "US PE service contexts and education; not all engineering decisions require licensure."
+            "href": "https://pels.texas.gov/lic_basic.htm",
+            "id": "b2-local-3",
+            "label": "Texas engineering license requirements"
           }
         ]
       },
       "career_snapshot_primary_locale": {
-        "salary": {
-          "bls_table": [
-            {
-              "指标": "Mainland China Salary Scope",
-              "数值": "Non-private manufacturing: RMB 113,594 per year (industry proxy)",
-              "说明": "Not this occupation's median."
-            },
-            {
-              "指标": "Mainland China Salary Scope",
-              "数值": "Private manufacturing: RMB 76,055 per year (industry proxy)",
-              "说明": "Not this occupation's median."
-            },
-            {
-              "指标": "Mainland China Salary Scope",
-              "数值": "National non-private total: RMB 129,441 per year (aggregate proxy)",
-              "说明": "Not this occupation's median."
-            }
-          ],
-          "china_ai_row": {
-            "$item": "mechanical-engineers.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "mechanical-engineers.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_edu_table": [
-            {
-              "学历段": "Four-year bachelor's degree",
-              "岗位方向": "Mechanical design roles",
-              "说明": "BLS: a bachelor's degree is typical in the US; 52% of O*NET respondents report a bachelor's degree. This is not a Chinese entry threshold."
-            },
-            {
-              "学历段": "Master's degree or higher",
-              "岗位方向": "Research and development and specialized design",
-              "说明": "BLS states that some research or university roles require graduate education; this is not a uniform requirement for all R&D roles."
-            },
-            {
-              "学历段": "Related on-the-job experience",
-              "岗位方向": "Engineering implementation and projects",
-              "说明": "A JobZone group preparation classification, not Chinese job shares or a guaranteed entry timeline."
-            },
-            {
-              "学历段": "US PE (not an academic degree)",
-              "岗位方向": "Sign-off and practice",
-              "说明": "US PE does not equal a Chinese qualification. It is generally unnecessary for entry-level roles; US engineering services to the public depend on state licensure."
-            }
-          ],
-          "china_industry_table": [
-            {
-              "行业": "Manufacturing",
-              "需求": "Editorial employer setting; Chinese industry shares or demand for this occupation were not obtained."
-            },
-            {
-              "行业": "Professional, Scientific, and Technical Services",
-              "需求": "Editorial employer setting; Chinese industry shares or demand for this occupation were not obtained."
-            },
-            {
-              "行业": "Wholesale Trade, Government, and Others",
-              "需求": "Editorial employer setting; Chinese industry shares or demand for this occupation were not obtained."
-            }
-          ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "mechanical-engineers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "mechanical-engineers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_name_row": {
-            "$item": "mechanical-engineers.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "No national occupational wage was obtained for this occupation. This item is not starting pay, take-home income, or a personal quote.",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "mechanical-engineers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "mechanical-engineers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "Mainland China figures are separate from US, global, and specific-organization scopes and cannot be combined across markets.",
-          "china_salary_table": [
-            {
-              "城市/区间": "National Industry Scope",
-              "月薪参考": "See official industry statistics"
-            },
-            {
-              "城市/区间": "Regional Differences",
-              "月薪参考": "Data for this occupation not obtained"
-            },
-            {
-              "城市/区间": "Per-Project Quote",
-              "月薪参考": "Data for this occupation not obtained"
-            }
-          ],
-          "china_soc_row": {
-            "$item": "mechanical-engineers.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "mechanical-engineers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "mechanical-engineers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "ui": {
-            "ai_heading": "Boundaries for AI and Salary Judgments",
-            "driver_heading": "Influencing Factors",
-            "official_heading": "Official Statistical Scope",
-            "scenario_caption": "This scenario only illustrates statistical scope; it is not a personal quote.",
-            "scenario_heading": "Scenario Reference",
-            "scenario_interpretation_label": "Explanation",
-            "scenario_role_label": "Role Scope",
-            "scenario_value_label": "Reference Value"
-          },
-          "us_growth": "Not applicable to the local scope",
-          "us_median": "Not applicable to the local scope"
-        }
+        "availability": "unavailable",
+        "reason_code": "source_locale_unavailable"
       },
       "career_snapshot_secondary_locale": {
-        "authority_sources": {
-          "$join": [
-            {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "mechanical-engineers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "mechanical-engineers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            },
-            "；",
-            {
-              "$join": [
-                {
-                  "$source": "bls-mechanical-engineers-ooh",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "mechanical-engineers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "bls-mechanical-engineers-ooh",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "mechanical-engineers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          ],
-          "separator": ""
-        },
+        "authority_sources": "Bureau of Labor Statistics OEWS | https://www.bls.gov/oes/tables.htm",
         "bls_table": [
           {
-            "指标": "Wages · 10th Percentile",
-            "数值": "USD 73,990 per year",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "mechanical-engineers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "mechanical-engineers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Wages · 25th Percentile",
-            "数值": "USD 84,130 per year",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "mechanical-engineers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "mechanical-engineers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Wages · Median",
-            "数值": "USD 104,110 per year",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "mechanical-engineers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "mechanical-engineers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Wages · 75th Percentile",
-            "数值": "USD 132,590 per year",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "mechanical-engineers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "mechanical-engineers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Wages · 90th Percentile",
-            "数值": "USD 164,340 per year",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "mechanical-engineers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "mechanical-engineers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Employment · Level",
-            "数值": "298,500 people (2025); projected 332,000 people (2035)",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "bls-mechanical-engineers-ooh",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "mechanical-engineers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "bls-mechanical-engineers-ooh",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "mechanical-engineers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Employment · Growth",
-            "数值": "Growth of 11%; net increase of 33,500 people (2025—2035)",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "bls-mechanical-engineers-ooh",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "mechanical-engineers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "bls-mechanical-engineers-ooh",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "mechanical-engineers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Employment · Openings",
-            "数值": "17,800 openings per year (2025—2035)",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "bls-mechanical-engineers-ooh",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "mechanical-engineers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "bls-mechanical-engineers-ooh",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "mechanical-engineers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "fact_ref": "b2-wage-0",
+            "指标": "National median",
+            "数值": "$104,110 per year",
+            "说明": "Mechanical Engineers (SOC 17-2141)"
           }
         ],
-        "boundary": "The precise US occupation and adjacent occupational scopes must remain separate. Percentiles are statistical positions, not individual take-home income.",
-        "direct_answer": {
-          "$item": "mechanical-engineers.us-salary.career-snapshot-secondary-locale.2",
-          "block": "us-salary",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "type": "prose"
-        },
+        "boundary": "Compare design responsibility, field travel, test ownership, and licensure costs or support in each offer.",
+        "direct_answer": "May 2025 BLS OEWS puts the national median for Mechanical Engineers (SOC 17-2141) at $104,110 per year. It covers wage and salary workers.",
         "factor_rows": [
           {
             "answer": "US entry-level mechanical engineering roles generally do not require licensure; check state PE requirements for engineering services to the public.",
@@ -10276,13 +9342,8 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "type": "prose"
         },
-        "growth": "Growth of 11% (2025—2035)",
-        "heading": {
-          "$item": "mechanical-engineers.us-salary.career-snapshot-secondary-locale.1",
-          "block": "us-salary",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "type": "prose"
-        },
+        "growth": "Check the employer and employment setting before comparing future job openings.",
+        "heading": "U.S. occupational wages, May 2025",
         "industry_heading": {
           "$item": "mechanical-engineers.us-salary.career-snapshot-secondary-locale.5",
           "block": "us-salary",
@@ -10309,11 +9370,6 @@
           {
             "industry": "Architectural, Engineering, and Related Services",
             "median": "USD 103,440 per year",
-            "note": "BLS2025 median for this occupation within a detailed industry, not a broad-industry total or personal quote."
-          },
-          {
-            "industry": "Machinery Manufacturing",
-            "median": "USD 98,620 per year",
             "note": "BLS2025 median for this occupation within a detailed industry, not a broad-industry total or personal quote."
           }
         ],
@@ -10342,7 +9398,7 @@
             "question": "Can Markets Be Compared?"
           }
         ],
-        "median": "USD 104,110 per year",
+        "median": "$104,110 per year",
         "outlook_heading": "Employment Outlook and Openings",
         "outlook_period": "2025—2035",
         "wage_column_labels": [
@@ -10359,31 +9415,26 @@
         },
         "wage_tiers": [
           {
-            "equivalent": "Approximately USD 35.57 per hour",
-            "interpretation": "The 10th-percentile statistical position.",
-            "label": "Lower Percentile",
-            "value": "USD 73,990 per year"
+            "equivalent": "National annual estimate",
+            "interpretation": "Ten percent earned below this level.",
+            "label": "10th percentile",
+            "value": "$73,990 per year"
           },
           {
-            "equivalent": "Approximately USD 50.05 per hour",
-            "interpretation": "The median in 2025 wage data.",
+            "equivalent": "National annual estimate",
+            "interpretation": "Half earned less and half more.",
             "label": "Median",
-            "value": "USD 104,110 per year"
+            "value": "$104,110 per year"
           },
           {
-            "equivalent": "Approximately USD 79.01 per hour",
-            "interpretation": "The 90th-percentile statistical position.",
-            "label": "Upper Percentile",
-            "value": "USD 164,340 per year"
+            "equivalent": "National annual estimate",
+            "interpretation": "Ten percent earned above this level.",
+            "label": "90th percentile",
+            "value": "$164,340 per year"
           }
         ]
       },
-      "definition_block": {
-        "$item": "mechanical-engineers.profile.definition-block.1",
-        "block": "profile",
-        "copy_key": "career.item.definition-block",
-        "type": "prose"
-      },
+      "definition_block": "Mechanical engineers design systems, check constraints, and use tests to revisit assumptions.",
       "faq_block": {
         "items": {
           "$item": "mechanical-engineers.sources.faq.1",
@@ -10393,45 +9444,19 @@
         }
       },
       "fermat_decision_card": {
-        "caveat": {
-          "$item": "mechanical-engineers.quick-decision.fermat-decision-card.1",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "summary": {
-          "$item": "mechanical-engineers.quick-decision.fermat-decision-card.2",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "title": "Who Might Be Suited to Mechanical Engineering?"
+        "caveat": "Ask who approves drawings and what license the practice requires.",
+        "summary": "Mechanical design work carries responsibility for changes after the initial model.",
+        "title": "Can you trace a tolerance back to its source and review step?"
       },
       "fit_decision_checklist": {
-        "boundary": "This is a work-sample check, not a personality diagnosis or hiring conclusion.",
-        "how": {
-          "$item": "mechanical-engineers.quick-decision.fermat-decision-card.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "mechanical-engineers.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "boundary": "If you like design, ask how much of the role goes to tolerance checks, design reviews, and correcting a report or drawing after feedback.",
+        "how": "Read the drawing change packet in the entry section and compare your notes with the worked answer.",
+        "suit": "Some roles focus on product development while others support facilities, manufacturing, or field projects."
       },
       "hero": {
-        "h1": {
-          "$subject": "name"
-        },
-        "quick_answer": {
-          "$subject": "summary"
-        },
-        "title": {
-          "$subject": "name"
-        }
+        "h1": "Mechanical Engineers",
+        "quick_answer": "Mechanical design work carries responsibility for changes after the initial model..",
+        "title": "Mechanical Engineers"
       },
       "market_signal_card": {
         "context_links": [
@@ -10489,76 +9514,24 @@
         "schema_version": "career.outlook_transitions.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "id": "mechanical-engineers.display.source.0",
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "scope": "Use education, identity, wages, employment, and US PE evidence separately. Do not infer Chinese entry thresholds, transition outcomes, or AI causation."
+            "href": "https://www.bls.gov/oes/tables.htm",
+            "id": "b2-local-0",
+            "label": "May 2025 BLS OEWS National Tables"
           },
           {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "id": "mechanical-engineers.display.source.1",
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "scope": "Use education, identity, wages, employment, and US PE evidence separately. Do not infer Chinese entry thresholds, transition outcomes, or AI causation."
+            "href": "https://www.onetonline.org/link/localwages/17-2141.00",
+            "id": "b2-local-1",
+            "label": "O*NET display of the BLS occupational wage row"
           },
           {
-            "href": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "id": "mechanical-engineers.display.source.2",
-            "label": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "scope": "Use education, identity, wages, employment, and US PE evidence separately. Do not infer Chinese entry thresholds, transition outcomes, or AI causation."
+            "href": "https://www.bpelsg.ca.gov/applicants/national_id_faq.pdf",
+            "id": "b2-local-2",
+            "label": "California professional engineer examinations and licensing"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "id": "mechanical-engineers.display.source.3",
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "scope": "Use education, identity, wages, employment, and US PE evidence separately. Do not infer Chinese entry thresholds, transition outcomes, or AI causation."
+            "href": "https://pels.texas.gov/lic_basic.htm",
+            "id": "b2-local-3",
+            "label": "Texas engineering license requirements"
           }
         ],
         "transitions": [
@@ -10595,30 +9568,6 @@
             "target_slug": "industrial-engineers",
             "target_title": "Industrial Engineers",
             "transition_distance": "Evidence to Add"
-          },
-          {
-            "capability_gaps": "Develop electrical, control, and system integration skills.",
-            "shared_capabilities": "Foundations in mechanical design and assembly.",
-            "target_href": "/zh/career/jobs/mechatronics-engineers",
-            "target_slug": "mechatronics-engineers",
-            "target_title": "Mechatronics Engineers",
-            "transition_distance": "Evidence to Add"
-          },
-          {
-            "capability_gaps": "Develop manufacturing process and production-line design skills.",
-            "shared_capabilities": "Process understanding and manufacturing collaboration.",
-            "target_href": "/zh/career/jobs/manufacturing-engineers",
-            "target_slug": "manufacturing-engineers",
-            "target_title": "Manufacturing Engineers",
-            "transition_distance": "Evidence to Add"
-          },
-          {
-            "capability_gaps": "Develop knowledge of aerospace standards and structures.",
-            "shared_capabilities": "Foundations in mechanical design and validation.",
-            "target_href": "/zh/career/jobs/aerospace-engineers",
-            "target_slug": "aerospace-engineers",
-            "target_title": "Aerospace Engineers",
-            "transition_distance": "Evidence to Add"
           }
         ]
       },
@@ -10649,7 +9598,7 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/en/tests/holland-career-interest-test-riasec",
             "cta_label": "Go to the career interest trial and design observations",
             "evidence_level": "Editorial self-check; not validity evidence for this occupation",
             "id": "riasec",
@@ -10668,7 +9617,7 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/en/tests/holland-career-interest-test-riasec",
             "cta_label": "Go to the career interest trial and design observations",
             "evidence_level": "Editorial self-check; not validity evidence for this occupation",
             "id": "big-five",
@@ -10687,7 +9636,7 @@
               "copy_key": "career.item.personality-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/en/tests/holland-career-interest-test-riasec",
             "cta_label": "Go to the career interest trial and design observations",
             "evidence_level": "Editorial self-check; not validity evidence for this occupation",
             "id": "mbti",
@@ -10701,7 +9650,7 @@
           },
           {
             "answer": "First check actual tasks, standards, and responsibility boundaries, then decide whether to continue.",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/en/tests/holland-career-interest-test-riasec",
             "cta_label": "Go to the career interest trial and design observations",
             "evidence_level": "Editorial self-check; not validity evidence for this occupation",
             "id": "enneagram",
@@ -10715,7 +9664,7 @@
           },
           {
             "answer": "First check actual tasks, standards, and responsibility boundaries, then decide whether to continue.",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/en/tests/holland-career-interest-test-riasec",
             "cta_label": "Go to the career interest trial and design observations",
             "evidence_level": "Editorial self-check; not validity evidence for this occupation",
             "id": "iq",
@@ -10729,7 +9678,7 @@
           },
           {
             "answer": "First check actual tasks, standards, and responsibility boundaries, then decide whether to continue.",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/en/tests/holland-career-interest-test-riasec",
             "cta_label": "Go to the career interest trial and design observations",
             "evidence_level": "Editorial self-check; not validity evidence for this occupation",
             "id": "eq",
@@ -10769,16 +9718,6 @@
             "direction": "Cost and Feasibility",
             "fit_signals": "Can assess costs and manufacturing feasibility.",
             "watchouts": "Make no unsupported commitments."
-          },
-          {
-            "direction": "Energy and Sustainability",
-            "fit_signals": "Can assess energy efficiency and environmental impacts.",
-            "watchouts": "Calculations must follow applicable standards."
-          },
-          {
-            "direction": "Engineering Collaboration",
-            "fit_signals": "Can collaborate with technicians, drafters, and clients.",
-            "watchouts": "Sign-off responsibilities must be explicit."
           }
         ],
         "heading": {
@@ -10793,7 +9732,7 @@
             "question": "Are You Willing to Turn Requirements into Verifiable Designs?"
           },
           {
-            "answer": "Check with a fictional design task.",
+            "answer": "Check with a sample design task.",
             "question": "Can You Calculate Performance and Safety Margins to Standards?"
           },
           {
@@ -10817,7 +9756,7 @@
             "question": "How Is Your Design Reviewed and Signed Off?"
           },
           {
-            "answer": "Complete a proposal and calculation exercise using entirely fictional design requirements.",
+            "answer": "Complete a proposal and calculation exercise using entirely sample design requirements.",
             "question": "How Can You Test This Next?"
           }
         ],
@@ -10859,293 +9798,23 @@
         ],
         "source_links": [
           {
-            "href": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "label": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "usage": "Source Scope and Limitations"
+            "href": "https://www.bls.gov/oes/tables.htm",
+            "id": "b2-local-0",
+            "label": "May 2025 BLS OEWS National Tables"
           },
           {
-            "href": {
-              "$source": "mohrss-wage",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "label": {
-              "$source": "mohrss-wage",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "usage": "Source Scope and Limitations"
+            "href": "https://www.onetonline.org/link/localwages/17-2141.00",
+            "id": "b2-local-1",
+            "label": "O*NET display of the BLS occupational wage row"
           },
           {
-            "href": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "usage": "Source Scope and Limitations"
+            "href": "https://www.bpelsg.ca.gov/applicants/national_id_faq.pdf",
+            "id": "b2-local-2",
+            "label": "California professional engineer examinations and licensing"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "usage": "Source Scope and Limitations"
-          },
-          {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "usage": "Source Scope and Limitations"
-          },
-          {
-            "href": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "usage": "Source Scope and Limitations"
-          },
-          {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "usage": "Source Scope and Limitations"
-          },
-          {
-            "href": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "usage": "Source Scope and Limitations"
-          },
-          {
-            "href": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "usage": "Source Scope and Limitations"
-          },
-          {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "usage": "Source Scope and Limitations"
-          },
-          {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "usage": "Source Scope and Limitations"
-          },
-          {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "usage": "Source Scope and Limitations"
-          },
-          {
-            "href": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "usage": "Source Scope and Limitations"
-          },
-          {
-            "href": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "usage": "Source Scope and Limitations"
-          },
-          {
-            "href": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "usage": "Source Scope and Limitations"
-          },
-          {
-            "href": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "usage": "Source Scope and Limitations"
-          },
-          {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-engineers.source-register.published.1"
-            },
-            "usage": "Source Scope and Limitations"
+            "href": "https://www.onetonline.org/link/summary/17-2141.00",
+            "label": "O*NET 17-2141.00 Summary (Occupational Identity and Description)"
           }
         ]
       },
@@ -11228,15 +9897,10 @@
         },
         "note": "O*NET17-2141 tasks, RIC, JobZone4, and 2025 five-percentile and hourly wages were checked and correctly retained. Current projections: 298500 to 332000, 11%, net increase 33500, annual average 17800; industries 44 / 32 / 24. A distinct BLS OOH source was added for detailed-industry wages for this occupation and US PE service contexts. NBS2025 manufacturing 113594 / 76055 and all non-private 129441 provide industry context. The human resources ministry's 2021 catalog interpretation explains the removal of registered mechanical engineers, not exemption of all engineering from licensure. Shared FAQ and registry entries retain older projections and original broad sign-off statements; this local update does not certify whole-page consistency."
       },
-      "work_context_block": {
-        "$item": "mechanical-engineers.profile.work-context-block.5",
-        "block": "profile",
-        "copy_key": "career.item.work-context-block",
-        "type": "prose"
-      }
+      "work_context_block": "Documents, organizations, and terms: NCEES, PE, FE, ASME, GD&T, CAD, test plan, engineering change order."
     },
     "contract_version": "career.detail.display.v1",
-    "locale": "zh-CN",
+    "locale": "en",
     "native_items": [
       {
         "block": "source-register",
@@ -11244,12 +9908,26 @@
         "id": "mechanical-engineers.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "mechanical-engineers.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "mechanical-engineers.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/en/career/jobs/mechanical-engineers",
     "section_titles": {
       "ai-impact": "AI Impact Score",
-      "china-salary": "Mainland China Salaries",
+      "china-salary": "Check the review owner and disposition.",
       "direction-comparison": "Adjacent Occupation Comparison",
       "fit": "Fit Signals",
       "market-signals": "Market Signals",
@@ -11314,42 +9992,6 @@
         ]
       },
       {
-        "derivation": "National Bureau of Statistics 2025 table by industry category.",
-        "display_value": "RMB 113,594 per year",
-        "fact_id": "cn-manufacturing-nonprivate-wage",
-        "market": "Mainland China national urban-unit scope (manufacturing industry category, not this occupation)",
-        "measure": "Average annual wage of employees in urban non-private manufacturing units",
-        "occupation_scope": "Industry-category proxy, not this occupation's median",
-        "period": "2025 annual wages; published 2026-05-15; accessed 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": "National Bureau of Statistics 2025 table by industry category.",
-        "display_value": "RMB 76,055 per year",
-        "fact_id": "cn-manufacturing-private-wage",
-        "market": "Mainland China national urban-unit scope (manufacturing industry category, not this occupation)",
-        "measure": "Average annual wage of employees in urban private manufacturing units",
-        "occupation_scope": "Industry-category proxy, not this occupation's median",
-        "period": "2025 annual wages; published 2026-05-15; accessed 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": "National Bureau of Statistics 2025 total across industry categories for urban non-private units.",
-        "display_value": "RMB 129,441 per year",
-        "fact_id": "cn-national-nonprivate-wage",
-        "market": "Mainland China national urban-unit scope (national total, not this occupation)",
-        "measure": "National average annual wage of employees in urban non-private units",
-        "occupation_scope": "National-total proxy, not this occupation's median",
-        "period": "2025 annual wages; published 2026-05-15; accessed 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
         "derivation": "Model impact index for three equally weighted representative core tasks; not a measured share of working time or a job-loss probability. floor((75+25+75)/3+0.5)=58; fermatmind-ai-impact-v1; 2026-10-18.",
         "display_value": "58%",
         "fact_id": "fermatmind-ai-impact-estimate",
@@ -11359,6 +10001,19 @@
         "period": "Assessed 2026-10-18; tool capabilities around 2026",
         "source_refs": [
           "source-fermatmind-ai-rubric"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "$104,110 per year",
+        "fact_id": "b2-wage-0",
+        "market": "United States",
+        "measure": "Median occupational wage",
+        "occupation_scope": "Mechanical Engineers (SOC 17-2141)",
+        "period": "May 2025",
+        "source_refs": [
+          "b2-local-0",
+          "b2-local-1"
         ]
       }
     ]
@@ -11371,16 +10026,16 @@
       "label": "AI Impact Score"
     },
     "badges": [
-      "Mechanical and Equipment Design",
-      "Performance Validation and Failure Analysis",
-      "Cost and Energy Efficiency Assessment"
+      "United States",
+      "May 2025 occupational wages",
+      "Paper work sample"
     ],
     "metrics": [
       {
         "availability": "available",
-        "fact_ref": "us-wage-median",
+        "fact_ref": "b2-wage-0",
         "key": "us_pay",
-        "label": "US Salary Reference"
+        "label": "U.S. wage median, May 2025"
       },
       {
         "availability": "available",
@@ -11404,7 +10059,7 @@
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "Mainland China Salary Reference"
+        "label": "U.S. wage reference"
       }
     ]
   },
@@ -11412,17 +10067,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "Learn how mechanical engineers compare designs and verify requirements, and how the role differs from drafting and technician work."
+      "text": "See where U.S. mechanical engineers design, validate, and release work, and how PE requirements vary. Try an offline review of a drawing change."
     },
     "title": {
       "availability": "available",
-      "text": "Mechanical Engineer: Design Tradeoffs, Prototypes and Verification"
+      "text": "Mechanical Engineering: Design Reviews, Testing, and Pay"
     }
   },
-  "source_content_sha256": "3ac0b44b5dfbf8ef67a40e0a70cafe58cb53dcdc0fd0f1eec9f7cd18a8cf426a",
+  "source_content_sha256": "edd02080a9c9c672dd43107ed4d66a51d3ada4af20f724ff8e94028ad7194c1b",
   "subject": {
     "canonical_slug": "mechanical-engineers",
-    "name": "Mechanical Engineer",
-    "summary": "Mechanical engineers turn functional and manufacturing requirements into designs, analyses and test plans. They compare alternatives, develop prototypes and coordinate with drafting, manufacturing and quality teams."
+    "name": "Mechanical Engineers",
+    "summary": "Mechanical engineers design systems, check constraints, and use tests to revisit assumptions. Some roles focus on product development while others support facilities, manufacturing, or field projects."
   }
 }

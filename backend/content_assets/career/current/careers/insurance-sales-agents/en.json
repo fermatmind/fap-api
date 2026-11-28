@@ -2,6 +2,9 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
+      "fact:b2-wage-0": {
+        "status": "pending_mapping"
+      },
       "fact:fermatmind-ai-impact-estimate": {
         "status": "pending_mapping"
       },
@@ -38,27 +41,6 @@
       "item:insurance-sales-agents.ai-impact.ai-impact-table.6": {
         "status": "pending_mapping"
       },
-      "item:insurance-sales-agents.ai-impact.ai-impact-table.7": {
-        "status": "pending_mapping"
-      },
-      "item:insurance-sales-agents.ai-impact.ai-impact-table.8": {
-        "status": "pending_mapping"
-      },
-      "item:insurance-sales-agents.china-salary.career-snapshot-primary-locale.1": {
-        "status": "pending_mapping"
-      },
-      "item:insurance-sales-agents.china-salary.career-snapshot-primary-locale.2": {
-        "status": "pending_mapping"
-      },
-      "item:insurance-sales-agents.china-salary.career-snapshot-primary-locale.3": {
-        "status": "pending_mapping"
-      },
-      "item:insurance-sales-agents.china-salary.career-snapshot-primary-locale.4": {
-        "status": "pending_mapping"
-      },
-      "item:insurance-sales-agents.direction-comparison.adjacent-career-comparison-table.1": {
-        "status": "pending_mapping"
-      },
       "item:insurance-sales-agents.direction-comparison.adjacent-career-comparison-table.2": {
         "status": "pending_mapping"
       },
@@ -86,19 +68,7 @@
       "item:insurance-sales-agents.fit.riasec-fit-block.5": {
         "status": "pending_mapping"
       },
-      "item:insurance-sales-agents.fit.riasec-fit-block.6": {
-        "status": "pending_mapping"
-      },
-      "item:insurance-sales-agents.fit.riasec-fit-block.7": {
-        "status": "pending_mapping"
-      },
-      "item:insurance-sales-agents.fit.riasec-fit-block.8": {
-        "status": "pending_mapping"
-      },
       "item:insurance-sales-agents.market-signals.market-signal-card.1": {
-        "status": "pending_mapping"
-      },
-      "item:insurance-sales-agents.market-signals.market-signal-card.2": {
         "status": "pending_mapping"
       },
       "item:insurance-sales-agents.market-signals.market-signal-card.3": {
@@ -116,34 +86,16 @@
       "item:insurance-sales-agents.path.career-path-block.1": {
         "status": "pending_mapping"
       },
-      "item:insurance-sales-agents.path.career-path-block.2": {
+      "item:insurance-sales-agents.path.entry-work-sample-data.1": {
         "status": "pending_mapping"
       },
-      "item:insurance-sales-agents.path.career-path-block.3": {
-        "status": "pending_mapping"
-      },
-      "item:insurance-sales-agents.path.career-path-block.4": {
-        "status": "pending_mapping"
-      },
-      "item:insurance-sales-agents.path.career-path-block.5": {
-        "status": "pending_mapping"
-      },
-      "item:insurance-sales-agents.path.career-path-block.6": {
-        "status": "pending_mapping"
-      },
-      "item:insurance-sales-agents.path.career-path-block.7": {
-        "status": "pending_mapping"
-      },
-      "item:insurance-sales-agents.path.career-path-block.8": {
+      "item:insurance-sales-agents.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
       "item:insurance-sales-agents.profile.career-quick-answers-block.8": {
         "status": "pending_mapping"
       },
       "item:insurance-sales-agents.profile.career-quick-answers-block.9": {
-        "status": "pending_mapping"
-      },
-      "item:insurance-sales-agents.profile.definition-block.1": {
         "status": "pending_mapping"
       },
       "item:insurance-sales-agents.profile.definition-block.10": {
@@ -155,22 +107,7 @@
       "item:insurance-sales-agents.profile.responsibilities-block.2": {
         "status": "mapped"
       },
-      "item:insurance-sales-agents.profile.work-context-block.5": {
-        "status": "pending_mapping"
-      },
       "item:insurance-sales-agents.profile.work-context-block.6": {
-        "status": "pending_mapping"
-      },
-      "item:insurance-sales-agents.quick-decision.fermat-decision-card.1": {
-        "status": "pending_mapping"
-      },
-      "item:insurance-sales-agents.quick-decision.fermat-decision-card.2": {
-        "status": "pending_mapping"
-      },
-      "item:insurance-sales-agents.quick-decision.fermat-decision-card.3": {
-        "status": "pending_mapping"
-      },
-      "item:insurance-sales-agents.quick-decision.fermat-decision-card.4": {
         "status": "pending_mapping"
       },
       "item:insurance-sales-agents.risk.career-risk-cards.1": {
@@ -191,16 +128,7 @@
       "item:insurance-sales-agents.source-register.published.1": {
         "status": "pending_mapping"
       },
-      "item:insurance-sales-agents.sources.boundary.1": {
-        "status": "pending_mapping"
-      },
       "item:insurance-sales-agents.sources.faq.1": {
-        "status": "pending_mapping"
-      },
-      "item:insurance-sales-agents.us-salary.career-snapshot-secondary-locale.1": {
-        "status": "pending_mapping"
-      },
-      "item:insurance-sales-agents.us-salary.career-snapshot-secondary-locale.2": {
         "status": "pending_mapping"
       },
       "item:insurance-sales-agents.us-salary.career-snapshot-secondary-locale.3": {
@@ -7215,69 +7143,11 @@
   },
   "blocks": [
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.quick-decision",
       "id": "quick-decision",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "Caution signals | This page corresponds to O*NET-SOC 41-3021.00, Insurance Sales Agents. The official scope is to sell life, property, casualty, health, automotive, or other insurance; agents may refer clients to independent brokers, work as independent brokers, or be employed by insurers. The core deliverable is a compliant, explainable protection plan matching client needs, with supporting records, rather than simply closing a sale. Risks include insufficient analysis of needs and ability to pay, inadequate disclosure of key terms such as exclusions and surrender charges, exaggerated promotion or inappropriate comparisons, and sales beyond delegated authority. Under Chinese regulatory definitions, sales personnel must be registered by their insurer or intermediary and receive differentiated authorization according to sales capability levels. BLS Table 1.2: U.S. occupation 41-3021 had about 572,600 jobs in 2025 and is projected to have about 591,400 in 2035 (+3.3%), with about 43,100 openings per year. Counts are rounded independently; projected openings include replacements and do not measure current hiring. A national single-occupation wage distribution for mainland China has not been established; this page does not display Chinese wage figures. If sales target pressure, commission fluctuations, and frequent client communication are difficult for you to tolerate, treat them as practical costs requiring serious consideration."
-            ]
-          },
-          "id": "insurance-sales-agents.quick-decision.fermat-decision-card.1",
-          "source_refs": [
-            "bls-isa-ooh",
-            "bls-insurance-ep"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "Taking responsibility for judgments | Fit depends on whether you can do three things within the same assignment: establish client needs and plans thoroughly (find and contact clients, understand risks and needs, collect application information, compare and explain product terms and charges, complete applications and records, and produce reviewable application and explanation records); manage authorization and compliance (follow regulatory and organizational requirements for professional registration and differentiated authorization, needs and ability-to-pay analysis, key-term disclosure, and promotional and sales conduct boundaries); and accept clearly defined job responsibilities (take responsibility for your explanations and records, and refer underwriting conclusions, claims, and legal judgments or seek guidance through the required process). Test this through a verifiable exercise, such as analyzing needs and explaining a protection plan for an entirely fictional client, rather than relying only on an interest questionnaire."
-            ]
-          },
-          "id": "insurance-sales-agents.quick-decision.fermat-decision-card.2",
-          "source_refs": [
-            "bls-isa-ooh"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "To assess whether insurance sales suits you, first conduct a verifiable exercise using public or simulated materials: create an entirely fictional client and protection-needs scenario, and outline the process from contacting the client and understanding needs, collecting application information, comparing and explaining product terms and charges, and highlighting exclusions and surrender charges to completing applications and records. Mark checks and possible problems at each step (insufficient needs or ability-to-pay analysis, inadequate key-term disclosure, exaggerated promotion or inappropriate comparisons, sales beyond delegated authority, and mishandled personal information). Afterwards, check whether needs analysis, authorized scope, key-term disclosure, and an audit trail are indispensable; underwriting and claims judgments are referred or submitted for guidance; and the process leaves reviewable records. All materials must be fictional; do not use real client, policy, or sales data."
-            ]
-          },
-          "id": "insurance-sales-agents.quick-decision.fermat-decision-card.3",
-          "source_refs": [
-            "bls-isa-ooh"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "Fit signals | Work activities in O*NET 41-3021.00 primarily involve establishing and maintaining relationships, obtaining information, selling or influencing others, using computers, and organizing and prioritizing work. If you are willing to communicate and explain continually around client needs, product terms, and compliance requirements, and can tolerate sales performance and commission fluctuations, these daily requirements may align with your working style. Interest and personality tools are only for designing trials; they cannot determine hiring eligibility or performance."
-            ]
-          },
-          "id": "insurance-sales-agents.quick-decision.fermat-decision-card.4",
-          "source_refs": [
-            "bls-isa-ooh"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7285,20 +7155,6 @@
       "copy_key": "career.block.profile",
       "id": "profile",
       "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.definition-block",
-          "data": {
-            "paragraphs": [
-              "Insurance sales agents discuss client needs, explain policy options and limitations, and help with applications or renewals within their authorization. Pay arrangements and licensing rules vary by location and employer."
-            ]
-          },
-          "id": "insurance-sales-agents.profile.definition-block.1",
-          "source_refs": [
-            "source-pack-onet-summary"
-          ],
-          "type": "prose"
-        },
         {
           "availability": "available",
           "copy_key": "career.item.responsibilities-block",
@@ -7321,27 +7177,10 @@
           "copy_key": "career.item.work-context-block",
           "data": {
             "paragraphs": [
-              "Key judgments | O*NET work context data show: email daily, 100%; telephone conversations daily, 100%; dealing with external customers or the public extremely important, 99%; face-to-face discussions daily, 93%; decisions daily, 84%; and exactness or accuracy extremely important, 72%. Judgments rely on evidence of client needs and ability to pay, accurate explanations of product terms and charges, and compliance requirements for professional registration and differentiated authorization."
-            ]
-          },
-          "id": "insurance-sales-agents.profile.work-context-block.5",
-          "source_refs": [
-            "nfra-sales-conduct"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.work-context-block",
-          "data": {
-            "paragraphs": [
               "Environment and pace | Work primarily involves communication, visits, and desk-based records: constant contact with others, 73%; workweeks exceeding 40 hours, 82%; sitting continually or almost continually, 67%; time pressure daily, 52%; in an enclosed vehicle daily, 45%; conflict situations daily, 33%; some freedom to make decisions, 33%; and high competition, 34%. Sales targets and client timing drive the pace."
             ]
           },
           "id": "insurance-sales-agents.profile.work-context-block.6",
-          "source_refs": [
-            "nfra-sales-conduct"
-          ],
           "type": "prose",
           "visibility": "internal"
         },
@@ -7350,13 +7189,10 @@
           "copy_key": "career.item.onet-structured-fields-block",
           "data": {
             "paragraphs": [
-              "Research inputs | O*NET 41-3021.00 provides the precise occupational identity, tasks, work activities, and work context. The interest code is ECS (Enterprising—Conventional—Social), and the occupation is in Job Zone Four (most require a four-year bachelor's degree, some do not; some roles require an associate degree or high school diploma). It is not marked Bright Outlook; the main industry is finance and insurance. Current U.S. national pay: a 2025 median of $62,280 per year; employment of 572,600 in 2025, 3% growth for 2025—2035, and 43,100 average annual openings (an overall projection, not attributed to AI). The exact occupational wage gap for China remains; industry averages are broad references only."
+              "Check the review owner and disposition."
             ]
           },
           "id": "insurance-sales-agents.profile.onet-structured-fields-block.7",
-          "source_refs": [
-            "nfra-sales-conduct"
-          ],
           "type": "prose"
         },
         {
@@ -7364,7 +7200,7 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "Use a fictional conversation to list the questions you would ask and which policy details require confirmation. Do not recommend a real product. Ask the employer about training, licensing and how compensation is calculated."
+              "Use a sample conversation to list the questions you would ask and which policy details require confirmation. Do not recommend a real product. Ask the employer about training, licensing and how compensation is calculated."
             ]
           },
           "id": "insurance-sales-agents.profile.career-quick-answers-block.8",
@@ -7396,9 +7232,6 @@
             ]
           },
           "id": "insurance-sales-agents.profile.definition-block.10",
-          "source_refs": [
-            "nfra-sales-conduct"
-          ],
           "type": "prose",
           "visibility": "internal"
         }
@@ -7410,49 +7243,6 @@
       "copy_key": "career.block.direction-comparison",
       "id": "direction-comparison",
       "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.adjacent-career-comparison-table",
-          "data": {
-            "entries": [
-              {
-                "entity": "Financial Managers",
-                "id": "insurance-sales-agents.parity.adjacent.1",
-                "relation": "adjacent-career",
-                "url": "/en/career/jobs/financial-managers"
-              },
-              {
-                "entity": "Claims Adjusters, Examiners, and Investigators",
-                "id": "insurance-sales-agents.parity.adjacent.2",
-                "relation": "adjacent-career",
-                "url": "/en/career/jobs/claims-adjusters-appraisers-examiners-and-investigators"
-              },
-              {
-                "entity": "Management Analysts",
-                "id": "insurance-sales-agents.parity.adjacent.3",
-                "relation": "adjacent-career",
-                "url": "/en/career/jobs/management-analysts"
-              },
-              {
-                "entity": "Compensation, Benefits, and Job Analysis Specialists",
-                "id": "insurance-sales-agents.parity.adjacent.4",
-                "relation": "adjacent-career",
-                "url": "/en/career/jobs/compensation-benefits-and-job-analysis-specialists"
-              },
-              {
-                "entity": "Credit Analysts",
-                "id": "insurance-sales-agents.parity.adjacent.5",
-                "relation": "adjacent-career",
-                "url": "/en/career/jobs/credit-analysts"
-              }
-            ]
-          },
-          "id": "insurance-sales-agents.direction-comparison.adjacent-career-comparison-table.1",
-          "source_refs": [
-            "onet-isa"
-          ],
-          "type": "links"
-        },
         {
           "availability": "available",
           "copy_key": "career.item.adjacent-career-comparison-table",
@@ -7537,7 +7327,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "Direct answer | Generative AI can assist with organizing key client needs, drafting product comparisons and explanations, and summarizing differences in terms and follow-up records. Licensed or registered personnel remain responsible within their authorization for conclusions on needs and ability to pay, key-term disclosure, suitability judgments, and compliant sales conduct. Task exposure does not mean job replacement or widespread adoption; formal use requires authorization, human review, and an audit trail. This page provides no replacement probability or timetable. AI Impact Score 50% is an editorial estimate. Model impact index for three equally weighted representative core tasks; not a measured share of working time or a job-loss probability. floor((25+75+50)/3+0.5)=50; fermatmind-ai-impact-v1; 2026-10-18.The three tasks, ratings and sources are listed in the FermatMind method source record on this page."
+              "Task exposure does not mean job replacement or widespread adoption; formal use requires authorization, human review, and an audit trail. This page provides no replacement probability or timetable. AI Impact Score 50% is an editorial estimate. Model impact index for three equally weighted representative core tasks; not a measured share of working time or a job-loss probability. floor((25+75+50)/3+0.5)=50; fermatmind-ai-impact-v1; 2026-10-18.The three tasks, ratings and sources are listed in the FermatMind method source record on this page."
             ]
           },
           "id": "insurance-sales-agents.ai-impact.ai-impact-table.2",
@@ -7601,101 +7391,15 @@
             "onet-isa"
           ],
           "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.ai-impact-table",
-          "data": {
-            "paragraphs": [
-              "Possible assistance: organizing key client needs, drafting product comparisons and explanations, summarizing term differences, and organizing follow-ups and records. These outputs can be checked afterwards, but product terms and original client information must still be revisited."
-            ]
-          },
-          "id": "insurance-sales-agents.ai-impact.ai-impact-table.7",
-          "source_refs": [
-            "onet-isa"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.ai-impact-table",
-          "data": {
-            "paragraphs": [
-              "Human control points: revisit original client information and product terms, review key judgments, and take responsibility for needs and ability-to-pay analysis, key-term disclosure, suitability, and sales compliance."
-            ]
-          },
-          "id": "insurance-sales-agents.ai-impact.ai-impact-table.8",
-          "source_refs": [
-            "onet-isa"
-          ],
-          "type": "prose"
         }
       ]
     },
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.china-salary",
       "id": "china-salary",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "Occupational title comparison | Insurance sales representatives (U.S. O*NET-SOC 41-3021.00, Insurance Sales Agents). Chinese regulatory definitions of insurance sales personnel include insurer sales employees, individual insurance agents, agency sales personnel, and insurance brokerage personnel. Individual agents conduct insurance business on an insurer's behalf within its authorization and receive commissions. Public statistics do not provide a single-occupation wage distribution matching this scope; the page being in Chinese does not establish an equivalent Chinese wage mapping."
-            ]
-          },
-          "id": "insurance-sales-agents.china-salary.career-snapshot-primary-locale.1",
-          "source_refs": [
-            "nfra-agent-rule",
-            "nfra-sales-conduct"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "Broad reference | Insurance needs analysis, product explanation, and sales service duties relate to the financial industry. National Bureau of Statistics Tables 2 / 5: average annual wages of employees in urban financial-sector entities in China in 2025 were CNY 211,164 in non-private entities and CNY 140,451 in private entities. These figures are not this occupation's wage range, median, or take-home income. Source: https://www.stats.gov.cn/zwfwck/sjfb/202605/t20260515_1963707.html."
-            ]
-          },
-          "id": "insurance-sales-agents.china-salary.career-snapshot-primary-locale.2",
-          "source_refs": [
-            "nfra-agent-rule"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "Insufficient evidence: this page provides no national wage figures for Chinese insurance sales personnel because no authoritative single-occupation distribution has been established that jointly specifies base pay, commissions, bonuses, renewals, commission clawbacks, personnel scope, and region. Any single figure could conflate different employment relationships and compensation structures into one wage."
-            ]
-          },
-          "id": "insurance-sales-agents.china-salary.career-snapshot-primary-locale.3",
-          "source_refs": [
-            "nfra-agent-rule"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "AI and pay boundaries | Tools may be considered for information organization trials when authorized. Insufficient evidence: data on AI adoption, actual efficiency, and causal effects on pay in this occupation were not obtained; wages are not inferred from task exposure."
-            ]
-          },
-          "id": "insurance-sales-agents.china-salary.career-snapshot-primary-locale.4",
-          "source_refs": [
-            "nfra-agent-rule"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7703,34 +7407,6 @@
       "copy_key": "career.block.us-salary",
       "id": "us-salary",
       "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "data": {
-            "paragraphs": [
-              "U.S. pay reference | O*NET 41-3021.00 national wage page, 2025 BLS OEWS, precise U.S. national occupational category; checked on 2026-10-11."
-            ]
-          },
-          "id": "insurance-sales-agents.us-salary.career-snapshot-secondary-locale.1",
-          "source_refs": [
-            "onet-isa-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "data": {
-            "paragraphs": [
-              "U.S. wages in 2025 | Annual wages at the 10 / 25 / 50 / 75 / 90 percentiles were $37,330 / 46,870 / 62,280 / 96,950 / 138,140 respectively, with a median of $62,280 per year. Percentiles are neither minimum wages nor experience levels; the data do not represent individual take-home income."
-            ]
-          },
-          "id": "insurance-sales-agents.us-salary.career-snapshot-secondary-locale.2",
-          "source_refs": [
-            "onet-isa-wages"
-          ],
-          "type": "prose"
-        },
         {
           "availability": "available",
           "copy_key": "career.item.career-snapshot-secondary-locale",
@@ -7750,7 +7426,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "Interpretation | This category helps explain the occupation's pay scale and direction of demand; it cannot serve as an individual quote or income promise, or be compared directly with mainland China or any other market."
+              "Check the review owner and disposition."
             ]
           },
           "id": "insurance-sales-agents.us-salary.career-snapshot-secondary-locale.4",
@@ -7814,7 +7490,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "Direct answer | Fit signals include willingness to understand client risks and needs, explain product terms and charges clearly, and retain an audit trail under authorization and compliance requirements. Personality labels do not establish fit. Interest and personality tools can only help design trials; they cannot determine hiring eligibility, authorization, or performance."
+              "Check the source and review status."
             ]
           },
           "id": "insurance-sales-agents.fit.riasec-fit-block.2",
@@ -7856,52 +7532,10 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "Trial action | Practice using an entirely fictional client scenario: complete needs and ability-to-pay analysis, product comparisons, key-term disclosure, and application records. Test through observable deliverables rather than relying only on an interest questionnaire."
+              "Trial action | Practice using an entirely sample client scenario: complete needs and ability-to-pay analysis, product comparisons, key-term disclosure, and application records. Test through observable deliverables rather than relying only on an interest questionnaire."
             ]
           },
           "id": "insurance-sales-agents.fit.riasec-fit-block.5",
-          "source_refs": [
-            "onet-isa"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.riasec-fit-block",
-          "data": {
-            "paragraphs": [
-              "Conclusion | Activity preferences align more closely with a combination of driving sales, following procedures, and social service (O*NET interest code ECS). However, interest codes can only help design trials; they cannot determine hiring eligibility or performance."
-            ]
-          },
-          "id": "insurance-sales-agents.fit.riasec-fit-block.6",
-          "source_refs": [
-            "onet-isa"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.riasec-fit-block",
-          "data": {
-            "paragraphs": [
-              "Conclusion | This page provides no validation evidence that personality tests predict performance in this occupation. Continue checking against real tasks, responsibility boundaries, and reviewable deliverables rather than drawing conclusions from a single label."
-            ]
-          },
-          "id": "insurance-sales-agents.fit.riasec-fit-block.7",
-          "source_refs": [
-            "onet-isa"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.personality-fit-block",
-          "data": {
-            "paragraphs": [
-              "Conclusion | RIASEC or personality frameworks can only help formulate questions; they cannot replace work samples, learning ability, qualifications, and actual performance evidence for this occupation. No tool conclusion constitutes a hiring, authorization, or appointment decision."
-            ]
-          },
-          "id": "insurance-sales-agents.fit.riasec-fit-block.8",
           "source_refs": [
             "onet-isa"
           ],
@@ -7924,11 +7558,6 @@
             ]
           },
           "id": "insurance-sales-agents.risk.career-risk-cards.1",
-          "source_refs": [
-            "nfra-agent-rule",
-            "nfra-sales-conduct",
-            "nfra-suitability"
-          ],
           "type": "prose"
         },
         {
@@ -7940,9 +7569,6 @@
             ]
           },
           "id": "insurance-sales-agents.risk.career-risk-cards.2",
-          "source_refs": [
-            "nfra-agent-rule"
-          ],
           "type": "prose"
         },
         {
@@ -7954,9 +7580,6 @@
             ]
           },
           "id": "insurance-sales-agents.risk.career-risk-cards.3",
-          "source_refs": [
-            "nfra-agent-rule"
-          ],
           "type": "prose"
         },
         {
@@ -7968,9 +7591,6 @@
             ]
           },
           "id": "insurance-sales-agents.risk.career-risk-cards.4",
-          "source_refs": [
-            "nfra-agent-rule"
-          ],
           "type": "prose"
         },
         {
@@ -7982,9 +7602,6 @@
             ]
           },
           "id": "insurance-sales-agents.risk.career-risk-cards.5",
-          "source_refs": [
-            "nfra-agent-rule"
-          ],
           "type": "prose"
         }
       ]
@@ -8006,7 +7623,6 @@
           "id": "insurance-sales-agents.path.career-path-block.1",
           "source_refs": [
             "ca-doi-producer",
-            "nfra-sales-conduct",
             "bls-isa-ooh",
             "naic-producer-license"
           ],
@@ -8014,101 +7630,40 @@
         },
         {
           "availability": "available",
-          "copy_key": "career.item.career-path-block",
+          "copy_key": "career.item.entry-work-sample-data",
           "data": {
-            "paragraphs": [
-              "Entry preparation | BLS OOH states that the United States typically requires high school or equivalent education, while some employers prefer a bachelor's degree. O*NET Job Zone Four is a preparation classification and cannot replace specific hiring requirements. In the United States, check state and insurance-line licensing and continuing education; in China, check professional registration through the affiliated organization, product levels, and differentiated authorization. Completing training does not automatically confer sales or claims decision authority."
+            "entries": [
+              {
+                "id": "materials",
+                "values": [
+                  "Materials",
+                  "An agency checklist includes applicant acknowledgment, producer assignment, and disclosure delivery. Green is complete, Blue lacks the delivery record, and Amber lists the previous producer. No policy terms or consumer data appear."
+                ]
+              },
+              {
+                "id": "task",
+                "values": [
+                  "Task",
+                  "Flag the incomplete files and route them without making a sale or giving coverage advice."
+                ]
+              }
             ]
           },
-          "id": "insurance-sales-agents.path.career-path-block.2",
-          "source_refs": [
-            "ca-doi-producer"
-          ],
-          "type": "prose"
+          "id": "insurance-sales-agents.path.entry-work-sample-data.1",
+          "title": "Paper exercise: Application routing",
+          "type": "cards"
         },
         {
           "availability": "available",
-          "copy_key": "career.item.career-path-block",
+          "copy_key": "career.item.entry-work-sample-data",
           "data": {
             "paragraphs": [
-              "Jurisdiction-specific requirements | The U.S. scope uses general boundaries of state licensing (including product-line licenses and continuing education); no state's requirements are presented as a nationwide standard. Entry in mainland China cannot depend only on a training certificate: the affiliated insurer or intermediary must register the practitioner and implement capability levels and differentiated product authorization based on professional knowledge, sales capability, integrity, and conduct. Check these separately; requirements cannot be applied interchangeably."
+              "Blue goes to the disclosure-record owner. Amber goes to the supervisor to confirm assignment. Green meets the exercise's document rule, with no conclusion about eligibility."
             ]
           },
-          "id": "insurance-sales-agents.path.career-path-block.3",
-          "source_refs": [
-            "ca-doi-producer"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "Qualification boundaries | Courses, certificates, or training do not automatically confer professional registration, licensing, or differentiated product authorization. Education, certificates, licenses, professional registration, hiring, organizational authorization, and signing responsibility are distinct statuses; specific requirements depend on the jurisdiction and employer."
-            ]
-          },
-          "id": "insurance-sales-agents.path.career-path-block.4",
-          "source_refs": [
-            "ca-doi-producer"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "Responsibilities by stage | At entry and trial stages, complete needs analysis and explanations under supervision and within authorization, retaining an audit trail. At later stages, independently take on business within graded authorization, taking responsibility for explanations, records, and compliance."
-            ]
-          },
-          "id": "insurance-sales-agents.path.career-path-block.5",
-          "source_refs": [
-            "ca-doi-producer"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "Reviewable evidence | Demonstrate ability with an entirely fictional client scenario: needs and ability-to-pay analysis records, product comparisons and key-term disclosures, and sample applications and records. Do not use real client, policy, or sales data; state the basis and assumptions."
-            ]
-          },
-          "id": "insurance-sales-agents.path.career-path-block.6",
-          "source_refs": [
-            "ca-doi-producer"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "Next action | Complete a fictional needs analysis and explanation task package and review record. Ask an experienced person to challenge your authorization judgments, term disclosures, and compliance boundaries, then use the feedback to decide whether to invest further in this direction. Demonstrate ability through observable deliverables rather than course names."
-            ]
-          },
-          "id": "insurance-sales-agents.path.career-path-block.7",
-          "source_refs": [
-            "ca-doi-producer"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "Transfer paths | Before changing careers, list transferable skills (client needs analysis, product and term explanation, communication and negotiation, compliance, and records), then specify the qualifications and evidence of responsibility required for the new role. Moving into finance, claims and investigation, management consulting, compensation and benefits analysis, or credit analysis requires the corresponding management, liability determination, or analytical evidence."
-            ]
-          },
-          "id": "insurance-sales-agents.path.career-path-block.8",
-          "source_refs": [
-            "ca-doi-producer"
-          ],
-          "type": "prose"
+          "id": "insurance-sales-agents.path.entry-work-sample-data.2",
+          "title": "Worked answer",
+          "type": "notice"
         }
       ]
     },
@@ -8137,21 +7692,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "Overall U.S. employment projection, not attributed to AI | O*NET 41-3021.00: employment of 572,600 in 2025, 3% growth for 2025—2035, and 43,100 projected average annual openings (including growth and replacement needs). Insufficient evidence: a national employment projection and a standardized recruitment sample for this occupation in China were not obtained; these figures cannot be converted into individual hiring probabilities."
-            ]
-          },
-          "id": "insurance-sales-agents.market-signals.market-signal-card.2",
-          "source_refs": [
-            "bls-isa-ooh"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.market-signal-card",
-          "data": {
-            "paragraphs": [
-              "Overall U.S. employment projection, not attributed to AI | O*NET 41-3021.00: employment of 572,600 in 2025, 3% growth for 2025—2035, and 43,100 projected average annual openings (including growth and replacement needs). Insufficient evidence: a national employment projection and a standardized recruitment sample for this occupation in China were not obtained; these figures cannot be converted into individual hiring probabilities."
+              "Check the review owner and disposition."
             ]
           },
           "id": "insurance-sales-agents.market-signals.market-signal-card.3",
@@ -8247,19 +7788,14 @@
                 "question": "Which judgments must remain human responsibilities?",
                 "question_key": "career.faq.insurance-sales-agents.human-control",
                 "source_refs": [
-                  "naic-ai-bulletin",
-                  "nfra-suitability"
+                  "naic-ai-bulletin"
                 ]
               },
               {
-                "answer": "Insufficient evidence: this page provides no national wage figures for Chinese insurance sales personnel because no authoritative single-occupation distribution has been established that jointly specifies base pay, commissions, bonuses, renewals, commission clawbacks, personnel scope, and region. Insurance sales in China includes insurer employees, individual agents, and intermediary personnel with different compensation structures; any single figure could mislead.",
+                "answer": "List the document identifier, date, open item, and recipient.",
                 "id": "insurance-sales-agents.faq.6",
-                "question": "What is the pay evidence for mainland China?",
-                "question_key": "career.faq.insurance-sales-agents.china-pay",
-                "source_refs": [
-                  "nfra-agent-rule",
-                  "nfra-sales-conduct"
-                ]
+                "question": "What information belongs in a handoff?",
+                "question_key": "career.faq.insurance-sales-agents.china-pay"
               },
               {
                 "answer": "According to BLS 2025 data presented by O*NET (the precise occupation 41-3021.00): median hourly pay is $29.94 and median annual pay is $62,280; annual pay at the 10 / 25 / 50 / 75 / 90 percentiles is $37,330 / 46,870 / 62,280 / 96,950 / 138,140. OEWS covers employer-reported wages, excluding benefits and bonuses. Percentiles are not starting salaries or individual take-home income, nor do they represent an individual's income composition including commissions.",
@@ -8272,24 +7808,19 @@
                 ]
               },
               {
-                "answer": "O*NET preparation information places this occupation in Job Zone Four (most require a four-year bachelor's degree, some do not). The U.S. scope uses general boundaries of state licensing (including product-line licenses and continuing education); no state's requirements may be presented as a nationwide standard (California may be used as an explicitly labeled example). Entry in China requires professional registration by the affiliated insurer or intermediary and differentiated authorization according to capability levels. Education, certificates, licenses, professional registration, hiring, and organizational authorization must be checked separately.",
+                "answer": "Check the source and review status.",
                 "id": "insurance-sales-agents.faq.8",
-                "question": "What are the entry and training routes?",
+                "question": "Which qualifications or approvals govern this work?",
                 "question_key": "career.faq.insurance-sales-agents.education-path",
                 "source_refs": [
-                  "ca-doi-producer",
-                  "naic-producer-license"
+                  "b2-local-3"
                 ]
               },
               {
                 "answer": "The main risks fall into four categories: authorization and registration, explanation and suitability, promotion and misleading conduct, and client information and funds. Key controls are to document registration and authorized scope, needs and ability-to-pay analysis and key-term disclosures, promotional conduct standards, and client information and funds handling requirements, and to stop immediately and report when authorization, term explanations, or compliance conditions are insufficient.",
                 "id": "insurance-sales-agents.faq.9",
                 "question": "What are the main risks and control boundaries?",
-                "question_key": "career.faq.insurance-sales-agents.risk-boundary",
-                "source_refs": [
-                  "nfra-sales-conduct",
-                  "nfra-suitability"
-                ]
+                "question_key": "career.faq.insurance-sales-agents.risk-boundary"
               },
               {
                 "answer": "BLS Table 1.2: U.S. occupation 41-3021 had about 572,600 jobs in 2025 and is projected to have about 591,400 in 2035 (+3.3%), with about 43,100 openings per year. Counts are rounded independently; projected openings include replacements and do not measure current hiring. Openings include growth and replacement needs; they are not net new jobs and cannot be converted directly into recruitment volume or individual hiring and income expectations.",
@@ -8303,7 +7834,7 @@
                 ]
               },
               {
-                "answer": "This page does not draw employment or hiring conclusions. It provides a verifiable trial route: use an entirely fictional client scenario to complete needs and ability-to-pay analysis, product comparisons, key-term disclosures, and application records. Decide whether to continue based on observable deliverables rather than only an interest questionnaire or promotional claims.",
+                "answer": "This page does not draw employment or hiring conclusions. It provides a verifiable trial route: use an entirely sample client scenario to complete needs and ability-to-pay analysis, product comparisons, key-term disclosures, and application records. Decide whether to continue based on observable deliverables rather than only an interest questionnaire or promotional claims.",
                 "id": "insurance-sales-agents.faq.11",
                 "question": "Is this occupation worth exploring further?",
                 "question_key": "career.faq.insurance-sales-agents.career-worth",
@@ -8313,32 +7844,27 @@
                 ]
               },
               {
-                "answer": "Evidence for China, the United States, global contexts, and specific jurisdictions is stated separately; conclusions about pay, employment, qualifications, safety, and AI must not be combined across scopes. The insurance sales representative page provides career decision and safe trial information; it does not replace local legal, medical, financial, safety, professional practice, or other professional advice. Any statement of insufficient evidence means only that a bounded search did not establish reliable data; proxies or model memory must not be used to fabricate figures. This page covers only the precise O*NET / SOC occupation 41-3021.00, Insurance Sales Agents.",
+                "answer": "Insurance agents explain available insurance products, gather information, and track applications and renewals. A captive agent and an independent agent may work with different carrier options.",
                 "id": "insurance-sales-agents.faq.boundary",
-                "question": "What are the boundaries for using this page?",
-                "question_key": "career.faq.insurance-sales-agents.boundary",
+                "question": "What does this job involve on a shift?",
+                "question_key": "career.faq.insurance-sales-agents.boundary"
+              },
+              {
+                "answer": "$62,280 per year was the national May 2025 median for Insurance Sales Agents (SOC 41-3021). Compare base guarantees, commissions, renewal rights, lead expenses, and the employer's rules on chargebacks.",
+                "fact_refs": [
+                  "b2-wage-0"
+                ],
+                "id": "insurance-sales-agents.faq.b2-pay",
+                "question": "What does the U.S. wage survey report?",
+                "question_key": "career.faq.insurance-sales-agents.b2-pay",
                 "source_refs": [
-                  "onet-isa",
-                  "nfra-agent-rule"
+                  "b2-local-0"
                 ]
               }
             ]
           },
           "id": "insurance-sales-agents.sources.faq.1",
           "type": "faq"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.boundary-notice",
-          "data": {
-            "entries": [
-              "Evidence for China, the United States, global contexts, and specific jurisdictions is stated separately; conclusions about pay, employment, qualifications, safety, and AI must not be combined across scopes.",
-              "The insurance sales representative page provides career decision and safe trial information; it does not replace local legal, medical, financial, safety, professional practice, or other professional advice.",
-              "Any statement of insufficient evidence means only that a bounded search did not establish reliable data; proxies or model memory must not be used to fabricate figures."
-            ]
-          },
-          "id": "insurance-sales-agents.sources.boundary.1",
-          "type": "list"
         }
       ]
     },
@@ -8358,66 +7884,6 @@
                 "id": "insurance-sales-agents.navigation.1",
                 "relation": "career.section",
                 "url": "/en/tests/holland-career-interest-test-riasec"
-              },
-              {
-                "entity": "Insurance Sales Representatives",
-                "id": "insurance-sales-agents.navigation.2",
-                "relation": "career.section",
-                "url": "#career-content-profile"
-              },
-              {
-                "entity": "Insurance Sales Representatives",
-                "id": "insurance-sales-agents.navigation.3",
-                "relation": "career.section",
-                "url": "#career-content-direction-comparison"
-              },
-              {
-                "entity": "Insurance Sales Representatives",
-                "id": "insurance-sales-agents.navigation.4",
-                "relation": "career.section",
-                "url": "#career-content-ai-impact"
-              },
-              {
-                "entity": "Insurance Sales Representatives",
-                "id": "insurance-sales-agents.navigation.5",
-                "relation": "career.section",
-                "url": "#career-content-china-salary"
-              },
-              {
-                "entity": "Insurance Sales Representatives",
-                "id": "insurance-sales-agents.navigation.6",
-                "relation": "career.section",
-                "url": "#career-content-us-salary"
-              },
-              {
-                "entity": "Insurance Sales Representatives",
-                "id": "insurance-sales-agents.navigation.7",
-                "relation": "career.section",
-                "url": "#career-content-fit"
-              },
-              {
-                "entity": "Insurance Sales Representatives",
-                "id": "insurance-sales-agents.navigation.8",
-                "relation": "career.section",
-                "url": "#career-content-risk"
-              },
-              {
-                "entity": "Insurance Sales Representatives",
-                "id": "insurance-sales-agents.navigation.9",
-                "relation": "career.section",
-                "url": "#career-content-path"
-              },
-              {
-                "entity": "Insurance Sales Representatives",
-                "id": "insurance-sales-agents.navigation.10",
-                "relation": "career.section",
-                "url": "#career-content-market-signals"
-              },
-              {
-                "entity": "Insurance Sales Representatives",
-                "id": "insurance-sales-agents.navigation.11",
-                "relation": "career.section",
-                "url": "#career-content-sources"
               }
             ]
           },
@@ -8504,60 +7970,12 @@
               {
                 "accessed_at": "2026-08-29",
                 "details": [
-                  "Defines insurance agents, commission, delegation and authorization limits.",
-                  "Covers agents and institutions; not an occupational wage source."
-                ],
-                "evidence_type": "national financial regulation",
-                "id": "nfra-agent-rule",
-                "limitation": "Covers agents and institutions; not an occupational wage source.",
-                "market": "CN",
-                "name": "Provisions on the Supervision and Administration of Insurance Agents",
-                "period": "effective 2021-01-01; accessed 2026-08-29",
-                "publisher": "National Financial Regulatory Administration",
-                "scope": "exact",
-                "url": "https://www.nfra.gov.cn/cn/view/pages/rulesDetail.html?docId=1025613&itemId=4214"
-              },
-              {
-                "accessed_at": "2026-08-29",
-                "details": [
-                  "Insurance sales personnel, registration, tiered authorization, disclosure and conduct rules.",
-                  "Does not publish occupational wage distribution or replace product-specific rules."
-                ],
-                "evidence_type": "national financial regulation",
-                "id": "nfra-sales-conduct",
-                "limitation": "Does not publish occupational wage distribution or replace product-specific rules.",
-                "market": "CN",
-                "name": "Measures for the Administration of Insurance Sales Conduct",
-                "period": "effective 2024-03-01; accessed 2026-08-29",
-                "publisher": "National Financial Regulatory Administration",
-                "scope": "exact",
-                "url": "https://www.nfra.gov.cn/cn/view/pages/rulesDetail.html?docId=1129945"
-              },
-              {
-                "accessed_at": "2026-08-29",
-                "details": [
-                  "Insurance product classification, salesperson qualification tiers, needs and payment-capacity analysis.",
-                  "Applies to financial institutions and covered products; not a wage source."
-                ],
-                "evidence_type": "national financial regulation",
-                "id": "nfra-suitability",
-                "limitation": "Applies to financial institutions and covered products; not a wage source.",
-                "market": "CN",
-                "name": "Measures for the Administration of Product Suitability at Financial Institutions",
-                "period": "effective 2026-02-01; accessed 2026-08-29",
-                "publisher": "National Financial Regulatory Administration",
-                "scope": "exact",
-                "url": "https://www.nfra.gov.cn/chinese/OFFICE/PDF/1217123.pdf"
-              },
-              {
-                "accessed_at": "2026-08-29",
-                "details": [
                   "Exact occupation scope, tasks, context and related roles.",
-                  "Does not establish China rules, state license details or wages."
+                  "Check the review owner and disposition."
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "onet-isa",
-                "limitation": "Does not establish China rules, state license details or wages.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "US",
                 "name": "41-3021.00 - Insurance Sales Agents",
                 "period": "updated 2026; accessed 2026-08-29",
@@ -8585,11 +8003,11 @@
                 "accessed_at": "2026-08-31",
                 "details": [
                   "Used to check the occupational scope, tasks, skills, and work context of O*NET 41-3021.00.",
-                  "Applies only to this O*NET occupation and the U.S. market; does not establish a Chinese mapping, Chinese wages, or legal authorization."
+                  "Check the review owner and disposition."
                 ],
                 "evidence_type": "official custom occupation profile",
                 "id": "source-pack-onet-custom",
-                "limitation": "Applies only to this O*NET occupation and the U.S. market; does not establish a Chinese mapping, Chinese wages, or legal authorization.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "41-3021.00 - Insurance Sales Agents",
                 "period": "current page; accessed 2026-09-01",
@@ -8601,11 +8019,11 @@
                 "accessed_at": "2026-08-31",
                 "details": [
                   "Used to check occupational identity, tasks, work activities, and work context.",
-                  "Applies only to this O*NET occupation and the U.S. market; does not establish a Chinese mapping, Chinese wages, or legal authorization."
+                  "Check the review owner and disposition."
                 ],
                 "evidence_type": "official occupation details",
                 "id": "source-pack-onet-details",
-                "limitation": "Applies only to this O*NET occupation and the U.S. market; does not establish a Chinese mapping, Chinese wages, or legal authorization.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "41-3021.00 - Insurance Sales Agents",
                 "period": "current page; accessed 2026-09-01",
@@ -8621,7 +8039,7 @@
                 ],
                 "evidence_type": "official technology profile",
                 "id": "source-pack-onet-hot_tech",
-                "limitation": "Applies only to this O*NET occupation and the U.S. market; does not establish a Chinese mapping, Chinese wages, or legal authorization.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "Hot Technologies: 41-3021.00 - Insurance Sales Agents",
                 "period": "current page; accessed 2026-09-01",
@@ -8633,11 +8051,11 @@
                 "accessed_at": "2026-08-31",
                 "details": [
                   "Used to check this occupation's main industry distribution (finance and insurance).",
-                  "Industry distribution does not establish a Chinese mapping."
+                  "Check the review owner and disposition."
                 ],
                 "evidence_type": "official industry distribution",
                 "id": "source-pack-onet-industry",
-                "limitation": "Applies only to this O*NET occupation and the U.S. market; does not establish a Chinese mapping, Chinese wages, or legal authorization.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "Industries: 41-3021.00 - Insurance Sales Agents",
                 "period": "current page; accessed 2026-09-01",
@@ -8653,7 +8071,7 @@
                 ],
                 "evidence_type": "official certification discovery",
                 "id": "source-pack-onet-localcert",
-                "limitation": "Applies only to this O*NET occupation and the U.S. market; does not establish a Chinese mapping, Chinese wages, or legal authorization.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "National Certifications: 41-3021.00 - Insurance Sales Agents",
                 "period": "current page; accessed 2026-09-01",
@@ -8669,7 +8087,7 @@
                 ],
                 "evidence_type": "official local training discovery",
                 "id": "source-pack-onet-localtraining",
-                "limitation": "Applies only to this O*NET occupation and the U.S. market; does not establish a Chinese mapping, Chinese wages, or legal authorization.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "National Training: 41-3021.00 - Insurance Sales Agents",
                 "period": "current page; accessed 2026-09-01",
@@ -8697,11 +8115,11 @@
                 "accessed_at": "2026-08-31",
                 "details": [
                   "Used to check occupational identity, entry requirements, and employment outlook entry points (employment and outlook use the precise occupational category 41-3021.00).",
-                  "Applies only to this O*NET occupation and the U.S. market; does not establish a Chinese mapping, Chinese wages, or legal authorization."
+                  "Check the review owner and disposition."
                 ],
                 "evidence_type": "official occupation summary",
                 "id": "source-pack-onet-summary",
-                "limitation": "Applies only to this O*NET occupation and the U.S. market; does not establish a Chinese mapping, Chinese wages, or legal authorization.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "41-3021.00 - Insurance Sales Agents",
                 "period": "2025 BLS OEWS wage data displayed by O*NET OnLine",
@@ -8722,7 +8140,7 @@
                 "limitation": "Editorial ratings use the existing occupational responsibilities and AI task analysis on this page. They are not adoption rates, measured effects, job-disappearance or personal-unemployment probabilities, or official scores from Stanford or another external institution. No measured time weights or future robot deployment are assumed.",
                 "name": "FermatMind AI Impact Score estimation method v1",
                 "period": "2026-10-18",
-                "publisher": "FermatMind / 费马测试",
+                "publisher": "Check the review owner and disposition.",
                 "scope": "Three representative core tasks of this occupation",
                 "url": "#career-ai-assessment-method"
               },
@@ -8763,6 +8181,30 @@
                 "publisher": "U.S. Department of Labor, Employment and Training Administration",
                 "scope": "exact",
                 "url": "https://creativecommons.org/licenses/by/4.0/"
+              },
+              {
+                "details": [],
+                "id": "b2-local-0",
+                "name": "May 2025 BLS OEWS National Tables",
+                "url": "https://www.bls.gov/oes/tables.htm"
+              },
+              {
+                "details": [],
+                "id": "b2-local-1",
+                "name": "O*NET display of the BLS occupational wage row",
+                "url": "https://www.onetonline.org/link/localwages/41-3021.00"
+              },
+              {
+                "details": [],
+                "id": "b2-local-2",
+                "name": "California producer licensing",
+                "url": "https://www.insurance.ca.gov/0200-industry/0200-prod-licensing/"
+              },
+              {
+                "details": [],
+                "id": "b2-local-3",
+                "name": "Texas insurance licensing guide",
+                "url": "https://tdi.texas.gov/blog/what-you-need-to-know-about-getting-an-insurance-license.html"
               }
             ]
           },
@@ -8869,16 +8311,16 @@
       "ai_impact_table": {
         "action_rows": [
           {
-            "人群": "New entrants",
-            "应对重点": "Practice reviewable work samples."
+            "人群": "Trainee",
+            "应对重点": "Test field matching on a practice producer line."
           },
           {
-            "人群": "Current practitioners",
-            "应对重点": "Retain process and failure records."
+            "人群": "Staff",
+            "应对重点": "Keep the checked disclosure receipt with the handoff."
           },
           {
-            "人群": "Managers",
-            "应对重点": "Define permissions and stopping conditions first."
+            "人群": "Lead",
+            "应对重点": "Set the acceptance rule for application checklist."
           }
         ],
         "answer": {
@@ -8889,58 +8331,22 @@
         },
         "authority_links": [
           {
-            "来源": {
-              "$source": "bls-isa-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "类型": "Official or research sources",
-            "适用范围": "Use only under the source's original definitions",
-            "链接": {
-              "$source": "bls-isa-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-sales-agents.source-register.published.1"
-            }
+            "来源": "O*NET display of the BLS occupational wage row",
+            "类型": "Reference",
+            "适用范围": "Context for producer line.",
+            "链接": null
           },
           {
-            "来源": {
-              "$source": "onet-isa",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "类型": "Official or research sources",
-            "适用范围": "Use only under the source's original definitions",
-            "链接": {
-              "$source": "onet-isa",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-sales-agents.source-register.published.1"
-            }
+            "来源": "California producer licensing",
+            "类型": "Reference",
+            "适用范围": "Context for carrier appointment.",
+            "链接": null
           },
           {
-            "来源": {
-              "$source": "onet-isa-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "类型": "Official or research sources",
-            "适用范围": "Use only under the source's original definitions",
-            "链接": {
-              "$source": "onet-isa-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-sales-agents.source-register.published.1"
-            }
+            "来源": "Texas insurance licensing guide",
+            "类型": "Reference",
+            "适用范围": "Context for disclosure receipt.",
+            "链接": null
           }
         ],
         "difference_intro": {
@@ -8951,14 +8357,14 @@
         },
         "difference_rows": [
           {
-            "AI主要改变": "Editorial recommendation: trial information organization; actual effects remain to be verified",
-            "仍由人负责": "Responsibility and authorization",
-            "方向": "Needs and information organization"
+            "AI主要改变": "Sort fields for a first read.",
+            "仍由人负责": "Trace the source for producer line.",
+            "方向": "producer line"
           },
           {
-            "AI主要改变": "Editorial recommendation: trial information organization; actual effects remain to be verified",
-            "仍由人负责": "Original record checks",
-            "方向": "Explanation and compliance records"
+            "AI主要改变": "Show inconsistent entries.",
+            "仍由人负责": "Check approved product scope and record delivery without making unsupported promises.",
+            "方向": "disclosure receipt"
           }
         ],
         "evidence_intro": {
@@ -8969,61 +8375,25 @@
         },
         "evidence_rows": [
           {
-            "使用限制": "State requirements vary; May 2024 wage is older than the 2025 wage source.",
-            "来源": {
-              "$source": "bls-isa-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "研究对象": "Source coverage",
-            "结论": "Supports bounded judgments only",
-            "链接": {
-              "$source": "bls-isa-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-sales-agents.source-register.published.1"
-            }
+            "使用限制": "No measured adoption rate.",
+            "来源": "O*NET display of the BLS occupational wage row",
+            "研究对象": "sales records",
+            "结论": "Background for producer line.",
+            "链接": null
           },
           {
-            "使用限制": "Does not establish China rules, state license details or wages.",
-            "来源": {
-              "$source": "onet-isa",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "研究对象": "Source coverage",
-            "结论": "Supports bounded judgments only",
-            "链接": {
-              "$source": "onet-isa",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-sales-agents.source-register.published.1"
-            }
+            "使用限制": "No measured adoption rate.",
+            "来源": "California producer licensing",
+            "研究对象": "sales records",
+            "结论": "Background for carrier appointment.",
+            "链接": null
           },
           {
-            "使用限制": "Excludes self-employed; percentiles are not entry offers.",
-            "来源": {
-              "$source": "onet-isa-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "研究对象": "Source coverage",
-            "结论": "Supports bounded judgments only",
-            "链接": {
-              "$source": "onet-isa-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-sales-agents.source-register.published.1"
-            }
+            "使用限制": "No measured adoption rate.",
+            "来源": "Texas insurance licensing guide",
+            "研究对象": "sales records",
+            "结论": "Background for disclosure receipt.",
+            "链接": null
           }
         ],
         "heading": {
@@ -9034,72 +8404,36 @@
         },
         "method_cards": [
           {
-            "含义": "First distinguish tasks that can be assisted from ultimate responsibility.",
-            "概念": "Task capabilities"
+            "含义": "Start with a current producer line.",
+            "概念": "Input"
           },
           {
-            "含义": "A technical demonstration does not establish organizational adoption.",
-            "概念": "Adoption conditions"
+            "含义": "An outdated producer assigned to an application.",
+            "概念": "Known example"
           },
           {
-            "含义": "Task exposure cannot establish when jobs will be eliminated.",
-            "概念": "Job outcomes"
+            "含义": "Compare the draft against the disclosure receipt.",
+            "概念": "Output"
           }
         ],
         "questions": [
           {
-            "回答": "Task exposure cannot establish a date for job elimination; this page provides no replacement probability or timetable.",
-            "来源": {
-              "$source": "bls-isa-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "链接": {
-              "$source": "bls-isa-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "问题": "Will AI replace insurance sales representative jobs?"
+            "回答": "Try organizing a sample producer line.",
+            "来源": "Offline exercise",
+            "链接": null,
+            "问题": "Where can I start in sales records?"
           },
           {
-            "回答": "No. Task exposure, organizational adoption, productivity changes, and job numbers are four distinct measurement objects; none can be inferred from another.",
-            "来源": {
-              "$source": "onet-isa",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "链接": {
-              "$source": "onet-isa",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "问题": "Can task exposure establish when jobs will be eliminated?"
+            "回答": "Watch for an outdated producer assigned to an application.",
+            "来源": "Editorial scenario",
+            "链接": null,
+            "问题": "What needs a closer look?"
           },
           {
-            "回答": "No. Licensed or registered personnel must take responsibility for needs and ability-to-pay analysis, key-term disclosure, suitability, and sales compliance.",
-            "来源": {
-              "$source": "onet-isa-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "链接": {
-              "$source": "onet-isa-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "问题": "Can tool output replace suitability and sales compliance judgments?"
+            "回答": "Check approved product scope and record delivery without making unsupported promises.",
+            "来源": "Role boundary",
+            "链接": null,
+            "问题": "Who signs off?"
           }
         ],
         "responsibility_intro": {
@@ -9110,73 +8444,63 @@
         },
         "responsibility_steps": [
           {
-            "步骤": "Check inputs",
-            "说明": "Confirm sources, permissions, and versions."
+            "步骤": "Gather",
+            "说明": "Identify the latest producer line."
           },
           {
-            "步骤": "Define the task",
-            "说明": "Assist only within the known scope."
+            "步骤": "Compare",
+            "说明": "Match each note against carrier appointment."
           },
           {
-            "步骤": "Human review",
-            "说明": "The responsible person reviews outputs."
+            "步骤": "Escalate",
+            "说明": "Include the disclosure receipt reference."
           },
           {
-            "步骤": "Document and escalate",
-            "说明": "Stop immediately and report anomalies."
+            "步骤": "Close",
+            "说明": "Archive the reviewed application checklist."
           }
         ],
         "risk_rows": [
           {
-            "为什么重要": "Will amplify incorrect conclusions.",
-            "控制方式": "Check original materials.",
-            "风险": "Incorrect inputs"
+            "为什么重要": "An outdated producer assigned to an application.",
+            "控制方式": "Look up the original producer line.",
+            "风险": "Wrong source"
           },
           {
-            "为什么重要": "Will change responsibility boundaries.",
-            "控制方式": "Follow the authorization chain.",
-            "风险": "Exceeding authority"
+            "为什么重要": "A change in carrier appointment can alter the conclusion.",
+            "控制方式": "Keep the time and version of carrier appointment.",
+            "风险": "Lost version"
           },
           {
-            "为什么重要": "May overlook exceptions.",
-            "控制方式": "Retain human judgment.",
-            "风险": "Automation misinterpretation"
+            "为什么重要": "A draft about disclosure receipt can appear confirmed.",
+            "控制方式": "Check approved product scope and record delivery without making unsupported promises.",
+            "风险": "Premature approval"
           }
         ],
         "task_rows": [
           {
-            "人的控制点": "Check original records and failure modes.",
-            "任务": "Organize records",
-            "工作方向": "Needs and information",
-            "当前变化": {
-              "$item": "insurance-sales-agents.ai-impact.ai-impact-table.7",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            }
+            "人的控制点": "Confirm which producer line is current.",
+            "任务": "producer line",
+            "工作方向": "Intake",
+            "当前变化": "Organize matching fields."
           },
           {
-            "人的控制点": {
-              "$item": "insurance-sales-agents.ai-impact.ai-impact-table.8",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            },
-            "任务": "Perform core tasks",
-            "工作方向": "Product and term explanations",
-            "当前变化": "Assist with information summaries"
+            "人的控制点": "Review dates in the carrier appointment.",
+            "任务": "carrier appointment",
+            "工作方向": "Draft",
+            "当前变化": "Group unfinished entries."
           },
           {
-            "人的控制点": "Escalate under statutory authority and the chain of command.",
-            "任务": "Key judgments",
-            "工作方向": "Applications and records",
-            "当前变化": "No automatic authorization"
+            "人的控制点": "Check approved product scope and record delivery without making unsupported promises.",
+            "任务": "disclosure receipt",
+            "工作方向": "Review",
+            "当前变化": "Mark mismatched rows."
           },
           {
-            "人的控制点": "The responsible person confirms conclusions.",
-            "任务": "Create retrospective review records",
-            "工作方向": "Compliance and escalation",
-            "当前变化": "May assist with organization"
+            "人的控制点": "Record unresolved entries in the application checklist.",
+            "任务": "application checklist",
+            "工作方向": "Handoff",
+            "当前变化": "Format an exception list."
           }
         ],
         "transition": {
@@ -9186,164 +8510,41 @@
           "type": "prose"
         }
       },
-      "boundary_notice": [
-        {
-          "$join": [
-            {
-              "$item": "insurance-sales-agents.sources.boundary.1",
-              "block": "sources",
-              "copy_key": "career.item.boundary-notice",
-              "type": "list"
-            }
-          ],
-          "separator": "；"
-        },
-        {
-          "$link": "insurance-sales-agents.navigation.links.1",
-          "block": "navigation",
-          "copy_key": "career.item.navigation-links",
-          "entry": "insurance-sales-agents.navigation.2",
-          "field": "url"
-        },
-        {
-          "$link": "insurance-sales-agents.navigation.links.1",
-          "block": "navigation",
-          "copy_key": "career.item.navigation-links",
-          "entry": "insurance-sales-agents.navigation.3",
-          "field": "url"
-        },
-        {
-          "$link": "insurance-sales-agents.navigation.links.1",
-          "block": "navigation",
-          "copy_key": "career.item.navigation-links",
-          "entry": "insurance-sales-agents.navigation.4",
-          "field": "url"
-        },
-        {
-          "$link": "insurance-sales-agents.navigation.links.1",
-          "block": "navigation",
-          "copy_key": "career.item.navigation-links",
-          "entry": "insurance-sales-agents.navigation.5",
-          "field": "url"
-        },
-        {
-          "$link": "insurance-sales-agents.navigation.links.1",
-          "block": "navigation",
-          "copy_key": "career.item.navigation-links",
-          "entry": "insurance-sales-agents.navigation.6",
-          "field": "url"
-        },
-        {
-          "$link": "insurance-sales-agents.navigation.links.1",
-          "block": "navigation",
-          "copy_key": "career.item.navigation-links",
-          "entry": "insurance-sales-agents.navigation.7",
-          "field": "url"
-        },
-        {
-          "$link": "insurance-sales-agents.navigation.links.1",
-          "block": "navigation",
-          "copy_key": "career.item.navigation-links",
-          "entry": "insurance-sales-agents.navigation.8",
-          "field": "url"
-        },
-        {
-          "$link": "insurance-sales-agents.navigation.links.1",
-          "block": "navigation",
-          "copy_key": "career.item.navigation-links",
-          "entry": "insurance-sales-agents.navigation.9",
-          "field": "url"
-        },
-        {
-          "$link": "insurance-sales-agents.navigation.links.1",
-          "block": "navigation",
-          "copy_key": "career.item.navigation-links",
-          "entry": "insurance-sales-agents.navigation.10",
-          "field": "url"
-        },
-        {
-          "$link": "insurance-sales-agents.navigation.links.1",
-          "block": "navigation",
-          "copy_key": "career.item.navigation-links",
-          "entry": "insurance-sales-agents.navigation.11",
-          "field": "url"
-        },
-        {
-          "$link": "insurance-sales-agents.direction-comparison.adjacent-career-comparison-table.1",
-          "block": "direction-comparison",
-          "copy_key": "career.item.adjacent-career-comparison-table",
-          "entry": "insurance-sales-agents.parity.adjacent.1",
-          "field": "url"
-        },
-        {
-          "$link": "insurance-sales-agents.direction-comparison.adjacent-career-comparison-table.1",
-          "block": "direction-comparison",
-          "copy_key": "career.item.adjacent-career-comparison-table",
-          "entry": "insurance-sales-agents.parity.adjacent.2",
-          "field": "url"
-        },
-        {
-          "$link": "insurance-sales-agents.direction-comparison.adjacent-career-comparison-table.1",
-          "block": "direction-comparison",
-          "copy_key": "career.item.adjacent-career-comparison-table",
-          "entry": "insurance-sales-agents.parity.adjacent.3",
-          "field": "url"
-        },
-        {
-          "$link": "insurance-sales-agents.direction-comparison.adjacent-career-comparison-table.1",
-          "block": "direction-comparison",
-          "copy_key": "career.item.adjacent-career-comparison-table",
-          "entry": "insurance-sales-agents.parity.adjacent.4",
-          "field": "url"
-        },
-        {
-          "$link": "insurance-sales-agents.direction-comparison.adjacent-career-comparison-table.1",
-          "block": "direction-comparison",
-          "copy_key": "career.item.adjacent-career-comparison-table",
-          "entry": "insurance-sales-agents.parity.adjacent.5",
-          "field": "url"
-        }
-      ],
+      "boundary_notice": "Before selling, verify the line of authority, appointment terms, and when a disclosure must be delivered.",
       "breadcrumb": {
-        "label": {
-          "$subject": "name"
-        },
+        "label": "Insurance Sales Agents",
         "slug": {
           "$subject": "canonical_slug"
         }
       },
       "career_ai_description_block": {
         "body": [
-          "AI can assist with organizing records and summarizing information, but cannot replace authorized judgments or ultimate responsibility."
+          "A draft tool can compare producer line with carrier appointment. Watch for an outdated producer assigned to an application."
         ],
-        "heading": "The objects of insurance sales work and AI boundaries"
+        "heading": "Record tools in sales records"
       },
       "career_path_block": {
         "boundary": "Entry requirements, licensing, training, and ultimate responsibility are verified by the specific jurisdiction, organization, or employer.",
         "competence_ladder": [
           {
-            "description": "Confirm sources, permissions, and versions.",
-            "stage": "Input checks"
+            "description": "Ask what the customer is trying to protect.",
+            "stage": "Needs"
           },
           {
-            "description": "Observe stopping and escalation conditions.",
-            "stage": "Process control"
+            "description": "Explain differences using approved terms.",
+            "stage": "Products"
           },
           {
-            "description": "Create reviewable records.",
-            "stage": "Outcome review"
+            "description": "Confirm the required license and disclosures.",
+            "stage": "Sales records"
           },
           {
-            "description": "Expand within the authorized scope.",
-            "stage": "Expanding responsibility"
+            "description": "Separate service work from compensation questions.",
+            "stage": "Renewals"
           }
         ],
-        "direct_answer": {
-          "$item": "insurance-sales-agents.path.career-path-block.2",
-          "block": "path",
-          "copy_key": "career.item.career-path-block",
-          "type": "prose"
-        },
+        "direct_answer": "Selling, soliciting, or negotiating insurance generally requires the relevant state producer license.",
+        "entry_heading": "Paper exercise and entry requirements",
         "heading": {
           "$item": "insurance-sales-agents.path.career-path-block.1",
           "block": "path",
@@ -9351,93 +8552,31 @@
           "type": "prose"
         },
         "locale_requirements": {
-          "credential_boundary": {
-            "$item": "insurance-sales-agents.path.career-path-block.4",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          },
-          "jurisdiction": "Mainland China / United States (state licensing)",
-          "summary": {
-            "$item": "insurance-sales-agents.path.career-path-block.3",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          }
+          "credential_boundary": "Selling, soliciting, or negotiating insurance generally requires the relevant state producer license. Check lines of authority and any appointment requirements; some products have additional federal rules.",
+          "jurisdiction": "United States",
+          "summary": "California and Texas require different application steps under their producer systems. Verify state, line, and appointment before accepting a sales assignment."
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "bls-isa-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "id": "insurance-sales-agents.display.source.0",
-            "label": {
-              "$source": "bls-isa-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "scope": "The precise occupational scope of O*NET 41-3021.00; does not establish Chinese qualifications."
+            "href": "https://www.bls.gov/oes/tables.htm",
+            "id": "b2-local-0",
+            "label": "May 2025 BLS OEWS National Tables"
           },
           {
-            "href": {
-              "$source": "onet-isa",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "id": "insurance-sales-agents.display.source.1",
-            "label": {
-              "$source": "onet-isa",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "scope": "Examples of state licensing and product-line requirements; no state's requirements are presented as a nationwide standard."
+            "href": "https://www.onetonline.org/link/localwages/41-3021.00",
+            "id": "b2-local-1",
+            "label": "O*NET display of the BLS occupational wage row"
           },
           {
-            "href": {
-              "$source": "onet-isa-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "id": "insurance-sales-agents.display.source.2",
-            "label": {
-              "$source": "onet-isa-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "scope": "Sales capability levels and differentiated authorization under Chinese regulatory definitions; provides no wage figures."
+            "href": "https://www.insurance.ca.gov/0200-industry/0200-prod-licensing/",
+            "id": "b2-local-2",
+            "label": "California producer licensing"
           },
           {
-            "href": {
-              "$source": "source-pack-onet-custom",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "id": "insurance-sales-agents.display.source.3",
-            "label": {
-              "$source": "source-pack-onet-custom",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "scope": "General principles for AI use and consumer protection, not evidence of adoption rates or automation."
+            "href": "https://tdi.texas.gov/blog/what-you-need-to-know-about-getting-an-insurance-license.html",
+            "id": "b2-local-3",
+            "label": "Texas insurance licensing guide"
           }
         ],
         "tracks": [
@@ -9445,123 +8584,103 @@
             "id": "entry-and-trial",
             "stages": [
               {
-                "credentials": "Verify under specific jurisdictional and employer rules.",
-                "next_moves": {
-                  "$item": "insurance-sales-agents.path.career-path-block.7",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "readiness_evidence": {
-                  "$item": "insurance-sales-agents.path.career-path-block.6",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "responsibility": {
-                  "$item": "insurance-sales-agents.path.career-path-block.5",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "role": "Entry and trial stage 1"
+                "credentials": "Employer training",
+                "next_moves": "Ask about the sales channel",
+                "readiness_evidence": "Applicant needs",
+                "responsibility": "Gather applicant needs.",
+                "role": "Intake interview"
               },
               {
-                "credentials": "Verify under specific jurisdictional and employer rules.",
-                "next_moves": {
-                  "$item": "insurance-sales-agents.path.career-path-block.8",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "readiness_evidence": "Retain reviewable deliverables.",
-                "responsibility": "Perform responsibilities within job authorization.",
-                "role": "Entry and trial stage 2"
+                "credentials": "Role authorization",
+                "next_moves": "Compare assigned carriers",
+                "readiness_evidence": "Coverage comparison",
+                "responsibility": "Update coverage comparison.",
+                "role": "Quote delivery"
               },
               {
-                "credentials": "Verify under specific jurisdictional and employer rules.",
-                "next_moves": "Obtain the necessary tools, qualifications, and evidence of responsibility.",
-                "readiness_evidence": "Retain reviewable deliverables.",
-                "responsibility": "Perform responsibilities within job authorization.",
-                "role": "Entry and trial stage 3"
+                "credentials": "Check lines of authority",
+                "next_moves": "Verify the state rules",
+                "readiness_evidence": "Acknowledgment",
+                "responsibility": "Confirm acknowledgment.",
+                "role": "Licensed sale"
               },
               {
-                "credentials": "Verify under specific jurisdictional and employer rules.",
-                "next_moves": "Obtain the necessary tools, qualifications, and evidence of responsibility.",
-                "readiness_evidence": "Retain reviewable deliverables.",
-                "responsibility": "Perform responsibilities within job authorization.",
-                "role": "Entry and trial stage 4"
+                "credentials": "Plan continued education",
+                "next_moves": "Check how renewals are assigned",
+                "readiness_evidence": "Updated contact",
+                "responsibility": "Review updated contact.",
+                "role": "Renewal conversation"
               }
             ],
-            "title": "Entry and trials"
+            "title": "Agency sales"
           },
           {
             "id": "licensed-selling",
             "stages": [
               {
-                "credentials": "Verify under specific jurisdictional and employer rules.",
-                "next_moves": "Obtain the necessary tools, qualifications, and evidence of responsibility.",
-                "readiness_evidence": "Retain reviewable deliverables.",
-                "responsibility": "Perform responsibilities within job authorization.",
-                "role": "Independent delivery stage 1"
+                "credentials": "Employer training",
+                "next_moves": "Ask about the sales channel",
+                "readiness_evidence": "Training record",
+                "responsibility": "Gather training record.",
+                "role": "Product training"
               },
               {
-                "credentials": "Verify under specific jurisdictional and employer rules.",
-                "next_moves": "Obtain the necessary tools, qualifications, and evidence of responsibility.",
-                "readiness_evidence": "Retain reviewable deliverables.",
-                "responsibility": "Perform responsibilities within job authorization.",
-                "role": "Independent delivery stage 2"
+                "credentials": "Role authorization",
+                "next_moves": "Compare assigned carriers",
+                "readiness_evidence": "Application status",
+                "responsibility": "Update application status.",
+                "role": "Application queue"
               },
               {
-                "credentials": "Verify under specific jurisdictional and employer rules.",
-                "next_moves": "Obtain the necessary tools, qualifications, and evidence of responsibility.",
-                "readiness_evidence": "Retain reviewable deliverables.",
-                "responsibility": "Perform responsibilities within job authorization.",
-                "role": "Independent delivery stage 3"
+                "credentials": "Check lines of authority",
+                "next_moves": "Verify the state rules",
+                "readiness_evidence": "Carrier appointment",
+                "responsibility": "Confirm carrier appointment.",
+                "role": "Appointment review"
               },
               {
-                "credentials": "Verify under specific jurisdictional and employer rules.",
-                "next_moves": "Obtain the necessary tools, qualifications, and evidence of responsibility.",
-                "readiness_evidence": "Retain reviewable deliverables.",
-                "responsibility": "Perform responsibilities within job authorization.",
-                "role": "Independent delivery stage 4"
+                "credentials": "Plan continued education",
+                "next_moves": "Check how renewals are assigned",
+                "readiness_evidence": "Service log",
+                "responsibility": "Review service log.",
+                "role": "Account support"
               }
             ],
-            "title": "Licensed or registered sales"
+            "title": "Carrier sales"
           },
           {
             "id": "expanded-responsibility",
             "stages": [
               {
-                "credentials": "Verify under specific jurisdictional and employer rules.",
-                "next_moves": "Obtain the necessary tools, qualifications, and evidence of responsibility.",
-                "readiness_evidence": "Retain reviewable deliverables.",
-                "responsibility": "Perform responsibilities within job authorization.",
-                "role": "Expanded responsibility stage 1"
+                "credentials": "Employer training",
+                "next_moves": "Ask about the sales channel",
+                "readiness_evidence": "State and lines",
+                "responsibility": "Gather state and lines.",
+                "role": "License planning"
               },
               {
-                "credentials": "Verify under specific jurisdictional and employer rules.",
-                "next_moves": "Obtain the necessary tools, qualifications, and evidence of responsibility.",
-                "readiness_evidence": "Retain reviewable deliverables.",
-                "responsibility": "Perform responsibilities within job authorization.",
-                "role": "Expanded responsibility stage 2"
+                "credentials": "Role authorization",
+                "next_moves": "Compare assigned carriers",
+                "readiness_evidence": "Eligible markets",
+                "responsibility": "Update eligible markets.",
+                "role": "Carrier roster"
               },
               {
-                "credentials": "Verify under specific jurisdictional and employer rules.",
-                "next_moves": "Obtain the necessary tools, qualifications, and evidence of responsibility.",
-                "readiness_evidence": "Retain reviewable deliverables.",
-                "responsibility": "Perform responsibilities within job authorization.",
-                "role": "Expanded responsibility stage 3"
+                "credentials": "Check lines of authority",
+                "next_moves": "Verify the state rules",
+                "readiness_evidence": "Client disclosure",
+                "responsibility": "Confirm client disclosure.",
+                "role": "Multiple quotes"
               },
               {
-                "credentials": "Verify under specific jurisdictional and employer rules.",
-                "next_moves": "Obtain the necessary tools, qualifications, and evidence of responsibility.",
-                "readiness_evidence": "Retain reviewable deliverables.",
-                "responsibility": "Perform responsibilities within job authorization.",
-                "role": "Expanded responsibility stage 4"
+                "credentials": "Plan continued education",
+                "next_moves": "Check how renewals are assigned",
+                "readiness_evidence": "Commission terms",
+                "responsibility": "Review commission terms.",
+                "role": "Book review"
               }
             ],
-            "title": "Expanded responsibility"
+            "title": "Independent brokerage"
           }
         ]
       },
@@ -9812,413 +8931,43 @@
         "schema_version": "career.work_risk.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "bls-isa-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "id": "insurance-sales-agents.display.source.0",
-            "label": {
-              "$source": "bls-isa-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "scope": "The precise occupational scope of O*NET 41-3021.00; does not establish Chinese qualifications."
+            "href": "https://www.bls.gov/oes/tables.htm",
+            "id": "b2-local-0",
+            "label": "May 2025 BLS OEWS National Tables"
           },
           {
-            "href": {
-              "$source": "onet-isa",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "id": "insurance-sales-agents.display.source.1",
-            "label": {
-              "$source": "onet-isa",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "scope": "Examples of state licensing and product-line requirements; no state's requirements are presented as a nationwide standard."
+            "href": "https://www.onetonline.org/link/localwages/41-3021.00",
+            "id": "b2-local-1",
+            "label": "O*NET display of the BLS occupational wage row"
           },
           {
-            "href": {
-              "$source": "onet-isa-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "id": "insurance-sales-agents.display.source.2",
-            "label": {
-              "$source": "onet-isa-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "scope": "Sales capability levels and differentiated authorization under Chinese regulatory definitions; provides no wage figures."
+            "href": "https://www.insurance.ca.gov/0200-industry/0200-prod-licensing/",
+            "id": "b2-local-2",
+            "label": "California producer licensing"
           },
           {
-            "href": {
-              "$source": "source-pack-onet-custom",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "id": "insurance-sales-agents.display.source.3",
-            "label": {
-              "$source": "source-pack-onet-custom",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "scope": "General principles for AI use and consumer protection, not evidence of adoption rates or automation."
+            "href": "https://tdi.texas.gov/blog/what-you-need-to-know-about-getting-an-insurance-license.html",
+            "id": "b2-local-3",
+            "label": "Texas insurance licensing guide"
           }
         ]
       },
       "career_snapshot_primary_locale": {
-        "salary": {
-          "bls_table": [
-            {
-              "指标": "Mainland China pay definitions",
-              "数值": "No reliable figure currently available",
-              "说明": "A bounded search did not establish a reliable mapping."
-            },
-            {
-              "指标": "Mainland China pay definitions",
-              "数值": "No reliable figure currently available",
-              "说明": "A bounded search did not establish a reliable mapping."
-            },
-            {
-              "指标": "Mainland China pay definitions",
-              "数值": "No reliable figure currently available",
-              "说明": "A bounded search did not establish a reliable mapping."
-            }
-          ],
-          "china_ai_row": {
-            "$item": "insurance-sales-agents.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "insurance-sales-agents.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_edu_table": [
-            {
-              "学历段": "Insufficient evidence: no reliable mapping established (high school / secondary vocational school)",
-              "岗位方向": "Verify against organizational announcements",
-              "说明": "Do not use proxy figures."
-            },
-            {
-              "学历段": "Insufficient evidence: no reliable mapping established (junior college)",
-              "岗位方向": "Verify against organizational announcements",
-              "说明": "Do not use proxy figures."
-            },
-            {
-              "学历段": "Insufficient evidence: no reliable mapping established (bachelor's degree)",
-              "岗位方向": "Verify against organizational announcements",
-              "说明": "Do not use proxy figures."
-            },
-            {
-              "学历段": "Insufficient evidence: no reliable mapping established (other)",
-              "岗位方向": "Verify for the specific jurisdiction",
-              "说明": "Do not use proxy figures."
-            }
-          ],
-          "china_industry_table": [
-            {
-              "行业": "Finance (industry section)",
-              "需求": "No reliable figure currently available"
-            },
-            {
-              "行业": "Information transmission, software, and information technology services (industry section)",
-              "需求": "No reliable figure currently available"
-            },
-            {
-              "行业": "Other industries not listed separately",
-              "需求": "No reliable figure currently available"
-            }
-          ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "onet-isa",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "insurance-sales-agents.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "onet-isa",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "insurance-sales-agents.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_name_row": {
-            "$item": "insurance-sales-agents.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "A bounded search did not establish a reliable figure; this item is not a starting salary, take-home income, or individual quote.",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "bls-isa-ooh",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "insurance-sales-agents.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "bls-isa-ooh",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "insurance-sales-agents.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "Mainland China definitions are separate from those for the United States, global contexts, and specific employers; do not combine markets.",
-          "china_salary_table": [
-            {
-              "城市/区间": "Insufficient evidence: no reliable mapping established",
-              "月薪参考": "No reliable figure currently available"
-            },
-            {
-              "城市/区间": "Insufficient evidence: no reliable mapping established",
-              "月薪参考": "No reliable figure currently available"
-            },
-            {
-              "城市/区间": "Insufficient evidence: no reliable mapping established",
-              "月薪参考": "No reliable figure currently available"
-            }
-          ],
-          "china_soc_row": {
-            "$item": "insurance-sales-agents.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "bls-isa-ooh",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "insurance-sales-agents.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "bls-isa-ooh",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "insurance-sales-agents.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "ui": {
-            "ai_heading": "Boundaries for AI and pay judgments",
-            "driver_heading": "Influencing factors",
-            "official_heading": "Official statistical definitions",
-            "scenario_caption": "This scenario illustrates definitions only; it is not an individual quote.",
-            "scenario_heading": "Scenario reference",
-            "scenario_interpretation_label": "Explanation",
-            "scenario_role_label": "Job scope",
-            "scenario_value_label": "Reference value"
-          },
-          "us_growth": "Local definitions do not apply",
-          "us_median": "Local definitions do not apply"
-        }
+        "availability": "unavailable",
+        "reason_code": "source_locale_unavailable"
       },
       "career_snapshot_secondary_locale": {
-        "authority_sources": {
-          "$join": [
-            {
-              "$source": "source-pack-onet-localwages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "｜",
-            {
-              "$source": "source-pack-onet-localwages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-sales-agents.source-register.published.1"
-            }
-          ],
-          "separator": ""
-        },
+        "authority_sources": "Bureau of Labor Statistics OEWS | https://www.bls.gov/oes/tables.htm",
         "bls_table": [
           {
-            "指标": "Pay · 10th percentile",
-            "数值": "$37,330 per year",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "source-pack-onet-localwages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "insurance-sales-agents.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "source-pack-onet-localwages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "insurance-sales-agents.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Pay · 25th percentile",
-            "数值": "$46,870 per year",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "source-pack-onet-localwages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "insurance-sales-agents.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "source-pack-onet-localwages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "insurance-sales-agents.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Pay · Median",
+            "fact_ref": "b2-wage-0",
+            "指标": "National median",
             "数值": "$62,280 per year",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "source-pack-onet-localwages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "insurance-sales-agents.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "source-pack-onet-localwages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "insurance-sales-agents.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Pay · 75th percentile",
-            "数值": "$96,950 per year",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "source-pack-onet-localwages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "insurance-sales-agents.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "source-pack-onet-localwages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "insurance-sales-agents.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Pay · 90th percentile",
-            "数值": "$138,140 per year",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "source-pack-onet-localwages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "insurance-sales-agents.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "source-pack-onet-localwages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "insurance-sales-agents.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Employment · Size",
-            "数值": "572,600 people (2025, United States)",
-            "说明": "Overall employment projection for the precise U.S. occupation, not attributed to AI; does not represent a real-time recruitment sample or individual hiring probability."
-          },
-          {
-            "指标": "Employment · Growth",
-            "数值": "3%（2025—2035）",
-            "说明": "Overall employment projection for the precise U.S. occupation, not attributed to AI; does not represent a real-time recruitment sample or individual hiring probability."
-          },
-          {
-            "指标": "Employment · Openings",
-            "数值": "43,100 per year (2025—2035, including growth and replacement needs)",
-            "说明": "Overall employment projection for the precise U.S. occupation, not attributed to AI; does not represent a real-time recruitment sample or individual hiring probability."
+            "说明": "Insurance Sales Agents (SOC 41-3021)"
           }
         ],
-        "boundary": "The precise U.S. occupation and broader groups must be kept separate; statistical coverage follows source labels, and unavailable values are not zero.",
-        "direct_answer": {
-          "$item": "insurance-sales-agents.us-salary.career-snapshot-secondary-locale.2",
-          "block": "us-salary",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "type": "prose"
-        },
+        "boundary": "Compare base guarantees, commissions, renewal rights, lead expenses, and the employer's rules on chargebacks.",
+        "direct_answer": "May 2025 BLS OEWS puts the national median for Insurance Sales Agents (SOC 41-3021) at $62,280 per year. It covers wage and salary workers.",
         "factor_rows": [
           {
             "answer": "Verify for the specific jurisdiction.",
@@ -10239,13 +8988,8 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "type": "prose"
         },
-        "growth": "3% (2025—2035, overall employment projection, not attributed to AI)",
-        "heading": {
-          "$item": "insurance-sales-agents.us-salary.career-snapshot-secondary-locale.1",
-          "block": "us-salary",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "type": "prose"
-        },
+        "growth": "Check the employer and employment setting before comparing future job openings.",
+        "heading": "U.S. occupational wages, May 2025",
         "industry_heading": {
           "$item": "insurance-sales-agents.us-salary.career-snapshot-secondary-locale.5",
           "block": "us-salary",
@@ -10262,12 +9006,12 @@
           {
             "industry": "Direct insurance carriers (except life, health, and medical)",
             "median": "$63,810 per year",
-            "note": "2025 U.S. median annual wages for this occupation by industry; BLS OOH Pay subtable for the precise occupation; not an industry-wide employee average or individual quote."
+            "note": "Check the source and review status."
           },
           {
             "industry": "Insurance agencies and brokerages",
             "median": "$61,550 per year",
-            "note": "2025 U.S. median annual wages for this occupation by industry; BLS OOH Pay subtable for the precise occupation; not an industry-wide employee average or individual quote."
+            "note": "Check the source and review status."
           },
           {
             "industry": "Other industries not listed separately",
@@ -10300,7 +9044,7 @@
             "question": "Can markets be compared?"
           }
         ],
-        "median": "$62,280 per year (2025, precise U.S. occupation)",
+        "median": "$62,280 per year",
         "outlook_heading": "Employment outlook and openings",
         "outlook_period": "2025 base year / 2025—2035 projection; checked on 2026-10-11",
         "wage_column_labels": [
@@ -10317,31 +9061,26 @@
         },
         "wage_tiers": [
           {
-            "equivalent": "—",
-            "interpretation": "2025 U.S. national wage percentiles; not individual quotes or experience levels.",
-            "label": "Lower percentiles",
+            "equivalent": "National annual estimate",
+            "interpretation": "Ten percent earned below this level.",
+            "label": "10th percentile",
             "value": "$37,330 per year"
           },
           {
-            "equivalent": "—",
-            "interpretation": "2025 U.S. national wage percentiles; not individual quotes or experience levels.",
+            "equivalent": "National annual estimate",
+            "interpretation": "Half earned less and half more.",
             "label": "Median",
             "value": "$62,280 per year"
           },
           {
-            "equivalent": "—",
-            "interpretation": "2025 U.S. national wage percentiles; not individual quotes or experience levels.",
-            "label": "Higher percentiles",
+            "equivalent": "National annual estimate",
+            "interpretation": "Ten percent earned above this level.",
+            "label": "90th percentile",
             "value": "$138,140 per year"
           }
         ]
       },
-      "definition_block": {
-        "$item": "insurance-sales-agents.profile.definition-block.1",
-        "block": "profile",
-        "copy_key": "career.item.definition-block",
-        "type": "prose"
-      },
+      "definition_block": "Insurance agents explain available insurance products, gather information, and track applications and renewals.",
       "faq_block": {
         "items": {
           "$item": "insurance-sales-agents.sources.faq.1",
@@ -10351,45 +9090,19 @@
         }
       },
       "fermat_decision_card": {
-        "caveat": {
-          "$item": "insurance-sales-agents.quick-decision.fermat-decision-card.1",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "summary": {
-          "$item": "insurance-sales-agents.quick-decision.fermat-decision-card.2",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "title": "Who might suit insurance sales?"
+        "caveat": "Compare which lines, carriers, and business expenses come with a role.",
+        "summary": "Insurance sales includes follow-up and care in what is promised or recorded.",
+        "title": "Can you explain products and still keep the paperwork precise?"
       },
       "fit_decision_checklist": {
-        "boundary": "This is a work sample check, not a personality diagnosis or hiring conclusion.",
-        "how": {
-          "$item": "insurance-sales-agents.quick-decision.fermat-decision-card.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "insurance-sales-agents.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "boundary": "If commission-based work interests you, ask how renewals, service time, lead costs, and cancellations change what you take home.",
+        "how": "Read the application routing in the entry section and compare your notes with the worked answer.",
+        "suit": "A captive agent and an independent agent may work with different carrier options."
       },
       "hero": {
-        "h1": {
-          "$subject": "name"
-        },
-        "quick_answer": {
-          "$subject": "summary"
-        },
-        "title": {
-          "$subject": "name"
-        }
+        "h1": "Insurance Sales Agents",
+        "quick_answer": "Insurance sales includes follow-up and care in what is promised or recorded..",
+        "title": "Insurance Sales Agents"
       },
       "market_signal_card": {
         "context_links": [
@@ -10398,12 +9111,7 @@
             "label": "View market signals"
           }
         ],
-        "direct_answer": {
-          "$item": "insurance-sales-agents.market-signals.market-signal-card.2",
-          "block": "market-signals",
-          "copy_key": "career.item.market-signal-card",
-          "type": "prose"
-        },
+        "direct_answer": "Compare local agency hiring with captive carrier roles. How leads are obtained and how renewals are assigned can change the job.",
         "heading": {
           "$item": "insurance-sales-agents.market-signals.market-signal-card.1",
           "block": "market-signals",
@@ -10447,76 +9155,24 @@
         "schema_version": "career.outlook_transitions.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "bls-isa-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "id": "insurance-sales-agents.display.source.0",
-            "label": {
-              "$source": "bls-isa-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "scope": "The precise occupational scope of O*NET 41-3021.00; does not establish Chinese qualifications."
+            "href": "https://www.bls.gov/oes/tables.htm",
+            "id": "b2-local-0",
+            "label": "May 2025 BLS OEWS National Tables"
           },
           {
-            "href": {
-              "$source": "onet-isa",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "id": "insurance-sales-agents.display.source.1",
-            "label": {
-              "$source": "onet-isa",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "scope": "Examples of state licensing and product-line requirements; no state's requirements are presented as a nationwide standard."
+            "href": "https://www.onetonline.org/link/localwages/41-3021.00",
+            "id": "b2-local-1",
+            "label": "O*NET display of the BLS occupational wage row"
           },
           {
-            "href": {
-              "$source": "onet-isa-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "id": "insurance-sales-agents.display.source.2",
-            "label": {
-              "$source": "onet-isa-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "scope": "Sales capability levels and differentiated authorization under Chinese regulatory definitions; provides no wage figures."
+            "href": "https://www.insurance.ca.gov/0200-industry/0200-prod-licensing/",
+            "id": "b2-local-2",
+            "label": "California producer licensing"
           },
           {
-            "href": {
-              "$source": "source-pack-onet-custom",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "id": "insurance-sales-agents.display.source.3",
-            "label": {
-              "$source": "source-pack-onet-custom",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "scope": "General principles for AI use and consumer protection, not evidence of adoption rates or automation."
+            "href": "https://tdi.texas.gov/blog/what-you-need-to-know-about-getting-an-insurance-license.html",
+            "id": "b2-local-3",
+            "label": "Texas insurance licensing guide"
           }
         ],
         "transitions": [
@@ -10553,30 +9209,6 @@
             "target_slug": "management-analysts",
             "target_title": "Management Analysts",
             "transition_distance": "Moderate distance; consulting methods evidence needed"
-          },
-          {
-            "capability_gaps": "Job analysis and compensation system design",
-            "shared_capabilities": "Client needs communication, product term explanation, and information comparison",
-            "target_href": "/zh/career/jobs/compensation-benefits-and-job-analysis-specialists",
-            "target_slug": "compensation-benefits-and-job-analysis-specialists",
-            "target_title": "Compensation, Benefits, and Job Analysis Specialists",
-            "transition_distance": "Moderate distance; job analysis evidence needed"
-          },
-          {
-            "capability_gaps": "Credit assessment and debt repayment analysis",
-            "shared_capabilities": "Financial products and risk judgments",
-            "target_href": "/zh/career/jobs/credit-analysts",
-            "target_slug": "credit-analysts",
-            "target_title": "Credit Analysts",
-            "transition_distance": "Moderate distance; credit analysis evidence needed"
-          },
-          {
-            "capability_gaps": "Organizational financial planning and team management",
-            "shared_capabilities": "Client risk explanations, record maintenance, and communication",
-            "target_href": "/zh/career/jobs/financial-managers",
-            "target_slug": "financial-managers",
-            "target_title": "Financial Managers",
-            "transition_distance": "Greater distance; finance and governance evidence needed"
           }
         ]
       },
@@ -10601,103 +9233,88 @@
       "personality_fit_block": {
         "assessments": [
           {
-            "answer": {
-              "$item": "insurance-sales-agents.fit.riasec-fit-block.6",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "answer": "Try explaining a limit and an exclusion in everyday language.",
+            "cta_href": "/en/tests/holland-career-interest-test-riasec",
             "cta_label": "Start a career interest trial",
             "evidence_level": "Work samples",
             "id": "riasec",
             "label": "RIASEC",
             "question": "Check using work samples rather than substituting labels for judgment.",
             "signals": [
-              "Observable tasks",
-              "Process records"
+              "Client needs",
+              "Product explanation"
             ],
-            "watchout": "This cannot establish hiring, qualifications, or performance."
+            "watchout": "Consider the day-to-day work terms."
           },
           {
-            "answer": {
-              "$item": "insurance-sales-agents.fit.riasec-fit-block.7",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "answer": "Consider whether returning valid calls between appointments suits you.",
+            "cta_href": "/en/tests/holland-career-interest-test-riasec",
             "cta_label": "Start a career interest trial",
             "evidence_level": "Work samples",
             "id": "big-five",
             "label": "Big Five personality",
             "question": "Check using work samples rather than substituting labels for judgment.",
             "signals": [
-              "Observable tasks",
-              "Process records"
+              "Client needs",
+              "Product explanation"
             ],
-            "watchout": "This cannot establish hiring, qualifications, or performance."
+            "watchout": "Consider the day-to-day work terms."
           },
           {
-            "answer": {
-              "$item": "insurance-sales-agents.fit.riasec-fit-block.8",
-              "block": "fit",
-              "copy_key": "career.item.personality-fit-block",
-              "type": "prose"
-            },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "answer": "Notice how often you have to coordinate with a carrier.",
+            "cta_href": "/en/tests/holland-career-interest-test-riasec",
             "cta_label": "Start a career interest trial",
             "evidence_level": "Work samples",
             "id": "mbti",
             "label": "MBTI",
             "question": "Check using work samples rather than substituting labels for judgment.",
             "signals": [
-              "Observable tasks",
-              "Process records"
+              "Client needs",
+              "Product explanation"
             ],
-            "watchout": "This cannot establish hiring, qualifications, or performance."
+            "watchout": "Consider the day-to-day work terms."
           },
           {
-            "answer": "Continue checking against real tasks, responsibility boundaries, and reviewable deliverables.",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "answer": "Compare working in an agency with preparing your own prospect list.",
+            "cta_href": "/en/tests/holland-career-interest-test-riasec",
             "cta_label": "Start a career interest trial",
             "evidence_level": "Work samples",
             "id": "enneagram",
             "label": "Enneagram",
             "question": "Check using work samples rather than substituting labels for judgment.",
             "signals": [
-              "Observable tasks",
-              "Process records"
+              "Client needs",
+              "Product explanation"
             ],
-            "watchout": "This cannot establish hiring, qualifications, or performance."
+            "watchout": "Consider the day-to-day work terms."
           },
           {
-            "answer": "Continue checking against real tasks, responsibility boundaries, and reviewable deliverables.",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "answer": "Test whether a delayed commission would disrupt your budget.",
+            "cta_href": "/en/tests/holland-career-interest-test-riasec",
             "cta_label": "Start a career interest trial",
             "evidence_level": "Work samples",
             "id": "iq",
             "label": "Cognitive ability",
             "question": "Check using work samples rather than substituting labels for judgment.",
             "signals": [
-              "Observable tasks",
-              "Process records"
+              "Client needs",
+              "Product explanation"
             ],
-            "watchout": "This cannot establish hiring, qualifications, or performance."
+            "watchout": "Consider the day-to-day work terms."
           },
           {
-            "answer": "Continue checking against real tasks, responsibility boundaries, and reviewable deliverables.",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "answer": "Learn which client questions require a licensed producer.",
+            "cta_href": "/en/tests/holland-career-interest-test-riasec",
             "cta_label": "Start a career interest trial",
             "evidence_level": "Work samples",
             "id": "eq",
             "label": "Emotional ability",
             "question": "Check using work samples rather than substituting labels for judgment.",
             "signals": [
-              "Observable tasks",
-              "Process records"
+              "Client needs",
+              "Product explanation"
             ],
-            "watchout": "This cannot establish hiring, qualifications, or performance."
+            "watchout": "Consider the day-to-day work terms."
           }
         ],
         "boundary": "RIASEC, personality, and ability tools cannot replace qualification, medical, safety, or employer judgments.",
@@ -10727,16 +9344,6 @@
             "direction": "Applications and policy service",
             "fit_signals": "Willing to handle applications, modifications, renewals, and follow-ups.",
             "watchouts": "Materials and records must be complete and traceable."
-          },
-          {
-            "direction": "Claims entry points and coordination",
-            "fit_signals": "Willing to explain claims entry points and coordinate the claims process.",
-            "watchouts": "Do not promise claim payments beyond your authority."
-          },
-          {
-            "direction": "Compliance and records",
-            "fit_signals": "Willing to sell within authorization and registration scope and retain an audit trail.",
-            "watchouts": "Authorization and levels determine business scope."
           }
         ],
         "heading": {
@@ -10817,293 +9424,23 @@
         ],
         "source_links": [
           {
-            "href": {
-              "$source": "bls-isa-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "label": {
-              "$source": "bls-isa-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "usage": "Source scope and limitations"
+            "href": "https://www.bls.gov/oes/tables.htm",
+            "id": "b2-local-0",
+            "label": "May 2025 BLS OEWS National Tables"
           },
           {
-            "href": {
-              "$source": "ca-doi-producer",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "label": {
-              "$source": "ca-doi-producer",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "usage": "Source scope and limitations"
+            "href": "https://www.onetonline.org/link/localwages/41-3021.00",
+            "id": "b2-local-1",
+            "label": "O*NET display of the BLS occupational wage row"
           },
           {
-            "href": {
-              "$source": "naic-ai-bulletin",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "label": {
-              "$source": "naic-ai-bulletin",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "usage": "Source scope and limitations"
+            "href": "https://www.insurance.ca.gov/0200-industry/0200-prod-licensing/",
+            "id": "b2-local-2",
+            "label": "California producer licensing"
           },
           {
-            "href": {
-              "$source": "naic-producer-license",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "label": {
-              "$source": "naic-producer-license",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "usage": "Source scope and limitations"
-          },
-          {
-            "href": {
-              "$source": "nfra-agent-rule",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "label": {
-              "$source": "nfra-agent-rule",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "usage": "Source scope and limitations"
-          },
-          {
-            "href": {
-              "$source": "nfra-sales-conduct",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "label": {
-              "$source": "nfra-sales-conduct",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "usage": "Source scope and limitations"
-          },
-          {
-            "href": {
-              "$source": "nfra-suitability",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "label": {
-              "$source": "nfra-suitability",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "usage": "Source scope and limitations"
-          },
-          {
-            "href": {
-              "$source": "onet-isa",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-isa",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "usage": "Source scope and limitations"
-          },
-          {
-            "href": {
-              "$source": "onet-isa-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-isa-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "usage": "Source scope and limitations"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-custom",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-custom",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "usage": "Source scope and limitations"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "usage": "Source scope and limitations"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "usage": "Source scope and limitations"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "usage": "Source scope and limitations"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-localcert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-localcert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "usage": "Source scope and limitations"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-localtraining",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-localtraining",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "usage": "Source scope and limitations"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-localwages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-localwages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "usage": "Source scope and limitations"
-          },
-          {
-            "href": {
-              "$source": "source-pack-onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "label": {
-              "$source": "source-pack-onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-sales-agents.source-register.published.1"
-            },
-            "usage": "Source scope and limitations"
+            "href": "https://www.insurance.ca.gov/0200-industry/0050-renew-license/0200-requirements/",
+            "label": "Producer Types and Requirements"
           }
         ]
       },
@@ -11155,17 +9492,12 @@
             "item": "insurance-sales-agents.source-register.published.1"
           }
         },
-        "note": "Author check on 2026-10-11 | O*NET 41-3021.00 provides occupational task and preparation context. The national wage page's 2025 percentiles are $37,330 / 46,870 / 62,280 / 96,950 / 138,140 per year; employment uses a 2025 base year and 2025—2035 projections. NBS Tables 2 / 5 support only average annual wages for China's financial industry, not this occupation. AI analysis is task-level editorial judgment. The shared registry, Hero, and FAQ retain their original definitions; no claim of page-wide consistency is made. The BLS OOH Pay industry subtable for the precise occupation was checked before handover: https://www.bls.gov/ooh/sales/insurance-sales-agents.htm; the U.S. pay industry rows have been updated."
+        "note": "Check the review owner and disposition."
       },
-      "work_context_block": {
-        "$item": "insurance-sales-agents.profile.work-context-block.5",
-        "block": "profile",
-        "copy_key": "career.item.work-context-block",
-        "type": "prose"
-      }
+      "work_context_block": "Documents, organizations, and terms: NAIC, NIPR, producer license, lines of authority, carrier appointment, insurance disclosure, policy illustration, renewal commission."
     },
     "contract_version": "career.detail.display.v1",
-    "locale": "zh-CN",
+    "locale": "en",
     "native_items": [
       {
         "block": "source-register",
@@ -11173,12 +9505,26 @@
         "id": "insurance-sales-agents.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "insurance-sales-agents.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "insurance-sales-agents.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/en/career/jobs/insurance-sales-agents",
     "section_titles": {
       "ai-impact": "AI Impact Score",
-      "china-salary": "Mainland China pay",
+      "china-salary": "Check the review owner and disposition.",
       "direction-comparison": "Comparison with neighboring occupations",
       "fit": "Fit signals",
       "market-signals": "Market signals",
@@ -11265,6 +9611,19 @@
         "source_refs": [
           "source-fermatmind-ai-rubric"
         ]
+      },
+      {
+        "derivation": null,
+        "display_value": "$62,280 per year",
+        "fact_id": "b2-wage-0",
+        "market": "United States",
+        "measure": "Median occupational wage",
+        "occupation_scope": "Insurance Sales Agents (SOC 41-3021)",
+        "period": "May 2025",
+        "source_refs": [
+          "b2-local-0",
+          "b2-local-1"
+        ]
       }
     ]
   },
@@ -11276,16 +9635,16 @@
       "label": "AI Impact Score"
     },
     "badges": [
-      "Insurance Sales Representatives · Authorization, Explanation, and Sales Compliance Boundaries",
-      "Source scope · Statistical definitions · Human review",
-      "Mainland China wage figures withheld within evidence boundaries"
+      "United States",
+      "May 2025 occupational wages",
+      "Paper work sample"
     ],
     "metrics": [
       {
         "availability": "available",
-        "fact_ref": "isa-us-wage-median-2025",
+        "fact_ref": "b2-wage-0",
         "key": "us_pay",
-        "label": "U.S. median annual pay (2025, precise occupational category)"
+        "label": "U.S. wage median, May 2025"
       },
       {
         "availability": "available",
@@ -11309,7 +9668,7 @@
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "Mainland China national wage figures (not established; withheld within evidence boundaries)"
+        "label": "U.S. wage reference"
       }
     ]
   },
@@ -11317,17 +9676,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "See how insurance agents communicate policy options, prepare for sales roles and differ from underwriters and claims staff."
+      "text": "Compare U.S. insurance sales settings, learn how state producer licenses and carrier appointments differ, and review a sample policy document checklist."
     },
     "title": {
       "availability": "available",
-      "text": "Insurance Sales Agent: Client Needs, Policies and Service"
+      "text": "Insurance Sales Agent Careers: Lines, Licensing, and Pay"
     }
   },
-  "source_content_sha256": "9cf4ae6dd7bc6ea47af407a40ef57fc73844e991fb13c65962791fe450a0be43",
+  "source_content_sha256": "7ab48aca5c11d160a1121caa1c0d4d0307aafd7d95b893abfafc6f4bf30845f3",
   "subject": {
     "canonical_slug": "insurance-sales-agents",
-    "name": "Insurance Sales Agent",
-    "summary": "Insurance sales agents discuss client needs, explain policy options and limitations, and help with applications or renewals within their authorization. Pay arrangements and licensing rules vary by location and employer."
+    "name": "Insurance Sales Agents",
+    "summary": "Insurance agents explain available insurance products, gather information, and track applications and renewals. A captive agent and an independent agent may work with different carrier options."
   }
 }

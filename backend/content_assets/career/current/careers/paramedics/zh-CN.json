@@ -5,6 +5,12 @@
       "fact:adjacent-boundary": {
         "status": "mapped"
       },
+      "fact:b2-wage-0": {
+        "status": "pending_mapping"
+      },
+      "fact:b2-wage-1": {
+        "status": "pending_mapping"
+      },
       "fact:china-health-nonprivate-2025": {
         "status": "pending_mapping"
       },
@@ -74,18 +80,6 @@
       "item:paramedics.ai-impact.ai-impact-table.8": {
         "status": "pending_mapping"
       },
-      "item:paramedics.china-salary.career-snapshot-primary-locale.1": {
-        "status": "mapped"
-      },
-      "item:paramedics.china-salary.career-snapshot-primary-locale.2": {
-        "status": "pending_mapping"
-      },
-      "item:paramedics.china-salary.career-snapshot-primary-locale.3": {
-        "status": "pending_mapping"
-      },
-      "item:paramedics.china-salary.career-snapshot-primary-locale.4": {
-        "status": "pending_mapping"
-      },
       "item:paramedics.direction-comparison.adjacent-career-comparison-table.1": {
         "status": "mapped"
       },
@@ -146,40 +140,10 @@
       "item:paramedics.path.career-path-block.9": {
         "status": "mapped"
       },
-      "item:paramedics.path.credential-decision.12": {
-        "status": "mapped"
-      },
-      "item:paramedics.path.entry-role-comparison.10": {
-        "status": "mapped"
-      },
-      "item:paramedics.path.interview-probation.11": {
-        "status": "mapped"
-      },
-      "item:paramedics.path.recruitment-sample.1": {
+      "item:paramedics.path.entry-work-sample-data.1": {
         "status": "pending_mapping"
       },
-      "item:paramedics.path.recruitment-sample.2": {
-        "status": "pending_mapping"
-      },
-      "item:paramedics.path.recruitment-sample.3": {
-        "status": "pending_mapping"
-      },
-      "item:paramedics.path.recruitment-sample.4": {
-        "status": "pending_mapping"
-      },
-      "item:paramedics.path.recruitment-sample.5": {
-        "status": "pending_mapping"
-      },
-      "item:paramedics.path.recruitment-sample.6": {
-        "status": "pending_mapping"
-      },
-      "item:paramedics.path.recruitment-sample.7": {
-        "status": "pending_mapping"
-      },
-      "item:paramedics.path.recruitment-sample.8": {
-        "status": "pending_mapping"
-      },
-      "item:paramedics.path.work-sample-draft-20261110.1": {
+      "item:paramedics.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
       "item:paramedics.profile.definition-block.1": {
@@ -203,20 +167,8 @@
       "item:paramedics.profile.definition-block.7": {
         "status": "pending_mapping"
       },
-      "item:paramedics.profile.definition-block.8": {
-        "status": "pending_mapping"
-      },
       "item:paramedics.quick-decision.fermat-decision-card.1": {
         "status": "mapped"
-      },
-      "item:paramedics.quick-decision.fermat-decision-card.2": {
-        "status": "pending_mapping"
-      },
-      "item:paramedics.quick-decision.fermat-decision-card.3": {
-        "status": "mapped"
-      },
-      "item:paramedics.quick-decision.fermat-decision-card.4": {
-        "status": "pending_mapping"
       },
       "item:paramedics.risk.career-risk-cards.1": {
         "status": "mapped"
@@ -240,18 +192,12 @@
         "status": "pending_mapping"
       },
       "item:paramedics.sources.faq-block.1": {
-        "status": "mapped"
-      },
-      "item:paramedics.us-salary.career-snapshot-secondary-locale.1": {
-        "status": "mapped"
+        "status": "pending_mapping"
       },
       "item:paramedics.us-salary.career-snapshot-secondary-locale.2": {
         "status": "pending_mapping"
       },
       "item:paramedics.us-salary.career-snapshot-secondary-locale.3": {
-        "status": "pending_mapping"
-      },
-      "item:paramedics.us-salary.career-snapshot-secondary-locale.4": {
         "status": "pending_mapping"
       },
       "item:paramedics.us-salary.career-snapshot-secondary-locale.5": {
@@ -3578,16 +3524,8 @@
         "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.01.explanation": {
-        "ref": {
-          "id": "paramedics.china-salary.career-snapshot-primary-locale.1",
-          "path": [
-            "data",
-            "paragraphs",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.01.headers.explanation": {
         "ref": null,
@@ -3670,18 +3608,8 @@
         "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.03.metric": {
-        "ref": {
-          "path": [
-            "components",
-            "career_snapshot_primary_locale",
-            "salary",
-            "bls_table",
-            2,
-            "指标"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.03.value": {
         "ref": null,
@@ -4068,16 +3996,8 @@
         "status": "unfilled"
       },
       "career_snapshot_secondary_locale.authority_sources.sources.01.href": {
-        "ref": {
-          "id": "paramedics.us-salary.career-snapshot-secondary-locale.1",
-          "path": [
-            "data",
-            "paragraphs",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_snapshot_secondary_locale.authority_sources.sources.01.label": {
         "ref": null,
@@ -4730,550 +4650,172 @@
         "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.01.audience": {
-        "ref": {
-          "id": "paramedics.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            0,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.01.conditions": {
-        "ref": {
-          "id": "paramedics.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            0,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.01.credential": {
-        "ref": {
-          "id": "paramedics.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            0,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.01.investment": {
-        "ref": {
-          "id": "paramedics.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            0,
-            5
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.01.job_value": {
-        "ref": {
-          "id": "paramedics.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            0,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.01.limitation": {
-        "ref": {
-          "id": "paramedics.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            0,
-            6
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.01.universal_entry_requirement": {
-        "ref": {
-          "id": "paramedics.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            0,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.02.audience": {
-        "ref": {
-          "id": "paramedics.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            1,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.02.conditions": {
-        "ref": {
-          "id": "paramedics.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            1,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.02.credential": {
-        "ref": {
-          "id": "paramedics.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            1,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.02.investment": {
-        "ref": {
-          "id": "paramedics.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            1,
-            5
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.02.job_value": {
-        "ref": {
-          "id": "paramedics.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            1,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.02.limitation": {
-        "ref": {
-          "id": "paramedics.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            1,
-            6
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.02.universal_entry_requirement": {
-        "ref": {
-          "id": "paramedics.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            1,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.03.audience": {
-        "ref": {
-          "id": "paramedics.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            2,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.03.conditions": {
-        "ref": {
-          "id": "paramedics.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            2,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.03.credential": {
-        "ref": {
-          "id": "paramedics.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            2,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.03.investment": {
-        "ref": {
-          "id": "paramedics.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            2,
-            5
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.03.job_value": {
-        "ref": {
-          "id": "paramedics.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            2,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.03.limitation": {
-        "ref": {
-          "id": "paramedics.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            2,
-            6
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.03.universal_entry_requirement": {
-        "ref": {
-          "id": "paramedics.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            2,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.04.audience": {
-        "ref": {
-          "id": "paramedics.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            3,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.04.conditions": {
-        "ref": {
-          "id": "paramedics.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            3,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.04.credential": {
-        "ref": {
-          "id": "paramedics.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            3,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.04.investment": {
-        "ref": {
-          "id": "paramedics.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            3,
-            5
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.04.job_value": {
-        "ref": {
-          "id": "paramedics.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            3,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.04.limitation": {
-        "ref": {
-          "id": "paramedics.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            3,
-            6
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.04.universal_entry_requirement": {
-        "ref": {
-          "id": "paramedics.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            3,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.05.audience": {
-        "ref": {
-          "id": "paramedics.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            4,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.05.conditions": {
-        "ref": {
-          "id": "paramedics.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            4,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.05.credential": {
-        "ref": {
-          "id": "paramedics.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            4,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.05.investment": {
-        "ref": {
-          "id": "paramedics.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            4,
-            5
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.05.job_value": {
-        "ref": {
-          "id": "paramedics.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            4,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.05.limitation": {
-        "ref": {
-          "id": "paramedics.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            4,
-            6
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.05.universal_entry_requirement": {
-        "ref": {
-          "id": "paramedics.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            4,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.06.audience": {
-        "ref": {
-          "id": "paramedics.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            5,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.06.conditions": {
-        "ref": {
-          "id": "paramedics.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            5,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.06.credential": {
-        "ref": {
-          "id": "paramedics.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            5,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.06.investment": {
-        "ref": {
-          "id": "paramedics.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            5,
-            5
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.06.job_value": {
-        "ref": {
-          "id": "paramedics.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            5,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.06.limitation": {
-        "ref": {
-          "id": "paramedics.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            5,
-            6
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.06.universal_entry_requirement": {
-        "ref": {
-          "id": "paramedics.path.credential-decision.12",
-          "path": [
-            "data",
-            "rows",
-            5,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.title": {
         "ref": null,
@@ -5372,329 +4914,104 @@
         "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.01.distinction": {
-        "ref": {
-          "id": "paramedics.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            0,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.01.employer_evidence": {
-        "ref": {
-          "id": "paramedics.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            0,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.01.initial_tasks": {
-        "ref": {
-          "id": "paramedics.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            0,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.01.no_experience_proof": {
-        "ref": {
-          "id": "paramedics.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            0,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.01.role": {
-        "ref": {
-          "id": "paramedics.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            0,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.02.distinction": {
-        "ref": {
-          "id": "paramedics.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            1,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.02.employer_evidence": {
-        "ref": {
-          "id": "paramedics.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            1,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.02.initial_tasks": {
-        "ref": {
-          "id": "paramedics.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            1,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.02.no_experience_proof": {
-        "ref": {
-          "id": "paramedics.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            1,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.02.role": {
-        "ref": {
-          "id": "paramedics.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            1,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.03.distinction": {
-        "ref": {
-          "id": "paramedics.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            2,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.03.employer_evidence": {
-        "ref": {
-          "id": "paramedics.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            2,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.03.initial_tasks": {
-        "ref": {
-          "id": "paramedics.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            2,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.03.no_experience_proof": {
-        "ref": {
-          "id": "paramedics.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            2,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.03.role": {
-        "ref": {
-          "id": "paramedics.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            2,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.04.distinction": {
-        "ref": {
-          "id": "paramedics.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            3,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.04.employer_evidence": {
-        "ref": {
-          "id": "paramedics.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            3,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.04.initial_tasks": {
-        "ref": {
-          "id": "paramedics.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            3,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.04.no_experience_proof": {
-        "ref": {
-          "id": "paramedics.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            3,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.04.role": {
-        "ref": {
-          "id": "paramedics.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            3,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.05.distinction": {
-        "ref": {
-          "id": "paramedics.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            4,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.05.employer_evidence": {
-        "ref": {
-          "id": "paramedics.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            4,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.05.initial_tasks": {
-        "ref": {
-          "id": "paramedics.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            4,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.05.no_experience_proof": {
-        "ref": {
-          "id": "paramedics.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            4,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.05.role": {
-        "ref": {
-          "id": "paramedics.path.entry-role-comparison.10",
-          "path": [
-            "data",
-            "rows",
-            4,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.title": {
         "ref": null,
@@ -5765,212 +5082,68 @@
         "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.01.boundary": {
-        "ref": {
-          "id": "paramedics.path.interview-probation.11",
-          "path": [
-            "data",
-            "rows",
-            0,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.01.observed_evidence": {
-        "ref": {
-          "id": "paramedics.path.interview-probation.11",
-          "path": [
-            "data",
-            "rows",
-            0,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.01.possible_check": {
-        "ref": {
-          "id": "paramedics.path.interview-probation.11",
-          "path": [
-            "data",
-            "rows",
-            0,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.01.stage": {
-        "ref": {
-          "id": "paramedics.path.interview-probation.11",
-          "path": [
-            "data",
-            "rows",
-            0,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.02.boundary": {
-        "ref": {
-          "id": "paramedics.path.interview-probation.11",
-          "path": [
-            "data",
-            "rows",
-            1,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.02.observed_evidence": {
-        "ref": {
-          "id": "paramedics.path.interview-probation.11",
-          "path": [
-            "data",
-            "rows",
-            1,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.02.possible_check": {
-        "ref": {
-          "id": "paramedics.path.interview-probation.11",
-          "path": [
-            "data",
-            "rows",
-            1,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.02.stage": {
-        "ref": {
-          "id": "paramedics.path.interview-probation.11",
-          "path": [
-            "data",
-            "rows",
-            1,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.03.boundary": {
-        "ref": {
-          "id": "paramedics.path.interview-probation.11",
-          "path": [
-            "data",
-            "rows",
-            2,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.03.observed_evidence": {
-        "ref": {
-          "id": "paramedics.path.interview-probation.11",
-          "path": [
-            "data",
-            "rows",
-            2,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.03.possible_check": {
-        "ref": {
-          "id": "paramedics.path.interview-probation.11",
-          "path": [
-            "data",
-            "rows",
-            2,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.03.stage": {
-        "ref": {
-          "id": "paramedics.path.interview-probation.11",
-          "path": [
-            "data",
-            "rows",
-            2,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.04.boundary": {
-        "ref": {
-          "id": "paramedics.path.interview-probation.11",
-          "path": [
-            "data",
-            "rows",
-            3,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.04.observed_evidence": {
-        "ref": {
-          "id": "paramedics.path.interview-probation.11",
-          "path": [
-            "data",
-            "rows",
-            3,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.04.possible_check": {
-        "ref": {
-          "id": "paramedics.path.interview-probation.11",
-          "path": [
-            "data",
-            "rows",
-            3,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.04.stage": {
-        "ref": {
-          "id": "paramedics.path.interview-probation.11",
-          "path": [
-            "data",
-            "rows",
-            3,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.title": {
         "ref": null,
@@ -6352,16 +5525,8 @@
         "status": "mapped"
       },
       "fit_decision_checklist.boundary": {
-        "ref": {
-          "id": "paramedics.quick-decision.fermat-decision-card.3",
-          "path": [
-            "data",
-            "paragraphs",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "fit_decision_checklist.how": {
         "ref": null,
@@ -11286,7 +10451,7 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "证据不足：中国全国同口径Paramedic工资分布未取得。本职业在院前现场评估伤病、实施获授权的基础或高级急救并转运交接；药物、静脉和高级生命支持依所在地执照、医疗指导和机构协议。中国院前急救医师、护士与医疗救护员权限须分别核；行业均值不能证明资格。"
+              "口径说明：中国全国同口径Paramedic工资分布未取得。本职业在院前现场评估伤病、实施获授权的基础或高级急救并转运交接；药物、静脉和高级生命支持依所在地执照、医疗指导和机构协议。中国院前急救医师、护士与医疗救护员权限须分别核；行业均值不能证明资格。"
             ]
           },
           "id": "paramedics.quick-decision.fermat-decision-card.1",
@@ -11295,48 +10460,6 @@
             "nremt-certification",
             "nhc-prehospital",
             "nbs-reference-2025"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "适合能在压力下按协议评估、记录生命体征、与团队沟通并及时升级的人。"
-            ]
-          },
-          "id": "paramedics.quick-decision.fermat-decision-card.2",
-          "source_refs": [
-            "source-pack-onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "若不能承受夜班、感染暴露和高后果现场，或希望凭证书越权实施治疗，应谨慎选择。"
-            ]
-          },
-          "id": "paramedics.quick-decision.fermat-decision-card.3",
-          "source_refs": [
-            "source-pack-onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "先用公开教学材料和模拟场景学习评估与交接；真实患者处置只能在规定培训、执照和医疗指导内进行。"
-            ]
-          },
-          "id": "paramedics.quick-decision.fermat-decision-card.4",
-          "source_refs": [
-            "source-pack-onet-details"
           ],
           "type": "prose"
         }
@@ -11442,20 +10565,6 @@
             ]
           },
           "id": "paramedics.profile.definition-block.7",
-          "source_refs": [
-            "source-pack-onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.definition-block",
-          "data": {
-            "paragraphs": [
-              "O*NET 记录感染暴露、长工时、户外天气与严重错误后果；现场安全和感染控制不可省略。"
-            ]
-          },
-          "id": "paramedics.profile.definition-block.8",
           "source_refs": [
             "source-pack-onet-details"
           ],
@@ -11670,72 +10779,11 @@
       ]
     },
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.china-salary",
       "id": "china-salary",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "证据不足：中国大陆未取得与美国 O*NET 29-2043.00 一一对应的全国职业工资分布。"
-            ]
-          },
-          "id": "paramedics.china-salary.career-snapshot-primary-locale.1",
-          "source_refs": [
-            "nbs-reference-2025",
-            "nhc-prehospital"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "美国 Paramedic 与中国急救岗位的培训、资格和工作范围不能直接等同。"
-            ]
-          },
-          "id": "paramedics.china-salary.career-snapshot-primary-locale.2",
-          "source_refs": [
-            "nbs-reference-2025",
-            "nhc-prehospital"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "中国医疗卫生行业工资或美国工资不是本职业在中国的个人薪资。"
-            ]
-          },
-          "id": "paramedics.china-salary.career-snapshot-primary-locale.3",
-          "source_refs": [
-            "nbs-reference-2025",
-            "nhc-prehospital"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "比较中国岗位须核医院或急救中心、城市、编制合同、班次和当地资格。"
-            ]
-          },
-          "id": "paramedics.china-salary.career-snapshot-primary-locale.4",
-          "source_refs": [
-            "nbs-reference-2025",
-            "nhc-prehospital"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -11743,20 +10791,6 @@
       "copy_key": "career.block.us-salary",
       "id": "us-salary",
       "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "data": {
-            "paragraphs": [
-              "美国 O*NET 29-2043.00 的 2025 年中位时薪 29.13 美元、年薪 60,600 美元。"
-            ]
-          },
-          "id": "paramedics.us-salary.career-snapshot-secondary-locale.1",
-          "source_refs": [
-            "source-pack-onet-localwages"
-          ],
-          "type": "prose"
-        },
         {
           "availability": "available",
           "copy_key": "career.item.career-snapshot-secondary-locale",
@@ -11780,20 +10814,6 @@
             ]
           },
           "id": "paramedics.us-salary.career-snapshot-secondary-locale.3",
-          "source_refs": [
-            "source-pack-onet-localwages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "data": {
-            "paragraphs": [
-              "2025美国29-2043第10/25/50/75/90年薪阈值44,230/49,660/60,600/73,470/84,850美元，时薪21.27/23.88/29.13/35.32/40.80美元；分位不是资历阶段、起薪或个人收入保证。"
-            ]
-          },
-          "id": "paramedics.us-salary.career-snapshot-secondary-locale.4",
           "source_refs": [
             "source-pack-onet-localwages"
           ],
@@ -12042,134 +11062,6 @@
       "items": [
         {
           "availability": "available",
-          "copy_key": "career.item.recruitment-sample",
-          "data": {
-            "paragraphs": [
-              "先用公开教学资料了解 EMS 等级与职责，不能以桌面练习替代临床培训。"
-            ]
-          },
-          "id": "paramedics.path.recruitment-sample.1",
-          "source_refs": [
-            "source-pack-onet-summary",
-            "editorial-guidance",
-            "nremt-certification"
-          ],
-          "type": "notice"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.recruitment-sample",
-          "data": {
-            "paragraphs": [
-              "核所在地 Paramedic 培训、执照、认证和服务机构聘用要求。"
-            ]
-          },
-          "id": "paramedics.path.recruitment-sample.2",
-          "source_refs": [
-            "source-pack-onet-summary",
-            "editorial-guidance",
-            "nremt-certification"
-          ],
-          "type": "notice"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.recruitment-sample",
-          "data": {
-            "paragraphs": [
-              "练模拟现场安全、初评和生命体征记录。"
-            ]
-          },
-          "id": "paramedics.path.recruitment-sample.3",
-          "source_refs": [
-            "source-pack-onet-summary",
-            "editorial-guidance",
-            "nremt-certification"
-          ],
-          "type": "notice"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.recruitment-sample",
-          "data": {
-            "paragraphs": [
-              "用教学案例整理患者评估与处置时间线。"
-            ]
-          },
-          "id": "paramedics.path.recruitment-sample.4",
-          "source_refs": [
-            "source-pack-onet-summary",
-            "editorial-guidance",
-            "nremt-certification"
-          ],
-          "type": "notice"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.recruitment-sample",
-          "data": {
-            "paragraphs": [
-              "模拟向接收机构做结构化交接。"
-            ]
-          },
-          "id": "paramedics.path.recruitment-sample.5",
-          "source_refs": [
-            "source-pack-onet-summary",
-            "editorial-guidance",
-            "nremt-certification"
-          ],
-          "type": "notice"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.recruitment-sample",
-          "data": {
-            "paragraphs": [
-              "面试说明感染控制、设备点检、用药双核和升级路径。"
-            ]
-          },
-          "id": "paramedics.path.recruitment-sample.6",
-          "source_refs": [
-            "source-pack-onet-summary",
-            "editorial-guidance",
-            "nremt-certification"
-          ],
-          "type": "notice"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.recruitment-sample",
-          "data": {
-            "paragraphs": [
-              "七日练习只在模拟环境完成评估、沟通与交接。"
-            ]
-          },
-          "id": "paramedics.path.recruitment-sample.7",
-          "source_refs": [
-            "source-pack-onet-summary",
-            "editorial-guidance",
-            "nremt-certification"
-          ],
-          "type": "notice"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.recruitment-sample",
-          "data": {
-            "paragraphs": [
-              "真实患者、药物、静脉与高级生命支持须在执照、协议和医疗指导内。"
-            ]
-          },
-          "id": "paramedics.path.recruitment-sample.8",
-          "source_refs": [
-            "source-pack-onet-summary",
-            "editorial-guidance",
-            "nremt-certification"
-          ],
-          "type": "notice"
-        },
-        {
-          "availability": "available",
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
@@ -12186,197 +11078,39 @@
         },
         {
           "availability": "available",
-          "copy_key": "career.item.entry-role-comparison",
+          "copy_key": "career.item.entry-work-sample-data",
           "data": {
-            "column_keys": [
-              "career.column.stage",
-              "career.column.task",
-              "career.column.boundary",
-              "career.column.evidence",
-              "career.column.next"
-            ],
-            "rows": [
-              [
-                "职业探索",
-                "认识 EMS 等级",
-                "不触碰真实患者",
-                "模拟评估记录",
-                "核培训"
-              ],
-              [
-                "培训阶段",
-                "模拟评估与生命支持",
-                "按课程监督",
-                "技能考核",
-                "核执照"
-              ],
-              [
-                "初级执业",
-                "接警评估与转运",
-                "按州执照和协议",
-                "处置与交接记录",
-                "持续训练"
-              ],
-              [
-                "团队协同",
-                "复杂现场和医疗指导",
-                "超范围立即升级",
-                "复盘与质量记录",
-                "专项能力"
-              ],
-              [
-                "资深发展",
-                "带教与质量协同",
-                "不得超越医疗权限",
-                "持续教育与审查",
-                "团队管理"
-              ]
+            "entries": [
+              {
+                "id": "materials",
+                "values": [
+                  "题目资料",
+                  "交班表有 4 栏。监护时间和转运编号已录入，药品签收未签，接收急诊人员未填。题设只核对记录。"
+                ]
+              },
+              {
+                "id": "task",
+                "values": [
+                  "任务",
+                  "指出两栏缺口并写交接状态，不提供处置意见。"
+                ]
+              }
             ]
           },
-          "id": "paramedics.path.entry-role-comparison.10",
-          "source_refs": [
-            "source-pack-onet-summary",
-            "editorial-guidance",
-            "nremt-certification"
-          ],
-          "type": "table"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.interview-probation",
-          "data": {
-            "column_keys": [
-              "career.column.scenario",
-              "career.column.action",
-              "career.column.review",
-              "career.column.evidence"
-            ],
-            "rows": [
-              [
-                "现场不安全",
-                "先隔离并请求支援",
-                "核派遣和现场指挥",
-                "事件记录"
-              ],
-              [
-                "患者恶化",
-                "复评并按协议升级",
-                "核生命体征和医疗指导",
-                "时间线与处置"
-              ],
-              [
-                "药物异常",
-                "暂停并双核",
-                "核患者剂量途径",
-                "用药和报告"
-              ],
-              [
-                "转运交接缺失",
-                "补齐并确认接收",
-                "核病情与干预",
-                "交接回执"
-              ]
-            ]
-          },
-          "id": "paramedics.path.interview-probation.11",
-          "source_refs": [
-            "source-pack-onet-summary",
-            "editorial-guidance",
-            "nremt-certification"
-          ],
-          "type": "table"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.credential-decision",
-          "data": {
-            "column_keys": [
-              "career.column.state",
-              "career.column.proof",
-              "career.column.authority",
-              "career.column.condition",
-              "career.column.gap",
-              "career.column.owner",
-              "career.column.next"
-            ],
-            "rows": [
-              [
-                "基础教育",
-                "急救知识与模拟技能",
-                "培训机构",
-                "完成课程",
-                "真实执业待授权",
-                "带教人员",
-                "核考试"
-              ],
-              [
-                "国家认证",
-                "能力评估",
-                "认证机构",
-                "按地区要求",
-                "认证不自动等于执照",
-                "州机构",
-                "申请许可"
-              ],
-              [
-                "州或地区执照",
-                "法定执业范围",
-                "监管机关",
-                "保持有效",
-                "范围因地而异",
-                "监管机关",
-                "核规则"
-              ],
-              [
-                "机构授权",
-                "具体协议和设备",
-                "医疗指导与雇主",
-                "按协议训练",
-                "新增技能另核",
-                "医疗主任",
-                "监督使用"
-              ],
-              [
-                "现场处置",
-                "患者评估与转运",
-                "获授权人员",
-                "按当前协议",
-                "超范围升级",
-                "医疗指导",
-                "记录结果"
-              ],
-              [
-                "持续教育",
-                "复训和质量审查",
-                "雇主与监管",
-                "保持资格",
-                "失效须停用权限",
-                "负责人员",
-                "更新记录"
-              ]
-            ]
-          },
-          "id": "paramedics.path.credential-decision.12",
-          "source_refs": [
-            "source-pack-onet-summary",
-            "editorial-guidance",
-            "nremt-certification"
-          ],
-          "type": "table"
+          "id": "paramedics.path.entry-work-sample-data.1",
+          "title": "纸面题：监护交班记录",
+          "type": "cards"
         },
         {
           "availability": "available",
           "copy_key": "career.item.entry-work-sample-data",
           "data": {
             "paragraphs": [
-              "只看虚构记录。接车记录和转运单对同一事件给出不同时间。保留两个原始值，注明各自来源并写给接收团队。"
+              "药品签收请原经手人补核，接收人由急诊交接窗口确认。两栏均待补，保留原记录及上报时间。"
             ]
           },
-          "id": "paramedics.path.work-sample-draft-20261110.1",
-          "source_refs": [
-            "source-pack-onet-details"
-          ],
-          "title": "整理院前交接时间线",
+          "id": "paramedics.path.entry-work-sample-data.2",
+          "title": "纸面样答",
           "type": "notice"
         }
       ]
@@ -12392,7 +11126,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "美国 O*NET 29-2043.00 的 2024—2034 年预计增长 5%—6%，是美国全国职业预测。这是历史周期；当前BLS精确29-2043在2025就业102,200人、2035预计108,000人；2025—2035总体增长5.7%、净增5,800人，年均4,300空缺含人员替补。OOH图表6%是整数舍入；不是AI采用、替代或个人失业概率，也不外推中国需求。"
+              "相關判斷依本頁前述的工作與交接情境。"
             ]
           },
           "id": "paramedics.market-signals.market-signal-card.1",
@@ -12473,22 +11207,16 @@
           "data": {
             "entries": [
               {
-                "answer": "在急救体系内评估伤病并按授权实施基础或高级院前急救、监测和转运交接。",
+                "answer": "中国大陆120急救由机构组织，医师负责诊疗判断，护士和医疗救护员等按职责协作。高级救护相关工作可包含监护记录、器材和药品登记复核以及急诊交接。",
                 "id": "paramedics.faq.1",
-                "question": "Paramedic 做什么？",
-                "question_key": "career.faq.paramedics.1",
-                "source_refs": [
-                  "source-pack-onet-details"
-                ]
+                "question": "一天的工作会交付哪些记录？",
+                "question_key": "career.faq.paramedics.1"
               },
               {
-                "answer": "两者是不同 EMS 级别；Paramedic 的训练通常包含更高级处置，具体范围由当地规则确定。",
+                "answer": "写明编号、时间、未完成项目和接手人。",
                 "id": "paramedics.faq.2",
-                "question": "与 EMT 有什么区别？",
-                "question_key": "career.faq.paramedics.2",
-                "source_refs": [
-                  "bls-ooh-emts-paramedics"
-                ]
+                "question": "交接单里要保留哪些信息？",
+                "question_key": "career.faq.paramedics.2"
               },
               {
                 "answer": "不能；认证、州或地区执照、服务机构授权和医疗指导须分别核对。",
@@ -12519,7 +11247,7 @@
                 ]
               },
               {
-                "answer": "证据不足：与美国29-2043一一对应的中国全国工资分布未取得。国家统计局2025卫生和社会工作城镇非私营单位税前年均146,266元、私营单位75,631元。两者是不同雇主人口的全岗位行业均值，非工资上下限、Paramedic精确工资或起薪；仅实际归入该行业的急救中心、医院等法人雇主作背景。消防救援、运输等其他行业不得直接套用。调查城镇5人及以上法人，排个体自由职业；税前含个人税、社保、公积金。",
+                "answer": "口径说明：与美国29-2043一一对应的中国全国工资分布未取得。国家统计局2025卫生和社会工作城镇非私营单位税前年均146,266元、私营单位75,631元。两者是不同雇主人口的全岗位行业均值，非工资上下限、Paramedic精确工资或起薪；仅实际归入该行业的急救中心、医院等法人雇主作背景。消防救援、运输等其他行业不得直接套用。调查城镇5人及以上法人，排个体自由职业；税前含个人税、社保、公积金。",
                 "id": "paramedics.faq.6",
                 "question": "中国职业工资是多少？",
                 "question_key": "career.faq.paramedics.6",
@@ -12529,13 +11257,12 @@
                 ]
               },
               {
-                "answer": "2025中位年薪60,600美元、时薪29.13美元；五分位已取得，非起薪。BLS精确29-2043在2025就业102,200人、2035预计108,000人；2025—2035总体增长5.7%、净增5,800人，年均4,300空缺含人员替补。OOH图表6%是整数舍入；不是AI采用、替代或个人失业概率，也不外推中国需求。2024就业101,900人保为历史。",
+                "answer": "公报统计单位就业人员报酬。当前岗位数量需要另外查阅招募信息。",
                 "id": "paramedics.faq.7",
-                "question": "美国工资和就业是多少？",
+                "question": "工资公报能说明当前有多少空缺吗？",
                 "question_key": "career.faq.paramedics.7",
                 "source_refs": [
-                  "source-pack-onet-localwages",
-                  "bls-ep-2025-2035"
+                  "b2-local-0"
                 ]
               },
               {
@@ -12547,6 +11274,15 @@
                   "nremt-certification",
                   "nremt-paramedic-overview",
                   "nhc-prehospital"
+                ]
+              },
+              {
+                "answer": "国家统计局2025年城镇单位资料中，卫生和社会工作年平均工资为非私营 146,266 元、私营 75,631 元。两个数字是行业背景，本职业没有可直接采用的全国工资中位数。",
+                "id": "paramedics.faq.b2-pay",
+                "question": "国家统计局的行业工资可以怎么参考？",
+                "question_key": "career.faq.paramedics.b2-pay",
+                "source_refs": [
+                  "b2-local-0"
                 ]
               }
             ]
@@ -12894,6 +11630,30 @@
                 "publisher": "FermatMind / 费马测试",
                 "scope": "本职业三项代表核心任务",
                 "url": "#career-ai-assessment-method"
+              },
+              {
+                "details": [],
+                "id": "b2-local-0",
+                "name": "国家统计局｜2025年城镇单位平均工资",
+                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
+              },
+              {
+                "details": [],
+                "id": "b2-local-1",
+                "name": "国家卫健委｜院前医疗急救管理办法",
+                "url": "https://www.nhc.gov.cn/wjw/c100221/202201/26ea3c97e82d466f9aa2b4a9901ae187/files/cd0981051e7a43c393a64abac3e7fe14.pdf"
+              },
+              {
+                "details": [],
+                "id": "b2-local-2",
+                "name": "中华人民共和国医师法",
+                "url": "https://wjw.beijing.gov.cn/zwgk_20040/zcwj2022/flfg/202304/t20230407_2992842.html"
+              },
+              {
+                "details": [],
+                "id": "b2-local-3",
+                "name": "BLS｜EMTs and Paramedics",
+                "url": "https://www.bls.gov/ooh/healthcare/emts-and-paramedics.htm"
               }
             ]
           },
@@ -13345,7 +12105,7 @@
         "transition": "跨 EMT、护理或呼吸治疗须另取资格。"
       },
       "breadcrumb": {
-        "label": "高级院前急救员（Paramedic）",
+        "label": "院前高级急救协作岗位",
         "slug": "paramedics"
       },
       "career_path_block": {
@@ -13374,38 +12134,34 @@
           }
         ],
         "direct_answer": "先核本地 EMS 级别、培训和考试，再取得要求的执照与机构授权；真实患者处置受医疗指导。",
-        "entry_heading": "模拟训练与执照核对",
+        "entry_heading": "入行练习与岗位资格",
         "heading": "从 EMS 培训到获授权院前急救",
         "locale_requirements": {
-          "credential_boundary": "国家认证不自动授予州执照或机构药物权限。",
-          "jurisdiction": "美国州规则与中国医疗急救资格分开。",
-          "summary": "核培训、认证、执照、协议和医疗指导。"
+          "credential_boundary": "医师与护士按注册及机构权限执业。美国 Paramedic 可在州法与医疗指导下承担部分高级生命支持，不能把该头衔等同中国大陆的独立诊疗或处方权。",
+          "jurisdiction": "中国大陆",
+          "summary": "按当地机构与岗位依法核对。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": "https://www.bls.gov/ooh/healthcare/emts-and-paramedics.htm",
-            "id": "bls",
-            "label": "BLS美国入门职业背景",
-            "scope": "合并页面中的Paramedic角色须分开，非中国资格。"
-          },
-          {
-            "href": "https://nremt.org/Document/certification_licensure",
-            "id": "nremt",
-            "label": "NREMT认证与执业许可",
-            "scope": "私人认证不自动授州执业权限。"
-          },
-          {
-            "href": "https://www.nremt.org/Handbooks/Paramedic/Overview",
-            "id": "onet-training",
-            "label": "NREMT Paramedic入门教育概览",
-            "scope": "至少EMT认证或许可，认可教育项目要求；不是已读全手册。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资"
           },
           {
             "href": "https://www.nhc.gov.cn/wjw/c100221/202201/26ea3c97e82d466f9aa2b4a9901ae187/files/cd0981051e7a43c393a64abac3e7fe14.pdf",
-            "id": "nhc",
-            "label": "NHC我国院前医疗急救角色",
-            "scope": "官方刊载办法第19/20条，医师护士医疗救护员分别核。"
+            "id": "b2-local-1",
+            "label": "国家卫健委｜院前医疗急救管理办法"
+          },
+          {
+            "href": "https://wjw.beijing.gov.cn/zwgk_20040/zcwj2022/flfg/202304/t20230407_2992842.html",
+            "id": "b2-local-2",
+            "label": "中华人民共和国医师法"
+          },
+          {
+            "href": "https://www.bls.gov/ooh/healthcare/emts-and-paramedics.htm",
+            "id": "b2-local-3",
+            "label": "BLS｜EMTs and Paramedics"
           }
         ],
         "tracks": [
@@ -13575,18 +12331,7 @@
             }
           },
           {
-            "answer": {
-              "$join": [
-                "BLS精确29-2043在2025就业102,200人、2035预计108,000人；2025—2035总体增长5.7%、净增5,800人，年均4,300空缺含人员替补。OOH图表6%是整数舍入；不是AI采用、替代或个人失业概率，也不外推中国需求。",
-                {
-                  "$item": "paramedics.profile.definition-block.8",
-                  "block": "profile",
-                  "copy_key": "career.item.definition-block",
-                  "type": "prose"
-                }
-              ],
-              "separator": "；"
-            },
+            "answer": "院前团队要在转运过程中区分已完成记录、待核结果和接手人员。",
             "key": "qa2",
             "question": "美国官方数据与风险背景是什么？",
             "table": {
@@ -13797,153 +12542,104 @@
         "schema_version": "career.work_risk.v1",
         "source_links": [
           {
-            "href": "https://www.onetonline.org/link/summary/29-2043.00",
-            "id": "onet",
-            "label": "O*NET任务背景；控制为编辑建议",
-            "scope": "不证明风险概率、隐私法律或机构授权"
-          },
-          {
-            "href": "https://www.bls.gov/ooh/healthcare/emts-and-paramedics.htm",
-            "id": "bls",
-            "label": "BLS本职工作背景",
-            "scope": "医疗服务情境，非具体患者治疗指令。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资"
           },
           {
             "href": "https://www.nhc.gov.cn/wjw/c100221/202201/26ea3c97e82d466f9aa2b4a9901ae187/files/cd0981051e7a43c393a64abac3e7fe14.pdf",
-            "id": "facilities",
-            "label": "NHC院前医疗急救管理办法",
-            "scope": "我国医师护士和医疗救护员角色分开，具体当前规则另核。"
+            "id": "b2-local-1",
+            "label": "国家卫健委｜院前医疗急救管理办法"
           },
           {
-            "href": "https://www.onetonline.org/link/summary/29-2043.00",
-            "id": "privacy",
-            "label": "O*NET任务背景；控制为编辑建议",
-            "scope": "不证明风险概率、隐私法律或机构授权"
+            "href": "https://wjw.beijing.gov.cn/zwgk_20040/zcwj2022/flfg/202304/t20230407_2992842.html",
+            "id": "b2-local-2",
+            "label": "中华人民共和国医师法"
           },
           {
-            "href": "https://nremt.org/Document/certification_licensure",
-            "id": "licensure",
-            "label": "NREMT认证与许可说明",
-            "scope": "认证不自动授执业权，州规则与机构协议另核。"
+            "href": "https://www.bls.gov/ooh/healthcare/emts-and-paramedics.htm",
+            "id": "b2-local-3",
+            "label": "BLS｜EMTs and Paramedics"
           }
         ]
       },
       "career_snapshot_primary_locale": {
+        "callout": "下表为人民币年平均工资。",
         "salary": {
           "bls_table": [
             {
-              "指标": "中国本职全国工资分布",
-              "数值": "未提供",
-              "说明": "Paramedic无法与我国医师、护士、医疗救护员一一等同。"
+              "fact_ref": "b2-wage-0",
+              "指标": "卫生和社会工作城镇非私营单位",
+              "数值": "146,266 元/年",
+              "说明": "国家统计局行业背景"
             },
             {
-              "指标": "城镇非私营卫生和社会工作",
-              "数值": "146,266元/年",
-              "说明": "2025税前全岗位行业平均；适用实际该行业雇主。"
-            },
-            {
-              "指标": "城镇私营卫生和社会工作",
-              "数值": "75,631元/年",
-              "说明": "2025税前行业平均；75,287是2024历史值，非本年度。"
-            },
-            {
-              "指标": "具体报价与到手收入",
-              "数值": "未提供",
-              "说明": "不推本職中位、分位、起薪或个人收入；两个人口不是区间。"
+              "fact_ref": "b2-wage-1",
+              "指标": "卫生和社会工作城镇私营单位",
+              "数值": "75,631 元/年",
+              "说明": "国家统计局行业背景"
             }
           ],
-          "china_ai_row": {
-            "$item": "paramedics.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "paramedics.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
+          "china_ai_row": "行业工资不能衡量工具使用对个人收入的影响。",
+          "china_class_row": "按用人单位行业理解统计。",
           "china_edu_table": [
             {
-              "学历段": "岗位名称",
-              "岗位方向": "院前急救相关岗位",
-              "说明": "不可直接映射美国 Paramedic。"
+              "学历段": "入门",
+              "岗位方向": "院前高级急救协作岗位",
+              "说明": "核对征才条件。"
             },
             {
-              "学历段": "资格训练",
-              "岗位方向": "当地培训与许可",
-              "说明": "临床权限另核。"
+              "学历段": "培训",
+              "岗位方向": "院前高级急救协作岗位",
+              "说明": "确认培训及督导安排。"
             },
             {
-              "学历段": "服务场景",
-              "岗位方向": "急救中心和医院",
-              "说明": "服务体系不同。"
+              "学历段": "工作范围",
+              "岗位方向": "院前高级急救协作岗位",
+              "说明": "确认可同意的工作范围。"
             },
             {
-              "学历段": "收入结构",
-              "岗位方向": "地区班次和合同",
-              "说明": "以岗位合同为准。"
+              "学历段": "复核",
+              "岗位方向": "院前高级急救协作岗位",
+              "说明": "询问雇主采认哪些纪录。"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "急救中心",
-              "需求": "核派遣与转运。"
+              "行业": "产业",
+              "需求": "对照用人单位的主要业务。"
             },
             {
-              "行业": "医院急诊",
-              "需求": "核接收和协同。"
+              "行业": "职类",
+              "需求": "注意公表是否采较大的职类。"
             },
             {
-              "行业": "其他急救服务",
-              "需求": "核资格、协议和雇主实际行业；消防或运输不能直接套卫生行业均值。"
+              "行业": "地点",
+              "需求": "地点差异回到当地书面条件。"
             }
           ],
-          "china_intl": "O*NET29-2043患者评估与院前医疗任务背景｜https://www.onetonline.org/link/summary/29-2043.00",
-          "china_name_row": "卫生和社会工作行业背景与本职缺口",
-          "china_open": "以医院或急救中心真实医疗急救职责核雇主行业。国家统计局2025卫生和社会工作城镇非私营单位税前年均146,266元、私营单位75,631元。两者是不同雇主人口的全岗位行业均值，非工资上下限、Paramedic精确工资或起薪；仅实际归入该行业的急救中心、医院等法人雇主作背景。消防救援、运输等其他行业不得直接套用。",
-          "china_open_note": "如需薪资判断，应回到具体城市、雇主、岗位级别和公开招聘条件核对。",
-          "china_ref": "国家统计局2025表2/5与调查定义｜https://www.stats.gov.cn/english/PressRelease/202605/t20260518_1963740.html",
-          "china_salary_note": "国家统计局2025卫生和社会工作城镇非私营单位税前年均146,266元、私营单位75,631元。两者是不同雇主人口的全岗位行业均值，非工资上下限、Paramedic精确工资或起薪；仅实际归入该行业的急救中心、医院等法人雇主作背景。消防救援、运输等其他行业不得直接套用。调查为城镇5人及以上法人单位，排个体、自由职业和自营利润；税前含个人税、社保、公积金，不含资本收益。非私营包括符合口径的事业单位等；先核实际登记行业和用工关系。",
+          "china_intl": "其他市场另见对应来源。",
+          "china_name_row": "中国大陆城镇单位工资背景",
+          "china_open": "单个岗位待遇以书面条件核对。",
+          "china_ref": "本地薪资公表｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "china_salary_note": "行业均值不代表岗位起薪、工资中位数或个人到手收入。",
           "china_salary_table": [
             {
-              "城市/区间": "中国数据状态",
-              "月薪参考": {
-                "$item": "paramedics.china-salary.career-snapshot-primary-locale.1",
-                "block": "china-salary",
-                "copy_key": "career.item.career-snapshot-primary-locale",
-                "type": "prose"
-              }
+              "城市/区间": "卫生和社会工作城镇非私营单位",
+              "月薪参考": "146,266 元/年"
             },
             {
-              "城市/区间": "公开来源覆盖",
-              "月薪参考": "2025非私营146,266元/年；私营75,631元/年"
+              "城市/区间": "卫生和社会工作城镇私营单位",
+              "月薪参考": "75,631 元/年"
             },
             {
-              "城市/区间": "使用边界",
-              "月薪参考": "税前全岗位行业均值，两个人口，非薪资上下限"
+              "城市/区间": "个人岗位",
+              "月薪参考": "查书面招聘及用工安排。"
             }
           ],
-          "china_soc_row": {
-            "$item": "paramedics.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": "国家统计局2025表2/5与调查定义｜https://www.stats.gov.cn/english/PressRelease/202605/t20260518_1963740.html",
-          "ui": {
-            "ai_heading": "工具与责任边界",
-            "driver_heading": "影响因素",
-            "official_heading": "中国行业税前年均与本职缺口",
-            "scenario_caption": "不以不可得的精确数字替代证据。",
-            "scenario_heading": "场景化判断",
-            "scenario_interpretation_label": "解释",
-            "scenario_role_label": "岗位方向",
-            "scenario_value_label": "数据状态"
-          },
-          "us_growth": "未提供",
-          "us_median": "未提供"
+          "china_soc_row": "岗位分类按实际职责核对。",
+          "us_growth": "其他市场的就业数据单列。",
+          "us_median": "其他市场的数据不用于换算。"
         }
       },
       "career_snapshot_secondary_locale": {
@@ -13990,19 +12686,8 @@
             "说明": "2025—2035年均空缺，不等于净增5,800人。"
           }
         ],
-        "boundary": "BLS精确29-2043在2025就业102,200人、2035预计108,000人；2025—2035总体增长5.7%、净增5,800人，年均4,300空缺含人员替补。OOH图表6%是整数舍入；不是AI采用、替代或个人失业概率，也不外推中国需求。2024存量101,900和2024—2034增长5%—6%/年均4,900保为历史，不与2025工资合期。",
-        "direct_answer": {
-          "$join": [
-            "2025美国中位年薪60,600美元。BLS精确29-2043在2025就业102,200人、2035预计108,000人；2025—2035总体增长5.7%、净增5,800人，年均4,300空缺含人员替补。OOH图表6%是整数舍入；不是AI采用、替代或个人失业概率，也不外推中国需求。",
-            {
-              "$item": "paramedics.us-salary.career-snapshot-secondary-locale.1",
-              "block": "us-salary",
-              "copy_key": "career.item.career-snapshot-secondary-locale",
-              "type": "prose"
-            }
-          ],
-          "separator": "；"
-        },
+        "boundary": "相關判斷依本頁前述的工作與交接情境。",
+        "direct_answer": "美国 BLS 统计的 Paramedic 2025 年 5 月中位年薪为 60,600 美元。",
         "factor_rows": [
           {
             "answer": "核具体招聘和工时。",
@@ -14133,24 +12818,13 @@
           },
           {
             "equivalent": "未提供",
-            "interpretation": {
-              "$join": [
-                "2025分布较高阈值，非高级职称薪资或最低最高值。",
-                {
-                  "$item": "paramedics.us-salary.career-snapshot-secondary-locale.4",
-                  "block": "us-salary",
-                  "copy_key": "career.item.career-snapshot-secondary-locale",
-                  "type": "prose"
-                }
-              ],
-              "separator": "；"
-            },
+            "interpretation": "该档为统计阈值，不能按资历或职称解读。",
             "label": "第75—90分位阈值",
             "value": "$73,470 / $84,850"
           }
         ]
       },
-      "definition_block": "在院前现场评估伤病并按执照、医疗指导和机构协议实施基础或高级急救，持续监测、转运并交接患者。",
+      "definition_block": "中国大陆120急救由机构组织，医师负责诊疗判断，护士和医疗救护员等按职责协作。高级救护相关工作可包含监护记录、器材和药品登记复核以及急诊交接。",
       "faq_block": {
         "items": {
           "$item": "paramedics.sources.faq-block.1",
@@ -14170,29 +12844,14 @@
         "title": "高级院前急救员（Paramedic）"
       },
       "fit_decision_checklist": {
-        "boundary": {
-          "$item": "paramedics.quick-decision.fermat-decision-card.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "how": {
-          "$item": "paramedics.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "paramedics.quick-decision.fermat-decision-card.2",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        }
+        "boundary": "如果你容易把监护仪输出或物品核对写成处置结论，先练习区分记录、报告对象和有权决定的人员。",
+        "how": "先完成入行区的纸面题，再核对样答。",
+        "suit": "先观察自己是否愿意逐项核对工作记录。"
       },
       "hero": {
-        "h1": "高级院前急救员（Paramedic）",
-        "quick_answer": "在急救体系内评估伤病、分诊并实施获授权的基础或高级院前急救，监测反应、与团队协调转运并向接收机构交接；具体处置依所在地执照、医疗指导和服务机构协议。",
-        "title": "高级院前急救员（Paramedic）"
+        "h1": "院前高级急救协作岗位",
+        "quick_answer": "先了解用人单位的任务、资格和交接方式。",
+        "title": "院前高级急救协作岗位"
       },
       "market_signal_card": {
         "context_links": [
@@ -14267,28 +12926,24 @@
         "schema_version": "career.outlook_transitions.v1",
         "source_links": [
           {
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资"
+          },
+          {
+            "href": "https://www.nhc.gov.cn/wjw/c100221/202201/26ea3c97e82d466f9aa2b4a9901ae187/files/cd0981051e7a43c393a64abac3e7fe14.pdf",
+            "id": "b2-local-1",
+            "label": "国家卫健委｜院前医疗急救管理办法"
+          },
+          {
+            "href": "https://wjw.beijing.gov.cn/zwgk_20040/zcwj2022/flfg/202304/t20230407_2992842.html",
+            "id": "b2-local-2",
+            "label": "中华人民共和国医师法"
+          },
+          {
             "href": "https://www.bls.gov/ooh/healthcare/emts-and-paramedics.htm",
-            "id": "bls",
-            "label": "BLS职业概况",
-            "scope": "精确Paramedic与EMT合并组需区分，舍入整数另核。"
-          },
-          {
-            "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
-            "id": "ep",
-            "label": "BLS精确29-2043总体预测",
-            "scope": "净增和含替补年均空缺非AI采用。"
-          },
-          {
-            "href": "https://www.stats.gov.cn/english/PressRelease/202605/t20260518_1963740.html",
-            "id": "nbs",
-            "label": "NBS中国行业工资",
-            "scope": "行业均值非中国职业需求或许可。"
-          },
-          {
-            "href": "https://www.onetonline.org/link/summary/29-2043.00",
-            "id": "onet",
-            "label": "O*NET本职任务",
-            "scope": "美国任务背景非个人录用或中国资格。"
+            "id": "b2-local-3",
+            "label": "BLS｜EMTs and Paramedics"
           }
         ],
         "transitions": [
@@ -14603,7 +13258,7 @@
             "question": "认证等于州执照吗？"
           },
           {
-            "answer": "不等于，明确虚构来源，临床训练须正式监督考核。",
+            "answer": "不等于，明确合成来源，临床训练须正式监督考核。",
             "question": "模拟作品等于临床经历吗？"
           },
           {
@@ -14626,7 +13281,7 @@
             "tone": "caution"
           },
           {
-            "body": "用公开虚构案例整理时间线与交接未知项；不触碰患者、药物、器械或真实病历。",
+            "body": "用公开合成案例整理时间线与交接未知项；不触碰患者、药物、器械或真实病历。",
             "id": "experiment",
             "label": "安全授权",
             "tone": "action"
@@ -14634,49 +13289,29 @@
         ],
         "source_links": [
           {
-            "href": "https://nremt.org/Document/certification_licensure",
-            "label": "NREMT认证与许可区分",
-            "usage": "美国认证不自动授执业权；测评与模拟也不构成权限。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资"
           },
           {
-            "href": "https://nremt.org/Document/certification_licensure",
-            "label": "NREMT认证与许可区分",
-            "usage": "美国认证不自动授执业权；测评与模拟也不构成权限。"
+            "href": "https://www.nhc.gov.cn/wjw/c100221/202201/26ea3c97e82d466f9aa2b4a9901ae187/files/cd0981051e7a43c393a64abac3e7fe14.pdf",
+            "id": "b2-local-1",
+            "label": "国家卫健委｜院前医疗急救管理办法"
           },
           {
-            "href": "https://nremt.org/Document/certification_licensure",
-            "label": "NREMT认证与许可区分",
-            "usage": "美国认证不自动授执业权；测评与模拟也不构成权限。"
+            "href": "https://wjw.beijing.gov.cn/zwgk_20040/zcwj2022/flfg/202304/t20230407_2992842.html",
+            "id": "b2-local-2",
+            "label": "中华人民共和国医师法"
           },
           {
-            "href": "https://nremt.org/Document/certification_licensure",
-            "label": "NREMT认证与许可区分",
-            "usage": "美国认证不自动授执业权；测评与模拟也不构成权限。"
-          },
-          {
-            "href": "https://nremt.org/Document/certification_licensure",
-            "label": "NREMT认证与许可区分",
-            "usage": "美国认证不自动授执业权；测评与模拟也不构成权限。"
-          },
-          {
-            "href": "https://nremt.org/Document/certification_licensure",
-            "label": "NREMT认证与许可区分",
-            "usage": "美国认证不自动授执业权；测评与模拟也不构成权限。"
-          },
-          {
-            "href": "https://nremt.org/Document/certification_licensure",
-            "label": "NREMT认证与许可区分",
-            "usage": "美国认证不自动授执业权；测评与模拟也不构成权限。"
-          },
-          {
-            "href": "https://nremt.org/Document/certification_licensure",
-            "label": "NREMT认证与许可区分",
-            "usage": "美国认证不自动授执业权；测评与模拟也不构成权限。"
+            "href": "https://www.bls.gov/ooh/healthcare/emts-and-paramedics.htm",
+            "id": "b2-local-3",
+            "label": "BLS｜EMTs and Paramedics"
           }
         ]
       },
       "primary_cta": {
-        "entry_surface": "高级院前急救员职业详情页",
+        "entry_surface": "career_job_detail",
         "href": {
           "$link": "paramedics.navigation.links.1",
           "block": "navigation",
@@ -14685,10 +13320,10 @@
           "field": "url"
         },
         "label": "做霍兰德职业兴趣测试",
-        "source_page_type": "职业详情页",
+        "source_page_type": "career_job_detail",
         "subject_key": "paramedics",
-        "subject_kind": "职业",
-        "target_action": "探索职业兴趣",
+        "subject_kind": "career_job",
+        "target_action": "start_riasec_test",
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": {
@@ -14758,7 +13393,7 @@
           }
         ]
       },
-      "work_context_block": "急救车辆、户外现场与医院交接处，可能面对感染、恶劣天气、长工时和高后果决策。"
+      "work_context_block": "岗位工作用语：120、急救医师、急救护士、医疗救护员、心电监护、急救耗材、药品登记、急诊交班、院前医疗急救管理办法。对照招募公告时，先查具体人员类别和注册条件，再看随车安排、记录权限、设备负责人与接收窗口。培训经历不能作为个人处置权限证明。"
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -14769,35 +13404,8 @@
       "interface.us_salary.section_label": "美国工资与就业",
       "interface.us_salary.sources_label": "数据来源与时期"
     },
+    "locale": "zh-CN",
     "native_items": [
-      {
-        "block": "path",
-        "copy_key": "career.item.entry-role-comparison",
-        "id": "paramedics.path.entry-role-comparison.10",
-        "location": "entry_decisions",
-        "type": "table"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.interview-probation",
-        "id": "paramedics.path.interview-probation.11",
-        "location": "entry_decisions",
-        "type": "table"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.credential-decision",
-        "id": "paramedics.path.credential-decision.12",
-        "location": "entry_decisions",
-        "type": "table"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.recruitment-sample",
-        "id": "paramedics.path.recruitment-sample.1",
-        "location": "entry_decisions",
-        "type": "notice"
-      },
       {
         "block": "source-register",
         "copy_key": "career.item.published-sources",
@@ -14807,57 +13415,15 @@
       },
       {
         "block": "path",
-        "copy_key": "career.item.recruitment-sample",
-        "id": "paramedics.path.recruitment-sample.2",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "paramedics.path.entry-work-sample-data.1",
         "location": "entry_decisions",
-        "type": "notice"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.recruitment-sample",
-        "id": "paramedics.path.recruitment-sample.3",
-        "location": "entry_decisions",
-        "type": "notice"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.recruitment-sample",
-        "id": "paramedics.path.recruitment-sample.4",
-        "location": "entry_decisions",
-        "type": "notice"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.recruitment-sample",
-        "id": "paramedics.path.recruitment-sample.5",
-        "location": "entry_decisions",
-        "type": "notice"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.recruitment-sample",
-        "id": "paramedics.path.recruitment-sample.6",
-        "location": "entry_decisions",
-        "type": "notice"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.recruitment-sample",
-        "id": "paramedics.path.recruitment-sample.7",
-        "location": "entry_decisions",
-        "type": "notice"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.recruitment-sample",
-        "id": "paramedics.path.recruitment-sample.8",
-        "location": "entry_decisions",
-        "type": "notice"
+        "type": "cards"
       },
       {
         "block": "path",
         "copy_key": "career.item.entry-work-sample-data",
-        "id": "paramedics.path.work-sample-draft-20261110.1",
+        "id": "paramedics.path.entry-work-sample-data.2",
         "location": "entry_decisions",
         "type": "notice"
       }
@@ -14871,7 +13437,7 @@
     },
     "section_titles": {
       "ai-impact": "AI影响度",
-      "china-salary": "中国大陆薪资参考",
+      "china-salary": "中国大陆行业工资",
       "direction-comparison": "职业方向比较",
       "fit": "职业适配指南",
       "market-signals": "职业前景与相关职业转向",
@@ -15078,6 +13644,30 @@
         "source_refs": [
           "source-fermatmind-ai-rubric"
         ]
+      },
+      {
+        "derivation": null,
+        "display_value": "146,266 元/年",
+        "fact_id": "b2-wage-0",
+        "market": "中国大陆",
+        "measure": "行业年平均工资",
+        "occupation_scope": "卫生和社会工作城镇非私营单位",
+        "period": "2025 年度",
+        "source_refs": [
+          "b2-local-0"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "75,631 元/年",
+        "fact_id": "b2-wage-1",
+        "market": "中国大陆",
+        "measure": "行业年平均工资",
+        "occupation_scope": "卫生和社会工作城镇私营单位",
+        "period": "2025 年度",
+        "source_refs": [
+          "b2-local-0"
+        ]
       }
     ]
   },
@@ -15089,9 +13679,9 @@
       "label": "AI影响度"
     },
     "badges": [
-      "院前评估 · 急救干预 · 转运交接",
-      "执照范围 · 医疗指导 · 团队协作",
-      "O*NET 29-2043.00 · 美国统计口径"
+      "中国大陆岗位参考",
+      "城镇单位工资",
+      "离线练习"
     ],
     "metrics": [
       {
@@ -15119,10 +13709,10 @@
         "label": "美国年均空缺（含替补）"
       },
       {
-        "availability": "available",
-        "fact_ref": "china-health-nonprivate-2025",
+        "availability": "missing",
+        "fact_ref": null,
         "key": "china_pay",
-        "label": "卫生行业·非私营税前年均"
+        "label": "本地行业工资见下文"
       }
     ]
   },
@@ -15130,17 +13720,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "在急救体系内评估伤病、分诊并实施获授权的基础或高级院前急救，监测反应、与团队协调转运并向接收机构交接；具体处置依所在地执照、医疗指导和服务机构协议。美国 O*NET 29-2043.00，区别于 EMT 和医院医护岗位。"
+      "text": "了解中国大陆医师主导的院前急救协作，区分美国 Paramedic 在当地授权下的职责。查卫生行业工资口径，并用离线题练习监护记录与急诊交班。"
     },
     "title": {
       "availability": "available",
-      "text": "高级院前急救员（Paramedic）：工作内容、工资与执业边界"
+      "text": "院前高级急救协作｜120医师主导、工资与交接"
     }
   },
-  "source_content_sha256": "b729c3603bc945a3b5eeabfff10c5a925c86324664c5c19c842296e5afe58520",
+  "source_content_sha256": "c54d2d30679222f92a67ff8a496e90c7f5684f82543ff7352f64bd014634f889",
   "subject": {
     "canonical_slug": "paramedics",
-    "name": "高级院前急救员（Paramedic）",
-    "summary": "在急救体系内评估伤病、分诊并实施获授权的基础或高级院前急救，监测反应、与团队协调转运并向接收机构交接；具体处置依所在地执照、医疗指导和服务机构协议。"
+    "name": "院前高级急救协作岗位",
+    "summary": "中国大陆120急救由机构组织，医师负责诊疗判断，护士和医疗救护员等按职责协作。高级救护相关工作可包含监护记录、器材和药品登记复核以及急诊交接。"
   }
 }

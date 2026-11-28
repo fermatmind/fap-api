@@ -2,10 +2,7 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
-      "fact:cn-transport-nonprivate-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-transport-private-wage": {
+      "fact:b2-wage-0": {
         "status": "pending_mapping"
       },
       "fact:fermatmind-ai-impact-estimate": {
@@ -51,24 +48,6 @@
         "status": "pending_mapping"
       },
       "item:light-truck-drivers.ai-impact.ai-impact-table.6": {
-        "status": "pending_mapping"
-      },
-      "item:light-truck-drivers.ai-impact.ai-impact-table.7": {
-        "status": "pending_mapping"
-      },
-      "item:light-truck-drivers.ai-impact.ai-impact-table.8": {
-        "status": "pending_mapping"
-      },
-      "item:light-truck-drivers.china-salary.career-snapshot-primary-locale.1": {
-        "status": "pending_mapping"
-      },
-      "item:light-truck-drivers.china-salary.career-snapshot-primary-locale.2": {
-        "status": "pending_mapping"
-      },
-      "item:light-truck-drivers.china-salary.career-snapshot-primary-locale.3": {
-        "status": "pending_mapping"
-      },
-      "item:light-truck-drivers.china-salary.career-snapshot-primary-locale.4": {
         "status": "pending_mapping"
       },
       "item:light-truck-drivers.direction-comparison.adjacent-career-comparison-table.1": {
@@ -131,15 +110,6 @@
       "item:light-truck-drivers.path.career-path-block.1": {
         "status": "pending_mapping"
       },
-      "item:light-truck-drivers.path.career-path-block.2": {
-        "status": "pending_mapping"
-      },
-      "item:light-truck-drivers.path.career-path-block.3": {
-        "status": "pending_mapping"
-      },
-      "item:light-truck-drivers.path.career-path-block.4": {
-        "status": "pending_mapping"
-      },
       "item:light-truck-drivers.path.career-path-block.5": {
         "status": "pending_mapping"
       },
@@ -152,13 +122,16 @@
       "item:light-truck-drivers.path.career-path-block.8": {
         "status": "pending_mapping"
       },
+      "item:light-truck-drivers.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:light-truck-drivers.path.entry-work-sample-data.2": {
+        "status": "pending_mapping"
+      },
       "item:light-truck-drivers.profile.career-quick-answers-block.8": {
         "status": "pending_mapping"
       },
       "item:light-truck-drivers.profile.career-quick-answers-block.9": {
-        "status": "pending_mapping"
-      },
-      "item:light-truck-drivers.profile.definition-block.1": {
         "status": "pending_mapping"
       },
       "item:light-truck-drivers.profile.definition-block.10": {
@@ -170,22 +143,7 @@
       "item:light-truck-drivers.profile.responsibilities-block.2": {
         "status": "mapped"
       },
-      "item:light-truck-drivers.profile.work-context-block.5": {
-        "status": "pending_mapping"
-      },
       "item:light-truck-drivers.profile.work-context-block.6": {
-        "status": "pending_mapping"
-      },
-      "item:light-truck-drivers.quick-decision.fermat-decision-card.1": {
-        "status": "pending_mapping"
-      },
-      "item:light-truck-drivers.quick-decision.fermat-decision-card.2": {
-        "status": "pending_mapping"
-      },
-      "item:light-truck-drivers.quick-decision.fermat-decision-card.3": {
-        "status": "pending_mapping"
-      },
-      "item:light-truck-drivers.quick-decision.fermat-decision-card.4": {
         "status": "pending_mapping"
       },
       "item:light-truck-drivers.risk.career-risk-cards.1": {
@@ -210,12 +168,6 @@
         "status": "pending_mapping"
       },
       "item:light-truck-drivers.sources.faq.1": {
-        "status": "pending_mapping"
-      },
-      "item:light-truck-drivers.us-salary.career-snapshot-secondary-locale.1": {
-        "status": "pending_mapping"
-      },
-      "item:light-truck-drivers.us-salary.career-snapshot-secondary-locale.2": {
         "status": "pending_mapping"
       },
       "item:light-truck-drivers.us-salary.career-snapshot-secondary-locale.3": {
@@ -7230,68 +7182,11 @@
   },
   "blocks": [
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.quick-decision",
       "id": "quick-decision",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "The following assessments concern light-truck regional delivery working methods, without predicting hiring, staffing status, licensing or medical-exam results."
-            ]
-          },
-          "id": "light-truck-drivers.quick-decision.fermat-decision-card.1",
-          "source_refs": [
-            "internal-rubric"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "Light truck drivers turn orders, cargo, routes and customer time windows into safe, verifiable deliveries: collecting/checking orders, loading/securing by unloading sequence, lawful driving/parking, receipts/returns and mileage/defect/exception records. Value includes loading, handoff and exception resolution as well as driving."
-            ]
-          },
-          "id": "light-truck-drivers.quick-decision.fermat-decision-card.2",
-          "source_refs": [
-            "onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "Suggested paper exercise: choose a publicly available delivery-training case or teaching video and record its title and link. List the route/order information it provides, what is missing, one described handover or delay, and the record you would need to clarify it. Do not drive, handle cargo or invent vehicle-inspection criteria. Discuss the notes with another person; they show your information questions, not driving competence."
-            ]
-          },
-          "id": "light-truck-drivers.quick-decision.fermat-decision-card.3",
-          "source_refs": [
-            "internal-rubric"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "Reflect on whether you enjoy checking information and explaining an unresolved delivery issue. Missing case details should stay marked as missing. This exercise cannot test vigilance in traffic, physical handling, safe departure or licensing eligibility."
-            ]
-          },
-          "id": "light-truck-drivers.quick-decision.fermat-decision-card.4",
-          "source_refs": [
-            "internal-rubric"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7299,21 +7194,6 @@
       "copy_key": "career.block.profile",
       "id": "profile",
       "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.definition-block",
-          "data": {
-            "paragraphs": [
-              "U.S. O*NET 53-3033.00 covers delivery in trucks/vans under 26,001 pounds gross weight and may include loading/unloading. This U.S. classification does not directly map to Chinese vehicle categories or waive driving, operating or hazardous-cargo qualifications anywhere."
-            ]
-          },
-          "id": "light-truck-drivers.profile.definition-block.1",
-          "source_refs": [
-            "onet-summary",
-            "onet-details"
-          ],
-          "type": "prose"
-        },
         {
           "availability": "available",
           "copy_key": "career.item.responsibilities-block",
@@ -7330,20 +7210,6 @@
             "batch52-onet-core"
           ],
           "type": "list"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.work-context-block",
-          "data": {
-            "paragraphs": [
-              "Key judgments: Routes/loading sequence, stopping/reporting defects, lawful parking/safe handling despite customer pressure and exceptions requiring immediate dispatcher escalation rather than independent handling."
-            ]
-          },
-          "id": "light-truck-drivers.profile.work-context-block.5",
-          "source_refs": [
-            "onet-details"
-          ],
-          "type": "prose"
         },
         {
           "availability": "available",
@@ -7399,8 +7265,7 @@
           },
           "id": "light-truck-drivers.profile.career-quick-answers-block.9",
           "source_refs": [
-            "onet-details",
-            "mot-freight"
+            "onet-details"
           ],
           "type": "prose"
         },
@@ -7475,7 +7340,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "Cargo and freight agents arrange shipments, prepare transport documents and track freight; tasks can also include inspecting, loading or securing cargo. Compare the emphasis on shipment coordination and documentation with the truck driver’s delivery route; do not assume freight agents never work on site."
+              "Check the source and review status."
             ]
           },
           "id": "light-truck-drivers.direction-comparison.adjacent-career-comparison-table.2",
@@ -7490,7 +7355,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "Couriers and messengers collect and deliver documents or packages on foot, by bicycle, vehicle or public transport. Light truck drivers are defined by the U.S. truck/van delivery occupation; parcel size or tighter deadlines alone do not reliably separate the roles."
+              "Check the source and review status."
             ]
           },
           "id": "light-truck-drivers.direction-comparison.adjacent-career-comparison-table.3",
@@ -7505,7 +7370,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "Dispatchers schedule and assign workers, vehicles or equipment and communicate instructions and changes. Compare coordination across resources with carrying out a delivery route; the title alone does not establish that a worker never drives."
+              "Check the source and review status."
             ]
           },
           "id": "light-truck-drivers.direction-comparison.adjacent-career-comparison-table.4",
@@ -7520,7 +7385,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "Postal service clerks handle counter services, mail sorting, postage and payments. Mail carriers sort and deliver along routes on foot or in vehicles, including small trucks. Compare service processes and responsibilities rather than assuming truck deliveries always involve heavier goods."
+              "Check the source and review status."
             ]
           },
           "id": "light-truck-drivers.direction-comparison.adjacent-career-comparison-table.5",
@@ -7616,7 +7481,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "Practice reversibly on fictional orders/routes, recording judgments/reviews; unverified automation cannot replace site checks."
+              "Practice reversibly on sample orders/routes, recording judgments/reviews; unverified automation cannot replace site checks."
             ]
           },
           "id": "light-truck-drivers.ai-impact.ai-impact-table.6",
@@ -7624,103 +7489,15 @@
             "internal-rubric"
           ],
           "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.ai-impact-table",
-          "data": {
-            "paragraphs": [
-              "Suggested use to examine on a fictional case: organize supplied route information or draft a stop order for review. The 25-point rating counts preparation assistance only, not a verified optimal or legally driveable route. No occupation-level adoption or time-saving evidence was obtained."
-            ]
-          },
-          "id": "light-truck-drivers.ai-impact.ai-impact-table.7",
-          "source_refs": [
-            "internal-rubric",
-            "source-fermatmind-ai-rubric"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.ai-impact-table",
-          "data": {
-            "paragraphs": [
-              "Check lights, tires, brakes and cargo security against actual vehicle checklists; report defects under authorization. Generated lists/alerts do not prove inspection or safe departure."
-            ]
-          },
-          "id": "light-truck-drivers.ai-impact.ai-impact-table.8",
-          "source_refs": [
-            "internal-rubric"
-          ],
-          "type": "prose"
         }
       ]
     },
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.china-salary",
       "id": "china-salary",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "No nationally representative Chinese wage distribution matched specifically to this U.S. occupation was obtained. Mainland job titles can overlap with local delivery and road-freight driving, but vehicle and licensing categories must be checked separately. A wider Jiangmen occupational reference and national industry averages are distinguished below."
-            ]
-          },
-          "id": "light-truck-drivers.china-salary.career-snapshot-primary-locale.1",
-          "source_refs": [
-            "nbs-wages",
-            "jiangmen-road-freight-2024"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "Definition note: NBS 2025 urban non-private transport/storage/post annual average employee wages are {{fact:cn-transport-nonprivate-wage}}; private units in the same industry {{fact:cn-transport-private-wage}}. Both are industry figures, not occupational medians/starting pay."
-            ]
-          },
-          "id": "light-truck-drivers.china-salary.career-snapshot-primary-locale.2",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "Jiangmen’s 2025 enterprise wage report uses calendar-year 2024 data. Its wider Road Freight Vehicle Drivers category has annual P10/P25/P50/P75/P90 values of CNY 47,100 / 55,200 / 66,900 / 83,100 / 91,400. It does not isolate light trucks, C1 drivers or vehicles of 4,500 kg or less, and is not a national wage distribution or a starting-pay offer."
-            ]
-          },
-          "id": "light-truck-drivers.china-salary.career-snapshot-primary-locale.3",
-          "source_refs": [
-            "jiangmen-road-freight-2024"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "A national light-truck-driver median remains unverified. Jiangmen’s wider occupational percentiles and NBS industry means provide context only; neither predicts a local offer or the earnings of an owner-driver after expenses."
-            ]
-          },
-          "id": "light-truck-drivers.china-salary.career-snapshot-primary-locale.4",
-          "source_refs": [
-            "nbs-wages",
-            "jiangmen-road-freight-2024"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7728,36 +7505,6 @@
       "copy_key": "career.block.us-salary",
       "id": "us-salary",
       "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "data": {
-            "paragraphs": [
-              "U.S. light truck pay/employment definitions"
-            ]
-          },
-          "id": "light-truck-drivers.us-salary.career-snapshot-secondary-locale.1",
-          "source_refs": [
-            "onet-wages",
-            "onet-trends"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "data": {
-            "paragraphs": [
-              "U.S. 53-3033: May 2025 median annual pay USD 44,860, hourly median 21.57; five annual percentiles USD 30,800／37,270／44,860／52,310／80,310. 2025 employment 1,068,500, projected 2035 1,136,400, growth 6%; BLS separately lists net increase 67,800 (separate rounding), annual openings 107,200."
-            ]
-          },
-          "id": "light-truck-drivers.us-salary.career-snapshot-secondary-locale.2",
-          "source_refs": [
-            "onet-wages",
-            "bls-ooh"
-          ],
-          "type": "prose"
-        },
         {
           "availability": "available",
           "copy_key": "career.item.career-snapshot-secondary-locale",
@@ -7884,7 +7631,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "Suggested paper exercise: choose a publicly available delivery-training case or teaching video and record its title and link. List the route/order information it provides, what is missing, one described handover or delay, and the record you would need to clarify it. Do not drive, handle cargo or invent vehicle-inspection criteria. Discuss the notes with another person; they show your information questions, not driving competence."
+              "Check the source and review status."
             ]
           },
           "id": "light-truck-drivers.fit.riasec-fit-block.5",
@@ -7968,8 +7715,7 @@
           },
           "id": "light-truck-drivers.risk.career-risk-cards.2",
           "source_refs": [
-            "nhtsa-distraction",
-            "mot-freight"
+            "nhtsa-distraction"
           ],
           "type": "prose"
         },
@@ -7998,7 +7744,6 @@
           },
           "id": "light-truck-drivers.risk.career-risk-cards.4",
           "source_refs": [
-            "mot-freight",
             "nhtsa-distraction"
           ],
           "type": "prose"
@@ -8013,8 +7758,7 @@
           },
           "id": "light-truck-drivers.risk.career-risk-cards.5",
           "source_refs": [
-            "onet-details",
-            "mot-freight"
+            "onet-details"
           ],
           "type": "prose"
         }
@@ -8038,51 +7782,6 @@
           "source_refs": [
             "onet-summary",
             "onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "BLS typical U.S. entry is high school/equivalent, sometimes unnecessary; employer training usually a month or less. Verify licenses/CDL by vehicle, combined weight and passenger/hazardous-material conditions. Under 26,001 pounds alone does not guarantee CDL exemption; rules are not interstate-only."
-            ]
-          },
-          "id": "light-truck-drivers.path.career-path-block.2",
-          "source_refs": [
-            "bls-ooh",
-            "review-fmcsa-drivers"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "In mainland China, Article 6 of the reviewed 2026 road-freight provisions lists driver conditions for an application to engage in road-freight operations: an appropriate driving licence, age no more than 63, and examination-based occupational certification. Its examination-and-certificate item has an exception for drivers of ordinary-freight vehicles of gross mass 4,500 kg or less. Article 15 exempts ordinary freight operations using those vehicles from the Road Transport Business Permit and Road Transport Certificate under these provisions. These exceptions do not waive the driving licence or extend to all specialized, hazardous-goods or international transport. U.S. requirements are separate and are explained above."
-            ]
-          },
-          "id": "light-truck-drivers.path.career-path-block.3",
-          "source_refs": [
-            "mot-freight",
-            "review-fmcsa-drivers"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "Training, driving licenses, occupational certificates and permissions differ. A license does not automatically authorize commercial/hazardous freight; stop beyond qualifications/authority and refer to authorized entities."
-            ]
-          },
-          "id": "light-truck-drivers.path.career-path-block.4",
-          "source_refs": [
-            "mot-freight",
-            "onet-summary"
           ],
           "type": "prose"
         },
@@ -8125,8 +7824,7 @@
           },
           "id": "light-truck-drivers.path.career-path-block.7",
           "source_refs": [
-            "bls-ooh",
-            "mot-freight"
+            "bls-ooh"
           ],
           "type": "prose"
         },
@@ -8144,6 +7842,43 @@
             "review-fmcsa-drivers"
           ],
           "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "entries": [
+              {
+                "id": "materials",
+                "values": [
+                  "Materials",
+                  "The sample route schedules Dock B for 13:00–13:30. Dispatch has an arrival timestamp of 13:42, and the proof-of-delivery field is still blank. The practice worksheet needs one late-arrival calculation."
+                ]
+              },
+              {
+                "id": "task",
+                "values": [
+                  "Task",
+                  "Find how late the recorded arrival was and note which record remains open. No driving decisions are involved."
+                ]
+              }
+            ]
+          },
+          "id": "light-truck-drivers.path.entry-work-sample-data.1",
+          "title": "Paper exercise: Delivery exception log",
+          "type": "cards"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "Arrival was 12 minutes after the window. Proof of delivery is unconfirmed; notify dispatch and preserve the timestamp without changing the service record."
+            ]
+          },
+          "id": "light-truck-drivers.path.entry-work-sample-data.2",
+          "title": "Worked answer",
+          "type": "notice"
         }
       ]
     },
@@ -8293,14 +8028,10 @@
                 ]
               },
               {
-                "answer": "Jiangmen’s 2025 enterprise wage report uses calendar-year 2024 data. Its wider Road Freight Vehicle Drivers category has annual P10/P25/P50/P75/P90 values of CNY 47,100 / 55,200 / 66,900 / 83,100 / 91,400. It does not isolate light trucks, C1 drivers or vehicles of 4,500 kg or less, and is not a national wage distribution or a starting-pay offer. NBS 2025 transportation/storage/post annual means are CNY 133,981 in urban non-private units and 73,133 in urban private units; these industry means are not occupational medians.",
+                "answer": "List the document identifier, date, open item, and recipient.",
                 "id": "light-truck-drivers.faq.6",
-                "question": "What is mainland China pay evidence?",
-                "question_key": "career.faq.light-truck-drivers.china-pay",
-                "source_refs": [
-                  "jiangmen-road-freight-2024",
-                  "nbs-wages"
-                ]
+                "question": "What information belongs in a handoff?",
+                "question_key": "career.faq.light-truck-drivers.china-pay"
               },
               {
                 "answer": "BLS 2025 OEWS via O*NET: median annual pay USD 44,860 (about USD 21.57/hour), 10th through 90th percentiles USD 30,800—80,310. Nationwide, not take-home/starting pay. BLS OOH's combined delivery-driver/driver-sales 2025 median is USD 43,950; label scope.",
@@ -8313,14 +8044,12 @@
                 ]
               },
               {
-                "answer": "In the United States, BLS describes high school or equivalent as typical entry education, with exceptions, and usually one month or less of on-the-job training. The applicable state driving licence and a clean driving record are usual requirements. CDL classes and endorsements depend on vehicle or combination weight, passenger or hazardous-material conditions, and state rules; CDL requirements are not limited to interstate work. In mainland China, Article 6 of the reviewed 2026 road-freight provisions lists driver conditions for an application to engage in road-freight operations: an appropriate driving licence, age no more than 63, and examination-based occupational certification. Its examination-and-certificate item has an exception for drivers of ordinary-freight vehicles of gross mass 4,500 kg or less. Article 15 exempts ordinary freight operations using those vehicles from the Road Transport Business Permit and Road Transport Certificate under these provisions. These exceptions do not waive the driving licence or extend to all specialized, hazardous-goods or international transport.",
+                "answer": "Check the source and review status.",
                 "id": "light-truck-drivers.faq.8",
-                "question": "What are entry/training pathways?",
+                "question": "Which qualifications or approvals govern this work?",
                 "question_key": "career.faq.light-truck-drivers.education-path",
                 "source_refs": [
-                  "bls-ooh",
-                  "mot-freight",
-                  "review-fmcsa-drivers"
+                  "b2-local-3"
                 ]
               },
               {
@@ -8330,7 +8059,6 @@
                 "question_key": "career.faq.light-truck-drivers.risk-boundary",
                 "source_refs": [
                   "onet-details",
-                  "mot-freight",
                   "nhtsa-distraction"
                 ]
               },
@@ -8351,15 +8079,26 @@
                 "question_key": "career.faq.light-truck-drivers.career-worth",
                 "source_refs": [
                   "internal-rubric",
-                  "mot-freight",
                   "bls-ooh"
                 ]
               },
               {
-                "answer": "Chinese and U.S. occupations, vehicle categories, wages and licensing rules are not interchangeable. The paper activity explores interests and information questions; it does not assess driving, physical, medical or safety competence. Use local authorities, the actual vehicle procedures and a specific employer to verify practical entry and work conditions.",
+                "answer": "Light truck drivers deliver goods, verify handoff records, and communicate delays. Some routes involve frequent stops and lifting, while others emphasize longer travel and tight dock windows.",
                 "id": "light-truck-drivers.faq.boundary",
-                "question": "What are page-use boundaries?",
+                "question": "What does this job involve on a shift?",
                 "question_key": "career.faq.light-truck-drivers.boundary"
+              },
+              {
+                "answer": "$44,860 per year was the national May 2025 median for Light Truck Drivers (SOC 53-3033). Review hourly pay versus per-stop pay, and whether vehicle costs, waiting, lifting, and loading time are covered.",
+                "fact_refs": [
+                  "b2-wage-0"
+                ],
+                "id": "light-truck-drivers.faq.b2-pay",
+                "question": "What does the U.S. wage survey report?",
+                "question_key": "career.faq.light-truck-drivers.b2-pay",
+                "source_refs": [
+                  "b2-local-0"
+                ]
               }
             ]
           },
@@ -8371,7 +8110,7 @@
           "copy_key": "career.item.boundary-notice",
           "data": {
             "entries": [
-              "Chinese and U.S. occupations, vehicle categories, wages and licensing rules are not interchangeable.",
+              "Check the review owner and disposition.",
               "The paper activity explores interests and information questions; it does not assess driving, physical, medical or safety competence.",
               "Use local authorities, the actual vehicle procedures and a specific employer to verify practical entry and work conditions."
             ]
@@ -8415,12 +8154,6 @@
                 "id": "light-truck-drivers.navigation.4",
                 "relation": "career.section",
                 "url": "#career-content-ai-impact"
-              },
-              {
-                "entity": "Light Truck Drivers",
-                "id": "light-truck-drivers.navigation.5",
-                "relation": "career.section",
-                "url": "#career-content-china-salary"
               },
               {
                 "entity": "Light Truck Drivers",
@@ -8480,11 +8213,11 @@
                 "accessed_at": "2026-09-24",
                 "details": [
                   "Provides identity, official scope, employment size/growth labels for 53-3033.00.",
-                  "U.S. exact evidence, not Chinese mapping/legal authority."
+                  "Check the review owner and disposition."
                 ],
                 "evidence_type": "official occupation summary",
                 "id": "onet-summary",
-                "limitation": "Only 53-3033.00/U.S.; no Chinese mapping, wages/legal authority.",
+                "limitation": "Check the review owner and disposition.",
                 "market": "United States",
                 "name": "O*NET 53-3033.00 Light Truck Drivers (summary)",
                 "period": "O*NET 2026 profile; accessed 2026-09-24",
@@ -8590,69 +8323,6 @@
               {
                 "accessed_at": "2026-09-24",
                 "details": [
-                  "Non-private/private industry annual averages to verify Chinese public wage definitions.",
-                  "Industry averages are not occupational medians; exclude individual businesses/freelancers."
-                ],
-                "evidence_type": "official industry wage statistics",
-                "id": "nbs-wages",
-                "limitation": "Industry averages are not occupational medians, excluding individual businesses/freelancers; exact national distribution unestablished.",
-                "market": "Mainland China nationwide definition",
-                "name": "2025 annual average urban-unit employee wages",
-                "period": "2025 wages; published 2026-05-15; accessed 2026-09-24",
-                "publisher": "National Bureau of Statistics",
-                "scope": "industry_proxy",
-                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
-              },
-              {
-                "accessed_at": "2026-09-24",
-                "details": [
-                  "Ministry enterprise-pay information, a query entry point by occupation/role.",
-                  "Urban enterprises, excluding government/public institutions; no exact 53-3033.00 entry obtained."
-                ],
-                "evidence_type": "official enterprise wage survey",
-                "id": "mohrss-wage",
-                "limitation": "Urban enterprises excluding government/public institutions; no exact entry, not national median.",
-                "market": "Mainland China urban enterprises",
-                "name": "Enterprise pay survey information (2024)",
-                "period": "2024; published 2025-06; accessed 2026-09-24",
-                "publisher": "Ministry of Human Resources and Social Security",
-                "scope": "parent_occupation_proxy",
-                "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/laodongguanxi_/fwyd/202506/t20250627_544623.html"
-              },
-              {
-                "accessed_at": "2026-11-08",
-                "details": [
-                  "Article 6 lists driver conditions within an application to engage in road-freight operations: appropriate driving licence, age no more than 63 and examination-based certification; its examination-and-certificate item has the stated exception for ordinary-freight vehicles of gross mass 4,500 kg or less.",
-                  "Article 15 exempts ordinary freight business using ordinary-freight vehicles of gross mass 4,500 kg or less from the two specified transport permits. Other freight categories and driving licences are separate."
-                ],
-                "evidence_type": "official regulation",
-                "id": "mot-freight",
-                "limitation": "Vehicle categories, permits, and safety requirements apply according to current regulations and gross vehicle weight; they do not apply to all light delivery work.",
-                "market": "Mainland China nationwide definition",
-                "name": "Road Freight Transport and Station Management Provisions (Ministry of Transport Order No. 5 of 2026)",
-                "period": "2026 amendment, Ministry of Transport Order No. 5; checked 2026-11-08",
-                "publisher": "Ministry of Transport",
-                "scope": "exact",
-                "url": "https://xxgk.mot.gov.cn/gz/202602/t20260213_4200294.html"
-              },
-              {
-                "accessed_at": "2026-09-24",
-                "details": [
-                  "Further-reading entry for practitioner rules. This revision uses the separately listed 2026 road-freight provisions for the stated entry conditions and ordinary-freight exceptions."
-                ],
-                "evidence_type": "official regulation",
-                "id": "mot-workers",
-                "limitation": "Historical practitioner-rule reference, not newly verified in this revision. Current entry and ordinary-freight exemption claims cite the separately listed 2026 cargo provisions.",
-                "market": "Mainland China nationwide definition",
-                "name": "Provisions on the Administration of Road Transport Practitioners (Ministry of Transport Order No. 4 of 2026)",
-                "period": "Further reading; current text not verified in this revision",
-                "publisher": "Ministry of Transport",
-                "scope": "exact",
-                "url": "https://xxgk.mot.gov.cn/jigou/fgs/202602/t20260213_4200283.html"
-              },
-              {
-                "accessed_at": "2026-09-24",
-                "details": [
                   "Official distracted driving safety guidance explaining how distractions affect driving attention.",
                   "A general road safety source, not statistics specific to this occupation."
                 ],
@@ -8688,7 +8358,7 @@
                   "CDLs cover intrastate, interstate, and foreign commercial transportation; A/B depend on weight and vehicle combinations, while C also includes specified passenger and hazardous materials conditions."
                 ],
                 "id": "review-fmcsa-drivers",
-                "limitation": "The occupation's gross weight definition does not imply a CDL exemption and provides no Chinese qualification.",
+                "limitation": "Check the review owner and disposition.",
                 "name": "FMCSA: Drivers / CDL classifications",
                 "period": "Current official rule explanation",
                 "publisher": "FMCSA",
@@ -8708,24 +8378,9 @@
                 "limitation": "Editorial ratings use the existing occupational responsibilities and AI task analysis on this page. They are not adoption rates, measured effects, job-disappearance or personal-unemployment probabilities, or official scores from Stanford or another external institution. No measured time weights or future robot deployment are assumed.",
                 "name": "FermatMind AI Impact Score estimation method v1",
                 "period": "2026-11-08",
-                "publisher": "FermatMind / 费马测试",
+                "publisher": "Check the review owner and disposition.",
                 "scope": "Three representative core tasks of this occupation",
                 "url": "#career-ai-assessment-method"
-              },
-              {
-                "accessed_at": "2026-11-08",
-                "details": [
-                  "Jiangmen’s 2025 enterprise wage report uses calendar-year 2024 data. Its wider Road Freight Vehicle Drivers category has annual P10/P25/P50/P75/P90 values of CNY 47,100 / 55,200 / 66,900 / 83,100 / 91,400. It does not isolate light trucks, C1 drivers or vehicles of 4,500 kg or less, and is not a national wage distribution or a starting-pay offer."
-                ],
-                "evidence_type": "official local enterprise wage survey",
-                "id": "jiangmen-road-freight-2024",
-                "limitation": "Wider road-freight occupation; no light-truck-only or national inference, no occupation sample count established.",
-                "market": "Jiangmen, mainland China",
-                "name": "Jiangmen 2025 enterprise wage report: Road Freight Vehicle Drivers",
-                "period": "Calendar year 2024; report labelled 2025; official release notice 2026-01-13",
-                "publisher": "Jiangmen Human Resources and Social Security Bureau",
-                "scope": "parent_occupation_proxy",
-                "url": "https://www.jiangmen.gov.cn/attachment/0/364/364612/3441641.pdf"
               },
               {
                 "accessed_at": "2026-11-08",
@@ -8827,6 +8482,30 @@
                 "publisher": "U.S. Department of Labor, Employment and Training Administration",
                 "scope": "exact",
                 "url": "https://creativecommons.org/licenses/by/4.0/"
+              },
+              {
+                "details": [],
+                "id": "b2-local-0",
+                "name": "May 2025 BLS OEWS National Tables",
+                "url": "https://www.bls.gov/oes/tables.htm"
+              },
+              {
+                "details": [],
+                "id": "b2-local-1",
+                "name": "O*NET display of the BLS occupational wage row",
+                "url": "https://www.onetonline.org/link/localwages/53-3033.00"
+              },
+              {
+                "details": [],
+                "id": "b2-local-2",
+                "name": "FMCSA commercial driver licensing",
+                "url": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/drivers"
+              },
+              {
+                "details": [],
+                "id": "b2-local-3",
+                "name": "California commercial driver's license",
+                "url": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/commercial-driver-licenses-cdl/"
               }
             ]
           },
@@ -8887,36 +8566,6 @@
               "item": "light-truck-drivers.source-register.published.1"
             },
             "label": "Couriers and Messengers"
-          },
-          {
-            "href": {
-              "$source": "onet-adjacent-dispatchers",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "label": "Dispatchers, Except Police, Fire, and Ambulance"
-          },
-          {
-            "href": {
-              "$source": "onet-adjacent-postal-clerks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "label": "Postal Service Clerks"
-          },
-          {
-            "href": {
-              "$source": "onet-adjacent-postal-carriers",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "label": "Postal Service Mail Carriers"
           }
         ],
         "evidence_note": "Related roles support directional comparisons only; they do not imply automatic transfers, mutual recognition of qualifications, or job authorization.",
@@ -8924,7 +8573,7 @@
         "intro": "The following compares light truck drivers with related roles by actual work objects, core deliverables, and responsibility boundaries; job titles do not make qualifications interchangeable.",
         "rows": [
           {
-            "关键区别": "Cargo and freight agents arrange shipments, prepare transport documents and track freight; tasks can also include inspecting, loading or securing cargo. Compare the emphasis on shipment coordination and documentation with the truck driver’s delivery route; do not assume freight agents never work on site.",
+            "关键区别": "Check the source and review status.",
             "更适合什么选择": "Compare if you prefer documentation and coordination.",
             "核心工作与产出": {
               "$item": "light-truck-drivers.direction-comparison.adjacent-career-comparison-table.2",
@@ -8935,7 +8584,7 @@
             "职业方向": "Cargo and Freight Agents"
           },
           {
-            "关键区别": "Couriers and messengers collect and deliver documents or packages on foot, by bicycle, vehicle or public transport. Light truck drivers are defined by the U.S. truck/van delivery occupation; parcel size or tighter deadlines alone do not reliably separate the roles.",
+            "关键区别": "Check the source and review status.",
             "更适合什么选择": "Compare if you prefer parcel pickup and delivery.",
             "核心工作与产出": {
               "$item": "light-truck-drivers.direction-comparison.adjacent-career-comparison-table.3",
@@ -8946,7 +8595,7 @@
             "职业方向": "Couriers and Messengers"
           },
           {
-            "关键区别": "Dispatchers schedule and assign workers, vehicles or equipment and communicate instructions and changes. Compare coordination across resources with carrying out a delivery route; the title alone does not establish that a worker never drives.",
+            "关键区别": "Check the source and review status.",
             "更适合什么选择": "Compare if you prefer resource dispatching.",
             "核心工作与产出": {
               "$item": "light-truck-drivers.direction-comparison.adjacent-career-comparison-table.4",
@@ -8957,7 +8606,7 @@
             "职业方向": "Dispatchers, Except Police, Fire, and Ambulance"
           },
           {
-            "关键区别": "Postal service clerks handle counter services, mail sorting, postage and payments. Mail carriers sort and deliver along routes on foot or in vehicles, including small trucks. Compare service processes and responsibilities rather than assuming truck deliveries always involve heavier goods.",
+            "关键区别": "Check the source and review status.",
             "更适合什么选择": "Compare if you prefer postal operations.",
             "核心工作与产出": {
               "$item": "light-truck-drivers.direction-comparison.adjacent-career-comparison-table.5",
@@ -8973,16 +8622,16 @@
       "ai_impact_table": {
         "action_rows": [
           {
-            "人群": "Entrants",
-            "应对重点": "Compare information in a public teaching case on paper."
+            "人群": "Trainee",
+            "应对重点": "Test field matching on a practice dock timestamp."
           },
           {
-            "人群": "Current workers",
-            "应对重点": "Keep mileage, defect, and exception records."
+            "人群": "Staff",
+            "应对重点": "Keep the checked delivery receipt with the handoff."
           },
           {
-            "人群": "Managers",
-            "应对重点": "Establish parking, working hours, and escalation rules first."
+            "人群": "Lead",
+            "应对重点": "Set the acceptance rule for dispatch ticket."
           }
         ],
         "answer": {
@@ -8993,58 +8642,22 @@
         },
         "authority_links": [
           {
-            "来源": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "类型": "Official or research sources",
-            "适用范围": "Use only within the source's original scope",
-            "链接": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            }
+            "来源": "O*NET display of the BLS occupational wage row",
+            "类型": "Reference",
+            "适用范围": "Context for dock timestamp.",
+            "链接": null
           },
           {
-            "来源": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "类型": "Official or research sources",
-            "适用范围": "Use only within the source's original scope",
-            "链接": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            }
+            "来源": "FMCSA commercial driver licensing",
+            "类型": "Reference",
+            "适用范围": "Context for route window.",
+            "链接": null
           },
           {
-            "来源": {
-              "$source": "nhtsa-distraction",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "类型": "Official or research sources",
-            "适用范围": "U.S. road safety information on distracted driving, not research on autonomous driving effectiveness.",
-            "链接": {
-              "$source": "nhtsa-distraction",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            }
+            "来源": "California commercial driver's license",
+            "类型": "Reference",
+            "适用范围": "Context for delivery receipt.",
+            "链接": null
           }
         ],
         "difference_intro": {
@@ -9055,14 +8668,14 @@
         },
         "difference_rows": [
           {
-            "AI主要改变": "Sequencing and prompts",
-            "仍由人负责": "Height restrictions, parking prohibitions, and on-site judgment",
-            "方向": "Route and dispatch support"
+            "AI主要改变": "Sort fields for a first read.",
+            "仍由人负责": "Trace the source for dock timestamp.",
+            "方向": "dock timestamp"
           },
           {
-            "AI主要改变": "Recognition and data entry",
-            "仍由人负责": "Checking original records",
-            "方向": "Records and documents"
+            "AI主要改变": "Show inconsistent entries.",
+            "仍由人负责": "Let dispatch record follow-up with the carrier and consignee.",
+            "方向": "delivery receipt"
           }
         ],
         "evidence_intro": {
@@ -9073,61 +8686,25 @@
         },
         "evidence_rows": [
           {
-            "使用限制": "Do not present combined employment or openings as precise light truck driver figures.",
-            "来源": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "研究对象": "Combined delivery driver and driver/sales worker scope",
-            "结论": "BLS provides both combined delivery/sales totals and separate pay and projections for 53-3033. Cite the corresponding row; these data do not support AI adoption rates.",
-            "链接": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            }
+            "使用限制": "No measured adoption rate.",
+            "来源": "O*NET display of the BLS occupational wage row",
+            "研究对象": "delivery records",
+            "结论": "Background for dock timestamp.",
+            "链接": null
           },
           {
-            "使用限制": "An exact U.S. occupation; it establishes no Chinese mapping.",
-            "来源": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "研究对象": "53-3033.00 identity and official scope",
-            "结论": "Supports occupational identity, tasks, and employment labels",
-            "链接": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            }
+            "使用限制": "No measured adoption rate.",
+            "来源": "FMCSA commercial driver licensing",
+            "研究对象": "delivery records",
+            "结论": "Background for route window.",
+            "链接": null
           },
           {
-            "使用限制": "Does not replace the jurisdiction's licensing and hours-of-service rules.",
-            "来源": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "研究对象": "53-3033.00 tasks and work context",
-            "结论": "Supports task breakdowns, not AI adoption rates",
-            "链接": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            }
+            "使用限制": "No measured adoption rate.",
+            "来源": "California commercial driver's license",
+            "研究对象": "delivery records",
+            "结论": "Background for delivery receipt.",
+            "链接": null
           }
         ],
         "heading": {
@@ -9138,72 +8715,36 @@
         },
         "method_cards": [
           {
-            "含义": "Describe only the specific steps tools may assist; a demonstration does not establish organizational adoption.",
-            "概念": "Technical capability"
+            "含义": "Start with a current dock timestamp.",
+            "概念": "Input"
           },
           {
-            "含义": "Check on-site data, equipment reliability, and review responsibilities; this page has no occupation-specific adoption rate.",
-            "概念": "Adoption conditions"
+            "含义": "A blank delivery receipt shown as delivered.",
+            "概念": "Known example"
           },
           {
-            "含义": "Without occupation-level job outcome research, do not infer layoff timing, staffing changes, or hiring probabilities.",
-            "概念": "Job outcomes"
+            "含义": "Compare the draft against the delivery receipt.",
+            "概念": "Output"
           }
         ],
         "questions": [
           {
-            "回答": "Task exposure, adoption, and job outcomes measure different things and cannot establish a date for job elimination.",
-            "来源": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "链接": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "问题": "Will AI replace light truck drivers?"
+            "回答": "Try organizing a sample dock timestamp.",
+            "来源": "Offline exercise",
+            "链接": null,
+            "问题": "Where can I start in delivery records?"
           },
           {
-            "回答": "This page currently describes only assistance with sequencing and prompts. People remain responsible for actual driving and delivery.",
-            "来源": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "链接": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "问题": "Which stage will autonomous driving affect first?"
+            "回答": "Watch for a blank delivery receipt shown as delivered.",
+            "来源": "Editorial scenario",
+            "链接": null,
+            "问题": "What needs a closer look?"
           },
           {
-            "回答": "No occupation-level adoption-rate source is available, so this page provides no such figures.",
-            "来源": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "链接": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "问题": "Does this page provide adoption-rate data?"
+            "回答": "Let dispatch record follow-up with the carrier and consignee.",
+            "来源": "Role boundary",
+            "链接": null,
+            "问题": "Who signs off?"
           }
         ],
         "responsibility_intro": {
@@ -9214,73 +8755,63 @@
         },
         "responsibility_steps": [
           {
-            "步骤": "Check inputs",
-            "说明": "Confirm routes, freight documents, and vehicle condition."
+            "步骤": "Gather",
+            "说明": "Identify the latest dock timestamp."
           },
           {
-            "步骤": "Limit the task",
-            "说明": "Use tool assistance only within a known scope."
+            "步骤": "Compare",
+            "说明": "Match each note against route window."
           },
           {
-            "步骤": "Human review",
-            "说明": "Drivers review routes, parking, and cargo conditions."
+            "步骤": "Escalate",
+            "说明": "Include the delivery receipt reference."
           },
           {
-            "步骤": "Record and escalate",
-            "说明": "Follow applicable safety procedures and report through the actual responsibility chain; this page does not prescribe a universal response to every exception."
+            "步骤": "Close",
+            "说明": "Archive the reviewed dispatch ticket."
           }
         ],
         "risk_rows": [
           {
-            "为什么重要": "May cause misdelivery or delays.",
-            "控制方式": "Check the route sheet and on-site entrance.",
-            "风险": "Incorrect route or address"
+            "为什么重要": "A blank delivery receipt shown as delivered.",
+            "控制方式": "Look up the original dock timestamp.",
+            "风险": "Wrong source"
           },
           {
-            "为什么重要": "May cause cargo damage or personal injury.",
-            "控制方式": "Load and secure cargo in unloading order.",
-            "风险": "Improper cargo securing or handling"
+            "为什么重要": "A change in route window can alter the conclusion.",
+            "控制方式": "Keep the time and version of route window.",
+            "风险": "Lost version"
           },
           {
-            "为什么重要": "Directly endangers road safety.",
-            "控制方式": "Set up navigation and communications before driving. Park safely and legally before operating devices or communicating, and do not continue driving when fatigued.",
-            "风险": "Distracted and fatigued driving"
+            "为什么重要": "A draft about delivery receipt can appear confirmed.",
+            "控制方式": "Let dispatch record follow-up with the carrier and consignee.",
+            "风险": "Premature approval"
           }
         ],
         "task_rows": [
           {
-            "人的控制点": "Verify against on-site height restrictions, parking prohibitions, and actual entrances.",
-            "任务": "Route planning and sequencing multiple stops",
-            "工作方向": "Routing and assignment",
-            "当前变化": {
-              "$item": "light-truck-drivers.ai-impact.ai-impact-table.7",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            }
+            "人的控制点": "Confirm which dock timestamp is current.",
+            "任务": "dock timestamp",
+            "工作方向": "Intake",
+            "当前变化": "Organize matching fields."
           },
           {
-            "人的控制点": {
-              "$item": "light-truck-drivers.ai-impact.ai-impact-table.8",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            },
-            "任务": "Pre-trip inspections, loading, unloading, and cargo securing",
-            "工作方向": "Vehicle and cargo",
-            "当前变化": "A generated checklist does not carry out a physical inspection or handle cargo; this task receives 0 points."
+            "人的控制点": "Review dates in the route window.",
+            "任务": "route window",
+            "工作方向": "Draft",
+            "当前变化": "Group unfinished entries."
           },
           {
-            "人的控制点": "Escalate according to traffic regulations and the authorization chain.",
-            "任务": "Compliant driving, parking, and delivery signatures",
-            "工作方向": "Driving and delivery",
-            "当前变化": "No evidence here establishes AI completion of driving, parking or delivery signatures; this task receives 0 points."
+            "人的控制点": "Let dispatch record follow-up with the carrier and consignee.",
+            "任务": "delivery receipt",
+            "工作方向": "Review",
+            "当前变化": "Mark mismatched rows."
           },
           {
-            "人的控制点": "The responsible dispatcher or supervisor must confirm.",
-            "任务": "Record mileage, defects, and exceptions",
-            "工作方向": "Records and reporting",
-            "当前变化": "May assist in organizing records"
+            "人的控制点": "Record unresolved entries in the dispatch ticket.",
+            "任务": "dispatch ticket",
+            "工作方向": "Handoff",
+            "当前变化": "Format an exception list."
           }
         ],
         "transition": {
@@ -9323,13 +8854,7 @@
           "entry": "light-truck-drivers.navigation.4",
           "field": "url"
         },
-        {
-          "$link": "light-truck-drivers.navigation.links.1",
-          "block": "navigation",
-          "copy_key": "career.item.navigation-links",
-          "entry": "light-truck-drivers.navigation.5",
-          "field": "url"
-        },
+        "Check the review owner and disposition.",
         {
           "$link": "light-truck-drivers.navigation.links.1",
           "block": "navigation",
@@ -9409,18 +8934,16 @@
         }
       ],
       "breadcrumb": {
-        "label": {
-          "$subject": "name"
-        },
+        "label": "Light Truck Drivers",
         "slug": {
           "$subject": "canonical_slug"
         }
       },
       "career_ai_description_block": {
         "body": [
-          "Route planning, navigation, and document recognition may assist sequencing and data entry, but drivers must still verify vehicle and cargo conditions, parking legality, and delivery responsibilities on site and remain accountable for them."
+          "A draft tool can compare dock timestamp with route window. Watch for a blank delivery receipt shown as delivered."
         ],
-        "heading": "Light Truck Drivers: Work Objects and AI Boundaries"
+        "heading": "Record tools in delivery records"
       },
       "career_path_block": {
         "boundary": "Driver's licenses, practitioner qualifications, vehicle categories, and operating permits must be verified by the relevant jurisdiction, issuing authority, and employer.",
@@ -9442,12 +8965,8 @@
             "stage": "Expanded responsibilities"
           }
         ],
-        "direct_answer": {
-          "$item": "light-truck-drivers.path.career-path-block.2",
-          "block": "path",
-          "copy_key": "career.item.career-path-block",
-          "type": "prose"
-        },
+        "direct_answer": "License and federal commercial-vehicle requirements depend on vehicle, cargo, and operating scope.",
+        "entry_heading": "Paper exercise and entry requirements",
         "heading": {
           "$item": "light-truck-drivers.path.career-path-block.1",
           "block": "path",
@@ -9455,93 +8974,31 @@
           "type": "prose"
         },
         "locale_requirements": {
-          "credential_boundary": {
-            "$item": "light-truck-drivers.path.career-path-block.4",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          },
-          "jurisdiction": "U.S. employer and state requirements; in mainland China, verify transport authority requirements",
-          "summary": {
-            "$item": "light-truck-drivers.path.career-path-block.3",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          }
+          "credential_boundary": "License and federal commercial-vehicle requirements depend on vehicle, cargo, and operating scope. State rules can also apply; a light-truck job title alone does not determine CDL requirements.",
+          "jurisdiction": "United States",
+          "summary": "California commercial licensing is an example of a state application process. FMCSA classes reflect the vehicle and operation; special cargo or passenger use has separate rules."
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "id": "light-truck-drivers.display.source.0",
-            "label": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "scope": "U.S. combined delivery roles and exact occupation 53-3033 pay, employment, and training; cite the corresponding row."
+            "href": "https://www.bls.gov/oes/tables.htm",
+            "id": "b2-local-0",
+            "label": "May 2025 BLS OEWS National Tables"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "id": "light-truck-drivers.display.source.1",
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "scope": "Exact U.S. occupational tasks, context, interests, and employment information; does not grant qualifications."
+            "href": "https://www.onetonline.org/link/localwages/53-3033.00",
+            "id": "b2-local-1",
+            "label": "O*NET display of the BLS occupational wage row"
           },
           {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "id": "light-truck-drivers.display.source.2",
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "scope": "Chinese industry average annual wage context, not U.S. occupational statistics or Chinese occupational wages."
+            "href": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/drivers",
+            "id": "b2-local-2",
+            "label": "FMCSA commercial driver licensing"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "id": "light-truck-drivers.display.source.3",
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "scope": "Exact U.S. occupational tasks, context, interests, and employment information; does not grant qualifications."
+            "href": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/commercial-driver-licenses-cdl/",
+            "id": "b2-local-3",
+            "label": "California commercial driver's license"
           }
         ],
         "tracks": [
@@ -9591,7 +9048,7 @@
               },
               {
                 "credentials": "Verify the employer's internal rules.",
-                "next_moves": "Check the target role's tools, training, documents, and authorization against this responsibility. This is a preparation direction, not a promotion guarantee.",
+                "next_moves": "Check the source and review status.",
                 "readiness_evidence": "Keep verifiable delivery records.",
                 "responsibility": "Demonstrate inspections and handovers within authorization and report new workers' issues; cannot independently issue credentials.",
                 "role": "Delivery training support"
@@ -9604,28 +9061,28 @@
             "stages": [
               {
                 "credentials": "Verify the specific jurisdiction's and employer's rules.",
-                "next_moves": "Check the target role's tools, training, documents, and authorization against this responsibility. This is a preparation direction, not a promotion guarantee.",
+                "next_moves": "Check the source and review status.",
                 "readiness_evidence": "Keep verifiable delivery records.",
                 "responsibility": "Check delivery receipts, returns, payments, and mileage records, and track missing items through the process.",
                 "role": "Document handover support"
               },
               {
                 "credentials": "Verify the specific jurisdiction's and employer's rules.",
-                "next_moves": "Check the target role's tools, training, documents, and authorization against this responsibility. This is a preparation direction, not a promotion guarantee.",
+                "next_moves": "Check the source and review status.",
                 "readiness_evidence": "Keep verifiable delivery records.",
                 "responsibility": "Record incorrect addresses, refused deliveries, delays, and cargo damage, and refer them to authorized personnel.",
                 "role": "Delivery exception coordination"
               },
               {
                 "credentials": "Verify the specific jurisdiction's and employer's rules.",
-                "next_moves": "Check the target role's tools, training, documents, and authorization against this responsibility. This is a preparation direction, not a promotion guarantee.",
+                "next_moves": "Check the source and review status.",
                 "readiness_evidence": "Keep verifiable delivery records.",
                 "responsibility": "Propose plans based on vehicles, loading, and time windows; dispatch confirms reassignment.",
                 "role": "Transport planning coordination"
               },
               {
                 "credentials": "Verify the specific jurisdiction's and employer's rules.",
-                "next_moves": "Check the target role's tools, training, documents, and authorization against this responsibility. This is a preparation direction, not a promotion guarantee.",
+                "next_moves": "Check the source and review status.",
                 "readiness_evidence": "Keep verifiable delivery records.",
                 "responsibility": "Consolidate station handovers and exceptions without assuming the operations manager's statutory responsibilities.",
                 "role": "Station operations coordination"
@@ -9638,28 +9095,28 @@
             "stages": [
               {
                 "credentials": "Verify the specific jurisdiction's and employer's rules.",
-                "next_moves": "Check the target role's tools, training, documents, and authorization against this responsibility. This is a preparation direction, not a promotion guarantee.",
+                "next_moves": "Check the source and review status.",
                 "readiness_evidence": "Keep verifiable delivery records.",
-                "responsibility": "Verify driver's licenses, CDLs, or Chinese qualifications against the target vehicle and cargo type; tenure alone does not permit moving between categories.",
+                "responsibility": "Check the review owner and disposition.",
                 "role": "Vehicle category requirements check"
               },
               {
                 "credentials": "Verify the specific jurisdiction's and employer's rules.",
-                "next_moves": "Check the target role's tools, training, documents, and authorization against this responsibility. This is a preparation direction, not a promotion guarantee.",
+                "next_moves": "Check the source and review status.",
                 "readiness_evidence": "Keep verifiable delivery records.",
                 "responsibility": "Organize inspection demonstrations and exception cases, and practice feedback under authorized trainers.",
                 "role": "Training preparation"
               },
               {
                 "credentials": "Verify the specific jurisdiction's and employer's rules.",
-                "next_moves": "Check the target role's tools, training, documents, and authorization against this responsibility. This is a preparation direction, not a promotion guarantee.",
+                "next_moves": "Check the source and review status.",
                 "readiness_evidence": "Keep verifiable delivery records.",
                 "responsibility": "Collect defects and safety incidents for maintenance or safety managers to assess; cannot independently authorize a return to service.",
                 "role": "Fleet safety collaboration"
               },
               {
                 "credentials": "Verify the specific jurisdiction's and employer's rules.",
-                "next_moves": "Check the target role's tools, training, documents, and authorization against this responsibility. This is a preparation direction, not a promotion guarantee.",
+                "next_moves": "Check the source and review status.",
                 "readiness_evidence": "Keep verifiable delivery records.",
                 "responsibility": "Develop systems, resource scheduling, and management training, and separately verify the target role's appointment requirements.",
                 "role": "Transition to dispatch or operations"
@@ -9762,7 +9219,7 @@
             }
           },
           {
-            "answer": "In the United States, BLS describes high school or equivalent as typical entry education, with exceptions, and usually one month or less of on-the-job training. The applicable state driving licence and a clean driving record are usual requirements. CDL classes and endorsements depend on vehicle or combination weight, passenger or hazardous-material conditions, and state rules; CDL requirements are not limited to interstate work. In mainland China, Article 6 of the reviewed 2026 road-freight provisions lists driver conditions for an application to engage in road-freight operations: an appropriate driving licence, age no more than 63, and examination-based occupational certification. Its examination-and-certificate item has an exception for drivers of ordinary-freight vehicles of gross mass 4,500 kg or less. Article 15 exempts ordinary freight operations using those vehicles from the Road Transport Business Permit and Road Transport Certificate under these provisions. These exceptions do not waive the driving licence or extend to all specialized, hazardous-goods or international transport.",
+            "answer": "Check the review owner and disposition.",
             "key": "qa1",
             "question": "What are the qualification boundaries?",
             "table": {
@@ -9818,7 +9275,7 @@
           }
         ],
         "direct_answer": "Address risks through their triggers, consequences, controls, and escalation boundaries.",
-        "evidence_scope": "O*NET/BLS support background on driving, loading, unloading, and injury risks; NHTSA supports distraction controls. Check Chinese practitioner rules by vehicle applicability, and do not present 4 hours as a universal global driving limit.",
+        "evidence_scope": "Check the review owner and disposition.",
         "heading": "Light Truck Drivers: Work Risks and Boundaries",
         "risks": [
           {
@@ -9920,413 +9377,43 @@
         "schema_version": "career.work_risk.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "id": "light-truck-drivers.display.source.0",
-            "label": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "scope": "Occupational identity and official scope; does not replace traffic regulations or authorization."
+            "href": "https://www.bls.gov/oes/tables.htm",
+            "id": "b2-local-0",
+            "label": "May 2025 BLS OEWS National Tables"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "id": "light-truck-drivers.display.source.1",
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "scope": "Tasks and work context; used only to propose risk hypotheses."
+            "href": "https://www.onetonline.org/link/localwages/53-3033.00",
+            "id": "b2-local-1",
+            "label": "O*NET display of the BLS occupational wage row"
           },
           {
-            "href": {
-              "$source": "nhtsa-distraction",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "id": "light-truck-drivers.display.source.2",
-            "label": {
-              "$source": "nhtsa-distraction",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "scope": "General U.S. distracted driving safety, not wages or this occupation's accident rate."
+            "href": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/drivers",
+            "id": "b2-local-2",
+            "label": "FMCSA commercial driver licensing"
           },
           {
-            "href": {
-              "$source": "mot-freight",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "id": "light-truck-drivers.display.source.3",
-            "label": {
-              "$source": "mot-freight",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "scope": "Reviewed 2026 road-freight provisions: Article 6 entry conditions and Article 15 ordinary-freight vehicle exemption; not a universal driving-hours rule."
+            "href": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/commercial-driver-licenses-cdl/",
+            "id": "b2-local-3",
+            "label": "California commercial driver's license"
           }
         ]
       },
       "career_snapshot_primary_locale": {
-        "salary": {
-          "bls_table": [
-            {
-              "指标": "Mainland China occupational pay",
-              "数值": "Exact national distribution not obtained",
-              "说明": "A wider Jiangmen occupation is available separately; it is not a national light-truck-driver estimate."
-            },
-            {
-              "指标": "Mainland China industry proxy",
-              "数值": "See the industry table",
-              "说明": "Transportation, storage, and postal services form a broad industry proxy, not this occupation's wages."
-            },
-            {
-              "指标": "U.S. occupational statistics",
-              "数值": "See the U.S. pay table",
-              "说明": "O*NET/BLS data are listed separately and cannot be spliced across markets."
-            }
-          ],
-          "china_ai_row": {
-            "$item": "light-truck-drivers.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "light-truck-drivers.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_edu_table": [
-            {
-              "学历段": "Not separately measured",
-              "岗位方向": "Determined by employer hiring requirements",
-              "说明": "National Bureau of Statistics wage data are grouped by industry and registration type, not by educational level within this occupation."
-            },
-            {
-              "学历段": "Not separately measured",
-              "岗位方向": "Determined by employer hiring requirements",
-              "说明": "National Bureau of Statistics wage data are grouped by industry and registration type, not by educational level within this occupation."
-            },
-            {
-              "学历段": "Not separately measured",
-              "岗位方向": "Determined by employer hiring requirements",
-              "说明": "National Bureau of Statistics wage data are grouped by industry and registration type, not by educational level within this occupation."
-            },
-            {
-              "学历段": "Not separately measured",
-              "岗位方向": "Determined by employer hiring requirements",
-              "说明": "National Bureau of Statistics wage data are grouped by industry and registration type, not by educational level within this occupation."
-            }
-          ],
-          "china_industry_table": [
-            {
-              "行业": "Transportation, storage, and postal services (urban non-private units)",
-              "需求": "133,981 yuan/year"
-            },
-            {
-              "行业": "Transportation, storage, and postal services (urban private units)",
-              "需求": "73,133 yuan/year"
-            },
-            {
-              "行业": "All urban non-private units nationwide",
-              "需求": "129,441 yuan/year"
-            }
-          ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "onet-details",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "light-truck-drivers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "onet-details",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "light-truck-drivers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_name_row": {
-            "$item": "light-truck-drivers.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "No exact national occupational wage distribution was obtained. The regional occupational reference and national industry means below have different populations and periods.",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "jiangmen-road-freight-2024",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "light-truck-drivers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "jiangmen-road-freight-2024",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "light-truck-drivers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "Jiangmen values are annual occupational percentiles for a wider category; NBS values are annual pre-tax industry means. Neither is monthly pay, an exact light-truck-driver median, nor a personal quote.",
-          "china_salary_table": [
-            {
-              "城市/区间": "National: transportation, storage, and postal services (non-private)",
-              "月薪参考": "Only average annual wages are published"
-            },
-            {
-              "城市/区间": "National: transportation, storage, and postal services (private)",
-              "月薪参考": "Only average annual wages are published"
-            },
-            {
-              "城市/区间": "Jiangmen: Road Freight Vehicle Drivers, 2024 data",
-              "月薪参考": "Jiangmen’s 2025 enterprise wage report uses calendar-year 2024 data. Its wider Road Freight Vehicle Drivers category has annual P10/P25/P50/P75/P90 values of CNY 47,100 / 55,200 / 66,900 / 83,100 / 91,400. It does not isolate light trucks, C1 drivers or vehicles of 4,500 kg or less, and is not a national wage distribution or a starting-pay offer."
-            }
-          ],
-          "china_soc_row": {
-            "$item": "light-truck-drivers.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "light-truck-drivers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "light-truck-drivers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "ui": {
-            "ai_heading": "Boundaries for AI and Pay Judgments",
-            "driver_heading": "Influencing factors",
-            "official_heading": "Official statistical scope",
-            "scenario_caption": "This scenario only illustrates the scope and is not a personal pay quote.",
-            "scenario_heading": "Scenario reference",
-            "scenario_interpretation_label": "Explanation",
-            "scenario_role_label": "Role scope",
-            "scenario_value_label": "Reference value"
-          },
-          "us_growth": "Not applicable to the local scope",
-          "us_median": "Not applicable to the local scope"
-        }
+        "availability": "unavailable",
+        "reason_code": "source_locale_unavailable"
       },
       "career_snapshot_secondary_locale": {
-        "authority_sources": {
-          "$join": [
-            {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "｜",
-            {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            }
-          ],
-          "separator": ""
-        },
+        "authority_sources": "Bureau of Labor Statistics OEWS | https://www.bls.gov/oes/tables.htm",
         "bls_table": [
           {
-            "指标": "Pay · 10th percentile",
-            "数值": "$30,800/year",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "light-truck-drivers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "light-truck-drivers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Pay · 25th percentile",
-            "数值": "$37,270/year",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "light-truck-drivers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "light-truck-drivers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Pay · Median",
-            "数值": "$44,860/year",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "light-truck-drivers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "light-truck-drivers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Pay · 75th percentile",
-            "数值": "$52,310/year",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "light-truck-drivers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "light-truck-drivers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Pay · 90th percentile",
-            "数值": "$80,310/year",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "light-truck-drivers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "light-truck-drivers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
-          },
-          {
-            "指标": "Employment · Size",
-            "数值": "1,068,500 workers (2025)",
-            "说明": "BLS exact occupation 53-3033, 2025—2035; openings include replacement demand."
-          },
-          {
-            "指标": "Employment · Growth",
-            "数值": "6% (net gain of 67,800 workers)",
-            "说明": "BLS exact occupation 53-3033, 2025—2035; openings include replacement demand."
-          },
-          {
-            "指标": "Employment · Average annual openings",
-            "数值": "107,200/year",
-            "说明": "BLS exact occupation 53-3033, 2025—2035; openings include replacement demand."
+            "fact_ref": "b2-wage-0",
+            "指标": "National median",
+            "数值": "$44,860 per year",
+            "说明": "Light Truck Drivers (SOC 53-3033)"
           }
         ],
-        "boundary": "Exact U.S. occupation 53-3033: May 2025 wages and 2025—2035 projections; employment endpoints and net change are rounded separately. Combined figures are listed separately and do not guarantee actual income or hiring.",
-        "direct_answer": {
-          "$item": "light-truck-drivers.us-salary.career-snapshot-secondary-locale.2",
-          "block": "us-salary",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "type": "prose"
-        },
+        "boundary": "Check the source and review status.",
+        "direct_answer": "May 2025 BLS OEWS puts the national median for Light Truck Drivers (SOC 53-3033) at $44,860 per year. It covers wage and salary workers.",
         "factor_rows": [
           {
             "answer": "Verify driver's licenses, CDLs, and endorsements by vehicle or combination weight, passenger transport, or hazardous materials conditions; states may impose additional requirements.",
@@ -10347,13 +9434,8 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "type": "prose"
         },
-        "growth": "6%（2025—2035）",
-        "heading": {
-          "$item": "light-truck-drivers.us-salary.career-snapshot-secondary-locale.1",
-          "block": "us-salary",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "type": "prose"
-        },
+        "growth": "Check the employer and employment setting before comparing future job openings.",
+        "heading": "U.S. occupational wages, May 2025",
         "industry_heading": {
           "$item": "light-truck-drivers.us-salary.career-snapshot-secondary-locale.5",
           "block": "us-salary",
@@ -10408,7 +9490,7 @@
             "question": "Industry"
           }
         ],
-        "median": "$44,860/year (2025)",
+        "median": "$44,860 per year",
         "outlook_heading": "Employment Outlook and Job Openings",
         "outlook_period": "2025—2035",
         "wage_column_labels": [
@@ -10425,31 +9507,26 @@
         },
         "wage_tiers": [
           {
-            "equivalent": "$14.81/hour",
-            "interpretation": "10th percentile boundary, not a personal pay quote.",
-            "label": "Lowest 10%",
-            "value": "$30,800/year"
+            "equivalent": "National annual estimate",
+            "interpretation": "Ten percent earned below this level.",
+            "label": "10th percentile",
+            "value": "$30,800 per year"
           },
           {
-            "equivalent": "$21.57/hour",
-            "interpretation": "2025 U.S. national median annual pay.",
-            "label": "Median (50%)",
-            "value": "$44,860/year"
+            "equivalent": "National annual estimate",
+            "interpretation": "Half earned less and half more.",
+            "label": "Median",
+            "value": "$44,860 per year"
           },
           {
-            "equivalent": "$38.61/hour",
-            "interpretation": "90th percentile boundary, not a personal pay quote.",
+            "equivalent": "National annual estimate",
+            "interpretation": "Ten percent earned above this level.",
             "label": "90th percentile",
-            "value": "$80,310/year"
+            "value": "$80,310 per year"
           }
         ]
       },
-      "definition_block": {
-        "$item": "light-truck-drivers.profile.definition-block.1",
-        "block": "profile",
-        "copy_key": "career.item.definition-block",
-        "type": "prose"
-      },
+      "definition_block": "Light truck drivers deliver goods, verify handoff records, and communicate delays.",
       "faq_block": {
         "items": {
           "$item": "light-truck-drivers.sources.faq.1",
@@ -10459,45 +9536,19 @@
         }
       },
       "fermat_decision_card": {
-        "caveat": {
-          "$item": "light-truck-drivers.quick-decision.fermat-decision-card.1",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "summary": {
-          "$item": "light-truck-drivers.quick-decision.fermat-decision-card.2",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "title": "Who might find light truck driving a good fit?"
+        "caveat": "Compare guaranteed hours and loading duties on the routes offered.",
+        "summary": "Drivers need to keep route timing and handoff evidence straight when conditions change.",
+        "title": "Can you report a missed delivery window without losing the record?"
       },
       "fit_decision_checklist": {
-        "boundary": "A suggested paper exploration using a case you choose; it does not provide practical driving or handling training or assess licences, medical fitness, safety or employability.",
-        "how": {
-          "$item": "light-truck-drivers.quick-decision.fermat-decision-card.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "light-truck-drivers.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "boundary": "Consider weather, traffic, customer contact, and loading duties. Ask how the employer handles missed windows and paid time at each stop.",
+        "how": "Read the delivery exception log in the entry section and compare your notes with the worked answer.",
+        "suit": "Some routes involve frequent stops and lifting, while others emphasize longer travel and tight dock windows."
       },
       "hero": {
-        "h1": {
-          "$subject": "name"
-        },
-        "quick_answer": {
-          "$subject": "summary"
-        },
-        "title": {
-          "$subject": "name"
-        }
+        "h1": "Light Truck Drivers",
+        "quick_answer": "Drivers need to keep route timing and handoff evidence straight when conditions change..",
+        "title": "Light Truck Drivers"
       },
       "market_signal_card": {
         "context_links": [
@@ -10555,166 +9606,24 @@
         "schema_version": "career.outlook_transitions.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "id": "light-truck-drivers.display.source.0",
-            "label": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "scope": "U.S. combined delivery roles and exact occupation 53-3033 pay, employment, and training; cite the corresponding row."
+            "href": "https://www.bls.gov/oes/tables.htm",
+            "id": "b2-local-0",
+            "label": "May 2025 BLS OEWS National Tables"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "id": "light-truck-drivers.display.source.1",
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "scope": "Exact U.S. occupational tasks, context, interests, and employment information; does not grant qualifications."
+            "href": "https://www.onetonline.org/link/localwages/53-3033.00",
+            "id": "b2-local-1",
+            "label": "O*NET display of the BLS occupational wage row"
           },
           {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "id": "light-truck-drivers.display.source.2",
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "scope": "Chinese industry average annual wage context, not U.S. occupational statistics or Chinese occupational wages."
+            "href": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/drivers",
+            "id": "b2-local-2",
+            "label": "FMCSA commercial driver licensing"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "id": "light-truck-drivers.display.source.3",
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "scope": "Exact U.S. occupational tasks, context, interests, and employment information; does not grant qualifications."
-          },
-          {
-            "href": {
-              "$source": "onet-adjacent-cargo",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "id": "light-truck-drivers.display.onet-adjacent-cargo",
-            "label": {
-              "$source": "onet-adjacent-cargo",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "scope": "Adjacent U.S. occupation tasks, not an individual transfer or qualification assessment."
-          },
-          {
-            "href": {
-              "$source": "onet-adjacent-couriers",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "id": "light-truck-drivers.display.onet-adjacent-couriers",
-            "label": {
-              "$source": "onet-adjacent-couriers",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "scope": "Adjacent U.S. occupation tasks, not an individual transfer or qualification assessment."
-          },
-          {
-            "href": {
-              "$source": "onet-adjacent-dispatchers",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "id": "light-truck-drivers.display.onet-adjacent-dispatchers",
-            "label": {
-              "$source": "onet-adjacent-dispatchers",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "scope": "Adjacent U.S. occupation tasks, not an individual transfer or qualification assessment."
-          },
-          {
-            "href": {
-              "$source": "onet-adjacent-postal-clerks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "id": "light-truck-drivers.display.onet-adjacent-postal-clerks",
-            "label": {
-              "$source": "onet-adjacent-postal-clerks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "scope": "Adjacent U.S. occupation tasks, not an individual transfer or qualification assessment."
-          },
-          {
-            "href": {
-              "$source": "onet-adjacent-postal-carriers",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "id": "light-truck-drivers.display.onet-adjacent-postal-carriers",
-            "label": {
-              "$source": "onet-adjacent-postal-carriers",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "scope": "Adjacent U.S. occupation tasks, not an individual transfer or qualification assessment."
+            "href": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/commercial-driver-licenses-cdl/",
+            "id": "b2-local-3",
+            "label": "California commercial driver's license"
           }
         ],
         "transitions": [
@@ -10751,30 +9660,6 @@
             "target_slug": "dispatchers-except-police-fire-and-ambulance",
             "target_title": "Dispatchers, Except Police, Fire, and Ambulance",
             "transition_distance": "More evidence needed"
-          },
-          {
-            "capability_gaps": "Requires additional knowledge of counter services and sorting.",
-            "shared_capabilities": "Sorting and service processing.",
-            "target_href": "/zh/career/jobs/postal-service-clerks",
-            "target_slug": "postal-service-clerks",
-            "target_title": "Postal Service Clerks",
-            "transition_distance": "More evidence needed"
-          },
-          {
-            "capability_gaps": "Check the postal route, sorting process and applicable vehicle requirements.",
-            "shared_capabilities": "Fixed-route delivery.",
-            "target_href": "/zh/career/jobs/postal-service-mail-carriers",
-            "target_slug": "postal-service-mail-carriers",
-            "target_title": "Postal Mail Carriers",
-            "transition_distance": "Closer"
-          },
-          {
-            "capability_gaps": "Explore this second aspect of the same occupation: shipment arrangements and transport documentation beyond the driver’s own route. It is not an additional career identity or automatic transfer.",
-            "shared_capabilities": "Checking freight documents, tracing delays and explaining delivery exceptions.",
-            "target_href": "/zh/career/jobs/cargo-and-freight-agents",
-            "target_slug": "cargo-and-freight-agents",
-            "target_title": "Cargo and Freight Agents: freight records and handover",
-            "transition_distance": "Handover-task comparison"
           }
         ]
       },
@@ -10925,16 +9810,6 @@
             "direction": "Vehicle inspection and maintenance",
             "fit_signals": "Willing to inspect vehicles and equipment using a checklist.",
             "watchouts": "Report defects and follow the actual vehicle procedure and responsible person’s decision; a general career page cannot determine release-to-service criteria."
-          },
-          {
-            "direction": "Handling exceptions and road conditions",
-            "fit_signals": "Report incorrect addresses, refused deliveries, or road closures through the established process.",
-            "watchouts": "Do not act beyond your authority."
-          },
-          {
-            "direction": "Physical demands and weather adaptation",
-            "fit_signals": "Able to accept frequent vehicle entry and exit, lifting, and outdoor weather.",
-            "watchouts": "Pay attention to lifting posture and safety."
           }
         ],
         "heading": {
@@ -11015,276 +9890,23 @@
         ],
         "source_links": [
           {
-            "href": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "label": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "usage": "U.S. combined delivery roles and exact occupation 53-3033 pay, employment, and training; cite the corresponding row."
+            "href": "https://www.bls.gov/oes/tables.htm",
+            "id": "b2-local-0",
+            "label": "May 2025 BLS OEWS National Tables"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "usage": "Exact U.S. occupational tasks, context, interests, and employment information; does not grant qualifications."
+            "href": "https://www.onetonline.org/link/localwages/53-3033.00",
+            "id": "b2-local-1",
+            "label": "O*NET display of the BLS occupational wage row"
           },
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "usage": "U.S. occupational identity and activity scope; does not establish Chinese vehicle classifications."
+            "href": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/drivers",
+            "id": "b2-local-2",
+            "label": "FMCSA commercial driver licensing"
           },
           {
-            "href": {
-              "$source": "mot-freight",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "label": {
-              "$source": "mot-freight",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "usage": "Reviewed 2026 road-freight provisions: Article 6 entry conditions and Article 15 ordinary-freight vehicle exemption; not a universal driving-hours rule."
-          },
-          {
-            "href": {
-              "$source": "mot-freight",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "label": {
-              "$source": "mot-freight",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "usage": "Reviewed 2026 road-freight provisions: Article 6 entry conditions and Article 15 ordinary-freight vehicle exemption; not a universal driving-hours rule."
-          },
-          {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "usage": "Chinese industry average annual wage context, not U.S. occupational statistics or Chinese occupational wages."
-          },
-          {
-            "href": {
-              "$source": "nhtsa-distraction",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "label": {
-              "$source": "nhtsa-distraction",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "usage": "General U.S. distracted driving safety."
-          },
-          {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "usage": "Exact U.S. occupational tasks, context, interests, and employment information; does not grant qualifications."
-          },
-          {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "usage": "Exact U.S. occupational tasks, context, interests, and employment information; does not grant qualifications."
-          },
-          {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "usage": "Exact U.S. occupational tasks, context, interests, and employment information; does not grant qualifications."
-          },
-          {
-            "href": {
-              "$source": "onet-hot",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-hot",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "usage": "Technology mentions do not prove AI adoption rates."
-          },
-          {
-            "href": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "usage": "U.S. occupational employment shares by industry, not industry wages."
-          },
-          {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "usage": "Exact U.S. occupational tasks, context, interests, and employment information; does not grant qualifications."
-          },
-          {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "usage": "Exact U.S. occupational tasks, context, interests, and employment information; does not grant qualifications."
-          },
-          {
-            "href": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "usage": "U.S. May 2025 national wage percentiles for 53-3033."
-          },
-          {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "usage": "U.S. occupational identity and activity scope; does not establish Chinese vehicle classifications."
+            "href": "https://www.onetonline.org/link/details/53-3033.00",
+            "label": "O*NET 53-3033.00 (detailed profile)"
           }
         ]
       },
@@ -11330,14 +9952,9 @@
           },
           "updated_at": "2026-11-08"
         },
-        "note": "U.S. wages, projections and vehicle definitions are distinguished from Chinese rules. Jiangmen’s 2024 wider occupational wage distribution and NBS 2025 industry averages are separate references; neither is an exact national light-truck-driver wage. Personal qualification and job offers require local checks."
+        "note": "Check the review owner and disposition."
       },
-      "work_context_block": {
-        "$item": "light-truck-drivers.profile.work-context-block.5",
-        "block": "profile",
-        "copy_key": "career.item.work-context-block",
-        "type": "prose"
-      }
+      "work_context_block": "Documents, organizations, and terms: FMCSA, commercial driver's license, GVWR, delivery route, proof of delivery, pretrip inspection, cargo weight, dispatcher."
     },
     "contract_version": "career.detail.display.v1",
     "locale": "en",
@@ -11348,12 +9965,26 @@
         "id": "light-truck-drivers.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "light-truck-drivers.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "light-truck-drivers.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/en/career/jobs/light-truck-drivers",
     "section_titles": {
       "ai-impact": "AI Impact Score",
-      "china-salary": "Mainland China Pay",
+      "china-salary": "Check the review owner and disposition.",
       "direction-comparison": "Compare Related Occupations",
       "fit": "Fit Signals",
       "market-signals": "Market Signals",
@@ -11467,30 +10098,6 @@
         ]
       },
       {
-        "derivation": null,
-        "display_value": "133,981 yuan/year",
-        "fact_id": "cn-transport-nonprivate-wage",
-        "market": "Mainland China national scope (industry)",
-        "measure": "Average annual wages of employees in urban non-private units by industry category",
-        "occupation_scope": "Transportation, storage, and postal services (industry scope, not this occupation)",
-        "period": "2025 wages; published 2026-05-15; accessed 2026-09-24",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "73,133 yuan/year",
-        "fact_id": "cn-transport-private-wage",
-        "market": "Mainland China national scope (industry)",
-        "measure": "Average annual wages of employees in urban private units by industry category",
-        "occupation_scope": "Transportation, storage, and postal services (urban private units, industry scope)",
-        "period": "2025 wages; published 2026-05-15; accessed 2026-09-24",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
         "derivation": "Editorial model index for three equally weighted representative tasks: route-information preparation and a draft stop order 25; actual pre-trip inspection and cargo handling 0; actual driving, parking and delivery signatures 0. floor((25+0+0)/3+0.5)=8. These are editorial ratings, not measured working-time shares, adoption rates, replacement rates or unemployment probabilities. Conventional navigation, automation and generative AI are separate.",
         "display_value": "8%",
         "fact_id": "fermatmind-ai-impact-estimate",
@@ -11501,6 +10108,19 @@
         "source_refs": [
           "source-fermatmind-ai-rubric",
           "onet-summary"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "$44,860 per year",
+        "fact_id": "b2-wage-0",
+        "market": "United States",
+        "measure": "Median occupational wage",
+        "occupation_scope": "Light Truck Drivers (SOC 53-3033)",
+        "period": "May 2025",
+        "source_refs": [
+          "b2-local-0",
+          "b2-local-1"
         ]
       }
     ]
@@ -11513,16 +10133,16 @@
       "label": "AI Impact Score"
     },
     "badges": [
-      "U.S. occupation; regional delivery",
-      "Vehicle and cargo checks",
-      "Delivery receipts and exception records"
+      "United States",
+      "May 2025 occupational wages",
+      "Paper work sample"
     ],
     "metrics": [
       {
         "availability": "available",
-        "fact_ref": "us-wage-median",
+        "fact_ref": "b2-wage-0",
         "key": "us_pay",
-        "label": "U.S. pay reference"
+        "label": "U.S. wage median, May 2025"
       },
       {
         "availability": "available",
@@ -11546,7 +10166,7 @@
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "Mainland China pay reference"
+        "label": "U.S. wage reference"
       }
     ]
   },
@@ -11554,17 +10174,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "Explore light truck delivery work, U.S. pay and employment data, mainland China references, licence requirements and related careers. Use a paper case to reflect on your interests before checking a specific job and qualified training."
+      "text": "Explore U.S. delivery driving, vehicle checks, route schedules, and driver licensing. Review a short proof-of-delivery log entirely offline."
     },
     "title": {
       "availability": "available",
-      "text": "Light Truck Drivers: Duties, Pay, Requirements and Career Fit"
+      "text": "Light Truck Delivery Work: Routes, Credentials, and Pay"
     }
   },
-  "source_content_sha256": "bd46c9816b29ec18a85bd173de5bdf57904d6247111c530995fadf4aa8a8a21c",
+  "source_content_sha256": "ad8638670b48a1c95b97e59487ac2bb7b604a2928f2da586ad2f069ef0a12837",
   "subject": {
     "canonical_slug": "light-truck-drivers",
     "name": "Light Truck Drivers",
-    "summary": "In the U.S. O*NET classification, light truck drivers operate trucks or vans below 26,001 pounds gross vehicle weight, mainly collecting goods and making deliveries. Work can include loading, checking freight documents, obtaining receipts or payments, and recording vehicle or delivery problems. This U.S. weight boundary does not define a Chinese vehicle class or driving licence."
+    "summary": "Light truck drivers deliver goods, verify handoff records, and communicate delays. Some routes involve frequent stops and lifting, while others emphasize longer travel and tight dock windows."
   }
 }

@@ -2,6 +2,12 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
+      "fact:b2-wage-0": {
+        "status": "pending_mapping"
+      },
+      "fact:b2-wage-1": {
+        "status": "pending_mapping"
+      },
       "fact:employment": {
         "status": "pending_mapping"
       },
@@ -63,18 +69,6 @@
         "status": "pending_mapping"
       },
       "item:meeting-convention-and-event-planners.ai-impact.ai-impact-table.8": {
-        "status": "pending_mapping"
-      },
-      "item:meeting-convention-and-event-planners.china-salary.career-snapshot-primary-locale.1": {
-        "status": "mapped"
-      },
-      "item:meeting-convention-and-event-planners.china-salary.career-snapshot-primary-locale.2": {
-        "status": "pending_mapping"
-      },
-      "item:meeting-convention-and-event-planners.china-salary.career-snapshot-primary-locale.3": {
-        "status": "pending_mapping"
-      },
-      "item:meeting-convention-and-event-planners.china-salary.career-snapshot-primary-locale.4": {
         "status": "pending_mapping"
       },
       "item:meeting-convention-and-event-planners.direction-comparison.adjacent-career-comparison-table.1": {
@@ -158,13 +152,10 @@
       "item:meeting-convention-and-event-planners.path.career-path-block.8": {
         "status": "pending_mapping"
       },
-      "item:meeting-convention-and-event-planners.path.credential-decision.11": {
+      "item:meeting-convention-and-event-planners.path.entry-work-sample-data.1": {
         "status": "pending_mapping"
       },
-      "item:meeting-convention-and-event-planners.path.entry-role-comparison.9": {
-        "status": "pending_mapping"
-      },
-      "item:meeting-convention-and-event-planners.path.interview-probation.10": {
+      "item:meeting-convention-and-event-planners.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
       "item:meeting-convention-and-event-planners.profile.definition-block.1": {
@@ -189,18 +180,6 @@
         "status": "pending_mapping"
       },
       "item:meeting-convention-and-event-planners.profile.definition-block.8": {
-        "status": "pending_mapping"
-      },
-      "item:meeting-convention-and-event-planners.quick-decision.fermat-decision-card.1": {
-        "status": "mapped"
-      },
-      "item:meeting-convention-and-event-planners.quick-decision.fermat-decision-card.2": {
-        "status": "pending_mapping"
-      },
-      "item:meeting-convention-and-event-planners.quick-decision.fermat-decision-card.3": {
-        "status": "mapped"
-      },
-      "item:meeting-convention-and-event-planners.quick-decision.fermat-decision-card.4": {
         "status": "pending_mapping"
       },
       "item:meeting-convention-and-event-planners.risk.career-risk-cards.1": {
@@ -3563,16 +3542,8 @@
         "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.01.explanation": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.china-salary.career-snapshot-primary-locale.1",
-          "path": [
-            "data",
-            "paragraphs",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.01.headers.explanation": {
         "ref": null,
@@ -3655,18 +3626,8 @@
         "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.03.metric": {
-        "ref": {
-          "path": [
-            "components",
-            "career_snapshot_primary_locale",
-            "salary",
-            "bls_table",
-            2,
-            "指标"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.03.value": {
         "ref": null,
@@ -4715,550 +4676,172 @@
         "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.01.audience": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            0,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.01.conditions": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            0,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.01.credential": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            0,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.01.investment": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            0,
-            5
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.01.job_value": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            0,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.01.limitation": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            0,
-            6
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.01.universal_entry_requirement": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            0,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.02.audience": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            1,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.02.conditions": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            1,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.02.credential": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            1,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.02.investment": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            1,
-            5
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.02.job_value": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            1,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.02.limitation": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            1,
-            6
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.02.universal_entry_requirement": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            1,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.03.audience": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            2,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.03.conditions": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            2,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.03.credential": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            2,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.03.investment": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            2,
-            5
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.03.job_value": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            2,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.03.limitation": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            2,
-            6
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.03.universal_entry_requirement": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            2,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.04.audience": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            3,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.04.conditions": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            3,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.04.credential": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            3,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.04.investment": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            3,
-            5
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.04.job_value": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            3,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.04.limitation": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            3,
-            6
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.04.universal_entry_requirement": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            3,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.05.audience": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            4,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.05.conditions": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            4,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.05.credential": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            4,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.05.investment": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            4,
-            5
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.05.job_value": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            4,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.05.limitation": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            4,
-            6
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.05.universal_entry_requirement": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            4,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.06.audience": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            5,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.06.conditions": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            5,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.06.credential": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            5,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.06.investment": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            5,
-            5
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.06.job_value": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            5,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.06.limitation": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            5,
-            6
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.rows.06.universal_entry_requirement": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.credential-decision.11",
-          "path": [
-            "data",
-            "rows",
-            5,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.credential-decision.title": {
         "ref": null,
@@ -5357,329 +4940,104 @@
         "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.01.distinction": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            0,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.01.employer_evidence": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            0,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.01.initial_tasks": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            0,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.01.no_experience_proof": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            0,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.01.role": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            0,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.02.distinction": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            1,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.02.employer_evidence": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            1,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.02.initial_tasks": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            1,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.02.no_experience_proof": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            1,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.02.role": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            1,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.03.distinction": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            2,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.03.employer_evidence": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            2,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.03.initial_tasks": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            2,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.03.no_experience_proof": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            2,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.03.role": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            2,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.04.distinction": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            3,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.04.employer_evidence": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            3,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.04.initial_tasks": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            3,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.04.no_experience_proof": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            3,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.04.role": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            3,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.05.distinction": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            4,
-            4
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.05.employer_evidence": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            4,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.05.initial_tasks": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            4,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.05.no_experience_proof": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            4,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.rows.05.role": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.entry-role-comparison.9",
-          "path": [
-            "data",
-            "rows",
-            4,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-role-comparison.title": {
         "ref": null,
@@ -5750,212 +5108,68 @@
         "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.01.boundary": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.interview-probation.10",
-          "path": [
-            "data",
-            "rows",
-            0,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.01.observed_evidence": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.interview-probation.10",
-          "path": [
-            "data",
-            "rows",
-            0,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.01.possible_check": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.interview-probation.10",
-          "path": [
-            "data",
-            "rows",
-            0,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.01.stage": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.interview-probation.10",
-          "path": [
-            "data",
-            "rows",
-            0,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.02.boundary": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.interview-probation.10",
-          "path": [
-            "data",
-            "rows",
-            1,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.02.observed_evidence": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.interview-probation.10",
-          "path": [
-            "data",
-            "rows",
-            1,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.02.possible_check": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.interview-probation.10",
-          "path": [
-            "data",
-            "rows",
-            1,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.02.stage": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.interview-probation.10",
-          "path": [
-            "data",
-            "rows",
-            1,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.03.boundary": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.interview-probation.10",
-          "path": [
-            "data",
-            "rows",
-            2,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.03.observed_evidence": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.interview-probation.10",
-          "path": [
-            "data",
-            "rows",
-            2,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.03.possible_check": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.interview-probation.10",
-          "path": [
-            "data",
-            "rows",
-            2,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.03.stage": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.interview-probation.10",
-          "path": [
-            "data",
-            "rows",
-            2,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.04.boundary": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.interview-probation.10",
-          "path": [
-            "data",
-            "rows",
-            3,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.04.observed_evidence": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.interview-probation.10",
-          "path": [
-            "data",
-            "rows",
-            3,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.04.possible_check": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.interview-probation.10",
-          "path": [
-            "data",
-            "rows",
-            3,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.04.stage": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.path.interview-probation.10",
-          "path": [
-            "data",
-            "rows",
-            3,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.title": {
         "ref": null,
@@ -6310,16 +5524,8 @@
         "status": "unfilled"
       },
       "fermat_decision_card.caveat": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.quick-decision.fermat-decision-card.1",
-          "path": [
-            "data",
-            "paragraphs",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "fermat_decision_card.summary": {
         "ref": null,
@@ -6337,16 +5543,8 @@
         "status": "mapped"
       },
       "fit_decision_checklist.boundary": {
-        "ref": {
-          "id": "meeting-convention-and-event-planners.quick-decision.fermat-decision-card.3",
-          "path": [
-            "data",
-            "paragraphs",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "fit_decision_checklist.how": {
         "ref": null,
@@ -11277,68 +10475,11 @@
   },
   "blocks": [
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.quick-decision",
       "id": "quick-decision",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "观察自己是否喜欢把人数、预算、时间和多人分工放进同一张可复核的方案。"
-            ]
-          },
-          "id": "meeting-convention-and-event-planners.quick-decision.fermat-decision-card.1",
-          "source_refs": [
-            "source-pack-onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "45 分钟纸面题（全部虚构）：一场分享会预计 120 位听众、12 位工作人员，所有人都计入题设人数上限及餐饮。总预算 15,000 元。A 方案：人数上限 140，场地 7,600 元，设备 2,400 元，餐饮每人 35 元；B 方案：上限 130，场地 6,800 元，设备 1,900 元，餐饮每人 40 元。题设报价含全部费用。先算两案总价并检查人数，选一个方案；再将听众改成 129，重算 A 并写明要找谁确认下一步。参考：共 132 人，A 为 14,620 元且人数符合；B 为 13,980 元但超过上限 2 人，选 A。更新后共 141 人，A 为 14,935 元，虽未超预算仍超人数上限 1 人。保留旧版和新人数，请项目负责人及场馆授权联系人核替代安排，不自行对外确认。"
-            ]
-          },
-          "id": "meeting-convention-and-event-planners.quick-decision.fermat-decision-card.2",
-          "source_refs": [
-            "events-exercise"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "做题时先找硬约束，再比价格。如果你更愿意处理场馆排期或传播内容，可对照相邻岗位。"
-            ]
-          },
-          "id": "meeting-convention-and-event-planners.quick-decision.fermat-decision-card.3",
-          "source_refs": [
-            "source-pack-onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "练习只用虚构报价与人数上限，不能替代真实场馆核定容量、安全审批、采购、合同或对外承诺。"
-            ]
-          },
-          "id": "meeting-convention-and-event-planners.quick-decision.fermat-decision-card.4",
-          "source_refs": [
-            "events-exercise"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -11574,7 +10715,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "可用虚构报价草拟对比表、整理日程变更或从议程里找冲突。逐条回查原始资料；工具不确认真实价格、容量、合同或安全。ILO 研究只讨论潜在暴露，没有给本职业实测效果。"
+              "可用合成报价草拟对比表、整理日程变更或从议程里找冲突。逐条回查原始资料；工具不确认真实价格、容量、合同或安全。ILO 研究只讨论潜在暴露，没有给本职业实测效果。"
             ]
           },
           "id": "meeting-convention-and-event-planners.ai-impact.ai-impact-table.2",
@@ -11671,69 +10812,11 @@
       ]
     },
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.china-salary",
       "id": "china-salary",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "证据不足：未取得中国全国精确活动策划师工资分布；不将访问或检索限制写成官方没有发布。"
-            ]
-          },
-          "id": "meeting-convention-and-event-planners.china-salary.career-snapshot-primary-locale.1",
-          "source_refs": [
-            "cn-nbs-industry-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "国家统计局2025表2/5：租赁和商务服务业非私营110,162、私营68,919元/年；仅作为商务活动服务雇主场景参考，行业全员税前年均不等于本职业中位数，排除个体经营者与自由职业者。"
-            ]
-          },
-          "id": "meeting-convention-and-event-planners.china-salary.career-snapshot-primary-locale.2",
-          "source_refs": [
-            "cn-nbs-industry-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "大陆可按会展策划专业人员（2-06-07-05）与会展服务师（4-07-07-01）区分方案预算、场地与接待；不能换算成职业工资。"
-            ]
-          },
-          "id": "meeting-convention-and-event-planners.china-salary.career-snapshot-primary-locale.3",
-          "source_refs": [
-            "events-class",
-            "cn-nbs-industry-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "证据不足：中国活动策划师全国精确工资、中位/分位及统一起薪未取得；相关行业参考不填补该缺口。"
-            ]
-          },
-          "id": "meeting-convention-and-event-planners.china-salary.career-snapshot-primary-locale.4",
-          "source_refs": [
-            "cn-nbs-industry-wages"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -12154,205 +11237,40 @@
         },
         {
           "availability": "available",
-          "copy_key": "career.item.entry-role-comparison",
+          "copy_key": "career.item.entry-work-sample-data",
           "data": {
-            "column_keys": [
-              "career.column.stage",
-              "career.column.task",
-              "career.column.boundary",
-              "career.column.evidence",
-              "career.column.next"
-            ],
-            "column_labels": [
-              "阶段",
-              "任务",
-              "职责边界",
-              "可复核产出",
-              "下一步"
-            ],
-            "rows": [
-              [
-                "基础阶段",
-                "协助方案与供应商清单整理",
-                "不得签约或承诺预算",
-                "方案与清单练习记录",
-                "扩展到独立方案"
-              ],
-              [
-                "常见活动",
-                "独立完成中小型活动方案与预算",
-                "合同与报价由主管确认",
-                "方案、预算与报价记录",
-                "扩展到大型活动"
-              ],
-              [
-                "复杂活动",
-                "负责大型活动方案与现场统筹",
-                "签约与安全由机构确认",
-                "大型方案与现场记录",
-                "扩展到组合管理"
-              ],
-              [
-                "组合协调",
-                "负责活动组合与供应商体系",
-                "授权与合规由机构确认",
-                "组合与供应商记录",
-                "扩展到规范与带教"
-              ],
-              [
-                "规范与带教",
-                "在授权范围内主导规范与评审",
-                "不得替代机构合规职能",
-                "规范与评审记录",
-                "按机构与规则扩展授权"
-              ]
+            "entries": [
+              {
+                "id": "materials",
+                "values": [
+                  "题目资料",
+                  "示例计划场租 8000 元、音视频 5000 元。实际分别 8600 元和 4800 元，两者都含税。"
+                ]
+              },
+              {
+                "id": "task",
+                "values": [
+                  "任务",
+                  "算计划总额、实际总额和净偏差。"
+                ]
+              }
             ]
           },
-          "id": "meeting-convention-and-event-planners.path.entry-role-comparison.9",
-          "source_refs": [
-            "source-pack-onet-details"
-          ],
-          "title": "可逐步承担的任务",
-          "type": "table"
+          "id": "meeting-convention-and-event-planners.path.entry-work-sample-data.1",
+          "title": "纸面题｜预算偏差",
+          "type": "cards"
         },
         {
           "availability": "available",
-          "copy_key": "career.item.interview-probation",
+          "copy_key": "career.item.entry-work-sample-data",
           "data": {
-            "column_keys": [
-              "career.column.scenario",
-              "career.column.action",
-              "career.column.review",
-              "career.column.evidence"
-            ],
-            "column_labels": [
-              "情境",
-              "怎么做",
-              "如何复核",
-              "可复核产出"
-            ],
-            "rows": [
-              [
-                "面试前准备",
-                "提交本页两案报价和人数变式",
-                "先遮住参考自行复算，再请同伴核人数与费用",
-                "报价表、两版结论和待确认事项"
-              ],
-              [
-                "面试现场",
-                "说明如何核对合同与现场安全",
-                "由面试方确认结论逻辑",
-                "合同与安全说明"
-              ],
-              [
-                "监督下交付",
-                "在指导下完成活动执行任务",
-                "由主管复核方案与记录",
-                "方案与执行记录"
-              ],
-              [
-                "岗位评价阶段",
-                "按实际评价确定可独立承担的交付任务",
-                "由责任人确认结果与合规",
-                "交付与复盘记录"
-              ]
+            "paragraphs": [
+              "计划 13000 元，实际 13400 元，净超 400 元。场租多 600 元，音视频少 200 元。"
             ]
           },
-          "id": "meeting-convention-and-event-planners.path.interview-probation.10",
-          "source_refs": [
-            "events-exercise",
-            "events-ooh"
-          ],
-          "type": "table"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.credential-decision",
-          "data": {
-            "column_keys": [
-              "career.column.state",
-              "career.column.proof",
-              "career.column.authority",
-              "career.column.condition",
-              "career.column.gap",
-              "career.column.owner",
-              "career.column.next"
-            ],
-            "column_labels": [
-              "事项",
-              "证据",
-              "认定方",
-              "适用条件",
-              "边界",
-              "责任方",
-              "下一步"
-            ],
-            "rows": [
-              [
-                "学历",
-                "美国BLS典型学士；大陆见专科培养与实际公告",
-                "用人单位与院校",
-                "按岗位核验",
-                "学历不等同签约授权",
-                "用人单位",
-                "按岗位要求核对"
-              ],
-              [
-                "会展培训",
-                "会展与活动课程与结业记录",
-                "培训机构",
-                "按课程范围核验",
-                "课程不等同独立签约",
-                "培训机构与雇主",
-                "核对课程范围"
-              ],
-              [
-                "行业认证",
-                "会展或活动专业认证",
-                "认证机构",
-                "美国BLS为自愿认证；核具体认证范围",
-                "认证不等同执照",
-                "认证机构",
-                "核对认证有效性"
-              ],
-              [
-                "活动安全许可（适用时）",
-                "活动方案、责任分工和场所条件",
-                "有管辖权的公安机关",
-                "核活动类型、公众对象、每场次人数与所在地",
-                "活动许可不等同策划师个人执照",
-                "承办者申请；公安机关实施许可",
-                "由项目责任方核所需资料与手续"
-              ],
-              [
-                "机构授权",
-                "岗位授权与权限说明",
-                "用人单位",
-                "按机构流程核验",
-                "授权不等同资金决策权",
-                "用人单位",
-                "核对授权链"
-              ],
-              [
-                "签约审批权",
-                "合同与审批流程记录",
-                "机构与责任人",
-                "按合同类型与流程核验",
-                "签约不等同安全主体责任",
-                "机构责任人",
-                "按流程确认"
-              ]
-            ]
-          },
-          "id": "meeting-convention-and-event-planners.path.credential-decision.11",
-          "source_refs": [
-            "events-ooh",
-            "events-cn-school",
-            "events-cn-print",
-            "events-cn-tour",
-            "events-cn-safety"
-          ],
-          "type": "table"
+          "id": "meeting-convention-and-event-planners.path.entry-work-sample-data.2",
+          "title": "纸面样答",
+          "type": "notice"
         }
       ]
     },
@@ -12477,7 +11395,7 @@
                 ]
               },
               {
-                "answer": "可用虚构资料草拟报价对照、议程或变更记录，然后回查原件；AI 不确认真实场地容量、合同或安全。ILO 研究衡量潜在暴露，不是本职业的效果或岗位预测。",
+                "answer": "可用合成资料草拟报价对照、议程或变更记录，然后回查原件；AI 不确认真实场地容量、合同或安全。ILO 研究衡量潜在暴露，不是本职业的效果或岗位预测。",
                 "id": "meeting-convention-and-event-planners.faq.4",
                 "question": "AI 会如何影响这个职业的工作？",
                 "question_key": "career.faq.meeting-convention-and-event-planners.4",
@@ -12495,33 +11413,30 @@
                 ]
               },
               {
-                "answer": "国家统计局2025年租赁和商务服务业城镇单位年均工资：非私营110,162元、私营68,919元。是行业就业人员税前年平均，不是活动策划师中位数或起薪；本页未核到职业精确分布。",
+                "answer": "国家统计局 2025 年表 2、表 5 显示，租赁和商务服务业年平均工资为非私营 110162 元、私营 68919 元。职业级全国工资待查。可作会议展览和商务服务机构背景，公共文化活动、酒店或自营品牌项目需按雇主行业另比。",
                 "id": "meeting-convention-and-event-planners.faq.6",
-                "question": "中国大陆薪资证据是什么？",
+                "question": "国家统计局的行业工资可以怎么参考？",
                 "question_key": "career.faq.meeting-convention-and-event-planners.6",
                 "source_refs": [
-                  "cn-nbs-industry-wages"
+                  "b2-local-0"
                 ]
               },
               {
-                "answer": "BLS 2025 年工资数据：中位年薪 61,160 美元（约 29.41 美元/小时），10 分位 36,830、25 分位 46,970、75 分位 78,790、90 分位 101,700 美元；为 O*NET 13-1121.00 本职业口径，分位不含个人到手收入。",
+                "answer": "行业平均工资涵盖统计范围内各类岗位。实际报价须核地区、用人单位、工时与计酬方式。",
                 "id": "meeting-convention-and-event-planners.faq.7",
-                "question": "美国薪资证据是什么？",
+                "question": "行业均值能代表个人工资吗？",
                 "question_key": "career.faq.meeting-convention-and-event-planners.7",
                 "source_refs": [
-                  "source-pack-onet-localwages"
+                  "b2-local-0"
                 ]
               },
               {
-                "answer": "美国BLS称典型入门为学士，相关活动经验可能有帮助。大陆有三年制会展专科，两份岗位样本另列相关本科。核具体岗位、受指导任务和谁批准报价、签约或安全事项。",
+                "answer": "属于大型群众性活动管理范围的场次，承办者应向有管辖权的公安机关申办安全许可。按条例核人数、活动类型、举办地点和申办时限，其他专门规定也须核对。",
                 "id": "meeting-convention-and-event-planners.faq.8",
-                "question": "入行和训练路径通常是什么样的？",
+                "question": "在中国大陆做会展与活动策划经理，要核对哪些上岗条件？",
                 "question_key": "career.faq.meeting-convention-and-event-planners.8",
                 "source_refs": [
-                  "events-ooh",
-                  "events-cn-school",
-                  "events-cn-print",
-                  "events-cn-tour"
+                  "b2-local-1"
                 ]
               }
             ]
@@ -12752,7 +11667,7 @@
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "可用虚构数据对照报价和版本；无定量估计。"
+                  "可用合成数据对照报价和版本；无定量估计。"
                 ],
                 "evidence_type": "editorial_design",
                 "id": "source-fermatmind-ai-rubric",
@@ -12872,7 +11787,7 @@
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "虚构两场地报价、限制与变式。"
+                  "合成两场地报价、限制与变式。"
                 ],
                 "evidence_type": "editorial_design",
                 "id": "events-exercise",
@@ -12939,6 +11854,18 @@
                 "publisher": "美国劳工部就业与培训管理局",
                 "scope": "exact",
                 "url": "https://creativecommons.org/licenses/by/4.0/"
+              },
+              {
+                "details": [],
+                "id": "b2-local-0",
+                "name": "国家统计局｜2025年城镇单位平均工资表 2、表 5",
+                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
+              },
+              {
+                "details": [],
+                "id": "b2-local-1",
+                "name": "司法部国家行政法规库｜大型群众性活动安全管理条例",
+                "url": "https://xzfg.moj.gov.cn/front/law/detail?LawID=204"
               }
             ]
           },
@@ -13122,7 +12049,7 @@
             }
           }
         ],
-        "answer": "可用虚构报价草拟对比表、整理日程变更或从议程里找冲突。逐条回查原始资料；工具不确认真实价格、容量、合同或安全。ILO 研究只讨论潜在暴露，没有给本职业实测效果。",
+        "answer": "可用合成报价草拟对比表、整理日程变更或从议程里找冲突。逐条回查原始资料；工具不确认真实价格、容量、合同或安全。ILO 研究只讨论潜在暴露，没有给本职业实测效果。",
         "authority_links": [
           {
             "来源": "O*NET活动策划任务",
@@ -13191,7 +12118,7 @@
             "方向": "现场与复盘"
           }
         ],
-        "evidence_intro": "职业任务、总体预测和编辑试用建议分开。证据不足：未取得本职业生成式AI组织采用率、因果就业影响及可靠效果测量。",
+        "evidence_intro": "职业任务、总体预测和编辑试用建议分开。口径说明：未取得本职业生成式AI组织采用率、因果就业影响及可靠效果测量。",
         "evidence_rows": [
           {
             "使用限制": "不测AI采用或效果",
@@ -13285,7 +12212,7 @@
             "问题": "供应商比较可交给工具吗？"
           },
           {
-            "回答": "用虚构需求比较人工与工具辅助清单，记录差错，不输入未经允许的客户数据。",
+            "回答": "用合成需求比较人工与工具辅助清单，记录差错，不输入未经允许的客户数据。",
             "来源": "官方任务背景；应用为编辑建议",
             "链接": "https://www.onetonline.org/link/summary/13-1121.00",
             "问题": "如何开始验证工具？"
@@ -13323,7 +12250,7 @@
           {
             "为什么重要": "可能导致方案不可执行",
             "控制方式": "向场地和供应商核实",
-            "风险": "虚构场地条件"
+            "风险": "合成场地条件"
           },
           {
             "为什么重要": "可能形成不当承诺",
@@ -13388,7 +12315,7 @@
         "transition": "转向运营、采购或公关需补目标任务与授权；活动经验不自动证明管理岗位胜任。"
       },
       "breadcrumb": {
-        "label": "会议、会展与活动策划师",
+        "label": "会展与活动策划经理",
         "slug": "meeting-convention-and-event-planners"
       },
       "career_path_block": {
@@ -13451,57 +12378,35 @@
             "stage": "改进与带教"
           }
         ],
-        "direct_answer": "美国BLS典型入门为学士，相关经验有帮助；可自愿参加行业认证。大陆另有专科培养和各岗位具体要求。看第一年交付物、现场班次与谁复核。",
-        "entry_heading": "入行路径与可检查证据",
+        "direct_answer": "属于大型群众性活动管理范围的场次，承办者应向有管辖权的公安机关申办安全许可。",
+        "entry_heading": "入行练习与岗位资格",
         "heading": "会议、会展与活动策划师的入行路径、资格边界与职业发展",
         "locale_requirements": {
-          "credential_boundary": "课程、行业认证、内部审批、活动安全许可分别判断。",
-          "jurisdiction": "美国典型入门与大陆岗位、现场法规分别核。",
-          "summary": "核目标岗位教育要求和活动范围。"
+          "credential_boundary": "属于大型群众性活动管理范围的场次，承办者应向有管辖权的公安机关申办安全许可。按条例核人数、活动类型、举办地点和申办时限，其他专门规定也须核对。",
+          "jurisdiction": "中国大陆",
+          "summary": "按岗位性质核适用资格和责任人。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": "https://www.bls.gov/ooh/business-and-financial/meeting-convention-and-event-planners.htm",
-            "id": "bls",
-            "label": "BLS入行与认证",
-            "scope": "通常学士学位，认证自愿"
-          },
-          {
-            "href": "https://www.onetonline.org/link/summary/13-1121.00",
-            "id": "nasa",
-            "label": "O*NET任务与准备",
-            "scope": "Job Zone Four群组层级"
-          },
-          {
-            "href": "https://www.onetonline.org/link/details/13-1121.00",
-            "id": "onet-training",
-            "label": "O*NET本职业任务",
-            "scope": "场地、供应商、预算与执行"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
             "href": "https://xzfg.moj.gov.cn/front/law/detail?LawID=204",
-            "id": "events-cn-safety",
-            "label": "大型群众性活动安全管理条例",
-            "scope": "按原始地区、活动或岗位使用。"
+            "id": "b2-local-1",
+            "label": "司法部国家行政法规库｜大型群众性活动安全管理条例"
           },
           {
-            "href": "https://jy.tust.edu.cn/correcruit/content/id/46945.html",
-            "id": "events-cn-print",
-            "label": "科印传媒会展专员公告",
-            "scope": "按原始地区、活动或岗位使用。"
+            "href": "https://www.onetonline.org/link/custom/13-1121.00",
+            "id": "source-pack-onet-custom",
+            "label": "13-1121.00 - Meeting, Convention, and Event Planners"
           },
           {
-            "href": "https://career.tjcu.edu.cn/correcruit/content/id/14442.html",
-            "id": "events-cn-tour",
-            "label": "森氧文旅运营公告",
-            "scope": "按原始地区、活动或岗位使用。"
-          },
-          {
-            "href": "https://www.moe.gov.cn/s78/A07/zcs_ztzl/2017_zt06/17zt06_bznr/bznr_zyjyzyjxbz/gdzyjy_zk/zk_lydl/lydl_lyl/202502/P020250207544713511961.pdf",
-            "id": "events-cn-school",
-            "label": "会展策划与管理专科专业教学标准",
-            "scope": "按原始地区、活动或岗位使用。"
+            "href": "https://www.onetonline.org/link/details/13-1121.00",
+            "id": "source-pack-onet-details",
+            "label": "13-1121.00 - Meeting, Convention, and Event Planners"
           }
         ],
         "tracks": [
@@ -13888,154 +12793,104 @@
         "schema_version": "career.work_risk.v1",
         "source_links": [
           {
-            "href": "https://www.onetonline.org/link/details/13-1121.00",
-            "id": "source-pack-onet-details",
-            "label": "13-1121.00 - Meeting, Convention, and Event Planners",
-            "scope": "职业范围、来源口径与责任边界"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": "https://www.onetonline.org/link/summary/13-1121.00",
-            "id": "source-pack-onet-summary",
-            "label": "13-1121.00 - Meeting, Convention, and Event Planners",
-            "scope": "职业范围、来源口径与责任边界"
-          },
-          {
-            "href": "https://www.onetonline.org/link/industry/13-1121.00",
-            "id": "source-pack-onet-industry",
-            "label": "Industries: 13-1121.00 - Meeting, Convention, and Event Planners",
-            "scope": "职业范围、来源口径与责任边界"
+            "href": "https://xzfg.moj.gov.cn/front/law/detail?LawID=204",
+            "id": "b2-local-1",
+            "label": "司法部国家行政法规库｜大型群众性活动安全管理条例"
           },
           {
             "href": "https://www.onetonline.org/link/custom/13-1121.00",
             "id": "source-pack-onet-custom",
-            "label": "13-1121.00 - Meeting, Convention, and Event Planners",
-            "scope": "职业范围、来源口径与责任边界"
+            "label": "13-1121.00 - Meeting, Convention, and Event Planners"
           },
           {
-            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
-            "id": "cn-nbs-industry-wages",
-            "label": "2025年城镇单位就业人员年平均工资情况 - 国家统计局",
-            "scope": "职业范围、来源口径与责任边界"
-          },
-          {
-            "href": "https://xzfg.moj.gov.cn/front/law/detail?LawID=204",
-            "id": "events-cn-safety",
-            "label": "大型群众性活动安全管理条例",
-            "scope": "按原始地区、活动或岗位使用。"
+            "href": "https://www.onetonline.org/link/details/13-1121.00",
+            "id": "source-pack-onet-details",
+            "label": "13-1121.00 - Meeting, Convention, and Event Planners"
           }
         ]
       },
       "career_snapshot_primary_locale": {
+        "callout": "下表为人民币年平均工资。",
         "salary": {
           "bls_table": [
             {
-              "指标": "中国职业工资数据",
-              "数值": "未提供",
-              "说明": "未取得与该职业精确对应的全国工资分布。"
+              "fact_ref": "b2-wage-0",
+              "指标": "租赁和商务服务业·城镇非私营单位",
+              "数值": "110162 元/年",
+              "说明": "国家统计局行业背景"
             },
             {
-              "指标": "商务服务雇主行业参考（2025元/年）",
-              "数值": "非私营110,162；私营68,919",
-              "说明": "租赁和商务服务业税前年均，匹配商务活动服务场景；非本职业工资。"
-            },
-            {
-              "指标": "统一起薪",
-              "数值": "未提供",
-              "说明": "没有同范围、同地区、同岗位的可比数据。"
+              "fact_ref": "b2-wage-1",
+              "指标": "租赁和商务服务业·城镇私营单位",
+              "数值": "68919 元/年",
+              "说明": "国家统计局行业背景"
             }
           ],
-          "china_ai_row": {
-            "$item": "meeting-convention-and-event-planners.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "meeting-convention-and-event-planners.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
+          "china_ai_row": "行业统计未单列工具使用情况。",
+          "china_class_row": "按用人单位行业理解统计。",
           "china_edu_table": [
             {
-              "学历段": "基础准备",
-              "岗位方向": "需求、预算和执行清单",
-              "说明": "编辑阶段建议，非统一学历规定"
+              "学历段": "招聘条件",
+              "岗位方向": "会展与活动策划经理",
+              "说明": "查用人单位要求的学历、经历和工作内容。"
             },
             {
-              "学历段": "相关学习",
-              "岗位方向": "活动管理、商务或沟通",
-              "说明": "BLS通常学士学位只适用美国，中国核岗位"
+              "学历段": "任职资格",
+              "岗位方向": "会展与活动策划经理",
+              "说明": "按入行区的岗位权限核对是否需要证书。"
             },
             {
-              "学历段": "监督阶段",
-              "岗位方向": "供应商协调与现场执行",
-              "说明": "由雇主评价，不设保证月份"
+              "学历段": "上岗培训",
+              "岗位方向": "会展与活动策划经理",
+              "说明": "问清培训、实习和带教安排。"
             },
             {
-              "学历段": "进阶阶段",
-              "岗位方向": "复杂活动与复盘带教",
-              "说明": "按实际任务和责任扩展，不自动授予审批权"
+              "学历段": "独立承担",
+              "岗位方向": "会展与活动策划经理",
+              "说明": "查哪些交付需要具备资格的人员复核。"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "商务活动服务雇主",
-              "需求": "可比较租赁和商务服务行业均值；非岗位需求率"
+              "行业": "单位行业",
+              "需求": "核对用人单位主要业务所属行业门类。"
             },
             {
-              "行业": "酒店和会议场馆",
-              "需求": "核实际雇主分类、出差与班次；不套商务服务均值"
+              "行业": "统计对象",
+              "需求": "区分城镇非私营和城镇私营单位。"
             },
             {
-              "行业": "协会或企业内部活动团队",
-              "需求": "按单位实际行业、岗位职责和授权另核"
+              "行业": "录用条件",
+              "需求": "比较工作地点、工时及书面报酬。"
             }
           ],
-          "china_intl": "13-1121.00 - Meeting, Convention, and Event Planners｜https://www.onetonline.org/link/custom/13-1121.00",
-          "china_name_row": {
-            "$item": "meeting-convention-and-event-planners.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "可用公开职责与技能信息做职业探索，但不能据此推导中国市场工资。",
-          "china_open_note": "如需薪资判断，应回到具体城市、雇主、岗位级别和公开招聘条件核对。",
-          "china_ref": "2025年城镇单位就业人员年平均工资情况 - 国家统计局｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
-          "china_salary_note": "证据不足：未取得中国全国精确活动策划师中位数、分位和起薪；仅列商务服务雇主行业税前年均参考，非月薪或个人到手收入。",
+          "china_intl": "其他市场另见对应来源。",
+          "china_name_row": "中国大陆城镇单位工资背景",
+          "china_open": "按书面招聘核对实际岗位待遇。",
+          "china_ref": "国家统计局行业工资表｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "china_salary_note": "可作会议展览和商务服务机构背景，公共文化活动、酒店或自营品牌项目需按雇主行业另比。",
           "china_salary_table": [
             {
-              "城市/区间": "租赁和商务服务业，2025中国城镇非私营单位",
-              "年工资参照（行业/人员大类）": "110,162元/年；税前年均行业工资，非月薪或职业中位数"
+              "城市/区间": "租赁和商务服务业·城镇非私营单位",
+              "年工资参照（行业/岗位大类）": "110162 元/年"
             },
             {
-              "城市/区间": "租赁和商务服务业，2025中国城镇私营单位",
-              "年工资参照（行业/人员大类）": "68,919元/年；税前年均行业工资，非月薪或起薪"
+              "城市/区间": "租赁和商务服务业·城镇私营单位",
+              "年工资参照（行业/岗位大类）": "68919 元/年"
             },
             {
-              "城市/区间": "中国精确活动策划师工资",
-              "年工资参照（行业/人员大类）": "证据不足：未取得同职业全国工资分布和统一起薪"
+              "城市/区间": "本职业全国工资",
+              "年工资参照（行业/岗位大类）": "待查"
             }
           ],
-          "china_soc_row": {
-            "$item": "meeting-convention-and-event-planners.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": "2025年城镇单位就业人员年平均工资情况 - 国家统计局｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
-          "ui": {
-            "ai_heading": "工具与责任边界",
-            "driver_heading": "影响因素",
-            "official_heading": "中国精确工资缺口与行业参考",
-            "scenario_caption": "商务活动服务场景参考；不覆盖所有活动策划雇主。",
-            "scenario_heading": "场景化判断",
-            "scenario_interpretation_label": "解释",
-            "scenario_role_label": "岗位方向",
-            "scenario_value_label": "数据状态"
-          },
-          "us_growth": "未提供",
-          "us_median": "未提供"
+          "china_soc_row": "岗位分类按实际职责核对。",
+          "us_growth": "其他市场的就业数据单列。",
+          "us_median": "其他市场的数据不用于换算。"
         }
       },
       "career_snapshot_secondary_locale": {
@@ -14231,7 +13086,7 @@
           }
         ]
       },
-      "definition_block": "会议、会展与活动策划师对应 O*NET 13-1121.00，职责为协调员工、会展人员与客户，为团体会议、活动与会展作出安排，覆盖需求确认、场地与供应商、预算与报价、日程与现场执行以及结算复盘。",
+      "definition_block": "会展策划先锁活动容量、场地条件和供应商职责，再把彩排、场租、撤场及付款节点写入执行资料。",
       "faq_block": {
         "items": {
           "$item": "meeting-convention-and-event-planners.sources.faq-block.1",
@@ -14241,39 +13096,19 @@
         }
       },
       "fermat_decision_card": {
-        "caveat": {
-          "$item": "meeting-convention-and-event-planners.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "summary": "这份工作要反复核人数、报价和时间，判断哪个方案可行，并把改动交给有权限的人确认。",
-        "title": "先做一次场地与预算判断"
+        "caveat": "安全许可由适用场次的责任方办理，预算通过并不替代许可。",
+        "summary": "活动策划要让场地、彩排和安全责任进入同版执行资料。",
+        "title": "场地或流程变更后，能同步执行单和预算吗？"
       },
       "fit_decision_checklist": {
-        "boundary": {
-          "$item": "meeting-convention-and-event-planners.quick-decision.fermat-decision-card.1",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "how": {
-          "$item": "meeting-convention-and-event-planners.quick-decision.fermat-decision-card.2",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "meeting-convention-and-event-planners.quick-decision.fermat-decision-card.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "boundary": "若你喜欢创意但很少复查执行单，在纸面练习一次场租、音视频和待批安全事项的同步交接。",
+        "how": "先在入行区完成「预算偏差」，再对照样答检查你的交接记录。",
+        "suit": "变动后还要同步报价和签批链。"
       },
       "hero": {
-        "h1": "会议、会展与活动策划师",
-        "quick_answer": "会议、会展与活动策划师把客户需求变成预算、场地和供应商安排、议程及现场执行计划。现场有变更时，记录影响并请有权限的人确认。",
-        "title": "会议、会展与活动策划师"
+        "h1": "会展与活动策划经理",
+        "quick_answer": "以「预算偏差」观察日常工作方式。",
+        "title": "会展与活动策划经理"
       },
       "market_signal_card": {
         "context_links": [
@@ -14362,46 +13197,24 @@
         "schema_version": "career.outlook_transitions.v1",
         "source_links": [
           {
-            "href": "https://www.bls.gov/ooh/business-and-financial/meeting-convention-and-event-planners.htm",
-            "id": "bls",
-            "label": "BLS本职业总体预测",
-            "scope": "2025—2035就业与年均空缺"
-          },
-          {
-            "href": "https://www.onetonline.org/link/localwages/13-1121.00",
-            "id": "ep",
-            "label": "O*NET本职业工资",
-            "scope": "2025美国五个百分位"
-          },
-          {
             "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
-            "id": "nbs",
-            "label": "国家统计局行业工资",
-            "scope": "中国2025行业均值，非本职业工资"
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": "https://www.onetonline.org/link/summary/13-1121.00",
-            "id": "onet",
-            "label": "O*NET活动策划摘要",
-            "scope": "任务与准备背景"
+            "href": "https://xzfg.moj.gov.cn/front/law/detail?LawID=204",
+            "id": "b2-local-1",
+            "label": "司法部国家行政法规库｜大型群众性活动安全管理条例"
           },
           {
-            "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
-            "id": "events-ep",
-            "label": "BLS 会展与活动策划就业预测",
-            "scope": "全国预测；空缺含替补，不是在招。"
+            "href": "https://www.onetonline.org/link/custom/13-1121.00",
+            "id": "source-pack-onet-custom",
+            "label": "13-1121.00 - Meeting, Convention, and Event Planners"
           },
           {
-            "href": "https://jy.tust.edu.cn/correcruit/content/id/46945.html",
-            "id": "events-cn-print",
-            "label": "科印传媒会展专员公告",
-            "scope": "历史单岗样本。"
-          },
-          {
-            "href": "https://career.tjcu.edu.cn/correcruit/content/id/14442.html",
-            "id": "events-cn-tour",
-            "label": "森氧文旅运营公告",
-            "scope": "不推活动策划职业全国门槛或在招状态。"
+            "href": "https://www.onetonline.org/link/details/13-1121.00",
+            "id": "source-pack-onet-details",
+            "label": "13-1121.00 - Meeting, Convention, and Event Planners"
           }
         ],
         "transitions": [
@@ -14739,7 +13552,7 @@
             "tone": "caution"
           },
           {
-            "body": "用完全虚构的活动需求完成一次方案、预算与执行清单演练，再决定是否继续。",
+            "body": "用完全合成的活动需求完成一次方案、预算与执行清单演练，再决定是否继续。",
             "id": "experiment",
             "label": "下一步试验动作",
             "tone": "action"
@@ -14747,49 +13560,27 @@
         ],
         "source_links": [
           {
-            "href": "https://www.onetonline.org/link/summary/13-1121.00",
-            "label": "O*NET活动策划摘要",
-            "usage": "任务与范围背景；转向建议为编辑比较，不是资格互认"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": "https://www.bls.gov/ooh/business-and-financial/meeting-convention-and-event-planners.htm",
-            "label": "BLS活动策划师",
-            "usage": "任务与范围背景；转向建议为编辑比较，不是资格互认"
+            "href": "https://xzfg.moj.gov.cn/front/law/detail?LawID=204",
+            "id": "b2-local-1",
+            "label": "司法部国家行政法规库｜大型群众性活动安全管理条例"
           },
           {
-            "href": "https://www.onetonline.org/link/summary/11-1021.00",
-            "label": "总经理和运营经理",
-            "usage": "任务与范围背景；转向建议为编辑比较，不是资格互认"
+            "href": "https://www.onetonline.org/link/custom/13-1121.00",
+            "label": "13-1121.00 - Meeting, Convention, and Event Planners"
           },
           {
-            "href": "https://www.onetonline.org/link/summary/11-3061.00",
-            "label": "采购经理",
-            "usage": "任务与范围背景；转向建议为编辑比较，不是资格互认"
-          },
-          {
-            "href": "https://www.onetonline.org/link/summary/25-4011.00",
-            "label": "档案管理员",
-            "usage": "任务与范围背景；转向建议为编辑比较，不是资格互认"
-          },
-          {
-            "href": "https://www.onetonline.org/link/summary/11-3012.00",
-            "label": "行政服务经理",
-            "usage": "任务与范围背景；转向建议为编辑比较，不是资格互认"
-          },
-          {
-            "href": "https://www.onetonline.org/link/summary/11-3121.00",
-            "label": "人力资源经理",
-            "usage": "任务与范围背景；转向建议为编辑比较，不是资格互认"
-          },
-          {
-            "href": "https://www.onetonline.org/link/summary/11-9111.00",
-            "label": "医疗与健康服务经理",
-            "usage": "任务与范围背景；转向建议为编辑比较，不是资格互认"
+            "href": "https://www.onetonline.org/link/details/13-1121.00",
+            "label": "13-1121.00 - Meeting, Convention, and Event Planners"
           }
         ]
       },
       "primary_cta": {
-        "entry_surface": "会议、会展与活动策划师为团体会议、活动与会展统筹场地、供应商、预算、日程与现场执行，并管理合同、记录与合规。",
+        "entry_surface": "career_job_detail",
         "href": {
           "$link": "meeting-convention-and-event-planners.navigation.links.1",
           "block": "navigation",
@@ -14798,10 +13589,10 @@
           "field": "url"
         },
         "label": "探索职业兴趣",
-        "source_page_type": "职业任务、工作情境与合同合规档案",
+        "source_page_type": "career_job_detail",
         "subject_key": "meeting-convention-and-event-planners",
-        "subject_kind": "活动策划与执行协调岗位",
-        "target_action": "用活动方案核对预算、合同与现场边界",
+        "subject_kind": "career_job",
+        "target_action": "start_riasec_test",
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": {
@@ -14871,10 +13662,11 @@
           }
         ]
       },
-      "work_context_block": "常在办公室与场馆现场之间切换，可能出差勘场；临近大型活动会增加工时，活动可能占用周末。面试时问清现场班次、出差和变更怎样交接。"
+      "work_context_block": "工作材料与制度：大型群众性活动安全管理条例、公安机关、安全许可、场地邀标、RFP、活动执行单、BEO、音视频彩排、预算偏差。"
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
+      "interface.china_salary.section_label": "中国大陆行业工资",
       "interface.fit.directions_heading": "适配方向与谨慎条件",
       "interface.fit.interest_code_heading": "兴趣代码与活动偏好",
       "interface.us_salary.industry.industry_header": "行业分布",
@@ -14882,34 +13674,28 @@
       "interface.us_salary.section_label": "美国薪资参考",
       "interface.us_salary.sources_label": "来源口径与限制"
     },
+    "locale": "zh-CN",
     "native_items": [
-      {
-        "block": "path",
-        "copy_key": "career.item.entry-role-comparison",
-        "id": "meeting-convention-and-event-planners.path.entry-role-comparison.9",
-        "location": "entry_decisions",
-        "type": "table"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.interview-probation",
-        "id": "meeting-convention-and-event-planners.path.interview-probation.10",
-        "location": "entry_decisions",
-        "type": "table"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.credential-decision",
-        "id": "meeting-convention-and-event-planners.path.credential-decision.11",
-        "location": "entry_decisions",
-        "type": "table"
-      },
       {
         "block": "source-register",
         "copy_key": "career.item.published-sources",
         "id": "meeting-convention-and-event-planners.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "meeting-convention-and-event-planners.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "meeting-convention-and-event-planners.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": {
@@ -14921,7 +13707,7 @@
     },
     "section_titles": {
       "ai-impact": "AI 辅助与人工复核",
-      "china-salary": "中国大陆薪资参考",
+      "china-salary": "中国大陆行业工资",
       "direction-comparison": "职业方向比较",
       "fit": "职业适配指南",
       "market-signals": "职业前景与相关职业转向",
@@ -15096,6 +13882,30 @@
           "events-ilo",
           "source-fermatmind-ai-rubric"
         ]
+      },
+      {
+        "derivation": null,
+        "display_value": "110162 元/年",
+        "fact_id": "b2-wage-0",
+        "market": "中国大陆",
+        "measure": "2025年城镇单位分行业年平均工资",
+        "occupation_scope": "租赁和商务服务业·城镇非私营单位",
+        "period": "2025 年度",
+        "source_refs": [
+          "b2-local-0"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "68919 元/年",
+        "fact_id": "b2-wage-1",
+        "market": "中国大陆",
+        "measure": "2025年城镇单位分行业年平均工资",
+        "occupation_scope": "租赁和商务服务业·城镇私营单位",
+        "period": "2025 年度",
+        "source_refs": [
+          "b2-local-0"
+        ]
       }
     ]
   },
@@ -15107,9 +13917,9 @@
       "label": "AI 证据状态"
     },
     "badges": [
-      "活动策划与执行",
-      "预算与供应商协调",
-      "合同与现场合规"
+      "中国大陆岗位参考",
+      "城镇单位工资",
+      "离线练习"
     ],
     "metrics": [
       {
@@ -15140,7 +13950,7 @@
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "中国大陆薪资参考"
+        "label": "本地行业工资见下文"
       }
     ]
   },
@@ -15148,17 +13958,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "会议、会展与活动策划师做什么？比较会展策划、场馆服务和文旅活动，了解入行样本、薪资口径，并做一道场地与预算纸面题。"
+      "text": "从场地邀标、会展执行单到音视频彩排，了解国内活动策划如何安排供应商与安全许可。用一次纸面预算对账区分成本偏差和报批责任。"
     },
     "title": {
       "availability": "available",
-      "text": "会议、会展与活动策划师：工作内容、美国工资与入行 | 费马测试"
+      "text": "会展策划怎样做场地比价、执行单和预算复盘"
     }
   },
-  "source_content_sha256": "00588c02700b4104c093a4e770c54773ee8aa3242842161374e4fb07a2ebdcf2",
+  "source_content_sha256": "0479a1c781ba120e9651b087cee893b4c01939c9b74951d4c776cc20994a8e7a",
   "subject": {
     "canonical_slug": "meeting-convention-and-event-planners",
-    "name": "会议、会展与活动策划师",
-    "summary": "活动策划师把人数、场地、供应商、预算和时间表变成一套可执行方案。现场有变动时，要说明影响、记录版本并找有权限的人确认。"
+    "name": "会展与活动策划经理",
+    "summary": "会展策划先锁活动容量、场地条件和供应商职责，再把彩排、场租、撤场及付款节点写入执行资料。变动后还要同步报价和签批链。"
   }
 }

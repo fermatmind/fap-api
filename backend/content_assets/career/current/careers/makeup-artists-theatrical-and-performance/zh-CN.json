@@ -2,6 +2,12 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
+      "fact:b2-wage-0": {
+        "status": "pending_mapping"
+      },
+      "fact:b2-wage-1": {
+        "status": "pending_mapping"
+      },
       "fact:cn-culture-nonprivate-wage": {
         "status": "pending_mapping"
       },
@@ -48,18 +54,6 @@
         "status": "pending_mapping"
       },
       "item:makeup-artists-theatrical-and-performance.ai-impact.ai-impact-table.8": {
-        "status": "pending_mapping"
-      },
-      "item:makeup-artists-theatrical-and-performance.china-salary.career-snapshot-primary-locale.1": {
-        "status": "pending_mapping"
-      },
-      "item:makeup-artists-theatrical-and-performance.china-salary.career-snapshot-primary-locale.2": {
-        "status": "pending_mapping"
-      },
-      "item:makeup-artists-theatrical-and-performance.china-salary.career-snapshot-primary-locale.3": {
-        "status": "pending_mapping"
-      },
-      "item:makeup-artists-theatrical-and-performance.china-salary.career-snapshot-primary-locale.4": {
         "status": "pending_mapping"
       },
       "item:makeup-artists-theatrical-and-performance.direction-comparison.adjacent-career-comparison-table.1": {
@@ -125,12 +119,6 @@
       "item:makeup-artists-theatrical-and-performance.path.career-path-block.2": {
         "status": "pending_mapping"
       },
-      "item:makeup-artists-theatrical-and-performance.path.career-path-block.3": {
-        "status": "pending_mapping"
-      },
-      "item:makeup-artists-theatrical-and-performance.path.career-path-block.4": {
-        "status": "pending_mapping"
-      },
       "item:makeup-artists-theatrical-and-performance.path.career-path-block.5": {
         "status": "pending_mapping"
       },
@@ -143,13 +131,16 @@
       "item:makeup-artists-theatrical-and-performance.path.career-path-block.8": {
         "status": "pending_mapping"
       },
+      "item:makeup-artists-theatrical-and-performance.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:makeup-artists-theatrical-and-performance.path.entry-work-sample-data.2": {
+        "status": "pending_mapping"
+      },
       "item:makeup-artists-theatrical-and-performance.profile.career-quick-answers-block.8": {
         "status": "pending_mapping"
       },
       "item:makeup-artists-theatrical-and-performance.profile.career-quick-answers-block.9": {
-        "status": "pending_mapping"
-      },
-      "item:makeup-artists-theatrical-and-performance.profile.definition-block.1": {
         "status": "pending_mapping"
       },
       "item:makeup-artists-theatrical-and-performance.profile.definition-block.10": {
@@ -167,9 +158,6 @@
       "item:makeup-artists-theatrical-and-performance.profile.responsibilities-block.4": {
         "status": "pending_mapping"
       },
-      "item:makeup-artists-theatrical-and-performance.profile.work-context-block.5": {
-        "status": "pending_mapping"
-      },
       "item:makeup-artists-theatrical-and-performance.profile.work-context-block.6": {
         "status": "pending_mapping"
       },
@@ -177,12 +165,6 @@
         "status": "pending_mapping"
       },
       "item:makeup-artists-theatrical-and-performance.quick-decision.fermat-decision-card.2": {
-        "status": "pending_mapping"
-      },
-      "item:makeup-artists-theatrical-and-performance.quick-decision.fermat-decision-card.3": {
-        "status": "pending_mapping"
-      },
-      "item:makeup-artists-theatrical-and-performance.quick-decision.fermat-decision-card.4": {
         "status": "pending_mapping"
       },
       "item:makeup-artists-theatrical-and-performance.risk.career-risk-cards.1": {
@@ -7227,34 +7209,6 @@
             "onet-tasks"
           ],
           "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "见「入行、资格与职业发展」的纸面练习《C 场：角色造型连续性》。"
-            ]
-          },
-          "id": "makeup-artists-theatrical-and-performance.quick-decision.fermat-decision-card.3",
-          "source_refs": [
-            "paper-exercise"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "样本输出与反思：检查是否先分析角色与时代资料、是否说明材料与配色依据、是否评估皮肤与安全、是否给出连续性维持与记录方式；再问自己能否在拍摄进度与时间压力下保持细致，以及是否愿意为妆容效果与演员皮肤安全承担责任。"
-            ]
-          },
-          "id": "makeup-artists-theatrical-and-performance.quick-decision.fermat-decision-card.4",
-          "source_refs": [
-            "onet-tasks"
-          ],
-          "type": "prose"
         }
       ]
     },
@@ -7264,20 +7218,6 @@
       "copy_key": "career.block.profile",
       "id": "profile",
       "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.definition-block",
-          "data": {
-            "paragraphs": [
-              "舞台与演出化妆师按角色、灯光和镜头需要设计妆面，在排练、演出或拍摄期间记录妆面版本，安排补妆并与服装、发型等人员交接。"
-            ]
-          },
-          "id": "makeup-artists-theatrical-and-performance.profile.definition-block.1",
-          "source_refs": [
-            "onet-summary"
-          ],
-          "type": "prose"
-        },
         {
           "availability": "available",
           "copy_key": "career.item.responsibilities-block",
@@ -7319,20 +7259,6 @@
             "onet-tasks"
           ],
           "type": "list"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.work-context-block",
-          "data": {
-            "paragraphs": [
-              "关键判断：妆容是否符合角色、时代与导演意图，材料与配色是否合适、皮肤是否可承受，特效与假体如何安全贴附，拍摄中如何保证连续性，以及预算与材料获取如何平衡。"
-            ]
-          },
-          "id": "makeup-artists-theatrical-and-performance.profile.work-context-block.5",
-          "source_refs": [
-            "onet-context"
-          ],
-          "type": "prose"
         },
         {
           "availability": "available",
@@ -7599,7 +7525,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "先用完全虚构的角色与场景说明做离线演练，记录妆容方案、材料配色与安全边界，不依赖未经核实的自动生成替代现场确认。"
+              "先用完全合成的角色与场景说明做离线演练，记录妆容方案、材料配色与安全边界，不依赖未经核实的自动生成替代现场确认。"
             ]
           },
           "id": "makeup-artists-theatrical-and-performance.ai-impact.ai-impact-table.6",
@@ -7613,7 +7539,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "编辑试用建议：仅虚构资料下的小样草稿；普通专用软件与生成式AI不同，未证明本职业机构普遍采用。"
+              "编辑试用建议：仅合成资料下的小样草稿；普通专用软件与生成式AI不同，未证明本职业机构普遍采用。"
             ]
           },
           "id": "makeup-artists-theatrical-and-performance.ai-impact.ai-impact-table.7",
@@ -7639,82 +7565,11 @@
       ]
     },
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.china-salary",
       "id": "china-salary",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "本轮未取得中国大陆与39-5091.00精确对应的职业工资中位数；2025文化、体育和娱乐业年平均工资仅作演出制作雇主宽行业背景，不能证明没有公开本职业工资或覆盖全部化妆雇主和自由接单者。"
-            ]
-          },
-          "fact_refs": [
-            "cn-wage-gap"
-          ],
-          "id": "makeup-artists-theatrical-and-performance.china-salary.career-snapshot-primary-locale.1",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "口径说明：国家统计局 2025 年文化、体育和娱乐业就业人员年平均工资，城镇非私营单位为 {{fact:cn-culture-nonprivate-wage}}、城镇私营单位为 {{fact:cn-culture-private-wage}}；全国城镇非私营单位合计为 {{fact:cn-national-nonprivate-wage}}。均为行业口径，不等于本职业中位数或起薪。"
-            ]
-          },
-          "fact_refs": [
-            "cn-culture-nonprivate-wage",
-            "cn-culture-private-wage",
-            "cn-national-nonprivate-wage"
-          ],
-          "id": "makeup-artists-theatrical-and-performance.china-salary.career-snapshot-primary-locale.2",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "类别边界：人力资源社会保障部企业薪酬调查信息按职业/岗位分类发布，可用于查询相关化妆与形象设计岗位薪酬，但本页未取得与 O*NET 39-5091.00 精确对应的条目，不作为本职业全国中位数；具体以主管部门发布为准。"
-            ]
-          },
-          "fact_refs": [
-            "cn-wage-gap"
-          ],
-          "id": "makeup-artists-theatrical-and-performance.china-salary.career-snapshot-primary-locale.3",
-          "source_refs": [
-            "mohrss-wage"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "证据不足：未取得中国大陆舞台化妆师对应的全国职业工资中位数、统计期与口径；本页仅展示行业代理并标明其为行业口径，不使用代理数字或美国数字填补。"
-            ]
-          },
-          "fact_refs": [
-            "cn-wage-gap"
-          ],
-          "id": "makeup-artists-theatrical-and-performance.china-salary.career-snapshot-primary-locale.4",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7897,7 +7752,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "试验动作：用完全虚构的角色与场景说明，完成一次妆容方案、材料配色、皮肤安全评估与连续性记录演练，请他人按记录复核。"
+              "试验动作：用完全合成的角色与场景说明，完成一次妆容方案、材料配色、皮肤安全评估与连续性记录演练，请他人按记录复核。"
             ]
           },
           "id": "makeup-artists-theatrical-and-performance.fit.riasec-fit-block.5",
@@ -8068,35 +7923,6 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "上海歌剧院历史招聘明确列出演员化妆造型和协助演出服装搭配。"
-            ]
-          },
-          "id": "makeup-artists-theatrical-and-performance.path.career-path-block.3",
-          "source_refs": [
-            "cn-work-example"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "培训证明、职业认证与经营资质是不同状态：培训不自动授予执业或经营资质；涉及皮肤处理与化妆品使用须按所在法域与雇主授权核对。"
-            ]
-          },
-          "id": "makeup-artists-theatrical-and-performance.path.career-path-block.4",
-          "source_refs": [
-            "onet-cert",
-            "onet-education"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
               "入口阶段：在监督下练习基础妆与清洁、观察现场流程、整理材料与化妆表，学习皮肤与卫生安全规程并保留过程记录。"
             ]
           },
@@ -8111,7 +7937,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "纸面练习《C 场：角色造型连续性》。 虚构妆面表 V2 规定场 1 和场 3 使用造型 A，场 2 使用造型 B。旧交接把场 3 记成 B。场 2 的皮肤用料确认缺失。写更正与交接。变式只把 V2 的场 3 改成 B。"
+              "纸面练习《C 场：角色造型连续性》。 合成妆面表 V2 规定场 1 和场 3 使用造型 A，场 2 使用造型 B。旧交接把场 3 记成 B。场 2 的皮肤用料确认缺失。写更正与交接。变式只把 V2 的场 3 改成 B。"
             ]
           },
           "id": "makeup-artists-theatrical-and-performance.path.career-path-block.6",
@@ -8147,6 +7973,43 @@
             "onet-summary"
           ],
           "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "entries": [
+              {
+                "id": "materials",
+                "values": [
+                  "题目资料",
+                  "同一角色在两场延续剧情。定妆表写妆色 A；续拍单写 B，且没有变更签名。另一件工具的清洁记录空白。"
+                ]
+              },
+              {
+                "id": "task",
+                "values": [
+                  "任务",
+                  "写清需核对的两类问题，各交给谁。纸题不接触妆材。"
+                ]
+              }
+            ]
+          },
+          "id": "makeup-artists-theatrical-and-performance.path.entry-work-sample-data.1",
+          "title": "纸面题：连戏表交接",
+          "type": "cards"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "请造型负责人确认 A 与 B 的版次差异，工具清洁由当班人员回查，两个条目都保留待核。"
+            ]
+          },
+          "id": "makeup-artists-theatrical-and-performance.path.entry-work-sample-data.2",
+          "title": "纸面样答",
+          "type": "notice"
         }
       ]
     },
@@ -8288,32 +8151,30 @@
                 ]
               },
               {
-                "answer": "国家统计局按行业门类发布城镇单位就业人员年平均工资，未单列本职业，因此无法建立可安全映射的全国职业工资中位数；页面仅展示行业代理并标明其为行业口径：2025 年文化、体育和娱乐业城镇非私营单位为 129,447 元/年、城镇私营单位为 64,015 元/年，全国城镇非私营单位合计为 129,441 元/年，均不等于本职业中位数或起薪，并使用人力资源和社会保障部企业薪酬调查信息作为查询入口。",
+                "answer": "国家统计局2025年城镇单位资料中，文化、体育和娱乐业年平均工资为非私营 129,447 元、私营 64,015 元。两个数字是行业背景，本职业没有可直接采用的全国工资中位数。",
                 "id": "makeup-artists-theatrical-and-performance.faq.6",
-                "question": "中国大陆薪资证据是什么？",
+                "question": "国家统计局的行业工资可以怎么参考？",
                 "question_key": "career.faq.makeup-artists-theatrical-and-performance.china-pay",
                 "source_refs": [
-                  "nbs-wages",
-                  "mohrss-wage"
+                  "b2-local-0"
                 ]
               },
               {
-                "answer": "2025 年 5 月美国全国年薪中位数 97,150 美元，时薪中位数 46.71 美元。年薪第 10、25、50、75、90 分位依次为 23,360、34,530、97,150、143,230、167,470 美元。",
+                "answer": "行业平均工资涵盖统计范围内各类岗位。实际报价须核地区、用人单位、工时与计酬方式。",
                 "id": "makeup-artists-theatrical-and-performance.faq.7",
-                "question": "美国薪资证据是什么？",
+                "question": "行业均值能代表个人工资吗？",
                 "question_key": "career.faq.makeup-artists-theatrical-and-performance.us-pay",
                 "source_refs": [
-                  "onet-wages"
+                  "b2-local-0"
                 ]
               },
               {
-                "answer": "美国 BLS 将高中后非学位证书列为典型入门教育。核对目标制作的角色造型、作品集和跟组要求。 上海歌剧院历史招聘明确列出演员化妆造型和协助演出服装搭配。",
+                "answer": "职业名称与现行职业分类对照，技能等级看当地备案评价机构及当期职业项目。接触材料前按生产方要求核对成分、演员告知和机构卫生流程；过敏风险由适当人员评估。",
                 "id": "makeup-artists-theatrical-and-performance.faq.8",
-                "question": "入行和训练路径是什么？",
+                "question": "这个岗位的技能和执业权限怎么核对？",
                 "question_key": "career.faq.makeup-artists-theatrical-and-performance.education-path",
                 "source_refs": [
-                  "bls-ep-2025-2035",
-                  "cn-work-example"
+                  "b2-local-1"
                 ]
               },
               {
@@ -8336,7 +8197,7 @@
                 ]
               },
               {
-                "answer": "若能把角色转成妆容、耐心评估皮肤并维持现场连续性，值得用一份完全虚构的角色与场景说明做一次低成本演练；转向主化妆师、特效假体或影视造型设计需要补足对应的项目经验与责任证据。",
+                "answer": "若能把角色转成妆容、耐心评估皮肤并维持现场连续性，值得用一份完全合成的角色与场景说明做一次低成本演练；转向主化妆师、特效假体或影视造型设计需要补足对应的项目经验与责任证据。",
                 "id": "makeup-artists-theatrical-and-performance.faq.11",
                 "question": "这个职业值得进一步试验吗？",
                 "question_key": "career.faq.makeup-artists-theatrical-and-performance.career-worth",
@@ -8349,15 +8210,6 @@
                 "id": "makeup-artists-theatrical-and-performance.faq.boundary",
                 "question": "页面使用边界是什么？",
                 "question_key": "career.faq.makeup-artists-theatrical-and-performance.boundary"
-              },
-              {
-                "answer": "原题场 3 改为 A，变式场 3 为 B，按有效版本记录。场 2 的材料确认仍待负责人处理，不得凭空填写。",
-                "id": "makeup-artists-theatrical-and-performance.faq.paper-exercise",
-                "question": "纸面练习参考解（完成后打开）",
-                "question_key": "career.faq.makeup-artists-theatrical-and-performance.paper-exercise",
-                "source_refs": [
-                  "paper-exercise"
-                ]
               }
             ]
           },
@@ -8726,7 +8578,7 @@
               },
               {
                 "details": [
-                  "记录与结果均为虚构。"
+                  "记录与结果均为合成。"
                 ],
                 "id": "paper-exercise",
                 "limitation": "用于复核纸面记录。",
@@ -8736,6 +8588,30 @@
                 "publisher": "FermatMind",
                 "scope": "纸面练习",
                 "url": "#career-content-path"
+              },
+              {
+                "details": [],
+                "id": "b2-local-0",
+                "name": "国家统计局｜2025年城镇单位平均工资",
+                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
+              },
+              {
+                "details": [],
+                "id": "b2-local-1",
+                "name": "中华人民共和国职业分类大典（2022年版）",
+                "url": "https://rsj.xlgl.gov.cn/rsj/zwgk/gsgg/2025042911363847198/2025042911360419576.pdf"
+              },
+              {
+                "details": [],
+                "id": "b2-local-2",
+                "name": "中国政府网｜职业技能等级与评价",
+                "url": "https://app.www.gov.cn/govdata/gov/202304/13/499144/article.html"
+              },
+              {
+                "details": [],
+                "id": "b2-local-3",
+                "name": "国家统计局｜单位就业人员平均工资定义",
+                "url": "https://www.stats.gov.cn/zs/tjws/zytjzbqs/dwjyry/202409/t20240910_1956362.html"
               }
             ]
           },
@@ -8843,7 +8719,7 @@
         "action_rows": [
           {
             "人群": "入行者",
-            "应对重点": "先做虚构角色纸面设计与记录；真实人体妆容/假体须遵循产品用途与卫生训练，在监督和本人同意下进行。"
+            "应对重点": "先做合成角色纸面设计与记录；真实人体妆容/假体须遵循产品用途与卫生训练，在监督和本人同意下进行。"
           },
           {
             "人群": "在岗者",
@@ -9278,9 +9154,7 @@
         }
       ],
       "breadcrumb": {
-        "label": {
-          "$subject": "name"
-        },
+        "label": "影视与舞台化妆师",
         "slug": {
           "$subject": "canonical_slug"
         }
@@ -9317,6 +9191,7 @@
           "copy_key": "career.item.career-path-block",
           "type": "prose"
         },
+        "entry_heading": "入行练习与岗位资格",
         "heading": {
           "$item": "makeup-artists-theatrical-and-performance.path.career-path-block.1",
           "block": "path",
@@ -9324,111 +9199,31 @@
           "type": "prose"
         },
         "locale_requirements": {
-          "credential_boundary": {
-            "$item": "makeup-artists-theatrical-and-performance.path.career-path-block.4",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          },
-          "jurisdiction": "美国化妆学校与跟组实践；中国大陆按剧组/机构与法规要求核对",
-          "summary": {
-            "$item": "makeup-artists-theatrical-and-performance.path.career-path-block.3",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          }
+          "credential_boundary": "职业名称与现行职业分类对照，技能等级看当地备案评价机构及当期职业项目。接触材料前按生产方要求核对成分、演员告知和机构卫生流程；过敏风险由适当人员评估。",
+          "jurisdiction": "中国大陆",
+          "summary": "按当地机构与岗位依法核对。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "id": "makeup-artists-theatrical-and-performance.display.source.onet-summary",
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "scope": "身份与范围；工资就业为本职业口径。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资"
           },
           {
-            "href": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "id": "makeup-artists-theatrical-and-performance.display.source.onet-education",
-            "label": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "scope": "教育与职业准备；不等于统一学历门槛。"
+            "href": "https://rsj.xlgl.gov.cn/rsj/zwgk/gsgg/2025042911363847198/2025042911360419576.pdf",
+            "id": "b2-local-1",
+            "label": "中华人民共和国职业分类大典（2022年版）"
           },
           {
-            "href": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "id": "makeup-artists-theatrical-and-performance.display.source.onet-cert",
-            "label": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "scope": "认证查询入口；不等于执业或经营资质。"
+            "href": "https://app.www.gov.cn/govdata/gov/202304/13/499144/article.html",
+            "id": "b2-local-2",
+            "label": "中国政府网｜职业技能等级与评价"
           },
           {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "id": "makeup-artists-theatrical-and-performance.display.source.onet-trends",
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "scope": "就业规模与预测；不含个人录用概率。"
-          },
-          {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "id": "makeup-artists-theatrical-and-performance.display.source.nbs-wages",
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "scope": "中国行业工资口径；不等于本职业精确工资。"
+            "href": "https://www.stats.gov.cn/zs/tjws/zytjzbqs/dwjyry/202409/t20240910_1956362.html",
+            "id": "b2-local-3",
+            "label": "国家统计局｜单位就业人员平均工资定义"
           }
         ],
         "tracks": [
@@ -9803,252 +9598,104 @@
         "schema_version": "career.work_risk.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "id": "makeup-artists-theatrical-and-performance.display.source.onet-tasks",
-            "label": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "scope": "任务清单；仅用于提出风险假设。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资"
           },
           {
-            "href": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "id": "makeup-artists-theatrical-and-performance.display.source.onet-context",
-            "label": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "scope": "工作情境；仅用于提出风险假设。"
+            "href": "https://rsj.xlgl.gov.cn/rsj/zwgk/gsgg/2025042911363847198/2025042911360419576.pdf",
+            "id": "b2-local-1",
+            "label": "中华人民共和国职业分类大典（2022年版）"
           },
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "id": "makeup-artists-theatrical-and-performance.display.source.onet-summary",
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "scope": "身份与范围；不替代卫生规程。"
+            "href": "https://app.www.gov.cn/govdata/gov/202304/13/499144/article.html",
+            "id": "b2-local-2",
+            "label": "中国政府网｜职业技能等级与评价"
           },
           {
-            "href": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "id": "makeup-artists-theatrical-and-performance.display.source.onet-cert",
-            "label": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "scope": "认证入口；不替代执业或经营资质。"
-          },
-          {
-            "href": "https://www.fda.gov/cosmetics/cosmetic-products/eye-cosmetic-safety",
-            "id": "makeup-artists-theatrical-and-performance.display.source.fda-eye-cosmetic-safety",
-            "label": "FDA：眼部化妆品安全",
-            "scope": "眼部化妆卫生与刺激处置，美国参考；非全身假体或诊疗指南。"
+            "href": "https://www.stats.gov.cn/zs/tjws/zytjzbqs/dwjyry/202409/t20240910_1956362.html",
+            "id": "b2-local-3",
+            "label": "国家统计局｜单位就业人员平均工资定义"
           }
         ]
       },
       "career_snapshot_primary_locale": {
+        "callout": "下表为人民币年平均工资。",
         "salary": {
           "bls_table": [
             {
-              "指标": "中国大陆职业工资",
-              "数值": "证据不足：未取得精确对应",
-              "说明": "未建立中国职业分类、统计期和39-5091.00的一对一映射，不断言未发布。"
+              "fact_ref": "b2-wage-0",
+              "指标": "文化、体育和娱乐业城镇非私营单位",
+              "数值": "129,447 元/年",
+              "说明": "国家统计局行业背景"
             },
             {
-              "指标": "中国大陆行业代理",
-              "数值": "见行业表",
-              "说明": "文化、体育和娱乐业为宽行业代理，不等于本职业工资。"
-            },
-            {
-              "指标": "美国职业统计",
-              "数值": "见美国工资表",
-              "说明": "为本职业 39-5091.00 口径，不能跨市场拼接。"
+              "fact_ref": "b2-wage-1",
+              "指标": "文化、体育和娱乐业城镇私营单位",
+              "数值": "64,015 元/年",
+              "说明": "国家统计局行业背景"
             }
           ],
-          "china_ai_row": {
-            "$item": "makeup-artists-theatrical-and-performance.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "makeup-artists-theatrical-and-performance.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
+          "china_ai_row": "行业工资不能衡量工具使用对个人收入的影响。",
+          "china_class_row": "按用人单位行业理解统计。",
           "china_edu_table": [
             {
-              "学历段": "不单独统计",
-              "岗位方向": "按雇主与岗位聘任",
-              "说明": "国家统计局工资统计按行业与登记注册类型，不按本职业学历分档。"
+              "学历段": "入门",
+              "岗位方向": "影视与舞台化妆师",
+              "说明": "核对征才条件。"
             },
             {
-              "学历段": "不单独统计",
-              "岗位方向": "按雇主与岗位聘任",
-              "说明": "国家统计局工资统计按行业与登记注册类型，不按本职业学历分档。"
+              "学历段": "培训",
+              "岗位方向": "影视与舞台化妆师",
+              "说明": "确认培训及督导安排。"
             },
             {
-              "学历段": "不单独统计",
-              "岗位方向": "按雇主与岗位聘任",
-              "说明": "国家统计局工资统计按行业与登记注册类型，不按本职业学历分档。"
+              "学历段": "工作范围",
+              "岗位方向": "影视与舞台化妆师",
+              "说明": "确认可同意的工作范围。"
             },
             {
-              "学历段": "不单独统计",
-              "岗位方向": "按雇主与岗位聘任",
-              "说明": "国家统计局工资统计按行业与登记注册类型，不按本职业学历分档。"
+              "学历段": "复核",
+              "岗位方向": "影视与舞台化妆师",
+              "说明": "询问雇主采认哪些纪录。"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "文化、体育和娱乐业（非私营）",
-              "需求": "129,447 元/年"
+              "行业": "产业",
+              "需求": "对照用人单位的主要业务。"
             },
             {
-              "行业": "文化、体育和娱乐业（私营）",
-              "需求": "64,015 元/年"
+              "行业": "职类",
+              "需求": "注意公表是否采较大的职类。"
             },
             {
-              "行业": "全国城镇非私营单位合计",
-              "需求": "129,441 元/年"
+              "行业": "地点",
+              "需求": "地点差异回到当地书面条件。"
             }
           ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_name_row": {
-            "$item": "makeup-artists-theatrical-and-performance.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "未取得本职业精确中国工资；下列为演出制作雇主宽行业背景，不是个人项目报价、中位数或到手收入。",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "2025文化体育娱乐业仅作对应演出制作雇主背景；税前年均、私营/非私营及全国合计人群分列，不拼本职业区间，不折月薪或自由接单报价。",
+          "china_intl": "其他市场另见对应来源。",
+          "china_name_row": "中国大陆城镇单位工资背景",
+          "china_open": "单个岗位待遇以书面条件核对。",
+          "china_ref": "本地薪资公表｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "china_salary_note": "行业均值不代表岗位起薪、工资中位数或个人到手收入。",
           "china_salary_table": [
             {
-              "城市/区间": "全国·文化、体育和娱乐业（非私营）",
-              "月薪参考": "仅发布年平均工资"
+              "城市/区间": "文化、体育和娱乐业城镇非私营单位",
+              "月薪参考": "129,447 元/年"
             },
             {
-              "城市/区间": "全国·文化、体育和娱乐业（私营）",
-              "月薪参考": "仅发布年平均工资"
+              "城市/区间": "文化、体育和娱乐业城镇私营单位",
+              "月薪参考": "64,015 元/年"
             },
             {
-              "城市/区间": "本职业精确工资",
-              "月薪参考": "证据不足：未取得精确对应"
+              "城市/区间": "个人岗位",
+              "月薪参考": "查书面招聘及用工安排。"
             }
           ],
-          "china_soc_row": {
-            "$item": "makeup-artists-theatrical-and-performance.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "ui": {
-            "ai_heading": "AI 与薪资判断边界",
-            "driver_heading": "影响因素",
-            "official_heading": "官方统计口径",
-            "scenario_caption": "本情景仅用于说明口径，不是个人报价。",
-            "scenario_heading": "情景化参考",
-            "scenario_interpretation_label": "解释",
-            "scenario_role_label": "岗位范围",
-            "scenario_value_label": "参考值"
-          },
-          "us_growth": "不适用本地口径",
-          "us_median": "不适用本地口径"
+          "china_soc_row": "岗位分类按实际职责核对。",
+          "us_growth": "其他市场的就业数据单列。",
+          "us_median": "其他市场的数据不用于换算。"
         }
       },
       "career_snapshot_secondary_locale": {
@@ -10310,22 +9957,22 @@
         "industry_rows": [
           {
             "industry": "Information",
-            "median": "证据不足：未取得本职业分行业工资",
+            "median": "口径说明：未取得本职业分行业工资",
             "note": "原行业就业场景或全国工资分位均不能代替该行业工资；本轮分行业OEWS页面访问失败。"
           },
           {
             "industry": "行业口径说明一",
-            "median": "证据不足：未取得本职业分行业工资",
+            "median": "口径说明：未取得本职业分行业工资",
             "note": "原行业就业场景或全国工资分位均不能代替该行业工资；本轮分行业OEWS页面访问失败。"
           },
           {
             "industry": "行业口径说明二",
-            "median": "证据不足：未取得本职业分行业工资",
+            "median": "口径说明：未取得本职业分行业工资",
             "note": "原行业就业场景或全国工资分位均不能代替该行业工资；本轮分行业OEWS页面访问失败。"
           },
           {
             "industry": "行业口径说明三",
-            "median": "证据不足：未取得本职业分行业工资",
+            "median": "口径说明：未取得本职业分行业工资",
             "note": "原行业就业场景或全国工资分位均不能代替该行业工资；本轮分行业OEWS页面访问失败。"
           }
         ],
@@ -10390,12 +10037,7 @@
           }
         ]
       },
-      "definition_block": {
-        "$item": "makeup-artists-theatrical-and-performance.profile.definition-block.1",
-        "block": "profile",
-        "copy_key": "career.item.definition-block",
-        "type": "prose"
-      },
+      "definition_block": "为剧组或舞台确定角色造型，并按场次留存颜色、部位和妆材记录。不同拍摄顺序之间要能恢复造型，还要核对工具清洁与演员告知。",
       "faq_block": {
         "items": {
           "$item": "makeup-artists-theatrical-and-performance.sources.faq.1",
@@ -10420,30 +10062,14 @@
         "title": "舞台化妆师适合什么样的人？"
       },
       "fit_decision_checklist": {
-        "boundary": "这是完全虚构的角色妆容情境核对，不是人格诊断、录用结论或资格评估。",
-        "how": {
-          "$item": "makeup-artists-theatrical-and-performance.quick-decision.fermat-decision-card.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "makeup-artists-theatrical-and-performance.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "boundary": "如果你习惯只拍成妆照，容易漏掉场次或材料批次，先练习写完整的连戏记录，让换班的同事能够核对。",
+        "how": "先完成入行区的纸面题，再核对样答。",
+        "suit": "先观察自己是否愿意逐项核对工作记录。"
       },
       "hero": {
-        "h1": {
-          "$subject": "name"
-        },
-        "quick_answer": {
-          "$subject": "summary"
-        },
-        "title": {
-          "$subject": "name"
-        }
+        "h1": "影视与舞台化妆师",
+        "quick_answer": "先了解用人单位的任务、资格和交接方式。",
+        "title": "影视与舞台化妆师"
       },
       "market_signal_card": {
         "context_links": [
@@ -10501,76 +10127,24 @@
         "schema_version": "career.outlook_transitions.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "id": "makeup-artists-theatrical-and-performance.display.source.onet-trends",
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "scope": "就业规模与预测；不提供个人录用概率。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资"
           },
           {
-            "href": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "id": "makeup-artists-theatrical-and-performance.display.source.onet-industry",
-            "label": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "scope": "行业分布；不等于需求预测。"
+            "href": "https://rsj.xlgl.gov.cn/rsj/zwgk/gsgg/2025042911363847198/2025042911360419576.pdf",
+            "id": "b2-local-1",
+            "label": "中华人民共和国职业分类大典（2022年版）"
           },
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "id": "makeup-artists-theatrical-and-performance.display.source.onet-summary",
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "scope": "身份与范围；不提供个人录用概率。"
+            "href": "https://app.www.gov.cn/govdata/gov/202304/13/499144/article.html",
+            "id": "b2-local-2",
+            "label": "中国政府网｜职业技能等级与评价"
           },
           {
-            "href": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "id": "makeup-artists-theatrical-and-performance.display.source.onet-tasks",
-            "label": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "scope": "任务与工作情境；仅用于提出转型假设。"
+            "href": "https://www.stats.gov.cn/zs/tjws/zytjzbqs/dwjyry/202409/t20240910_1956362.html",
+            "id": "b2-local-3",
+            "label": "国家统计局｜单位就业人员平均工资定义"
           }
         ],
         "transitions": [
@@ -10829,7 +10403,7 @@
             "question": "你的工作如何被复核？"
           },
           {
-            "answer": "用完全虚构的角色说明完成一次演练。",
+            "answer": "用完全合成的角色说明完成一次演练。",
             "question": "下一步如何试验？"
           }
         ],
@@ -10871,174 +10445,24 @@
         ],
         "source_links": [
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "usage": "身份与范围；工资就业为本职业口径。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资"
           },
           {
-            "href": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "usage": "任务清单。"
+            "href": "https://rsj.xlgl.gov.cn/rsj/zwgk/gsgg/2025042911363847198/2025042911360419576.pdf",
+            "id": "b2-local-1",
+            "label": "中华人民共和国职业分类大典（2022年版）"
           },
           {
-            "href": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "usage": "工作情境；仅用于提出适配假设。"
+            "href": "https://app.www.gov.cn/govdata/gov/202304/13/499144/article.html",
+            "id": "b2-local-2",
+            "label": "中国政府网｜职业技能等级与评价"
           },
           {
-            "href": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "usage": "美国 2025 工资中位数。"
-          },
-          {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "usage": "就业规模与预测。"
-          },
-          {
-            "href": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "usage": "教育与职业准备。"
-          },
-          {
-            "href": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "usage": "行业分布；不等于需求预测。"
-          },
-          {
-            "href": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "usage": "认证查询入口；不等于执业或经营资质。"
-          },
-          {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "usage": "中国行业工资口径。"
-          },
-          {
-            "href": {
-              "$source": "mohrss-wage",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "label": {
-              "$source": "mohrss-wage",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "makeup-artists-theatrical-and-performance.source-register.published.1"
-            },
-            "usage": "中国岗位薪酬查询入口。"
+            "href": "https://www.stats.gov.cn/zs/tjws/zytjzbqs/dwjyry/202409/t20240910_1956362.html",
+            "id": "b2-local-3",
+            "label": "国家统计局｜单位就业人员平均工资定义"
           }
         ]
       },
@@ -11121,12 +10545,7 @@
         },
         "note": "O*NET 提供任务信息，OEWS 提供工资，BLS 表 1.2 提供就业预测。"
       },
-      "work_context_block": {
-        "$item": "makeup-artists-theatrical-and-performance.profile.work-context-block.5",
-        "block": "profile",
-        "copy_key": "career.item.work-context-block",
-        "type": "prose"
-      }
+      "work_context_block": "岗位工作用语：化妆师、职业技能等级、定妆表、连戏记录、特效妆材、过敏信息、工具卫生、影视剧组、舞台演出。比较影视与舞台岗位时，可以询问拍摄时段、场次衔接、妆材记录和工具交接由谁负责，区分长期用工和按项目计酬。"
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11141,12 +10560,26 @@
         "id": "makeup-artists-theatrical-and-performance.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "makeup-artists-theatrical-and-performance.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "makeup-artists-theatrical-and-performance.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/zh/career/jobs/makeup-artists-theatrical-and-performance",
     "section_titles": {
       "ai-impact": "AI 与人工复核",
-      "china-salary": "中国大陆薪资",
+      "china-salary": "中国大陆行业工资",
       "direction-comparison": "相邻职业比较",
       "fit": "适配信号",
       "market-signals": "市场信号",
@@ -11248,7 +10681,7 @@
       },
       {
         "derivation": null,
-        "display_value": "证据不足：未取得中国大陆舞台化妆师的全国职业工资中位数（2025 官方公开口径）",
+        "display_value": "口径说明：未取得中国大陆舞台化妆师的全国职业工资中位数（2025 官方公开口径）",
         "fact_id": "cn-wage-gap",
         "market": "中国大陆全国口径",
         "measure": "occupation wage availability",
@@ -11256,6 +10689,30 @@
         "period": "2025 annual wage; published 2026-05-15; accessed 2026-09-25",
         "source_refs": [
           "nbs-wages"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "129,447 元/年",
+        "fact_id": "b2-wage-0",
+        "market": "中国大陆",
+        "measure": "行业年平均工资",
+        "occupation_scope": "文化、体育和娱乐业城镇非私营单位",
+        "period": "2025 年度",
+        "source_refs": [
+          "b2-local-0"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "64,015 元/年",
+        "fact_id": "b2-wage-1",
+        "market": "中国大陆",
+        "measure": "行业年平均工资",
+        "occupation_scope": "文化、体育和娱乐业城镇私营单位",
+        "period": "2025 年度",
+        "source_refs": [
+          "b2-local-0"
         ]
       }
     ]
@@ -11268,9 +10725,9 @@
       "label": "AI 与人工复核"
     },
     "badges": [
-      "舞台与演出化妆师",
-      "工资与就业采用不同原表",
-      "中国大陆职业工资分布缺证"
+      "中国大陆岗位参考",
+      "城镇单位工资",
+      "离线练习"
     ],
     "metrics": [
       {
@@ -11301,7 +10758,7 @@
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "中国大陆薪资参考"
+        "label": "本地行业工资见下文"
       }
     ]
   },
@@ -11309,17 +10766,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "了解舞台与演出化妆师的日常交付、美国工资分位与就业预测，并用纸面练习核对原始记录。"
+      "text": "从定妆表、连戏照片到工具卫生交接，了解影视与舞台化妆师的日常工作。对照文化行业工资与技能评价口径，再试做一道离线连戏记录题。"
     },
     "title": {
       "availability": "available",
-      "text": "舞台与演出化妆师做什么：任务、工资与入行"
+      "text": "影视舞台化妆师工作与工资｜定妆、连戏和卫生"
     }
   },
-  "source_content_sha256": "3253bd09a2bad2777d94e75be2bdee3ab9bd938e6eab310c7e9cd7f071b4bc47",
+  "source_content_sha256": "527cf6d7bf6ef04bb74276b0bee3288068d1da238da11241b2314654ab790647",
   "subject": {
     "canonical_slug": "makeup-artists-theatrical-and-performance",
-    "name": "舞台与演出化妆师",
-    "summary": "舞台与演出化妆师按角色、灯光和镜头需要设计妆面，在排练、演出或拍摄期间记录妆面版本，安排补妆并与服装、发型等人员交接。"
+    "name": "影视与舞台化妆师",
+    "summary": "为剧组或舞台确定角色造型，并按场次留存颜色、部位和妆材记录。不同拍摄顺序之间要能恢复造型，还要核对工具清洁与演员告知。"
   }
 }

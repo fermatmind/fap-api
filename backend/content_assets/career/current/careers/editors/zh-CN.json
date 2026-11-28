@@ -5,6 +5,12 @@
       "fact:adjacent-boundary": {
         "status": "pending_mapping"
       },
+      "fact:b2-wage-0": {
+        "status": "pending_mapping"
+      },
+      "fact:b2-wage-1": {
+        "status": "pending_mapping"
+      },
       "fact:entry-boundary": {
         "status": "pending_mapping"
       },
@@ -48,18 +54,6 @@
         "status": "pending_mapping"
       },
       "item:editors.ai-impact.ai-impact-table.8": {
-        "status": "pending_mapping"
-      },
-      "item:editors.china-salary.career-snapshot-primary-locale.1": {
-        "status": "pending_mapping"
-      },
-      "item:editors.china-salary.career-snapshot-primary-locale.2": {
-        "status": "pending_mapping"
-      },
-      "item:editors.china-salary.career-snapshot-primary-locale.3": {
-        "status": "pending_mapping"
-      },
-      "item:editors.china-salary.career-snapshot-primary-locale.4": {
         "status": "pending_mapping"
       },
       "item:editors.direction-comparison.adjacent-career-comparison-table.1": {
@@ -137,15 +131,6 @@
       "item:editors.path.career-path-block.1": {
         "status": "pending_mapping"
       },
-      "item:editors.path.career-path-block.2": {
-        "status": "pending_mapping"
-      },
-      "item:editors.path.career-path-block.3": {
-        "status": "pending_mapping"
-      },
-      "item:editors.path.career-path-block.4": {
-        "status": "pending_mapping"
-      },
       "item:editors.path.career-path-block.5": {
         "status": "pending_mapping"
       },
@@ -158,31 +143,16 @@
       "item:editors.path.career-path-block.8": {
         "status": "pending_mapping"
       },
-      "item:editors.path.credential-decision.current.v1": {
-        "status": "pending_mapping"
-      },
-      "item:editors.path.entry-role-comparison.current.v1": {
-        "status": "pending_mapping"
-      },
       "item:editors.path.entry-work-sample-data.1": {
         "status": "pending_mapping"
       },
-      "item:editors.path.interview-probation.current.v1": {
-        "status": "pending_mapping"
-      },
-      "item:editors.path.seven-day-trial.1": {
+      "item:editors.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
       "item:editors.profile.career-quick-answers-block.1": {
         "status": "pending_mapping"
       },
       "item:editors.profile.career-quick-answers-block.2": {
-        "status": "pending_mapping"
-      },
-      "item:editors.profile.definition-block.1": {
-        "status": "pending_mapping"
-      },
-      "item:editors.profile.definition-block.2": {
         "status": "pending_mapping"
       },
       "item:editors.profile.onet-structured-fields-block.1": {
@@ -195,24 +165,6 @@
         "status": "pending_mapping"
       },
       "item:editors.profile.responsibilities-block.3": {
-        "status": "pending_mapping"
-      },
-      "item:editors.profile.work-context-block.1": {
-        "status": "pending_mapping"
-      },
-      "item:editors.profile.work-context-block.2": {
-        "status": "pending_mapping"
-      },
-      "item:editors.quick-decision.fermat-decision-card.1": {
-        "status": "pending_mapping"
-      },
-      "item:editors.quick-decision.fermat-decision-card.2": {
-        "status": "pending_mapping"
-      },
-      "item:editors.quick-decision.fermat-decision-card.3": {
-        "status": "pending_mapping"
-      },
-      "item:editors.quick-decision.fermat-decision-card.4": {
         "status": "pending_mapping"
       },
       "item:editors.risk.career-risk-cards.1": {
@@ -231,15 +183,6 @@
         "status": "pending_mapping"
       },
       "item:editors.source-register.published.1": {
-        "status": "pending_mapping"
-      },
-      "item:editors.sources.boundary.1": {
-        "status": "pending_mapping"
-      },
-      "item:editors.sources.boundary.1.2": {
-        "status": "pending_mapping"
-      },
-      "item:editors.sources.boundary.1.3": {
         "status": "pending_mapping"
       },
       "item:editors.sources.faq.1": {
@@ -7250,68 +7193,11 @@
   },
   "blocks": [
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.quick-decision",
       "id": "quick-decision",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "先判断你是否愿意反复核来源、文字、逻辑、风格和版本，而不只改得顺口。"
-            ]
-          },
-          "id": "editors.quick-decision.fermat-decision-card.1",
-          "source_refs": [
-            "editorial"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "正向信号：能把事实、引文、推断、意见和待核项分开。"
-            ]
-          },
-          "id": "editors.quick-decision.fermat-decision-card.2",
-          "source_refs": [
-            "editorial"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "谨慎信号：凭印象补来源、覆盖作者意图，或在审批前把草稿当定稿。"
-            ]
-          },
-          "id": "editors.quick-decision.fermat-decision-card.3",
-          "source_refs": [
-            "editorial"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "用下方虚构稿件核一个数字、一处日期和一项授权。 第七天到「常见问题与资料来源」打开「稿件核对参考答案（完成第六天后再打开）」。"
-            ]
-          },
-          "id": "editors.quick-decision.fermat-decision-card.4",
-          "source_refs": [
-            "editorial"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7319,20 +7205,6 @@
       "copy_key": "career.block.profile",
       "id": "profile",
       "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.definition-block",
-          "data": {
-            "paragraphs": [
-              "职业定义：规划、协调、修订或编辑书面材料，并可能审阅出版提案和草稿。"
-            ]
-          },
-          "id": "editors.profile.definition-block.1",
-          "source_refs": [
-            "onet-details"
-          ],
-          "type": "prose"
-        },
         {
           "availability": "available",
           "copy_key": "career.item.responsibilities-block",
@@ -7385,34 +7257,6 @@
         },
         {
           "availability": "available",
-          "copy_key": "career.item.work-context-block",
-          "data": {
-            "paragraphs": [
-              "BLS列出纠错、改写、核事实、评估投稿、协作作者、分配版面和批准终稿。"
-            ]
-          },
-          "id": "editors.profile.work-context-block.1",
-          "source_refs": [
-            "bls-work"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.work-context-block",
-          "data": {
-            "paragraphs": [
-              "工作常在办公室或远程进行，多项目和截止期会带来压力。"
-            ]
-          },
-          "id": "editors.profile.work-context-block.2",
-          "source_refs": [
-            "bls-work"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
           "copy_key": "career.item.onet-structured-fields-block",
           "data": {
             "paragraphs": [
@@ -7454,22 +7298,6 @@
             "r5-qual",
             "r5-copyright",
             "r5-cn-pipl"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.definition-block",
-          "data": {
-            "paragraphs": [
-              "编辑主要规划、审阅、修订出版内容，作者主要原创、技术写作者主要技术材料；编辑任务也含写标题、故事和文章，按实际主要职责区分，不能解释成编辑绝不写作。"
-            ]
-          },
-          "id": "editors.profile.definition-block.2",
-          "source_refs": [
-            "onet-details",
-            "onet-writers",
-            "onet-tech"
           ],
           "type": "prose"
         }
@@ -7794,68 +7622,11 @@
       ]
     },
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.china-salary",
       "id": "china-salary",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "中国精确编辑工资分布未取得。2025文化体育娱乐行业城镇非私营129,447/私营64,015元年均是部分文化内容方向背景；科学研究技术服务182,064/83,560可作专业服务方向背景，不证明所有出版编辑属于这些行业。5+城镇法人税前年均、含多个职业、排除个体/自由职业，不能当编辑中位、起薪、稿酬或月薪。"
-            ]
-          },
-          "id": "editors.china-salary.career-snapshot-primary-locale.1",
-          "source_refs": [
-            "r5-nbs-current"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "中国精确编辑工资分布未取得。2025文化体育娱乐行业城镇非私营129,447/私营64,015元年均是部分文化内容方向背景；科学研究技术服务182,064/83,560可作专业服务方向背景，不证明所有出版编辑属于这些行业。5+城镇法人税前年均、含多个职业、排除个体/自由职业，不能当编辑中位、起薪、稿酬或月薪。"
-            ]
-          },
-          "id": "editors.china-salary.career-snapshot-primary-locale.2",
-          "source_refs": [
-            "r5-nbs-current"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "比较岗位时拆行业、内容类型、平台、语言、地区、合同和管理责任。"
-            ]
-          },
-          "id": "editors.china-salary.career-snapshot-primary-locale.3",
-          "source_refs": [
-            "editorial"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "具体报价应核固定薪资、稿酬/项目制、福利、版权与工作时间。"
-            ]
-          },
-          "id": "editors.china-salary.career-snapshot-primary-locale.4",
-          "source_refs": [
-            "editorial"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -8059,7 +7830,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "用虚构编辑包观察行为，不用性格标签替代试做。"
+              "用合成编辑包观察行为，不用性格标签替代试做。"
             ]
           },
           "id": "editors.fit.riasec-fit-block.8",
@@ -8181,50 +7952,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "专业领域编辑还可能需要对应主题经验。"
-            ]
-          },
-          "id": "editors.path.career-path-block.2",
-          "source_refs": [
-            "bls-path"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "先练校对、事实核查、风格规则与清晰反馈。"
-            ]
-          },
-          "id": "editors.path.career-path-block.3",
-          "source_refs": [
-            "editorial"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "编辑能力进阶建议：结构编辑、作者协作和多项目出版协调；BLS指出可管理或转原创/实质编辑/自由职业，不是固定晋升顺序。"
-            ]
-          },
-          "id": "editors.path.career-path-block.4",
-          "source_refs": [
-            "r5-ooh-current",
-            "r5-editor"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "用下方虚构稿件制作一页交接。 第七天到「常见问题与资料来源」打开「稿件核对参考答案（完成第六天后再打开）」。"
+              "本页纸面题见入行区。"
             ]
           },
           "id": "editors.path.career-path-block.5",
@@ -8278,291 +8006,40 @@
         },
         {
           "availability": "available",
-          "copy_key": "career.item.entry-role-comparison",
-          "data": {
-            "column_keys": [
-              "role",
-              "initial_tasks",
-              "boundary",
-              "evidence",
-              "next_step"
-            ],
-            "column_labels": [
-              "岗位方向",
-              "初始任务",
-              "边界",
-              "观察证据",
-              "后续发展"
-            ],
-            "rows": [
-              [
-                "助理编辑或校对",
-                "按风格规则校对文字、核对事实与格式并在带教下整理待核清单。",
-                "具体带教/发布范围核岗位制度；中国指定出版岗位资格登记另核",
-                "校对与核查记录、带教评语。",
-                "独立完成常规稿件的核查与修订。"
-              ],
-              [
-                "编辑（通用方向）",
-                "按受众与目的改写结构与表达并与作者沟通修订。",
-                "作者修改权限按作品/法域核，不把所有文字改动一概等同须作者许可",
-                "修订说明、核查表与版本记录。",
-                "承担复杂结构与多稿统筹。"
-              ],
-              [
-                "专业领域编辑（如财经或科技或医疗）",
-                "在专业领域内评估稿件并核专业事实。",
-                "专业判断需领域依据，不确定即升级。",
-                "领域核查记录与专家复核意见。",
-                "扩展领域覆盖与专家网络。"
-              ],
-              [
-                "内容与出版协调",
-                "协调选题、版面与出版进度并管理截止期。",
-                "计划与进度责任按机构分工确认。",
-                "进度表、版本与审批记录。",
-                "承担项目或栏目负责人职责。"
-              ],
-              [
-                "责任编辑或主编方向",
-                "参与选题与发布决策并承担终审责任。",
-                "中国指定出版单位出版专业技术岗位适用国家新闻出版署规章：第2条范围含图书、非新闻性期刊、音像、电子、网络出版单位的编辑/校对和报纸、新闻性期刊的校对；4条到岗2年内取出版专业资格并登记，责任编辑到岗前须中级以上、注册并取证。5条规定出版单位社长、总编、主编、编辑室主任（含副职）的资格登记注册。报纸/新闻性期刊采编和少数民族编辑校对依32条另行规定，不能扩为所有自媒体/企业内容编辑统一门槛。14/16条区分资格登记与责任编辑注册，机构授权不能替代法定资格。",
-                "终审记录、版权与授权记录。",
-                "向出版管理方向发展。"
-              ]
-            ]
-          },
-          "id": "editors.path.entry-role-comparison.current.v1",
-          "source_refs": [
-            "onet-details",
-            "r5-ooh-current",
-            "r5-qual",
-            "r5-copyright",
-            "r5-editor"
-          ],
-          "type": "table"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.interview-probation",
-          "data": {
-            "column_keys": [
-              "stage",
-              "observed_evidence",
-              "possible_check",
-              "escalation"
-            ],
-            "rows": [
-              [
-                "面试",
-                "能否说明如何核事实、处理来源与给出修订理由。",
-                "核对核查方法、版本意识与受众判断。",
-                "条件不符时由机构与岗位判断，不由本人认定。"
-              ],
-              [
-                "试做或作品复核",
-                "能否在限时内完成结构编辑与核查并说明未决项。",
-                "核对风格一致性、事实核查与判断依据。",
-                "未通过时不得独立承担或对外发布。"
-              ],
-              [
-                "试用与带教期",
-                "在监督下完成常规编辑并维护核查与版本记录。",
-                "核对来源、授权与审批流程遵守情况。",
-                "越权或错误立即停止并复训。"
-              ],
-              [
-                "独立承担期",
-                "独立完成稿件并按流程定稿与交接。",
-                "核对版本、权限与发布审批。",
-                "出现版权、隐私或越权发布按机构制度处理。"
-              ]
-            ]
-          },
-          "id": "editors.path.interview-probation.current.v1",
-          "type": "table"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.credential-decision",
-          "data": {
-            "column_keys": [
-              "credential",
-              "conditions",
-              "boundary",
-              "evidence",
-              "jurisdiction",
-              "next_step",
-              "review"
-            ],
-            "column_labels": [
-              "资格或训练",
-              "适用条件",
-              "是否入口要求",
-              "核对材料",
-              "地域与岗位边界",
-              "下一步",
-              "核验对象"
-            ],
-            "rows": [
-              [
-                "学士学位（典型入口）",
-                "传播、新闻或英语等相关专业",
-                "是：BLS 称通常需要相关学士学位",
-                "学位材料与课程记录",
-                "美国BLS典型，不是中国统一学历",
-                "核对目标岗位学历要求",
-                "由机构确认"
-              ],
-              [
-                "写作与校对经验",
-                "写作、校对或编辑相关经验",
-                "美国BLS典型少于5年相关工作经验分类，非固定最低年数",
-                "作品集与带教评语",
-                "美国统计典型；实际岗位经验另核",
-                "核对目标岗位经验要求",
-                "由机构确认"
-              ],
-              [
-                "领域知识",
-                "目标专业领域主题知识",
-                "视岗位：专业领域编辑常需",
-                "领域作品与核查记录",
-                "按机构与岗位核验",
-                "核对目标领域要求",
-                "由机构与领域负责人确认"
-              ],
-              [
-                "编辑工具训练",
-                "文字处理、版本管理与风格规则工具",
-                "方向相关：影响效率与一致性",
-                "可复核的编辑作品与版本记录",
-                "按机构与岗位核验",
-                "核对目标岗位工具要求",
-                "由机构确认"
-              ],
-              [
-                "版权与隐私与法务知识",
-                "授权、许可、署名与隐私边界",
-                "方向相关：影响发布合规",
-                "培训与合规记录",
-                "按机构与法域核验",
-                "核对目标岗位合规要求",
-                "由法务或合规确认"
-              ],
-              [
-                "中国出版岗位资格登记、责任编辑注册与机构权限",
-                "中国指定出版单位出版专业技术岗位适用国家新闻出版署规章：第2条范围含图书、非新闻性期刊、音像、电子、网络出版单位的编辑/校对和报纸、新闻性期刊的校对；4条到岗2年内取出版专业资格并登记，责任编辑到岗前须中级以上、注册并取证。5条规定出版单位社长、总编、主编、编辑室主任（含副职）的资格登记注册。报纸/新闻性期刊采编和少数民族编辑校对依32条另行规定，不能扩为所有自媒体/企业内容编辑统一门槛。14/16条区分资格登记与责任编辑注册，机构授权不能替代法定资格。",
-                "中国指定出版岗位有法定要求；不是单纯机构内部授权",
-                "按实际岗位核出版专业职业资格证与资格登记；责任编辑还须核注册及责任编辑证书。首次责任编辑注册材料按第16条含中级以上资格证原件、身份证复印件、注册申请表、继续教育证明；另核机构实际权限和审批记录，不外推所有编辑同证。",
-                "仅规章指定出版单位/人员；其他编辑岗位及采编另核",
-                "先核岗位类别、资格登记/注册，再核机构发布权",
-                "由机构确认"
-              ]
-            ]
-          },
-          "id": "editors.path.credential-decision.current.v1",
-          "source_refs": [
-            "r5-ooh-current",
-            "r5-qual",
-            "r5-copyright",
-            "r5-editor"
-          ],
-          "type": "table"
-        },
-        {
-          "availability": "available",
           "copy_key": "career.item.entry-work-sample-data",
           "data": {
             "entries": [
               {
                 "id": "materials",
                 "values": [
-                  "题面记录",
-                  "虚构稿件 v3 写「所有读者都支持延期」。随附调查只有 40 份答卷，28 人同意延期。无其他抽样资料。",
-                  "稿件 v3 写活动于 6 月 8 日举办；主办方通知 v2 写 6 月 9 日，未记录作者确认。",
-                  "插图来自动画截图，交件目录的授权栏为空。题设规定作者确认日期，权利负责人确认插图，责任编辑负责签发。"
+                  "题目资料",
+                  "样例稿甲三审三校和图片授权都齐备。乙校次完成，图片缺授权。丙授权齐备，终校页引用旧版。"
                 ]
               },
               {
-                "id": "deliverable",
+                "id": "task",
                 "values": [
-                  "交件要求",
-                  "交一页编辑交接，写改句、依据版本、待核事项、下一位负责人和是否可签发。"
-                ]
-              },
-              {
-                "id": "reference",
-                "values": [
-                  "先独立完成",
-                  "第七天到「常见问题与资料来源」打开「稿件核对参考答案（完成第六天后再打开）」。"
+                  "任务",
+                  "列出阻塞交稿的件数及每件该找谁复核。"
                 ]
               }
             ]
           },
           "id": "editors.path.entry-work-sample-data.1",
-          "title": "纸面稿件交接",
+          "title": "纸面题｜交稿质检表",
           "type": "cards"
         },
         {
           "availability": "available",
-          "copy_key": "career.item.seven-day-trial",
+          "copy_key": "career.item.entry-work-sample-data",
           "data": {
-            "entries": [
-              {
-                "id": "day-1",
-                "values": [
-                  "第 1 天",
-                  "圈出稿件中的三个待核点。"
-                ]
-              },
-              {
-                "id": "day-2",
-                "values": [
-                  "第 2 天",
-                  "写一条带答卷口径的改句。"
-                ]
-              },
-              {
-                "id": "day-3",
-                "values": [
-                  "第 3 天",
-                  "把稿件和通知的版本写入待核表。"
-                ]
-              },
-              {
-                "id": "day-4",
-                "values": [
-                  "第 4 天",
-                  "核对插图授权记录。"
-                ]
-              },
-              {
-                "id": "day-5",
-                "values": [
-                  "第 5 天",
-                  "为待核项写下一位接手人。"
-                ]
-              },
-              {
-                "id": "day-6",
-                "values": [
-                  "第 6 天",
-                  "完成并保留一页独立交件。"
-                ]
-              },
-              {
-                "id": "day-7",
-                "values": [
-                  "第 7 天",
-                  "第七天到「常见问题与资料来源」打开「稿件核对参考答案（完成第六天后再打开）」。 写下一处修订。"
-                ]
-              }
+            "paragraphs": [
+              "有 2 件待办。乙找版权经办核授权范围，丙找校对负责人核终校版次。原清单留存。"
             ]
           },
-          "id": "editors.path.seven-day-trial.1",
-          "title": "七天纸面练习",
-          "type": "timeline"
+          "id": "editors.path.entry-work-sample-data.2",
+          "title": "纸面样答",
+          "type": "notice"
         }
       ]
     },
@@ -8705,31 +8182,30 @@
                 ]
               },
               {
-                "answer": "上海交大公告列英文学术期刊编辑，负责机械工程稿件初审、格式规范和同行评审跟进，博士学历优先，未列具体工资。 外研社公告列期刊学术编辑，负责中英文稿件初审和编校，要求相关专业硕士及以上，页面列 5,000–8,000 元/月。 两个例子都来自学术出版。一般编辑、视频剪辑和其他内容岗位的薪酬需分别核对。",
+                "answer": "国家统计局 2025 年表 2、表 5 显示，文化、体育和娱乐业年平均工资为非私营 129447 元、私营 64015 元。职业级全国工资待查。出版或其他文化单位可按具体行业参照，企业内部编辑和自由撰稿另看合同。",
                 "id": "editors.faq.6",
-                "question": "编辑：中国大陆薪资应如何核对？",
+                "question": "国家统计局的行业工资可以怎么参考？",
                 "question_key": "career.faq.editors.china-pay",
                 "source_refs": [
-                  "a35-sjtu",
-                  "a35-fltrp"
+                  "b2-local-0"
                 ]
               },
               {
-                "answer": "2025年美国编辑年薪10/25/50/75/90分位为41,250、57,300、77,920、106,100、153,700美元，时薪中位37.46美元。",
+                "answer": "公报统计单位就业人员报酬。当前岗位数量需要另外查阅招募信息。",
                 "id": "editors.faq.7",
-                "question": "编辑：美国工资数据应如何解释？",
+                "question": "工资公报能说明当前有多少空缺吗？",
                 "question_key": "career.faq.editors.us-pay",
                 "source_refs": [
-                  "onet-wages"
+                  "b2-local-0"
                 ]
               },
               {
-                "answer": "BLS称编辑典型需要英语、传播或新闻等相关学士学位以及写作校对经验；专业领域编辑还可能需要相关经验。",
+                "answer": "出版单位的专业技术岗位按出版专业职业资格规则核相应级别，责任岗位另核管理要求。企业内容编辑可以由单位定岗，使用受保护作品仍应核对著作权授权。",
                 "id": "editors.faq.8",
-                "question": "编辑：入行通常需要什么教育或训练？",
+                "question": "在中国大陆做文字编辑，要核对哪些上岗条件？",
                 "question_key": "career.faq.editors.education-path",
                 "source_refs": [
-                  "bls-path"
+                  "b2-local-1"
                 ]
               },
               {
@@ -8751,16 +8227,10 @@
                 ]
               },
               {
-                "answer": "按本页稿件题交一页修订和待核表，再按第七天参考记录一处改进。",
+                "answer": "写明编号、时间、未完成项目和接手人。",
                 "id": "editors.faq.11",
-                "question": "编辑：如何判断这条职业路径是否值得继续验证？",
+                "question": "交接单里要保留哪些信息？",
                 "question_key": "career.faq.editors.career-worth"
-              },
-              {
-                "answer": "把「所有读者都支持延期」改为「40 名答卷人中，28 人支持延期」，保留调查出处。记录稿件 v3 和通知 v2 的日期冲突，请作者确认。插图授权为空，暂不使用并交权利负责人。将待核表交责任编辑，当前暂缓签发。自核四项：分母与来源、日期和版本、插图授权、状态与接手人。每项完整记一项。",
-                "id": "editors.faq.12",
-                "question": "稿件核对参考答案（完成第六天后再打开）",
-                "question_key": "career.faq.editors.12"
               }
             ]
           },
@@ -8776,59 +8246,6 @@
             "onet-writers"
           ],
           "type": "faq"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.boundary-notice",
-          "data": {
-            "paragraphs": [
-              "练习只用公开或虚构短稿，不发布内容。"
-            ]
-          },
-          "id": "editors.sources.boundary.1",
-          "source_refs": [
-            "bls-outlook",
-            "bls-path",
-            "bls-work",
-            "editorial",
-            "nbs",
-            "onet-details",
-            "onet-tech",
-            "onet-trends",
-            "onet-wages",
-            "onet-writers"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.boundary-notice",
-          "data": {
-            "paragraphs": [
-              "版权、个人信息、出版资格分别核原法；机构规则未采，工具或内部批准不能免除法律义务。中国著作权法2020修正版：10条署名/修改/完整权；24条符合具体法定条件的使用可免许可和付酬，须署名作品并不影响正常使用、不得不合理损害权利。26/29条许可合同及未明确许可权利边界；36条图书修改删节须作者许可，报刊文字修改删节可依法进行、内容修改须作者许可。不是所有文字修改均须另批，也不是有引用/机构同意即取得全部版权。"
-            ]
-          },
-          "id": "editors.sources.boundary.1.2",
-          "source_refs": [
-            "r5-copyright",
-            "r5-qual",
-            "r5-cn-pipl"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.boundary-notice",
-          "data": {
-            "paragraphs": [
-              "中国精确编辑工资分布未取得。2025文化体育娱乐行业城镇非私营129,447/私营64,015元年均是部分文化内容方向背景；科学研究技术服务182,064/83,560可作专业服务方向背景，不证明所有出版编辑属于这些行业。5+城镇法人税前年均、含多个职业、排除个体/自由职业，不能当编辑中位、起薪、稿酬或月薪。"
-            ]
-          },
-          "id": "editors.sources.boundary.1.3",
-          "source_refs": [
-            "r5-nbs-current"
-          ],
-          "type": "prose"
         }
       ]
     },
@@ -8976,11 +8393,11 @@
                 "accessed_at": "2026-09-06",
                 "details": [
                   "用于安全桌面练习。",
-                  "只支持虚构编辑练习，不替代机构发布、法律或事实责任。"
+                  "只支持合成编辑练习，不替代机构发布、法律或事实责任。"
                 ],
                 "evidence_type": "editorial desktop exercise",
                 "id": "editorial",
-                "limitation": "只支持虚构编辑练习，不替代机构发布、法律或事实责任。",
+                "limitation": "只支持合成编辑练习，不替代机构发布、法律或事实责任。",
                 "market": "编辑设计",
                 "name": "编辑安全职业探索框架",
                 "period": "2026-09-06",
@@ -9357,6 +8774,30 @@
                 "publisher": "外语教学与研究出版社（广东外语外贸大学就业信息网刊载）",
                 "scope": "recruitment_proxy",
                 "url": "https://career.gdufs.edu.cn/web/Index/job-detail?id=9358"
+              },
+              {
+                "details": [],
+                "id": "b2-local-0",
+                "name": "国家统计局｜2025年城镇单位平均工资表 2、表 5",
+                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
+              },
+              {
+                "details": [],
+                "id": "b2-local-1",
+                "name": "国家新闻出版署｜出版专业技术人员职业资格管理规定",
+                "url": "https://www.nppa.gov.cn/xxgk/fdzdgknr/zcfg_210/bmgz_213/202112/P020221115771198885835.pdf"
+              },
+              {
+                "details": [],
+                "id": "b2-local-2",
+                "name": "最高人民法院知识产权法庭｜中华人民共和国著作权法",
+                "url": "https://ipc.court.gov.cn/zh-cn/news/view-6244.html"
+              },
+              {
+                "details": [],
+                "id": "b2-local-3",
+                "name": "国家新闻出版署｜图书质量专项工作",
+                "url": "https://www.nppa.gov.cn/xxfb/tzgs/202305/t20230530_716536.html"
               }
             ]
           },
@@ -9596,7 +9037,7 @@
         "action_rows": [
           {
             "人群": "入行者",
-            "应对重点": "先用虚构编辑包建立核查与版本习惯。"
+            "应对重点": "先用合成编辑包建立核查与版本习惯。"
           },
           {
             "人群": "在岗者",
@@ -10014,9 +9455,7 @@
         }
       ],
       "breadcrumb": {
-        "label": {
-          "$subject": "name"
-        },
+        "label": "文字编辑",
         "slug": {
           "$subject": "canonical_slug"
         }
@@ -10047,12 +9486,8 @@
             "stage": "审批与发布"
           }
         ],
-        "direct_answer": {
-          "$item": "editors.path.career-path-block.2",
-          "block": "path",
-          "copy_key": "career.item.career-path-block",
-          "type": "prose"
-        },
+        "direct_answer": "出版单位的专业技术岗位按出版专业职业资格规则核相应级别，责任岗位另核管理要求。",
+        "entry_heading": "入行练习与岗位资格",
         "heading": {
           "$item": "editors.path.career-path-block.1",
           "block": "path",
@@ -10060,93 +9495,31 @@
           "type": "prose"
         },
         "locale_requirements": {
-          "credential_boundary": {
-            "$item": "editors.path.career-path-block.4",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          },
-          "jurisdiction": "中国指定出版单位出版专业技术岗位适用国家新闻出版署规章：第2条范围含图书、非新闻性期刊、音像、电子、网络出版单位的编辑/校对和报纸、新闻性期刊的校对；4条到岗2年内取出版专业资格并登记，责任编辑到岗前须中级以上、注册并取证。5条规定出版单位社长、总编、主编、编辑室主任（含副职）的资格登记注册。报纸/新闻性期刊采编和少数民族编辑校对依32条另行规定，不能扩为所有自媒体/企业内容编辑统一门槛。14/16条区分资格登记与责任编辑注册，机构授权不能替代法定资格。",
-          "summary": {
-            "$item": "editors.path.career-path-block.3",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          }
+          "credential_boundary": "出版单位的专业技术岗位按出版专业职业资格规则核相应级别，责任岗位另核管理要求。企业内容编辑可以由单位定岗，使用受保护作品仍应核对著作权授权。",
+          "jurisdiction": "中国大陆",
+          "summary": "按岗位性质核适用资格和责任人。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "r5-ooh-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "id": "bls-outlook",
-            "label": {
-              "$source": "r5-ooh-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "scope": "仅按该来源明确陈述的对象、市场、时期和职业口径使用。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": {
-              "$source": "bls-path",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "id": "bls-path",
-            "label": {
-              "$source": "bls-path",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "scope": "仅按该来源明确陈述的对象、市场、时期和职业口径使用。"
+            "href": "https://www.nppa.gov.cn/xxgk/fdzdgknr/zcfg_210/bmgz_213/202112/P020221115771198885835.pdf",
+            "id": "b2-local-1",
+            "label": "国家新闻出版署｜出版专业技术人员职业资格管理规定"
           },
           {
-            "href": {
-              "$source": "bls-work",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "id": "bls-work",
-            "label": {
-              "$source": "bls-work",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "scope": "仅按该来源明确陈述的对象、市场、时期和职业口径使用。"
+            "href": "https://ipc.court.gov.cn/zh-cn/news/view-6244.html",
+            "id": "b2-local-2",
+            "label": "最高人民法院知识产权法庭｜中华人民共和国著作权法"
           },
           {
-            "href": {
-              "$source": "r5-nbs-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "id": "nbs",
-            "label": {
-              "$source": "r5-nbs-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "scope": "仅按该来源明确陈述的对象、市场、时期和职业口径使用。"
+            "href": "https://www.nppa.gov.cn/xxfb/tzgs/202305/t20230530_716536.html",
+            "id": "b2-local-3",
+            "label": "国家新闻出版署｜图书质量专项工作"
           }
         ],
         "tracks": [
@@ -10494,7 +9867,7 @@
           },
           {
             "affected_roles": "编辑",
-            "consequence": "可能把虚构来源或扭曲表述带入定稿。",
+            "consequence": "可能把合成来源或扭曲表述带入定稿。",
             "evidence_refs": [
               "r5-editor"
             ],
@@ -10524,290 +9897,104 @@
         "schema_version": "career.work_risk.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "r5-ooh-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "id": "bls-outlook",
-            "label": {
-              "$source": "r5-ooh-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "scope": "仅按该来源明确陈述的对象、市场、时期和职业口径使用。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": {
-              "$source": "bls-path",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "id": "bls-path",
-            "label": {
-              "$source": "bls-path",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "scope": "仅按该来源明确陈述的对象、市场、时期和职业口径使用。"
+            "href": "https://www.nppa.gov.cn/xxgk/fdzdgknr/zcfg_210/bmgz_213/202112/P020221115771198885835.pdf",
+            "id": "b2-local-1",
+            "label": "国家新闻出版署｜出版专业技术人员职业资格管理规定"
           },
           {
-            "href": {
-              "$source": "bls-work",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "id": "bls-work",
-            "label": {
-              "$source": "bls-work",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "scope": "仅按该来源明确陈述的对象、市场、时期和职业口径使用。"
+            "href": "https://ipc.court.gov.cn/zh-cn/news/view-6244.html",
+            "id": "b2-local-2",
+            "label": "最高人民法院知识产权法庭｜中华人民共和国著作权法"
           },
           {
-            "href": {
-              "$source": "r5-nbs-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "id": "nbs",
-            "label": {
-              "$source": "r5-nbs-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "scope": "仅按该来源明确陈述的对象、市场、时期和职业口径使用。"
-          },
-          {
-            "href": null,
-            "id": "r5-editor",
-            "label": {
-              "$source": "r5-editor",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "scope": "编辑候选及风险控制不是本职业实测、法定统一内部程序、招聘样本或成功率。"
-          },
-          {
-            "href": {
-              "$source": "r5-qual",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "id": "r5-qual",
-            "label": {
-              "$source": "r5-qual",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "scope": "中国指定出版单位出版专业技术岗位适用国家新闻出版署规章：第2条范围含图书、非新闻性期刊、音像、电子、网络出版单位的编辑/校对和报纸、新闻性期刊的校对；4条到岗2年内取出版专业资格并登记，责任编辑到岗前须中级以上、注册并取证。5条规定出版单位社长、总编、主编、编辑室主任（含副职）的资格登记注册。报纸/新闻性期刊采编和少数民族编辑校对依32条另行规定，不能扩为所有自媒体/企业内容编辑统一门槛。14/16条区分资格登记与责任编辑注册，机构授权不能替代法定资格。"
-          },
-          {
-            "href": {
-              "$source": "r5-copyright",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "id": "r5-copyright",
-            "label": {
-              "$source": "r5-copyright",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "scope": "中国著作权法2020修正版：10条署名/修改/完整权；24条符合具体法定条件的使用可免许可和付酬，须署名作品并不影响正常使用、不得不合理损害权利。26/29条许可合同及未明确许可权利边界；36条图书修改删节须作者许可，报刊文字修改删节可依法进行、内容修改须作者许可。不是所有文字修改均须另批，也不是有引用/机构同意即取得全部版权。"
-          },
-          {
-            "href": {
-              "$source": "r5-cn-pipl",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "id": "r5-cn-pipl",
-            "label": {
-              "$source": "r5-cn-pipl",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "scope": "个人信息保护法按可识别自然人信息、合法依据、明确目的、最小必要和安全处理；一般组织文件/业务数据/用户信息不能全称敏感个人信息，健康/金融账户等需另核28条敏感范围与必要性/适用单独同意/影响评估。涉密、商业秘密及个人信息法律概念分开，去标识非匿名化，批准账号不自动准许外部AI上传。保密/网络/数据其他具体条款本轮未逐核，按真实职能/主管规则核，不伪称已核全套合规。"
+            "href": "https://www.nppa.gov.cn/xxfb/tzgs/202305/t20230530_716536.html",
+            "id": "b2-local-3",
+            "label": "国家新闻出版署｜图书质量专项工作"
           }
         ]
       },
       "career_snapshot_primary_locale": {
+        "callout": "下表为人民币年平均工资。",
         "salary": {
           "bls_table": [
             {
-              "指标": "中国大陆薪资口径",
-              "数值": "精确职业缺口＋匹配行业代理",
-              "说明": "中国精确编辑工资分布未取得。2025文化体育娱乐行业城镇非私营129,447/私营64,015元年均是部分文化内容方向背景；科学研究技术服务182,064/83,560可作专业服务方向背景，不证明所有出版编辑属于这些行业。5+城镇法人税前年均、含多个职业、排除个体/自由职业，不能当编辑中位、起薪、稿酬或月薪。"
+              "fact_ref": "b2-wage-0",
+              "指标": "文化、体育和娱乐业·城镇非私营单位",
+              "数值": "129447 元/年",
+              "说明": "国家统计局行业背景"
+            },
+            {
+              "fact_ref": "b2-wage-1",
+              "指标": "文化、体育和娱乐业·城镇私营单位",
+              "数值": "64015 元/年",
+              "说明": "国家统计局行业背景"
             }
           ],
-          "china_ai_row": {
-            "$item": "editors.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "editors.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
+          "china_ai_row": "行业统计未单列工具使用情况。",
+          "china_class_row": "按用人单位行业理解统计。",
           "china_edu_table": [
             {
-              "学历段": "入口要求",
-              "岗位方向": "编辑岗位",
-              "说明": "美国BLS典型学士和经验不可外推中国；中国指定出版岗位资格另核。中国指定出版单位出版专业技术岗位适用国家新闻出版署规章：第2条范围含图书、非新闻性期刊、音像、电子、网络出版单位的编辑/校对和报纸、新闻性期刊的校对；4条到岗2年内取出版专业资格并登记，责任编辑到岗前须中级以上、注册并取证。5条规定出版单位社长、总编、主编、编辑室主任（含副职）的资格登记注册。报纸/新闻性期刊采编和少数民族编辑校对依32条另行规定，不能扩为所有自媒体/企业内容编辑统一门槛。14/16条区分资格登记与责任编辑注册，机构授权不能替代法定资格。"
+              "学历段": "招聘条件",
+              "岗位方向": "文字编辑",
+              "说明": "查用人单位要求的学历、经历和工作内容。"
             },
             {
-              "学历段": "在职训练",
-              "岗位方向": "专业领域",
-              "说明": "专业领域编辑可能需要对应主题经验。"
+              "学历段": "任职资格",
+              "岗位方向": "文字编辑",
+              "说明": "按入行区的岗位权限核对是否需要证书。"
             },
             {
-              "学历段": "版权与发布",
-              "岗位方向": "机构授权",
-              "说明": "版权、隐私与对外发布授权按机构与岗位核验。"
+              "学历段": "上岗培训",
+              "岗位方向": "文字编辑",
+              "说明": "问清培训、实习和带教安排。"
             },
             {
-              "学历段": "职业级工资口径",
-              "岗位方向": "全国单职业",
-              "说明": "证据不足：未取得全国单职业口径。"
+              "学历段": "独立承担",
+              "岗位方向": "文字编辑",
+              "说明": "查哪些交付需要具备资格的人员复核。"
             }
           ],
           "china_industry_table": [
             {
-              "备注": "不以行业平均替代职业工资。",
-              "行业": "信息业",
-              "需求": "证据不足：未取得全国单职业口径"
+              "行业": "单位行业",
+              "需求": "核对用人单位主要业务所属行业门类。"
             },
             {
-              "备注": "中国精确编辑工资分布未取得。2025文化体育娱乐行业城镇非私营129,447/私营64,015元年均是部分文化内容方向背景；科学研究技术服务182,064/83,560可作专业服务方向背景，不证明所有出版编辑属于这些行业。5+城镇法人税前年均、含多个职业、排除个体/自由职业，不能当编辑中位、起薪、稿酬或月薪。",
-              "行业": "科学研究和技术服务业",
-              "需求": "2025行业年均182,064/83,560元"
+              "行业": "统计对象",
+              "需求": "区分城镇非私营和城镇私营单位。"
             },
             {
-              "备注": "中国精确编辑工资分布未取得。2025文化体育娱乐行业城镇非私营129,447/私营64,015元年均是部分文化内容方向背景；科学研究技术服务182,064/83,560可作专业服务方向背景，不证明所有出版编辑属于这些行业。5+城镇法人税前年均、含多个职业、排除个体/自由职业，不能当编辑中位、起薪、稿酬或月薪。",
-              "行业": "文化、体育和娱乐业",
-              "需求": "2025行业年均129,447/64,015元"
+              "行业": "录用条件",
+              "需求": "比较工作地点、工时及书面报酬。"
             }
           ],
-          "china_intl": "中国与美国职业口径不作自动等同。",
-          "china_name_row": {
-            "$item": "editors.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "以下区分编辑岗位招聘样本与行业工资背景。",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "r5-nbs-current",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "editors.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "r5-nbs-current",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "editors.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "中国精确编辑工资分布未取得。2025文化体育娱乐行业城镇非私营129,447/私营64,015元年均是部分文化内容方向背景；科学研究技术服务182,064/83,560可作专业服务方向背景，不证明所有出版编辑属于这些行业。5+城镇法人税前年均、含多个职业、排除个体/自由职业，不能当编辑中位、起薪、稿酬或月薪。",
+          "china_intl": "其他市场另见对应来源。",
+          "china_name_row": "中国大陆城镇单位工资背景",
+          "china_open": "按书面招聘核对实际岗位待遇。",
+          "china_ref": "国家统计局行业工资表｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "china_salary_note": "出版或其他文化单位可按具体行业参照，企业内部编辑和自由撰稿另看合同。",
           "china_salary_table": [
             {
-              "城市/区间": "全国单职业",
-              "月薪参考": "证据不足：未取得全国单职业口径"
+              "城市/区间": "文化、体育和娱乐业·城镇非私营单位",
+              "年工资参照（行业/岗位大类）": "129447 元/年"
             },
             {
-              "城市/区间": "行业平均工资（不可替代）",
-              "月薪参考": "2025文化行业年均129,447/64,015元（非私营/私营）；非编辑月薪"
+              "城市/区间": "文化、体育和娱乐业·城镇私营单位",
+              "年工资参照（行业/岗位大类）": "64015 元/年"
             },
             {
-              "城市/区间": "大陆招聘样本",
-              "月薪参考": "上海交大公告列英文学术期刊编辑，负责机械工程稿件初审、格式规范和同行评审跟进，博士学历优先，未列具体工资。 外研社公告列期刊学术编辑，负责中英文稿件初审和编校，要求相关专业硕士及以上，页面列 5,000–8,000 元/月。"
+              "城市/区间": "本职业全国工资",
+              "年工资参照（行业/岗位大类）": "待查"
             }
           ],
-          "china_soc_row": {
-            "$item": "editors.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "fact_refs": [
-            "posting-a35-sjtu",
-            "posting-a35-fltrp"
-          ],
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "r5-nbs-current",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "editors.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "r5-nbs-current",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "editors.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "ui": {
-            "ai_heading": "AI 会直接改变本职业的收入吗？",
-            "driver_heading": "核对中国大陆同类岗位报酬时应看什么？",
-            "official_heading": "中国大陆公开口径与统计缺口",
-            "scenario_caption": "未取得全国单职业精确工资，不以行业平均值或招聘报价替代。",
-            "scenario_heading": "中国大陆同类岗位的口径能直接比较吗？",
-            "scenario_interpretation_label": "适用范围与缺口",
-            "scenario_role_label": "岗位或范围",
-            "scenario_value_label": "计酬与披露情况"
-          },
-          "us_growth": "美国预测见美国薪资参考板块。",
-          "us_median": "美国工资见美国薪资参考板块。"
+          "china_soc_row": "岗位分类按实际职责核对。",
+          "us_growth": "其他市场的就业数据单列。",
+          "us_median": "其他市场的数据不用于换算。"
         }
       },
       "career_snapshot_secondary_locale": {
@@ -11149,23 +10336,7 @@
           }
         ]
       },
-      "definition_block": {
-        "$join": [
-          {
-            "$item": "editors.profile.definition-block.1",
-            "block": "profile",
-            "copy_key": "career.item.definition-block",
-            "type": "prose"
-          },
-          {
-            "$item": "editors.profile.definition-block.2",
-            "block": "profile",
-            "copy_key": "career.item.definition-block",
-            "type": "prose"
-          }
-        ],
-        "separator": "\n"
-      },
+      "definition_block": "文字编辑要把内容核对、体例统一、版权许可和排期串起来。",
       "faq_block": {
         "items": {
           "$item": "editors.sources.faq.1",
@@ -11175,45 +10346,19 @@
         }
       },
       "fermat_decision_card": {
-        "caveat": {
-          "$item": "editors.quick-decision.fermat-decision-card.1",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "summary": {
-          "$item": "editors.quick-decision.fermat-decision-card.2",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "title": "编辑适合什么样的人？"
+        "caveat": "在出版岗位上，审校和责任签署按单位意见和管理规则分工。",
+        "summary": "一轮校对结束后，仍要核最新稿与版权附件才能推进排期。",
+        "title": "交稿前能同时追版次、事实与授权吗？"
       },
       "fit_decision_checklist": {
-        "boundary": "这是编辑工作样本核对，不是人格诊断或录用结论。",
-        "how": {
-          "$item": "editors.quick-decision.fermat-decision-card.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "editors.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "boundary": "如果你只喜欢改句子，先试着同时维护事实核查、授权附件和版次记录，看是否接受返修中的重复核对。",
+        "how": "先在入行区完成「交稿质检表」，再对照样答检查你的交接记录。",
+        "suit": "每轮审校都要核原稿版次和交付责任，避免改回已确认的错误。"
       },
       "hero": {
-        "h1": {
-          "$subject": "name"
-        },
-        "quick_answer": {
-          "$subject": "summary"
-        },
-        "title": {
-          "$subject": "name"
-        }
+        "h1": "文字编辑",
+        "quick_answer": "以「交稿质检表」观察日常工作方式。",
+        "title": "文字编辑"
       },
       "market_signal_card": {
         "context_links": [
@@ -11274,76 +10419,24 @@
         "schema_version": "career.outlook_transitions.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "r5-ooh-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "id": "bls-outlook",
-            "label": {
-              "$source": "r5-ooh-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "scope": "仅按该来源明确陈述的对象、市场、时期和职业口径使用。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": {
-              "$source": "bls-path",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "id": "bls-path",
-            "label": {
-              "$source": "bls-path",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "scope": "仅按该来源明确陈述的对象、市场、时期和职业口径使用。"
+            "href": "https://www.nppa.gov.cn/xxgk/fdzdgknr/zcfg_210/bmgz_213/202112/P020221115771198885835.pdf",
+            "id": "b2-local-1",
+            "label": "国家新闻出版署｜出版专业技术人员职业资格管理规定"
           },
           {
-            "href": {
-              "$source": "bls-work",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "id": "bls-work",
-            "label": {
-              "$source": "bls-work",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "scope": "仅按该来源明确陈述的对象、市场、时期和职业口径使用。"
+            "href": "https://ipc.court.gov.cn/zh-cn/news/view-6244.html",
+            "id": "b2-local-2",
+            "label": "最高人民法院知识产权法庭｜中华人民共和国著作权法"
           },
           {
-            "href": {
-              "$source": "r5-nbs-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "id": "nbs",
-            "label": {
-              "$source": "r5-nbs-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "scope": "仅按该来源明确陈述的对象、市场、时期和职业口径使用。"
+            "href": "https://www.nppa.gov.cn/xxfb/tzgs/202305/t20230530_716536.html",
+            "id": "b2-local-3",
+            "label": "国家新闻出版署｜图书质量专项工作"
           }
         ],
         "transitions": [
@@ -11655,7 +10748,7 @@
         },
         "questions": [
           {
-            "answer": "用虚构编辑包练习验证。",
+            "answer": "用合成编辑包练习验证。",
             "question": "能否稳定完成可复核的编辑工作？"
           },
           {
@@ -11725,72 +10818,24 @@
         ],
         "source_links": [
           {
-            "href": {
-              "$source": "r5-ooh-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "label": {
-              "$source": "r5-ooh-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "usage": "仅支持该来源明确的职业、市场、时期和工作边界。"
+            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "id": "b2-local-0",
+            "label": "国家统计局｜2025年城镇单位平均工资表 2、表 5"
           },
           {
-            "href": {
-              "$source": "bls-path",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "label": {
-              "$source": "bls-path",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "usage": "仅支持该来源明确的职业、市场、时期和工作边界。"
+            "href": "https://www.nppa.gov.cn/xxgk/fdzdgknr/zcfg_210/bmgz_213/202112/P020221115771198885835.pdf",
+            "id": "b2-local-1",
+            "label": "国家新闻出版署｜出版专业技术人员职业资格管理规定"
           },
           {
-            "href": {
-              "$source": "bls-work",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "label": {
-              "$source": "bls-work",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "usage": "仅支持该来源明确的职业、市场、时期和工作边界。"
+            "href": "https://ipc.court.gov.cn/zh-cn/news/view-6244.html",
+            "id": "b2-local-2",
+            "label": "最高人民法院知识产权法庭｜中华人民共和国著作权法"
           },
           {
-            "href": {
-              "$source": "r5-nbs-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "editors.source-register.published.1"
-            },
-            "label": {
-              "$source": "r5-nbs-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "editors.source-register.published.1"
-            },
-            "usage": "仅支持该来源明确的职业、市场、时期和工作边界。"
+            "href": "https://www.nppa.gov.cn/xxfb/tzgs/202305/t20230530_716536.html",
+            "id": "b2-local-3",
+            "label": "国家新闻出版署｜图书质量专项工作"
           }
         ]
       },
@@ -11867,41 +10912,7 @@
         },
         "note": "来源范围、限制与统计时期按原始证据分别核对；未取得的数据在相应位置可见标记。"
       },
-      "work_context_block": {
-        "$join": [
-          {
-            "$item": "editors.profile.work-context-block.1",
-            "block": "profile",
-            "copy_key": "career.item.work-context-block",
-            "type": "prose"
-          },
-          {
-            "$item": "editors.profile.work-context-block.2",
-            "block": "profile",
-            "copy_key": "career.item.work-context-block",
-            "type": "prose"
-          },
-          {
-            "$item": "editors.sources.boundary.1",
-            "block": "sources",
-            "copy_key": "career.item.boundary-notice",
-            "type": "prose"
-          },
-          {
-            "$item": "editors.sources.boundary.1.2",
-            "block": "sources",
-            "copy_key": "career.item.boundary-notice",
-            "type": "prose"
-          },
-          {
-            "$item": "editors.sources.boundary.1.3",
-            "block": "sources",
-            "copy_key": "career.item.boundary-notice",
-            "type": "prose"
-          }
-        ],
-        "separator": "\n"
-      }
+      "work_context_block": "工作材料与制度：国家新闻出版署、出版专业职业资格、初级资格、中级资格、三审三校、著作权法、授权书、编辑校对。"
     },
     "contract_version": "career.detail.display.v1",
     "locale": "zh-CN",
@@ -11915,27 +10926,6 @@
       },
       {
         "block": "path",
-        "copy_key": "career.item.entry-role-comparison",
-        "id": "editors.path.entry-role-comparison.current.v1",
-        "location": "entry_decisions",
-        "type": "table"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.interview-probation",
-        "id": "editors.path.interview-probation.current.v1",
-        "location": "entry_decisions",
-        "type": "table"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.credential-decision",
-        "id": "editors.path.credential-decision.current.v1",
-        "location": "entry_decisions",
-        "type": "table"
-      },
-      {
-        "block": "path",
         "copy_key": "career.item.entry-work-sample-data",
         "id": "editors.path.entry-work-sample-data.1",
         "location": "entry_decisions",
@@ -11943,16 +10933,16 @@
       },
       {
         "block": "path",
-        "copy_key": "career.item.seven-day-trial",
-        "id": "editors.path.seven-day-trial.1",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "editors.path.entry-work-sample-data.2",
         "location": "entry_decisions",
-        "type": "timeline"
+        "type": "notice"
       }
     ],
     "path": "/zh/career/jobs/editors",
     "section_titles": {
       "ai-impact": "AI影响度",
-      "china-salary": "中国大陆薪资参考",
+      "china-salary": "中国大陆行业工资",
       "direction-comparison": "职业方向比较",
       "fit": "职业适配指南",
       "market-signals": "职业前景与相关职业转向",
@@ -12063,6 +11053,30 @@
         "source_refs": [
           "a35-fltrp"
         ]
+      },
+      {
+        "derivation": null,
+        "display_value": "129447 元/年",
+        "fact_id": "b2-wage-0",
+        "market": "中国大陆",
+        "measure": "2025年城镇单位分行业年平均工资",
+        "occupation_scope": "文化、体育和娱乐业·城镇非私营单位",
+        "period": "2025 年度",
+        "source_refs": [
+          "b2-local-0"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "64015 元/年",
+        "fact_id": "b2-wage-1",
+        "market": "中国大陆",
+        "measure": "2025年城镇单位分行业年平均工资",
+        "occupation_scope": "文化、体育和娱乐业·城镇私营单位",
+        "period": "2025 年度",
+        "source_refs": [
+          "b2-local-0"
+        ]
       }
     ]
   },
@@ -12074,9 +11088,9 @@
       "label": "AI影响度"
     },
     "badges": [
-      "内容规划与审阅 · 事实核查与语言编辑 · 版本与发布协调",
-      "O*NET-SOC 27-3041.00 · 2025 年 5 月工资数据",
-      "Job Zone Four · 兴趣代码 ACE · 2025—2035 年下降 1.1%"
+      "中国大陆岗位参考",
+      "城镇单位工资",
+      "离线练习"
     ],
     "metrics": [
       {
@@ -12107,7 +11121,7 @@
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "中国大陆薪资参考（未取得全国单职业口径，见中国大陆薪资参考板块）"
+        "label": "本地行业工资见下文"
       }
     ]
   },
@@ -12115,17 +11129,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "了解编辑怎样核事实、版本与发布授权，比较编辑招聘样本，并做一次纸面稿件交接。"
+      "text": "从来稿统稿到出版排期，了解大陆文字编辑怎样管理著作权许可、三审三校及版次。通过示例稿件清单检验编辑能否在交稿前找出授权缺项和校次冲突。"
     },
     "title": {
       "availability": "available",
-      "text": "编辑"
+      "text": "文字编辑怎样把好三审三校、版权和交稿节点"
     }
   },
-  "source_content_sha256": "8d19805eaf0e7b3121fddd03a76ae6e18abde415bfb4e4adacf6fc0f88884384",
+  "source_content_sha256": "8340081a0a8daeee21426d6bce87abb99d830f4a758cec9e09a592f435ab1a6a",
   "subject": {
     "canonical_slug": "editors",
-    "name": "编辑",
-    "summary": "规划、审阅和修订待发布内容，核对事实、语言、结构、风格与版本，并协调作者和发布责任人。"
+    "name": "文字编辑",
+    "summary": "文字编辑要把内容核对、体例统一、版权许可和排期串起来。每轮审校都要核原稿版次和交付责任，避免改回已确认的错误。"
   }
 }

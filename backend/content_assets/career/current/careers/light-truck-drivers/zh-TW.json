@@ -2,13 +2,13 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
-      "fact:cn-transport-nonprivate-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-transport-private-wage": {
-        "status": "pending_mapping"
-      },
       "fact:fermatmind-ai-impact-estimate": {
+        "status": "pending_mapping"
+      },
+      "fact:tw-pay-b1-10": {
+        "status": "pending_mapping"
+      },
+      "fact:tw-pay-b1-3": {
         "status": "pending_mapping"
       },
       "fact:us-employment-2024": {
@@ -57,18 +57,6 @@
         "status": "pending_mapping"
       },
       "item:light-truck-drivers.ai-impact.ai-impact-table.8": {
-        "status": "pending_mapping"
-      },
-      "item:light-truck-drivers.china-salary.career-snapshot-primary-locale.1": {
-        "status": "pending_mapping"
-      },
-      "item:light-truck-drivers.china-salary.career-snapshot-primary-locale.2": {
-        "status": "pending_mapping"
-      },
-      "item:light-truck-drivers.china-salary.career-snapshot-primary-locale.3": {
-        "status": "pending_mapping"
-      },
-      "item:light-truck-drivers.china-salary.career-snapshot-primary-locale.4": {
         "status": "pending_mapping"
       },
       "item:light-truck-drivers.direction-comparison.adjacent-career-comparison-table.1": {
@@ -131,15 +119,6 @@
       "item:light-truck-drivers.path.career-path-block.1": {
         "status": "pending_mapping"
       },
-      "item:light-truck-drivers.path.career-path-block.2": {
-        "status": "pending_mapping"
-      },
-      "item:light-truck-drivers.path.career-path-block.3": {
-        "status": "pending_mapping"
-      },
-      "item:light-truck-drivers.path.career-path-block.4": {
-        "status": "pending_mapping"
-      },
       "item:light-truck-drivers.path.career-path-block.5": {
         "status": "pending_mapping"
       },
@@ -152,13 +131,16 @@
       "item:light-truck-drivers.path.career-path-block.8": {
         "status": "pending_mapping"
       },
+      "item:light-truck-drivers.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:light-truck-drivers.path.entry-work-sample-data.2": {
+        "status": "pending_mapping"
+      },
       "item:light-truck-drivers.profile.career-quick-answers-block.8": {
         "status": "pending_mapping"
       },
       "item:light-truck-drivers.profile.career-quick-answers-block.9": {
-        "status": "pending_mapping"
-      },
-      "item:light-truck-drivers.profile.definition-block.1": {
         "status": "pending_mapping"
       },
       "item:light-truck-drivers.profile.definition-block.10": {
@@ -176,22 +158,10 @@
       "item:light-truck-drivers.profile.responsibilities-block.4": {
         "status": "pending_mapping"
       },
-      "item:light-truck-drivers.profile.work-context-block.5": {
-        "status": "pending_mapping"
-      },
       "item:light-truck-drivers.profile.work-context-block.6": {
         "status": "pending_mapping"
       },
       "item:light-truck-drivers.quick-decision.fermat-decision-card.1": {
-        "status": "pending_mapping"
-      },
-      "item:light-truck-drivers.quick-decision.fermat-decision-card.2": {
-        "status": "pending_mapping"
-      },
-      "item:light-truck-drivers.quick-decision.fermat-decision-card.3": {
-        "status": "pending_mapping"
-      },
-      "item:light-truck-drivers.quick-decision.fermat-decision-card.4": {
         "status": "pending_mapping"
       },
       "item:light-truck-drivers.risk.career-risk-cards.1": {
@@ -7222,48 +7192,6 @@
             "internal-rubric"
           ],
           "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fermat-decision-card",
-          "data": {
-            "paragraphs": [
-              "輕型卡車司機的核心是把訂單、貨物、路線與客戶時間窗轉化為安全且可核驗的交付：按單取貨並核對、按卸貨順序裝載固定、合規駕駛與停車、完成簽收退貨，並記錄里程、缺陷與異常，價值不只在駕駛，也在裝載、簽收與異常閉環。"
-            ]
-          },
-          "id": "light-truck-drivers.quick-decision.fermat-decision-card.2",
-          "source_refs": [
-            "onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "編輯建議的紙面探索：自選一個公開配送教學案例或教學影片，記下名稱和連結；列出案例給出的路線／訂單資訊、缺失資訊、一項交接或延誤，以及澄清所需記錄。不實際駕駛、搬貨或自擬車輛檢查判據；請他人討論筆記，只觀察資訊整理問題，不判斷駕駛勝任。"
-            ]
-          },
-          "id": "light-truck-drivers.quick-decision.fermat-decision-card.3",
-          "source_refs": [
-            "internal-rubric"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "反思自己是否願意核對資訊、解釋一項未解決的配送問題；案例缺項保持缺項。該活動不能檢驗道路專注、體力搬運、安全出車或準駕資格。"
-            ]
-          },
-          "id": "light-truck-drivers.quick-decision.fermat-decision-card.4",
-          "source_refs": [
-            "internal-rubric"
-          ],
-          "type": "prose"
         }
       ]
     },
@@ -7275,25 +7203,10 @@
       "items": [
         {
           "availability": "available",
-          "copy_key": "career.item.definition-block",
-          "data": {
-            "paragraphs": [
-              "美國O*NET 53-3033.00以總重小於26,001磅的卡車/廂式車配送為範圍，可含裝卸；這是美國職業分類，不能直接對應中國車輛分類或免除任一法域駕駛、營運、危貨資格。"
-            ]
-          },
-          "id": "light-truck-drivers.profile.definition-block.1",
-          "source_refs": [
-            "onet-summary",
-            "onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "投入物件：訂單與貨運單據、待配送的包裹與貨物、輕型卡車或廂式貨車、配送路線與客戶時間窗、裝卸器具與固定材料，以及車輛與交付記錄。"
+              "投入物件：訂單與貨運單據、待配送的包裹與貨物、輕型卡車或廂式貨車、配送路線與客戶時間窗、裝卸器具與固定材料，以及車輛與交付紀錄。"
             ]
           },
           "id": "light-truck-drivers.profile.responsibilities-block.2",
@@ -7307,7 +7220,7 @@
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "可檢查產出：出車車輛檢查記錄、按卸貨順序完成的裝載與固定、簽收與退貨憑證、貨款與單據交接、里程與缺陷記錄、延誤與異常上報記錄。"
+              "可檢查產出：出車車輛檢查紀錄、按卸貨順序完成的裝載與固定、簽收與退貨憑證、貨款與單據交接、里程與缺陷紀錄、延誤與異常上報紀錄。"
             ]
           },
           "id": "light-truck-drivers.profile.responsibilities-block.3",
@@ -7321,7 +7234,7 @@
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "完整流程：接收路線與訂單 → 出車檢查車輛與裝置 → 按卸貨順序裝載並固定貨物 → 按法規與路線駕駛和停車 → 與客戶交接、簽收或收款 → 記錄里程、缺陷與異常 → 回場交單與上報。"
+              "完整流程：接收路線與訂單 → 出車檢查車輛與裝置 → 按卸貨順序裝載並固定貨物 → 按法規與路線駕駛和停車 → 與客戶交接、簽收或收款 → 紀錄里程、缺陷與異常 → 回場交單與上報。"
             ]
           },
           "id": "light-truck-drivers.profile.responsibilities-block.4",
@@ -7335,21 +7248,7 @@
           "copy_key": "career.item.work-context-block",
           "data": {
             "paragraphs": [
-              "關鍵判斷：判斷路線與裝卸順序、何時停止並報告車輛缺陷、能否在客戶催促下仍選擇合法停車與安全搬運，以及哪些異常須當場升級給排程而不是自行處理。"
-            ]
-          },
-          "id": "light-truck-drivers.profile.work-context-block.5",
-          "source_refs": [
-            "onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.work-context-block",
-          "data": {
-            "paragraphs": [
-              "工作需在车内驾驶、频繁上下车和搬抬，面对交通、天气、时间窗与客户；具体工时、班次及体力要求以岗位和适用规则核对，不据职业描述推定所有人同一节奏。"
+              "工作需在車內駕駛、頻繁上下車和搬抬，面對交通、天氣、時間窗與客戶；具體工時、班次及體力要求以職務和適用規則核對，不據職業描述推定所有人同一節奏。"
             ]
           },
           "id": "light-truck-drivers.profile.work-context-block.6",
@@ -7364,7 +7263,7 @@
           "copy_key": "career.item.onet-structured-fields-block",
           "data": {
             "paragraphs": [
-              "工具與材料：輕型卡車或廂式貨車、手推車與搬運器具、固定綁帶與墊材、掃描與電子簽收裝置、導航與路由軟體、車輛記錄與庫存管理軟體、出車檢查清單。"
+              "工具與材料：輕型卡車或廂式貨車、手推車與搬運器具、固定綁帶與墊材、掃描與電子簽收裝置、導航與路由軟體、車輛紀錄與庫存管理軟體、出車檢查清單。"
             ]
           },
           "id": "light-truck-drivers.profile.onet-structured-fields-block.7",
@@ -7379,7 +7278,7 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "協作鏈：排程與站點管理人員、倉庫與裝卸人員、客戶與收貨人、車輛維修與安全檢查人員；遇到貨損、錯址、拒收或車輛缺陷時按流程上報給有許可權的排程或主管。"
+              "協作鏈：排程與站點管理人員、倉庫與裝卸人員、客戶與收貨人、車輛維修與安全檢查人員；遇到貨損、錯址、拒收或車輛缺陷時按流程上報給有權限的排程或主管。"
             ]
           },
           "id": "light-truck-drivers.profile.career-quick-answers-block.8",
@@ -7393,13 +7292,12 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "質量標準：裝載與固定到位、貨物無破損無短少、按時送達且簽收與貨款記錄可複核、里程與缺陷記錄完整、遵守交通與工時規則、異常及時上報。"
+              "品質標準：裝載與固定到位、貨物無破損無短少、按時送達且簽收與貨款紀錄可複核、里程與缺陷紀錄完整、遵守交通與工時規則、異常及時上報。"
             ]
           },
           "id": "light-truck-drivers.profile.career-quick-answers-block.9",
           "source_refs": [
-            "onet-details",
-            "mot-freight"
+            "onet-details"
           ],
           "type": "prose"
         },
@@ -7408,7 +7306,7 @@
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "相邻职责边界：本页只覆盖轻型卡车司机；重卡与牵引车司机、司机销售员、货运代理、快递收派与物流调度员在车辆类别、授权、销售责任或交付方式上不同，资格与最终责任不得与本页互换。"
+              "相鄰職責邊界：本頁只覆蓋輕型卡車司機；重卡與牽引車司機、司機銷售員、貨運代理、快遞收派與物流調度員在車輛類別、授權、銷售責任或交付方式上不同，資格與最終責任不得與本頁互換。"
             ]
           },
           "id": "light-truck-drivers.profile.definition-block.10",
@@ -7573,7 +7471,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "職業來源說明該職業實際處理的任務與物件；工具能力、組織採用與崗位結果分別記錄，不用工資或就業資料替代 AI 證據。"
+              "職業來源說明該職業實際處理的任務與物件；工具能力、組織採用與職務結果分別紀錄，不用工資或就業資料替代 AI 證據。"
             ]
           },
           "id": "light-truck-drivers.ai-impact.ai-impact-table.3",
@@ -7601,7 +7499,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "人的控制點是出車前人工複核車輛、貨物固定與移動終端可用性，確認路線限制與停車合法性，並保留可複核記錄。"
+              "人的控制點是出車前人工複核車輛、貨物固定與移動終端可用性，確認路線限制與停車合法性，並保留可複核紀錄。"
             ]
           },
           "id": "light-truck-drivers.ai-impact.ai-impact-table.5",
@@ -7615,7 +7513,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "先用虛構訂單與路線做可回滾的桌面演練，記錄判斷與複核結果，不依賴未經核實的自動化提示替代現場檢查。"
+              "先用合成訂單與路線做可回滾的桌面演練，紀錄判斷與複核結果，不依賴未經核實的自動化提示替代現場檢查。"
             ]
           },
           "id": "light-truck-drivers.ai-impact.ai-impact-table.6",
@@ -7629,7 +7527,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "可在虛構案例中考察的編輯建議：整理已給路線資訊或形成候選順序供複核。25分只計準備輔助，不表示已生成可合法行駛的最優路線；尚無職業級採用率或節時證據。"
+              "可在合成案例中考察的編輯建議：整理已給路線資訊或形成候選順序供複核。25分只計準備輔助，不表示已生成可合法行駛的最優路線；尚無職業級採用率或節時證據。"
             ]
           },
           "id": "light-truck-drivers.ai-impact.ai-impact-table.7",
@@ -7656,70 +7554,11 @@
       ]
     },
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.china-salary",
       "id": "china-salary",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "本次未取得與該美國職業精確對應、具有全國代表性的中國工資分佈。大陸可與城配、道路貨運司機部分工作重疊，車型和準駕資格須另核；下列江門較寬職業參考與全國行業均值分開說明。"
-            ]
-          },
-          "id": "light-truck-drivers.china-salary.career-snapshot-primary-locale.1",
-          "source_refs": [
-            "nbs-wages",
-            "jiangmen-road-freight-2024"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "口徑說明：國家統計局 2025 年城鎮非私營單位分行業中，交通運輸、倉儲和郵政業就業人員年平均工資為 {{fact:cn-transport-nonprivate-wage}}；城鎮私營單位同行業為 {{fact:cn-transport-private-wage}}。均為行業口徑，不等於本職業中位數或起薪。"
-            ]
-          },
-          "id": "light-truck-drivers.china-salary.career-snapshot-primary-locale.2",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "江門2025年企業工資價位報告使用2024自然年資料；其中較寬的“道路貨運汽車駕駛員”年工資P10/P25/P50/P75/P90為4.71／5.52／6.69／8.31／9.14萬元。未單列輕型貨車、C1司機或4500千克及以下車輛，不是全國職業分佈或起薪報價。"
-            ]
-          },
-          "id": "light-truck-drivers.china-salary.career-snapshot-primary-locale.3",
-          "source_refs": [
-            "jiangmen-road-freight-2024"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "全國輕型貨車司機中位工資仍未核實。江門較寬職業分位與NBS行業均值僅作背景，均不能預測當地報價或自有車輛司機扣除成本後的收入。"
-            ]
-          },
-          "id": "light-truck-drivers.china-salary.career-snapshot-primary-locale.4",
-          "source_refs": [
-            "nbs-wages",
-            "jiangmen-road-freight-2024"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7855,7 +7694,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "積極訊號：能接受頻繁上下車與搬抬、能在時間壓力下保持規範操作、遇到異常會按流程上報、願意長期獨立駕駛並保持記錄完整。"
+              "積極訊號：能接受頻繁上下車與搬抬、能在時間壓力下保持規範操作、遇到異常會按流程上報、願意長期獨立駕駛並保持紀錄完整。"
             ]
           },
           "id": "light-truck-drivers.fit.riasec-fit-block.3",
@@ -7883,7 +7722,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "編輯建議的紙面探索：自選一個公開配送教學案例或教學影片，記下名稱和連結；列出案例給出的路線／訂單資訊、缺失資訊、一項交接或延誤，以及澄清所需記錄。不實際駕駛、搬貨或自擬車輛檢查判據；請他人討論筆記，只觀察資訊整理問題，不判斷駕駛勝任。"
+              "編輯建議的紙面探索：自選一個公開配送教學案例或教學影片，記下名稱和連結；列出案例給出的路線／訂單資訊、缺失資訊、一項交接或延誤，以及澄清所需紀錄。不實際駕駛、搬貨或自擬車輛檢查判據；請他人討論筆記，只觀察資訊整理問題，不判斷駕駛勝任。"
             ]
           },
           "id": "light-truck-drivers.fit.riasec-fit-block.5",
@@ -7897,7 +7736,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "O*NET 顯示本職業興趣程式碼為 RC（現實型—常規型），偏重動手與按規程操作；相關標籤只描述活動偏好，不能決定勝任或駕照資格。"
+              "O*NET 顯示本職業興趣代碼為 RC（現實型—常規型），偏重動手與按規程操作；相關標籤只描述活動偏好，不能決定勝任或駕照資格。"
             ]
           },
           "id": "light-truck-drivers.fit.riasec-fit-block.6",
@@ -7911,7 +7750,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "大五等通用人格量表不提供本職業的崗位證據，只能用於自我反思；應結合真實駕駛訓練、出車檢查與派送演練繼續核對。"
+              "大五等通用人格量表不提供本職業的職務證據，只能用於自我反思；應結合真實駕駛訓練、出車檢查與派送演練繼續核對。"
             ]
           },
           "id": "light-truck-drivers.fit.riasec-fit-block.7",
@@ -7925,7 +7764,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "MBTI、九型人格等型別工具不提供本職業的崗位證據，只能用於自我反思；應結合真實駕駛訓練、出車檢查與派送演練繼續核對。"
+              "MBTI、九型人格等型別工具不提供本職業的職務證據，只能用於自我反思；應結合真實駕駛訓練、出車檢查與派送演練繼續核對。"
             ]
           },
           "id": "light-truck-drivers.fit.riasec-fit-block.8",
@@ -7967,8 +7806,7 @@
           },
           "id": "light-truck-drivers.risk.career-risk-cards.2",
           "source_refs": [
-            "nhtsa-distraction",
-            "mot-freight"
+            "nhtsa-distraction"
           ],
           "type": "prose"
         },
@@ -7997,7 +7835,6 @@
           },
           "id": "light-truck-drivers.risk.career-risk-cards.4",
           "source_refs": [
-            "mot-freight",
             "nhtsa-distraction"
           ],
           "type": "prose"
@@ -8012,8 +7849,7 @@
           },
           "id": "light-truck-drivers.risk.career-risk-cards.5",
           "source_refs": [
-            "onet-details",
-            "mot-freight"
+            "onet-details"
           ],
           "type": "prose"
         }
@@ -8045,52 +7881,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "美國BLS典型入門為高中或同等學歷，有些崗位可不要求該學歷；僱主訓練通常一個月或更短。駕駛證及CDL須按車型、組合重量和客運/危貨條件核驗；僅低於26,001磅不保證免CDL，規則不只適用於跨州運輸。"
-            ]
-          },
-          "id": "light-truck-drivers.path.career-path-block.2",
-          "source_refs": [
-            "bls-ooh",
-            "review-fmcsa-drivers"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "中國大陸：所讀2026道路貨運規定第6條，在申請從事道路貨物運輸經營的條件中，對駕駛人員列明相應駕駛證、年齡不超過63週歲及考試取得從業資格證；使用總質量4500千克及以下普通貨運車輛的駕駛人員適用該考試持證項的例外。第15條僅對使用該類車輛從事普通貨運經營，規定無需按本規定取得《道路運輸經營許可證》和《道路運輸證》。這些例外不等於免駕駛證，也不能擴大到全部專用、危險貨物或國際運輸。 美國要求另按上文核驗。"
-            ]
-          },
-          "id": "light-truck-drivers.path.career-path-block.3",
-          "source_refs": [
-            "mot-freight",
-            "review-fmcsa-drivers"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "培訓證明、駕駛證、從業資格證與崗位許可權是不同狀態：執照不自動授予營運或危險貨物運輸許可權，超出資質與授權範圍的運輸應停止並交給有許可權的主體。"
-            ]
-          },
-          "id": "light-truck-drivers.path.career-path-block.4",
-          "source_refs": [
-            "mot-freight",
-            "onet-summary"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "滿足所需駕照及准入條件後，僱主組織的監督訓練可涉及車輛檢查、路線、裝卸及交付記錄，與本頁紙面探索分開。"
+              "滿足所需駕照及准入條件後，僱主組織的監督訓練可涉及車輛檢查、路線、裝卸及交付紀錄，與本頁紙面探索分開。"
             ]
           },
           "id": "light-truck-drivers.path.career-path-block.5",
@@ -8105,7 +7896,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "展示證據：用一份可複核的出車檢查、裝載與卸貨順序記錄、一次簽收與異常上報，說明按規程處置與溝通能力。"
+              "展示證據：用一份可複核的出車檢查、裝載與卸貨順序紀錄、一次簽收與異常上報，說明按規程處置與溝通能力。"
             ]
           },
           "id": "light-truck-drivers.path.career-path-block.6",
@@ -8124,8 +7915,7 @@
           },
           "id": "light-truck-drivers.path.career-path-block.7",
           "source_refs": [
-            "bls-ooh",
-            "mot-freight"
+            "bls-ooh"
           ],
           "type": "prose"
         },
@@ -8134,7 +7924,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "可準備多線路、帶教或營運協同；改變車型、載重、危貨運輸或管理責任前須重新核對資格、訓練與授權，經驗不自動授予更重車型或管理許可權。"
+              "可準備多線路、帶教或營運協同；改變車型、載重、危貨運輸或管理責任前須重新核對資格、訓練與授權，經驗不自動授予更重車型或管理權限。"
             ]
           },
           "id": "light-truck-drivers.path.career-path-block.8",
@@ -8143,6 +7933,43 @@
             "review-fmcsa-drivers"
           ],
           "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "entries": [
+              {
+                "id": "materials",
+                "values": [
+                  "題目資料",
+                  "示意車當班可配貨 700 公斤，現有三批各 240、180、210 公斤，另有一批 80 公斤等候。"
+                ]
+              },
+              {
+                "id": "task",
+                "values": [
+                  "任務",
+                  "算目前配貨及剩餘量，再判第四批能否同車。"
+                ]
+              }
+            ]
+          },
+          "id": "light-truck-drivers.path.entry-work-sample-data.1",
+          "title": "留下可裝貨的容量",
+          "type": "cards"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "現有 630 公斤，剩 70 公斤；再加 80 會到 710，超出 10 公斤。交調度改車或改批。"
+            ]
+          },
+          "id": "light-truck-drivers.path.entry-work-sample-data.2",
+          "title": "紙面樣答",
+          "type": "notice"
         }
       ]
     },
@@ -8172,7 +7999,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "美國53-3033：2025就業1,068,500，2035約1,136,400；BLS增長6%，另列淨增67,800，年均空缺107,200。端點及淨增分別取整，不是招聘樣本。"
+              "美國53-3033：2025就業1,068,500，2035約1,136,400；BLS增長6%，另列淨增67,800，年均空缺107,200。端點及淨增分別取整，不是招募樣本。"
             ]
           },
           "id": "light-truck-drivers.market-signals.market-signal-card.2",
@@ -8202,7 +8029,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "與貨運代理可比較的經驗包括貨物與單據核對、客戶交接和異常記錄；這些只是比較切入點，不表示已證明轉崗勝任。"
+              "與貨運代理可比較的經驗包括貨物與單據核對、客戶交接和異常紀錄；這些只是比較切入點，不表示已證明轉崗勝任。"
             ]
           },
           "id": "light-truck-drivers.market-signals.market-signal-card.4",
@@ -8241,7 +8068,7 @@
           "data": {
             "entries": [
               {
-                "answer": "輕型卡車司機駕駛輕型卡車或廂式貨車，在本地或區域內從配送中心取貨並向客戶派送，通常還負責核對貨運單據、裝卸與固定貨物、簽收或收款，並維護里程、缺陷與異常記錄；O*NET 顯示多數受訪者每週工作超過 40 小時，工作中常面對時間壓力與各種天氣。它不等同於重卡或牽引車司機、司機銷售員與物流排程員。",
+                "answer": "輕型卡車司機駕駛輕型卡車或廂式貨車，在本地或區域內從配送中心取貨並向客戶派送，通常還負責核對貨運單據、裝卸與固定貨物、簽收或收款，並維護里程、缺陷與異常紀錄；O*NET 顯示多數受訪者每週工作超過 40 小時，工作中常面對時間壓力與各種天氣。它不等同於重卡或牽引車司機、司機銷售員與物流排程員。",
                 "id": "light-truck-drivers.faq.1",
                 "question": "日常工作和工時如何？",
                 "question_key": "career.faq.light-truck-drivers.daily-work",
@@ -8283,7 +8110,7 @@
                 ]
               },
               {
-                "answer": "必須由人負責的包括：出車前核對車輛與貨物固定、確認路線限制與合法停車、在客戶催促下仍守安全邊界、判斷是否停止並升級，以及如實記錄里程、缺陷與異常。",
+                "answer": "必須由人負責的包括：出車前核對車輛與貨物固定、確認路線限制與合法停車、在客戶催促下仍守安全邊界、判斷是否停止並升級，以及如實紀錄里程、缺陷與異常。",
                 "id": "light-truck-drivers.faq.5",
                 "question": "哪些判斷必須由人負責？",
                 "question_key": "career.faq.light-truck-drivers.human-control",
@@ -8292,49 +8119,46 @@
                 ]
               },
               {
-                "answer": "江門2025年企業工資價位報告使用2024自然年資料；其中較寬的“道路貨運汽車駕駛員”年工資P10/P25/P50/P75/P90為4.71／5.52／6.69／8.31／9.14萬元。未單列輕型貨車、C1司機或4500千克及以下車輛，不是全國職業分佈或起薪報價。 NBS2025運輸倉儲郵政行業城鎮非私營／私營單位年平均工資為133,981／73,133元，是行業均值，不是職業中位數。",
+                "answer": "表 3 工業及服務業月均 39,632 元、全年均 52.4 萬元；表 10 運輸及倉儲業月均 45,053 元、全年均 62.2 萬元。兩表合列小客、小貨車等駕駛，未拆專送、計件或自有車承攬。",
                 "id": "light-truck-drivers.faq.6",
-                "question": "中國大陸薪資證據是什麼？",
+                "question": "臺灣職類薪資調查列了哪些數字？",
                 "question_key": "career.faq.light-truck-drivers.china-pay",
                 "source_refs": [
-                  "jiangmen-road-freight-2024",
-                  "nbs-wages"
+                  "tw-b1-pay-3",
+                  "tw-b1-pay-10"
                 ]
               },
               {
-                "answer": "BLS 2025 年 OEWS（經 O*NET 展示）顯示該職業年薪中位數 44,860 美元（約 21.57 美元/小時），第 10 至第 90 分位為 30,800—80,310 美元。這是全國統計口徑，不含個人到手收入或起薪；美國 BLS OOH 另以「配送司機與司機銷售員」組合口徑報告 2025 年中位年薪 43,950 美元，引用時須標明範圍。",
+                "answer": "用同縣市、相近職級和工時比固定給付，另外確認輪值與年終。",
                 "id": "light-truck-drivers.faq.7",
-                "question": "美國薪資證據是什麼？",
+                "question": "比較錄取待遇時先核對什麼？",
                 "question_key": "career.faq.light-truck-drivers.us-pay",
                 "source_refs": [
-                  "onet-wages",
-                  "bls-ooh"
+                  "tw-b1-pay-3",
+                  "tw-b1-pay-10"
                 ]
               },
               {
-                "answer": "美國：BLS列典型入門學歷為高中或同等學歷，也有例外，在職訓練通常一個月或更短；通常要求適用州駕駛證及清潔駕駛記錄。CDL類別和簽註須按車輛或組合重量、客運或危險貨物條件及州規則核驗，不只取決於是否跨州。 中國大陸：所讀2026道路貨運規定第6條，在申請從事道路貨物運輸經營的條件中，對駕駛人員列明相應駕駛證、年齡不超過63週歲及考試取得從業資格證；使用總質量4500千克及以下普通貨運車輛的駕駛人員適用該考試持證項的例外。第15條僅對使用該類車輛從事普通貨運經營，規定無需按本規定取得《道路運輸經營許可證》和《道路運輸證》。這些例外不等於免駕駛證，也不能擴大到全部專用、危險貨物或國際運輸。",
+                "answer": "依車種及駕駛業務向公路監理機關查普通或職業駕照適用條件；承攬貨運業者另依管理規範。題目不開車。",
                 "id": "light-truck-drivers.faq.8",
-                "question": "入行和訓練路徑是什麼？",
+                "question": "臺灣入行與執業資格如何核對？",
                 "question_key": "career.faq.light-truck-drivers.education-path",
                 "source_refs": [
-                  "bls-ooh",
-                  "mot-freight",
-                  "review-fmcsa-drivers"
+                  "tw-b1-law"
                 ]
               },
               {
-                "answer": "相關風險包括盲區、疲勞、分心、裝卸、停車、車輛缺陷與天氣。應核適用車型、貨運類別、法域規則、實際車輛規程及僱主上報安排；本頁不為所有崗位統一規定連續駕駛時限。",
+                "answer": "相關風險包括盲區、疲勞、分心、裝卸、停車、車輛缺陷與天氣。應核適用車型、貨運類別、法域規則、實際車輛規程及僱主上報安排；本頁不為所有職務統一規定連續駕駛時限。",
                 "id": "light-truck-drivers.faq.9",
                 "question": "主要風險和控制邊界是什麼？",
                 "question_key": "career.faq.light-truck-drivers.risk-boundary",
                 "source_refs": [
                   "onet-details",
-                  "mot-freight",
                   "nhtsa-distraction"
                 ]
               },
               {
-                "answer": "美國53-3033職業2025年就業1,068,500人；BLS預計2025—2035增長6%，O*NET列年均空缺107,200個，含新增和替代需求。空缺不是當期在招崗位數或個人錄用機率。",
+                "answer": "美國53-3033職業2025年就業1,068,500人；BLS預計2025—2035增長6%，O*NET列年均空缺107,200個，含新增和替代需求。空缺不是當期在招職務數或個人錄用機率。",
                 "id": "light-truck-drivers.faq.10",
                 "question": "市場訊號應如何理解？",
                 "question_key": "career.faq.light-truck-drivers.outlook-transition",
@@ -8350,7 +8174,6 @@
                 "question_key": "career.faq.light-truck-drivers.career-worth",
                 "source_refs": [
                   "internal-rubric",
-                  "mot-freight",
                   "bls-ooh"
                 ]
               },
@@ -8392,67 +8215,67 @@
           "data": {
             "entries": [
               {
-                "entity": "轻型卡车司机",
+                "entity": "輕型卡車司機",
                 "id": "light-truck-drivers.navigation.1",
                 "relation": "career.section",
                 "url": "/zh/tests/holland-career-interest-test-riasec"
               },
               {
-                "entity": "轻型卡车司机",
+                "entity": "輕型卡車司機",
                 "id": "light-truck-drivers.navigation.2",
                 "relation": "career.section",
                 "url": "#career-content-profile"
               },
               {
-                "entity": "轻型卡车司机",
+                "entity": "輕型卡車司機",
                 "id": "light-truck-drivers.navigation.3",
                 "relation": "career.section",
                 "url": "#career-content-direction-comparison"
               },
               {
-                "entity": "轻型卡车司机",
+                "entity": "輕型卡車司機",
                 "id": "light-truck-drivers.navigation.4",
                 "relation": "career.section",
                 "url": "#career-content-ai-impact"
               },
               {
-                "entity": "轻型卡车司机",
+                "entity": "輕型卡車司機",
                 "id": "light-truck-drivers.navigation.5",
                 "relation": "career.section",
                 "url": "#career-content-china-salary"
               },
               {
-                "entity": "轻型卡车司机",
+                "entity": "輕型卡車司機",
                 "id": "light-truck-drivers.navigation.6",
                 "relation": "career.section",
                 "url": "#career-content-us-salary"
               },
               {
-                "entity": "轻型卡车司机",
+                "entity": "輕型卡車司機",
                 "id": "light-truck-drivers.navigation.7",
                 "relation": "career.section",
                 "url": "#career-content-fit"
               },
               {
-                "entity": "轻型卡车司机",
+                "entity": "輕型卡車司機",
                 "id": "light-truck-drivers.navigation.8",
                 "relation": "career.section",
                 "url": "#career-content-risk"
               },
               {
-                "entity": "轻型卡车司机",
+                "entity": "輕型卡車司機",
                 "id": "light-truck-drivers.navigation.9",
                 "relation": "career.section",
                 "url": "#career-content-path"
               },
               {
-                "entity": "轻型卡车司机",
+                "entity": "輕型卡車司機",
                 "id": "light-truck-drivers.navigation.10",
                 "relation": "career.section",
                 "url": "#career-content-market-signals"
               },
               {
-                "entity": "轻型卡车司机",
+                "entity": "輕型卡車司機",
                 "id": "light-truck-drivers.navigation.11",
                 "relation": "career.section",
                 "url": "#career-content-sources"
@@ -8478,12 +8301,12 @@
               {
                 "accessed_at": "2026-09-24",
                 "details": [
-                  "提供 53-3033.00 的職業身份、官方範圍、就業規模與增長標籤。",
-                  "美國精確職業證據；不建立中國對映或法律授權。"
+                  "提供 53-3033.00 的職業身分、官方範圍、就業規模與增長標籤。",
+                  "核對交接紀錄的版本、責任與適用範圍。"
                 ],
                 "evidence_type": "official occupation summary",
                 "id": "onet-summary",
-                "limitation": "僅用於 53-3033.00 與美國市場；不建立中國對映、中國工資或法律授權。",
+                "limitation": "臺灣數字以本頁勞動部職類薪資表為準。",
                 "market": "美國",
                 "name": "O*NET 53-3033.00 輕型卡車司機（摘要）",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-24",
@@ -8511,11 +8334,11 @@
                 "accessed_at": "2026-09-24",
                 "details": [
                   "2025 BLS OEWS 分位與中位工資（美國全國）。",
-                  "分位不是起薪；保留所示時期、人群與單位。"
+                  "分位不是起薪；保留所示時期、族羣與單位。"
                 ],
                 "evidence_type": "O*NET display of BLS OEWS wage data",
                 "id": "onet-wages",
-                "limitation": "展示 BLS OEWS 工資資料；分位不是起薪，保留所示時期、人群、地域與單位。",
+                "limitation": "展示 BLS OEWS 工資資料；分位不是起薪，保留所示時期、族羣、地域與單位。",
                 "market": "美國",
                 "name": "O*NET 53-3033.00 全國工資（BLS OEWS 展示）",
                 "period": "2025 BLS OEWS 工資資料；查閱 2026-09-24",
@@ -8527,7 +8350,7 @@
                 "accessed_at": "2026-11-08",
                 "details": [
                   "摘要頁列53-3033.00的2025就業及2025—2035增長、年均空缺。",
-                  "空缺包括新增和替代需求，不是當期招聘數。"
+                  "空缺包括新增和替代需求，不是當期招募數。"
                 ],
                 "evidence_type": "official employment data",
                 "id": "onet-trends",
@@ -8543,11 +8366,11 @@
                 "accessed_at": "2026-09-24",
                 "details": [
                   "與該職業關聯的技術與軟體提及。",
-                  "招聘提及不證明熟練度、採用率或自動化比例。"
+                  "招募提及不證明熟練度、採用率或自動化比例。"
                 ],
                 "evidence_type": "official job-posting technology summary",
                 "id": "onet-hot",
-                "limitation": "招聘提及不證明熟練度、採用率或自動化比例。",
+                "limitation": "招募提及不證明熟練度、採用率或自動化比例。",
                 "market": "美國",
                 "name": "Hot Technologies: 53-3033.00",
                 "period": "O*NET technology data current 2026; accessed 2026-09-24",
@@ -8589,69 +8412,6 @@
               {
                 "accessed_at": "2026-09-24",
                 "details": [
-                  "提供城鎮非私營與私營單位分行業門類年平均工資，用於核對中國工資公開口徑。",
-                  "行業平均不是職業中位數，且不含個體工商戶與自由職業者。"
-                ],
-                "evidence_type": "official industry wage statistics",
-                "id": "nbs-wages",
-                "limitation": "行業平均不是職業中位數，且不含個體工商戶與自由職業者；未建立與精確職業對應的全國工資分佈。",
-                "market": "中國大陸全國口徑",
-                "name": "2025年城鎮單位就業人員年平均工資情況",
-                "period": "2025 年度工資；釋出 2026-05-15；查閱 2026-09-24",
-                "publisher": "國家統計局",
-                "scope": "industry_proxy",
-                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
-              },
-              {
-                "accessed_at": "2026-09-24",
-                "details": [
-                  "人力資源和社會保障部企業薪酬調查資訊，按職業/崗位分類的薪酬查詢入口。",
-                  "覆蓋城鎮企業，不含機關事業單位；本頁未取得與 53-3033.00 精確對應的條目。"
-                ],
-                "evidence_type": "official enterprise wage survey",
-                "id": "mohrss-wage",
-                "limitation": "覆蓋城鎮企業，不含機關事業單位；本頁未取得與本職業精確對應的條目，不作為全國中位數。",
-                "market": "中國大陸城鎮企業",
-                "name": "企業薪酬調查資訊（2024年）",
-                "period": "2024 年度；釋出 2025-06；查閱 2026-09-24",
-                "publisher": "人力資源和社會保障部",
-                "scope": "parent_occupation_proxy",
-                "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/laodongguanxi_/fwyd/202506/t20250627_544623.html"
-              },
-              {
-                "accessed_at": "2026-11-08",
-                "details": [
-                  "第6條在申請從事道路貨物運輸經營的條件中列明駕駛證、年齡不超過63週歲及考試取得從業資格；該考試持證項對總質量4500千克及以下普通貨運車輛駕駛員有明確例外。",
-                  "第15條僅對總質量4500千克及以下普通貨運車輛從事普通貨運經營免兩項運輸許可；其他貨運類別和駕駛證另核。"
-                ],
-                "evidence_type": "official regulation",
-                "id": "mot-freight",
-                "limitation": "車輛類別、許可與安全要求按現行法規與車輛總質量適用，不適用於全部輕型配送。",
-                "market": "中國大陸全國口徑",
-                "name": "道路貨物運輸及站場管理規定（交通運輸部令2026年第5號）",
-                "period": "2026 amendment, Ministry of Transport Order No. 5; checked 2026-11-08",
-                "publisher": "交通運輸部",
-                "scope": "exact",
-                "url": "https://xxgk.mot.gov.cn/gz/202602/t20260213_4200294.html"
-              },
-              {
-                "accessed_at": "2026-09-24",
-                "details": [
-                  "從業人員規則延伸查閱入口；本次所述准入條件及普通貨運例外使用另列2026道路貨運規定。"
-                ],
-                "evidence_type": "official regulation",
-                "id": "mot-workers",
-                "limitation": "歷史從業人員規則參考，本次未新核原章；當前准入及普通貨運例外主張改引另列2026道路貨運規定。",
-                "market": "中國大陸全國口徑",
-                "name": "道路運輸從業人員管理規定（交通運輸部令2026年第4號）",
-                "period": "延伸查閱；本次未核當前原文",
-                "publisher": "交通運輸部",
-                "scope": "exact",
-                "url": "https://xxgk.mot.gov.cn/jigou/fgs/202602/t20260213_4200283.html"
-              },
-              {
-                "accessed_at": "2026-09-24",
-                "details": [
                   "官方分心駕駛安全指引，說明分心對駕駛注意力的影響。",
                   "通用道路安全來源，非本職業專屬統計。"
                 ],
@@ -8687,7 +8447,7 @@
                   "CDL覆蓋州內、州際和外國商務運輸；A/B按重量及組合判斷，C還含規定客運/危險貨物條件。"
                 ],
                 "id": "review-fmcsa-drivers",
-                "limitation": "職業總重定義不等於CDL豁免；不提供中國資格。",
+                "limitation": "依臺灣主管機關與任用單位核對實際工作範圍。",
                 "name": "FMCSA: Drivers / CDL classifications",
                 "period": "當前官方規則說明",
                 "publisher": "FMCSA",
@@ -8697,34 +8457,19 @@
               {
                 "details": [
                   "三項代表任務等權的編輯模型指數：路線資料準備與候選順序草稿25；實際出車檢查和裝卸固定0；實際駕駛、停車與簽收0。floor((25+0+0)/3+0.5)=8。分值為編輯判斷，不是實測工時比例、採用率、替代率或失業機率；傳統導航、自動化與生成式AI分別判斷。",
-                  "檔位：0幾乎無影響；25準備或記錄輔助；50實質輔助；75大部分資訊產出可由AI形成並複核；100所選任務近乎全可由AI完成且可獨立驗證。",
+                  "檔位：0幾乎無影響；25準備或紀錄輔助；50實質輔助；75大部分資訊產出可由AI形成並複核；100所選任務近乎全可由AI完成且可獨立驗證。",
                   "路線規劃與多點排序——25/100，僅資料準備輔助；權重1/3；display.ai_impact_table.task_rows.0[0]",
                   "出車檢查與裝卸固定 — 0/100; weight=1/3; display.ai_impact_table.task_rows.1[0]",
                   "合規駕駛、停車與簽收——0/100，未建立AI完成該實際任務的依據；權重1/3；display.ai_impact_table.task_rows.2[0]"
                 ],
                 "evidence_type": "編輯模型估算方法",
                 "id": "source-fermatmind-ai-rubric",
-                "limitation": "依據本頁既有職業職責與AI任務分析作檔位判斷；不代表採用率、實測效果、崗位消失或個人失業機率，也不是斯坦福或其他外部機構官方分數；未使用實際工時權重，不假定未來機器人部署。",
+                "limitation": "依據本頁既有職業職責與AI任務分析作檔位判斷；不代表採用率、實測效果、職務消失或個人失業機率，也不是斯坦福或其他外部機構官方分數；未使用實際工時權重，不假定未來機器人部署。",
                 "name": "FermatMind AI影響度估算方法 v1",
                 "period": "2026-11-08",
                 "publisher": "FermatMind / 費馬測試",
                 "scope": "本職業三項代表核心任務",
                 "url": "#career-ai-assessment-method"
-              },
-              {
-                "accessed_at": "2026-11-08",
-                "details": [
-                  "江門2025年企業工資價位報告使用2024自然年資料；其中較寬的“道路貨運汽車駕駛員”年工資P10/P25/P50/P75/P90為4.71／5.52／6.69／8.31／9.14萬元。未單列輕型貨車、C1司機或4500千克及以下車輛，不是全國職業分佈或起薪報價。"
-                ],
-                "evidence_type": "official local enterprise wage survey",
-                "id": "jiangmen-road-freight-2024",
-                "limitation": "較寬道路貨運職業；不外推輕型貨車專屬或全國資料，未取得該職業樣本量。",
-                "market": "中國大陸江門市",
-                "name": "江門2025年企業工資價位：道路貨運汽車駕駛員",
-                "period": "Calendar year 2024; report labelled 2025; official release notice 2026-01-13",
-                "publisher": "江門市人力資源和社會保障局",
-                "scope": "parent_occupation_proxy",
-                "url": "https://www.jiangmen.gov.cn/attachment/0/364/364612/3441641.pdf"
               },
               {
                 "accessed_at": "2026-11-08",
@@ -8800,6 +8545,34 @@
                 "publisher": "O*NET OnLine, U.S. Department of Labor",
                 "scope": "adjacent_occupation",
                 "url": "https://www.onetonline.org/link/summary/43-5052.00"
+              },
+              {
+                "details": [
+                  "114 年 7 月平均經常性薪資；113 年全年平均薪資所得"
+                ],
+                "id": "tw-b1-pay-3",
+                "name": "勞動部職類別薪資調查表 3｜工業及服務業",
+                "url": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods"
+              },
+              {
+                "details": [
+                  "114 年 7 月平均經常性薪資；113 年全年平均薪資所得"
+                ],
+                "id": "tw-b1-pay-10",
+                "name": "勞動部職類別薪資調查表 10｜運輸及倉儲業",
+                "url": "https://statdb.mol.gov.tw/html/s3/svy14/1435010.ods"
+              },
+              {
+                "details": [],
+                "id": "tw-b1-law",
+                "name": "道路交通安全規則",
+                "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0040013"
+              },
+              {
+                "details": [],
+                "id": "tw-b1-class",
+                "name": "主計總處｜職業標準分類",
+                "url": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf"
               }
             ]
           },
@@ -8892,9 +8665,9 @@
             "label": "郵政投遞員"
           }
         ],
-        "evidence_note": "相鄰關係只用於方向比較，不代表自動轉崗、資格互認或崗位授權。",
+        "evidence_note": "相鄰關係只用於方向比較，不代表自動轉崗、資格互認或職務授權。",
         "heading": "相鄰職業比較",
-        "intro": "以下按真實工作物件、核心交付與責任邊界比較輕型卡車司機與其相鄰崗位，不按標題互換資格。",
+        "intro": "以下按真實工作對象、核心交付與責任邊界比較輕型卡車司機與其相鄰職務，不按標題互換資格。",
         "rows": [
           {
             "关键区别": "貨運代理安排運輸、準備單據並跟蹤貨物，任務也可能包括查驗、裝載或固定貨物。比較重點是運輸組織與單據協調和司機實際配送路線的職責側重，不能斷言貨代從不參與現場作業。",
@@ -8941,7 +8714,7 @@
             "职业方向": "郵政服務文員/投遞員"
           }
         ],
-        "transition": "下一步討論案例筆記，再核具體崗位的實際要求。"
+        "transition": "下一步討論案例筆記，再核具體職務的實際要求。"
       },
       "ai_impact_table": {
         "action_rows": [
@@ -8950,8 +8723,8 @@
             "应对重点": "在紙面上比較公開教學案例的資訊。"
           },
           {
-            "人群": "在崗者",
-            "应对重点": "保留里程、缺陷與異常記錄。"
+            "人群": "在職者",
+            "应对重点": "保留里程、缺陷與異常紀錄。"
           },
           {
             "人群": "管理者",
@@ -9034,8 +8807,8 @@
           },
           {
             "AI主要改变": "識別與錄入",
-            "仍由人负责": "原始記錄核對",
-            "方向": "記錄與單證"
+            "仍由人负责": "原始紀錄核對",
+            "方向": "紀錄與單證"
           }
         ],
         "evidence_intro": {
@@ -9065,7 +8838,7 @@
             }
           },
           {
-            "使用限制": "美國精確職業；不建立中國對映。",
+            "使用限制": "核對交接紀錄的版本、責任與適用範圍。",
             "来源": {
               "$source": "onet-details",
               "block": "source-register",
@@ -9073,8 +8846,8 @@
               "field": "name",
               "item": "light-truck-drivers.source-register.published.1"
             },
-            "研究对象": "53-3033.00 的身份與官方範圍",
-            "结论": "支援身份、任務與就業標籤",
+            "研究对象": "53-3033.00 的身分與官方範圍",
+            "结论": "支援身分、任務與就業標籤",
             "链接": {
               "$source": "onet-details",
               "block": "source-register",
@@ -9119,13 +8892,13 @@
             "概念": "採用條件"
           },
           {
-            "含义": "沒有職業級崗位結果研究就不推導裁員時間、編制變化或錄用機率。",
-            "概念": "崗位結果"
+            "含义": "沒有職業級職務結果研究就不推導裁員時間、編制變化或錄用機率。",
+            "概念": "職務結果"
           }
         ],
         "questions": [
           {
-            "回答": "任務暴露與採用、崗位結果是不同測量物件，不能據此推導裁撤日期。",
+            "回答": "任務暴露與採用、職務結果是不同測量物件，不能據此推導裁撤日期。",
             "来源": {
               "$source": "bls-ooh",
               "block": "source-register",
@@ -9176,7 +8949,7 @@
               "field": "url",
               "item": "light-truck-drivers.source-register.published.1"
             },
-            "问题": "本頁有采用率資料嗎？"
+            "问题": "本頁有採用率資料嗎？"
           }
         ],
         "responsibility_intro": {
@@ -9199,7 +8972,7 @@
             "说明": "司機複核路線、停車與貨物狀態。"
           },
           {
-            "步骤": "記錄升級",
+            "步骤": "紀錄升級",
             "说明": "按適用安全規程和實際責任鏈上報；本頁不為所有異常統一規定處置動作。"
           }
         ],
@@ -9251,8 +9024,8 @@
           },
           {
             "人的控制点": "由責任排程或主管確認。",
-            "任务": "記錄里程、缺陷與異常",
-            "工作方向": "記錄與上報",
+            "任务": "紀錄里程、缺陷與異常",
+            "工作方向": "紀錄與上報",
             "当前变化": "可能輔助整理"
           }
         ],
@@ -9382,9 +9155,7 @@
         }
       ],
       "breadcrumb": {
-        "label": {
-          "$subject": "name"
-        },
+        "label": "小貨車駕駛",
         "slug": {
           "$subject": "canonical_slug"
         }
@@ -9393,7 +9164,7 @@
         "body": [
           "路線規劃、導航與單據識別可輔助排序和錄入，但車輛與貨物狀態、停車合法性與交付責任仍由司機在現場核對並承擔。"
         ],
-        "heading": "輕型卡車司機的工作物件與 AI 邊界"
+        "heading": "輕型卡車司機的工作對象與 AI 邊界"
       },
       "career_path_block": {
         "boundary": "駕照、從業資格、車輛類別與營運許可由具體法域、發證機關與僱主核驗。",
@@ -9403,11 +9174,11 @@
             "stage": "核對輸入"
           },
           {
-            "description": "按規程駕駛、停車、裝卸並保留記錄。",
+            "description": "按規程駕駛、停車、裝卸並保留紀錄。",
             "stage": "過程控制"
           },
           {
-            "description": "形成可複核的簽收、貨款與異常記錄。",
+            "description": "形成可複核的簽收、貨款與異常紀錄。",
             "stage": "結果復盤"
           },
           {
@@ -9415,12 +9186,8 @@
             "stage": "責任擴展"
           }
         ],
-        "direct_answer": {
-          "$item": "light-truck-drivers.path.career-path-block.2",
-          "block": "path",
-          "copy_key": "career.item.career-path-block",
-          "type": "prose"
-        },
+        "direct_answer": "先做一張預約卸貨、送達和退件的時間表，查職缺實際用車。",
+        "entry_heading": "入行練習和職務資格",
         "heading": {
           "$item": "light-truck-drivers.path.career-path-block.1",
           "block": "path",
@@ -9428,93 +9195,31 @@
           "type": "prose"
         },
         "locale_requirements": {
-          "credential_boundary": {
-            "$item": "light-truck-drivers.path.career-path-block.4",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          },
-          "jurisdiction": "美國僱主與州規定；中國大陸按交通運輸主管部門要求核對",
-          "summary": {
-            "$item": "light-truck-drivers.path.career-path-block.3",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          }
+          "credential_boundary": "依車種及駕駛業務向公路監理機關查普通或職業駕照適用條件；承攬貨運業者另依管理規範。題目不開車。",
+          "jurisdiction": "臺灣",
+          "summary": "依職缺與適用規章核對。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "id": "light-truck-drivers.display.source.0",
-            "label": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "scope": "美國配送組合及精確53-3033的工資、就業、訓練；引用對應行。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+            "id": "tw-b1-pay-3",
+            "label": "勞動部職類別薪資調查表 3｜工業及服務業"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "id": "light-truck-drivers.display.source.1",
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "scope": "美國精確職業任務、情境、興趣和就業資料，不授予資格。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435010.ods",
+            "id": "tw-b1-pay-10",
+            "label": "勞動部職類別薪資調查表 10｜運輸及倉儲業"
           },
           {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "id": "light-truck-drivers.display.source.2",
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "scope": "中國行業年平均工資背景，不是美國職業統計或中國職業工資。"
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0040013",
+            "id": "tw-b1-law",
+            "label": "道路交通安全規則"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "id": "light-truck-drivers.display.source.3",
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "scope": "美國精確職業任務、情境、興趣和就業資料，不授予資格。"
+            "href": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf",
+            "id": "tw-b1-class",
+            "label": "主計總處｜職業標準分類"
           }
         ],
         "tracks": [
@@ -9552,19 +9257,19 @@
                   "type": "prose"
                 },
                 "readiness_evidence": "保留可複核交付。",
-                "responsibility": "核對出車、裝載與簽收，完成固定線路並記錄缺陷和異常。",
+                "responsibility": "核對出車、裝載與簽收，完成固定線路並紀錄缺陷和異常。",
                 "role": "獨立固定線路司機"
               },
               {
                 "credentials": "按僱主要求與車輛類別核驗。",
-                "next_moves": "圍繞該職責核對目標崗位的工具、訓練、證件和授權；這是準備方向，不能保證晉升。",
+                "next_moves": "圍繞該職責核對目標職務的工具、訓練、證件和授權；這是準備方向，不能保證晉升。",
                 "readiness_evidence": "保留可複核交付。",
                 "responsibility": "按時窗及卸貨順序切換線路，遇變更與排程核對。",
                 "role": "多線路配送司機"
               },
               {
                 "credentials": "按僱主內部制度核驗。",
-                "next_moves": "圍繞該職責核對目標崗位的工具、訓練、證件和授權；這是準備方向，不能保證晉升。",
+                "next_moves": "圍繞該職責核對目標職務的工具、訓練、證件和授權；這是準備方向，不能保證晉升。",
                 "readiness_evidence": "保留可複核交付。",
                 "responsibility": "在授權內示範檢查和交接，反饋新人問題，不能自行發證。",
                 "role": "配送帶教支援"
@@ -9577,28 +9282,28 @@
             "stages": [
               {
                 "credentials": "按具體法域和僱主規則核驗。",
-                "next_moves": "圍繞該職責核對目標崗位的工具、訓練、證件和授權；這是準備方向，不能保證晉升。",
+                "next_moves": "圍繞該職責核對目標職務的工具、訓練、證件和授權；這是準備方向，不能保證晉升。",
                 "readiness_evidence": "保留可複核交付。",
-                "responsibility": "核對簽收、退貨、貨款和里程記錄，缺項按流程追蹤。",
+                "responsibility": "核對簽收、退貨、貨款和里程紀錄，缺項按流程追蹤。",
                 "role": "單據交接支援"
               },
               {
                 "credentials": "按具體法域和僱主規則核驗。",
-                "next_moves": "圍繞該職責核對目標崗位的工具、訓練、證件和授權；這是準備方向，不能保證晉升。",
+                "next_moves": "圍繞該職責核對目標職務的工具、訓練、證件和授權；這是準備方向，不能保證晉升。",
                 "readiness_evidence": "保留可複核交付。",
-                "responsibility": "記錄錯址、拒收、延誤與貨損並交有許可權人員處置。",
+                "responsibility": "紀錄錯址、拒收、延誤與貨損並交有權限人員處置。",
                 "role": "配送異常協調"
               },
               {
                 "credentials": "按具體法域和僱主規則核驗。",
-                "next_moves": "圍繞該職責核對目標崗位的工具、訓練、證件和授權；這是準備方向，不能保證晉升。",
+                "next_moves": "圍繞該職責核對目標職務的工具、訓練、證件和授權；這是準備方向，不能保證晉升。",
                 "readiness_evidence": "保留可複核交付。",
                 "responsibility": "結合車輛、裝載和時窗提出計劃，由排程確認改派。",
                 "role": "運輸計劃協同"
               },
               {
                 "credentials": "按具體法域和僱主規則核驗。",
-                "next_moves": "圍繞該職責核對目標崗位的工具、訓練、證件和授權；這是準備方向，不能保證晉升。",
+                "next_moves": "圍繞該職責核對目標職務的工具、訓練、證件和授權；這是準備方向，不能保證晉升。",
                 "readiness_evidence": "保留可複核交付。",
                 "responsibility": "彙總站點交接與異常，不代替營運負責人法定責任。",
                 "role": "站點營運協調"
@@ -9611,30 +9316,30 @@
             "stages": [
               {
                 "credentials": "按具體法域和僱主規則核驗。",
-                "next_moves": "圍繞該職責核對目標崗位的工具、訓練、證件和授權；這是準備方向，不能保證晉升。",
+                "next_moves": "圍繞該職責核對目標職務的工具、訓練、證件和授權；這是準備方向，不能保證晉升。",
                 "readiness_evidence": "保留可複核交付。",
-                "responsibility": "對照目標車型/貨類核驗駕照、CDL或中國資格，不憑工齡跨類別。",
+                "responsibility": "依臺灣主管機關與任用單位核對實際工作範圍。",
                 "role": "車型條件核對"
               },
               {
                 "credentials": "按具體法域和僱主規則核驗。",
-                "next_moves": "圍繞該職責核對目標崗位的工具、訓練、證件和授權；這是準備方向，不能保證晉升。",
+                "next_moves": "圍繞該職責核對目標職務的工具、訓練、證件和授權；這是準備方向，不能保證晉升。",
                 "readiness_evidence": "保留可複核交付。",
                 "responsibility": "整理檢查示範及異常案例，在授權帶教下練習反饋。",
                 "role": "帶教準備"
               },
               {
                 "credentials": "按具體法域和僱主規則核驗。",
-                "next_moves": "圍繞該職責核對目標崗位的工具、訓練、證件和授權；這是準備方向，不能保證晉升。",
+                "next_moves": "圍繞該職責核對目標職務的工具、訓練、證件和授權；這是準備方向，不能保證晉升。",
                 "readiness_evidence": "保留可複核交付。",
                 "responsibility": "歸集缺陷與安全事件，交維修/安全負責人判定，不能自行批准復駛。",
                 "role": "車隊安全協作"
               },
               {
                 "credentials": "按具體法域和僱主規則核驗。",
-                "next_moves": "圍繞該職責核對目標崗位的工具、訓練、證件和授權；這是準備方向，不能保證晉升。",
+                "next_moves": "圍繞該職責核對目標職務的工具、訓練、證件和授權；這是準備方向，不能保證晉升。",
                 "readiness_evidence": "保留可複核交付。",
-                "responsibility": "補足系統、資源安排和管理訓練，另核目標崗位聘任條件。",
+                "responsibility": "補足系統、資源安排和管理訓練，另核目標職務聘任條件。",
                 "role": "排程或營運轉向"
               }
             ],
@@ -9673,7 +9378,7 @@
                   "alternate_value": null,
                   "label": "交付",
                   "secondary_value": null,
-                  "value": "可複核的簽收、貨款與異常記錄"
+                  "value": "可複核的簽收、貨款與異常紀錄"
                 }
               ]
             }
@@ -9729,13 +9434,13 @@
                   "alternate_value": null,
                   "label": "步驟六",
                   "secondary_value": null,
-                  "value": "記錄並交單上報"
+                  "value": "紀錄並交單上報"
                 }
               ]
             }
           },
           {
-            "answer": "美國：BLS列典型入門學歷為高中或同等學歷，也有例外，在職訓練通常一個月或更短；通常要求適用州駕駛證及清潔駕駛記錄。CDL類別和簽註須按車輛或組合重量、客運或危險貨物條件及州規則核驗，不只取決於是否跨州。 中國大陸：所讀2026道路貨運規定第6條，在申請從事道路貨物運輸經營的條件中，對駕駛人員列明相應駕駛證、年齡不超過63週歲及考試取得從業資格證；使用總質量4500千克及以下普通貨運車輛的駕駛人員適用該考試持證項的例外。第15條僅對使用該類車輛從事普通貨運經營，規定無需按本規定取得《道路運輸經營許可證》和《道路運輸證》。這些例外不等於免駕駛證，也不能擴大到全部專用、危險貨物或國際運輸。",
+            "answer": "依臺灣主管機關與任用單位核對實際工作範圍。",
             "key": "qa1",
             "question": "資格邊界是什麼？",
             "table": {
@@ -9774,7 +9479,7 @@
                   "alternate_value": null,
                   "label": "證據",
                   "secondary_value": null,
-                  "value": "保留可複核記錄"
+                  "value": "保留可複核紀錄"
                 }
               ]
             }
@@ -9791,11 +9496,11 @@
           }
         ],
         "direct_answer": "風險必須按觸發、後果、控制和升級邊界處理。",
-        "evidence_scope": "O*NET/BLS支援駕駛、裝卸及傷害風險背景；NHTSA支援分心控制；中國從業人員規則按車輛適用範圍核對，不將4小時寫成全球統一工時。",
+        "evidence_scope": "核對交接紀錄的版本、責任與適用範圍。",
         "heading": "輕型卡車司機的工作風險與邊界",
         "risks": [
           {
-            "affected_roles": "區域配送駕駛崗位",
+            "affected_roles": "區域配送駕駛職務",
             "consequence": "碰撞、碾壓或人身傷害。",
             "evidence_refs": [
               "light-truck-drivers.display.source.0",
@@ -9812,7 +9517,7 @@
             }
           },
           {
-            "affected_roles": "駕駛與交付崗位",
+            "affected_roles": "駕駛與交付職務",
             "consequence": "反應變慢、違規駕駛與事故風險上升。",
             "evidence_refs": [
               "light-truck-drivers.display.source.2",
@@ -9829,7 +9534,7 @@
             }
           },
           {
-            "affected_roles": "裝卸與配送崗位",
+            "affected_roles": "裝卸與配送職務",
             "consequence": "貨損、車輛失穩或搬運傷害。",
             "evidence_refs": [
               "light-truck-drivers.display.source.0",
@@ -9846,7 +9551,7 @@
             }
           },
           {
-            "affected_roles": "配送駕駛崗位",
+            "affected_roles": "配送駕駛職務",
             "consequence": "交通違法、二次事故或阻礙通行。",
             "evidence_refs": [
               "light-truck-drivers.display.source.1"
@@ -9862,7 +9567,7 @@
             }
           },
           {
-            "affected_roles": "駕駛與排程協同崗位",
+            "affected_roles": "駕駛與排程協同職務",
             "consequence": "車輛故障或運輸中斷。",
             "evidence_refs": [
               "light-truck-drivers.display.source.1"
@@ -9878,14 +9583,14 @@
             }
           },
           {
-            "affected_roles": "駕駛與排程崗位",
+            "affected_roles": "駕駛與排程職務",
             "consequence": "誤入限高或禁停路段，或漏判現場風險。",
             "evidence_refs": [
               "light-truck-drivers.display.source.1",
               "light-truck-drivers.display.source.2"
             ],
             "id": "risk-6",
-            "mitigation": "以現場標識與道路法規為準，保留複核與升級記錄。",
+            "mitigation": "以現場標識與道路法規為準，保留複核與升級紀錄。",
             "scenario": "把導航或系統提示未經現場核實當作可行時。",
             "title": "自動化或導航提示的直接採信"
           }
@@ -9893,246 +9598,104 @@
         "schema_version": "career.work_risk.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "id": "light-truck-drivers.display.source.0",
-            "label": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "scope": "職業身份與官方範圍；不替代交通法規與授權。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+            "id": "tw-b1-pay-3",
+            "label": "勞動部職類別薪資調查表 3｜工業及服務業"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "id": "light-truck-drivers.display.source.1",
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "scope": "任務與工作情境；僅用於提出風險假設。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435010.ods",
+            "id": "tw-b1-pay-10",
+            "label": "勞動部職類別薪資調查表 10｜運輸及倉儲業"
           },
           {
-            "href": {
-              "$source": "nhtsa-distraction",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "id": "light-truck-drivers.display.source.2",
-            "label": {
-              "$source": "nhtsa-distraction",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "scope": "美國通用分心駕駛安全，不是工資或本職業事故率。"
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0040013",
+            "id": "tw-b1-law",
+            "label": "道路交通安全規則"
           },
           {
-            "href": {
-              "$source": "mot-freight",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "id": "light-truck-drivers.display.source.3",
-            "label": {
-              "$source": "mot-freight",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "scope": "所讀2026道路貨運規定第6條准入條件及第15條普通貨運車型例外，不是統一駕駛時限。"
+            "href": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf",
+            "id": "tw-b1-class",
+            "label": "主計總處｜職業標準分類"
           }
         ]
       },
       "career_snapshot_primary_locale": {
+        "callout": "兩表合列小客、小貨車等駕駛，未拆專送、計件或自有車承攬。",
         "salary": {
           "bls_table": [
             {
-              "指标": "中國大陸職業工資",
-              "数值": "未取得精確全國分佈",
-              "说明": "另有江門較寬職業參考，不是全國輕型貨車司機估計。"
+              "fact_ref": "tw-pay-b1-3",
+              "指标": "表 3｜工業及服務業",
+              "数值": "每月 39,632 元；全年 52.4 萬元",
+              "说明": "小客、貨車駕駛人員，月底全時受僱 108,960 人。"
             },
             {
-              "指标": "中國大陸行業代理",
-              "数值": "見行業表",
-              "说明": "交通運輸、倉儲和郵政業為寬行業代理，不等於本職業工資。"
-            },
-            {
-              "指标": "美國職業統計",
-              "数值": "見美國工資表",
-              "说明": "O*NET/BLS 另列，不能跨市場拼接。"
+              "fact_ref": "tw-pay-b1-10",
+              "指标": "表 10｜運輸及倉儲業",
+              "数值": "每月 45,053 元；全年 62.2 萬元",
+              "说明": "小客、貨車駕駛人員，月底全時受僱 19,725 人。"
             }
           ],
-          "china_ai_row": {
-            "$item": "light-truck-drivers.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "light-truck-drivers.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
+          "china_ai_row": "公表未分列工具對待遇的影響。",
+          "china_class_row": "小客、貨車駕駛人員",
           "china_edu_table": [
             {
-              "学历段": "不單獨統計",
-              "岗位方向": "按僱主聘任",
-              "说明": "國家統計局工資統計按行業與登記註冊型別，不按本職業學歷分檔。"
+              "学历段": "準備",
+              "岗位方向": "職務規範",
+              "说明": "先核對招募條件及應備文件。"
             },
             {
-              "学历段": "不單獨統計",
-              "岗位方向": "按僱主聘任",
-              "说明": "國家統計局工資統計按行業與登記註冊型別，不按本職業學歷分檔。"
+              "学历段": "入門",
+              "岗位方向": "訓練",
+              "说明": "問清楚哪些工作有人督導。"
             },
             {
-              "学历段": "不單獨統計",
-              "岗位方向": "按僱主聘任",
-              "说明": "國家統計局工資統計按行業與登記註冊型別，不按本職業學歷分檔。"
+              "学历段": "在職",
+              "岗位方向": "交接",
+              "说明": "要能讀回操作紀錄與審定版本。"
             },
             {
-              "学历段": "不單獨統計",
-              "岗位方向": "按僱主聘任",
-              "说明": "國家統計局工資統計按行業與登記註冊型別，不按本職業學歷分檔。"
+              "学历段": "進階",
+              "岗位方向": "複核",
+              "说明": "適用執業資格依案另行核對。"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "交通運輸、倉儲和郵政業（城鎮非私營單位）",
-              "需求": "133,981 元/年"
+              "行业": "全體工業及服務業",
+              "需求": "可看錶 3 的發表職類。"
             },
             {
-              "行业": "交通運輸、倉儲和郵政業（城鎮私營單位）",
-              "需求": "73,133 元/年"
+              "行业": "運輸及倉儲業",
+              "需求": "比對表 10 的對應職類。"
             },
             {
-              "行业": "全國城鎮非私營單位合計",
-              "需求": "129,441 元/年"
+              "行业": "個別用人單位",
+              "需求": "另確認值勤、津貼與獎金條件。"
             }
           ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "onet-details",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "light-truck-drivers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "onet-details",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "light-truck-drivers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_name_row": {
-            "$item": "light-truck-drivers.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "尚未取得精確全國職業工資分佈；下列地區職業參考與全國行業均值的總體、時期不同。",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "jiangmen-road-freight-2024",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "light-truck-drivers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "jiangmen-road-freight-2024",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "light-truck-drivers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "江門為較寬職業年工資分位，NBS為稅前年平均行業工資；均非月薪、精確輕型貨車司機中位數或個人報價。",
+          "china_intl": "美國調查方法另參考 BLS OEWS｜https://www.bls.gov/oes/",
+          "china_name_row": "臺灣薪資調查比較",
+          "china_open": "職缺條件向招募單位確認。",
+          "china_ref": "勞動部薪資原表｜https://statdb.mol.gov.tw/html/s3/svy14/i0000081435000.htm",
+          "china_salary_note": "月欄是 114 年 7 月平均經常性薪資，年欄是 113 年全年在職者平均所得，均為新臺幣。",
           "china_salary_table": [
             {
-              "城市/区间": "全國·交通運輸、倉儲和郵政業（非私營）",
-              "月薪参考": "僅釋出年平均工資"
+              "城市/区间": "表 3｜工業及服務業",
+              "月薪参考": "39,632 元"
             },
             {
-              "城市/区间": "全國·交通運輸、倉儲和郵政業（私營）",
-              "月薪参考": "僅釋出年平均工資"
+              "城市/区间": "表 10｜運輸及倉儲業",
+              "月薪参考": "45,053 元"
             },
             {
-              "城市/区间": "江門：道路貨運汽車駕駛員，2024資料",
-              "月薪参考": "江門2025年企業工資價位報告使用2024自然年資料；其中較寬的“道路貨運汽車駕駛員”年工資P10/P25/P50/P75/P90為4.71／5.52／6.69／8.31／9.14萬元。未單列輕型貨車、C1司機或4500千克及以下車輛，不是全國職業分佈或起薪報價。"
+              "城市/区间": "同地相近職級",
+              "月薪参考": "按書面待遇及每月固定津貼比較。"
             }
           ],
-          "china_soc_row": {
-            "$item": "light-truck-drivers.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "light-truck-drivers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "light-truck-drivers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "ui": {
-            "ai_heading": "AI 與薪資判斷邊界",
-            "driver_heading": "影響因素",
-            "official_heading": "官方統計口徑",
-            "scenario_caption": "本情景僅用於說明口徑，不是個人報價。",
-            "scenario_heading": "情景化參考",
-            "scenario_interpretation_label": "解釋",
-            "scenario_role_label": "崗位範圍",
-            "scenario_value_label": "參考值"
-          },
-          "us_growth": "不适用本地口径",
-          "us_median": "不适用本地口径"
+          "china_soc_row": "依主計總處分類，使用實際工作內容核對。",
+          "us_growth": "美國就業預測見下方獨立資料。",
+          "us_median": "美國薪資統計與臺灣表列分開閱讀。"
         }
       },
       "career_snapshot_secondary_locale": {
@@ -10306,7 +9869,7 @@
             "factor": "資格"
           },
           {
-            "answer": "多為入門崗位，通常 1 個月或更短在職培訓；經驗要求低。",
+            "answer": "多為入門職務，通常 1 個月或更短在職訓練；經驗要求低。",
             "factor": "經驗"
           },
           {
@@ -10333,7 +9896,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "type": "prose"
         },
-        "industry_period": "BLS工资：2025；O*NET份额：2026-11-08读取",
+        "industry_period": "BLS工資：2025；O*NET份額：2026-11-08讀取",
         "industry_rows": [
           {
             "industry": "快遞和信使服務",
@@ -10369,7 +9932,7 @@
             "question": "工資"
           },
           {
-            "answer": "2025就業規模，不是現有招聘數。",
+            "answer": "2025就業規模，不是現有招募數。",
             "question": "就業"
           },
           {
@@ -10417,12 +9980,7 @@
           }
         ]
       },
-      "definition_block": {
-        "$item": "light-truck-drivers.profile.definition-block.1",
-        "block": "profile",
-        "copy_key": "career.item.definition-block",
-        "type": "prose"
-      },
+      "definition_block": "小貨車駕駛出車前核對車況、貨件及交付時段，送達後要留下簽收或退件理由。路線會受卸貨窗口及車種限制。",
       "faq_block": {
         "items": {
           "$item": "light-truck-drivers.sources.faq.1",
@@ -10438,39 +9996,18 @@
           "copy_key": "career.item.fermat-decision-card",
           "type": "prose"
         },
-        "summary": {
-          "$item": "light-truck-drivers.quick-decision.fermat-decision-card.2",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "title": "輕型卡車司機適合什麼樣的人？"
+        "summary": "先把超量或拒收的情形標出，看看自己能否清楚向調度提出改批。",
+        "title": "出車前先確認要送哪些貨"
       },
       "fit_decision_checklist": {
-        "boundary": "使用自選案例的紙面探索建議，不提供實際駕駛／搬運訓練，不評定駕照、體檢、安全或就業資格。",
-        "how": {
-          "$item": "light-truck-drivers.quick-decision.fermat-decision-card.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "light-truck-drivers.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "boundary": "紙上載重覈算不能取代車籍、現場檢查和駕駛資格。遇車況不符或貨件超出允許值，依公司制度聯絡調度。",
+        "how": "先做一張預約卸貨、送達和退件的時間表，查職缺實際用車。",
+        "suit": "能把車況或拒收原因講清楚，讓調度安排下一輪。"
       },
       "hero": {
-        "h1": {
-          "$subject": "name"
-        },
-        "quick_answer": {
-          "$subject": "summary"
-        },
-        "title": {
-          "$subject": "name"
-        }
+        "h1": "小貨車駕駛",
+        "quick_answer": "若你樂於在路線改動時重新協調窗口，又會為載重問題叫停，更能適應配送日常。",
+        "title": "小貨車駕駛"
       },
       "market_signal_card": {
         "context_links": [
@@ -10509,7 +10046,7 @@
           {
             "geography": "美國全國",
             "horizon": "2025—2035",
-            "interpretation": "含替代與新增需求，不等於在招崗位數。",
+            "interpretation": "含替代與新增需求，不等於在招職務數。",
             "limitation": "不能作為個人錄用機率。",
             "metric": "預計年均職位空缺",
             "occupation_scope": "O*NET 53-3033.00（美國全國）",
@@ -10528,166 +10065,24 @@
         "schema_version": "career.outlook_transitions.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "id": "light-truck-drivers.display.source.0",
-            "label": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "scope": "美國配送組合及精確53-3033的工資、就業、訓練；引用對應行。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+            "id": "tw-b1-pay-3",
+            "label": "勞動部職類別薪資調查表 3｜工業及服務業"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "id": "light-truck-drivers.display.source.1",
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "scope": "美國精確職業任務、情境、興趣和就業資料，不授予資格。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435010.ods",
+            "id": "tw-b1-pay-10",
+            "label": "勞動部職類別薪資調查表 10｜運輸及倉儲業"
           },
           {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "id": "light-truck-drivers.display.source.2",
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "scope": "中國行業年平均工資背景，不是美國職業統計或中國職業工資。"
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0040013",
+            "id": "tw-b1-law",
+            "label": "道路交通安全規則"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "id": "light-truck-drivers.display.source.3",
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "scope": "美國精確職業任務、情境、興趣和就業資料，不授予資格。"
-          },
-          {
-            "href": {
-              "$source": "onet-adjacent-cargo",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "id": "light-truck-drivers.display.onet-adjacent-cargo",
-            "label": {
-              "$source": "onet-adjacent-cargo",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "scope": "美國相鄰職業任務，不評定個人轉崗或資格。"
-          },
-          {
-            "href": {
-              "$source": "onet-adjacent-couriers",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "id": "light-truck-drivers.display.onet-adjacent-couriers",
-            "label": {
-              "$source": "onet-adjacent-couriers",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "scope": "美國相鄰職業任務，不評定個人轉崗或資格。"
-          },
-          {
-            "href": {
-              "$source": "onet-adjacent-dispatchers",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "id": "light-truck-drivers.display.onet-adjacent-dispatchers",
-            "label": {
-              "$source": "onet-adjacent-dispatchers",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "scope": "美國相鄰職業任務，不評定個人轉崗或資格。"
-          },
-          {
-            "href": {
-              "$source": "onet-adjacent-postal-clerks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "id": "light-truck-drivers.display.onet-adjacent-postal-clerks",
-            "label": {
-              "$source": "onet-adjacent-postal-clerks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "scope": "美國相鄰職業任務，不評定個人轉崗或資格。"
-          },
-          {
-            "href": {
-              "$source": "onet-adjacent-postal-carriers",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "id": "light-truck-drivers.display.onet-adjacent-postal-carriers",
-            "label": {
-              "$source": "onet-adjacent-postal-carriers",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "scope": "美國相鄰職業任務，不評定個人轉崗或資格。"
+            "href": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf",
+            "id": "tw-b1-class",
+            "label": "主計總處｜職業標準分類"
           }
         ],
         "transitions": [
@@ -10746,7 +10141,7 @@
             "shared_capabilities": "核對貨運單據、追蹤延誤與解釋交付異常。",
             "target_href": "/zh/career/jobs/cargo-and-freight-agents",
             "target_slug": "cargo-and-freight-agents",
-            "target_title": "貨運代理：貨物記錄與交接",
+            "target_title": "貨運代理：貨物紀錄與交接",
             "transition_distance": "交接任務比較"
           }
         ]
@@ -10786,7 +10181,7 @@
             "question": "這個視角能幫助反思什麼？",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
             "watchout": "不能據此推導錄用、資格或表現。"
           },
@@ -10805,7 +10200,7 @@
             "question": "這個視角能幫助反思什麼？",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
             "watchout": "O*NET工作風格不是大五測量，不能證明駕駛勝任或許可。"
           },
@@ -10824,12 +10219,12 @@
             "question": "這個視角能幫助反思什麼？",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
             "watchout": "不能據此推導錄用、資格或表現。"
           },
           {
-            "answer": "可反思自己的動機和麵對壓力的反應；型別不能證明安全駕駛、耐力或崗位適合。",
+            "answer": "可反思自己的動機和麵對壓力的反應；型別不能證明安全駕駛、耐力或職務適合。",
             "cta_href": "/zh/tests/enneagram-personality-test-nine-types",
             "cta_label": "檢視九型人格測評",
             "evidence_level": "職業活動資料與編輯紙面試驗建議",
@@ -10838,7 +10233,7 @@
             "question": "這個視角能幫助反思什麼？",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
             "watchout": "不能據此推導錄用、資格或表現。"
           },
@@ -10852,7 +10247,7 @@
             "question": "這個視角能幫助反思什麼？",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
             "watchout": "不能據此推導錄用、資格或表現。"
           },
@@ -10866,7 +10261,7 @@
             "question": "這個視角能幫助反思什麼？",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
             "watchout": "不能據此推導錄用、資格或表現。"
           }
@@ -10922,7 +10317,7 @@
             "question": "你能在重複路線中保持專注嗎？"
           },
           {
-            "answer": "按崗位的體力與搬運要求核對。",
+            "answer": "按職務的體力與搬運要求核對。",
             "question": "你的體力能勝任搬抬與頻繁上下車嗎？"
           },
           {
@@ -10942,11 +10337,11 @@
             "question": "你能接受長時間戶外與排班嗎？"
           },
           {
-            "answer": "用簽收、里程、缺陷與異常記錄讓他人複核。",
+            "answer": "用簽收、里程、缺陷與異常紀錄讓他人複核。",
             "question": "你的交付如何被複核？"
           },
           {
-            "answer": "編輯建議的紙面探索：自選一個公開配送教學案例或教學影片，記下名稱和連結；列出案例給出的路線／訂單資訊、缺失資訊、一項交接或延誤，以及澄清所需記錄。不實際駕駛、搬貨或自擬車輛檢查判據；請他人討論筆記，只觀察資訊整理問題，不判斷駕駛勝任。",
+            "answer": "編輯建議的紙面探索：自選一個公開配送教學案例或教學影片，記下名稱和連結；列出案例給出的路線／訂單資訊、缺失資訊、一項交接或延誤，以及澄清所需紀錄。不實際駕駛、搬貨或自擬車輛檢查判據；請他人討論筆記，只觀察資訊整理問題，不判斷駕駛勝任。",
             "question": "下一步如何試驗？"
           }
         ],
@@ -10988,276 +10383,24 @@
         ],
         "source_links": [
           {
-            "href": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "label": {
-              "$source": "bls-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "usage": "美國配送組合及精確53-3033的工資、就業、訓練；引用對應行。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+            "id": "tw-b1-pay-3",
+            "label": "勞動部職類別薪資調查表 3｜工業及服務業"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "usage": "美國精確職業任務、情境、興趣和就業資料，不授予資格。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435010.ods",
+            "id": "tw-b1-pay-10",
+            "label": "勞動部職類別薪資調查表 10｜運輸及倉儲業"
           },
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "usage": "美國職業身份與活動範圍，不建立中國車輛分類。"
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0040013",
+            "id": "tw-b1-law",
+            "label": "道路交通安全規則"
           },
           {
-            "href": {
-              "$source": "mot-freight",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "label": {
-              "$source": "mot-freight",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "usage": "所讀2026道路貨運規定第6條准入條件及第15條普通貨運車型例外，不是統一駕駛時限。"
-          },
-          {
-            "href": {
-              "$source": "mot-freight",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "label": {
-              "$source": "mot-freight",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "usage": "所讀2026道路貨運規定第6條准入條件及第15條普通貨運車型例外，不是統一駕駛時限。"
-          },
-          {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "usage": "中國行業年平均工資背景，不是美國職業統計或中國職業工資。"
-          },
-          {
-            "href": {
-              "$source": "nhtsa-distraction",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "label": {
-              "$source": "nhtsa-distraction",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "usage": "美國通用分心駕駛安全。"
-          },
-          {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "usage": "美國精確職業任務、情境、興趣和就業資料，不授予資格。"
-          },
-          {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "usage": "美國精確職業任務、情境、興趣和就業資料，不授予資格。"
-          },
-          {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "usage": "美國精確職業任務、情境、興趣和就業資料，不授予資格。"
-          },
-          {
-            "href": {
-              "$source": "onet-hot",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-hot",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "usage": "技術提及，不證明AI採用率。"
-          },
-          {
-            "href": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "usage": "美國職業就業行業份額，不是行業工資。"
-          },
-          {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "usage": "美國精確職業任務、情境、興趣和就業資料，不授予資格。"
-          },
-          {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "usage": "美國精確職業任務、情境、興趣和就業資料，不授予資格。"
-          },
-          {
-            "href": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "usage": "美國2025年5月53-3033全國工資分位。"
-          },
-          {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "light-truck-drivers.source-register.published.1"
-            },
-            "usage": "美國職業身份與活動範圍，不建立中國車輛分類。"
+            "href": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf",
+            "id": "tw-b1-class",
+            "label": "主計總處｜職業標準分類"
           }
         ]
       },
@@ -11322,7 +10465,7 @@
       },
       "source_card": {
         "eeat_signals": {
-          "author": "费马测试编辑部",
+          "author": "費馬測試編輯部",
           "source": {
             "$source": "bls-ooh",
             "block": "source-register",
@@ -11332,17 +10475,90 @@
           },
           "updated_at": "2026-11-08"
         },
-        "note": "美國工資、預測與車型定義和中國規則分別使用。江門2024較寬職業工資分佈、NBS2025行業均值分開參考，均非全國精確輕型貨車司機工資；個人准入及報價須核當地實際條件。"
+        "note": "臺灣數字以本頁勞動部職類薪資表為準。"
       },
-      "work_context_block": {
-        "$item": "light-truck-drivers.profile.work-context-block.5",
-        "block": "profile",
-        "copy_key": "career.item.work-context-block",
-        "type": "prose"
-      }
+      "work_context_block": "交通部公路局、道路交通安全規則、小型車職業駕照、小貨車、載重限制、出車點檢、貨物簽收、配送單、行車紀錄。用一頁配送單整理預約卸貨、拒收及重配，和行車操作分開。"
     },
     "contract_version": "career.detail.display.v1",
-    "locale": "zh-CN",
+    "interface": {
+      "interface.ai_impact.actions.heading": "不同族羣應該如何應對？",
+      "interface.ai_impact.differences.change_label": "AI 主要改變",
+      "interface.ai_impact.differences.heading": "不同工作方向受到的影響為什麼不同？",
+      "interface.ai_impact.differences.human_responsibility_label": "仍由人負責",
+      "interface.ai_impact.evidence.conclusion_label": "主要結論",
+      "interface.ai_impact.evidence.heading": "為什麼就業證據會得出不同結論？",
+      "interface.ai_impact.evidence.limitation_label": "使用限制",
+      "interface.ai_impact.evidence.source_link_label": "檢視來源 ↗",
+      "interface.ai_impact.evidence.study_scope_label": "研究對象",
+      "interface.ai_impact.heading": "AI 對職業的影響",
+      "interface.ai_impact.method_cards_label": "AI 影響判斷層次",
+      "interface.ai_impact.questions.heading": "關於 AI 與職業發展的常見問題",
+      "interface.ai_impact.questions.source_label": "來源：",
+      "interface.ai_impact.questions.source_link_label": "原始資料 ↗",
+      "interface.ai_impact.responsibility.heading": "AI 進入專業流程後，責任鏈不能斷",
+      "interface.ai_impact.risks.control_label": "控制方式：",
+      "interface.ai_impact.risks.heading": "使用 AI 的專業風險",
+      "interface.ai_impact.sources.heading": "權威來源與使用邊界",
+      "interface.ai_impact.tasks.caption": "職業任務受到人工智慧影響的比較",
+      "interface.ai_impact.tasks.change_header": "當前變化",
+      "interface.ai_impact.tasks.direction_header": "工作方向",
+      "interface.ai_impact.tasks.heading": "任務影響矩陣",
+      "interface.ai_impact.tasks.human_control_header": "人的控制點",
+      "interface.ai_impact.tasks.task_header": "任務",
+      "interface.china_salary.section_label": "臺灣數字以本頁勞動部職類薪資表為準。",
+      "interface.china_salary.sources_label": "臺灣數字以本頁勞動部職類薪資表為準。",
+      "interface.direction_comparison.conclusion_heading": "怎麼選",
+      "interface.direction_comparison.evidence_label": "職業方向比較依據",
+      "interface.direction_comparison.table.caption": "職業方向、工作產出與選擇條件比較",
+      "interface.direction_comparison.table.choice_header": "更適合什麼選擇",
+      "interface.direction_comparison.table.direction_header": "職業方向",
+      "interface.direction_comparison.table.distinction_header": "關鍵區別",
+      "interface.direction_comparison.table.work_output_header": "核心工作與產出",
+      "interface.fit.assessment_misuse_label": "別這樣用：",
+      "interface.fit.assessments_heading": "不要用一個測試替你決定職業",
+      "interface.fit.direction_caution_label": "注意：",
+      "interface.fit.direction_match_label": "更匹配：",
+      "interface.fit.directions_heading": "你更可能適合哪條電氣工程師工作方向？",
+      "interface.fit.interest_baseline_label": "O*NET 職業興趣基線",
+      "interface.fit.interest_code_heading": "怎樣理解職業興趣代碼",
+      "interface.fit.interest_experience_heading": "這類工作的興趣體驗",
+      "interface.fit.questions_heading": "職業適配常見問題",
+      "interface.fit.related_career_label": "檢視相關職業：",
+      "interface.navigation.desktop_heading": "職業檔案",
+      "interface.navigation.mobile_heading": "目錄",
+      "interface.outlook.capability_gaps_label": "需補足",
+      "interface.outlook.detail_link_label": "檢視職業詳情",
+      "interface.outlook.evidence_heading": "三類資料，三種不同口徑",
+      "interface.outlook.evidence_limitation_label": "不能說明",
+      "interface.outlook.shared_capabilities_label": "可遷移",
+      "interface.outlook.transitions_heading": "現有能力可以遷移到哪裡？",
+      "interface.outlook.transitions_intro": "這些是能力鄰近關係，不代表自動晉升或無需補課。",
+      "interface.path.competence_ladder_heading": "能力階梯：晉升看什麼證據？",
+      "interface.path.credential_boundary_label": "資格邊界",
+      "interface.path.next_step_label": "下一步",
+      "interface.path.promotion_evidence_label": "晉升證據",
+      "interface.path.responsibilities_label": "典型職責",
+      "interface.profile.comparison.dimension_header": "維度",
+      "interface.profile.comparison.primary_header": "主要方向",
+      "interface.profile.comparison.secondary_header": "比較方向",
+      "interface.profile.responsibilities_heading": "核心工作",
+      "interface.quick_decision.caution_heading": "哪些情況應慎重考慮小貨車駕駛？",
+      "interface.quick_decision.experiment_heading": "如何用紙筆試做評估自己是否適合？",
+      "interface.quick_decision.suit_heading": "哪些工作習慣有助於適應小貨車駕駛？",
+      "interface.risk.affected_roles_label": "主要職務",
+      "interface.risk.consequence_label": "可能後果",
+      "interface.risk.evidence_label": "依據",
+      "interface.risk.mitigation_label": "降低風險",
+      "interface.risk.scenario_label": "典型場景",
+      "interface.sources.heading": "資料來源",
+      "interface.sources.limitation_label": "使用限制",
+      "interface.sources.original_source_link_label": "檢視原始資料",
+      "interface.us_salary.industry.industry_header": "行業",
+      "interface.us_salary.industry.interpretation_header": "怎麼理解",
+      "interface.us_salary.section_label": "美國薪資參考",
+      "interface.us_salary.sources_label": "美國薪資和就業資料來源"
+    },
+    "locale": "zh-TW",
     "native_items": [
       {
         "block": "source-register",
@@ -11350,16 +10566,30 @@
         "id": "light-truck-drivers.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "light-truck-drivers.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "light-truck-drivers.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/zh-TW/career/jobs/light-truck-drivers",
     "section_titles": {
       "ai-impact": "AI影響度",
-      "china-salary": "中國大陸薪資",
+      "china-salary": "臺灣職類薪資",
       "direction-comparison": "相鄰職業比較",
       "fit": "適配訊號",
       "market-signals": "市場訊號",
-      "navigation": "页面导航",
+      "navigation": "頁面導航",
       "path": "入行路徑",
       "profile": "職業定義與職責",
       "quick-decision": "快速判斷",
@@ -11375,10 +10605,10 @@
         "derivation": null,
         "display_value": "44,860 美元/年",
         "fact_id": "us-wage-median",
-        "market": "美国",
-        "measure": "2025 年全国年薪中位数（约 21.57 美元/小时）",
-        "occupation_scope": "O*NET 53-3033.00（美国全国）",
-        "period": "2025 BLS OEWS；查阅 2026-09-24",
+        "market": "美國",
+        "measure": "2025 年全國年薪中位數（約 21.57 美元/小時）",
+        "occupation_scope": "O*NET 53-3033.00（美國全國）",
+        "period": "2025 BLS OEWS；查閱 2026-09-24",
         "source_refs": [
           "onet-wages"
         ]
@@ -11387,10 +10617,10 @@
         "derivation": null,
         "display_value": "30,800 美元/年",
         "fact_id": "us-wage-p10-2025",
-        "market": "美国",
+        "market": "美國",
         "measure": "年薪第 10 分位",
         "occupation_scope": "O*NET 53-3033.00",
-        "period": "2025 BLS OEWS；查阅 2026-09-24",
+        "period": "2025 BLS OEWS；查閱 2026-09-24",
         "source_refs": [
           "onet-wages"
         ]
@@ -11399,10 +10629,10 @@
         "derivation": null,
         "display_value": "37,270 美元/年",
         "fact_id": "us-wage-p25-2025",
-        "market": "美国",
+        "market": "美國",
         "measure": "年薪第 25 分位",
         "occupation_scope": "O*NET 53-3033.00",
-        "period": "2025 BLS OEWS；查阅 2026-09-24",
+        "period": "2025 BLS OEWS；查閱 2026-09-24",
         "source_refs": [
           "onet-wages"
         ]
@@ -11411,10 +10641,10 @@
         "derivation": null,
         "display_value": "52,310 美元/年",
         "fact_id": "us-wage-p75-2025",
-        "market": "美国",
+        "market": "美國",
         "measure": "年薪第 75 分位",
         "occupation_scope": "O*NET 53-3033.00",
-        "period": "2025 BLS OEWS；查阅 2026-09-24",
+        "period": "2025 BLS OEWS；查閱 2026-09-24",
         "source_refs": [
           "onet-wages"
         ]
@@ -11423,10 +10653,10 @@
         "derivation": null,
         "display_value": "80,310 美元/年",
         "fact_id": "us-wage-p90-2025",
-        "market": "美国",
+        "market": "美國",
         "measure": "年薪第 90 分位",
         "occupation_scope": "O*NET 53-3033.00",
-        "period": "2025 BLS OEWS；查阅 2026-09-24",
+        "period": "2025 BLS OEWS；查閱 2026-09-24",
         "source_refs": [
           "onet-wages"
         ]
@@ -11435,9 +10665,9 @@
         "derivation": null,
         "display_value": "1,068,500人",
         "fact_id": "us-employment-2024",
-        "market": "美国",
-        "measure": "2025年就业人数",
-        "occupation_scope": "O*NET 53-3033.00（美国全国）",
+        "market": "美國",
+        "measure": "2025年就業人數",
+        "occupation_scope": "O*NET 53-3033.00（美國全國）",
         "period": "2025; checked 2026-11-08",
         "source_refs": [
           "onet-trends",
@@ -11448,61 +10678,61 @@
         "derivation": null,
         "display_value": "6%（2025—2035）",
         "fact_id": "us-growth",
-        "market": "美国",
-        "measure": "预计就业总量变化率",
-        "occupation_scope": "O*NET 53-3033.00（美国全国）",
+        "market": "美國",
+        "measure": "預計就業總量變化率",
+        "occupation_scope": "O*NET 53-3033.00（美國全國）",
         "period": "2025–2035; checked 2026-11-08",
         "source_refs": [
           "bls-ooh"
         ]
       },
       {
-        "derivation": "O*NET列2025—2035年均空缺107,200个，含新增和替代需求；不是净新增、当期招聘数或十年合计。",
+        "derivation": "O*NET列2025—2035年均空缺107,200個，含新增和替代需求；不是淨新增、當期招募數或十年合計。",
         "display_value": "107,200個/年",
         "fact_id": "us-openings",
-        "market": "美国",
-        "measure": "预计年均职位空缺，含新增及替代需求",
-        "occupation_scope": "O*NET 53-3033.00（美国全国）",
+        "market": "美國",
+        "measure": "預計年均職位空缺，含新增及替代需求",
+        "occupation_scope": "O*NET 53-3033.00（美國全國）",
         "period": "2025–2035; checked 2026-11-08",
         "source_refs": [
           "onet-trends"
         ]
       },
       {
-        "derivation": null,
-        "display_value": "133,981 元/年",
-        "fact_id": "cn-transport-nonprivate-wage",
-        "market": "中国大陆全国口径（行业）",
-        "measure": "城镇非私营单位分行业门类就业人员年平均工资",
-        "occupation_scope": "交通运输、仓储和邮政业（行业口径，非本职业）",
-        "period": "2025 年度工资；发布 2026-05-15；查阅 2026-09-24",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "73,133 元/年",
-        "fact_id": "cn-transport-private-wage",
-        "market": "中国大陆全国口径（行业）",
-        "measure": "城镇私营单位分行业门类就业人员年平均工资",
-        "occupation_scope": "交通运输、仓储和邮政业（城镇私营单位，行业口径）",
-        "period": "2025 年度工资；发布 2026-05-15；查阅 2026-09-24",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
         "derivation": "三項代表任務等權的編輯模型指數：路線資料準備與候選順序草稿25；實際出車檢查和裝卸固定0；實際駕駛、停車與簽收0。floor((25+0+0)/3+0.5)=8。分值為編輯判斷，不是實測工時比例、採用率、替代率或失業機率；傳統導航、自動化與生成式AI分別判斷。",
         "display_value": "8%",
         "fact_id": "fermatmind-ai-impact-estimate",
-        "market": "不限定单一地区；依赖具体组织场景",
-        "measure": "AI影响度（编辑估算）",
-        "occupation_scope": "轻型卡车司机",
+        "market": "不限定單一地區；依賴具體組織場景",
+        "measure": "AI影響度（編輯估算）",
+        "occupation_scope": "輕型卡車司機",
         "period": "Editorial assessment 2026-11-08",
         "source_refs": [
           "source-fermatmind-ai-rubric",
           "onet-summary"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "每月 39,632 元；全年 52.4 萬元",
+        "fact_id": "tw-pay-b1-3",
+        "market": "臺灣",
+        "measure": "平均經常性薪資及平均全年薪資所得",
+        "occupation_scope": "小客、貨車駕駛人員；工業及服務業",
+        "period": "114 年 7 月及 113 年全年",
+        "source_refs": [
+          "tw-b1-pay-3"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "每月 45,053 元；全年 62.2 萬元",
+        "fact_id": "tw-pay-b1-10",
+        "market": "臺灣",
+        "measure": "平均經常性薪資及平均全年薪資所得",
+        "occupation_scope": "小客、貨車駕駛人員；運輸及倉儲業",
+        "period": "114 年 7 月及 113 年全年",
+        "source_refs": [
+          "tw-b1-pay-10"
         ]
       }
     ]
@@ -11515,9 +10745,9 @@
       "label": "AI影響度"
     },
     "badges": [
-      "美國職業口徑；區域配送",
-      "車輛與貨物檢查",
-      "簽收與異常記錄"
+      "臺灣職務指南",
+      "勞動部職類別薪資",
+      "離線紙本練習"
     ],
     "metrics": [
       {
@@ -11536,7 +10766,7 @@
         "availability": "available",
         "fact_ref": "us-employment-2024",
         "key": "us_employment",
-        "label": "美國在崗人數"
+        "label": "美國在職人數"
       },
       {
         "availability": "available",
@@ -11548,7 +10778,7 @@
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "中國大陸薪資參考"
+        "label": "臺灣薪資見職類調查"
       }
     ]
   },
@@ -11556,17 +10786,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "瞭解輕型卡車司機的配送、裝卸、單據和簽收工作，分別檢視美國工資與就業資料、中國大陸行業及地區工資參考和兩地資格要求。可用公開教學案例做紙面筆記、反思任務興趣，再核具體崗位條件與合格訓練安排；案例不評定駕駛或體力勝任。"
+      "text": "從出車點檢、配送單到卸貨簽收，認識臺灣小貨車駕駛。算一題紙上配貨是否超載，再分清車種駕照要求和運輸業全時受僱駕駛薪資原表。"
     },
     "title": {
       "availability": "available",
-      "text": "輕型卡車司機職業判斷：工作、入行與風險邊界"
+      "text": "跑小貨車配送前，臺灣駕照與載重怎麼核對"
     }
   },
-  "source_content_sha256": "ab6d5addfd2d49d1ab90cc27d55b636079aa322aa2bcf72dd8abc0796478cbe1",
+  "source_content_sha256": "696b980fd71d0bcb99e57e8715a7b95a649136b734f9297565541031ccb62057",
   "subject": {
     "canonical_slug": "light-truck-drivers",
-    "name": "輕型卡車司機",
-    "summary": "本頁的美國O*NET職業範圍為總重小於26,001磅的卡車或廂式車配送，可包括裝卸、核對貨運單據、簽收收款及車輛和交付記錄。該美國重量界限不等於中國輕型貨車或C1/C2準駕車型定義；大陸入行須另核車輛、駕照及營運條件。"
+    "name": "小貨車駕駛",
+    "summary": "小貨車駕駛出車前核對車況、貨件及交付時段，送達後要留下簽收或退件理由。路線會受卸貨窗口及車種限制。"
   }
 }

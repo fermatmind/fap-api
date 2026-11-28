@@ -2,16 +2,13 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
-      "fact:cn-manufacturing-nonprivate-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-manufacturing-private-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-national-nonprivate-wage": {
-        "status": "pending_mapping"
-      },
       "fact:fermatmind-ai-impact-estimate": {
+        "status": "pending_mapping"
+      },
+      "fact:tw-pay-b1-3": {
+        "status": "pending_mapping"
+      },
+      "fact:tw-pay-b1-5": {
         "status": "pending_mapping"
       },
       "fact:us-employment-2024": {
@@ -48,18 +45,6 @@
         "status": "pending_mapping"
       },
       "item:mechatronics-engineers.ai-impact.ai-impact-table.8": {
-        "status": "pending_mapping"
-      },
-      "item:mechatronics-engineers.china-salary.career-snapshot-primary-locale.1": {
-        "status": "pending_mapping"
-      },
-      "item:mechatronics-engineers.china-salary.career-snapshot-primary-locale.2": {
-        "status": "pending_mapping"
-      },
-      "item:mechatronics-engineers.china-salary.career-snapshot-primary-locale.3": {
-        "status": "pending_mapping"
-      },
-      "item:mechatronics-engineers.china-salary.career-snapshot-primary-locale.4": {
         "status": "pending_mapping"
       },
       "item:mechatronics-engineers.direction-comparison.adjacent-career-comparison-table.1": {
@@ -119,18 +104,6 @@
       "item:mechatronics-engineers.navigation.links.1": {
         "status": "pending_mapping"
       },
-      "item:mechatronics-engineers.path.career-path-block.1": {
-        "status": "pending_mapping"
-      },
-      "item:mechatronics-engineers.path.career-path-block.2": {
-        "status": "pending_mapping"
-      },
-      "item:mechatronics-engineers.path.career-path-block.3": {
-        "status": "pending_mapping"
-      },
-      "item:mechatronics-engineers.path.career-path-block.4": {
-        "status": "pending_mapping"
-      },
       "item:mechatronics-engineers.path.career-path-block.5": {
         "status": "pending_mapping"
       },
@@ -143,13 +116,16 @@
       "item:mechatronics-engineers.path.career-path-block.8": {
         "status": "pending_mapping"
       },
+      "item:mechatronics-engineers.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:mechatronics-engineers.path.entry-work-sample-data.2": {
+        "status": "pending_mapping"
+      },
       "item:mechatronics-engineers.profile.career-quick-answers-block.8": {
         "status": "pending_mapping"
       },
       "item:mechatronics-engineers.profile.career-quick-answers-block.9": {
-        "status": "pending_mapping"
-      },
-      "item:mechatronics-engineers.profile.definition-block.1": {
         "status": "pending_mapping"
       },
       "item:mechatronics-engineers.profile.definition-block.10": {
@@ -177,12 +153,6 @@
         "status": "pending_mapping"
       },
       "item:mechatronics-engineers.quick-decision.fermat-decision-card.2": {
-        "status": "pending_mapping"
-      },
-      "item:mechatronics-engineers.quick-decision.fermat-decision-card.3": {
-        "status": "pending_mapping"
-      },
-      "item:mechatronics-engineers.quick-decision.fermat-decision-card.4": {
         "status": "pending_mapping"
       },
       "item:mechatronics-engineers.risk.career-risk-cards.1": {
@@ -7230,34 +7200,6 @@
             "onet-context"
           ],
           "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "60 分鐘紙面練習：給兩路虛構感測器的記錄分類。A、B 的 0 表示未檢出，1 表示檢出，? 表示缺值。每組獨立，按從左到右讀取三條記錄。組內只要有 10、01 或缺值，就記「需複核」；否則出現連續兩條 11 就記「允許下一步」（只在紙上登記一條通過記錄）；其餘記「等待」。四組分別是① 00 → 00 → 11；② 00 → 11 → 11；③ 10 → 11 → 11；④ 00 → 1? → 11。請做一張表，寫下每組分類、決定分類的記錄及理由。紙上完成，不接線、不寫裝置指令、不控制真機。"
-            ]
-          },
-          "id": "mechatronics-engineers.quick-decision.fermat-decision-card.3",
-          "source_refs": [
-            "mecha-editorial"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.fit-decision-checklist",
-          "data": {
-            "paragraphs": [
-              "參考：①等待（只有最後一條是 11）；②允許下一步（最後兩條都是 11）；③需複核（第一條 10 衝突，後兩條不能覆蓋它）；④需複核（第二條 1? 缺值）。再把③第一條改成 00 重算，結果應變成「允許下一步」；寫清原判和新判為何不同。作品保留題設、四例、反例及更正記錄。題面分類不能用於裝置執行、安全迴路或現場驗收。"
-            ]
-          },
-          "id": "mechatronics-engineers.quick-decision.fermat-decision-card.4",
-          "source_refs": [
-            "mecha-editorial"
-          ],
-          "type": "prose"
         }
       ]
     },
@@ -7267,21 +7209,6 @@
       "copy_key": "career.block.profile",
       "id": "profile",
       "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.definition-block",
-          "data": {
-            "paragraphs": [
-              "O*NET 17-2199.05 的任務包括設計和測試自動化或工業控制系統。大陸崗位可按職責對照自動控制工程技術人員（2-02-07-07）、智慧製造工程技術人員（2-02-38-05）和裝置工程技術人員（2-02-07-04）。前兩類偏裝置或產線的設計與整合，裝置工程還看全壽命管理和維護；現場除錯可能出現在任一類。"
-            ]
-          },
-          "id": "mechatronics-engineers.profile.definition-block.1",
-          "source_refs": [
-            "onet-tasks",
-            "mecha-cn-class"
-          ],
-          "type": "prose"
-        },
         {
           "availability": "available",
           "copy_key": "career.item.responsibilities-block",
@@ -7346,7 +7273,7 @@
           "copy_key": "career.item.work-context-block",
           "data": {
             "paragraphs": [
-              "O*NET 受访者中约 87% 每天在温度等条件受控的室内工作，约 58% 通常每周超过 40 小时。样机、现场联调和差旅频率须看实际岗位。"
+              "O*NET 受訪者中約 87% 每天在溫度等條件受控的室內工作，約 58% 通常每週超過 40 小時。樣機、現場聯調和差旅頻率須看實際職務。"
             ]
           },
           "id": "mechatronics-engineers.profile.work-context-block.6",
@@ -7361,7 +7288,7 @@
           "copy_key": "career.item.onet-structured-fields-block",
           "data": {
             "paragraphs": [
-              "O*NET 子職業 17-2199.05 用於職責、興趣與教育。2025 年美國去重招聘公告中，Python 22%、SolidWorks 17%、MATLAB 17%、C++ 16%；這是提及率。PLC 軟體見職業技能清單，招聘表未列它的佔比。工資和就業另用上位職業組 17-2199。"
+              "O*NET 子職業 17-2199.05 用於職責、興趣與教育。2025 年美國去重招募公告中，Python 22%、SolidWorks 17%、MATLAB 17%、C++ 16%；這是提及率。PLC 軟體見職業技能清單，招募表未列它的佔比。工資和就業另用上位職業組 17-2199。"
             ]
           },
           "id": "mechatronics-engineers.profile.onet-structured-fields-block.7",
@@ -7405,7 +7332,7 @@
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "同一条产线的交付不同：机械看机构与图纸，电气看设备和原理图，机器人看机器人应用及测试，机电集成看跨接口的验证记录。机电技术人员也会操作、测试和维护设备；问清所申请岗位由谁提出方案、谁执行和谁复核。"
+              "同一條產線的交付不同：機械看機構與圖面，電氣看設備和原理圖，機器人看機器人應用及測試，機電集成看跨接口的驗證記錄。機電技術人員也會操作、測試和維護設備；問清所申請職務由誰提出方案、誰執行和誰複覈。"
             ]
           },
           "id": "mechatronics-engineers.profile.definition-block.10",
@@ -7413,8 +7340,7 @@
             "onet-tasks",
             "mecha-us-tech",
             "mecha-us-robot",
-            "mecha-us-elec",
-            "mecha-cn-class"
+            "mecha-us-elec"
           ],
           "type": "prose",
           "visibility": "internal"
@@ -7475,7 +7401,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "機械工程師研究、設計、開發或測試機械與熱系統及裝置；機電一體化工程師更側重機械、電氣、感測與控制整合。兩者可以有交集，簽署責任由實際崗位與適用規則確定。"
+              "機械工程師研究、設計、開發或測試機械與熱系統及裝置；機電一體化工程師更側重機械、電氣、感測與控制整合。兩者可以有交集，簽署責任由實際職務與適用規則確定。"
             ]
           },
           "id": "mechatronics-engineers.direction-comparison.adjacent-career-comparison-table.2",
@@ -7489,7 +7415,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "機械工程技術員協助工程師開發、測試機械裝置，記錄測試並處理現場技術問題；本職業更側重系統方案與控制整合。職責隨崗位而變，職稱不能直接授予籤核權。"
+              "機械工程技術員協助工程師開發、測試機械裝置，記錄測試並處理現場技術問題；本職業更側重系統方案與控制整合。職責隨職務而變，職稱不能直接授予籤核權。"
             ]
           },
           "id": "mechatronics-engineers.direction-comparison.adjacent-career-comparison-table.3",
@@ -7539,7 +7465,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "任務與 AI：機電一體化工程師的 AI 任務暴露不等於崗位替代，安全判斷、聯調結論與籤核仍需人工負責。"
+              "任務與 AI：機電一體化工程師的 AI 任務暴露不等於職務替代，安全判斷、聯調結論與籤核仍需人工負責。"
             ]
           },
           "id": "mechatronics-engineers.ai-impact.ai-impact-table.1",
@@ -7554,7 +7480,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "可用虛構資料試做整理異常日誌、草擬測試清單或找需求版本差異，再逐條核對原始記錄。現有來源沒有量化本職業的採用率、現場成效或崗位變化。控制程式和安全判斷由專案授權人員複核。"
+              "可用合成資料試做整理異常日誌、草擬測試清單或找需求版本差異，再逐條核對原始記錄。現有來源沒有量化本職業的採用率、現場成效或職務變化。控制程式和安全判斷由專案授權人員複核。"
             ]
           },
           "id": "mechatronics-engineers.ai-impact.ai-impact-table.2",
@@ -7569,7 +7495,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "證據方法：任務能力、組織採用與崗位結果是三類不同證據，需分別核對。"
+              "證據方法：任務能力、組織採用與職務結果是三類不同證據，需分別核對。"
             ]
           },
           "id": "mechatronics-engineers.ai-impact.ai-impact-table.3",
@@ -7651,80 +7577,11 @@
       ]
     },
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.china-salary",
       "id": "china-salary",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "中國大陸薪資邊界：本頁未取得與O*NET 17-2199.05精確對應的全國職業工資中位數。國家統計局製造業行業平均僅作寬口徑背景；不據美國行業分佈推定中國僱主結構。"
-            ]
-          },
-          "fact_refs": [
-            "cn-manufacturing-nonprivate-wage"
-          ],
-          "id": "mechatronics-engineers.china-salary.career-snapshot-primary-locale.1",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "2025 年製造業城鎮單位就業人員年平均工資：非私營 {{fact:cn-manufacturing-nonprivate-wage}}，私營 {{fact:cn-manufacturing-private-wage}}。全國城鎮非私營單位全行業合計為 {{fact:cn-national-nonprivate-wage}}。均不是機電工程師中位數或起薪。"
-            ]
-          },
-          "fact_refs": [
-            "cn-manufacturing-private-wage"
-          ],
-          "id": "mechatronics-engineers.china-salary.career-snapshot-primary-locale.2",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "類別邊界：人力資源社會保障部企業薪酬調查資訊按職業/崗位分類釋出，可用於查詢自動化與控制相關崗位薪酬，但本頁未取得與 O*NET 17-2199.05 精確對應的條目，不作為本職業全國中位數；具體以主管部門釋出為準。"
-            ]
-          },
-          "fact_refs": [
-            "cn-national-nonprivate-wage"
-          ],
-          "id": "mechatronics-engineers.china-salary.career-snapshot-primary-locale.3",
-          "source_refs": [
-            "mohrss-wage"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "證據不足：未取得中國大陸機電一體化工程師的全國職業工資中位數（2025 官方公開口徑）；本頁僅展示製造業行業代理並標明其為行業口徑，不使用代理數字或美國數字填補。"
-            ]
-          },
-          "fact_refs": [
-            "cn-manufacturing-private-wage"
-          ],
-          "id": "mechatronics-engineers.china-salary.career-snapshot-primary-locale.4",
-          "source_refs": [
-            "nbs-wages"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7766,7 +7623,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "工資統計位置：以上為美國組合口徑的統計分佈；分位不代表資歷或經驗等級，年均空缺含替換需求，不等於在招崗位數或個人錄用機率。"
+              "工資統計位置：以上為美國組合口徑的統計分佈；分位不代表資歷或經驗等級，年均空缺含替換需求，不等於在招職務數或個人錄用機率。"
             ]
           },
           "id": "mechatronics-engineers.us-salary.career-snapshot-secondary-locale.3",
@@ -7780,7 +7637,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "父職業工資分位、增長3.7%及年均空缺8,800分開；分位非資歷、空缺非淨增或當前在招。父職業不提供機電一體化工程師單列分佈，亦不跨中國外推。"
+              "臺灣數字以本頁勞動部職類薪資表為準。"
             ]
           },
           "id": "mechatronics-engineers.us-salary.career-snapshot-secondary-locale.4",
@@ -7970,7 +7827,6 @@
           "id": "mechatronics-engineers.risk.career-risk-cards.2",
           "source_refs": [
             "onet-context",
-            "mecha-cn-safety",
             "mecha-us-osha"
           ],
           "type": "prose"
@@ -7994,13 +7850,11 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "職稱或學歷不代替特種作業操作證和專案授權。區分現場觀察、設計、實際電氣安裝檢修除錯和放行。按目錄和崗位職責核實際行為。"
+              "核對交接紀錄的版本、責任與適用範圍。"
             ]
           },
           "id": "mechatronics-engineers.risk.career-risk-cards.4",
           "source_refs": [
-            "mecha-cn-special",
-            "mecha-cn-directory",
             "mecha-us-osha"
           ],
           "type": "prose"
@@ -8015,8 +7869,6 @@
           },
           "id": "mechatronics-engineers.risk.career-risk-cards.5",
           "source_refs": [
-            "mecha-cn-work-law",
-            "mecha-cn-safety",
             "mecha-us-osha"
           ],
           "type": "prose"
@@ -8029,67 +7881,6 @@
       "copy_key": "career.block.path",
       "id": "path",
       "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "讀兩份崗位公告時，先圈出第一年主要交付：整機方案與圖紙、現場除錯與交接，還是維護與故障記錄。設計也可能到現場；問清誰複核和出差頻率。"
-            ]
-          },
-          "id": "mechatronics-engineers.path.career-path-block.1",
-          "source_refs": [
-            "mecha-cn-design",
-            "mecha-cn-commission",
-            "mecha-cn-class"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "美國本子職業O*NET教育反饋66%本科、21%部分大學未獲學位、10%兩年制，為受訪需求反饋非崗位份額。JobZone4一般數年準備不當全部初級崗位期限；中國按目標崗位及具體電氣/工程行為規則核驗。"
-            ]
-          },
-          "id": "mechatronics-engineers.path.career-path-block.2",
-          "source_refs": [
-            "onet-education"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "無經驗作品：提交四組讀數的分類表，逐組引用決定結果的記錄，再附一組改動前後的對照。只用題面或自編資料。"
-            ]
-          },
-          "id": "mechatronics-engineers.path.career-path-block.3",
-          "source_refs": [
-            "mecha-editorial"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "面試可用虛構樣題說明如何查條件和改判。實際安裝、除錯或檢維修先核現場規程和授權；直接從事目錄所列特種作業，應依法培訓、考核、持證。緊急時停止自身作業或撤離，與裝置復運許可權分開。"
-            ]
-          },
-          "id": "mechatronics-engineers.path.career-path-block.4",
-          "source_refs": [
-            "mecha-cn-directory",
-            "mecha-cn-special",
-            "mecha-cn-work-law",
-            "mecha-us-osha"
-          ],
-          "type": "prose"
-        },
         {
           "availability": "available",
           "copy_key": "career.item.career-path-block",
@@ -8109,13 +7900,11 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "先分清課程或學位、崗位資格、單位授權與特種作業操作證。低壓電氣裝置的安裝、檢修或除錯可能落入現行目錄；按實際工作核證件範圍，不能按工程師頭銜決定。美國涉及裝置檢維修時另查 OSHA 規則的適用範圍。"
+              "依臺灣主管機關與任用單位核對實際工作範圍。"
             ]
           },
           "id": "mechatronics-engineers.path.career-path-block.6",
           "source_refs": [
-            "mecha-cn-directory",
-            "mecha-cn-special",
             "mecha-us-osha"
           ],
           "type": "prose"
@@ -8139,7 +7928,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "轉型路徑：轉型前列出可遷移能力（控制設計、聯調排故、安全驗證、專案協作）與必須補齊的機械、電氣、標準與安全知識，並按相鄰崗位的資格與責任逐項核對。"
+              "轉型路徑：轉型前列出可遷移能力（控制設計、聯調排故、安全驗證、專案協作）與必須補齊的機械、電氣、標準與安全知識，並按相鄰職務的資格與責任逐項核對。"
             ]
           },
           "id": "mechatronics-engineers.path.career-path-block.8",
@@ -8147,6 +7936,43 @@
             "onet-education"
           ],
           "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "entries": [
+              {
+                "id": "materials",
+                "values": [
+                  "題目資料",
+                  "機械圖為 B 版，介面表為 A 版。電子文件標明 B 版獲準，但驗收紀錄沒有更新。"
+                ]
+              },
+              {
+                "id": "task",
+                "values": [
+                  "任務",
+                  "標明衝突和需補的附件。只讀文件，不接設備。"
+                ]
+              }
+            ]
+          },
+          "id": "mechatronics-engineers.path.entry-work-sample-data.1",
+          "title": "紙面題｜介面版次核對",
+          "type": "cards"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "機械圖可讀 B 版；介面表與驗收未證明已同步。請電控及機構承辦共同複核 B 版對照，補齊驗收紀錄再交接。"
+            ]
+          },
+          "id": "mechatronics-engineers.path.entry-work-sample-data.2",
+          "title": "紙面樣答",
+          "type": "notice"
         }
       ]
     },
@@ -8176,7 +8002,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "就業崗位數、增長率、淨變化和年均空缺各有口徑，不能合併為個人就業機率。"
+              "就業職務數、增長率、淨變化和年均空缺各有口徑，不能合併為個人就業機率。"
             ]
           },
           "id": "mechatronics-engineers.market-signals.market-signal-card.2",
@@ -8190,7 +8016,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "招聘樣本只能說明取樣時間、地區和崗位組合中的需求，不是全國需求率。"
+              "招募樣本只能說明取樣時間、地區和職務組閤中的需求，不是全國需求率。"
             ]
           },
           "id": "mechatronics-engineers.market-signals.market-signal-card.3",
@@ -8204,7 +8030,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "AI 或技術研究說明任務可被輔助的範圍，不等同於組織採用、更不等同於淨崗位變化。"
+              "AI 或技術研究說明任務可被輔助的範圍，不等同於組織採用、更不等同於淨職務變化。"
             ]
           },
           "id": "mechatronics-engineers.market-signals.market-signal-card.4",
@@ -8242,7 +8068,7 @@
           "data": {
             "entries": [
               {
-                "answer": "O*NET 受訪者中約 87% 每天在溫度等條件受控的室內工作，約 58% 通常每週超過 40 小時。樣機、現場聯調和差旅頻率須看實際崗位。",
+                "answer": "O*NET 受訪者中約 87% 每天在溫度等條件受控的室內工作，約 58% 通常每週超過 40 小時。樣機、現場聯調和差旅頻率須看實際職務。",
                 "id": "mechatronics-engineers.faq.1",
                 "question": "日常工作和工時如何？",
                 "question_key": "career.faq.mechatronics-engineers.daily-work",
@@ -8251,7 +8077,7 @@
                 ]
               },
               {
-                "answer": "機電工程看跨機械、電氣和控制的整合與驗證；機器人工程看機器人應用，機電技術人員還可能操作、測試、維修裝置。交付物和誰複核比崗位名稱更有用。",
+                "answer": "機電工程看跨機械、電氣和控制的整合與驗證；機器人工程看機器人應用，機電技術人員還可能操作、測試、維修裝置。交付物和誰複核比職務名稱更有用。",
                 "id": "mechatronics-engineers.faq.2",
                 "question": "這個職業與相鄰職業如何區分？",
                 "question_key": "career.faq.mechatronics-engineers.role-comparison",
@@ -8270,12 +8096,11 @@
                   "onet-context",
                   "onet-details",
                   "mecha-editorial",
-                  "mecha-cn-work-law",
                   "mecha-us-osha"
                 ]
               },
               {
-                "answer": "可用虛構資料試做異常日誌整理、測試清單草擬和版本對照，再用原始資料逐條核。ILO 研究是潛在任務暴露，不能量化本職業採用、現場可靠性或替代。",
+                "answer": "可用合成資料試做異常日誌整理、測試清單草擬和版本對照，再用原始資料逐條核。ILO 研究是潛在任務暴露，不能量化本職業採用、現場可靠性或替代。",
                 "id": "mechatronics-engineers.faq.4",
                 "question": "AI 會如何影響這個職業？",
                 "question_key": "career.faq.mechatronics-engineers.ai-impact",
@@ -8285,7 +8110,7 @@
                 ]
               },
               {
-                "answer": "需求衝突、安全功能與風險判斷、聯調結論和故障處置應由有相應職責與授權的人員複核；是否需要特定簽署資格須按所在地規定與崗位授權確認，不能從職業名稱推定。",
+                "answer": "需求衝突、安全功能與風險判斷、聯調結論和故障處置應由有相應職責與授權的人員複核；是否需要特定簽署資格須按所在地規定與職務授權確認，不能從職業名稱推定。",
                 "id": "mechatronics-engineers.faq.5",
                 "question": "哪些判斷必須由人負責？",
                 "question_key": "career.faq.mechatronics-engineers.human-control",
@@ -8295,34 +8120,32 @@
                 ]
               },
               {
-                "answer": "國家統計局 2025 年製造業城鎮單位年均工資：非私營 113,594 元，私營 76,055 元。129,441 元是城鎮非私營單位全行業平均。本頁未核到大陸機電工程師全國中位數。",
+                "answer": "表 3 工業及服務業月均 63,098 元、全年均 108.5 萬元；表 5 機械設備製造業月均 53,140 元、全年均 78.2 萬元。按公表職類比較，月欄、年欄是不同期間。",
                 "id": "mechatronics-engineers.faq.6",
-                "question": "中國大陸薪資證據是什麼？",
+                "question": "臺灣職類薪資調查列了哪些數字？",
                 "question_key": "career.faq.mechatronics-engineers.china-pay",
                 "source_refs": [
-                  "nbs-wages"
+                  "tw-b1-pay-3",
+                  "tw-b1-pay-5"
                 ]
               },
               {
-                "answer": "BLS 2025 年組合口徑工資資料：中位 122,930 美元/年（59.10 美元/小時），10 分位 66,810、25 分位 90,970、75 分位 158,090、90 分位 189,950 美元/年；為 Engineers, All Other（17-2199）組合口徑，非單列本職業，分位不含個人到手收入。",
+                "answer": "用同縣市、相近職級和工時比固定給付，另外確認輪值與年終。",
                 "id": "mechatronics-engineers.faq.7",
-                "question": "美國薪資證據是什麼？",
+                "question": "比較錄取待遇時先核對什麼？",
                 "question_key": "career.faq.mechatronics-engineers.us-pay",
                 "source_refs": [
-                  "onet-wages"
+                  "tw-b1-pay-3",
+                  "tw-b1-pay-5"
                 ]
               },
               {
-                "answer": "O*NET 的美國受訪教育要求以本科回答最多，Job Zone 4 描述一般準備。大陸兩份崗位樣本列相關本科，但崗位學歷、現場授權和適用特種作業證要分別核。",
+                "answer": "僱主的整合、測試及驗收授權依職缺。依法以技師身分受託或簽署時，另核執業執照、科別及登記範圍。",
                 "id": "mechatronics-engineers.faq.8",
-                "question": "入行和訓練路徑是什麼？",
+                "question": "臺灣入行與執業資格如何核對？",
                 "question_key": "career.faq.mechatronics-engineers.education-path",
                 "source_refs": [
-                  "onet-education",
-                  "onet-jobzone",
-                  "mecha-cn-design",
-                  "mecha-cn-commission",
-                  "mecha-cn-special"
+                  "tw-b1-law"
                 ]
               },
               {
@@ -8331,13 +8154,11 @@
                 "question": "主要風險和控制邊界是什麼？",
                 "question_key": "career.faq.mechatronics-engineers.risk-boundary",
                 "source_refs": [
-                  "mecha-cn-work-law",
-                  "mecha-cn-safety",
                   "mecha-us-osha"
                 ]
               },
               {
-                "answer": "美國 BLS 上位職業組 17-2199 的崗位數預計由 2025 年 166,700 增至 2035 年 173,000，增長 3.7%；官方淨增 6,200，各列獨立舍入。年均約 8,800 個空缺含替補，不能當成當前在招或機電工程師單列需求。",
+                "answer": "美國 BLS 上位職業組 17-2199 的職務數預計由 2025 年 166,700 增至 2035 年 173,000，增長 3.7%；官方淨增 6,200，各列獨立舍入。年均約 8,800 個空缺含替補，不能當成當前在招或機電工程師單列需求。",
                 "id": "mechatronics-engineers.faq.10",
                 "question": "市場訊號應如何理解？",
                 "question_key": "career.faq.mechatronics-engineers.outlook-transition",
@@ -8347,7 +8168,7 @@
                 ]
               },
               {
-                "answer": "先遮住答案，給四組虛構讀數分類，寫明哪條記錄決定結果。復盤後再核實際崗位、學習要求和現場授權。紙面題不能證明實機操作或安全籤核能力。",
+                "answer": "先遮住答案，給四組合成讀數分類，寫明哪條記錄決定結果。復盤後再核實際職務、學習要求和現場授權。紙面題不能證明實機操作或安全籤核能力。",
                 "id": "mechatronics-engineers.faq.11",
                 "question": "這個職業值得進一步試驗嗎？",
                 "question_key": "career.faq.mechatronics-engineers.career-worth",
@@ -8356,9 +8177,9 @@
                 ]
               },
               {
-                "answer": "中國、美國與具體機構口徑的證據分別陳述：工資、就業、資格/資質、標準與 AI 結論不得跨範圍拼接；本頁美國統計為 Engineers, All Other（17-2199）組合口徑，不替代單列本職業或相鄰崗位。；機電一體化涉及工程與安全標準及執業要求，本頁提供職業判斷與研究演練資訊，不替代所在地法律、僱主要求、安全標準或其他專業意見。；任何「證據不足」只表示在有界檢索後未建立安全對應的資料，不使用代理或記憶偽造數字。",
+                "answer": "標明資料由誰提供、哪些欄位待查，以及下次何時由誰確認。",
                 "id": "mechatronics-engineers.faq.12",
-                "question": "頁面使用邊界是什麼？",
+                "question": "交接時怎樣標記未完成事項？",
                 "question_key": "career.faq.mechatronics-engineers.boundary"
               }
             ]
@@ -8371,7 +8192,7 @@
           "copy_key": "career.item.boundary-notice",
           "data": {
             "entries": [
-              "中國、美國與具體機構口徑的證據分別陳述：工資、就業、資格/資質、標準與 AI 結論不得跨範圍拼接；本頁美國統計為 Engineers, All Other（17-2199）組合口徑，不替代單列本職業或相鄰崗位。",
+              "臺灣數字以本頁勞動部職類薪資表為準。",
               "機電一體化涉及工程與安全標準及執業要求，本頁提供職業判斷與研究演練資訊，不替代所在地法律、僱主要求、安全標準或其他專業意見。",
               "任何「證據不足」只表示在有界檢索後未建立安全對應的資料，不使用代理或記憶偽造數字。"
             ]
@@ -8393,67 +8214,67 @@
           "data": {
             "entries": [
               {
-                "entity": "机电一体化工程师",
+                "entity": "機電一體化工程師",
                 "id": "mechatronics-engineers.navigation.1",
                 "relation": "career.section",
                 "url": "/zh/tests/holland-career-interest-test-riasec"
               },
               {
-                "entity": "机电一体化工程师",
+                "entity": "機電一體化工程師",
                 "id": "mechatronics-engineers.navigation.2",
                 "relation": "career.section",
                 "url": "#career-content-profile"
               },
               {
-                "entity": "机电一体化工程师",
+                "entity": "機電一體化工程師",
                 "id": "mechatronics-engineers.navigation.3",
                 "relation": "career.section",
                 "url": "#career-content-direction-comparison"
               },
               {
-                "entity": "机电一体化工程师",
+                "entity": "機電一體化工程師",
                 "id": "mechatronics-engineers.navigation.4",
                 "relation": "career.section",
                 "url": "#career-content-ai-impact"
               },
               {
-                "entity": "机电一体化工程师",
+                "entity": "機電一體化工程師",
                 "id": "mechatronics-engineers.navigation.5",
                 "relation": "career.section",
                 "url": "#career-content-china-salary"
               },
               {
-                "entity": "机电一体化工程师",
+                "entity": "機電一體化工程師",
                 "id": "mechatronics-engineers.navigation.6",
                 "relation": "career.section",
                 "url": "#career-content-us-salary"
               },
               {
-                "entity": "机电一体化工程师",
+                "entity": "機電一體化工程師",
                 "id": "mechatronics-engineers.navigation.7",
                 "relation": "career.section",
                 "url": "#career-content-fit"
               },
               {
-                "entity": "机电一体化工程师",
+                "entity": "機電一體化工程師",
                 "id": "mechatronics-engineers.navigation.8",
                 "relation": "career.section",
                 "url": "#career-content-risk"
               },
               {
-                "entity": "机电一体化工程师",
+                "entity": "機電一體化工程師",
                 "id": "mechatronics-engineers.navigation.9",
                 "relation": "career.section",
                 "url": "#career-content-path"
               },
               {
-                "entity": "机电一体化工程师",
+                "entity": "機電一體化工程師",
                 "id": "mechatronics-engineers.navigation.10",
                 "relation": "career.section",
                 "url": "#career-content-market-signals"
               },
               {
-                "entity": "机电一体化工程师",
+                "entity": "機電一體化工程師",
                 "id": "mechatronics-engineers.navigation.11",
                 "relation": "career.section",
                 "url": "#career-content-sources"
@@ -8479,14 +8300,14 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "官方職業描述、報告崗位名稱、興趣程式碼與 Job Zone。",
-                  "為美國職業口徑，不推定中國大陸對應關係。"
+                  "官方職業描述、報告職務名稱、興趣代碼與 Job Zone。",
+                  "核對交接紀錄的版本、責任與適用範圍。"
                 ],
                 "evidence_type": "official occupation summary",
                 "id": "onet-summary",
-                "limitation": "美國職業口徑；不推定中國大陸存在精確等價對映。",
+                "limitation": "核對交接紀錄的版本、責任與適用範圍。",
                 "market": "美國",
-                "name": "O*NET 17-2199.05 摘要（職業身份與描述）",
+                "name": "O*NET 17-2199.05 摘要（職業身分與描述）",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
                 "publisher": "O*NET OnLine, U.S. Department of Labor",
                 "scope": "exact",
@@ -8496,11 +8317,11 @@
                 "accessed_at": "2026-09-25",
                 "details": [
                   "研究、設計、開發與測試自動化與智慧系統控制的任務清單。",
-                  "任務樣本不代表每個崗位執行全部任務。"
+                  "任務樣本不代表每個職務執行全部任務。"
                 ],
                 "evidence_type": "official occupation task list",
                 "id": "onet-tasks",
-                "limitation": "任務樣本不代表每個崗位執行全部任務。",
+                "limitation": "任務樣本不代表每個職務執行全部任務。",
                 "market": "美國",
                 "name": "O*NET 17-2199.05 任務（Tasks）",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
@@ -8512,11 +8333,11 @@
                 "accessed_at": "2026-09-25",
                 "details": [
                   "室內環境、工時、溝通、精確性與團隊協作的比例分佈。",
-                  "美國工作情境不替代中國法律與僱主要求。"
+                  "核對交接紀錄的版本、責任與適用範圍。"
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "onet-context",
-                "limitation": "美國工作情境不替代中國法律與僱主要求。",
+                "limitation": "核對交接紀錄的版本、責任與適用範圍。",
                 "market": "美國",
                 "name": "O*NET 17-2199.05 工作情境（Work Context）",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
@@ -8527,7 +8348,7 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "教育、培訓與資質入口（通常要求四年制學士學位）。",
+                  "教育、培訓與資格入口（通常要求四年制學士學位）。",
                   "準備程度不是統一錄用門檻。"
                 ],
                 "evidence_type": "official occupation profile",
@@ -8575,7 +8396,7 @@
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "2025 年 166,700 個崗位，2035 年預計 173,000 個；年均空缺 8,800，含替補。"
+                  "2025 年 166,700 個職務，2035 年預計 173,000 個；年均空缺 8,800，含替補。"
                 ],
                 "evidence_type": "official employment projection",
                 "id": "onet-trends",
@@ -8606,11 +8427,11 @@
                 "accessed_at": "2026-09-25",
                 "details": [
                   "基本技能、可遷移技能、知識與能力清單。",
-                  "不等於統一錄用或考核標準。"
+                  "不等於統一錄用或考評標準。"
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "onet-details",
-                "limitation": "不等於統一錄用或考核標準。",
+                "limitation": "不等於統一錄用或考評標準。",
                 "market": "美國",
                 "name": "O*NET 17-2199.05 詳細檔案（技能與知識）",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
@@ -8619,42 +8440,10 @@
                 "url": "https://www.onetonline.org/link/details/17-2199.05"
               },
               {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "提供城鎮非私營與私營單位分行業門類年平均工資（含製造業）。",
-                  "行業平均不是職業中位數，且不含個體工商戶與自由職業者。"
-                ],
-                "evidence_type": "official industry wage statistics",
-                "id": "nbs-wages",
-                "limitation": "行業平均不是職業中位數，且不含個體工商戶與自由職業者。",
-                "market": "中國大陸全國口徑",
-                "name": "2025年城鎮單位就業人員年平均工資情況",
-                "period": "2025 年度工資；釋出 2026-05-15；查閱 2026-09-25",
-                "publisher": "國家統計局",
-                "scope": "industry_proxy",
-                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
-              },
-              {
-                "accessed_at": "2026-09-25",
-                "details": [
-                  "按職業/崗位分類釋出企業薪酬調查資訊。",
-                  "未取得與 O*NET 17-2199.05 精確對應的條目。"
-                ],
-                "evidence_type": "official wage survey entry",
-                "id": "mohrss-wage",
-                "limitation": "未取得與 O*NET 17-2199.05 精確對應的條目。",
-                "market": "中國大陸全國口徑",
-                "name": "企業薪酬調查資訊（2024年）",
-                "period": "2024 年度調查；釋出 2025-06-27；查閱 2026-09-25",
-                "publisher": "中華人民共和國人力資源和社會保障部",
-                "scope": "industry_proxy",
-                "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/laodongguanxi_/fwyd/202506/t20250627_544623.html"
-              },
-              {
                 "accessed_at": "2026-09-25",
                 "details": [
                   "按任務層面評估生成式 AI 的職業暴露。",
-                  "暴露指數不等於採用率、崗位結果或錄用機率。"
+                  "暴露指數不等於採用率、職務結果或錄用機率。"
                 ],
                 "evidence_type": "official research report",
                 "id": "ilo-genai",
@@ -8669,7 +8458,7 @@
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "未核實可靠的採用率、崗位影響或整項任務成效；不釋出分數。"
+                  "未核實可靠的採用率、職務影響或整項任務成效；不釋出分數。"
                 ],
                 "evidence_type": "editorial_design",
                 "id": "internal-rubric",
@@ -8700,7 +8489,7 @@
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "未核實可靠的採用率、崗位影響或整項任務成效；不釋出分數。"
+                  "未核實可靠的採用率、職務影響或整項任務成效；不釋出分數。"
                 ],
                 "evidence_type": "editorial_design",
                 "id": "source-fermatmind-ai-rubric",
@@ -8715,29 +8504,13 @@
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "自動控制 2-02-07-07、智慧製造 2-02-38-05、裝置工程 2-02-07-04。",
-                  "工業機器人系統操作員 6-31-07-03 涉及操作、程式設計和除錯；系統運維員 6-31-07-01 側重狀態監測、診斷和維護。"
-                ],
-                "evidence_type": "primary_source",
-                "id": "mecha-cn-class",
-                "limitation": "職責對照，不是中美職業編碼換算。",
-                "market": "中國大陸",
-                "name": "中國職業分類大典（2022年版）",
-                "period": "2022",
-                "publisher": "人力資源社會保障部等",
-                "scope": "exact",
-                "url": "https://rsj.xlgl.gov.cn/rsj/zwgk/gsgg/2025042911363847198/2025042911360419576.pdf"
-              },
-              {
-                "accessed_at": "2026-11-09",
-                "details": [
                   "電氣方案、原理圖、選型、PLC 和廠內及客戶現場樣機除錯；相關專業本科及以上。"
                 ],
                 "evidence_type": "primary_source",
                 "id": "mecha-cn-design",
                 "limitation": "只代表這份公告；當前可投狀態和實際收入未核。",
-                "market": "中國大陸",
-                "name": "晶盛機電電氣工程師崗位樣本",
+                "market": "其他市場",
+                "name": "晶盛機電電氣工程師職務樣本",
                 "period": "2026-11-05",
                 "publisher": "河北工業大學就業網／晶盛機電",
                 "scope": "exact",
@@ -8751,8 +8524,8 @@
                 "evidence_type": "primary_source",
                 "id": "mecha-cn-commission",
                 "limitation": "只代表這份公告；當前可投狀態和實際收入未核。",
-                "market": "中國大陸",
-                "name": "海目星深圳鋰電 PLC 崗位樣本",
+                "market": "其他市場",
+                "name": "海目星深圳鋰電 PLC 職務樣本",
                 "period": "2026-09-19",
                 "publisher": "五邑大學就業網／海目星",
                 "scope": "exact",
@@ -8761,71 +8534,11 @@
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "防護裝置核查與檢維修能量隔離、掛牌上鎖。"
-                ],
-                "evidence_type": "primary_source",
-                "id": "mecha-cn-safety",
-                "limitation": "工貿現場背景，不提供裝置操作規程。",
-                "market": "中國大陸",
-                "name": "應急管理部工貿企業安全生產提示",
-                "period": "2026-08-10",
-                "publisher": "應急管理部",
-                "scope": "exact",
-                "url": "https://www.mem.gov.cn/xw/yjglbgzdt/202608/t20260810_680113.shtml"
-              },
-              {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "第3、4條：按目錄判斷直接從事的特種作業，培訓考核和取證後上崗。"
-                ],
-                "evidence_type": "primary_source",
-                "id": "mecha-cn-special",
-                "limitation": "針對實際特種作業，不按工程師職稱判斷。",
-                "market": "中國大陸",
-                "name": "特種作業人員安全技術培訓考核管理規定（第19號令）",
-                "period": "2026-06-01",
-                "publisher": "應急管理部",
-                "scope": "exact",
-                "url": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/gz11/202512/t20251219_589223.shtml"
-              },
-              {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "目錄1.2涵蓋所列低壓電氣裝置的安裝、除錯、檢修等；目錄另列有效高壓證的適用安排。"
-                ],
-                "evidence_type": "primary_source",
-                "id": "mecha-cn-directory",
-                "limitation": "按目錄、專案及作業行為核對應證件。",
-                "market": "中國大陸",
-                "name": "特種作業目錄（2026年）",
-                "period": "2026-06-01",
-                "publisher": "應急管理部等",
-                "scope": "exact",
-                "url": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202605/t20260526_604988.shtml"
-              },
-              {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "第28–30條涉培訓及特種作業，第55條涉緊急情況下停止作業或撤離。"
-                ],
-                "evidence_type": "primary_source",
-                "id": "mecha-cn-work-law",
-                "limitation": "個人緊急避險與裝置復運、專案放行分別判斷。",
-                "market": "中國大陸",
-                "name": "中華人民共和國安全生產法",
-                "period": "2021",
-                "publisher": "應急管理部轉載",
-                "scope": "exact",
-                "url": "https://www.mem.gov.cn/fw/flfgbz/fg/202107/t20210716_416558.shtml"
-              },
-              {
-                "accessed_at": "2026-11-09",
-                "details": [
                   "適用裝置檢維修中意外啟動或釋放儲能的危險，區分授權人員和受影響人員。"
                 ],
                 "evidence_type": "primary_source",
                 "id": "mecha-us-osha",
-                "limitation": "核適用範圍及例外；不是大陸法規。",
+                "limitation": "依臺灣主管機關與任用單位核對實際工作範圍。",
                 "market": "美國",
                 "name": "美國 OSHA 危險能量控制規則",
                 "period": "29 CFR 1910.147",
@@ -8881,13 +8594,13 @@
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "美國去重招聘公告：Python 22%、SolidWorks 17%、MATLAB 17%、C++ 16%；目錄未列 PLC 招聘佔比。"
+                  "美國去重招募公告：Python 22%、SolidWorks 17%、MATLAB 17%、C++ 16%；目錄未列 PLC 招募佔比。"
                 ],
                 "evidence_type": "primary_source",
                 "id": "mecha-hot-tech",
-                "limitation": "招聘詞頻不是普及率、錄用門檻或實際使用時間。",
+                "limitation": "招募詞頻不是普及率、錄用門檻或實際使用時間。",
                 "market": "美國",
-                "name": "O*NET 機電工程招聘軟體技能",
+                "name": "O*NET 機電工程招募軟體技能",
                 "period": "2025",
                 "publisher": "O*NET / Lightcast",
                 "scope": "exact",
@@ -8902,11 +8615,39 @@
                 "id": "mecha-editorial",
                 "limitation": "僅紙面。",
                 "market": "不限地區",
-                "name": "FermatMind 虛構讀數練習",
+                "name": "FermatMind 合成讀數練習",
                 "period": "2026-11-09",
                 "publisher": "FermatMind",
                 "scope": "exact",
                 "url": "#career-visual-group-quick-decision"
+              },
+              {
+                "details": [
+                  "114 年 7 月平均經常性薪資；113 年全年平均薪資所得"
+                ],
+                "id": "tw-b1-pay-3",
+                "name": "勞動部職類別薪資調查表 3｜工業及服務業",
+                "url": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods"
+              },
+              {
+                "details": [
+                  "114 年 7 月平均經常性薪資；113 年全年平均薪資所得"
+                ],
+                "id": "tw-b1-pay-5",
+                "name": "勞動部職類別薪資調查表 5｜機械設備製造業",
+                "url": "https://statdb.mol.gov.tw/html/s3/svy14/1435005.ods"
+              },
+              {
+                "details": [],
+                "id": "tw-b1-class",
+                "name": "主計總處｜職業標準分類",
+                "url": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf"
+              },
+              {
+                "details": [],
+                "id": "tw-b1-law",
+                "name": "技師法",
+                "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0030022"
               }
             ]
           },
@@ -8946,7 +8687,7 @@
     ],
     "components": {
       "adjacent_career_comparison_table": {
-        "conclusion": "用同一條產線對照交付物和複核責任，再核招聘公告裡的第一年任務。 大陸大典裡，工業機器人系統操作員（6-31-07-03）也做操作、程式設計和除錯；運維員（6-31-07-01）更側重監測、診斷和維護記錄。系統整合設計可看介面定義、方案與整體驗證由誰負責。",
+        "conclusion": "核對交接紀錄的版本、責任與適用範圍。",
         "evidence_links": [
           {
             "href": {
@@ -9076,7 +8817,7 @@
             "职业方向": "機器人工程師"
           },
           {
-            "关键区别": "同樣接觸裝置和測試；工程崗位通常更看系統方案或介面驗證的責任。",
+            "关键区别": "同樣接觸裝置和測試；工程職務通常更看系統方案或介面驗證的責任。",
             "更适合什么选择": "更想操作、測量和排查，還是定義系統驗證方案？",
             "核心工作与产出": "裝置操作、測試和維護記錄；美國單獨統計為 17-3024。",
             "职业方向": "機電技術人員"
@@ -9196,7 +8937,7 @@
               "item": "mechatronics-engineers.source-register.published.1"
             },
             "研究对象": "生成式 AI 職業暴露（全球，任務層面）",
-            "结论": "按任務評估暴露，未測採用或崗位結果",
+            "结论": "按任務評估暴露，未測採用或職務結果",
             "链接": {
               "$source": "ilo-genai",
               "block": "source-register",
@@ -9225,7 +8966,7 @@
             }
           },
           {
-            "使用限制": "不等於統一錄用或考核標準。",
+            "使用限制": "不等於統一錄用或考評標準。",
             "来源": {
               "$source": "onet-details",
               "block": "source-register",
@@ -9256,17 +8997,17 @@
             "概念": "任務能力"
           },
           {
-            "含义": "未取得本職業生成式工具採用率、可靠性實測或崗位結果；隔離試用核許可權、版本和異常狀態。",
+            "含义": "未取得本職業生成式工具採用率、可靠性實測或職務結果；隔離試用核許可權、版本和異常狀態。",
             "概念": "採用條件"
           },
           {
-            "含义": "任務暴露不等於採用率或崗位裁撤時間表。",
-            "概念": "崗位結果"
+            "含义": "任務暴露不等於採用率或職務裁撤時間表。",
+            "概念": "職務結果"
           }
         ],
         "questions": [
           {
-            "回答": "現有資料只支援任務層面的暴露判斷，不能推導崗位裁撤時間表。",
+            "回答": "現有資料只支援任務層面的暴露判斷，不能推導職務裁撤時間表。",
             "来源": {
               "$source": "ilo-genai",
               "block": "source-register",
@@ -9302,7 +9043,7 @@
             "问题": "控制程式能自動生成嗎？"
           },
           {
-            "回答": "需區分任務暴露、組織採用與崗位結果三類證據。",
+            "回答": "需區分任務暴露、組織採用與職務結果三類證據。",
             "来源": {
               "$source": "onet-details",
               "block": "source-register",
@@ -9523,9 +9264,7 @@
         }
       ],
       "breadcrumb": {
-        "label": {
-          "$subject": "name"
-        },
+        "label": "機電整合工程師",
         "slug": {
           "$subject": "canonical_slug"
         }
@@ -9534,7 +9273,7 @@
         "body": [
           "編輯判斷：可在隔離紙面或模擬環境試驗AI輔助草擬、檢索和資料整理；原需求、程式行為和異常結果仍須人工核驗。ILO研究不提供本職業採用率，不能據此批准實機執行。"
         ],
-        "heading": "機電一體化工程師的工作物件與 AI 邊界"
+        "heading": "機電一體化工程師的工作對象與 AI 邊界"
       },
       "career_path_block": {
         "boundary": "三軌四階段為編輯成長示例，非自動晉升或統一資格；作品及七日紙面計劃不證明裝置執行能力、安全標準合格或工程授權。",
@@ -9556,204 +9295,35 @@
             "stage": "責任擴展"
           }
         ],
-        "direct_answer": {
-          "$join": [
-            {
-              "$item": "mechatronics-engineers.path.career-path-block.1",
-              "block": "path",
-              "copy_key": "career.item.career-path-block",
-              "type": "prose"
-            },
-            {
-              "$item": "mechatronics-engineers.path.career-path-block.2",
-              "block": "path",
-              "copy_key": "career.item.career-path-block",
-              "type": "prose"
-            },
-            {
-              "$item": "mechatronics-engineers.path.career-path-block.3",
-              "block": "path",
-              "copy_key": "career.item.career-path-block",
-              "type": "prose"
-            },
-            {
-              "$item": "mechatronics-engineers.path.career-path-block.4",
-              "block": "path",
-              "copy_key": "career.item.career-path-block",
-              "type": "prose"
-            }
-          ],
-          "separator": "\n"
-        },
+        "direct_answer": "先向用人單位確認入行職務的督導與核決範圍。",
+        "entry_heading": "入行練習和職務資格",
         "heading": "機電一體化工程師的入行與能力路徑",
         "locale_requirements": {
-          "credential_boundary": "相關學歷和崗位錄用不授予實機操作、持證特種作業或專案放行許可權。",
-          "jurisdiction": "美國本子職業受訪教育與JobZone組準備分開；中國按崗位和具體工程/現場行為核驗。",
-          "summary": "美國看本子職業教育反饋；大陸對照實際崗位、現場職責及現行作業目錄。"
+          "credential_boundary": "僱主的整合、測試及驗收授權依職缺。依法以技師身分受託或簽署時，另核執業執照、科別及登記範圍。",
+          "jurisdiction": "臺灣",
+          "summary": "依職缺與適用規章核對。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "id": "mechatronics-engineers.review.source.0",
-            "label": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "scope": "準備程度不是統一錄用門檻。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+            "id": "tw-b1-pay-3",
+            "label": "勞動部職類別薪資調查表 3｜工業及服務業"
           },
           {
-            "href": {
-              "$source": "onet-jobzone",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "id": "mechatronics-engineers.review.source.1",
-            "label": {
-              "$source": "onet-jobzone",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "scope": "準備程度不是統一錄用門檻。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435005.ods",
+            "id": "tw-b1-pay-5",
+            "label": "勞動部職類別薪資調查表 5｜機械設備製造業"
           },
           {
-            "href": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "id": "mechatronics-engineers.review.source.2",
-            "label": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "scope": "任務樣本不代表每個崗位執行全部任務。"
+            "href": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf",
+            "id": "tw-b1-class",
+            "label": "主計總處｜職業標準分類"
           },
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "id": "mechatronics-engineers.review.source.3",
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "scope": "美國職業口徑；不推定中國大陸存在精確等價對映。"
-          },
-          {
-            "href": {
-              "$source": "mecha-cn-design",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "id": "mecha.path.mecha-cn-design",
-            "label": {
-              "$source": "mecha-cn-design",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "scope": "按來源所在地區及具體崗位或作業使用。"
-          },
-          {
-            "href": {
-              "$source": "mecha-cn-commission",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "id": "mecha.path.mecha-cn-commission",
-            "label": {
-              "$source": "mecha-cn-commission",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "scope": "按來源所在地區及具體崗位或作業使用。"
-          },
-          {
-            "href": {
-              "$source": "mecha-cn-special",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "id": "mecha.path.mecha-cn-special",
-            "label": {
-              "$source": "mecha-cn-special",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "scope": "按來源所在地區及具體崗位或作業使用。"
-          },
-          {
-            "href": {
-              "$source": "mecha-cn-directory",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "id": "mecha.path.mecha-cn-directory",
-            "label": {
-              "$source": "mecha-cn-directory",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "scope": "按來源所在地區及具體崗位或作業使用。"
-          },
-          {
-            "href": {
-              "$source": "mecha-us-osha",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "id": "mecha.path.mecha-us-osha",
-            "label": {
-              "$source": "mecha-us-osha",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "scope": "按來源所在地區及具體崗位或作業使用。"
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0030022",
+            "id": "tw-b1-law",
+            "label": "技師法"
           }
         ],
         "tracks": [
@@ -9872,8 +9442,8 @@
               {
                 "credentials": "按具體法域和僱主規則核驗。",
                 "next_moves": "按僱主與法域取得籤核資格。",
-                "readiness_evidence": "出示評審與籤核准備記錄。",
-                "responsibility": "在授權範圍內支援評審與籤核准備。",
+                "readiness_evidence": "出示評審與籤審定備記錄。",
+                "responsibility": "在授權範圍內支援評審與籤審定備。",
                 "role": "工程籤核"
               }
             ],
@@ -10045,7 +9615,7 @@
         "heading": "機電一體化工程師的工作風險與邊界",
         "risks": [
           {
-            "affected_roles": "控制系統設計崗位",
+            "affected_roles": "控制系統設計職務",
             "consequence": "可能造成人身或裝置傷害。",
             "evidence_refs": [
               "mechatronics-engineers.review.source.0"
@@ -10061,7 +9631,7 @@
             "title": "安全功能遺漏"
           },
           {
-            "affected_roles": "系統聯調崗位",
+            "affected_roles": "系統聯調職務",
             "consequence": "可能造成誤動作與停機。",
             "evidence_refs": [
               "mechatronics-engineers.review.source.0",
@@ -10079,7 +9649,7 @@
             "title": "測試與現場不符"
           },
           {
-            "affected_roles": "感測與執行崗位",
+            "affected_roles": "感測與執行職務",
             "consequence": "可能導致測量或動作失準。",
             "evidence_refs": [
               "mechatronics-engineers.review.source.0"
@@ -10095,7 +9665,7 @@
             "title": "選型不匹配"
           },
           {
-            "affected_roles": "安全與籤核崗位",
+            "affected_roles": "安全與籤核職務",
             "consequence": "會改變安全與合規責任。",
             "evidence_refs": [
               "mechatronics-engineers.review.source.0",
@@ -10112,7 +9682,7 @@
             "title": "超出簽署授權"
           },
           {
-            "affected_roles": "故障診斷崗位",
+            "affected_roles": "故障診斷職務",
             "consequence": "可能造成重複故障或事故。",
             "evidence_refs": [
               "mechatronics-engineers.review.source.0",
@@ -10137,332 +9707,118 @@
             "title": "根因未確認"
           },
           {
-            "affected_roles": "工程與技術崗位",
+            "affected_roles": "工程與技術職務",
             "consequence": "可能導致標準與責任錯配。",
             "evidence_refs": [
               "mechatronics-engineers.review.source.3"
             ],
             "id": "risk-6",
-            "mitigation": "按 O*NET 範圍區分相鄰崗位。",
+            "mitigation": "按 O*NET 範圍區分相鄰職務。",
             "scenario": "把本職業與機械工程師、機械工程技師或工業工程師混為一談。",
-            "title": "合併崗位名稱誤用"
+            "title": "合併職務名稱誤用"
           }
         ],
         "schema_version": "career.work_risk.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "id": "mechatronics-engineers.review.source.0",
-            "label": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "scope": "任務樣本不代表每個崗位執行全部任務。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+            "id": "tw-b1-pay-3",
+            "label": "勞動部職類別薪資調查表 3｜工業及服務業"
           },
           {
-            "href": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "id": "mechatronics-engineers.review.source.1",
-            "label": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "scope": "美國工作情境不替代中國法律與僱主要求。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435005.ods",
+            "id": "tw-b1-pay-5",
+            "label": "勞動部職類別薪資調查表 5｜機械設備製造業"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "id": "mechatronics-engineers.review.source.2",
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "scope": "不等於統一錄用或考核標準。"
+            "href": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf",
+            "id": "tw-b1-class",
+            "label": "主計總處｜職業標準分類"
           },
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "id": "mechatronics-engineers.review.source.3",
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "scope": "美國職業口徑；不推定中國大陸存在精確等價對映。"
-          },
-          {
-            "href": {
-              "$source": "mecha-cn-safety",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "id": "mecha.risk.0",
-            "label": {
-              "$source": "mecha-cn-safety",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "scope": "按地區、現場任務及適用範圍。"
-          },
-          {
-            "href": {
-              "$source": "mecha-cn-directory",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "id": "mecha.risk.1",
-            "label": {
-              "$source": "mecha-cn-directory",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "scope": "按地區、現場任務及適用範圍。"
-          },
-          {
-            "href": {
-              "$source": "mecha-cn-work-law",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "id": "mecha.risk.2",
-            "label": {
-              "$source": "mecha-cn-work-law",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "scope": "按地區、現場任務及適用範圍。"
-          },
-          {
-            "href": {
-              "$source": "mecha-us-osha",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "id": "mecha.risk.3",
-            "label": {
-              "$source": "mecha-us-osha",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "scope": "按地區、現場任務及適用範圍。"
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0030022",
+            "id": "tw-b1-law",
+            "label": "技師法"
           }
         ]
       },
       "career_snapshot_primary_locale": {
+        "callout": "發表職類可能涵蓋多種工作；比較錄取待遇時另核職級與工時。",
         "salary": {
           "bls_table": [
             {
-              "指标": "中國大陸薪資口徑",
-              "数值": "製造業非私營 113,594 元/年（行業代理）",
-              "说明": "非本職業中位數。"
+              "fact_ref": "tw-pay-b1-3",
+              "指标": "表 3｜工業及服務業",
+              "数值": "每月 63,098 元；全年 108.5 萬元",
+              "说明": "機械工程師(含造船、輪機、鑄造)，月底全時受僱 48,684 人。"
             },
             {
-              "指标": "中國大陸薪資口徑",
-              "数值": "製造業私營 76,055 元/年（行業代理）",
-              "说明": "非本職業中位數。"
-            },
-            {
-              "指标": "中國大陸薪資口徑",
-              "数值": "全國城鎮非私營單位全行業年均 129,441 元",
-              "说明": "非本職業中位數。"
+              "fact_ref": "tw-pay-b1-5",
+              "指标": "表 5｜機械設備製造業",
+              "数值": "每月 53,140 元；全年 78.2 萬元",
+              "说明": "機械工程師(含造船、輪機、鑄造)，月底全時受僱 4,226 人。"
             }
           ],
-          "china_ai_row": {
-            "$item": "mechatronics-engineers.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "mechatronics-engineers.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
+          "china_ai_row": "公表未分列工具對待遇的影響。",
+          "china_class_row": "機械工程師(含造船、輪機、鑄造)",
           "china_edu_table": [
             {
-              "学历段": "本科",
-              "岗位方向": "機電與自動化崗位",
-              "说明": "美國O*NET常見準備資訊；中國具體錄用要求需查崗位公告。"
+              "学历段": "準備",
+              "岗位方向": "職務規範",
+              "说明": "先核對招募條件及應備文件。"
             },
             {
-              "学历段": "研究生",
-              "岗位方向": "控制或演算法研發探索",
-              "说明": "編輯建議：先核具體崗位公告，不宣稱統一學歷門檻。"
+              "学历段": "入門",
+              "岗位方向": "訓練",
+              "说明": "問清楚哪些工作有人督導。"
             },
             {
-              "学历段": "工程實踐",
-              "岗位方向": "系統整合與現場",
-              "说明": "用程式、聯調和驗證記錄證明能力；非學歷等級。"
+              "学历段": "在職",
+              "岗位方向": "交接",
+              "说明": "要能讀回操作紀錄與審定版本。"
             },
             {
-              "学历段": "培訓或認證",
-              "岗位方向": "控制相關訓練",
-              "说明": "是否必需須查所在地規則和僱主要求，不由本頁認定。"
+              "学历段": "進階",
+              "岗位方向": "複核",
+              "说明": "適用執業資格依案另行核對。"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "製造業",
-              "需求": "編輯選取的崗位檢索場景；未取得中國職業行業分佈。"
+              "行业": "全體工業及服務業",
+              "需求": "可看錶 3 的發表職類。"
             },
             {
-              "行业": "技術服務",
-              "需求": "可檢索系統整合崗位；不表示全國需求份額。"
+              "行业": "機械設備製造業",
+              "需求": "比對表 5 的對應職類。"
             },
             {
-              "行业": "其他組織",
-              "需求": "按具體公告核任務和責任；不推定政府行業佔比。"
+              "行业": "個別用人單位",
+              "需求": "另確認值勤、津貼與獎金條件。"
             }
           ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "mechatronics-engineers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "mechatronics-engineers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_name_row": {
-            "$item": "mechatronics-engineers.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "未取得本職業全國職業工資；本項不是起薪、到手收入或個人報價。",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "mechatronics-engineers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "mechatronics-engineers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "中國大陸口徑與美國、全球及具體單位分開，不能跨市場拼接。",
+          "china_intl": "美國調查方法另參考 BLS OEWS｜https://www.bls.gov/oes/",
+          "china_name_row": "臺灣薪資調查比較",
+          "china_open": "職缺條件向招募單位確認。",
+          "china_ref": "勞動部薪資原表｜https://statdb.mol.gov.tw/html/s3/svy14/i0000081435000.htm",
+          "china_salary_note": "月欄是 114 年 7 月平均經常性薪資，年欄是 113 年全年在職者平均所得，均為新臺幣。",
           "china_salary_table": [
             {
-              "城市/区间": "全國行業口徑",
-              "月薪参考": "見官方行業統計"
+              "城市/区间": "表 3｜工業及服務業",
+              "月薪参考": "63,098 元"
             },
             {
-              "城市/区间": "地區差異",
-              "月薪参考": "未取得本職業資料"
+              "城市/区间": "表 5｜機械設備製造業",
+              "月薪参考": "53,140 元"
             },
             {
-              "城市/区间": "單專案報價",
-              "月薪参考": "未取得本職業資料"
+              "城市/区间": "同地相近職級",
+              "月薪参考": "按書面待遇及每月固定津貼比較。"
             }
           ],
-          "china_soc_row": {
-            "$item": "mechatronics-engineers.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "mechatronics-engineers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "mechatronics-engineers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "ui": {
-            "ai_heading": "AI 與薪資判斷邊界",
-            "driver_heading": "影響因素",
-            "official_heading": "官方統計口徑",
-            "scenario_caption": "本情景僅用於說明口徑，不是個人報價。",
-            "scenario_heading": "情景化參考",
-            "scenario_interpretation_label": "解釋",
-            "scenario_role_label": "崗位範圍",
-            "scenario_value_label": "參考值"
-          },
-          "us_growth": "不适用本地口径",
-          "us_median": "不适用本地口径"
+          "china_soc_row": "依主計總處分類，使用實際工作內容核對。",
+          "us_growth": "美國就業預測見下方獨立資料。",
+          "us_median": "美國薪資統計與臺灣表列分開閱讀。"
         }
       },
       "career_snapshot_secondary_locale": {
@@ -10516,126 +9872,31 @@
           {
             "指标": "薪資 · 10 分位",
             "数值": "66,810 美元/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "mechatronics-engineers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "mechatronics-engineers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "統計來源見本區原表連結。"
           },
           {
             "指标": "薪資 · 25 分位",
             "数值": "90,970 美元/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "mechatronics-engineers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "mechatronics-engineers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "統計來源見本區原表連結。"
           },
           {
             "指标": "薪資 · 中位數",
             "数值": "122,930 美元/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "mechatronics-engineers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "mechatronics-engineers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "統計來源見本區原表連結。"
           },
           {
             "指标": "薪資 · 75 分位",
             "数值": "158,090 美元/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "mechatronics-engineers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "mechatronics-engineers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "統計來源見本區原表連結。"
           },
           {
             "指标": "薪資 · 90 分位",
             "数值": "189,950 美元/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "mechatronics-engineers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "mechatronics-engineers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "統計來源見本區原表連結。"
           },
           {
             "指标": "就業 · 規模",
-            "数值": "2025 年 166,700 個崗位；2035 年預計 173,000 個（17-2199 上位組）。",
+            "数值": "2025 年 166,700 個職務；2035 年預計 173,000 個（17-2199 上位組）。",
             "说明": {
               "$join": [
                 {
@@ -10757,7 +10018,7 @@
           }
         ],
         "factors_heading": "工資比較前需核對的條件",
-        "growth": "父职业增长3.7%（O*NET舍入4%，2025—2035）",
+        "growth": "父職業增長3.7%（O*NET舍入4%，2025—2035）",
         "heading": {
           "$item": "mechatronics-engineers.us-salary.career-snapshot-secondary-locale.1",
           "block": "us-salary",
@@ -10765,26 +10026,26 @@
           "type": "prose"
         },
         "industry_heading": "父職業行業分佈與工資缺口",
-        "industry_period": "当前O*NET行业页（17-2199父职业）；查阅2026-10-11",
+        "industry_period": "當前O*NET行業頁（17-2199父職業）；查閱2026-10-11",
         "industry_rows": [
           {
             "industry": "專業科學技術服務（26%）",
-            "median": "證據不足：未取得該父職業分行業工資",
+            "median": "資料範圍：未取得該父職業分行業工資",
             "note": "17-2199 上位組就業份額，未單列機電工程師。"
           },
           {
             "industry": "政府（25%）",
-            "median": "證據不足：未取得該父職業分行業工資",
+            "median": "資料範圍：未取得該父職業分行業工資",
             "note": "17-2199 上位組就業份額，未單列機電工程師。"
           },
           {
             "industry": "製造業（21%）",
-            "median": "證據不足：未取得該父職業分行業工資",
+            "median": "資料範圍：未取得該父職業分行業工資",
             "note": "17-2199 上位組就業份額，未單列機電工程師。"
           },
           {
             "industry": "其他行業（28%）",
-            "median": "證據不足：未取得該父職業分行業工資",
+            "median": "資料範圍：未取得該父職業分行業工資",
             "note": "O*NET 列示的上位組其他行業就業份額。"
           }
         ],
@@ -10808,9 +10069,9 @@
             "question": "能否跨市場比較？"
           }
         ],
-        "median": "122,930 美元/年（组合口径）",
+        "median": "122,930 美元/年（組合口徑）",
         "outlook_heading": "就業展望與職位空缺",
-        "outlook_period": "2025—2035（父职业）",
+        "outlook_period": "2025—2035（父職業）",
         "wage_column_labels": [
           "統計分位",
           "年薪（美元/年）",
@@ -10839,12 +10100,7 @@
           }
         ]
       },
-      "definition_block": {
-        "$item": "mechatronics-engineers.profile.definition-block.1",
-        "block": "profile",
-        "copy_key": "career.item.definition-block",
-        "type": "prose"
-      },
+      "definition_block": "機電整合工程師要把機械、電控和軟體接成一套可驗收的設備。先把介面規格、異常責任和回復條件寫入交接紀錄，設備版本改了，再請各端共同確認。",
       "faq_block": {
         "items": {
           "$item": "mechatronics-engineers.sources.faq.1",
@@ -10869,36 +10125,14 @@
         "title": "機電一體化工程師適合什麼樣的人？"
       },
       "fit_decision_checklist": {
-        "boundary": "只用紙面資料；發現衝突或缺值先記錄。練習幫助選擇學習方向，不能判斷錄用或證明現場操作能力。",
-        "how": {
-          "$join": [
-            {
-              "$item": "mechatronics-engineers.quick-decision.fermat-decision-card.3",
-              "block": "quick-decision",
-              "copy_key": "career.item.fit-decision-checklist",
-              "type": "prose"
-            },
-            {
-              "$item": "mechatronics-engineers.quick-decision.fermat-decision-card.4",
-              "block": "quick-decision",
-              "copy_key": "career.item.fit-decision-checklist",
-              "type": "prose"
-            }
-          ],
-          "separator": "\n"
-        },
-        "suit": "觀察自己是否願意逐條複核讀數、保留衝突，並讓別人能按你的記錄復算。"
+        "boundary": "若你只喜歡讓設備成功動一次，卻不願追異常與版本，先練習讀介面表、區分待覈條件，並寫清下一位接手人。",
+        "how": "先在入行區完成紙本題目，再比對樣答。",
+        "suit": "適合願意追查文件版本、核對證據和交接條件的人。"
       },
       "hero": {
-        "h1": {
-          "$subject": "name"
-        },
-        "quick_answer": {
-          "$subject": "summary"
-        },
-        "title": {
-          "$subject": "name"
-        }
+        "h1": "機電整合工程師",
+        "quick_answer": "從實際任務、書面交接和工作權限瞭解職務。",
+        "title": "機電整合工程師"
       },
       "market_signal_card": {
         "context_links": [
@@ -10952,25 +10186,25 @@
             "metric": "就業規模與變化",
             "occupation_scope": "展示口徑：Engineers, All Other（O*NET 17-2199 組合口徑）",
             "source_ref": "bls-projections-2025",
-            "value": "17-2199 上位組從 2025 年 166,700 個崗位預計到 2035 年 173,000；增長 3.7%，官方淨增 6,200，各列獨立舍入。 年均 8,800 個空缺（含替補）；2025 年薪中位數 122,930 美元，見美國工資卡。"
+            "value": "17-2199 上位組從 2025 年 166,700 個職務預計到 2035 年 173,000；增長 3.7%，官方淨增 6,200，各列獨立舍入。 年均 8,800 個空缺（含替補）；2025 年薪中位數 122,930 美元，見美國工資卡。"
           },
           {
-            "geography": "中國大陸",
+            "geography": "核對交接紀錄的版本、責任與適用範圍。",
             "horizon": "2026",
             "interpretation": "比較真實交付物與入行條件。",
             "limitation": "單崗公告；當前可投狀態未核。",
             "metric": "晶盛機電電氣工程師",
-            "occupation_scope": "具體崗位樣本",
+            "occupation_scope": "具體職務樣本",
             "source_ref": "mecha-cn-design",
             "value": "2026-11-05 浙江：電氣方案、原理圖、選型、PLC 和樣機除錯；相關專業本科及以上。"
           },
           {
-            "geography": "中國大陸",
+            "geography": "核對交接紀錄的版本、責任與適用範圍。",
             "horizon": "2026",
             "interpretation": "比較真實交付物與入行條件。",
             "limitation": "單崗公告；當前可投狀態未核。",
             "metric": "海目星深圳 2027 屆 PLC 工程師",
-            "occupation_scope": "具體崗位樣本",
+            "occupation_scope": "具體職務樣本",
             "source_ref": "mecha-cn-commission",
             "value": "2026-09-19 深圳：PLC 程式、現場聯調和故障記錄；相關專業本科及以上，接受專案出差。"
           }
@@ -10978,135 +10212,29 @@
         "schema_version": "career.outlook_transitions.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "id": "mechatronics-engineers.review.source.0",
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "scope": "組合口徑：為 Engineers, All Other（17-2199）資料，非單列本職業；含替換需求。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+            "id": "tw-b1-pay-3",
+            "label": "勞動部職類別薪資調查表 3｜工業及服務業"
           },
           {
-            "href": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "id": "mechatronics-engineers.review.source.1",
-            "label": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "scope": "組合口徑：為 Engineers, All Other（17-2199）資料，非單列 17-2199.05；分位不含個人到手收入。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435005.ods",
+            "id": "tw-b1-pay-5",
+            "label": "勞動部職類別薪資調查表 5｜機械設備製造業"
           },
           {
-            "href": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "id": "mechatronics-engineers.review.source.2",
-            "label": {
-              "$source": "onet-industry",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "scope": "美國 BLS 17-2199 Engineers, All Other 上位職業組；非單列 17-2199.05"
+            "href": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf",
+            "id": "tw-b1-class",
+            "label": "主計總處｜職業標準分類"
           },
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "id": "mechatronics-engineers.review.source.3",
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "scope": "美國職業口徑；不推定中國大陸存在精確等價對映。"
-          },
-          {
-            "href": {
-              "$source": "bls-projections-2025",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "id": "bls-projections-2025",
-            "label": {
-              "$source": "bls-projections-2025",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "scope": "父職業精確預測列，獨立舍入；非機電單列。"
-          },
-          {
-            "href": {
-              "$source": "mecha-cn-design",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "id": "mecha-cn-design",
-            "label": {
-              "$source": "mecha-cn-design",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "scope": "單崗樣本。"
-          },
-          {
-            "href": {
-              "$source": "mecha-cn-commission",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "id": "mecha-cn-commission",
-            "label": {
-              "$source": "mecha-cn-commission",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "scope": "單崗樣本。"
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0030022",
+            "id": "tw-b1-law",
+            "label": "技師法"
           }
         ],
         "transitions": [
           {
-            "capability_gaps": "需核目標崗位的機械分析、設計驗證和具體授權要求；不能靠本頁完成資格互認。",
+            "capability_gaps": "需核目標職務的機械分析、設計驗證和具體授權要求；不能靠本頁完成資格互認。",
             "shared_capabilities": "機械設計文件、建模、試驗與跨專業協作。",
             "target_href": "/zh/career/jobs/mechanical-engineers",
             "target_slug": "mechanical-engineers",
@@ -11114,7 +10242,7 @@
             "transition_distance": "需補證據"
           },
           {
-            "capability_gaps": "需核目標技術員崗位的裝配、儀器測試、記錄和受指導職責，不能假定轉崗即取得工程設計籤核權。",
+            "capability_gaps": "需核目標技術員職務的裝配、儀器測試、記錄和受指導職責，不能假定轉崗即取得工程設計籤核權。",
             "shared_capabilities": "機械裝配與測試基礎。",
             "target_href": "/zh/career/jobs/mechanical-engineering-technicians",
             "target_slug": "mechanical-engineering-technicians",
@@ -11138,8 +10266,8 @@
             "transition_distance": "需補證據"
           },
           {
-            "capability_gaps": "需補齊製圖規範、尺寸公差、圖紙版本管理及目標CAD交付要求。",
-            "shared_capabilities": "圖紙理解與建模。",
+            "capability_gaps": "需補齊製圖規範、尺寸公差、圖面版本管理及目標CAD交付要求。",
+            "shared_capabilities": "圖面理解與建模。",
             "target_href": "/zh/career/jobs/mechanical-drafters",
             "target_slug": "mechanical-drafters",
             "target_title": "機械製圖員",
@@ -11187,7 +10315,7 @@
             "evidence_level": "編輯自查；非本職業效度證據",
             "id": "riasec",
             "label": "RIASEC",
-            "question": "RIC 興趣程式碼對應哪些可觀察行為？",
+            "question": "RIC 興趣代碼對應哪些可觀察行為？",
             "signals": [
               "可觀察任務",
               "過程記錄"
@@ -11261,7 +10389,7 @@
             "watchout": "不能據此推導錄用、資格或表現。"
           },
           {
-            "answer": "記錄衝突的輸入、可能後果和需要確認的負責人，用事實請求澄清；紙面溝通練習不能替代臨床或標準化情緒測量。",
+            "answer": "記錄衝突的輸入、可能後果和需要確認的負責人，用事實請求澄清；紙面溝通練習不能替代臨牀或標準化情緒測量。",
             "cta_href": "/zh/tests/eq-test-emotional-intelligence-assessment",
             "cta_label": "檢視 EQ 測評",
             "evidence_level": "編輯自查；非本職業效度證據",
@@ -11326,7 +10454,7 @@
             "question": "你願意把需求轉成可核對的控制方案嗎？"
           },
           {
-            "answer": "用虛構控制任務核對。",
+            "answer": "用合成控制任務核對。",
             "question": "你能按安全標準設計與驗證嗎？"
           },
           {
@@ -11350,7 +10478,7 @@
             "question": "你的結論如何被複核與籤核？"
           },
           {
-            "answer": "用四組虛構讀數在紙上做分類表，逐組寫決定結果的記錄，再對照答案複核。",
+            "answer": "用四組合成讀數在紙上做分類表，逐組寫決定結果的記錄，再對照答案複核。",
             "question": "下一步如何試驗？"
           }
         ],
@@ -11392,72 +10520,24 @@
         ],
         "source_links": [
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "usage": "美國職業口徑；不推定中國大陸存在精確等價對映。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+            "id": "tw-b1-pay-3",
+            "label": "勞動部職類別薪資調查表 3｜工業及服務業"
           },
           {
-            "href": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "usage": "美國工作情境不替代中國法律與僱主要求。"
+            "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435005.ods",
+            "id": "tw-b1-pay-5",
+            "label": "勞動部職類別薪資調查表 5｜機械設備製造業"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "usage": "不等於統一錄用或考核標準。"
+            "href": "https://ws.dgbas.gov.tw/001/Upload/463/attachment/11196/90027/141413555071.pdf",
+            "id": "tw-b1-class",
+            "label": "主計總處｜職業標準分類"
           },
           {
-            "href": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "label": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechatronics-engineers.source-register.published.1"
-            },
-            "usage": "準備程度不是統一錄用門檻。"
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0030022",
+            "id": "tw-b1-law",
+            "label": "技師法"
           }
         ]
       },
@@ -11538,16 +10618,90 @@
             "item": "mechatronics-engineers.source-register.published.1"
           }
         },
-        "note": "O*NET 子職業資料用於職責、情境、興趣和教育；美國 2025 工資及 2025—2035 就業預測使用 17-2199 上位職業組。大陸行業工資見國家統計局；入行舉例來自兩份單崗公告。紙面題由費馬測試編寫。"
+        "note": "臺灣數字以本頁勞動部職類薪資表為準。"
       },
-      "work_context_block": "美國O*NET調查：87%每日在受控室內工作，90%每日使用電子郵件、81%每日面對面討論，58%通常每週超過40小時；63%認為準確性極其重要，59%認為團隊協作極其重要。現場聯調可能涉及裝置，具體環境和工時須核崗位；這些比例不能直接外推中國。"
+      "work_context_block": "臺灣職務用語和工作情境：機電整合、機械手臂、PLC、感測器、介面規格、I/O、驗收紀錄、電機技師。機械工程師是薪資發表羣組，涵蓋多種機械職務。比較機電整合待遇時分開核對駐廠、出差和驗收責任。"
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
+      "interface.ai_impact.actions.heading": "不同族羣應該如何應對？",
+      "interface.ai_impact.differences.change_label": "AI 主要改變",
+      "interface.ai_impact.differences.heading": "不同工作方向受到的影響為什麼不同？",
+      "interface.ai_impact.differences.human_responsibility_label": "仍由人負責",
+      "interface.ai_impact.evidence.conclusion_label": "主要結論",
+      "interface.ai_impact.evidence.heading": "為什麼就業證據會得出不同結論？",
+      "interface.ai_impact.evidence.limitation_label": "使用限制",
+      "interface.ai_impact.evidence.source_link_label": "檢視來源 ↗",
+      "interface.ai_impact.evidence.study_scope_label": "研究對象",
+      "interface.ai_impact.heading": "AI 對職業的影響",
+      "interface.ai_impact.method_cards_label": "AI 影響判斷層次",
+      "interface.ai_impact.questions.heading": "關於 AI 與職業發展的常見問題",
+      "interface.ai_impact.questions.source_label": "來源：",
+      "interface.ai_impact.questions.source_link_label": "原始資料 ↗",
+      "interface.ai_impact.responsibility.heading": "AI 進入專業流程後，責任鏈不能斷",
+      "interface.ai_impact.risks.control_label": "控制方式：",
+      "interface.ai_impact.risks.heading": "使用 AI 的專業風險",
+      "interface.ai_impact.sources.heading": "權威來源與使用邊界",
+      "interface.ai_impact.tasks.caption": "職業任務受到人工智慧影響的比較",
+      "interface.ai_impact.tasks.change_header": "當前變化",
+      "interface.ai_impact.tasks.direction_header": "工作方向",
+      "interface.ai_impact.tasks.heading": "任務影響矩陣",
+      "interface.ai_impact.tasks.human_control_header": "人的控制點",
+      "interface.ai_impact.tasks.task_header": "任務",
+      "interface.china_salary.section_label": "臺灣數字以本頁勞動部職類薪資表為準。",
+      "interface.china_salary.sources_label": "臺灣數字以本頁勞動部職類薪資表為準。",
+      "interface.direction_comparison.conclusion_heading": "怎麼選",
+      "interface.direction_comparison.evidence_label": "職業方向比較依據",
+      "interface.direction_comparison.table.caption": "職業方向、工作產出與選擇條件比較",
+      "interface.direction_comparison.table.choice_header": "更適合什麼選擇",
+      "interface.direction_comparison.table.direction_header": "職業方向",
+      "interface.direction_comparison.table.distinction_header": "關鍵區別",
+      "interface.direction_comparison.table.work_output_header": "核心工作與產出",
+      "interface.fit.assessment_misuse_label": "別這樣用：",
+      "interface.fit.assessments_heading": "不要用一個測試替你決定職業",
+      "interface.fit.direction_caution_label": "注意：",
+      "interface.fit.direction_match_label": "更匹配：",
       "interface.fit.directions_heading": "你更可能適合哪類機電工作任務？",
-      "interface.fit.interest_code_heading": "怎樣理解 RIC"
+      "interface.fit.interest_baseline_label": "O*NET 職業興趣基線",
+      "interface.fit.interest_code_heading": "怎樣理解 RIC",
+      "interface.fit.interest_experience_heading": "這類工作的興趣體驗",
+      "interface.fit.questions_heading": "職業適配常見問題",
+      "interface.fit.related_career_label": "檢視相關職業：",
+      "interface.navigation.desktop_heading": "職業檔案",
+      "interface.navigation.mobile_heading": "目錄",
+      "interface.outlook.capability_gaps_label": "需補足",
+      "interface.outlook.detail_link_label": "檢視職業詳情",
+      "interface.outlook.evidence_heading": "三類資料，三種不同口徑",
+      "interface.outlook.evidence_limitation_label": "不能說明",
+      "interface.outlook.shared_capabilities_label": "可遷移",
+      "interface.outlook.transitions_heading": "現有能力可以遷移到哪裡？",
+      "interface.outlook.transitions_intro": "這些是能力鄰近關係，不代表自動晉升或無需補課。",
+      "interface.path.competence_ladder_heading": "能力階梯：晉升看什麼證據？",
+      "interface.path.credential_boundary_label": "資格邊界",
+      "interface.path.next_step_label": "下一步",
+      "interface.path.promotion_evidence_label": "晉升證據",
+      "interface.path.responsibilities_label": "典型職責",
+      "interface.profile.comparison.dimension_header": "維度",
+      "interface.profile.comparison.primary_header": "主要方向",
+      "interface.profile.comparison.secondary_header": "比較方向",
+      "interface.profile.responsibilities_heading": "核心工作",
+      "interface.quick_decision.caution_heading": "哪些情況應慎重考慮機電整合工程師？",
+      "interface.quick_decision.experiment_heading": "如何用紙筆試做評估自己是否適合？",
+      "interface.quick_decision.suit_heading": "哪些工作習慣有助於適應機電整合工程師？",
+      "interface.risk.affected_roles_label": "主要職務",
+      "interface.risk.consequence_label": "可能後果",
+      "interface.risk.evidence_label": "依據",
+      "interface.risk.mitigation_label": "降低風險",
+      "interface.risk.scenario_label": "典型場景",
+      "interface.sources.heading": "資料來源",
+      "interface.sources.limitation_label": "使用限制",
+      "interface.sources.original_source_link_label": "檢視原始資料",
+      "interface.us_salary.industry.industry_header": "行業",
+      "interface.us_salary.industry.interpretation_header": "怎麼理解",
+      "interface.us_salary.section_label": "美國薪資參考",
+      "interface.us_salary.sources_label": "美國薪資和就業資料來源"
     },
-    "locale": "zh-CN",
+    "locale": "zh-TW",
     "native_items": [
       {
         "block": "source-register",
@@ -11555,16 +10709,30 @@
         "id": "mechatronics-engineers.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "mechatronics-engineers.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "mechatronics-engineers.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/zh-TW/career/jobs/mechatronics-engineers",
     "section_titles": {
       "ai-impact": "AI 輔助與人工複核",
-      "china-salary": "中國大陸薪資",
+      "china-salary": "臺灣職類薪資",
       "direction-comparison": "相鄰職業比較",
       "fit": "任務練習與興趣探索",
       "market-signals": "市場訊號",
-      "navigation": "页面导航",
+      "navigation": "頁面導航",
       "path": "入行路徑",
       "profile": "職業定義與職責",
       "quick-decision": "快速判斷",
@@ -11577,24 +10745,24 @@
   "fact_register": {
     "facts": [
       {
-        "derivation": "O*NET 全国工资页展示的 BLS 2025 年组合口径工资数据中位数。",
+        "derivation": "O*NET 全國工資頁展示的 BLS 2025 年組合口徑工資資料中位數。",
         "display_value": "122,930 美元/年（約 59.10 美元/小時；組合口徑）",
         "fact_id": "us-wage-median",
-        "market": "美国（Engineers, All Other 组合口径）",
-        "measure": "2025 年年薪中位数（组合口径）",
-        "occupation_scope": "Engineers, All Other（O*NET 17-2199 组合口径，非单列 17-2199.05）",
-        "period": "2025 年工资数据；查阅 2026-09-25",
+        "market": "美國（Engineers, All Other 組合口徑）",
+        "measure": "2025 年年薪中位數（組合口徑）",
+        "occupation_scope": "Engineers, All Other（O*NET 17-2199 組合口徑，非單列 17-2199.05）",
+        "period": "2025 年工資資料；查閱 2026-09-25",
         "source_refs": [
           "onet-wages"
         ]
       },
       {
         "derivation": null,
-        "display_value": "166,700 個崗位",
+        "display_value": "166,700 個職務",
         "fact_id": "us-employment-2024",
-        "market": "美国（Engineers, All Other 组合口径）",
-        "measure": "2025 年就业岗位数",
-        "occupation_scope": "美国 BLS 17-2199 Engineers, All Other 上位职业组；非单列 17-2199.05",
+        "market": "美國（Engineers, All Other 組合口徑）",
+        "measure": "2025 年就業職務數",
+        "occupation_scope": "美國 BLS 17-2199 Engineers, All Other 上位職業組；非單列 17-2199.05",
         "period": "2025",
         "source_refs": [
           "bls-projections-2025",
@@ -11602,12 +10770,12 @@
         ]
       },
       {
-        "derivation": "BLS 原表为 3.7%；O*NET 显示取整 4%。",
+        "derivation": "BLS 原表爲 3.7%；O*NET 顯示取整 4%。",
         "display_value": "3.7%",
         "fact_id": "us-growth",
-        "market": "美国（Engineers, All Other 组合口径）",
-        "measure": "2025—2035 年预计就业增长",
-        "occupation_scope": "美国 BLS 17-2199 Engineers, All Other 上位职业组；非单列 17-2199.05",
+        "market": "美國（Engineers, All Other 組合口徑）",
+        "measure": "2025—2035 年預計就業增長",
+        "occupation_scope": "美國 BLS 17-2199 Engineers, All Other 上位職業組；非單列 17-2199.05",
         "period": "2025–2035",
         "source_refs": [
           "bls-projections-2025",
@@ -11615,12 +10783,12 @@
         ]
       },
       {
-        "derivation": "含转岗和退出职业造成的替补。",
+        "derivation": "含轉崗和退出職業造成的替補。",
         "display_value": "約 8,800 個/年",
         "fact_id": "us-openings",
-        "market": "美国（Engineers, All Other 组合口径）",
-        "measure": "2025—2035 年预计年均空缺",
-        "occupation_scope": "美国 BLS 17-2199 Engineers, All Other 上位职业组；非单列 17-2199.05",
+        "market": "美國（Engineers, All Other 組合口徑）",
+        "measure": "2025—2035 年預計年均空缺",
+        "occupation_scope": "美國 BLS 17-2199 Engineers, All Other 上位職業組；非單列 17-2199.05",
         "period": "2025–2035",
         "source_refs": [
           "bls-projections-2025",
@@ -11628,51 +10796,39 @@
         ]
       },
       {
-        "derivation": "国家统计局 2025 年分行业门类表。",
-        "display_value": "113,594 元/年",
-        "fact_id": "cn-manufacturing-nonprivate-wage",
-        "market": "中国大陆全国城镇单位口径（行业门类 制造业，非本职业）",
-        "measure": "制造业城镇非私营单位就业人员年平均工资",
-        "occupation_scope": "行业门类代理，非本职业中位数",
-        "period": "2025 年度工资；发布 2026-05-15；查阅 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": "国家统计局 2025 年分行业门类表。",
-        "display_value": "76,055 元/年",
-        "fact_id": "cn-manufacturing-private-wage",
-        "market": "中国大陆全国城镇单位口径（行业门类 制造业，非本职业）",
-        "measure": "制造业城镇私营单位就业人员年平均工资",
-        "occupation_scope": "行业门类代理，非本职业中位数",
-        "period": "2025 年度工资；发布 2026-05-15；查阅 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": "国家统计局 2025 年城镇非私营单位分行业门类合计。",
-        "display_value": "129,441 元/年",
-        "fact_id": "cn-national-nonprivate-wage",
-        "market": "中国大陆全国城镇单位口径（全国合计，非本职业）",
-        "measure": "全国城镇非私营单位就业人员年平均工资",
-        "occupation_scope": "全国合计代理，非本职业中位数",
-        "period": "2025 年度工资；发布 2026-05-15；查阅 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": "缺少可复核的岗位任务效果数据，原编辑估算已撤回。",
-        "display_value": "没有经核实的量化估计",
+        "derivation": "缺少可複覈的職務任務效果資料，原編輯估算已撤回。",
+        "display_value": "沒有經覈實的量化估計",
         "fact_id": "fermatmind-ai-impact-estimate",
-        "market": "不限定单一地区；依赖具体组织场景",
-        "measure": "机电任务 AI 证据状态",
-        "occupation_scope": "机电一体化工程师",
+        "market": "不限定單一地區；依賴具體組織場景",
+        "measure": "機電任務 AI 證據狀態",
+        "occupation_scope": "機電一體化工程師",
         "period": "2026-11-09",
         "source_refs": [
           "source-fermatmind-ai-rubric"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "每月 63,098 元；全年 108.5 萬元",
+        "fact_id": "tw-pay-b1-3",
+        "market": "臺灣",
+        "measure": "平均經常性薪資及平均全年薪資所得",
+        "occupation_scope": "機械工程師(含造船、輪機、鑄造)；工業及服務業",
+        "period": "114 年 7 月及 113 年全年",
+        "source_refs": [
+          "tw-b1-pay-3"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "每月 53,140 元；全年 78.2 萬元",
+        "fact_id": "tw-pay-b1-5",
+        "market": "臺灣",
+        "measure": "平均經常性薪資及平均全年薪資所得",
+        "occupation_scope": "機械工程師(含造船、輪機、鑄造)；機械設備製造業",
+        "period": "114 年 7 月及 113 年全年",
+        "source_refs": [
+          "tw-b1-pay-5"
         ]
       }
     ]
@@ -11685,9 +10841,9 @@
       "label": "AI證據狀態"
     },
     "badges": [
-      "自動化與控制系統",
-      "聯調與安全驗證",
-      "感測與執行機構整合"
+      "臺灣職務指南",
+      "勞動部職類別薪資",
+      "離線紙本練習"
     ],
     "metrics": [
       {
@@ -11706,7 +10862,7 @@
         "availability": "available",
         "fact_ref": "us-employment-2024",
         "key": "us_employment",
-        "label": "美國上位組崗位數（2025）"
+        "label": "美國上位組職務數（2025）"
       },
       {
         "availability": "available",
@@ -11718,7 +10874,7 @@
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "中國大陸薪資參考"
+        "label": "臺灣薪資見職類調查"
       }
     ]
   },
@@ -11726,17 +10882,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "機電一體化工程師做什麼？比較整機設計、現場聯調與裝置維護，檢視大陸崗位樣本和美國工資統計口徑，做一組不用真機的紙面練習。"
+      "text": "從機構設計、PLC 介面到設備驗收紀錄，瞭解臺灣機電整合工程師如何分工與交接。查勞動部職類薪資口徑，並用一張紙面介面表練習找出版次與責任差異。"
     },
     "title": {
       "availability": "available",
-      "text": "機電一體化工程師：工作內容、美國工資與入行 | 費馬測試"
+      "text": "臺灣機電整合工程師工作與薪資｜設備驗收與入行"
     }
   },
-  "source_content_sha256": "3a997c4977a13a3c1798919e60a43885feaddb4a19a0e0678ad389f45ace9686",
+  "source_content_sha256": "8ef8f91c593e8b7162fa82d7068f4fc6e190566290616b959c6bee8f1e5fc760",
   "subject": {
     "canonical_slug": "mechatronics-engineers",
-    "name": "機電一體化工程師",
-    "summary": "機電一體化工程師把機械部件、感測器、執行機構和控制邏輯整合成可測試的系統，交付介面說明、控制方案或驗證記錄。"
+    "name": "機電整合工程師",
+    "summary": "機電整合工程師要把機械、電控和軟體接成一套可驗收的設備。先把介面規格、異常責任和回復條件寫入交接紀錄，設備版本改了，再請各端共同確認。"
   }
 }
