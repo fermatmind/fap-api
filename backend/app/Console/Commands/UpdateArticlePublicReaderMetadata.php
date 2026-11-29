@@ -14,6 +14,7 @@ use App\Services\Cms\ArticlePublicListReadCache;
 use App\Services\Cms\ArticlePublishedProvenanceBinder;
 use App\Services\Cms\ArticleSeoGateRollout;
 use App\Services\Cms\ArticleSeoService;
+use App\Services\Cms\CmsEditorialReviewAttestationService;
 use App\Support\ArticleBrandByline;
 use App\Support\ArticleSourceTargetSnapshot;
 use App\Support\CanonicalTranslationPayloadHash as Hash;
@@ -37,7 +38,8 @@ final class UpdateArticlePublicReaderMetadata extends Command
         {--execute : Default is strictly read-only}
         {--admin-user-id= : Active operator with publish permission}
         {--deployed-sha= : Exact active production revision}
-        {--confirm= : Exact package bytes SHA-256 for execute}';
+        {--confirm= : Exact package bytes SHA-256 for execute}
+        {--article-15-visible-faq-body-sha256= : Reserved Article 15 exact reviewed published body for FAQ-only reconciliation}';
 
     protected $description = 'Merge bounded editorial byline, FAQ, cover alt, reading time and test entry metadata while preserving content, history, pointers and eligibility.';
 
@@ -92,10 +94,11 @@ final class UpdateArticlePublicReaderMetadata extends Command
                     throw new RuntimeException('operator_publish_permission_required');
                 }
             }
-            $operation = function () use ($p, $sha, $execute, $logger): array {
+            $reservedFaqHash = $this->option('article-15-visible-faq-body-sha256');
+            $operation = function () use ($p, $sha, $execute, $logger, $reservedFaqHash): array {
                 $query = Article::withoutGlobalScopes()->publiclyReadable()->whereKey((int) data_get($p, 'identity.id'))->whereNull('deleted_at');
                 $article = ($execute ? $query->lockForUpdate() : $query)->first();
-                if (! $article instanceof Article || (int) $article->org_id !== 0 || (int) $article->id === 15
+                if (! $article instanceof Article || (int) $article->org_id !== 0 || ((int) $article->id === 15 && $reservedFaqHash === null)
                     || $article->status !== 'published' || ! $article->is_public || ! $article->published_revision_id) {
                     throw new RuntimeException('ordinary_existing_public_article_required');
                 }
@@ -183,6 +186,9 @@ final class UpdateArticlePublicReaderMetadata extends Command
                         ->where('is_active', true)->where('is_public', true)->where('primary_slug', $value)->exists()) {
                         throw new RuntimeException('canonical_public_test_required');
                     }
+                }
+                if ($reservedFaqHash !== null) {
+                    $this->assertReservedVisibleFaq($article, $reservedFaqHash, $items, $fields, $oldMetadata, $newMetadata, $p['candidate']);
                 }
                 $provenancePlan = null;
                 if (array_key_exists('published_provenance', $p['candidate'] ?? [])) {
@@ -290,6 +296,51 @@ final class UpdateArticlePublicReaderMetadata extends Command
                     $guard->setUser($oldActor);
                 }
             }
+        }
+    }
+
+    private function assertReservedVisibleFaq(
+        Article $article, mixed $bodySha, array $items, array $fields,
+        array $oldMetadata, array $newMetadata, array $candidate,
+    ): void {
+        $revision = $article->publishedRevision;
+        if ((int) $article->id !== 15 || $article->slug !== 'how-personality-shapes-attitude-toward-ai'
+            || $article->locale !== 'zh-CN' || $article->working_revision_id !== $article->published_revision_id
+            || $fields !== [] || array_diff(array_keys($candidate), ['article_fields', 'schema_json']) !== []
+            || ! is_string($bodySha) || preg_match('/\A[a-f0-9]{64}\z/', $bodySha) !== 1
+            || $revision === null || $revision->revision_status !== 'published'
+            || $revision->article_id !== $article->id || $revision->locale !== $article->locale
+            || ! hash_equals(hash('sha256', (string) $revision->getRawOriginal('content_md')), $bodySha)
+            || ! app(CmsEditorialReviewAttestationService::class)->hasFormalArticleApproval($article, $revision)
+            || ($oldMetadata['answer_surface_policy'] ?? null) !== ($newMetadata['answer_surface_policy'] ?? null)
+            || ($oldMetadata['answer_surface_visibility'] ?? null) !== ($newMetadata['answer_surface_visibility'] ?? null)
+            || ($newMetadata['answer_surface_policy'] ?? null) !== 'editor_supplied'
+            || ! in_array($newMetadata['answer_surface_visibility'] ?? null, ['visible', 'public'], true)
+            || count($items) < 1 || count($items) > 6) {
+            throw new RuntimeException('article_fifteen_visible_faq_scope_invalid');
+        }
+
+        $body = str_replace(["\r\n", "\r"], "\n", (string) $revision->getRawOriginal('content_md'));
+        if (preg_match_all('/^## 常见问题[^\n]*\n([\s\S]*?)(?=^## |^:::|\z)/m', $body, $sections) !== 1) {
+            throw new RuntimeException('article_fifteen_visible_faq_section_invalid');
+        }
+        $parts = preg_split('/^### ([^\n]+)\n/m', $sections[1][0], -1, PREG_SPLIT_DELIM_CAPTURE);
+        if ($parts === false || trim((string) array_shift($parts)) !== '' || count($parts) !== count($items) * 2) {
+            throw new RuntimeException('article_fifteen_visible_faq_parity_failed');
+        }
+        $visible = [];
+        foreach (array_chunk($parts, 2) as [$question, $answer]) {
+            $question = trim($question);
+            $answer = preg_replace('/\s+/u', ' ', trim($answer)) ?? '';
+            if ($question === '' || $answer === '' || isset($visible[$question])) {
+                throw new RuntimeException('article_fifteen_visible_faq_parity_failed');
+            }
+            $visible[$question] = $answer;
+        }
+        $expected = array_map(static fn ($question, $answer): array => ['question' => $question, 'answer' => $answer],
+            array_keys($visible), array_values($visible));
+        if (! Hash::sameValue($expected, $items)) {
+            throw new RuntimeException('article_fifteen_visible_faq_parity_failed');
         }
     }
 

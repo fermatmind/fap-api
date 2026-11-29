@@ -368,6 +368,54 @@ final class UpdateArticlePublicReaderMetadataTest extends TestCase
         $this->assertSame($before, Updater::state($article->fresh()));
     }
 
+    public function test_reserved_article_accepts_only_faq_from_the_exact_reviewed_published_body(): void
+    {
+        $article = $this->article(15);
+        $slug = 'how-personality-shapes-attitude-toward-ai';
+        $body = "## 常见问题\n\n### 要读哪一项？\n\n只看正文明确说明的比较对象。\n\n:::references\n- Reference\n:::\n";
+        $article->forceFill(['slug' => $slug, 'locale' => 'zh-CN', 'source_locale' => 'zh-CN', 'content_md' => $body])->saveQuietly();
+        $revision = $article->publishedRevision;
+        $revision->forceFill(['locale' => 'zh-CN', 'source_locale' => 'zh-CN', 'content_md' => $body,
+            'revision_status' => 'published', 'published_at' => now()->subMinute()])->saveQuietly();
+        $schema = $article->seoMeta->schema_json;
+        $schema['editorial_package_v1'] += ['answer_surface_policy' => 'editor_supplied', 'answer_surface_visibility' => 'public',
+            'answer_surface_v1' => ['faq_items' => [['question' => '旧问题？', 'answer' => '旧回答。']]]];
+        $article->seoMeta->forceFill(['locale' => 'zh-CN', 'canonical_url' => 'https://fermatmind.com/zh/articles/'.$slug,
+            'schema_json' => $schema])->saveQuietly();
+        $article = $article->fresh();
+        $before = Updater::state($article);
+        $candidate = $schema;
+        $candidate['editorial_package_v1']['answer_surface_v1']['faq_items'] = [['question' => '要读哪一项？', 'answer' => '只看正文明确说明的比较对象。']];
+        $package = $this->package($article);
+        $package['candidate'] = ['schema_json' => $candidate, 'article_fields' => []];
+        $hash = hash('sha256', $body);
+        $this->assertSame(1, $this->runPackage($package, null, $hash));
+        $this->assertSame($before, Updater::state($article->fresh()));
+
+        $actor = $this->actor();
+        config(['review_governance.mode' => 'solo_owner', 'review_governance.solo_owner_admin_user_id' => $actor->id]);
+        app(CmsEditorialReviewAttestationService::class)->bindOrCreateApproved(null,
+            'cms_article_review', 'article:15:revision:'.$revision->id, [
+                ['surface_id' => 'article', 'record' => $article],
+                ['surface_id' => 'article_translation_revision', 'record' => $revision->fresh()],
+            ], $actor->id);
+        $this->assertSame(1, $this->runPackage($package, null, str_repeat('0', 64)));
+        $drift = $package;
+        $drift['candidate']['schema_json']['editorial_package_v1']['answer_surface_v1']['faq_items'][0]['answer'] = '额外说明。';
+        $this->assertSame(1, $this->runPackage($drift, null, $hash));
+        $this->assertSame('article_fifteen_visible_faq_parity_failed', json_decode(Artisan::output(), true)['error']);
+        $otherMetadata = $package;
+        $otherMetadata['candidate']['article_fields'] = ['cover_image_alt' => 'Unexpected edit'];
+        $this->assertSame(1, $this->runPackage($otherMetadata, null, $hash));
+        $this->assertSame(0, $this->runPackage($package, null, $hash), Artisan::output());
+        $this->assertSame($before, Updater::state($article->fresh()));
+        $this->assertSame(0, $this->runPackage($package, $actor, $hash), Artisan::output());
+        $after = Updater::state($article->fresh());
+        $this->assertSame($candidate, $article->fresh()->seoMeta->schema_json);
+        $this->assertSame($before['history'], $after['history']);
+        $this->assertSame($before['article']['published_revision_id'], $after['article']['published_revision_id']);
+    }
+
     public function test_audit_failure_rolls_back_both_metadata_models(): void
     {
         $article = $this->article();
@@ -695,7 +743,7 @@ final class UpdateArticlePublicReaderMetadataTest extends TestCase
         return $actor;
     }
 
-    private function runPackage(array $package, ?AdminUser $actor = null): int
+    private function runPackage(array $package, ?AdminUser $actor = null, ?string $visibleFaqBody = null): int
     {
         $file = tempnam(sys_get_temp_dir(), 'article-reader-');
         $raw = json_encode($package, JSON_THROW_ON_ERROR | JSON_UNESCAPED_UNICODE);
@@ -703,6 +751,7 @@ final class UpdateArticlePublicReaderMetadataTest extends TestCase
         $sha = hash('sha256', $raw);
         try {
             return Artisan::call('articles:update-public-reader-metadata', ['--file' => $file, '--sha256' => $sha,
+                ...($visibleFaqBody !== null ? ['--article-15-visible-faq-body-sha256' => $visibleFaqBody] : []),
                 ...($actor ? ['--execute' => true, '--admin-user-id' => $actor->id, '--confirm' => $sha] : [])]);
         } finally {
             unlink($file);
