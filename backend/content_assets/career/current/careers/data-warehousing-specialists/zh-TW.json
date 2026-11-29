@@ -29,12 +29,6 @@
       "fact:path-parent": {
         "status": "pending_mapping"
       },
-      "fact:posting-dws-beijing": {
-        "status": "pending_mapping"
-      },
-      "fact:posting-dws-yixun": {
-        "status": "pending_mapping"
-      },
       "fact:r5-current-market": {
         "status": "pending_mapping"
       },
@@ -93,6 +87,12 @@
         "status": "pending_mapping"
       },
       "item:data-warehousing-specialists.direction-comparison.adjacent-career-comparison-table.5": {
+        "status": "pending_mapping"
+      },
+      "item:data-warehousing-specialists.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:data-warehousing-specialists.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
       "item:data-warehousing-specialists.fit.riasec-fit-block.1": {
@@ -7287,7 +7287,7 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "邊界提醒：本頁所有圖示、練習與清單均為完全虛構的紙面材料，不構成資料訪問、生產變更或釋出授權；真實資料的取用範圍、變更與上線須按單位的資料治理與審批流程執行。"
+              "邊界提醒：本頁所有圖示、練習與清單均為完全為練習設計的紙面材料，不構成資料訪問、生產變更或公佈授權；真實資料的取用範圍、變更與上線須按單位的資料治理與審核流程執行。"
             ]
           },
           "id": "data-warehousing-specialists.quick-decision.fermat-decision-card.1",
@@ -7301,12 +7301,11 @@
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "判斷中心：能否在業務口徑、資料許可權、質量要求與交付時效同時存在的前提下，把需求澄清、模型與對映、可重跑載入、質量對賬與後設資料交付做成可複核、可復現並可交接的資料層。"
+              "判斷中心：能否在業務口徑、資料權限、質量要求與交付時效同時存在的前提下，把需求澄清、模型與對映、可重跑載入、質量對賬與後設資料交付做成可複查、可復現並可交接的資料層。"
             ]
           },
           "id": "data-warehousing-specialists.quick-decision.fermat-decision-card.2",
           "source_refs": [
-            "editorial-dws",
             "onet-dws"
           ],
           "type": "prose"
@@ -7316,12 +7315,11 @@
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "低風險驗證：自建一小份完全虛構的訂單與客戶資料，用這些資料完成一次「定義目標粒度—設計維度與事實—寫出接收、隔離與排除規則—計算並核對三類行數與原始記錄金額」練習，只判斷工作偏好；練習不接觸真實客戶資料、金鑰或生產連線，不等同崗位培訓合格或資料授權。"
+              "做完「追查資料來源與欄位」的小練習，想想你是否願意花時間釐清缺漏，再和同事確認。"
             ]
           },
           "id": "data-warehousing-specialists.quick-decision.fermat-decision-card.3",
           "source_refs": [
-            "editorial-dws",
             "onet-dws"
           ],
           "type": "prose"
@@ -7331,13 +7329,10 @@
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "適合先試：願意先澄清口徑與粒度再動手，能接受大量時間花在核對、對賬與可復現上，對細節與一致性有耐心，願意按資料許可權與變更流程作業，並能向業務使用者解釋欄位含義與資料限制。"
+              "適合先試：願意先澄清口徑與粒度再動手，能接受大量時間花在核對、對賬與可復現上，對細節與一致性有耐心，願意按資料權限與變更流程作業，並能向業務使用者解釋欄位含義與資料限制。"
             ]
           },
           "id": "data-warehousing-specialists.quick-decision.fermat-decision-card.4",
-          "source_refs": [
-            "editorial-dws"
-          ],
           "type": "prose"
         }
       ]
@@ -7353,12 +7348,13 @@
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "自身15-1243.01設計/建模/實施企業資料倉儲、程式配置與使用者支援，18任務均核心，包括過程模型、來源對映、結構質量、後設資料、測試與排障。粒度、維表/事實表、可重跑/隔離/對賬與血緣為編輯實踐建議，不宣稱全部都由O*NET逐字規定；工資/就業/行業明確15-1243父職業代理。"
+              "資料倉儲工程師設計、維護與監控資料整合及儲存流程，協助報表、分析及營運團隊使用一致的資料。資料庫權限及上線需按團隊規定。"
             ]
           },
           "id": "data-warehousing-specialists.profile.definition-block.1",
           "source_refs": [
-            "r5-onet-current"
+            "onet-dws",
+            "tw-local-occupation-evidence"
           ],
           "type": "prose"
         },
@@ -7367,12 +7363,13 @@
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "輸入：業務定義與目標口徑、源表模式與欄位樣本、主鍵與更新頻率、資料許可權與服務等級、下游查詢需求、歷史故障與資料質量問題清單。"
+              "輸入：業務定義與目標口徑、源表模式與欄位樣本、主鍵與更新頻率、資料權限與服務等級、下游查詢需求、歷史故障與資料質量問題清單。"
             ]
           },
           "id": "data-warehousing-specialists.profile.responsibilities-block.1",
           "source_refs": [
-            "r5-onet-current"
+            "onet-dws",
+            "tw-local-occupation-evidence"
           ],
           "type": "list"
         },
@@ -7386,7 +7383,8 @@
           },
           "id": "data-warehousing-specialists.profile.responsibilities-block.2",
           "source_refs": [
-            "r5-onet-current"
+            "onet-dws",
+            "tw-local-occupation-evidence"
           ],
           "type": "list"
         },
@@ -7395,12 +7393,13 @@
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "流程：澄清需求 → 確認資料與許可權 → 定粒度與模型 → 寫對映與轉換 → 載入與質量斷言 → 驗證與對賬 → 釋出後設資料 → 支援使用者與復盤；遇到口徑衝突、異常行或許可權不足時按流程暫停、隔離並升級。"
+              "流程：澄清需求 → 確認資料與權限 → 定粒度與模型 → 寫對映與轉換 → 載入與質量斷言 → 驗證與對賬 → 公佈後設資料 → 支援使用者與成效回顧；遇到口徑衝突、異常行或權限不足時按流程暫停、隔離並升級。"
             ]
           },
           "id": "data-warehousing-specialists.profile.responsibilities-block.3",
           "source_refs": [
-            "r5-onet-current"
+            "onet-dws",
+            "tw-local-occupation-evidence"
           ],
           "type": "list"
         },
@@ -7414,8 +7413,8 @@
           },
           "id": "data-warehousing-specialists.profile.work-context-block.1",
           "source_refs": [
-            "r5-editorial-dws",
-            "r5-onet-current"
+            "onet-dws",
+            "tw-local-occupation-evidence"
           ],
           "type": "prose"
         },
@@ -7424,12 +7423,13 @@
           "copy_key": "career.item.work-context-block",
           "data": {
             "paragraphs": [
-              "美國受訪96%每日可控室內/86%持續坐姿、100%每日郵件、55%每日面對面/50%每日電話、57%準確極其重要、52%協作非常重要、65%決策Somefreedom；48%時間壓力每月及以上但非每週、30%每週及以上但非每日。非遠端率、工時法律或釋出授權。"
+              "美國受訪96%每日可控室內/86%持續坐姿、100%每日郵件、55%每日面對面/50%每日電話、57%準確極其重要、52%協作非常重要、65%決策Somefreedom；48%時間壓力每月及以上但非每週、30%每週及以上但非每日。非遠端率、工時法律或公佈授權。"
             ]
           },
           "id": "data-warehousing-specialists.profile.work-context-block.2",
           "source_refs": [
-            "r5-onet-current"
+            "onet-dws",
+            "tw-local-occupation-evidence"
           ],
           "type": "prose"
         },
@@ -7438,15 +7438,14 @@
           "copy_key": "career.item.onet-structured-fields-block",
           "data": {
             "paragraphs": [
-              "自身O*NET JobZone4/SVP7至低於8，78%學士/4%高中/4%中等後證書是新僱員所需學歷意見，非員工構成。BLS父職業典型學士/少於5年相關經驗/無在崗訓練類別，非固定最低年資/無需訓練或中國法律。工資/就業/行業父代理與任務自身分開；2025美國招聘64項，Excel25/Office18/SQL16/PowerBI9/Python7/PowerPoint7/Outlook6/Tableau5/Access5%，非現場使用/熟練度/GenAI率；提及不能推平臺採購、業務用途或許可權。中國職業工資/真實在招缺口保留，NBS只實際行業背景。"
+              "把金融企業資料部門的計薪和輪班分開看。"
             ]
           },
           "id": "data-warehousing-specialists.profile.onet-structured-fields-block.1",
           "source_refs": [
             "r5-onet-current",
             "r5-bls-current",
-            "r5-hottech-current",
-            "r5-nbs-it"
+            "r5-hottech-current"
           ],
           "type": "prose"
         },
@@ -7455,12 +7454,13 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "核心產出是口徑一致、可重跑、可對賬的資料層：維度與事實結構、抽取轉換裝載實現、質量斷言與隔離記錄、後設資料與血緣；在口徑衝突或資料異常時，產出清楚的隔離、暫停與升級記錄。"
+              "投遞前確認職缺偏資料流維運、模型設計或跨平臺搬遷。面談可說明怎樣由來源表追到報表數字、辨認缺列及處理變更窗口。"
             ]
           },
           "id": "data-warehousing-specialists.profile.career-quick-answers-block.1",
           "source_refs": [
-            "r5-onet-current"
+            "onet-dws",
+            "tw-local-occupation-evidence"
           ],
           "type": "prose"
         },
@@ -7484,14 +7484,13 @@
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "按主要產出對照倉庫實施、資料庫執行/安全與系統設計，職責可交疊；DBA也可改結構/程式，不能稱從不資料層建模/載入，父職業也不是人人更高階。釋出/資料用途與籤批許可權按真實任命核，崗位名不賦管理權。"
+              "資料庫管理、資料模型與報表設計都可能和資料倉儲合作。先看職缺要求的是建置資料流、管理資料庫，還是支援報表分析。"
             ]
           },
           "id": "data-warehousing-specialists.profile.definition-block.2",
           "source_refs": [
-            "r5-onet-current",
-            "onet-dba",
-            "bls-dbarch-path"
+            "onet-dws",
+            "tw-local-occupation-evidence"
           ],
           "type": "prose"
         }
@@ -7512,25 +7511,25 @@
                 "entity": "資料庫管理員",
                 "id": "dws.related.1",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/database-administrators"
+                "url": "/zh-TW/career/jobs/database-administrators"
               },
               {
                 "entity": "資料庫架構師",
                 "id": "dws.related.2",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/database-architects"
+                "url": "/zh-TW/career/jobs/database-architects"
               },
               {
                 "entity": "資料科學家",
                 "id": "dws.related.3",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/data-scientists"
+                "url": "/zh-TW/career/jobs/data-scientists"
               },
               {
                 "entity": "商業智慧分析師",
                 "id": "dws.related.4",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/business-intelligence-analysts"
+                "url": "/zh-TW/career/jobs/business-intelligence-analysts"
               }
             ]
           },
@@ -7567,7 +7566,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "資料庫架構師（15-1243.00）負責更高層的資料庫體系與標準設計，確定資料如何在組織內組織、整合與演進；本頁工資與就業也正來自該父職業的代理口徑。"
+              "資料庫架構師（15-1243.00）負責更高層的資料庫體系與標準設計，確定資料如何在組織內組織、整合與演進；本頁薪資與就業也正來自該父職業的代理口徑。"
             ]
           },
           "id": "data-warehousing-specialists.direction-comparison.adjacent-career-comparison-table.3",
@@ -7644,14 +7643,13 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "已核自身任務與招聘詞，SQL/對映、測試/文件與排障草稿為編輯待驗證候選，未測提效/採用或裁員日期；模型生成不代業務規則/合法用途核查。NIST自願建議與PIPL適用義務分開，父預測不證明細類AI因果。 AI影響度 67% 為編輯估算。三項代表核心任務等權的模型影響指數，非實際工時佔比或失業機率。floor((75+75+50)/3+0.5)=67; fermatmind-ai-impact-v1; 2026-10-18. 三項任務、檔位和來源見本頁FermatMind方法來源記錄。"
+              "已核自身任務與徵才詞，SQL/對映、測試/文件與排障草稿為編輯待驗證候選，未測提效/採用或裁員日期；模型生成不代業務規則/合法用途查核。NIST自願建議與PIPL適用義務分開，父預測不證明細類AI因果。 AI影響度 67% 為編輯估算。三項代表核心任務等權的模型影響指數，非實際工時佔比或失業機率。floor((75+75+50)/3+0.5)=67; fermatmind-ai-impact-v1; 2026-10-18. 三項任務、檔位和來源見本頁FermatMind方法來源記錄。"
             ]
           },
           "id": "data-warehousing-specialists.ai-impact.ai-impact-table.2",
           "source_refs": [
             "r5-onet-current",
             "r5-hottech-current",
-            "r5-cn-pipl",
             "r5-nist-core",
             "r5-ilo-index"
           ],
@@ -7704,7 +7702,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "下一步：把上面三類任務變化與具體的資料倉儲實施場景逐項核對——哪些環節已經由生成型助手或平臺承擔，哪些仍需人的判斷與責任，以及誰對口徑、質量與釋出負責。"
+              "下一步：把上面三類任務變化與具體的資料倉儲實施場景逐項核對——哪些環節已經由生成型助手或平臺承擔，哪些仍需人的判斷與責任，以及誰對口徑、質量與公佈負責。"
             ]
           },
           "id": "data-warehousing-specialists.ai-impact.ai-impact-table.6",
@@ -7756,12 +7754,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "證據不足：本次核查的公開工資材料未提供資料倉儲專家（O*NET 15-1243.01 對應口徑）中國大陸全國精確職業工資分佈；不以行業門類平均工資或鄰近職業數值替代。"
+              "資料倉儲工程師的臺灣薪資與聘用"
             ]
           },
           "id": "data-warehousing-specialists.china-salary.career-snapshot-primary-locale.1",
           "source_refs": [
-            "r5-nbs-it"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet-dws"
           ],
           "type": "prose"
         },
@@ -7770,13 +7770,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "廣東億迅科技的校園招聘將數倉建設、ETL 和建模列入大數據開發工程師職責，公告列 9,000–13,000 元/月，要求計算機相關本科及以上。中國人民銀行官網另一份附件列北京資料倉儲研發工程師 1 名，要求碩士研究生及以上，涉及資料集市、ETL 和質量監控，未列工資。兩個歷史崗位不能代表全國工資或學歷門檻。"
+              "問延遲告警、補送資料與非上班時段支援方式。"
             ]
           },
           "id": "data-warehousing-specialists.china-salary.career-snapshot-primary-locale.2",
           "source_refs": [
-            "dws-yixun",
-            "dws-beijing"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet-dws"
           ],
           "type": "prose"
         },
@@ -7785,12 +7786,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "中文按實際資料倉儲/開發職責對照，未核中美分類一一對應；所讀NBS資訊科技2025非私營248752/私營128166元稅前年均，5人及以上法人，排除個體自由職業、非私營非僅國企，僅實際歸屬行業單位背景，不代本職業工資。"
+              "資料庫、資料整合、資料品質與維運能力依僱主實際系統。各系統權限另核。"
             ]
           },
           "id": "data-warehousing-specialists.china-salary.career-snapshot-primary-locale.3",
           "source_refs": [
-            "r5-nbs-it"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet-dws"
           ],
           "type": "prose"
         },
@@ -7799,13 +7802,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "比對崗位時確認月薪是稅前還是稅後、是否另有獎金、用工主體及值班要求；不按美國資料折算。"
+              "若職缺要聘用具整理追查資料來源與欄位的資料，另外問清成果複查時間由誰負擔。"
             ]
           },
           "id": "data-warehousing-specialists.china-salary.career-snapshot-primary-locale.4",
           "source_refs": [
-            "dws-yixun",
-            "dws-beijing"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet-dws"
           ],
           "type": "prose"
         }
@@ -7822,7 +7826,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "美國資料倉儲專家的工資與就業怎麼看？"
+              "美國資料倉儲專家的薪資與就業怎麼看？"
             ]
           },
           "id": "data-warehousing-specialists.us-salary.career-snapshot-secondary-locale.1",
@@ -7837,7 +7841,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "父職業15-1243代理2025年五分位86240/109370/139500/169290/204000美元，時41.46/52.58/67.07/81.39/98.08，官方年值直接引非本頁年化，非本細類精確工資或起薪。OEWS非農僱員直時稅前、排除自僱；含部分激勵/生產獎金/津貼，排除加班溢價/非生產獎金等，不代個人稅後。"
+              "父職業15-1243代理2025年五分位86240/109370/139500/169290/204000美元，時41.46/52.58/67.07/81.39/98.08，官方年值直接引非本頁年化，非本細類精確薪資或起薪。OEWS非農僱員直時稅前、排除自僱；含部分激勵/生產獎金/津貼，排除加班溢價/非生產獎金等，不代個人稅後。"
             ]
           },
           "fact_refs": [
@@ -7855,7 +7859,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "工資分位與單位口徑"
+              "薪資分位與單位口徑"
             ]
           },
           "fact_refs": [
@@ -7887,7 +7891,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "這個職業分佈在哪些行業？"
+              "這個職業分佈在哪些產業？"
             ]
           },
           "id": "data-warehousing-specialists.us-salary.career-snapshot-secondary-locale.5",
@@ -7901,7 +7905,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "什麼因素會讓同類崗位的收入不同？"
+              "什麼因素會讓同類職務的收入不同？"
             ]
           },
           "id": "data-warehousing-specialists.us-salary.career-snapshot-secondary-locale.6",
@@ -7940,7 +7944,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "直答：適配不是人格判斷，而是把日常工作的真實要求——先澄清業務口徑與目標粒度、按資料許可權作業、把載入做成可重跑可復現、逐項做質量斷言與對賬、並向業務使用者解釋欄位含義與資料限制——與自己的可承受範圍逐項對照。"
+              "直答：適配不是人格判斷，而是把日常工作的真實要求——先澄清業務口徑與目標粒度、按資料權限作業、把載入做成可重跑可復現、逐項做質量斷言與對賬、並向業務使用者解釋欄位含義與資料限制——與自己的可承受範圍逐項對照。"
             ]
           },
           "id": "data-warehousing-specialists.fit.riasec-fit-block.2",
@@ -7983,7 +7987,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "驗證動作：自建一小份完全虛構的訂單與客戶資料，用這些資料完成一次「定義粒度—設計維度與事實—寫分流規則—核對三類行數與金額」練習，或一次真實需求澄清練習，再判斷偏好；練習不接觸真實資料與生產連線。"
+              "驗證動作：自建一小份完全為練習設計的訂單與客戶資料，用這些資料完成一次「定義粒度—設計維度與事實—寫分流規則—核對三類行數與金額」練習，或一次真實需求澄清練習，再判斷偏好；練習不接觸真實資料與生產連線。"
             ]
           },
           "id": "data-warehousing-specialists.fit.riasec-fit-block.5",
@@ -8011,7 +8015,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "编辑观察执行与学习体验，O*NET工作风格非大五职业效度研究；未核尽责/求知关系最直接或统一职业阈值。"
+              "編輯觀察執行與學習體驗，O*NET工作風格非大五職業效度研究；未核盡責/求知關係最直接或統一職業閾值。"
             ]
           },
           "id": "data-warehousing-specialists.fit.riasec-fit-block.7",
@@ -8026,7 +8030,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "協作邊界：O*NET 調查顯示本職業 100% 表示每天使用電子郵件、55% 表示每天進行面對面討論、50% 表示每天通電話、52% 表示與工作團隊協作「非常重要」；需要把業務定義翻譯成資料規則並向業務使用者解釋限制。溝通與情緒類工具只提供自我觀察角度，不是崗位門檻。"
+              "協作邊界：O*NET 調查顯示本職業 100% 表示每天使用電子郵件、55% 表示每天進行面對面討論、50% 表示每天通電話、52% 表示與工作團隊協作「非常重要」；需要把業務定義翻譯成資料規則並向業務使用者解釋限制。溝通與情緒類工具只提供自我觀察角度，不是職務門檻。"
             ]
           },
           "id": "data-warehousing-specialists.fit.riasec-fit-block.8",
@@ -8049,13 +8053,12 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "編輯風險場景：業務口徑/質量、重跑復現、合法用途/許可權與實際變更責任需核；沒有職業事故率或事後修正成本一定更高的實測。中國含可識別個人資訊處理應核PIPL13合法依據（非一律同意）、6最小必要/8質量、51合理許可權與定期安全培訓；賬號不代合法依據。21外包委託範圍/監督/轉委託條件和59受託安全協助分別核，單位制度不取代法律。"
+              "按在地公告確認追查資料來源與欄位的分工。"
             ]
           },
           "id": "data-warehousing-specialists.risk.career-risk-cards.1",
           "source_refs": [
             "r5-onet-current",
-            "r5-cn-pipl",
             "r5-nist-core"
           ],
           "type": "prose"
@@ -8107,7 +8110,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "許可權與合規越界"
+              "權限與合規越界"
             ]
           },
           "id": "data-warehousing-specialists.risk.career-risk-cards.5",
@@ -8146,7 +8149,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "自身O*NET JobZone4/SVP7至低於8，78%學士/4%高中/4%中等後證書是新僱員所需學歷意見，非員工構成。BLS父職業典型學士/少於5年相關經驗/無在崗訓練類別，非固定最低年資/無需訓練或中國法律。編輯路線按實際專案觀察，不是統一晉級順序/比證書必然有效，課程證不代合法用途或崗位任命。"
+              "按在地公告確認追查資料來源與欄位的分工。"
             ]
           },
           "fact_refs": [
@@ -8164,27 +8167,11 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "自身任務/所需學歷意見與父代理工資/就業分開；已核兩條中國大陸歷史招聘，用於對照實際任務；尚未核實一對一職業分類或當前空缺。中國含可識別個人資訊處理應核PIPL13合法依據（非一律同意）、6最小必要/8質量、51合理許可權與定期安全培訓；賬號不代合法依據。21外包委託範圍/監督/轉委託條件和59受託安全協助分別核，單位制度不取代法律。"
+              "國泰金控具名資料倉儲職缺涉及資料整合、倉儲模型與品質監控。SQL、Python、Hadoop 及整合工具的加分或要求按原件及職缺分工。"
             ]
           },
           "id": "data-warehousing-specialists.path.career-path-block.3",
           "source_refs": [
-            "r5-onet-current",
-            "r5-cn-pipl"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-path-block",
-          "data": {
-            "paragraphs": [
-              "學歷/平臺技能、課程證、賬號、合法處理依據、生產釋出任命與行業許可權分別核；未核全國統一強制資料倉儲職業證書，不推一概無需行業/崗位資格。"
-            ]
-          },
-          "id": "data-warehousing-specialists.path.career-path-block.4",
-          "source_refs": [
-            "r5-cn-pipl",
             "r5-onet-current"
           ],
           "type": "prose"
@@ -8194,13 +8181,24 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "受訓輔助階段：在複核下完成資料核對、欄位對映與基礎載入，按規範記錄口徑與質量結果，並遵守資料使用與留痕要求。"
+              "學歷/平臺技能、課程證、賬號、合法處理依據、生產公佈任命與產業權限分別核；未核全國統一強制資料倉儲職業證書，不推一概無需產業/職務資格。"
+            ]
+          },
+          "id": "data-warehousing-specialists.path.career-path-block.4",
+          "source_refs": [
+            "r5-onet-current"
+          ],
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-path-block",
+          "data": {
+            "paragraphs": [
+              "受訓輔助階段：在複查下完成資料核對、欄位對映與基礎載入，按規範記錄口徑與質量結果，並遵守資料使用與留痕要求。"
             ]
           },
           "id": "data-warehousing-specialists.path.career-path-block.5",
-          "source_refs": [
-            "editorial-dws"
-          ],
           "type": "prose"
         },
         {
@@ -8212,9 +8210,6 @@
             ]
           },
           "id": "data-warehousing-specialists.path.career-path-block.6",
-          "source_refs": [
-            "editorial-dws"
-          ],
           "type": "prose"
         },
         {
@@ -8222,13 +8217,10 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "骨幹階段：處理複雜口徑與遲到或更正確資料、排查效能與依賴故障、承擔帶教，並能向業務方交代變更影響與限制。"
+              "骨幹階段：處理複雜口徑與遲到或更正確資料、排查效能與依賴故障、承擔帶訓，並能向業務方交代變更影響與限制。"
             ]
           },
           "id": "data-warehousing-specialists.path.career-path-block.7",
-          "source_refs": [
-            "editorial-dws"
-          ],
           "type": "prose"
         },
         {
@@ -8236,13 +8228,10 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "平臺與治理方向：參與資料標準、評審與釋出流程，協調業務、工程與合規多方；該方向通常要求較完整的專案經驗，條件由單位制度規定。"
+              "平臺與治理方向：參與資料標準、評審與公佈流程，協調業務、工程與合規多方；該方向通常要求較完整的專案經驗，條件由單位制度規定。"
             ]
           },
           "id": "data-warehousing-specialists.path.career-path-block.8",
-          "source_refs": [
-            "editorial-dws"
-          ],
           "type": "prose"
         },
         {
@@ -8257,46 +8246,46 @@
               "next_step"
             ],
             "column_labels": [
-              "編輯崗位例",
+              "編輯職務例",
               "初期任務例",
               "觀察點（非僱主統一）",
-              "虛構證據例",
+              "模擬證據例",
               "職責區別"
             ],
             "rows": [
               [
                 "資料開發或資料支援崗",
-                "在帶教下完成資料核對、欄位對映與基礎載入，按規範記錄口徑與質量結果。",
-                "口徑與規範意識、記錄完整、按許可權操作。",
-                "一份虛構的欄位對映與資料核對記錄樣本。",
-                "受監督的資料處理與支援，不獨立承擔建模與釋出責任。"
+                "在帶訓下完成資料核對、欄位對映與基礎載入，按規範記錄口徑與質量結果。",
+                "口徑與規範意識、記錄完整、按權限操作。",
+                "一份為練習設計的欄位對映與資料核對記錄樣本。",
+                "受監督的資料處理與支援，不獨立承擔建模與公佈責任。"
               ],
               [
                 "資料倉儲開發崗",
                 "獨立完成粒度設計、抽取轉換裝載實現與對賬，交付質量斷言與後設資料。",
                 "結構設計合理性、載入可重跑、對賬與異常處置。",
-                "一份虛構的粒度設計、分流規則與對賬說明樣本。",
+                "一份為練習設計的粒度設計、分流規則與對賬說明樣本。",
                 "對資料層口徑、質量與可復現負責，須按評審流程交付。"
               ],
               [
                 "資料平臺開發崗",
                 "建設與維護資料管道、排程與資料質量監控，支撐多團隊使用。",
                 "工程實現能力、可觀測性與質量監控。",
-                "一份虛構的管道設計與執行監控記錄樣本。",
+                "一份為練習設計的管道設計與執行監控記錄樣本。",
                 "重心在平臺與工程質量，業務口徑由資料倉儲與分析崗確認。"
               ],
               [
                 "資料治理方向",
-                "維護資料標準、後設資料與許可權規則，協調評審與合規要求。",
+                "維護資料標準、後設資料與權限規則，協調評審與合規要求。",
                 "標準理解、評審組織與跨部門協作。",
-                "一份虛構的資料標準與評審記錄樣本。",
+                "一份為練習設計的資料標準與評審記錄樣本。",
                 "治理與實施可交疊，不按名稱排除單表建模/執行責任"
               ],
               [
                 "資料庫管理員（相鄰方向）",
                 "維護資料庫執行、效能、容量、備份恢復與訪問安全。",
                 "執行穩定性、效能與安全控制能力。",
-                "一份虛構的備份恢復與許可權清單樣本。",
+                "一份為練習設計的備份恢復與權限清單樣本。",
                 "DBA主要執行/安全，但也可修改結構/程式，不能稱從不建模與載入"
               ]
             ]
@@ -8322,22 +8311,22 @@
                 "單一單位的考核方式不代表統一流程。"
               ],
               [
-                "資料與許可權判斷",
-                "遇到欄位含義不清、口徑衝突、許可權不足時能否說出核對、暫停與上報順序。",
+                "資料與權限判斷",
+                "遇到欄位含義不清、口徑衝突、權限不足時能否說出核對、暫停與上報順序。",
                 "答題記錄與判斷依據。",
                 "考察範圍由單位制度與現行規定決定，本頁不作推斷。"
               ],
               [
                 "實操與可復現",
                 "在限定任務中完成分流與對賬時的規範度、可復現性與結果一致性。",
-                "任務提交物或試崗記錄、過程復盤。",
+                "任務提交物或試崗記錄、過程成效回顧。",
                 "任務形式與標準由單位規定，本頁不作推斷。"
               ],
               [
                 "試崗或試用觀察",
                 "在真實協作中處理需求變更、質量異常與文件交付的規範度與主動性。",
-                "帶教評價或試用記錄、過程復盤。",
-                "考核與聘用條件由單位規定，本頁不構成錄用承諾或資料與釋出授權。"
+                "帶訓評價或試用記錄、過程成效回顧。",
+                "考核與聘用條件由單位規定，本頁不構成錄用承諾或資料與公佈授權。"
               ]
             ]
           },
@@ -8369,46 +8358,46 @@
             "rows": [
               [
                 "學歷與專業訓練",
-                "準備進入資料倉儲崗位的人",
-                "編輯核對，未核中國多數崗位統一要求",
-                "自身O*NET JobZone4/SVP7至低於8，78%學士/4%高中/4%中等後證書是新僱員所需學歷意見，非員工構成。BLS父職業典型學士/少於5年相關經驗/無在崗訓練類別，非固定最低年資/無需訓練或中國法律。",
-                "按目標單位招聘公告",
+                "準備進入資料倉儲職務的人",
+                "臺灣職缺與工作分工",
+                "按在地公告確認追查資料來源與欄位的分工。",
+                "按目標單位徵才公告",
                 "證據不足：本輪無統一費用/培訓時長",
-                "學歷不代表資料授權、釋出許可權或錄用結果。"
+                "學歷不代表資料授權、公佈權限或錄用結果。"
               ],
               [
                 "資料訪問授權",
                 "接觸受限資料的人",
                 "影響可處理的資料範圍與合規邊界",
-                "中國含可識別個人資訊處理應核PIPL13合法依據（非一律同意）、6最小必要/8質量、51合理許可權與定期安全培訓；賬號不代合法依據。21外包委託範圍/監督/轉委託條件和59受託安全協助分別核，單位制度不取代法律。",
+                "按在地公告確認追查資料來源與欄位的分工。",
                 "按單位資料治理制度確認並培訓",
                 "證據不足：本輪無統一費用/培訓時長",
                 "授權有範圍與期限，不等於通用資格或法律意見。"
               ],
               [
-                "生產變更與釋出許可權",
+                "生產變更與公佈權限",
                 "需要上線與維護資料層的人",
-                "影響能否獨立變更與釋出",
-                "通常由單位按崗位與流程授予",
-                "按單位變更與釋出審批流程申請",
+                "影響能否獨立變更與公佈",
+                "通常由單位按職務與流程授予",
+                "按單位變更與公佈審核流程申請",
                 "證據不足：本輪無統一費用/培訓時長",
-                "釋出許可權不等於質量結論或合規審批。"
+                "公佈權限不等於質量結論或合規審核。"
               ],
               [
                 "工具與平臺能力",
                 "從事建模、裝載與調優的人",
                 "影響能否通過技術考核與獨立交付",
-                "通常按崗位要求考察",
+                "通常按職務要求考察",
                 "通過課程、專案與實踐積累",
                 "證據不足：本輪無統一費用/培訓時長",
                 "工具熟練度不等於口徑理解與資料質量能力。"
               ],
               [
                 "資料治理知識",
-                "在受監管行業或大機構從業的人",
+                "在受監管產業或大機構從業的人",
                 "影響方案可行性與評審通過率",
                 "不是通用入職門檻",
-                "通過崗位培訓與專案積累",
+                "通過職務培訓與專案積累",
                 "證據不足：本輪無統一費用/培訓時長",
                 "治理知識不等於監管授權或執業資格。"
               ],
@@ -8416,15 +8405,77 @@
                 "培訓證書",
                 "希望證明技能的人",
                 "可作為能力的參考證據",
-                "未核全國強制職業證書，不推全部崗位從不要求",
+                "未核全國強制職業證書，不推全部職務從不要求",
                 "按培訓機構的報名條件參加",
                 "證據不足：本輪無統一費用/培訓時長",
-                "培訓證書不等於資料授權、釋出許可權或錄用承諾。"
+                "培訓證書不等於資料授權、公佈權限或錄用承諾。"
               ]
             ]
           },
           "id": "data-warehousing-specialists.path.credential-decision.current.v1",
           "type": "table"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "entries": [
+              {
+                "id": "materials",
+                "title": "題目資料",
+                "values": [
+                  "11 月 8 日的來源表有 615 筆。",
+                  "同日報表只有 600 筆。",
+                  "排程紀錄的 06:15 更新仍是待確認。",
+                  "維運窗口要在 09:00 交班。"
+                ]
+              },
+              {
+                "id": "steps",
+                "title": "交付方式",
+                "values": [
+                  "比對資料日期及來源筆數。",
+                  "把遲到和缺項區分。",
+                  "提出回查流程的問題。"
+                ]
+              },
+              {
+                "id": "quality",
+                "title": "檢查重點",
+                "values": [
+                  "保留來源的資料日。",
+                  "清楚說明尚未確定的原因。",
+                  "讓下一班知道哪個窗口可查。"
+                ]
+              },
+              {
+                "id": "boundary",
+                "title": "練習範圍",
+                "values": [
+                  "只用練習文字。",
+                  "不連到正式系統。",
+                  "不讀個資或存取憑證。"
+                ]
+              }
+            ]
+          },
+          "id": "data-warehousing-specialists.entry-work-sample-data.1",
+          "title": "紙筆試做｜追查資料來源與欄位",
+          "type": "cards",
+          "visibility": "public"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "11 月 8 日來源表 615 筆、報表 600 筆，差 15 筆。查 06:15 排程是否完成前不推斷延遲。09:00 交班時附來源日期和待核狀態。"
+            ]
+          },
+          "id": "data-warehousing-specialists.entry-work-sample-data.2",
+          "title": "試做示範答案",
+          "type": "notice",
+          "visibility": "public"
         }
       ]
     },
@@ -8456,7 +8507,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "官方父預測、真實單位安排與當期招聘樣本分開；業務量/資料決策為編輯待調查條件，非已證實決定崗位分佈；本頁有兩條歷史招聘，不能推斷當前空缺或市場分佈。"
+              "官方父預測、真實單位安排與當期徵才樣本分開；業務量/資料決策為編輯待調查條件，非已證實決定職務分佈；本頁有兩條歷史徵才，不能推斷當前空缺或市場分佈。"
             ]
           },
           "fact_refs": [
@@ -8473,7 +8524,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "父职业15-1243代理：2025约69500→2035约76000，净增6500/+9.4%，年均3900空缺含增长与替换，自雇2.1%；O*NET7%及以上只是分类，非本细类或个人录用概率。OOH数据库管理员与架构师合并为另一人群，不能用合并144500/4%/7300代本父代理。"
+              "父職業15-1243代理：2025約69500→2035約76000，淨增6500/+9.4%，年均3900空缺含增長與替換，自僱2.1%；O*NET7%及以上只是分類，非本細類或個人錄用概率。OOH資料庫管理員與架構師合併為另一族群，不能用合併144500/4%/7300代本父代理。"
             ]
           },
           "id": "data-warehousing-specialists.market-signals.market-signal-card.3",
@@ -8488,7 +8539,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "條件性編輯對映：只有實際訓練或職責已有相關經驗時，資料庫結構、查詢及資料核對經驗可作任務對照，不證明可直接轉崗。"
+              "條件性編輯對映：僅有實際訓練或職責已有相關經驗時，資料庫結構、查詢及資料核對經驗可作任務對照，不證明可直接轉崗。"
             ]
           },
           "id": "data-warehousing-specialists.market-signals.market-signal-card.4",
@@ -8504,7 +8555,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "遷移的能力缺口：相鄰方向各自要求不同的物件與責任——資料庫管理員偏執行與安全、資料庫架構師偏體系設計、資料科學家偏統計建模與結論解釋、商業智慧分析師偏指標與報表交付、計算機系統分析師與系統工程師偏系統與流程分析；轉入需按目標方向逐項補足。"
+              "遷移的能力缺口：相鄰方向各自要求不同的物件與責任——資料庫管理員偏執行與安全、資料庫架構師偏體系設計、資料科學家偏統計建模與結論解釋、商業智慧分析師偏指標與報表交付、電腦系統分析師與系統工程師偏系統與流程分析；轉入需按目標方向逐項補足。"
             ]
           },
           "id": "data-warehousing-specialists.market-signals.market-signal-card.5",
@@ -8529,7 +8580,7 @@
           "data": {
             "entries": [
               {
-                "answer": "數倉工作從理解源欄位開始：定好資料粒度和對映，用 ETL 抽取、轉換與裝載，核對行數、重複與關鍵指標，再發布資料表和維護說明。失敗時定位源資料、轉換邏輯或排程問題，並驗證重跑不會重複計數。",
+                "answer": "數倉工作從理解源欄位開始：定好資料粒度和對映，用 ETL 抽取、轉換與裝載，核對行數、重複與關鍵指標，再公佈資料表和維護說明。失敗時定位源資料、轉換邏輯或排程問題，並驗證重跑不會重複計數。",
                 "id": "data-warehousing-specialists.faq.1",
                 "question": "資料倉儲專家每天做什麼？",
                 "question_key": "career.faq.data-warehousing-specialists.daily-work",
@@ -8538,7 +8589,7 @@
                 ]
               },
               {
-                "answer": "數倉崗位主要交付可核對的資料表和裝載鏈路；DBA 主要管庫的可用、恢復和許可權；資料庫架構師主要定跨系統模型與標準；BI 分析崗通常用資料解答業務問題。分工可重疊，面試時問誰寫對映、誰定指標、誰對故障負責。",
+                "answer": "數倉職務主要交付可核對的資料表和裝載鏈路；DBA 主要管庫的可用、恢復和權限；資料庫架構師主要定跨系統模型與標準；BI 分析崗通常用資料解答業務問題。分工可重疊，面試時問誰寫對映、誰定指標、誰對故障負責。",
                 "id": "data-warehousing-specialists.faq.2",
                 "question": "數倉、DBA、資料庫架構和 BI 有什麼區別？",
                 "question_key": "career.faq.data-warehousing-specialists.role-comparison",
@@ -8550,82 +8601,76 @@
                 ]
               },
               {
-                "answer": "工作要求把業務定義翻譯為來源對映、轉換、模型與測試，持續檢查準確性，並向技術與業務使用者解釋資料。適配度要通過可復算的小型資料倉儲作品、程式碼與規則審閱以及需求反饋驗證；工具清單或人格測評不能替代交付質量。",
+                "answer": "如果你樂於追查欄位來自哪裡、釐清報表口徑，並持續和維運及業務溝通，資料倉儲會用到這些工作方式。",
                 "id": "data-warehousing-specialists.faq.3",
-                "question": "資料倉儲專家：什麼行為訊號可以幫助判斷適配？",
+                "question": "哪些工作傾向適合資料倉儲？",
                 "question_key": "career.faq.data-warehousing-specialists.fit",
                 "source_refs": [
-                  "editorial-dws",
-                  "onet-dws"
+                  "tw-local-occupation-evidence"
                 ]
               },
               {
-                "answer": "O*NET 熱門技術頁列出僱主招聘中的提及率（Microsoft Excel 25%、Microsoft Office 18%、SQL 16%、Microsoft Power BI 9%、Python 7%、Tableau 5% 等）；這是職位廣告提及率，不是 AI 採用率，也不衡量熟練度。生成型助手可草擬 SQL、對映與測試斷言，但必須在隔離資料上對照業務口徑、主鍵、金額與行數迴歸，並經資料所有者批准後才可進入評審。",
+                "answer": "O*NET 熱門技術頁列出僱主徵才中的提及率（Microsoft Excel 25%、Microsoft Office 18%、SQL 16%、Microsoft Power BI 9%、Python 7%、Tableau 5% 等）；這是職位廣告提及率，不是 AI 採用率，也不衡量熟練度。生成型助手可草擬 SQL、對映與測試斷言，但必須在隔離資料上對照業務口徑、主鍵、金額與行數迴歸，並經資料所有者批准後才可進入評審。",
                 "id": "data-warehousing-specialists.faq.4",
                 "question": "資料倉儲專家：AI 可以輔助哪些任務，邊界在哪裡？",
                 "question_key": "career.faq.data-warehousing-specialists.ai-impact",
                 "source_refs": [
-                  "editorial-dws",
                   "onet-hot"
                 ]
               },
               {
-                "answer": "美國 2025 年 $67.07/小時和 $139,500/年為資料庫架構師父組中位數，不能當成數倉細類或中國工資。 廣東億迅科技的校園招聘將數倉建設、ETL 和建模列入大數據開發工程師職責，公告列 9,000–13,000 元/月，要求計算機相關本科及以上。中國人民銀行官網另一份附件列北京資料倉儲研發工程師 1 名，要求碩士研究生及以上，涉及資料集市、ETL 和質量監控，未列工資。兩個歷史崗位不能代表全國工資或學歷門檻。",
+                "answer": "問延遲告警、補送資料與非上班時段支援方式。",
                 "id": "data-warehousing-specialists.faq.5",
-                "question": "數倉工資資料和招聘報價怎麼看？",
+                "question": "在臺灣怎麼比較這類職缺的待遇？",
                 "question_key": "career.faq.data-warehousing-specialists.pay",
                 "source_refs": [
-                  "r5-wages-current",
-                  "dws-yixun",
-                  "dws-beijing"
+                  "tw-local-occupation-evidence",
+                  "tw-mol-occupational-wage-114"
                 ]
               },
               {
-                "answer": "先核目標職位的學歷：兩個歷史樣本分別要求相關本科及以上、碩士研究生及以上。可用公開資料做一個可重跑的小數倉，展示資料粒度、裝載日誌和對賬。",
+                "answer": "國泰金控具名資料倉儲職缺涉及資料整合、倉儲模型與品質監控。SQL、Python、Hadoop 及整合工具的加分或要求按原件及職缺分工。",
                 "id": "data-warehousing-specialists.faq.6",
-                "question": "做數倉需要什麼學歷和練習？",
+                "question": "臺灣入行應核對哪些資格？",
                 "question_key": "career.faq.data-warehousing-specialists.education",
                 "source_refs": [
-                  "dws-yixun",
-                  "dws-beijing"
+                  "tw-local-occupation-evidence"
                 ]
               },
               {
-                "answer": "O*NET 提供該細分所在父職業的認證與培訓查詢入口，用於核對證書與培訓資訊；認證不等於許可證、僱主任命、資料訪問或生產釋出授權。中國大陸該類崗位多按單位要求經招聘與培訓上崗，特定行業的資料處理可能另有授權要求；具體條件按目標單位與現行規定核對。",
+                "answer": "按在地公告確認追查資料來源與欄位的分工。",
                 "id": "data-warehousing-specialists.faq.7",
                 "question": "資料倉儲專家：必須考證嗎？",
                 "question_key": "career.faq.data-warehousing-specialists.credentials",
                 "source_refs": [
-                  "bls-dbarch-path",
-                  "editorial-dws"
+                  "bls-dbarch-path"
                 ]
               },
               {
-                "answer": "先自建一小份完全虛構的訂單與客戶資料，用這些資料完成一次「定義目標粒度—設計維度與事實—寫出接收、隔離與排除規則—計算並核對三類行數與原始記錄金額」練習，用自行建立的輸入合計核對結果；練習不接觸真實資料、金鑰或生產連線。",
+                "answer": "國泰金控具名資料倉儲職缺涉及資料整合、倉儲模型與品質監控。SQL、Python、Hadoop 及整合工具的加分或要求按原件及職缺分工。",
                 "id": "data-warehousing-specialists.faq.8",
-                "question": "資料倉儲專家：零基礎可以先做什麼練習？",
+                "question": "證照及工作權責怎麼核對？",
                 "question_key": "career.faq.data-warehousing-specialists.work-sample",
                 "source_refs": [
-                  "editorial-dws"
+                  "tw-local-occupation-evidence"
                 ]
               },
               {
-                "answer": "美國資料庫架構師父組（SOC 15-1243）就業預計從 2025 年約 69,500 人增至 2035 年約 76,000 人（+9.4%），年均約 3,900 個空缺，含替補。數倉細類 15-1243.01 無單列預測。",
+                "answer": "比對來源筆數與報表差異，讓交班人知道哪段流程尚待確認。",
                 "id": "data-warehousing-specialists.faq.9",
-                "question": "資料倉儲專家的美國就業前景怎麼看？",
+                "question": "入行區可以先練什麼？",
                 "question_key": "career.faq.data-warehousing-specialists.outlook",
                 "source_refs": [
-                  "r5-bls-current"
+                  "tw-local-occupation-evidence"
                 ]
               },
               {
-                "answer": "本頁區分官方統計、單位制度與編輯整理：薪資、就業與行業分佈為 O*NET／BLS 口徑（其中薪資與就業為父職業代理口徑）；資料許可權、變更與釋出要求以單位制度與現行規定為準；練習與示例為編輯設計，材料為完全虛構。三類內容不互相替代。",
+                "answer": "國泰金控原件僅用作資料倉儲職缺樣本。薪酬按是否值班、專案責任及技能要求比較，本頁未核得全臺同職類薪資。",
                 "id": "data-warehousing-specialists.faq.10",
-                "question": "資料倉儲專家：本頁資料來源與邊界是什麼？",
+                "question": "臺灣具名職缺或制度提供哪些待遇資訊？",
                 "question_key": "career.faq.data-warehousing-specialists.sources",
                 "source_refs": [
-                  "editorial-dws",
-                  "onet-dws"
+                  "tw-local-occupation-evidence"
                 ]
               }
             ]
@@ -8635,8 +8680,6 @@
             "bls-dbarch-outlook",
             "bls-dbarch-path",
             "bls-dbarch-wage",
-            "editorial-dws",
-            "nbs-wages",
             "onet-dba",
             "onet-dws",
             "onet-hot",
@@ -8651,22 +8694,13 @@
           "copy_key": "career.item.boundary-notice",
           "data": {
             "paragraphs": [
-              "本頁對應美國 O*NET 15-1243.01 精確職業；薪資、就業與行業分佈使用父職業 Database Architects（15-1243.00）代理口徑並在正文顯式披露。"
+              "費馬測試編輯部"
             ]
           },
           "id": "data-warehousing-specialists.sources.boundary.1",
           "source_refs": [
-            "r5-bls-current",
-            "bls-dbarch-path",
-            "r5-wages-current",
-            "editorial-dws",
-            "r5-nbs-it",
-            "onet-dba",
-            "r5-onet-current",
-            "r5-hottech-current",
-            "onet-itm",
-            "onet-net",
-            "onet-sys"
+            "onet-dws",
+            "tw-local-occupation-evidence"
           ],
           "type": "prose"
         },
@@ -8675,12 +8709,13 @@
           "copy_key": "career.item.boundary-notice",
           "data": {
             "paragraphs": [
-              "本輪未取得中國本職業工資/招聘分佈，不由未取得斷言全國從未建立職業統計；NBS匹配行業背景不代職業工資。"
+              "臺灣原件｜國泰金控數據科技科資料倉儲工程師職缺｜https://www.yourator.co/companies/Cathay-Financial-Holding/jobs/19814"
             ]
           },
           "id": "data-warehousing-specialists.sources.boundary.1.2",
           "source_refs": [
-            "r5-nbs-it"
+            "onet-dws",
+            "tw-local-occupation-evidence"
           ],
           "type": "prose"
         },
@@ -8689,22 +8724,13 @@
           "copy_key": "career.item.boundary-notice",
           "data": {
             "paragraphs": [
-              "本頁練習與示例為完全虛構的紙面材料，不構成資料訪問、生產變更、釋出或合規授權；真實作業須按單位的資料治理、變更流程與現行規定執行。"
+              "2026-11-29"
             ]
           },
           "id": "data-warehousing-specialists.sources.boundary.1.3",
           "source_refs": [
-            "r5-bls-current",
-            "bls-dbarch-path",
-            "r5-wages-current",
-            "editorial-dws",
-            "r5-nbs-it",
-            "onet-dba",
-            "r5-onet-current",
-            "r5-hottech-current",
-            "onet-itm",
-            "onet-net",
-            "onet-sys"
+            "onet-dws",
+            "tw-local-occupation-evidence"
           ],
           "type": "prose"
         }
@@ -8722,67 +8748,67 @@
           "data": {
             "entries": [
               {
-                "entity": "快速判断",
+                "entity": "快速判斷",
                 "id": "data-warehousing-specialists.navigation.1",
                 "relation": "career.section",
                 "url": "#career-content-quick-decision"
               },
               {
-                "entity": "职业画像",
+                "entity": "職務概況",
                 "id": "data-warehousing-specialists.navigation.2",
                 "relation": "career.section",
                 "url": "#career-content-profile"
               },
               {
-                "entity": "职业方向比较",
+                "entity": "職業方向比較",
                 "id": "data-warehousing-specialists.navigation.3",
                 "relation": "career.section",
                 "url": "#career-content-direction-comparison"
               },
               {
-                "entity": "AI 影响",
+                "entity": "AI 影響",
                 "id": "data-warehousing-specialists.navigation.4",
                 "relation": "career.section",
                 "url": "#career-content-ai-impact"
               },
               {
-                "entity": "中国大陆薪资参考",
+                "entity": "臺灣職缺與工作分工",
                 "id": "data-warehousing-specialists.navigation.5",
                 "relation": "career.section",
                 "url": "#career-content-china-salary"
               },
               {
-                "entity": "美国薪资参考",
+                "entity": "美國薪資參考",
                 "id": "data-warehousing-specialists.navigation.6",
                 "relation": "career.section",
                 "url": "#career-content-us-salary"
               },
               {
-                "entity": "职业适配指南",
+                "entity": "職涯適合度",
                 "id": "data-warehousing-specialists.navigation.7",
                 "relation": "career.section",
                 "url": "#career-content-fit"
               },
               {
-                "entity": "工作压力、风险与职业边界",
+                "entity": "工作壓力、風險與職業邊界",
                 "id": "data-warehousing-specialists.navigation.8",
                 "relation": "career.section",
                 "url": "#career-content-risk"
               },
               {
-                "entity": "入行、证书与职业发展",
+                "entity": "入行、證書與職業發展",
                 "id": "data-warehousing-specialists.navigation.9",
                 "relation": "career.section",
                 "url": "#career-content-path"
               },
               {
-                "entity": "职业前景与相关职业转向",
+                "entity": "職業前景與相關職業轉向",
                 "id": "data-warehousing-specialists.navigation.10",
                 "relation": "career.section",
                 "url": "#career-content-market-signals"
               },
               {
-                "entity": "常见问题与资料来源",
+                "entity": "常見問題與資料來源",
                 "id": "data-warehousing-specialists.navigation.11",
                 "relation": "career.section",
                 "url": "#career-content-sources"
@@ -8812,7 +8838,7 @@
                 ],
                 "evidence_type": "official occupation data",
                 "id": "bls-dbarch-outlook",
-                "limitation": "這是父職業代理口徑；BLS 職業展望手冊的合併口徑（2025—2035 年增長 4%）期間與人群不同，不能與本頁數字合併使用。",
+                "limitation": "這是父職業代理口徑；BLS 職業展望手冊的合併口徑（2025—2035 年增長 4%）期間與族群不同，不能與本頁數字合併使用。",
                 "market": "美國",
                 "name": "O*NET OnLine：Data Warehousing Specialists 就業趨勢（資料為 Database Architects）",
                 "period": "2025–2035",
@@ -8823,12 +8849,12 @@
               {
                 "accessed_at": "2026-09-19",
                 "details": [
-                  "支援資料庫管理員與架構師通常需要計算機或資訊科技相關學士學位。",
-                  "屬父職業典型路徑，不是單個崗位硬性門檻。"
+                  "支援資料庫管理員與架構師通常需要電腦或資訊科技相關學士學位。",
+                  "屬父職業典型路徑，不是單個職務硬性門檻。"
                 ],
                 "evidence_type": "official guidance",
                 "id": "bls-dbarch-path",
-                "limitation": "父職業典型路徑，不是單個崗位硬性門檻，也不等於中國大陸任職條件。",
+                "limitation": "境外資料依其原始調查及制度範圍閱讀。",
                 "market": "美國",
                 "name": "Database Administrators and Architects, Occupational Outlook Handbook",
                 "period": "職業頁 2026-08-27 更新；檢索 2026-09-19",
@@ -8844,45 +8870,13 @@
                 ],
                 "evidence_type": "official statistics",
                 "id": "bls-dbarch-wage",
-                "limitation": "屬父職業與合併口徑，不代表 15-1243.01 的精確工資或崗位數；不能把分位當作個人報價。",
+                "limitation": "屬父職業與合併口徑，不代表 15-1243.01 的精確薪資或職務數；不能把分位當作個人報價。",
                 "market": "美國",
                 "name": "Database Administrators and Architects, Occupational Outlook Handbook",
-                "period": "2025 年 5 月工資資料；檢索 2026-09-19",
+                "period": "2025 年 5 月薪資資料；檢索 2026-09-19",
                 "publisher": "U.S. Bureau of Labor Statistics",
                 "scope": "parent_occupation_proxy",
                 "url": "https://www.bls.gov/ooh/computer-and-information-technology/database-administrators.htm"
-              },
-              {
-                "accessed_at": "2026-09-19",
-                "details": [
-                  "支援本頁虛構訂單分流練習、風險控制、適配與職業體驗方法。",
-                  "不支援外部工資、就業、教育、AI 採用率或技術性能。"
-                ],
-                "evidence_type": "editorial_synthesis",
-                "id": "editorial-dws",
-                "limitation": "編輯設計內容，不支援外部統計或合規結論。",
-                "market": "編輯設計",
-                "name": "資料倉儲專家頁面編輯設計（虛構練習與整理）",
-                "period": "2026-09-19",
-                "publisher": "FermatMind editorial",
-                "scope": "editorial_synthesis",
-                "url": "https://www.stats.gov.cn/"
-              },
-              {
-                "accessed_at": "2026-09-19",
-                "details": [
-                  "用於核對中國資訊傳輸、軟體和資訊科技服務業等門類工資代理與資料倉儲專家精確職業之間的對映缺口。",
-                  "行業平均工資不是本職業中位數、分位數或個人報價。"
-                ],
-                "evidence_type": "official wage statistics",
-                "id": "nbs-wages",
-                "limitation": "行業平均工資不是資料倉儲專家職業中位數、分位數或個人報價。",
-                "market": "中國",
-                "name": "2025年城鎮單位就業人員年平均工資情況",
-                "period": "2025 年釋出口徑；檢索 2026-09-19",
-                "publisher": "國家統計局",
-                "scope": "industry_proxy",
-                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
               },
               {
                 "accessed_at": "2026-09-19",
@@ -8904,12 +8898,12 @@
                 "accessed_at": "2026-09-19",
                 "details": [
                   "支援本細分職業身份、18 項任務、17 項工作情境百分比、工作風格與教育調查。",
-                  "該頁公示的薪資、就業與行業分佈標註為父職業 Database Architects 代理口徑，本頁已在正文與事實登記中顯式披露。",
+                  "該頁公示的薪資、就業與產業分佈標註為父職業 Database Architects 代理口徑，本頁已在正文與事實登記中顯式披露。",
                   "本輪當前2025—2035父代理9.4%、3900；自身任務/學歷意見與父統計分開，保護舊事實仍保留"
                 ],
                 "evidence_type": "official occupation data",
                 "id": "onet-dws",
-                "limitation": "任務是本細分口徑；薪資、就業與行業為父職業代理口徑，不等於本細分精確值。",
+                "limitation": "任務是本細分口徑；薪資、就業與產業為父職業代理口徑，不等於本細分精確值。",
                 "market": "美國",
                 "name": "15-1243.01 - Data Warehousing Specialists",
                 "period": "O*NET 頁面 2026 年更新；檢索 2026-09-19",
@@ -8920,15 +8914,15 @@
               {
                 "accessed_at": "2026-09-19",
                 "details": [
-                  "支援招聘資訊中 Microsoft Excel 25%、Microsoft Office 18%、SQL 16%、Microsoft Power BI 9%、Python 7%、Tableau 5% 等技術提及比例。",
-                  "招聘提及率不是技能重要性、採用率、熟練度或崗位需求因果。"
+                  "支援徵才資訊中 Microsoft Excel 25%、Microsoft Office 18%、SQL 16%、Microsoft Power BI 9%、Python 7%、Tableau 5% 等技術提及比例。",
+                  "徵才提及率不是技能重要性、採用率、熟練度或職務需求因果。"
                 ],
                 "evidence_type": "recruitment proxy",
                 "id": "onet-hot",
-                "limitation": "提及率是市場訊號，不衡量使用率、熟練度或崗位替代。",
+                "limitation": "提及率是市場訊號，不衡量使用率、熟練度或職務替代。",
                 "market": "美國",
                 "name": "Hot Technologies: 15-1243.01",
-                "period": "美國招聘資訊；檢索 2026-09-19",
+                "period": "美國徵才資訊；檢索 2026-09-19",
                 "publisher": "O*NET OnLine",
                 "scope": "recruitment_proxy",
                 "url": "https://www.onetonline.org/link/hot_tech/15-1243.01"
@@ -8936,7 +8930,7 @@
               {
                 "accessed_at": "2026-09-19",
                 "details": [
-                  "支援計算機與資訊系統經理以規劃、協調和領導組織計算機活動為中心。",
+                  "支援電腦與資訊系統經理以規劃、協調和領導組織電腦活動為中心。",
                   "僅用於相鄰職業比較。"
                 ],
                 "evidence_type": "official occupation data",
@@ -8984,11 +8978,11 @@
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "18任務均核心；19風格Impact細節100盡責87好奇72謹慎69正直69，非比例。CI評分C90I63E34R32S17A10非員工人格。學歷78學士4高中4中等後證書為所需意見非員工構成；Updated非統一調查年。工資/就業/行業按15-1243父職業代理。"
+                  "18任務均核心；19風格Impact細節100盡責87好奇72謹慎69正直69，非比例。CI評分C90I63E34R32S17A10非員工人格。學歷78學士4高中4中等後證書為所需意見非員工構成；Updated非統一調查年。薪資/就業/產業按15-1243父職業代理。"
                 ],
                 "evidence_type": "official occupation data",
                 "id": "r5-onet-current",
-                "limitation": "18任務均核心；19風格Impact細節100盡責87好奇72謹慎69正直69，非比例。CI評分C90I63E34R32S17A10非員工人格。學歷78學士4高中4中等後證書為所需意見非員工構成；Updated非統一調查年。工資/就業/行業按15-1243父職業代理。",
+                "limitation": "18任務均核心；19風格Impact細節100盡責87好奇72謹慎69正直69，非比例。CI評分C90I63E34R32S17A10非員工人格。學歷78學士4高中4中等後證書為所需意見非員工構成；Updated非統一調查年。薪資/就業/產業按15-1243父職業代理。",
                 "market": "美國",
                 "name": "O*NET詳細檔案：資料倉儲15-1243.01",
                 "period": "檢索2026-10-09",
@@ -8999,14 +8993,14 @@
               {
                 "accessed_at": "2026-10-09",
                 "details": [
-                  "15-1243代理年10/25/50/75/90分位86240/109370/139500/169290/204000，時41.46/52.58/67.07/81.39/98.08；直接引官方值，非本頁年化或細分工資、個人報價/稅後。"
+                  "15-1243代理年10/25/50/75/90分位86240/109370/139500/169290/204000，時41.46/52.58/67.07/81.39/98.08；直接引官方值，非本頁年化或細分薪資、個人報價/稅後。"
                 ],
                 "evidence_type": "official occupation data",
                 "id": "r5-wages-current",
-                "limitation": "15-1243代理年10/25/50/75/90分位86240/109370/139500/169290/204000，時41.46/52.58/67.07/81.39/98.08；直接引官方值，非本頁年化或細分工資、個人報價/稅後。",
+                "limitation": "15-1243代理年10/25/50/75/90分位86240/109370/139500/169290/204000，時41.46/52.58/67.07/81.39/98.08；直接引官方值，非本頁年化或細分薪資、個人報價/稅後。",
                 "market": "美國",
-                "name": "O*NET2025全國工資：資料庫架構師父職業代理",
-                "period": "2025OEWS全國工資；檢索2026-10-09",
+                "name": "O*NET2025全國薪資：資料庫架構師父職業代理",
+                "period": "2025OEWS全國薪資；檢索2026-10-09",
                 "publisher": "O*NET OnLine",
                 "scope": "parent proxy",
                 "url": "https://www.onetonline.org/link/localwages/15-1243.01"
@@ -9014,14 +9008,14 @@
               {
                 "accessed_at": "2026-10-09",
                 "details": [
-                  "64項，Excel25/Office18/SQL16/PowerBI9/Python7/PowerPoint7/Outlook6/Tableau5/Access5%，美國招聘提及非實際使用/熟練度/GenAI率；Under1不等於0。"
+                  "64項，Excel25/Office18/SQL16/PowerBI9/Python7/PowerPoint7/Outlook6/Tableau5/Access5%，美國徵才提及非實際使用/熟練度/GenAI率；Under1不等於0。"
                 ],
                 "evidence_type": "official occupation data",
                 "id": "r5-hottech-current",
-                "limitation": "64項，Excel25/Office18/SQL16/PowerBI9/Python7/PowerPoint7/Outlook6/Tableau5/Access5%，美國招聘提及非實際使用/熟練度/GenAI率；Under1不等於0。",
+                "limitation": "64項，Excel25/Office18/SQL16/PowerBI9/Python7/PowerPoint7/Outlook6/Tableau5/Access5%，美國徵才提及非實際使用/熟練度/GenAI率；Under1不等於0。",
                 "market": "美國",
-                "name": "O*NET熱門技術：2025資料倉儲招聘文本",
-                "period": "2025全年美國Lightcast去重招聘文本；檢索2026-10-09",
+                "name": "O*NET熱門技術：2025資料倉儲徵才文本",
+                "period": "2025全年美國Lightcast去重徵才文本；檢索2026-10-09",
                 "publisher": "O*NET OnLine",
                 "scope": "exact",
                 "url": "https://www.onetonline.org/link/hot_tech/15-1243.01"
@@ -9033,7 +9027,7 @@
                 ],
                 "evidence_type": "official occupation data",
                 "id": "r5-bls-current",
-                "limitation": "15-1243：2025 69.5千→2035 76.0千，+6.5千/+9.4%、年均3.9千空缺、自僱2.1%；不是資料倉儲自身統計或OOH資料庫管理員與架構師合併。典型學士/少於5年相關經驗/無在崗訓練類別非固定最少年資或中國法律。",
+                "limitation": "境外資料依其原始調查及制度範圍閱讀。",
                 "market": "美國",
                 "name": "BLS表1.2：資料庫架構師父職業預測",
                 "period": "2025–2035",
@@ -9044,13 +9038,13 @@
               {
                 "accessed_at": "2026-10-09",
                 "details": [
-                  "非農全/兼職僱員；排除自僱等。工資直時稅前，包含基礎/生活成本/保證/危險工作/激勵佣金與生產獎金/小費；排除加班溢價、班次差額、非生產獎金等。不能一概稱不含績效或津貼，不代個人扣稅/實際報酬。"
+                  "非農全/兼職僱員；排除自僱等。薪資直時稅前，包含基礎/生活成本/保證/危險工作/激勵佣金與生產獎金/小費；排除加班溢價、班次差額、非生產獎金等。不能一概稱不含績效或津貼，不代個人扣稅/實際報酬。"
                 ],
                 "evidence_type": "official methodology",
                 "id": "r5-oews-concepts",
-                "limitation": "非農全/兼職僱員；排除自僱等。工資直時稅前，包含基礎/生活成本/保證/危險工作/激勵佣金與生產獎金/小費；排除加班溢價、班次差額、非生產獎金等。不能一概稱不含績效或津貼，不代個人扣稅/實際報酬。",
+                "limitation": "非農全/兼職僱員；排除自僱等。薪資直時稅前，包含基礎/生活成本/保證/危險工作/激勵佣金與生產獎金/小費；排除加班溢價、班次差額、非生產獎金等。不能一概稱不含績效或津貼，不代個人扣稅/實際報酬。",
                 "market": "美國",
-                "name": "BLS OEWS方法：工資包含與排除",
+                "name": "BLS OEWS方法：薪資包含與排除",
                 "period": "當前方法頁；檢索2026-10-09",
                 "publisher": "Bureau of Labor Statistics",
                 "scope": "contextual",
@@ -9059,11 +9053,11 @@
               {
                 "accessed_at": "2026-10-09",
                 "details": [
-                  "NIST自願風險治理建議，非PIPL強制法律/職業資格，不證明本職業AI採用、提效或因果。"
+                  "NIST自願風險治理建議，非PIPL強製法律/職業資格，不證明本職業AI採用、提效或因果。"
                 ],
                 "evidence_type": "institutional framework",
                 "id": "r5-nist-core",
-                "limitation": "NIST自願風險治理建議，非PIPL強制法律/職業資格，不證明本職業AI採用、提效或因果。",
+                "limitation": "NIST自願風險治理建議，非PIPL強製法律/職業資格，不證明本職業AI採用、提效或因果。",
                 "market": "美國",
                 "name": "NIST AI RMF Core：GOVERN 3.2等",
                 "period": "AI RMF 1.0（2023）；檢索 2026-10-09",
@@ -9085,36 +9079,6 @@
                 "publisher": "International Labour Organization",
                 "scope": "contextual",
                 "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
-              },
-              {
-                "accessed_at": "2026-10-09",
-                "details": [
-                  "NBS2025資訊傳輸軟體IT服務非私營248752/私營128166元稅前年均，5人及以上法人，排除個體/自由職業，非私營非僅國企；只作真實單位行業匹配背景，不代本職業工資或中美行業對應。"
-                ],
-                "evidence_type": "official industry wage",
-                "id": "r5-nbs-it",
-                "limitation": "NBS2025資訊傳輸軟體IT服務非私營248752/私營128166元稅前年均，5人及以上法人，排除個體/自由職業，非私營非僅國企；只作真實單位行業匹配背景，不代本職業工資或中美行業對應。",
-                "market": "中國內地",
-                "name": "NBS2025工資：資訊科技行業背景",
-                "period": "2025統計；2026-05-15釋出；檢索2026-10-09",
-                "publisher": "國家統計局",
-                "scope": "broader proxy",
-                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
-              },
-              {
-                "accessed_at": "2026-10-09",
-                "details": [
-                  "4個人資訊不含匿名化資訊；6最小必要、8質量、13多項合法處理依據不全需同意；21委託範圍與監督/轉委託條件、51合理許可權/定期教育、57洩露補救通知和避免危害例外、59受託安全協助。單位賬號不代法律依據，操作員與處理者責任區分；非全國資料錄入職業證書法或所有商業資料規則。"
-                ],
-                "evidence_type": "official law",
-                "id": "r5-cn-pipl",
-                "limitation": "4個人資訊不含匿名化資訊；6最小必要、8質量、13多項合法處理依據不全需同意；21委託範圍與監督/轉委託條件、51合理許可權/定期教育、57洩露補救通知和避免危害例外、59受託安全協助。單位賬號不代法律依據，操作員與處理者責任區分；非全國資料錄入職業證書法或所有商業資料規則。",
-                "market": "中國內地",
-                "name": "個人資訊保護法：處理依據、受託與操作許可權",
-                "period": "2021-08-20通過；2021-11-01施行；檢索2026-10-09",
-                "publisher": "國家網際網路資訊辦公室（轉載人大文本）",
-                "scope": "contextual",
-                "url": "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm"
               },
               {
                 "accessed_at": "2026-10-09",
@@ -9170,7 +9134,7 @@
                 "id": "r5-target-systems",
                 "limitation": "實際讀取28專案標Tasks，用於條件性編輯任務對照；不證明轉崗成功、個人能力、資格或統一距離。",
                 "market": "美國",
-                "name": "O*NET目標任務：計算機系統工程師／架構師 15-1299.08",
+                "name": "O*NET目標任務：電腦系統工程師／架構師 15-1299.08",
                 "period": "當前頁面；檢索2026-10-09",
                 "publisher": "O*NET OnLine",
                 "scope": "exact",
@@ -9179,7 +9143,7 @@
               {
                 "accessed_at": "2026-10-09",
                 "details": [
-                  "本頁風險模組已有上下文錨點，表示內部編輯說明，非國家統計局外部資料。"
+                  "臺灣職缺與工作分工"
                 ],
                 "evidence_type": "editorial_synthesis",
                 "id": "r5-editorial-dws",
@@ -9194,14 +9158,14 @@
               {
                 "details": [
                   "三項代表核心任務等權的模型影響指數，非實際工時佔比或失業機率。floor((75+75+50)/3+0.5)=67; fermatmind-ai-impact-v1; 2026-10-18.",
-                  "檔位：0幾乎無影響；25準備或記錄輔助；50實質輔助；75大部分資訊產出可由AI形成並複核；100所選任務近乎全可由AI完成且可獨立驗證。",
+                  "檔位：0幾乎無影響；25準備或記錄輔助；50實質輔助；75大部分資訊產出可由AI形成並複查；100所選任務近乎全可由AI完成且可獨立驗證。",
                   "編寫或修改程式與對映規則 — 75/100; weight=1/3; display.ai_impact_table.task_rows.0[0]",
                   "核對結構與準確性 — 75/100; weight=1/3; display.ai_impact_table.task_rows.2[0]",
                   "設計倉庫結構與裝載流程 — 50/100; weight=1/3; display.ai_impact_table.task_rows.3[0]"
                 ],
                 "evidence_type": "編輯模型估算方法",
                 "id": "source-fermatmind-ai-rubric",
-                "limitation": "依據本頁既有職業職責與AI任務分析作檔位判斷；不代表採用率、實測效果、崗位消失或個人失業機率，也不是斯坦福或其他外部機構官方分數；未使用實際工時權重，不假定未來機器人部署。",
+                "limitation": "依據本頁既有職業職責與AI任務分析作檔位判斷；不代表採用率、實測效果、職務消失或個人失業機率，也不是斯坦福或其他外部機構官方分數；未使用實際工時權重，不假定未來機器人部署。",
                 "name": "FermatMind AI影響度估算方法 v1",
                 "period": "2026-10-18",
                 "publisher": "FermatMind / 費馬測試",
@@ -9209,34 +9173,30 @@
                 "url": "#career-ai-assessment-method"
               },
               {
-                "accessed_at": "2026-11-09",
+                "accessed_at": "2026-11-29",
                 "details": [
-                  "9,000–13,000 元/月；數倉建設、ETL、模型，計算機相關本科及以上。"
+                  "企業資料倉儲和整合的單一職缺樣本，刊登狀態依平臺。"
                 ],
-                "evidence_type": "公開招聘樣本",
-                "id": "dws-yixun",
-                "limitation": "歷史樣本，非全國工資或當前空缺。",
-                "market": "中國大陸",
-                "name": "廣東億迅科技：大數據開發工程師校園招聘",
-                "period": "2025-09–2026-04",
-                "publisher": "福州外語外貿學院",
-                "scope": "recruitment_proxy",
-                "url": "https://www.fzfu.com/bigdata/info/1058/4870.htm"
+                "evidence_type": "public-employer-posting",
+                "id": "tw-local-occupation-evidence",
+                "limitation": "按原件列的適用範圍閱讀，個別職缺以刊登者最新公告為準。",
+                "market": "臺灣",
+                "name": "國泰金控數據科技科資料倉儲工程師職缺",
+                "period": "查閱時頁面所示資料",
+                "publisher": "國泰金控（刊登於 Yourator）",
+                "scope": "企業資料倉儲和整合的單一職缺樣本，刊登狀態依平臺。",
+                "url": "https://www.yourator.co/companies/Cathay-Financial-Holding/jobs/19814"
               },
               {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "北京 1 名，碩士研究生及以上；資料集市、ETL、質量監控；未列薪資。"
-                ],
-                "evidence_type": "公開招聘樣本",
-                "id": "dws-beijing",
-                "limitation": "歷史樣本，非全國工資或當前空缺。",
-                "market": "中國大陸",
-                "name": "北京資料倉儲研發工程師招聘附件",
-                "period": "2025-12",
-                "publisher": "中國人民銀行官網",
-                "scope": "recruitment_proxy",
-                "url": "https://www.pbc.gov.cn/renshisi/144501/144513/5836227/5836240/2025121214564112292/2025121214560356519.pdf"
+                "details": [],
+                "evidence_type": "official-statistics",
+                "id": "tw-mol-occupational-wage-114",
+                "limitation": "調查不含政府機關、小學以上各級公私立學校及自營作業者。須核職類、行業及受僱條件。",
+                "market": "臺灣",
+                "name": "勞動部 114 年職類別薪資調查",
+                "period": "114 年調查",
+                "scope": "工業及服務業全時受僱員工",
+                "url": "https://www.mol.gov.tw/1607/1632/1633/90814/post"
               }
             ]
           },
@@ -9276,7 +9236,7 @@
     ],
     "components": {
       "adjacent_career_comparison_table": {
-        "conclusion": "結論：這些方向都在資料與資訊系統場景中工作，但物件（面向分析的資料層建模與裝載、資料庫執行與安全、體系級架構設計、統計建模與結論解釋、指標與報表、業務系統與流程）與是否承擔資料倉儲的實施與質量責任差異明顯；選擇時應以目標崗位的實際產出與所在資料平臺的流程為準，而不是只看職業名稱。",
+        "conclusion": "結論：這些方向都在資料與資訊系統場景中工作，但物件（面向分析的資料層建模與裝載、資料庫執行與安全、體系級架構設計、統計建模與結論解釋、指標與報表、業務系統與流程）與是否承擔資料倉儲的實施與質量責任差異明顯；選擇時應以目標職務的實際產出與所在資料平臺的流程為準，而不是僅看職業名稱。",
         "evidence_links": [
           {
             "href": {
@@ -9327,7 +9287,7 @@
             }
           }
         ],
-        "evidence_note": "依據：O*NET OnLine 15-1243.01 與相鄰職業（15-1242.00、15-1243.00、15-2051.00、15-2051.01、15-1211.00）的官方檔案；本職業工資與就業為父職業資料庫架構師的代理口徑，相鄰關係只用於職責比較。",
+        "evidence_note": "依據：O*NET OnLine 15-1243.01 與相鄰職業（15-1242.00、15-1243.00、15-2051.00、15-2051.01、15-1211.00）的官方檔案；本職業薪資與就業為父職業資料庫架構師的代理口徑，相鄰關係只用於職責比較。",
         "heading": "資料倉儲專家與相鄰職業怎麼比較？",
         "intro": "下表把資料倉儲專家與五個相鄰方向，按職業方向、核心工作與產出、關鍵區別和更適合什麼選擇四項對照；相鄰關係只用於方向比較，不代表自動轉崗或資格互認。",
         "rows": [
@@ -9343,7 +9303,7 @@
             "职业方向": "資料庫管理員（15-1242.00，相鄰職業）"
           },
           {
-            "关键区别": "物件是更高層的資料庫體系與標準設計；本職業落在資料倉儲的實施與裝載。需注意本頁工資與就業即父職業資料庫架構師的代理口徑。",
+            "关键区别": "物件是更高層的資料庫體系與標準設計；本職業落在資料倉儲的實施與裝載。需注意本頁薪資與就業即父職業資料庫架構師的代理口徑。",
             "更适合什么选择": "更適合願意做體系級資料架構與標準設計的人。",
             "核心工作与产出": {
               "$item": "data-warehousing-specialists.direction-comparison.adjacent-career-comparison-table.3",
@@ -9378,17 +9338,17 @@
           {
             "关键区别": "物件是業務系統與流程改進；本職業物件是分析資料層的結構與資料質量。",
             "更适合什么选择": "更適合願意做系統與流程分析的人。",
-            "核心工作与产出": "分析組織的資訊系統與流程問題，設計改進方案並協助落地。",
-            "职业方向": "計算機系統分析師（15-1211.00，相鄰職業）"
+            "核心工作与产出": "分析組織的資訊系統與流程問題，設計改進方案並協助實際執行。",
+            "职业方向": "電腦系統分析師（15-1211.00，相鄰職業）"
           },
           {
             "关键区别": "核心責任是資料層口徑一致、裝載可重跑、質量可驗證、血緣可追溯；本頁只覆蓋該單一職業口徑。",
-            "更适合什么选择": "先用自行建立的虛構訂單資料完成一次分流與對賬練習，不接觸真實資料與生產連線。",
+            "更适合什么选择": "先用自行建立的模擬訂單資料完成一次分流與對賬練習，不接觸真實資料與生產連線。",
             "核心工作与产出": "設計、建模或實施企業資料倉儲活動，為資料庫資訊倉庫程式設計與配置，並向倉庫使用者提供支援。",
             "职业方向": "資料倉儲專家（15-1243.01，本職業）"
           }
         ],
-        "transition": "下一步：用自行建立的虛構訂單資料跟做一次粒度設計、分流與對賬，核對目標方向的職責範圍、資料授權與責任邊界，再決定方向。"
+        "transition": "下一步：用自行建立的模擬訂單資料跟做一次粒度設計、分流與對賬，核對目標方向的職責範圍、資料授權與責任邊界，再決定方向。"
       },
       "ai_impact_table": {
         "action_rows": [
@@ -9398,11 +9358,11 @@
           },
           {
             "人群": "在崗資料倉儲專家",
-            "应对重点": "把工具輸出當作線索，保留對口徑、質量與許可權的獨立判斷並如實留痕。"
+            "应对重点": "把工具輸出當作線索，保留對口徑、質量與權限的獨立判斷並如實留痕。"
           },
           {
             "人群": "團隊與資料治理負責人",
-            "应对重点": "明確工具使用邊界、人工複核點與釋出審批鏈，把資料質量與合規寫進流程。"
+            "应对重点": "明確工具使用邊界、人工複查點與公佈審核鏈，把資料質量與合規寫進流程。"
           }
         ],
         "answer": {
@@ -9438,7 +9398,7 @@
               "field": "name",
               "item": "data-warehousing-specialists.source-register.published.1"
             },
-            "类型": "招聘提及率統計",
+            "类型": "徵才提及率統計",
             "适用范围": "僅按該來源明確陳述的物件、市場、時期和職業口徑使用。",
             "链接": {
               "$source": "r5-hottech-current",
@@ -9456,7 +9416,7 @@
               "field": "name",
               "item": "data-warehousing-specialists.source-register.published.1"
             },
-            "类型": "官方工資與就業統計",
+            "类型": "官方薪資與就業統計",
             "适用范围": "僅按該來源明確陳述的物件、市場、時期和職業口徑使用。",
             "链接": {
               "$source": "r5-wages-current",
@@ -9498,7 +9458,7 @@
         },
         "evidence_rows": [
           {
-            "使用限制": "屬官方職業檔案；工資與就業為該頁標註的父職業代理口徑，不等於本細分工資。",
+            "使用限制": "屬官方職業檔案；薪資與就業為該頁標註的父職業代理口徑，不等於本細分薪資。",
             "来源": {
               "$source": "r5-onet-current",
               "block": "source-register",
@@ -9507,7 +9467,7 @@
               "item": "data-warehousing-specialists.source-register.published.1"
             },
             "研究对象": "O*NET 15-1243.01 任務與工作情境",
-            "结论": "自身18任務均核心，57工作情境題非只有所摘17項；工資/就業/行業15-1243父代理，情境非事故率",
+            "结论": "自身18任務均核心，57工作情境題非僅有所摘17項；薪資/就業/產業15-1243父代理，情境非事故率",
             "链接": {
               "$source": "r5-onet-current",
               "block": "source-register",
@@ -9517,7 +9477,7 @@
             }
           },
           {
-            "使用限制": "提及率是市場訊號，不衡量使用率、熟練度或崗位替代。",
+            "使用限制": "提及率是市場訊號，不衡量使用率、熟練度或職務替代。",
             "来源": {
               "$source": "r5-hottech-current",
               "block": "source-register",
@@ -9526,7 +9486,7 @@
               "item": "data-warehousing-specialists.source-register.published.1"
             },
             "研究对象": "O*NET 15-1243.01 僱主技術關鍵詞提及率",
-            "结论": "2025美國招聘64項，Excel25/Office18/SQL16/PowerBI9/Python7/PowerPoint7/Outlook6/Tableau5/Access5%，非現場使用/熟練度/GenAI率；提及不能推平臺採購、業務用途或許可權。",
+            "结论": "2025美國徵才64項，Excel25/Office18/SQL16/PowerBI9/Python7/PowerPoint7/Outlook6/Tableau5/Access5%，非現場使用/熟練度/GenAI率；提及不能推平臺採購、業務用途或權限。",
             "链接": {
               "$source": "r5-hottech-current",
               "block": "source-register",
@@ -9536,7 +9496,7 @@
             }
           },
           {
-            "使用限制": "BLS表1.2為Database Architects父職業15-1243代理，非管理員與架構師合併，也非15-1243.01自身工資或崗位數。",
+            "使用限制": "BLS表1.2為Database Architects父職業15-1243代理，非管理員與架構師合併，也非15-1243.01自身薪資或職務數。",
             "来源": {
               "$source": "r5-bls-current",
               "block": "source-register",
@@ -9545,7 +9505,7 @@
               "item": "data-warehousing-specialists.source-register.published.1"
             },
             "研究对象": "15-1243父職業代理；非合併管理員/架構師",
-            "结论": "2025父職業工資代理與2025—2035父預測：父職業15-1243代理：2025約69500→2035約76000，淨增6500/+9.4%，年均3900空缺含增長與替換，自僱2.1%；O*NET7%及以上只是分類，非本細類或個人錄用機率。",
+            "结论": "2025父職業薪資代理與2025—2035父預測：父職業15-1243代理：2025約69500→2035約76000，淨增6500/+9.4%，年均3900空缺含增長與替換，自僱2.1%；O*NET7%及以上只是分類，非本細類或個人錄用機率。",
             "链接": {
               "$source": "r5-bls-current",
               "block": "source-register",
@@ -9572,12 +9532,12 @@
           },
           {
             "含义": "不能從任務暴露推導編制或收入的因果變化。",
-            "概念": "崗位與收入結果"
+            "概念": "職務與收入結果"
           }
         ],
         "questions": [
           {
-            "回答": "不能從任務暴露推導崗位裁撤日期；本頁沒有單職業的替代資料。",
+            "回答": "不能從任務暴露推導職務裁撤日期；本頁沒有單職業的替代資料。",
             "来源": {
               "$source": "r5-onet-current",
               "block": "source-register",
@@ -9613,7 +9573,7 @@
             "问题": "AI 可以先輔助哪些任務？"
           },
           {
-            "回答": "業務口徑與粒度確認、資料授權、異常處置與對賬簽署、上線與回退審批。",
+            "回答": "業務口徑與粒度確認、資料授權、異常處置與對賬簽署、上線與回退審核。",
             "来源": {
               "$source": "r5-onet-current",
               "block": "source-register",
@@ -9639,16 +9599,16 @@
         },
         "responsibility_steps": [
           {
-            "步骤": "確認輸入與許可權",
-            "说明": "中國含可識別個人資訊處理應核PIPL13合法依據（非一律同意）、6最小必要/8質量、51合理許可權與定期安全培訓；賬號不代合法依據。21外包委託範圍/監督/轉委託條件和59受託安全協助分別核，單位制度不取代法律。"
+            "步骤": "確認輸入與權限",
+            "说明": "臺灣職缺與資料適用範圍"
           },
           {
             "步骤": "限定範圍",
             "说明": "只在已授權的資料與環境中試驗，不接觸生產連線與真實個人資訊。"
           },
           {
-            "步骤": "人工複核",
-            "说明": "口徑、主鍵、金額對賬、許可權與效能基線由有職責人員複核。"
+            "步骤": "人工複查",
+            "说明": "口徑、主鍵、金額對賬、權限與效能基線由有職責人員複查。"
           },
           {
             "步骤": "記錄升級",
@@ -9663,12 +9623,12 @@
           },
           {
             "为什么重要": "在未授權環境使用受限資料會帶來合規風險。",
-            "控制方式": "中國含可識別個人資訊處理應核PIPL13合法依據（非一律同意）、6最小必要/8質量、51合理許可權與定期安全培訓；賬號不代合法依據。21外包委託範圍/監督/轉委託條件和59受託安全協助分別核，單位制度不取代法律。",
-            "风险": "許可權與資料範圍越界"
+            "控制方式": "臺灣職缺與資料適用範圍",
+            "风险": "權限與資料範圍越界"
           },
           {
             "为什么重要": "把工具建議當作最終結論會改變責任邊界。",
-            "控制方式": "保留人工複核點與審批鏈，異常按流程升級。",
+            "控制方式": "保留人工複查點與審核鏈，異常按流程升級。",
             "风险": "責任鏈模糊"
           }
         ],
@@ -9708,19 +9668,19 @@
             "当前变化": "編輯待驗證候選/核對項，非本頁實測採用或提效：工具可生成候選模型與示例裝載指令碼。"
           },
           {
-            "人的控制点": "資料授權與使用範圍只能由有許可權人員決定。",
+            "人的控制点": "資料授權與使用範圍只能由有權限人員決定。",
             "任务": "處理受限資料與訪問控制",
-            "工作方向": "許可權與合規",
-            "当前变化": "編輯待驗證候選/核對項，非本頁實測採用或提效：工具可輔助許可權清單與最小必要範圍的整理。"
+            "工作方向": "權限與合規",
+            "当前变化": "編輯待驗證候選/核對項，非本頁實測採用或提效：工具可輔助權限清單與最小必要範圍的整理。"
           },
           {
-            "人的控制点": "是否可上線與回退由有職責人員審批。",
-            "任务": "上線與變更釋出",
-            "工作方向": "釋出與變更",
+            "人的控制点": "是否可上線與回退由有職責人員審核。",
+            "任务": "上線與變更公佈",
+            "工作方向": "公佈與變更",
             "当前变化": "編輯待驗證候選/核對項，非本頁實測採用或提效：流水線可自動化構建、測試與部署步驟。"
           },
           {
-            "人的控制点": "不能從任務暴露推導崗位裁撤日期或收入變化。",
+            "人的控制点": "不能從任務暴露推導職務裁撤日期或收入變化。",
             "任务": "判斷採用與替代影響",
             "工作方向": "任務變化判斷",
             "当前变化": "編輯待驗證候選/核對項，非本頁實測採用或提效：現有材料不提供本職業生成式 AI 採用率或替代時間表。"
@@ -9825,10 +9785,10 @@
         "body": [
           "AI 可輔助草擬 SQL、欄位對映、測試斷言與文件摘要，但不能替代資料授權、口徑確認、驗證判斷與最終責任。"
         ],
-        "heading": "資料倉儲專家的工作物件與 AI 邊界"
+        "heading": "資料倉儲專家的服務對象與 AI 邊界"
       },
       "career_path_block": {
-        "boundary": "入口要求、授權與最終責任由具體法域、機構或僱主核驗；本頁練習為完全虛構的紙面材料，不構成資料訪問、生產變更或釋出授權。",
+        "boundary": "入口要求、授權與最終責任由具體法域、機構或僱主核驗；本頁練習為完全為練習設計的紙面材料，不構成資料訪問、生產變更或公佈授權。",
         "competence_ladder": [
           {
             "description": "在監督下完成資料核對、欄位對映與基礎載入，建立口徑與質量意識。",
@@ -9853,6 +9813,7 @@
           "copy_key": "career.item.career-path-block",
           "type": "prose"
         },
+        "entry_heading": "臺灣怎麼入行？",
         "heading": {
           "$item": "data-warehousing-specialists.path.career-path-block.1",
           "block": "path",
@@ -9866,7 +9827,7 @@
             "copy_key": "career.item.career-path-block",
             "type": "prose"
           },
-          "jurisdiction": "美國自身O*NET任務/教育意見與BLS父代理準備分開；大陸列兩條歷史招聘，未核全國行業分佈和跨境配套；個人資訊規則按具體情境核對",
+          "jurisdiction": "臺灣",
           "summary": {
             "$item": "data-warehousing-specialists.path.career-path-block.3",
             "block": "path",
@@ -9932,7 +9893,7 @@
           },
           {
             "href": {
-              "$source": "editorial-dws",
+              "$source": "tw-local-occupation-evidence",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "url",
@@ -9940,13 +9901,13 @@
             },
             "id": "editorial-dws",
             "label": {
-              "$source": "editorial-dws",
+              "$source": "tw-local-occupation-evidence",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "name",
               "item": "data-warehousing-specialists.source-register.published.1"
             },
-            "scope": "僅用於說明本頁虛構練習與編輯整理內容，不支援外部統計或合規結論。"
+            "scope": "僅用於說明本頁模擬練習與編輯整理內容，不支援外部統計或合規結論。"
           }
         ],
         "tracks": [
@@ -9954,7 +9915,7 @@
             "id": "entry",
             "stages": [
               {
-                "credentials": "編輯核對：目標崗位訓練/技能/任命與實際許可權，未核中國統一條件或自然晉級",
+                "credentials": "臺灣職缺與資料適用範圍",
                 "next_moves": "熟悉口徑、結構與質量規則。",
                 "readiness_evidence": "能按規範完成資料核對、欄位對映與記錄填寫。",
                 "responsibility": {
@@ -9966,7 +9927,7 @@
                 "role": "受訓輔助（在監督下）"
               },
               {
-                "credentials": "編輯核對：目標崗位訓練/技能/任命與實際許可權，未核中國統一條件或自然晉級",
+                "credentials": "臺灣職缺與資料適用範圍",
                 "next_moves": "學習效能調優與治理要求。",
                 "readiness_evidence": "能獨立完成建模、載入與對賬並交付後設資料。",
                 "responsibility": {
@@ -9978,9 +9939,9 @@
                 "role": "獨立負責資料層"
               },
               {
-                "credentials": "編輯核對：目標崗位訓練/技能/任命與實際許可權，未核中國統一條件或自然晉級",
+                "credentials": "臺灣職缺與資料適用範圍",
                 "next_moves": "學習資料治理與協作流程。",
-                "readiness_evidence": "能處理複雜口徑與故障並帶教新人。",
+                "readiness_evidence": "能處理複雜口徑與故障並帶訓新人。",
                 "responsibility": {
                   "$item": "data-warehousing-specialists.path.career-path-block.7",
                   "block": "path",
@@ -9990,9 +9951,9 @@
                 "role": "骨幹與帶訓"
               },
               {
-                "credentials": "編輯核對：目標崗位訓練/技能/任命與實際許可權，未核中國統一條件或自然晉級",
+                "credentials": "臺灣職缺與資料適用範圍",
                 "next_moves": "核對該方向任職要求。",
-                "readiness_evidence": "能組織標準、審批與跨團隊協作。",
+                "readiness_evidence": "能組織標準、審核與跨團隊協作。",
                 "responsibility": {
                   "$item": "data-warehousing-specialists.path.career-path-block.8",
                   "block": "path",
@@ -10008,28 +9969,28 @@
             "id": "specialist",
             "stages": [
               {
-                "credentials": "編輯核對：目標崗位訓練/技能/任命與實際許可權，未核中國統一條件或自然晉級",
+                "credentials": "臺灣職缺與資料適用範圍",
                 "next_moves": "學習建模標準與評審方法。",
                 "readiness_evidence": "能說明粒度選擇與歷史處理依據。",
                 "responsibility": "設計粒度、維度與事實結構並維護歷史保留策略。",
                 "role": "維度與事實設計"
               },
               {
-                "credentials": "編輯核對：目標崗位訓練/技能/任命與實際許可權，未核中國統一條件或自然晉級",
+                "credentials": "臺灣職缺與資料適用範圍",
                 "next_moves": "學習排程與依賴管理。",
                 "readiness_evidence": "能在重跑後得到一致結果並保留執行記錄。",
                 "responsibility": "實現可重跑的抽取、轉換與裝載並處理遲到與更正確資料。",
                 "role": "抽取轉換裝載實現"
               },
               {
-                "credentials": "編輯核對：目標崗位訓練/技能/任命與實際許可權，未核中國統一條件或自然晉級",
+                "credentials": "臺灣職缺與資料適用範圍",
                 "next_moves": "學習質量度量與根因分析。",
                 "readiness_evidence": "能提供異常清單、隔離記錄與對賬結論。",
                 "responsibility": "建立斷言、隔離機制與對賬口徑並處理異常。",
                 "role": "資料質量與對賬"
               },
               {
-                "credentials": "編輯核對：目標崗位訓練/技能/任命與實際許可權，未核中國統一條件或自然晉級",
+                "credentials": "臺灣職缺與資料適用範圍",
                 "next_moves": "學習資料治理規範。",
                 "readiness_evidence": "能按血緣說明變更影響範圍。",
                 "responsibility": "維護後設資料、血緣與變更記錄，支援審計與影響分析。",
@@ -10042,31 +10003,31 @@
             "id": "management",
             "stages": [
               {
-                "credentials": "編輯核對：目標崗位訓練/技能/任命與實際許可權，未核中國統一條件或自然晉級",
+                "credentials": "臺灣職缺與資料適用範圍",
                 "next_moves": "學習需求與驗收方法。",
                 "readiness_evidence": "能複述需求並寫出可核對的口徑說明。",
                 "responsibility": "把業務問題翻譯為可實施的資料需求與驗收條件。",
                 "role": "與業務方澄清需求"
               },
               {
-                "credentials": "編輯核對：目標崗位訓練/技能/任命與實際許可權，未核中國統一條件或自然晉級",
+                "credentials": "臺灣職缺與資料適用範圍",
                 "next_moves": "學習介面與契約管理。",
                 "readiness_evidence": "能按介面約定交付並處理變更通告。",
                 "responsibility": "與上下游團隊協作交付資料介面與資料契約。",
                 "role": "與工程和資料科學協作"
               },
               {
-                "credentials": "編輯核對：目標崗位訓練/技能/任命與實際許可權，未核中國統一條件或自然晉級",
+                "credentials": "臺灣職缺與資料適用範圍",
                 "next_moves": "學習容量與成本度量。",
                 "readiness_evidence": "能給出最佳化前後對照與依據。",
                 "responsibility": "在滿足時效與質量前提下最佳化查詢與儲存成本。",
                 "role": "效能與成本最佳化"
               },
               {
-                "credentials": "編輯核對：目標崗位訓練/技能/任命與實際許可權，未核中國統一條件或自然晉級",
+                "credentials": "臺灣職缺與資料適用範圍",
                 "next_moves": "核對該方向任職要求。",
                 "readiness_evidence": "能兼顧質量、合規與交付效率。",
-                "responsibility": "負責平臺標準、釋出流程與跨團隊治理決策。",
+                "responsibility": "負責平臺標準、公佈流程與跨團隊治理決策。",
                 "role": "資料平臺管理方向（相鄰）"
               }
             ],
@@ -10099,7 +10060,7 @@
                   "alternate_value": null,
                   "label": "輸入",
                   "secondary_value": null,
-                  "value": "源表模式與欄位樣本、業務定義、主鍵與更新頻率、資料許可權、服務等級"
+                  "value": "源表模式與欄位樣本、業務定義、主鍵與更新頻率、資料權限、服務等級"
                 },
                 {
                   "alternate_value": null,
@@ -10125,7 +10086,7 @@
                   "alternate_value": null,
                   "label": "閉環",
                   "secondary_value": null,
-                  "value": "澄清需求 → 確認資料與許可權 → 定粒度與模型 → 寫對映與轉換 → 載入與質量斷言 → 驗證與對賬 → 釋出後設資料 → 支援使用者與復盤"
+                  "value": "澄清需求 → 確認資料與權限 → 定粒度與模型 → 寫對映與轉換 → 載入與質量斷言 → 驗證與對賬 → 公佈後設資料 → 支援使用者與成效回顧"
                 },
                 {
                   "alternate_value": null,
@@ -10137,7 +10098,7 @@
                   "alternate_value": null,
                   "label": "步驟二",
                   "secondary_value": null,
-                  "value": "確認資料來源、欄位與使用許可權"
+                  "value": "確認資料來源、欄位與使用權限"
                 },
                 {
                   "alternate_value": null,
@@ -10161,13 +10122,13 @@
                   "alternate_value": null,
                   "label": "步驟六",
                   "secondary_value": null,
-                  "value": "釋出後設資料與血緣、支援使用者並復盤"
+                  "value": "公佈後設資料與血緣、支援使用者並成效回顧"
                 }
               ]
             }
           },
           {
-            "answer": "自身O*NET JobZone4/SVP7至低於8，78%學士/4%高中/4%中等後證書是新僱員所需學歷意見，非員工構成。BLS父職業典型學士/少於5年相關經驗/無在崗訓練類別，非固定最低年資/無需訓練或中國法律。 中國含可識別個人資訊處理應核PIPL13合法依據（非一律同意）、6最小必要/8質量、51合理許可權與定期安全培訓；賬號不代合法依據。21外包委託範圍/監督/轉委託條件和59受託安全協助分別核，單位制度不取代法律。",
+            "answer": "臺灣職缺與資料適用範圍",
             "key": "qa1",
             "question": "資格與授權邊界是什麼？",
             "table": {
@@ -10186,9 +10147,9 @@
                 },
                 {
                   "alternate_value": null,
-                  "label": "中國",
+                  "label": "臺灣職缺與資料適用範圍",
                   "secondary_value": null,
-                  "value": "本輪未取得中國職業工資，未核分類一一對應"
+                  "value": "臺灣職缺與資料適用範圍"
                 },
                 {
                   "alternate_value": null,
@@ -10200,7 +10161,7 @@
                   "alternate_value": null,
                   "label": "平臺",
                   "secondary_value": null,
-                  "value": "生產變更與釋出按單位變更流程審批"
+                  "value": "生產變更與公佈按單位變更流程審核"
                 },
                 {
                   "alternate_value": null,
@@ -10256,8 +10217,8 @@
               "r5-editorial-dws"
             ],
             "id": "risk-2",
-            "mitigation": "把載入實現為可重跑流程，保留指令碼版本、引數與執行日誌，關鍵步驟可回溯。",
-            "scenario": "編輯場景，非事故樣本：載入與轉換不可重跑，或缺少版本、引數與執行記錄。",
+            "mitigation": "把載入實現為可重跑流程，保留指令碼版本、參數與執行日誌，關鍵步驟可回溯。",
+            "scenario": "編輯場景，非事故樣本：載入與轉換不可重跑，或缺少版本、參數與執行記錄。",
             "title": {
               "$item": "data-warehousing-specialists.risk.career-risk-cards.3",
               "block": "risk",
@@ -10284,14 +10245,14 @@
           },
           {
             "affected_roles": "資料倉儲專家",
-            "consequence": "帶來合規與信任風險，可能影響當事人權益與機構資質。",
+            "consequence": "帶來合規與信任風險，可能影響當事人權益與機構資格。",
             "evidence_refs": [
               "r5-onet-current",
               "r5-editorial-dws",
               "r5-cn-pipl"
             ],
             "id": "risk-4",
-            "mitigation": "中國含可識別個人資訊處理應核PIPL13合法依據（非一律同意）、6最小必要/8質量、51合理許可權與定期安全培訓；賬號不代合法依據。21外包委託範圍/監督/轉委託條件和59受託安全協助分別核，單位制度不取代法律。",
+            "mitigation": "臺灣職缺與資料適用範圍",
             "scenario": "編輯場景，非事故樣本：在未授權環境使用受限資料，或把資料匯出到未經批准的工具。",
             "title": {
               "$item": "data-warehousing-specialists.risk.career-risk-cards.5",
@@ -10309,8 +10270,8 @@
               "r5-nist-core"
             ],
             "id": "risk-5",
-            "mitigation": "按變更流程評審與審批，準備回退方案並保留髮布記錄。",
-            "scenario": "編輯場景，非事故樣本：未經評審直接變更生產結構或釋出載入，缺少回退方案。",
+            "mitigation": "按變更流程評審與審核，準備回退方案並保留髮布記錄。",
+            "scenario": "編輯場景，非事故樣本：未經評審直接變更生產結構或公佈載入，缺少回退方案。",
             "title": "未評審的生產變更"
           },
           {
@@ -10323,7 +10284,7 @@
             ],
             "id": "risk-boundary",
             "mitigation": "停止並在授權鏈內升級。",
-            "scenario": "編輯場景，非事故樣本：遇到超出授權範圍的資料或釋出任務。",
+            "scenario": "編輯場景，非事故樣本：遇到超出授權範圍的資料或公佈任務。",
             "title": "責任邊界"
           }
         ],
@@ -10381,11 +10342,11 @@
               "field": "name",
               "item": "data-warehousing-specialists.source-register.published.1"
             },
-            "scope": "NIST自願風險治理建議，非強制倉庫方法/事故率或中國法律"
+            "scope": "臺灣職缺與資料適用範圍"
           },
           {
             "href": {
-              "$source": "r5-cn-pipl",
+              "$source": "tw-local-occupation-evidence",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "url",
@@ -10393,13 +10354,13 @@
             },
             "id": "r5-cn-pipl",
             "label": {
-              "$source": "r5-cn-pipl",
+              "$source": "tw-local-occupation-evidence",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "name",
               "item": "data-warehousing-specialists.source-register.published.1"
             },
-            "scope": "PIPL個人資訊處理的依據/質量/委託和許可權義務，非所有商業資料或已核全國崗位資格"
+            "scope": "PIPL個人資訊處理的依據/質量/委託和權限義務，非所有商業資料或已核全國職務資格"
           },
           {
             "href": {
@@ -10425,14 +10386,14 @@
         "salary": {
           "bls_table": [
             {
-              "指标": "中國大陸薪資口徑",
-              "数值": "證據不足：未取得中國大陸該職業單列數值",
-              "说明": "本輪未取得職業工資，不宣稱全部統計最高細分僅行業"
+              "指标": "在地樣本",
+              "数值": "國泰金控數據科技科資料倉儲工程師職缺",
+              "说明": "企業資料倉儲和整合的單一職缺樣本，刊登狀態依平臺。"
             },
             {
-              "指标": "行業背景（非職業工資）",
-              "数值": "NBS2025資訊科技非私營248752/私營128166元稅前年均",
-              "说明": "5人及以上法人；排除個體自由職業，僅實際歸屬該行業的單位背景"
+              "指标": "勞動部調查",
+              "数值": "工業及服務業全時受僱員工",
+              "说明": "不含政府機關、小學以上各級公私立學校及自營作業者。"
             }
           ],
           "china_ai_row": {
@@ -10449,83 +10410,64 @@
           },
           "china_edu_table": [
             {
-              "学历段": "目標公告的學歷與訓練條件（編輯核對項）",
-              "岗位方向": "按實際資料開發/支援職責核對，不由專科本科分配",
-              "说明": "兩條歷史招聘只說明各自崗位條件，未核大陸全國學歷與崗位分佈。"
+              "学历段": "核心專業",
+              "岗位方向": "追查資料來源與欄位",
+              "说明": "從金融企業資料部門公告倒查要求的工作樣本或課程。"
             },
             {
-              "学历段": "資料建模、裝載與測試訓練（編輯核對項）",
-              "岗位方向": "按目標倉庫/平臺職責核准備，不推本科學歷即具備",
-              "说明": "兩條歷史招聘只說明各自崗位條件，未核大陸全國學歷與崗位分佈。"
+              "学历段": "延伸能力",
+              "岗位方向": "維護資料整合與排程",
+              "说明": "找零售或製造資訊單位的徵才條件核對工作範圍。"
             },
             {
-              "学历段": "擬承擔架構或主管職責時的任命條件（編輯核對項）",
-              "岗位方向": "按目標單位經驗與職責核，不把學歷經驗組合視為統一晉級",
-              "说明": "兩條歷史招聘只說明各自崗位條件，未核大陸全國學歷與崗位分佈。"
+              "学历段": "交付紀錄",
+              "岗位方向": "同分析及維運團隊交班",
+              "说明": "說明在交付前自己檢查了哪些項目。"
             },
             {
-              "学历段": "擬承擔治理或管理職責時的授權條件（編輯核對項）",
-              "岗位方向": "另核管理範圍、協作及授權，不由治理經驗自動任命",
-              "说明": "兩條歷史招聘只說明各自崗位條件，未核大陸全國學歷與崗位分佈。"
+              "学历段": "任用規定",
+              "岗位方向": "資料平臺與資訊顧問團隊",
+              "说明": "公告中的必備資格與加分條件應分開閱讀。"
             }
           ],
           "china_industry_table": [
             {
-              "备注": "不以行業代理值替代單職業工資。",
-              "行业": "網際網路與軟體服務",
-              "需求": "證據不足：未取得職業級需求數值"
+              "备注": "不以產業代理值替代單職業薪資。",
+              "行业": "金融企業資料部門",
+              "需求": "追查資料來源與欄位"
             },
             {
-              "备注": "不以行業代理值替代單職業工資。",
-              "行业": "金融與保險",
-              "需求": "證據不足：未取得職業級需求數值"
+              "备注": "不以產業代理值替代單職業薪資。",
+              "行业": "零售或製造資訊單位",
+              "需求": "維護資料整合與排程"
             },
             {
-              "备注": "不以行業代理值替代單職業工資。",
-              "行业": "專業服務與製造",
-              "需求": "證據不足：未取得職業級需求數值"
+              "备注": "不以產業代理值替代單職業薪資。",
+              "行业": "資料平臺與資訊顧問團隊",
+              "需求": "同分析及維運團隊交班"
             }
           ],
-          "china_intl": "中國與美國職業口徑不作自動等同。",
+          "china_intl": "美國 O*NET 職類原件｜https://www.onetonline.org/link/summary/15-1243.01",
           "china_name_row": {
             "$item": "data-warehousing-specialists.china-salary.career-snapshot-primary-locale.1",
             "block": "china-salary",
             "copy_key": "career.item.career-snapshot-primary-locale",
             "type": "prose"
           },
-          "china_open": "有兩個歷史招聘樣本，未核實當前空缺或全國職業工資。",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "r5-nbs-it",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "data-warehousing-specialists.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "r5-nbs-it",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "data-warehousing-specialists.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "招聘樣本只說明該公告所列崗位和報價。",
+          "china_open": "國泰金控資料倉儲工程師職缺",
+          "china_ref": "勞動部 114 年職類別薪資調查｜https://www.mol.gov.tw/1607/1632/1633/90814/post",
+          "china_salary_note": "問延遲告警、補送資料與非上班時段支援方式。",
           "china_salary_table": [
             {
-              "城市/区间": "中國大陸（全國職業級口徑）",
-              "月薪参考": "證據不足：未取得該口徑數值"
+              "城市/区间": "全臺／同名職業",
+              "月薪参考": "本頁未核得可精確對照的全臺職業薪資。"
             },
             {
-              "城市/区间": "中國大陸（行業均值代理口徑）",
-              "月薪参考": "不適用（不用行業均值替代職業工資）"
+              "城市/区间": "具名公告",
+              "月薪参考": "國泰金控原件僅用作資料倉儲職缺樣本。薪酬按是否值班、專案責任及技能要求比較，本頁未核得全臺同職類薪資。"
             },
             {
-              "城市/区间": "中國大陸歷史招聘樣本",
+              "城市/区间": "比較聘用條件",
               "月薪参考": {
                 "$item": "data-warehousing-specialists.china-salary.career-snapshot-primary-locale.2",
                 "block": "china-salary",
@@ -10534,43 +10476,21 @@
               }
             }
           ],
-          "china_soc_row": "按崗位實際交付比較，不把中美職業編碼視為一一對應。",
-          "fact_refs": [
-            "posting-dws-yixun",
-            "posting-dws-beijing"
-          ],
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "r5-wages-current",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "data-warehousing-specialists.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "r5-wages-current",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "data-warehousing-specialists.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
+          "china_soc_row": "美國 O*NET-SOC 15-1243.01 是此職業的國際參照。找臺灣職缺時，先看公告是否真的包含追查資料來源與欄位。",
+          "fact_refs": [],
+          "sources_note": "國泰金控數據科技科資料倉儲工程師職缺｜https://www.yourator.co/companies/Cathay-Financial-Holding/jobs/19814",
           "ui": {
-            "ai_heading": "AI 或自動化會影響資料倉儲專家的工資嗎？",
-            "driver_heading": "資料倉儲工作怎樣按釋出與業務週期安排？",
-            "official_heading": "官方統計、行業參照與招聘樣本",
-            "scenario_caption": "學歷、訓練與崗位方向（編輯整理，不是薪資統計）",
-            "scenario_heading": "不同學歷與訓練對應哪些崗位方向？",
+            "ai_heading": "AI 或自動化會影響資料倉儲專家的薪資嗎？",
+            "driver_heading": "資料倉儲工作怎樣按公佈與業務週期安排？",
+            "official_heading": "官方統計、產業參照與徵才樣本",
+            "scenario_caption": "學歷、訓練與職務方向（編輯整理，不是薪資統計）",
+            "scenario_heading": "不同學歷與訓練對應哪些職務方向？",
             "scenario_interpretation_label": "說明與核對建議",
             "scenario_role_label": "學歷與訓練背景",
-            "scenario_value_label": "崗位方向"
+            "scenario_value_label": "職務方向"
           },
-          "us_growth": "增长9.4%（2025—2035父代理）",
-          "us_median": "139,500 美元/年（2025 年 5 月；父职业 Database Architects 代理口径）"
+          "us_growth": "增長9.4%（2025—2035父代理）",
+          "us_median": "139,500 美元/年（2025 年 5 月；父職業 Database Architects 代理口徑）"
         }
       },
       "career_snapshot_secondary_locale": {
@@ -10788,7 +10708,7 @@
             }
           }
         ],
-        "boundary": "美國統計不代表中國職業工資或就業結果；本頁工資與就業為父職業代理口徑。",
+        "boundary": "臺灣職缺與資料適用範圍",
         "direct_answer": {
           "$item": "data-warehousing-specialists.us-salary.career-snapshot-secondary-locale.2",
           "block": "us-salary",
@@ -10797,16 +10717,16 @@
         },
         "factor_rows": [
           {
-            "answer": "編輯薪酬核對項：真實合同/職責/工時報酬與地區；本輪無因素貢獻或遠端外包份額證據，父全國分位不代細類個人收入",
-            "factor": "行業與機構規模"
+            "answer": "編輯薪資核對項：真實合約/職責/工時報酬與地區；本輪無因素貢獻或遠端外包份額證據，父全國分位不代細類個人收入",
+            "factor": "產業與機構規模"
           },
           {
-            "answer": "編輯薪酬核對項：真實合同/職責/工時報酬與地區；本輪無因素貢獻或遠端外包份額證據，父全國分位不代細類個人收入",
+            "answer": "編輯薪資核對項：真實合約/職責/工時報酬與地區；本輪無因素貢獻或遠端外包份額證據，父全國分位不代細類個人收入",
             "factor": "職責範圍與資歷"
           },
           {
-            "answer": "編輯薪酬核對項：真實合同/職責/工時報酬與地區；本輪無因素貢獻或遠端外包份額證據，父全國分位不代細類個人收入",
-            "factor": "地區與用工形式"
+            "answer": "編輯薪資核對項：真實合約/職責/工時報酬與地區；本輪無因素貢獻或遠端外包份額證據，父全國分位不代細類個人收入",
+            "factor": "地區與聘用形式"
           }
         ],
         "factors_heading": {
@@ -10815,7 +10735,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "type": "prose"
         },
-        "growth": "2025—2035父职业Database Architects代理增长9.4%，非数据仓库细类自身或OOH合并统计",
+        "growth": "2025—2035父職業Database Architects代理增長9.4%，非數據倉庫細類自身或OOH合併統計",
         "heading": {
           "$item": "data-warehousing-specialists.us-salary.career-snapshot-secondary-locale.1",
           "block": "us-salary",
@@ -10828,30 +10748,30 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "type": "prose"
         },
-        "industry_period": "2025父职业15-1243行业代理，非自身",
+        "industry_period": "2025父職業15-1243產業代理，非自身",
         "industry_rows": [
           {
             "industry": "專業、科學與技術服務",
             "median": "35%（2025專業科學技術父代理）",
-            "note": "O*NET 行業頁單列門類。"
+            "note": "O*NET 產業頁單列門類。"
           },
           {
             "industry": "金融與保險",
             "median": "15%（2025金融保險父代理）",
-            "note": "O*NET 行業頁單列門類。"
+            "note": "O*NET 產業頁單列門類。"
           },
           {
             "industry": "資訊業",
             "median": "15%（2025資訊父代理）",
-            "note": "O*NET 行業頁單列門類。"
+            "note": "O*NET 產業頁單列門類。"
           },
           {
-            "industry": "其餘行業（編輯差額）",
+            "industry": "其餘產業（編輯差額）",
             "median": "餘35%編輯差額，非官方第四門類/自僱",
             "note": "100−35−15−15=35%僅編輯差額，非官方合併門類/自僱或細類分佈"
           }
         ],
-        "industry_value_label": "行業就業佔比／統計狀態",
+        "industry_value_label": "產業就業佔比／統計狀態",
         "interpretation_heading": {
           "$item": "data-warehousing-specialists.us-salary.career-snapshot-secondary-locale.4",
           "block": "us-salary",
@@ -10860,12 +10780,12 @@
         },
         "interpretation_rows": [
           {
-            "answer": "O*NET 15-1243.01 全國工資頁公示 2025 年 5 月 BLS OEWS 工資資料，頁面明確標註為父職業 Database Architects（15-1243.00）的代理口徑。",
-            "question": "美國工資資料的來源與期間是什麼？"
+            "answer": "O*NET 15-1243.01 全國薪資頁公示 2025 年 5 月 BLS OEWS 薪資資料，頁面明確標註為父職業 Database Architects（15-1243.00）的代理口徑。",
+            "question": "美國薪資資料的來源與期間是什麼？"
           },
           {
-            "answer": "不能；行業分佈是就業佔比，不是工資中位數。",
-            "question": "行業分佈能代表我的收入嗎？"
+            "answer": "不能；產業分佈是就業佔比，不是薪資中位數。",
+            "question": "產業分佈能代表我的收入嗎？"
           },
           {
             "answer": "分位是統計位置，不是職級或資歷等級，也不等於個人報價。",
@@ -10878,10 +10798,10 @@
         ],
         "median": "139,500 美元/年（2025 年 5 月）",
         "outlook_heading": "就業展望",
-        "outlook_period": "2025—2035父职业15-1243代理",
+        "outlook_period": "2025—2035父職業15-1243代理",
         "wage_column_labels": [
-          "工資位置",
-          "工資參考（年薪／時薪）",
+          "薪資位置",
+          "薪資參考（年薪／時薪）",
           "收入口徑邊界",
           "怎樣理解這個位置"
         ],
@@ -10895,19 +10815,19 @@
           {
             "equivalent": "分佈低端統計位置",
             "interpretation": "統計分佈位置，非入職起薪、個人到手或總報酬；OEWS可包含規定的激勵和生產獎金，排除非生產獎金等，不一概排除獎金。",
-            "label": "較低工資位置（第 10 分位）",
+            "label": "較低薪資位置（第 10 分位）",
             "value": "86,240 美元/年"
           },
           {
             "equivalent": "不等於個人到手收入",
             "interpretation": "分佈中點，不是平均起薪。",
-            "label": "中位工資位置",
+            "label": "中位薪資位置",
             "value": "139,500 美元/年"
           },
           {
             "equivalent": "分佈高階統計位置",
-            "interpretation": "高分段與行業、地區與職責相關。",
-            "label": "較高工資位置（第 90 分位）",
+            "interpretation": "高分段與產業、地區與職責相關。",
+            "label": "較高薪資位置（第 90 分位）",
             "value": "204,000 美元/年"
           }
         ]
@@ -11188,7 +11108,7 @@
               "field": "name",
               "item": "data-warehousing-specialists.source-register.published.1"
             },
-            "scope": "計算機系統分析師目標Tasks支援本條任務對照；編輯差距與距離非實測轉崗結果。"
+            "scope": "電腦系統分析師目標Tasks支援本條任務對照；編輯差距與距離非實測轉崗結果。"
           },
           {
             "href": {
@@ -11206,7 +11126,7 @@
               "field": "name",
               "item": "data-warehousing-specialists.source-register.published.1"
             },
-            "scope": "計算機系統工程師／架構師目標Tasks支援本條任務對照；編輯差距與距離非實測轉崗結果。"
+            "scope": "電腦系統工程師／架構師目標Tasks支援本條任務對照；編輯差距與距離非實測轉崗結果。"
           }
         ],
         "transitions": [
@@ -11223,49 +11143,49 @@
               "copy_key": "career.item.market-signal-card",
               "type": "prose"
             },
-            "target_href": "/zh/career/jobs/database-administrators",
+            "target_href": "/zh-TW/career/jobs/database-administrators",
             "target_slug": "database-administrators",
             "target_title": "資料庫管理員（相鄰職業）",
             "transition_distance": "距離說明：從分析資料層建設轉向資料庫執行、安全與容量管理。"
           },
           {
             "capability_gaps": "需補足：體系級架構設計、標準制定與跨系統治理。",
-            "shared_capabilities": "條件性編輯對映：只有實際訓練或職責已有相關經驗時，資料模型與結構設計 可作任務對照，不證明已勝任或可直接轉崗。",
-            "target_href": "/zh/career/jobs/database-architects",
+            "shared_capabilities": "條件性編輯對映：僅有實際訓練或職責已有相關經驗時，資料模型與結構設計 可作任務對照，不證明已勝任或可直接轉崗。",
+            "target_href": "/zh-TW/career/jobs/database-architects",
             "target_slug": "database-architects",
             "target_title": "資料庫架構師（相鄰職業）",
             "transition_distance": "距離說明：從資料倉儲實施轉向更高層的資料架構與標準。"
           },
           {
             "capability_gaps": "需補足：統計建模、驗證與結論解釋能力。",
-            "shared_capabilities": "條件性編輯對映：只有實際訓練或職責已有相關經驗時，資料準備、程式設計與統計基礎 可作任務對照，不證明已勝任或可直接轉崗。",
-            "target_href": "/zh/career/jobs/data-scientists",
+            "shared_capabilities": "條件性編輯對映：僅有實際訓練或職責已有相關經驗時，資料準備、程式設計與統計基礎 可作任務對照，不證明已勝任或可直接轉崗。",
+            "target_href": "/zh-TW/career/jobs/data-scientists",
             "target_slug": "data-scientists",
             "target_title": "資料科學家（相鄰職業）",
             "transition_distance": "距離說明：從資料層建設轉向建模與業務結論解釋。"
           },
           {
             "capability_gaps": "需補足：指標體系設計、報表交付與業務溝通。",
-            "shared_capabilities": "條件性編輯對映：只有實際訓練或職責已有相關經驗時，指標理解與視覺化交付 可作任務對照，不證明已勝任或可直接轉崗。",
-            "target_href": "/zh/career/jobs/business-intelligence-analysts",
+            "shared_capabilities": "條件性編輯對映：僅有實際訓練或職責已有相關經驗時，指標理解與視覺化交付 可作任務對照，不證明已勝任或可直接轉崗。",
+            "target_href": "/zh-TW/career/jobs/business-intelligence-analysts",
             "target_slug": "business-intelligence-analysts",
             "target_title": "商業智慧分析師（相鄰職業）",
             "transition_distance": "距離說明：從資料層結構轉向指標與報表交付。"
           },
           {
             "capability_gaps": "需補足：業務流程分析、系統改進與跨部門協調。",
-            "shared_capabilities": "條件性編輯對映：只有實際訓練或職責已有相關經驗時，系統分析、需求理解與方案設計 可作任務對照，不證明已勝任或可直接轉崗。",
-            "target_href": "/zh/career/jobs/computer-systems-analysts",
+            "shared_capabilities": "條件性編輯對映：僅有實際訓練或職責已有相關經驗時，系統分析、需求理解與方案規劃 可作任務對照，不證明已勝任或可直接轉崗。",
+            "target_href": "/zh-TW/career/jobs/computer-systems-analysts",
             "target_slug": "computer-systems-analysts",
-            "target_title": "計算機系統分析師（相鄰職業）",
+            "target_title": "電腦系統分析師（相鄰職業）",
             "transition_distance": "距離說明：從資料層建設轉向資訊系統與流程改進。"
           },
           {
             "capability_gaps": "需補足：系統整合設計、工程實現與效能規劃。",
-            "shared_capabilities": "條件性編輯對映：只有實際訓練或職責已有相關經驗時，系統結構與整合意識 可作任務對照，不證明已勝任或可直接轉崗。",
-            "target_href": "/zh/career/jobs/computer-systems-engineers-architects",
+            "shared_capabilities": "條件性編輯對映：僅有實際訓練或職責已有相關經驗時，系統結構與整合意識 可作任務對照，不證明已勝任或可直接轉崗。",
+            "target_href": "/zh-TW/career/jobs/computer-systems-engineers-architects",
             "target_slug": "computer-systems-engineers-architects",
-            "target_title": "計算機系統工程師／架構師（相鄰職業）",
+            "target_title": "電腦系統工程師／架構師（相鄰職業）",
             "transition_distance": "距離說明：從資料層實現轉向系統級工程與整合設計。"
           }
         ]
@@ -11297,8 +11217,8 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
-            "cta_label": "探索我的職業興趣",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
+            "cta_label": "霍蘭德職業興趣測驗",
             "evidence_level": "工作樣本",
             "id": "riasec",
             "label": "興趣與任務",
@@ -11311,8 +11231,8 @@
           },
           {
             "answer": "編輯觀察執行/學習體驗，未核大五在本職業預測效度或最直接關係",
-            "cta_href": "/zh/tests/big-five-personality-test-ocean-model",
-            "cta_label": "瞭解我的大五特質",
+            "cta_href": "/zh-TW/tests/big-five-personality-test-ocean-model",
+            "cta_label": "大五人格測驗",
             "evidence_level": "工作樣本",
             "id": "big-five",
             "label": "穩定執行",
@@ -11325,8 +11245,8 @@
           },
           {
             "answer": "MBTI 類工具描述偏好，不是職業分配工具；建模與方法深化、使用者支援與協作的差異主要在工作形式，而不是偏好型別。請用實際體驗核對。",
-            "cta_href": "/zh/tests/mbti-personality-test-16-personality-types",
-            "cta_label": "瞭解我的人格偏好",
+            "cta_href": "/zh-TW/tests/mbti-personality-test-16-personality-types",
+            "cta_label": "MBTI 人格測驗",
             "evidence_level": "工作樣本",
             "id": "mbti",
             "label": "偏好核對",
@@ -11338,9 +11258,9 @@
             "watchout": "不作人格診斷或錄用結論。"
           },
           {
-            "answer": "動機線索不同，對應的選擇不同；把它當作提問工具，不當作崗位結論。",
-            "cta_href": "/zh/tests/enneagram-personality-test-nine-types",
-            "cta_label": "瞭解我的行為動機",
+            "answer": "動機線索不同，對應的選擇不同；把它當作提問工具，不當作職務結論。",
+            "cta_href": "/zh-TW/tests/enneagram-personality-test-nine-types",
+            "cta_label": "九型人格測驗",
             "evidence_level": "工作樣本",
             "id": "enneagram",
             "label": "動機觀察",
@@ -11352,9 +11272,9 @@
             "watchout": "不作人格診斷或錄用結論。"
           },
           {
-            "answer": "自身O*NET JobZone4/SVP7至低於8，78%學士/4%高中/4%中等後證書是新僱員所需學歷意見，非員工構成。BLS父職業典型學士/少於5年相關經驗/無在崗訓練類別，非固定最低年資/無需訓練或中國法律。IQ類量表不代實際能力與專案觀察",
-            "cta_href": "/zh/tests/iq-test-intelligence-quotient-assessment",
-            "cta_label": "瞭解我的推理表現",
+            "answer": "臺灣職缺與資料適用範圍",
+            "cta_href": "/zh-TW/tests/iq-test-intelligence-quotient-assessment",
+            "cta_label": "IQ 圖形推理測驗",
             "evidence_level": "工作樣本",
             "id": "iq",
             "label": "問題解決",
@@ -11372,8 +11292,8 @@
               "copy_key": "career.item.personality-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/eq-test-emotional-intelligence-assessment",
-            "cta_label": "瞭解我的情緒應對",
+            "cta_href": "/zh-TW/tests/eq-test-emotional-intelligence-assessment",
+            "cta_label": "EQ 情緒智力測驗",
             "evidence_level": "工作樣本",
             "id": "eq",
             "label": "協作邊界",
@@ -11395,7 +11315,7 @@
         "directions": [
           {
             "direction": "資料庫管理員方向（相鄰職業）",
-            "fit_signals": "條件性編輯對映：只有實際訓練或職責已有相關經驗時，資料庫結構、查詢與效能意識 可作任務對照，不證明可直接轉崗。",
+            "fit_signals": "條件性編輯對映：僅有實際訓練或職責已有相關經驗時，資料庫結構、查詢與效能意識 可作任務對照，不證明可直接轉崗。",
             "target": {
               "href": {
                 "$link": "data-warehousing-specialists.direction-comparison.adjacent-career-comparison-table.1",
@@ -11417,7 +11337,7 @@
           },
           {
             "direction": "資料庫架構師方向（相鄰職業）",
-            "fit_signals": "條件性編輯對映：只有實際訓練或職責已有相關經驗時，資料模型、標準與體系設計 可作任務對照，不證明可直接轉崗。",
+            "fit_signals": "條件性編輯對映：僅有實際訓練或職責已有相關經驗時，資料模型、標準與體系設計 可作任務對照，不證明可直接轉崗。",
             "target": {
               "href": {
                 "$link": "data-warehousing-specialists.direction-comparison.adjacent-career-comparison-table.1",
@@ -11439,7 +11359,7 @@
           },
           {
             "direction": "資料科學家方向（相鄰職業）",
-            "fit_signals": "條件性編輯對映：只有實際訓練或職責已有相關經驗時，資料準備、統計與程式設計基礎 可作任務對照，不證明可直接轉崗。",
+            "fit_signals": "條件性編輯對映：僅有實際訓練或職責已有相關經驗時，資料準備、統計與程式設計基礎 可作任務對照，不證明可直接轉崗。",
             "target": {
               "href": {
                 "$link": "data-warehousing-specialists.direction-comparison.adjacent-career-comparison-table.1",
@@ -11461,7 +11381,7 @@
           },
           {
             "direction": "商業智慧分析師方向（相鄰職業）",
-            "fit_signals": "條件性編輯對映：只有實際訓練或職責已有相關經驗時，指標理解與視覺化交付 可作任務對照，不證明可直接轉崗。",
+            "fit_signals": "條件性編輯對映：僅有實際訓練或職責已有相關經驗時，指標理解與視覺化交付 可作任務對照，不證明可直接轉崗。",
             "target": {
               "href": {
                 "$link": "data-warehousing-specialists.direction-comparison.adjacent-career-comparison-table.1",
@@ -11484,12 +11404,12 @@
           {
             "direction": "資料質量與治理深化",
             "fit_signals": "共同能力：口徑一致性、質量規則與留痕習慣。",
-            "watchouts": "治理許可權與標準由單位制度授予，不是個人崗位可自定的範圍。"
+            "watchouts": "治理權限與標準由單位制度授予，不是個人職務可自定的範圍。"
           },
           {
             "direction": "平臺與工程深化",
             "fit_signals": "共同能力：管道、排程與效能意識。",
-            "watchouts": "生產變更與容量決策須按單位變更與審批流程執行。"
+            "watchouts": "生產變更與容量決策須按單位變更與審核流程執行。"
           }
         ],
         "heading": {
@@ -11505,10 +11425,10 @@
           },
           {
             "answer": "只在授權範圍內處理資料，不把受限資料帶入未授權環境。",
-            "question": "能否嚴格按資料許可權作業？"
+            "question": "能否嚴格按資料權限作業？"
           },
           {
-            "answer": "編輯建議保留版本/引數/日誌以幫助復現，不能保證外部依賴變化後全部結果一致",
+            "answer": "編輯建議保留版本/參數/日誌以幫助復現，不能保證外部依賴變化後全部結果一致",
             "question": "能否讓載入可重跑並留痕？"
           },
           {
@@ -11521,14 +11441,14 @@
           },
           {
             "answer": "依據記錄與證據修訂做法，不按習慣繞過流程。",
-            "question": "能否接受複核與糾正？"
+            "question": "能否接受複查與糾正？"
           },
           {
-            "answer": "美國按 Job Zone Four 與僱主要求，中國按單位與現行規定核驗。",
+            "answer": "臺灣職缺與資料適用範圍",
             "question": "能否按機構與法域補足資格？"
           },
           {
-            "answer": "完成一份完全虛構的訂單分流與對賬練習並請有經驗者評閱。",
+            "answer": "完成一份完全為練習設計的訂單分流與對賬練習並請有經驗者評閱。",
             "question": "如何繼續驗證？"
           }
         ],
@@ -11759,7 +11679,7 @@
         }
       ],
       "riasec_fit_block": {
-        "fit_interest": "本職業在 O*NET 摘要頁公示的興趣程式碼為 CI：常規型對應按程式與規範組織資料並核對質量，研究型對應分析資料關係與改進方法。請用實際任務核對——是否願意長期在口徑、質量與復現上投入；興趣程式碼只說明活動型別，不預測工作表現，也不構成錄用標準。",
+        "fit_interest": "本職業在 O*NET 摘要頁公示的興趣代碼為 CI：常規型對應按程式與規範組織資料並核對質量，研究型對應分析資料關係與改進方法。請用實際任務核對——是否願意長期在口徑、質量與復現上投入；興趣代碼只說明活動型別，不預測工作表現，也不構成錄用標準。",
         "interest": "常規型對應按既定程式與規則組織資訊與資料、在業務環境中處理結構化任務；研究型對應研究與分析資料、用統計與數學方法探索規律。程式碼來自官方興趣檔案，不是人格標籤。",
         "riasec": "CI",
         "riasec_short": "CI（常規型、研究型）"
@@ -11782,7 +11702,7 @@
             "item": "data-warehousing-specialists.source-register.published.1"
           }
         },
-        "note": "O*NET 細類用於核任務；美國工資和就業來自資料庫架構師父組。大陸招聘樣本僅說明具體崗位，不能推斷全國工資。"
+        "note": "國泰金控數據科技科資料倉儲工程師職缺用於認識本地職務。美國職類及薪資依原資料定義。\nhttps://www.yourator.co/companies/Cathay-Financial-Holding/jobs/19814"
       },
       "work_context_block": {
         "$join": [
@@ -11822,9 +11742,84 @@
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
-      "interface.fit.directions_heading": "你更可能適合哪條資料倉儲專家方向？"
+      "interface.ai_impact.actions.heading": "不同階段怎麼準備？",
+      "interface.ai_impact.differences.change_label": "AI 主要改變",
+      "interface.ai_impact.differences.heading": "不同工作方向受到的影響為什麼不同？",
+      "interface.ai_impact.differences.human_responsibility_label": "仍由人負責",
+      "interface.ai_impact.evidence.conclusion_label": "主要結論",
+      "interface.ai_impact.evidence.heading": "為什麼就業證據會得出不同結論？",
+      "interface.ai_impact.evidence.limitation_label": "使用限制",
+      "interface.ai_impact.evidence.source_link_label": "檢視來源 ↗",
+      "interface.ai_impact.evidence.study_scope_label": "研究對象",
+      "interface.ai_impact.heading": "AI 對職業的影響",
+      "interface.ai_impact.method_cards_label": "AI 影響判斷層次",
+      "interface.ai_impact.questions.heading": "關於 AI 與職業發展的常見問題",
+      "interface.ai_impact.questions.source_label": "來源：",
+      "interface.ai_impact.questions.source_link_label": "原始資料 ↗",
+      "interface.ai_impact.responsibility.heading": "AI 進入專業流程後，責任鏈不能斷",
+      "interface.ai_impact.risks.control_label": "控制方式：",
+      "interface.ai_impact.risks.heading": "使用 AI 的專業風險",
+      "interface.ai_impact.sources.heading": "權威來源與使用邊界",
+      "interface.ai_impact.tasks.caption": "職業任務受到人工智慧影響的比較",
+      "interface.ai_impact.tasks.change_header": "當前變化",
+      "interface.ai_impact.tasks.direction_header": "工作方向",
+      "interface.ai_impact.tasks.heading": "任務影響矩陣",
+      "interface.ai_impact.tasks.human_control_header": "人的控制點",
+      "interface.ai_impact.tasks.task_header": "任務",
+      "interface.china_salary.section_label": "臺灣薪資查詢",
+      "interface.china_salary.sources_label": "臺灣薪資查詢來源與口徑",
+      "interface.direction_comparison.conclusion_heading": "怎麼選",
+      "interface.direction_comparison.evidence_label": "職業方向比較依據",
+      "interface.direction_comparison.table.caption": "職業方向、工作產出與選擇條件比較",
+      "interface.direction_comparison.table.choice_header": "更適合什麼選擇",
+      "interface.direction_comparison.table.direction_header": "職業方向",
+      "interface.direction_comparison.table.distinction_header": "關鍵區別",
+      "interface.direction_comparison.table.work_output_header": "核心工作與產出",
+      "interface.fit.assessment_misuse_label": "別這樣用：",
+      "interface.fit.assessments_heading": "不要用一個測試替你決定職業",
+      "interface.fit.direction_caution_label": "注意：",
+      "interface.fit.direction_match_label": "較適合：",
+      "interface.fit.directions_heading": "你更可能適合哪條資料倉儲專家方向？",
+      "interface.fit.interest_baseline_label": "O*NET 職業興趣基線",
+      "interface.fit.interest_code_heading": "怎樣理解職業興趣代碼",
+      "interface.fit.interest_experience_heading": "這類工作的興趣體驗",
+      "interface.fit.questions_heading": "選工作時的常見問題",
+      "interface.fit.related_career_label": "檢視相關職業：",
+      "interface.navigation.desktop_heading": "職涯資料",
+      "interface.navigation.mobile_heading": "目錄",
+      "interface.outlook.capability_gaps_label": "需補足",
+      "interface.outlook.detail_link_label": "檢視職業詳情",
+      "interface.outlook.evidence_heading": "三類資料，三種不同口徑",
+      "interface.outlook.evidence_limitation_label": "不能說明",
+      "interface.outlook.shared_capabilities_label": "可遷移",
+      "interface.outlook.transitions_heading": "現有能力可以遷移到哪裡？",
+      "interface.outlook.transitions_intro": "這些是能力鄰近關係，不代表自動晉升或無需補課。",
+      "interface.path.competence_ladder_heading": "能力階梯：晉升看什麼證據？",
+      "interface.path.credential_boundary_label": "資格邊界",
+      "interface.path.next_step_label": "下一步",
+      "interface.path.promotion_evidence_label": "晉升證據",
+      "interface.path.responsibilities_label": "典型職責",
+      "interface.profile.comparison.dimension_header": "維度",
+      "interface.profile.comparison.primary_header": "主要方向",
+      "interface.profile.comparison.secondary_header": "比較方向",
+      "interface.profile.responsibilities_heading": "核心工作",
+      "interface.quick_decision.caution_heading": "哪些情況應慎重考慮資料倉儲專家？",
+      "interface.quick_decision.experiment_heading": "如何用紙筆試做評估自己是否適合？",
+      "interface.quick_decision.suit_heading": "哪些工作習慣有助於適應資料倉儲專家？",
+      "interface.risk.affected_roles_label": "主要職務",
+      "interface.risk.consequence_label": "可能後果",
+      "interface.risk.evidence_label": "依據",
+      "interface.risk.mitigation_label": "降低風險",
+      "interface.risk.scenario_label": "典型場景",
+      "interface.sources.heading": "資料來源",
+      "interface.sources.limitation_label": "使用限制",
+      "interface.sources.original_source_link_label": "檢視原始資料",
+      "interface.us_salary.industry.industry_header": "產業",
+      "interface.us_salary.industry.interpretation_header": "怎麼理解",
+      "interface.us_salary.section_label": "美國薪資參考",
+      "interface.us_salary.sources_label": "美國薪資和就業資料來源"
     },
-    "locale": "zh-CN",
+    "locale": "zh-TW",
     "native_items": [
       {
         "block": "source-register",
@@ -11853,18 +11848,32 @@
         "id": "data-warehousing-specialists.path.credential-decision.current.v1",
         "location": "entry_decisions",
         "type": "table"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "data-warehousing-specialists.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "data-warehousing-specialists.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/zh-TW/career/jobs/data-warehousing-specialists",
     "section_titles": {
       "ai-impact": "AI影響度",
-      "china-salary": "中國大陸薪資參考",
+      "china-salary": "臺灣薪資與職缺",
       "direction-comparison": "職業方向比較",
-      "fit": "職業適配指南",
+      "fit": "職涯適合度",
       "market-signals": "職業前景與相關職業轉向",
-      "navigation": "页面导航",
+      "navigation": "頁面導航",
       "path": "入行、證書與職業發展",
-      "profile": "職業畫像",
+      "profile": "職務概況",
       "quick-decision": "快速判斷",
       "risk": "工作壓力、風險與職業邊界",
       "source-register": "來源登記",
@@ -11876,24 +11885,24 @@
     "facts": [
       {
         "derivation": null,
-        "display_value": "O*NET-SOC 15-1243.01（Data Warehousing Specialists，exact 单一职业口径）",
+        "display_value": "O*NET-SOC 15-1243.01（Data Warehousing Specialists，exact 單一職業口徑）",
         "fact_id": "identity",
-        "market": "美国",
-        "measure": "官方职业代码（本页身份口径）",
-        "occupation_scope": "精确职业：O*NET 15-1243.01；官方范围为设计、建模或实施企业数据仓库活动，为数据库信息仓库编程与配置并向仓库用户提供支持；不含数据库管理员、数据库架构师、数据科学家、商业智能分析师与计算机系统分析师等相邻职业",
-        "period": "O*NET 页面 2026 年更新；检索 2026-09-19",
+        "market": "美國",
+        "measure": "官方職業代碼（本頁身份口徑）",
+        "occupation_scope": "精確職業：O*NET 15-1243.01；官方範圍為設計、建模或實施企業數據倉庫活動，為資料庫資訊倉庫編程與配置並向倉庫用戶提供支持；不含資料庫管理員、資料庫架構師、數據科學家、商業智能分析師與電腦系統分析師等相鄰職業",
+        "period": "O*NET 頁面 2026 年更新；檢索 2026-09-19",
         "source_refs": [
           "onet-dws"
         ]
       },
       {
         "derivation": null,
-        "display_value": "139,500美元/年（中位數，2025 年 5 月工資資料；67.07 美元/時）",
+        "display_value": "139,500美元/年（中位數，2025 年 5 月薪資資料；67.07 美元/時）",
         "fact_id": "wage-median",
-        "market": "美国",
-        "measure": "中位工资（年度口径，附小时口径）",
-        "occupation_scope": "父职业代理口径：O*NET 15-1243.01 全国工资页标注「Wage data for Database Architects」，即父职业 15-1243.00（SOC 15-1243）的 2025 年 5 月 BLS OEWS 数据，不是本细分的精确工资；不能当作个人报价或个人到手收入",
-        "period": "2025 年 5 月工资数据；检索 2026-09-19",
+        "market": "美國",
+        "measure": "中位薪資（年度口徑，附小時口徑）",
+        "occupation_scope": "父職業代理口徑：O*NET 15-1243.01 全國薪資頁標註「Wage data for Database Architects」，即父職業 15-1243.00（SOC 15-1243）的 2025 年 5 月 BLS OEWS 數據，不是本細分的精確薪資；不能當作個人報價或個人到手收入",
+        "period": "2025 年 5 月薪資數據；檢索 2026-09-19",
         "source_refs": [
           "bls-dbarch-wage",
           "onet-dws"
@@ -11903,10 +11912,10 @@
         "derivation": null,
         "display_value": "86,240—204,000美元/年（2025 年 5 月，第 10—第 90 百分位；25 分位 109,370、75 分位 169,290）",
         "fact_id": "wage-range",
-        "market": "美国",
-        "measure": "工资分位区间（年度口径）",
-        "occupation_scope": "父职业代理口径（Database Architects，15-1243.00）；第 10 百分位为分布低端统计位置，不是入职起薪；高分位通常与行业、地区、雇主规模与是否承担架构或治理职责相关",
-        "period": "2025 年 5 月工资数据；检索 2026-09-19",
+        "market": "美國",
+        "measure": "薪資分位區間（年度口徑）",
+        "occupation_scope": "父職業代理口徑（Database Architects，15-1243.00）；第 10 百分位為分佈低端統計位置，不是入職起薪；高分位通常與產業、地區、僱主規模與是否承擔架構或治理職責相關",
+        "period": "2025 年 5 月薪資數據；檢索 2026-09-19",
         "source_refs": [
           "bls-dbarch-wage",
           "onet-dws"
@@ -11914,47 +11923,47 @@
       },
       {
         "derivation": null,
-        "display_value": "来源映射、抽取转换装载、仓库建模、质量核对、元数据与用户支持",
+        "display_value": "來源映射、抽取轉換裝載、倉庫建模、質量核對、元數據與用戶支持",
         "fact_id": "fit",
-        "market": "美国",
-        "measure": "工作活动（本页适配依据）",
-        "occupation_scope": "精确职业：O*NET 15-1243.01 的任务与工作情境；强调在口径、质量、复现与权限边界内完成设计与交付",
-        "period": "O*NET 页面 2026 年更新；检索 2026-09-19",
+        "market": "美國",
+        "measure": "工作活動（本頁適配依據）",
+        "occupation_scope": "精確職業：O*NET 15-1243.01 的任務與工作情境；強調在口徑、質量、復現與權限邊界內完成設計與交付",
+        "period": "O*NET 頁面 2026 年更新；檢索 2026-09-19",
         "source_refs": [
           "onet-dws"
         ]
       },
       {
         "derivation": null,
-        "display_value": "父职业通常要求计算机或信息技术相关学士学位",
+        "display_value": "父職業通常要求電腦或資訊技術相關學士學位",
         "fact_id": "path-parent",
-        "market": "美国",
-        "measure": "典型教育（父职业口径）",
-        "occupation_scope": "父职业口径：BLS 职业展望手册「数据库管理员与架构师」条目，描述的是父职业典型路径，不是单个岗位硬性门槛",
-        "period": "职业页 2026-08-27 更新；检索 2026-09-19",
+        "market": "美國",
+        "measure": "典型教育（父職業口徑）",
+        "occupation_scope": "父職業口徑：BLS 職業展望手冊「資料庫管理員與架構師」條目，描述的是父職業典型路徑，不是單個職務硬性門檻",
+        "period": "職業頁 2026-08-27 更新；檢索 2026-09-19",
         "source_refs": [
           "bls-dbarch-path"
         ]
       },
       {
         "derivation": null,
-        "display_value": "Job Zone Four（SVP 7.0 至低于 8.0）；教育调查 78% 要求学士学位、4% 高中或同等学历、4% 中等后证书",
+        "display_value": "Job Zone Four（SVP 7.0 至低於 8.0）；教育調查 78% 要求學士學位、4% 高中或同等學歷、4% 中等後證書",
         "fact_id": "path-exact",
-        "market": "美国",
-        "measure": "准备要求（本细分口径）",
-        "occupation_scope": "精确职业：O*NET 15-1243.01；准备层级与教育调查为本细分口径，官方页面未公布其余百分比的明细",
-        "period": "O*NET 页面 2026 年更新；检索 2026-09-19",
+        "market": "美國",
+        "measure": "準備要求（本細分口徑）",
+        "occupation_scope": "精確職業：O*NET 15-1243.01；準備層級與教育調查為本細分口徑，官方頁面未公佈其餘百分比的明細",
+        "period": "O*NET 頁面 2026 年更新；檢索 2026-09-19",
         "source_refs": [
           "onet-dws"
         ]
       },
       {
         "derivation": null,
-        "display_value": "美国数据库架构师父组（SOC 15-1243）就业预计从 2025 年约 69,500 人增至 2035 年约 76,000 人（+9.4%），年均约 3,900 个空缺，含替补。数仓细类 15-1243.01 无单列预测。",
+        "display_value": "美國資料庫架構師父組（SOC 15-1243）就業預計從 2025 年約 69,500 人增至 2035 年約 76,000 人（+9.4%），年均約 3,900 個空缺，含替補。數倉細類 15-1243.01 無單列預測。",
         "fact_id": "market",
-        "market": "美国",
-        "measure": "就业预测（父职业代理口径）",
-        "occupation_scope": "美国父组数据库架构师（SOC 15-1243）",
+        "market": "美國",
+        "measure": "就業預測（父職業代理口徑）",
+        "occupation_scope": "美國父組資料庫架構師（SOC 15-1243）",
         "period": "2025–2035",
         "source_refs": [
           "r5-bls-current"
@@ -11962,11 +11971,11 @@
       },
       {
         "derivation": null,
-        "display_value": "美国数据库架构师父组（SOC 15-1243）就业预计从 2025 年约 69,500 人增至 2035 年约 76,000 人（+9.4%），年均约 3,900 个空缺，含替补。数仓细类 15-1243.01 无单列预测。",
+        "display_value": "美國資料庫架構師父組（SOC 15-1243）就業預計從 2025 年約 69,500 人增至 2035 年約 76,000 人（+9.4%），年均約 3,900 個空缺，含替補。數倉細類 15-1243.01 無單列預測。",
         "fact_id": "r5-current-market",
-        "market": "美国",
-        "measure": "父职业就业预测",
-        "occupation_scope": "美国父组数据库架构师（SOC 15-1243）",
+        "market": "美國",
+        "measure": "父職業就業預測",
+        "occupation_scope": "美國父組資料庫架構師（SOC 15-1243）",
         "period": "2025–2035",
         "source_refs": [
           "r5-bls-current"
@@ -11976,69 +11985,45 @@
         "derivation": "三項代表核心任務等權的模型影響指數，非實際工時佔比或失業機率。floor((75+75+50)/3+0.5)=67; fermatmind-ai-impact-v1; 2026-10-18.",
         "display_value": "67%",
         "fact_id": "fermatmind-ai-impact-estimate",
-        "market": "不限定单一地区；依赖具体组织场景",
-        "measure": "AI影响度（编辑估算）",
-        "occupation_scope": "数据仓库专家",
-        "period": "2026-10-18 评估；2026年前后工具能力边界",
+        "market": "不限定單一地區；依賴具體組織場景",
+        "measure": "AI影響度（編輯估算）",
+        "occupation_scope": "數據倉庫專家",
+        "period": "2026-10-18 評估；2026年前後工具能力邊界",
         "source_refs": [
           "source-fermatmind-ai-rubric"
         ]
       },
       {
-        "derivation": null,
-        "display_value": "9,000–13,000 元/月；数仓建设、ETL、模型，计算机相关本科及以上。",
-        "fact_id": "posting-dws-yixun",
-        "market": "中国大陆",
-        "measure": "招聘样本",
-        "occupation_scope": "广东亿迅科技：大数据开发工程师校园招聘",
-        "period": "2025-09–2026-04",
-        "source_refs": [
-          "dws-yixun"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "北京 1 名，硕士研究生及以上；数据集市、ETL、质量监控；未列薪资。",
-        "fact_id": "posting-dws-beijing",
-        "market": "中国大陆",
-        "measure": "招聘样本",
-        "occupation_scope": "北京数据仓库研发工程师招聘附件",
-        "period": "2025-12",
-        "source_refs": [
-          "dws-beijing"
-        ]
-      },
-      {
-        "derivation": "15-1243 父组统计，不是数仓细类。",
+        "derivation": "15-1243 父組統計，不是數倉細類。",
         "display_value": "+9.4%",
         "fact_id": "dws-parent-growth",
-        "market": "美国",
-        "measure": "父组就业增速",
-        "occupation_scope": "美国数据库架构师父组 SOC 15-1243",
+        "market": "美國",
+        "measure": "父組就業增速",
+        "occupation_scope": "美國資料庫架構師父組 SOC 15-1243",
         "period": "2025–2035",
         "source_refs": [
           "r5-bls-current"
         ]
       },
       {
-        "derivation": "15-1243 父组统计，不是数仓细类。",
+        "derivation": "15-1243 父組統計，不是數倉細類。",
         "display_value": "69,500 人",
         "fact_id": "dws-parent-employment",
-        "market": "美国",
-        "measure": "父组基期就业",
-        "occupation_scope": "美国数据库架构师父组 SOC 15-1243",
+        "market": "美國",
+        "measure": "父組基期就業",
+        "occupation_scope": "美國資料庫架構師父組 SOC 15-1243",
         "period": "2025",
         "source_refs": [
           "r5-bls-current"
         ]
       },
       {
-        "derivation": "15-1243 父组统计，不是数仓细类。",
+        "derivation": "15-1243 父組統計，不是數倉細類。",
         "display_value": "年均約 3,900 個（含替補）",
         "fact_id": "dws-parent-openings",
-        "market": "美国",
-        "measure": "父组预计年均空缺",
-        "occupation_scope": "美国数据库架构师父组 SOC 15-1243",
+        "market": "美國",
+        "measure": "父組預計年均空缺",
+        "occupation_scope": "美國資料庫架構師父組 SOC 15-1243",
         "period": "2025–2035",
         "source_refs": [
           "r5-bls-current"
@@ -12055,7 +12040,7 @@
     },
     "badges": [
       "資料倉儲與資料層建設 · 抽取轉換裝載與建模 · 質量與後設資料",
-      "O*NET-SOC 15-1243.01 · 薪資與就業為父職業 Database Architects 代理口徑 · 複核邊界",
+      "O*NET-SOC 15-1243.01 · 薪資與就業為父職業 Database Architects 代理口徑 · 複查邊界",
       "來源對映 · 建模與裝載 · 質量核對 · 後設資料與血緣 · 使用者支援"
     ],
     "metrics": [
@@ -12087,7 +12072,7 @@
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "中國大陸薪資參考（職業級口徑缺口，見中國薪資板塊）"
+        "label": "臺灣同職類薪資"
       }
     ]
   },
@@ -12095,17 +12080,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "資料倉儲專家怎樣做欄位對映、ETL、建模和質量核對？看真實招聘、美國父組資料，以及與 DBA、架構師和 BI 崗的區別。"
+      "text": "資料倉儲工程師負責把不同來源的資料整理成可追查、可供報表使用的資料集。從臺灣金融業徵才理解資料流與維運，再用一張異常筆數表看看怎樣交班。"
     },
     "title": {
       "availability": "available",
-      "text": "資料倉儲專家"
+      "text": "資料倉儲工程師的臺灣工作與職缺準備"
     }
   },
-  "source_content_sha256": "5237fb855663d25e2d30dc42ccfc10b7683ba332e3aeeaec8dd56adb4716d350",
+  "source_content_sha256": "4a9a19e76895fc1c76a3c99a5681511bae272eb24e2e233da728bfae2fdb0c40",
   "subject": {
     "canonical_slug": "data-warehousing-specialists",
-    "name": "資料倉儲專家",
-    "summary": "數倉工作從理解源欄位開始：定好資料粒度和對映，用 ETL 抽取、轉換與裝載，核對行數、重複與關鍵指標，再發布資料表和維護說明。失敗時定位源資料、轉換邏輯或排程問題，並驗證重跑不會重複計數。 美國工資與就業使用資料庫架構師父組統計；中國大陸保留兩條歷史招聘樣本及全國職業工資缺口。"
+    "name": "資料倉儲工程師",
+    "summary": "資料倉儲工程師設計、維護與監控資料整合及儲存流程，協助報表、分析及營運團隊使用一致的資料。資料庫權限及上線需按團隊規定。"
   }
 }

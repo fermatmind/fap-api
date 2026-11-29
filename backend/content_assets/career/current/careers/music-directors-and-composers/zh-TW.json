@@ -5,12 +5,6 @@
       "fact:change-2025-2035": {
         "status": "pending_mapping"
       },
-      "fact:cn-industry-nonprivate": {
-        "status": "mapped"
-      },
-      "fact:cn-industry-private": {
-        "status": "pending_mapping"
-      },
       "fact:employment-2025": {
         "status": "mapped"
       },
@@ -125,6 +119,9 @@
       "item:music-directors-and-composers.path.career-path-block.10": {
         "status": "mapped"
       },
+      "item:music-directors-and-composers.path.career-path-block.tw": {
+        "status": "pending_mapping"
+      },
       "item:music-directors-and-composers.path.credential-boundary.9": {
         "status": "mapped"
       },
@@ -139,6 +136,12 @@
       },
       "item:music-directors-and-composers.path.entry-role-comparison.2": {
         "status": "mapped"
+      },
+      "item:music-directors-and-composers.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:music-directors-and-composers.path.entry-work-sample-data.2": {
+        "status": "pending_mapping"
       },
       "item:music-directors-and-composers.path.interview-probation.5": {
         "status": "mapped"
@@ -161,8 +164,20 @@
       "item:music-directors-and-composers.profile.career-quick-answers-block.6": {
         "status": "pending_mapping"
       },
+      "item:music-directors-and-composers.profile.career-quick-answers-block.tw": {
+        "status": "pending_mapping"
+      },
+      "item:music-directors-and-composers.profile.career-quick-answers-block.tw-entry": {
+        "status": "pending_mapping"
+      },
+      "item:music-directors-and-composers.profile.career-quick-answers-block.tw-role": {
+        "status": "pending_mapping"
+      },
       "item:music-directors-and-composers.profile.definition-block.1": {
         "status": "mapped"
+      },
+      "item:music-directors-and-composers.profile.definition-block.tw": {
+        "status": "pending_mapping"
       },
       "item:music-directors-and-composers.profile.onet-structured-fields-block.7": {
         "status": "pending_mapping"
@@ -170,14 +185,23 @@
       "item:music-directors-and-composers.profile.onet-structured-fields-block.8": {
         "status": "pending_mapping"
       },
+      "item:music-directors-and-composers.profile.onet-structured-fields-block.tw": {
+        "status": "pending_mapping"
+      },
       "item:music-directors-and-composers.profile.responsibilities-block.2": {
         "status": "mapped"
+      },
+      "item:music-directors-and-composers.profile.responsibilities-block.tw": {
+        "status": "pending_mapping"
       },
       "item:music-directors-and-composers.profile.work-context-block.3": {
         "status": "mapped"
       },
       "item:music-directors-and-composers.profile.work-context-block.4": {
         "status": "mapped"
+      },
+      "item:music-directors-and-composers.profile.work-context-block.tw": {
+        "status": "pending_mapping"
       },
       "item:music-directors-and-composers.quick-decision.fermat-decision-card.1": {
         "status": "mapped"
@@ -2618,20 +2642,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.01.table.rows.02.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            0,
-            "table",
-            "rows",
-            1,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.01.table.rows.02.secondary_value": {
         "ref": null,
@@ -2666,20 +2678,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.01.table.rows.03.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            0,
-            "table",
-            "rows",
-            2,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.01.table.rows.03.secondary_value": {
         "ref": null,
@@ -2739,20 +2739,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.02.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            1,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.02.secondary_value": {
         "ref": null,
@@ -2767,20 +2755,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.03.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            2,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.03.secondary_value": {
         "ref": null,
@@ -2795,20 +2771,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.04.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            3,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.04.secondary_value": {
         "ref": null,
@@ -2823,20 +2787,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.05.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            4,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.05.secondary_value": {
         "ref": null,
@@ -2851,20 +2803,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.06.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            5,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.06.secondary_value": {
         "ref": null,
@@ -2879,20 +2819,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.07.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            6,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.07.secondary_value": {
         "ref": null,
@@ -2952,20 +2880,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.02.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            1,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.02.secondary_value": {
         "ref": null,
@@ -2980,20 +2896,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.03.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            2,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.03.secondary_value": {
         "ref": null,
@@ -3008,20 +2912,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.04.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            3,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.04.secondary_value": {
         "ref": null,
@@ -3036,20 +2928,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.05.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            4,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.05.secondary_value": {
         "ref": null,
@@ -3064,20 +2944,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.06.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            5,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.06.secondary_value": {
         "ref": null,
@@ -3217,18 +3085,8 @@
         "status": "mapped"
       },
       "career_risk_cards.risks.02.evidence_refs.02": {
-        "ref": {
-          "path": [
-            "components",
-            "career_risk_cards",
-            "risks",
-            1,
-            "evidence_refs",
-            1
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_risk_cards.risks.02.mitigation": {
         "ref": null,
@@ -3274,18 +3132,8 @@
         "status": "mapped"
       },
       "career_risk_cards.risks.03.evidence_refs.02": {
-        "ref": {
-          "path": [
-            "components",
-            "career_risk_cards",
-            "risks",
-            2,
-            "evidence_refs",
-            1
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_risk_cards.risks.03.mitigation": {
         "ref": null,
@@ -3331,18 +3179,8 @@
         "status": "mapped"
       },
       "career_risk_cards.risks.04.evidence_refs.02": {
-        "ref": {
-          "path": [
-            "components",
-            "career_risk_cards",
-            "risks",
-            3,
-            "evidence_refs",
-            1
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_risk_cards.risks.04.mitigation": {
         "ref": null,
@@ -3445,18 +3283,8 @@
         "status": "mapped"
       },
       "career_risk_cards.risks.06.evidence_refs.02": {
-        "ref": {
-          "path": [
-            "components",
-            "career_risk_cards",
-            "risks",
-            5,
-            "evidence_refs",
-            1
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_risk_cards.risks.06.mitigation": {
         "ref": null,
@@ -3609,18 +3437,8 @@
         "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.02.metric": {
-        "ref": {
-          "path": [
-            "components",
-            "career_snapshot_primary_locale",
-            "salary",
-            "bls_table",
-            1,
-            "指标"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.02.value": {
         "ref": null,
@@ -3643,18 +3461,8 @@
         "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.03.metric": {
-        "ref": {
-          "path": [
-            "components",
-            "career_snapshot_primary_locale",
-            "salary",
-            "bls_table",
-            2,
-            "指标"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.03.value": {
         "ref": null,
@@ -4470,14 +4278,8 @@
         "status": "mapped"
       },
       "career_snapshot_secondary_locale.industry_period": {
-        "ref": {
-          "id": "cn-industry-nonprivate",
-          "path": [
-            "period"
-          ],
-          "source": "fact"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_snapshot_secondary_locale.industry_rows.01.industry": {
         "ref": null,
@@ -4622,14 +4424,8 @@
         "status": "mapped"
       },
       "career_snapshot_secondary_locale.outlook_period": {
-        "ref": {
-          "id": "cn-industry-nonprivate",
-          "path": [
-            "period"
-          ],
-          "source": "fact"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_snapshot_secondary_locale.wage_heading": {
         "ref": {
@@ -6478,34 +6274,12 @@
         "status": "mapped"
       },
       "faq_block.items.03.answer": {
-        "ref": {
-          "id": "music-directors-and-composers.sources.faq-block.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "music-directors-and-composers.faq.3"
-            },
-            "answer"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "faq_block.items.03.question": {
-        "ref": {
-          "id": "music-directors-and-composers.sources.faq-block.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "music-directors-and-composers.faq.3"
-            },
-            "question"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "faq_block.items.04.answer": {
         "ref": {
@@ -6628,34 +6402,12 @@
         "status": "mapped"
       },
       "faq_block.items.08.answer": {
-        "ref": {
-          "id": "music-directors-and-composers.sources.faq-block.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "music-directors-and-composers.faq.8"
-            },
-            "answer"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "faq_block.items.08.question": {
-        "ref": {
-          "id": "music-directors-and-composers.sources.faq-block.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "music-directors-and-composers.faq.8"
-            },
-            "question"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "faq_block.items.09.answer": {
         "ref": {
@@ -6969,14 +6721,8 @@
         "status": "unfilled"
       },
       "hero.us_growth.display_value": {
-        "ref": {
-          "id": "cn-industry-nonprivate",
-          "path": [
-            "display_value"
-          ],
-          "source": "fact"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "hero.us_growth.label": {
         "ref": {
@@ -6991,58 +6737,28 @@
         "status": "mapped"
       },
       "hero.us_growth.market": {
-        "ref": {
-          "id": "cn-industry-nonprivate",
-          "path": [
-            "market"
-          ],
-          "source": "fact"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "hero.us_growth.measure": {
-        "ref": {
-          "id": "cn-industry-nonprivate",
-          "path": [
-            "measure"
-          ],
-          "source": "fact"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "hero.us_growth.occupation_scope": {
-        "ref": {
-          "id": "cn-industry-nonprivate",
-          "path": [
-            "occupation_scope"
-          ],
-          "source": "fact"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "hero.us_growth.period": {
-        "ref": {
-          "id": "cn-industry-nonprivate",
-          "path": [
-            "period"
-          ],
-          "source": "fact"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "hero.us_openings.derivation": {
         "ref": null,
         "status": "unfilled"
       },
       "hero.us_openings.display_value": {
-        "ref": {
-          "id": "cn-industry-nonprivate",
-          "path": [
-            "display_value"
-          ],
-          "source": "fact"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "hero.us_openings.label": {
         "ref": {
@@ -7057,58 +6773,28 @@
         "status": "mapped"
       },
       "hero.us_openings.market": {
-        "ref": {
-          "id": "cn-industry-nonprivate",
-          "path": [
-            "market"
-          ],
-          "source": "fact"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "hero.us_openings.measure": {
-        "ref": {
-          "id": "cn-industry-nonprivate",
-          "path": [
-            "measure"
-          ],
-          "source": "fact"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "hero.us_openings.occupation_scope": {
-        "ref": {
-          "id": "cn-industry-nonprivate",
-          "path": [
-            "occupation_scope"
-          ],
-          "source": "fact"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "hero.us_openings.period": {
-        "ref": {
-          "id": "cn-industry-nonprivate",
-          "path": [
-            "period"
-          ],
-          "source": "fact"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "hero.us_pay.derivation": {
         "ref": null,
         "status": "unfilled"
       },
       "hero.us_pay.display_value": {
-        "ref": {
-          "id": "cn-industry-nonprivate",
-          "path": [
-            "display_value"
-          ],
-          "source": "fact"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "hero.us_pay.label": {
         "ref": {
@@ -7123,44 +6809,20 @@
         "status": "mapped"
       },
       "hero.us_pay.market": {
-        "ref": {
-          "id": "cn-industry-nonprivate",
-          "path": [
-            "market"
-          ],
-          "source": "fact"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "hero.us_pay.measure": {
-        "ref": {
-          "id": "cn-industry-nonprivate",
-          "path": [
-            "measure"
-          ],
-          "source": "fact"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "hero.us_pay.occupation_scope": {
-        "ref": {
-          "id": "cn-industry-nonprivate",
-          "path": [
-            "occupation_scope"
-          ],
-          "source": "fact"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "hero.us_pay.period": {
-        "ref": {
-          "id": "cn-industry-nonprivate",
-          "path": [
-            "period"
-          ],
-          "source": "fact"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "identity.name": {
         "ref": {
@@ -7535,14 +7197,8 @@
         "status": "unfilled"
       },
       "interface.us_salary.tiers.01.annual_range": {
-        "ref": {
-          "id": "cn-industry-nonprivate",
-          "path": [
-            "display_value"
-          ],
-          "source": "fact"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "interface.us_salary.tiers.01.interpretation": {
         "ref": null,
@@ -7575,14 +7231,8 @@
         "status": "mapped"
       },
       "interface.us_salary.tiers.02.annual_range": {
-        "ref": {
-          "id": "cn-industry-nonprivate",
-          "path": [
-            "display_value"
-          ],
-          "source": "fact"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "interface.us_salary.tiers.02.interpretation": {
         "ref": null,
@@ -7615,14 +7265,8 @@
         "status": "mapped"
       },
       "interface.us_salary.tiers.03.annual_range": {
-        "ref": {
-          "id": "cn-industry-nonprivate",
-          "path": [
-            "display_value"
-          ],
-          "source": "fact"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "interface.us_salary.tiers.03.interpretation": {
         "ref": null,
@@ -8308,17 +7952,8 @@
         "status": "unfilled"
       },
       "onet_structured_fields_block.rows.02.label": {
-        "ref": {
-          "path": [
-            "components",
-            "onet_structured_fields_block",
-            "rows",
-            1,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "onet_structured_fields_block.rows.02.secondary_value": {
         "ref": null,
@@ -8333,17 +7968,8 @@
         "status": "unfilled"
       },
       "onet_structured_fields_block.rows.03.label": {
-        "ref": {
-          "path": [
-            "components",
-            "onet_structured_fields_block",
-            "rows",
-            2,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "onet_structured_fields_block.rows.03.secondary_value": {
         "ref": null,
@@ -8358,17 +7984,8 @@
         "status": "unfilled"
       },
       "onet_structured_fields_block.rows.04.label": {
-        "ref": {
-          "path": [
-            "components",
-            "onet_structured_fields_block",
-            "rows",
-            3,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "onet_structured_fields_block.rows.04.secondary_value": {
         "ref": null,
@@ -8383,17 +8000,8 @@
         "status": "unfilled"
       },
       "onet_structured_fields_block.rows.05.label": {
-        "ref": {
-          "path": [
-            "components",
-            "onet_structured_fields_block",
-            "rows",
-            4,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "onet_structured_fields_block.rows.05.secondary_value": {
         "ref": null,
@@ -10010,69 +9618,24 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.02.accessed_at": {
-        "ref": {
-          "id": "music-directors-and-composers.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "cn-occupation-classification-2022"
-            },
-            "accessed_at"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.details.01": {
-        "ref": {
-          "id": "music-directors-and-composers.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "cn-occupation-classification-2022"
-            },
-            "details",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.details.02": {
         "ref": null,
         "status": "unfilled"
       },
       "sources.published-sources.entries.02.evidence_type": {
-        "ref": {
-          "id": "music-directors-and-composers.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "cn-occupation-classification-2022"
-            },
-            "evidence_type"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.limitation": {
-        "ref": {
-          "id": "music-directors-and-composers.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "cn-occupation-classification-2022"
-            },
-            "limitation"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.market": {
         "ref": {
@@ -10088,79 +9651,24 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.02.name": {
-        "ref": {
-          "id": "music-directors-and-composers.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "cn-occupation-classification-2022"
-            },
-            "name"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.period": {
-        "ref": {
-          "id": "music-directors-and-composers.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "cn-occupation-classification-2022"
-            },
-            "period"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.publisher": {
-        "ref": {
-          "id": "music-directors-and-composers.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "cn-occupation-classification-2022"
-            },
-            "publisher"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.scope": {
-        "ref": {
-          "id": "music-directors-and-composers.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "cn-occupation-classification-2022"
-            },
-            "scope"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.url": {
-        "ref": {
-          "id": "music-directors-and-composers.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "cn-occupation-classification-2022"
-            },
-            "url"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.03.accessed_at": {
         "ref": {
@@ -10316,65 +9824,20 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.04.accessed_at": {
-        "ref": {
-          "id": "music-directors-and-composers.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-urban-wages-2025"
-            },
-            "accessed_at"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.04.details.01": {
-        "ref": {
-          "id": "music-directors-and-composers.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-urban-wages-2025"
-            },
-            "details",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.04.evidence_type": {
-        "ref": {
-          "id": "music-directors-and-composers.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-urban-wages-2025"
-            },
-            "evidence_type"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.04.limitation": {
-        "ref": {
-          "id": "music-directors-and-composers.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-urban-wages-2025"
-            },
-            "limitation"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.04.market": {
         "ref": {
@@ -10390,79 +9853,24 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.04.name": {
-        "ref": {
-          "id": "music-directors-and-composers.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-urban-wages-2025"
-            },
-            "name"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.04.period": {
-        "ref": {
-          "id": "music-directors-and-composers.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-urban-wages-2025"
-            },
-            "period"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.04.publisher": {
-        "ref": {
-          "id": "music-directors-and-composers.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-urban-wages-2025"
-            },
-            "publisher"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.04.scope": {
-        "ref": {
-          "id": "music-directors-and-composers.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-urban-wages-2025"
-            },
-            "scope"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.04.url": {
-        "ref": {
-          "id": "music-directors-and-composers.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-urban-wages-2025"
-            },
-            "url"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.05.accessed_at": {
         "ref": {
@@ -10936,69 +10344,24 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.08.accessed_at": {
-        "ref": {
-          "id": "music-directors-and-composers.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "prc-commercial-performance-regulation"
-            },
-            "accessed_at"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.08.details.01": {
-        "ref": {
-          "id": "music-directors-and-composers.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "prc-commercial-performance-regulation"
-            },
-            "details",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.08.details.02": {
         "ref": null,
         "status": "unfilled"
       },
       "sources.published-sources.entries.08.evidence_type": {
-        "ref": {
-          "id": "music-directors-and-composers.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "prc-commercial-performance-regulation"
-            },
-            "evidence_type"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.08.limitation": {
-        "ref": {
-          "id": "music-directors-and-composers.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "prc-commercial-performance-regulation"
-            },
-            "limitation"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.08.market": {
         "ref": {
@@ -11014,144 +10377,44 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.08.name": {
-        "ref": {
-          "id": "music-directors-and-composers.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "prc-commercial-performance-regulation"
-            },
-            "name"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.08.period": {
-        "ref": {
-          "id": "music-directors-and-composers.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "prc-commercial-performance-regulation"
-            },
-            "period"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.08.publisher": {
-        "ref": {
-          "id": "music-directors-and-composers.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "prc-commercial-performance-regulation"
-            },
-            "publisher"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.08.scope": {
-        "ref": {
-          "id": "music-directors-and-composers.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "prc-commercial-performance-regulation"
-            },
-            "scope"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.08.url": {
-        "ref": {
-          "id": "music-directors-and-composers.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "prc-commercial-performance-regulation"
-            },
-            "url"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.09.accessed_at": {
-        "ref": {
-          "id": "music-directors-and-composers.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "prc-copyright-law-2020"
-            },
-            "accessed_at"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.09.details.01": {
-        "ref": {
-          "id": "music-directors-and-composers.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "prc-copyright-law-2020"
-            },
-            "details",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.09.details.02": {
         "ref": null,
         "status": "unfilled"
       },
       "sources.published-sources.entries.09.evidence_type": {
-        "ref": {
-          "id": "music-directors-and-composers.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "prc-copyright-law-2020"
-            },
-            "evidence_type"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.09.limitation": {
-        "ref": {
-          "id": "music-directors-and-composers.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "prc-copyright-law-2020"
-            },
-            "limitation"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.09.market": {
         "ref": {
@@ -11167,79 +10430,24 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.09.name": {
-        "ref": {
-          "id": "music-directors-and-composers.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "prc-copyright-law-2020"
-            },
-            "name"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.09.period": {
-        "ref": {
-          "id": "music-directors-and-composers.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "prc-copyright-law-2020"
-            },
-            "period"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.09.publisher": {
-        "ref": {
-          "id": "music-directors-and-composers.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "prc-copyright-law-2020"
-            },
-            "publisher"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.09.scope": {
-        "ref": {
-          "id": "music-directors-and-composers.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "prc-copyright-law-2020"
-            },
-            "scope"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.09.url": {
-        "ref": {
-          "id": "music-directors-and-composers.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "prc-copyright-law-2020"
-            },
-            "url"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.10.accessed_at": {
         "ref": {
@@ -11257,20 +10465,8 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.10.details.01": {
-        "ref": {
-          "id": "music-directors-and-composers.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "source-pack-onet-custom"
-            },
-            "details",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.10.details.02": {
         "ref": null,
@@ -11410,20 +10606,8 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.11.details.01": {
-        "ref": {
-          "id": "music-directors-and-composers.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "source-pack-onet-details"
-            },
-            "details",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.11.details.02": {
         "ref": null,
@@ -11563,20 +10747,8 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.12.details.01": {
-        "ref": {
-          "id": "music-directors-and-composers.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "source-pack-onet-hot_tech"
-            },
-            "details",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.12.details.02": {
         "ref": null,
@@ -11716,20 +10888,8 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.13.details.01": {
-        "ref": {
-          "id": "music-directors-and-composers.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "source-pack-onet-industry"
-            },
-            "details",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.13.details.02": {
         "ref": null,
@@ -11974,17 +11134,8 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.15.accessed_at": {
-        "ref": {
-          "id": "music-directors-and-composers.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            14,
-            "accessed_at"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.15.details.01": {
         "ref": {
@@ -12027,17 +11178,8 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.15.market": {
-        "ref": {
-          "id": "music-directors-and-composers.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            14,
-            "market"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.15.name": {
         "ref": {
@@ -12433,7 +11575,7 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "選擇音樂總監與作曲家，等於選擇對“聲音最終如何成立”負責：指揮要把譜面解釋轉成合奏者可執行的速度、樂句、平衡和排練決策；作曲家要把委約、劇本或創意轉成可演奏、錄製和修改的音樂作品。本頁合併呈現兩條路徑，但中國職業分類中的作曲家與音樂指揮是兩個細類。"
+              "依演出計畫選曲並協調演出者、排練時段和節目要求。"
             ]
           },
           "id": "music-directors-and-composers.quick-decision.fermat-decision-card.1",
@@ -12461,7 +11603,7 @@
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "謹慎條件：如果你長期抗拒反覆修改、公開接受演奏者反饋、在晚間/週末排練，或不願處理合同、版本與聽力防護，這兩條路徑都會消耗很大。作曲可偏獨立製作，指揮更依賴現場領導，但都不能只保留“靈感”部分。"
+              "謹慎條件：如果你長期抗拒反覆修改、公開接受演奏者反饋、在晚間/週末排練，或不願處理契約、版本與聽力防護，這兩條路徑都會消耗很大。作曲可偏獨立製作，指揮更依賴現場領導，但都不能只保留“靈感”部分。"
             ]
           },
           "id": "music-directors-and-composers.quick-decision.fit-decision-checklist.3",
@@ -12497,14 +11639,15 @@
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "本頁沿用美國 O*NET-SOC 27-2041.00 的合併範圍：音樂指揮/音樂總監組織並引導器樂或聲樂演出與錄音，作曲家創作原創音樂。中國《職業分類大典（2022年版）》則分別列出作曲家 2-09-01-04 和音樂指揮 2-09-02-01，因此中國法規與收入資訊不會假裝對應一個統一細類。"
+              "依演出計畫選曲並協調演出者、排練時段和節目要求，面試時也可說明「依演出計畫選曲並協調演出者、排練時段和節目要求」所需的資料。"
             ]
           },
           "id": "music-directors-and-composers.profile.definition-block.1",
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12512,7 +11655,7 @@
           "data": {
             "entries": [
               "音樂指揮：研究總譜、作品背景與樂團條件，形成速度、分句、力度、發音和整體風格解釋。",
-              "音樂指揮：選擇或確認曲目、安排排練次序，通過手勢、語言和示範糾正節奏、音準、平衡與合奏問題。",
+              "音樂指揮：選擇或確認曲目、安排排練次序，透過手勢、語言和示範糾正節奏、音準、平衡與合奏問題。",
               "音樂指揮：與獨奏者、聲部長、舞臺/錄音團隊協調，決定何時繼續、拆分、重練或保留一次演出。",
               "作曲家：把委約目標、劇本、畫面或自主創意轉成主題、和聲、節奏、結構與配器方案。",
               "作曲家：用譜面、MIDI、錄音軟體或樂器製作草稿，聽取演奏/製作反饋後修訂可演奏性與情緒效果。",
@@ -12523,7 +11666,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12537,7 +11681,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12551,7 +11696,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12565,35 +11711,38 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "作曲、編曲、歌詞、錄音製作和音樂總監可能由不同人員承擔。誰擁有作品、錄音或視聽專案中的哪些權利，要看創作型別、委託/職務關係和合同；音樂總監對演出解釋負責，不因此自動取得作曲權利。"
+              "作曲、編曲、歌詞、錄音製作和音樂總監可能由不同人員承擔。誰擁有作品、錄音或視聽專案中的哪些權利，要看創作類型、委託/職務關係和契約；音樂總監對演出解釋負責，不因此自動取得作曲權利。"
             ]
           },
           "id": "music-directors-and-composers.profile.career-quick-answers-block.6",
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "O*NET 27-2041.00 的任務覆蓋讀譜、指揮排練與演出、選擇演奏者、創作與改編、用軟體試驗聲音、與製片人/導演確定影視音樂，以及預算、合同和宣傳等行政活動。真實崗位會只覆蓋其中一部分，不應把合併清單當作每人的每日職責。"
+              "O*NET 27-2041.00 的任務覆蓋讀譜、指揮排練與演出、選擇演奏者、創作與改編、用軟體試驗聲音、與製片人/導演確定影視音樂，以及預算、契約和宣傳等行政活動。真實職務會只覆蓋其中一部分，不應把合併清單當作每人的每日職責。"
             ]
           },
           "id": "music-directors-and-composers.profile.onet-structured-fields-block.7",
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12607,6 +11756,86 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "音樂總監主導演出或樂團的藝術方向，可能兼任指揮；作曲家設計音樂素材，把作品交成可排練及演出的譜或音檔。"
+            ]
+          },
+          "id": "music-directors-and-composers.profile.definition-block.tw",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "entries": [
+              "依演出計畫選曲並協調演出者、排練時段和節目要求。",
+              "把作曲草稿整理成合理編制，核對分譜、排練記號與交件格式。",
+              "排練後處理改版或演奏疑問，讓樂手及製作單位拿到正確版本。"
+            ]
+          },
+          "id": "music-directors-and-composers.profile.responsibilities-block.tw",
+          "type": "list"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "作曲會有相對長的獨立工作時段，總監或指揮則要在排練現場快速跟各聲部確認細節。交件日期受演出檔期限制。"
+            ]
+          },
+          "id": "music-directors-and-composers.profile.work-context-block.tw",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "彩排只剩一場，銅管段落改譜。誰要收到新版、什麼時間鎖定，才能讓樂手與製作團隊同步？"
+            ]
+          },
+          "id": "music-directors-and-composers.profile.career-quick-answers-block.tw",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "O*NET 27-2041.00 提供美國的職類參考。"
+            ]
+          },
+          "id": "music-directors-and-composers.profile.onet-structured-fields-block.tw",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "音樂方向、實際指揮、委託創作和演出製作各可能由不同人負責。重製、錄音或首演授權以契約的用途和期間為準。"
+            ]
+          },
+          "id": "music-directors-and-composers.profile.career-quick-answers-block.tw-role",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "從能聽懂且可核對的作品、分譜和排練片段準備作品集。國家交響樂團的音樂總監遴選、國臺交的委託創作能看到兩種職位差異。"
+            ]
+          },
+          "id": "music-directors-and-composers.profile.career-quick-answers-block.tw-entry",
           "type": "prose"
         }
       ]
@@ -12622,7 +11851,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "把「對整體聲音解釋與現場結果負責」與「對個人演奏、完整專案、教學內容、技術實現或健康目標負責」分開，再比較各方向的物件、決策許可權與授權邊界。不同機構型別會改變其中一部分工作，但不構成判斷標準。"
+              "把「對整體聲音解釋與現場結果負責」與「對個人演奏、完整專案、教學內容、技術實現或健康目標負責」分開，再比較各方向的物件、決策權限與授權邊界。不同機構類型會改變其中一部分工作，但不構成判斷標準。"
             ]
           },
           "id": "music-directors-and-composers.direction-comparison.adjacent-career-comparison-table.1",
@@ -12636,7 +11865,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "以下比較依據 O*NET O*NET-SOC 27-2041.00 的定義、30 項任務與相鄰職業清單，以及 O*NET 轉發的 BLS 口徑與頁內來源；比較維度為編輯歸納，不是官方排名或錄用標準。"
+              "以下比較依據 O*NET O*NET-SOC 27-2041.00 的定義、30 項任務與相近職務清單，以及 O*NET 轉發的 BLS 口徑與頁內來源；比較維度為編輯歸納，不是官方排名或錄取標準。"
             ]
           },
           "id": "music-directors-and-composers.direction-comparison.adjacent-career-comparison-table.2",
@@ -12650,7 +11879,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "先把「對整體聲音解釋與排練結果負責」與「對個人演奏、完整專案或教學內容負責」分開，再比較相鄰方向的物件、決策許可權與授權邊界，避免只按機構型別判斷。"
+              "先把「對整體聲音解釋與排練結果負責」與「對個人演奏、完整專案或教學內容負責」分開，再比較相鄰方向的物件、決策權限與授權邊界，避免只按機構類型判斷。"
             ]
           },
           "id": "music-directors-and-composers.direction-comparison.adjacent-career-comparison-table.3",
@@ -12700,7 +11929,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "編輯分析：生成式AI可試用部分音樂準備與創作任務，實際採用、效率與淨崗位結果未取得。ILO媒體文化行業討論創意控制與勞動條件，不能推本職必然重組或消失；核素材、合同、可編輯性和複核責任。"
+              "編輯分析：生成式AI可試用部分音樂準備與創作任務，實際採用、效率與淨職務結果未取得。ILO媒體文化產業討論創意控制與勞動條件，不能推本職必然重組或消失；核素材、契約、可編輯性和複查責任。"
             ]
           },
           "id": "music-directors-and-composers.ai-impact.ai-impact-table.1",
@@ -12714,7 +11943,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "編輯試用建議：生成節奏/和聲/配器候選、轉錄草稿、版本整理、參考檢索及排練示範；以錯誤、複核和工時實測，本職擴大探索/效率效果未取得。"
+              "編輯試用建議：生成節奏/和聲/配器候選、轉錄草稿、版本整理、參考檢索及排練示範；以錯誤、複查和工時實測，本職擴大探索/效率效果未取得。"
             ]
           },
           "id": "music-directors-and-composers.ai-impact.ai-impact-table.2",
@@ -12728,7 +11957,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "需要人的控制點：指揮要聽見真實場地中的平衡、響應團員狀態並即時改變排練；作曲家要判斷音樂是否服務劇情/委約、是否可演奏、是否與既有材料過近，並對最終譜面和交付版本人工複核。"
+              "需要人的控制點：指揮要聽見真實場地中的平衡、響應團員狀態並即時改變排練；作曲家要判斷音樂是否服務劇情/委約、是否可演奏、是否與既有材料過近，並對最終譜面和交付版本人工複查。"
             ]
           },
           "id": "music-directors-and-composers.ai-impact.ai-impact-table.3",
@@ -12742,7 +11971,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "權利門檻：工具條款、訓練/輸入素材許可、輸出來源、委約合同和地區法律都會改變可用性。美國版權局的人類作者分析只適用於美國版權邊界；中國專案仍須依據中國法律和具體合同判斷，不能把平臺可下載當作已獲授權。"
+              "譜面軟體可整理分譜與替代配器。"
             ]
           },
           "id": "music-directors-and-composers.ai-impact.ai-impact-table.4",
@@ -12770,7 +11999,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "不要把“可生成一段音樂”推成“可獨立完成委約”。；不要把行業任務暴露推成崗位減少機率或替代日期。；保留提示、輸入素材、生成版本、人工改寫和審批記錄。；把聽覺檢查、可演奏性、情緒功能、權利清查和最終匯出設為人工複核點。"
+              "不要把“可生成一段音樂”推成“可獨立完成委約”。；不要把產業任務暴露推成職務減少機率或替代日期。；保留提示、輸入素材、生成版本、人工改寫和審核紀錄。；把聽覺檢查、可演奏性、情緒功能、權利清查和最終匯出設為人工複查點。"
             ]
           },
           "id": "music-directors-and-composers.ai-impact.ai-impact-table.6",
@@ -12784,7 +12013,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "學生與初級從業者應先建立耳訓、和聲、曲式、配器、讀譜、排練溝通和檔案交付能力，再用 AI 擴充套件草圖。作品集應能展示你如何發現並修正機器候選的問題，而不是只展示一次生成結果。"
+              "學生與初級從業者應先建立耳訓、和聲、曲式、配器、讀譜、排練溝通和檔案交付能力，再用 AI 擴充草圖。作品集應能展示你如何發現並修正機器候選的問題，而不是隻展示一次生成結果。"
             ]
           },
           "id": "music-directors-and-composers.ai-impact.ai-impact-table.7",
@@ -12798,7 +12027,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "就業證據必須分開讀：ILO 討論全球媒體與文化行業的任務、創意控制與勞動條件；BLS 給出美國合併職業的國家就業預測。兩者測量物件不同，不能拼成一個“AI 導致崗位增減”的數字。"
+              "就業證據必須分開讀：ILO 討論全球媒體與文化產業的任務、創意控制與勞動條件；BLS 給出美國合併職業的國家就業預測。兩者測量物件不同，不能拼成一個“AI 導致職務增減”的數字。"
             ]
           },
           "id": "music-directors-and-composers.ai-impact.ai-impact-table.8",
@@ -12820,12 +12049,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "證據不足：未取得中國作曲家或音樂指揮全國職業工資分佈；NBS2025文化體育娛樂非私營129447/私營64015及教育非私營133539元年均僅行業參考，非本職分位、起薪或委約費。"
+              "音樂總監可能有期間聘約；作曲常按作品或專案約定。報價要把修改、排練出席、樂譜交付及錄音使用權分開估。"
             ]
           },
           "id": "music-directors-and-composers.china-salary.career-snapshot-primary-locale.1",
           "source_refs": [
-            "bls-music-directors-composers-ooh"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -12834,12 +12063,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "2025 年中國大陸城鎮私營單位文化、體育和娛樂業就業人員年平均工資為 64,015 元/年，名義增長 3.8%。統計物件是城鎮地域內就業人數 5 人及以上的法人單位員工，不包括個體工商戶和自由職業者；這是行業門類口徑，不能當作作曲家或音樂指揮的職業中位數。"
+              "對照勞動部職類別薪資調查表 3 的相關職類，再看藝術、娛樂及休閒服務業產業表。"
             ]
           },
           "id": "music-directors-and-composers.china-salary.career-snapshot-primary-locale.2",
           "source_refs": [
-            "bls-music-directors-composers-ooh"
+            "tw-mol-pay-survey"
           ],
           "type": "prose"
         },
@@ -12848,12 +12077,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "2025 年中國大陸城鎮非私營單位同一行業就業人員年平均工資為 129,447 元/年，名義增長 2.7%；同年教育門類城鎮非私營單位為 133,539 元/年。該口徑混合多種文化、體育和娛樂職業，不能說明樂團指揮、影視配樂或獨立作曲委約的收入。"
+              "比較職缺時先確認是否屬於音樂創作與表演藝術工作，以及受僱、約聘或承攬等不同方式。"
             ]
           },
           "id": "music-directors-and-composers.china-salary.career-snapshot-primary-locale.3",
           "source_refs": [
-            "bls-music-directors-composers-ooh"
+            "tw-mol-pay-survey"
           ],
           "type": "prose"
         },
@@ -12862,12 +12091,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "證據不足：未取得中國作曲家或音樂指揮全國職業工資分佈；NBS2025文化體育娛樂非私營129447/私營64015及教育非私營133539元年均僅行業參考，非本職分位、起薪或委約費。"
+              "臺灣職缺樣本請對照國家表演藝術中心｜國家交響樂團音樂總監遴選，職缺內容或刊登狀態可能更新。"
             ]
           },
           "id": "music-directors-and-composers.china-salary.career-snapshot-primary-locale.4",
           "source_refs": [
-            "bls-music-directors-composers-ooh"
+            "tw-local-reference"
           ],
           "type": "prose"
         }
@@ -12884,7 +12113,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "美國 Music Directors and Composers 在 2025 年 5 月的年薪中位數為 73,710 美元，小時中位為 35.44 美元。這是合併職業、BLS OEWS 受僱工資口徑，不能當作自由職業作曲專案費、版稅或自僱總收入。"
+              "美國 Music Directors and Composers 在 2025 年 5 月的年薪中位數為 73,710 美元，小時中位為 35.44 美元。這是合併職業、BLS OEWS 受僱薪資口徑，不能當作自由職業作曲專案費、版稅或自僱總收入。"
             ]
           },
           "id": "music-directors-and-composers.us-salary.career-snapshot-secondary-locale.1",
@@ -12898,7 +12127,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "2025 年美國該合併職業年薪第 10 百分位為 39,880 美元，第 25 百分位為 53,110 美元，第 75 百分位為 104,090 美元，第 90 百分位為 165,760 美元。分位展示受僱工資跨度，但不能分別等同「新人價」和「頂級作曲家收入」。"
+              "2025 年美國該合併職業年薪第 10 百分位為 39,880 美元，第 25 百分位為 53,110 美元，第 75 百分位為 104,090 美元，第 90 百分位為 165,760 美元。分位展示受僱薪資跨度，但不能分別等同「新人價」和「頂級作曲家收入」。"
             ]
           },
           "id": "music-directors-and-composers.us-salary.career-snapshot-secondary-locale.2",
@@ -12912,7 +12141,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "BLS 的 2025 年就業基數約為 51,100，其中自僱佔比較高；而 OEWS 工資不覆蓋自僱。不能把整體就業結構和受僱工資分佈當成同一覆蓋人群。"
+              "BLS 的 2025 年就業基數約為 51,100，其中自僱佔比較高；而 OEWS 薪資不覆蓋自僱。不能把整體就業結構和受僱薪資分佈當成同一覆蓋人群。"
             ]
           },
           "id": "music-directors-and-composers.us-salary.career-snapshot-secondary-locale.3",
@@ -12926,7 +12155,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "2025—2035 年美國該職業預測增長為 1%（Slower than average，低於全部職業平均），就業變化約 600 人。該事實顯示方向平緩，不代表個人就業安全，也不能外推中國市場。"
+              "在「第10—90百分位」項下，音樂總監與作曲家應先對照樣本的工作與計薪條件。"
             ]
           },
           "id": "music-directors-and-composers.us-salary.career-snapshot-secondary-locale.4",
@@ -12940,7 +12169,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "BLS 預計年均約 4,200 個職位空缺；多數來自轉職或退出勞動力市場後的替補需求。空缺不能解釋為每年淨增 4,200 個新崗位。"
+              "BLS 預計年均約 4,200 個職位空缺；多數來自轉職或退出勞動力市場後的替補需求。空缺不能解釋為每年淨增 4,200 個新職務。"
             ]
           },
           "id": "music-directors-and-composers.us-salary.career-snapshot-secondary-locale.5",
@@ -12954,7 +12183,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "解釋美國工資時要同時確認僱傭身份、每週工時、宗教/教育/表演藝術機構型別、城市和專案空檔。中位數不能代表入門工資，分位數也不能覆蓋自僱委約、版稅或不工作期間。"
+              "解釋美國薪資時要同時確認僱傭身份、每週工時、宗教/教育/表演藝術機構類型、城市和專案空檔。中位數不能代表入門薪資，分位數也不能覆蓋自僱委約、版稅或不工作期間。"
             ]
           },
           "id": "music-directors-and-composers.us-salary.career-snapshot-secondary-locale.6",
@@ -12976,8 +12205,8 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "entries": [
-              "這兩條路徑通常兼具藝術探索、細節辨別和結果責任。RIASEC 等興趣框架只能幫助你描述是否願意長期處理聲音、結構與協作，不能判斷你是否有音樂天賦、能否被錄用或會不會成功。",
-              "把訊號與具體工作樣本、監督反饋和崗位要求對照。"
+              "這兩條路徑通常兼具藝術探索、細節辨別和結果責任。RIASEC 等興趣框架只能幫助你描述是否願意長期處理聲音、結構與協作，不能判斷你是否有音樂天賦、能否被錄取或會不會成功。",
+              "把訊號與具體工作樣本、監督反饋和職務要求對照。"
             ]
           },
           "id": "music-directors-and-composers.fit.riasec-fit-block.1",
@@ -12992,7 +12221,7 @@
           "data": {
             "entries": [
               "對音樂指揮而言，關鍵不是外向，而是能否在多人面前給出簡潔、可執行、可聽見結果的反饋，並在時間壓力下保持尊重與方向感。安靜型指揮也可以有效，前提是其聽覺判斷和溝通能推動合奏。",
-              "把訊號與具體工作樣本、監督反饋和崗位要求對照。"
+              "把訊號與具體工作樣本、監督反饋和職務要求對照。"
             ]
           },
           "id": "music-directors-and-composers.fit.personality-fit-block.2",
@@ -13007,7 +12236,7 @@
           "data": {
             "entries": [
               "對作曲家而言，關鍵不是“靈感多”，而是能否在模糊目標下發展素材、忍受反覆試聽和修改，並把抽象意圖寫成演奏者、導演或製作人員能使用的譜面和音訊。",
-              "把訊號與具體工作樣本、監督反饋和崗位要求對照。"
+              "音樂總監與作曲家面試可用「依演出計畫選曲並協調演出者、排練時段和節目要求」的工作例說明怎麼確認內容、記下差異並交接。"
             ]
           },
           "id": "music-directors-and-composers.fit.personality-fit-block.3",
@@ -13022,7 +12251,7 @@
           "data": {
             "entries": [
               "如果你喜歡精確差異：試著比較同一樂句兩種速度、發音或配器，並說清改變如何影響張力和清晰度。能穩定做這種判斷，比“審美好”這種籠統自評更有用。",
-              "把訊號與具體工作樣本、監督反饋和崗位要求對照。"
+              "職務若包含「依演出計畫選曲並協調演出者、排練時段和節目要求」，音樂總監與作曲家可用成果及交班記錄說明實際負責的範圍。"
             ]
           },
           "id": "music-directors-and-composers.fit.personality-fit-block.4",
@@ -13036,8 +12265,8 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "entries": [
-              "精力模式也要匹配：指揮常在排練/演出現場連續聽、站立、溝通和即時決策；作曲則常有長時間獨處、螢幕/鍵盤工作和截止日前密集修改。不同崗位組合會顯著改變體驗。",
-              "把訊號與具體工作樣本、監督反饋和崗位要求對照。"
+              "精力模式也要匹配：指揮常在排練/演出現場連續聽、站立、溝通和即時決策；作曲則常有長時間獨處、螢幕/鍵盤工作和截止日前密集修改。不同職務組合會顯著改變體驗。",
+              "職務若包含「依演出計畫選曲並協調演出者、排練時段和節目要求」，音樂總監與作曲家可用成果及交班記錄說明實際負責的範圍。"
             ]
           },
           "id": "music-directors-and-composers.fit.personality-fit-block.5",
@@ -13051,7 +12280,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "AE興趣描述藝術創作與組織領導偏好，不能推錄用、音樂勝任或作品權利；商業與合同耐受度可另作編輯反思。"
+              "AE興趣描述藝術創作與組織領導偏好，不能推錄取、音樂勝任或作品權利；商業與契約耐受度可另作編輯反思。"
             ]
           },
           "id": "music-directors-and-composers.fit.personality-fit-block.6",
@@ -13065,10 +12294,10 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "entries": [
-              "能把聽到的問題定位到小節、聲部或音樂引數。",
+              "能把聽到的問題定位到小節、聲部或音樂參數。",
               "能在反饋後保留目標、重做方案，而非只防御自己的初稿。",
               "能讓另一位音樂人依據你的譜面、標註或指令完成一次可比較的演奏。",
-              "願意同時維護耳朵、檔案、合同與合作關係。"
+              "願意同時維護耳朵、檔案、契約與合作關係。"
             ]
           },
           "id": "music-directors-and-composers.fit.personality-fit-block.7",
@@ -13082,7 +12311,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "編輯探索建議；未取得本職人格工具與工作樣本的相對預測效度或統一錄用標準，不用測評分數篩選，不稱真實小樣更可靠。"
+              "編輯探索建議；未取得本職人格工具與工作樣本的相對預測效度或統一錄取標準，不用測評分數篩選，不稱真實小樣更可靠。"
             ]
           },
           "id": "music-directors-and-composers.fit.personality-fit-block.8",
@@ -13104,7 +12333,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "邊界：編輯風險情境，NIOSH聽力控制、中國營業性演出及著作權分別適用；不替代合同、現場安全方案或法定審批。"
+              "作曲會有相對長的獨立工作時段，總監或指揮則要在排練現場快速跟各聲部確認細節。"
             ]
           },
           "id": "music-directors-and-composers.risk.career-risk-cards.1",
@@ -13118,7 +12347,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "需核聽力暴露、權利來源、排練質量、場所安全與版本/協作；具體暴露及授權按專案事實核。"
+              "需核聽力暴露、權利來源、排練品質、場所安全與版本/協作；具體暴露及授權按專案事實核。"
             ]
           },
           "id": "music-directors-and-composers.risk.career-risk-cards.2",
@@ -13182,13 +12411,14 @@
           "copy_key": "career.item.recruitment-sample",
           "data": {
             "paragraphs": [
-              "本頁沒有用不透明職位樣本聲稱某學歷、軟體或證書“普遍必需”。BLS 描述學士學位與相關經驗為典型路徑，同時說明要求會變化；入門評估更應看可複核譜面、音訊、讀譜標註、排練計劃和協作記錄。"
+              "音樂總監與作曲家可把「依演出計畫選曲並協調演出者、排練時段和節目要求」的原始資料與交付版本一起整理，方便接手者追查。"
             ]
           },
           "id": "music-directors-and-composers.path.recruitment-sample.1",
           "source_refs": [
-            "source-pack-onet-localtraining"
+            "tw-local-reference"
           ],
+          "title": "職缺與任用資料",
           "type": "notice"
         },
         {
@@ -13213,29 +12443,29 @@
               [
                 "編曲/配器助理",
                 "按既有主題和編制完成可演奏改編",
-                "不自動擁有原作或最終審批權",
+                "不自動擁有原作或最終審核權",
                 "改編譜面、配器說明與試奏反饋",
                 "獨立承擔一個編制方向的編配"
               ],
               [
                 "合唱/樂團助理指揮",
-                "備譜、分排、記錄問題並在授權範圍帶排練",
+                "備譜、分排、紀錄問題並在授權範圍帶排練",
                 "總解釋、選人與演出責任通常在音樂總監",
-                "備譜標註、分排記錄與帶排反饋",
+                "備譜標註、分排紀錄與帶排反饋",
                 "獨立準備並帶一次完整排練"
               ],
               [
                 "排練鋼琴/音樂準備",
                 "陪排、讀譜、標註與幫助溝通音樂要求",
                 "核心不是獨立決定作品或整體演出方向",
-                "讀譜標註與排練支援記錄",
+                "讀譜標註與排練支援紀錄",
                 "承擔整場排練的音樂準備"
               ],
               [
                 "獨立創作或獨立指揮",
                 "獨立完成作品或獨立承擔一次演出解釋",
-                "權利與審批仍按合同和舉辦方要求",
-                "完整作品或演出記錄與復盤",
+                "權利與審核仍按契約和舉辦方要求",
+                "完整作品或演出紀錄與復盤",
                 "進入專項創作或指揮方向"
               ]
             ]
@@ -13263,7 +12493,7 @@
                 "id": "music-directors-and-composers.employer-evidence.2",
                 "values": [
                   "創作與配器",
-                  "短譜、音訊 mockup、配器說明和修訂記錄",
+                  "短譜、音訊 mockup、配器說明和修訂紀錄",
                   "使用公共領域或自有材料"
                 ]
               },
@@ -13342,7 +12572,7 @@
               [
                 "面試前",
                 "解釋一段作品從目標到版本二的改變",
-                "能指出具體小節、引數和取捨",
+                "能指出具體小節、參數和取捨",
                 "作品前後版本、改動清單與說明"
               ],
               [
@@ -13355,13 +12585,13 @@
                 "試用協作",
                 "接收矛盾反饋並確認最終目標",
                 "先複述邊界，再提出可比較選項",
-                "反饋記錄與兩個可比較方案"
+                "反饋紀錄與兩個可比較方案"
               ],
               [
                 "交付檢查",
                 "核對譜面、音訊、命名和素材來源",
-                "錯誤可追蹤，未決事項明確升級",
-                "交付清單、版本記錄與素材來源說明"
+                "錯誤可追蹤，未決事項明確通報上級",
+                "交付清單、版本紀錄與素材來源說明"
               ]
             ]
           },
@@ -13394,7 +12624,7 @@
                 "id": "day-3",
                 "values": [
                   "匯出譜面與音訊",
-                  "記錄三個聽覺問題"
+                  "紀錄三個聽覺問題"
                 ]
               },
               {
@@ -13431,7 +12661,8 @@
           "source_refs": [
             "source-pack-onet-localtraining"
           ],
-          "type": "timeline"
+          "type": "timeline",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -13448,7 +12679,8 @@
           "source_refs": [
             "source-pack-onet-localtraining"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -13467,44 +12699,44 @@
               [
                 "學位要求",
                 "美國 BLS 說典型為學士或更高，但要求會變化",
-                "典型招聘路徑不是法定個人許可",
-                "按崗位與機構核驗",
+                "典型招募路徑不是法定個人許可",
+                "按職務與機構核對",
                 "學歷不等同執業許可或作品權利",
-                "用人單位",
-                "核對目標崗位與作品要求"
+                "用人機構",
+                "核對目標職務與作品要求"
               ],
               [
                 "軟體證書",
                 "可證明一部分工具學習",
                 "不能替代聽辨、作品、排練和交付證據",
-                "按工具版本核驗",
+                "按工具版本核對",
                 "證書不等同作曲或指揮勝任",
-                "用人單位與專案方",
-                "用作品與排練記錄補足"
+                "用人機構與專案方",
+                "用作品與排練紀錄補足"
               ],
               [
-                "中國執業許可",
-                "本次未取得中國全部個人准入要求清單，不證明不存在；如兼任個體演員/經紀另核法定登記備案",
+                "交件日期受演出檔期限制。",
+                "音樂總監與作曲家可把「依演出計畫選曲並協調演出者、排練時段和節目要求」的原始資料與交付版本一起整理，方便接手者追查。",
                 "具體學校、樂團、職稱或專案另有要求",
-                "按單位與專案規定核驗",
+                "按單位與專案規定核對",
                 "無統一許可不等於無要求",
-                "用人單位與主管部門",
+                "用人機構與主管部門",
                 "核對目標單位規定"
               ],
               [
-                "演出審批",
+                "演出審核",
                 "營業性演出由舉辦或場所等主體履行規定義務",
                 "指揮不能替代組織者和主管部門",
-                "按《營業性演出管理條例》核驗",
+                "按《營業性演出管理條例》核對",
                 "舉辦/場所義務按條例分工；個人若兼任舉辦主體或個體演員也有相應責任",
                 "舉辦單位與場所",
-                "確認安全與審批責任歸屬"
+                "確認安全與審核責任歸屬"
               ],
               [
                 "作品權利",
-                "著作權歸屬與授權範圍按創作型別與合同確定",
+                "著作權歸屬與授權範圍按創作類型與契約確定",
                 "《著作權法》確定基本規則",
-                "按合同與作品型別核驗",
+                "按契約與作品類型核對",
                 "演出解釋不自動帶來作曲權利",
                 "權利方與法務",
                 "書面確認署名、使用與期限"
@@ -13512,11 +12744,11 @@
               [
                 "AI 生成內容",
                 "美國版權局只對美國創作部分給出可版權性分析",
-                "不適用於中國專案判斷",
-                "按中國法律與合同核驗",
+                "音樂總監與作曲家面試可用「依演出計畫選曲並協調演出者、排練時段和節目要求」的工作例說明怎麼確認內容、記下差異並交接。",
+                "音樂總監主導演出或樂團的藝術方向，可能兼任指揮；作曲家設計音樂素材，把作品交成可排練及演出的譜或音檔。",
                 "平臺可下載不等於已獲授權",
                 "權利方與法務",
-                "保留提示、輸入與人工修改記錄"
+                "保留提示、輸入與人工修改紀錄"
               ]
             ]
           },
@@ -13531,7 +12763,7 @@
           "copy_key": "career.item.credential-boundary",
           "data": {
             "paragraphs": [
-              "學歷、比賽、訓練營、軟體證書或職稱可以構成學習與招聘訊號，但不會自動帶來委約、崗位、報酬、演出審批或作品權利。涉及真實營業性演出和作品合同，應由舉辦單位、場所、權利方及所在地獲授權專業人員處理各自責任。"
+              "學歷、比賽、訓練營、軟體證書或職稱可以構成學習與招募訊號，但不會自動帶來委約、職務、報酬、演出審核或作品權利。涉及真實營業性演出和作品契約，應由舉辦單位、場所、權利方及所在地獲授權專業人員處理各自責任。"
             ]
           },
           "id": "music-directors-and-composers.path.credential-boundary.9",
@@ -13552,14 +12784,15 @@
           "source_refs": [
             "source-pack-onet-localtraining"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.entry-work-sample-data",
           "data": {
             "paragraphs": [
-              "只看虛構記錄。總譜新版改了結束小節，聲部分譜仍是舊版。分別寫出應給作曲或編配者、排練負責人的資訊。"
+              "只看情境紀錄。總譜新版改了結束小節，聲部分譜仍是舊版。分別寫出應給作曲或編配者、排練負責人的資訊。"
             ]
           },
           "id": "music-directors-and-composers.path.work-sample-draft-20261110.1",
@@ -13568,6 +12801,44 @@
           ],
           "title": "區分作曲稿與排練指示",
           "type": "notice"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "某音樂會同時收到總譜甲版和銅管乙版，排練中新增一個重複段。請列需更新的分譜、版本編號和通知物件。變式：演出錄音另有上架需求。"
+            ]
+          },
+          "id": "music-directors-and-composers.path.entry-work-sample-data.1",
+          "title": "紙筆試做",
+          "type": "notice"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "先核對改動影響的聲部，集中寄發同一版總譜及分譜並請團務確認。上架需求另列用途、權利人、範圍及尚待取得的許可。"
+            ]
+          },
+          "id": "music-directors-and-composers.path.entry-work-sample-data.2",
+          "title": "示範答案",
+          "type": "notice"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-path-block",
+          "data": {
+            "paragraphs": [
+              "從能聽懂且可核對的作品、分譜和排練片段準備作品集。國家交響樂團的音樂總監遴選、國臺交的委託創作能看到兩種職位差異。"
+            ]
+          },
+          "id": "music-directors-and-composers.path.career-path-block.tw",
+          "source_refs": [
+            "tw-local-reference"
+          ],
+          "type": "prose"
         }
       ]
     },
@@ -13638,7 +12909,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "為國家層面合併職業預測，不能外推中國大陸；OEWS 工資口徑不含自僱，個人機會仍需用目標城市、機構、專案型別與作品證據單獨驗證。"
+              "此列統計適用「BLS OOH 2025—2035 預測（經 O*NET 轉發，合併職業口徑）」及表列期間。"
             ]
           },
           "id": "music-directors-and-composers.market-signals.market-signal-card.5",
@@ -13679,15 +12950,6 @@
                 ]
               },
               {
-                "answer": "不是。中國《職業分類大典（2022年版）》分別列出作曲家 2-09-01-04 與音樂指揮 2-09-02-01，本頁沿用美國 O*NET 合併口徑呈現，但不把中國法規與收入資訊假裝對應一個統一細類。",
-                "id": "music-directors-and-composers.faq.3",
-                "question": "中國職業分類裡這是同一個職業嗎？",
-                "question_key": "career.faq.music-directors-and-composers.fit",
-                "source_refs": [
-                  "cn-occupation-classification-2022"
-                ]
-              },
-              {
                 "answer": "更可靠的訊號是能準確指出音高、節奏、音色、配器或聲部平衡的差異，能把「更緊張」「更透明」這類抽象意圖轉成譜面、示範或可執行反饋，並願意在獨處創作與多人排練之間切換。",
                 "id": "music-directors-and-composers.faq.4",
                 "question": "什麼訊號說明我適合做指揮或作曲？",
@@ -13706,16 +12968,16 @@
                 ]
               },
               {
-                "answer": "BLS 說明該職業典型要求學士或更高學位，且多數崗位要求相關工作經驗；O*NET 全國訓練目錄列出 1,244 個相關專案。學歷與訓練是招聘訊號，不等於委約、演出審批或作品權利。",
+                "answer": "把作曲草稿整理成合理編制，核對分譜、排練記號與交件格式。",
                 "id": "music-directors-and-composers.faq.6",
-                "question": "入行通常需要什麼學歷與訓練？",
+                "question": "臺灣入行如何準備？",
                 "question_key": "career.faq.music-directors-and-composers.china-pay",
                 "source_refs": [
-                  "bls-music-directors-composers-ooh"
+                  "tw-local-reference"
                 ]
               },
               {
-                "answer": "不是。O*NET 國家認證目錄對本職業列出 2 項媒體制作軟體認證（Avid Certified User／Professional: Media Composer），行業更看重聽辨、作品、排練與交付證據；是否要求特定認證以用人單位與專案為準。",
+                "answer": "不是。O*NET 國家認證目錄對本職業列出 2 項媒體製作軟體認證（Avid Certified User／Professional: Media Composer），產業更看重聽辨、作品、排練與交付證據；是否要求特定認證以用人機構與專案為準。",
                 "id": "music-directors-and-composers.faq.7",
                 "question": "有專業認證是必需的嗎？",
                 "question_key": "career.faq.music-directors-and-composers.us-pay",
@@ -13724,34 +12986,25 @@
                 ]
               },
               {
-                "answer": "目前沒有與 27-2041.00 或中國作曲／指揮細類精確對應的全國職業工資分佈；本頁以國家統計局 2025 年文化、體育和娛樂業行業門類（非私營 129,447 元/年、私營 64,015 元/年）作參照並標明邊界。",
-                "id": "music-directors-and-composers.faq.8",
-                "question": "中國大陸的工資資料情況如何？",
-                "question_key": "career.faq.music-directors-and-composers.education-path",
-                "source_refs": [
-                  "nbs-urban-wages-2025"
-                ]
-              },
-              {
-                "answer": "2025 年 BLS OEWS 中位為 73,710 美元/年、35.44 美元/小時；第 10 與第 90 百分位分別為 39,880 與 165,760 美元/年。這些是受僱工資口徑，不含自僱委約、版稅或空檔期。",
+                "answer": "美國 BLS 2025 年 5 月統計的年薪中位數為 73,710 美元。臺灣音樂工作可依聘約或單件委託核對報酬。",
                 "id": "music-directors-and-composers.faq.9",
-                "question": "美國工資是多少？",
+                "question": "美國薪資是多少？",
                 "question_key": "career.faq.music-directors-and-composers.risk-boundary",
                 "source_refs": [
-                  "source-pack-onet-localwages"
+                  "source-pack-onet-details"
                 ]
               },
               {
-                "answer": "營業性演出的審批與安全由舉辦單位和場所等主體承擔，指揮不能替代；作品著作權歸屬與授權範圍按創作型別與合同確定，涉及真實演出與簽約應由權利方及獲授權專業人員處理。",
+                "answer": "營業性演出的審核與安全由舉辦單位和場所等主體承擔，指揮不能替代；作品著作權歸屬與授權範圍按創作類型與契約確定，涉及真實演出與簽約應由權利方及獲授權專業人員處理。",
                 "id": "music-directors-and-composers.faq.10",
                 "question": "演出和作品權利由誰負責？",
                 "question_key": "career.faq.music-directors-and-composers.outlook-transition",
                 "source_refs": [
-                  "prc-copyright-law-2020"
+                  "tw-local-reference"
                 ]
               },
               {
-                "answer": "長時間高聲壓排練、擴聲或錄音監聽可能造成累積性聽力傷害，並直接削弱職業依賴的聽覺判斷。控制方式是測量音量與時長、降低不必要聲壓、安排安靜休息並選擇適配音樂工作的聽力防護。",
+                "answer": "長時間高聲壓排練、擴聲或錄音監聽可能造成累積性聽力傷害，並直接削弱職業依賴的聽覺判斷。控制方式是測量音量與時長、降低不必要聲壓、安排安靜休息並選擇適合音樂工作的聽力防護。",
                 "id": "music-directors-and-composers.faq.11",
                 "question": "聽力保護為什麼重要？",
                 "question_key": "career.faq.music-directors-and-composers.career-worth",
@@ -13772,7 +13025,7 @@
           "copy_key": "career.item.boundary-notice",
           "data": {
             "paragraphs": [
-              "中国与美国数据分栏，不能互相改写，也不把合并职业口径拆成单分支结论。AI 讨论限于创作、记录、检索与传输等任务环节，不给出岗位替代比例。快速判断的双轨实验与七日试做均为纸面或虚构材料练习，不构成作曲、指挥、演出、录音、交付或发布的授权。"
+              "音樂總監可能有期間聘約；作曲常按作品或專案約定。"
             ]
           },
           "id": "music-directors-and-composers.sources.boundary-notice.2",
@@ -13795,40 +13048,40 @@
           "data": {
             "entries": [
               {
-                "entity": "音乐总监与作曲家",
+                "entity": "音樂總監與作曲家",
                 "id": "navigation-1",
                 "relation": "career.section",
                 "url": "/zh/tests/holland-career-interest-test-riasec"
               },
               {
-                "entity": "音乐总监与作曲家",
+                "entity": "音樂總監與作曲家",
                 "id": "navigation-2",
                 "relation": "career.section",
-                "url": "/en/tests/mbti-personality-test-16-personality-types"
+                "url": "/zh-TW/tests/mbti-personality-test-16-personality-types"
               },
               {
-                "entity": "音乐总监与作曲家",
+                "entity": "音樂總監與作曲家",
                 "id": "navigation-3",
                 "relation": "career.section",
-                "url": "/en/tests/big-five-personality-test-ocean-model"
+                "url": "/zh-TW/tests/big-five-personality-test-ocean-model"
               },
               {
-                "entity": "音乐总监与作曲家",
+                "entity": "音樂總監與作曲家",
                 "id": "navigation-4",
                 "relation": "career.section",
-                "url": "/zh/tests/mbti-personality-test-16-personality-types"
+                "url": "/zh-TW/tests/mbti-personality-test-16-personality-types"
               },
               {
-                "entity": "音乐总监与作曲家",
+                "entity": "音樂總監與作曲家",
                 "id": "navigation-5",
                 "relation": "career.section",
-                "url": "/zh/tests/big-five-personality-test-ocean-model"
+                "url": "/zh-TW/tests/big-five-personality-test-ocean-model"
               },
               {
-                "entity": "音乐总监与作曲家",
+                "entity": "音樂總監與作曲家",
                 "id": "navigation-6",
                 "relation": "career.section",
-                "url": "/zh/career/jobs/music-directors-and-composers"
+                "url": "/zh-TW/career/jobs/music-directors-and-composers"
               }
             ]
           },
@@ -13866,21 +13119,6 @@
               {
                 "accessed_at": "2026-08-29",
                 "details": [
-                  "Official local-government mirror; classification does not establish pay or demand."
-                ],
-                "evidence_type": "official occupation classification",
-                "id": "cn-occupation-classification-2022",
-                "limitation": "Official local-government mirror; classification does not establish pay or demand.",
-                "market": "CN",
-                "name": "中華人民共和國職業分類大典（2022年版）",
-                "period": "2022 edition; accessed 2026-08-29",
-                "publisher": "人力資源社會保障部等 / 錫林郭勒盟政府映象",
-                "scope": "exact",
-                "url": "https://www.xlgl.gov.cn/eportal/attachDir/rsj/2025/04/2025042911374480061.pdf"
-              },
-              {
-                "accessed_at": "2026-08-29",
-                "details": [
                   "Sector evidence, not occupation automation/adoption/job forecast."
                 ],
                 "evidence_type": "institutional research brief",
@@ -13892,21 +13130,6 @@
                 "publisher": "International Labour Organization",
                 "scope": "market_signal",
                 "url": "https://www.ilo.org/publications/generative-ai-and-media-and-culture-industry"
-              },
-              {
-                "accessed_at": "2026-08-29",
-                "details": [
-                  "Industry average, not occupation median; excludes individual businesses and freelancers."
-                ],
-                "evidence_type": "official industry wage statistics",
-                "id": "nbs-urban-wages-2025",
-                "limitation": "Industry average, not occupation median; excludes individual businesses and freelancers.",
-                "market": "CN",
-                "name": "2025年城鎮單位就業人員年平均工資情況",
-                "period": "2025; published 2026-05-15",
-                "publisher": "國家統計局",
-                "scope": "industry_proxy",
-                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
               },
               {
                 "accessed_at": "2026-08-29",
@@ -13954,40 +13177,8 @@
                 "url": "https://www.onetonline.org/link/localwages/27-2041.00?zip=75001"
               },
               {
-                "accessed_at": "2026-08-29",
-                "details": [
-                  "Commercial-performance scope; not a personal license for composers/conductors."
-                ],
-                "evidence_type": "national administrative regulation",
-                "id": "prc-commercial-performance-regulation",
-                "limitation": "Commercial-performance scope; not a personal license for composers/conductors.",
-                "market": "CN",
-                "name": "營業性演出管理條例",
-                "period": "amended 2020; accessed 2026-08-29",
-                "publisher": "國務院 / 北京市人民政府映象",
-                "scope": "exact",
-                "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202203/t20220302_2620306.html"
-              },
-              {
-                "accessed_at": "2026-08-29",
-                "details": [
-                  "General statutory boundary; actual rights require specific contracts and facts."
-                ],
-                "evidence_type": "national statute",
-                "id": "prc-copyright-law-2020",
-                "limitation": "General statutory boundary; actual rights require specific contracts and facts.",
-                "market": "CN",
-                "name": "中華人民共和國著作權法（2020年修正）",
-                "period": "amended 2020; effective 2021",
-                "publisher": "全國人大常委會 / 中國政府網",
-                "scope": "exact",
-                "url": "https://big5.www.gov.cn/gate/big5/www.gov.cn/guoqing/2021-10/29/content_5647633.htm"
-              },
-              {
                 "accessed_at": "2026-09-01",
-                "details": [
-                  "Use only for the stated O*NET occupation, US market and page subject. It does not establish a China mapping, China pay, or legal authorization."
-                ],
+                "details": [],
                 "evidence_type": "official custom occupation profile",
                 "id": "source-pack-onet-custom",
                 "limitation": "Use only for the stated O*NET occupation, US market and page subject. It does not establish a China mapping, China pay, or legal authorization.",
@@ -14000,9 +13191,7 @@
               },
               {
                 "accessed_at": "2026-09-01",
-                "details": [
-                  "Use only for the stated O*NET occupation, US market and page subject. It does not establish a China mapping, China pay, or legal authorization."
-                ],
+                "details": [],
                 "evidence_type": "official occupation details",
                 "id": "source-pack-onet-details",
                 "limitation": "Use only for the stated O*NET occupation, US market and page subject. It does not establish a China mapping, China pay, or legal authorization.",
@@ -14015,9 +13204,7 @@
               },
               {
                 "accessed_at": "2026-09-01",
-                "details": [
-                  "Use only for the stated O*NET occupation, US market and page subject. It does not establish a China mapping, China pay, or legal authorization."
-                ],
+                "details": [],
                 "evidence_type": "official technology profile",
                 "id": "source-pack-onet-hot_tech",
                 "limitation": "Use only for the stated O*NET occupation, US market and page subject. It does not establish a China mapping, China pay, or legal authorization.",
@@ -14030,9 +13217,7 @@
               },
               {
                 "accessed_at": "2026-09-01",
-                "details": [
-                  "Use only for the stated O*NET occupation, US market and page subject. It does not establish a China mapping, China pay, or legal authorization."
-                ],
+                "details": [],
                 "evidence_type": "official industry distribution",
                 "id": "source-pack-onet-industry",
                 "limitation": "Use only for the stated O*NET occupation, US market and page subject. It does not establish a China mapping, China pay, or legal authorization.",
@@ -14045,9 +13230,7 @@
               },
               {
                 "accessed_at": "2026-09-01",
-                "details": [
-                  "Use only for the stated O*NET occupation, US market and page subject. It does not establish a China mapping, China pay, or legal authorization."
-                ],
+                "details": [],
                 "evidence_type": "official certification discovery",
                 "id": "source-pack-onet-localcert",
                 "limitation": "Use only for the stated O*NET occupation, US market and page subject. It does not establish a China mapping, China pay, or legal authorization.",
@@ -14060,9 +13243,7 @@
               },
               {
                 "accessed_at": "2026-09-01",
-                "details": [
-                  "Use only for the stated O*NET occupation, US market and page subject. It does not establish a China mapping, China pay, or legal authorization."
-                ],
+                "details": [],
                 "evidence_type": "official local training discovery",
                 "id": "source-pack-onet-localtraining",
                 "limitation": "Use only for the stated O*NET occupation, US market and page subject. It does not establish a China mapping, China pay, or legal authorization.",
@@ -14090,9 +13271,7 @@
               },
               {
                 "accessed_at": "2026-09-01",
-                "details": [
-                  "Use only for the stated O*NET occupation, US market and page subject. It does not establish a China mapping, China pay, or legal authorization."
-                ],
+                "details": [],
                 "evidence_type": "official occupation summary",
                 "id": "source-pack-onet-summary",
                 "limitation": "Use only for the stated O*NET occupation, US market and page subject. It does not establish a China mapping, China pay, or legal authorization.",
@@ -14121,19 +13300,64 @@
               {
                 "details": [
                   "三項代表核心任務等權的模型影響指數，非實際工時佔比或失業機率。floor((50+25+75)/3+0.5)=50; fermatmind-ai-impact-v1; 2026-10-18.",
-                  "檔位：0幾乎無影響；25準備或記錄輔助；50實質輔助；75大部分資訊產出可由AI形成並複核；100所選任務近乎全可由AI完成且可獨立驗證。",
+                  "檔位：0幾乎無影響；25準備或紀錄輔助；50實質輔助；75大部分資訊產出可由AI形成並複查；100所選任務近乎全可由AI完成且可獨立驗證。",
                   "研究總譜、作品背景與樂團條件，形成速度、分句、力度與整體風格解釋 — 50/100; weight=1/3; display.ai_impact_table.task_rows.0[0]",
-                  "通過手勢、語言和示範糾正節奏、音準、平衡與合奏問題，決定繼續或重練 — 25/100; weight=1/3; display.ai_impact_table.task_rows.1[0]",
+                  "透過手勢、語言和示範糾正節奏、音準、平衡與合奏問題，決定繼續或重練 — 25/100; weight=1/3; display.ai_impact_table.task_rows.1[0]",
                   "把委約目標、劇本、畫面或自主創意轉成主題、和聲、節奏、結構與配器方案 — 75/100; weight=1/3; display.ai_impact_table.task_rows.3[0]"
                 ],
                 "evidence_type": "編輯模型估算方法",
                 "id": "source-fermatmind-ai-rubric",
-                "limitation": "依據本頁既有職業職責與AI任務分析作檔位判斷；不代表採用率、實測效果、崗位消失或個人失業機率，也不是斯坦福或其他外部機構官方分數；未使用實際工時權重，不假定未來機器人部署。",
+                "limitation": "依據本頁既有職業職責與AI任務分析作檔位判斷；不代表採用率、實測效果、職務消失或個人失業機率，也不是斯坦福或其他外部機構官方分數；未使用實際工時權重，不假定未來機器人部署。",
                 "name": "FermatMind AI影響度估算方法 v1",
                 "period": "2026-10-18",
                 "publisher": "FermatMind / 費馬測試",
                 "scope": "本職業三項代表核心任務",
                 "url": "#career-ai-assessment-method"
+              },
+              {
+                "accessed_at": "2026-11-29",
+                "details": [
+                  "音樂總監、指揮排練及甄選工作經歷。"
+                ],
+                "evidence_type": "公開資料",
+                "id": "tw-local-reference",
+                "limitation": "適用於所列來源及樣本範圍。",
+                "market": "臺灣",
+                "name": "國家表演藝術中心｜國家交響樂團音樂總監遴選",
+                "period": "公開遴選啟事",
+                "publisher": "國家表演藝術中心",
+                "scope": "音樂總監、指揮排練及甄選工作經歷。",
+                "url": "https://par.npac-ntch.org/tw/article/doc/FKZPX8QD12"
+              },
+              {
+                "accessed_at": "2026-11-29",
+                "details": [
+                  "表 3 是全體職類彙整，另核對藝術、娛樂及休閒服務業相關產業表。"
+                ],
+                "evidence_type": "公開資料",
+                "id": "tw-mol-pay-survey",
+                "limitation": "適用於所列來源及樣本範圍。",
+                "market": "臺灣",
+                "name": "勞動部｜114 年職類別薪資調查正式報告",
+                "period": "114 年 7 月經常性薪資及 113 年全年薪資所得",
+                "publisher": "勞動部統計處",
+                "scope": "表 3 是全體職類彙整，另核對藝術、娛樂及休閒服務業相關產業表。",
+                "url": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf"
+              },
+              {
+                "accessed_at": "2026-11-29",
+                "details": [
+                  "作品交付、演出及授權的專案樣本。"
+                ],
+                "evidence_type": "公開資料",
+                "id": "tw-local-qualification",
+                "limitation": "適用於所列來源及樣本範圍。",
+                "market": "臺灣",
+                "name": "國立臺灣交響樂團｜交響臺灣委託創作",
+                "period": "公開徵件例項",
+                "publisher": "國立臺灣交響樂團",
+                "scope": "作品交付、演出及授權的專案樣本。",
+                "url": "https://event.culture.tw/mocweb/reg/NTSO/Detail.init.ctr?actId=50100"
               }
             ]
           },
@@ -14196,7 +13420,7 @@
           },
           {
             "href": "https://www.onetonline.org/link/industry/27-2041.00",
-            "label": "O*NET Industries（行業分佈）"
+            "label": "O*NET Industries（產業分佈）"
           }
         ],
         "evidence_note": {
@@ -14205,7 +13429,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "type": "prose"
         },
-        "heading": "音樂總監與作曲家與相鄰職業的區別",
+        "heading": "音樂總監與作曲家與相近職務的區別",
         "intro": {
           "$item": "music-directors-and-composers.direction-comparison.adjacent-career-comparison-table.3",
           "block": "direction-comparison",
@@ -14248,19 +13472,19 @@
             "职业方向": "高校藝術、戲劇和音樂教師"
           },
           {
-            "关键区别": "對裝置、訊號鏈與錄音結果負責，不決定音樂解釋",
-            "更适合什么选择": "更願意做裝置與錄音技術實現時比較該方向",
+            "关键区别": "對設備、訊號鏈與錄音結果負責，不決定音樂解釋",
+            "更适合什么选择": "更願意做設備與錄音技術實現時比較該方向",
             "核心工作与产出": "負責擴聲、錄音與混音系統的搭建與操作",
             "职业方向": "音響工程技術員"
           },
           {
-            "关键区别": "需臨床訓練與執業資質，不承擔演出或委約交付",
-            "更适合什么选择": "更願意做健康與臨床服務並願意補足資質時比較該方向",
+            "关键区别": "需臨床訓練與執業資格，不承擔演出或委約交付",
+            "更适合什么选择": "更願意做健康與臨床服務並願意補足資格時比較該方向",
             "核心工作与产出": "用音樂活動支援來訪者的健康與功能目標",
             "职业方向": "音樂治療師"
           }
         ],
-        "transition": "從音樂總監與作曲家轉向相鄰職業，優先比較可遷移能力，再補齊目標方向特有的知識、工具和資格要求。"
+        "transition": "從音樂總監與作曲家轉向相近職務，優先比較可遷移能力，再補齊目標方向特有的知識、工具和資格要求。"
       },
       "ai_impact_table": {
         "action_rows": [
@@ -14321,7 +13545,7 @@
             }
           }
         ],
-        "answer": "任務暴露不等於機構已採用：生成候選、轉錄與整理環節可被輔助，但整體解釋、可演奏性、情緒與功能判斷、現場排練決策和權利責任仍需由人承擔。 AI影響度 50% 為編輯估算。三項代表核心任務等權的模型影響指數，非實際工時佔比或失業機率。floor((50+25+75)/3+0.5)=50; fermatmind-ai-impact-v1; 2026-10-18. 三項任務、檔位和來源見本頁FermatMind方法來源記錄。",
+        "answer": "譜面軟體可整理分譜與替代配器。作曲家和指揮還要在試奏核對可演性、聲部平衡及音樂方向。",
         "authority_links": [
           {
             "来源": "O*NET 職業檔案（27-2041.00）",
@@ -14332,7 +13556,7 @@
           {
             "来源": "O*NET 職業概要（27-2041.00）",
             "类型": "官方職業來源",
-            "适用范围": "僅按來源原始口徑使用，含興趣程式碼 AE",
+            "适用范围": "僅按來源原始口徑使用，含興趣代碼 AE",
             "链接": "https://www.onetonline.org/link/summary/27-2041.00"
           },
           {
@@ -14348,7 +13572,7 @@
             "链接": "https://www.onetonline.org/link/localtraining/27-2041.00"
           },
           {
-            "来源": "O*NET National Certifications（2 項媒體制作軟體認證）",
+            "来源": "O*NET National Certifications（2 項媒體製作軟體認證）",
             "类型": "認證目錄來源",
             "适用范围": "僅為認證目錄，不構成執業許可",
             "链接": "https://www.onetonline.org/link/localcert/27-2041.00"
@@ -14356,13 +13580,13 @@
           {
             "来源": "BLS 職業展望手冊：Music Directors and Composers",
             "类型": "官方職業預測來源",
-            "适用范围": "僅按來源原始口徑使用，不含中國口徑",
+            "适用范围": "BLS 所列的音樂總監與作曲家相關美國職類及統計期間",
             "链接": "https://www.bls.gov/ooh/entertainment-and-sports/music-directors-and-composers.htm"
           },
           {
             "来源": "ILO《生成式 AI 與媒體和文化產業》",
-            "类型": "行業研究來源",
-            "适用范围": "為全球行業研究，非崗位增長率或自動化率",
+            "类型": "產業研究來源",
+            "适用范围": "為全球產業研究，非職務增長率或自動化率",
             "链接": "https://www.ilo.org/publications/generative-ai-and-media-and-culture-industry"
           }
         ],
@@ -14379,18 +13603,18 @@
             "方向": "作曲與配器"
           },
           {
-            "AI主要改变": "編輯分析：版本整理、命名與文件轉錄可被輔助；未取得方向級實測",
+            "AI主要改变": "編輯分析：版本整理、命名與檔案轉錄可被輔助；未取得方向級實測",
             "仍由人负责": "版本鎖定、素材來源核對與權利清查",
-            "方向": "記錄與交付"
+            "方向": "紀錄與交付"
           }
         ],
-        "evidence_intro": "以下證據分別說明技術能力、實際採用與崗位結果，樣本、指標與限制隨條目寫明。",
+        "evidence_intro": "以下證據分別說明技術能力、實際採用與職務結果，樣本、指標與限制隨條目寫明。",
         "evidence_rows": [
           {
-            "使用限制": "為美國職業檔案，不含中國崗位結論",
+            "使用限制": "國家表演藝術中心資料用於查看音樂總監與作曲家的公開工作或資格內容。",
             "来源": "O*NET OnLine",
             "研究对象": "O*NET 27-2041.00 職業檔案",
-            "结论": "列出 30 項任務與興趣程式碼 AE（藝術型、企業型）",
+            "结论": "列出 30 項任務與興趣代碼 AE（藝術型、企業型）",
             "链接": "https://www.onetonline.org/link/details/27-2041.00"
           },
           {
@@ -14408,14 +13632,14 @@
             "链接": "https://www.bls.gov/ooh/entertainment-and-sports/music-directors-and-composers.htm"
           },
           {
-            "使用限制": "為全球行業研究，不是中國或美國崗位增長率",
+            "使用限制": "國家表演藝術中心資料用於查看音樂總監與作曲家的公開工作或資格內容。",
             "来源": "ILO",
             "研究对象": "ILO《生成式 AI 與媒體和文化產業》",
             "结论": "生成式 AI 改變創作、決策、技能與勞動條件，並帶來創意控制與公平報酬問題",
             "链接": "https://www.ilo.org/publications/generative-ai-and-media-and-culture-industry"
           },
           {
-            "使用限制": "為受僱工資口徑，不含自僱委約、版稅與空檔期",
+            "使用限制": "為受僱薪資口徑，不含自僱委約、版稅與空檔期",
             "来源": "O*NET OnLine",
             "研究对象": "O*NET National Wages（2025 BLS OEWS，經 O*NET 轉發）",
             "结论": "合併職業中位 73,710 美元/年、35.44 美元/小時",
@@ -14433,8 +13657,8 @@
             "概念": "採用證據：實際是否在用"
           },
           {
-            "含义": "證據不足：本次未取得本職業生成式AI實際採用、效率或淨就業結果。任務輔助是編輯分析，不能預言重組與取消崗位哪種更可能；總體就業預測非AI歸因。",
-            "概念": "崗位結果：任務如何重組"
+            "含义": "資料範圍：本次未取得本職業生成式AI實際採用、效率或淨就業結果。任務輔助是編輯分析，不能預言重組與取消職務哪種更可能；總體就業預測非AI歸因。",
+            "概念": "職務結果：任務如何重組"
           }
         ],
         "questions": [
@@ -14460,10 +13684,10 @@
             "回答": "當前2025廣告Office3%、Excel/PowerPoint2%、Outlook/Word1%；正確提及率僅廣告訊號，不證明AI採用。",
             "来源": "O*NET OnLine（Hot Technologies）",
             "链接": "https://www.onetonline.org/link/hot_tech/27-2041.00",
-            "问题": "招聘裡的軟體要求說明什麼？"
+            "问题": "招募裡的軟體要求說明什麼？"
           },
           {
-            "回答": "按方向逐行閱讀「AI 主要改變」與「仍由人負責」，把它當作任務層分析，不要讀成崗位替代結論。",
+            "回答": "按方向逐行閱讀「AI 主要改變」與「仍由人負責」，把它當作任務層分析，不要讀成職務替代結論。",
             "来源": "O*NET OnLine",
             "链接": "https://www.onetonline.org/link/details/27-2041.00",
             "问题": "如何使用本頁的任務影響說明？"
@@ -14478,10 +13702,10 @@
             "回答": "聽覺檢查、可演奏性、情緒與功能是否達標、權利是否清查，以及提示、輸入素材、生成版本與人工改寫是否留痕。",
             "来源": "BLS OOH: Music Directors and Composers",
             "链接": "https://www.bls.gov/ooh/entertainment-and-sports/music-directors-and-composers.htm",
-            "问题": "質量指標應當關注哪些方面？"
+            "问题": "品質指標應當關注哪些方面？"
           }
         ],
-        "responsibility_intro": "AI 進入專業流程後，責任鏈不能斷：依次核對輸入、使用條件、輸出複核、記錄留痕與異常升級。",
+        "responsibility_intro": "AI 進入專業流程後，責任鏈不能斷：依次核對輸入、使用條件、輸出複查、紀錄留痕與異常通報上級。",
         "responsibility_steps": [
           {
             "步骤": "核對輸入",
@@ -14492,42 +13716,42 @@
             "说明": "僅在工具條款允許、練習或專案授權明確時使用；不得把未公開或他人作品上傳到未授權服務。"
           },
           {
-            "步骤": "輸出複核",
-            "说明": "由人複核可演奏性、音樂功能與是否與既有材料過近，並按聽覺檢查決定是否採用。"
+            "步骤": "輸出複查",
+            "说明": "由人複查可演奏性、音樂功能與是否與既有材料過近，並按聽覺檢查決定是否採用。"
           },
           {
-            "步骤": "記錄留痕",
-            "说明": "保留提示、輸入素材、生成版本、人工改寫與審批記錄，並標明每個版本的用途。"
+            "步骤": "紀錄留痕",
+            "说明": "保留提示、輸入素材、生成版本、人工改寫與審核紀錄，並標明每個版本的用途。"
           },
           {
-            "步骤": "異常升級",
+            "步骤": "異常通報上級",
             "说明": "出現權利不明、疑似與既有作品過近或超出授權範圍時停止使用，交由權利方與獲授權專業人員處理。"
           }
         ],
         "risk_rows": [
           {
             "为什么重要": "長期高聲壓排練、擴聲或錄音監聽可能造成累積傷害，並削弱職業所依賴的聽覺判斷",
-            "控制方式": "測量音量與時長、降低不必要聲壓、安排安靜休息與最佳化站位，並選擇適配音樂工作的聽力防護；不適應時尋求合格專業人員意見",
+            "控制方式": "測量音量與時長、降低不必要聲壓、安排安靜休息與最佳化站位，並選擇適合音樂工作的聽力防護；不適應時尋求合格專業人員意見",
             "风险": "聽力損傷"
           },
           {
             "为什么重要": "委約目標含糊、使用他人素材或未約定修改、署名與授權範圍，可能導致無法交付、追加修改或爭議",
-            "控制方式": "創作前列清輸入來源與權利，書面確認交付物、用途、地域、期限、版本與報酬，法律判斷交由獲授權人員處理",
+            "控制方式": "創作前列清輸入來源與權利，書面確認工作成果、用途、地域、期限、版本與報酬，法律判斷交由獲授權人員處理",
             "风险": "權利與素材來源不明"
           },
           {
             "为什么重要": "排練時間不足、譜面錯誤、聲部能力不匹配或反饋模糊，會在現場表現為節奏分裂或平衡失控",
             "控制方式": "提前校譜、標出高風險段落、按優先順序拆練、建立停止與重來訊號，並保留可執行的備選速度或配器",
-            "风险": "演出質量失控"
+            "风险": "演出品質失控"
           },
           {
-            "为什么重要": "營業性演出的審批、人數、舞臺、消防、疏散與秩序不是指揮個人可以單獨替代的職責",
-            "控制方式": "服從舉辦單位與場所的安全方案，發現設施、擁擠或突發風險時按專案鏈路升級，不為演出進度繞過控制",
+            "为什么重要": "營業性演出的審核、人數、舞臺、消防、疏散與秩序不是指揮個人可以單獨替代的職責",
+            "控制方式": "服從舉辦單位與場所的安全方案，發現設施、擁擠或突發風險時按專案鏈路通報上級，不為演出進度繞過控制",
             "风险": "現場安全與合規"
           },
           {
             "为什么重要": "來源不明的生成素材會帶來權利爭議，版本混亂會讓排練或錄音使用錯誤檔案",
-            "控制方式": "來源不明素材停止進入正式交付，核對工具條款與人工修改記錄；統一命名並鎖定最終譜面、分譜與音訊，排練前核對版本號",
+            "控制方式": "來源不明素材停止進入正式交付，核對工具條款與人工修改紀錄；統一命名並鎖定最終譜面、分譜與音訊，排練前核對版本號",
             "风险": "AI 素材與版本誤用"
           }
         ],
@@ -14540,9 +13764,9 @@
           },
           {
             "人的控制点": "現場聽辨、團員狀態判斷與即時決策由人負責",
-            "任务": "通過手勢、語言和示範糾正節奏、音準、平衡與合奏問題，決定繼續或重練",
+            "任务": "透過手勢、語言和示範糾正節奏、音準、平衡與合奏問題，決定繼續或重練",
             "工作方向": "指揮排練與演出",
-            "当前变化": "編輯建議：排練記錄整理與演出資料歸檔可被輔助；本職業實際採用與效果未驗證"
+            "当前变化": "編輯建議：排練紀錄整理與演出資料歸檔可被輔助；本職業實際採用與效果未驗證"
           },
           {
             "人的控制点": "團隊判斷、協作溝通與公平對待由人負責",
@@ -14570,49 +13794,49 @@
           },
           {
             "人的控制点": "條款確認、署名與報酬責任由人負責",
-            "任务": "處理預算、合同、署名與宣傳等行政事務並儲存版本記錄",
-            "工作方向": "預算、合同與宣傳",
-            "当前变化": "編輯建議：文書草擬、資料整理與日程記錄可被輔助；本職業實際採用與效果未驗證"
+            "任务": "處理預算、契約、署名與宣傳等行政事務並儲存版本紀錄",
+            "工作方向": "預算、契約與宣傳",
+            "当前变化": "編輯建議：文書草擬、資料整理與日程紀錄可被輔助；本職業實際採用與效果未驗證"
           }
         ],
-        "transition": "從音樂總監與作曲家轉向相鄰職業，優先比較可遷移能力，再補齊目標方向特有的知識、工具和資格要求。"
+        "transition": "從音樂總監與作曲家轉向相近職務，優先比較可遷移能力，再補齊目標方向特有的知識、工具和資格要求。"
       },
       "breadcrumb": {
         "label": "音樂總監與作曲家",
         "slug": "music-directors-and-composers"
       },
       "career_path_block": {
-        "boundary": {
-          "$item": "music-directors-and-composers.path.career-path-block.10",
-          "block": "path",
-          "copy_key": "career.item.career-path-block",
-          "type": "prose"
-        },
+        "boundary": "音樂方向、實際指揮、委託創作和演出製作各可能由不同人負責。重製、錄音或首演授權以契約的用途和期間為準。",
         "competence_ladder": [
           {
-            "description": "能在帶教下完成備譜、記錄整理、影像或音訊歸檔與基礎排練支援，並按要求填寫記錄",
-            "stage": "協助與記錄"
+            "description": "能在指導新人下完成備譜、紀錄整理、影像或音訊歸檔與基礎排練支援，並按要求填寫紀錄",
+            "stage": "協助與紀錄"
           },
           {
             "description": "能獨立完成一類編制或小型合奏的排練與解釋，或獨立完成一段短篇委約作品的創作與交付",
             "stage": "獨立評估與低風險承擔"
           },
           {
-            "description": "能承擔某一方向的完整創作或指揮，管理多版本交付、權利約定與修訂記錄",
+            "description": "能承擔某一方向的完整創作或指揮，管理多版本交付、權利約定與修訂紀錄",
             "stage": "專項創作與報告"
           },
           {
-            "description": "能複核他人方案與記錄、組織跨方向協作，並對大型專案的整體聲音結果負責",
-            "stage": "方案複核與整體責任"
+            "description": "能複查他人方案與紀錄、組織跨方向協作，並對大型專案的整體聲音結果負責",
+            "stage": "方案複查與整體責任"
           }
         ],
-        "direct_answer": "音樂總監與作曲家的能力階梯以證據而非年限劃分：先能完成備譜與排練準備並準確交付，再能獨立處理一類編制或小型合奏，隨後能與導演、獨奏者、工程師和權利方協作並管理複雜版本與風險；更高層級才是定義整體音樂語言、選擇團隊並對大型專案聲音結果負責。",
-        "entry_heading": "從帶教助理到專項創作與方案複核",
+        "direct_answer": {
+          "$item": "music-directors-and-composers.path.career-path-block.tw",
+          "block": "path",
+          "copy_key": "career.item.career-path-block",
+          "type": "prose"
+        },
+        "entry_heading": "入行與紙筆試做",
         "heading": "音樂總監與作曲家的入行、資格與職業發展",
         "locale_requirements": {
-          "credential_boundary": "學歷、比賽、訓練營、軟體證書或職稱可以構成學習與招聘訊號，但不會自動帶來委約、崗位、報酬、演出審批或作品權利。",
-          "jurisdiction": "美國 BLS 以學士或更高學位與相關經驗為典型路徑，但要求會隨崗位變化；中國《職業分類大典（2022年版）》分別列出作曲家與音樂指揮，具體資質與審批要求以目標單位、專案與主管部門規定為準。",
-          "summary": "涉及真實營業性演出與作品合同，應由舉辦單位、場所、權利方及所在地獲授權專業人員處理各自責任；本頁不替代這些判斷。"
+          "credential_boundary": "音樂方向、實際指揮、委託創作和演出製作各可能由不同人負責。重製、錄音或首演授權以契約的用途和期間為準。",
+          "jurisdiction": "臺灣",
+          "summary": "職務資料可對照國家表演藝術中心｜國家交響樂團音樂總監遴選。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
@@ -14626,7 +13850,7 @@
             "href": "https://www.onetonline.org/link/localwages/27-2041.00",
             "id": "onet-wages",
             "label": "O*NET National Wages: 27-2041.00",
-            "scope": "2025 BLS OEWS 工資與分位"
+            "scope": "2025 BLS OEWS 薪資與分位"
           },
           {
             "href": "https://www.onetonline.org/link/localtraining/27-2041.00",
@@ -14635,10 +13859,10 @@
             "scope": "當前1766音樂表演/技術/作曲等相關訓練專案，非全部本職課程"
           },
           {
-            "href": "https://www.xlgl.gov.cn/eportal/attachDir/rsj/2025/04/2025042911374480061.pdf",
+            "href": "https://par.npac-ntch.org/tw/article/doc/FKZPX8QD12",
             "id": "prc-classification",
-            "label": "中華人民共和國職業分類大典（2022年版）",
-            "scope": "中國職業分類口徑（作曲家與音樂指揮分列）"
+            "label": "國家兩廳院《PAR》｜臺灣樂團製作及委託音樂案例",
+            "scope": "臺灣音樂製作與委託工作案例，適用個別專案。"
           }
         ],
         "tracks": [
@@ -14647,22 +13871,22 @@
             "stages": [
               {
                 "credentials": "在讀或剛畢業的音樂專業訓練；不承擔獨立演出責任",
-                "next_moves": "擴展到獨立準備完整排練",
-                "readiness_evidence": "備譜標註、分排記錄與帶排反饋",
-                "responsibility": "在帶教下備譜、分排、記錄問題並在授權範圍內帶部分排練",
-                "role": "帶教助理指揮"
+                "next_moves": "擴充到獨立準備完整排練",
+                "readiness_evidence": "備譜標註、分排紀錄與帶排反饋",
+                "responsibility": "在指導新人下備譜、分排、紀錄問題並在授權範圍內帶部分排練",
+                "role": "指導新人助理指揮"
               },
               {
-                "credentials": "相關學位或等效訓練；按單位要求核驗",
-                "next_moves": "擴展到獨立解釋整場曲目",
+                "credentials": "相關學位或等效訓練；按單位要求核對",
+                "next_moves": "擴充到獨立解釋整場曲目",
                 "readiness_evidence": "完整排練計劃與現場反饋",
                 "responsibility": "獨立準備並帶一次完整排練，處理節奏、音準與平衡問題",
                 "role": "助理指揮"
               },
               {
-                "credentials": "按院團與專案要求核驗",
-                "next_moves": "擴展到大型專案與團隊選擇",
-                "readiness_evidence": "演出記錄、錄音與復盤",
+                "credentials": "按院團與專案要求核對",
+                "next_moves": "擴充到大型專案與團隊選擇",
+                "readiness_evidence": "演出紀錄、錄音與復盤",
                 "responsibility": "獨立承擔一次演出或錄音的整體解釋與排練方案",
                 "role": "獨立指揮"
               },
@@ -14681,27 +13905,27 @@
             "stages": [
               {
                 "credentials": "音樂專業訓練或在讀；不自動擁有作品權利",
-                "next_moves": "擴展到獨立完成短篇配樂",
+                "next_moves": "擴充到獨立完成短篇配樂",
                 "readiness_evidence": "可交付的 mockup、分軌與版本清單",
                 "responsibility": "整理素材、製作 mockup、改譜、匯出分軌與版本",
                 "role": "作曲或配樂助理"
               },
               {
-                "credentials": "按專案要求核驗",
-                "next_moves": "擴展到獨立創作",
+                "credentials": "按專案要求核對",
+                "next_moves": "擴充到獨立創作",
                 "readiness_evidence": "改編譜面、配器說明與試奏反饋",
                 "responsibility": "按既有主題和編制完成可演奏改編",
                 "role": "編曲或配器助理"
               },
               {
-                "credentials": "按委約與合同核驗",
-                "next_moves": "擴展到長篇幅或多媒介作品",
-                "readiness_evidence": "譜面、音訊與修訂記錄",
+                "credentials": "按委約與契約核對",
+                "next_moves": "擴充到長篇幅或多媒介作品",
+                "readiness_evidence": "譜面、音訊與修訂紀錄",
                 "responsibility": "獨立完成一段委約作品的創作、配器與交付",
                 "role": "獨立作曲家"
               },
               {
-                "credentials": "由合同與專案授權決定",
+                "credentials": "由契約與專案授權決定",
                 "next_moves": "轉向教學或獨立製作",
                 "readiness_evidence": "完整作品檔案與權利約定",
                 "responsibility": "對整部作品的音樂結構與功能負責並管理協作方",
@@ -14715,30 +13939,30 @@
             "stages": [
               {
                 "credentials": "鍵盤與讀譜訓練",
-                "next_moves": "擴展到總譜準備與版本管理",
-                "readiness_evidence": "讀譜標註與排練支援記錄",
+                "next_moves": "擴充到總譜準備與版本管理",
+                "readiness_evidence": "讀譜標註與排練支援紀錄",
                 "responsibility": "陪排、讀譜、標註並幫助溝通音樂要求",
                 "role": "排練鋼琴與音樂準備"
               },
               {
-                "credentials": "按機構要求核驗",
-                "next_moves": "擴展到製作協調",
-                "readiness_evidence": "版本清單與校譜記錄",
+                "credentials": "按機構要求核對",
+                "next_moves": "擴充到製作協調",
+                "readiness_evidence": "版本清單與校譜紀錄",
                 "responsibility": "負責譜面、分譜與版本的一致性並支援排練",
                 "role": "音樂準備與版本管理"
               },
               {
-                "credentials": "按專案要求核驗",
-                "next_moves": "擴展到音樂監督",
+                "credentials": "按專案要求核對",
+                "next_moves": "擴充到音樂監督",
                 "readiness_evidence": "交付清單與製作復盤",
                 "responsibility": "協調錄音、編輯與混音環節，管理交付節點與版本",
                 "role": "製作協調"
               },
               {
-                "credentials": "由僱主與合同授權決定",
+                "credentials": "由僱主與契約授權決定",
                 "next_moves": "轉向獨立製作或教學",
                 "readiness_evidence": "專案檔案與團隊評價",
-                "responsibility": "對專案音樂交付的整體質量與流程負責",
+                "responsibility": "對專案音樂交付的整體品質與流程負責",
                 "role": "音樂監督或製作負責人"
               }
             ],
@@ -14748,162 +13972,64 @@
       },
       "career_quick_answers_block": {
         "availability": "published",
-        "heading": "音樂總監與作曲家的職業畫像與決策邊界",
+        "heading": "音樂總監與作曲家的工作概況與決策邊界",
         "items": [
           {
             "answer": {
-              "$item": "music-directors-and-composers.profile.definition-block.1",
+              "$item": "music-directors-and-composers.profile.career-quick-answers-block.tw",
               "block": "profile",
-              "copy_key": "career.item.definition-block",
+              "copy_key": "career.item.career-quick-answers-block",
               "type": "prose"
             },
             "key": "qa3",
-            "question": "做音樂總監與作曲家需要怎樣的能力與工作方式？",
+            "question": "當班最先確認什麼？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "工作方式與情境",
-                  "secondary_value": {
-                    "$item": "music-directors-and-composers.profile.work-context-block.3",
-                    "block": "profile",
-                    "copy_key": "career.item.work-context-block",
-                    "type": "prose"
-                  },
-                  "value": {
-                    "$item": "music-directors-and-composers.profile.work-context-block.4",
-                    "block": "profile",
-                    "copy_key": "career.item.career-quick-answers-block",
-                    "type": "prose"
-                  }
-                },
-                {
-                  "alternate_value": null,
-                  "label": "準備與判斷",
-                  "secondary_value": {
-                    "$item": "music-directors-and-composers.profile.career-quick-answers-block.5",
-                    "block": "profile",
-                    "copy_key": "career.item.onet-structured-fields-block",
-                    "type": "prose"
-                  },
-                  "value": {
-                    "$item": "music-directors-and-composers.profile.career-quick-answers-block.6",
-                    "block": "profile",
-                    "copy_key": "career.item.definition-block",
-                    "type": "prose"
-                  }
-                },
-                {
-                  "alternate_value": null,
-                  "label": "主要產出",
+                  "label": "先看這一項",
                   "secondary_value": null,
-                  "value": {
-                    "$item": "music-directors-and-composers.profile.onet-structured-fields-block.7",
-                    "block": "profile",
-                    "copy_key": "career.item.definition-block",
-                    "type": "prose"
-                  }
+                  "value": "安排「依演出計畫選曲並協調演出者、排練時段和節目要求」時，依演出計畫選曲並協調演出者、排練時段和節目要求。"
                 }
               ]
             }
           },
           {
             "answer": {
-              "$item": "music-directors-and-composers.profile.onet-structured-fields-block.8",
+              "$item": "music-directors-and-composers.profile.career-quick-answers-block.tw-role",
               "block": "profile",
-              "copy_key": "career.item.definition-block",
+              "copy_key": "career.item.career-quick-answers-block",
               "type": "prose"
             },
             "key": "qa2",
-            "question": "音樂指揮與作曲家的工作迴圈有什麼不同？",
+            "question": "任用或分工怎麼看？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "讀譜與計劃",
-                  "secondary_value": "作曲：明確委約目標、劇本或功能定位",
-                  "value": "研究總譜、作品背景與樂團條件，形成速度、分句、力度與整體風格解釋"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "素材與結構",
-                  "secondary_value": "作曲：發展動機、和聲與整體結構",
-                  "value": "確認曲目與編制限制，安排排練次序與優先順序"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "草稿與試聽",
-                  "secondary_value": "作曲：用記譜或音訊軟體試驗聲音並匯出 mockup",
-                  "value": "標註排練難點並準備可執行的備選速度或配器"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "排練與診斷",
-                  "secondary_value": "作曲：按試奏或審片反饋修訂",
-                  "value": "通過手勢、語言和示範糾正節奏、音準、平衡與合奏問題"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "整合與交付",
-                  "secondary_value": "作曲：鎖定最終交付版本與素材來源",
-                  "value": "確認演出或錄音版本，核對譜面、分譜與命名"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "演出或錄製",
-                  "secondary_value": "作曲：配合棚錄、混音與二次修訂",
-                  "value": "按安全與流程方案完成現場或錄音並處理突發"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "復盤與權利",
-                  "secondary_value": "作曲：確認署名、授權範圍與報酬結算",
-                  "value": "復盤演出並更新下一次計劃與團隊溝通"
+                  "label": "分工情境",
+                  "secondary_value": null,
+                  "value": "排練後處理改版或演奏疑問，讓樂手及製作單位拿到正確版本。"
                 }
               ]
             }
           },
           {
-            "answer": "能力階梯以證據而不是年限劃分：從能在帶教下完成備譜與分排支援，到獨立處理一類編制或小型合奏，再到與導演、獨奏者、工程師和權利方協作並管理多版本，最後才是定義整體音樂語言並對大型專案聲音結果負責。",
+            "answer": {
+              "$item": "music-directors-and-composers.profile.career-quick-answers-block.tw-entry",
+              "block": "profile",
+              "copy_key": "career.item.career-quick-answers-block",
+              "type": "prose"
+            },
             "key": "qa1",
-            "question": "從入門到獨立承擔專案要經過哪些階段？",
+            "question": "入行先準備什麼？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "01",
-                  "secondary_value": "證據：備譜標註、分排記錄與帶教反饋",
-                  "value": "能在帶教下完成備譜、狀況式記錄與基礎排練支援"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "02",
-                  "secondary_value": "證據：完整排練計劃與現場反饋",
-                  "value": "能獨立完成一類編制或小型合奏的排練與解釋"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "03",
-                  "secondary_value": "證據：譜面、音訊與修訂記錄",
-                  "value": "能獨立完成一段委約作品的創作、配器與交付"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "04",
-                  "secondary_value": "證據：多版本交付記錄與權利約定",
-                  "value": "能與導演、獨奏者、工程師和權利方協作並管理多版本"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "05",
-                  "secondary_value": "證據：專案復盤與團隊評價",
-                  "value": "能對大型專案的整體聲音結果負責並選擇團隊"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "06",
-                  "secondary_value": "證據：系列作品或演出檔案",
-                  "value": "能定義整體音樂語言並承擔長期方向"
+                  "label": "檢視公開職務資料",
+                  "secondary_value": null,
+                  "value": "國家表演藝術中心｜國家交響樂團音樂總監遴選"
                 }
               ]
             }
@@ -14956,19 +14082,18 @@
               "onet"
             ],
             "id": "hearing-loss",
-            "mitigation": "測量音量與時長、降低不必要聲壓、安排安靜休息、最佳化站位並選擇適配音樂工作的聽力防護",
+            "mitigation": "測量音量與時長、降低不必要聲壓、安排安靜休息、最佳化站位並選擇適合音樂工作的聽力防護",
             "scenario": "長時間高聲壓排練、擴聲或錄音監聽且缺少防護與休息",
             "title": "聽力損傷與聽覺判斷下降"
           },
           {
             "affected_roles": "承接委約與使用外部素材的創作者",
-            "consequence": "編輯情境：交付、署名和報酬爭議需按創作型別與合同判斷，未取得全國發生率。中國著作權與美國AI可版權性不能混成全球許可。",
+            "consequence": "交件日期受演出檔期限制。",
             "evidence_refs": [
-              "privacy",
               "privacy"
             ],
             "id": "rights-scope",
-            "mitigation": "創作前列清輸入來源與權利，書面確認交付物、用途、地域、期限、版本和報酬，法律判斷交獲授權人員",
+            "mitigation": "創作前列清輸入來源與權利，書面確認工作成果、用途、地域、期限、版本和報酬，法律判斷交獲授權人員",
             "scenario": "委約目標含糊、使用他人素材，或未約定修改、署名與授權範圍",
             "title": "權利與授權邊界不清"
           },
@@ -14976,24 +14101,22 @@
             "affected_roles": "指揮與合奏、演出團隊",
             "consequence": "現場節奏分裂、平衡失控或段落無法演奏",
             "evidence_refs": [
-              "onet",
               "onet"
             ],
             "id": "performance-quality",
             "mitigation": "提前校譜、標出高風險段落、按優先順序拆練、建立停止或重來訊號並保留可執行的備選速度或配器",
             "scenario": "排練時間不足、譜面錯誤、聲部能力不匹配或反饋模糊",
-            "title": "演出質量失控"
+            "title": "演出品質失控"
           },
           {
             "affected_roles": "舉辦單位、場所與演出團隊",
             "consequence": "人身安全與合規風險，指揮個人不能替代主體責任",
             "evidence_refs": [
-              "facilities",
               "facilities"
             ],
             "id": "venue-safety",
-            "mitigation": "條例舉辦單位落實安全消防，場所按各自規定履職；如兼任舉辦方或以個體演員從事營業性演出，另核本人登記/備案等條件。指揮不因崗位名稱免除其他身份責任。",
-            "scenario": "營業性演出的審批、人數、舞臺、消防與疏散條件不達標",
+            "mitigation": "條例舉辦單位落實安全消防，場所按各自規定履職；如兼任舉辦方或以個體演員從事營業性演出，另核本人登記/備案等條件。指揮不因職務名稱免除其他身份責任。",
+            "scenario": "營業性演出的審核、人數、舞臺、消防與疏散條件不達標",
             "title": "現場安全與合規責任"
           },
           {
@@ -15004,19 +14127,18 @@
               "onet"
             ],
             "id": "ai-version-control",
-            "mitigation": "停止進入正式交付並核對工具條款、輸入許可與人工修改記錄；統一命名並鎖定最終譜面、分譜與音訊",
+            "mitigation": "停止進入正式交付並核對工具條款、輸入許可與人工修改紀錄；統一命名並鎖定最終譜面、分譜與音訊",
             "scenario": "把來源不明的生成內容帶入正式交付，或排練與演出使用過期版本",
             "title": "AI 素材來源不明與版本誤用"
           },
           {
             "affected_roles": "與導演、製作人和合作方對接的創作者",
-            "consequence": "編輯情境：反饋和修改範圍不清需核協作與合同；無限修改/超常負荷的本職實測分佈未取得。",
+            "consequence": "編輯情境：反饋和修改範圍不清需核協作與契約；無限修改/超常負荷的本職實測分佈未取得。",
             "evidence_refs": [
-              "onet",
               "onet"
             ],
             "id": "collab-load",
-            "mitigation": "把審美反饋轉成速度、結構、配器、可演奏性或功能目標並記錄最終決定者；委約時寫明裡程碑與修改輪次",
+            "mitigation": "把審美反饋轉成速度、結構、配器、可演奏性或功能目標並紀錄最終決定者；委約時寫明裡程碑與修改輪次",
             "scenario": "把審美分歧當成立場衝突，或在委約中預設接受無限試稿",
             "title": "合作衝突與工作負荷"
           }
@@ -15036,16 +14158,16 @@
             "scope": "音樂暴露危險與控制，非本職發生率"
           },
           {
-            "href": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202203/t20220302_2620306.html",
+            "href": "https://par.npac-ntch.org/tw/article/doc/FKZPX8QD12",
             "id": "facilities",
-            "label": "中國營業性演出管理條例",
+            "label": "臺灣工作條件",
             "scope": "舉辦/場所/個體演員各自條件"
           },
           {
-            "href": "https://www.ncac.gov.cn/xxfb/flfg/flfg_532/202103/t20210309_50530.html",
+            "href": "https://par.npac-ntch.org/tw/article/doc/FKZPX8QD12",
             "id": "privacy",
-            "label": "中國著作權法",
-            "scope": "作品歸屬/委託/授權，不是AI淨崗位效果"
+            "label": "臺灣工作條件",
+            "scope": "作品歸屬/委託/授權，不是AI淨職務效果"
           },
           {
             "href": "https://www.onetonline.org/link/details/27-2041.00",
@@ -15059,19 +14181,9 @@
         "salary": {
           "bls_table": [
             {
-              "指标": "文化體育娛樂非私營",
-              "数值": "129447元/年（2025均值）",
-              "说明": "城鎮5人以上法人單位行業，不含個體/自由職業者｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
-            },
-            {
-              "指标": "文化體育娛樂私營",
-              "数值": "64015元/年（2025均值）",
-              "说明": "人群與非私營不同，不構成職業工資上下限｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
-            },
-            {
-              "指标": "教育非私營",
-              "数值": "133539元/年（2025均值）",
-              "说明": "寬行業參考，不作音樂教學/指揮/作曲精確工資｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
+              "指标": "主計口徑",
+              "数值": "全時受僱者統計",
+              "说明": "報價要把修改、排練出席、樂譜交付及錄音使用權分開估。"
             }
           ],
           "china_ai_row": {
@@ -15088,63 +14200,62 @@
           },
           "china_edu_table": [
             {
-              "学历段": "本科與專業訓練",
-              "岗位方向": "作曲、編曲與音樂製作",
-              "说明": "按目標單位與專案要求核對。"
+              "学历段": "入門",
+              "岗位方向": "音樂總監與作曲家",
+              "说明": "先核對職缺要求與工作內容。"
             },
             {
-              "学历段": "研究生與專項訓練",
-              "岗位方向": "指揮、作曲與高校教學",
-              "说明": "學歷不是執業許可或作品權利。"
+              "学历段": "經驗",
+              "岗位方向": "負責範圍",
+              "说明": "以「把作曲草稿整理成合理編制」這類音樂總監與作曲家任務觀察工作所需技能。"
             },
             {
-              "学历段": "在崗與專案經驗",
-              "岗位方向": "樂團、劇場、影視與錄音專案",
-              "说明": "用可複核的譜面、排練與交付記錄證明能力。"
+              "学历段": "進階",
+              "岗位方向": "工作紀錄",
+              "说明": "以「排練後處理改版或演奏疑問」這類音樂總監與作曲家任務觀察工作所需技能。"
             },
             {
-              "学历段": "持續訓練",
-              "岗位方向": "總譜閱讀、聽辨與軟體工具",
-              "说明": "具體要求以單位與合同為準。"
+              "学历段": "應徵",
+              "岗位方向": "任用條件",
+              "说明": "以「依演出計畫選曲並協調演出者、排練時段和節目要求」這類音樂總監與作曲家任務觀察工作所需技能。"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "文藝院團與演出場所",
-              "需求": "需核對演出審批、安全方案與專案週期。"
+              "行业": "藝術、娛樂及休閒服務業",
+              "需求": "交叉核對相關產業表"
             },
             {
-              "行业": "影視、遊戲與錄音製作",
-              "需求": "需核對委約範圍、版本與權利約定。"
+              "行业": "全體工業及服務業",
+              "需求": "核對表 3 職類口徑"
             },
             {
-              "行业": "教育與培訓",
-              "需求": "需核對課程、評價與僱傭關係的各自要求。"
+              "行业": "公開徵才",
+              "需求": "區分任用條件及職責範圍"
             }
           ],
-          "china_intl": "美國27-2041工資｜https://www.onetonline.org/link/localwages/27-2041.00",
+          "china_intl": "美國工作分類 https://www.onetonline.org/link/summary/27-2041.00",
           "china_name_row": {
             "$item": "music-directors-and-composers.china-salary.career-snapshot-primary-locale.1",
             "block": "china-salary",
             "copy_key": "career.item.career-snapshot-primary-locale",
             "type": "prose"
           },
-          "china_open": "可用公開職責與技能資訊做職業探索，但不能據此推導中國市場工資。",
-          "china_open_note": "如需薪資判斷，應回到具體城市、僱主、崗位級別和公開招聘條件核對。",
-          "china_ref": "NBS2025行業工資｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
-          "china_salary_note": "證據不足：未取得本職業全國工資；下列NBS2025行業均值僅參考，不代職業中位、委約費或自僱收入。",
+          "china_open": "音樂總監與作曲家的薪資要連同職責與聘任條件一起看。",
+          "china_ref": "勞動部薪資調查原表 https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "china_salary_note": "以所列新臺幣口徑讀臺灣資料。美國薪資另見下一節。",
           "china_salary_table": [
             {
-              "城市/区间": "職業精確工資",
-              "月薪参考": "證據不足：未取得，不代填"
+              "城市/区间": "音樂創作與表演藝術工作",
+              "月薪参考": "全體職類口徑，見正式報告表 3"
             },
             {
-              "城市/区间": "文化體育娛樂非私營",
-              "月薪参考": "129447元/年（2025均值）"
+              "城市/区间": "藝術、娛樂及休閒服務業",
+              "月薪参考": "核該產業欄，留意職類合併"
             },
             {
-              "城市/区间": "文化體育娛樂私營",
-              "月薪参考": "64015元/年（2025均值）"
+              "城市/区间": "臺灣職缺",
+              "月薪参考": "安排「依演出計畫選曲並協調演出者、排練時段和節目要求」時，依演出計畫選曲並協調演出者、排練時段和節目要求。"
             }
           ],
           "china_soc_row": {
@@ -15153,19 +14264,18 @@
             "copy_key": "career.item.career-snapshot-primary-locale",
             "type": "prose"
           },
-          "sources_note": "中國NBS2025行業均值；美國2025OEWS工資/2025—2035BLS預測，各自市場不可套用。",
           "ui": {
             "ai_heading": "工具與責任邊界",
             "driver_heading": "影響因素",
-            "official_heading": "官方行業參考與職業缺口",
-            "scenario_caption": "學習與訓練方向，非工資預測",
-            "scenario_heading": "崗位準備參考",
+            "official_heading": "官方產業參考與職業缺口",
+            "scenario_caption": "學習與訓練方向，非薪資預測",
+            "scenario_heading": "職務準備參考",
             "scenario_interpretation_label": "解釋",
             "scenario_role_label": "準備階段",
             "scenario_value_label": "準備方向"
           },
-          "us_growth": "1%（2025—2035）",
-          "us_median": "35.44美元/小时、73710美元/年（2025）"
+          "us_growth": "美國職缺變動另列。",
+          "us_median": "美國統計另見下節。"
         }
       },
       "career_snapshot_secondary_locale": {
@@ -15174,27 +14284,27 @@
           {
             "指标": "薪資第10百分位",
             "数值": "$39,880/年（2025）",
-            "说明": "BLS OEWS 2025 工資（經 O*NET 轉發）｜https://www.onetonline.org/link/localwages/27-2041.00"
+            "说明": "BLS OEWS 2025 薪資（經 O*NET 轉發）｜https://www.onetonline.org/link/localwages/27-2041.00"
           },
           {
             "指标": "薪資第25百分位",
             "数值": "$53,110/年（2025）",
-            "说明": "BLS OEWS 2025 工資（經 O*NET 轉發）｜https://www.onetonline.org/link/localwages/27-2041.00"
+            "说明": "BLS OEWS 2025 薪資（經 O*NET 轉發）｜https://www.onetonline.org/link/localwages/27-2041.00"
           },
           {
             "指标": "薪資中位數",
             "数值": "$73,710/年（2025）",
-            "说明": "BLS OEWS 2025 工資（經 O*NET 轉發）｜https://www.onetonline.org/link/localwages/27-2041.00"
+            "说明": "音樂總監與作曲家的美國行業薪資依表列統計，臺灣任用條件另查本地僱主。"
           },
           {
             "指标": "薪資第75百分位",
             "数值": "$104,090/年（2025）",
-            "说明": "BLS OEWS 2025 工資（經 O*NET 轉發）｜https://www.onetonline.org/link/localwages/27-2041.00"
+            "说明": "「薪資第75百分位」應連同該列的統計期間和表列職類解讀。"
           },
           {
             "指标": "薪資第90百分位",
             "数值": "$165,760/年（2025）",
-            "说明": "BLS OEWS 2025 工資（經 O*NET 轉發）｜https://www.onetonline.org/link/localwages/27-2041.00"
+            "说明": "「薪資第90百分位」應連同該列的統計期間和表列職類解讀。"
           },
           {
             "指标": "就業人數",
@@ -15207,12 +14317,12 @@
             "说明": "BLS 職業展望手冊：Music Directors and Composers（2025—2035 預測）｜https://www.bls.gov/ooh/entertainment-and-sports/music-directors-and-composers.htm"
           },
           {
-            "指标": "就業崗位空缺（平均年度）",
+            "指标": "就業職務空缺（平均年度）",
             "数值": "4,200",
             "说明": "BLS 職業展望手冊：Music Directors and Composers（年均空缺，多為替補需求）｜https://www.bls.gov/ooh/entertainment-and-sports/music-directors-and-composers.htm"
           }
         ],
-        "boundary": "美國資料只適用於 music-directors-and-composers 的標註期間；不外推中國，也不構成個人收入或錄用保證。",
+        "boundary": "本節採美國職類資料，臺灣任用及職缺條件請分開核對。",
         "direct_answer": {
           "$join": [
             "2025美國27-2041僱員五分位已取得；年薪中位73710美元、小時35.44美元，低/高分位不是新人/頂級報價，OEWS不含自僱。",
@@ -15227,52 +14337,52 @@
         },
         "factor_rows": [
           {
-            "answer": "核對全職、兼職、合同或委約，以及期限與續聘條件。",
+            "answer": "核對全職、兼職、契約或委約，以及期限與續聘條件。",
             "factor": "僱傭與專案形態"
           },
           {
-            "answer": "核對院團、宗教組織、教育機構或錄音製作的薪酬體系與地點差異。",
+            "answer": "核對院團、宗教組織、教育機構或錄音製作的薪資制度與地點差異。",
             "factor": "機構與地區"
           },
           {
-            "answer": "核對是否自僱、是否含版稅或二次使用收益；這些不在 OEWS 受僱工資內。",
+            "answer": "核對是否自僱、是否含版稅或二次使用收益；這些不在 OEWS 受僱薪資內。",
             "factor": "自僱與權利收益"
           }
         ],
         "factors_heading": "影響實際報價的因素",
-        "growth": "1%（2025—2035，低于全部职业平均）",
+        "growth": "1%（2025—2035，低於全部職業平均）",
         "heading": "音樂總監與作曲家的美國薪資與就業資料邊界",
-        "industry_heading": "行業與崗位差異",
+        "industry_heading": "產業與職務差異",
         "industry_period": "2025",
         "industry_rows": [
           {
             "industry": "Religious, grantmaking, civic, professional, and similar organizations（宗教等組織）",
             "median": "$64770/年（2025中位數）",
-            "note": "美國27-2041本行業2025僱員年薪中位，非自僱或專案費。｜https://www.bls.gov/ooh/entertainment-and-sports/music-directors-and-composers.htm"
+            "note": "美國27-2041本產業2025僱員年薪中位，非自僱或專案費。｜https://www.bls.gov/ooh/entertainment-and-sports/music-directors-and-composers.htm"
           },
           {
             "industry": "Performing arts companies（表演藝術公司）",
             "median": "$78760/年（2025中位數）",
-            "note": "美國27-2041本行業2025僱員年薪中位，非自僱或專案費。｜https://www.bls.gov/ooh/entertainment-and-sports/music-directors-and-composers.htm"
+            "note": "美國27-2041本產業2025僱員年薪中位，非自僱或專案費。｜https://www.bls.gov/ooh/entertainment-and-sports/music-directors-and-composers.htm"
           },
           {
             "industry": "Educational services; state, local, and private（教育服務）",
             "median": "$62970/年（2025中位數）",
-            "note": "美國27-2041本行業2025僱員年薪中位，非自僱或專案費。｜https://www.bls.gov/ooh/entertainment-and-sports/music-directors-and-composers.htm"
+            "note": "Educational services; state, local, and private（教育服務）僅列勞工統計所採的美國職類資料。"
           },
           {
-            "industry": "自僱與行業份額",
-            "median": "證據不足：未取得自僱收入分佈",
-            "note": "BLS2025自僱25%屬EP；O*NET行業門類其他服務58%、藝術娛樂10%、其餘32%（含教育），非工資或同一層級分類。"
+            "industry": "自僱與產業份額",
+            "median": "資料範圍：未取得自僱收入分佈",
+            "note": "BLS2025自僱25%屬EP；O*NET產業門類其他服務58%、藝術娛樂10%、其餘32%（含教育），非薪資或同一層級分類。"
           }
         ],
-        "industry_value_label": "崗位資料",
+        "industry_value_label": "職務資料",
         "interpretation_heading": "如何解讀",
         "interpretation_rows": [
           {
             "answer": {
               "$join": [
-                "中位工資不是起薪，也不是個人收入承諾。",
+                "音樂總監與作曲家的美國行業薪資依表列統計，臺灣任用條件另查本地僱主。",
                 {
                   "$item": "music-directors-and-composers.us-salary.career-snapshot-secondary-locale.5",
                   "block": "us-salary",
@@ -15282,7 +14392,7 @@
               ],
               "separator": "；"
             },
-            "question": "中位工資代表什麼？"
+            "question": "中位薪資代表什麼？"
           },
           {
             "answer": {
@@ -15300,11 +14410,11 @@
             "question": "分位數怎樣讀？"
           },
           {
-            "answer": "它是職業就業存量，不是當前招聘數量。",
+            "answer": "它是職業就業存量，不是當前招募數量。",
             "question": "就業人數代表什麼？"
           },
           {
-            "answer": "增長預測和年度空缺是市場訊號，不是個人錄用機率。",
+            "answer": "增長預測和年度空缺是市場訊號，不是個人錄取機率。",
             "question": "增長與空缺如何使用？"
           }
         ],
@@ -15312,12 +14422,12 @@
         "outlook_heading": "就業前景",
         "outlook_period": "2025—2035",
         "wage_column_labels": [
-          "工資層級",
+          "薪資層級",
           "年薪參考",
           "時薪參考",
           "解釋"
         ],
-        "wage_heading": "工資資料",
+        "wage_heading": "薪資資料",
         "wage_tiers": [
           {
             "equivalent": "$35.44/小時",
@@ -15340,7 +14450,7 @@
             "equivalent": "$25.53—$50.04/小時",
             "interpretation": {
               "$join": [
-                "中間50%僱員工資範圍，不對應崗位等級。",
+                "中間50%僱員薪資範圍，不對應職務等級。",
                 {
                   "$item": "music-directors-and-composers.us-salary.career-snapshot-secondary-locale.3",
                   "block": "us-salary",
@@ -15372,7 +14482,12 @@
           }
         ]
       },
-      "definition_block": "音樂總監與作曲家對應 O*NET-SOC 27-2041.00 合併職業（30 項任務，頁面未標 Bright Outlook）：定義覆蓋為演出或錄音組織並引導器樂或聲樂團體，以及創作與改編原創音樂；中國《職業分類大典（2022年版）》分別列出作曲家 2-09-01-04 與音樂指揮 2-09-02-01。",
+      "definition_block": {
+        "$item": "music-directors-and-composers.profile.definition-block.tw",
+        "block": "profile",
+        "copy_key": "career.item.definition-block",
+        "type": "prose"
+      },
       "faq_block": {
         "items": {
           "$item": "music-directors-and-composers.sources.faq-block.1",
@@ -15388,8 +14503,8 @@
           "copy_key": "career.item.fit-decision-checklist",
           "type": "prose"
         },
-        "summary": "先做一次雙軌實驗：選一段 16—32 小節的公共領域旋律，一半時間寫短改編並匯出譜面或 MIDI，一半時間標註速度、呼吸、平衡、難點與三條排練指令，再用另一名演奏者能否讀懂來檢驗。",
-        "title": "音樂總監與作曲家"
+        "summary": "交件日期受演出檔期限制。",
+        "title": "音樂方向、實際指揮、委託創作和演出製作各可能由不同人負責。重製、錄音或首演授權以契約的用途和期間為準。"
       },
       "fit_decision_checklist": {
         "boundary": {
@@ -15412,9 +14527,9 @@
         }
       },
       "hero": {
-        "h1": "音乐总监与作曲家",
-        "quick_answer": "音乐总监与作曲家对应 O*NET-SOC 27-2041.00 合并职业：音乐指挥与音乐总监把总谱解释转成可执行的速度、乐句、平衡与排练决策，作曲家把委约、剧本或创意转成可演奏、可录制、可修订的音乐作品。本页只用官方来源说明职业范围、任务、准备要求与统计口径。",
-        "title": "音乐总监与作曲家"
+        "h1": "音樂總監與作曲家",
+        "quick_answer": "音樂總監與作曲家對應 O*NET-SOC 27-2041.00 合併職業：音樂指揮與音樂總監把總譜解釋轉成可執行的速度、樂句、平衡與排練決策，作曲家把委約、劇本或創意轉成可演奏、可錄製、可修訂的音樂作品。本頁只用官方來源說明職業範圍、任務、準備要求與統計口徑。",
+        "title": "音樂總監與作曲家"
       },
       "market_signal_card": {
         "context_links": [
@@ -15466,24 +14581,24 @@
             "value": "增長 1%（2025—2035 年）"
           },
           {
-            "geography": "中國大陸（文化、體育和娛樂業行業口徑）",
-            "horizon": "2025 年",
-            "interpretation": "該NBS頁面提供行業年均工資，不提供作曲/指揮就業預測；本次未取得中國本職全國工資分佈，不能推官方未公佈。",
-            "limitation": "行業門類混合多種職業且不含個體經營與自由職業收入，不能替代本職業精確全國口徑，也不能解釋同一崗位的僱主差異。",
-            "metric": "行業年平均工資（代理值）",
-            "occupation_scope": "國家統計局城鎮單位分行業門類（未建立與作曲家／音樂指揮一一對應的職業細類）",
-            "source_id": "nbs",
-            "value": "城鎮非私營 129,447 元/年、私營 64,015 元/年（行業代理）"
+            "geography": "臺灣",
+            "horizon": "公開遴選啟事",
+            "interpretation": "適用於所列來源及樣本範圍。",
+            "limitation": "國家表演藝術中心的這份原件提供音樂總監與作曲家的工作背景，未提供整體職缺數預測。",
+            "metric": "工作分工與任用原件",
+            "occupation_scope": "音樂創作與表演藝術工作",
+            "source_id": "tw-local-reference",
+            "value": "國家表演藝術中心｜國家交響樂團音樂總監遴選"
           },
           {
             "geography": "全球（跨經濟體）",
-            "horizon": "研究釋出時點（2025 年公開版本）",
+            "horizon": "研究公佈時點（2025 年公開版本）",
             "interpretation": "研究提示生成式 AI 會改變創作、決策、技能與勞動條件，並帶來創意控制與公平報酬問題。",
-            "limitation": "為全球行業研究，不是中國或美國音樂指揮或作曲家的崗位增長率，也不能與本頁的 BLS 預測相加。",
+            "limitation": "各來源適用於其原有的地區、職類與用途。",
             "metric": "生成式 AI 的任務與勞動條件變化",
-            "occupation_scope": "ILO 媒體與文化行業研究（非崗位增長率）",
+            "occupation_scope": "ILO 媒體與文化產業研究（非職務增長率）",
             "source_id": "ep",
-            "value": "任務變化證據，未提供崗位數量預測"
+            "value": "任務變化證據，未提供職務數量預測"
           }
         ],
         "schema_version": "career.outlook_transitions.v1",
@@ -15501,23 +14616,29 @@
             "scope": "全球任務與勞動條件變化"
           },
           {
-            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "href": "https://par.npac-ntch.org/tw/article/doc/FKZPX8QD12",
             "id": "nbs",
-            "label": "國家統計局：2025年城鎮單位就業人員年平均工資情況",
-            "scope": "中國行業代理工資"
+            "label": "臺灣工作條件",
+            "scope": "適用於所列來源及樣本範圍"
           },
           {
             "href": "https://www.onetonline.org/link/summary/27-2041.00",
             "id": "onet",
             "label": "O*NET 27-2041.00 Music Directors and Composers",
-            "scope": "任務、興趣程式碼與僱主技術訊號"
+            "scope": "任務、興趣代碼與僱主技術訊號"
+          },
+          {
+            "href": "https://par.npac-ntch.org/tw/article/doc/FKZPX8QD12",
+            "id": "tw-local-reference",
+            "label": "音樂總監與作曲家｜音樂創作與表演藝術工作",
+            "scope": "音樂創作與表演藝術工作"
           }
         ],
         "transitions": [
           {
             "capability_gaps": "需補個人演奏或演唱的持續訓練與舞臺表達",
             "shared_capabilities": "音樂素養、聽辨、排練與舞臺協作",
-            "target_href": "/zh/career/jobs/musicians-and-singers",
+            "target_href": "/zh-TW/career/jobs/musicians-and-singers",
             "target_slug": "musicians-and-singers",
             "target_title": "音樂家與歌手",
             "transition_distance": "相鄰"
@@ -15525,7 +14646,7 @@
           {
             "capability_gaps": "需補預算、人員統籌與完整專案負責經驗",
             "shared_capabilities": "專案協作、敘事與音樂功能理解",
-            "target_href": "/zh/career/jobs/producers-and-directors",
+            "target_href": "/zh-TW/career/jobs/producers-and-directors",
             "target_slug": "producers-and-directors",
             "target_title": "製片人與導演",
             "transition_distance": "相鄰"
@@ -15533,7 +14654,7 @@
           {
             "capability_gaps": "需補身體與空間編排能力",
             "shared_capabilities": "音樂結構、節奏與排練協作",
-            "target_href": "/zh/career/jobs/choreographers",
+            "target_href": "/zh-TW/career/jobs/choreographers",
             "target_slug": "choreographers",
             "target_title": "編舞者",
             "transition_distance": "較遠"
@@ -15541,23 +14662,23 @@
           {
             "capability_gaps": "需補課程設計、教學與學習評價",
             "shared_capabilities": "音樂專業能力與作品積累",
-            "target_href": "/zh/career/jobs/art-drama-and-music-teachers-postsecondary",
+            "target_href": "/zh-TW/career/jobs/art-drama-and-music-teachers-postsecondary",
             "target_slug": "art-drama-and-music-teachers-postsecondary",
             "target_title": "高校藝術、戲劇和音樂教師",
             "transition_distance": "較遠"
           },
           {
-            "capability_gaps": "需補裝置、錄音與混音系統能力",
+            "capability_gaps": "需補設備、錄音與混音系統能力",
             "shared_capabilities": "聽辨與錄音現場協作",
-            "target_href": "/zh/career/jobs/sound-engineering-technicians",
+            "target_href": "/zh-TW/career/jobs/sound-engineering-technicians",
             "target_slug": "sound-engineering-technicians",
             "target_title": "音響工程技術員",
             "transition_distance": "較遠"
           },
           {
-            "capability_gaps": "需補音影片裝置與後期流程",
+            "capability_gaps": "需補音影片設備與後期流程",
             "shared_capabilities": "對聲音結果的判斷",
-            "target_href": "/zh/career/jobs/audio-and-video-technicians",
+            "target_href": "/zh-TW/career/jobs/audio-and-video-technicians",
             "target_slug": "audio-and-video-technicians",
             "target_title": "音訊影片技術員",
             "transition_distance": "較遠"
@@ -15565,7 +14686,7 @@
           {
             "capability_gaps": "需補心理與臨床訓練及相應執業要求",
             "shared_capabilities": "音樂能力與對人的觀察",
-            "target_href": "/zh/career/jobs/music-therapists",
+            "target_href": "/zh-TW/career/jobs/music-therapists",
             "target_slug": "music-therapists",
             "target_title": "音樂治療師",
             "transition_distance": "較遠"
@@ -15573,7 +14694,7 @@
           {
             "capability_gaps": "需補表演訓練與鏡頭或舞臺方法",
             "shared_capabilities": "舞臺與表演經驗",
-            "target_href": "/zh/career/jobs/actors",
+            "target_href": "/zh-TW/career/jobs/actors",
             "target_slug": "actors",
             "target_title": "演員",
             "transition_distance": "較遠"
@@ -15582,37 +14703,18 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "音樂總監與作曲家的職業畫像與決策邊界",
+        "heading": "音樂總監與作曲家的工作概況與決策邊界",
         "rows": [
           {
             "alternate_value": null,
-            "label": "職業程式碼",
+            "label": "職類資料與使用範圍",
             "secondary_value": null,
-            "value": "O*NET-SOC 27-2041.00（Music Directors and Composers，合併職業）；中國《職業分類大典（2022年版）》分列作曲家 2-09-01-04 與音樂指揮 2-09-02-01。"
-          },
-          {
-            "alternate_value": null,
-            "label": "任務與興趣",
-            "secondary_value": null,
-            "value": "30Tasks；興趣AE，當前興趣分數A100/E64（職業活動描述，非個人測評及成功機率）。"
-          },
-          {
-            "alternate_value": null,
-            "label": "準備與學歷",
-            "secondary_value": null,
-            "value": "BLS典型至少學士且多數要求相關經驗，按崗位有差異；本職新聘教育28%碩士、24%學士、21%博士。當前1766訓練專案、2項Avid影片剪輯認證是目錄，非音樂執照。"
-          },
-          {
-            "alternate_value": null,
-            "label": "就業與預測",
-            "secondary_value": null,
-            "value": "BLS 2025 年就業約 51,100 人且自僱佔比較高；2025—2035 年預計增長 1%（低於全部職業平均），年均空缺約 4,200 個。"
-          },
-          {
-            "alternate_value": null,
-            "label": "工資口徑",
-            "secondary_value": null,
-            "value": "2025 BLS OEWS 合併職業中位 73,710 美元/年、35.44 美元/小時；OEWS 不覆蓋自僱，不能與委約費、版稅或空檔期混用。"
+            "value": {
+              "$item": "music-directors-and-composers.profile.onet-structured-fields-block.tw",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
           }
         ],
         "schema_version": "career.onet_structured_fields.v1"
@@ -15626,7 +14728,7 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "開始測評並檢視結果",
             "evidence_level": {
               "$item": "music-directors-and-composers.fit.personality-fit-block.8",
@@ -15635,7 +14737,7 @@
               "type": "prose"
             },
             "id": "riasec",
-            "label": "RIASEC 興趣型別程式碼",
+            "label": "RIASEC 興趣類型程式碼",
             "question": "我的興趣是否適合音樂總監與作曲家？",
             "signals": {
               "$item": "music-directors-and-composers.fit.riasec-fit-block.1",
@@ -15643,47 +14745,47 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "list"
             },
-            "watchout": "人格與興趣標籤不能決定音樂勝任、演出審批或作品權利。"
+            "watchout": "人格與興趣標籤不能決定音樂勝任、演出審核或作品權利。"
           },
           {
             "answer": "盡責與開放傾向與按版本交付、反覆修訂有關，但不等於聽覺判斷、排練領導或現場決策能力。",
-            "cta_href": "/zh/tests/big-five-personality-test-ocean-model",
+            "cta_href": "/zh-TW/tests/big-five-personality-test-ocean-model",
             "cta_label": "開始測評並檢視結果",
             "evidence_level": "探索性證據：人格維度為一般性描述，不是本職業的選拔標準。",
             "id": "big-five",
             "label": "大五人格五因素模型",
-            "question": "人格特質能說明適配嗎？",
+            "question": "人格特質能說明適合嗎？",
             "signals": {
               "$item": "music-directors-and-composers.fit.personality-fit-block.2",
               "block": "fit",
               "copy_key": "career.item.riasec-fit-block",
               "type": "list"
             },
-            "watchout": "人格與興趣標籤不能決定音樂勝任、演出審批或作品權利。"
+            "watchout": "人格與興趣標籤不能決定音樂勝任、演出審核或作品權利。"
           },
           {
-            "answer": "MBTI型別用於反思，不能預測指揮/作曲勝任；排練反饋可作編輯觀察，但與型別測驗比較效度未取得。",
-            "cta_href": "/zh/tests/mbti-personality-test-16-personality-types",
+            "answer": "MBTI類型用於反思，不能預測指揮/作曲勝任；排練反饋可作編輯觀察，但與類型測驗比較效度未取得。",
+            "cta_href": "/zh-TW/tests/mbti-personality-test-16-personality-types",
             "cta_label": "開始測評並檢視結果",
-            "evidence_level": "探索性證據：型別學用於自我反思，不作錄用依據。",
+            "evidence_level": "探索性證據：類型學用於自我反思，不作錄取依據。",
             "id": "mbti",
-            "label": "MBTI 十六型人格型別測驗",
-            "question": "型別標籤能預測指揮或作曲勝任嗎？",
+            "label": "MBTI 十六型人格類型測驗",
+            "question": "類型標籤能預測指揮或作曲勝任嗎？",
             "signals": {
               "$item": "music-directors-and-composers.fit.personality-fit-block.3",
               "block": "fit",
               "copy_key": "career.item.riasec-fit-block",
               "type": "list"
             },
-            "watchout": "人格與興趣標籤不能決定音樂勝任、演出審批或作品權利。"
+            "watchout": "安排「依演出計畫選曲並協調演出者、排練時段和節目要求」時，音樂總監主導演出或樂團的藝術方向，可能兼任指揮；作曲家設計音樂素材，把作品交成可排練及演出的譜或音檔。"
           },
           {
             "answer": "九型討論動機，可反思反覆修訂與協作投入；不能代替作品、試奏或排練評審。",
-            "cta_href": "/zh/tests/enneagram-personality-test-nine-types",
+            "cta_href": "/zh-TW/tests/enneagram-personality-test-nine-types",
             "cta_label": "開始測評並檢視結果",
-            "evidence_level": "探索性證據：型別學用於自我反思，不作錄用或授權依據。",
+            "evidence_level": "探索性證據：類型學用於自我反思，不作錄取或授權依據。",
             "id": "enneagram",
-            "label": "九型人格型別與動機測試",
+            "label": "九型人格類型與動機測試",
             "question": "九型人格與職業選擇有關嗎？",
             "signals": {
               "$item": "music-directors-and-composers.fit.personality-fit-block.4",
@@ -15691,13 +14793,13 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "list"
             },
-            "watchout": "人格與興趣標籤不能決定音樂勝任、演出審批或作品權利。"
+            "watchout": "安排「依演出計畫選曲並協調演出者、排練時段和節目要求」時，音樂總監主導演出或樂團的藝術方向，可能兼任指揮；作曲家設計音樂素材，把作品交成可排練及演出的譜或音檔。"
           },
           {
             "answer": "認知測驗只說明部分推理與記憶能力，不能代替讀譜速度、聽辨準確性與排練決策考核。",
-            "cta_href": "/zh/tests/iq-test-intelligence-quotient-assessment",
+            "cta_href": "/zh-TW/tests/iq-test-intelligence-quotient-assessment",
             "cta_label": "開始測評並檢視結果",
-            "evidence_level": "有限證據：分數受練習與狀態影響，不作錄用依據。",
+            "evidence_level": "有限證據：分數受練習與狀態影響，不作錄取依據。",
             "id": "iq",
             "label": "認知能力與推理測驗",
             "question": "認知測驗能代替實操考核嗎？",
@@ -15707,13 +14809,13 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "list"
             },
-            "watchout": "人格與興趣標籤不能決定音樂勝任、演出審批或作品權利。"
+            "watchout": "音樂總監主導演出或樂團的藝術方向，可能兼任指揮；作曲家設計音樂素材，把作品交成可排練及演出的譜或音檔，面試時也可說明「依演出計畫選曲並協調演出者、排練時段和節目要求」所需的資料。"
           },
           {
-            "answer": "與演奏者、導演、工程師和權利方溝通確實重要，但情緒智力測驗不作錄用或授權依據。",
-            "cta_href": "/zh/tests/eq-test-emotional-intelligence-assessment",
+            "answer": "與演奏者、導演、工程師和權利方溝通確實重要，但情緒智力測驗不作錄取或授權依據。",
+            "cta_href": "/zh-TW/tests/eq-test-emotional-intelligence-assessment",
             "cta_label": "開始測評並檢視結果",
-            "evidence_level": "有限證據：自評量表受狀態影響，不作錄用依據。",
+            "evidence_level": "有限證據：自評量表受狀態影響，不作錄取依據。",
             "id": "eq",
             "label": "情緒智力與協作能力測驗",
             "question": "情緒智力與合作關係有關嗎？",
@@ -15723,17 +14825,17 @@
               "copy_key": "career.item.personality-fit-block",
               "type": "list"
             },
-            "watchout": "人格與興趣標籤不能決定音樂勝任、演出審批或作品權利。"
+            "watchout": "音樂總監主導演出或樂團的藝術方向，可能兼任指揮；作曲家設計音樂素材，把作品交成可排練及演出的譜或音檔，面試時也可說明「依演出計畫選曲並協調演出者、排練時段和節目要求」所需的資料。"
           }
         ],
-        "boundary": "本頁僅用於職業探索；演出審批、作品權利、錄音與場地安全責任須以所在地規則、舉辦單位流程、合同與授權鏈為準。",
-        "direct_answer": "編輯建議用聽辨、排練、譜面版本與交付記錄核任務；未取得與人格工具相對預測效度，不稱強匹配。AE只描述活動偏好。",
+        "boundary": "本頁僅用於職業探索；演出審核、作品權利、錄音與場地安全責任須以所在地規則、舉辦單位流程、契約與授權鏈為準。",
+        "direct_answer": "編輯建議用聽辨、排練、譜面版本與交付紀錄核任務；未取得與人格工具相對預測效度，不稱強匹配。AE只描述活動偏好。",
         "directions": [
           {
             "direction": "音樂家與歌手",
             "fit_signals": "偏好持續磨練個人演奏、演唱與舞臺表達",
             "target": {
-              "href": "/zh/career/jobs/musicians-and-singers",
+              "href": "/zh-TW/career/jobs/musicians-and-singers",
               "slug": "musicians-and-singers",
               "title": "音樂家與歌手"
             },
@@ -15743,7 +14845,7 @@
             "direction": "製片人與導演",
             "fit_signals": "偏好統籌完整專案與跨部門資源",
             "target": {
-              "href": "/zh/career/jobs/producers-and-directors",
+              "href": "/zh-TW/career/jobs/producers-and-directors",
               "slug": "producers-and-directors",
               "title": "製片人與導演"
             },
@@ -15753,7 +14855,7 @@
             "direction": "編舞者",
             "fit_signals": "偏好用身體與空間組織作品",
             "target": {
-              "href": "/zh/career/jobs/choreographers",
+              "href": "/zh-TW/career/jobs/choreographers",
               "slug": "choreographers",
               "title": "編舞者"
             },
@@ -15763,7 +14865,7 @@
             "direction": "高校藝術、戲劇和音樂教師",
             "fit_signals": "偏好長期培養學習者並設計課程",
             "target": {
-              "href": "/zh/career/jobs/art-drama-and-music-teachers-postsecondary",
+              "href": "/zh-TW/career/jobs/art-drama-and-music-teachers-postsecondary",
               "slug": "art-drama-and-music-teachers-postsecondary",
               "title": "高校藝術、戲劇和音樂教師"
             },
@@ -15771,37 +14873,37 @@
           },
           {
             "direction": "音響工程技術員",
-            "fit_signals": "偏好裝置、錄音與混音系統的實現",
+            "fit_signals": "偏好設備、錄音與混音系統的實現",
             "target": {
-              "href": "/zh/career/jobs/sound-engineering-technicians",
+              "href": "/zh-TW/career/jobs/sound-engineering-technicians",
               "slug": "sound-engineering-technicians",
               "title": "音響工程技術員"
             },
-            "watchouts": "需補裝置、錄音與混音系統能力"
+            "watchouts": "需補設備、錄音與混音系統能力"
           },
           {
             "direction": "音樂治療師",
             "fit_signals": "偏好用音樂支援健康與功能目標",
             "target": {
-              "href": "/zh/career/jobs/music-therapists",
+              "href": "/zh-TW/career/jobs/music-therapists",
               "slug": "music-therapists",
               "title": "音樂治療師"
             },
             "watchouts": "需補心理與臨床訓練及相應執業要求"
           }
         ],
-        "heading": "適配訊號、人格工具邊界與實際使用方法",
+        "heading": "適合的工作習慣、人格工具邊界與實際使用方法",
         "questions": [
           {
-            "answer": "聽辨與讀譜、整體結構解釋、排練溝通、可演奏性判斷、版本與交付紀律，以及對演出審批與作品權利邊界的把握。",
+            "answer": "聽辨與讀譜、整體結構解釋、排練溝通、可演奏性判斷、版本與交付紀律，以及對演出審核與作品權利邊界的把握。",
             "question": "做音樂總監與作曲家主要靠什麼能力？"
           },
           {
-            "answer": "不能；AE（藝術型、企業型）只描述活動偏好，適配應由聽辨、作品、排練領導與交付記錄判斷。",
-            "question": "AE 興趣程式碼能決定我適不適合嗎？"
+            "answer": "不能；AE（藝術型、企業型）只描述活動偏好，適合應由聽辨、作品、排練領導與交付紀錄判斷。",
+            "question": "AE 興趣代碼能決定我適不適合嗎？"
           },
           {
-            "answer": "BLS 說明本職業典型要求學士或更高學位，多數崗位要求相關工作經驗；可從助理指揮、編曲或音樂準備崗位起步並累積帶教訓練。",
+            "answer": "BLS 說明本職業典型要求學士或更高學位，多數職務要求相關工作經驗；可從助理指揮、編曲或音樂準備職務起步並累積指導新人訓練。",
             "question": "沒有專業訓練可以入行嗎？"
           },
           {
@@ -15813,20 +14915,20 @@
             "question": "入行通常需要什麼學歷、訓練和資格條件？"
           },
           {
-            "answer": "不能；測評只作自我探索，不構成錄用、委約、演出審批或作品權利的證據。",
-            "question": "測評結果能作為錄用或授權證據嗎？"
+            "answer": "不能；測評只作自我探索，不構成錄取、委約、演出審核或作品權利的證據。",
+            "question": "測評結果能作為錄取或授權證據嗎？"
           },
           {
-            "answer": "2項Avid Media Composer是影片編輯軟體認證，不是音樂作曲/指揮許可或本職統一必需；不能據目錄比較行業對作品與證書偏好。",
+            "answer": "2項Avid Media Composer是影片編輯軟體認證，不是音樂作曲/指揮許可或本職統一必需；不能據目錄比較產業對作品與證書偏好。",
             "question": "有專業認證是必需的嗎？"
           },
           {
             "answer": "影響較大：長時間高聲壓排練、擴聲或錄音監聽可能造成累積性聽力傷害，並直接削弱職業依賴的聽覺判斷，需要按聽力防護指引控制音量與時長。",
-            "question": "長時間排練與高音量環境對適配影響大嗎？"
+            "question": "長時間排練與高音量環境對適合影響大嗎？"
           },
           {
-            "answer": "保留小節級問題清單與錄音前後對比、總譜與分譜、音訊 mockup 與修訂記錄、排練計劃與反饋記錄，以及版本與素材來源清單。",
-            "question": "如何積累可複核的專業證據？"
+            "answer": "保留小節級問題清單與錄音前後對比、總譜與分譜、音訊 mockup 與修訂紀錄、排練計劃與反饋紀錄，以及版本與素材來源清單。",
+            "question": "如何積累可複查的專業證據？"
           },
           {
             "answer": "先做 90 分鐘雙軌實驗：用一段 16—32 小節公共領域旋律完成一次短改編或總譜標註，再請一名音樂學習者試奏並收集具體不清楚處。",
@@ -15838,11 +14940,11 @@
           {
             "body": "你會反覆細聽並準確指出音高、節奏、音色、配器或聲部平衡的差異，能把抽象意圖轉成譜面、示範或可執行的排練反饋，並願意在獨處創作與多人排練之間切換。",
             "id": "fit",
-            "label": "適配訊號",
+            "label": "適合的工作習慣",
             "tone": "positive"
           },
           {
-            "body": "如果你長期抗拒反覆修改、公開接受演奏者反饋、在晚間或週末排練，或不願處理合同、版本與聽力防護，這兩條路徑都會消耗很大。",
+            "body": "如果你長期抗拒反覆修改、公開接受演奏者反饋、在晚間或週末排練，或不願處理契約、版本與聽力防護，這兩條路徑都會消耗很大。",
             "id": "caution",
             "label": "需要謹慎的訊號",
             "tone": "caution"
@@ -15857,13 +14959,13 @@
         "source_links": [
           {
             "href": "https://www.onetonline.org/link/details/27-2041.00",
-            "label": "O*NET 職業檔案（27-2041.00）",
+            "label": "美國職類任務資料",
             "usage": "職業任務、工作活動與職業定義"
           },
           {
             "href": "https://www.onetonline.org/link/summary/27-2041.00",
-            "label": "O*NET 職業概要（27-2041.00）",
-            "usage": "職業標識與興趣程式碼 AE"
+            "label": "美國職類任務資料",
+            "usage": "職業標識與興趣代碼 AE"
           },
           {
             "href": "https://www.onetonline.org/link/localtraining/27-2041.00",
@@ -15872,7 +14974,7 @@
           },
           {
             "href": "https://www.onetonline.org/link/localcert/27-2041.00",
-            "label": "O*NET National Certifications（2 項媒體制作軟體認證）",
+            "label": "O*NET National Certifications（2 項媒體製作軟體認證）",
             "usage": "認證目錄與資格邊界"
           },
           {
@@ -15881,9 +14983,9 @@
             "usage": "學歷路徑、工作條件與 2025—2035 預測"
           },
           {
-            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
-            "label": "國家統計局《2025 年城鎮單位就業人員年平均工資情況》",
-            "usage": "中國大陸行業代理工資口徑"
+            "href": "https://par.npac-ntch.org/tw/article/doc/FKZPX8QD12",
+            "label": "臺灣工作條件",
+            "usage": "涉及音樂總監與作曲家工作紀錄時，另依使用目的、資料權限及交付對象核對。"
           },
           {
             "href": "https://www.cdc.gov/niosh/bulletin/2015/musicians-hearing-loss.html",
@@ -15898,7 +15000,7 @@
         ]
       },
       "primary_cta": {
-        "entry_surface": "音乐总监与作曲家围绕读谱与分析、排练诊断与反馈、创作与配器、版本与交付、权利与安全边界完成可检查的职业闭环。",
+        "entry_surface": "音樂總監與作曲家圍繞讀譜與分析、排練診斷與反饋、創作與配器、版本與交付、權利與安全邊界完成可檢查的職業閉環。",
         "href": {
           "$link": "music-directors-and-composers.navigation.links.1",
           "block": "navigation",
@@ -15907,21 +15009,21 @@
           "field": "url"
         },
         "label": "測我的職業興趣是否適合音樂總監與作曲家",
-        "source_page_type": "官方职业任务、工作情境与工资统计档案",
+        "source_page_type": "官方職業任務、工作情境與薪資統計檔案",
         "subject_key": "music-directors-and-composers",
-        "subject_kind": "音乐指挥、音乐总监与作曲岗位",
-        "target_action": "用真实任务核对听辨与排练、创作交付与权利边界",
+        "subject_kind": "音樂指揮、音樂總監與作曲職務",
+        "target_action": "用真實任務核對聽辨與排練、創作交付與權利邊界",
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": {
-        "$item": "music-directors-and-composers.profile.responsibilities-block.2",
+        "$item": "music-directors-and-composers.profile.responsibilities-block.tw",
         "block": "profile",
         "copy_key": "career.item.responsibilities-block",
         "type": "list"
       },
       "riasec_fit_block": {
-        "fit_interest": "把興趣訊號與具體作品、排練記錄與監督反饋對照，而不是只看興趣分數或自我標籤。",
-        "interest": "O*NET 將本合併職業的興趣程式碼標為 AE（藝術型、企業型）：偏好創作、表演與音樂表達，也涉及領導、談判與資源協調。興趣只說明你是否願意持續做這類活動，不能預測能力、錄用或授權。",
+        "fit_interest": "把興趣訊號與具體作品、排練紀錄與監督反饋對照，而不是隻考量興趣分數或自我標籤。",
+        "interest": "O*NET 將本合併職業的興趣代碼標為 AE（藝術型、企業型）：偏好創作、表演與音樂表達，也涉及領導、談判與資源協調。興趣只說明你是否願意持續做這類活動，不能預測能力、錄取或授權。",
         "riasec": "AE（藝術型、企業型）",
         "riasec_short": "AE"
       },
@@ -15933,10 +15035,10 @@
             "copy_key": "career.item.boundary-notice",
             "type": "prose"
           },
-          "source": "O*NET27-2041美國合併定義30Tasks及AE興趣A100/E64，2025全國分位、行業58/10/32、廣告5軟體1%—3%、1766訓練與2Avid影片編輯認證。BLS當前51100→51700/1%淨600/4200、自僱25%、3精確行業工資及學歷工作條件。NBS2025文化及教育均值參考；ILO2025-02-27媒體文化跨行業任務與勞動條件非職業採用效果，NIOSH聽力危險、中國演出主體義務/著作權與美國USCOPart2分別適用。中國2022分類原PDF本次未讀取成功，程式碼有官方搜尋線索不冒充全文核。",
-          "updated_at": "O*NET档案2026；BLS工资2025/预测2025—2035；NBS2025发布2026-05-15；本次查阅2026-10-11。"
+          "source": "臺灣職務資料採 國家表演藝術中心 原件；美國職務及統計採本頁列出的職類資料。",
+          "updated_at": "O*NET檔案2026；BLS薪資2025/預測2025—2035；NBS2025公佈2026-05-15；本次查閱2026-10-11。"
         },
-        "note": "證據只支援音樂總監與作曲家在標註市場和期間內的範圍性判斷，不構成個人收入、錄用或適配保證。",
+        "note": "證據只支援音樂總監與作曲家在標註市場和期間內的範圍性判斷，不構成個人收入、錄取或適合保證。",
         "secondary_links": [
           {
             "href": {
@@ -15980,17 +15082,23 @@
           }
         ]
       },
-      "work_context_block": "工作場景包括教堂、音樂廳、學校、錄音棚與辦公室，專案可為受僱、兼職、自僱或委約。排練與演出常落在晚間和週末並有旅行；作曲時間較自主，但交付節點、審片與修改輪次仍受專案關係約束。"
+      "work_context_block": {
+        "$item": "music-directors-and-composers.profile.work-context-block.tw",
+        "block": "profile",
+        "copy_key": "career.item.work-context-block",
+        "type": "prose"
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
       "interface.fit.directions_heading": "相鄰方向與比較維度",
-      "interface.fit.interest_code_heading": "興趣程式碼與適配訊號",
-      "interface.us_salary.industry.industry_header": "行業",
+      "interface.fit.interest_code_heading": "興趣代碼與適合的工作習慣",
+      "interface.us_salary.industry.industry_header": "產業",
       "interface.us_salary.industry.interpretation_header": "說明",
       "interface.us_salary.section_label": "美國薪資與就業",
       "interface.us_salary.sources_label": "來源與口徑"
     },
+    "locale": "zh-TW",
     "native_items": [
       {
         "block": "path",
@@ -16019,20 +15127,6 @@
         "id": "music-directors-and-composers.path.interview-probation.5",
         "location": "entry_decisions",
         "type": "table"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.seven-day-trial",
-        "id": "music-directors-and-composers.path.seven-day-trial.6",
-        "location": "entry_decisions",
-        "type": "timeline"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.seven-day-decision",
-        "id": "music-directors-and-composers.path.seven-day-decision.7",
-        "location": "entry_decisions",
-        "type": "list"
       },
       {
         "block": "path",
@@ -16068,6 +15162,20 @@
         "id": "music-directors-and-composers.path.work-sample-draft-20261110.1",
         "location": "entry_decisions",
         "type": "notice"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "music-directors-and-composers.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "notice"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "music-directors-and-composers.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": {
@@ -16079,13 +15187,13 @@
     },
     "section_titles": {
       "ai-impact": "AI影響度",
-      "china-salary": "中國大陸薪資參考",
+      "china-salary": "臺灣薪資",
       "direction-comparison": "職業方向比較",
-      "fit": "職業適配指南",
+      "fit": "職涯探索指南",
       "market-signals": "職業前景與相關職業轉向",
-      "navigation": "下一步与相关入口",
+      "navigation": "下一步與相關入口",
       "path": "入行、資格與職業發展",
-      "profile": "職業畫像",
+      "profile": "工作概況",
       "quick-decision": "快速判斷",
       "risk": "工作壓力、風險與職業邊界",
       "source-register": "資料來源",
@@ -16097,35 +15205,11 @@
     "facts": [
       {
         "derivation": null,
-        "display_value": "129,447元/年",
-        "fact_id": "cn-industry-nonprivate",
-        "market": "中国大陆",
-        "measure": "城镇非私营单位就业人员年平均工资",
-        "occupation_scope": "行业代理数据：文化、体育和娱乐业",
-        "period": "2025 annual wage release; published 2026-05-15; reused 2026-09-06",
-        "source_refs": [
-          "source-pack-onet-details"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "64,015元/年",
-        "fact_id": "cn-industry-private",
-        "market": "中国大陆",
-        "measure": "城镇私营单位就业人员年平均工资",
-        "occupation_scope": "行业代理数据：文化、体育和娱乐业",
-        "period": "2025 annual wage release; published 2026-05-15; reused 2026-09-06",
-        "source_refs": [
-          "source-pack-onet-details"
-        ]
-      },
-      {
-        "derivation": null,
         "display_value": "73,710美元/年",
         "fact_id": "us-annual-2025",
-        "market": "美国",
-        "measure": "年薪中位数",
-        "occupation_scope": "合并职业数据：Music Directors and Composers（O*NET 27-2041.00）",
+        "market": "美國",
+        "measure": "年薪中位數",
+        "occupation_scope": "合併職業資料：Music Directors and Composers（O*NET 27-2041.00）",
         "period": "BLS OEWS May 2025; accessed 2026-09-06",
         "source_refs": [
           "source-pack-onet-details"
@@ -16133,11 +15217,11 @@
       },
       {
         "derivation": null,
-        "display_value": "35.44美元/小时",
+        "display_value": "35.44美元/小時",
         "fact_id": "us-hourly-2025",
-        "market": "美国",
-        "measure": "小时工资中位数",
-        "occupation_scope": "合并职业数据：Music Directors and Composers（O*NET 27-2041.00）",
+        "market": "美國",
+        "measure": "小時薪資中位數",
+        "occupation_scope": "合併職業資料：Music Directors and Composers（O*NET 27-2041.00）",
         "period": "BLS OEWS May 2025; accessed 2026-09-06",
         "source_refs": [
           "source-pack-onet-details"
@@ -16147,9 +15231,9 @@
         "derivation": null,
         "display_value": "51,100人",
         "fact_id": "employment-2025",
-        "market": "美国",
-        "measure": "就业人数",
-        "occupation_scope": "合并职业数据：Music Directors and Composers（SOC 27-2041）",
+        "market": "美國",
+        "measure": "就業人數",
+        "occupation_scope": "合併職業資料：Music Directors and Composers（SOC 27-2041）",
         "period": "BLS employment projections 2025-2035; accessed 2026-09-06",
         "source_refs": [
           "source-pack-onet-details"
@@ -16159,9 +15243,9 @@
         "derivation": null,
         "display_value": "增長1%（2025—2035）",
         "fact_id": "growth-2025-2035",
-        "market": "美国",
-        "measure": "预计就业变化",
-        "occupation_scope": "合并职业数据：Music Directors and Composers（SOC 27-2041）",
+        "market": "美國",
+        "measure": "預計就業變化",
+        "occupation_scope": "合併職業資料：Music Directors and Composers（SOC 27-2041）",
         "period": "BLS employment projections 2025-2035; accessed 2026-09-06",
         "source_refs": [
           "source-pack-onet-details"
@@ -16169,11 +15253,11 @@
       },
       {
         "derivation": null,
-        "display_value": "600个",
+        "display_value": "600個",
         "fact_id": "change-2025-2035",
-        "market": "美国",
-        "measure": "预计就业净变化",
-        "occupation_scope": "合并职业数据：Music Directors and Composers（SOC 27-2041）",
+        "market": "美國",
+        "measure": "預計就業淨變化",
+        "occupation_scope": "合併職業資料：Music Directors and Composers（SOC 27-2041）",
         "period": "BLS employment projections 2025-2035; accessed 2026-09-06",
         "source_refs": [
           "source-pack-onet-details"
@@ -16183,9 +15267,9 @@
         "derivation": null,
         "display_value": "4,200個/年",
         "fact_id": "openings-2025-2035",
-        "market": "美国",
-        "measure": "预计年均空缺",
-        "occupation_scope": "合并职业数据：Music Directors and Composers（SOC 27-2041）",
+        "market": "美國",
+        "measure": "預計年均空缺",
+        "occupation_scope": "合併職業資料：Music Directors and Composers（SOC 27-2041）",
         "period": "BLS employment projections 2025-2035; accessed 2026-09-06",
         "source_refs": [
           "source-pack-onet-details"
@@ -16195,10 +15279,10 @@
         "derivation": "三項代表核心任務等權的模型影響指數，非實際工時佔比或失業機率。floor((50+25+75)/3+0.5)=50; fermatmind-ai-impact-v1; 2026-10-18.",
         "display_value": "50%",
         "fact_id": "fermatmind-ai-impact-estimate",
-        "market": "不限定单一地区；依赖具体组织场景",
-        "measure": "AI影响度（编辑估算）",
-        "occupation_scope": "音乐总监与作曲家",
-        "period": "2026-10-18 评估；2026年前后工具能力边界",
+        "market": "不限定單一地區；依賴具體組織場景",
+        "measure": "AI影響度（編輯估算）",
+        "occupation_scope": "音樂總監與作曲家",
+        "period": "2026-10-18 評估；2026年前後工具能力邊界",
         "source_refs": [
           "source-fermatmind-ai-rubric"
         ]
@@ -16213,9 +15297,9 @@
       "label": "AI影響度"
     },
     "badges": [
-      "讀譜與排練指揮",
-      "作曲與配器交付",
-      "版本與權利邊界"
+      "音樂總監與作曲家",
+      "工作內容與入行",
+      "臺灣職缺與薪資"
     ],
     "metrics": [
       {
@@ -16234,7 +15318,7 @@
         "availability": "available",
         "fact_ref": "employment-2025",
         "key": "us_employment",
-        "label": "美國在崗人數"
+        "label": "美國在職人數"
       },
       {
         "availability": "available",
@@ -16243,10 +15327,10 @@
         "label": "美國年均職位空缺"
       },
       {
-        "availability": "available",
-        "fact_ref": "cn-industry-nonprivate",
+        "availability": "missing",
+        "fact_ref": null,
         "key": "china_pay",
-        "label": "中國大陸薪資參考"
+        "label": "臺灣薪資見下方"
       }
     ]
   },
@@ -16254,17 +15338,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "音樂總監與作曲家（O*NET-SOC 27-2041.00）：音樂指揮與音樂總監組織排練與演出解釋，作曲家創作與改編原創音樂。本頁只用官方來源說明職業範圍、任務、準備要求、中美統計口徑與權利邊界。"
+      "text": "誰選樂季曲目、誰寫出可演奏的譜？比較音樂總監、指揮與作曲家的交付，對照臺灣樂團的例項，也瞭解委託創作的報酬與授權。音樂總監與作曲家在「依演出計畫選曲並協調演出者、排練時段和節目要求」時如何分工？"
     },
     "title": {
       "availability": "available",
-      "text": "音樂總監與作曲家"
+      "text": "音樂總監與作曲家做什麼？排練和樂譜"
     }
   },
-  "source_content_sha256": "465133c992d3c4b8608bc10de67bb82913ba3b31db971bec5cdaa663498a404c",
+  "source_content_sha256": "a058374bd65be89e69603f2877d920fedb6d9b80dee6dcb81b174db262733e14",
   "subject": {
     "canonical_slug": "music-directors-and-composers",
     "name": "音樂總監與作曲家",
-    "summary": "音樂總監與作曲家對應 O*NET-SOC 27-2041.00（Music Directors and Composers，合併職業）：音樂指揮與音樂總監把樂譜解釋和排練反饋組織成整體演出聲音，作曲家把音樂意圖發展為可演奏、錄製與修訂的原創作品。中國《職業分類大典（2022年版）》分別列出作曲家與音樂指揮，本頁不把合併口徑拆成單分支結論。"
+    "summary": "音樂總監主導演出或樂團的藝術方向，可能兼任指揮；作曲家設計音樂素材，把作品交成可排練及演出的譜或音檔。"
   }
 }

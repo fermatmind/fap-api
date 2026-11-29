@@ -5,15 +5,6 @@
       "fact:adjacent-boundary": {
         "status": "mapped"
       },
-      "fact:cn-industry-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-industry-wage-health": {
-        "status": "pending_mapping"
-      },
-      "fact:credential-cn": {
-        "status": "pending_mapping"
-      },
       "fact:credential-us": {
         "status": "pending_mapping"
       },
@@ -173,11 +164,20 @@
       "item:obstetricians-and-gynecologists.path.career-path-block.9": {
         "status": "mapped"
       },
+      "item:obstetricians-and-gynecologists.path.career-path-block.tw": {
+        "status": "pending_mapping"
+      },
       "item:obstetricians-and-gynecologists.path.credential-decision.12": {
         "status": "mapped"
       },
       "item:obstetricians-and-gynecologists.path.entry-role-comparison.10": {
         "status": "mapped"
+      },
+      "item:obstetricians-and-gynecologists.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:obstetricians-and-gynecologists.path.entry-work-sample-data.2": {
+        "status": "pending_mapping"
       },
       "item:obstetricians-and-gynecologists.path.interview-probation.11": {
         "status": "mapped"
@@ -209,6 +209,15 @@
       "item:obstetricians-and-gynecologists.path.work-sample-draft-20261110.1": {
         "status": "pending_mapping"
       },
+      "item:obstetricians-and-gynecologists.profile.career-quick-answers-block.tw": {
+        "status": "pending_mapping"
+      },
+      "item:obstetricians-and-gynecologists.profile.career-quick-answers-block.tw-entry": {
+        "status": "pending_mapping"
+      },
+      "item:obstetricians-and-gynecologists.profile.career-quick-answers-block.tw-role": {
+        "status": "pending_mapping"
+      },
       "item:obstetricians-and-gynecologists.profile.definition-block.1": {
         "status": "pending_mapping"
       },
@@ -231,6 +240,18 @@
         "status": "pending_mapping"
       },
       "item:obstetricians-and-gynecologists.profile.definition-block.8": {
+        "status": "pending_mapping"
+      },
+      "item:obstetricians-and-gynecologists.profile.definition-block.tw": {
+        "status": "pending_mapping"
+      },
+      "item:obstetricians-and-gynecologists.profile.onet-structured-fields-block.tw": {
+        "status": "pending_mapping"
+      },
+      "item:obstetricians-and-gynecologists.profile.responsibilities-block.tw": {
+        "status": "pending_mapping"
+      },
+      "item:obstetricians-and-gynecologists.profile.work-context-block.tw": {
         "status": "pending_mapping"
       },
       "item:obstetricians-and-gynecologists.quick-decision.fermat-decision-card.1": {
@@ -2672,20 +2693,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.01.table.rows.02.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            0,
-            "table",
-            "rows",
-            1,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.01.table.rows.02.secondary_value": {
         "ref": null,
@@ -2720,20 +2729,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.01.table.rows.03.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            0,
-            "table",
-            "rows",
-            2,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.01.table.rows.03.secondary_value": {
         "ref": null,
@@ -2793,20 +2790,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.02.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            1,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.02.secondary_value": {
         "ref": null,
@@ -2821,20 +2806,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.03.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            2,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.03.secondary_value": {
         "ref": null,
@@ -2849,20 +2822,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.04.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            3,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.04.secondary_value": {
         "ref": null,
@@ -2877,20 +2838,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.05.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            4,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.05.secondary_value": {
         "ref": null,
@@ -2905,20 +2854,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.06.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            5,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.06.secondary_value": {
         "ref": null,
@@ -2933,20 +2870,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.07.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            6,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.07.secondary_value": {
         "ref": null,
@@ -3006,20 +2931,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.02.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            1,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.02.secondary_value": {
         "ref": null,
@@ -3034,20 +2947,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.03.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            2,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.03.secondary_value": {
         "ref": null,
@@ -3062,20 +2963,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.04.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            3,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.04.secondary_value": {
         "ref": null,
@@ -3090,20 +2979,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.05.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            4,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.05.secondary_value": {
         "ref": null,
@@ -3118,20 +2995,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.06.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            5,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.06.secondary_value": {
         "ref": null,
@@ -3214,18 +3079,8 @@
         "status": "mapped"
       },
       "career_risk_cards.risks.01.evidence_refs.02": {
-        "ref": {
-          "path": [
-            "components",
-            "career_risk_cards",
-            "risks",
-            0,
-            "evidence_refs",
-            1
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_risk_cards.risks.01.mitigation": {
         "ref": null,
@@ -3328,18 +3183,8 @@
         "status": "mapped"
       },
       "career_risk_cards.risks.03.evidence_refs.02": {
-        "ref": {
-          "path": [
-            "components",
-            "career_risk_cards",
-            "risks",
-            2,
-            "evidence_refs",
-            1
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_risk_cards.risks.03.mitigation": {
         "ref": null,
@@ -3385,18 +3230,8 @@
         "status": "mapped"
       },
       "career_risk_cards.risks.04.evidence_refs.02": {
-        "ref": {
-          "path": [
-            "components",
-            "career_risk_cards",
-            "risks",
-            3,
-            "evidence_refs",
-            1
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_risk_cards.risks.04.mitigation": {
         "ref": null,
@@ -3442,18 +3277,8 @@
         "status": "mapped"
       },
       "career_risk_cards.risks.05.evidence_refs.02": {
-        "ref": {
-          "path": [
-            "components",
-            "career_risk_cards",
-            "risks",
-            4,
-            "evidence_refs",
-            1
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_risk_cards.risks.05.mitigation": {
         "ref": null,
@@ -3499,18 +3324,8 @@
         "status": "mapped"
       },
       "career_risk_cards.risks.06.evidence_refs.02": {
-        "ref": {
-          "path": [
-            "components",
-            "career_risk_cards",
-            "risks",
-            5,
-            "evidence_refs",
-            1
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_risk_cards.risks.06.mitigation": {
         "ref": null,
@@ -3663,18 +3478,8 @@
         "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.02.metric": {
-        "ref": {
-          "path": [
-            "components",
-            "career_snapshot_primary_locale",
-            "salary",
-            "bls_table",
-            1,
-            "指标"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.02.value": {
         "ref": null,
@@ -3697,18 +3502,8 @@
         "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.03.metric": {
-        "ref": {
-          "path": [
-            "components",
-            "career_snapshot_primary_locale",
-            "salary",
-            "bls_table",
-            2,
-            "指标"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.03.value": {
         "ref": null,
@@ -7942,17 +7737,8 @@
         "status": "unfilled"
       },
       "onet_structured_fields_block.rows.02.label": {
-        "ref": {
-          "path": [
-            "components",
-            "onet_structured_fields_block",
-            "rows",
-            1,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "onet_structured_fields_block.rows.02.secondary_value": {
         "ref": null,
@@ -7967,17 +7753,8 @@
         "status": "unfilled"
       },
       "onet_structured_fields_block.rows.03.label": {
-        "ref": {
-          "path": [
-            "components",
-            "onet_structured_fields_block",
-            "rows",
-            2,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "onet_structured_fields_block.rows.03.secondary_value": {
         "ref": null,
@@ -7992,17 +7769,8 @@
         "status": "unfilled"
       },
       "onet_structured_fields_block.rows.04.label": {
-        "ref": {
-          "path": [
-            "components",
-            "onet_structured_fields_block",
-            "rows",
-            3,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "onet_structured_fields_block.rows.04.secondary_value": {
         "ref": null,
@@ -8017,17 +7785,8 @@
         "status": "unfilled"
       },
       "onet_structured_fields_block.rows.05.label": {
-        "ref": {
-          "path": [
-            "components",
-            "onet_structured_fields_block",
-            "rows",
-            4,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "onet_structured_fields_block.rows.05.secondary_value": {
         "ref": null,
@@ -9435,69 +9194,24 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.01.accessed_at": {
-        "ref": {
-          "id": "obstetricians-and-gynecologists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "mohrss-wage"
-            },
-            "accessed_at"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.01.details.01": {
-        "ref": {
-          "id": "obstetricians-and-gynecologists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "mohrss-wage"
-            },
-            "details",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.01.details.02": {
         "ref": null,
         "status": "unfilled"
       },
       "sources.published-sources.entries.01.evidence_type": {
-        "ref": {
-          "id": "obstetricians-and-gynecologists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "mohrss-wage"
-            },
-            "evidence_type"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.01.limitation": {
-        "ref": {
-          "id": "obstetricians-and-gynecologists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "mohrss-wage"
-            },
-            "limitation"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.01.market": {
         "ref": {
@@ -9513,79 +9227,24 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.01.name": {
-        "ref": {
-          "id": "obstetricians-and-gynecologists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "mohrss-wage"
-            },
-            "name"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.01.period": {
-        "ref": {
-          "id": "obstetricians-and-gynecologists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "mohrss-wage"
-            },
-            "period"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.01.publisher": {
-        "ref": {
-          "id": "obstetricians-and-gynecologists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "mohrss-wage"
-            },
-            "publisher"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.01.scope": {
-        "ref": {
-          "id": "obstetricians-and-gynecologists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "mohrss-wage"
-            },
-            "scope"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.01.url": {
-        "ref": {
-          "id": "obstetricians-and-gynecologists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "mohrss-wage"
-            },
-            "url"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.accessed_at": {
         "ref": {
@@ -9603,20 +9262,8 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.02.details.01": {
-        "ref": {
-          "id": "obstetricians-and-gynecologists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "source-pack-onet-custom"
-            },
-            "details",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.details.02": {
         "ref": null,
@@ -10223,20 +9870,8 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.06.details.01": {
-        "ref": {
-          "id": "obstetricians-and-gynecologists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "source-pack-onet-localcert"
-            },
-            "details",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.06.details.02": {
         "ref": null,
@@ -10376,20 +10011,8 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.07.details.01": {
-        "ref": {
-          "id": "obstetricians-and-gynecologists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "source-pack-onet-localtraining"
-            },
-            "details",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.07.details.02": {
         "ref": null,
@@ -11327,7 +10950,7 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "核心產出｜把病史與檢查、診斷與鑑別、治療與用藥、手術記錄、隨訪與轉診連成可追溯的診療記錄：可複核的診療決定與患者結果，而不是一次接診動作。"
+              "核心產出｜把病史與檢查、診斷與鑑別、治療與用藥、手術紀錄、追蹤與轉介連成可追溯的診療紀錄：可複查的診療決定與患者結果，而不是一次接診動作。"
             ]
           },
           "id": "obstetricians-and-gynecologists.quick-decision.fermat-decision-card.2",
@@ -11341,7 +10964,7 @@
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "20—120 分鐘安全試做｜用虛構病例做一次非現場演練：根據給定的妊娠期高血壓情境摘錄，寫出三項需要立即評估的危急徵象、兩項需要轉診或會診的判斷依據，並寫出一份包含檢查、用藥與隨訪要點的診療記錄。演練只使用虛構資料，不得對任何真實患者實施診療或手術。"
+              "20—120 分鐘安全試做｜用情境病例做一次非現場演練：根據給定的妊娠期高血壓情境摘錄，寫出三項需要立即評估的危急徵象、兩項需要轉介或會診的判斷依據，並寫出一份包含檢查、用藥與追蹤要點的診療紀錄。演練只使用情境資料，不得對任何真實患者實施診療或手術。"
             ]
           },
           "id": "obstetricians-and-gynecologists.quick-decision.fermat-decision-card.3",
@@ -11355,7 +10978,7 @@
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "第一道門檻｜先確認資格與授權邊界：誰取得行醫許可、誰可開處方與實施手術、誰在出現危急徵象時承擔責任。美國須完成醫學院教育與住院醫師培訓並取得州級行醫許可；中國大陸須取得執業醫師資格並完成註冊，開展助產技術等服務還需母嬰保健技術服務許可。"
+              "婦產科醫師提供孕產與婦科照護，工作可能包含門診、住院、手術及跨團隊會診。"
             ]
           },
           "id": "obstetricians-and-gynecologists.quick-decision.fermat-decision-card.4",
@@ -11379,31 +11002,33 @@
             "entries": [
               "妊娠與分娩照護｜提供產前檢查、分娩與產後照護，識別並處理妊娠期併發症與危急徵象。",
               "婦科疾病診療｜診斷與治療月經異常、感染、腫瘤與生殖系統疾病，提供預防與健康建議。",
-              "手術與操作｜實施或參與婦產科手術與操作，並在術前術後完成風險評估、知情溝通與隨訪。",
+              "手術與操作｜實施或參與婦產科手術與操作，並在術前術後完成風險評估、知情溝通與追蹤。",
               "用藥與治療決策｜開具處方與非靜脈給藥、制定治療方案，並監測療效與不良反應。",
               "檢查與判讀｜採集病史與檢查資料，判讀檢驗與影像結果以支援診斷與處置。",
-              "協作、轉診與教學｜與其他專業人員協作、轉診超出範圍的病例，並監督患者照護人員與教學工作。"
+              "協作、轉介與教學｜與其他專業人員協作、轉介超出範圍的病例，並監督患者照護人員與教學工作。"
             ]
           },
           "id": "obstetricians-and-gynecologists.profile.definition-block.1",
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "婦產科醫師（O*NET-SOC 29-1218.00，Obstetricians and Gynecologists）提供與妊娠和分娩相關的醫療照護，診斷、治療並幫助預防女性疾病，尤其是影響生殖系統的疾病；也可提供女性一般照護，並承擔醫療與婦科手術職能。本頁只用官方來源說明職業範圍、任務、中美准入差異與統計口徑。"
+              "婦產科醫師（O*NET-SOC 29-1218.00，Obstetricians and Gynecologists）提供與妊娠和分娩相關的醫療照護，診斷、治療並幫助預防女性疾病，尤其是影響生殖系統的疾病；也可提供女性一般照護，並承擔醫療與婦科手術職能。本頁只用官方來源說明職業範圍、任務、臺美准入差異與統計口徑。"
             ]
           },
           "id": "obstetricians-and-gynecologists.profile.definition-block.2",
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -11417,6 +11042,117 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "典型輸入是病史與檢查資料、檢驗與影像結果、患者意願與既往史；典型輸出是可追溯的診療決定、手術與用藥紀錄、追蹤與轉介安排。關鍵判斷包括是否需要緊急幹預、是否可繼續保守治療、何時轉介或會診，以及紀錄是否支援他人複查。"
+            ]
+          },
+          "id": "obstetricians-and-gynecologists.profile.definition-block.4",
+          "source_refs": [
+            "source-pack-onet-details"
+          ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "O*NET 的興趣代碼為 ISR（研究型、社會型、現實型）；Job Zone 5（SVP 8.0 及以上），多數職務需要醫學院教育與長期臨床訓練；技能重點以批判性思維、閱讀理解、主動學習、主動傾聽、監控、口語表達與寫作為主，並需要科學素養。這些維度描述活動偏好與工作要求，不能當作錄取標準、能力測評結論或職業命運判斷。"
+            ]
+          },
+          "id": "obstetricians-and-gynecologists.profile.definition-block.5",
+          "source_refs": [
+            "source-pack-onet-details"
+          ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "整理病歷與檢查資料，與個案溝通臨床評估和後續安排，面試時也可說明「整理病歷與檢查資料」所需的資料。"
+            ]
+          },
+          "id": "obstetricians-and-gynecologists.profile.definition-block.6",
+          "source_refs": [
+            "source-pack-onet-details"
+          ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "能力重點在「在時間壓力下作出可複查的診療決定」：能把病史、檢查與患者意願對應到診斷、治療方案與轉介判據；需要在高頻決策、暴露與衝突情境中保持紀錄與溝通標準。"
+            ]
+          },
+          "id": "obstetricians-and-gynecologists.profile.definition-block.7",
+          "source_refs": [
+            "source-pack-onet-details"
+          ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "本頁不把興趣代碼或工作風格當作從業者畫像：ISR 只描述活動偏好，執業勝任力仍需以訓練紀錄、執業許可、同行評價與真實病例結果驗證。"
+            ]
+          },
+          "id": "obstetricians-and-gynecologists.profile.definition-block.8",
+          "source_refs": [
+            "source-pack-onet-details"
+          ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "婦產科醫師提供孕產與婦科照護，工作可能包含門診、住院、手術及跨團隊會診。工作組合取決於任職院所及專業領域。"
+            ]
+          },
+          "id": "obstetricians-and-gynecologists.profile.definition-block.tw",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "entries": [
+              "整理病歷與檢查資料，與個案溝通臨床評估和後續安排。",
+              "依執業範圍與團隊分工，配合門診、病房及手術照護。",
+              "整理病歷與檢查資料，與個案溝通臨床評估和後續安排，面試時也可說明「整理病歷與檢查資料」所需的資料。"
+            ]
+          },
+          "id": "obstetricians-and-gynecologists.profile.responsibilities-block.tw",
+          "type": "list"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "醫院常將門診、急診、病房及手術排在不同時段。臨時會診和夜間值班會改變生活節奏，訓練安排依認定醫院。"
+            ]
+          },
+          "id": "obstetricians-and-gynecologists.profile.work-context-block.tw",
           "type": "prose"
         },
         {
@@ -11424,13 +11160,10 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "典型輸入是病史與檢查資料、檢驗與影像結果、患者意願與既往史；典型輸出是可追溯的診療決定、手術與用藥記錄、隨訪與轉診安排。關鍵判斷包括是否需要緊急干預、是否可繼續保守治療、何時轉診或會診，以及記錄是否支援他人複核。"
+              "交班時護理紀錄和會診紀錄的後續安排不同。先確認哪一項仍待權責醫師決定，並在交班單標明。"
             ]
           },
-          "id": "obstetricians-and-gynecologists.profile.definition-block.4",
-          "source_refs": [
-            "source-pack-onet-details"
-          ],
+          "id": "obstetricians-and-gynecologists.profile.career-quick-answers-block.tw",
           "type": "prose"
         },
         {
@@ -11438,55 +11171,32 @@
           "copy_key": "career.item.onet-structured-fields-block",
           "data": {
             "paragraphs": [
-              "O*NET 的興趣程式碼為 ISR（研究型、社會型、現實型）；Job Zone 5（SVP 8.0 及以上），多數崗位需要醫學院教育與長期臨床訓練；技能重點以批判性思維、閱讀理解、主動學習、主動傾聽、監控、口語表達與寫作為主，並需要科學素養。這些維度描述活動偏好與工作要求，不能當作錄用標準、能力測評結論或職業命運判斷。"
+              "O*NET 29-1218.00 提供美國的職類參考。"
             ]
           },
-          "id": "obstetricians-and-gynecologists.profile.definition-block.5",
-          "source_refs": [
-            "source-pack-onet-details"
-          ],
+          "id": "obstetricians-and-gynecologists.profile.onet-structured-fields-block.tw",
           "type": "prose"
         },
         {
           "availability": "available",
-          "copy_key": "career.item.definition-block",
+          "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "責任邊界｜美國須取得所在州行醫許可；醫學院教育、專科住院醫師訓練和考試要求按州醫學委員會核對。專科認證可影響招聘和機構授權，但不是所有醫師獨立執業的統一法定前提。中國大陸須取得醫師資格並完成執業註冊；助產、終止妊娠等專項技術服務還需核對機構服務許可及人員考核合格證書或執業證書上的技術類別加註。"
+              "臺灣必須具醫師資格並依法執業。婦產科專科另有課程、訓練計畫與甄審要求；和助產、護理各有業務分工。"
             ]
           },
-          "id": "obstetricians-and-gynecologists.profile.definition-block.6",
-          "source_refs": [
-            "source-pack-onet-details"
-          ],
+          "id": "obstetricians-and-gynecologists.profile.career-quick-answers-block.tw-role",
           "type": "prose"
         },
         {
           "availability": "available",
-          "copy_key": "career.item.definition-block",
+          "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "能力重點在「在時間壓力下作出可複核的診療決定」：能把病史、檢查與患者意願對應到診斷、治療方案與轉診判據；需要在高頻決策、暴露與衝突情境中保持記錄與溝通標準。"
+              "醫學生可先核醫師考試與執業規定，再檢視衛福部婦產科專科課程、適用年度及各訓練機構的招募安排。"
             ]
           },
-          "id": "obstetricians-and-gynecologists.profile.definition-block.7",
-          "source_refs": [
-            "source-pack-onet-details"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.definition-block",
-          "data": {
-            "paragraphs": [
-              "本頁不把興趣程式碼或工作風格當作從業者畫像：ISR 只描述活動偏好，執業勝任力仍需以培訓記錄、執業許可、同行評價與真實病例結果驗證。"
-            ]
-          },
-          "id": "obstetricians-and-gynecologists.profile.definition-block.8",
-          "source_refs": [
-            "source-pack-onet-details"
-          ],
+          "id": "obstetricians-and-gynecologists.profile.career-quick-answers-block.tw-entry",
           "type": "prose"
         }
       ]
@@ -11502,7 +11212,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "婦產科醫師與助產士、醫師助理、註冊護士、家庭醫學與普通內科醫師、麻醉醫師、兒科醫師等相鄰，應按主要工作物件、獨立執業與處方許可權、手術與產科授權及責任範圍區分，而不是按崗位名稱相似度判斷。"
+              "婦產科醫師與助產士、醫師助理、護理師、家庭醫學與普通內科醫師、麻醉醫師、兒科醫師等相鄰，應按主要工作項目、獨立執業與處方權限、手術與產科授權及責任範圍區分，而不是按職務名稱相似度判斷。"
             ]
           },
           "id": "obstetricians-and-gynecologists.direction-comparison.adjacent-career-comparison-table.1",
@@ -11516,7 +11226,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "本表比較物件來自 O*NET 29-1218.00 的官方任務與相鄰職業說明，以及中美執業與授權制度；婦產科醫師在美國為獨立執業的專科醫師，在中國大陸須取得執業醫師資格並按母嬰保健技術服務許可範圍開展助產等技術。"
+              "工作組合取決於任職院所及專業領域。"
             ]
           },
           "id": "obstetricians-and-gynecologists.direction-comparison.adjacent-career-comparison-table.2",
@@ -11530,7 +11240,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "下表在同一維度上比較本職業與相鄰方向：主要工作物件、核心產出、關鍵區別與選擇訊號；比較用於職業探索，不代表資格互認、自動轉崗或錄用承諾。"
+              "下表在同一維度上比較本職業與相鄰方向：主要工作項目、核心產出、關鍵區別與選擇訊號；比較用於職業探索，不代表資格互認、自動轉崗或錄取承諾。"
             ]
           },
           "id": "obstetricians-and-gynecologists.direction-comparison.adjacent-career-comparison-table.3",
@@ -11544,7 +11254,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "助產士以孕產連續性照護與低危產程管理為主，手術與高危情形轉診；醫師助理在監督或協作下參與診療與處方；註冊護士負責護理評估與執行醫囑；家庭醫學與普通內科醫師提供全科診療但通常不承擔產科手術；麻醉醫師負責麻醉與圍術期管理；兒科醫師以兒童與青少年為物件。婦產科醫師的核心區別是「獨立承擔妊娠與婦科疾病的診療與手術決定」。"
+              "助產士以孕產連續性照護與低危產程管理為主，手術與高危情形轉介；醫師助理在監督或協作下參與診療與處方；護理師負責護理評估與執行醫囑；家庭醫學與普通內科醫師提供全科診療但通常不承擔產科手術；麻醉醫師負責麻醉與圍術期管理；兒科醫師以兒童與青少年為物件。婦產科醫師的核心區別是「獨立承擔妊娠與婦科疾病的診療與手術決定」。"
             ]
           },
           "id": "obstetricians-and-gynecologists.direction-comparison.adjacent-career-comparison-table.4",
@@ -11594,7 +11304,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "先用公開教材與模擬情境練習病歷記錄、檢查判讀與診療提綱；把工具當作學習與複核助手，不要用工具替代診斷、處方或手術決定。"
+              "先用公開教材與模擬情境練習病歷紀錄、檢查判讀與診療提綱；把工具當作學習與複查助手，不要用工具替代診斷、處方或手術決定。"
             ]
           },
           "id": "obstetricians-and-gynecologists.ai-impact.ai-impact-table.2",
@@ -11608,7 +11318,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "在崗婦產科醫師"
+              "在職婦產科醫師"
             ]
           },
           "id": "obstetricians-and-gynecologists.ai-impact.ai-impact-table.3",
@@ -11622,7 +11332,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "把工具用於病歷摘要與檢查結果整理草稿；保留原始檢查資料與判斷依據，任何進入正式病歷的內容都要人工複核並簽字。"
+              "把工具用於病歷摘要與檢查結果整理草稿；保留原始檢查資料與判斷依據，任何進入正式病歷的內容都要人工複查並簽字。"
             ]
           },
           "id": "obstetricians-and-gynecologists.ai-impact.ai-impact-table.4",
@@ -11636,7 +11346,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "科室與醫療質量負責人"
+              "科室與醫療品質負責人"
             ]
           },
           "id": "obstetricians-and-gynecologists.ai-impact.ai-impact-table.5",
@@ -11650,7 +11360,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "明確哪些工具輸出可以進入病歷與質控記錄、哪些必須人工複核；按醫療機構制度與不良事件報告要求留檔。"
+              "明確哪些工具輸出可以進入病歷與品管紀錄、哪些必須人工複查；按醫療機構制度與不良事件報告要求留檔。"
             ]
           },
           "id": "obstetricians-and-gynecologists.ai-impact.ai-impact-table.6",
@@ -11678,7 +11388,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "中國大陸的轉入人員須先取得執業醫師資格並完成註冊，開展助產技術等還需專項許可；美國須完成醫學院教育與住院醫師培訓並取得州級行醫許可；其他專業背景不能直接替代這些要求。"
+              "依執業範圍與團隊分工，配合門診、病房及手術照護。"
             ]
           },
           "id": "obstetricians-and-gynecologists.ai-impact.ai-impact-table.8",
@@ -11700,12 +11410,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "名稱與範圍｜本職業對應 O*NET-SOC 29-1218.00（Obstetricians and Gynecologists）。中國大陸的對應職業為婦產科醫師，須取得執業醫師資格並完成執業註冊，開展助產技術、終止妊娠等母嬰保健技術服務還需取得相應許可。"
+              "住院及主治職位的薪資結構不同。"
             ]
           },
           "id": "obstetricians-and-gynecologists.china-salary.career-snapshot-primary-locale.1",
           "source_refs": [
-            "mohrss-wage"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -11714,12 +11424,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "口徑對照｜本次已查來源未取得全國婦產科醫師精確工資：人社部企業薪酬調查按職業中類公佈「衛生專業技術人員」工資價位，國家統計局按行業門類公佈「衛生和社會工作」平均工資；本頁以這兩個代理口徑作參照並分別標明其邊界。"
+              "住院及主治職位的薪資結構不同。"
             ]
           },
           "id": "obstetricians-and-gynecologists.china-salary.career-snapshot-primary-locale.2",
           "source_refs": [
-            "mohrss-wage"
+            "tw-mol-pay-survey"
           ],
           "type": "prose"
         },
@@ -11728,12 +11438,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "可核對參照｜人社部 2024 年企業薪酬調查顯示衛生專業技術人員工資價位中位 6.36 萬元/年，10%—90% 分位為 3.50—14.51 萬元/年；國家統計局 2025 年城鎮非私營單位衛生和社會工作行業年平均工資 146,266 元、私營單位 75,631 元。"
+              "比較職缺時先確認是否屬於醫師及婦產科職務，以及受僱、約聘或承攬等不同方式。"
             ]
           },
           "id": "obstetricians-and-gynecologists.china-salary.career-snapshot-primary-locale.3",
           "source_refs": [
-            "mohrss-wage"
+            "tw-mol-pay-survey"
           ],
           "type": "prose"
         },
@@ -11742,12 +11452,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "證據不足：本次已查來源未取得與「婦產科醫師（O*NET 29-1218.00 Obstetricians and Gynecologists）」對應的職業工資分佈；本頁只展示職業中類與行業門類代理值並標明邊界，不據此推算本職業中位數、分位數或個人收入。"
+              "衛福部婦產科專科醫師訓練基準可用來核對專科課程，實際聘任與待遇另查院所公告。"
             ]
           },
           "id": "obstetricians-and-gynecologists.china-salary.career-snapshot-primary-locale.4",
           "source_refs": [
-            "mohrss-wage"
+            "tw-local-reference"
           ],
           "type": "prose"
         }
@@ -11792,7 +11502,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "第 25—75 百分位為 179,810—369,390 美元，第 10—90 百分位為 94,680—437,300 美元，均來自 2025 BLS OEWS 全國調查，不能與單個機構或單個班次的薪酬條件直接比較。"
+              "第 25—75 百分位為 179,810—369,390 美元，第 10—90 百分位為 94,680—437,300 美元，均來自 2025 BLS OEWS 全國調查，不能與單個機構或單個班次的薪資條件直接比較。"
             ]
           },
           "id": "obstetricians-and-gynecologists.us-salary.career-snapshot-secondary-locale.3",
@@ -11820,7 +11530,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "OEWS 為機構工資薪金僱員調查，不含自僱收入，也不反映值班、加班與福利差異；婦產科醫師的實際收入需按執業形式、地區、機構型別、值班與產科工作量核對。"
+              "OEWS 為機構薪資薪金僱員調查，不含自僱收入，也不反映值班、加班與福利差異；婦產科醫師的實際收入需按執業形式、地區、機構類型、值班與產科工作量核對。"
             ]
           },
           "id": "obstetricians-and-gynecologists.us-salary.career-snapshot-secondary-locale.5",
@@ -11834,7 +11544,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "美國數字不能換算為中國大陸個人收入，分位區間也不能讀成職級序列；中國大陸只有職業中類與行業門類代理值。"
+              "婦產科醫師的美國行業薪資依表列統計，臺灣任用條件另查本地僱主。"
             ]
           },
           "id": "obstetricians-and-gynecologists.us-salary.career-snapshot-secondary-locale.6",
@@ -11856,8 +11566,8 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "entries": [
-              "適合訊號｜你願意在妊娠與婦科場景中承擔診斷、用藥與手術決定，並接受長期醫學訓練與執業許可要求。",
-              "把訊號與真實工作樣本、帶教反饋和崗位要求對照。"
+              "適合的工作習慣｜你願意在妊娠與婦科場景中承擔診斷、用藥與手術決定，並接受長期醫學訓練與執業許可要求。",
+              "把訊號與真實工作樣本、指導新人反饋和職務要求對照。"
             ]
           },
           "id": "obstetricians-and-gynecologists.fit.riasec-fit-block.1",
@@ -11871,8 +11581,8 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "entries": [
-              "適合訊號｜你能在時間壓力與高頻決策下保持記錄與溝通標準，並在危急徵象出現時立即升級。",
-              "把訊號與真實工作樣本、帶教反饋和崗位要求對照。"
+              "適合的工作習慣｜你能在時間壓力與高頻決策下保持紀錄與溝通標準，並在危急徵象出現時立即通報上級。",
+              "把訊號與真實工作樣本、指導新人反饋和職務要求對照。"
             ]
           },
           "id": "obstetricians-and-gynecologists.fit.riasec-fit-block.2",
@@ -11886,8 +11596,8 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "entries": [
-              "適合訊號｜你重視精確性，願意核對劑量、檢查結果與手術部位等關鍵資訊。",
-              "把訊號與真實工作樣本、帶教反饋和崗位要求對照。"
+              "適合的工作習慣｜你重視精確性，願意核對劑量、檢查結果與手術部位等關鍵資訊。",
+              "婦產科醫師提供孕產與婦科照護，工作可能包含門診、住院、手術及跨團隊會診，面試時也可說明「整理病歷與檢查資料」所需的資料。"
             ]
           },
           "id": "obstetricians-and-gynecologists.fit.riasec-fit-block.3",
@@ -11902,7 +11612,7 @@
           "data": {
             "entries": [
               "慎選訊號｜你難以接受每天接觸疾病與感染、長時間站立與夜間值班。",
-              "把訊號與真實工作樣本、帶教反饋和崗位要求對照。"
+              "安排「整理病歷與檢查資料」時，工作組合取決於任職院所及專業領域。"
             ]
           },
           "id": "obstetricians-and-gynecologists.fit.riasec-fit-block.4",
@@ -11916,8 +11626,8 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "entries": [
-              "慎選訊號｜你傾向在高負荷下省略核對或記錄，或難以面對錯誤後果極其嚴重的工作情境。",
-              "把訊號與真實工作樣本、帶教反饋和崗位要求對照。"
+              "慎選訊號｜你傾向在高負荷下省略核對或紀錄，或難以面對錯誤後果極其嚴重的工作情境。",
+              "安排「整理病歷與檢查資料」時，工作組合取決於任職院所及專業領域。"
             ]
           },
           "id": "obstetricians-and-gynecologists.fit.riasec-fit-block.5",
@@ -11932,7 +11642,7 @@
           "data": {
             "entries": [
               "慎選訊號｜你無法在孕產婦與家屬的衝突或悲傷情境中保持穩定溝通。",
-              "把訊號與真實工作樣本、帶教反饋和崗位要求對照。"
+              "工作組合取決於任職院所及專業領域，面試時也可說明「整理病歷與檢查資料」所需的資料。"
             ]
           },
           "id": "obstetricians-and-gynecologists.fit.riasec-fit-block.6",
@@ -11946,7 +11656,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "適配本職業的關鍵訊號是：能在高精確性與高後果情境下保持診療與記錄標準、能在時間壓力下作出可複核決定、能與患者和團隊持續溝通並願意長期更新醫學知識；興趣與工作風格標籤不能決定適配。"
+              "適合本職業的關鍵訊號是：能在高精確性與高後果情境下保持診療與紀錄標準、能在時間壓力下作出可複查決定、能與患者和團隊持續溝通並願意長期更新醫學知識；興趣與工作風格標籤不能決定適合。"
             ]
           },
           "id": "obstetricians-and-gynecologists.fit.riasec-fit-block.7",
@@ -11960,7 +11670,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "興趣程式碼與工作風格來自 O*NET 29-1218.00 概要，屬於探索性證據；本頁的適配訊號與試做設計為編輯歸納，不構成選拔標準、能力測評或錄用承諾。"
+              "興趣代碼與工作風格來自 O*NET 29-1218.00 概要，屬於探索性證據；本頁的適合的工作習慣與試做設計為編輯歸納，不構成選拔標準、能力測評或錄取承諾。"
             ]
           },
           "id": "obstetricians-and-gynecologists.fit.riasec-fit-block.8",
@@ -11982,7 +11692,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "邊界宣告｜本清單不能替代醫療機構的診療規範、處方與手術授權制度、感染控制制度與不良事件報告制度。主要風險集中在：危急徵象識別與轉診延誤、用藥與手術核對失誤、感染與體液暴露、孕產婦與新生兒不良結局，以及記錄與知情溝通缺失；控制要求應按機構授權與所在地規則裁剪。"
+              "邊界宣告｜本清單不能替代醫療機構的診療規範、處方與手術授權制度、感染控制制度與不良事件報告制度。主要風險集中在：危急徵象識別與轉介延誤、用藥與手術核對失誤、感染與體液暴露、孕產婦與新生兒不良結局，以及紀錄與知情溝通缺失；控制要求應按機構授權與所在地規則裁剪。"
             ]
           },
           "id": "obstetricians-and-gynecologists.risk.career-risk-cards.1",
@@ -11996,7 +11706,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "直接回答｜本職業的主要風險是危急徵象未能及時識別與升級、診斷與鑑別遺漏、用藥與手術核對失誤、感染暴露防護不到位，以及記錄與知情溝通缺失；控制依賴結構化評估、危急值與不良事件報告制度、雙人核對與暴露後處置。"
+              "直接回答｜本職業的主要風險是危急徵象未能及時識別與通報上級、診斷與鑑別遺漏、用藥與手術核對失誤、感染暴露防護不到位，以及紀錄與知情溝通缺失；控制依賴結構化評估、危急值與不良事件報告制度、雙人核對與暴露後處置。"
             ]
           },
           "id": "obstetricians-and-gynecologists.risk.career-risk-cards.2",
@@ -12010,7 +11720,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "證據範圍｜風險項來自 O*NET 29-1218.00 的工作情境（62% 認為錯誤後果極其嚴重、84% 認為精確性極其重要、71% 每天暴露於疾病或感染、75% 與他人非常近距離工作、67% 每週工作超過 40 小時）與官方任務，以及中國大陸執業醫師與母嬰保健技術服務許可制度。"
+              "適用於所列來源及樣本範圍。"
             ]
           },
           "id": "obstetricians-and-gynecologists.risk.career-risk-cards.3",
@@ -12024,7 +11734,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "受影響角色｜承擔產科與婦科診療、用藥和手術的醫師，以及協作的助產、麻醉、護理與新生兒團隊。編輯建議重點檢查夜班、高負荷與交接時段的核對和記錄；這裡未取得按時段比較遺漏機率的資料。"
+              "受影響角色｜承擔產科與婦科診療、用藥和手術的醫師，以及協作的助產、麻醉、護理與新生兒團隊。編輯建議重點檢查夜班、高負荷與交接時段的核對和紀錄；這裡未取得按時段比較遺漏機率的資料。"
             ]
           },
           "id": "obstetricians-and-gynecologists.risk.career-risk-cards.4",
@@ -12038,7 +11748,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "可能後果｜危急徵象延誤會影響孕產婦與胎兒安全；用藥或手術核對失誤會造成直接傷害；感染暴露防護不到位會影響職業健康；記錄與知情溝通缺失會影響責任追溯與患者信任。"
+              "可能後果｜危急徵象延誤會影響孕產婦與胎兒安全；用藥或手術核對失誤會造成直接傷害；感染暴露防護不到位會影響職業健康；紀錄與知情溝通缺失會影響責任追溯與患者信任。"
             ]
           },
           "id": "obstetricians-and-gynecologists.risk.career-risk-cards.5",
@@ -12060,13 +11770,14 @@
           "copy_key": "career.item.recruitment-sample",
           "data": {
             "paragraphs": [
-              "招聘樣本（編輯整理）｜本頁不復制任何單一僱主的招聘公告；以下為按 O*NET 任務、行業要求與中美製度整理的崗位樣本要點，用於理解崗位實際要求，不代表在招職位。美國崗位通常要求完成醫學院教育與婦產科住院醫師培訓並取得州級行醫許可；中國大陸崗位通常要求取得執業醫師資格並完成註冊，開展助產技術等還需母嬰保健技術服務許可。"
+              "婦產科醫師可把「整理病歷與檢查資料」的原始資料與交付版本一起整理，方便接手者追查。"
             ]
           },
           "id": "obstetricians-and-gynecologists.path.recruitment-sample.1",
           "source_refs": [
-            "source-pack-onet-localtraining"
+            "tw-local-reference"
           ],
+          "title": "職缺與任用資料",
           "type": "notice"
         },
         {
@@ -12074,13 +11785,14 @@
           "copy_key": "career.item.recruitment-sample",
           "data": {
             "paragraphs": [
-              "招聘訊號：範圍判斷 / 能說明婦產科醫師與助產士、註冊護士、家庭醫學醫師的責任與授權邊界；工作樣本 / 能交付與病史檢查、診斷鑑別、用藥與隨訪相關的可複核記錄；風險意識 / 能識別危急徵象、感染暴露與核對失敗條件並按流程升級；溝通 / 能與患者、家屬與團隊準確交接。"
+              "婦產科醫師面試可用「整理病歷與檢查資料」的工作例說明怎麼確認內容、記下差異並交接。"
             ]
           },
           "id": "obstetricians-and-gynecologists.path.recruitment-sample.2",
           "source_refs": [
-            "source-pack-onet-localtraining"
+            "tw-local-reference"
           ],
+          "title": "職缺與任用資料",
           "type": "notice"
         },
         {
@@ -12088,13 +11800,14 @@
           "copy_key": "career.item.recruitment-sample",
           "data": {
             "paragraphs": [
-              "建議樣本：用虛構情境完成婦產科醫師的輸入清單（病史與檢查資料、患者意願）、執行記錄（診斷與治療、用藥與操作）、質量檢查（危急值、感染控制與手術安全核對點）和異常升級單。不得使用真實患者資訊。"
+              "婦產科醫師面試可用「整理病歷與檢查資料」的工作例說明怎麼確認內容、記下差異並交接。"
             ]
           },
           "id": "obstetricians-and-gynecologists.path.recruitment-sample.3",
           "source_refs": [
-            "source-pack-onet-localtraining"
+            "tw-local-reference"
           ],
+          "title": "職缺與任用資料",
           "type": "notice"
         },
         {
@@ -12102,13 +11815,14 @@
           "copy_key": "career.item.recruitment-sample",
           "data": {
             "paragraphs": [
-              "教育與訓練路徑｜美國先完成醫學教育與婦產科住院醫師訓練，按州級要求取得行醫許可；專科認證與機構臨床授權另行核對，不能當作統一法定許可。中國大陸須核對醫學教育、醫師資格考試與註冊；母嬰保健專項服務另核機構許可和人員技術考核。"
+              "職務若包含「整理病歷與檢查資料」，婦產科醫師可用成果及交班記錄說明實際負責的範圍。"
             ]
           },
           "id": "obstetricians-and-gynecologists.path.recruitment-sample.4",
           "source_refs": [
-            "source-pack-onet-localtraining"
+            "tw-local-reference"
           ],
+          "title": "職缺與任用資料",
           "type": "notice"
         },
         {
@@ -12116,13 +11830,14 @@
           "copy_key": "career.item.recruitment-sample",
           "data": {
             "paragraphs": [
-              "作品與試做｜只用虛構病例：一頁病史與檢查提綱、一頁診斷與鑑別清單、一頁用藥與隨訪計劃，並清楚標註來源、假設、隱私與授權邊界。"
+              "職務若包含「整理病歷與檢查資料」，婦產科醫師可用成果及交班記錄說明實際負責的範圍。"
             ]
           },
           "id": "obstetricians-and-gynecologists.path.recruitment-sample.5",
           "source_refs": [
-            "source-pack-onet-localtraining"
+            "tw-local-reference"
           ],
+          "title": "職缺與任用資料",
           "type": "notice"
         },
         {
@@ -12130,13 +11845,14 @@
           "copy_key": "career.item.recruitment-sample",
           "data": {
             "paragraphs": [
-              "能力進階｜從受監督的住院醫師階段開始，逐步承擔獨立門診與產科值班，再到複雜病例與手術主刀，最後進入帶教、質量改進與專科方向建設。"
+              "安排「整理病歷與檢查資料」時，婦產科醫師提供孕產與婦科照護，工作可能包含門診、住院、手術及跨團隊會診。"
             ]
           },
           "id": "obstetricians-and-gynecologists.path.recruitment-sample.6",
           "source_refs": [
-            "source-pack-onet-localtraining"
+            "tw-local-reference"
           ],
+          "title": "職缺與任用資料",
           "type": "notice"
         },
         {
@@ -12144,13 +11860,14 @@
           "copy_key": "career.item.recruitment-sample",
           "data": {
             "paragraphs": [
-              "記錄與複核｜診療記錄須支援他人複核：保留原始檢查資料、判斷依據、患者知情溝通與責任簽名，並按機構制度儲存。"
+              "安排「整理病歷與檢查資料」時，婦產科醫師提供孕產與婦科照護，工作可能包含門診、住院、手術及跨團隊會診。"
             ]
           },
           "id": "obstetricians-and-gynecologists.path.recruitment-sample.7",
           "source_refs": [
-            "source-pack-onet-localtraining"
+            "tw-local-reference"
           ],
+          "title": "職缺與任用資料",
           "type": "notice"
         },
         {
@@ -12158,13 +11875,14 @@
           "copy_key": "career.item.recruitment-sample",
           "data": {
             "paragraphs": [
-              "執業邊界｜執業許可、處方權、手術與助產授權、機構崗位授權必須分別核對；任一資格都不自動賦予超出許可範圍的診療許可權。"
+              "婦產科醫師提供孕產與婦科照護，工作可能包含門診、住院、手術及跨團隊會診，面試時也可說明「整理病歷與檢查資料」所需的資料。"
             ]
           },
           "id": "obstetricians-and-gynecologists.path.recruitment-sample.8",
           "source_refs": [
-            "source-pack-onet-localtraining"
+            "tw-local-reference"
           ],
+          "title": "職缺與任用資料",
           "type": "notice"
         },
         {
@@ -12172,14 +11890,15 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "能力進階應從受監督的住院醫師訓練開始，在完成專科培訓並取得執業許可後承擔獨立門診與產科值班，隨後處理複雜病例與手術，最後進入帶教、質量改進與專科方向建設；每一步的前提是培訓考核、執業許可與機構授權。"
+              "能力進階應從受監督的住院醫師訓練開始，在完成專科訓練並取得執業許可後承擔獨立門診與產科值班，隨後處理複雜病例與手術，最後進入指導新人、品質改進與專科方向建設；每一步的前提是訓練考核、執業許可與機構授權。"
             ]
           },
           "id": "obstetricians-and-gynecologists.path.career-path-block.9",
           "source_refs": [
             "source-pack-onet-localtraining"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12195,37 +11914,37 @@
             "rows": [
               [
                 "受監督住院醫師階段",
-                "在帶教下完成病史採集、檢查判讀與產程管理",
+                "在指導新人下完成病史採集、檢查判讀與產程管理",
                 "不獨立主刀或獨立決定高難手術",
-                "培訓記錄與帶教評價",
-                "完成住院醫師培訓與考核"
+                "訓練紀錄與指導新人評價",
+                "完成住院醫師訓練與考核"
               ],
               [
                 "獨立門診與產程階段",
-                "獨立完成常見婦科與產科診療與隨訪",
-                "超出範圍須會診或轉診",
-                "診療記錄與隨訪記錄",
+                "獨立完成常見婦科與產科診療與追蹤",
+                "超出範圍須會診或轉介",
+                "診療紀錄與追蹤紀錄",
                 "參與複雜病例管理"
               ],
               [
                 "複雜病例與手術階段",
                 "處理合併症、高危妊娠並參與或主刀手術",
-                "按機構授權與專科培訓範圍實施",
-                "手術記錄與併發症報告",
-                "參與質量與安全改進"
+                "按機構授權與專科訓練範圍實施",
+                "手術紀錄與併發症報告",
+                "參與品質與安全改進"
               ],
               [
-                "帶教與專科階段",
-                "帶教住院醫師並參與指南與流程建設",
-                "不替代機構的質量與授權決定",
-                "帶教記錄與質控記錄",
+                "指導新人與專科階段",
+                "指導新人住院醫師並參與指南與流程建設",
+                "不替代機構的品質與授權決定",
+                "指導新人紀錄與品管紀錄",
                 "參與專科流程與指南建設"
               ],
               [
                 "專科方向階段",
                 "在母胎醫學、婦科腫瘤或生殖內分泌方向深化",
                 "按專科認證與機構授權執行",
-                "專科培訓與認證記錄",
+                "專科訓練與認證紀錄",
                 "參與專科中心建設"
               ]
             ]
@@ -12251,25 +11970,25 @@
                 "出現重度子癇前期或胎盤早剝徵象",
                 "立即啟動緊急評估與處置並通知產科團隊",
                 "由主治及以上醫師確認處置方案",
-                "處置記錄與上報記錄"
+                "處置紀錄與上報紀錄"
               ],
               [
                 "用藥劑量或過敏資訊不一致",
                 "暫停用藥並重新核對",
-                "由處方醫師與藥師複核",
-                "核對記錄與暫停說明"
+                "由處方醫師與藥師複查",
+                "核對紀錄與暫停說明"
               ],
               [
                 "手術部位或患者身份核對不一致",
                 "立即暫停操作並重新核對",
-                "由手術團隊與機構質控確認",
-                "暫停記錄與事件報告"
+                "由手術團隊與機構品管確認",
+                "暫停紀錄與事件報告"
               ],
               [
                 "出現感染暴露或銳器傷",
                 "按暴露後處置流程處理並報告",
                 "由職業健康與感控部門確認",
-                "暴露報告與處置記錄"
+                "暴露報告與處置紀錄"
               ]
             ]
           },
@@ -12294,7 +12013,7 @@
             ],
             "rows": [
               [
-                "醫學專業教育（中國大陸）",
+                "醫學生可先核醫師考試與執業規定，再查看衛福部婦產科專科課程、適用年度及各訓練機構的招募安排。",
                 "執業醫師資格考試的學歷基礎",
                 "由醫學院校與教育主管部門按制度組織",
                 "按學歷、學制與臨床實習要求核對",
@@ -12303,7 +12022,7 @@
                 "核對學歷與實習要求"
               ],
               [
-                "執業醫師資格與註冊（中國大陸）",
+                "臺灣必須具醫師資格並依法執業。",
                 "獨立從事診療活動的前提",
                 "由衛生健康主管部門組織考試並註冊",
                 "按考試合格與註冊條件核對",
@@ -12312,28 +12031,28 @@
                 "核對執業範圍與註冊狀態"
               ],
               [
-                "母嬰保健技術服務許可（中國大陸）",
+                "婦產科醫師可把「整理病歷與檢查資料」的原始資料與交付版本一起整理，方便接手者追查。",
                 "開展助產技術、終止妊娠等專項服務的前提",
                 "由衛生健康主管部門許可",
-                "按機構與人員資質條件核對",
+                "按機構與人員資格條件核對",
                 "許可範圍不得外推",
                 "衛生健康主管部門與機構",
                 "核對許可範圍與有效期"
               ],
               [
-                "醫學院教育與住院醫師培訓（美國）",
+                "醫學院教育與住院醫師訓練（美國）",
                 "行醫許可與專科認證的前置條件",
-                "由醫學院、ACGME 培訓專案與州醫學委員會組織",
-                "按培訓完成與考試要求核對",
-                "培訓完成不等於自動獲得州級許可",
-                "州醫學委員會與培訓專案",
+                "由醫學院、ACGME 訓練專案與州醫學委員會組織",
+                "按訓練完成與考試要求核對",
+                "訓練完成不等於自動獲得州級許可",
+                "州醫學委員會與訓練專案",
                 "核對執照與專科認證狀態"
               ],
               [
-                "機構崗位授權與值班安排",
+                "機構職務授權與值班安排",
                 "決定可執行的操作範圍與值班層級",
-                "由醫療機構按資質與崗位需要授權",
-                "按崗位說明、考核與排班記錄核對",
+                "由醫療機構按資格與職務需要授權",
+                "按職務說明、考核與排班紀錄核對",
                 "授權範圍不得外推",
                 "醫療機構與科室負責人",
                 "核對授權檔案與值班安排"
@@ -12345,7 +12064,7 @@
                 "按執業範圍與機構制度核對",
                 "不得由工具或非授權人員代為決定",
                 "執業醫師與醫療機構",
-                "核對簽字與複核流程"
+                "核對簽字與複查流程"
               ]
             ]
           },
@@ -12360,7 +12079,7 @@
           "copy_key": "career.item.entry-work-sample-data",
           "data": {
             "paragraphs": [
-              "只看虛構記錄。預約單寫產後複診，轉診附件卻沿用產前模板。標出要向轉診方確認的預約型別及記錄。"
+              "只看情境紀錄。預約單寫產後複診，轉介附件卻沿用產前模板。標出要向轉介方確認的預約類型及紀錄。"
             ]
           },
           "id": "obstetricians-and-gynecologists.path.work-sample-draft-20261110.1",
@@ -12369,6 +12088,44 @@
           ],
           "title": "核專科複診資料是否齊全",
           "type": "notice"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "教學用紀錄甲報告未回，乙已有回覆但尚未歸檔，丙待確認會診安排。寫三行追蹤清單。變式：乙歸檔了，但原始時間不一致。"
+            ]
+          },
+          "id": "obstetricians-and-gynecologists.path.entry-work-sample-data.1",
+          "title": "紙筆試做",
+          "type": "notice"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "甲保留待回報，乙列原件與歸檔狀態，丙標下一個確認人。時間不同時保留兩個來源，請權責人員核對。"
+            ]
+          },
+          "id": "obstetricians-and-gynecologists.path.entry-work-sample-data.2",
+          "title": "示範答案",
+          "type": "notice"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-path-block",
+          "data": {
+            "paragraphs": [
+              "醫學生可先核醫師考試與執業規定，再檢視衛福部婦產科專科課程、適用年度及各訓練機構的招募安排。"
+            ]
+          },
+          "id": "obstetricians-and-gynecologists.path.career-path-block.tw",
+          "source_refs": [
+            "tw-local-reference"
+          ],
+          "type": "prose"
         }
       ]
     },
@@ -12383,7 +12140,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "美國官方統計顯示：O*NET 轉發的資料以精確職業 29-1218.00 給出，2024 年就業 21,500 人，預計 2034 年 21,700 人，增長 1%（低於平均水平），預測期年均職位空缺 600 個；主要行業為 Health Care and Social Assistance。就業規模小、增長平緩，需求與人口結構、婦產科服務可及性相關。"
+              "美國官方統計顯示：O*NET 轉發的資料以精確職業 29-1218.00 給出，2024 年就業 21,500 人，預計 2034 年 21,700 人，增長 1%（低於平均水平），預測期年均職位空缺 600 個；主要產業為 Health Care and Social Assistance。就業規模小、增長平緩，需求與人口結構、婦產科服務可及性相關。"
             ]
           },
           "id": "obstetricians-and-gynecologists.market-signals.market-signal-card.1",
@@ -12411,7 +12168,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "就業為 2024 年資料，預測為 2024—2034 年；工資為 2025 年資料。"
+              "就業為 2024 年資料，預測為 2024—2034 年；薪資為 2025 年資料。"
             ]
           },
           "id": "obstetricians-and-gynecologists.market-signals.market-signal-card.3",
@@ -12425,7 +12182,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "該職業就業規模小且增長平緩（低於平均），但錯誤後果嚴重程度與精確性要求高；實際崗位條件受機構型別、地區、值班與手術安排影響。"
+              "該職業就業規模小且增長平緩（低於平均），但錯誤後果嚴重程度與精確性要求高；實際職務條件受機構類型、地區、值班與手術安排影響。"
             ]
           },
           "id": "obstetricians-and-gynecologists.market-signals.market-signal-card.4",
@@ -12439,7 +12196,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "宏觀預測不是個人錄用保證；行業分佈不說明具體機構的排班或崗位授權；美國資料不能換算為中國大陸個人收入或就業機會。"
+              "此列統計適用「精確職業 29-1218.00（美國）」及表列期間。"
             ]
           },
           "id": "obstetricians-and-gynecologists.market-signals.market-signal-card.5",
@@ -12462,7 +12219,7 @@
           "data": {
             "entries": [
               {
-                "answer": "按 O*NET 29-1218.00，婦產科醫師提供妊娠與分娩照護、診斷與治療女性生殖系統疾病、開具與調整藥物、實施或參與婦產科手術、判讀檢查結果、記錄病史與診療過程，並完成轉診、隨訪與患者教育。",
+                "answer": "按 O*NET 29-1218.00，婦產科醫師提供妊娠與分娩照護、診斷與治療女性生殖系統疾病、開具與調整藥物、實施或參與婦產科手術、判讀檢查結果、紀錄病史與診療過程，並完成轉介、追蹤與患者教育。",
                 "id": "obstetricians-and-gynecologists.faq.1",
                 "question": "婦產科醫師每天做什麼？",
                 "question_key": "career.faq.obstetricians-and-gynecologists.daily-work",
@@ -12471,16 +12228,16 @@
                 ]
               },
               {
-                "answer": "婦產科醫師獨立承擔診斷、用藥與手術決定；助產士以孕產連續性照護與低危產程管理為主，手術與高危情形轉診；註冊護士負責護理評估與執行醫囑。中國大陸的助產技術服務還需專項許可。",
+                "answer": "臺灣必須具醫師資格並依法執業。婦產科專科另有課程、訓練計畫與甄審要求；和助產、護理各有業務分工。",
                 "id": "obstetricians-and-gynecologists.faq.2",
-                "question": "和助產士、註冊護士有什麼區別？",
+                "question": "和助產士、護理師有什麼區別？",
                 "question_key": "career.faq.obstetricians-and-gynecologists.role-comparison",
                 "source_refs": [
                   "source-pack-onet-summary"
                 ]
               },
               {
-                "answer": "可觀察的適配訊號包括：能在妊娠與婦科場景中承擔診斷與手術決定、在高精確性與高後果情境下保持核對與記錄習慣、願意長期更新醫學知識並持續溝通。ISR 興趣程式碼只描述活動偏好，不能替代培訓記錄與真實病例表現。",
+                "answer": "可觀察的適合的工作習慣包括：能在妊娠與婦科場景中承擔診斷與手術決定、在高精確性與高後果情境下保持核對與紀錄習慣、願意長期更新醫學知識並持續溝通。ISR 興趣代碼只描述活動偏好，不能替代訓練紀錄與真實病例表現。",
                 "id": "obstetricians-and-gynecologists.faq.3",
                 "question": "哪些訊號說明我可能適合這個職業？",
                 "question_key": "career.faq.obstetricians-and-gynecologists.fit",
@@ -12489,7 +12246,7 @@
                 ]
               },
               {
-                "answer": "現有證據不支援替代結論：O*NET 未提供本職業的生成式 AI 採用率，其 Hot Technologies 僅列出僱主提及軟體（Epic Systems 7%，其餘低於 1%）。診斷、處方與手術決定仍須由取得許可的醫師承擔，工具輸出必須人工複核。",
+                "answer": "現有證據不支援替代結論：O*NET 未提供本職業的生成式 AI 採用率，其 Hot Technologies 僅列出僱主提及軟體（Epic Systems 7%，其餘低於 1%）。診斷、處方與手術決定仍須由取得許可的醫師承擔，工具輸出必須人工複查。",
                 "id": "obstetricians-and-gynecologists.faq.4",
                 "question": "AI 會取代婦產科醫師嗎？",
                 "question_key": "career.faq.obstetricians-and-gynecologists.ai-impact",
@@ -12498,17 +12255,17 @@
                 ]
               },
               {
-                "answer": "中國大陸沒有單列婦產科醫師工資；本頁展示人社部 2024 年企業薪酬調查「衛生專業技術人員」職業中類工資價位（中位 6.36 萬元/年，10%—90% 分位 3.50—14.51 萬元/年）與國家統計局 2025 年衛生和社會工作行業門類均值（非私營 146,266 元/年、私營 75,631 元/年）。代理值不等於個人收入。",
+                "answer": "住院及主治職位的薪資結構不同。比較院所時把值班、手術與門診工作量、績效及合約條件拆開。",
                 "id": "obstetricians-and-gynecologists.faq.5",
-                "question": "中國大陸的薪資怎麼理解？",
+                "question": "臺灣薪資要看哪些條件？",
                 "question_key": "career.faq.obstetricians-and-gynecologists.china-pay",
                 "source_refs": [
-                  "mohrss-wage",
-                  "nbs-wages"
+                  "tw-local-reference",
+                  "tw-mol-pay-survey"
                 ]
               },
               {
-                "answer": "O*NET 展示的 2025 BLS OEWS 以精確職業 29-1218.00 給出中位年薪 292,910 美元、中位時薪 140.82 美元，年薪分位 94,680—437,300 美元；該調查不含自僱收入，也不反映值班與福利差異，不是個人到手收入，也不能換算為中國大陸個人收入。",
+                "answer": "美國薪資的期間和分類見美國薪資節。臺灣聘任樣本有不同工作內容、保障與給付條件。",
                 "id": "obstetricians-and-gynecologists.faq.6",
                 "question": "美國的薪資怎麼理解？",
                 "question_key": "career.faq.obstetricians-and-gynecologists.us-pay",
@@ -12517,23 +12274,22 @@
                 ]
               },
               {
-                "answer": "O*NET 將本職業列為 Job Zone 5（SVP 8.0 及以上），多數崗位需要醫學院教育與長期臨床訓練。美國通常為四年本科、醫學院教育加婦產科住院醫師培訓並通過專科認證；中國大陸須完成醫學專業教育、通過執業醫師資格考試並完成註冊，開展助產技術等還需母嬰保健技術服務許可。",
+                "answer": "臺灣必須具醫師資格並依法執業。",
                 "id": "obstetricians-and-gynecologists.faq.7",
                 "question": "需要什麼學歷和訓練？",
                 "question_key": "career.faq.obstetricians-and-gynecologists.education-path",
                 "source_refs": [
                   "source-pack-onet-summary",
-                  "cn-physician-qualification"
+                  "tw-local-reference"
                 ]
               },
               {
-                "answer": "主要風險包括危急徵象識別與轉診延誤、用藥與手術核對失誤、感染與體液暴露、孕產婦與新生兒不良結局以及記錄與知情溝通缺失。資格邊界方面：美國須取得州級行醫許可，中國大陸須取得執業醫師資格並完成註冊，助產技術等專項服務另需許可，不作超出範圍的診療。",
+                "answer": "醫學生可先核醫師考試與執業規定，再查看衛福部婦產科專科課程、適用年度及各訓練機構的招募安排。",
                 "id": "obstetricians-and-gynecologists.faq.8",
                 "question": "主要風險和資格邊界是什麼？",
                 "question_key": "career.faq.obstetricians-and-gynecologists.risk-boundary",
                 "source_refs": [
-                  "source-pack-onet-details",
-                  "cn-physician-qualification"
+                  "tw-local-reference"
                 ]
               }
             ]
@@ -12549,7 +12305,7 @@
           "copy_key": "career.item.boundary-notice",
           "data": {
             "paragraphs": [
-              "本页证据只支持在标注市场、职业口径与期间内的范围性判断，不构成个人收入、录用或执业许可；诊疗、用药与手术须由取得相应执业许可与机构授权的人员执行。"
+              "本頁證據只支援在標註市場、職業口徑與期間內的範圍性判斷，不構成個人收入、錄取或執業許可；診療、用藥與手術須由取得相應執業許可與機構授權的人員執行。"
             ]
           },
           "id": "obstetricians-and-gynecologists.sources.boundary-notice.2",
@@ -12572,40 +12328,40 @@
           "data": {
             "entries": [
               {
-                "entity": "妇产科医师",
+                "entity": "婦產科醫師",
                 "id": "navigation-1",
                 "relation": "career.section",
                 "url": "/zh/tests/holland-career-interest-test-riasec"
               },
               {
-                "entity": "妇产科医师",
+                "entity": "婦產科醫師",
                 "id": "navigation-2",
                 "relation": "career.section",
-                "url": "/en/tests/mbti-personality-test-16-personality-types"
+                "url": "/zh-TW/tests/mbti-personality-test-16-personality-types"
               },
               {
-                "entity": "妇产科医师",
+                "entity": "婦產科醫師",
                 "id": "navigation-3",
                 "relation": "career.section",
-                "url": "/en/tests/big-five-personality-test-ocean-model"
+                "url": "/zh-TW/tests/big-five-personality-test-ocean-model"
               },
               {
-                "entity": "妇产科医师",
+                "entity": "婦產科醫師",
                 "id": "navigation-4",
                 "relation": "career.section",
-                "url": "/zh/tests/mbti-personality-test-16-personality-types"
+                "url": "/zh-TW/tests/mbti-personality-test-16-personality-types"
               },
               {
-                "entity": "妇产科医师",
+                "entity": "婦產科醫師",
                 "id": "navigation-5",
                 "relation": "career.section",
-                "url": "/zh/tests/big-five-personality-test-ocean-model"
+                "url": "/zh-TW/tests/big-five-personality-test-ocean-model"
               },
               {
-                "entity": "妇产科医师",
+                "entity": "婦產科醫師",
                 "id": "navigation-6",
                 "relation": "career.section",
-                "url": "/zh/career/jobs/obstetricians-and-gynecologists"
+                "url": "/zh-TW/career/jobs/obstetricians-and-gynecologists"
               }
             ]
           },
@@ -12627,25 +12383,7 @@
             "entries": [
               {
                 "accessed_at": "2026-08-31",
-                "details": [
-                  "衛生專業技術人員（職業中類 205）工資價位分位值：10% 3.50 萬元/年、25% 4.58 萬元/年、50% 6.36 萬元/年、75% 9.56 萬元/年、90% 14.51 萬元/年（2024 年）。",
-                  "調查以全國為總體、按分層 PPS 抽樣，職業劃分按《中華人民共和國職業分類大典（2022 年版）》。"
-                ],
-                "evidence_type": "official enterprise wage survey route",
-                "id": "mohrss-wage",
-                "limitation": "為企業從業人員工資價位抽樣調查，未單列婦產科醫師；調查物件為企業，公立醫療機構等事業單位崗位不完全覆蓋。",
-                "market": "CN",
-                "name": "企業薪酬調查資訊（2024 年）",
-                "period": "2024 年資料，2025-06-27 釋出；accessed 2026-09-26",
-                "publisher": "中華人民共和國人力資源和社會保障部",
-                "scope": "parent_occupation_proxy",
-                "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/laodongguanxi_/fwyd/202506/t20250627_544623.html"
-              },
-              {
-                "accessed_at": "2026-08-31",
-                "details": [
-                  "Use only for the stated O*NET occupation, US market and page subject. It does not establish a China mapping, China pay, or legal authorization."
-                ],
+                "details": [],
                 "evidence_type": "official custom occupation profile",
                 "id": "source-pack-onet-custom",
                 "limitation": "Use only for the stated O*NET occupation, US market and page subject. It does not establish a China mapping, China pay, or legal authorization.",
@@ -12659,12 +12397,12 @@
               {
                 "accessed_at": "2026-08-31",
                 "details": [
-                  "官方定義與官方任務，覆蓋妊娠與分娩照護、婦科疾病診療、用藥與手術、檢查判讀、記錄與協作。",
+                  "官方定義與官方任務，覆蓋妊娠與分娩照護、婦科疾病診療、用藥與手術、檢查判讀、紀錄與協作。",
                   "工作情境：98% 持續與他人接觸、100% 每天面對面討論、86% 擁有很大決策自由度、84% 認為精確性極其重要、71% 每天暴露於疾病或感染、62% 認為錯誤後果極其嚴重。"
                 ],
                 "evidence_type": "official occupation details",
                 "id": "source-pack-onet-details",
-                "limitation": "美國職業範圍，不建立中國大陸執業許可或工資結論。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "US",
                 "name": "O*NET 29-1218.00 詳細職業檔案（任務與工作情境）",
                 "period": "O*NET 2026 職業檔案；accessed 2026-09-26",
@@ -12690,11 +12428,11 @@
               {
                 "accessed_at": "2026-08-31",
                 "details": [
-                  "主要行業為 Health Care and Social Assistance（2024）。"
+                  "主要產業為 Health Care and Social Assistance（2024）。"
                 ],
                 "evidence_type": "official industry distribution",
                 "id": "source-pack-onet-industry",
-                "limitation": "行業分佈不說明具體機構的科室配置、排班或崗位授權。",
+                "limitation": "產業分佈不說明具體機構的科室配置、排班或職務授權。",
                 "market": "US",
                 "name": "Industries: 29-1218.00 Obstetricians and Gynecologists",
                 "period": "current page; accessed 2026-09-26",
@@ -12704,9 +12442,7 @@
               },
               {
                 "accessed_at": "2026-08-31",
-                "details": [
-                  "Use only for the stated O*NET occupation, US market and page subject. It does not establish a China mapping, China pay, or legal authorization."
-                ],
+                "details": [],
                 "evidence_type": "official certification discovery",
                 "id": "source-pack-onet-localcert",
                 "limitation": "Use only for the stated O*NET occupation, US market and page subject. It does not establish a China mapping, China pay, or legal authorization.",
@@ -12719,9 +12455,7 @@
               },
               {
                 "accessed_at": "2026-08-31",
-                "details": [
-                  "Use only for the stated O*NET occupation, US market and page subject. It does not establish a China mapping, China pay, or legal authorization."
-                ],
+                "details": [],
                 "evidence_type": "official local training discovery",
                 "id": "source-pack-onet-localtraining",
                 "limitation": "Use only for the stated O*NET occupation, US market and page subject. It does not establish a China mapping, China pay, or legal authorization.",
@@ -12739,7 +12473,7 @@
                 ],
                 "evidence_type": "O*NET display of BLS OEWS wage data",
                 "id": "source-pack-onet-localwages",
-                "limitation": "OEWS 為機構工資薪金僱員調查，不含自僱收入，也不反映值班與福利差異，不是個人到手收入。",
+                "limitation": "OEWS 為機構薪資薪金僱員調查，不含自僱收入，也不反映值班與福利差異，不是個人到手收入。",
                 "market": "US",
                 "name": "National Wages 29-1218.00（2025 BLS OEWS）",
                 "period": "2025 BLS OEWS wage data; accessed 2026-09-26",
@@ -12750,7 +12484,7 @@
               {
                 "accessed_at": "2026-08-31",
                 "details": [
-                  "興趣程式碼 ISR（研究型、社會型、現實型）；Job Zone 5（SVP 8.0 及以上）。"
+                  "興趣代碼 ISR（研究型、社會型、現實型）；Job Zone 5（SVP 8.0 及以上）。"
                 ],
                 "evidence_type": "official occupation summary",
                 "id": "source-pack-onet-summary",
@@ -12769,7 +12503,7 @@
                 ],
                 "evidence_type": "official employment projection",
                 "id": "source-pack-onet-trends",
-                "limitation": "宏觀預測，不是個人錄用機率；頁面未給出崗位與地區的結構變化。",
+                "limitation": "宏觀預測，不是個人錄取機率；頁面未給出職務與地區的結構變化。",
                 "market": "US",
                 "name": "O*NET National Employment Trends 29-1218.00",
                 "period": "2024 年就業與 2024—2034 年預測；accessed 2026-09-26",
@@ -12778,67 +12512,64 @@
                 "url": "https://www.onetonline.org/link/localtrends/29-1218.00"
               },
               {
-                "accessed_at": "2026-09-26",
-                "details": [
-                  "衛生和社會工作行業門類：城鎮非私營單位 146,266 元/年、城鎮私營單位 75,631 元/年（2025）。",
-                  "統計範圍為城鎮地域內就業人數 5 人及以上的法人單位，調查物件不含個體工商戶和自由職業者；行業門類均值未單列本職業。"
-                ],
-                "evidence_type": "official industry wage statistics",
-                "id": "nbs-wages",
-                "limitation": "行業門類平均工資，不能當作婦產科醫師職業中位數、起薪或個人收入。",
-                "market": "CN",
-                "name": "2025年城鎮單位就業人員年平均工資情況",
-                "period": "2025 年資料，2026-05-15 釋出；accessed 2026-09-26",
-                "publisher": "國家統計局",
-                "scope": "industry_proxy",
-                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
-              },
-              {
-                "accessed_at": "2026-09-26",
-                "details": [
-                  "醫師須取得執業醫師資格或執業助理醫師資格並完成執業註冊後方可在註冊範圍內執業；註冊範圍不得外推。"
-                ],
-                "evidence_type": "national law and registration rule",
-                "id": "cn-physician-qualification",
-                "limitation": "規定執業資格與註冊制度，不授予超出註冊範圍的診療或手術許可權；具體實施由各地與機構組織。",
-                "market": "CN",
-                "name": "《中華人民共和國醫師法》與醫師執業註冊管理規定",
-                "period": "《醫師法》2022-03-01 施行；accessed 2026-09-26",
-                "publisher": "全國人民代表大會常務委員會、國家衛生健康委員會",
-                "scope": "exact",
-                "url": "https://www.nhc.gov.cn/"
-              },
-              {
-                "accessed_at": "2026-09-26",
-                "details": [
-                  "開展助產技術、終止妊娠等母嬰保健技術服務須取得相應許可，並按許可範圍提供服務。"
-                ],
-                "evidence_type": "national law and service licensing rule",
-                "id": "cn-maternal-health",
-                "limitation": "許可制度規定服務範圍與條件，不改變執業醫師資格的取得要求；具體實施由各地與機構組織。",
-                "market": "CN",
-                "name": "《中華人民共和國母嬰保健法》與母嬰保健技術服務許可制度",
-                "period": "現行制度；accessed 2026-09-26",
-                "publisher": "全國人民代表大會常務委員會、國家衛生健康委員會",
-                "scope": "exact",
-                "url": "https://www.nhc.gov.cn/"
-              },
-              {
                 "details": [
                   "三項代表核心任務等權的模型影響指數，非實際工時佔比或失業機率。floor((25+50+0)/3+0.5)=25; fermatmind-ai-impact-v1; 2026-10-18.",
-                  "檔位：0幾乎無影響；25準備或記錄輔助；50實質輔助；75大部分資訊產出可由AI形成並複核；100所選任務近乎全可由AI完成且可獨立驗證。",
+                  "檔位：0幾乎無影響；25準備或紀錄輔助；50實質輔助；75大部分資訊產出可由AI形成並複查；100所選任務近乎全可由AI完成且可獨立驗證。",
                   "提供妊娠與分娩照護並處理併發症 — 25/100; weight=1/3; display.ai_impact_table.task_rows.0[0]",
                   "診斷與治療婦科疾病 — 50/100; weight=1/3; display.ai_impact_table.task_rows.1[0]",
                   "實施或參與婦產科手術 — 0/100; weight=1/3; display.ai_impact_table.task_rows.4[0]"
                 ],
                 "evidence_type": "編輯模型估算方法",
                 "id": "source-fermatmind-ai-rubric",
-                "limitation": "依據本頁既有職業職責與AI任務分析作檔位判斷；不代表採用率、實測效果、崗位消失或個人失業機率，也不是斯坦福或其他外部機構官方分數；未使用實際工時權重，不假定未來機器人部署。",
+                "limitation": "依據本頁既有職業職責與AI任務分析作檔位判斷；不代表採用率、實測效果、職務消失或個人失業機率，也不是斯坦福或其他外部機構官方分數；未使用實際工時權重，不假定未來機器人部署。",
                 "name": "FermatMind AI影響度估算方法 v1",
                 "period": "2026-10-18",
                 "publisher": "FermatMind / 費馬測試",
                 "scope": "本職業三項代表核心任務",
                 "url": "#career-ai-assessment-method"
+              },
+              {
+                "accessed_at": "2026-11-29",
+                "details": [
+                  "臺灣婦產科專科訓練的課程規定。"
+                ],
+                "evidence_type": "公開資料",
+                "id": "tw-local-reference",
+                "limitation": "適用於所列來源及樣本範圍。",
+                "market": "臺灣",
+                "name": "衛福部｜婦產科專科醫師訓練課程基準",
+                "period": "113 年 8 月起適用版本",
+                "publisher": "衛生福利部",
+                "scope": "臺灣婦產科專科訓練的課程規定。",
+                "url": "https://www.mohw.gov.tw/dl-86766-9fe9284a-6363-4d82-9bf5-7894a15996cf.html"
+              },
+              {
+                "accessed_at": "2026-11-29",
+                "details": [],
+                "evidence_type": "公開資料",
+                "id": "tw-mol-pay-survey",
+                "limitation": "適用於所列來源及樣本範圍。",
+                "market": "臺灣",
+                "name": "勞動部｜114 年職類別薪資調查正式報告",
+                "period": "114 年 7 月經常性薪資及 113 年全年薪資所得",
+                "publisher": "勞動部統計處",
+                "scope": "適用於所列來源及樣本範圍",
+                "url": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf"
+              },
+              {
+                "accessed_at": "2026-11-29",
+                "details": [
+                  "訓練計畫認定及課程配置。"
+                ],
+                "evidence_type": "公開資料",
+                "id": "tw-local-qualification",
+                "limitation": "適用於所列來源及樣本範圍。",
+                "market": "臺灣",
+                "name": "衛福部｜婦產科專科訓練計畫認定基準",
+                "period": "116 年度認定適用",
+                "publisher": "衛生福利部",
+                "scope": "訓練計畫認定及課程配置。",
+                "url": "https://www.mohw.gov.tw/dl-95470-b8a5bdb4-6b05-40d1-a035-44a6806cea9c.html"
               }
             ]
           },
@@ -12931,7 +12662,7 @@
               "copy_key": "career.item.adjacent-career-comparison-table",
               "type": "prose"
             },
-            "核心工作与产出": "孕產連續性照護與低危產程管理；高危與手術轉診",
+            "核心工作与产出": "孕產連續性照護與低危產程管理；高危與手術轉介",
             "职业方向": "護士助產士"
           },
           {
@@ -12943,13 +12674,13 @@
           {
             "关键区别": "以護理執行為主，不承擔診斷與手術決定",
             "更适合什么选择": "希望以護理與患者教育為主",
-            "核心工作与产出": "護理評估與執行醫囑；護理記錄與健康教育",
-            "职业方向": "註冊護士"
+            "核心工作与产出": "護理評估與執行醫囑；護理紀錄與健康教育",
+            "职业方向": "護理師"
           },
           {
             "关键区别": "提供全科診療但通常不承擔產科手術",
             "更适合什么选择": "希望面向全人群全科診療",
-            "核心工作与产出": "全科診療、慢病管理與轉診",
+            "核心工作与产出": "全科診療、慢病管理與轉介",
             "职业方向": "家庭醫學醫師"
           },
           {
@@ -12965,7 +12696,7 @@
             "职业方向": "麻醉醫師"
           }
         ],
-        "transition": "從婦產科醫師轉向相鄰職業，先比較可遷移的臨床判斷與協作能力，再補齊目標方向特有的教育、執照與授權要求。"
+        "transition": "從婦產科醫師轉向相近職務，先比較可遷移的臨床判斷與協作能力，再補齊目標方向特有的教育、執照與授權要求。"
       },
       "ai_impact_table": {
         "action_rows": [
@@ -13026,7 +12757,7 @@
             }
           }
         ],
-        "answer": "編輯分析：可在獲機構批准且保護患者資訊的前提下，評估病歷摘要、檢查資訊整理和隨訪清單草稿等工具用途；O*NET職業任務與軟體提及表本身不能證明這些用途的臨床效果。診斷、處方、手術與危急情況處置仍由具備相應許可權的專業人員負責。 AI影響度 25% 為編輯估算。三項代表核心任務等權的模型影響指數，非實際工時佔比或失業機率。floor((25+50+0)/3+0.5)=25; fermatmind-ai-impact-v1; 2026-10-18. 三項任務、檔位和來源見本頁FermatMind方法來源記錄。",
+        "answer": "電子病歷可彙整檢查結果或提醒回診。面對婦產科照護與會診，仍須核對個案資料並由具資格的醫師判斷。",
         "authority_links": [
           {
             "来源": "O*NET 29-1218.00 詳細職業檔案（任務與工作情境）",
@@ -13037,13 +12768,13 @@
           {
             "来源": "O*NET 29-1218.00 概要",
             "类型": "官方職業概要",
-            "适用范围": "興趣程式碼、工作風格與 Job Zone。",
+            "适用范围": "興趣代碼、工作風格與 Job Zone。",
             "链接": "https://www.onetonline.org/link/summary/29-1218.00"
           },
           {
             "来源": "National Wages 29-1218.00（2025 BLS OEWS）",
-            "类型": "官方工資統計",
-            "适用范围": "美國精確職業工資分位。",
+            "类型": "官方薪資統計",
+            "适用范围": "美國精確職業薪資分位。",
             "链接": "https://www.onetonline.org/link/localwages/29-1218.00"
           },
           {
@@ -13060,8 +12791,8 @@
           },
           {
             "来源": "Industries: 29-1218.00 Obstetricians and Gynecologists",
-            "类型": "官方行業分佈",
-            "适用范围": "本職業行業分佈。",
+            "类型": "官方產業分佈",
+            "适用范围": "本職業產業分佈。",
             "链接": "https://www.onetonline.org/link/industry/29-1218.00"
           },
           {
@@ -13074,9 +12805,9 @@
         "difference_intro": "不同診療環節的工具影響不同：以任務層輔助為準，責任判斷仍需人工。",
         "difference_rows": [
           {
-            "AI主要改变": "編輯評估用途：病歷摘要與隨訪清單可自動生成草稿。 未據此確認實際效果。",
-            "仍由人负责": "記錄準確性、簽名與可追溯性。",
-            "方向": "病歷與隨訪記錄"
+            "AI主要改变": "編輯評估用途：病歷摘要與追蹤清單可自動生成草稿。 未據此確認實際效果。",
+            "仍由人负责": "紀錄準確性、簽名與可追溯性。",
+            "方向": "病歷與追蹤紀錄"
           },
           {
             "AI主要改变": "編輯評估用途：結果彙總與趨勢提示可被加速。 未據此確認實際效果。",
@@ -13089,7 +12820,7 @@
             "方向": "用藥與手術決策"
           }
         ],
-        "evidence_intro": "下列職業任務、軟體提及、工資與總體預測屬於不同證據；它們不直接驗證AI臨床效果、採用率或崗位替代。",
+        "evidence_intro": "下列職業任務、軟體提及、薪資與總體預測屬於不同證據；它們不直接驗證AI臨床效果、採用率或職務替代。",
         "evidence_rows": [
           {
             "使用限制": "提及比例不證明熟練度、生成式 AI 採用率或自動化程度。",
@@ -13099,30 +12830,30 @@
             "链接": "https://www.onetonline.org/link/hot_tech/29-1218.00"
           },
           {
-            "使用限制": "美國職業範圍，不建立中國大陸執業許可或工資結論。",
+            "使用限制": "衛生福利部資料用於查看婦產科醫師的公開工作或資格內容。",
             "来源": "O*NET 29-1218.00 詳細職業檔案（任務與工作情境）",
             "研究对象": "官方任務與工作情境",
-            "结论": "任務覆蓋妊娠與分娩照護、婦科疾病診療、用藥與手術、記錄與協作；62% 認為錯誤後果極其嚴重、84% 認為精確性極其重要。",
+            "结论": "任務覆蓋妊娠與分娩照護、婦科疾病診療、用藥與手術、紀錄與協作；62% 認為錯誤後果極其嚴重、84% 認為精確性極其重要。",
             "链接": "https://www.onetonline.org/link/details/29-1218.00"
           },
           {
             "使用限制": "美國學歷與興趣口徑，不含執照或許可結論。",
             "来源": "O*NET 29-1218.00 概要",
-            "研究对象": "興趣程式碼、工作風格與 Job Zone",
-            "结论": "興趣程式碼 ISR（研究型、社會型、現實型），Job Zone 5（SVP 8.0 及以上）。",
+            "研究对象": "興趣代碼、工作風格與 Job Zone",
+            "结论": "興趣代碼 ISR（研究型、社會型、現實型），Job Zone 5（SVP 8.0 及以上）。",
             "链接": "https://www.onetonline.org/link/summary/29-1218.00"
           },
           {
-            "使用限制": "宏觀預測，不是個人錄用機率；頁面未給出崗位與地區的結構變化。",
+            "使用限制": "宏觀預測，不是個人錄取機率；頁面未給出職務與地區的結構變化。",
             "来源": "O*NET National Employment Trends 29-1218.00",
             "研究对象": "2024 年就業與 2024—2034 年預測",
             "结论": "2024 年就業 21,500 人，預計 2034 年 21,700 人，增長 1%（低於平均水平）。",
             "链接": "https://www.onetonline.org/link/localtrends/29-1218.00"
           },
           {
-            "使用限制": "OEWS 為機構工資薪金僱員調查，不含自僱收入，不是個人到手收入。",
+            "使用限制": "OEWS 為機構薪資薪金僱員調查，不含自僱收入，不是個人到手收入。",
             "来源": "National Wages 29-1218.00（2025 BLS OEWS）",
-            "研究对象": "美國精確職業工資分位",
+            "研究对象": "美國精確職業薪資分位",
             "结论": "中位年薪 292,910 美元、中位時薪 140.82 美元；年薪分位 94,680—437,300 美元。",
             "链接": "https://www.onetonline.org/link/localwages/29-1218.00"
           }
@@ -13138,8 +12869,8 @@
             "概念": "是否已有采用證據"
           },
           {
-            "含义": "證據不足：本次所列來源未取得婦產科生成式AI採用、效果或崗位替代的實測結果。總體就業預測不作AI歸因，軟體招聘提及率也不能替代這些指標。",
-            "概念": "有沒有崗位結果證據"
+            "含义": "資料範圍：本次所列來源未取得婦產科生成式AI採用、效果或職務替代的實測結果。總體就業預測不作AI歸因，軟體招募提及率也不能替代這些指標。",
+            "概念": "有沒有職務結果證據"
           }
         ],
         "questions": [
@@ -13150,7 +12881,7 @@
             "问题": "AI 會取代婦產科醫師嗎？"
           },
           {
-            "回答": "不能。任何進入正式病歷的內容都要由獲許可醫師複核並簽名，保留原始檢查資料與判斷依據。",
+            "回答": "不能。任何進入正式病歷的內容都要由獲許可醫師複查並簽名，保留原始檢查資料與判斷依據。",
             "来源": "O*NET 29-1218.00 詳細職業檔案",
             "链接": "https://www.onetonline.org/link/details/29-1218.00",
             "问题": "工具輸出能直接進入病歷嗎？"
@@ -13168,25 +12899,25 @@
             "问题": "美國這個職業的就業前景如何？"
           },
           {
-            "回答": "不能。判讀結論、危急值識別與處置決定須由獲許可醫師作出，並保留複核記錄。",
+            "回答": "不能。判讀結論、危急值識別與處置決定須由獲許可醫師作出，並保留複查紀錄。",
             "来源": "O*NET 29-1218.00 詳細職業檔案",
             "链接": "https://www.onetonline.org/link/details/29-1218.00",
             "问题": "檢查結果判讀能交給工具嗎？"
           },
           {
-            "回答": "核對輸入、明確使用條件、人工複核輸出、記錄留檔與異常升級；工具不能承擔最終責任。",
-            "来源": "O*NET 29-1218.00 詳細職業檔案",
+            "回答": "核對輸入、明確使用條件、人工複查輸出、紀錄留檔與異常通報上級；工具不能承擔最終責任。",
+            "来源": "美國職類任務資料",
             "链接": "https://www.onetonline.org/link/details/29-1218.00",
             "问题": "婦產科醫師使用工具的責任邊界是什麼？"
           },
           {
-            "回答": "不能。O*NET僅支援美國職業任務描述；中國大陸醫師註冊、機構專項技術許可與人員考核須回查衛生健康主管部門原文，本頁入行路徑另列相關規則。",
-            "来源": "O*NET 29-1218.00 詳細職業檔案",
+            "回答": "工具可標示病歷欄位或檢驗日期缺漏。臨床判斷與照護安排依醫師和團隊分工。",
+            "来源": "美國職類任務資料",
             "链接": "https://www.onetonline.org/link/details/29-1218.00",
-            "问题": "O*NET能證明中國大陸執業許可權嗎？"
+            "问题": "院內文件可以怎樣輔助核對？"
           }
         ],
-        "responsibility_intro": "以下是編輯整理的工具試用核對流程；實施須服從機構批准、隱私與診療制度，不能替代正式臨床流程。",
+        "responsibility_intro": "以下是編輯整理的工具試用核對流程；實施須服從機構核准、隱私與診療制度，不能替代正式臨床流程。",
         "responsibility_steps": [
           {
             "步骤": "第1步：核對輸入",
@@ -13197,23 +12928,23 @@
             "说明": "確認工具用途、適用人群、資料範圍與已知侷限。"
           },
           {
-            "步骤": "第3步：複核輸出",
-            "说明": "由獲許可醫師複核診斷、處方與手術決定。"
+            "步骤": "第3步：複查輸出",
+            "说明": "由獲許可醫師複查診斷、處方與手術決定。"
           },
           {
-            "步骤": "第4步：記錄留檔",
-            "说明": "保留原始資料、判斷依據與知情溝通記錄。"
+            "步骤": "第4步：紀錄留檔",
+            "说明": "保留原始資料、判斷依據與知情溝通紀錄。"
           },
           {
-            "步骤": "第5步：異常升級",
-            "说明": "出現危急徵象或超範圍情形時立即升級或轉診。"
+            "步骤": "第5步：異常通報上級",
+            "说明": "出現危急徵象或超範圍情形時立即通報上級或轉介。"
           }
         ],
         "risk_rows": [
           {
             "为什么重要": "可能延誤孕產婦與胎兒處置並影響結局。",
-            "控制方式": "結構化評估、危急值報告與升級制度。",
-            "风险": "危急徵象識別與升級延誤"
+            "控制方式": "結構化評估、危急值報告與通報上級制度。",
+            "风险": "危急徵象識別與通報上級延誤"
           },
           {
             "为什么重要": "錯誤判讀會誤導處置決定。",
@@ -13222,7 +12953,7 @@
           },
           {
             "为什么重要": "劑量或部位錯誤可造成直接傷害。",
-            "控制方式": "雙人核對、暫停機制與藥師複核。",
+            "控制方式": "雙人核對、暫停機制與藥師複查。",
             "风险": "用藥與手術核對失誤"
           },
           {
@@ -13232,16 +12963,16 @@
           },
           {
             "为什么重要": "影響責任追溯與患者信任。",
-            "控制方式": "結構化記錄、知情溝通記錄與質控抽查。",
-            "风险": "記錄與知情溝通缺失"
+            "控制方式": "結構化紀錄、知情溝通紀錄與品管抽查。",
+            "风险": "紀錄與知情溝通缺失"
           }
         ],
         "task_rows": [
           {
-            "人的控制点": "危急徵象識別、處置與升級決定。",
+            "人的控制点": "危急徵象識別、處置與通報上級決定。",
             "任务": "提供妊娠與分娩照護並處理併發症",
             "工作方向": "妊娠與分娩",
-            "当前变化": "編輯評估用途：產程監護與記錄可被工具輔助。 本頁未提供對應臨床效果實測。"
+            "当前变化": "編輯評估用途：產程監護與紀錄可被工具輔助。 本頁未提供對應臨床效果實測。"
           },
           {
             "人的控制点": "診斷、治療方案與手術指徵判斷。",
@@ -13268,38 +12999,33 @@
             "当前变化": "編輯評估用途：手術排程與器械清單可數字化。 本頁未提供對應臨床效果實測。"
           },
           {
-            "人的控制点": "記錄準確性、簽名與可追溯性。",
-            "任务": "記錄病史與官方檔案",
-            "工作方向": "記錄與文書",
+            "人的控制点": "紀錄準確性、簽名與可追溯性。",
+            "任务": "紀錄病史與官方檔案",
+            "工作方向": "紀錄與文書",
             "当前变化": "編輯評估用途：文書草稿可輔助生成。 本頁未提供對應臨床效果實測。"
           },
           {
-            "人的控制点": "轉診指徵、責任交接與監督決定。",
-            "任务": "協作、轉診與教學",
+            "人的控制点": "轉介指徵、責任交接與監督決定。",
+            "任务": "協作、轉介與教學",
             "工作方向": "協作與教學",
-            "当前变化": "編輯評估用途：轉診資訊與教學材料可被整理。 本頁未提供對應臨床效果實測。"
+            "当前变化": "編輯評估用途：轉介資訊與教學材料可被整理。 本頁未提供對應臨床效果實測。"
           }
         ],
-        "transition": "從婦產科醫師轉向相鄰職業，先比較可遷移的臨床判斷與協作能力，再補齊目標方向特有的教育、執照與授權要求。"
+        "transition": "從婦產科醫師轉向相近職務，先比較可遷移的臨床判斷與協作能力，再補齊目標方向特有的教育、執照與授權要求。"
       },
       "breadcrumb": {
         "label": "婦產科醫師",
         "slug": "obstetricians-and-gynecologists"
       },
       "career_path_block": {
-        "boundary": {
-          "$item": "obstetricians-and-gynecologists.path.career-path-block.9",
-          "block": "path",
-          "copy_key": "career.item.career-path-block",
-          "type": "prose"
-        },
+        "boundary": "臺灣必須具醫師資格並依法執業。婦產科專科另有課程、訓練計畫與甄審要求；和助產、護理各有業務分工。",
         "competence_ladder": [
           {
-            "description": "在帶教下完成病史採集、檢查判讀與產程管理，並接受直接監督與評價。",
+            "description": "在指導新人下完成病史採集、檢查判讀與產程管理，並接受直接監督與評價。",
             "stage": "受監督住院醫師階段"
           },
           {
-            "description": "在完成培訓並取得許可後獨立完成常見婦科與產科診療與隨訪。",
+            "description": "在完成訓練並取得許可後獨立完成常見婦科與產科診療與追蹤。",
             "stage": "獨立門診與產程階段"
           },
           {
@@ -13307,17 +13033,22 @@
             "stage": "複雜病例與手術階段"
           },
           {
-            "description": "帶教住院醫師並參與指南、流程與專科中心建設。",
-            "stage": "帶教與專科階段"
+            "description": "指導新人住院醫師並參與指南、流程與專科中心建設。",
+            "stage": "指導新人與專科階段"
           }
         ],
-        "direct_answer": "先核醫學教育、臨床訓練、執業許可和具體機構授權。下列方向與四階段為編輯整理的能力進階結構，不是統一職級、必經晉升順序或獲得崗位的承諾。",
-        "entry_heading": "入門方向與準備證據",
+        "direct_answer": {
+          "$item": "obstetricians-and-gynecologists.path.career-path-block.tw",
+          "block": "path",
+          "copy_key": "career.item.career-path-block",
+          "type": "prose"
+        },
+        "entry_heading": "入行與紙筆試做",
         "heading": "職業路徑與準備",
         "locale_requirements": {
-          "credential_boundary": "學歷、執業許可、專科認證與機構崗位授權是不同狀態，任一資格都不自動賦予超出許可範圍的診療、用藥或手術許可權。",
-          "jurisdiction": "美國由州醫學委員會與專科認證機構決定執照與認證，醫療機構決定崗位授權；中國大陸由衛生健康主管部門負責醫師資格考試與執業註冊，母嬰保健技術服務許可另行辦理。",
-          "summary": "美國醫師須持州級行醫許可；婦產科住院醫師訓練、專科認證和機構臨床許可權分別核對，專科認證不是所有醫師統一的法定執業前提。中國大陸須取得醫師資格並註冊；助產、終止妊娠等還須核機構專項服務許可及人員技術考核資格。"
+          "credential_boundary": "臺灣必須具醫師資格並依法執業。",
+          "jurisdiction": "臺灣",
+          "summary": "職務資料可對照衛福部｜婦產科專科醫師訓練課程基準。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
@@ -13325,7 +13056,7 @@
             "href": "https://www.bls.gov/ooh/healthcare/physicians-and-surgeons.htm",
             "id": "bls",
             "label": "BLS OOH：醫師與外科醫師",
-            "scope": "美國醫學教育、住院醫師訓練、州級許可與專科認證的區別；合併職業說明，不是婦產科工資表。"
+            "scope": "美國醫學教育、住院醫師訓練、州級許可與專科認證的區別；合併職業說明，不是婦產科薪資表。"
           },
           {
             "href": "https://www.onetonline.org/link/summary/29-1218.00",
@@ -13340,10 +13071,10 @@
             "scope": "職業範圍、來源口徑與資格邊界"
           },
           {
-            "href": "https://www.nhc.gov.cn/wjw/c100221/202201/e4e09f58bac140c29f3bc5efb39105e7.shtml",
+            "href": "https://www.mohw.gov.tw/dl-86766-9fe9284a-6363-4d82-9bf5-7894a15996cf.html",
             "id": "faa",
             "label": "母嬰保健專項技術服務許可及人員資格管理辦法",
-            "scope": "中國大陸機構服務許可與人員技術考核資格分別要求。"
+            "scope": "衛生福利部資料用於查看婦產科醫師的公開工作或資格內容。"
           }
         ],
         "tracks": [
@@ -13351,32 +13082,32 @@
             "id": "office-support",
             "stages": [
               {
-                "credentials": "醫學專業教育、執業醫師資格與住院醫師培訓。",
+                "credentials": "醫學專業教育、執業醫師資格與住院醫師訓練。",
                 "next_moves": "參與複雜產科與母胎醫學病例。",
-                "readiness_evidence": "培訓記錄與帶教評價。",
-                "responsibility": "在帶教下完成產程管理與產科急症處置。",
+                "readiness_evidence": "訓練紀錄與指導新人評價。",
+                "responsibility": "在指導新人下完成產程管理與產科急症處置。",
                 "role": "受監督住院醫師階段"
               },
               {
-                "credentials": "執業註冊與機構崗位授權。",
+                "credentials": "執業註冊與機構職務授權。",
                 "next_moves": "參與高危妊娠管理。",
-                "readiness_evidence": "分娩與手術記錄。",
+                "readiness_evidence": "分娩與手術紀錄。",
                 "responsibility": "獨立完成常規產科診療與產程管理。",
                 "role": "獨立產科階段"
               },
               {
-                "credentials": "專科培訓與機構授權。",
+                "credentials": "專科訓練與機構授權。",
                 "next_moves": "參與母胎醫學多學科協作。",
-                "readiness_evidence": "高危病例與手術記錄。",
+                "readiness_evidence": "高危病例與手術紀錄。",
                 "responsibility": "處理高危妊娠並在授權範圍內主刀。",
                 "role": "高危妊娠與手術階段"
               },
               {
-                "credentials": "按目標機構核對帶教資格、臨床許可權與專科認證要求；認證不替代州級許可。",
+                "credentials": "按目標機構核對指導新人資格、臨床權限與專科認證要求；認證不替代州級許可。",
                 "next_moves": "參與指南與流程建設。",
-                "readiness_evidence": "帶教與質控記錄。",
-                "responsibility": "帶教住院醫師並參與母胎醫學中心建設。",
-                "role": "帶教與專科中心階段"
+                "readiness_evidence": "指導新人與品管紀錄。",
+                "responsibility": "指導新人住院醫師並參與母胎醫學中心建設。",
+                "role": "指導新人與專科中心階段"
               }
             ],
             "title": "產科與母胎醫學方向"
@@ -13385,32 +13116,32 @@
             "id": "supplier-cost",
             "stages": [
               {
-                "credentials": "醫學專業教育、執業醫師資格與住院醫師培訓。",
+                "credentials": "醫學專業教育、執業醫師資格與住院醫師訓練。",
                 "next_moves": "參與複雜婦科病例與手術。",
-                "readiness_evidence": "培訓記錄與手術帶教評價。",
-                "responsibility": "在帶教下完成婦科門診與基礎操作。",
+                "readiness_evidence": "訓練紀錄與手術指導新人評價。",
+                "responsibility": "在指導新人下完成婦科門診與基礎操作。",
                 "role": "受監督住院醫師階段"
               },
               {
-                "credentials": "執業註冊與機構崗位授權。",
-                "next_moves": "參與手術決策與隨訪。",
-                "readiness_evidence": "門診與隨訪記錄。",
-                "responsibility": "獨立完成常見婦科疾病診療與隨訪。",
+                "credentials": "執業註冊與機構職務授權。",
+                "next_moves": "參與手術決策與追蹤。",
+                "readiness_evidence": "門診與追蹤紀錄。",
+                "responsibility": "獨立完成常見婦科疾病診療與追蹤。",
                 "role": "獨立婦科門診階段"
               },
               {
-                "credentials": "手術授權與專項培訓。",
+                "credentials": "手術授權與專項訓練。",
                 "next_moves": "參與微創與複雜手術。",
-                "readiness_evidence": "手術記錄與併發症報告。",
+                "readiness_evidence": "手術紀錄與併發症報告。",
                 "responsibility": "在授權範圍內實施婦科手術。",
                 "role": "手術與微創階段"
               },
               {
-                "credentials": "機構授權與帶教資格。",
-                "next_moves": "參與質量與安全改進。",
-                "readiness_evidence": "帶教與質控記錄。",
-                "responsibility": "帶教團隊並參與婦科流程建設。",
-                "role": "帶教與質量階段"
+                "credentials": "機構授權與指導新人資格。",
+                "next_moves": "參與品質與安全改進。",
+                "readiness_evidence": "指導新人與品管紀錄。",
+                "responsibility": "指導新人團隊並參與婦科流程建設。",
+                "role": "指導新人與品質階段"
               }
             ],
             "title": "婦科疾病與手術方向"
@@ -13419,32 +13150,32 @@
             "id": "records-information",
             "stages": [
               {
-                "credentials": "醫學專業教育、執業醫師資格與住院醫師培訓。",
+                "credentials": "臺灣必須具醫師資格並依法執業。",
                 "next_moves": "參與生殖內分泌病例。",
-                "readiness_evidence": "培訓記錄與帶教評價。",
-                "responsibility": "在帶教下完成生殖內分泌門診。",
+                "readiness_evidence": "訓練紀錄與指導新人評價。",
+                "responsibility": "在指導新人下完成生殖內分泌門診。",
                 "role": "受監督住院醫師階段"
               },
               {
-                "credentials": "執業註冊與機構崗位授權。",
+                "credentials": "執業註冊與機構職務授權。",
                 "next_moves": "參與輔助生殖多學科協作。",
-                "readiness_evidence": "門診與用藥記錄。",
+                "readiness_evidence": "門診與用藥紀錄。",
                 "responsibility": "獨立完成生殖內分泌疾病診療。",
                 "role": "獨立門診階段"
               },
               {
-                "credentials": "專科培訓與機構授權。",
-                "next_moves": "參與輔助生殖流程與質量管理。",
-                "readiness_evidence": "治療與隨訪記錄。",
+                "credentials": "專科訓練與機構授權。",
+                "next_moves": "參與輔助生殖流程與品質管理。",
+                "readiness_evidence": "治療與追蹤紀錄。",
                 "responsibility": "在授權範圍內開展生殖內分泌治療。",
                 "role": "專科治療階段"
               },
               {
                 "credentials": "機構授權與研究方向。",
                 "next_moves": "參與專科指南與臨床研究。",
-                "readiness_evidence": "研究與質控記錄。",
-                "responsibility": "帶教並參與生殖醫學中心建設。",
-                "role": "帶教與研究階段"
+                "readiness_evidence": "研究與品管紀錄。",
+                "responsibility": "指導新人並參與生殖醫學中心建設。",
+                "role": "指導新人與研究階段"
               }
             ],
             "title": "生殖內分泌與不孕方向"
@@ -13457,158 +13188,60 @@
         "items": [
           {
             "answer": {
-              "$item": "obstetricians-and-gynecologists.profile.definition-block.2",
+              "$item": "obstetricians-and-gynecologists.profile.career-quick-answers-block.tw",
               "block": "profile",
-              "copy_key": "career.item.definition-block",
+              "copy_key": "career.item.career-quick-answers-block",
               "type": "prose"
             },
             "key": "qa3",
-            "question": "這個職業的官方身份和核心產出是什麼？",
+            "question": "當班最先確認什麼？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "官方身份",
-                  "secondary_value": {
-                    "$item": "obstetricians-and-gynecologists.profile.definition-block.3",
-                    "block": "profile",
-                    "copy_key": "career.item.work-context-block",
-                    "type": "prose"
-                  },
-                  "value": {
-                    "$item": "obstetricians-and-gynecologists.profile.definition-block.4",
-                    "block": "profile",
-                    "copy_key": "career.item.career-quick-answers-block",
-                    "type": "prose"
-                  }
-                },
-                {
-                  "alternate_value": null,
-                  "label": "主要工作物件",
-                  "secondary_value": {
-                    "$item": "obstetricians-and-gynecologists.profile.definition-block.5",
-                    "block": "profile",
-                    "copy_key": "career.item.onet-structured-fields-block",
-                    "type": "prose"
-                  },
-                  "value": {
-                    "$item": "obstetricians-and-gynecologists.profile.definition-block.6",
-                    "block": "profile",
-                    "copy_key": "career.item.definition-block",
-                    "type": "prose"
-                  }
-                },
-                {
-                  "alternate_value": null,
-                  "label": "核心產出",
+                  "label": "先看這一項",
                   "secondary_value": null,
-                  "value": {
-                    "$item": "obstetricians-and-gynecologists.profile.definition-block.7",
-                    "block": "profile",
-                    "copy_key": "career.item.definition-block",
-                    "type": "prose"
-                  }
+                  "value": "整理病歷與檢查資料，與個案溝通臨床評估和後續安排。"
                 }
               ]
             }
           },
           {
             "answer": {
-              "$item": "obstetricians-and-gynecologists.profile.definition-block.8",
+              "$item": "obstetricians-and-gynecologists.profile.career-quick-answers-block.tw-role",
               "block": "profile",
-              "copy_key": "career.item.definition-block",
+              "copy_key": "career.item.career-quick-answers-block",
               "type": "prose"
             },
             "key": "qa2",
-            "question": "婦產科醫師每天的核心任務有哪些？",
+            "question": "任用或分工怎麼看？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "妊娠與分娩照護",
-                  "secondary_value": "O*NET 29-1218.00 任務",
-                  "value": "提供產前檢查、分娩與產後照護並處理併發症"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "婦科疾病診療",
-                  "secondary_value": "O*NET 29-1218.00 任務",
-                  "value": "診斷與治療月經異常、感染、腫瘤與生殖系統疾病"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "檢查與判讀",
-                  "secondary_value": "O*NET 29-1218.00 任務",
-                  "value": "採集病史與檢查資料並判讀檢驗與影像結果"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "用藥與治療決策",
-                  "secondary_value": "O*NET 29-1218.00 任務",
-                  "value": "開具處方與非靜脈給藥並制定治療方案"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "手術與操作",
-                  "secondary_value": "O*NET 29-1218.00 任務",
-                  "value": "實施或參與婦產科手術並完成術前術後評估"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "協作與轉診",
-                  "secondary_value": "O*NET 29-1218.00 任務",
-                  "value": "與其他專業人員協作並轉診超出範圍的病例"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "記錄與教學",
-                  "secondary_value": "O*NET 29-1218.00 任務",
-                  "value": "維護病歷與官方記錄並監督患者照護人員與教學工作"
+                  "label": "分工情境",
+                  "secondary_value": null,
+                  "value": "保留清楚的值班及跨科交接紀錄，讓接手團隊掌握待確認事項。"
                 }
               ]
             }
           },
           {
-            "answer": "工具只能輔助整理與判讀草稿；診斷、處方、手術與知情溝通仍須由取得許可並在授權範圍內的醫師作出。",
+            "answer": {
+              "$item": "obstetricians-and-gynecologists.profile.career-quick-answers-block.tw-entry",
+              "block": "profile",
+              "copy_key": "career.item.career-quick-answers-block",
+              "type": "prose"
+            },
             "key": "qa1",
-            "question": "婦產科醫師使用工具時的責任邊界是什麼？",
+            "question": "入行先準備什麼？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "01",
-                  "secondary_value": "確認病史、檢查與用藥資訊的來源與完整性。",
-                  "value": "01 核對輸入"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "02",
-                  "secondary_value": "確認工具用途、適用人群、資料範圍與已知侷限。",
-                  "value": "02 明確使用條件"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "03",
-                  "secondary_value": "由獲許可醫師複核診斷、處方與手術決定。",
-                  "value": "03 複核輸出"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "04",
-                  "secondary_value": "保留原始檢查資料、判斷依據與知情溝通記錄。",
-                  "value": "04 記錄留檔"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "05",
-                  "secondary_value": "出現危急徵象或超出範圍情形時立即升級或轉診。",
-                  "value": "05 異常升級"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "06",
-                  "secondary_value": "診斷、處方與手術須在執業許可與機構授權範圍內作出。",
-                  "value": "06 許可權邊界"
+                  "label": "檢視公開職務資料",
+                  "secondary_value": null,
+                  "value": "衛福部｜婦產科專科醫師訓練課程基準"
                 }
               ]
             }
@@ -13641,7 +13274,7 @@
           "copy_key": "career.item.career-risk-cards",
           "type": "prose"
         },
-        "heading": "婦產科醫師的職業畫像與決策邊界",
+        "heading": "婦產科醫師的工作概況與決策邊界",
         "risks": [
           {
             "affected_roles": {
@@ -13657,13 +13290,12 @@
               "type": "prose"
             },
             "evidence_refs": [
-              "onet",
               "onet"
             ],
             "id": "cost-change",
-            "mitigation": "結構化評估、危急值報告與升級制度。",
-            "scenario": "危急徵象識別與升級延誤",
-            "title": "危急徵象識別與升級"
+            "mitigation": "結構化評估、危急值報告與通報上級制度。",
+            "scenario": "危急徵象識別與通報上級延誤",
+            "title": "危急徵象識別與通報上級"
           },
           {
             "affected_roles": "承擔婦科門診與病房診療的醫師",
@@ -13681,11 +13313,10 @@
             "affected_roles": "開具處方與實施手術的醫師",
             "consequence": "劑量或部位錯誤可造成直接傷害。",
             "evidence_refs": [
-              "privacy",
               "privacy"
             ],
             "id": "personal-data",
-            "mitigation": "雙人核對、暫停機制與藥師複核。",
+            "mitigation": "雙人核對、暫停機制與藥師複查。",
             "scenario": "用藥與手術核對失誤",
             "title": "用藥與手術核對"
           },
@@ -13693,7 +13324,6 @@
             "affected_roles": "承擔手術、分娩與操作照護的醫師",
             "consequence": "防護不到位會影響職業健康並造成傳播。",
             "evidence_refs": [
-              "onet",
               "onet"
             ],
             "id": "technical-boundary",
@@ -13702,28 +13332,26 @@
             "title": "感染與體液暴露"
           },
           {
-            "affected_roles": "承擔記錄與知情溝通的醫師",
+            "affected_roles": "承擔紀錄與知情溝通的醫師",
             "consequence": "影響責任追溯與患者信任。",
             "evidence_refs": [
-              "bls",
               "bls"
             ],
             "id": "single-coverage",
-            "mitigation": "結構化記錄、知情溝通記錄與質控抽查。",
-            "scenario": "記錄與知情溝通缺失",
-            "title": "知情溝通與記錄"
+            "mitigation": "結構化紀錄、知情溝通紀錄與品管抽查。",
+            "scenario": "紀錄與知情溝通缺失",
+            "title": "知情溝通與紀錄"
           },
           {
             "affected_roles": "取得許可並在機構授權範圍內工作的醫師",
-            "consequence": "超出執業或專項技術許可權可能危及患者安全，並引發責任追溯。",
+            "consequence": "超出執業或專項技術權限可能危及患者安全，並引發責任追溯。",
             "evidence_refs": [
-              "onet",
               "onet"
             ],
             "id": "delivery-acceptance",
-            "mitigation": "按執業註冊與母嬰保健技術服務許可範圍執行，超範圍及時轉診。",
+            "mitigation": "按執業註冊與母嬰保健技術服務許可範圍執行，超範圍及時轉介。",
             "scenario": "超出執業許可範圍操作",
-            "title": "執業許可權邊界"
+            "title": "執業權限邊界"
           }
         ],
         "schema_version": "career.work_risk.v1",
@@ -13764,19 +13392,9 @@
         "salary": {
           "bls_table": [
             {
-              "指标": "職業中類工資價位（代理）",
-              "数值": "中位 6.36 萬元/年",
-              "说明": "人社部 2024 企業薪酬調查「衛生專業技術人員」職業中類，10%—90% 分位 3.50—14.51 萬元/年。"
-            },
-            {
-              "指标": "行業門類平均工資（代理）",
-              "数值": "非私營 146,266 元/年",
-              "说明": "國家統計局 2025「衛生和社會工作」行業門類；私營單位 75,631 元/年。"
-            },
-            {
-              "指标": "本職業精確工資",
-              "数值": "未提供",
-              "说明": "中國大陸未公佈與 O*NET 29-1218.00 對應的職業工資分佈。"
+              "指标": "主計口徑",
+              "数值": "全時受僱者統計",
+              "说明": "住院及主治職位的薪資結構不同。"
             }
           ],
           "china_ai_row": {
@@ -13793,63 +13411,62 @@
           },
           "china_edu_table": [
             {
-              "学历段": "醫學專業教育",
-              "岗位方向": "執業醫師資格考試的學歷基礎",
-              "说明": "按學歷、學制與臨床實習要求核對，學歷不等於執業資格。"
+              "学历段": "入門",
+              "岗位方向": "婦產科醫師",
+              "说明": "先核對職缺要求與工作內容。"
             },
             {
-              "学历段": "執業醫師資格與註冊",
-              "岗位方向": "獨立從事診療活動的前提",
-              "说明": "由衛生健康主管部門組織考試並註冊，註冊範圍不得外推。"
+              "学历段": "經驗",
+              "岗位方向": "負責範圍",
+              "说明": "以「依執業範圍與團隊分工」這類婦產科醫師任務觀察工作所需技能。"
             },
             {
-              "学历段": "母嬰保健技術服務許可",
-              "岗位方向": "開展助產技術、終止妊娠等專項服務的前提",
-              "说明": "按機構與人員資質條件核對，許可範圍不得外推。"
+              "学历段": "進階",
+              "岗位方向": "工作紀錄",
+              "说明": "以「保留清楚的值班及跨科交接紀錄」這類婦產科醫師任務觀察工作所需技能。"
             },
             {
-              "学历段": "住院醫師與專科培訓",
-              "岗位方向": "承擔獨立診療與手術的前提",
-              "说明": "按培訓基地要求與專科認證條件核對。"
+              "学历段": "應徵",
+              "岗位方向": "任用條件",
+              "说明": "臺灣必須具醫師資格並依法執業。"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "醫院產科與婦科",
-              "需求": "需核對科室授權、值班與手術範圍。"
+              "行业": "醫療保健及社會工作服務業",
+              "需求": "交叉核對相關產業表"
             },
             {
-              "行业": "婦幼保健機構",
-              "需求": "需核對母嬰保健技術服務許可與崗位安排。"
+              "行业": "全體工業及服務業",
+              "需求": "核對表 3 職類口徑"
             },
             {
-              "行业": "基層與民營醫療機構",
-              "需求": "需核對執業許可範圍、轉診通道與責任交接要求。"
+              "行业": "公開徵才",
+              "需求": "區分任用條件及職責範圍"
             }
           ],
-          "china_intl": "2025年城鎮單位就業人員年平均工資情況｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "china_intl": "美國工作分類 https://www.onetonline.org/link/custom/29-1218.00",
           "china_name_row": {
             "$item": "obstetricians-and-gynecologists.china-salary.career-snapshot-primary-locale.1",
             "block": "china-salary",
             "copy_key": "career.item.career-snapshot-primary-locale",
             "type": "prose"
           },
-          "china_open": "可用公開職責與技能資訊做職業探索，但不能據此推導個人薪資。",
-          "china_open_note": "如需薪資判斷，應回到具體城市、機構型別、職稱與公開招聘條件核對。",
-          "china_ref": "企業薪酬調查資訊（2024 年）｜https://www.mohrss.gov.cn/SYrlzyhshbzb/laodongguanxi_/fwyd/202506/t20250627_544623.html",
-          "china_salary_note": "本次已查來源未取得全國婦產科醫師精確工資；保留2024年企業職業中類與2025年城鎮單位行業均值作參照，前者不完整覆蓋公立事業單位，二者都不是本職業中位數或到手工資。",
+          "china_open": "婦產科醫師的薪資要連同職責與聘任條件一起看。",
+          "china_ref": "勞動部薪資調查原表 https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "china_salary_note": "以所列新臺幣口徑讀臺灣資料。美國薪資另見下一節。",
           "china_salary_table": [
             {
-              "城市/区间": "本職業精確工資",
-              "月薪参考": "未提供"
+              "城市/区间": "醫師及婦產科職務",
+              "月薪参考": "全體職類口徑，見正式報告表 3"
             },
             {
-              "城市/区间": "職業中類代理值",
-              "月薪参考": "中位 6.36 萬元/年（人社部 2024）"
+              "城市/区间": "醫療保健及社會工作服務業",
+              "月薪参考": "核該產業欄，留意職類合併"
             },
             {
-              "城市/区间": "行業門類代理值",
-              "月薪参考": "146,266 元/年（統計局 2025 非私營）"
+              "城市/区间": "臺灣職缺",
+              "月薪参考": "住院及主治職位的薪資結構不同。"
             }
           ],
           "china_soc_row": {
@@ -13858,19 +13475,18 @@
             "copy_key": "career.item.career-snapshot-primary-locale",
             "type": "prose"
           },
-          "sources_note": "人社部 2024 企業薪酬調查（職業中類）與國家統計局 2025 平均工資（行業門類）",
           "ui": {
             "ai_heading": "工具與責任邊界",
             "driver_heading": "影響因素",
-            "official_heading": "中國工資資料狀態",
-            "scenario_caption": "以職業中類與行業門類代理口徑呈現，並標明不等價於本職業精確工資。",
+            "official_heading": "住院及主治職位的薪資結構不同。比較院所時把值班、手術與門診工作量、績效及合約條件拆開。",
+            "scenario_caption": "以職業中類與產業門類代理口徑呈現，並標明不等價於本職業精確薪資。",
             "scenario_heading": "場景化判斷",
             "scenario_interpretation_label": "解釋",
-            "scenario_role_label": "崗位方向",
+            "scenario_role_label": "職務方向",
             "scenario_value_label": "資料狀態"
           },
-          "us_growth": "低于平均（1%，2024—2034）",
-          "us_median": "$292,910"
+          "us_growth": "美國職缺變動另列。",
+          "us_median": "美國統計另見下節。"
         }
       },
       "career_snapshot_secondary_locale": {
@@ -13904,7 +13520,7 @@
           {
             "指标": "就業人數",
             "数值": "21,500 人（2024）",
-            "说明": "O*NET/BLS 2024 年精確職業就業規模，不是當前招聘數量｜https://www.onetonline.org/link/localtrends/29-1218.00"
+            "说明": "O*NET/BLS 2024 年精確職業就業規模，不是當前招募數量｜https://www.onetonline.org/link/localtrends/29-1218.00"
           },
           {
             "指标": "就業前景 2024—2034",
@@ -13912,15 +13528,15 @@
             "说明": "2024—2034 年精確職業就業預測｜https://www.onetonline.org/link/localtrends/29-1218.00"
           },
           {
-            "指标": "就業崗位空缺（2024—2034 年均）",
+            "指标": "就業職務空缺（2024—2034 年均）",
             "数值": "600 個/年",
-            "说明": "預測期年均空缺，含增長與替換需求；不等於個人錄用機率｜https://www.onetonline.org/link/localtrends/29-1218.00"
+            "说明": "預測期年均空缺，含增長與替換需求；不等於個人錄取機率｜https://www.onetonline.org/link/localtrends/29-1218.00"
           }
         ],
-        "boundary": "美國資料只適用於 obstetricians-and-gynecologists 29-1218.00 的標註期間；不外推中國，也不構成個人收入或錄用保證。",
+        "boundary": "本節採美國職類資料，臺灣任用及職缺條件請分開核對。",
         "direct_answer": {
           "$join": [
-            "婦產科醫師的美國中位年薪與分位來自 2025 BLS OEWS 全國調查，可單獨引用但不能換算為中國大陸個人收入。",
+            "本節採美國職類資料，臺灣任用及職缺條件請分開核對。",
             {
               "$item": "obstetricians-and-gynecologists.us-salary.career-snapshot-secondary-locale.1",
               "block": "us-salary",
@@ -13940,44 +13556,44 @@
             "factor": "值班與產科工作量"
           },
           {
-            "answer": "核對專科方向、認證與年資對應的薪酬區間。",
+            "answer": "核對專科方向、認證與年資對應的薪資區間。",
             "factor": "專科方向與資歷"
           }
         ],
         "factors_heading": "影響實際報價的因素",
-        "growth": "低于平均（1%，2024—2034，精确职业口径）",
+        "growth": "低於平均（1%，2024—2034，精確職業口徑）",
         "heading": "婦產科醫師的美國薪資與就業資料邊界",
-        "industry_heading": "行業與崗位差異",
+        "industry_heading": "產業與職務差異",
         "industry_period": "2024",
         "industry_rows": [
           {
             "industry": "醫院產科與婦科",
-            "median": "需核對具體崗位",
+            "median": "需核對具體職務",
             "note": "科室授權、值班與手術範圍可能不同。"
           },
           {
             "industry": "婦幼保健機構",
-            "median": "需核對具體崗位",
-            "note": "母嬰保健技術服務許可與崗位安排可能不同。"
+            "median": "需核對具體職務",
+            "note": "母嬰保健技術服務許可與職務安排可能不同。"
           },
           {
             "industry": "基層與民營醫療機構",
-            "median": "需核對具體崗位",
-            "note": "執業許可範圍、轉診通道與責任交接可能不同。"
+            "median": "需核對具體職務",
+            "note": "執業許可範圍、轉介通道與責任交接可能不同。"
           },
           {
             "industry": "其他僱主與地區",
-            "median": "需核對具體崗位",
+            "median": "需核對具體職務",
             "note": "州別規則、經驗與福利會改變實際條件。"
           }
         ],
-        "industry_value_label": "崗位條件核對（未列行業工資）",
+        "industry_value_label": "職務條件核對（未列產業薪資）",
         "interpretation_heading": "如何解讀",
         "interpretation_rows": [
           {
             "answer": {
               "$join": [
-                "中位工資不是起薪，也不是個人收入承諾。",
+                "婦產科醫師的美國行業薪資依表列統計，臺灣任用條件另查本地僱主。",
                 {
                   "$item": "obstetricians-and-gynecologists.us-salary.career-snapshot-secondary-locale.5",
                   "block": "us-salary",
@@ -13987,7 +13603,7 @@
               ],
               "separator": "；"
             },
-            "question": "中位工資代表什麼？"
+            "question": "中位薪資代表什麼？"
           },
           {
             "answer": {
@@ -14005,11 +13621,11 @@
             "question": "分位數如何使用？"
           },
           {
-            "answer": "它是職業就業存量，不是當前招聘數量。",
+            "answer": "它是職業就業存量，不是當前招募數量。",
             "question": "就業人數代表什麼？"
           },
           {
-            "answer": "增長預測和年度空缺是市場訊號，不是個人錄用機率。",
+            "answer": "增長預測和年度空缺是市場訊號，不是個人錄取機率。",
             "question": "增長與空缺如何使用？"
           }
         ],
@@ -14017,18 +13633,18 @@
         "outlook_heading": "就業前景",
         "outlook_period": "2024—2034",
         "wage_column_labels": [
-          "工資層級",
+          "薪資層級",
           "年薪參考",
           "時薪等值",
           "解釋"
         ],
-        "wage_heading": "工資資料",
+        "wage_heading": "薪資資料",
         "wage_tiers": [
           {
             "equivalent": "$140.82/小時（中位時薪）",
             "interpretation": {
               "$join": [
-                "全國調查的中間值，受機構型別、地區與執業形式影響。",
+                "全國調查的中間值，受機構類型、地區與執業形式影響。",
                 {
                   "$item": "obstetricians-and-gynecologists.us-salary.career-snapshot-secondary-locale.2",
                   "block": "us-salary",
@@ -14077,7 +13693,12 @@
           }
         ]
       },
-      "definition_block": "婦產科醫師提供與妊娠和分娩相關的醫療照護，診斷、治療並幫助預防女性疾病，尤其是影響生殖系統的疾病；也可提供女性一般照護，並承擔醫療與婦科手術職能。",
+      "definition_block": {
+        "$item": "obstetricians-and-gynecologists.profile.definition-block.tw",
+        "block": "profile",
+        "copy_key": "career.item.definition-block",
+        "type": "prose"
+      },
       "faq_block": {
         "items": {
           "$item": "obstetricians-and-gynecologists.sources.faq-block.1",
@@ -14093,8 +13714,8 @@
           "copy_key": "career.item.fit-decision-checklist",
           "type": "prose"
         },
-        "summary": "先驗證你是否願意在高風險與高不確定性下作出診斷、用藥與手術決定，並能長期保持精確性與溝通標準，再判斷是否投入長期醫學訓練與執業許可。",
-        "title": "婦產科醫師"
+        "summary": "醫院常將門診、急診、病房及手術排在不同時段。臨時會診和夜間值班會改變生活節奏，訓練安排依認定醫院。",
+        "title": "臺灣必須具醫師資格並依法執業。婦產科專科另有課程、訓練計畫與甄審要求；和助產、護理各有業務分工。"
       },
       "fit_decision_checklist": {
         "boundary": {
@@ -14117,9 +13738,9 @@
         }
       },
       "hero": {
-        "h1": "妇产科医师",
-        "quick_answer": "妇产科医师（O*NET 29-1218.00）提供与妊娠和分娩相关的医疗照护，诊断、治疗并帮助预防女性生殖系统疾病，也可提供女性一般照护并承担妇产科手术；美国须完成医学院教育与妇产科住院医师培训并取得州级行医许可，中国大陆须取得执业医师资格并完成注册，开展助产技术等还需专项许可。",
-        "title": "妇产科医师"
+        "h1": "婦產科醫師",
+        "quick_answer": "保留清楚的值班及跨科交接紀錄，讓接手團隊掌握待確認事項。",
+        "title": "婦產科醫師"
       },
       "market_signal_card": {
         "context_links": [
@@ -14174,21 +13795,21 @@
             "geography": "美國全國",
             "horizon": "2024 年就業，2024—2034 年預測",
             "interpretation": "就業規模小、增長平緩，需求與人口結構和服務可及性相關。",
-            "limitation": "宏觀預測，不是個人錄用機率；頁面未給出崗位與地區的結構變化。",
-            "metric": "美國在崗人數",
+            "limitation": "宏觀預測，不是個人錄取機率；頁面未給出職務與地區的結構變化。",
+            "metric": "美國在職人數",
             "occupation_scope": "精確職業 29-1218.00（美國）",
             "source_id": "bls",
             "value": "21,500 人（2024）"
           },
           {
-            "geography": "中國大陸",
-            "horizon": "2024 年資料，2025-06-27 釋出",
-            "interpretation": "為職業中類代理值，非本職業精確口徑。",
-            "limitation": "未單列本職業，不能當作個人收入。",
-            "metric": "中國大陸薪資參考",
-            "occupation_scope": "衛生專業技術人員職業中類（205）",
-            "source_id": "nbs",
-            "value": "6.36 萬元/年（職業中類中位，2024）"
+            "geography": "臺灣",
+            "horizon": "113 年 8 月起適用版本",
+            "interpretation": "適用於所列來源及樣本範圍。",
+            "limitation": "衛生福利部的這份原件提供婦產科醫師的工作背景，未提供整體職缺數預測。",
+            "metric": "工作分工與任用原件",
+            "occupation_scope": "醫師及婦產科職務",
+            "source_id": "tw-local-reference",
+            "value": "衛福部｜婦產科專科醫師訓練課程基準"
           }
         ],
         "schema_version": "career.outlook_transitions.v1",
@@ -14206,23 +13827,29 @@
             "scope": "2024—2034 年就業預測口徑"
           },
           {
-            "href": "https://www.mohrss.gov.cn/SYrlzyhshbzb/laodongguanxi_/fwyd/202506/t20250627_544623.html",
+            "href": "https://www.mohw.gov.tw/dl-86766-9fe9284a-6363-4d82-9bf5-7894a15996cf.html",
             "id": "nbs",
-            "label": "人社部企業薪酬調查資訊（2024年）",
-            "scope": "衛生專業技術人員職業中類205工資價位；企業抽樣，非婦產科專屬。"
+            "label": "婦產科醫師｜醫師及婦產科職務",
+            "scope": "衛生專業技術人員職業中類205薪資價位；企業抽樣，非婦產科專屬。"
           },
           {
             "href": "https://www.onetonline.org/link/details/29-1218.00",
             "id": "onet",
-            "label": "O*NET 29-1218.00 詳細職業檔案",
+            "label": "美國職類任務資料",
             "scope": "精確職業任務與工作情境"
+          },
+          {
+            "href": "https://www.mohw.gov.tw/dl-86766-9fe9284a-6363-4d82-9bf5-7894a15996cf.html",
+            "id": "tw-local-reference",
+            "label": "婦產科醫師｜醫師及婦產科職務",
+            "scope": "醫師及婦產科職務"
           }
         ],
         "transitions": [
           {
-            "capability_gaps": "需補護理教育與註冊，手術與高危情形須轉診。",
+            "capability_gaps": "需補護理教育與註冊，手術與高危情形須轉介。",
             "shared_capabilities": "孕產照護與產程管理經驗可遷移。",
-            "target_href": "/zh/career/jobs/nurse-midwives",
+            "target_href": "/zh-TW/career/jobs/nurse-midwives",
             "target_slug": "nurse-midwives",
             "target_title": "護士助產士",
             "transition_distance": "較近：臨床判斷與協作能力部分重疊，需補齊目標方向的執照與專科訓練。"
@@ -14230,7 +13857,7 @@
           {
             "capability_gaps": "多數州需監督或協作，需補醫學模型訓練。",
             "shared_capabilities": "診斷與處置思路可部分遷移。",
-            "target_href": "/zh/career/jobs/physician-assistants",
+            "target_href": "/zh-TW/career/jobs/physician-assistants",
             "target_slug": "physician-assistants",
             "target_title": "醫師助理",
             "transition_distance": "較近：臨床判斷與協作能力部分重疊，需補齊目標方向的執照與專科訓練。"
@@ -14238,50 +13865,50 @@
           {
             "capability_gaps": "需補護理教育與執照，不承擔診斷與手術決定。",
             "shared_capabilities": "臨床照護與患者溝通能力可遷移。",
-            "target_href": "/zh/career/jobs/registered-nurses",
+            "target_href": "/zh-TW/career/jobs/registered-nurses",
             "target_slug": "registered-nurses",
-            "target_title": "註冊護士",
-            "transition_distance": "較近：臨床判斷與協作能力部分重疊，需補齊目標方向的執照與專科訓練。"
+            "target_title": "護理師",
+            "transition_distance": "婦產科醫師｜醫師及婦產科職務"
           },
           {
-            "capability_gaps": "需補家庭醫學住院醫師培訓，通常不承擔產科手術。",
-            "shared_capabilities": "全科診療與轉診協作經驗可遷移。",
-            "target_href": "/zh/career/jobs/family-medicine-physicians",
+            "capability_gaps": "需補家庭醫學住院醫師訓練，通常不承擔產科手術。",
+            "shared_capabilities": "全科診療與轉介協作經驗可遷移。",
+            "target_href": "/zh-TW/career/jobs/family-medicine-physicians",
             "target_slug": "family-medicine-physicians",
             "target_title": "家庭醫學醫師",
-            "transition_distance": "較近：臨床判斷與協作能力部分重疊，需補齊目標方向的執照與專科訓練。"
+            "transition_distance": "婦產科醫師｜醫師及婦產科職務"
           },
           {
             "capability_gaps": "需補內科專科訓練，轉向非手術方向。",
             "shared_capabilities": "內科疾病診療能力可部分遷移。",
-            "target_href": "/zh/career/jobs/general-internal-medicine-physicians",
+            "target_href": "/zh-TW/career/jobs/general-internal-medicine-physicians",
             "target_slug": "general-internal-medicine-physicians",
             "target_title": "普通內科醫師",
-            "transition_distance": "較近：臨床判斷與協作能力部分重疊，需補齊目標方向的執照與專科訓練。"
+            "transition_distance": "婦產科醫師｜醫師及婦產科職務"
           },
           {
-            "capability_gaps": "需補麻醉專科住院醫師培訓與認證。",
+            "capability_gaps": "需補麻醉專科住院醫師訓練與認證。",
             "shared_capabilities": "圍術期與危重症經驗可遷移。",
-            "target_href": "/zh/career/jobs/anesthesiologists",
+            "target_href": "/zh-TW/career/jobs/anesthesiologists",
             "target_slug": "anesthesiologists",
             "target_title": "麻醉醫師",
-            "transition_distance": "較近：臨床判斷與協作能力部分重疊，需補齊目標方向的執照與專科訓練。"
+            "transition_distance": "婦產科醫師｜醫師及婦產科職務"
           },
           {
             "capability_gaps": "需補兒科專科訓練，物件與病種不同。",
             "shared_capabilities": "面向患者家庭的溝通經驗可遷移。",
-            "target_href": "/zh/career/jobs/pediatricians-general",
+            "target_href": "/zh-TW/career/jobs/pediatricians-general",
             "target_slug": "pediatricians-general",
             "target_title": "兒科醫生",
-            "transition_distance": "較近：臨床判斷與協作能力部分重疊，需補齊目標方向的執照與專科訓練。"
+            "transition_distance": "婦產科醫師｜醫師及婦產科職務"
           },
           {
             "capability_gaps": "通常不獨立處方，需補護理專科教育。",
-            "shared_capabilities": "專科護理與質量改進能力可遷移。",
-            "target_href": "/zh/career/jobs/clinical-nurse-specialists",
+            "shared_capabilities": "專科護理與品質改進能力可遷移。",
+            "target_href": "/zh-TW/career/jobs/clinical-nurse-specialists",
             "target_slug": "clinical-nurse-specialists",
             "target_title": "臨床護士專員",
-            "transition_distance": "較近：臨床判斷與協作能力部分重疊，需補齊目標方向的執照與專科訓練。"
+            "transition_distance": "婦產科醫師｜醫師及婦產科職務"
           }
         ]
       },
@@ -14291,33 +13918,14 @@
         "rows": [
           {
             "alternate_value": null,
-            "label": "興趣程式碼",
+            "label": "職類資料與使用範圍",
             "secondary_value": null,
-            "value": "ISR（研究型、社會型、現實型）"
-          },
-          {
-            "alternate_value": null,
-            "label": "工作風格",
-            "secondary_value": null,
-            "value": "自信、真誠、領導傾向、毅力、適應性、同理心、壓力承受、自控、成就導向、合作（O*NET 工作風格）"
-          },
-          {
-            "alternate_value": null,
-            "label": "入門準備",
-            "secondary_value": null,
-            "value": "Job Zone 5：需要大量準備（SVP 8.0 及以上）"
-          },
-          {
-            "alternate_value": null,
-            "label": "教育構成",
-            "secondary_value": null,
-            "value": "Job Zone 5：多數崗位需要醫學院教育與長期臨床訓練（O*NET 教育構成百分比本輪未取得）"
-          },
-          {
-            "alternate_value": null,
-            "label": "技能與知識重點",
-            "secondary_value": null,
-            "value": "批判性思維、閱讀理解、主動學習、主動傾聽、監控、口語表達、寫作與科學素養"
+            "value": {
+              "$item": "obstetricians-and-gynecologists.profile.onet-structured-fields-block.tw",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
           }
         ],
         "schema_version": "career.onet_structured_fields.v1"
@@ -14331,7 +13939,7 @@
               "copy_key": "career.item.personality-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "做一次職業興趣測評",
             "evidence_level": {
               "$item": "obstetricians-and-gynecologists.fit.riasec-fit-block.8",
@@ -14348,13 +13956,13 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "list"
             },
-            "watchout": "興趣程式碼只描述活動偏好，不能替代培訓表現與同行評價。"
+            "watchout": "興趣代碼只描述活動偏好，不能替代訓練表現與同行評價。"
           },
           {
-            "answer": "把人格維度當作反思溝通、壓力與核對習慣的提示；本頁未提供其預測婦產科勝任力或錄用的驗證研究。",
-            "cta_href": "/zh/tests/big-five-personality-test-ocean-model",
+            "answer": "把人格維度當作反思溝通、壓力與核對習慣的提示；本頁未提供其預測婦產科勝任力或錄取的驗證研究。",
+            "cta_href": "/zh-TW/tests/big-five-personality-test-ocean-model",
             "cta_label": "做一次大五人格測評",
-            "evidence_level": "探索性證據，不構成錄用或能力結論。",
+            "evidence_level": "探索性證據，不構成錄取或能力結論。",
             "id": "big-five",
             "label": "大五人格測評（Big Five）",
             "question": "做婦產科醫師需要怎樣的能力與工作方式？",
@@ -14367,13 +13975,13 @@
             "watchout": "本頁未提供人格維度預測臨床勝任力的驗證證據。"
           },
           {
-            "answer": "型別標籤可用於交流偏好探索；不能替代醫學訓練、臨床判斷與執業許可。",
-            "cta_href": "/zh/tests/mbti-personality-test-16-personality-types",
+            "answer": "類型標籤可用於交流偏好探索；不能替代醫學訓練、臨床判斷與執業許可。",
+            "cta_href": "/zh-TW/tests/mbti-personality-test-16-personality-types",
             "cta_label": "做一次 MBTI 測評",
-            "evidence_level": "探索性證據，不構成錄用或能力結論。",
+            "evidence_level": "探索性證據，不構成錄取或能力結論。",
             "id": "mbti",
-            "label": "MBTI 人格型別測評",
-            "question": "做婦產科醫師需要怎樣的能力與工作方式？",
+            "label": "MBTI 人格類型測評",
+            "question": "用什麼工作成果可以瞭解婦產科醫師的職務？",
             "signals": {
               "$item": "obstetricians-and-gynecologists.fit.riasec-fit-block.3",
               "block": "fit",
@@ -14383,13 +13991,13 @@
             "watchout": "MBTI 不是職業選拔工具。"
           },
           {
-            "answer": "可用型別描述反思工作動機；本頁未提供九型人格預測臨床勝任力的證據。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "answer": "可用類型描述反思工作動機；本頁未提供九型人格預測臨床勝任力的證據。",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "用職業興趣測評探索任務偏好",
-            "evidence_level": "探索性證據，不構成錄用或能力結論。",
+            "evidence_level": "工作組合取決於任職院所及專業領域，面試時也可說明「整理病歷與檢查資料」所需的資料。",
             "id": "enneagram",
             "label": "九型人格測評",
-            "question": "做婦產科醫師需要怎樣的能力與工作方式？",
+            "question": "用什麼工作成果可以瞭解婦產科醫師的職務？",
             "signals": {
               "$item": "obstetricians-and-gynecologists.fit.riasec-fit-block.4",
               "block": "fit",
@@ -14400,12 +14008,12 @@
           },
           {
             "answer": "可關注資料理解與推理的具體表現；單次分數不能替代持續臨床訓練與監督評價。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "用職業興趣測評探索任務偏好",
-            "evidence_level": "探索性證據，不構成錄用或能力結論。",
+            "evidence_level": "安排「整理病歷與檢查資料」時，整理病歷與檢查資料，與個案溝通臨床評估和後續安排。",
             "id": "iq",
             "label": "認知能力測評",
-            "question": "做婦產科醫師需要怎樣的能力與工作方式？",
+            "question": "應徵婦產科醫師前，怎麼確認自己想做的工作方向？",
             "signals": {
               "$item": "obstetricians-and-gynecologists.fit.riasec-fit-block.5",
               "block": "fit",
@@ -14416,12 +14024,12 @@
           },
           {
             "answer": "可觀察患者溝通、情緒調節和團隊交接行為；本頁未驗證量表對婦產科績效的預測或與其他測驗的相對效度。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "用職業興趣測評探索任務偏好",
-            "evidence_level": "探索性證據，不構成錄用或能力結論。",
+            "evidence_level": "安排「整理病歷與檢查資料」時，整理病歷與檢查資料，與個案溝通臨床評估和後續安排。",
             "id": "eq",
             "label": "情緒智力測評",
-            "question": "做婦產科醫師需要怎樣的能力與工作方式？",
+            "question": "應徵婦產科醫師前，怎麼確認自己想做的工作方向？",
             "signals": {
               "$item": "obstetricians-and-gynecologists.fit.riasec-fit-block.6",
               "block": "fit",
@@ -14431,44 +14039,44 @@
             "watchout": "情緒智力不能替代壓力承受與自控的持續評估。"
           }
         ],
-        "boundary": "本頁僅用於職業探索；婦產科醫師的真實執業、裝置操作、臨床、工程、法律或安全責任須以所在地規則、僱主流程和授權鏈為準。",
-        "direct_answer": "婦產科醫師的核心價值在於把病史、檢查與患者意願對應到診斷、治療與手術決定並留下可追溯記錄；工具不能替代診斷、處方、手術與轉診的專業判斷。",
+        "boundary": "本頁僅用於職業探索；婦產科醫師的真實執業、設備操作、臨床、工程、法律或安全責任須以所在地規則、僱主流程和授權鏈為準。",
+        "direct_answer": "婦產科醫師的核心價值在於把病史、檢查與患者意願對應到診斷、治療與手術決定並留下可追溯紀錄；工具不能替代診斷、處方、手術與轉介的專業判斷。",
         "directions": [
           {
             "direction": "護士助產士",
             "fit_signals": "以孕產連續性照護與低危產程管理為主。",
             "target": {
-              "href": "/zh/career/jobs/nurse-midwives",
+              "href": "/zh-TW/career/jobs/nurse-midwives",
               "slug": "nurse-midwives",
               "title": "護士助產士"
             },
-            "watchouts": "高危與手術情形轉診。"
+            "watchouts": "高危與手術情形轉介。"
           },
           {
             "direction": "醫師助理",
             "fit_signals": "在監督或協作下參與診療與處方。",
             "target": {
-              "href": "/zh/career/jobs/physician-assistants",
+              "href": "/zh-TW/career/jobs/physician-assistants",
               "slug": "physician-assistants",
               "title": "醫師助理"
             },
             "watchouts": "多數州需監督或協作。"
           },
           {
-            "direction": "註冊護士",
+            "direction": "護理師",
             "fit_signals": "以護理評估與執行醫囑為主。",
             "target": {
-              "href": "/zh/career/jobs/registered-nurses",
+              "href": "/zh-TW/career/jobs/registered-nurses",
               "slug": "registered-nurses",
-              "title": "註冊護士"
+              "title": "護理師"
             },
             "watchouts": "不承擔診斷與手術決定。"
           },
           {
             "direction": "家庭醫學醫師",
-            "fit_signals": "全科診療、慢病管理與轉診。",
+            "fit_signals": "全科診療、慢病管理與轉介。",
             "target": {
-              "href": "/zh/career/jobs/family-medicine-physicians",
+              "href": "/zh-TW/career/jobs/family-medicine-physicians",
               "slug": "family-medicine-physicians",
               "title": "家庭醫學醫師"
             },
@@ -14478,7 +14086,7 @@
             "direction": "普通內科醫師",
             "fit_signals": "成人內科疾病診斷與非手術治療。",
             "target": {
-              "href": "/zh/career/jobs/general-internal-medicine-physicians",
+              "href": "/zh-TW/career/jobs/general-internal-medicine-physicians",
               "slug": "general-internal-medicine-physicians",
               "title": "普通內科醫師"
             },
@@ -14488,25 +14096,25 @@
             "direction": "麻醉醫師",
             "fit_signals": "麻醉與圍術期管理。",
             "target": {
-              "href": "/zh/career/jobs/anesthesiologists",
+              "href": "/zh-TW/career/jobs/anesthesiologists",
               "slug": "anesthesiologists",
               "title": "麻醉醫師"
             },
             "watchouts": "不承擔產科診療決定。"
           }
         ],
-        "heading": "婦產科醫師的適配與工具邊界",
+        "heading": "婦產科醫師的適合與工具邊界",
         "questions": [
           {
-            "answer": "不能。ISR 只描述活動偏好，適配還取決於培訓表現、執照考試與真實病例反饋。",
-            "question": "興趣程式碼能決定我適合做婦產科醫師嗎？"
+            "answer": "不能。ISR 只描述活動偏好，適合還取決於訓練表現、執照考試與真實病例反饋。",
+            "question": "興趣代碼能決定我適合做婦產科醫師嗎？"
           },
           {
-            "answer": "本頁測評只用於自我探索，不構成選拔標準；入職條件以執業許可與崗位要求為準。",
+            "answer": "本頁測評只用於自我探索，不構成選拔標準；入職條件以執業許可與職務要求為準。",
             "question": "人格測評會被僱主用來篩選嗎？"
           },
           {
-            "answer": "不能。須完成醫學院教育、住院醫師培訓並通過執業許可要求後才能獨立執業。",
+            "answer": "不能。須完成醫學院教育、住院醫師訓練並透過執業許可要求後才能獨立執業。",
             "question": "沒有臨床經驗能做婦產科醫師嗎？"
           },
           {
@@ -14514,46 +14122,46 @@
             "question": "體力較弱的人能做婦產科醫師嗎？"
           },
           {
-            "answer": "產科與婦科會面對不良結局與悲傷溝通，需要評估能否長期承受並保持溝通與記錄標準。",
+            "answer": "產科與婦科會面對不良結局與悲傷溝通，需要評估能否長期承受並保持溝通與紀錄標準。",
             "question": "害怕死亡或悲傷情境怎麼辦？"
           },
           {
             "answer": "現有證據只支援任務層輔助：診斷、處方與手術仍須由獲許可醫師負責，官方來源未給出替代結論。",
-            "question": "AI 會減少這類崗位嗎？"
+            "question": "AI 會減少這類職務嗎？"
           },
           {
             "answer": "須取得執業醫師資格並完成註冊；開展助產技術、終止妊娠等還需母嬰保健技術服務許可。",
-            "question": "在中國大陸需要什麼資格？"
+            "question": "臺灣工作條件"
           },
           {
-            "answer": "須取得所在州行醫許可；專科認證可影響招聘和機構授權，但不是所有醫師統一的法定執業前提。按州醫學委員會及目標機構核對訓練、考試和臨床許可權。",
+            "answer": "須取得所在州行醫許可；專科認證可影響招募和機構授權，但不是所有醫師統一的法定執業前提。按州醫學委員會及目標機構核對訓練、考試和臨床權限。",
             "question": "在美國需要什麼資格？"
           },
           {
-            "answer": "美國為 29-1218.00 精確職業工資分位；中國大陸只有職業中類與行業門類代理值，不能當作個人收入。",
-            "question": "工資用什麼口徑理解？"
+            "answer": "臺灣必須具醫師資格並依法執業。",
+            "question": "薪資用什麼口徑理解？"
           },
           {
-            "answer": "用虛構病例完成病歷記錄、鑑別清單與診療提綱演練，請有經驗者對照反饋，再決定是否投入長期訓練。",
-            "question": "怎樣低成本驗證適配？"
+            "answer": "用情境病例完成病歷紀錄、鑑別清單與診療提綱演練，請有經驗者對照反饋，再決定是否投入長期訓練。",
+            "question": "怎樣低成本驗證適合？"
           }
         ],
         "schema_version": "career.fit_decision_center.v1",
         "signals": [
           {
-            "body": "你能在高風險與高後果情境下保持精確性與記錄標準，並能在時間壓力下作出可複核決定。",
+            "body": "你能在高風險與高後果情境下保持精確性與紀錄標準，並能在時間壓力下作出可複查決定。",
             "id": "fit",
-            "label": "適合訊號",
+            "label": "適合的工作習慣",
             "tone": "positive"
           },
           {
-            "body": "你難以接受長時間值班、頻繁暴露與死亡或悲傷情境，或在高負荷下傾向省略核對與記錄。",
+            "body": "你難以接受長時間值班、頻繁暴露與死亡或悲傷情境，或在高負荷下傾向省略核對與紀錄。",
             "id": "caution",
             "label": "謹慎訊號",
             "tone": "caution"
           },
           {
-            "body": "用虛構病例完成病歷記錄、鑑別清單與診療提綱，請有經驗者對照反饋，再判斷是否投入長期醫學訓練。",
+            "body": "用情境病例完成病歷紀錄、鑑別清單與診療提綱，請有經驗者對照反饋，再判斷是否投入長期醫學訓練。",
             "id": "experiment",
             "label": "低成本體驗",
             "tone": "action"
@@ -14563,7 +14171,7 @@
           {
             "href": "https://www.onetonline.org/link/custom/29-1218.00",
             "label": "29-1218.00 - Obstetricians and Gynecologists",
-            "usage": "用於興趣程式碼與工作風格。"
+            "usage": "用於興趣代碼與工作風格。"
           },
           {
             "href": "https://www.onetonline.org/link/custom/29-1218.00",
@@ -14603,7 +14211,7 @@
         ]
       },
       "primary_cta": {
-        "entry_surface": "妇产科医师职业档案：任务、薪资、准入与边界",
+        "entry_surface": "婦產科醫師職業檔案：任務、薪資、准入與邊界",
         "href": {
           "$link": "obstetricians-and-gynecologists.navigation.links.1",
           "block": "navigation",
@@ -14612,14 +14220,14 @@
           "field": "url"
         },
         "label": "檢視婦產科醫師職業檔案",
-        "source_page_type": "职业档案页",
+        "source_page_type": "職業檔案頁",
         "subject_key": "obstetricians-and-gynecologists",
-        "subject_kind": "职业",
-        "target_action": "查看职业画像与决策边界",
+        "subject_kind": "職業",
+        "target_action": "檢視工作概況與決策邊界",
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": {
-        "$item": "obstetricians-and-gynecologists.profile.definition-block.1",
+        "$item": "obstetricians-and-gynecologists.profile.responsibilities-block.tw",
         "block": "profile",
         "copy_key": "career.item.responsibilities-block",
         "type": "list"
@@ -14638,10 +14246,10 @@
             "copy_key": "career.item.boundary-notice",
             "type": "prose"
           },
-          "source": "O*NET OnLine / U.S. Bureau of Labor Statistics / 人社部 / 國家統計局 / 衛健主管部門",
-          "updated_at": "访问与核对：2026-09-26"
+          "source": "臺灣職務資料採 衛生福利部 原件；美國職務及統計採本頁列出的職類資料。",
+          "updated_at": "訪問與核對：2026-09-26"
         },
-        "note": "證據只支援婦產科醫師在標註市場和期間內的範圍性判斷，不構成個人收入、錄用或適配保證。",
+        "note": "證據只支援婦產科醫師在標註市場和期間內的範圍性判斷，不構成個人收入、錄取或適合保證。",
         "secondary_links": [
           {
             "href": {
@@ -14651,7 +14259,7 @@
               "entry": "navigation-2",
               "field": "url"
             },
-            "label": "MBTI 人格型別測評（英文）"
+            "label": "MBTI 人格類型測評（英文）"
           },
           {
             "href": {
@@ -14685,17 +14293,23 @@
           }
         ]
       },
-      "work_context_block": "工作場景以醫院產科、婦科門診與手術室為主；O*NET 顯示 98% 持續與他人接觸、100% 每天面對面討論、86% 擁有很大決策自由度、84% 認為精確性極其重要、79% 每天佩戴常規防護裝備、71% 每天暴露於疾病或感染、62% 認為錯誤後果極其嚴重、88% 工作日程規律、67% 每週工作超過 40 小時。"
+      "work_context_block": {
+        "$item": "obstetricians-and-gynecologists.profile.work-context-block.tw",
+        "block": "profile",
+        "copy_key": "career.item.work-context-block",
+        "type": "prose"
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
       "interface.fit.directions_heading": "相鄰方向與比較維度",
-      "interface.fit.interest_code_heading": "興趣程式碼與工作風格（O*NET）",
-      "interface.us_salary.industry.industry_header": "行業",
+      "interface.fit.interest_code_heading": "興趣代碼與工作風格（O*NET）",
+      "interface.us_salary.industry.industry_header": "產業",
       "interface.us_salary.industry.interpretation_header": "說明",
-      "interface.us_salary.section_label": "美國工資與就業",
+      "interface.us_salary.section_label": "美國薪資與就業",
       "interface.us_salary.sources_label": "來源：2025 BLS OEWS（經 O*NET 轉發）"
     },
+    "locale": "zh-TW",
     "native_items": [
       {
         "block": "path",
@@ -14787,6 +14401,20 @@
         "id": "obstetricians-and-gynecologists.path.work-sample-draft-20261110.1",
         "location": "entry_decisions",
         "type": "notice"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "obstetricians-and-gynecologists.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "notice"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "obstetricians-and-gynecologists.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": {
@@ -14798,13 +14426,13 @@
     },
     "section_titles": {
       "ai-impact": "AI影響度",
-      "china-salary": "中國大陸薪資參考",
+      "china-salary": "臺灣薪資",
       "direction-comparison": "職業方向比較",
-      "fit": "職業適配指南",
+      "fit": "職涯探索指南",
       "market-signals": "職業前景與相關職業轉向",
-      "navigation": "下一步与相关入口",
+      "navigation": "下一步與相關入口",
       "path": "入行、資格與職業發展",
-      "profile": "職業畫像",
+      "profile": "工作概況",
       "quick-decision": "快速判斷",
       "risk": "工作壓力、風險與職業邊界",
       "source-register": "資料來源",
@@ -14816,121 +14444,120 @@
     "facts": [
       {
         "derivation": null,
-        "display_value": "妇产科医师与助产士、医师助理、注册护士、家庭医学与普通内科医师、麻醉医师、儿科医师按主要工作对象、独立执业与手术授权区分，不按岗位名称相似度判断。",
+        "display_value": "婦產科醫師與助產士、醫師助理、護理師、家庭醫學與普通內科醫師、麻醉醫師、兒科醫師按主要工作項目、獨立執業與手術授權區分，不按職務名稱相似度判斷。",
         "fact_id": "adjacent-boundary",
-        "market": "美国",
-        "measure": "相邻职业边界",
-        "occupation_scope": "精确职业 29-1218.00 与相邻职业",
-        "period": "O*NET 2026 职业档案；访问 2026-09-26",
+        "market": "美國",
+        "measure": "相近職務邊界",
+        "occupation_scope": "精確職業 29-1218.00 與相近職務",
+        "period": "O*NET 2026 職業檔案；訪問 2026-09-26",
         "source_refs": [
           "source-pack-onet-summary"
         ]
       },
       {
         "derivation": null,
-        "display_value": "美国须完成医学院教育与妇产科住院医师培训并通过专科认证并取得州级行医许可；中国大陆须取得执业医师资格并完成注册，开展助产技术、终止妊娠等母婴保健技术服务还需取得相应许可。",
+        "display_value": "臺灣必須具醫師資格並依法執業。",
         "fact_id": "entry-boundary",
-        "market": "美国",
-        "measure": "准入与授权边界",
-        "occupation_scope": "中美执业与授权制度",
-        "period": "《医师法》2022-03-01 施行；访问 2026-09-26",
+        "market": "美國",
+        "measure": "准入與授權邊界",
+        "occupation_scope": "臺美執業與授權制度",
+        "period": "《醫師法》2022-03-01 施行；訪問 2026-09-26",
         "source_refs": [
-          "cn-physician-qualification",
-          "cn-maternal-health"
+          "tw-local-reference"
         ]
       },
       {
         "derivation": null,
-        "display_value": "可观察适配信号：能在妊娠与妇科场景中承担诊断、用药与手术决定，在高精确性与高后果情境下保持核对与记录习惯，愿意长期更新医学知识并持续沟通。",
+        "display_value": "可觀察適合的工作習慣：能在妊娠與婦科場景中承擔診斷、用藥與手術決定，在高精確性與高後果情境下保持核對與紀錄習慣，願意長期更新醫學知識並持續溝通。",
         "fact_id": "fit-signals",
-        "market": "美国",
-        "measure": "适配信号",
-        "occupation_scope": "精确职业 29-1218.00",
-        "period": "O*NET 2026 职业档案；访问 2026-09-26",
+        "market": "美國",
+        "measure": "適合的工作習慣",
+        "occupation_scope": "精確職業 29-1218.00",
+        "period": "O*NET 2026 職業檔案；訪問 2026-09-26",
         "source_refs": [
           "source-pack-onet-details"
         ]
       },
       {
         "derivation": null,
-        "display_value": "妇产科医师对应 O*NET 29-1218.00（Obstetricians and Gynecologists）：提供与妊娠和分娩相关的医疗照护，诊断、治疗并帮助预防女性疾病，尤其影响生殖系统的疾病；也可提供女性一般照护并承担妇产科手术。",
+        "display_value": "婦產科醫師對應 O*NET 29-1218.00（Obstetricians and Gynecologists）：提供與妊娠和分娩相關的醫療照護，診斷、治療並幫助預防女性疾病，尤其影響生殖系統的疾病；也可提供女性一般照護並承擔婦產科手術。",
         "fact_id": "occupation-identity",
-        "market": "美国",
-        "measure": "职业代码与身份",
+        "market": "美國",
+        "measure": "職業程式碼與身份",
         "occupation_scope": "Obstetricians and Gynecologists 29-1218.00",
-        "period": "O*NET 2026 职业档案；访问 2026-09-26",
+        "period": "O*NET 2026 職業檔案；訪問 2026-09-26",
         "source_refs": [
           "source-pack-onet-details"
         ]
       },
       {
         "derivation": null,
-        "display_value": "诊疗流程：从病史与检查、判读与鉴别、治疗与用药、手术与随访到转诊与记录，形成可追溯闭环。",
+        "display_value": "診療流程：從病史與檢查、判讀與鑑別、治療與用藥、手術與追蹤到轉介與紀錄，形成可追溯閉環。",
         "fact_id": "occupation-workflow",
-        "market": "美国",
-        "measure": "工作流程与产出",
-        "occupation_scope": "精确职业 29-1218.00",
-        "period": "O*NET 2026 职业档案；访问 2026-09-26",
+        "market": "美國",
+        "measure": "工作流程與產出",
+        "occupation_scope": "精確職業 29-1218.00",
+        "period": "O*NET 2026 職業檔案；訪問 2026-09-26",
         "source_refs": [
           "source-pack-onet-details"
         ]
       },
       {
         "derivation": null,
-        "display_value": "风险控制：危急征象识别与升级、双人核对、感染控制与暴露后处置、知情沟通与记录留档，按机构授权与所在地规则裁剪。",
+        "display_value": "風險控制：危急徵象識別與通報上級、雙人核對、感染控制與暴露後處置、知情溝通與紀錄留檔，按機構授權與所在地規則裁剪。",
         "fact_id": "risk-control",
-        "market": "美国",
-        "measure": "风险与控制",
-        "occupation_scope": "精确职业 29-1218.00 与机构制度",
-        "period": "O*NET 2026 职业档案；访问 2026-09-26",
+        "market": "美國",
+        "measure": "風險與控制",
+        "occupation_scope": "精確職業 29-1218.00 與機構制度",
+        "period": "O*NET 2026 職業檔案；訪問 2026-09-26",
         "source_refs": [
           "source-pack-onet-details"
         ]
       },
       {
         "derivation": null,
-        "display_value": "妊娠与分娩照护、妇科疾病诊疗、用药与手术决定、检查判读、记录与协作转诊",
+        "display_value": "妊娠與分娩照護、婦科疾病診療、用藥與手術決定、檢查判讀、紀錄與協作轉介",
         "fact_id": "tasks",
-        "market": "美国",
-        "measure": "核心任务范围",
-        "occupation_scope": "精确职业 29-1218.00",
-        "period": "O*NET 2026 职业档案；访问 2026-09-26",
+        "market": "美國",
+        "measure": "核心任務範圍",
+        "occupation_scope": "精確職業 29-1218.00",
+        "period": "O*NET 2026 職業檔案；訪問 2026-09-26",
         "source_refs": [
           "source-pack-onet-details"
         ]
       },
       {
         "derivation": null,
-        "display_value": "可追溯的诊疗决定：病史与检查记录、诊断与鉴别、治疗与用药、手术与随访记录、转诊与知情沟通记录",
+        "display_value": "可追溯的診療決定：病史與檢查紀錄、診斷與鑑別、治療與用藥、手術與追蹤紀錄、轉介與知情溝通紀錄",
         "fact_id": "outputs",
-        "market": "美国",
-        "measure": "核心产出",
-        "occupation_scope": "精确职业 29-1218.00",
-        "period": "O*NET 2026 职业档案；访问 2026-09-26",
+        "market": "美國",
+        "measure": "核心產出",
+        "occupation_scope": "精確職業 29-1218.00",
+        "period": "O*NET 2026 職業檔案；訪問 2026-09-26",
         "source_refs": [
           "source-pack-onet-details"
         ]
       },
       {
         "derivation": null,
-        "display_value": "ISR（研究型、社会型、现实型）",
+        "display_value": "ISR（研究型、社會型、現實型）",
         "fact_id": "interest-code",
-        "market": "美国",
-        "measure": "RIASEC 兴趣代码",
-        "occupation_scope": "精确职业 29-1218.00",
-        "period": "O*NET 2026 职业档案；访问 2026-09-26",
+        "market": "美國",
+        "measure": "RIASEC 興趣代碼",
+        "occupation_scope": "精確職業 29-1218.00",
+        "period": "O*NET 2026 職業檔案；訪問 2026-09-26",
         "source_refs": [
           "source-pack-onet-summary"
         ]
       },
       {
         "derivation": null,
-        "display_value": "Job Zone 5：需要大量准备，SVP 8.0 及以上",
+        "display_value": "Job Zone 5：需要大量準備，SVP 8.0 及以上",
         "fact_id": "job-zone",
-        "market": "美国",
-        "measure": "典型入门准备",
-        "occupation_scope": "精确职业 29-1218.00",
-        "period": "O*NET 2026 职业档案；访问 2026-09-26",
+        "market": "美國",
+        "measure": "典型入門準備",
+        "occupation_scope": "精確職業 29-1218.00",
+        "period": "O*NET 2026 職業檔案；訪問 2026-09-26",
         "source_refs": [
           "source-pack-onet-summary"
         ]
@@ -14939,22 +14566,22 @@
         "derivation": null,
         "display_value": "292,910 美元/年",
         "fact_id": "us-pay",
-        "market": "美国",
-        "measure": "年薪中位数",
-        "occupation_scope": "精确职业 29-1218.00",
-        "period": "2025 BLS OEWS，经 O*NET 转发；访问 2026-09-26",
+        "market": "美國",
+        "measure": "年薪中位數",
+        "occupation_scope": "精確職業 29-1218.00",
+        "period": "2025 BLS OEWS，經 O*NET 轉發；訪問 2026-09-26",
         "source_refs": [
           "source-pack-onet-localwages"
         ]
       },
       {
         "derivation": null,
-        "display_value": "140.82 美元/小时",
+        "display_value": "140.82 美元/小時",
         "fact_id": "us-hourly-pay",
-        "market": "美国",
-        "measure": "时薪中位数",
-        "occupation_scope": "精确职业 29-1218.00",
-        "period": "2025 BLS OEWS，经 O*NET 转发；访问 2026-09-26",
+        "market": "美國",
+        "measure": "時薪中位數",
+        "occupation_scope": "精確職業 29-1218.00",
+        "period": "2025 BLS OEWS，經 O*NET 轉發；訪問 2026-09-26",
         "source_refs": [
           "source-pack-onet-localwages"
         ]
@@ -14963,10 +14590,10 @@
         "derivation": null,
         "display_value": "94,680—437,300 美元/年（第 10—90 分位）",
         "fact_id": "us-pay-range",
-        "market": "美国",
-        "measure": "年薪分位区间",
-        "occupation_scope": "精确职业 29-1218.00",
-        "period": "2025 BLS OEWS，经 O*NET 转发；访问 2026-09-26",
+        "market": "美國",
+        "measure": "年薪分位區間",
+        "occupation_scope": "精確職業 29-1218.00",
+        "period": "2025 BLS OEWS，經 O*NET 轉發；訪問 2026-09-26",
         "source_refs": [
           "source-pack-onet-localwages"
         ]
@@ -14975,22 +14602,22 @@
         "derivation": null,
         "display_value": "21,500 人（2024）",
         "fact_id": "us-employment-2024",
-        "market": "美国",
-        "measure": "就业存量",
-        "occupation_scope": "精确职业 29-1218.00",
-        "period": "2024 年就业，经 O*NET 转发；访问 2026-09-26",
+        "market": "美國",
+        "measure": "就業存量",
+        "occupation_scope": "精確職業 29-1218.00",
+        "period": "2024 年就業，經 O*NET 轉發；訪問 2026-09-26",
         "source_refs": [
           "source-pack-onet-trends"
         ]
       },
       {
         "derivation": null,
-        "display_value": "21,700 人（2034 预计）",
+        "display_value": "21,700 人（2034 預計）",
         "fact_id": "us-employment-2034",
-        "market": "美国",
-        "measure": "预测就业存量",
-        "occupation_scope": "精确职业 29-1218.00",
-        "period": "BLS 2024—2034 预测，经 O*NET 转发；访问 2026-09-26",
+        "market": "美國",
+        "measure": "預測就業存量",
+        "occupation_scope": "精確職業 29-1218.00",
+        "period": "BLS 2024—2034 預測，經 O*NET 轉發；訪問 2026-09-26",
         "source_refs": [
           "source-pack-onet-trends"
         ]
@@ -14999,10 +14626,10 @@
         "derivation": null,
         "display_value": "低於平均（1%，2024—2034）",
         "fact_id": "us-outlook",
-        "market": "美国",
-        "measure": "就业预测",
-        "occupation_scope": "精确职业 29-1218.00",
-        "period": "BLS 2024—2034 预测，经 O*NET 转发；访问 2026-09-26",
+        "market": "美國",
+        "measure": "就業預測",
+        "occupation_scope": "精確職業 29-1218.00",
+        "period": "BLS 2024—2034 預測，經 O*NET 轉發；訪問 2026-09-26",
         "source_refs": [
           "source-pack-onet-trends"
         ]
@@ -15011,70 +14638,46 @@
         "derivation": null,
         "display_value": "600 個（2024—2034 年均）",
         "fact_id": "us-openings",
-        "market": "美国",
-        "measure": "预计职位空缺",
-        "occupation_scope": "精确职业 29-1218.00；含增长与替换需求",
-        "period": "BLS 2024—2034 预测，经 O*NET 转发；访问 2026-09-26",
+        "market": "美國",
+        "measure": "預計職位空缺",
+        "occupation_scope": "精確職業 29-1218.00；含增長與替換需求",
+        "period": "BLS 2024—2034 預測，經 O*NET 轉發；訪問 2026-09-26",
         "source_refs": [
           "source-pack-onet-trends"
         ]
       },
       {
         "derivation": null,
-        "display_value": "Health Care and Social Assistance 为报告的主要行业",
+        "display_value": "Health Care and Social Assistance 為報告的主要產業",
         "fact_id": "us-industry-distribution",
-        "market": "美国",
-        "measure": "行业分布",
-        "occupation_scope": "精确职业 29-1218.00",
-        "period": "O*NET 行业页；访问 2026-09-26",
+        "market": "美國",
+        "measure": "產業分佈",
+        "occupation_scope": "精確職業 29-1218.00",
+        "period": "O*NET 產業頁；訪問 2026-09-26",
         "source_refs": [
           "source-pack-onet-industry"
         ]
       },
       {
         "derivation": null,
-        "display_value": "O*NET 工作情境：98% 持续与他人接触、86% 拥有很大决策自由度、84% 认为精确性极其重要、71% 每天暴露于疾病或感染、62% 认为错误后果极其严重",
+        "display_value": "O*NET 工作情境：98% 持續與他人接觸、86% 擁有很大決策自由度、84% 認為精確性極其重要、71% 每天暴露於疾病或感染、62% 認為錯誤後果極其嚴重",
         "fact_id": "work-context",
-        "market": "美国",
-        "measure": "诊疗情境与决策自由度",
-        "occupation_scope": "精确职业 29-1218.00",
-        "period": "O*NET 2026 职业档案；访问 2026-09-26",
+        "market": "美國",
+        "measure": "診療情境與決策自由度",
+        "occupation_scope": "精確職業 29-1218.00",
+        "period": "O*NET 2026 職業檔案；訪問 2026-09-26",
         "source_refs": [
           "source-pack-onet-details"
         ]
       },
       {
         "derivation": null,
-        "display_value": "衛生專業技術人員工資價位中位 6.36 萬元/年（2024 年，人社部企業薪酬調查）",
-        "fact_id": "cn-industry-wage",
-        "market": "中国大陆",
-        "measure": "职业中类工资价位（代理值）",
-        "occupation_scope": "卫生专业技术人员职业中类（205），非妇产科医师单列口径",
-        "period": "2024 年数据，2025-06-27 发布；访问 2026-09-26",
-        "source_refs": [
-          "mohrss-wage"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "146,266 元/年（2025 非私营单位卫生和社会工作行业均值）",
-        "fact_id": "cn-industry-wage-health",
-        "market": "中国大陆",
-        "measure": "行业门类年平均工资（代理值）",
-        "occupation_scope": "卫生和社会工作行业门类均值，非本职业精确口径",
-        "period": "2025 年数据，2026-05-15 发布；访问 2026-09-26",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "须完成医学院教育与妇产科住院医师培训并通过专科认证，并取得州级行医许可；具体由州医学委员会与机构规定",
+        "display_value": "須完成醫學院教育與婦產科住院醫師訓練並透過專科認證，並取得州級行醫許可；具體由州醫學委員會與機構規定",
         "fact_id": "credential-us",
-        "market": "美国",
-        "measure": "美国资格与授权路径",
-        "occupation_scope": "精确职业 29-1218.00 相关执照与认证",
-        "period": "O*NET 2026 职业档案；访问 2026-09-26",
+        "market": "美國",
+        "measure": "美國資格與授權路徑",
+        "occupation_scope": "精確職業 29-1218.00 相關執照與認證",
+        "period": "O*NET 2026 職業檔案；訪問 2026-09-26",
         "source_refs": [
           "source-pack-onet-localcert",
           "source-pack-onet-summary"
@@ -15082,38 +14685,25 @@
       },
       {
         "derivation": null,
-        "display_value": "须取得执业医师资格并完成执业注册；开展助产技术、终止妊娠等母婴保健技术服务还需取得相应许可，不作超出许可范围的诊疗",
-        "fact_id": "credential-cn",
-        "market": "中国大陆",
-        "measure": "中国资格与权限路径",
-        "occupation_scope": "执业医师资格、执业注册与母婴保健技术服务许可",
-        "period": "《医师法》2022-03-01 施行；访问 2026-09-26",
-        "source_refs": [
-          "cn-physician-qualification",
-          "cn-maternal-health"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "美国工资与就业为 29-1218.00 精确职业口径；中国大陆未单列本职业工资，仅有职业中类与行业门类代理值",
+        "display_value": "比較院所時把值班、手術與門診工作量、績效及合約條件拆開。",
         "fact_id": "data-boundary",
-        "market": "美国",
-        "measure": "数据与口径边界",
-        "occupation_scope": "精确职业口径与代理口径",
-        "period": "2025 BLS OEWS / 2024—2034 预测；访问 2026-09-26",
+        "market": "美國",
+        "measure": "資料與口徑邊界",
+        "occupation_scope": "精確職業口徑與代理口徑",
+        "period": "2025 BLS OEWS / 2024—2034 預測；訪問 2026-09-26",
         "source_refs": [
           "source-pack-onet-localwages",
-          "mohrss-wage"
+          "tw-mol-pay-survey"
         ]
       },
       {
         "derivation": "三項代表核心任務等權的模型影響指數，非實際工時佔比或失業機率。floor((25+50+0)/3+0.5)=25; fermatmind-ai-impact-v1; 2026-10-18.",
         "display_value": "25%",
         "fact_id": "fermatmind-ai-impact-estimate",
-        "market": "不限定单一地区；依赖具体组织场景",
-        "measure": "AI影响度（编辑估算）",
-        "occupation_scope": "妇产科医师",
-        "period": "2026-10-18 评估；2026年前后工具能力边界",
+        "market": "不限定單一地區；依賴具體組織場景",
+        "measure": "AI影響度（編輯估算）",
+        "occupation_scope": "婦產科醫師",
+        "period": "2026-10-18 評估；2026年前後工具能力邊界",
         "source_refs": [
           "source-fermatmind-ai-rubric"
         ]
@@ -15128,9 +14718,9 @@
       "label": "AI影響度"
     },
     "badges": [
-      "妊娠與分娩照護",
-      "女性生殖系統疾病診療",
-      "手術與圍術期決策"
+      "婦產科醫師",
+      "工作內容與入行",
+      "臺灣職缺與薪資"
     ],
     "metrics": [
       {
@@ -15149,7 +14739,7 @@
         "availability": "available",
         "fact_ref": "us-employment-2024",
         "key": "us_employment",
-        "label": "美國在崗人數"
+        "label": "美國在職人數"
       },
       {
         "availability": "available",
@@ -15158,10 +14748,10 @@
         "label": "美國年均職位空缺"
       },
       {
-        "availability": "available",
-        "fact_ref": "cn-industry-wage",
+        "availability": "missing",
+        "fact_ref": null,
         "key": "china_pay",
-        "label": "中國大陸薪資參考"
+        "label": "臺灣薪資見下方"
       }
     ]
   },
@@ -15169,17 +14759,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "婦產科醫師（O*NET 29-1218.00）提供妊娠與分娩照護、診斷與治療女性生殖系統疾病並可承擔婦產科手術；本頁只依據 O*NET、BLS、人社部與國家統計局等官方來源說明職業範圍、任務、中美准入差異與工資統計口徑邊界。"
+      "text": "婦產科醫師除了產檢，也在不同臨床場域處理婦科照護。認識門診、值班、跨團隊分工，以及臺灣專科訓練標準和職階待遇。婦產科醫師在「整理病歷與檢查資料」時如何分工？"
     },
     "title": {
       "availability": "available",
-      "text": "婦產科醫師（Obstetricians and Gynecologists）職業畫像｜任務、薪資、准入與邊界"
+      "text": "婦產科醫師做什麼？臨床工作與專科訓練"
     }
   },
-  "source_content_sha256": "b00c60037d9df32970f74509d066892dc2e902d5294e1479d5053ce4fab172db",
+  "source_content_sha256": "1790009702626b8bf0b094ca37b836128acc3b53d2b3aea7af2ee82583692c8f",
   "subject": {
     "canonical_slug": "obstetricians-and-gynecologists",
     "name": "婦產科醫師",
-    "summary": "婦產科醫師（O*NET-SOC 29-1218.00，Obstetricians and Gynecologists）提供與妊娠和分娩相關的醫療照護，診斷、治療並幫助預防女性疾病，尤其是影響生殖系統的疾病，也可提供女性一般照護並承擔婦產科手術；美國須完成醫學院教育與住院醫師培訓並取得州級行醫許可，中國大陸須取得執業醫師資格並完成註冊，開展助產等技術還需專項母嬰保健技術服務許可。"
+    "summary": "婦產科醫師提供孕產與婦科照護，工作可能包含門診、住院、手術及跨團隊會診。工作組合取決於任職院所及專業領域。"
   }
 }

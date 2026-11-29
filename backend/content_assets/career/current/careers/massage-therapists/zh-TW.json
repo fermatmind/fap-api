@@ -2,18 +2,6 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
-      "fact:cn-national-nonprivate-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-residential-nonprivate-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-residential-private-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-wage-gap": {
-        "status": "pending_mapping"
-      },
       "fact:us-employment-2024": {
         "status": "pending_mapping"
       },
@@ -141,6 +129,12 @@
         "status": "pending_mapping"
       },
       "item:massage-therapists.path.career-path-block.8": {
+        "status": "pending_mapping"
+      },
+      "item:massage-therapists.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:massage-therapists.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
       "item:massage-therapists.profile.career-quick-answers-block.8": {
@@ -7205,7 +7199,7 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "以下判斷針對按摩治療師的服務與治療方式，不預測錄用、執照、資格或診療結果，也不替代醫療評估。"
+              "顧客問能否把原本的放鬆服務改成治療舊傷。先把服務範圍說清楚，並確認是否應中止原預約。"
             ]
           },
           "id": "massage-therapists.quick-decision.fermat-decision-card.1",
@@ -7219,7 +7213,7 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "適合能反覆確認服務同意與舒適度、記錄反饋，並按要求檢查預約和交接的人。"
+              "按摩服務人員在非醫療場域提供放鬆服務。先說明服務範圍並取得同意，再依顧客回饋及場館規範調整服務。"
             ]
           },
           "id": "massage-therapists.quick-decision.fermat-decision-card.2",
@@ -7233,7 +7227,7 @@
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "到「入行與 M 表：服務預約與房間交接」做紙面練習。"
+              "工作多站立或維持同一姿勢，顧客到店時間也可能集中在晚間與假日。排班時要算上清潔與自身休息時間。"
             ]
           },
           "id": "massage-therapists.quick-decision.fermat-decision-card.3",
@@ -7247,7 +7241,7 @@
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "如果你願意反覆確認客戶的舒適度和同意，能認真整理服務空間與記錄，並喜歡持續練習手法，可進一步瞭解這個職業。"
+              "按摩技術士報檢有資格條件。一般非醫療按摩、視覺功能障礙者的職訓或補助、醫療業務各有不同範圍。"
             ]
           },
           "id": "massage-therapists.quick-decision.fermat-decision-card.4",
@@ -7270,7 +7264,7 @@
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "美國按摩治療師根據來訪者目標和服務範圍開展軟組織手法工作，確認溝通及同意，準備服務空間，按流程記錄服務和需轉介的事項。"
+              "按摩服務人員可把「事前確認預約內容、收費、顧客可接受的範圍與停止訊號」的原始資料與交付版本一起整理，方便接手者追查。"
             ]
           },
           "id": "massage-therapists.profile.definition-block.1",
@@ -7284,7 +7278,7 @@
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "投入物件：客戶的病史與壓力疼痛資訊、健康問卷與知情同意、軟組織與關節狀況、活動度與肌力觀察、手法與輔助用品、治療記錄與轉介資訊、衛生與執業規範。"
+              "事前確認預約內容、收費、顧客可接受的範圍與停止訊號。"
             ]
           },
           "id": "massage-therapists.profile.responsibilities-block.2",
@@ -7298,7 +7292,7 @@
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "可檢查產出：評估與手法選擇說明、治療計劃、治療過程與記錄、體態與放鬆練習指導、轉介與會診記錄、衛生消毒記錄、服務環境與用具狀態。"
+              "服務中留意顧客回饋，出現不適時停止並視需要建議尋求醫療協助。"
             ]
           },
           "id": "massage-therapists.profile.responsibilities-block.3",
@@ -7312,7 +7306,7 @@
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "完整工作流程：瞭解病史與確認知情同意 → 評估軟組織與關節狀況 → 制定並建議治療計劃 → 實施手法治療 → 指導練習與自我護理 → 記錄並判斷轉介 → 清潔消毒與整理的閉環。"
+              "在每次預約間整理器具與工作區，交接時只保留需要的資訊。"
             ]
           },
           "id": "massage-therapists.profile.responsibilities-block.4",
@@ -7326,7 +7320,7 @@
           "copy_key": "career.item.work-context-block",
           "data": {
             "paragraphs": [
-              "關鍵判斷：客戶是否存在不宜按摩的禁忌或需轉介的情況、手法力度與範圍是否安全、溝通與知情同意是否到位、衛生與消毒是否達標，以及是否在執照與能力範圍內服務。"
+              "工作多站立或維持同一姿勢，顧客到店時間也可能集中在晚間與假日。排班時要算上清潔與自身休息時間。"
             ]
           },
           "id": "massage-therapists.profile.work-context-block.5",
@@ -7340,7 +7334,7 @@
           "copy_key": "career.item.work-context-block",
           "data": {
             "paragraphs": [
-              "环境与节奏：以受控室内环境为主，身体接近度高、以双手持续操作并长时间站立，重复性动作多；O*NET 调查中 89% 的受访者报告每周工作不足 40 小时，作息相对规律，部分为自雇与按客户预约安排。"
+              "環境與節奏：以受控室內環境為主，身體接近度高、以雙手持續操作並長時間站立，重複性動作多；O*NET 調查中 89% 的受訪者報告每週工作不足 40 小時，作息相對規律，部分為自僱與按客戶預約安排。"
             ]
           },
           "id": "massage-therapists.profile.work-context-block.6",
@@ -7355,7 +7349,7 @@
           "copy_key": "career.item.onet-structured-fields-block",
           "data": {
             "paragraphs": [
-              "O*NET 31-9011.00 說明本職業任務和工作情境。美國工資採用 OEWS，就業預測採用 BLS 表 1.2。"
+              "O*NET 31-9011.00 提供美國職務與工作情境分類。臺灣分工、任用與薪資可分別對照本頁來源。"
             ]
           },
           "id": "massage-therapists.profile.onet-structured-fields-block.7",
@@ -7371,7 +7365,7 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "先核對的內容：執業執照或認證要求、客戶病史與禁忌、知情同意與隱私、手法與用品的安全使用、衛生與消毒規範，以及需轉介的情形。"
+              "事前確認預約內容、收費、顧客可接受的範圍與停止訊號。"
             ]
           },
           "id": "massage-therapists.profile.career-quick-answers-block.8",
@@ -7385,7 +7379,7 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "工作閉環：從瞭解病史與確認知情同意開始，經過評估、制定治療計劃、實施手法治療、指導練習，到記錄與判斷轉介並清潔消毒；任一禁忌或安全條件未確認前不施治，任一超出能力或執照範圍的情形須轉介。"
+              "在每次預約間整理器具與工作區，交接時只保留需要的資訊。"
             ]
           },
           "id": "massage-therapists.profile.career-quick-answers-block.9",
@@ -7399,7 +7393,7 @@
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "相邻职责边界：本页只覆盖按摩治疗师；整脊医师负责脊柱调整与诊断、作业治疗师与物理治疗师负责功能康复、放射治疗师负责放射治疗、娱乐治疗师负责休闲治疗；各专业的执业范围与法定责任不得与本页互换。"
+              "相鄰職責邊界：本頁只覆蓋按摩服務人員；整脊醫師負責脊柱調整與診斷、職能治療師與物理治療師負責功能康復、放射治療師負責放射治療、娛樂治療師負責休閒治療；各專業的執業範圍與法定責任不得與本頁互換。"
             ]
           },
           "id": "massage-therapists.profile.definition-block.10",
@@ -7426,31 +7420,31 @@
                 "entity": "chiropractors",
                 "id": "massage-therapists.parity.adjacent.1",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/chiropractors"
+                "url": "/zh-TW/career/jobs/chiropractors"
               },
               {
                 "entity": "occupational-therapists",
                 "id": "massage-therapists.parity.adjacent.2",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/occupational-therapists"
+                "url": "/zh-TW/career/jobs/occupational-therapists"
               },
               {
                 "entity": "physical-therapists",
                 "id": "massage-therapists.parity.adjacent.3",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/physical-therapists"
+                "url": "/zh-TW/career/jobs/physical-therapists"
               },
               {
                 "entity": "radiation-therapists",
                 "id": "massage-therapists.parity.adjacent.4",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/radiation-therapists"
+                "url": "/zh-TW/career/jobs/radiation-therapists"
               },
               {
                 "entity": "recreational-therapists",
                 "id": "massage-therapists.parity.adjacent.5",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/recreational-therapists"
+                "url": "/zh-TW/career/jobs/recreational-therapists"
               }
             ]
           },
@@ -7465,7 +7459,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "整脊醫師側重脊柱調整與診斷並持有相應授權；按摩治療師側重軟組織與關節的手法治療，執業範圍不同。"
+              "整脊醫師側重脊柱調整與診斷並持有相應授權；按摩服務人員側重放鬆按摩，執業範圍不同。"
             ]
           },
           "id": "massage-therapists.direction-comparison.adjacent-career-comparison-table.2",
@@ -7479,7 +7473,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "作業治療師負責日常功能與作業康復；按摩治療師負責軟組織手法治療，目標與授權不同。"
+              "職能治療師負責日常功能與作業康復；按摩服務人員負責軟組織非醫療按摩，目標與授權不同。"
             ]
           },
           "id": "massage-therapists.direction-comparison.adjacent-career-comparison-table.3",
@@ -7493,7 +7487,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "物理治療師負責運動功能評估與康復治療；按摩治療師可協助評估活動度與肌力，但不得承擔物理治療的法定職責。"
+              "物理治療師負責運動功能評估與康復治療；按摩服務人員可協助評估活動度與肌力，但不得承擔物理治療的法定職責。"
             ]
           },
           "id": "massage-therapists.direction-comparison.adjacent-career-comparison-table.4",
@@ -7507,7 +7501,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "放射治療師負責放射治療的實施；按摩治療師負責軟組織手法治療，兩者服務性質與授權完全不同。"
+              "放射治療師負責放射治療的實施；按摩服務人員負責軟組織非醫療按摩，兩者服務性質與授權完全不同。"
             ]
           },
           "id": "massage-therapists.direction-comparison.adjacent-career-comparison-table.5",
@@ -7529,7 +7523,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "按摩治療師的 AI 影響邊界"
+              "按摩服務人員的 AI 影響邊界"
             ]
           },
           "id": "massage-therapists.ai-impact.ai-impact-table.1",
@@ -7544,7 +7538,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "編輯任務假設：普通預約/庫存系統與生成式AI分開，後者可能草擬虛構服務資料；未取得本職業採用率或崗位結果。真實健康資料須有許可權，手法、安全和轉介由實際合格服務者負責，不以自動文本作診斷或替代就醫。"
+              "編輯任務假設：普通預約/庫存系統與生成式AI分開，後者可能草擬情境服務資料；未取得本職業採用率或職務結果。真實健康資料須有權限，手法、安全和轉介由實際合格服務者負責，不以自動文字作診斷或替代就醫。"
             ]
           },
           "id": "massage-therapists.ai-impact.ai-impact-table.2",
@@ -7558,7 +7552,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "職業來源說明該職業實際處理的任務與物件（評估與手法、治療計劃、記錄與轉介、衛生與執業）；工具能力、機構採用與崗位結果分別記錄，不用工資或就業資料替代 AI 證據。"
+              "職業來源說明該職業實際處理的任務與物件（評估與手法、服務安排、紀錄與轉介、衛生與執業）；工具能力、機構採用與職務結果分別紀錄，不用薪資或就業資料替代 AI 證據。"
             ]
           },
           "id": "massage-therapists.ai-impact.ai-impact-table.3",
@@ -7572,7 +7566,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "編輯比較：記錄/材料草稿可能被輔助，未取得采用先後研究；身體操作、客戶反饋和安全邊界仍需實際評估，普通預約軟體不等於AI。"
+              "編輯比較：紀錄/材料草稿可能被輔助，未取得采用先後研究；身體操作、客戶反饋和安全邊界仍需實際評估，普通預約軟體不等於AI。"
             ]
           },
           "id": "massage-therapists.ai-impact.ai-impact-table.4",
@@ -7586,7 +7580,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "人的控制點：識別禁忌與需轉介情形、判斷力度與安全邊界、落實知情同意與隱私、維護衛生與記錄，並在執照與能力範圍內執業。"
+              "人的控制點：識別禁忌與需轉介情形、判斷力度與安全邊界、落實知情同意與隱私、維護衛生與紀錄，並只接自身能力可負荷的非醫療服務。"
             ]
           },
           "id": "massage-therapists.ai-impact.ai-impact-table.5",
@@ -7600,7 +7594,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "用入行區虛構記錄練習整理交接。若試用自動化工具，逐項回查編號、缺項和更正依據。"
+              "用入行區情境紀錄練習整理交接。若試用自動化工具，逐項回查編號、缺項和更正依據。"
             ]
           },
           "id": "massage-therapists.ai-impact.ai-impact-table.6",
@@ -7614,7 +7608,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "編輯假設：輔助檢索/草稿須驗證許可權與內容，未取得職業採用或效果研究。"
+              "編輯假設：輔助檢索/草稿須驗證權限與內容，未取得職業採用或效果研究。"
             ]
           },
           "id": "massage-therapists.ai-impact.ai-impact-table.7",
@@ -7628,7 +7622,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "核客戶同意、資料許可權與適用執業範圍；異常疼痛或健康風險暫停相關手法並轉合格醫療人員，不擅傳健康資料給外部AI。"
+              "核客戶同意、資料權限與適用執業範圍；異常疼痛或健康風險暫停相關手法並轉合格醫療人員，不擅傳健康資料給外部AI。"
             ]
           },
           "id": "massage-therapists.ai-impact.ai-impact-table.8",
@@ -7650,12 +7644,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "中國大陸工資：資料缺口"
+              "受僱收入可能依底薪、排班與件數計算；接案先扣場地、耗材與空檔。職類別薪資調查以全時受僱人員為主，無法直接表示接案拆帳或營業收入。"
             ]
           },
           "id": "massage-therapists.china-salary.career-snapshot-primary-locale.1",
           "source_refs": [
-            "nbs-wages"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -7664,12 +7658,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "口徑說明：國家統計局 2025 年居民服務、修理和其他服務業就業人員年平均工資，城鎮非私營單位為 {{fact:cn-residential-nonprivate-wage}}、城鎮私營單位為 {{fact:cn-residential-private-wage}}；全國城鎮非私營單位合計為 {{fact:cn-national-nonprivate-wage}}。均為行業口徑，不等於本職業中位數或起薪。"
+              "對照勞動部職類別薪資調查表 3 的相關職類，再看其他服務業產業表。"
             ]
           },
           "id": "massage-therapists.china-salary.career-snapshot-primary-locale.2",
           "source_refs": [
-            "nbs-wages"
+            "tw-mol-pay-survey"
           ],
           "type": "prose"
         },
@@ -7678,12 +7672,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "類別邊界：人力資源社會保障部企業薪酬調查資訊按職業/崗位分類釋出，可用於查詢保健按摩相關崗位薪酬，但本頁未取得與 O*NET 31-9011.00 精確對應的條目，不作為本職業全國中位數；具體以主管部門釋出為準。"
+              "比較職缺時先確認是否屬於服務及銷售工作人員，以及受僱、約聘或承攬等不同方式。"
             ]
           },
           "id": "massage-therapists.china-salary.career-snapshot-primary-locale.3",
           "source_refs": [
-            "mohrss-wage"
+            "tw-mol-pay-survey"
           ],
           "type": "prose"
         },
@@ -7692,12 +7686,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "證據不足：未取得中國大陸按摩治療師對應的全國職業工資中位數、統計期與口徑；本頁僅展示行業代理並標明其為行業口徑，不使用代理數字或美國數字填補。"
+              "臺灣職缺樣本請對照技能檢定中心｜按摩乙級及丙級報檢資格，職缺內容或刊登狀態可能更新。"
             ]
           },
           "id": "massage-therapists.china-salary.career-snapshot-primary-locale.4",
           "source_refs": [
-            "nbs-wages"
+            "tw-local-reference"
           ],
           "type": "prose"
         }
@@ -7714,7 +7708,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "美國工資（2025 年 5 月 OEWS）"
+              "美國薪資（2025 年 5 月 OEWS）"
             ]
           },
           "fact_refs": [
@@ -7751,7 +7745,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "2025美國全國31-9011本職業工資，年薪與時薪分位按原表分別錄入，非個人工時換算或到手收入。"
+              "2025美國全國31-9011本職業薪資，年薪與時薪分位按原表分別錄入，非個人工時換算或到手收入。"
             ]
           },
           "fact_refs": [
@@ -7768,7 +7762,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "P10/25/50/75/90是工資分佈位置，不是新手/資深等級；就業規模、空缺與個人機會分開。"
+              "P10/25/50/75/90是薪資分佈位置，不是新手/資深等級；就業規模、空缺與個人機會分開。"
             ]
           },
           "fact_refs": [
@@ -7785,7 +7779,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "2025年5月BLS本職業行業年薪中位：整脊辦公室72,800、其他衛生從業者辦公室65,350、個人護理56,230、住宿43,840美元，不是相關醫師工資或自僱報價。"
+              "2025年5月BLS本職業產業年薪中位：整脊辦公室72,800、其他衛生從業者辦公室65,350、個人護理56,230、住宿43,840美元，不是相關醫師薪資或自僱報價。"
             ]
           },
           "fact_refs": [
@@ -7828,7 +7822,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "適配訊號：先看可觀察的工作行為"
+              "適合的工作習慣：先看可觀察的工作行為"
             ]
           },
           "id": "massage-therapists.fit.riasec-fit-block.1",
@@ -7842,7 +7836,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "判斷是否適合，先看能否長時間站立並以雙手持續進行重複手法、能否與客戶溝通病史與禁忌並建立信任、能否細緻評估並按安全邊界調整手法、能否落實衛生與記錄規範、能否識別需轉介的情形；RIASEC 等工具只能提出假設，不能替代真實任務體驗，也不能替代執照。"
+              "判斷是否適合，先看能否長時間站立並以雙手持續進行重複手法、能否與客戶溝通預約內容與不適回饋並建立信任、能否細緻評估並按安全邊界調整手法、能否落實衛生與紀錄規範、能否識別需轉介的情形；RIASEC 等工具只能提出假設，不能替代真實任務體驗，也不能替代執照。"
             ]
           },
           "id": "massage-therapists.fit.riasec-fit-block.2",
@@ -7884,7 +7878,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "見「入行與 M 表：服務預約與房間交接」的《M 表：服務預約與房間交接》。"
+              "在入行區用紙筆練習預約內容確認與服務說明。"
             ]
           },
           "id": "massage-therapists.fit.riasec-fit-block.5",
@@ -7898,7 +7892,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "O*NET 興趣程式碼為 SRI（社會型—現實型—研究型）：偏幫助他人、動手操作並研究身體狀況；相關標籤只描述活動偏好，不能決定勝任或資格，更不能替代執照。"
+              "O*NET 興趣代碼為 SRI（社會型—現實型—研究型）：偏幫助他人、動手操作並研究身體狀況；相關標籤只描述活動偏好，不能決定勝任或資格，更不能替代執照。"
             ]
           },
           "id": "massage-therapists.fit.riasec-fit-block.6",
@@ -7912,7 +7906,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "大五等通用人格量表不提供本職業的崗位證據，只能用於自我反思；應結合真實的手法練習、評估與客戶溝通體驗繼續核對。"
+              "大五等通用人格量表不提供本職業的職務證據，只能用於自我反思；應結合真實的手法練習、評估與客戶溝通體驗繼續核對。"
             ]
           },
           "id": "massage-therapists.fit.riasec-fit-block.7",
@@ -7962,7 +7956,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "手法安全與力度風險"
+              "顧客不適及停止服務風險"
             ]
           },
           "id": "massage-therapists.risk.career-risk-cards.2",
@@ -7990,7 +7984,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "執業執照與授權風險"
+              "服務越界風險"
             ]
           },
           "id": "massage-therapists.risk.career-risk-cards.4",
@@ -8026,7 +8020,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "入行與 M 表：服務預約與房間交接"
+              "在入行區用紙筆練習預約內容確認與服務說明。"
             ]
           },
           "id": "massage-therapists.path.career-path-block.1",
@@ -8041,15 +8035,12 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "在中國大陸，可先了解保健按摩師崗位及當地技能評價。珠海 2026 年 4 至 5 月認定計劃是地方歷史批次。依法登記為中醫養生保健服務（非醫療）的機構及人員不得從事診療或扳法等列明技術。應聘時分開核對機構經營範圍、訓練、同意與交接要求。 美國按摩治療師的教育及許可按州核對。"
+              "檢視職缺的訓練、服務內容和報酬方式。想報按摩職類乙級或丙級技術士檢定，先核對技能檢定中心列出的視覺功能障礙等報檢條件。"
             ]
           },
           "id": "massage-therapists.path.career-path-block.2",
           "source_refs": [
-            "cn-work-example",
-            "cn-tcm-wellness",
-            "bls-ep-2025-2035",
-            "bls-ooh"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -8058,13 +8049,12 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "珠海公示的 2026 年 4 至 5 月認定計劃列有保健按摩師。這是具名地區和時間段的職業技能評價例項，與美國各州的按摩治療許可分開理解。 在中國大陸，若機構的登記經營範圍為中醫養生保健服務（非醫療），《中醫養生保健服務規範（試行）》規定該場景不得開展扳法或診療。應聘時先問清服務範圍及監督要求。"
+              "臺灣任用資訊請對照技能檢定中心｜按摩乙級及丙級報檢資格。可從一份公開資料練習整理工作成果。"
             ]
           },
           "id": "massage-therapists.path.career-path-block.3",
           "source_refs": [
-            "cn-work-example",
-            "cn-tcm-wellness"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -8073,13 +8063,12 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "學歷、培訓、認證與執照是不同狀態：完成培訓或取得行業認證不自動授予執業授權；可獨立服務與收費的執照或認證要求須按州（美國）與所在地主管部門核對，未獲授權不得執業。"
+              "按摩技術士報檢有資格條件。"
             ]
           },
           "id": "massage-therapists.path.career-path-block.4",
           "source_refs": [
-            "bls-ooh",
-            "onet-cert"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -8088,7 +8077,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "入口階段：在監督下練習基礎手法、客戶溝通與病史瞭解、衛生消毒與記錄，學習禁忌與轉介邊界以及執照要求並保留過程記錄。"
+              "入口階段：在監督下練習基礎手法、客戶溝通與病史瞭解、衛生消毒與紀錄，學習禁忌與轉介邊界以及執照要求並保留過程紀錄。"
             ]
           },
           "id": "massage-therapists.path.career-path-block.5",
@@ -8102,12 +8091,12 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "紙面練習《M 表：服務預約與房間交接》。 虛構場館規定，預約編號和房間清潔複核記錄均匹配，才可在紙面排程標為就緒。M1 兩項匹配，M2 預約編號匹配、缺清潔複核。M3 預約編號衝突、清潔已複核。舊錶寫三項就緒。重新分類並寫交接。變式只補入 M2 對應預約的記錄，確認該房間清潔複核通過。 只用虛構資料，實際開始服務前，另行核對現場情況和服務物件同意。 題設分工：場地負責人確認清潔複核，排班負責人核對預約號。兩種角色均為虛構。 本練習僅供職業探索，實際技能與資質需另行核對。"
+              "以下用紙筆整理資料與交接重點。"
             ]
           },
           "id": "massage-therapists.path.career-path-block.6",
           "source_refs": [
-            "paper-exercise"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -8116,12 +8105,12 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "完成原題和變式，儲存第一稿。到「常見問題與邊界」開啟「紙面練習參考解（完成後開啟）」，逐項比較待核原因和交接物件。"
+              "完成初稿後再對照本節的參考答案，補上原稿遺漏的欄位。"
             ]
           },
           "id": "massage-therapists.path.career-path-block.7",
           "source_refs": [
-            "paper-exercise"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -8130,14 +8119,38 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "向更高責任過渡：積累經驗並持照後可負責更復雜的手法與客戶關係、帶教新人或專精方向，或轉向私人執業、機構管理與教學方向。"
+              "累積服務紀錄及回饋後，可考慮場館管理或獨立接案，並查所在地營業及衛生規範。"
             ]
           },
           "id": "massage-therapists.path.career-path-block.8",
           "source_refs": [
-            "onet-summary"
+            "tw-mohw-folk-regulation"
           ],
           "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "預約單寫肩頸放鬆，現場顧客提出近期受傷、希望處理疼痛。用三句話寫出怎麼回覆、是否繼續，以及交班留下哪些必要資訊。變式：顧客已同意取消。"
+            ]
+          },
+          "id": "massage-therapists.path.entry-work-sample-data.1",
+          "title": "紙筆試做",
+          "type": "notice"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "回覆可提供的非醫療服務範圍，對受傷與疼痛建議就醫評估。依店規取消或調整安排，不記詳盡病史；若已取消，更新預約及費用狀態即可。"
+            ]
+          },
+          "id": "massage-therapists.path.entry-work-sample-data.2",
+          "title": "示範答案",
+          "type": "notice"
         }
       ]
     },
@@ -8166,7 +8179,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "BLS 表 1.2（美國本職業 31-9011）：2025 年約 155,400 個崗位，2035 年預計約 179,100 個，變化 15.3%，年均約 20,400 個職位空缺，含人員替補。人數分別取整。"
+              "BLS 表 1.2（美國本職業 31-9011）：2025 年約 155,400 個職務，2035 年預計約 179,100 個，變化 15.3%，年均約 20,400 個職位空缺，含人員替補。人數分別取整。"
             ]
           },
           "id": "massage-therapists.market-signals.market-signal-card.2",
@@ -8180,7 +8193,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "O*NET 職業詳情的 2025 年美國行業分佈中，其他服務業（公共管理除外）佔就業的 33%，衛生保健和社會援助佔 21%。 2025 年就業為基期估計，2035 年就業為預測；年均空缺為 2025—2035 年預測，含人員替補。"
+              "O*NET 職業詳情的 2025 年美國產業分佈中，其他服務業（公共管理除外）佔就業的 33%，衛生保健和社會援助佔 21%。 2025 年就業為基期估計，2035 年就業為預測；年均空缺為 2025—2035 年預測，含人員替補。"
             ]
           },
           "id": "massage-therapists.market-signals.market-signal-card.3",
@@ -8194,7 +8207,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "可遷移能力：客戶溝通與病史瞭解、軟組織與關節評估、手法與力度控制、體態與放鬆指導、衛生與記錄規範、轉介與協作。"
+              "可遷移能力：客戶溝通與病史瞭解、軟組織與關節評估、手法與力度控制、體態與放鬆指導、衛生與紀錄規範、轉介與協作。"
             ]
           },
           "id": "massage-therapists.market-signals.market-signal-card.4",
@@ -8209,13 +8222,13 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "第一目標整脊醫師在美國需認可D.C.學位和州執照，且有診斷/脊柱評估/調整專業訓練；按摩手法/證書不替代這些教育和許可權。中國《中醫養生保健服務規範（試行）》適用於經營範圍登記為中醫養生保健服務（非醫療）的服務機構，規定該場景不得開展扳法或診療。"
+              "適用於所列來源及樣本範圍。"
             ]
           },
           "id": "massage-therapists.market-signals.market-signal-card.5",
           "source_refs": [
             "bls-chiropractors",
-            "cn-tcm-wellness"
+            "tw-local-reference"
           ],
           "type": "prose"
         }
@@ -8233,66 +8246,62 @@
           "data": {
             "entries": [
               {
-                "answer": "本頁按摩治療師指 O*NET 31-9011.00：對軟組織與關節進行按摩治療，可協助評估活動度與肌力或提出客戶治療計劃；工作包括瞭解病史與評估軟組織狀況、制定治療計劃、按摩與揉捏肌肉軟組織、指導體態與放鬆練習、維護治療記錄、轉介與會診，並清潔消毒用具與工作區。工作以受控室內的水療、診所與客戶場所為主。它不等同於整脊醫師、作業治療師、物理治療師、放射治療師或娛樂治療師。 BLS 說兼職常見，預約安排會使每週工時波動。",
+                "answer": "安排預約、說明收費和服務內容，並在每位顧客離場後留時間整理工作區。計薪和班表要看受僱或接案，尤其是晚間、週末或空檔。",
                 "id": "massage-therapists.faq.1",
                 "question": "日常工作和工時如何？",
                 "question_key": "career.faq.massage-therapists.daily-work",
                 "source_refs": [
-                  "onet-summary",
-                  "onet-tasks",
-                  "bls-ooh"
+                  "tw-mohw-folk-regulation"
                 ]
               },
               {
-                "answer": "整脊醫師負責脊柱調整與診斷；作業治療師與物理治療師負責功能康復；放射治療師負責放射治療；娛樂治療師負責休閒治療。按摩治療師側重軟組織與關節的手法治療，區分應比較服務性質、執業範圍與授權。",
+                "answer": "按摩服務是民俗調理中的放鬆服務。物理治療是受規範的醫事專業，需瞭解工作需求時可以分別查看兩類職務。",
                 "id": "massage-therapists.faq.2",
-                "question": "這個職業與相鄰職業如何區分？",
+                "question": "這個職業與相近職務如何區分？",
                 "question_key": "career.faq.massage-therapists.role-comparison",
                 "source_refs": [
-                  "onet-summary",
-                  "onet-tasks"
+                  "tw-mohw-folk-regulation"
                 ]
               },
               {
-                "answer": "可觀察訊號：手法穩定且耐心細緻、能傾聽並溝通、能把控力度與安全邊界、按衛生規範操作、能識別並轉介異常情況；O*NET 興趣程式碼 SRI 只描述活動偏好，不能決定勝任或資格，更不能替代執照。",
+                "answer": "觀察自己能否在連續服務時保持耐心，清楚詢問顧客偏好與不適，並維持工作區衛生。",
                 "id": "massage-therapists.faq.3",
                 "question": "什麼訊號說明我可能適合？",
                 "question_key": "career.faq.massage-therapists.fit",
                 "source_refs": [
-                  "onet-summary",
-                  "onet-context"
+                  "tw-mohw-folk-regulation"
                 ]
               },
               {
-                "answer": "預約排程、記錄與知情同意管理、健康問卷整理、體態與練習材料生成、衛生與庫存提醒等工具可輔助管理預約與記錄，但評估與手法選擇、力度與安全判斷、禁忌識別、轉介與執業責任仍由持照治療師負責，工具不得替代手法與臨床判斷；本頁只把工具用途寫成任務假設，不代表機構普遍採用。",
+                "answer": "預約工具能整理空檔與提醒，但現場仍須由人確認顧客同意、工作區狀態與服務界線。",
                 "id": "massage-therapists.faq.4",
                 "question": "AI 會如何影響這個職業？",
                 "question_key": "career.faq.massage-therapists.ai-impact",
                 "source_refs": [
-                  "ilo-genai"
+                  "tw-mohw-folk-regulation"
                 ]
               },
               {
-                "answer": "必須由人負責的包括：識別禁忌與需轉介情形、判斷力度與安全邊界、落實知情同意與隱私、維護衛生與記錄，以及在執照與能力範圍內執業。",
+                "answer": "收費、服務內容和停止條件應由人向顧客說明。遇到不適或請求治療傷病，由服務人員停止並建議洽詢醫療專業。",
                 "id": "massage-therapists.faq.5",
                 "question": "哪些判斷必須由人負責？",
                 "question_key": "career.faq.massage-therapists.human-control",
                 "source_refs": [
-                  "internal-rubric"
+                  "tw-mohw-folk-regulation"
                 ]
               },
               {
-                "answer": "國家統計局按行業門類釋出城鎮單位就業人員年平均工資，未單列本職業，因此無法建立可安全對映的全國職業工資中位數；頁面僅展示行業代理並標明其為行業口徑：2025 年居民服務、修理和其他服務業城鎮非私營單位為 70,226 元/年、城鎮私營單位為 52,059 元/年，全國城鎮非私營單位合計為 129,441 元/年，均不等於本職業中位數或起薪，並使用人力資源和社會保障部企業薪酬調查資訊作為查詢入口。",
+                "answer": "受僱收入可能依底薪、排班與件數計算；接案先扣場地、耗材與空檔。職類別薪資調查以全時受僱人員為主，無法直接表示接案拆帳或營業收入。",
                 "id": "massage-therapists.faq.6",
-                "question": "中國大陸薪資證據是什麼？",
+                "question": "臺灣薪資要看哪些條件？",
                 "question_key": "career.faq.massage-therapists.china-pay",
                 "source_refs": [
-                  "nbs-wages",
-                  "mohrss-wage"
+                  "tw-local-reference",
+                  "tw-mol-pay-survey"
                 ]
               },
               {
-                "answer": "2025 年 5 月美國本職業 31-9011全國年薪中位數 58,450 美元，時薪中位數 28.10 美元。年薪第 10、25、50、75、90 分位依次為 33,640、43,480、58,450、78,320、100,200 美元。",
+                "answer": "美國職類的薪資統計為58,450 美元/年（2025-05）。",
                 "id": "massage-therapists.faq.7",
                 "question": "美國薪資證據是什麼？",
                 "question_key": "career.faq.massage-therapists.us-pay",
@@ -8301,29 +8310,25 @@
                 ]
               },
               {
-                "answer": "美國 BLS 將高中後非學位職業教育列為典型準備，多數州要求執照或認證。向目標州主管機構核對認可課程、考試及登記規則。 珠海公示的 2026 年 4 至 5 月認定計劃列有保健按摩師。這是具名地區和時間段的職業技能評價例項，與美國各州的按摩治療許可分開理解。 在中國大陸，若機構的登記經營範圍為中醫養生保健服務（非醫療），《中醫養生保健服務規範（試行）》規定該場景不得開展扳法或診療。應聘時先問清服務範圍及監督要求。",
+                "answer": "檢視職缺的訓練、服務內容和報酬方式。想報按摩職類乙級或丙級技術士檢定，先核對技能檢定中心列出的視覺功能障礙等報檢條件。",
                 "id": "massage-therapists.faq.8",
-                "question": "入行和訓練路徑是什麼？",
+                "question": "臺灣入行如何準備？",
                 "question_key": "career.faq.massage-therapists.education-path",
                 "source_refs": [
-                  "bls-ep-2025-2035",
-                  "cn-work-example",
-                  "bls-ooh",
-                  "cn-tcm-wellness"
+                  "tw-local-reference"
                 ]
               },
               {
-                "answer": "主要風險包括禁忌與轉介、手法安全與力度、衛生與消毒、執業執照與授權以及身體勞損；控制方式是先了解病史與禁忌、按安全邊界調整手法、落實衛生與記錄、在執照範圍內執業並在需要時轉介；具體規則按僱主與適用法域核對。",
+                "answer": "留意勞損、器具衛生與顧客不適，按自己能負荷的服務量排班。出現疼痛或傷病求診需求時停下，勿以民俗調理做醫療處置。",
                 "id": "massage-therapists.faq.9",
                 "question": "主要風險和控制邊界是什麼？",
                 "question_key": "career.faq.massage-therapists.risk-boundary",
                 "source_refs": [
-                  "onet-tasks",
-                  "onet-context"
+                  "tw-mohw-folk-regulation"
                 ]
               },
               {
-                "answer": "BLS 表 1.2（美國本職業 31-9011）：2025 年約 155,400 個崗位，2035 年預計約 179,100 個，變化 15.3%，年均約 20,400 個職位空缺，含人員替補。人數分別取整。",
+                "answer": "BLS 表 1.2（美國本職業 31-9011）：2025 年約 155,400 個職務，2035 年預計約 179,100 個，變化 15.3%，年均約 20,400 個職位空缺，含人員替補。人數分別取整。",
                 "id": "massage-therapists.faq.10",
                 "question": "市場訊號應如何理解？",
                 "question_key": "career.faq.massage-therapists.outlook-transition",
@@ -8332,27 +8337,22 @@
                 ]
               },
               {
-                "answer": "見「入行與 M 表：服務預約與房間交接」的《M 表：服務預約與房間交接》。完成後回看是否願意持續核對細節、保留證據並把待核事項交給合適的人。",
+                "answer": "在入行區做預約溝通的紙筆練習。重點是說清服務範圍，以及停止或改約後如何交接。",
                 "id": "massage-therapists.faq.11",
                 "question": "這個職業值得進一步試驗嗎？",
                 "question_key": "career.faq.massage-therapists.career-worth",
                 "source_refs": [
-                  "paper-exercise"
+                  "tw-mohw-folk-regulation"
                 ]
               },
               {
-                "answer": "中國、美國與具體機構口徑的證據分別陳述：工資、就業、資格/執照、安全與 AI 結論不得跨範圍拼接。按摩治療師頁面提供職業判斷與教學演練資訊，不替代所在地法律、執業規範、醫療評估或其他專業意見，也不用於診斷或治療。任何「證據不足」只表示在有界檢索後未建立安全對應的資料，不使用代理或記憶偽造數字。",
+                "answer": "兩邊的薪資、聘任或資格要個別讀。",
                 "id": "massage-therapists.faq.boundary",
-                "question": "頁面使用邊界是什麼？",
-                "question_key": "career.faq.massage-therapists.boundary"
-              },
-              {
-                "answer": "原題僅 M1 紙面就緒。變式 M1、M2 就緒，M3 仍待核。保留舊錶、實際更正依據和待核事項。排程狀態不代替服務同意或現場確認。 原題把 M2 缺清潔複核交虛構場地負責人，把 M3 的預約號衝突交虛構排班負責人。變式中 M2 已補複核，M3 的交接不變。",
-                "id": "massage-therapists.faq.paper-exercise",
-                "question": "紙面練習參考解（完成後開啟）",
-                "question_key": "career.faq.massage-therapists.paper-exercise",
+                "question": "怎麼比對臺灣職缺和國外統計？",
+                "question_key": "career.faq.massage-therapists.boundary",
                 "source_refs": [
-                  "paper-exercise"
+                  "tw-local-reference",
+                  "tw-mol-pay-survey"
                 ]
               }
             ]
@@ -8365,9 +8365,9 @@
           "copy_key": "career.item.boundary-notice",
           "data": {
             "entries": [
-              "中國、美國與具體機構口徑的證據分別陳述：工資、就業、資格/執照、安全與 AI 結論不得跨範圍拼接。",
-              "按摩治療師頁面提供職業判斷與教學演練資訊，不替代所在地法律、執業規範、醫療評估或其他專業意見，也不用於診斷或治療。",
-              "任何「證據不足」只表示在有界檢索後未建立安全對應的資料，不使用代理或記憶偽造數字。"
+              "按摩技術士報檢有資格條件。",
+              "按摩服務人員頁面提供職業判斷與教學演練資訊，不替代所在地法律、執業規範、醫療評估或其他專業意見，也不用於診斷或治療。",
+              "安排「事前確認預約內容、收費、顧客可接受的範圍與停止訊號」時，按摩服務人員在非醫療場域提供放鬆服務。"
             ]
           },
           "id": "massage-therapists.sources.boundary.1",
@@ -8387,67 +8387,67 @@
           "data": {
             "entries": [
               {
-                "entity": "按摩治疗师",
+                "entity": "按摩服務人員",
                 "id": "massage-therapists.navigation.1",
                 "relation": "career.section",
                 "url": "/zh/tests/holland-career-interest-test-riasec"
               },
               {
-                "entity": "按摩治疗师",
+                "entity": "按摩服務人員",
                 "id": "massage-therapists.navigation.2",
                 "relation": "career.section",
                 "url": "#career-content-profile"
               },
               {
-                "entity": "按摩治疗师",
+                "entity": "按摩服務人員",
                 "id": "massage-therapists.navigation.3",
                 "relation": "career.section",
                 "url": "#career-content-direction-comparison"
               },
               {
-                "entity": "按摩治疗师",
+                "entity": "按摩服務人員",
                 "id": "massage-therapists.navigation.4",
                 "relation": "career.section",
                 "url": "#career-content-ai-impact"
               },
               {
-                "entity": "按摩治疗师",
+                "entity": "按摩服務人員",
                 "id": "massage-therapists.navigation.5",
                 "relation": "career.section",
                 "url": "#career-content-china-salary"
               },
               {
-                "entity": "按摩治疗师",
+                "entity": "按摩服務人員",
                 "id": "massage-therapists.navigation.6",
                 "relation": "career.section",
                 "url": "#career-content-us-salary"
               },
               {
-                "entity": "按摩治疗师",
+                "entity": "按摩服務人員",
                 "id": "massage-therapists.navigation.7",
                 "relation": "career.section",
                 "url": "#career-content-fit"
               },
               {
-                "entity": "按摩治疗师",
+                "entity": "按摩服務人員",
                 "id": "massage-therapists.navigation.8",
                 "relation": "career.section",
                 "url": "#career-content-risk"
               },
               {
-                "entity": "按摩治疗师",
+                "entity": "按摩服務人員",
                 "id": "massage-therapists.navigation.9",
                 "relation": "career.section",
                 "url": "#career-content-path"
               },
               {
-                "entity": "按摩治疗师",
+                "entity": "按摩服務人員",
                 "id": "massage-therapists.navigation.10",
                 "relation": "career.section",
                 "url": "#career-content-market-signals"
               },
               {
-                "entity": "按摩治疗师",
+                "entity": "按摩服務人員",
                 "id": "massage-therapists.navigation.11",
                 "relation": "career.section",
                 "url": "#career-content-sources"
@@ -8473,14 +8473,14 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "提供 31-9011.00 的職業身份、官方描述、興趣程式碼、Job Zone、技能與知識。",
-                  "該頁工資與就業資料為本職業（31-9011.00）口徑。"
+                  "提供 31-9011.00 的職業身份、官方描述、興趣代碼、Job Zone、技能與知識。",
+                  "該頁薪資與就業資料為本職業（31-9011.00）口徑。"
                 ],
                 "evidence_type": "official occupation summary",
                 "id": "onet-summary",
-                "limitation": "僅用於 31-9011.00 與美國市場；不建立中國對映。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "美國",
-                "name": "O*NET 31-9011.00 按摩治療師（摘要）",
+                "name": "O*NET 31-9011.00 按摩服務人員（摘要）",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
                 "publisher": "O*NET OnLine, U.S. Department of Labor",
                 "scope": "exact",
@@ -8489,12 +8489,11 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "提供按摩與揉捏肌肉軟組織、按壓特定部位、瞭解病史與壓力疼痛、評估軟組織與關節狀況、制定並建議治療方案、維護治療記錄、轉介與其他專業人員會診、清潔消毒用具與工作區等任務清單。",
-                  "任務樣本不代表每個崗位執行全部任務。"
+                  "提供按摩與揉捏肌肉軟組織、按壓特定部位、詢問是否有不適與壓力疼痛、確認顧客對服務內容的需求、制定並建議治療方案、維護服務紀錄、轉介與其他專業人員會診、清潔消毒用具與工作區等任務清單。"
                 ],
                 "evidence_type": "official occupation task list",
                 "id": "onet-tasks",
-                "limitation": "任務樣本不代表每個崗位執行全部任務；不建立中國對映。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "美國",
                 "name": "O*NET 31-9011.00 任務（Tasks）",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
@@ -8505,12 +8504,11 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "描述受控室內為主、身體接近、重複性動作與長時間站立、用雙手操作、決策自由度較高、多數不足 40 小時等工作情境。",
-                  "美國工作情境不替代中國法律與僱主規程。"
+                  "描述受控室內為主、身體接近、重複性動作與長時間站立、用雙手操作、決策自由度較高、多數不足 40 小時等工作情境。"
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "onet-context",
-                "limitation": "美國工作情境不替代中國法律與僱主規程。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "美國",
                 "name": "O*NET 31-9011.00 工作情境（Work Context）",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
@@ -8527,7 +8525,7 @@
                 "id": "onet-wages",
                 "limitation": "全國職業分佈，地區及具體僱主報價另核。",
                 "market": "美國",
-                "name": "O*NET 31-9011.00 全國工資（BLS OEWS 展示）",
+                "name": "O*NET 31-9011.00 全國薪資（BLS OEWS 展示）",
                 "period": "2025-05",
                 "publisher": "O*NET OnLine using U.S. Bureau of Labor Statistics data",
                 "scope": "exact",
@@ -8541,7 +8539,7 @@
                 ],
                 "evidence_type": "official employment data",
                 "id": "onet-trends",
-                "limitation": "預測不是錄用保證；“遠快於平均”不等於個人機會必然增加。",
+                "limitation": "預測不是錄取保證；“遠快於平均”不等於個人機會必然增加。",
                 "market": "美國",
                 "name": "O*NET 31-9011.00 全國就業趨勢",
                 "period": "職業資料或動態查詢",
@@ -8552,12 +8550,12 @@
               {
                 "accessed_at": "2026-11-10",
                 "details": [
-                  "O*NET 職業詳情的 2025 年美國行業分佈中，其他服務業（公共管理除外）佔就業的 33%，衛生保健和社會援助佔 21%。",
-                  "行業分佈是僱主場景訊號，不是增長或需求預測。"
+                  "O*NET 職業詳情的 2025 年美國產業分佈中，其他服務業（公共管理除外）佔就業的 33%，衛生保健和社會援助佔 21%。",
+                  "產業分佈是僱主場景訊號，不是增長或需求預測。"
                 ],
                 "evidence_type": "official industry distribution",
                 "id": "onet-industry",
-                "limitation": "行業分佈是僱主場景訊號，不是增長或需求預測。",
+                "limitation": "產業分佈是僱主場景訊號，不是增長或需求預測。",
                 "market": "美國",
                 "name": "Industries: 31-9011.00",
                 "period": "2025",
@@ -8573,7 +8571,7 @@
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "onet-education",
-                "limitation": "教育分佈不等於每個僱主的硬性要求；不建立中國對映。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "美國",
                 "name": "O*NET 31-9011.00 教育與職業準備",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
@@ -8584,12 +8582,12 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "O*NET 提供的美國州執照與全國認證查詢入口（按摩治療多由州監管，通常需要執照或認證）。",
-                  "證書與培訓不等於執業授權或僱主錄用條件。"
+                  "O*NET 提供的美國州執照與全國認證查詢入口（放鬆按摩多由州監管，通常需要執照或認證）。",
+                  "證書與訓練不等於執業授權或僱主錄取條件。"
                 ],
                 "evidence_type": "official license and certification directory",
                 "id": "onet-cert",
-                "limitation": "認證與培訓不等於執業範圍或僱主錄用；按適用法域核對。",
+                "limitation": "認證與訓練不等於執業範圍或僱主錄取；按適用法域核對。",
                 "market": "美國",
                 "name": "Licenses & Certifications: 31-9011.00",
                 "period": "current page; accessed 2026-09-25",
@@ -8604,7 +8602,7 @@
                 ],
                 "evidence_type": "official occupational handbook",
                 "id": "bls-ooh",
-                "limitation": "為美國州級監管說明；中國無同等自動對映，須按所在地規定核對。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "美國",
                 "name": "BLS Occupational Outlook Handbook: Massage Therapists",
                 "period": "OOH current; accessed 2026-09-25",
@@ -8616,7 +8614,7 @@
                 "accessed_at": "2026-09-25",
                 "details": [
                   "按任務層面評估生成式 AI 的職業暴露，用於任務級討論。",
-                  "暴露指數不等於採用率、崗位結果或錄用機率。"
+                  "暴露指數不等於採用率、職務結果或錄取機率。"
                 ],
                 "evidence_type": "official research report",
                 "id": "ilo-genai",
@@ -8631,65 +8629,18 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "提供城鎮非私營與私營單位分行業門類年平均工資（含居民服務、修理和其他服務業），用於核對中國工資公開口徑。",
-                  "行業平均不是職業中位數，且不含個體工商戶與自由職業者。"
-                ],
-                "evidence_type": "official industry wage statistics",
-                "id": "nbs-wages",
-                "limitation": "行業平均不是職業中位數，且不含個體工商戶與自由職業者；未建立與精確職業對應的全國工資分佈。",
-                "market": "中國大陸全國口徑",
-                "name": "2025年城鎮單位就業人員年平均工資情況",
-                "period": "2025 年度工資；釋出 2026-05-15；查閱 2026-09-25",
-                "publisher": "國家統計局",
-                "scope": "industry_proxy",
-                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
-              },
-              {
-                "accessed_at": "2026-09-25",
-                "details": [
-                  "人力資源和社會保障部企業薪酬調查資訊，按職業/崗位分類的薪酬查詢入口。",
-                  "覆蓋城鎮企業，不含機關事業單位；本頁未取得與 31-9011.00 精確對應的條目。"
-                ],
-                "evidence_type": "official enterprise wage survey",
-                "id": "mohrss-wage",
-                "limitation": "覆蓋城鎮企業，不含機關事業單位；本頁未取得與本職業精確對應的條目，不作為全國中位數。",
-                "market": "中國大陸城鎮企業",
-                "name": "企業薪酬調查資訊（2024年）",
-                "period": "2024 年度；釋出 2025-06；查閱 2026-09-25",
-                "publisher": "人力資源和社會保障部",
-                "scope": "parent_occupation_proxy",
-                "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/laodongguanxi_/fwyd/202506/t20250627_544623.html"
-              },
-              {
-                "accessed_at": "2026-09-25",
-                "details": [
-                  "工具只能輔助整理記錄，關鍵內容須回到原件複核。",
-                  "工具只能輔助整理記錄，關鍵內容須回到原件複核。"
+                  "工具只能輔助整理紀錄，關鍵內容須回到原件複查。",
+                  "工具只能輔助整理紀錄，關鍵內容須回到原件複查。"
                 ],
                 "evidence_type": "編輯說明",
                 "id": "internal-rubric",
                 "limitation": "本說明不證明採用率或工作結果。",
                 "market": "適用於本頁",
-                "name": "本站任務與人工複核說明",
+                "name": "本站任務與人工複查說明",
                 "period": "本頁",
                 "publisher": "FermatMind",
                 "scope": "本頁任務",
                 "url": null
-              },
-              {
-                "accessed_at": "2026-10-11",
-                "details": [
-                  "第2/3/5/6條非醫療範圍與禁止診療/危險手法/治療宣傳；第8/11/12條衛生、資料保護與人員能力。"
-                ],
-                "evidence_type": "primary source",
-                "id": "cn-tcm-wellness",
-                "limitation": "適用登記中醫養生保健非醫療機構，不是美國按摩或所有醫療機構規則。",
-                "market": "中國大陸",
-                "name": "中醫養生保健服務規範（試行，2023）",
-                "period": "現行頁面；查閱2026-10-11",
-                "publisher": "國家中醫藥管理局/中國政府網",
-                "scope": "jurisdiction-specific guidance",
-                "url": "https://app.www.gov.cn/govdata/gov/202305/09/500665/article.html"
               },
               {
                 "accessed_at": "2026-10-11",
@@ -8724,7 +8675,7 @@
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "BLS 表 1.2（美國本職業 31-9011）：2025 年約 155,400 個崗位，2035 年預計約 179,100 個，變化 15.3%，年均約 20,400 個職位空缺，含人員替補。人數分別取整。"
+                  "人數分別取整。"
                 ],
                 "id": "bls-ep-2025-2035",
                 "limitation": "就業和空缺人數分別取整，空缺含替補。",
@@ -8736,30 +8687,16 @@
                 "url": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
               },
               {
-                "accessed_at": "2026-11-09",
                 "details": [
-                  "珠海公示的 2026 年 4 至 5 月認定計劃列有保健按摩師。這是具名地區和時間段的職業技能評價例項，與美國各州的按摩治療許可分開理解。"
-                ],
-                "id": "cn-work-example",
-                "limitation": "案例不代表全國職業工資、入行或招聘。",
-                "market": "中國大陸",
-                "name": "珠海市：職業技能等級認定計劃",
-                "period": "2026-04至05",
-                "publisher": "珠海市政府入口網站",
-                "scope": "具名工作例項",
-                "url": "https://www.zhuhai.gov.cn/xw/gsgg/content/post_3895182.html"
-              },
-              {
-                "details": [
-                  "記錄與結果均為虛構。"
+                  "紀錄與結果均為情境。"
                 ],
                 "id": "paper-exercise",
-                "limitation": "用於複核紙面記錄。",
+                "limitation": "用於複查紙筆紀錄。",
                 "market": "適用於本頁",
-                "name": "M 表：服務預約與房間交接",
+                "name": "安排「事前確認預約內容、收費、顧客可接受的範圍與停止訊號」時，按摩服務人員在非醫療場域提供放鬆服務。",
                 "period": "本頁",
                 "publisher": "FermatMind",
-                "scope": "紙面練習",
+                "scope": "紙筆練習",
                 "url": "#career-content-path"
               },
               {
@@ -8768,12 +8705,72 @@
                   "美國物理治療師需要 DPT 學位，各州均要求持照。"
                 ],
                 "id": "bls-physical-therapists",
-                "limitation": "僅用於識別相鄰職業的獨立入行要求。",
+                "limitation": "僅用於識別相近職務的獨立入行要求。",
                 "market": "美國",
                 "name": "美國 BLS：物理治療師入行",
                 "period": "2025",
                 "publisher": "U.S. Bureau of Labor Statistics",
                 "url": "https://www.bls.gov/ooh/healthcare/physical-therapists.htm#tab-4"
+              },
+              {
+                "accessed_at": "2026-11-29",
+                "details": [
+                  "技術士技能檢定的報檢條件，與職缺薪資和醫療資格不同。"
+                ],
+                "evidence_type": "公開資料",
+                "id": "tw-local-reference",
+                "limitation": "適用於所列來源及樣本範圍。",
+                "market": "臺灣",
+                "name": "技能檢定中心｜按摩乙級及丙級報檢資格",
+                "period": "2026-04-30 更新",
+                "publisher": "勞動部勞動力發展署技能檢定中心",
+                "scope": "技術士技能檢定的報檢條件，與職缺薪資和醫療資格不同。",
+                "url": "https://www.wdasec.gov.tw/News_Content.aspx?n=611E645F4BAB689F&s=7EE7517FD15EB65B&sms=47C68486FEC19CA4"
+              },
+              {
+                "accessed_at": "2026-11-29",
+                "details": [
+                  "表 3 是全體職類彙整，另核對其他服務業相關產業表。"
+                ],
+                "evidence_type": "公開資料",
+                "id": "tw-mol-pay-survey",
+                "limitation": "適用於所列來源及樣本範圍。",
+                "market": "臺灣",
+                "name": "勞動部｜114 年職類別薪資調查正式報告",
+                "period": "114 年 7 月經常性薪資及 113 年全年薪資所得",
+                "publisher": "勞動部統計處",
+                "scope": "表 3 是全體職類彙整，另核對其他服務業相關產業表。",
+                "url": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf"
+              },
+              {
+                "accessed_at": "2026-11-29",
+                "details": [
+                  "民俗調理的非醫療範圍及場所、收費、衛生與倫理規範。"
+                ],
+                "evidence_type": "公開資料",
+                "id": "tw-mohw-folk-regulation",
+                "limitation": "適用於所列來源及樣本範圍。",
+                "market": "臺灣",
+                "name": "衛福部｜民俗調理業現行規範",
+                "period": "114 年版，自 2025-10-01 實施",
+                "publisher": "衛福部中醫藥司",
+                "scope": "民俗調理的非醫療範圍及場所、收費、衛生與倫理規範。",
+                "url": "https://dep.mohw.gov.tw/DOcMAP/fp-4388-39600-108.html"
+              },
+              {
+                "accessed_at": "2026-11-29",
+                "details": [
+                  "法定場所提供按摩或理療按摩的場地限制。"
+                ],
+                "evidence_type": "公開資料",
+                "id": "tw-accessibility-law",
+                "limitation": "適用於所列來源及樣本範圍。",
+                "market": "臺灣",
+                "name": "身心障礙者權益保障法第 46 條",
+                "period": "現行法規",
+                "publisher": "全國法規資料庫",
+                "scope": "法定場所提供按摩或理療按摩的場地限制。",
+                "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0050046&flno=46"
               }
             ]
           },
@@ -8813,7 +8810,7 @@
     ],
     "components": {
       "adjacent_career_comparison_table": {
-        "conclusion": "先在監督下用可複核的服務與記錄說明驗證評估、手法與轉介邊界，再判斷方向，不按收入或人格給唯一排名。",
+        "conclusion": "先在監督下用可複查的服務與紀錄說明驗證評估、手法與轉介邊界，再判斷方向，不按收入或人格給唯一排名。",
         "evidence_links": [
           {
             "href": {
@@ -8826,9 +8823,9 @@
             "label": "本職業來源"
           }
         ],
-        "evidence_note": "相鄰關係只用於方向比較，不代表自動轉崗或資格互認。",
-        "heading": "相鄰職業比較",
-        "intro": "以下按真實服務性質、核心交付與執業邊界比較按摩治療師及其相鄰崗位，不按標題互換資格。",
+        "evidence_note": "按摩服務人員可把「事前確認預約內容、收費、顧客可接受的範圍與停止訊號」的原始資料與交付版本一起整理，方便接手者追查。",
+        "heading": "相近職務比較",
+        "intro": "以下按真實服務性質、核心交付與執業邊界比較按摩服務人員及其相鄰職務，不按標題互換資格。",
         "rows": [
           {
             "关键区别": "負責脊柱調整與診斷。",
@@ -8850,7 +8847,7 @@
               "copy_key": "career.item.adjacent-career-comparison-table",
               "type": "prose"
             },
-            "职业方向": "作業治療師"
+            "职业方向": "職能治療師"
           },
           {
             "关键区别": "負責運動功能評估與康復。",
@@ -8875,7 +8872,7 @@
             "职业方向": "放射治療師"
           }
         ],
-        "transition": "下一步可在入行路徑做 M 表，核對預約編號、清潔複核和交接分工。"
+        "transition": "下一步可在入行路徑做 M 表，核對預約編號、清潔複查和交接分工。"
       },
       "ai_impact_table": {
         "action_rows": [
@@ -8884,8 +8881,8 @@
             "应对重点": "練習基礎手法與衛生規範。"
           },
           {
-            "人群": "在崗者",
-            "应对重点": "保留服務與轉介記錄。"
+            "人群": "在職者",
+            "应对重点": "保留服務與轉介紀錄。"
           },
           {
             "人群": "管理者",
@@ -8944,7 +8941,7 @@
               "item": "massage-therapists.source-register.published.1"
             },
             "类型": "官方或研究來源",
-            "适用范围": "本職業 31-9011.00 工資口徑",
+            "适用范围": "本職業 31-9011.00 薪資口徑",
             "链接": {
               "$source": "onet-wages",
               "block": "source-register",
@@ -8962,9 +8959,9 @@
         },
         "difference_rows": [
           {
-            "AI主要改变": "可能輔助記錄草稿；普通預約自動化不等於生成式AI。",
+            "AI主要改变": "可能輔助紀錄草稿；普通預約自動化不等於生成式AI。",
             "仍由人负责": "隱私與準確責任",
-            "方向": "預約與記錄"
+            "方向": "預約與紀錄"
           },
           {
             "AI主要改变": "可能檢索/起草材料；不替代身體操作與安全判斷。",
@@ -8980,7 +8977,7 @@
         },
         "evidence_rows": [
           {
-            "使用限制": "為本職業美國口徑；不含中國資料。",
+            "使用限制": "勞動部勞動力發展署技能檢定中心資料用於查看按摩服務人員的公開工作或資格內容。",
             "来源": {
               "$source": "onet-summary",
               "block": "source-register",
@@ -9018,7 +9015,7 @@
             }
           },
           {
-            "使用限制": "為美國州級要求；中國無同等自動對映。",
+            "使用限制": "勞動部勞動力發展署技能檢定中心資料用於查看按摩服務人員的公開工作或資格內容。",
             "来源": {
               "$source": "bls-ooh",
               "block": "source-register",
@@ -9049,17 +9046,17 @@
             "概念": "技術能力"
           },
           {
-            "含义": "核對資料來源、系統可靠性與複核責任；本頁沒有單職業採用率。",
+            "含义": "核對資料來源、系統可靠性與複查責任；本頁沒有單職業採用率。",
             "概念": "採用條件"
           },
           {
-            "含义": "沒有職業級崗位結果研究就不推導裁員時間、編制變化或錄用機率。",
-            "概念": "崗位結果"
+            "含义": "沒有職業級職務結果研究就不推導裁員時間、編制變化或錄取機率。",
+            "概念": "職務結果"
           }
         ],
         "questions": [
           {
-            "回答": "任務暴露與採用、崗位結果是不同測量物件，不能據此推導裁撤日期。",
+            "回答": "任務暴露與採用、職務結果是不同測量物件，不能據此推導裁撤日期。",
             "来源": {
               "$source": "onet-tasks",
               "block": "source-register",
@@ -9074,10 +9071,10 @@
               "field": "url",
               "item": "massage-therapists.source-register.published.1"
             },
-            "问题": "AI 會取代按摩治療師嗎？"
+            "问题": "AI 會取代按摩服務人員嗎？"
           },
           {
-            "回答": "僅列任務假設，未取得采用先後或崗位結果研究；真實任務與授權需人員核驗。",
+            "回答": "僅列任務假設，未取得采用先後或職務結果研究；真實任務與授權需人員核對。",
             "来源": {
               "$source": "onet-tasks",
               "block": "source-register",
@@ -9110,7 +9107,7 @@
               "field": "url",
               "item": "massage-therapists.source-register.published.1"
             },
-            "问题": "本頁有采用率資料嗎？"
+            "问题": "本頁有採用率資料嗎？"
           }
         ],
         "responsibility_intro": {
@@ -9122,31 +9119,31 @@
         "responsibility_steps": [
           {
             "步骤": "核對輸入",
-            "说明": "確認病史、知情同意與授權。"
+            "说明": "核對預約需求、知情同意與授權。"
           },
           {
             "步骤": "限定任務",
-            "说明": "只在執照與安全邊界內施治。"
+            "说明": "按非醫療服務範圍與安全要求作業。"
           },
           {
-            "步骤": "人工複核",
-            "说明": "複核手法、力度與記錄。"
+            "步骤": "人工複查",
+            "说明": "複查手法、力度與紀錄。"
           },
           {
-            "步骤": "記錄升級",
+            "步骤": "紀錄升級",
             "说明": "禁忌與異常及時轉介上報。"
           }
         ],
         "risk_rows": [
           {
             "为什么重要": "可能影響客戶安全。",
-            "控制方式": "先了解病史並識別需轉介情形。",
+            "控制方式": "先詢問是否有不適並識別需轉介情形。",
             "风险": "禁忌與轉介"
           },
           {
             "为什么重要": "可能造成不適或損傷。",
             "控制方式": "按安全邊界調整手法與力度。",
-            "风险": "手法安全與力度"
+            "风险": "顧客不適及停止服務"
           },
           {
             "为什么重要": "可能影響客戶與自身健康。",
@@ -9157,8 +9154,8 @@
         "task_rows": [
           {
             "人的控制点": "核對知情同意與隱私。",
-            "任务": "管理預約並維護記錄",
-            "工作方向": "預約與記錄",
+            "任务": "管理預約並維護紀錄",
+            "工作方向": "預約與紀錄",
             "当前变化": {
               "$item": "massage-therapists.ai-impact.ai-impact-table.7",
               "block": "ai-impact",
@@ -9178,13 +9175,13 @@
             "当前变化": "可能輔助草擬"
           },
           {
-            "人的控制点": "由持照治療師負責。",
-            "任务": "評估並實施手法治療",
+            "人的控制点": "由服務人員負責。",
+            "任务": "評估並實施非醫療按摩",
             "工作方向": "評估與手法",
             "当前变化": "不作自動決定"
           },
           {
-            "人的控制点": "由持照治療師確認。",
+            "人的控制点": "由服務人員確認。",
             "任务": "識別禁忌並轉介",
             "工作方向": "安全與轉介",
             "当前变化": "不可替代責任判斷"
@@ -9325,15 +9322,15 @@
       },
       "career_ai_description_block": {
         "body": [
-          "編輯任務假設：普通預約/庫存系統與生成式AI分開，後者可能草擬虛構服務資料；未取得本職業採用率或崗位結果。真實健康資料須有許可權，手法、安全和轉介由實際合格服務者負責，不以自動文本作診斷或替代就醫。"
+          "編輯任務假設：普通預約/庫存系統與生成式AI分開，後者可能草擬情境服務資料；未取得本職業採用率或職務結果。真實健康資料須有權限，手法、安全和轉介由實際合格服務者負責，不以自動文字作診斷或替代就醫。"
         ],
-        "heading": "按摩治療師的工作物件與 AI 邊界"
+        "heading": "按摩服務人員的工作項目與 AI 邊界"
       },
       "career_path_block": {
-        "boundary": "執業授權與衛生合規責任按具體法域與監管機構核驗；培訓與認證不等於執業授權。",
+        "boundary": "臺灣民俗調理的工作範圍是非醫療放鬆服務。報檢按摩乙、丙級技術士另有資格；在醫療機構、車站等法定場所提供服務，另須核對場地限制。",
         "competence_ladder": [
           {
-            "description": "確認病史、知情同意與授權。",
+            "description": "核對預約需求、知情同意與授權。",
             "stage": "核對輸入"
           },
           {
@@ -9341,12 +9338,12 @@
             "stage": "過程控制"
           },
           {
-            "description": "形成可複核的服務與記錄。",
+            "description": "形成可複查的服務與紀錄。",
             "stage": "結果復盤"
           },
           {
-            "description": "在執照範圍內擴充套件客戶與專長。",
-            "stage": "責任擴展"
+            "description": "在非醫療範圍內累積客戶與專長。",
+            "stage": "擴大負責範圍"
           }
         ],
         "direct_answer": {
@@ -9368,7 +9365,7 @@
             "copy_key": "career.item.career-path-block",
             "type": "prose"
           },
-          "jurisdiction": "美國職業培訓與州執照或認證（多數州監管）；中國大陸按用人單位與所在地衛生與工商規定核對",
+          "jurisdiction": "臺灣",
           "summary": {
             "$item": "massage-therapists.path.career-path-block.3",
             "block": "path",
@@ -9394,7 +9391,7 @@
               "field": "name",
               "item": "massage-therapists.source-register.published.1"
             },
-            "scope": "身份與範圍；工資就業為本職業口徑。"
+            "scope": "身份與範圍；薪資就業為本職業口徑。"
           },
           {
             "href": {
@@ -9452,7 +9449,7 @@
           },
           {
             "href": {
-              "$source": "nbs-wages",
+              "$source": "tw-mol-pay-survey",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "url",
@@ -9460,23 +9457,23 @@
             },
             "id": "massage-therapists.display.source.nbs-wages",
             "label": {
-              "$source": "nbs-wages",
+              "$source": "tw-mol-pay-survey",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "name",
               "item": "massage-therapists.source-register.published.1"
             },
-            "scope": "中國行業工資口徑；不等於本職業精確工資。"
+            "scope": "適用於所列來源及樣本範圍"
           },
           {
-            "href": "https://app.www.gov.cn/govdata/gov/202305/09/500665/article.html",
+            "href": "https://dep.mohw.gov.tw/DOcMAP/fp-4388-39600-108.html",
             "id": "massage-therapists.display.source.cn-tcm-wellness",
-            "label": "2023中醫養生保健規範",
-            "scope": "中國非醫療服務邊界。"
+            "label": "衛福部｜民俗調理業現行規範",
+            "scope": "臺灣非醫療民俗調理的服務界線。"
           },
           {
             "href": {
-              "$source": "cn-work-example",
+              "$source": "tw-local-reference",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "url",
@@ -9484,7 +9481,7 @@
             },
             "id": "cn-work-example",
             "label": {
-              "$source": "cn-work-example",
+              "$source": "tw-local-reference",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "name",
@@ -9494,7 +9491,7 @@
           },
           {
             "href": {
-              "$source": "cn-tcm-wellness",
+              "$source": "tw-local-reference",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "url",
@@ -9502,7 +9499,7 @@
             },
             "id": "cn-tcm-wellness",
             "label": {
-              "$source": "cn-tcm-wellness",
+              "$source": "tw-local-reference",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "name",
@@ -9516,7 +9513,7 @@
             "id": "track-0",
             "stages": [
               {
-                "credentials": "按培訓與執照要求核驗。",
+                "credentials": "核對場館的訓練與服務要求。",
                 "next_moves": {
                   "$item": "massage-therapists.path.career-path-block.7",
                   "block": "path",
@@ -9538,98 +9535,98 @@
                 "role": "受訓/助理按摩師"
               },
               {
-                "credentials": "按州執照或認證要求核驗。",
+                "credentials": "按州執照或認證要求核對。",
                 "next_moves": {
                   "$item": "massage-therapists.path.career-path-block.8",
                   "block": "path",
                   "copy_key": "career.item.career-path-block",
                   "type": "prose"
                 },
-                "readiness_evidence": "保留服務與轉介記錄。",
-                "responsibility": "獨立提供手法治療並接受複核。",
-                "role": "持照按摩治療師"
+                "readiness_evidence": "保留服務與轉介紀錄。",
+                "responsibility": "獨立提供非醫療按摩並接受複查。",
+                "role": "持照按摩服務人員"
               },
               {
-                "credentials": "按執照與僱主要求核驗。",
-                "next_moves": "補足帶教與專長證據。",
-                "readiness_evidence": "保留複雜手法與帶教記錄。",
-                "responsibility": "負責複雜手法與帶教新人。",
-                "role": "資深治療師/帶教"
+                "credentials": "核對工作分工、場館衛生和服務要求。",
+                "next_moves": "補足指導新人與專長證據。",
+                "readiness_evidence": "保留複雜手法與指導新人紀錄。",
+                "responsibility": "負責複雜手法與指導新人。",
+                "role": "資深服務人員/指導新人"
               },
               {
-                "credentials": "按執照與僱主要求核驗。",
+                "credentials": "核對工作分工、場館衛生和服務要求。",
                 "next_moves": "補足管理與合規證據。",
-                "readiness_evidence": "保留標準與規範記錄。",
+                "readiness_evidence": "保留標準與規範紀錄。",
                 "responsibility": "負責服務標準與衛生規範。",
                 "role": "機構技術負責人"
               }
             ],
-            "title": "臨床與保健按摩"
+            "title": "一般放鬆服務"
           },
           {
             "id": "track-1",
             "stages": [
               {
-                "credentials": "先核目標崗位的職責、當地許可及監督要求。",
-                "next_moves": "按目標崗位補足專業準備。",
-                "readiness_evidence": "記錄目標崗位要求的培訓、授權和可複核工作。",
-                "responsibility": "協助記錄和安排，按指示交接。",
+                "credentials": "先核目標職務的職責、當地許可及監督要求。",
+                "next_moves": "按目標職務補足專業準備。",
+                "readiness_evidence": "紀錄目標職務要求的訓練、授權和可複查工作。",
+                "responsibility": "協助紀錄和安排，按指示交接。",
                 "role": "受監督的服務助理"
               },
               {
-                "credentials": "先核目標崗位的職責、當地許可及監督要求。",
-                "next_moves": "按目標崗位補足專業準備。",
-                "readiness_evidence": "記錄目標崗位要求的培訓、授權和可複核工作。",
+                "credentials": "先核目標職務的職責、當地許可及監督要求。",
+                "next_moves": "按目標職務補足專業準備。",
+                "readiness_evidence": "紀錄目標職務要求的訓練、授權和可複查工作。",
                 "responsibility": "按明確分工支援一般活動；需臨床評估時交相應專業人員。",
                 "role": "非臨床運動支援"
               },
               {
-                "credentials": "先核目標崗位的職責、當地許可及監督要求。",
-                "next_moves": "按目標崗位補足專業準備。",
-                "readiness_evidence": "記錄目標崗位要求的培訓、授權和可複核工作。",
-                "responsibility": "臨床評估和個案治療方案由符合當地資質要求的人員負責。",
+                "credentials": "按摩技術士報檢有資格條件。",
+                "next_moves": "按目標職務補足專業準備。",
+                "readiness_evidence": "按摩技術士報檢有資格條件。",
+                "responsibility": "臨床評估和個案治療方案由符合當地資格要求的人員負責。",
                 "role": "臨床康復專業方向"
               },
               {
-                "credentials": "先核目標崗位的職責、當地許可及監督要求。",
-                "next_moves": "按目標崗位補足專業準備。",
-                "readiness_evidence": "記錄目標崗位要求的培訓、授權和可複核工作。",
+                "credentials": "按摩技術士報檢有資格條件。",
+                "next_moves": "按目標職務補足專業準備。",
+                "readiness_evidence": "按摩技術士報檢有資格條件。",
                 "responsibility": "按授權協調流程和團隊，不改變臨床職責。",
                 "role": "服務專案協調"
               }
             ],
-            "title": "探索運動支援或受監管的臨床康復崗位"
+            "title": "探索運動支援或受監管的臨床康復職務"
           },
           {
             "id": "track-2",
             "stages": [
               {
-                "credentials": "按執照要求核驗。",
+                "credentials": "核對場地及服務規範。",
                 "next_moves": "補足經營與合規知識。",
-                "readiness_evidence": "保留執業與收入記錄。",
+                "readiness_evidence": "保留執業與收入紀錄。",
                 "responsibility": "在持照前提下開展小規模服務。",
                 "role": "自僱起步"
               },
               {
-                "credentials": "按執照與所在地要求核驗。",
+                "credentials": "查所在地營業及衛生規範。",
                 "next_moves": "補足經營與合規證據。",
-                "readiness_evidence": "保留執業與客戶記錄。",
+                "readiness_evidence": "保留執業與客戶紀錄。",
                 "responsibility": "負責獨立執業與客戶管理。",
-                "role": "私人執業治療師"
+                "role": "獨立接案的按摩服務人員"
               },
               {
-                "credentials": "按執照與僱主要求核驗。",
-                "next_moves": "補足運營與治理證據。",
-                "readiness_evidence": "保留運營與規範記錄。",
+                "credentials": "按摩技術士報檢有資格條件。",
+                "next_moves": "補足營運與治理證據。",
+                "readiness_evidence": "保留營運與規範紀錄。",
                 "responsibility": "負責排班、衛生與團隊。",
                 "role": "工作室負責人"
               },
               {
-                "credentials": "按執照與僱主要求核驗。",
-                "next_moves": "補足治理與培訓證據。",
-                "readiness_evidence": "保留體系與培訓記錄。",
-                "responsibility": "負責多店或培訓體系。",
-                "role": "連鎖或培訓負責人"
+                "credentials": "按摩技術士報檢有資格條件。",
+                "next_moves": "補足治理與訓練證據。",
+                "readiness_evidence": "保留體系與訓練紀錄。",
+                "responsibility": "負責多店或訓練體系。",
+                "role": "連鎖或訓練負責人"
               }
             ],
             "title": "轉向自僱與經營"
@@ -9655,7 +9652,7 @@
                   "alternate_value": null,
                   "label": "物件",
                   "secondary_value": null,
-                  "value": "客戶軟組織與關節、病史與禁忌"
+                  "value": "客戶預約內容與不適回饋"
                 },
                 {
                   "alternate_value": null,
@@ -9667,7 +9664,7 @@
                   "alternate_value": null,
                   "label": "交付",
                   "secondary_value": null,
-                  "value": "可複核的治療與記錄"
+                  "value": "可追溯的服務紀錄"
                 }
               ]
             }
@@ -9680,38 +9677,38 @@
               "type": "prose"
             },
             "key": "qa2",
-            "question": "怎樣判斷工作閉環？",
+            "question": "怎樣判斷工作流程？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
                   "label": "閉環",
                   "secondary_value": null,
-                  "value": "從病史確認到清潔消毒"
+                  "value": "從服務內容確認到清潔消毒"
                 },
                 {
                   "alternate_value": null,
                   "label": "步驟一",
                   "secondary_value": null,
-                  "value": "瞭解病史與確認知情同意"
+                  "value": "詢問是否有不適與確認知情同意"
                 },
                 {
                   "alternate_value": null,
                   "label": "步驟二",
                   "secondary_value": null,
-                  "value": "評估軟組織與關節狀況"
+                  "value": "確認顧客對服務內容的需求"
                 },
                 {
                   "alternate_value": null,
                   "label": "步驟三",
                   "secondary_value": null,
-                  "value": "制定並建議治療計劃"
+                  "value": "制定並建議服務安排"
                 },
                 {
                   "alternate_value": null,
                   "label": "步驟四",
                   "secondary_value": null,
-                  "value": "實施手法治療"
+                  "value": "實施非醫療按摩"
                 },
                 {
                   "alternate_value": null,
@@ -9723,13 +9720,13 @@
                   "alternate_value": null,
                   "label": "步驟六",
                   "secondary_value": null,
-                  "value": "記錄並清潔消毒"
+                  "value": "紀錄並清潔消毒"
                 }
               ]
             }
           },
           {
-            "answer": "美國側多數州對按摩治療進行監管、要求持照或認證（BLS OOH）；完成培訓或取得認證不自動授予執業授權；本頁不判斷個人是否符合條件。",
+            "answer": "按摩技術士報檢有資格條件。一般非醫療按摩、視覺功能障礙者的職訓或補助、醫療業務各有不同範圍。",
             "key": "qa1",
             "question": "資格邊界是什麼？",
             "table": {
@@ -9738,13 +9735,13 @@
                   "alternate_value": null,
                   "label": "邊界",
                   "secondary_value": null,
-                  "value": "按法域、執照與衛生規範核驗"
+                  "value": "按法域、服務界線與衛生規範核對"
                 },
                 {
                   "alternate_value": null,
                   "label": "法域",
                   "secondary_value": null,
-                  "value": "按所在國家或地區規定"
+                  "value": "按適用地區規定"
                 },
                 {
                   "alternate_value": null,
@@ -9756,19 +9753,19 @@
                   "alternate_value": null,
                   "label": "訓練",
                   "secondary_value": null,
-                  "value": "按培訓專案與手法訓練確認"
+                  "value": "按訓練專案與手法訓練確認"
                 },
                 {
                   "alternate_value": null,
                   "label": "責任",
                   "secondary_value": null,
-                  "value": "由持照治療師與機構確認"
+                  "value": "由服務人員與機構確認"
                 },
                 {
                   "alternate_value": null,
                   "label": "證據",
                   "secondary_value": null,
-                  "value": "保留可複核記錄"
+                  "value": "保留可複查紀錄"
                 }
               ]
             }
@@ -9777,7 +9774,7 @@
         "schema_version": "career.quick_answers.v1"
       },
       "career_risk_cards": {
-        "boundary": "執業授權與醫療性判斷由持照治療師、監管機構與醫療專業人員按所在地規定承擔；本頁不替代醫療評估、執業規範或法律要求。",
+        "boundary": "遇到疑似傷病或顧客表達不適，按場館規範停止服務，建議洽詢合格醫療人員。",
         "context_links": [
           {
             "href": "#career-visual-group-risk",
@@ -9785,17 +9782,17 @@
           }
         ],
         "direct_answer": "風險必須按觸發、後果、控制和升級邊界處理。",
-        "evidence_scope": "依據 O*NET 31-9011.00 的任務與工作情境，以及禁忌轉介、手法安全、衛生消毒、執照授權與身體勞損中的具體要求；具體規則按僱主、執照與適用法規核對，不跨範圍外推。",
-        "heading": "按摩治療師的工作風險與邊界",
+        "evidence_scope": "依據 O*NET 31-9011.00 的任務與工作情境，以及禁忌轉介、手法安全、衛生管理、服務界線與身體負荷中的具體要求；具體規則按僱主、執照與適用法規核對，不跨範圍外推。",
+        "heading": "按摩服務人員的工作風險與邊界",
         "risks": [
           {
-            "affected_roles": "服務與評估崗位",
+            "affected_roles": "按摩服務人員",
             "consequence": "可能影響客戶安全。",
             "evidence_refs": [
               "massage-therapists.display.source.nccih-massage"
             ],
             "id": "risk-1",
-            "mitigation": "先核病史與適用範圍；有疑問轉合格醫療人員，不以按摩推遲就醫，不能靠自動問卷排除全部風險。",
+            "mitigation": "先確認顧客有無不適與適用範圍；有疑問轉合格醫療人員，不以按摩推遲就醫，不能靠自動問卷排除全部風險。",
             "scenario": "未識別禁忌或需轉介的醫學情形。",
             "title": {
               "$item": "massage-therapists.risk.career-risk-cards.1",
@@ -9805,7 +9802,7 @@
             }
           },
           {
-            "affected_roles": "手法治療崗位",
+            "affected_roles": "非醫療按摩職務",
             "consequence": "可能造成傷害。",
             "evidence_refs": [
               "massage-therapists.display.source.nccih-massage"
@@ -9821,7 +9818,7 @@
             }
           },
           {
-            "affected_roles": "服務與衛生崗位",
+            "affected_roles": "服務與衛生職務",
             "consequence": "可能影響健康。",
             "evidence_refs": [
               "massage-therapists.display.source.onet-tasks"
@@ -9837,14 +9834,14 @@
             }
           },
           {
-            "affected_roles": "服務與執業崗位",
+            "affected_roles": "服務與執業職務",
             "consequence": "可能違反監管與執業要求。",
             "evidence_refs": [
               "massage-therapists.display.source.bls-ooh",
               "massage-therapists.display.source.cn-tcm-wellness"
             ],
             "id": "risk-4",
-            "mitigation": "美國核州執照/登記；中國相應非醫療機構不得診療、牽引/扳法等危險方法或治療宣傳，超範圍停止相關服務並轉介。",
+            "mitigation": "服務中留意顧客回饋，出現不適時停止並視需要建議尋求醫療協助。",
             "scenario": "在執照或授權範圍外開展醫療性服務。",
             "title": {
               "$item": "massage-therapists.risk.career-risk-cards.4",
@@ -9854,7 +9851,7 @@
             }
           },
           {
-            "affected_roles": "手法治療崗位",
+            "affected_roles": "非醫療按摩職務",
             "consequence": "可能影響健康與執業壽命。",
             "evidence_refs": [
               "massage-therapists.display.source.onet-context"
@@ -9870,13 +9867,13 @@
             }
           },
           {
-            "affected_roles": "服務與記錄崗位",
+            "affected_roles": "服務與紀錄職務",
             "consequence": "可能損害客戶權益與信任。",
             "evidence_refs": [
               "massage-therapists.display.source.cn-tcm-wellness"
             ],
             "id": "risk-6",
-            "mitigation": "先明確服務、客戶同意和資料訪問許可權；保護健康記錄，不擅傳外部AI，按機構和法域規範管理。",
+            "mitigation": "先明確服務、客戶同意和資料訪問權限；保護健康紀錄，不擅傳外部AI，按機構和法域規範管理。",
             "scenario": "未充分說明或未妥善保管客戶資訊。",
             "title": "知情同意或隱私處理不當"
           }
@@ -9962,10 +9959,10 @@
             "scope": "醫學問題不延誤就醫。"
           },
           {
-            "href": "https://app.www.gov.cn/govdata/gov/202305/09/500665/article.html",
+            "href": "https://www.wdasec.gov.tw/News_Content.aspx?n=611E645F4BAB689F&s=7EE7517FD15EB65B&sms=47C68486FEC19CA4",
             "id": "massage-therapists.display.source.cn-tcm-wellness",
             "label": "2023中醫養生保健規範",
-            "scope": "相應非醫療機構許可權/衛生/隱私。"
+            "scope": "相應非醫療機構權限/衛生/隱私。"
           }
         ]
       },
@@ -9973,19 +9970,9 @@
         "salary": {
           "bls_table": [
             {
-              "指标": "中國大陸職業工資",
-              "数值": "證據不足：未單列",
-              "说明": "未建立安全職業對映和分佈，不推斷公開資料不存在。"
-            },
-            {
-              "指标": "中國大陸行業代理",
-              "数值": "見行業表",
-              "说明": "居民服務、修理和其他服務業為寬行業代理，不等於本職業工資。"
-            },
-            {
-              "指标": "美國職業統計",
-              "数值": "見美國工資表",
-              "说明": "為本職業 31-9011.00 口徑，不能跨市場拼接。"
+              "指标": "主計口徑",
+              "数值": "全時受僱者統計",
+              "说明": "按摩服務人員面試可用「事前確認預約內容、收費、顧客可接受的範圍與停止訊號」的工作例說明怎麼確認內容、記下差異並交接。"
             }
           ],
           "china_ai_row": {
@@ -10002,100 +9989,62 @@
           },
           "china_edu_table": [
             {
-              "学历段": "不單獨統計",
-              "岗位方向": "按僱主與崗位聘任",
-              "说明": "國家統計局工資統計按行業與登記註冊型別，不按本職業學歷分檔。"
+              "学历段": "入門",
+              "岗位方向": "按摩服務人員",
+              "说明": "先核對職缺要求與工作內容。"
             },
             {
-              "学历段": "不單獨統計",
-              "岗位方向": "按僱主與崗位聘任",
-              "说明": "國家統計局工資統計按行業與登記註冊型別，不按本職業學歷分檔。"
+              "学历段": "經驗",
+              "岗位方向": "負責範圍",
+              "说明": "以「服務中留意顧客回饋」這類按摩服務人員任務觀察工作所需技能。"
             },
             {
-              "学历段": "不單獨統計",
-              "岗位方向": "按僱主與崗位聘任",
-              "说明": "國家統計局工資統計按行業與登記註冊型別，不按本職業學歷分檔。"
+              "学历段": "進階",
+              "岗位方向": "工作紀錄",
+              "说明": "以「在每次預約間整理器具與工作區」這類按摩服務人員任務觀察工作所需技能。"
             },
             {
-              "学历段": "不單獨統計",
-              "岗位方向": "按僱主與崗位聘任",
-              "说明": "國家統計局工資統計按行業與登記註冊型別，不按本職業學歷分檔。"
+              "学历段": "應徵",
+              "岗位方向": "任用條件",
+              "说明": "按摩技術士報檢有資格條件。"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "居民服務、修理和其他服務業（非私營）",
-              "需求": "70,226 元/年"
+              "行业": "其他服務業",
+              "需求": "交叉核對相關產業表"
             },
             {
-              "行业": "居民服務、修理和其他服務業（私營）",
-              "需求": "52,059 元/年"
+              "行业": "全體工業及服務業",
+              "需求": "核對表 3 職類口徑"
             },
             {
-              "行业": "全國城鎮非私營單位合計",
-              "需求": "129,441 元/年"
+              "行业": "公開徵才",
+              "需求": "區分任用條件及職責範圍"
             }
           ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "massage-therapists.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "massage-therapists.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
+          "china_intl": "美國工作分類 https://www.onetonline.org/link/summary/31-9011.00",
           "china_name_row": {
             "$item": "massage-therapists.china-salary.career-snapshot-primary-locale.1",
             "block": "china-salary",
             "copy_key": "career.item.career-snapshot-primary-locale",
             "type": "prose"
           },
-          "china_open": "本次未取得精確職業工資；居民服務單位行業均值僅相應背景，非職業中位數，不含個體經營。",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "massage-therapists.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "massage-therapists.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "中國大陸行業口徑與美國職業統計分開，不能跨市場拼接。",
+          "china_open": "按摩服務人員的薪資要連同職責與聘任條件一起看。",
+          "china_ref": "勞動部薪資調查原表 https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "china_salary_note": "以所列新臺幣口徑讀臺灣資料。美國薪資另見下一節。",
           "china_salary_table": [
             {
-              "城市/区间": "全國·居民服務、修理和其他服務業（非私營）",
-              "月薪参考": "僅釋出年平均工資"
+              "城市/区间": "服務及銷售工作人員",
+              "月薪参考": "全體職類口徑，見正式報告表 3"
             },
             {
-              "城市/区间": "全國·居民服務、修理和其他服務業（私營）",
-              "月薪参考": "僅釋出年平均工資"
+              "城市/区间": "其他服務業",
+              "月薪参考": "核該產業欄，留意職類合併"
             },
             {
-              "城市/区间": "本職業精確工資",
-              "月薪参考": "證據不足：未單列"
+              "城市/区间": "臺灣職缺",
+              "月薪参考": "按摩服務人員面試可用「事前確認預約內容、收費、顧客可接受的範圍與停止訊號」的工作例說明怎麼確認內容、記下差異並交接。"
             }
           ],
           "china_soc_row": {
@@ -10104,38 +10053,18 @@
             "copy_key": "career.item.career-snapshot-primary-locale",
             "type": "prose"
           },
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "massage-therapists.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "massage-therapists.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
           "ui": {
             "ai_heading": "AI 與薪資判斷邊界",
             "driver_heading": "影響因素",
             "official_heading": "官方統計口徑",
-            "scenario_caption": "本情景僅用於說明口徑，不是個人報價。",
-            "scenario_heading": "情景化參考",
+            "scenario_caption": "本情境僅用於說明口徑，不是個人報價。",
+            "scenario_heading": "情境化參考",
             "scenario_interpretation_label": "解釋",
-            "scenario_role_label": "崗位範圍",
+            "scenario_role_label": "職務範圍",
             "scenario_value_label": "參考值"
           },
-          "us_growth": "不适用本地口径",
-          "us_median": "不适用本地口径"
+          "us_growth": "美國職缺變動另列。",
+          "us_median": "美國統計另見下節。"
         }
       },
       "career_snapshot_secondary_locale": {
@@ -10288,7 +10217,7 @@
           },
           {
             "指标": "就業 · 規模",
-            "数值": "約 155,400 個崗位（2025）",
+            "数值": "約 155,400 個職務（2025）",
             "说明": {
               "$join": [
                 {
@@ -10359,7 +10288,7 @@
             }
           }
         ],
-        "boundary": "BLS 表 1.2（美國本職業 31-9011）：2025 年約 155,400 個崗位，2035 年預計約 179,100 個，變化 15.3%，年均約 20,400 個職位空缺，含人員替補。人數分別取整。",
+        "boundary": "BLS 表 1.2（美國本職業 31-9011）：2025 年約 155,400 個職務，2035 年預計約 179,100 個，變化 15.3%，年均約 20,400 個職位空缺，含人員替補。人數分別取整。",
         "direct_answer": {
           "$item": "massage-therapists.us-salary.career-snapshot-secondary-locale.2",
           "block": "us-salary",
@@ -10368,11 +10297,11 @@
         },
         "factor_rows": [
           {
-            "answer": "ONet48高中後證書/19高中/15副學士；具體州批准培訓、考試與執照/登記另核，非統一一至兩年。",
+            "answer": "ONet48高中後證書/19高中/15副學士；具體州批准訓練、考試與執照/登記另核，非統一一至兩年。",
             "factor": "資格"
           },
           {
-            "answer": "核手法/溝通/衛生的受監督交付及許可權，不以紙面練習證明體力或臨床能力；未取得成果/證書錄用權重比較。",
+            "answer": "核手法/溝通/衛生的受監督交付及權限，不以紙筆練習證明體力或臨床能力；未取得成果/證書錄取權重比較。",
             "factor": "經驗"
           },
           {
@@ -10414,12 +10343,12 @@
           {
             "industry": "個人護理服務",
             "median": "$56,230/年",
-            "note": "2025年5月美國31-9011本職業；非個人收入承諾。"
+            "note": "個人護理服務僅列勞工統計所採的美國職類資料。"
           },
           {
             "industry": "住宿業",
             "median": "$43,840/年",
-            "note": "2025年5月美國31-9011本職業；非個人收入承諾。"
+            "note": "住宿業僅列勞工統計所採的美國職類資料。"
           }
         ],
         "industry_value_label": "年薪中位數（美元/年）",
@@ -10432,10 +10361,10 @@
         "interpretation_rows": [
           {
             "answer": "2025完整年薪/時薪分位，31-9011本職業，非資歷、起薪或到手收入。",
-            "question": "工資"
+            "question": "薪資"
           },
           {
-            "answer": "2025 年美國職業就業估計，和招聘職位數口徑不同。",
+            "answer": "2025 年美國職業就業估計，和招募職位數口徑不同。",
             "question": "就業"
           },
           {
@@ -10443,8 +10372,8 @@
             "question": "展望"
           },
           {
-            "answer": "按 O*NET/BLS 行業口徑列為其他服務（不含公共管理）與醫療保健及社會援助，不等於全部從業者收入。",
-            "question": "行業"
+            "answer": "按 O*NET/BLS 產業口徑列為其他服務（不含公共管理）與醫療保健及社會援助，不等於全部從業者收入。",
+            "question": "產業"
           }
         ],
         "median": "$58,450/年（2025）",
@@ -10477,19 +10406,19 @@
           },
           {
             "equivalent": "$28.10/小時",
-            "interpretation": "2025美國全國31-9011本職業分位，非資歷、起薪或個人工時換算。",
+            "interpretation": "在「P50（中位數）」項下，按摩服務人員應先對照樣本的工作與計薪條件。",
             "label": "P50（中位數）",
             "value": "$58,450/年"
           },
           {
             "equivalent": "$37.66/小時",
-            "interpretation": "2025美國全國31-9011本職業分位，非資歷、起薪或個人工時換算。",
+            "interpretation": "在「P75」項下，按摩服務人員應先對照樣本的工作與計薪條件。",
             "label": "P75",
             "value": "$78,320/年"
           },
           {
             "equivalent": "$48.17/小時",
-            "interpretation": "2025美國全國31-9011本職業分位，非資歷、起薪或個人工時換算。",
+            "interpretation": "在「P90」項下，按摩服務人員應先對照樣本的工作與計薪條件。",
             "label": "P90",
             "value": "$100,200/年"
           }
@@ -10522,7 +10451,7 @@
           "copy_key": "career.item.fermat-decision-card",
           "type": "prose"
         },
-        "title": "按摩治療師適合什麼樣的人？"
+        "title": "按摩服務人員適合什麼樣的人？"
       },
       "fit_decision_checklist": {
         "boundary": "如果長時間站立、重複用手或預約時段波動對你負擔較重，先核對目標場所的排班、場間休息與工作量。",
@@ -10588,7 +10517,7 @@
             "geography": "美國全國",
             "horizon": "2025–2035",
             "interpretation": "2025–2035",
-            "limitation": "不能作為個人錄用機率。",
+            "limitation": "不能作為個人錄取機率。",
             "metric": "預測年均職位空缺",
             "occupation_scope": "展示口徑：Massage Therapists（31-9011.00）",
             "value": "年均約 20,400 個職位空缺"
@@ -10597,9 +10526,9 @@
             "geography": "美國全國",
             "horizon": "2025",
             "interpretation": "為 BLS 2025 OEWS 全國中位數，不代表起薪或到手收入。",
-            "limitation": "2025完整工資分位已取得；31-9011本職業，不代個人收入或資歷。",
+            "limitation": "2025完整薪資分位已取得；31-9011本職業，不代個人收入或資歷。",
             "metric": "年薪中位數",
-            "occupation_scope": "展示口徑：Massage Therapists（31-9011.00）",
+            "occupation_scope": "按摩服務人員｜服務及銷售工作人員",
             "value": "$58,450/年"
           }
         ],
@@ -10621,7 +10550,7 @@
               "field": "name",
               "item": "massage-therapists.source-register.published.1"
             },
-            "scope": "就業規模與預測；不提供個人錄用機率。"
+            "scope": "就業規模與預測；不提供個人錄取機率。"
           },
           {
             "href": {
@@ -10639,7 +10568,7 @@
               "field": "name",
               "item": "massage-therapists.source-register.published.1"
             },
-            "scope": "行業分佈；不等於需求預測。"
+            "scope": "產業分佈；不等於需求預測。"
           },
           {
             "href": {
@@ -10657,7 +10586,7 @@
               "field": "name",
               "item": "massage-therapists.source-register.published.1"
             },
-            "scope": "監管與入職要求；不提供個人錄用機率。"
+            "scope": "監管與入職要求；不提供個人錄取機率。"
           },
           {
             "href": {
@@ -10698,31 +10627,31 @@
               "copy_key": "career.item.market-signal-card",
               "type": "prose"
             },
-            "target_href": "/zh/career/jobs/chiropractors",
+            "target_href": "/zh-TW/career/jobs/chiropractors",
             "target_slug": "chiropractors",
             "target_title": "整脊醫師",
             "transition_distance": "需補證據"
           },
           {
             "capability_gaps": "需補足學位與執照要求。",
-            "shared_capabilities": "評估與康復基礎。",
-            "target_href": "/zh/career/jobs/occupational-therapists",
+            "shared_capabilities": "服務溝通與紀錄。",
+            "target_href": "/zh-TW/career/jobs/occupational-therapists",
             "target_slug": "occupational-therapists",
-            "target_title": "作業治療師",
+            "target_title": "職能治療師",
             "transition_distance": "需補證據"
           },
           {
             "capability_gaps": "需補足學位與執照要求。",
             "shared_capabilities": "運動與康復基礎。",
-            "target_href": "/zh/career/jobs/physical-therapists",
+            "target_href": "/zh-TW/career/jobs/physical-therapists",
             "target_slug": "physical-therapists",
             "target_title": "物理治療師",
             "transition_distance": "需補證據"
           },
           {
             "capability_gaps": "需補足放射治療與執照要求。",
-            "shared_capabilities": "客戶溝通與記錄規範可遷移；按摩手法不等於放射治療技術。",
-            "target_href": "/zh/career/jobs/radiation-therapists",
+            "shared_capabilities": "客戶溝通與紀錄規範可遷移；按摩手法不等於放射治療技術。",
+            "target_href": "/zh-TW/career/jobs/radiation-therapists",
             "target_slug": "radiation-therapists",
             "target_title": "放射治療師",
             "transition_distance": "需補證據"
@@ -10730,7 +10659,7 @@
           {
             "capability_gaps": "需補足休閒治療與執照要求。",
             "shared_capabilities": "服務與溝通基礎。",
-            "target_href": "/zh/career/jobs/recreational-therapists",
+            "target_href": "/zh-TW/career/jobs/recreational-therapists",
             "target_slug": "recreational-therapists",
             "target_title": "娛樂治療師",
             "transition_distance": "需補證據"
@@ -10738,7 +10667,7 @@
           {
             "capability_gaps": "需補足助理授權與技能。",
             "shared_capabilities": "手法與康復基礎。",
-            "target_href": "/zh/career/jobs/physical-therapist-assistants",
+            "target_href": "/zh-TW/career/jobs/physical-therapist-assistants",
             "target_slug": "physical-therapist-assistants",
             "target_title": "物理治療助理",
             "transition_distance": "需補證據"
@@ -10772,7 +10701,7 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "開始職業興趣試驗",
             "evidence_level": "編輯提示；未提供本職業效度研究",
             "id": "riasec",
@@ -10780,9 +10709,9 @@
             "question": "用工作樣本核對，而不是用標籤替代判斷。",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           },
           {
             "answer": {
@@ -10791,7 +10720,7 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "開始職業興趣試驗",
             "evidence_level": "編輯提示；未提供本職業效度研究",
             "id": "big-five",
@@ -10799,9 +10728,9 @@
             "question": "用工作樣本核對，而不是用標籤替代判斷。",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           },
           {
             "answer": {
@@ -10810,59 +10739,59 @@
               "copy_key": "career.item.personality-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "開始職業興趣試驗",
             "evidence_level": "編輯提示；未提供本職業效度研究",
             "id": "mbti",
             "label": "MBTI",
-            "question": "用工作樣本核對，而不是用標籤替代判斷。",
+            "question": "用什麼工作成果可以瞭解按摩服務人員的職務？",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           },
           {
-            "answer": "需要結合真實任務、邊界和可複核交付繼續核對。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "answer": "需要結合真實任務、邊界和可複查交付繼續核對。",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "開始職業興趣試驗",
             "evidence_level": "編輯提示；未提供本職業效度研究",
             "id": "enneagram",
             "label": "九型人格",
-            "question": "用工作樣本核對，而不是用標籤替代判斷。",
+            "question": "用什麼工作成果可以瞭解按摩服務人員的職務？",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           },
           {
-            "answer": "需要結合真實任務、邊界和可複核交付繼續核對。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "answer": "需要結合真實任務、邊界和可複查交付繼續核對。",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "開始職業興趣試驗",
             "evidence_level": "編輯提示；未提供本職業效度研究",
             "id": "iq",
             "label": "認知能力",
-            "question": "用工作樣本核對，而不是用標籤替代判斷。",
+            "question": "應徵按摩服務人員前，怎麼確認自己想做的工作方向？",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           },
           {
-            "answer": "需要結合真實任務、邊界和可複核交付繼續核對。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "answer": "職務若包含「事前確認預約內容、收費、顧客可接受的範圍與停止訊號」，按摩服務人員可用成果及交班記錄說明實際負責的範圍。",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "開始職業興趣試驗",
             "evidence_level": "編輯提示；未提供本職業效度研究",
             "id": "eq",
             "label": "情緒能力",
-            "question": "用工作樣本核對，而不是用標籤替代判斷。",
+            "question": "應徵按摩服務人員前，怎麼確認自己想做的工作方向？",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           }
         ],
         "boundary": "RIASEC、人格和能力工具不能替代資格、執照、醫療評估或僱主判斷。",
@@ -10875,17 +10804,17 @@
         "directions": [
           {
             "direction": "客戶溝通",
-            "fit_signals": "能瞭解病史並溝通禁忌。",
+            "fit_signals": "能詢問是否有不適並溝通禁忌。",
             "watchouts": "須核對知情同意。"
           },
           {
             "direction": "評估",
-            "fit_signals": "能評估軟組織與關節狀況。",
+            "fit_signals": "能確認顧客對服務內容的需求。",
             "watchouts": "須在授權範圍內進行。"
           },
           {
-            "direction": "手法治療",
-            "fit_signals": "能穩定實施手法治療。",
+            "direction": "非醫療按摩",
+            "fit_signals": "能穩定實施非醫療按摩。",
             "watchouts": "須按安全邊界調整。"
           },
           {
@@ -10895,7 +10824,7 @@
           },
           {
             "direction": "衛生規範",
-            "fit_signals": "能落實清潔消毒與記錄。",
+            "fit_signals": "能落實清潔消毒與紀錄。",
             "watchouts": "須核對規範要求。"
           },
           {
@@ -10912,12 +10841,12 @@
         },
         "questions": [
           {
-            "answer": "用 M 表核對預約編號、清潔複核和交接分工，寫下仍待確認的事項。",
-            "question": "交班前，你會核對哪些排程記錄？"
+            "answer": "用 M 表核對預約編號、清潔複查和交接分工，寫下仍待確認的事項。",
+            "question": "交班前，你會核對哪些排程紀錄？"
           },
           {
             "answer": "按規範核對評估要點。",
-            "question": "你能評估軟組織與關節狀況嗎？"
+            "question": "你能確認顧客對服務內容的需求嗎？"
           },
           {
             "answer": "評估手法與體力條件。",
@@ -10929,18 +10858,18 @@
           },
           {
             "answer": "評估規範執行能力。",
-            "question": "你能落實衛生與記錄嗎？"
+            "question": "你能落實衛生與紀錄嗎？"
           },
           {
             "answer": "評估執照與倫理意識。",
-            "question": "你能在執照範圍內執業嗎？"
+            "question": "你能在非醫療範圍內提供服務嗎？"
           },
           {
-            "answer": "用服務與記錄讓他人複核。",
-            "question": "你的工作如何被複核？"
+            "answer": "用服務與紀錄讓他人複查。",
+            "question": "你的工作如何被複查？"
           },
           {
-            "answer": "用虛構 M 表完成排程複核和交接練習。",
+            "answer": "用情境 M 表完成排程複查和交接練習。",
             "question": "下一步如何試驗？"
           }
         ],
@@ -10996,7 +10925,7 @@
               "field": "name",
               "item": "massage-therapists.source-register.published.1"
             },
-            "usage": "身份與範圍；工資就業為本職業口徑。"
+            "usage": "身份與範圍；薪資就業為本職業口徑。"
           },
           {
             "href": {
@@ -11030,7 +10959,7 @@
               "field": "name",
               "item": "massage-therapists.source-register.published.1"
             },
-            "usage": "工作情境；僅用於提出適配假設。"
+            "usage": "工作情境；僅用於提出適合假設。"
           },
           {
             "href": {
@@ -11064,7 +10993,7 @@
               "field": "name",
               "item": "massage-therapists.source-register.published.1"
             },
-            "usage": "美國 2025 工資中位數。"
+            "usage": "美國 2025 薪資中位數。"
           },
           {
             "href": {
@@ -11115,41 +11044,41 @@
               "field": "name",
               "item": "massage-therapists.source-register.published.1"
             },
-            "usage": "行業分佈；不等於需求預測。"
+            "usage": "產業分佈；不等於需求預測。"
           },
           {
             "href": {
-              "$source": "nbs-wages",
+              "$source": "tw-mol-pay-survey",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "url",
               "item": "massage-therapists.source-register.published.1"
             },
             "label": {
-              "$source": "nbs-wages",
+              "$source": "tw-mol-pay-survey",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "name",
               "item": "massage-therapists.source-register.published.1"
             },
-            "usage": "中國行業工資口徑。"
+            "usage": "涉及按摩服務人員工作紀錄時，另依使用目的、資料權限及交付對象核對。"
           },
           {
             "href": {
-              "$source": "mohrss-wage",
+              "$source": "tw-mol-pay-survey",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "url",
               "item": "massage-therapists.source-register.published.1"
             },
             "label": {
-              "$source": "mohrss-wage",
+              "$source": "tw-mol-pay-survey",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "name",
               "item": "massage-therapists.source-register.published.1"
             },
-            "usage": "中國崗位薪酬查詢入口。"
+            "usage": "涉及按摩服務人員工作紀錄時，另依使用目的、資料權限及交付對象核對。"
           }
         ]
       },
@@ -11207,7 +11136,7 @@
         }
       ],
       "riasec_fit_block": {
-        "fit_interest": "活動偏好只能幫助設計試驗，不能判斷資格或表現。",
+        "fit_interest": "職務若包含「事前確認預約內容、收費、顧客可接受的範圍與停止訊號」，按摩服務人員可用成果及交班記錄說明實際負責的範圍。",
         "interest": "先觀察真實的手法練習、評估與客戶溝通中的興趣、壓力與體驗。",
         "riasec": "SRI（社會型—現實型—研究型）",
         "riasec_short": "不以單一程式碼決定職業。"
@@ -11230,7 +11159,7 @@
             "item": "massage-therapists.source-register.published.1"
           }
         },
-        "note": "O*NET 提供任務資訊，OEWS 提供工資，BLS 表 1.2 提供就業預測。"
+        "note": "O*NET 提供任務資訊，OEWS 提供薪資，BLS 表 1.2 提供就業預測。"
       },
       "work_context_block": {
         "$item": "massage-therapists.profile.work-context-block.5",
@@ -11242,11 +11171,11 @@
     "contract_version": "career.detail.display.v1",
     "interface": {
       "interface.fit.directions_heading": "你更可能適合哪條按摩與康復方向？",
-      "interface.fit.interest_code_heading": "怎樣理解 SRI 興趣程式碼",
-      "interface.path.promotion_evidence_label": "階段記錄與探索練習",
-      "interface.quick_decision.experiment_heading": "紙面試做能幫你觀察什麼？"
+      "interface.fit.interest_code_heading": "怎樣理解 SRI 興趣代碼",
+      "interface.path.promotion_evidence_label": "階段紀錄與探索練習",
+      "interface.quick_decision.experiment_heading": "紙筆試做能幫你觀察什麼？"
     },
-    "locale": "zh-CN",
+    "locale": "zh-TW",
     "native_items": [
       {
         "block": "source-register",
@@ -11254,21 +11183,35 @@
         "id": "massage-therapists.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "massage-therapists.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "notice"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "massage-therapists.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/zh-TW/career/jobs/massage-therapists",
     "section_titles": {
-      "ai-impact": "AI 與人工複核",
-      "china-salary": "中國大陸薪資",
-      "direction-comparison": "相鄰職業比較",
-      "fit": "適配訊號",
+      "ai-impact": "AI 與人工複查",
+      "china-salary": "臺灣薪資",
+      "direction-comparison": "相近職務比較",
+      "fit": "適合的工作習慣",
       "market-signals": "市場訊號",
-      "navigation": "页面导航",
-      "path": "入行與 M 表：服務預約與房間交接",
+      "navigation": "頁面導航",
+      "path": "在入行區用紙筆練習預約內容確認與服務說明。",
       "profile": "職業定義與職責",
       "quick-decision": "快速判斷",
       "risk": "風險與邊界",
-      "source-register": "來源登錄檔",
+      "source-register": "來源登入檔",
       "sources": "常見問題與邊界",
       "us-salary": "美國薪資"
     }
@@ -11279,8 +11222,8 @@
         "derivation": null,
         "display_value": "58,450 美元/年",
         "fact_id": "us-wage-median",
-        "market": "美国",
-        "measure": "美国年薪中位数（2025 年 5 月）",
+        "market": "美國",
+        "measure": "美國年薪中位數（2025 年 5 月）",
         "occupation_scope": "31-9011",
         "period": "2025-05",
         "source_refs": [
@@ -11289,10 +11232,10 @@
       },
       {
         "derivation": null,
-        "display_value": "約 155,400 個崗位",
+        "display_value": "約 155,400 個職務",
         "fact_id": "us-employment-2024",
-        "market": "美国",
-        "measure": "美国就业岗位（2025）",
+        "market": "美國",
+        "measure": "美國就業職務（2025）",
         "occupation_scope": "31-9011",
         "period": "2025",
         "source_refs": [
@@ -11303,8 +11246,8 @@
         "derivation": null,
         "display_value": "15.3%",
         "fact_id": "us-growth",
-        "market": "美国",
-        "measure": "美国预计就业变化（2025—2035）",
+        "market": "美國",
+        "measure": "美國預計就業變化（2025—2035）",
         "occupation_scope": "31-9011",
         "period": "2025–2035",
         "source_refs": [
@@ -11315,60 +11258,12 @@
         "derivation": null,
         "display_value": "年均約 20,400 個",
         "fact_id": "us-openings",
-        "market": "美国",
-        "measure": "美国年均职位空缺（2025—2035）",
+        "market": "美國",
+        "measure": "美國年均職位空缺（2025—2035）",
         "occupation_scope": "31-9011",
         "period": "2025–2035",
         "source_refs": [
           "bls-ep-2025-2035"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "70,226 元/年",
-        "fact_id": "cn-residential-nonprivate-wage",
-        "market": "中国大陆全国城镇单位口径（行业门类 居民服务、修理和其他服务业，非本职业）",
-        "measure": "城镇非私营单位分行业门类就业人员年平均工资",
-        "occupation_scope": "居民服务、修理和其他服务业（行业口径，非本职业）",
-        "period": "2025 年度工资；发布 2026-05-15；查阅 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "52,059 元/年",
-        "fact_id": "cn-residential-private-wage",
-        "market": "中国大陆全国城镇单位口径（行业门类 居民服务、修理和其他服务业，非本职业）",
-        "measure": "城镇私营单位分行业门类就业人员年平均工资",
-        "occupation_scope": "居民服务、修理和其他服务业（行业口径，非本职业）",
-        "period": "2025 年度工资；发布 2026-05-15；查阅 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "129,441 元/年",
-        "fact_id": "cn-national-nonprivate-wage",
-        "market": "中国大陆全国口径",
-        "measure": "城镇非私营单位就业人员年平均工资（全行业合计）",
-        "occupation_scope": "全国城镇非私营单位合计（非本职业）",
-        "period": "2025 年度工资；发布 2026-05-15；查阅 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "证据不足：未取得中国大陆按摩治疗师的全国职业工资中位数（2025 官方公开口径）",
-        "fact_id": "cn-wage-gap",
-        "market": "中国大陆全国口径",
-        "measure": "occupation wage availability",
-        "occupation_scope": "no exact CN mapping for O*NET 31-9011.00",
-        "period": "2025 annual wage; published 2026-05-15; accessed 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
         ]
       }
     ]
@@ -11378,12 +11273,12 @@
       "availability": "missing",
       "fact_ref": null,
       "key": "ai",
-      "label": "AI 與人工複核"
+      "label": "AI 與人工複查"
     },
     "badges": [
-      "按摩治療師",
-      "工資與就業採用不同原表",
-      "中國大陸職業工資分佈缺證"
+      "按摩服務人員",
+      "工作內容與入行",
+      "臺灣職缺與薪資"
     ],
     "metrics": [
       {
@@ -11402,19 +11297,19 @@
         "availability": "available",
         "fact_ref": "us-employment-2024",
         "key": "us_employment",
-        "label": "美國就業崗位（2025）"
+        "label": "美國就業職務（2025）"
       },
       {
         "availability": "available",
         "fact_ref": "us-openings",
         "key": "us_openings",
-        "label": "美國年均職位空缺（2025—2035）"
+        "label": "按摩服務人員｜服務及銷售工作人員"
       },
       {
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "中國大陸薪資參考"
+        "label": "臺灣薪資見下方"
       }
     ]
   },
@@ -11422,17 +11317,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "瞭解按摩治療師的日常交付、美國工資分位與就業預測，並用紙面練習核對原始記錄。"
+      "text": "想了解按摩服務的排班、接案和收入？從事前溝通、服務界線與工作負荷切入，分辨臺灣按摩技能檢定的報檢條件和非醫療按摩的職涯路徑。"
     },
     "title": {
       "availability": "available",
-      "text": "按摩治療師做什麼：任務、工資與入行"
+      "text": "按摩服務人員做什麼？受僱與接案怎麼比"
     }
   },
-  "source_content_sha256": "be112d7bfa27258aa290f4fcf017015ab3b3b92491b54dd75254377b03af8f05",
+  "source_content_sha256": "487e6130cee35505fb386a895c4a46d2e919b84516f2f010f11f493f2bf942db",
   "subject": {
     "canonical_slug": "massage-therapists",
-    "name": "按摩治療師",
-    "summary": "中國大陸保健按摩師等服務崗位與美國按摩治療師部分相鄰，適用範圍和許可要求不同。接待時要核對預約和服務同意，記錄反饋並按場館流程交接。"
+    "name": "按摩服務人員",
+    "summary": "按摩服務人員在非醫療場域提供放鬆服務。先說明服務範圍並取得同意，再依顧客回饋及場館規範調整服務。"
   }
 }

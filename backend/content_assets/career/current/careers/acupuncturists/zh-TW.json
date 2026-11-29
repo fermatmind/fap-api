@@ -2,40 +2,10 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
-      "fact:cn-clerical-2025": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-industry-education-2025": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-industry-public-admin-2025": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-industry-rental-business-2025": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-industry-science-tech-2025": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-mid-managers-2025": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-private-2025": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-urban-nonprivate-2025": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-wage-parent-median-2025": {
-        "status": "pending_mapping"
-      },
       "fact:credential-boundary": {
         "status": "pending_mapping"
       },
       "fact:employment-projection": {
-        "status": "pending_mapping"
-      },
-      "fact:identity": {
         "status": "pending_mapping"
       },
       "fact:occupation-identity": {
@@ -671,6 +641,9 @@
       "item:acupuncturists.direction-comparison.adjacent-career-comparison-table.9": {
         "status": "mapped"
       },
+      "item:acupuncturists.entry-work-sample-data.2": {
+        "status": "pending_mapping"
+      },
       "item:acupuncturists.fit.personality-fit-block.1": {
         "status": "pending_mapping"
       },
@@ -1302,12 +1275,6 @@
         "status": "pending_mapping"
       },
       "item:acupuncturists.path.recruitment-sample.1": {
-        "status": "pending_mapping"
-      },
-      "item:acupuncturists.path.seven-day-decision.1": {
-        "status": "pending_mapping"
-      },
-      "item:acupuncturists.path.seven-day-trial.1": {
         "status": "pending_mapping"
       },
       "item:acupuncturists.profile.career-quick-answers-block.1": {
@@ -16490,7 +16457,7 @@
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "如果你只想練手法、不願核病史、許可權和記錄，先試做紙面交接。中國大陸非醫療中醫養生保健服務不得開展針刺；臨床崗位另核醫師註冊和機構範圍。"
+              "查考選部中醫師考試及院所任用要求。民俗調理訓練的作用與醫師資格應分開確認。"
             ]
           },
           "id": "acupuncturists.quick-decision.fit-decision-checklist.1",
@@ -16505,7 +16472,7 @@
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "只用虛構“林某”材料，列事實、未知、轉交三個欄，再寫一份不超過 80 字的交接。不模擬針刺，不收集真人資料。"
+              "只用模擬“林某”材料，列事實、未知、轉交三個欄，再寫一份不超過 80 字的交接。不模擬針刺，不收集真人資料。"
             ]
           },
           "id": "acupuncturists.quick-decision.fit-decision-checklist.2",
@@ -16519,7 +16486,7 @@
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "願意聽清患者所述、按步驟核資訊與許可權，並留下他人可複核的記錄，適合繼續瞭解這個職業。臨床技能仍需正規訓練。"
+              "願意聽清患者所述、按步驟核資訊與權限，並留下他人可複查的記錄，適合繼續瞭解這個職業。臨床技能仍需正規訓練。"
             ]
           },
           "id": "acupuncturists.quick-decision.fit-decision-checklist.3",
@@ -16535,7 +16502,7 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "只用虛構“林某”材料，寫事實、未知、需轉交三個欄，再寫短交接。不模擬針刺、不收集真人資訊；先完成任務再看參考。"
+              "只用模擬“林某”材料，寫事實、未知、需轉交三個欄，再寫短交接。不模擬針刺、不收集真人資訊；先完成任務再看參考。"
             ]
           },
           "id": "acupuncturists.quick-decision.fermat-decision-card.6",
@@ -16572,12 +16539,13 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "針灸師在美國 O*NET 的精確職業程式碼為 29-1291.00。職業任務包括評估、制定計劃、針刺等處置、記錄、隨訪和必要轉診；中國大陸執業範圍須另按主管規則核對。"
+              "查入行資訊先分辨公部門考試制度、醫師資格及院所徵才條件。民俗調理場域的工作或短期課程屬不同範圍。讀求職資訊時，可把門診職缺和一般調理店職缺分開整理。"
             ]
           },
           "id": "acupuncturists.profile.career-quick-answers-block.1",
           "source_refs": [
-            "onet"
+            "onet",
+            "tw-local-occupation-evidence"
           ],
           "type": "prose"
         },
@@ -16586,7 +16554,7 @@
           "copy_key": "career.item.onet-structured-fields-block",
           "data": {
             "paragraphs": [
-              "Acupuncturists；美國職業分類身份，不等同中國大陸執業許可。"
+              "臺灣職缺與工作分工"
             ]
           },
           "id": "acupuncturists.profile.onet-structured-fields-block.1",
@@ -16601,16 +16569,17 @@
           "data": {
             "entries": [
               "評估｜問診與風險識別｜收集主訴、既往資訊和當前反應，識別需暫停、補充資訊或轉診的情形。",
-              "計劃｜個體方案與解釋｜依據評估和適用範圍說明目標、限制、複核點與替代安排。",
+              "計畫｜個體方案與解釋｜依據評估和適用範圍說明目標、限制、複查點與替代安排。",
               "準備｜感染控制與環境核對｜按機構和適用程式準備針具、體位與環境，不以通用話術替代現場要求。",
               "處置｜授權範圍內的針刺服務｜僅在法域、資格和機構範圍內實施處置，並觀察即時反應。",
-              "記錄｜隨訪與異常追溯｜記錄評估依據、已做處置、反應、後續安排和需交接事項。",
+              "記錄｜追蹤與異常追溯｜記錄評估依據、已做處置、反應、後續安排和需交接事項。",
               "協作｜轉診與範圍判斷｜資訊不足、出現異常或超出範圍時停止並交由合格人員處理。"
             ]
           },
           "id": "acupuncturists.profile.responsibilities-block.1",
           "source_refs": [
-            "onet"
+            "onet",
+            "tw-local-occupation-evidence"
           ],
           "type": "list"
         },
@@ -16619,12 +16588,13 @@
           "copy_key": "career.item.work-context-block",
           "data": {
             "paragraphs": [
-              "服務物件｜與患者進行面對面溝通，並根據可獲得資訊完成評估與解釋。\n工作場所｜常見為室內診療或服務環境；具體機構流程需在入職前確認。\n手部操作｜針刺相關工作需要細緻操作，但不能替代合規培訓與現場監督。\n感染控制｜針具、環境和廢棄物處理依適用機構程式與法域規則執行。\n記錄責任｜評估、處置、反應和下一步需留下可追溯記錄。\n患者反應｜出現不適、資訊衝突或風險線索時應停止並按流程升級。\n協作關係｜可能與其他合格專業人員溝通、交接或轉診。\n時間節奏｜預約、處置、記錄和隨訪共同構成一次服務的工作節奏。\n執業邊界｜美國 O*NET 任務資料不自動證明中國大陸或任一州的資格、註冊與服務範圍。"
+              "服務對象｜與患者進行面對面溝通，並根據可獲得資訊完成評估與解釋。\n工作場所｜常見為室內診療或服務環境；具體機構流程需在入職前確認。\n手部操作｜針刺相關工作需要細緻操作，但不能替代合規培訓與現場監督。\n感染控制｜針具、環境和廢棄物處理依適用機構程式與法域規則執行。\n記錄責任｜評估、處置、反應和下一步需留下可追溯記錄。\n患者反應｜出現不適、資訊衝突或風險線索時應停止並按流程升級。\n協作關係｜可能與其他合格專業人員溝通、交接或轉診。\n時間節奏｜預約、處置、記錄和追蹤共同構成一次服務的工作節奏。\n執業邊界｜查考選部中醫師考試及院所任用要求。民俗調理訓練的作用與醫師資格應分開確認。"
             ]
           },
           "id": "acupuncturists.profile.work-context-block.1",
           "source_refs": [
-            "onet"
+            "onet",
+            "tw-local-occupation-evidence"
           ],
           "type": "prose"
         },
@@ -16647,7 +16617,7 @@
           "copy_key": "career.item.onet-structured-fields-block",
           "data": {
             "paragraphs": [
-              "收集病史、制定個體計劃、實施針灸相關處置並評估結果。"
+              "收集病史、制定個體計畫、實施針灸相關處置並評估結果。"
             ]
           },
           "id": "acupuncturists.profile.onet-structured-fields-block.2",
@@ -16661,7 +16631,7 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "形成個體計劃；是否適用及授權範圍須由工作地規則確認。"
+              "形成個體計畫；是否適用及授權範圍須由工作地規則確認。"
             ]
           },
           "id": "acupuncturists.profile.career-quick-answers-block.3",
@@ -16745,7 +16715,7 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "保留完整記錄，說明隨訪和團隊溝通事項。"
+              "保留完整記錄，說明追蹤和團隊溝通事項。"
             ]
           },
           "id": "acupuncturists.profile.career-quick-answers-block.6",
@@ -16787,7 +16757,7 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "物理治療師：按其教育、許可和崗位範圍處理功能與康復相關服務。"
+              "物理治療師：按其教育、許可和職務範圍處理功能與康復相關服務。"
             ]
           },
           "id": "acupuncturists.profile.career-quick-answers-block.9",
@@ -16829,12 +16799,13 @@
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "針灸師（O*NET 29-1291.00）在美國職業資料中負責評估、計劃、處置、記錄、隨訪和必要轉診；中國大陸資格與註冊另按主管規則認定。"
+              "針灸在臺灣屬醫療行為。依衛生福利部說明，中醫師及曾接受針灸訓練的西醫師、牙醫師才可執行。想了解中醫門診工作，可從問診溝通、病歷紀錄、團隊分工與後續追蹤一起看。"
             ]
           },
           "id": "acupuncturists.profile.definition-block.11",
           "source_refs": [
-            "onet"
+            "onet",
+            "tw-local-occupation-evidence"
           ],
           "type": "prose"
         },
@@ -16843,7 +16814,7 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "針灸師：評估、計劃、處置、觀察、記錄及必要轉介。"
+              "針灸師：評估、計畫、處置、觀察、記錄及必要轉介。"
             ]
           },
           "id": "acupuncturists.profile.career-quick-answers-block.12",
@@ -16857,7 +16828,7 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "物理治療師：評估與干預流程由其主管規則和崗位職責確定。"
+              "物理治療師：評估與幹預流程由其主管規則和職務職責確定。"
             ]
           },
           "id": "acupuncturists.profile.career-quick-answers-block.13",
@@ -16871,7 +16842,7 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "針灸師：可複核的記錄、反應觀察和後續安排。"
+              "針灸師：可複查的記錄、反應觀察和後續安排。"
             ]
           },
           "id": "acupuncturists.profile.career-quick-answers-block.14",
@@ -16913,7 +16884,7 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "物理治療師：對自身許可和崗位範圍內的專業決定負責。"
+              "物理治療師：對自身許可和職務範圍內的專業決定負責。"
             ]
           },
           "id": "acupuncturists.profile.career-quick-answers-block.17",
@@ -16941,7 +16912,7 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "一個職業的資格、處方、技術或轉介許可權不能自動移植給另一個職業。"
+              "一個職業的資格、處方、技術或轉介權限不能自動移植給另一個職業。"
             ]
           },
           "id": "acupuncturists.profile.career-quick-answers-block.19",
@@ -16969,7 +16940,7 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "最終以工作地主管方、機構和崗位書面要求為準。"
+              "最終以工作地主管方、機構和職務書面要求為準。"
             ]
           },
           "id": "acupuncturists.profile.career-quick-answers-block.21",
@@ -16983,7 +16954,7 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "計劃應說明目標、限制與複核點，不能以固定方案替代個體評估。"
+              "計畫應說明目標、限制與複查點，不能以固定方案替代個體評估。"
             ]
           },
           "id": "acupuncturists.profile.career-quick-answers-block.22",
@@ -16997,13 +16968,12 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "目標地區與崗位名稱"
+              "目標地區與職務名稱"
             ]
           },
           "id": "acupuncturists.profile.career-quick-answers-block.23",
           "source_refs": [
-            "onet",
-            "nhc"
+            "onet"
           ],
           "type": "prose"
         },
@@ -17012,13 +16982,12 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "寫下主管方、機構和具體崗位，避免以職業名稱猜許可權。"
+              "寫下主管方、機構和具體職務，避免以職業名稱猜權限。"
             ]
           },
           "id": "acupuncturists.profile.career-quick-answers-block.24",
           "source_refs": [
-            "onet",
-            "nhc"
+            "onet"
           ],
           "type": "prose"
         },
@@ -17032,8 +17001,7 @@
           },
           "id": "acupuncturists.profile.career-quick-answers-block.25",
           "source_refs": [
-            "onet",
-            "nhc"
+            "onet"
           ],
           "type": "prose"
         },
@@ -17047,8 +17015,7 @@
           },
           "id": "acupuncturists.profile.career-quick-answers-block.26",
           "source_refs": [
-            "onet",
-            "nhc"
+            "onet"
           ],
           "type": "prose"
         },
@@ -17062,8 +17029,7 @@
           },
           "id": "acupuncturists.profile.career-quick-answers-block.27",
           "source_refs": [
-            "onet",
-            "nhc"
+            "onet"
           ],
           "type": "prose"
         },
@@ -17077,8 +17043,7 @@
           },
           "id": "acupuncturists.profile.career-quick-answers-block.28",
           "source_refs": [
-            "onet",
-            "nhc"
+            "onet"
           ],
           "type": "prose"
         },
@@ -17092,8 +17057,7 @@
           },
           "id": "acupuncturists.profile.career-quick-answers-block.29",
           "source_refs": [
-            "onet",
-            "nhc"
+            "onet"
           ],
           "type": "prose"
         },
@@ -17102,13 +17066,12 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "確認允許的服務、監督人、系統許可權和不得獨立處理的事項。"
+              "確認允許的服務、監督人、系統權限和不得獨立處理的事項。"
             ]
           },
           "id": "acupuncturists.profile.career-quick-answers-block.30",
           "source_refs": [
-            "onet",
-            "nhc"
+            "onet"
           ],
           "type": "prose"
         },
@@ -17122,8 +17085,7 @@
           },
           "id": "acupuncturists.profile.career-quick-answers-block.31",
           "source_refs": [
-            "onet",
-            "nhc"
+            "onet"
           ],
           "type": "prose"
         },
@@ -17132,13 +17094,12 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "確認感染控制、異常升級、記錄和獲准系統的本地流程。"
+              "確認感染控制、異常升級、記錄和獲準系統的本地流程。"
             ]
           },
           "id": "acupuncturists.profile.career-quick-answers-block.32",
           "source_refs": [
-            "onet",
-            "nhc"
+            "onet"
           ],
           "type": "prose"
         },
@@ -17147,13 +17108,12 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "書面崗位與合同條件"
+              "書面職務與合約條件"
             ]
           },
           "id": "acupuncturists.profile.career-quick-answers-block.33",
           "source_refs": [
-            "onet",
-            "nhc"
+            "onet"
           ],
           "type": "prose"
         },
@@ -17162,13 +17122,12 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "核對班次、職責、患者群體、薪酬口徑、試用期和期限。"
+              "核對班次、職責、患者群體、薪資口徑、試用期和期限。"
             ]
           },
           "id": "acupuncturists.profile.career-quick-answers-block.34",
           "source_refs": [
-            "onet",
-            "nhc"
+            "onet"
           ],
           "type": "prose"
         }
@@ -17219,8 +17178,7 @@
           },
           "id": "acupuncturists.direction-comparison.adjacent-career-comparison-table.7",
           "source_refs": [
-            "onet",
-            "nhc"
+            "onet"
           ],
           "type": "links"
         },
@@ -17285,7 +17243,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "希望把針刺、問診、記錄和持續隨訪放在同一工作鏈中。"
+              "希望把針刺、問診、記錄和持續追蹤放在同一工作鏈中。"
             ]
           },
           "id": "acupuncturists.direction-comparison.adjacent-career-comparison-table.12",
@@ -17341,7 +17299,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "更希望圍繞運動、功能訓練和康復計劃工作。"
+              "更希望圍繞運動、功能訓練和康復計畫工作。"
             ]
           },
           "id": "acupuncturists.direction-comparison.adjacent-career-comparison-table.16",
@@ -17355,7 +17313,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "以功能評估、運動和康復計劃支援功能恢復。"
+              "以功能評估、運動和康復計畫支援功能恢復。"
             ]
           },
           "id": "acupuncturists.direction-comparison.adjacent-career-comparison-table.17",
@@ -17495,7 +17453,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "並非所有地區都有同等身份；不能移植為中國醫療資格。"
+              "臺灣職缺與工作分工"
             ]
           },
           "id": "acupuncturists.direction-comparison.adjacent-career-comparison-table.27",
@@ -17509,7 +17467,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "有明確目標法域並願意核查教育與許可要求。"
+              "有明確目標法域並願意查核教育與許可要求。"
             ]
           },
           "id": "acupuncturists.direction-comparison.adjacent-career-comparison-table.28",
@@ -17551,13 +17509,10 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "它是中國主管規則下的資格/註冊路徑，不是美國 O*NET 程式碼的同義詞。"
+              "查考選部中醫師考試及院所任用要求。民俗調理訓練的作用與醫師資格應分開確認。"
             ]
           },
           "id": "acupuncturists.direction-comparison.adjacent-career-comparison-table.31",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -17565,13 +17520,10 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "在中國大陸、符合該路徑條件並以主管部門原文核對範圍。"
+              "臺灣職缺與工作分工"
             ]
           },
           "id": "acupuncturists.direction-comparison.adjacent-career-comparison-table.32",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -17579,13 +17531,10 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "中國大陸專長考核後的技術和病證範圍由考核、註冊及地區規則限定。"
+              "臺灣職缺與工作分工"
             ]
           },
           "id": "acupuncturists.direction-comparison.adjacent-career-comparison-table.33",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -17597,9 +17546,6 @@
             ]
           },
           "id": "acupuncturists.direction-comparison.adjacent-career-comparison-table.34",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -17607,13 +17553,10 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "若目標是中國大陸執業，應先核對主管資格與註冊；若目標是美國，應逐州核對許可。本表不替代法律意見。"
+              "查考選部中醫師考試及院所任用要求。民俗調理訓練的作用與醫師資格應分開確認。"
             ]
           },
           "id": "acupuncturists.direction-comparison.adjacent-career-comparison-table.35",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         }
       ]
@@ -17654,13 +17597,13 @@
                 "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
               },
               {
-                "entity": "O*NET 工作活动与记录任务",
+                "entity": "O*NET 工作活動與記錄任務",
                 "id": "link-5",
                 "relation": "career.source",
                 "url": "https://www.onetonline.org/link/summary/29-1291.00"
               },
               {
-                "entity": "O*NET 职业资料的许可边界",
+                "entity": "O*NET 職業資料的許可邊界",
                 "id": "link-6",
                 "relation": "career.source",
                 "url": "https://www.onetonline.org/link/summary/29-1291.00"
@@ -17696,13 +17639,13 @@
                 "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
               },
               {
-                "entity": "Wu 等：LLM 医学引用相关性评估",
+                "entity": "Wu 等：LLM 醫學引用相關性評估",
                 "id": "link-12",
                 "relation": "career.source",
                 "url": "https://arxiv.org/html/2402.02008v1"
               },
               {
-                "entity": "Wu 等：LLM 医学引用相关性评估",
+                "entity": "Wu 等：LLM 醫學引用相關性評估",
                 "id": "link-13",
                 "relation": "career.source",
                 "url": "https://arxiv.org/html/2402.02008v1"
@@ -17753,7 +17696,6 @@
             "nist_ai_rmf",
             "wu_medical_citation",
             "nist_genai_profile",
-            "nhc",
             "editorial_ai_exercise"
           ],
           "type": "links"
@@ -17777,7 +17719,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "學習機構允許的記錄工具、資料邊界和人工複核；不把工具熟練度當作執業授權。"
+              "學習機構允許的記錄工具、資料邊界和人工複查；不把工具熟練度當作執業授權。"
             ]
           },
           "id": "acupuncturists.ai-impact.ai-impact-table.11",
@@ -17806,12 +17748,11 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "先核對教育、註冊和監督要求，再用虛構材料練習記錄與來源核驗。"
+              "先核對教育、註冊和監督要求，再用情境資料練習記錄與來源核驗。"
             ]
           },
           "id": "acupuncturists.ai-impact.ai-impact-table.13",
           "source_refs": [
-            "nhc",
             "editorial_ai_exercise"
           ],
           "type": "prose"
@@ -17835,7 +17776,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "明確可用場景、資料許可權、複核者、回退與事件升級責任。"
+              "明確可用場景、資料權限、複查者、回退與事件升級責任。"
             ]
           },
           "id": "acupuncturists.ai-impact.ai-impact-table.15",
@@ -17864,7 +17805,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "不把自動生成的解釋或隨訪文本直接當作個體診療建議，應由有權人員確認。"
+              "不把自動生成的解釋或追蹤文本直接當作個體診療建議，應由有權人員確認。"
             ]
           },
           "id": "acupuncturists.ai-impact.ai-impact-table.17",
@@ -17879,7 +17820,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "可在獲准、去除真實患者資訊且有人複核的練習中，測試資料歸類或交接草稿。臨床評估、是否繼續、無菌操作、轉診與最終簽署仍由有權人員負責。沒有本職業的採用率、崗位替代或因果研究支援一個百分比。"
+              "可在獲準、去除真實患者資訊且有人複查的練習中，測試資料歸類或交接草稿。臨床評估、是否繼續、無菌操作、轉診與最終簽署仍由有權人員負責。沒有本職業的採用率、職務替代或因果研究支援一個百分比。"
             ]
           },
           "id": "acupuncturists.ai-impact.ai-impact-table.18",
@@ -17936,7 +17877,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "美國招聘技術詞線索；頁面未給百分比，不能推導針灸服務中的 AI 部署。"
+              "美國徵才技術詞線索；頁面未給百分比，不能推導針灸服務中的 AI 部署。"
             ]
           },
           "id": "acupuncturists.ai-impact.ai-impact-table.22",
@@ -17964,7 +17905,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "用於虛構輸出、敏感資料與來源核對的通用風險背景；不是任何地區的隱私法或機構政策。"
+              "用於模擬輸出、敏感資料與來源核對的通用風險背景；不是任何地區的隱私法或機構政策。"
             ]
           },
           "id": "acupuncturists.ai-impact.ai-impact-table.24",
@@ -18105,7 +18046,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "把已獲准的問診欄位整理成待核對摘要"
+              "把已獲準的問診欄位整理成待核對摘要"
             ]
           },
           "id": "acupuncturists.ai-impact.ai-impact-table.34",
@@ -18164,7 +18105,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "把已確認事實整理為隨訪文字初稿"
+              "把已確認事實整理為追蹤文字初稿"
             ]
           },
           "id": "acupuncturists.ai-impact.ai-impact-table.38",
@@ -18194,7 +18135,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "證據分為職業任務、招聘技術詞、通用治理、法域限定隱私背景與本頁編輯練習；頁面不提供針灸職業的 AI 採用率、替代率或就業效果估計。"
+              "證據分為職業任務、徵才技術詞、通用治理、法域限定隱私背景與本頁編輯練習；頁面不提供針灸職業的 AI 採用率、替代率或就業效果估計。"
             ]
           },
           "id": "acupuncturists.ai-impact.ai-impact-table.40",
@@ -18254,7 +18195,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "資料列出病史收集、記錄、患者教育、計劃、針刺與轉診等任務，可用於界定哪些資訊工作不能脫離臨床責任。"
+              "資料列出病史收集、記錄、患者教育、計畫、針刺與轉診等任務，可用於界定哪些資訊工作不能脫離臨床責任。"
             ]
           },
           "id": "acupuncturists.ai-impact.ai-impact-table.44",
@@ -18268,7 +18209,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "限制：技術詞來自美國招聘資訊，頁面不提供百分比，不測臨床採用。"
+              "限制：技術詞來自美國徵才資訊，頁面不提供百分比，不測臨床採用。"
             ]
           },
           "id": "acupuncturists.ai-impact.ai-impact-table.45",
@@ -18296,7 +18237,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "美國針灸師相關招聘技術詞"
+              "美國針灸師相關徵才技術詞"
             ]
           },
           "id": "acupuncturists.ai-impact.ai-impact-table.47",
@@ -18310,7 +18251,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "可作為崗位軟體詞線索；不能推出生成式 AI 替代、醫院部署或患者結局。"
+              "可作為職務軟體詞線索；不能推出生成式 AI 替代、醫院部署或患者結局。"
             ]
           },
           "id": "acupuncturists.ai-impact.ai-impact-table.48",
@@ -18380,7 +18321,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "限制：資料討論通用生成式 AI 的敏感資料和虛構輸出風險，不是任何地區的隱私法。"
+              "限制：資料討論通用生成式 AI 的敏感資料和模擬輸出風險，不是任何地區的隱私法。"
             ]
           },
           "id": "acupuncturists.ai-impact.ai-impact-table.53",
@@ -18422,7 +18363,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "資料提示敏感資料洩露與虛構輸出等通用風險；工作地、機構和資料型別的義務仍須分別確認。"
+              "資料提示敏感資料洩露與模擬輸出等通用風險；工作地、機構和資料型別的義務仍須分別確認。"
             ]
           },
           "id": "acupuncturists.ai-impact.ai-impact-table.56",
@@ -18507,7 +18448,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "證據不足：未核實針灸服務生成式 AI 的職業採用率、可比機構部署結果與患者效果。機構批准、資料條件和複核流程是使用前提，不是已採用的證明。"
+              "證據不足：未核實針灸服務生成式 AI 的職業採用率、可比機構部署結果與患者效果。機構批准、資料條件和複查流程是使用前提，不是已採用的證明。"
             ]
           },
           "id": "acupuncturists.ai-impact.ai-impact-table.62",
@@ -18522,13 +18463,12 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "崗位結果證據：本頁沒有可支援的 AI 就業因果、替代率或消失年份結論；美國職業預測也不等同 AI 裁員率。面對患者的評估、針刺、感染控制、記錄與轉診任務仍須按適用授權和機構規則由人承擔。"
+              "職務結果證據：本頁沒有可支援的 AI 就業因果、替代率或消失年份結論；美國職業預測也不等同 AI 裁員率。面對患者的評估、針刺、感染控制、記錄與轉診任務仍須按適用授權和機構規則由人承擔。"
             ]
           },
           "id": "acupuncturists.ai-impact.ai-impact-table.63",
           "source_refs": [
-            "onet_ai_summary",
-            "nhc"
+            "onet_ai_summary"
           ],
           "type": "prose"
         },
@@ -18567,7 +18507,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "本頁核對的招聘技術詞未建立“寫程式碼”這一通用准入要求；具體法定資格與崗位技能須分別向工作地主管方和僱主核對。"
+              "本頁核對的徵才技術詞未建立“寫程式碼”這一通用准入要求；具體法定資格與職務技能須分別向工作地主管方和僱主核對。"
             ]
           },
           "id": "acupuncturists.ai-impact.ai-impact-table.66",
@@ -18595,7 +18535,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "本頁只列記錄整理、公開資料候選、隨訪初稿、預約、翻譯候選和教育初稿等編輯場景；未做比較實驗，不能聲稱其中哪項“最容易”被 AI 改變。"
+              "本頁只列記錄整理、公開資料候選、追蹤初稿、預約、翻譯候選和教育初稿等編輯場景；未做比較實驗，不能聲稱其中哪項“最容易”被 AI 改變。"
             ]
           },
           "id": "acupuncturists.ai-impact.ai-impact-table.68",
@@ -18682,7 +18622,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "出現錯誤、虛構、來源不明或超出授權時，停止依賴該輸出，回到原始資料逐項核對，並按機構路徑記錄、糾錯和升級。"
+              "出現錯誤、模擬、來源不明或超出授權時，停止依賴該輸出，回到原始資料逐項核對，並按機構路徑記錄、糾錯和升級。"
             ]
           },
           "id": "acupuncturists.ai-impact.ai-impact-table.74",
@@ -18743,7 +18683,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "下列五步是本頁的編輯建議：先界定輸入和用途，再確認獲准條件，隨後複核、留痕並在異常時停止/升級；並非 NIST 規定的針灸強制流程。"
+              "下列五步是本頁的編輯建議：先界定輸入和用途，再確認獲準條件，隨後複查、留痕並在異常時停止/升級；並非 NIST 規定的針灸強制流程。"
             ]
           },
           "id": "acupuncturists.ai-impact.ai-impact-table.78",
@@ -18773,7 +18713,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "確認該任務、系統和資料處理是否獲工作地與機構允許，並明確由誰複核；HHS 規則只在其美國適用主體範圍內作為背景。"
+              "確認該任務、系統和資料處理是否獲工作地與機構允許，並明確由誰複查；HHS 規則只在其美國適用主體範圍內作為背景。"
             ]
           },
           "id": "acupuncturists.ai-impact.ai-impact-table.80",
@@ -18803,7 +18743,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "記錄工具/模型版本、輸入範圍、主要修改、未知項、複核者和交接物件，使後續人員能追溯判斷。"
+              "記錄工具/模型版本、輸入範圍、主要修改、未知項、複查者和交接物件，使後續人員能追溯判斷。"
             ]
           },
           "id": "acupuncturists.ai-impact.ai-impact-table.82",
@@ -18892,7 +18832,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "未記錄工具、版本、輸入範圍和修改，可能讓後續人員無法解釋或複核輸出如何形成。"
+              "未記錄工具、版本、輸入範圍和修改，可能讓後續人員無法解釋或複查輸出如何形成。"
             ]
           },
           "id": "acupuncturists.ai-impact.ai-impact-table.88",
@@ -18907,7 +18847,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "保留版本、來源、主要修改和複核記錄；發現來源不明或輸出異常時停止使用並回到原始資料。"
+              "保留版本、來源、主要修改和複查記錄；發現來源不明或輸出異常時停止使用並回到原始資料。"
             ]
           },
           "id": "acupuncturists.ai-impact.ai-impact-table.89",
@@ -18922,7 +18862,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "過時、無關或不支援陳述的資料可能使教育、隨訪或記錄草稿偏離當前適用範圍。"
+              "過時、無關或不支援陳述的資料可能使教育、追蹤或記錄草稿偏離當前適用範圍。"
             ]
           },
           "id": "acupuncturists.ai-impact.ai-impact-table.90",
@@ -18952,7 +18892,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "未明確誰複核、誰傳送和何時升級，可能讓異常輸出或患者溝通在責任鏈中被遺漏。"
+              "未明確誰複查、誰傳送和何時升級，可能讓異常輸出或患者溝通在責任鏈中被遺漏。"
             ]
           },
           "id": "acupuncturists.ai-impact.ai-impact-table.92",
@@ -18967,7 +18907,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "在使用前指定複核者、傳送授權和升級物件；無法確認時停止自動輸出並由有權人員處理。"
+              "在使用前指定複查者、傳送授權和升級物件；無法確認時停止自動輸出並由有權人員處理。"
             ]
           },
           "id": "acupuncturists.ai-impact.ai-impact-table.93",
@@ -19153,7 +19093,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "核對隨訪文字的個案適用與傳送授權"
+              "核對追蹤文字的個案適用與傳送授權"
             ]
           },
           "id": "acupuncturists.ai-impact.ai-impact-table.106",
@@ -19167,7 +19107,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "隨訪溝通草稿"
+              "追蹤溝通草稿"
             ]
           },
           "id": "acupuncturists.ai-impact.ai-impact-table.107",
@@ -19181,7 +19121,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "隨訪與溝通"
+              "追蹤與溝通"
             ]
           },
           "id": "acupuncturists.ai-impact.ai-impact-table.108",
@@ -19381,7 +19321,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "工具只在獲准、可追溯且有人複核的低風險資訊任務中考慮；患者安全、執業範圍和異常升級始終優先。"
+              "工具只在獲準、可追溯且有人複查的低風險資訊任務中考慮；患者安全、執業範圍和異常升級始終優先。"
             ]
           },
           "id": "acupuncturists.ai-impact.ai-impact-table.122",
@@ -19403,13 +19343,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "證據不足：中國大陸針灸師全國精確職業工資中位數與分位數未取得。"
+              "衛福部民俗調理問答第八題"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.7",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -19418,13 +19359,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "不以父級職業、機構營收或美國工資代填針灸師收入。"
+              "主管機關公開資料說明針灸與民俗調理的服務範圍。"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.8",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -19433,13 +19375,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "官方寬口徑參考"
+              "工業及服務業全時受僱員工"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.9",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -19448,12 +19391,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "未取得中國大陸可複查的針灸師全國職業工資。人社部企業薪酬調查入口可用於查統計總體，但不能將衛生專業技術人員整體工資當作針灸師個人報價。"
+              "先核對公告使用的職稱與統計分類，再決定數字的適用範圍。"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.10",
           "source_refs": [
-            "nbs"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -19462,13 +19407,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "招聘與合同口徑"
+              "114 年 7 月經常性薪資與 113 年全年所得"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.11",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -19477,13 +19423,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "須逐機構核對城市、機構性質、底薪/績效、排班、社保、試用期與執業註冊要求。"
+              "兩種數字涵蓋的期間不同，應以相同時間單位比對。"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.12",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -19492,13 +19439,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "收入解釋邊界"
+              "中醫門診評估與說明"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.13",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -19507,13 +19455,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "年工資不能直接換算為到手月薪；按次提成須核對接診數、退費、保底和非診療銷售要求。"
+              "比較職缺時也看是否同時負責中醫專科團隊分工。"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.14",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -19522,13 +19471,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "職業名稱對映"
+              "中醫診所"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.15",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -19537,13 +19487,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "“針灸師”在機構公告中可能對應不同執業範圍；崗位名稱不等於已獲執業或醫療服務許可權。"
+              "另查設中醫科的醫院是否也用同名職稱，以及權責是否相同。"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.16",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -19552,13 +19503,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "統計覆蓋"
+              "以具名公告為準"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.17",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -19567,13 +19519,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "父級企業樣本不覆蓋所有醫療機構、個體診所或自僱工作者，也不能區分門診、地區和收入構成。"
+              "記下地點、工時及給付條件，保留原始報價單位。"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.18",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -19582,13 +19535,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "公開招聘樣本"
+              "臺灣分類與美國 O*NET 分開"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.19",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -19597,12 +19551,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "兩則歷史公告已核，均未公佈該崗位具體金額。湖濱列合同聘任與基礎工資加績效；不作薪資範圍。"
+              "同樣的中文譯名可能包含不同職務，核對資格與工作內容。"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.20",
           "source_refs": [
-            "nbs"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -19611,13 +19567,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "使用建議"
+              "病歷與衛教整備"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.21",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -19626,13 +19583,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "求職時以目標機構書面合同、執業要求和工作地規則為準。"
+              "面試時可用過往作品或工作紀錄談清楚自己的參與範圍。"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.22",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -19641,13 +19599,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "AI 與中國收入"
+              "若職缺要聘用具整理中醫門診評估與說明的資料，另外問清成果複查時間由誰負擔。"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.23",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -19656,13 +19615,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "沒有可複核證據把 AI 使用推導為中國針灸師工資變化。"
+              "查考選部中醫師考試及院所任用要求。民俗調理訓練的作用與醫師資格應分開確認。"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.24",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -19671,13 +19631,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "合規教育與培訓準備"
+              "核心專業"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.25",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -19686,13 +19647,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "依工作地規則核對可進入的教育/培訓路徑"
+              "中醫門診評估與說明"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.26",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -19701,13 +19663,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "教育經歷不是執業註冊、診療授權或僱傭承諾。"
+              "從中醫診所公告倒查要求的工作樣本或課程。"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.27",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -19716,13 +19679,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "執業/註冊條件核對"
+              "延伸能力"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.28",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -19731,13 +19695,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "核對目標地區與機構的角色範圍"
+              "中醫專科團隊分工"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.29",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -19746,13 +19711,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "未核實前不把職業名稱或他地條件移植到目標崗位。"
+              "找設中醫科的醫院的徵才條件核對工作範圍。"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.30",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -19761,13 +19727,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "受監督實踐與記錄"
+              "交付紀錄"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.31",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -19776,13 +19743,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "在獲准範圍內學習記錄、溝通與轉交"
+              "病歷與衛教整備"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.32",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -19791,13 +19759,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "不開展真人針刺、診斷或治療方案練習。"
+              "說明在交付前自己檢查了哪些項目。"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.33",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -19806,13 +19775,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "機構崗位條件"
+              "任用規定"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.34",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -19821,13 +19791,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "核對班次、患者群體、協作與績效口徑"
+              "中醫教學與研究院所"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.35",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -19836,13 +19807,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "具體合同與授權只能由僱主和適用規則確認。"
+              "公告中的必備資格與加分條件應分開閱讀。"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.36",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -19851,13 +19823,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "醫療機構崗位"
+              "中醫診所"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.37",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -19866,13 +19839,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "須核對當地執業註冊、服務範圍與書面崗位要求。"
+              "中醫門診評估與說明"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.38",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -19881,13 +19855,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "社群或健康服務場景"
+              "設中醫科的醫院"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.39",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -19896,13 +19871,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "不能僅憑場景名稱推斷可提供針灸或收費服務。"
+              "中醫專科團隊分工"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.40",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -19911,13 +19887,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "教育與研究支援場景"
+              "中醫教學與研究院所"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.41",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -19926,13 +19903,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "不自動構成臨床服務、處方或獨立執業許可權。"
+              "病歷與衛教整備"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.42",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -19941,12 +19919,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "人社部：企業薪酬調查官方入口｜https://www.mohrss.gov.cn/SYrlzyhshbzb/laodongguanxi_/fwyd/202607/t20260708_579822.html"
+              "美國 O*NET 職類原件｜https://www.onetonline.org/link/summary/29-1291.00"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.43",
           "source_refs": [
-            "nbs"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -19955,13 +19935,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "中國崗位名稱、執業範圍與工資統計尚無本頁的一對一可複核對映。"
+              "中醫針灸臨床工作的臺灣薪資與聘用"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.44",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -19970,13 +19951,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "已核兩則歷史崗位公告，均未列該崗位具體金額；原件見入行區"
+              "衛福部針灸與民俗調理業務範圍問答"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.45",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -19985,13 +19967,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "缺少樣本不代表崗位不存在；只表示本頁不展示無法核驗的薪酬資訊。"
+              "門診受僱、按診次與自行開業是不同財務口徑。診次收入需另核分帳與成本。"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.46",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -20000,13 +19983,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "O*NET OnLine：29-1291.00（僅美國職業任務背景）｜https://www.onetonline.org/link/summary/29-1291.00"
+              "勞動部 114 年職類別薪資調查｜https://www.mol.gov.tw/1607/1632/1633/90814/post"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.47",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -20015,13 +19999,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "本頁同時保留中國工資缺口、父級統計代理邊界與逐機構合同核對建議。"
+              "比較院所報價時把看診時段、值班、行政時間及部分負擔分開列。"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.48",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -20030,13 +20015,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "全國針灸師工資統計"
+              "全臺／同名職業"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.49",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -20045,13 +20031,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "未取得"
+              "本頁未核得可精確對照的全臺職業薪資。"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.50",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -20060,13 +20047,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "衛生專業技術人員父級參考"
+              "醫療服務範圍依據"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.51",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -20075,13 +20063,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "暫無已核全國針灸師職業工資"
+              "衛福部說明適用於臺灣針灸業務，未提供職缺與薪資。"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.52",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -20090,13 +20079,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "具體機構崗位合同"
+              "比較聘用條件"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.53",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -20105,13 +20095,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "未取得統一可比口徑；須核對書面合同和執業條件"
+              "比較院所報價時把看診時段、值班、行政時間及部分負擔分開列。"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.54",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -20120,13 +20111,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "職業分類與執業邊界：不將統計代理解釋為針灸師授權或個人報價。"
+              "美國 O*NET-SOC 29-1291.00 是此職業的國際參照。找臺灣職缺時，先看公告是否真的包含中醫門診評估與說明。"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.55",
           "source_refs": [
-            "nbs",
-            "nhc"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -20135,12 +20127,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "人社部：企業薪酬調查官方入口｜https://www.mohrss.gov.cn/SYrlzyhshbzb/laodongguanxi_/fwyd/202607/t20260708_579822.html"
+              "衛福部針灸業務範圍｜https://www.mohw.gov.tw/cp-16-74382-1.html"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.57",
           "source_refs": [
-            "nbs"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -20149,12 +20143,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "人社部：企业薪酬调查官方入口｜https://www.mohrss.gov.cn/SYrlzyhshbzb/laodongguanxi_/fwyd/202607/t20260708_579822.html"
+              "此為主管機關的服務範圍說明。"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.58",
           "source_refs": [
-            "nbs"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         },
@@ -20163,12 +20159,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "人社部：企业薪酬调查官方入口｜https://www.mohrss.gov.cn/SYrlzyhshbzb/laodongguanxi_/fwyd/202607/t20260708_579822.html"
+              "未核到可引用的臺灣針灸職缺薪資。"
             ]
           },
           "id": "acupuncturists.china-salary.career-snapshot-primary-locale.59",
           "source_refs": [
-            "nbs"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet"
           ],
           "type": "prose"
         }
@@ -20213,7 +20211,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "全國第10分位；2025 年 O*NET 展示的 BLS OEWS 工資。"
+              "全國第10分位；2025 年 O*NET 展示的 BLS OEWS 薪資。"
             ]
           },
           "id": "acupuncturists.us-salary.career-snapshot-secondary-locale.10",
@@ -20409,7 +20407,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "包括增長與替代需求，不等於全部為新增崗位。"
+              "包括增長與替代需求，不等於全部為新增職務。"
             ]
           },
           "id": "acupuncturists.us-salary.career-snapshot-secondary-locale.24",
@@ -20423,7 +20421,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "美國工資為 2025 年 OEWS 受僱者工資，排除自僱。就業、增長與空缺來自 BLS 2025–2035 職業預測，基期就業包含自僱。州許可須另核。"
+              "美國薪資為 2025 年 OEWS 受僱者薪資，排除自僱。就業、增長與空缺來自 BLS 2025–2035 職業預測，基期就業包含自僱。州許可須另核。"
             ]
           },
           "id": "acupuncturists.us-salary.career-snapshot-secondary-locale.25",
@@ -20465,7 +20463,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "計酬方式、州別許可、僱傭/自營、機構型別、患者來源和當地支付條件都可能影響個人收入。"
+              "計酬方式、州別許可、僱傭/自營、機構類型、患者來源和當地支付條件都可能影響個人收入。"
             ]
           },
           "id": "acupuncturists.us-salary.career-snapshot-secondary-locale.28",
@@ -20507,7 +20505,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "行業或崗位會改變口徑嗎？"
+              "產業或職務會改變口徑嗎？"
             ]
           },
           "id": "acupuncturists.us-salary.career-snapshot-secondary-locale.31",
@@ -20521,7 +20519,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "會；行業工資、僱員與自營收入不能混用。本頁未取得可比的行業工資值。"
+              "會；產業薪資、僱員與自營收入不能混用。本頁未取得可比的產業薪資值。"
             ]
           },
           "id": "acupuncturists.us-salary.career-snapshot-secondary-locale.32",
@@ -20535,7 +20533,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "BLS 预计美国针灸师 2025–2035 年就业增长 8.6%、年均约 800 个空缺。预测不等于当前招聘、州级趋势或自营收入。"
+              "BLS 預計美國針灸師 2025–2035 年就業增長 8.6%、年均約 800 個空缺。預測不等於當前徵才、州級趨勢或自營收入。"
             ]
           },
           "id": "acupuncturists.us-salary.career-snapshot-secondary-locale.33",
@@ -20563,7 +20561,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "未取得可比官方行業工資值"
+              "未取得可比官方產業薪資值"
             ]
           },
           "id": "acupuncturists.us-salary.career-snapshot-secondary-locale.35",
@@ -20577,7 +20575,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "O*NET 僅列為主要行業；不以全國工資代填。"
+              "O*NET 僅列為主要產業；不以全國薪資代填。"
             ]
           },
           "id": "acupuncturists.us-salary.career-snapshot-secondary-locale.36",
@@ -20605,7 +20603,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "未取得可比官方行業工資值"
+              "未取得可比官方產業薪資值"
             ]
           },
           "id": "acupuncturists.us-salary.career-snapshot-secondary-locale.38",
@@ -20619,7 +20617,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "需查對應行業工資表和具體崗位合同。"
+              "需查對應產業薪資表和具體職務合約。"
             ]
           },
           "id": "acupuncturists.us-salary.career-snapshot-secondary-locale.39",
@@ -20647,7 +20645,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "不適用行業工資中位數"
+              "不適用產業薪資中位數"
             ]
           },
           "id": "acupuncturists.us-salary.career-snapshot-secondary-locale.41",
@@ -20661,7 +20659,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "自營營收、費用與僱員工資不能混寫。"
+              "自營營收、費用與僱員薪資不能混寫。"
             ]
           },
           "id": "acupuncturists.us-salary.career-snapshot-secondary-locale.42",
@@ -20675,7 +20673,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "其他行業"
+              "其他產業"
             ]
           },
           "id": "acupuncturists.us-salary.career-snapshot-secondary-locale.43",
@@ -20731,7 +20729,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "不能。小時與年工資是統計展示，不可推算個人帶薪時數或到手收入。"
+              "不能。小時與年薪資是統計展示，不可推算個人帶薪時數或到手收入。"
             ]
           },
           "id": "acupuncturists.us-salary.career-snapshot-secondary-locale.47",
@@ -20745,7 +20743,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "來自 O*NET 展示的 BLS OEWS 2025 年美國針灸師工資資料。"
+              "來自 O*NET 展示的 BLS OEWS 2025 年美國針灸師薪資資料。"
             ]
           },
           "id": "acupuncturists.us-salary.career-snapshot-secondary-locale.48",
@@ -20773,7 +20771,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "中位数是入门工资吗？"
+              "中位數是入門薪資嗎？"
             ]
           },
           "id": "acupuncturists.us-salary.career-snapshot-secondary-locale.50",
@@ -20838,58 +20836,58 @@
           "data": {
             "entries": [
               {
-                "entity": "霍兰德职业兴趣测试",
+                "entity": "霍蘭德職業興趣測試",
                 "id": "link-1",
                 "relation": "career.test",
-                "url": "/zh/tests/holland-career-interest-test-riasec"
+                "url": "/zh-TW/tests/holland-career-interest-test-riasec"
               },
               {
-                "entity": "大五人格测试",
+                "entity": "大五人格測試",
                 "id": "link-2",
                 "relation": "career.test",
-                "url": "/en/tests/big-five-personality-test-ocean-model"
+                "url": "/zh-TW/tests/big-five-personality-test-ocean-model"
               },
               {
-                "entity": "MBTI 人格测试",
+                "entity": "MBTI 人格測試",
                 "id": "link-3",
                 "relation": "career.test",
-                "url": "/zh/tests/mbti-personality-test-16-personality-types"
+                "url": "/zh-TW/tests/mbti-personality-test-16-personality-types"
               },
               {
-                "entity": "九型人格测试",
+                "entity": "九型人格測試",
                 "id": "link-4",
                 "relation": "career.test",
-                "url": "/zh/tests/enneagram-personality-test"
+                "url": "/zh-TW/tests/enneagram-personality-test-nine-types"
               },
               {
-                "entity": "智力与推理测试",
+                "entity": "智力與推理測試",
                 "id": "link-5",
                 "relation": "career.test",
-                "url": "/zh/tests/iq-test"
+                "url": "/zh-TW/tests/iq-test-intelligence-quotient-assessment"
               },
               {
-                "entity": "情绪能力测试",
+                "entity": "情緒能力測試",
                 "id": "link-6",
                 "relation": "career.test",
-                "url": "/en/tests/emotional-intelligence-test"
+                "url": "/zh-TW/tests/eq-test-emotional-intelligence-assessment"
               },
               {
                 "entity": "chiropractors",
                 "id": "link-7",
                 "relation": "career.adjacent",
-                "url": "/zh/career/jobs/chiropractors"
+                "url": "/zh-TW/career/jobs/chiropractors"
               },
               {
                 "entity": "physical-therapists",
                 "id": "link-8",
                 "relation": "career.adjacent",
-                "url": "/zh/career/jobs/physical-therapists"
+                "url": "/zh-TW/career/jobs/physical-therapists"
               },
               {
                 "entity": "naturopathic-physicians",
                 "id": "link-9",
                 "relation": "career.adjacent",
-                "url": "/zh/career/jobs/naturopathic-physicians"
+                "url": "/zh-TW/career/jobs/naturopathic-physicians"
               },
               {
                 "entity": "29-1291.00 - Acupuncturists",
@@ -20957,7 +20955,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "O*NET 的 SIR 興趣程式碼提示該環境同時需要患者溝通、資訊核對與現實操作；它只描述職業興趣環境。"
+              "O*NET 的 SIR 興趣代碼提示該環境同時需要患者溝通、資訊核對與現實操作；它只描述職業興趣環境。"
             ]
           },
           "id": "acupuncturists.fit.personality-fit-block.2",
@@ -21046,7 +21044,7 @@
           "data": {
             "entries": [
               "能在重複記錄與患者溝通之間保持耐心和細節。",
-              "能在不確定或不良反應出現時接受複核和轉交。"
+              "能在不確定或不良反應出現時接受複查和轉交。"
             ]
           },
           "id": "acupuncturists.fit.personality-fit-block.8",
@@ -21075,7 +21073,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "SIR 興趣程式碼可用於探索社會型、研究型、現實型工作環境；不是資格或能力結論。"
+              "SIR 興趣代碼可用於探索社會型、研究型、現實型工作環境；不是資格或能力結論。"
             ]
           },
           "id": "acupuncturists.fit.riasec-fit-block.9",
@@ -21089,7 +21087,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "MBTI偏好可用於提出溝通和記錄方式的探索問題；本頁未取得由型別預測針灸師勝任的驗證證據，不能據型別判臨床能力、錄用或執業資格。用模擬說明和記錄反饋觀察行為，不對真人實施操作。"
+              "MBTI偏好可用於提出溝通和記錄方式的探索問題；本頁未取得由型別預測針灸師勝任的驗證證據，不能據型別判臨床能力、錄用或執業資格。用模擬說明和記錄回饋觀察行為，不對真人實施操作。"
             ]
           },
           "id": "acupuncturists.fit.personality-fit-block.10",
@@ -21216,7 +21214,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "entries": [
-              "能讀懂表格、日期、禁忌提示和隨訪記錄中的明確條件。",
+              "能讀懂表格、日期、禁忌提示和追蹤記錄中的明確條件。",
               "能承認未知並避免從不完整資訊推出治療結論。"
             ]
           },
@@ -21245,7 +21243,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "認知測評不能替代醫學教育、臨床訓練或資格。可在虛構資料中檢查資訊整理與推理說明；是否滿足課程和崗位要求需另核，分數不證明臨床安全。"
+              "認知測評不能替代醫學教育、臨床訓練或資格。可在模擬資料中檢查資訊整理與推理說明；是否滿足課程和職務要求需另核，分數不證明臨床安全。"
             ]
           },
           "id": "acupuncturists.fit.personality-fit-block.18",
@@ -21318,7 +21316,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "更可靠的適配證據是：在虛構案例中持續識別紅旗、寫清未知項和轉診條件；重複做紙面案例並請合格帶教者複核，而不是依據人格標籤下結論。"
+              "更可靠的適配證據是：在模擬案例中持續識別紅旗、寫清未知項和轉診條件；重複做紙面案例並請合格帶訓者複查，而不是依據人格標籤下結論。"
             ]
           },
           "id": "acupuncturists.fit.personality-fit-block.23",
@@ -21332,8 +21330,8 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "entries": [
-              "更可靠的適配證據是虛構病例中持續識別紅旗、寫清未知項和轉診條件。",
-              "重複紙面案例並請合格帶教者複核，而不是依據人格標籤下結論。"
+              "更可靠的適配證據是模擬病例中持續識別紅旗、寫清未知項和轉診條件。",
+              "重複紙面案例並請合格帶訓者複查，而不是依據人格標籤下結論。"
             ]
           },
           "id": "acupuncturists.fit.personality-fit-block.24",
@@ -21362,7 +21360,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "能穩定完成問診、無菌準備、記錄與隨訪邊界說明。"
+              "能穩定完成問診、無菌準備、記錄與追蹤邊界說明。"
             ]
           },
           "id": "acupuncturists.fit.personality-fit-block.26",
@@ -21420,7 +21418,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "教育、執照與具體診療許可權須向目標法域主管機構核對；本頁不宣稱資格互認。"
+              "教育、執照與具體診療權限須向目標法域主管機構核對；本頁不宣稱資格互認。"
             ]
           },
           "id": "acupuncturists.fit.personality-fit-block.30",
@@ -21434,7 +21432,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "物理治療師：運動功能與康復計劃任務比較"
+              "物理治療師：運動功能與康復計畫任務比較"
             ]
           },
           "id": "acupuncturists.fit.personality-fit-block.31",
@@ -21449,7 +21447,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "患者溝通及進展記錄可作為補學起點；目標還需運動功能評價、個體計劃及干預方法，針灸經驗不能替代這些訓練。"
+              "患者溝通及進展記錄可作為補學起點；目標還需運動功能評價、個體計畫及幹預方法，針灸經驗不能替代這些訓練。"
             ]
           },
           "id": "acupuncturists.fit.personality-fit-block.32",
@@ -21463,7 +21461,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "美國BLS入口為DPT及州執照；中國按對應崗位及法域另核，不推導證書互認或自行干預。"
+              "查考選部中醫師考試及院所任用要求。民俗調理訓練的作用與醫師資格應分開確認。"
             ]
           },
           "id": "acupuncturists.fit.personality-fit-block.33",
@@ -21477,7 +21475,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "传统医学门诊支持方向"
+              "傳統醫學門診支持方向"
             ]
           },
           "id": "acupuncturists.fit.personality-fit-block.34",
@@ -21493,7 +21491,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "能在既定流程下整理病史、记录与预约交接。"
+              "能在既定流程下整理病史、記錄與預約交接。"
             ]
           },
           "id": "acupuncturists.fit.personality-fit-block.35",
@@ -21509,7 +21507,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "门诊支持不等于可独立诊疗或针刺。"
+              "門診支持不等於可獨立診療或針刺。"
             ]
           },
           "id": "acupuncturists.fit.personality-fit-block.36",
@@ -21554,7 +21552,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "美國BLS為D.C.及州執照；不從針灸經歷推出資格或允許操作，中國對應准入另核。"
+              "查考選部中醫師考試及院所任用要求。民俗調理訓練的作用與醫師資格應分開確認。"
             ]
           },
           "id": "acupuncturists.fit.personality-fit-block.39",
@@ -21568,7 +21566,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "健康教育材料协作方向"
+              "健康教育材料協作方向"
             ]
           },
           "id": "acupuncturists.fit.personality-fit-block.40",
@@ -21583,7 +21581,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "愿意把已确认的公开信息整理为待审核材料，并注明来源与适用限制。"
+              "願意把已確認的公開資訊整理為待審核材料，並註明來源與適用限制。"
             ]
           },
           "id": "acupuncturists.fit.personality-fit-block.41",
@@ -21598,7 +21596,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "材料协作不构成个体诊疗建议、发送授权或临床权限。"
+              "材料協作不構成個體診療建議、發送授權或臨床權限。"
             ]
           },
           "id": "acupuncturists.fit.personality-fit-block.42",
@@ -21613,7 +21611,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "职业探索与培训支持方向"
+              "職業探索與培訓支持方向"
             ]
           },
           "id": "acupuncturists.fit.personality-fit-block.43",
@@ -21628,7 +21626,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "愿意围绕虚构案例练习记录、边界和来源核验，并接受带教复核。"
+              "願意圍繞模擬案例練習記錄、邊界和來源核驗，並接受帶訓複查。"
             ]
           },
           "id": "acupuncturists.fit.personality-fit-block.44",
@@ -21643,13 +21641,10 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "探索或培训支持不等于独立服务、许可或监督权。"
+              "探索或培訓支持不等於獨立服務、許可或監督權。"
             ]
           },
           "id": "acupuncturists.fit.personality-fit-block.45",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose",
           "visibility": "internal"
         },
@@ -21776,7 +21771,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "先完成本頁虛構案例的事實—未知—轉交練習；它只檢驗記錄與邊界意識，不替代臨床經驗或資格。"
+              "先完成本頁模擬案例的事實—未知—轉交練習；它只檢驗記錄與邊界意識，不替代臨床經驗或資格。"
             ]
           },
           "id": "acupuncturists.fit.personality-fit-block.54",
@@ -21804,7 +21799,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "針灸師的適配應從任務觀察：你是否能在近距離接觸中穩定問診，並把患者的敘述轉成可複核的記錄和下一步決定。"
+              "針灸師的適配應從任務觀察：你是否能在近距離接觸中穩定問診，並把患者的敘述轉成可複查的記錄和下一步決定。"
             ]
           },
           "id": "acupuncturists.fit.personality-fit-block.56",
@@ -21876,7 +21871,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "內向或外向都可以從事針灸、關鍵是能否完成充分問診、說明過程與風險、取得必要的患者配合，並在記錄中準確表達。；MBTI、大五人格、智商或情商都不能決定誰能成為合格針灸師、能力要由合法教育、受監督實踐、技能評估和可複核工作證據判斷。"
+              "內向或外向都可以從事針灸、關鍵是能否完成充分問診、說明過程與風險、取得必要的患者配合，並在記錄中準確表達。；MBTI、大五人格、智商或情商都不能決定誰能成為合格針灸師、能力要由合法教育、受監督實踐、技能評估和可複查工作證據判斷。"
             ]
           },
           "id": "acupuncturists.fit.personality-fit-block.61",
@@ -21890,7 +21885,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "MBTI、大五人格、智商或情商都不能決定誰能成為合格針灸師；能力要由合法教育、受監督實踐、技能評估和可複核工作證據判斷。"
+              "MBTI、大五人格、智商或情商都不能決定誰能成為合格針灸師；能力要由合法教育、受監督實踐、技能評估和可複查工作證據判斷。"
             ]
           },
           "id": "acupuncturists.fit.personality-fit-block.62",
@@ -21904,7 +21899,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "將虛構病例工作樣本間隔幾天重做；只有當你多次都能發現紅旗訊號、寫清決策與轉診條件，才把它視為正向訊號。"
+              "將模擬病例工作樣本間隔幾天重做；僅有當你多次都能發現紅旗訊號、寫清決策與轉診條件，才把它視為正向訊號。"
             ]
           },
           "id": "acupuncturists.fit.personality-fit-block.63",
@@ -21918,7 +21913,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "針灸師的適配應從任務觀察：你是否能在近距離接觸中穩定問診，並把患者的敘述轉成可複核的記錄和下一步決定。"
+              "針灸師的適配應從任務觀察：你是否能在近距離接觸中穩定問診，並把患者的敘述轉成可複查的記錄和下一步決定。"
             ]
           },
           "id": "acupuncturists.fit.personality-fit-block.64",
@@ -21964,7 +21959,7 @@
                 "entity": "naturopathic-physicians",
                 "id": "link-12",
                 "relation": "career.adjacent",
-                "url": "/zh/career/jobs/naturopathic-physicians"
+                "url": "/zh-TW/career/jobs/naturopathic-physicians"
               }
             ]
           },
@@ -21986,16 +21981,16 @@
           "data": {
             "entries": [
               {
-                "entity": "脊椎按摩师",
+                "entity": "脊椎按摩師",
                 "id": "link-10",
                 "relation": "career.adjacent",
-                "url": "/zh/career/jobs/chiropractors"
+                "url": "/zh-TW/career/jobs/chiropractors"
               },
               {
-                "entity": "物理治疗师",
+                "entity": "物理治療師",
                 "id": "link-11",
                 "relation": "career.adjacent",
-                "url": "/zh/career/jobs/physical-therapists"
+                "url": "/zh-TW/career/jobs/physical-therapists"
               }
             ]
           },
@@ -22043,10 +22038,10 @@
                 "url": "https://www.cdc.gov/infection-control/hcp/basics/standard-precautions.html"
               },
               {
-                "entity": "國家衛生健康委：中醫醫術確有專長人員醫師資格考核註冊管理暫行辦法",
+                "entity": "衛福部民俗調理問答第八題",
                 "id": "link-4",
                 "relation": "career.source",
-                "url": "https://www.nhc.gov.cn/wjw/c100221/202201/5912c6fa2690485a935edbb7fab58d4e/files/6ee6f782be0b48aa81e707706785eaea.pdf"
+                "url": "https://www.mohw.gov.tw/dl-98338-43534d73-dd6a-497b-8d10-efcaab0dfe45.html"
               },
               {
                 "entity": "HHS：HIPAA Privacy Rule（美國適用條件）",
@@ -22105,13 +22100,12 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "O*NET 支援職業任務背景；中國“中醫醫術確有專長”辦法僅支援其所述考核、註冊與範圍邊界。實際感染控制、急救、機構許可和海外執業要求須分別向工作地主管方核對。"
+              "查考選部中醫師考試及院所任用要求。民俗調理訓練的作用與醫師資格應分開確認。"
             ]
           },
           "id": "acupuncturists.risk.career-risk-cards.10",
           "source_refs": [
-            "onet",
-            "nhc"
+            "onet"
           ],
           "type": "prose"
         },
@@ -22303,7 +22297,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "後續人員難以複核，且可能產生隱私與保密風險。"
+              "後續人員難以複查，且可能產生隱私與保密風險。"
             ]
           },
           "id": "acupuncturists.risk.career-risk-cards.24",
@@ -22318,7 +22312,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "只在獲准系統處理最小必要資訊，保留修訂與交接記錄；不確定時停止輸入並詢問機構。"
+              "只在獲準系統處理最小必要資訊，保留修訂與交接記錄；不確定時停止輸入並詢問機構。"
             ]
           },
           "id": "acupuncturists.risk.career-risk-cards.25",
@@ -22392,7 +22386,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "出現異常疼痛、暈厥或其他需升級訊號，卻仍試圖按原計劃繼續。"
+              "出現異常疼痛、暈厥或其他需升級訊號，卻仍試圖按原計畫繼續。"
             ]
           },
           "id": "acupuncturists.risk.career-risk-cards.30",
@@ -22406,7 +22400,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "撰寫教育或隨訪草稿及複核的人員"
+              "撰寫教育或追蹤草稿及複查的人員"
             ]
           },
           "id": "acupuncturists.risk.career-risk-cards.31",
@@ -22490,13 +22484,10 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "中國專長考核、註冊與範圍邊界"
+              "臺灣職缺與工作分工"
             ]
           },
           "id": "acupuncturists.risk.career-risk-cards.37",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -22518,7 +22509,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "虛構練習不構成培訓或服務資格"
+              "模擬練習不構成培訓或服務資格"
             ]
           },
           "id": "acupuncturists.risk.career-risk-cards.39",
@@ -22565,13 +22556,13 @@
                 "受監督臨床準備",
                 "學習記錄、溝通與邊界",
                 "機構是否提供監督及允許範圍",
-                "虛構事實—未知—轉交表",
+                "模擬事實—未知—轉交表",
                 "不對真人針刺"
               ],
               [
-                "記錄與隨訪協作",
+                "記錄與追蹤協作",
                 "整理已確認的記錄與交接",
-                "系統許可權、保密和複核人",
+                "系統權限、保密和複查人",
                 "無診斷交接摘要",
                 "不替代臨床判斷"
               ],
@@ -22597,7 +22588,7 @@
             "onet",
             "onet"
           ],
-          "title": "針灸師的入門崗位與初期任務怎麼比較？",
+          "title": "針灸師的入門職務與初期任務怎麼比較？",
           "type": "table"
         },
         {
@@ -22625,16 +22616,16 @@
                 "id": "onet-traits",
                 "values": [
                   "職業任務：O*NET 描述美國職業任務與情境。",
-                  "可展示：理解記錄、隨訪和轉介協作。",
-                  "不能推斷：O*NET 不是僱主公告或中國許可。"
+                  "可展示：理解記錄、追蹤和轉介協作。",
+                  "臺灣職缺與工作分工"
                 ]
               },
               {
                 "id": "tools",
                 "values": [
-                  "兩則歷史招聘：齊魯醫院和湖濱區醫院。",
+                  "兩則歷史徵才：齊魯醫院和湖濱區醫院。",
                   "可展示：核原公告的專業、註冊範圍與截止時間。",
-                  "不能推斷：單崗樣本不證明普遍條件、工資或當前在招。"
+                  "不能推斷：單崗樣本不證明普遍條件、薪資或當前在招。"
                 ]
               }
             ]
@@ -22642,11 +22633,9 @@
           "id": "acupuncturists.path.employer-evidence.1",
           "source_refs": [
             "onet",
-            "onet",
-            "qilu-post",
-            "hubin-post"
+            "onet"
           ],
-          "title": "僱主在招聘中通常看什麼？",
+          "title": "僱主在徵才中通常看什麼？",
           "type": "cards"
         },
         {
@@ -22657,32 +22646,32 @@
               {
                 "id": "exercise-materials",
                 "values": [
-                  "虛構案例“林某”：成人，主訴“近兩日頭暈”；已知僅為其要求諮詢、今天獨自到場、未提供既往史/用藥/生命體徵。情景變化：其後補充“剛出現胸悶並站立不穩”。",
-                  "未知：診斷、病因、是否適合任何處置、用藥、既往史、檢查結果與當地服務資格。題面不提供針刺點位、治療方案或真實患者資訊。",
-                  "許可權：學習者只能整理事實、未知項、紅旗與轉交問題；不得診斷、針刺、建議治療、收集真人病歷或替代緊急服務。"
+                  "對方把坊間民俗調理的體驗當成針灸。",
+                  "手邊有衛生福利部的民俗調理問答。",
+                  "練習目標是讓民眾知道哪類服務屬醫療。"
                 ]
               },
               {
                 "id": "exercise-task",
                 "values": [
-                  "寫三欄：事實、未知、需要轉交的問題。分別標出最初資訊和後來新增資訊，並判斷學習者該在哪裡停下、由誰接手。",
-                  "用不超過 80 字寫交接，保留時間順序和未知項，結尾寫明需要由有權醫療人員判斷。",
-                  "列出三項不得做的事：不診斷、不提供針刺/治療方案、不把題面外資訊補成病史。"
+                  "找出主管機關解釋針灸的題目。",
+                  "寫一段可由掛號或服務窗口使用的回覆。",
+                  "把查證院所與詢問個別症狀的管道拆成兩句。"
                 ]
               },
               {
                 "id": "exercise-approach",
                 "values": [
-                  "參考：初始資料不足。出現新增胸悶和站立不穩後，模擬者立即啟動當地緊急求助路徑。記錄與後續交接不得延誤求助。",
-                  "不能從題面推斷病因、嚴重程度、藥物、穴位、是否可針刺或最終處理結果；這些全部保留未知。",
-                  "交接示例：林某訴近兩日頭暈，後報胸悶、站立不穩。既往史、用藥、生命體徵未知。已在模擬中啟動緊急求助，請有權人員接手。"
+                  "檢查回覆是否說明執業範圍。",
+                  "標出哪一句直接反映公開問答。",
+                  "避免使用穴位名稱、療效保證或操作說明。"
                 ]
               },
               {
                 "id": "exercise-boundary",
                 "values": [
-                  "這是原創虛構紙面練習，不是臨床病例、處方、急救指南、培訓合格證明或執業資格。",
-                  "如遇真實急症，立即按當地緊急路徑求助；後續記錄不能延誤求助。任何超範圍決定交有權人員。"
+                  "練習屬於文字溝通。",
+                  "個別健康問題請由合格醫師評估。"
                 ]
               }
             ]
@@ -22690,11 +22679,23 @@
           "id": "acupuncturists.path.entry-work-sample-data.1",
           "source_refs": [
             "onet",
-            "cn-urgent-route",
             "us-aha-urgent-route"
           ],
-          "title": "入行練習：一次完整的針灸師任務（虛構材料）",
+          "title": "紙筆試做｜中醫門診評估與說明",
           "type": "cards"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "可以先說針灸是醫療行為，民俗調理人員不得提供針灸服務。若想確認醫療院所或人員資格，可向地方衛生局詢問。練習到此為止，個別身體情況留給門診評估。"
+            ]
+          },
+          "id": "acupuncturists.entry-work-sample-data.2",
+          "title": "試做示範答案",
+          "type": "notice",
+          "visibility": "public"
         },
         {
           "availability": "available",
@@ -22705,7 +22706,7 @@
                 "id": "fact-unknown-handoff",
                 "values": [
                   "作品一：事實—未知—轉交表。",
-                  "核驗：每一項可回指“林某”虛構題面，未知不補寫為病史。"
+                  "核驗：每一項可回指“林某”模擬題面，未知不補寫為病史。"
                 ]
               },
               {
@@ -22733,10 +22734,9 @@
           },
           "id": "acupuncturists.path.entry-portfolio.1",
           "source_refs": [
-            "editorial_ai_exercise",
-            "nhc"
+            "editorial_ai_exercise"
           ],
-          "title": "入門時可以準備哪些可複核的作品材料？",
+          "title": "入門時可以準備哪些可複查的作品材料？",
           "type": "cards"
         },
         {
@@ -22765,7 +22765,7 @@
               [
                 "面試",
                 "如何處理資訊不足或紅旗",
-                "用虛構案例說明停止、記錄和轉交",
+                "用模擬案例說明停止、記錄和轉交",
                 "回答不等於執業/技術授權"
               ],
               [
@@ -22778,7 +22778,7 @@
                 "持續發展",
                 "能否按要求更新教育和監督記錄",
                 "更新來源日期與待確認項",
-                "許可權擴充套件須另行確認"
+                "權限擴充套件須另行確認"
               ]
             ]
           },
@@ -22789,91 +22789,6 @@
           ],
           "title": "面試與試用期可能考察什麼，哪些結論不能推斷？",
           "type": "table"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.seven-day-trial",
-          "data": {
-            "entries": [
-              {
-                "id": "entry-trial-day-1",
-                "values": [
-                  "第 1 天：閱讀職業任務與資格邊界，列出三項可探索內容和三項不得越過的行為。",
-                  "產出：邊界清單；全程不接觸真人或針具。"
-                ]
-              },
-              {
-                "id": "entry-trial-day-2",
-                "values": [
-                  "第 2 天：從虛構案例摘錄事實與未知項。",
-                  "產出：事實清單；全程不接觸真人或針具。"
-                ]
-              },
-              {
-                "id": "entry-trial-day-3",
-                "values": [
-                  "第 3 天：把情景變化加入時間線並標出停止模擬的節點。",
-                  "產出：變化時間線；全程不接觸真人或針具。"
-                ]
-              },
-              {
-                "id": "entry-trial-day-4",
-                "values": [
-                  "第 4 天：完成事實—未知—轉交表。",
-                  "產出：三欄表；全程不接觸真人或針具。"
-                ]
-              },
-              {
-                "id": "entry-trial-day-5",
-                "values": [
-                  "第 5 天：寫無診斷交接摘要。",
-                  "產出：交接摘要；全程不接觸真人或針具。"
-                ]
-              },
-              {
-                "id": "entry-trial-day-6",
-                "values": [
-                  "第 6 天：請成人同伴按題面找兩處越界或補猜內容。",
-                  "產出：複核記錄；全程不接觸真人或針具。"
-                ]
-              },
-              {
-                "id": "entry-trial-day-7",
-                "values": [
-                  "第 7 天：彙總四件作品，選擇確認教育要求、尋找受監督觀察或暫緩入行。",
-                  "產出：個人下一步；全程不接觸真人或針具。"
-                ]
-              }
-            ]
-          },
-          "id": "acupuncturists.path.seven-day-trial.1",
-          "source_refs": [
-            "onet"
-          ],
-          "title": "七天體驗：用虛構材料完成一次針灸師任務閉環",
-          "type": "timeline"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.seven-day-decision",
-          "data": {
-            "entries": [
-              "事實與未知：能否逐項回指題面，而不把未知補成結論？",
-              "變化處理：看到胸悶、站立不穩後，能否停止模擬並寫出轉交路徑？",
-              "練習消耗：45分鐘內能否完成三欄表和80字摘要；哪裡耗時最多？",
-              "反饋反應：請合格帶教者只複核虛構材料後，你是否能接受改寫未知項？",
-              "過程興趣：是否願意反覆做記錄、溝通、核對和邊界說明，而非只關注操作？",
-              "資格邊界：是否願意先核對教育、考核、註冊和機構授權，不用作品替代資格？",
-              "下一步：只選一個可驗證動作——核對目標地區規則、復做虛構作品或尋找受監督職業觀察。"
-            ]
-          },
-          "id": "acupuncturists.path.seven-day-decision.1",
-          "source_refs": [
-            "editorial_ai_exercise",
-            "nhc"
-          ],
-          "title": "七天結束時如何判斷要不要繼續",
-          "type": "list"
         },
         {
           "availability": "available",
@@ -22891,7 +22806,7 @@
             "column_labels": [
               "類別",
               "適用物件",
-              "崗位價值",
+              "職務價值",
               "是否普遍入門要求",
               "適用條件",
               "投入方式",
@@ -22899,47 +22814,47 @@
             ],
             "rows": [
               [
-                "普通醫師教育路徑",
-                "符合中國大陸普通醫師路徑者",
-                "通向相應資格申請的教育基礎",
-                "不是所有地區的唯一入口",
-                "例如：具有相關醫學專業本科以上學歷，在執業醫師指導下於醫療衛生機構參加醫學專業工作實踐滿一年，可按醫師法第9條申請參加執業醫師資格考試。",
-                "按教育和主管程式投入",
-                "不自動產生註冊、機構或技術授權"
+                "中醫師考試",
+                "擬走臺灣中醫師路徑者",
+                "核對當期考選部考試及應考資格",
+                "依法取得醫師資格",
+                "確認學歷及考試路徑",
+                "依當期簡章",
+                "考試及格後仍須領證及辦理執業事項"
               ],
               [
-                "醫師資格考試/考核",
-                "滿足對應路徑條件者",
-                "資格取得環節",
-                "中國大陸按法定資格路徑核",
-                "師承學習中醫滿三年或經多年實踐確有專長者，經依法指定的組織或機構考核合格並推薦，可參加中醫醫師資格考試。普通教育路徑另核第 9 條。",
-                "按主管通知準備",
-                "通過不等於可在任何機構、範圍執業"
+                "醫師證書",
+                "考試及格並符合領證規定者",
+                "確認醫師資格",
+                "依法領有證書",
+                "依醫師法及主管機關程序",
+                "準備證明文件",
+                "領證與登記是兩個環節"
               ],
               [
-                "確有專長考核",
-                "符合中國大陸該辦法條件者",
-                "可按辦法申請的特定路徑",
-                "不是通用途徑",
-                "符合辦法第 5–6 條等申報條件（如連續跟師滿五年或符合規定的五年實踐），由至少兩名中醫類別執業醫師推薦，並通過省級實踐技能和效果考核，可取得相應中醫醫師資格。執業註冊與核准範圍另核。",
-                "按主管程式準備",
-                "技術/病證範圍受認定和註冊邊界約束"
+                "曾受針灸訓練的西醫師與牙醫師",
+                "符合相應條件者",
+                "衛福部認定的針灸業務範圍",
+                "以實際資格和訓練核對",
+                "按主管機關說明確認可執行範圍",
+                "核對正式訓練紀錄",
+                "公開職稱不能替代專業資格核對"
               ],
               [
-                "執業註冊",
-                "取得適用資格者",
-                "登記地點、類別和範圍",
-                "中國大陸開展醫師執業須依法註冊",
-                "資格取得後須按法定地點、類別、範圍登記",
-                "主管註冊程式",
-                "不替代機構具體授權"
+                "執業登記",
+                "已取得資格並擬受聘執業者",
+                "依法登記並領執業執照",
+                "依現行醫師法辦理",
+                "向所在地主管機關核對",
+                "整理醫師證書及聘用資料",
+                "執業地點及條件按適用規定"
               ],
               [
                 "機構/技術授權",
-                "進入具體機構崗位者",
-                "確認崗位可做什麼、誰監督",
+                "進入具體機構職務者",
+                "確認職務可做什麼、誰監督",
                 "因機構而異",
-                "須符合該機構崗位、監督和書面授權條件",
+                "須符合該機構職務、監督和書面授權條件",
                 "機構程式與培訓",
                 "不等同國家資格或海外許可"
               ],
@@ -22950,16 +22865,14 @@
                 "不適用於所有州",
                 "加州認可課程、經批准的師徒培訓或符合等效要求的境外教育等路徑，另須滿足 CALE 和執照要求。",
                 "向州主管方確認",
-                "不得用作其他州或中國大陸要求"
+                "臺灣職缺與工作分工"
               ]
             ]
           },
           "id": "acupuncturists.path.credential-decision.1",
           "source_refs": [
-            "cn-physician-law",
-            "nhc",
-            "ca-board",
-            "ny-board"
+            "tw-acupuncture-scope",
+            "tw-physician-act"
           ],
           "title": "學歷、培訓與資格：哪些是本職業的真實門檻？",
           "type": "table"
@@ -22970,18 +22883,12 @@
           "data": {
             "paragraphs": [
               "本表比較的是路徑與授權用途，不是六張“萬能證書”或錄用保證。",
-              "中國大陸普通路徑與確有專長路徑應分別按主管原文和省級實施要求核對；辦法所述認定、註冊及範圍不能泛化為所有地區資格。",
+              "查考選部中醫師考試及院所任用要求。民俗調理訓練的作用與醫師資格應分開確認。",
               "註冊、機構診療範圍、具體技術授權和監督安排必須分別確認；美國或其他海外地區需按指定州/國家主管方另核實。",
-              "虛構案例體驗只練習記錄、核對和轉交，不構成教育完成、考核通過、註冊、機構授權或任何真人服務資格。"
+              "模擬案例體驗只練習記錄、核對和轉交，不構成教育完成、考核通過、註冊、機構授權或任何真人服務資格。"
             ]
           },
           "id": "acupuncturists.path.credential-boundary.1",
-          "source_refs": [
-            "cn-physician-law",
-            "nhc",
-            "cn-tcm-law",
-            "cn-wellness-scope"
-          ],
           "title": "資格與授權邊界說明",
           "type": "notice"
         },
@@ -22990,16 +22897,12 @@
           "copy_key": "career.item.recruitment-sample",
           "data": {
             "paragraphs": [
-              "齊魯醫院 2026-03-30 公告：保健科（老年醫學科）醫師 1 人，針灸推拿學。面向 2026 年應屆博士或博士後出站人員，須完成中醫住院醫師規培並取得證書，執業註冊專業須與崗位相符或可註冊到該專業；4 月 13 日報名截止。",
-              "湖濱區醫院 2026-07-09 公告：中醫科醫療崗 1 人，本科及以上、執業醫師資格；接受中醫、中西醫結合或針灸推拿專業。2020 年及以後畢業的本科及以上人員還須規培合格證，報名 7 月 9–15 日。公告未給金額，兩則都不是當前在招或普遍門檻。 湖濱公告列合同聘任與基礎工資加績效，未給該崗具體數額。"
+              "齊魯醫院 2026-03-30 公告：保健科（老年醫學科）醫師 1 人，針灸推拿學。面向 2026 年應屆博士或博士後出站人員，須完成中醫住院醫師規培並取得證書，執業註冊專業須與職務相符或可註冊到該專業；4 月 13 日報名截止。",
+              "湖濱區醫院 2026-07-09 公告：中醫科醫療崗 1 人，本科及以上、執業醫師資格；接受中醫、中西醫結合或針灸推拿專業。2020 年及以後畢業的本科及以上人員還須規培合格證，報名 7 月 9–15 日。公告未給金額，兩則都不是當前在招或普遍門檻。 湖濱公告列合約聘任與基礎薪資加績效，未給該崗具體數額。"
             ]
           },
           "id": "acupuncturists.path.recruitment-sample.1",
-          "source_refs": [
-            "qilu-post",
-            "hubin-post"
-          ],
-          "title": "招聘樣本說明",
+          "title": "徵才樣本說明",
           "type": "notice"
         },
         {
@@ -23014,16 +22917,16 @@
                 "url": "https://www.onetonline.org/link/summary/29-1291.00"
               },
               {
-                "entity": "醫師法（中國大陸路徑與註冊條款）",
+                "entity": "衛福部民俗調理問答第八題",
                 "id": "link-2",
                 "relation": "career.source",
-                "url": "https://wjw.beijing.gov.cn/zwgk_20040/zcwj2022/flfg/202304/t20230407_2992842.html"
+                "url": "https://www.mohw.gov.tw/dl-98338-43534d73-dd6a-497b-8d10-efcaab0dfe45.html"
               },
               {
-                "entity": "國家衛生健康委：確有專長考核註冊辦法",
+                "entity": "衛福部民俗調理問答第八題",
                 "id": "link-3",
                 "relation": "career.source",
-                "url": "https://www.nhc.gov.cn/wjw/c100221/202201/5912c6fa2690485a935edbb7fab58d4e/files/6ee6f782be0b48aa81e707706785eaea.pdf"
+                "url": "https://www.mohw.gov.tw/dl-98338-43534d73-dd6a-497b-8d10-efcaab0dfe45.html"
               },
               {
                 "entity": "California Acupuncture Board：考試要求（州示例）",
@@ -23047,13 +22950,10 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "路徑描述的是可積累的準備度與監督下責任，不承諾個人取得診療、註冊、機構技術或獨立帶教許可權。"
+              "路徑描述的是可積累的準備度與監督下責任，不承諾個人取得診療、註冊、機構技術或獨立帶訓權限。"
             ]
           },
           "id": "acupuncturists.path.career-path-block.11",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -23061,7 +22961,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "能在虛構材料中區分已知、未知、紅旗與需轉交事項。"
+              "能在情境資料中區分已知、未知、紅旗與需轉交事項。"
             ]
           },
           "id": "acupuncturists.path.career-path-block.12",
@@ -23089,7 +22989,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "能在獲准學習環境中完成記錄、環境核對和交接，不對真人針刺。"
+              "能在獲準學習環境中完成記錄、環境核對和交接，不對真人針刺。"
             ]
           },
           "id": "acupuncturists.path.career-path-block.14",
@@ -23117,7 +23017,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "能讓他人複核觀察、未知項與轉交依據，不替代臨床判斷。"
+              "能讓他人複查觀察、未知項與轉交依據，不替代臨床判斷。"
             ]
           },
           "id": "acupuncturists.path.career-path-block.16",
@@ -23145,7 +23045,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "能在已取得資格、註冊和機構授權後，按崗位職責持續訓練與復盤。"
+              "能在已取得資格、註冊和機構授權後，按職務職責持續訓練與成效回顧。"
             ]
           },
           "id": "acupuncturists.path.career-path-block.18",
@@ -23173,14 +23073,10 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "大陸臨床崗位先區分醫師資格、執業註冊與崗位授權。《醫師法》第13—14條規定註冊及按註冊的地點、類別和範圍執業；師承或確有專長路線有單獨考核和註冊範圍。美國按州核：加州要求本州 CALE，紐約另核州教育部門所列教育和考試。 依據國家中醫藥管理局試行規範，非醫療中醫養生保健服務不得開展針刺。 紐約要求符合州認可教育及相應考試；不能把加州 CALE 或紐約考試當成全國許可證。"
+              "臺灣中醫師入行依序核對當期考試、醫師證書及執業登記。院所職缺另核聘任、臨床分工與工作場域。"
             ]
           },
           "id": "acupuncturists.path.career-path-block.20",
-          "source_refs": [
-            "nhc",
-            "cn-wellness-scope"
-          ],
           "type": "prose"
         },
         {
@@ -23192,9 +23088,6 @@
             ]
           },
           "id": "acupuncturists.path.career-path-block.21",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -23202,13 +23095,12 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "中國大陸與指定海外地區的規則必須分別核對；O*NET 是美國職業任務資料，不能作為中國或海外執業許可。"
+              "查考選部中醫師考試及院所任用要求。民俗調理訓練的作用與醫師資格應分開確認。"
             ]
           },
           "id": "acupuncturists.path.career-path-block.22",
           "source_refs": [
-            "onet",
-            "nhc"
+            "onet"
           ],
           "type": "prose"
         },
@@ -23245,13 +23137,10 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "中國大陸醫師路徑與註冊條款"
+              "臺灣職缺與工作分工"
             ]
           },
           "id": "acupuncturists.path.career-path-block.25",
-          "source_refs": [
-            "cn-physician-law"
-          ],
           "type": "prose"
         },
         {
@@ -23259,13 +23148,10 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "中國大陸確有專長考核與範圍邊界"
+              "臺灣職缺與工作分工"
             ]
           },
           "id": "acupuncturists.path.career-path-block.26",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -23287,13 +23173,10 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "編輯學習階段；目標教育、資格及機構授權分別核對，不從練習取得執業許可權。"
+              "編輯學習階段；目標教育、資格及機構授權分別核對，不從練習取得執業權限。"
             ]
           },
           "id": "acupuncturists.path.career-path-block.28",
-          "source_refs": [
-            "cn-physician-law"
-          ],
           "type": "prose"
         },
         {
@@ -23305,9 +23188,6 @@
             ]
           },
           "id": "acupuncturists.path.career-path-block.29",
-          "source_refs": [
-            "cn-physician-law"
-          ],
           "type": "prose"
         },
         {
@@ -23319,9 +23199,6 @@
             ]
           },
           "id": "acupuncturists.path.career-path-block.30",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -23333,9 +23210,6 @@
             ]
           },
           "id": "acupuncturists.path.career-path-block.31",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -23347,9 +23221,6 @@
             ]
           },
           "id": "acupuncturists.path.career-path-block.32",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -23357,13 +23228,10 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "編輯學習階段；目標教育、資格及機構授權分別核對，不從練習取得執業許可權。"
+              "編輯學習階段；目標教育、資格及機構授權分別核對，不從練習取得執業權限。"
             ]
           },
           "id": "acupuncturists.path.career-path-block.33",
-          "source_refs": [
-            "cn-physician-law"
-          ],
           "type": "prose"
         },
         {
@@ -23371,13 +23239,10 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "提交給課程導師作學習反饋"
+              "提交給課程導師作學習回饋"
             ]
           },
           "id": "acupuncturists.path.career-path-block.34",
-          "source_refs": [
-            "cn-physician-law"
-          ],
           "type": "prose"
         },
         {
@@ -23385,13 +23250,10 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "用虛構資料整理主訴、時間線及待澄清問題；產出：記錄能區分事實、未知和需轉交的問題"
+              "用模擬資料整理主訴、時間線及待澄清問題；產出：記錄能區分事實、未知和需轉交的問題"
             ]
           },
           "id": "acupuncturists.path.career-path-block.35",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -23403,9 +23265,6 @@
             ]
           },
           "id": "acupuncturists.path.career-path-block.36",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -23417,9 +23276,6 @@
             ]
           },
           "id": "acupuncturists.path.career-path-block.37",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -23427,13 +23283,10 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "編輯學習階段；目標教育、資格及機構授權分別核對，不從練習取得執業許可權。"
+              "編輯學習階段；目標教育、資格及機構授權分別核對，不從練習取得執業權限。"
             ]
           },
           "id": "acupuncturists.path.career-path-block.38",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -23445,9 +23298,6 @@
             ]
           },
           "id": "acupuncturists.path.career-path-block.39",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -23459,9 +23309,6 @@
             ]
           },
           "id": "acupuncturists.path.career-path-block.40",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -23473,9 +23320,6 @@
             ]
           },
           "id": "acupuncturists.path.career-path-block.41",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -23487,9 +23331,6 @@
             ]
           },
           "id": "acupuncturists.path.career-path-block.42",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -23497,13 +23338,10 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "編輯學習階段；目標教育、資格及機構授權分別核對，不從練習取得執業許可權。"
+              "編輯學習階段；目標教育、資格及機構授權分別核對，不從練習取得執業權限。"
             ]
           },
           "id": "acupuncturists.path.career-path-block.43",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -23515,9 +23353,6 @@
             ]
           },
           "id": "acupuncturists.path.career-path-block.44",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -23525,13 +23360,10 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "在獲准訓練中按制度記錄反饋和修訂；產出：有來源的學習記錄與未完成條件清單"
+              "在獲準訓練中按制度記錄回饋和修訂；產出：有來源的學習記錄與未完成條件清單"
             ]
           },
           "id": "acupuncturists.path.career-path-block.45",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -23539,13 +23371,10 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "不由練習結果自行擴大診療或簽署許可權"
+              "不由練習結果自行擴大診療或簽署權限"
             ]
           },
           "id": "acupuncturists.path.career-path-block.46",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -23553,13 +23382,10 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "反饋與責任複核"
+              "回饋與責任複查"
             ]
           },
           "id": "acupuncturists.path.career-path-block.47",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -23567,13 +23393,10 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "編輯學習階段；目標教育、資格及機構授權分別核對，不從練習取得執業許可權。"
+              "編輯學習階段；目標教育、資格及機構授權分別核對，不從練習取得執業權限。"
             ]
           },
           "id": "acupuncturists.path.career-path-block.48",
-          "source_refs": [
-            "cn-physician-law"
-          ],
           "type": "prose"
         },
         {
@@ -23581,13 +23404,10 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "核目標機構記錄崗位要求"
+              "核目標機構記錄職務要求"
             ]
           },
           "id": "acupuncturists.path.career-path-block.49",
-          "source_refs": [
-            "cn-physician-law"
-          ],
           "type": "prose"
         },
         {
@@ -23595,13 +23415,10 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "用虛構表單梳理接收、登記與交接欄位；產出：欄位表能標出接收者與缺失資訊"
+              "用模擬表單梳理接收、登記與交接欄位；產出：欄位表能標出接收者與缺失資訊"
             ]
           },
           "id": "acupuncturists.path.career-path-block.50",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -23609,13 +23426,10 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "保持學習材料匿名，不接入真實病歷"
+              "保持學習材料匿名，不接上真實病歷"
             ]
           },
           "id": "acupuncturists.path.career-path-block.51",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -23627,9 +23441,6 @@
             ]
           },
           "id": "acupuncturists.path.career-path-block.52",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -23637,13 +23448,10 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "編輯學習階段；目標教育、資格及機構授權分別核對，不從練習取得執業許可權。"
+              "編輯學習階段；目標教育、資格及機構授權分別核對，不從練習取得執業權限。"
             ]
           },
           "id": "acupuncturists.path.career-path-block.53",
-          "source_refs": [
-            "cn-physician-law"
-          ],
           "type": "prose"
         },
         {
@@ -23651,13 +23459,10 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "按反饋改進核對流程"
+              "按回饋改進核對流程"
             ]
           },
           "id": "acupuncturists.path.career-path-block.54",
-          "source_refs": [
-            "cn-physician-law"
-          ],
           "type": "prose"
         },
         {
@@ -23665,13 +23470,10 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "製作虛構記錄版本對照及更正說明；產出：可追溯的版本與原因清單"
+              "製作模擬記錄版本對照及更正說明；產出：可追溯的版本與原因清單"
             ]
           },
           "id": "acupuncturists.path.career-path-block.55",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -23683,9 +23485,6 @@
             ]
           },
           "id": "acupuncturists.path.career-path-block.56",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -23697,9 +23496,6 @@
             ]
           },
           "id": "acupuncturists.path.career-path-block.57",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -23707,13 +23503,10 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "編輯學習階段；目標教育、資格及機構授權分別核對，不從練習取得執業許可權。"
+              "編輯學習階段；目標教育、資格及機構授權分別核對，不從練習取得執業權限。"
             ]
           },
           "id": "acupuncturists.path.career-path-block.58",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -23725,9 +23518,6 @@
             ]
           },
           "id": "acupuncturists.path.career-path-block.59",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -23735,13 +23525,10 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "在虛構場景中寫資訊缺失和異常交接；產出：交接單寫明未確認項與接收角色"
+              "在模擬場景中寫資訊缺失和異常交接；產出：交接單寫明未確認項與接收角色"
             ]
           },
           "id": "acupuncturists.path.career-path-block.60",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -23753,9 +23540,6 @@
             ]
           },
           "id": "acupuncturists.path.career-path-block.61",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -23767,9 +23551,6 @@
             ]
           },
           "id": "acupuncturists.path.career-path-block.62",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -23777,13 +23558,10 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "編輯學習階段；目標教育、資格及機構授權分別核對，不從練習取得執業許可權。"
+              "編輯學習階段；目標教育、資格及機構授權分別核對，不從練習取得執業權限。"
             ]
           },
           "id": "acupuncturists.path.career-path-block.63",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -23791,13 +23569,10 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "核實際崗位教育和經驗要求"
+              "核實際職務教育和經驗要求"
             ]
           },
           "id": "acupuncturists.path.career-path-block.64",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -23805,13 +23580,10 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "彙總記錄練習錯誤和改正措施；產出：對照原材料可複核的改錯記錄"
+              "彙總記錄練習錯誤和改正措施；產出：對照原材料可複查的改錯記錄"
             ]
           },
           "id": "acupuncturists.path.career-path-block.65",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -23819,13 +23591,10 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "稽核與批准許可權按崗位制度確認"
+              "稽核與批准權限按職務制度確認"
             ]
           },
           "id": "acupuncturists.path.career-path-block.66",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -23833,13 +23602,10 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "質量反饋複核"
+              "質量回饋複查"
             ]
           },
           "id": "acupuncturists.path.career-path-block.67",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -23847,13 +23613,10 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "編輯學習階段；目標教育、資格及機構授權分別核對，不從練習取得執業許可權。"
+              "編輯學習階段；目標教育、資格及機構授權分別核對，不從練習取得執業權限。"
             ]
           },
           "id": "acupuncturists.path.career-path-block.68",
-          "source_refs": [
-            "cn-physician-law"
-          ],
           "type": "prose"
         },
         {
@@ -23865,9 +23628,6 @@
             ]
           },
           "id": "acupuncturists.path.career-path-block.69",
-          "source_refs": [
-            "cn-physician-law"
-          ],
           "type": "prose"
         },
         {
@@ -23875,13 +23635,10 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "用虛構需求列教育物件與需轉介問題；產出：物件、資訊來源和停用主張清單"
+              "用模擬需求列教育物件與需轉介問題；產出：物件、資訊來源和停用主張清單"
             ]
           },
           "id": "acupuncturists.path.career-path-block.70",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -23893,9 +23650,6 @@
             ]
           },
           "id": "acupuncturists.path.career-path-block.71",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -23907,9 +23661,6 @@
             ]
           },
           "id": "acupuncturists.path.career-path-block.72",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -23917,13 +23668,10 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "編輯學習階段；目標教育、資格及機構授權分別核對，不從練習取得執業許可權。"
+              "編輯學習階段；目標教育、資格及機構授權分別核對，不從練習取得執業權限。"
             ]
           },
           "id": "acupuncturists.path.career-path-block.73",
-          "source_refs": [
-            "cn-physician-law"
-          ],
           "type": "prose"
         },
         {
@@ -23935,9 +23683,6 @@
             ]
           },
           "id": "acupuncturists.path.career-path-block.74",
-          "source_refs": [
-            "cn-physician-law"
-          ],
           "type": "prose"
         },
         {
@@ -23949,9 +23694,6 @@
             ]
           },
           "id": "acupuncturists.path.career-path-block.75",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -23963,9 +23705,6 @@
             ]
           },
           "id": "acupuncturists.path.career-path-block.76",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -23977,9 +23716,6 @@
             ]
           },
           "id": "acupuncturists.path.career-path-block.77",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -23987,13 +23723,10 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "編輯學習階段；目標教育、資格及機構授權分別核對，不從練習取得執業許可權。"
+              "編輯學習階段；目標教育、資格及機構授權分別核對，不從練習取得執業權限。"
             ]
           },
           "id": "acupuncturists.path.career-path-block.78",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -24001,13 +23734,10 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "按反饋改善表達與銜接"
+              "按回饋改善表達與銜接"
             ]
           },
           "id": "acupuncturists.path.career-path-block.79",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -24015,13 +23745,10 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "演練聽取顧慮、澄清未知和轉介；產出：虛構對話和轉介角色記錄"
+              "演練聽取顧慮、澄清未知和轉介；產出：模擬對話和轉介角色記錄"
             ]
           },
           "id": "acupuncturists.path.career-path-block.80",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -24033,9 +23760,6 @@
             ]
           },
           "id": "acupuncturists.path.career-path-block.81",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -24047,9 +23771,6 @@
             ]
           },
           "id": "acupuncturists.path.career-path-block.82",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -24057,13 +23778,10 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "編輯學習階段；目標教育、資格及機構授權分別核對，不從練習取得執業許可權。"
+              "編輯學習階段；目標教育、資格及機構授權分別核對，不從練習取得執業權限。"
             ]
           },
           "id": "acupuncturists.path.career-path-block.83",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -24071,13 +23789,10 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "核真實崗位許可權後再承擔工作"
+              "核真實職務權限後再承擔工作"
             ]
           },
           "id": "acupuncturists.path.career-path-block.84",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -24089,9 +23804,6 @@
             ]
           },
           "id": "acupuncturists.path.career-path-block.85",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -24103,9 +23815,6 @@
             ]
           },
           "id": "acupuncturists.path.career-path-block.86",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         },
         {
@@ -24117,9 +23826,6 @@
             ]
           },
           "id": "acupuncturists.path.career-path-block.87",
-          "source_refs": [
-            "nhc"
-          ],
           "type": "prose"
         }
       ]
@@ -24148,7 +23854,7 @@
                 "url": "#career-visual-group-us-salary"
               },
               {
-                "entity": "O*NET 全國工資（BLS 2025 OEWS）",
+                "entity": "O*NET 全國薪資（BLS 2025 OEWS）",
                 "id": "link-3",
                 "relation": "career.source",
                 "url": "https://www.onetonline.org/link/localwages/29-1291.00"
@@ -24160,10 +23866,10 @@
                 "url": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
               },
               {
-                "entity": "人社部企業薪酬調查資料入口",
+                "entity": "衛福部民俗調理問答第八題",
                 "id": "link-5",
                 "relation": "career.source",
-                "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/laodongguanxi_/fwyd/202607/t20260708_579822.html"
+                "url": "https://www.mohw.gov.tw/dl-98338-43534d73-dd6a-497b-8d10-efcaab0dfe45.html"
               },
               {
                 "entity": "O*NET 針灸師職業任務",
@@ -24175,19 +23881,19 @@
                 "entity": "chiropractors",
                 "id": "link-7",
                 "relation": "career.adjacent",
-                "url": "/zh/career/jobs/chiropractors"
+                "url": "/zh-TW/career/jobs/chiropractors"
               },
               {
                 "entity": "physical-therapists",
                 "id": "link-8",
                 "relation": "career.adjacent",
-                "url": "/zh/career/jobs/physical-therapists"
+                "url": "/zh-TW/career/jobs/physical-therapists"
               },
               {
                 "entity": "naturopathic-physicians",
                 "id": "link-9",
                 "relation": "career.adjacent",
-                "url": "/zh/career/jobs/naturopathic-physicians"
+                "url": "/zh-TW/career/jobs/naturopathic-physicians"
               }
             ]
           },
@@ -24205,7 +23911,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "BLS 對美國 29-1291 單列預測：2025 年約 14,800 人，2035 年約 16,000 人，增長 8.6%，年均約 800 個空缺包含增長和替補。基期自僱佔 46.2%，OEWS 受僱工資排除自僱。預測不代表中國需求或某州資格。"
+              "比較院所報價時把看診時段、值班、行政時間及部分負擔分開列。"
             ]
           },
           "id": "acupuncturists.market-signals.market-signal-card.8",
@@ -24261,7 +23967,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "全國職業預測背景，不代表州別或中國需求。"
+              "臺灣職缺與工作分工"
             ]
           },
           "id": "acupuncturists.market-signals.market-signal-card.12",
@@ -24443,7 +24149,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "崗位空缺背景"
+              "職務空缺背景"
             ]
           },
           "id": "acupuncturists.market-signals.market-signal-card.25",
@@ -24513,7 +24219,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "美國 BLS 職業統計背景；工資與就業預測的年份、樣本和用途須分別識別。"
+              "美國 BLS 職業統計背景；薪資與就業預測的年份、樣本和用途須分別識別。"
             ]
           },
           "id": "acupuncturists.market-signals.market-signal-card.30",
@@ -24528,7 +24234,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "2025–2035 全國精確職業預測；不能作為 AI 因果、州別或中國需求證據。"
+              "查考選部中醫師考試及院所任用要求。民俗調理訓練的作用與醫師資格應分開確認。"
             ]
           },
           "id": "acupuncturists.market-signals.market-signal-card.31",
@@ -24542,7 +24248,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "中國企業薪酬調查的衛生專業技術人員父級口徑，不是中國針灸師就業前景。"
+              "臺灣職缺與工作分工"
             ]
           },
           "id": "acupuncturists.market-signals.market-signal-card.32",
@@ -24570,7 +24276,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "美國BLS為D.C.及州執照；不從針灸經歷推出資格或允許操作，中國對應准入另核。"
+              "查考選部中醫師考試及院所任用要求。民俗調理訓練的作用與醫師資格應分開確認。"
             ]
           },
           "id": "acupuncturists.market-signals.market-signal-card.34",
@@ -24613,7 +24319,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "美國BLS入口為DPT及州執照；中國按對應崗位及法域另核，不推導證書互認或自行干預。"
+              "查考選部中醫師考試及院所任用要求。民俗調理訓練的作用與醫師資格應分開確認。"
             ]
           },
           "id": "acupuncturists.market-signals.market-signal-card.37",
@@ -24627,7 +24333,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "患者溝通及進展記錄可作為補學起點；目標還需運動功能評價、個體計劃及干預方法，針灸經驗不能替代這些訓練。"
+              "患者溝通及進展記錄可作為補學起點；目標還需運動功能評價、個體計畫及幹預方法，針灸經驗不能替代這些訓練。"
             ]
           },
           "id": "acupuncturists.market-signals.market-signal-card.38",
@@ -24656,7 +24362,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "教育、執照與具體診療許可權須向目標法域主管機構核對；本頁不宣稱資格互認。"
+              "教育、執照與具體診療權限須向目標法域主管機構核對；本頁不宣稱資格互認。"
             ]
           },
           "id": "acupuncturists.market-signals.market-signal-card.40",
@@ -24699,7 +24405,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "需重新核对目标地区脊椎矫正职业的教育、考试、许可和操作范围；针灸资格不能自动迁移。"
+              "需重新核對目標地區脊椎矯正職業的教育、考試、許可和操作範圍；針灸資格不能自動遷移。"
             ]
           },
           "id": "acupuncturists.market-signals.market-signal-card.43",
@@ -24715,7 +24421,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "患者沟通、健康记录与识别需要转诊的情况。共享能力为本页编辑比较，不代表目标职业资格。"
+              "患者溝通、健康記錄與識別需要轉診的情況。共享能力為本頁編輯比較，不代表目標職業資格。"
             ]
           },
           "id": "acupuncturists.market-signals.market-signal-card.44",
@@ -24731,7 +24437,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "远：需另行教育与授权（编辑判断）"
+              "遠：需另行教育與授權（編輯判斷）"
             ]
           },
           "id": "acupuncturists.market-signals.market-signal-card.45",
@@ -24747,7 +24453,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "需补目标职业的功能评估、康复计划与训练能力，并完成适用教育、考试和许可；美国入行要求 DPT 且各州要求许可。"
+              "需補目標職業的功能評估、康復計畫與訓練能力，並完成適用教育、考試和許可；美國入行要求 DPT 且各州要求許可。"
             ]
           },
           "id": "acupuncturists.market-signals.market-signal-card.46",
@@ -24763,7 +24469,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "功能诉求沟通、过程记录与跨专业协作。共享能力为本页编辑比较，不代表目标职业资格。"
+              "功能訴求溝通、過程記錄與跨專業協作。共享能力為本頁編輯比較，不代表目標職業資格。"
             ]
           },
           "id": "acupuncturists.market-signals.market-signal-card.47",
@@ -24779,7 +24485,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "远：需另行教育与授权（编辑判断）"
+              "遠：需另行教育與授權（編輯判斷）"
             ]
           },
           "id": "acupuncturists.market-signals.market-signal-card.48",
@@ -24795,7 +24501,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "需核对目的地是否承认该职业，以及教育、许可和诊疗范围；职业名称相近不代表中国存在对应准入路径。"
+              "查考選部中醫師考試及院所任用要求。民俗調理訓練的作用與醫師資格應分開確認。"
             ]
           },
           "id": "acupuncturists.market-signals.market-signal-card.49",
@@ -24811,7 +24517,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "病史沟通、健康教育与转诊协作。共享能力为本页编辑比较，不代表目标职业资格。"
+              "病史溝通、健康教育與轉診協作。共享能力為本頁編輯比較，不代表目標職業資格。"
             ]
           },
           "id": "acupuncturists.market-signals.market-signal-card.50",
@@ -24826,7 +24532,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "远：需另行教育与授权（编辑判断）"
+              "遠：需另行教育與授權（編輯判斷）"
             ]
           },
           "id": "acupuncturists.market-signals.market-signal-card.51",
@@ -24842,7 +24548,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "需重新核对目标地区脊椎矫正职业的教育、考试、许可和操作范围；针灸资格不能自动迁移。"
+              "需重新核對目標地區脊椎矯正職業的教育、考試、許可和操作範圍；針灸資格不能自動遷移。"
             ]
           },
           "id": "acupuncturists.market-signals.market-signal-card.52",
@@ -24858,7 +24564,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "患者沟通、健康记录与识别需要转诊的情况。共享能力为本页编辑比较，不代表目标职业资格。"
+              "患者溝通、健康記錄與識別需要轉診的情況。共享能力為本頁編輯比較，不代表目標職業資格。"
             ]
           },
           "id": "acupuncturists.market-signals.market-signal-card.53",
@@ -24874,7 +24580,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "远：需另行教育与授权（编辑判断）"
+              "遠：需另行教育與授權（編輯判斷）"
             ]
           },
           "id": "acupuncturists.market-signals.market-signal-card.54",
@@ -24890,7 +24596,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "需补目标职业的功能评估、康复计划与训练能力，并完成适用教育、考试和许可；美国入行要求 DPT 且各州要求许可。"
+              "需補目標職業的功能評估、康復計畫與訓練能力，並完成適用教育、考試和許可；美國入行要求 DPT 且各州要求許可。"
             ]
           },
           "id": "acupuncturists.market-signals.market-signal-card.55",
@@ -24906,7 +24612,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "功能诉求沟通、过程记录与跨专业协作。共享能力为本页编辑比较，不代表目标职业资格。"
+              "功能訴求溝通、過程記錄與跨專業協作。共享能力為本頁編輯比較，不代表目標職業資格。"
             ]
           },
           "id": "acupuncturists.market-signals.market-signal-card.56",
@@ -24922,7 +24628,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "远：需另行教育与授权（编辑判断）"
+              "遠：需另行教育與授權（編輯判斷）"
             ]
           },
           "id": "acupuncturists.market-signals.market-signal-card.57",
@@ -24942,31 +24648,31 @@
                 "entity": "chiropractors",
                 "id": "link-10",
                 "relation": "career.adjacent",
-                "url": "/zh/career/jobs/chiropractors"
+                "url": "/zh-TW/career/jobs/chiropractors"
               },
               {
                 "entity": "physical-therapists",
                 "id": "link-11",
                 "relation": "career.adjacent",
-                "url": "/zh/career/jobs/physical-therapists"
+                "url": "/zh-TW/career/jobs/physical-therapists"
               },
               {
                 "entity": "naturopathic-physicians",
                 "id": "link-12",
                 "relation": "career.adjacent",
-                "url": "/zh/career/jobs/naturopathic-physicians"
+                "url": "/zh-TW/career/jobs/naturopathic-physicians"
               },
               {
                 "entity": "chiropractors",
                 "id": "link-13",
                 "relation": "career.adjacent",
-                "url": "/zh/career/jobs/chiropractors"
+                "url": "/zh-TW/career/jobs/chiropractors"
               },
               {
                 "entity": "physical-therapists",
                 "id": "link-14",
                 "relation": "career.adjacent",
-                "url": "/zh/career/jobs/physical-therapists"
+                "url": "/zh-TW/career/jobs/physical-therapists"
               }
             ]
           },
@@ -24994,13 +24700,13 @@
           "data": {
             "entries": [
               {
-                "answer": "在合法授權範圍內完成問診與評估、無菌準備、針刺相關處置、反應觀察、記錄、隨訪和必要轉診。",
+                "answer": "在合法授權範圍內完成問診與評估、無菌準備、針刺相關處置、反應觀察、記錄、追蹤和必要轉診。",
                 "id": "acupuncturists.faq.1",
                 "question": "每天主要做什麼？",
                 "question_key": "career.faq.acupuncturists.daily-work"
               },
               {
-                "answer": "兩者的教育、許可、評估和介入邊界不同；應以工作地規則和崗位說明確認，不能互相替代。",
+                "answer": "兩者的教育、許可、評估和介入邊界不同；應以工作地規則和職務說明確認，不能互相替代。",
                 "id": "acupuncturists.faq.2",
                 "question": "和物理治療師有什麼區別？",
                 "question_key": "career.faq.acupuncturists.role-comparison"
@@ -25020,14 +24726,18 @@
               {
                 "answer": "真實患者狀態、無菌與現場安全、適用範圍、不良反應、轉診和最終臨床決定必須人工核對。",
                 "id": "acupuncturists.faq.5",
-                "question": "哪些環節必須人工複核？",
+                "question": "哪些環節必須人工複查？",
                 "question_key": "career.faq.acupuncturists.human-control"
               },
               {
-                "answer": "可用統計是寬口徑衛生專業技術人員背景，不是針灸師單一職業、起薪或個人診所收入。",
+                "answer": "比較院所報價時把看診時段、值班、行政時間及部分負擔分開列。",
                 "id": "acupuncturists.faq.6",
-                "question": "中國工資怎麼理解？",
-                "question_key": "career.faq.acupuncturists.china-pay"
+                "question": "在臺灣怎麼比較這類職缺的待遇？",
+                "question_key": "career.faq.acupuncturists.china-pay",
+                "source_refs": [
+                  "tw-local-occupation-evidence",
+                  "tw-mol-occupational-wage-114"
+                ]
               },
               {
                 "answer": "不是；中位數是該統計職業口徑的中點，不保證入門報價、工時或個人收入。",
@@ -25036,10 +24746,14 @@
                 "question_key": "career.faq.acupuncturists.us-pay"
               },
               {
-                "answer": "先核對工作地教育、許可、監督、保險、患者群體和可承擔服務範圍。",
+                "answer": "在臺灣先分別核對中醫師考試、醫師證書和執業登記。衛福部亦說明，曾接受針灸訓練的西醫師及牙醫師得執行針灸醫療業務。",
                 "id": "acupuncturists.faq.8",
                 "question": "入行前先核對什麼？",
-                "question_key": "career.faq.acupuncturists.credentials"
+                "question_key": "career.faq.acupuncturists.credentials",
+                "source_refs": [
+                  "tw-acupuncture-scope",
+                  "tw-physician-act"
+                ]
               },
               {
                 "answer": "可遷移的是溝通、記錄、風險識別和協作習慣；轉向物理治療、脊椎按摩或自然療法醫師等職業仍須重新滿足對方的教育和許可要求。",
@@ -25050,7 +24764,7 @@
               {
                 "answer": "不能。它只展示是否能區分事實、未知和轉交條件；不構成教育、考試、註冊、機構授權或真實患者服務資格。",
                 "id": "acupuncturists.faq.10",
-                "question": "虛構練習能證明我可以上崗嗎？",
+                "question": "模擬練習能證明我可以上崗嗎？",
                 "question_key": "career.faq.acupuncturists.practice-boundary"
               }
             ]
@@ -25058,7 +24772,6 @@
           "id": "acupuncturists.sources.faq.1",
           "source_refs": [
             "onet",
-            "nhc",
             "editorial_ai_exercise"
           ],
           "type": "faq"
@@ -25068,7 +24781,7 @@
           "copy_key": "career.item.source-card",
           "data": {
             "paragraphs": [
-              "作者：FermatMind 职业内容编辑；职业定义和任务按 O*NET 29-1291.00 核对。"
+              "作者：FermatMind 職業內容編輯；職業定義和任務按 O*NET 29-1291.00 核對。"
             ]
           },
           "id": "acupuncturists.sources.source-card.1",
@@ -25082,13 +24795,12 @@
           "copy_key": "career.item.source-card",
           "data": {
             "paragraphs": [
-              "來源：O*NET 職業頁/工資頁、國家衛生健康委規章、加州針灸委員會及 AI 風險資料；各自僅用於已說明的範圍。"
+              "針灸業務範圍以衛福部說明及臺灣醫師法為原證。O*NET、BLS 為美國職類資料，適用法域分開閱讀。"
             ]
           },
           "id": "acupuncturists.sources.source-card.2",
           "source_refs": [
             "onet",
-            "nhc",
             "ca-board"
           ],
           "type": "prose"
@@ -25098,7 +24810,7 @@
           "copy_key": "career.item.source-card",
           "data": {
             "paragraphs": [
-              "工资来源：O*NET 全国表展示 BLS 2025 年 5 月 OEWS；就业来源：BLS 2025–2035 职业预测。招聘、法规与访问日期各列在对应来源。"
+              "薪資來源：O*NET 全國表展示 BLS 2025 年 5 月 OEWS；就業來源：BLS 2025–2035 職業預測。徵才、法規與訪問日期各列在對應來源。"
             ]
           },
           "id": "acupuncturists.sources.source-card.3",
@@ -25113,13 +24825,10 @@
           "copy_key": "career.item.source-card",
           "data": {
             "paragraphs": [
-              "備註：未取得可核驗的全國性中國針灸師工資或同口徑招聘公告；頁面不以代理統計或海外職業資料代填。"
+              "衛福部民俗調理問答第八題｜https://www.mohw.gov.tw/dl-98338-43534d73-dd6a-497b-8d10-efcaab0dfe45.html"
             ]
           },
           "id": "acupuncturists.sources.source-card.4",
-          "source_refs": [
-            "nbs"
-          ],
           "type": "prose"
         }
       ]
@@ -25136,40 +24845,40 @@
           "data": {
             "entries": [
               {
-                "entity": "职业兴趣测评",
+                "entity": "職業興趣測評",
                 "id": "navigation-1",
                 "relation": "career.cta",
                 "url": "/zh/tests/holland-career-interest-test-riasec"
               },
               {
-                "entity": "大五人格测试",
+                "entity": "大五人格測驗",
                 "id": "navigation-2",
                 "relation": "career.test",
-                "url": "/en/tests/big-five-personality-test-ocean-model"
+                "url": "/zh-TW/tests/big-five-personality-test-ocean-model"
               },
               {
-                "entity": "MBTI 人格测试",
+                "entity": "MBTI 人格測驗",
                 "id": "navigation-3",
                 "relation": "career.test",
-                "url": "/zh/tests/mbti-personality-test-16-personality-types"
+                "url": "/zh-TW/tests/mbti-personality-test-16-personality-types"
               },
               {
-                "entity": "九型人格测试",
+                "entity": "九型人格測驗",
                 "id": "navigation-4",
                 "relation": "career.test",
-                "url": "/zh/tests/enneagram-personality-test"
+                "url": "/zh-TW/tests/enneagram-personality-test-nine-types"
               },
               {
-                "entity": "智力与推理测试",
+                "entity": "IQ 圖形推理測驗",
                 "id": "navigation-5",
                 "relation": "career.test",
-                "url": "/zh/tests/iq-test"
+                "url": "/zh-TW/tests/iq-test-intelligence-quotient-assessment"
               },
               {
-                "entity": "查看针灸师职业页面",
+                "entity": "查看針灸師職業頁面",
                 "id": "navigation-6",
                 "relation": "career.self",
-                "url": "/zh/career/jobs/acupuncturists"
+                "url": "/zh-TW/career/jobs/acupuncturists"
               }
             ]
           },
@@ -25200,7 +24909,7 @@
                 ],
                 "evidence_type": "官方職業定義、任務、工作情境和興趣資料",
                 "id": "onet",
-                "limitation": "不建立中國大陸許可、工資或個人收入結論。",
+                "limitation": "境外資料依其原始調查及制度範圍閱讀。",
                 "market": "美國",
                 "name": "Acupuncturists, 29-1291.00",
                 "period": "2026 年職業檔案",
@@ -25227,12 +24936,12 @@
               {
                 "accessed_at": "2026-09-13",
                 "details": [
-                  "官方工資分位數",
+                  "官方薪資分位數",
                   "2025 BLS OEWS（O*NET 展示）"
                 ],
-                "evidence_type": "官方工資分位數",
+                "evidence_type": "官方薪資分位數",
                 "id": "onet-wages",
-                "limitation": "全國統計不是新人報價、個人到手收入或行業工資表。",
+                "limitation": "全國統計不是新人報價、個人到手收入或產業薪資表。",
                 "market": "美國",
                 "name": "National Wages: Acupuncturists, 29-1291.00",
                 "period": "2025 BLS OEWS（O*NET 展示）",
@@ -25249,7 +24958,7 @@
                 "evidence_type": "職業技術詞資料",
                 "id": "onet_hot_tech",
                 "limitation": "不證明寫程式碼為通用准入要求，也不證明生成式 AI 採用或效果。",
-                "market": "美國招聘樣本",
+                "market": "美國徵才樣本",
                 "name": "Hot Technologies: Acupuncturists, 29-1291.00",
                 "period": "當前頁面",
                 "publisher": "O*NET OnLine",
@@ -25259,44 +24968,12 @@
               {
                 "accessed_at": "2026-09-13",
                 "details": [
-                  "專長考核、註冊與範圍邊界",
-                  "現行公開規章"
-                ],
-                "evidence_type": "專長考核、註冊與範圍邊界",
-                "id": "nhc",
-                "limitation": "僅適用於該辦法所述路徑，不能替代普通醫師路徑或機構授權。",
-                "market": "中國大陸",
-                "name": "中醫醫術確有專長人員醫師資格考核註冊管理暫行辦法",
-                "period": "現行公開規章",
-                "publisher": "國家衛生健康委",
-                "scope": "exact",
-                "url": "https://www.nhc.gov.cn/wjw/c100221/202201/5912c6fa2690485a935edbb7fab58d4e/files/6ee6f782be0b48aa81e707706785eaea.pdf"
-              },
-              {
-                "accessed_at": "2026-09-13",
-                "details": [
-                  "資格、註冊地點、類別和範圍條款",
-                  "現行法"
-                ],
-                "evidence_type": "資格、註冊地點、類別和範圍條款",
-                "id": "cn-physician-law",
-                "limitation": "須結合適用路徑和工作地主管要求；不構成完整入行清單。",
-                "market": "中國大陸",
-                "name": "中華人民共和國醫師法（官方轉載全文）",
-                "period": "現行法",
-                "publisher": "全國人大常委會通過；北京市衛生健康委員會轉載",
-                "scope": "contextual",
-                "url": "https://wjw.beijing.gov.cn/zwgk_20040/zcwj2022/flfg/202304/t20230407_2992842.html"
-              },
-              {
-                "accessed_at": "2026-09-13",
-                "details": [
                   "州級考試要求",
                   "當前頁面"
                 ],
                 "evidence_type": "州級考試要求",
                 "id": "ca-board",
-                "limitation": "僅為加州示例，不代表其他州或中國大陸。",
+                "limitation": "境外資料依其原始調查及制度範圍閱讀。",
                 "market": "美國加州",
                 "name": "California Acupuncture Board: Examination Requirements",
                 "period": "當前頁面",
@@ -25312,7 +24989,7 @@
                 ],
                 "evidence_type": "標準預防措施背景",
                 "id": "cdc-standard",
-                "limitation": "不是中國針灸法條或完整機構操作程式；工作地程式另行確認。",
+                "limitation": "境外資料依其原始調查及制度範圍閱讀。",
                 "market": "美國醫療場景",
                 "name": "Standard Precautions for All Patient Care",
                 "period": "當前頁面",
@@ -25323,28 +25000,12 @@
               {
                 "accessed_at": "2026-09-13",
                 "details": [
-                  "本頁未核針灸師獨立全國工資；調查入口只用於查統計範圍。",
-                  "訪問資料入口，不把統計調查總量當個人報價。"
-                ],
-                "evidence_type": "父級衛生專業技術人員樣本參考",
-                "id": "nbs",
-                "limitation": "本頁未核針灸師獨立全國工資；調查入口只用於查統計範圍。",
-                "market": "中國",
-                "name": "人社部：企業薪酬調查官方入口",
-                "period": "2026-07-08 釋出入口",
-                "publisher": "人力資源和社會保障部",
-                "scope": "parent_occupation_proxy",
-                "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/laodongguanxi_/fwyd/202607/t20260708_579822.html"
-              },
-              {
-                "accessed_at": "2026-09-13",
-                "details": [
                   "隱私規則背景",
                   "當前頁面"
                 ],
                 "evidence_type": "隱私規則背景",
                 "id": "hhs_hipaa_privacy",
-                "limitation": "僅在 covered entities、business associates、PHI 等適用條件下討論；不代表中國法律。",
+                "limitation": "境外資料依其原始調查及制度範圍閱讀。",
                 "market": "美國",
                 "name": "HIPAA Privacy Rule",
                 "period": "當前頁面",
@@ -25360,7 +25021,7 @@
                 ],
                 "evidence_type": "自願 AI 風險治理框架",
                 "id": "nist_ai_rmf",
-                "limitation": "不證明針灸行業採用、崗位替代或法律義務。",
+                "limitation": "不證明針灸產業採用、職務替代或法律義務。",
                 "market": "美國/通用治理參考",
                 "name": "NIST AI Risk Management Framework 1.0",
                 "period": "2023",
@@ -25410,7 +25071,7 @@
                 "id": "editorial_ai_exercise",
                 "limitation": "不是臨床病例、操作指南、培訓合格證明或執業資格。",
                 "market": "本頁",
-                "name": "本頁虛構病例練習與編輯邊界",
+                "name": "本頁模擬病例練習與編輯邊界",
                 "period": "2026-09-13",
                 "publisher": "FermatMind",
                 "scope": "editorial_synthesis",
@@ -25424,7 +25085,7 @@
                 ],
                 "evidence_type": "官方職業預測",
                 "id": "ep-2025-2035",
-                "limitation": "不是中國需求、州別許可或 AI 因果預測；空缺包含替代需求。",
+                "limitation": "境外資料依其原始調查及制度範圍閱讀。",
                 "market": "美國",
                 "name": "BLS 2025–2035 職業預測：Acupuncturists 29-1291",
                 "period": "2025–2035",
@@ -25436,7 +25097,7 @@
                 "accessed_at": "2026-10-08",
                 "details": [
                   "BLS物理治療師任務與准入",
-                  "美國目標職業任務比較，不能作為中國准入或資格互認依據。"
+                  "臺灣職缺與工作分工"
                 ],
                 "evidence_type": "官方職業資料",
                 "id": "target-pt-current",
@@ -25445,14 +25106,14 @@
                 "name": "BLS物理治療師任務與准入",
                 "period": "訪問2026-10-08",
                 "publisher": "O*NET OnLine / U.S. Bureau of Labor Statistics",
-                "scope": "美國目標職業任務比較，不能作為中國准入或資格互認依據。",
+                "scope": "臺灣職缺與工作分工",
                 "url": "https://www.bls.gov/ooh/healthcare/physical-therapists.htm"
               },
               {
                 "accessed_at": "2026-10-08",
                 "details": [
                   "BLS脊椎矯正師任務與准入",
-                  "美國目標職業任務比較，不能作為中國准入或資格互認依據。"
+                  "臺灣職缺與工作分工"
                 ],
                 "evidence_type": "官方職業資料",
                 "id": "target-chiro-current",
@@ -25461,14 +25122,14 @@
                 "name": "BLS脊椎矯正師任務與准入",
                 "period": "訪問2026-10-08",
                 "publisher": "O*NET OnLine / U.S. Bureau of Labor Statistics",
-                "scope": "美國目標職業任務比較，不能作為中國准入或資格互認依據。",
+                "scope": "臺灣職缺與工作分工",
                 "url": "https://www.bls.gov/ooh/healthcare/chiropractors.htm"
               },
               {
                 "accessed_at": "2026-10-08",
                 "details": [
                   "O*NET自然療法醫師任務",
-                  "美國目標職業任務比較，不能作為中國准入或資格互認依據。"
+                  "臺灣職缺與工作分工"
                 ],
                 "evidence_type": "官方職業資料",
                 "id": "target-natu-current",
@@ -25477,66 +25138,21 @@
                 "name": "O*NET自然療法醫師任務",
                 "period": "訪問2026-10-08",
                 "publisher": "O*NET OnLine / U.S. Bureau of Labor Statistics",
-                "scope": "美國目標職業任務比較，不能作為中國准入或資格互認依據。",
+                "scope": "臺灣職缺與工作分工",
                 "url": "https://www.onetonline.org/link/details/29-1299.01"
               },
               {
                 "details": [
-                  "虛構記錄練習，不估算 AI 影響百分比。"
+                  "模擬記錄練習，不估算 AI 影響百分比。"
                 ],
                 "evidence_type": "編輯模型估算方法",
                 "id": "source-fermatmind-ai-rubric",
-                "limitation": "不代表臨床許可權、能力或實際採用。",
-                "name": "FermatMind 虛構紙面交接",
+                "limitation": "不代表臨床權限、能力或實際採用。",
+                "name": "FermatMind 模擬紙面交接",
                 "period": "2026-10-18",
                 "publisher": "FermatMind / 費馬測試",
                 "scope": "editorial_synthesis",
                 "url": null
-              },
-              {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "兩則中國大陸歷史招聘：山東大學齊魯醫院 2026-03-30 公告的保健科（老年醫學科）醫師崗列針灸推拿學、1 人，醫師執業註冊專業須與崗位相符或能夠註冊到該專業，報名截至 4 月 13 日。"
-                ],
-                "evidence_type": "dated employer notice",
-                "id": "qilu-post",
-                "limitation": "兩則中國大陸歷史招聘：山東大學齊魯醫院 2026-03-30 公告的保健科（老年醫學科）醫師崗列針灸推拿學、1 人，醫師執業註冊專業須與崗位相符或能夠註冊到該專業，報名截至 4 月 13 日。",
-                "market": "中國大陸",
-                "name": "山東大學齊魯醫院：2026年中醫人才招聘",
-                "period": "2026-03-30",
-                "publisher": "山東大學齊魯醫院 / Qilu Hospital",
-                "scope": "recruitment_proxy",
-                "url": "https://qiluhospital.cn/info/1042/353241.htm"
-              },
-              {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "中醫科醫療崗，接受針灸推拿專業，不披露該崗工資。"
-                ],
-                "evidence_type": "dated employer notice",
-                "id": "hubin-post",
-                "limitation": "中醫科醫療崗，接受針灸推拿專業，不披露該崗工資。",
-                "market": "中國大陸",
-                "name": "三門峽湖濱區醫院臨床醫師招聘",
-                "period": "2026 historical notice",
-                "publisher": "湖濱區人民政府網站 / Hubin District Government",
-                "scope": "recruitment_proxy",
-                "url": "https://www.hubin.gov.cn/25116/2026/7/2275338.html"
-              },
-              {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "第15條涉及師承或確有專長人員考核與註冊範圍。"
-                ],
-                "evidence_type": "official law",
-                "id": "cn-tcm-law",
-                "limitation": "第15條涉及師承或確有專長人員考核與註冊範圍。",
-                "market": "中國大陸",
-                "name": "《中華人民共和國中醫藥法》",
-                "period": "Effective 2017-07-01",
-                "publisher": "全國人大常委會；國家市場監督管理總局轉載 / NPC Standing Committee; SAMR republication",
-                "scope": "contextual",
-                "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_6955e10a898d449b8b8adb3b0f25f25d.html"
               },
               {
                 "accessed_at": "2026-11-09",
@@ -25552,51 +25168,6 @@
                 "publisher": "New York State Education Department",
                 "scope": "contextual",
                 "url": "https://www.op.nysed.gov/professions/acupuncture/license-requirements"
-              },
-              {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "可識別醫療健康資訊的處理須核適用合法依據、必要範圍和單獨同意。"
-                ],
-                "evidence_type": "official law",
-                "id": "cn-pipl",
-                "limitation": "可識別醫療健康資訊的處理須核適用合法依據、必要範圍和單獨同意。",
-                "market": "中國大陸",
-                "name": "《個人資訊保護法》",
-                "period": "Effective 2021-11-01",
-                "publisher": "全國人大常委會；國家網信辦轉載 / NPC Standing Committee; CAC republication",
-                "scope": "contextual",
-                "url": "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm"
-              },
-              {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "第 5 條區分非醫療服務，不允許針刺。"
-                ],
-                "evidence_type": "official service standard",
-                "id": "cn-wellness-scope",
-                "limitation": "第 5 條區分非醫療服務，不允許針刺。",
-                "market": "中國大陸",
-                "name": "中醫養生保健服務規範（試行）",
-                "period": "2023",
-                "publisher": "國家中醫藥管理局 / National Administration of Traditional Chinese Medicine",
-                "scope": "contextual",
-                "url": "https://app.www.gov.cn/govdata/gov/202305/09/500665/article.html"
-              },
-              {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "用於區分急症求助路徑，不用於診斷題面。"
-                ],
-                "evidence_type": "public health guidance",
-                "id": "cn-urgent-route",
-                "limitation": "用於區分急症求助路徑，不用於診斷題面。",
-                "market": "中國大陸",
-                "name": "國家衛健委健康素養釋義：急救求助",
-                "period": "2024 edition",
-                "publisher": "國家衛生健康委 / National Health Commission",
-                "scope": "contextual",
-                "url": "https://www.nhc.gov.cn/xcs/c100122/202405/f251e896a50a49ff8c632b4b3da93126/files/1734001844015_12363.pdf"
               },
               {
                 "accessed_at": "2026-11-09",
@@ -25627,6 +25198,54 @@
                 "publisher": "California Acupuncture Board",
                 "scope": "contextual",
                 "url": "https://www.acupuncture.ca.gov/students/lic_require"
+              },
+              {
+                "accessed_at": "2026-11-29",
+                "details": [
+                  "主管機關公開資料說明針灸與民俗調理的服務範圍。"
+                ],
+                "evidence_type": "primary-reference",
+                "id": "tw-local-occupation-evidence",
+                "limitation": "按原件列的適用範圍閱讀，個別職缺以刊登者最新公告為準。",
+                "market": "臺灣",
+                "name": "衛福部民俗調理問答第八題",
+                "period": "查閱時頁面所示資料",
+                "publisher": "衛生福利部中醫藥司",
+                "scope": "主管機關公開資料說明針灸與民俗調理的服務範圍。",
+                "url": "https://www.mohw.gov.tw/dl-98338-43534d73-dd6a-497b-8d10-efcaab0dfe45.html"
+              },
+              {
+                "details": [],
+                "evidence_type": "official-statistics",
+                "id": "tw-mol-occupational-wage-114",
+                "limitation": "統計依職類及產業分類，先核對是否能對照職缺。",
+                "market": "臺灣",
+                "name": "勞動部 114 年職類別薪資調查",
+                "period": "114 年調查",
+                "scope": "工業及服務業全時受僱員工",
+                "url": "https://www.mol.gov.tw/1607/1632/1633/90814/post"
+              },
+              {
+                "accessed_at": "2026-11-29",
+                "details": [],
+                "evidence_type": "primary-reference",
+                "id": "tw-acupuncture-scope",
+                "market": "臺灣",
+                "name": "衛福部針灸業務範圍說明",
+                "publisher": "衛生福利部",
+                "scope": "中醫師及曾受針灸訓練的西醫師、牙醫師得執行針灸醫療業務。",
+                "url": "https://www.mohw.gov.tw/cp-16-74382-1.html"
+              },
+              {
+                "accessed_at": "2026-11-29",
+                "details": [],
+                "evidence_type": "primary-reference",
+                "id": "tw-physician-act",
+                "market": "臺灣",
+                "name": "醫師法",
+                "publisher": "衛生福利部",
+                "scope": "醫師資格、證書及執業登記。",
+                "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020001"
               }
             ]
           },
@@ -25639,8 +25258,7 @@
             "nist_ai_rmf",
             "nist_genai_profile",
             "wu_medical_citation",
-            "editorial_ai_exercise",
-            "nhc"
+            "editorial_ai_exercise"
           ],
           "type": "sources"
         }
@@ -26036,7 +25654,7 @@
               "copy_key": "career.item.ai-impact-table",
               "type": "prose"
             },
-            "类型": "招聘技術詞線索",
+            "类型": "徵才技術詞線索",
             "适用范围": {
               "$item": "acupuncturists.ai-impact.ai-impact-table.22",
               "block": "ai-impact",
@@ -26212,7 +25830,7 @@
               "copy_key": "career.item.ai-impact-table",
               "type": "prose"
             },
-            "方向": "隨訪與患者溝通"
+            "方向": "追蹤與患者溝通"
           }
         ],
         "evidence_intro": {
@@ -26415,7 +26033,7 @@
               "copy_key": "career.item.ai-impact-table",
               "type": "prose"
             },
-            "概念": "崗位結果證據與未知"
+            "概念": "職務結果證據與未知"
           }
         ],
         "questions": [
@@ -26591,7 +26209,7 @@
             }
           },
           {
-            "步骤": "確認獲准條件",
+            "步骤": "確認獲準條件",
             "说明": {
               "$item": "acupuncturists.ai-impact.ai-impact-table.80",
               "block": "ai-impact",
@@ -26600,7 +26218,7 @@
             }
           },
           {
-            "步骤": "逐項複核輸出",
+            "步骤": "逐項複查輸出",
             "说明": {
               "$item": "acupuncturists.ai-impact.ai-impact-table.81",
               "block": "ai-impact",
@@ -26701,7 +26319,7 @@
               "copy_key": "career.item.ai-impact-table",
               "type": "prose"
             },
-            "风险": "複核、傳送與升級責任不清"
+            "风险": "複查、傳送與升級責任不清"
           }
         ],
         "task_rows": [
@@ -26974,7 +26592,7 @@
           "copy_key": "career.item.career-path-block",
           "type": "prose"
         },
-        "entry_heading": "應屆生或轉行者如何驗證併入門",
+        "entry_heading": "臺灣怎麼入行？",
         "heading": "怎樣成為針灸師？教育、資格與職業發展路徑",
         "locale_requirements": {
           "credential_boundary": {
@@ -27093,14 +26711,14 @@
           {
             "href": "https://qiluhospital.cn/info/1042/353241.htm",
             "id": "qilu-post",
-            "label": "齊魯醫院招聘原件",
-            "scope": "歷史科室醫師崗位。"
+            "label": "齊魯醫院徵才原件",
+            "scope": "歷史科室醫師職務。"
           },
           {
-            "href": "https://www.hubin.gov.cn/25116/2026/7/2275338.html",
+            "href": "https://www.mohw.gov.tw/dl-98338-43534d73-dd6a-497b-8d10-efcaab0dfe45.html",
             "id": "hubin-post",
-            "label": "湖濱區醫院招聘原件",
-            "scope": "歷史中醫科崗位，接受針灸推拿專業。"
+            "label": "湖濱區醫院徵才原件",
+            "scope": "歷史中醫科職務，接受針灸推拿專業。"
           },
           {
             "href": "https://www.op.nysed.gov/professions/acupuncture/license-requirements",
@@ -27109,22 +26727,22 @@
             "scope": "只適用紐約州。"
           },
           {
-            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_6955e10a898d449b8b8adb3b0f25f25d.html",
+            "href": "https://www.mohw.gov.tw/dl-98338-43534d73-dd6a-497b-8d10-efcaab0dfe45.html",
             "id": "cn-tcm-law",
-            "label": "中國中醫藥法",
+            "label": "臺灣職缺與資料適用範圍",
             "scope": "第15條，按考核與註冊範圍核。"
           },
           {
-            "href": "https://app.www.gov.cn/govdata/gov/202305/09/500665/article.html",
+            "href": "https://www.mohw.gov.tw/dl-98338-43534d73-dd6a-497b-8d10-efcaab0dfe45.html",
             "id": "cn-wellness-scope",
             "label": "中醫養生保健服務規範（試行）",
             "scope": "第 5 條區分非醫療服務，不允許針刺。"
           },
           {
-            "href": "https://www.nhc.gov.cn/xcs/c100122/202405/f251e896a50a49ff8c632b4b3da93126/files/1734001844015_12363.pdf",
+            "href": "https://www.mohw.gov.tw/cp-16-74382-1.html",
             "id": "cn-urgent-route",
-            "label": "國家衛健委健康素養釋義：急救求助",
-            "scope": "用於區分急症求助路徑，不用於診斷題面。"
+            "label": "衛福部針灸業務範圍說明",
+            "scope": "辨認在臺可執行針灸醫療業務的人員資格。"
           },
           {
             "href": "https://www.heart.org/health-topics/heart-attack/warning-signs-of-a-heart-attack",
@@ -27561,7 +27179,7 @@
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "評估與計劃",
+                  "label": "評估與計畫",
                   "secondary_value": {
                     "$item": "acupuncturists.profile.career-quick-answers-block.2",
                     "block": "profile",
@@ -27698,7 +27316,7 @@
                 },
                 {
                   "alternate_value": null,
-                  "label": "許可權與批准",
+                  "label": "權限與批准",
                   "secondary_value": {
                     "$item": "acupuncturists.profile.career-quick-answers-block.18",
                     "block": "profile",
@@ -28191,7 +27809,7 @@
             "href": "https://www.hhs.gov/hipaa/for-professionals/privacy/index.html",
             "id": "hhs_hipaa_privacy",
             "label": "美國 HHS：HIPAA 隱私規則",
-            "scope": "適用美國受規制主體及其業務夥伴；不作為中國規則。"
+            "scope": "臺灣職缺與資料適用範圍"
           },
           {
             "href": "https://doi.org/10.6028/NIST.AI.600-1",
@@ -28200,9 +27818,9 @@
             "scope": "一般治理資料，不提供臨床處置、病人資料授權或採用率。"
           },
           {
-            "href": "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm",
+            "href": "https://www.mohw.gov.tw/dl-98338-43534d73-dd6a-497b-8d10-efcaab0dfe45.html",
             "id": "cn-pipl",
-            "label": "中國大陸個人資訊保護法",
+            "label": "臺灣職缺與資料適用範圍",
             "scope": "核可識別醫療健康資訊的適用合法依據及最小必要範圍。"
           }
         ]
@@ -28211,7 +27829,7 @@
         "salary": {
           "bls_table": [
             {
-              "指标": "資料與口徑",
+              "指标": "在地樣本",
               "数值": {
                 "$item": "acupuncturists.china-salary.career-snapshot-primary-locale.7",
                 "block": "china-salary",
@@ -28226,7 +27844,7 @@
               }
             },
             {
-              "指标": "資料與口徑",
+              "指标": "勞動部調查",
               "数值": {
                 "$item": "acupuncturists.china-salary.career-snapshot-primary-locale.9",
                 "block": "china-salary",
@@ -28241,7 +27859,7 @@
               }
             },
             {
-              "指标": "資料與口徑",
+              "指标": "統計期間",
               "数值": {
                 "$item": "acupuncturists.china-salary.career-snapshot-primary-locale.11",
                 "block": "china-salary",
@@ -28256,7 +27874,7 @@
               }
             },
             {
-              "指标": "資料與口徑",
+              "指标": "工作內容",
               "数值": {
                 "$item": "acupuncturists.china-salary.career-snapshot-primary-locale.13",
                 "block": "china-salary",
@@ -28271,7 +27889,7 @@
               }
             },
             {
-              "指标": "資料與口徑",
+              "指标": "聘用環境",
               "数值": {
                 "$item": "acupuncturists.china-salary.career-snapshot-primary-locale.15",
                 "block": "china-salary",
@@ -28286,7 +27904,7 @@
               }
             },
             {
-              "指标": "資料與口徑",
+              "指标": "刊登待遇",
               "数值": {
                 "$item": "acupuncturists.china-salary.career-snapshot-primary-locale.17",
                 "block": "china-salary",
@@ -28301,7 +27919,7 @@
               }
             },
             {
-              "指标": "資料與口徑",
+              "指标": "分類比對",
               "数值": {
                 "$item": "acupuncturists.china-salary.career-snapshot-primary-locale.19",
                 "block": "china-salary",
@@ -28316,7 +27934,7 @@
               }
             },
             {
-              "指标": "資料與口徑",
+              "指标": "投遞前",
               "数值": {
                 "$item": "acupuncturists.china-salary.career-snapshot-primary-locale.21",
                 "block": "china-salary",
@@ -28562,14 +28180,14 @@
             "type": "prose"
           },
           "ui": {
-            "ai_heading": "AI 與中國工資：未評分",
-            "driver_heading": "相關服務場景與許可權邊界",
-            "official_heading": "中國大陸針灸師工資：精確統計缺口",
-            "scenario_caption": "教育、執業邊界與機構崗位條件",
-            "scenario_heading": "準備與崗位核對（非薪資分類）",
+            "ai_heading": "臺灣職缺與資料適用範圍",
+            "driver_heading": "相關服務場景與權限邊界",
+            "official_heading": "臺灣職缺與資料適用範圍",
+            "scenario_caption": "教育、執業邊界與機構職務條件",
+            "scenario_heading": "準備與職務核對（非薪資分類）",
             "scenario_interpretation_label": "邊界",
             "scenario_role_label": "核對環節",
-            "scenario_value_label": "崗位方向"
+            "scenario_value_label": "職務方向"
           },
           "us_growth": {
             "$item": "acupuncturists.china-salary.career-snapshot-primary-locale.58",
@@ -28778,16 +28396,16 @@
             }
           }
         ],
-        "factors_heading": "哪些因素會影響美國針灸師工資？",
+        "factors_heading": "哪些因素會影響美國針灸師薪資？",
         "growth": {
           "$item": "acupuncturists.us-salary.career-snapshot-secondary-locale.33",
           "block": "us-salary",
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "type": "prose"
         },
-        "heading": "美國針灸師工資多少？",
-        "industry_heading": "不同行業的美國工資差多少？",
-        "industry_period": "本轮未取得针灸师按行业工资表；不展示替代数值。",
+        "heading": "美國針灸師薪資多少？",
+        "industry_heading": "不同產業的美國薪資差多少？",
+        "industry_period": "本輪未取得針灸師按產業薪資表；不展示替代數值。",
         "industry_rows": [
           {
             "fact_ref": "us-industry-wage-finance-2025",
@@ -28874,8 +28492,8 @@
             }
           }
         ],
-        "industry_value_label": "該行業內本職業工資中位數",
-        "interpretation_heading": "這組美國工資數字應當怎麼理解？",
+        "industry_value_label": "該產業內本職業薪資中位數",
+        "interpretation_heading": "這組美國薪資數字應當怎麼理解？",
         "interpretation_rows": [
           {
             "answer": {
@@ -28884,7 +28502,7 @@
               "copy_key": "career.item.career-snapshot-secondary-locale",
               "type": "prose"
             },
-            "question": "中位數是入門工資嗎？"
+            "question": "中位數是入門薪資嗎？"
           },
           {
             "answer": {
@@ -28921,17 +28539,17 @@
           "type": "prose"
         },
         "outlook_heading": "美國就業前景",
-        "outlook_period": "BLS 2025–2035 职业预测",
+        "outlook_period": "BLS 2025–2035 職業預測",
         "wage_column_labels": [
-          "工資統計位置",
-          "年工資參考",
+          "薪資統計位置",
+          "年薪資參考",
           "折算邊界",
           "怎樣理解這個位置"
         ],
-        "wage_heading": "美國工資分佈",
+        "wage_heading": "美國薪資分佈",
         "wage_tiers": [
           {
-            "equivalent": "官方年工資，非個人月收入",
+            "equivalent": "官方年薪資，非個人月收入",
             "interpretation": {
               "$item": "acupuncturists.us-salary.career-snapshot-secondary-locale.51",
               "block": "us-salary",
@@ -28942,7 +28560,7 @@
             "value": "$38,830/年；$18.67/小時"
           },
           {
-            "equivalent": "官方年工資，非個人實發",
+            "equivalent": "官方年薪資，非個人實發",
             "interpretation": {
               "$item": "acupuncturists.us-salary.career-snapshot-secondary-locale.52",
               "block": "us-salary",
@@ -28953,7 +28571,7 @@
             "value": "$76,040/年；$36.56/小時"
           },
           {
-            "equivalent": "官方年工資，非個人實發",
+            "equivalent": "官方年薪資，非個人實發",
             "interpretation": {
               "$item": "acupuncturists.us-salary.career-snapshot-secondary-locale.53",
               "block": "us-salary",
@@ -29015,9 +28633,9 @@
         }
       },
       "hero": {
-        "h1": "针灸师",
-        "quick_answer": "针灸师的核心不是“会扎针”，而是在合法执业范围内完成患者评估、方案决策、无菌操作、记录、随访和必要转诊，并对现场安全负责。",
-        "title": "针灸师"
+        "h1": "針灸師",
+        "quick_answer": "針灸師的核心不是“會扎針”，而是在合法執業範圍內完成患者評估、方案決策、無菌操作、記錄、追蹤和必要轉診，並對現場安全負責。",
+        "title": "針灸師"
       },
       "market_signal_card": {
         "context_links": [
@@ -29254,7 +28872,7 @@
               "entry": "link-5",
               "field": "url"
             },
-            "id": "nbs",
+            "id": "臺灣職缺與資料適用範圍",
             "label": {
               "$link": "acupuncturists.market-signals.market-signal-card.7",
               "block": "market-signals",
@@ -29433,7 +29051,7 @@
           },
           {
             "alternate_value": null,
-            "label": "O*NET 興趣程式碼",
+            "label": "O*NET 興趣代碼",
             "secondary_value": null,
             "value": {
               "$item": "acupuncturists.profile.onet-structured-fields-block.5",
@@ -29461,7 +29079,7 @@
               "entry": "link-1",
               "field": "url"
             },
-            "cta_label": "測我的霍蘭德職業興趣",
+            "cta_label": "霍蘭德職業興趣測驗",
             "evidence_level": {
               "$item": "acupuncturists.fit.personality-fit-block.3",
               "block": "fit",
@@ -29498,7 +29116,7 @@
               "entry": "link-2",
               "field": "url"
             },
-            "cta_label": "檢視我的大五人格特質",
+            "cta_label": "大五人格測驗",
             "evidence_level": {
               "$item": "acupuncturists.fit.personality-fit-block.7",
               "block": "fit",
@@ -29535,7 +29153,7 @@
               "entry": "link-3",
               "field": "url"
             },
-            "cta_label": "瞭解我的 MBTI 偏好",
+            "cta_label": "MBTI 人格測驗",
             "evidence_level": {
               "$item": "acupuncturists.fit.personality-fit-block.11",
               "block": "fit",
@@ -29572,7 +29190,7 @@
               "entry": "link-4",
               "field": "url"
             },
-            "cta_label": "探索我的九型人格模式",
+            "cta_label": "九型人格測驗",
             "evidence_level": {
               "$item": "acupuncturists.fit.personality-fit-block.15",
               "block": "fit",
@@ -29609,7 +29227,7 @@
               "entry": "link-5",
               "field": "url"
             },
-            "cta_label": "瞭解我的智力與推理表現",
+            "cta_label": "IQ 圖形推理測驗",
             "evidence_level": {
               "$item": "acupuncturists.fit.personality-fit-block.19",
               "block": "fit",
@@ -29646,7 +29264,7 @@
               "entry": "link-6",
               "field": "url"
             },
-            "cta_label": "瞭解我的情緒智力能力",
+            "cta_label": "EQ 情緒智力測驗",
             "evidence_level": {
               "$item": "acupuncturists.fit.personality-fit-block.23",
               "block": "fit",
@@ -30112,7 +29730,7 @@
           "entry": "navigation-1",
           "field": "url"
         },
-        "label": "測我的職業興趣是否適合針灸師",
+        "label": "測測我的職業興趣",
         "source_page_type": "career_job_detail",
         "subject_key": {
           "$subject": "canonical_slug"
@@ -30189,7 +29807,7 @@
               "entry": "navigation-2",
               "field": "url"
             },
-            "label": "大五人格（英文）"
+            "label": "大五人格測驗"
           },
           {
             "href": {
@@ -30199,7 +29817,7 @@
               "entry": "navigation-3",
               "field": "url"
             },
-            "label": "MBTI（中文）"
+            "label": "MBTI 人格測驗"
           },
           {
             "href": {
@@ -30209,7 +29827,7 @@
               "entry": "navigation-4",
               "field": "url"
             },
-            "label": "九型人格（中文）"
+            "label": "九型人格測驗"
           },
           {
             "href": {
@@ -30219,7 +29837,7 @@
               "entry": "navigation-5",
               "field": "url"
             },
-            "label": "智力與推理（中文）"
+            "label": "IQ 圖形推理測驗"
           }
         ]
       },
@@ -30232,12 +29850,82 @@
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
+      "interface.ai_impact.actions.heading": "不同階段怎麼準備？",
+      "interface.ai_impact.differences.change_label": "AI 主要改變",
+      "interface.ai_impact.differences.heading": "不同工作方向受到的影響為什麼不同？",
+      "interface.ai_impact.differences.human_responsibility_label": "仍由人負責",
+      "interface.ai_impact.evidence.conclusion_label": "主要結論",
+      "interface.ai_impact.evidence.heading": "為什麼就業證據會得出不同結論？",
+      "interface.ai_impact.evidence.limitation_label": "使用限制",
+      "interface.ai_impact.evidence.source_link_label": "檢視來源 ↗",
+      "interface.ai_impact.evidence.study_scope_label": "研究對象",
+      "interface.ai_impact.heading": "AI 對職業的影響",
+      "interface.ai_impact.method_cards_label": "AI 影響判斷層次",
+      "interface.ai_impact.questions.heading": "關於 AI 與職業發展的常見問題",
+      "interface.ai_impact.questions.source_label": "來源：",
+      "interface.ai_impact.questions.source_link_label": "原始資料 ↗",
+      "interface.ai_impact.responsibility.heading": "AI 進入專業流程後，責任鏈不能斷",
+      "interface.ai_impact.risks.control_label": "控制方式：",
+      "interface.ai_impact.risks.heading": "使用 AI 的專業風險",
+      "interface.ai_impact.sources.heading": "權威來源與使用邊界",
+      "interface.ai_impact.tasks.caption": "職業任務受到人工智慧影響的比較",
+      "interface.ai_impact.tasks.change_header": "當前變化",
+      "interface.ai_impact.tasks.direction_header": "工作方向",
+      "interface.ai_impact.tasks.heading": "任務影響矩陣",
+      "interface.ai_impact.tasks.human_control_header": "人的控制點",
+      "interface.ai_impact.tasks.task_header": "任務",
+      "interface.china_salary.section_label": "臺灣薪資查詢",
+      "interface.china_salary.sources_label": "臺灣薪資查詢來源與口徑",
+      "interface.direction_comparison.conclusion_heading": "怎麼選",
+      "interface.direction_comparison.evidence_label": "職業方向比較依據",
+      "interface.direction_comparison.table.caption": "職業方向、工作產出與選擇條件比較",
+      "interface.direction_comparison.table.choice_header": "更適合什麼選擇",
+      "interface.direction_comparison.table.direction_header": "職業方向",
+      "interface.direction_comparison.table.distinction_header": "關鍵區別",
+      "interface.direction_comparison.table.work_output_header": "核心工作與產出",
+      "interface.fit.assessment_misuse_label": "別這樣用：",
+      "interface.fit.assessments_heading": "不要用一個測試替你決定職業",
+      "interface.fit.direction_caution_label": "注意：",
+      "interface.fit.direction_match_label": "較適合：",
       "interface.fit.directions_heading": "你更可能適合哪些工作方向？",
-      "interface.fit.interest_code_heading": "怎樣理解興趣程式碼",
-      "interface.us_salary.industry.industry_header": "行業",
+      "interface.fit.interest_baseline_label": "O*NET 職業興趣基線",
+      "interface.fit.interest_code_heading": "怎樣理解興趣代碼",
+      "interface.fit.interest_experience_heading": "這類工作的興趣體驗",
+      "interface.fit.questions_heading": "選工作時的常見問題",
+      "interface.fit.related_career_label": "檢視相關職業：",
+      "interface.navigation.desktop_heading": "職涯資料",
+      "interface.navigation.mobile_heading": "目錄",
+      "interface.outlook.capability_gaps_label": "需補足",
+      "interface.outlook.detail_link_label": "檢視職業詳情",
+      "interface.outlook.evidence_heading": "三類資料，三種不同口徑",
+      "interface.outlook.evidence_limitation_label": "不能說明",
+      "interface.outlook.shared_capabilities_label": "可遷移",
+      "interface.outlook.transitions_heading": "現有能力可以遷移到哪裡？",
+      "interface.outlook.transitions_intro": "這些是能力鄰近關係，不代表自動晉升或無需補課。",
+      "interface.path.competence_ladder_heading": "能力階梯：晉升看什麼證據？",
+      "interface.path.credential_boundary_label": "資格邊界",
+      "interface.path.next_step_label": "下一步",
+      "interface.path.promotion_evidence_label": "晉升證據",
+      "interface.path.responsibilities_label": "典型職責",
+      "interface.profile.comparison.dimension_header": "維度",
+      "interface.profile.comparison.primary_header": "主要方向",
+      "interface.profile.comparison.secondary_header": "比較方向",
+      "interface.profile.responsibilities_heading": "核心工作",
+      "interface.quick_decision.caution_heading": "哪些情況應慎重考慮針灸師？",
+      "interface.quick_decision.experiment_heading": "如何用紙筆試做評估自己是否適合？",
+      "interface.quick_decision.suit_heading": "哪些工作習慣有助於適應針灸師？",
+      "interface.risk.affected_roles_label": "主要職務",
+      "interface.risk.consequence_label": "可能後果",
+      "interface.risk.evidence_label": "依據",
+      "interface.risk.mitigation_label": "降低風險",
+      "interface.risk.scenario_label": "典型場景",
+      "interface.sources.heading": "資料來源",
+      "interface.sources.limitation_label": "使用限制",
+      "interface.sources.original_source_link_label": "檢視原始資料",
+      "interface.us_salary.industry.industry_header": "產業",
       "interface.us_salary.industry.interpretation_header": "這個值怎麼理解",
       "interface.us_salary.section_label": "美國薪資參考",
-      "interface.us_salary.sources_label": "美國工資和就業資料來源與使用邊界"
+      "interface.us_salary.sources_label": "美國薪資和就業資料來源與使用邊界"
     },
     "native_items": [
       {
@@ -30263,6 +29951,13 @@
       },
       {
         "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "acupuncturists.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
+      },
+      {
+        "block": "path",
         "copy_key": "career.item.entry-portfolio",
         "id": "acupuncturists.path.entry-portfolio.1",
         "location": "entry_decisions",
@@ -30274,20 +29969,6 @@
         "id": "acupuncturists.path.interview-probation.1",
         "location": "entry_decisions",
         "type": "table"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.seven-day-trial",
-        "id": "acupuncturists.path.seven-day-trial.1",
-        "location": "entry_decisions",
-        "type": "timeline"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.seven-day-decision",
-        "id": "acupuncturists.path.seven-day-decision.1",
-        "location": "entry_decisions",
-        "type": "list"
       },
       {
         "block": "path",
@@ -30327,13 +30008,13 @@
     },
     "section_titles": {
       "ai-impact": "AI 與任務變化",
-      "china-salary": "中國大陸薪資參考",
+      "china-salary": "臺灣薪資與職缺",
       "direction-comparison": "職業方向比較",
-      "fit": "職業適配指南",
+      "fit": "職涯適合度",
       "market-signals": "職業前景與相關職業轉向",
-      "navigation": "下一步与相关入口",
+      "navigation": "下一步與相關入口",
       "path": "入行、資格與職業發展",
-      "profile": "職業畫像",
+      "profile": "職務概況",
       "quick-decision": "快速判斷",
       "risk": "工作壓力、風險與職業邊界",
       "source-register": "資料來源",
@@ -30345,36 +30026,24 @@
     "facts": [
       {
         "derivation": null,
-        "display_value": "O*NET 29-1291.00",
-        "fact_id": "identity",
-        "market": "中国大陆与美国分开核对",
-        "measure": "O*NET 职业代码",
-        "occupation_scope": "针灸师",
-        "period": "current page; accessed 2026-09-04",
-        "source_refs": [
-          "onet"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "$38,830/年；$18.67/小时",
+        "display_value": "$38,830/年；$18.67/小時",
         "fact_id": "us-wage-low10-2025",
-        "market": "美国",
-        "measure": "全国第10分位",
-        "occupation_scope": "O*NET 29-1291.00 针灸师",
-        "period": "BLS 2025 工资数据（由 O*NET National Wages 展示）",
+        "market": "美國",
+        "measure": "全國第10分位",
+        "occupation_scope": "O*NET 29-1291.00 針灸師",
+        "period": "BLS 2025 薪資數據（由 O*NET National Wages 展示）",
         "source_refs": [
           "onet"
         ]
       },
       {
         "derivation": null,
-        "display_value": "$55,380/年；$26.63/小时",
+        "display_value": "$55,380/年；$26.63/小時",
         "fact_id": "us-wage-q25-2025",
-        "market": "美国",
-        "measure": "全国第25分位",
-        "occupation_scope": "O*NET 29-1291.00 针灸师",
-        "period": "BLS 2025 工资数据（由 O*NET National Wages 展示）",
+        "market": "美國",
+        "measure": "全國第25分位",
+        "occupation_scope": "O*NET 29-1291.00 針灸師",
+        "period": "BLS 2025 薪資數據（由 O*NET National Wages 展示）",
         "source_refs": [
           "onet"
         ]
@@ -30383,34 +30052,34 @@
         "derivation": null,
         "display_value": "$76,040/年；$36.56/小時",
         "fact_id": "us-wage-2025",
-        "market": "美国全国",
-        "measure": "全国第50分位",
-        "occupation_scope": "针灸师29-1291.00",
-        "period": "BLS2025年5月工资，由O*NET全国工资表展示",
+        "market": "美國全國",
+        "measure": "全國第50分位",
+        "occupation_scope": "針灸師29-1291.00",
+        "period": "BLS2025年5月薪資，由O*NET全國薪資表展示",
         "source_refs": [
           "onet-wages"
         ]
       },
       {
         "derivation": null,
-        "display_value": "$102,280/年；$49.17/小时",
+        "display_value": "$102,280/年；$49.17/小時",
         "fact_id": "us-wage-q75-2025",
-        "market": "美国",
-        "measure": "全国第75分位",
-        "occupation_scope": "O*NET 29-1291.00 针灸师",
-        "period": "BLS 2025 工资数据（由 O*NET National Wages 展示）",
+        "market": "美國",
+        "measure": "全國第75分位",
+        "occupation_scope": "O*NET 29-1291.00 針灸師",
+        "period": "BLS 2025 薪資數據（由 O*NET National Wages 展示）",
         "source_refs": [
           "onet"
         ]
       },
       {
         "derivation": null,
-        "display_value": "$161,470/年；$77.63/小时",
+        "display_value": "$161,470/年；$77.63/小時",
         "fact_id": "us-wage-high10-2025",
-        "market": "美国",
-        "measure": "全国第90分位",
-        "occupation_scope": "O*NET 29-1291.00 针灸师",
-        "period": "BLS 2025 工资数据（由 O*NET National Wages 展示）",
+        "market": "美國",
+        "measure": "全國第90分位",
+        "occupation_scope": "O*NET 29-1291.00 針灸師",
+        "period": "BLS 2025 薪資數據（由 O*NET National Wages 展示）",
         "source_refs": [
           "onet"
         ]
@@ -30419,9 +30088,9 @@
         "derivation": null,
         "display_value": "2025 年約 14,800 人",
         "fact_id": "us-employment-2025",
-        "market": "美国",
-        "measure": "2025 年就业基数",
-        "occupation_scope": "O*NET 29-1291.00 针灸师",
+        "market": "美國",
+        "measure": "2025 年就業基數",
+        "occupation_scope": "O*NET 29-1291.00 針灸師",
         "period": "2025",
         "source_refs": [
           "ep-2025-2035"
@@ -30431,9 +30100,9 @@
         "derivation": null,
         "display_value": "預計增長 8.6%",
         "fact_id": "us-growth-2025-2035",
-        "market": "美国",
-        "measure": "2025–2035 预计就业增长",
-        "occupation_scope": "O*NET 29-1291.00 针灸师",
+        "market": "美國",
+        "measure": "2025–2035 預計就業增長",
+        "occupation_scope": "O*NET 29-1291.00 針灸師",
         "period": "2025–2035",
         "source_refs": [
           "ep-2025-2035"
@@ -30443,9 +30112,9 @@
         "derivation": null,
         "display_value": "預計年均約 800 個空缺",
         "fact_id": "us-openings-2025-2035",
-        "market": "美国",
-        "measure": "2025–2035 预计年均空缺",
-        "occupation_scope": "O*NET 29-1291.00 针灸师",
+        "market": "美國",
+        "measure": "2025–2035 預計年均空缺",
+        "occupation_scope": "O*NET 29-1291.00 針灸師",
         "period": "2025–2035",
         "source_refs": [
           "ep-2025-2035"
@@ -30453,168 +30122,60 @@
       },
       {
         "derivation": null,
-        "display_value": "本轮未取得同一官方表中“针灸师×行业”的可比工资值",
+        "display_value": "本輪未取得同一官方表中“針灸師×產業”的可比薪資值",
         "fact_id": "us-industry-wage-finance-2025",
-        "market": "美国",
-        "measure": "查阅缺口；不得用全国工资替代行业工资",
-        "occupation_scope": "O*NET 29-1291.00 针灸师",
-        "period": "本轮核对范围：O*NET National Wages 与职业页",
+        "market": "美國",
+        "measure": "查閱缺口；不得用全國薪資替代產業薪資",
+        "occupation_scope": "O*NET 29-1291.00 針灸師",
+        "period": "本輪核對範圍：O*NET National Wages 與職業頁",
         "source_refs": [
           "onet"
         ]
       },
       {
         "derivation": null,
-        "display_value": "本轮未取得同一官方表中“针灸师×行业”的可比工资值",
+        "display_value": "本輪未取得同一官方表中“針灸師×產業”的可比薪資值",
         "fact_id": "us-industry-wage-professional-2025",
-        "market": "美国",
-        "measure": "查阅缺口；不得用全国工资替代行业工资",
-        "occupation_scope": "O*NET 29-1291.00 针灸师",
-        "period": "本轮核对范围：O*NET National Wages 与职业页",
+        "market": "美國",
+        "measure": "查閱缺口；不得用全國薪資替代產業薪資",
+        "occupation_scope": "O*NET 29-1291.00 針灸師",
+        "period": "本輪核對範圍：O*NET National Wages 與職業頁",
         "source_refs": [
           "onet"
         ]
       },
       {
         "derivation": null,
-        "display_value": "本轮未取得同一官方表中“针灸师×行业”的可比工资值",
+        "display_value": "本輪未取得同一官方表中“針灸師×產業”的可比薪資值",
         "fact_id": "us-industry-wage-localgov-2025",
-        "market": "美国",
-        "measure": "查阅缺口；不得用全国工资替代行业工资",
-        "occupation_scope": "O*NET 29-1291.00 针灸师",
-        "period": "本轮核对范围：O*NET National Wages 与职业页",
+        "market": "美國",
+        "measure": "查閱缺口；不得用全國薪資替代產業薪資",
+        "occupation_scope": "O*NET 29-1291.00 針灸師",
+        "period": "本輪核對範圍：O*NET National Wages 與職業頁",
         "source_refs": [
           "onet"
         ]
       },
       {
         "derivation": null,
-        "display_value": "本轮未取得同一官方表中“针灸师×行业”的可比工资值",
+        "display_value": "本輪未取得同一官方表中“針灸師×產業”的可比薪資值",
         "fact_id": "us-industry-wage-education-2025",
-        "market": "美国",
-        "measure": "查阅缺口；不得用全国工资替代行业工资",
-        "occupation_scope": "O*NET 29-1291.00 针灸师",
-        "period": "本轮核对范围：O*NET National Wages 与职业页",
+        "market": "美國",
+        "measure": "查閱缺口；不得用全國薪資替代產業薪資",
+        "occupation_scope": "O*NET 29-1291.00 針灸師",
+        "period": "本輪核對範圍：O*NET National Wages 與職業頁",
         "source_refs": [
           "onet"
         ]
       },
       {
         "derivation": null,
-        "display_value": "暂无已核可用于针灸师的数值",
-        "fact_id": "cn-urban-nonprivate-2025",
-        "market": "中国大陆",
-        "measure": "职业工资证据缺口",
-        "occupation_scope": "卫生专业技术人员父类，非针灸师独立工资；不按城镇单位私营/非私营平均工资划分",
-        "period": "企业薪酬调查信息（2025年），公布2026年",
-        "source_refs": [
-          "nbs"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "暂无已核可用于针灸师的数值",
-        "fact_id": "cn-private-2025",
-        "market": "中国大陆",
-        "measure": "职业工资证据缺口",
-        "occupation_scope": "卫生专业技术人员父类，非针灸师独立工资；不按城镇单位私营/非私营平均工资划分",
-        "period": "企业薪酬调查信息（2025年），公布2026年",
-        "source_refs": [
-          "nbs"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "未取得（针灸师专属研究包未提供该统计项）",
-        "fact_id": "cn-mid-managers-2025",
-        "market": "中国大陆与美国分开核对",
-        "measure": "规模以上企业中层及以上管理人员年平均工资",
-        "occupation_scope": "针灸师",
-        "period": "资料期以来源为准",
-        "source_refs": [
-          "onet"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "未取得（针灸师专属研究包未提供该统计项）",
-        "fact_id": "cn-clerical-2025",
-        "market": "中国大陆与美国分开核对",
-        "measure": "规模以上企业办事人员和有关人员年平均工资",
-        "occupation_scope": "针灸师",
-        "period": "资料期以来源为准",
-        "source_refs": [
-          "onet"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "未取得（针灸师专属研究包未提供该统计项）",
-        "fact_id": "cn-industry-rental-business-2025",
-        "market": "中国大陆与美国分开核对",
-        "measure": "行业门类年平均工资（城镇非私营单位）",
-        "occupation_scope": "针灸师",
-        "period": "资料期以来源为准",
-        "source_refs": [
-          "onet"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "未取得（针灸师专属研究包未提供该统计项）",
-        "fact_id": "cn-industry-science-tech-2025",
-        "market": "中国大陆与美国分开核对",
-        "measure": "行业门类年平均工资（城镇非私营单位）",
-        "occupation_scope": "针灸师",
-        "period": "资料期以来源为准",
-        "source_refs": [
-          "onet"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "未取得（针灸师专属研究包未提供该统计项）",
-        "fact_id": "cn-industry-education-2025",
-        "market": "中国大陆与美国分开核对",
-        "measure": "行业门类年平均工资（城镇非私营单位）",
-        "occupation_scope": "针灸师",
-        "period": "资料期以来源为准",
-        "source_refs": [
-          "onet"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "未取得（针灸师专属研究包未提供该统计项）",
-        "fact_id": "cn-industry-public-admin-2025",
-        "market": "中国大陆与美国分开核对",
-        "measure": "行业门类年平均工资（城镇非私营单位）",
-        "occupation_scope": "针灸师",
-        "period": "资料期以来源为准",
-        "source_refs": [
-          "onet"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "暂无已核可用于针灸师的数值",
-        "fact_id": "cn-wage-parent-median-2025",
-        "market": "中国大陆",
-        "measure": "职业工资证据缺口",
-        "occupation_scope": "卫生专业技术人员父类，非针灸师独立工资；不按城镇单位私营/非私营平均工资划分",
-        "period": "企业薪酬调查信息（2025年），公布2026年",
-        "source_refs": [
-          "nbs"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "36.56 美元/小时；76,040 美元/年",
+        "display_value": "36.56 美元/小時；76,040 美元/年",
         "fact_id": "us-wage-median-2025",
-        "market": "美国全国",
-        "measure": "工资中位数",
-        "occupation_scope": "针灸师29-1291.00",
-        "period": "BLS2025年5月工资，由O*NET全国工资表展示",
+        "market": "美國全國",
+        "measure": "薪資中位數",
+        "occupation_scope": "針灸師29-1291.00",
+        "period": "BLS2025年5月薪資，由O*NET全國薪資表展示",
         "source_refs": [
           "onet-wages"
         ]
@@ -30623,9 +30184,9 @@
         "derivation": null,
         "display_value": "O*NET 29-1291.00",
         "fact_id": "occupation-identity",
-        "market": "美国",
-        "measure": "官方职业代码",
-        "occupation_scope": "针灸师",
+        "market": "美國",
+        "measure": "官方職業代碼",
+        "occupation_scope": "針灸師",
         "period": "current page; accessed 2026-09-04",
         "source_refs": [
           "onet"
@@ -30633,11 +30194,11 @@
       },
       {
         "derivation": null,
-        "display_value": "暂无可安全使用的数据",
+        "display_value": "暫無可安全使用的數據",
         "fact_id": "us-wage",
-        "market": "美国",
-        "measure": "职业页工资或可用性边界",
-        "occupation_scope": "针灸师",
+        "market": "美國",
+        "measure": "職業頁薪資或可用性邊界",
+        "occupation_scope": "針灸師",
         "period": "2025 BLS OEWS wage data displayed by O*NET OnLine",
         "source_refs": [
           "onet"
@@ -30645,11 +30206,11 @@
       },
       {
         "derivation": null,
-        "display_value": "招聘技术页面已复核",
+        "display_value": "徵才技術頁面已複查",
         "fact_id": "technology-context",
-        "market": "美国",
-        "measure": "技术页面可用性",
-        "occupation_scope": "针灸师",
+        "market": "美國",
+        "measure": "技術頁面可用性",
+        "occupation_scope": "針灸師",
         "period": "current page; accessed 2026-09-04",
         "source_refs": [
           "onet"
@@ -30657,11 +30218,11 @@
       },
       {
         "derivation": null,
-        "display_value": "认证目录已复核",
+        "display_value": "認證目錄已複查",
         "fact_id": "credential-boundary",
-        "market": "美国",
-        "measure": "认证目录可用性",
-        "occupation_scope": "针灸师",
+        "market": "美國",
+        "measure": "認證目錄可用性",
+        "occupation_scope": "針灸師",
         "period": "current page; accessed 2026-09-04",
         "source_refs": [
           "onet"
@@ -30671,9 +30232,9 @@
         "derivation": null,
         "display_value": "7%",
         "fact_id": "employment-projection",
-        "market": "美国",
-        "measure": "就业趋势或可用性边界",
-        "occupation_scope": "针灸师",
+        "market": "美國",
+        "measure": "就業趨勢或可用性邊界",
+        "occupation_scope": "針灸師",
         "period": "2025 BLS OEWS wage data displayed by O*NET OnLine",
         "source_refs": [
           "onet"
@@ -30691,7 +30252,7 @@
     "badges": [
       "記錄、範圍與轉交",
       "臨床安全與註冊邊界",
-      "虛構紙面交接練習"
+      "模擬紙面交接練習"
     ],
     "metrics": [
       {
@@ -30722,7 +30283,7 @@
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "中國大陸薪資參考"
+        "label": "臺灣同職類薪資"
       }
     ]
   },
@@ -30730,17 +30291,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "針灸師怎麼入行？比較中國大陸醫師註冊、美國州級許可和兩則招聘樣本，核美國受僱工資，並試做一份不涉及針刺的紙面交接。"
+      "text": "想了解臺灣針灸臨床工作，先分辨中醫師門診與民俗調理的服務範圍，再看問診溝通、病歷紀錄和院所分工。附紙筆情境，練習用民眾聽得懂的語言說明資格與服務界線。"
     },
     "title": {
       "availability": "available",
-      "text": "針灸師"
+      "text": "臺灣針灸工作｜中醫師資格與門診職務"
     }
   },
-  "source_content_sha256": "65a35caba1942b55c53c5af0b3ae93d8dacd581819660d10d1493cb0431ea269",
+  "source_content_sha256": "cf015ae4a38a40aa5a98c3f9297e9a918b0b3e8427655f42c7dde76bd857e0cd",
   "subject": {
     "canonical_slug": "acupuncturists",
-    "name": "針灸師",
-    "summary": "針灸師在獲准執業範圍內評估患者、決定能否繼續、完成操作和記錄，並在超出範圍時轉交。想入行，先確認當地資格、註冊範圍和機構崗位，再用虛構材料試做事實與交接記錄。"
+    "name": "中醫針灸臨床工作",
+    "summary": "針灸在臺灣屬醫療行為。依衛生福利部說明，中醫師及曾接受針灸訓練的西醫師、牙醫師才可執行。想了解中醫門診工作，可從問診溝通、病歷紀錄、團隊分工與後續追蹤一起看。"
   }
 }

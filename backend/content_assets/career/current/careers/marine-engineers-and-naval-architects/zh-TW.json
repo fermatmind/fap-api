@@ -2,18 +2,6 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
-      "fact:cn-manufacturing-nonprivate-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-manufacturing-private-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-national-nonprivate-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-wage-gap": {
-        "status": "pending_mapping"
-      },
       "fact:us-employment-2024": {
         "status": "pending_mapping"
       },
@@ -141,6 +129,12 @@
         "status": "pending_mapping"
       },
       "item:marine-engineers-and-naval-architects.path.career-path-block.8": {
+        "status": "pending_mapping"
+      },
+      "item:marine-engineers-and-naval-architects.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:marine-engineers-and-naval-architects.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
       "item:marine-engineers-and-naval-architects.profile.career-quick-answers-block.8": {
@@ -7205,7 +7199,7 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "以下判斷針對船舶工程師與船舶總體設計師的工程與設計方式，不預測錄用、註冊、資格或合同結果。"
+              "設備廠商更新了尺寸，施工端還拿舊圖。先比對圖號、修訂版和受影響設備介面，再決定要通知哪些團隊。"
             ]
           },
           "id": "marine-engineers-and-naval-architects.quick-decision.fermat-decision-card.1",
@@ -7219,7 +7213,7 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "適合願意反覆核對圖紙版本、記錄假設，並把測試差異交給對應團隊複核的人。"
+              "船舶設計與輪機工程師把船東需求轉成能審查、建造和驗證的圖面與規格。船體、輪機、艤裝和電機會依專案分工。"
             ]
           },
           "id": "marine-engineers-and-naval-architects.quick-decision.fermat-decision-card.2",
@@ -7233,7 +7227,7 @@
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "到「入行與 N 表：圖紙與測試記錄交接」做原題和變式，寫下待核項及交接人。"
+              "設計室要和船廠現場來回核圖，有些衝突要等設備資料及空間尺寸確認才能定案。工程師也可能參與專案會議及驗收。"
             ]
           },
           "id": "marine-engineers-and-naval-architects.quick-decision.fermat-decision-card.3",
@@ -7247,7 +7241,7 @@
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "在 N 表裡核對圖紙版本和測試複核狀態，保留衝突版本，並寫明應找誰複核。"
+              "編製圖面、內部核准及第三方驗船分屬不同權責。臺船公開資料說明第三方驗船機構參與設計與生產審核。"
             ]
           },
           "id": "marine-engineers-and-naval-architects.quick-decision.fermat-decision-card.4",
@@ -7269,7 +7263,7 @@
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "本頁覆蓋美國 O*NET 17-2121.00。船舶工程師與船舶總體設計師負責船舶及相關係統的設計和驗證。工作可側重船體佈置與效能，也可側重推進、動力和裝置系統，交付圖紙、計算資料及測試記錄。"
+              "核對船體空間、設備配置與施工圖版本，確認跨專業的介面相容。"
             ]
           },
           "id": "marine-engineers-and-naval-architects.profile.definition-block.1",
@@ -7283,7 +7277,7 @@
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "投入物件：船舶用途與規格、設計與試驗資料、規範與船級社要求、穩性與結構計算、機艙與推進及輔助系統、艙室與佈置約束、成本與進度要求、合同與監管檔案。"
+              "整理船東需求、船級規範和設備廠商資料，訂出設計條件。"
             ]
           },
           "id": "marine-engineers-and-naval-architects.profile.responsibilities-block.2",
@@ -7297,7 +7291,7 @@
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "可檢查產出：船體與上層建築設計、穩性與結構分析結論、功能裝置與管系佈置、艙內佈局方案、技術與合同檔案、試驗與驗收結果、合規與防汙染說明、設計與變更記錄。"
+              "核對船體空間、設備配置與施工圖版本，確認跨專業的介面相容。"
             ]
           },
           "id": "marine-engineers-and-naval-architects.profile.responsibilities-block.3",
@@ -7311,7 +7305,7 @@
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "完整工作流程：界定用途與規範 → 收集設計與試驗資料 → 開展穩性結構與效能分析 → 形成並比較設計方案 → 編制技術檔案與圖紙 → 建造與試驗驗證 → 評估符合性並跟蹤變更的閉環。"
+              "配合船廠修正變更，留下待審專案、試驗結果與交船資料。"
             ]
           },
           "id": "marine-engineers-and-naval-architects.profile.responsibilities-block.4",
@@ -7325,7 +7319,7 @@
           "copy_key": "career.item.work-context-block",
           "data": {
             "paragraphs": [
-              "關鍵判斷：用途、規範及分析假設須明確，設計兼顧安全/效能/成本，試驗有真實依據；工程評估、船級要求和船旗國法定檢驗發證分別核許可權，設計或學位本身不授權出具全部證書。"
+              "設計室要和船廠現場來回核圖，有些衝突要等設備資料及空間尺寸確認才能定案。工程師也可能參與專案會議及驗收。"
             ]
           },
           "id": "marine-engineers-and-naval-architects.profile.work-context-block.5",
@@ -7340,7 +7334,7 @@
           "copy_key": "career.item.work-context-block",
           "data": {
             "paragraphs": [
-              "环境与节奏：以办公室与船厂/试验现场为主，需频繁沟通、会议与文档撰写，强调精确与责任，可能在受限空间、试验现场与户外作业，受项目周期与交付节点影响。"
+              "環境與節奏：以辦公室與船廠/試驗現場為主，需頻繁溝通、會議與文件撰寫，強調精確與責任，可能在受限空間、試驗現場與戶外作業，受專案週期與交付節點影響。"
             ]
           },
           "id": "marine-engineers-and-naval-architects.profile.work-context-block.6",
@@ -7355,7 +7349,7 @@
           "copy_key": "career.item.onet-structured-fields-block",
           "data": {
             "paragraphs": [
-              "O*NET 17-2121.00 說明本職業任務和工作情境。美國工資採用 OEWS，就業預測採用 BLS 表 1.2。"
+              "O*NET 17-2121.00 提供美國職務與工作情境分類。臺灣分工、任用與薪資可分別對照本頁來源。"
             ]
           },
           "id": "marine-engineers-and-naval-architects.profile.onet-structured-fields-block.7",
@@ -7371,7 +7365,7 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "先核對的內容：用途與規範、設計與試驗資料口徑、船級社與監管要求、成本與進度約束、安全與合規邊界，以及結論的證據強度與授權。"
+              "整理船東需求、船級規範和設備廠商資料，訂出設計條件。"
             ]
           },
           "id": "marine-engineers-and-naval-architects.profile.career-quick-answers-block.8",
@@ -7385,7 +7379,7 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "工作閉環：從界定用途與規範開始，經過收集資料、穩性結構與效能分析、形成並比較方案、編制技術檔案與圖紙，到建造與試驗驗證並評估符合性；任一規範或資料口徑未確認前不下結論，任一試驗與合規要求未滿足前不交付。"
+              "配合船廠修正變更，留下待審專案、試驗結果與交船資料。"
             ]
           },
           "id": "marine-engineers-and-naval-architects.profile.career-quick-answers-block.9",
@@ -7399,7 +7393,7 @@
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "相邻职责边界：本页只覆盖船舶工程师与船舶总体设计师；建筑与工程经理负责项目与团队管理、航空航天工程师负责航空器、土木工程师负责陆上结构、电气工程师负责电气系统、工业工程师负责生产系统；各专业判断与法定责任不得与本页互换。"
+              "相鄰職責邊界：本頁只覆蓋船舶工程師與船舶總體設計師；建築與工程經理負責專案與團隊管理、航空航天工程師負責航空器、土木工程師負責陸上結構、電氣工程師負責電氣系統、工業工程師負責生產系統；各專業判斷與法定責任不得與本頁互換。"
             ]
           },
           "id": "marine-engineers-and-naval-architects.profile.definition-block.10",
@@ -7426,31 +7420,31 @@
                 "entity": "architectural-and-engineering-managers",
                 "id": "marine-engineers-and-naval-architects.parity.adjacent.1",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/architectural-and-engineering-managers"
+                "url": "/zh-TW/career/jobs/architectural-and-engineering-managers"
               },
               {
                 "entity": "aerospace-engineers",
                 "id": "marine-engineers-and-naval-architects.parity.adjacent.2",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/aerospace-engineers"
+                "url": "/zh-TW/career/jobs/aerospace-engineers"
               },
               {
                 "entity": "civil-engineers",
                 "id": "marine-engineers-and-naval-architects.parity.adjacent.3",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/civil-engineers"
+                "url": "/zh-TW/career/jobs/civil-engineers"
               },
               {
                 "entity": "electrical-engineers",
                 "id": "marine-engineers-and-naval-architects.parity.adjacent.4",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/electrical-engineers"
+                "url": "/zh-TW/career/jobs/electrical-engineers"
               },
               {
                 "entity": "industrial-engineers",
                 "id": "marine-engineers-and-naval-architects.parity.adjacent.5",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/industrial-engineers"
+                "url": "/zh-TW/career/jobs/industrial-engineers"
               }
             ]
           },
@@ -7465,7 +7459,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "建築與工程經理負責專案、團隊與預算管理；船舶工程師與船舶總體設計師負責船舶與船用系統的設計與分析，職責不同。"
+              "建築與工程經理負責專案、團隊與預算管理；船舶設計與輪機工程師負責船舶與船用系統的設計與分析，職責不同。"
             ]
           },
           "id": "marine-engineers-and-naval-architects.direction-comparison.adjacent-career-comparison-table.2",
@@ -7479,7 +7473,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "航空航天工程師面向航空器與航天器；船舶工程師與船舶總體設計師面向船舶與海洋結構，介質、規範與設計約束不同。"
+              "航空航天工程師面向航空器與航天器；船舶設計與輪機工程師面向船舶與海洋結構，介質、規範與設計約束不同。"
             ]
           },
           "id": "marine-engineers-and-naval-architects.direction-comparison.adjacent-career-comparison-table.3",
@@ -7493,7 +7487,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "土木工程師負責陸上建築與基礎設施；船舶工程師與船舶總體設計師負責船舶與海洋結構，涉及穩性、推進與防腐等專門問題。"
+              "土木工程師負責陸上建築與基礎設施；船舶設計與輪機工程師負責船舶與海洋結構，涉及穩性、推進與防腐等專門問題。"
             ]
           },
           "id": "marine-engineers-and-naval-architects.direction-comparison.adjacent-career-comparison-table.4",
@@ -7507,7 +7501,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "電氣工程師負責電氣系統與裝置；船舶工程師與船舶總體設計師負責船舶整體與系統整合，電氣部分的專門結論須與電氣工程協同。"
+              "電氣工程師負責電氣系統與設備；船舶設計與輪機工程師負責船舶整體與系統整合，電氣部分的專門結論須與電氣工程協同。"
             ]
           },
           "id": "marine-engineers-and-naval-architects.direction-comparison.adjacent-career-comparison-table.5",
@@ -7529,7 +7523,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "船舶工程師與船舶總體設計師的 AI 影響邊界"
+              "船舶設計與輪機工程師的 AI 影響邊界"
             ]
           },
           "id": "marine-engineers-and-naval-architects.ai-impact.ai-impact-table.1",
@@ -7544,7 +7538,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "編輯任務假設：經驗證的CAD、計算或模擬工具可能支援船舶分析，生成式AI可起草虛構資料下的文件。傳統CFD/結構模擬不等於生成式AI；未取得本職業採用率或崗位結果。規範版本、邊界條件、工程計算及試驗必須核驗，不能用自動文本代替批准設計或法定證書。"
+              "編輯任務假設：經驗證的CAD、計算或模擬工具可能支援船舶分析，生成式AI可起草情境資料下的檔案。傳統CFD/結構模擬不等於生成式AI；未取得本職業採用率或職務結果。規範版本、邊界條件、工程計算及試驗必須核對，不能用自動文字代替批准設計或法定證書。"
             ]
           },
           "id": "marine-engineers-and-naval-architects.ai-impact.ai-impact-table.2",
@@ -7558,7 +7552,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "職業來源說明該職業實際處理的任務與物件（船體與系統、穩性與結構、試驗與合規、合同與圖紙）；工具能力、機構採用與崗位結果分別記錄，不用工資或就業資料替代 AI 證據。"
+              "職業來源說明該職業實際處理的任務與物件（船體與系統、穩性與結構、試驗與合規、契約與圖面）；工具能力、機構採用與職務結果分別紀錄，不用薪資或就業資料替代 AI 證據。"
             ]
           },
           "id": "marine-engineers-and-naval-architects.ai-impact.ai-impact-table.3",
@@ -7572,7 +7566,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "編輯比較：規範檢索或文件草稿可能被輔助；使用取決於版本、資料許可權與方法驗證。穩性、結構和效能計算仍需適用模型與獨立複核，不由工具輸出推導合規。"
+              "編輯比較：規範檢索或檔案草稿可能被輔助；使用取決於版本、資料權限與方法驗證。穩性、結構和效能計算仍需適用模型與獨立複查，不由工具輸出推導合規。"
             ]
           },
           "id": "marine-engineers-and-naval-architects.ai-impact.ai-impact-table.4",
@@ -7600,7 +7594,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "先用 N 表核對圖紙與測試記錄的版本、複核狀態和交接人，保留原始版本。工程設計和放行由具備相應許可權的人員另行復核。"
+              "先用 N 表核對圖面與測試紀錄的版本、複查狀態和交接人，保留原始版本。工程設計和放行由具備相應權限的人員另行復核。"
             ]
           },
           "id": "marine-engineers-and-naval-architects.ai-impact.ai-impact-table.6",
@@ -7614,7 +7608,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "編輯假設：可能輔助檢索和草稿，須回查原規範和試驗記錄；軟體技能或模擬能力不證明AI採用與效果。"
+              "編輯假設：可能輔助檢索和草稿，須回查原規範和試驗紀錄；軟體技能或模擬能力不證明AI採用與效果。"
             ]
           },
           "id": "marine-engineers-and-naval-architects.ai-impact.ai-impact-table.7",
@@ -7628,7 +7622,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "以規範、資料口徑與安全合規為準，保留人工判斷與記錄。"
+              "以規範、資料口徑與安全合規為準，保留人工判斷與紀錄。"
             ]
           },
           "id": "marine-engineers-and-naval-architects.ai-impact.ai-impact-table.8",
@@ -7650,15 +7644,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "中國大陸工資參考"
+              "比較船廠職缺時，分開看設計、現場與試俥的工時和津貼。薪資調查合併的機械工程師職類包含造船及輪機方向，無法直接讀出單一船舶設計職務中位數。"
             ]
           },
-          "fact_refs": [
-            "cn-manufacturing-nonprivate-wage"
-          ],
           "id": "marine-engineers-and-naval-architects.china-salary.career-snapshot-primary-locale.1",
           "source_refs": [
-            "nbs-wages"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -7667,17 +7658,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "口徑說明：國家統計局 2025 年製造業就業人員年平均工資，城鎮非私營單位為 {{fact:cn-manufacturing-nonprivate-wage}}、城鎮私營單位為 {{fact:cn-manufacturing-private-wage}}；全國城鎮非私營單位合計為 {{fact:cn-national-nonprivate-wage}}。均為行業口徑，不等於本職業中位數或起薪。"
+              "對照勞動部職類別薪資調查表 3 的相關職類，再看製造業產業表。"
             ]
           },
-          "fact_refs": [
-            "cn-manufacturing-nonprivate-wage",
-            "cn-manufacturing-private-wage",
-            "cn-national-nonprivate-wage"
-          ],
           "id": "marine-engineers-and-naval-architects.china-salary.career-snapshot-primary-locale.2",
           "source_refs": [
-            "nbs-wages"
+            "tw-mol-pay-survey"
           ],
           "type": "prose"
         },
@@ -7686,15 +7672,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "類別邊界：人力資源社會保障部企業薪酬調查資訊按職業/崗位分類釋出，可用於查詢船舶與海洋工程相關崗位薪酬，但本頁未取得與 O*NET 17-2121.00 精確對應的條目，不作為本職業全國中位數；具體以主管部門釋出為準。"
+              "比較職缺時先確認是否屬於機械工程師（含造船、輪機、鑄造），以及受僱、約聘或承攬等不同方式。"
             ]
           },
-          "fact_refs": [
-            "cn-wage-gap"
-          ],
           "id": "marine-engineers-and-naval-architects.china-salary.career-snapshot-primary-locale.3",
           "source_refs": [
-            "mohrss-wage"
+            "tw-mol-pay-survey"
           ],
           "type": "prose"
         },
@@ -7703,15 +7686,13 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "證據不足：未取得中國大陸船舶工程師與船舶總體設計師對應的全國職業工資中位數、統計期與口徑；本頁僅展示行業代理並標明其為行業口徑，不使用代理數字或美國數字填補。"
+              "臺船品質管理說明可用來比較設計和驗船分工。待遇與任用條件請另查臺船招考公告。"
             ]
           },
-          "fact_refs": [
-            "cn-wage-gap"
-          ],
           "id": "marine-engineers-and-naval-architects.china-salary.career-snapshot-primary-locale.4",
           "source_refs": [
-            "nbs-wages"
+            "tw-local-reference",
+            "tw-csbc-recruitment"
           ],
           "type": "prose"
         }
@@ -7728,7 +7709,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "美國船舶工程與總體設計工資"
+              "美國船舶工程與總體設計薪資"
             ]
           },
           "fact_refs": [
@@ -7765,7 +7746,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "全國工資分位"
+              "全國薪資分位"
             ]
           },
           "fact_refs": [
@@ -7782,7 +7763,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "如何讀工資分位"
+              "如何讀薪資分位"
             ]
           },
           "fact_refs": [
@@ -7799,7 +7780,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "美國分行業工資參考"
+              "美國分產業薪資參考"
             ]
           },
           "fact_refs": [
@@ -7816,7 +7797,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "影響崗位報酬的條件"
+              "影響職務報酬的條件"
             ]
           },
           "fact_refs": [
@@ -7842,7 +7823,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "適配訊號：先看可觀察的工作行為"
+              "適合的工作習慣：先看可觀察的工作行為"
             ]
           },
           "id": "marine-engineers-and-naval-architects.fit.riasec-fit-block.1",
@@ -7898,7 +7879,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "先用 N 表核對圖紙與測試記錄的版本、複核狀態和交接人，保留原始版本。工程設計和放行由具備相應許可權的人員另行復核。"
+              "配合船廠修正變更，留下待審項目、試驗結果與交船資料。"
             ]
           },
           "id": "marine-engineers-and-naval-architects.fit.riasec-fit-block.5",
@@ -7912,7 +7893,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "O*NET 興趣程式碼為 RIC（現實型—研究型—常規型）：偏動手實踐、研究分析與按規程組織資訊；相關標籤只描述活動偏好，不能決定勝任或資格。"
+              "O*NET 興趣代碼為 RIC（現實型—研究型—常規型）：偏動手實作、研究分析與按規程組織資訊；相關標籤只描述活動偏好，不能決定勝任或資格。"
             ]
           },
           "id": "marine-engineers-and-naval-architects.fit.riasec-fit-block.6",
@@ -7926,7 +7907,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "大五等通用人格量表不提供本職業的崗位證據，只能用於自我反思；應結合真實的船舶設計分析、試驗驗證與多方溝通體驗繼續核對。"
+              "大五等通用人格量表不提供本職業的職務證據，只能用於自我反思；應結合真實的船舶設計分析、試驗驗證與多方溝通體驗繼續核對。"
             ]
           },
           "id": "marine-engineers-and-naval-architects.fit.riasec-fit-block.7",
@@ -8040,7 +8021,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "入行與 N 表：圖紙與測試記錄交接"
+              "入行與 N 表：圖面與測試紀錄交接"
             ]
           },
           "id": "marine-engineers-and-naval-architects.path.career-path-block.1",
@@ -8055,13 +8036,12 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "在大陸先區分船體總體與結構、動力推進和試驗支援方向。寧波大學船舶與海洋工程專業介紹列有船體制圖、船舶靜力學和阻力與推進，可作學習內容參照。平陸運河示範船試航展示了驗船師與多方技術人員的分工。向目標船廠或設計單位核對起步任務、帶教、圖紙版本和測試交接。 本頁講岸基設計及專案測試，船上輪機值班另核相應崗位和資格。"
+              "想走設計，作品可呈現一張配置圖、一份介面清單及變更前後差異。臺船有新造、維修與專案不同進用管道。"
             ]
           },
           "id": "marine-engineers-and-naval-architects.path.career-path-block.2",
           "source_refs": [
-            "cn-university-nbu",
-            "cn-work-example"
+            "tw-csbc-recruitment"
           ],
           "type": "prose"
         },
@@ -8070,12 +8050,12 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "交通運輸部報道的平陸運河智慧示範船試航檢驗由驗船師及海事、船廠和裝置廠家技術人員共同核驗測試。該例展示一艘船的設計驗證如何跨團隊交接。"
+              "臺灣任用資訊請對照臺船｜船舶品質、設計審核與驗船。可從一份公開資料練習整理工作成果。"
             ]
           },
           "id": "marine-engineers-and-naval-architects.path.career-path-block.3",
           "source_refs": [
-            "cn-work-example"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -8084,13 +8064,12 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "學歷、職業認證與執業資格（如註冊工程師、船級社認可資格）是不同狀態：完成學位或取得認證不自動授予執業資格；涉及法定簽字與安全合規結論時須由具備相應資格的人員或機構出具。"
+              "船舶設計與輪機工程師遇到「整理船東需求、船級規範和設備廠商資料」時，依分工找出要回覆的人及需留下的紀錄。"
             ]
           },
           "id": "marine-engineers-and-naval-architects.path.career-path-block.4",
           "source_refs": [
-            "onet-cert",
-            "onet-education"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -8099,7 +8078,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "入口階段：在監督下練習規範與資料理解、基礎分析與製圖、系統與裝置瞭解、文件撰寫，學習安全與合規要求並保留過程記錄。"
+              "入口階段：在監督下練習規範與資料理解、基礎分析與製圖、系統與設備瞭解、檔案撰寫，學習安全與合規要求並保留過程紀錄。"
             ]
           },
           "id": "marine-engineers-and-naval-architects.path.career-path-block.5",
@@ -8113,12 +8092,12 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "紙面練習《N 表：圖紙與測試記錄交接》。 虛構紙面練習。只有圖紙版本與測試記錄對應、測試複核已確認，才標為資料齊全。N1 圖紙及記錄均為 C 版，複核已確認。N2 兩者均為 D 版，複核待確認。N3 圖紙為 E 版、記錄為 F 版，複核已確認。測試狀態交測試記錄員，版本差異交圖紙管理員。逐項寫出狀態和交接人。變式只將 N2 的複核改為已確認。"
+              "以下用紙筆整理資料與交接重點。"
             ]
           },
           "id": "marine-engineers-and-naval-architects.path.career-path-block.6",
           "source_refs": [
-            "paper-exercise"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -8127,12 +8106,12 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "先做原題和變式，儲存第一稿。再到「常見問題與邊界」開啟摺疊參考解，核對原值和交接分工。"
+              "完成初稿後再對照本節的參考答案，補上原稿遺漏的欄位。"
             ]
           },
           "id": "marine-engineers-and-naval-architects.path.career-path-block.7",
           "source_refs": [
-            "paper-exercise"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -8141,7 +8120,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "向更高責任過渡：積累經驗後可負責端到端船型或系統設計、帶教新人並形成方法體系，或轉向專案管理、技術管理與檢驗方向。"
+              "向更高責任過渡：積累經驗後可負責端到端船型或系統設計、指導新人並形成方法體系，或轉向專案管理、技術管理與檢驗方向。"
             ]
           },
           "id": "marine-engineers-and-naval-architects.path.career-path-block.8",
@@ -8149,6 +8128,30 @@
             "onet-summary"
           ],
           "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "設計圖新版把機組通道挪到左側，施工班手上仍是舊圖；廠商尚未確認設備可拆卸方向。寫一張變更單，列出受影響圖面、未定資訊和回覆人。變式：廠商回覆右拆，哪一欄要改？"
+            ]
+          },
+          "id": "marine-engineers-and-naval-architects.path.entry-work-sample-data.1",
+          "title": "紙筆試做",
+          "type": "notice"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "保留新舊圖號與版次，通知施工及艤裝端有待核介面。右拆確認後更新設備維修空間條件和待審事項，留給權責設計人員及相關審查者決定後續。"
+            ]
+          },
+          "id": "marine-engineers-and-naval-architects.path.entry-work-sample-data.2",
+          "title": "示範答案",
+          "type": "notice"
         }
       ]
     },
@@ -8177,7 +8180,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "BLS 表 1.2（美國本職業 17-2121）：2025 年約 8,400 個崗位，2035 年預計約 8,900 個，變化 6.7%，年均約 500 個職位空缺，含人員替補。人數分別取整。"
+              "BLS 表 1.2（美國本職業 17-2121）：2025 年約 8,400 個職務，2035 年預計約 8,900 個，變化 6.7%，年均約 500 個職位空缺，含人員替補。人數分別取整。"
             ]
           },
           "id": "marine-engineers-and-naval-architects.market-signals.market-signal-card.2",
@@ -8191,7 +8194,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "BLS 表 1.2（美國本職業 17-2121）：2025 年約 8,400 個崗位，2035 年預計約 8,900 個，變化 6.7%，年均約 500 個職位空缺，含人員替補。人數分別取整。"
+              "適用於所列來源及樣本範圍。"
             ]
           },
           "id": "marine-engineers-and-naval-architects.market-signals.market-signal-card.3",
@@ -8205,7 +8208,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "可遷移能力：規範與資料分析、穩性與結構計算、系統與佈置設計、製圖與文件編制、試驗與驗證、多方溝通與專案管理。"
+              "可遷移能力：規範與資料分析、穩性與結構計算、系統與佈置設計、製圖與檔案編制、試驗與驗證、多方溝通與專案管理。"
             ]
           },
           "id": "marine-engineers-and-naval-architects.market-signals.market-signal-card.4",
@@ -8219,7 +8222,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "第一目標建築與工程經理：須補預算/資源、人員招聘與績效、專案組合和技術團隊管理記錄；船舶設計分析或參與專案溝通不自動證明管理責任。目標經理崗位所屬工程領域另核。"
+              "第一目標建築與工程經理：須補預算/資源、人員招募與績效、專案組合和技術團隊管理紀錄；船舶設計分析或參與專案溝通不自動證明管理責任。目標經理職務所屬工程領域另核。"
             ]
           },
           "id": "marine-engineers-and-naval-architects.market-signals.market-signal-card.5",
@@ -8242,7 +8245,7 @@
           "data": {
             "entries": [
               {
-                "answer": "本頁船舶工程師與船舶總體設計師指 O*NET 17-2121.00：設計、開發並評估船舶、船舶機械及相關裝置（如供電與推進系統）的執行；工作包括按規範設計船體與上層建築、開展穩性/結構/重量/振動分析、佈置機艙與推進等裝置、設計艙內佈局、編制技術與合同檔案、參與塢試與海試並監測合規。工作以辦公室、船廠與試驗現場為主。它不等同於建築與工程經理、航空航天工程師、土木工程師、電氣工程師或工業工程師。",
+                "answer": "本頁船舶設計與輪機工程師指 O*NET 17-2121.00：設計、開發並評估船舶、船舶機械及相關設備（如供電與推進系統）的執行；工作包括按規範設計船體與上層建築、開展穩性/結構/重量/振動分析、佈置機艙與推進等設備、設計艙內佈局、編制技術與契約檔案、參與塢試與海試並監測合規。工作以辦公室、船廠與試驗現場為主。它不等同於建築與工程經理、航空航天工程師、土木工程師、電氣工程師或工業工程師。",
                 "id": "marine-engineers-and-naval-architects.faq.1",
                 "question": "日常工作和工時如何？",
                 "question_key": "career.faq.marine-engineers-and-naval-architects.daily-work",
@@ -8252,9 +8255,9 @@
                 ]
               },
               {
-                "answer": "建築與工程經理負責專案與團隊；航空航天工程師面向航空器；土木工程師負責陸上結構；電氣工程師負責電氣系統；工業工程師負責生產系統。船舶工程師與船舶總體設計師聚焦船舶與船用系統的設計與分析，區分應比較物件、規範、介質與專業邊界。",
+                "answer": "建築與工程經理負責專案與團隊；航空航天工程師面向航空器；土木工程師負責陸上結構；電氣工程師負責電氣系統；工業工程師負責生產系統。船舶設計與輪機工程師聚焦船舶與船用系統的設計與分析，區分應比較物件、規範、介質與專業邊界。",
                 "id": "marine-engineers-and-naval-architects.faq.2",
-                "question": "這個職業與相鄰職業如何區分？",
+                "question": "這個職業與相近職務如何區分？",
                 "question_key": "career.faq.marine-engineers-and-naval-architects.role-comparison",
                 "source_refs": [
                   "onet-summary",
@@ -8262,7 +8265,7 @@
                 ]
               },
               {
-                "answer": "可觀察訊號：能結構化開展工程分析、能依據規範與資料下判斷、能在多約束下做設計取捨、能溝通並推動多方、能對設計後果負責；O*NET 興趣程式碼 RIC 只描述活動偏好，不能決定勝任或資格。",
+                "answer": "可觀察訊號：能結構化開展工程分析、能依據規範與資料下判斷、能在多約束下做設計取捨、能溝通並推動多方、能對設計後果負責；O*NET 興趣代碼 RIC 只描述活動偏好，不能決定勝任或資格。",
                 "id": "marine-engineers-and-naval-architects.faq.3",
                 "question": "什麼訊號說明我可能適合？",
                 "question_key": "career.faq.marine-engineers-and-naval-architects.fit",
@@ -8272,7 +8275,7 @@
                 ]
               },
               {
-                "answer": "穩性與結構模擬、效能計算、圖紙與文件生成、規範與試驗資料檢索等工具可輔助開展分析、最佳化佈置並起草文件，但需求與規範界定、方案取捨、試驗判斷、合規結論與安全責任仍由人負責；本頁只把工具用途寫成任務假設，不代表機構普遍採用。",
+                "answer": "穩性與結構模擬、效能計算、圖面與檔案生成、規範與試驗資料檢索等工具可輔助開展分析、最佳化佈置並起草檔案，但需求與規範界定、方案取捨、試驗判斷、合規結論與安全責任仍由人負責；本頁只把工具用途寫成任務假設，不代表機構普遍採用。",
                 "id": "marine-engineers-and-naval-architects.faq.4",
                 "question": "AI 會如何影響這個職業？",
                 "question_key": "career.faq.marine-engineers-and-naval-architects.ai-impact",
@@ -8290,17 +8293,17 @@
                 ]
               },
               {
-                "answer": "國家統計局按行業門類釋出城鎮單位就業人員年平均工資，未單列本職業，因此無法建立可安全對映的全國職業工資中位數；頁面僅展示行業代理並標明其為行業口徑：2025 年製造業城鎮非私營單位為 113,594 元/年、城鎮私營單位為 76,055 元/年，全國城鎮非私營單位合計為 129,441 元/年，均不等於本職業中位數或起薪，並使用人力資源和社會保障部企業薪酬調查資訊作為查詢入口。",
+                "answer": "比較船廠職缺時，分開看設計、現場與試俥的工時和津貼。薪資調查合併的機械工程師職類包含造船及輪機方向，無法直接讀出單一船舶設計職務中位數。",
                 "id": "marine-engineers-and-naval-architects.faq.6",
-                "question": "中國大陸薪資證據是什麼？",
+                "question": "臺灣薪資要看哪些條件？",
                 "question_key": "career.faq.marine-engineers-and-naval-architects.china-pay",
                 "source_refs": [
-                  "nbs-wages",
-                  "mohrss-wage"
+                  "tw-local-reference",
+                  "tw-mol-pay-survey"
                 ]
               },
               {
-                "answer": "2025 年 5 月美國本職業 17-2121全國年薪中位數 112,230 美元，時薪中位數 53.96 美元。年薪第 10、25、50、75、90 分位依次為 83,010、99,250、112,230、137,690、173,330 美元。",
+                "answer": "美國職類的薪資統計為112,230 美元/年（2025-05）。",
                 "id": "marine-engineers-and-naval-architects.faq.7",
                 "question": "美國薪資證據是什麼？",
                 "question_key": "career.faq.marine-engineers-and-naval-architects.us-pay",
@@ -8309,17 +8312,16 @@
                 ]
               },
               {
-                "answer": "BLS 表 1.2 列出的美國典型入行教育為學士學位。查閱具體崗位對船舶總體、動力系統、圖紙或測試記錄的要求。 交通運輸部報道的平陸運河智慧示範船試航檢驗由驗船師及海事、船廠和裝置廠家技術人員共同核驗測試。該例展示一艘船的設計驗證如何跨團隊交接。",
+                "answer": "想走設計，作品可呈現一張配置圖、一份介面清單及變更前後差異。臺船有新造、維修與專案不同進用管道。",
                 "id": "marine-engineers-and-naval-architects.faq.8",
-                "question": "入行和訓練路徑是什麼？",
+                "question": "臺灣入行如何準備？",
                 "question_key": "career.faq.marine-engineers-and-naval-architects.education-path",
                 "source_refs": [
-                  "bls-ep-2025-2035",
-                  "cn-work-example"
+                  "tw-local-reference"
                 ]
               },
               {
-                "answer": "主要風險包括穩性與結構安全、規範與合規、試驗與資料判讀、成本與進度以及授權與專業邊界；控制方式是按規範設計與分析並複核、核對船級社與監管要求、審慎判讀試驗資料、管理成本與進度並在越界時轉交具備資格的人員；具體規則按僱主與適用法規核對。",
+                "answer": "主要風險包括穩性與結構安全、規範與合規、試驗與資料判讀、成本與進度以及授權與專業邊界；控制方式是按規範設計與分析並複查、核對船級社與監管要求、審慎判讀試驗資料、管理成本與進度並在越界時轉交具備資格的人員；具體規則按僱主與適用法規核對。",
                 "id": "marine-engineers-and-naval-architects.faq.9",
                 "question": "主要風險和控制邊界是什麼？",
                 "question_key": "career.faq.marine-engineers-and-naval-architects.risk-boundary",
@@ -8329,7 +8331,7 @@
                 ]
               },
               {
-                "answer": "BLS 表 1.2（美國本職業 17-2121）：2025 年約 8,400 個崗位，2035 年預計約 8,900 個，變化 6.7%，年均約 500 個職位空缺，含人員替補。人數分別取整。",
+                "answer": "BLS 表 1.2（美國本職業 17-2121）：2025 年約 8,400 個職務，2035 年預計約 8,900 個，變化 6.7%，年均約 500 個職位空缺，含人員替補。人數分別取整。",
                 "id": "marine-engineers-and-naval-architects.faq.10",
                 "question": "市場訊號應如何理解？",
                 "question_key": "career.faq.marine-engineers-and-naval-architects.outlook-transition",
@@ -8338,7 +8340,7 @@
                 ]
               },
               {
-                "answer": "先用 N 表檢查圖紙版本與測試複核狀態，保留原記錄並確定交接物件。若願繼續，向目標崗位瞭解船體、系統或試驗方向的學習與帶教。",
+                "answer": "先用 N 表檢查圖面版本與測試複查狀態，保留原紀錄並確定交接物件。若願繼續，向目標職務瞭解船體、系統或試驗方向的學習與指導新人。",
                 "id": "marine-engineers-and-naval-architects.faq.11",
                 "question": "這個職業值得進一步試驗嗎？",
                 "question_key": "career.faq.marine-engineers-and-naval-architects.career-worth",
@@ -8348,18 +8350,13 @@
                 ]
               },
               {
-                "answer": "中國、美國與具體機構口徑的證據分別陳述：工資、就業、資格/資質、安全與 AI 結論不得跨範圍拼接。船舶工程師與船舶總體設計師頁面提供職業判斷與設計演練資訊，不替代所在地法律、船級社規範或其他專業意見。任何「證據不足」只表示在有界檢索後未建立安全對應的資料，不使用代理或記憶偽造數字。",
+                "answer": "兩邊的薪資、聘任或資格要個別讀。",
                 "id": "marine-engineers-and-naval-architects.faq.boundary",
-                "question": "頁面使用邊界是什麼？",
-                "question_key": "career.faq.marine-engineers-and-naval-architects.boundary"
-              },
-              {
-                "answer": "原題僅 N1 資料齊全。N2 交測試記錄員，N3 交圖紙管理員，保留 E、F 兩版記錄。變式 N1 與 N2 資料齊全，N3 仍待核。該判斷僅用於紙面交接。",
-                "id": "marine-engineers-and-naval-architects.faq.paper-exercise",
-                "question": "紙面練習參考解（完成後開啟）",
-                "question_key": "career.faq.marine-engineers-and-naval-architects.paper-exercise",
+                "question": "怎麼比對臺灣職缺和國外統計？",
+                "question_key": "career.faq.marine-engineers-and-naval-architects.boundary",
                 "source_refs": [
-                  "paper-exercise"
+                  "tw-local-reference",
+                  "tw-mol-pay-survey"
                 ]
               }
             ]
@@ -8372,9 +8369,9 @@
           "copy_key": "career.item.boundary-notice",
           "data": {
             "entries": [
-              "中國、美國與具體機構口徑的證據分別陳述：工資、就業、資格/資質、安全與 AI 結論不得跨範圍拼接。",
-              "船舶工程師與船舶總體設計師頁面提供職業判斷與設計演練資訊，不替代所在地法律、船級社規範或其他專業意見。",
-              "任何「證據不足」只表示在有界檢索後未建立安全對應的資料，不使用代理或記憶偽造數字。"
+              "適用於所列來源及樣本範圍。",
+              "船舶設計與輪機工程師頁面提供職業判斷與設計演練資訊，不替代所在地法律、船級社規範或其他專業意見。",
+              "職務若包含「整理船東需求、船級規範和設備廠商資料」，船舶設計與輪機工程師可用成果及交班記錄說明實際負責的範圍。"
             ]
           },
           "id": "marine-engineers-and-naval-architects.sources.boundary.1",
@@ -8394,67 +8391,67 @@
           "data": {
             "entries": [
               {
-                "entity": "船舶工程师与船舶总体设计师",
+                "entity": "船舶工程師與船舶總體設計師",
                 "id": "marine-engineers-and-naval-architects.navigation.1",
                 "relation": "career.section",
                 "url": "/zh/tests/holland-career-interest-test-riasec"
               },
               {
-                "entity": "船舶工程师与船舶总体设计师",
+                "entity": "船舶工程師與船舶總體設計師",
                 "id": "marine-engineers-and-naval-architects.navigation.2",
                 "relation": "career.section",
                 "url": "#career-content-profile"
               },
               {
-                "entity": "船舶工程师与船舶总体设计师",
+                "entity": "船舶工程師與船舶總體設計師",
                 "id": "marine-engineers-and-naval-architects.navigation.3",
                 "relation": "career.section",
                 "url": "#career-content-direction-comparison"
               },
               {
-                "entity": "船舶工程师与船舶总体设计师",
+                "entity": "船舶工程師與船舶總體設計師",
                 "id": "marine-engineers-and-naval-architects.navigation.4",
                 "relation": "career.section",
                 "url": "#career-content-ai-impact"
               },
               {
-                "entity": "船舶工程师与船舶总体设计师",
+                "entity": "船舶工程師與船舶總體設計師",
                 "id": "marine-engineers-and-naval-architects.navigation.5",
                 "relation": "career.section",
                 "url": "#career-content-china-salary"
               },
               {
-                "entity": "船舶工程师与船舶总体设计师",
+                "entity": "船舶工程師與船舶總體設計師",
                 "id": "marine-engineers-and-naval-architects.navigation.6",
                 "relation": "career.section",
                 "url": "#career-content-us-salary"
               },
               {
-                "entity": "船舶工程师与船舶总体设计师",
+                "entity": "船舶工程師與船舶總體設計師",
                 "id": "marine-engineers-and-naval-architects.navigation.7",
                 "relation": "career.section",
                 "url": "#career-content-fit"
               },
               {
-                "entity": "船舶工程师与船舶总体设计师",
+                "entity": "船舶工程師與船舶總體設計師",
                 "id": "marine-engineers-and-naval-architects.navigation.8",
                 "relation": "career.section",
                 "url": "#career-content-risk"
               },
               {
-                "entity": "船舶工程师与船舶总体设计师",
+                "entity": "船舶工程師與船舶總體設計師",
                 "id": "marine-engineers-and-naval-architects.navigation.9",
                 "relation": "career.section",
                 "url": "#career-content-path"
               },
               {
-                "entity": "船舶工程师与船舶总体设计师",
+                "entity": "船舶工程師與船舶總體設計師",
                 "id": "marine-engineers-and-naval-architects.navigation.10",
                 "relation": "career.section",
                 "url": "#career-content-market-signals"
               },
               {
-                "entity": "船舶工程师与船舶总体设计师",
+                "entity": "船舶工程師與船舶總體設計師",
                 "id": "marine-engineers-and-naval-architects.navigation.11",
                 "relation": "career.section",
                 "url": "#career-content-sources"
@@ -8480,14 +8477,14 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "提供 17-2121.00 的職業身份、官方描述、興趣程式碼、Job Zone、技能與知識。",
-                  "該頁工資與就業資料為本職業（17-2121.00）口徑。"
+                  "提供 17-2121.00 的職業身份、官方描述、興趣代碼、Job Zone、技能與知識。",
+                  "該頁薪資與就業資料為本職業（17-2121.00）口徑。"
                 ],
                 "evidence_type": "official occupation summary",
                 "id": "onet-summary",
-                "limitation": "僅用於 17-2121.00 與美國市場；不建立中國對映。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "美國",
-                "name": "O*NET 17-2121.00 船舶工程師與船舶總體設計師（摘要）",
+                "name": "O*NET 17-2121.00 船舶設計與輪機工程師（摘要）",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
                 "publisher": "O*NET OnLine, U.S. Department of Labor",
                 "scope": "exact",
@@ -8496,12 +8493,11 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "提供按規範設計船體與上層建築、開展穩性/結構/重量/振動分析、監測船舶符合國際法規與防汙染標準、設計艙室佈局、編制技術與合同檔案、參與塢試與海試、評估機械與裝置效能等任務清單。",
-                  "任務樣本不代表每個崗位執行全部任務。"
+                  "提供按規範設計船體與上層建築、開展穩性/結構/重量/振動分析、監測船舶符合國際法規與防汙染標準、設計艙室佈局、編制技術與契約檔案、參與塢試與海試、評估機械與設備效能等任務清單。"
                 ],
                 "evidence_type": "official occupation task list",
                 "id": "onet-tasks",
-                "limitation": "任務樣本不代表每個崗位執行全部任務；不建立中國對映。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "美國",
                 "name": "O*NET 17-2121.00 任務（Tasks）",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
@@ -8512,12 +8508,11 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "描述以辦公室與船廠/試驗現場為主、需頻繁溝通與決策、在受限空間與試驗現場作業、對結果負責等工作情境。",
-                  "美國工作情境不替代中國法律與僱主規程。"
+                  "描述以辦公室與船廠/試驗現場為主、需頻繁溝通與決策、在受限空間與試驗現場作業、對結果負責等工作情境。"
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "onet-context",
-                "limitation": "美國工作情境不替代中國法律與僱主規程。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "美國",
                 "name": "O*NET 17-2121.00 工作情境（Work Context）",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
@@ -8534,7 +8529,7 @@
                 "id": "onet-wages",
                 "limitation": "全國職業分佈，地區及具體僱主報價另核。",
                 "market": "美國",
-                "name": "O*NET 17-2121.00 全國工資（BLS OEWS 展示）",
+                "name": "O*NET 17-2121.00 全國薪資（BLS OEWS 展示）",
                 "period": "2025-05",
                 "publisher": "O*NET OnLine using U.S. Bureau of Labor Statistics data",
                 "scope": "exact",
@@ -8548,7 +8543,7 @@
                 ],
                 "evidence_type": "official employment data",
                 "id": "onet-trends",
-                "limitation": "預測不是錄用保證；“高於平均”不等於個人機會必然增加。",
+                "limitation": "預測不是錄取保證；“高於平均”不等於個人機會必然增加。",
                 "market": "美國",
                 "name": "O*NET 17-2121.00 全國就業趨勢",
                 "period": "職業資料或動態查詢",
@@ -8559,12 +8554,12 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "該頁 2024 年主要行業為 Manufacturing 與 Professional, Scientific, and Technical Services。",
-                  "行業分佈是僱主場景訊號，不是增長或需求預測。"
+                  "該頁 2024 年主要產業為 Manufacturing 與 Professional, Scientific, and Technical Services。",
+                  "產業分佈是僱主場景訊號，不是增長或需求預測。"
                 ],
                 "evidence_type": "official industry distribution",
                 "id": "onet-industry",
-                "limitation": "行業分佈是僱主場景訊號，不是增長或需求預測。",
+                "limitation": "產業分佈是僱主場景訊號，不是增長或需求預測。",
                 "market": "美國",
                 "name": "Industries: 17-2121.00",
                 "period": "O*NET industry data current 2026; accessed 2026-09-25",
@@ -8579,7 +8574,7 @@
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "onet-education",
-                "limitation": "教育分佈不等於每個僱主的硬性要求；不建立中國對映。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "美國",
                 "name": "O*NET 17-2121.00 教育與職業準備",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
@@ -8591,11 +8586,11 @@
                 "accessed_at": "2026-09-25",
                 "details": [
                   "O*NET 提供的美國州執照與全國認證查詢入口（如船舶、輪機與海洋工程相關認證）。",
-                  "證書與培訓不等於執業授權或僱主錄用條件。"
+                  "證書與訓練不等於執業授權或僱主錄取條件。"
                 ],
                 "evidence_type": "official license and certification directory",
                 "id": "onet-cert",
-                "limitation": "認證與培訓不等於執業範圍或僱主錄用；按適用法域核對。",
+                "limitation": "認證與訓練不等於執業範圍或僱主錄取；按適用法域核對。",
                 "market": "美國",
                 "name": "Licenses & Certifications: 17-2121.00",
                 "period": "current page; accessed 2026-09-25",
@@ -8607,7 +8602,7 @@
                 "accessed_at": "2026-09-25",
                 "details": [
                   "按任務層面評估生成式 AI 的職業暴露，用於任務級討論。",
-                  "暴露指數不等於採用率、崗位結果或錄用機率。"
+                  "暴露指數不等於採用率、職務結果或錄取機率。"
                 ],
                 "evidence_type": "official research report",
                 "id": "ilo-genai",
@@ -8622,46 +8617,14 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "提供城鎮非私營與私營單位分行業門類年平均工資（含製造業），用於核對中國工資公開口徑。",
-                  "行業平均不是職業中位數，且不含個體工商戶與自由職業者。"
-                ],
-                "evidence_type": "official industry wage statistics",
-                "id": "nbs-wages",
-                "limitation": "行業平均不是職業中位數，且不含個體工商戶與自由職業者；未建立與精確職業對應的全國工資分佈。",
-                "market": "中國大陸全國口徑",
-                "name": "2025年城鎮單位就業人員年平均工資情況",
-                "period": "2025 年度工資；釋出 2026-05-15；查閱 2026-09-25",
-                "publisher": "國家統計局",
-                "scope": "industry_proxy",
-                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
-              },
-              {
-                "accessed_at": "2026-09-25",
-                "details": [
-                  "人力資源和社會保障部企業薪酬調查資訊，按職業/崗位分類的薪酬查詢入口。",
-                  "覆蓋城鎮企業，不含機關事業單位；本頁未取得與 17-2121.00 精確對應的條目。"
-                ],
-                "evidence_type": "official enterprise wage survey",
-                "id": "mohrss-wage",
-                "limitation": "覆蓋城鎮企業，不含機關事業單位；本頁未取得與本職業精確對應的條目，不作為全國中位數。",
-                "market": "中國大陸城鎮企業",
-                "name": "企業薪酬調查資訊（2024年）",
-                "period": "2024 年度；釋出 2025-06；查閱 2026-09-25",
-                "publisher": "人力資源和社會保障部",
-                "scope": "parent_occupation_proxy",
-                "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/laodongguanxi_/fwyd/202506/t20250627_544623.html"
-              },
-              {
-                "accessed_at": "2026-09-25",
-                "details": [
-                  "工具只能輔助整理記錄，關鍵內容須回到原件複核。",
-                  "工具只能輔助整理記錄，關鍵內容須回到原件複核。"
+                  "工具只能輔助整理紀錄，關鍵內容須回到原件複查。",
+                  "工具只能輔助整理紀錄，關鍵內容須回到原件複查。"
                 ],
                 "evidence_type": "編輯說明",
                 "id": "internal-rubric",
                 "limitation": "本說明不證明採用率或工作結果。",
                 "market": "適用於本頁",
-                "name": "本站任務與人工複核說明",
+                "name": "本站任務與人工複查說明",
                 "period": "本頁",
                 "publisher": "FermatMind",
                 "scope": "本頁任務",
@@ -8670,11 +8633,11 @@
               {
                 "accessed_at": "2026-10-11",
                 "details": [
-                  "2025本職業行業工資與最新就業、入門PE/MMC區別、設計與隨船輪機操作邊界。"
+                  "2025本職業產業薪資與最新就業、入門PE/MMC區別、設計與隨船輪機操作邊界。"
                 ],
                 "evidence_type": "official occupation or maritime guidance",
                 "id": "bls-ooh-marine",
-                "limitation": "按美國職業統計及適用海事授權範圍使用，不建立中國工資或所有個人執業許可。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "美國",
                 "name": "BLS船舶工程師與船舶設計師職業手冊",
                 "period": "2025統計/現行指導；2026-10-11查閱",
@@ -8685,11 +8648,11 @@
               {
                 "accessed_at": "2026-10-11",
                 "details": [
-                  "法定證書由船旗國機關或獲授權的認可組織/調查者按許可權發出；不等於個人工程學位。"
+                  "法定證書由船旗國機關或獲授權的認可組織/調查者按權限發出；不等於個人工程學位。"
                 ],
                 "evidence_type": "official occupation or maritime guidance",
                 "id": "imo-survey-cert",
-                "limitation": "按美國職業統計及適用海事授權範圍使用，不建立中國工資或所有個人執業許可。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "適用國際海事文書",
                 "name": "IMO檢驗、核查與發證",
                 "period": "2025統計/現行指導；2026-10-11查閱",
@@ -8700,8 +8663,8 @@
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "BLS 表 1.2（美國本職業 17-2121）：2025 年約 8,400 個崗位，2035 年預計約 8,900 個，變化 6.7%，年均約 500 個職位空缺，含人員替補。人數分別取整。",
-                  "BLS 表 1.2 列出的美國典型入行教育為學士學位。查閱具體崗位對船舶總體、動力系統、圖紙或測試記錄的要求。"
+                  "人數分別取整。",
+                  "BLS 表 1.2 列出的美國典型入行教育為學士學位。查閱具體職務對船舶總體、動力系統、圖面或測試紀錄的要求。"
                 ],
                 "id": "bls-ep-2025-2035",
                 "limitation": "就業和空缺人數分別取整，空缺含替補。",
@@ -8713,44 +8676,62 @@
                 "url": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
               },
               {
-                "accessed_at": "2026-11-09",
                 "details": [
-                  "交通運輸部報道的平陸運河智慧示範船試航檢驗由驗船師及海事、船廠和裝置廠家技術人員共同核驗測試。該例展示一艘船的設計驗證如何跨團隊交接。"
-                ],
-                "id": "cn-work-example",
-                "limitation": "案例不代表全國職業工資、入行或招聘。",
-                "market": "中國大陸",
-                "name": "平陸運河智慧示範船試航檢驗",
-                "period": "2026-08",
-                "publisher": "中華人民共和國交通運輸部",
-                "scope": "具名工作例項",
-                "url": "https://www.mot.gov.cn/xinwen/jiaotongyaowen/202608/t20260826_4223212.html"
-              },
-              {
-                "details": [
-                  "記錄與結果均為虛構。"
+                  "紀錄與結果均為情境。"
                 ],
                 "id": "paper-exercise",
-                "limitation": "用於複核紙面記錄。",
+                "limitation": "用於複查紙筆紀錄。",
                 "market": "適用於本頁",
-                "name": "N 表：圖紙與測試記錄交接",
+                "name": "N 表：圖面與測試紀錄交接",
                 "period": "本頁",
                 "publisher": "FermatMind",
-                "scope": "紙面練習",
+                "scope": "紙筆練習",
                 "url": "#career-content-path"
               },
               {
-                "accessed_at": "2026-11-10",
+                "accessed_at": "2026-11-29",
                 "details": [
-                  "主要課程列有船體制圖、船舶靜力學、船舶阻力與推進等。"
+                  "臺船設計、生產及第三方驗船分工的公開說明。"
                 ],
-                "id": "cn-university-nbu",
-                "limitation": "具名院校專業示例，崗位要求和實際招生條件另核。",
-                "market": "中國大陸",
-                "name": "寧波大學船舶與海洋工程專業介紹",
-                "period": "2026-04-15",
-                "publisher": "寧波大學",
-                "url": "https://hyxy.nbu.edu.cn/info/2762/58516.htm"
+                "evidence_type": "公開資料",
+                "id": "tw-local-reference",
+                "limitation": "適用於所列來源及樣本範圍。",
+                "market": "臺灣",
+                "name": "臺船｜船舶品質、設計審核與驗船",
+                "period": "公開品質管理資訊",
+                "publisher": "臺灣國際造船",
+                "scope": "臺船設計、生產及第三方驗船分工的公開說明。",
+                "url": "https://www2.csbcnet.com.tw/csr/Service.htm"
+              },
+              {
+                "accessed_at": "2026-11-29",
+                "details": [
+                  "表 3 是全體職類彙整，另核對製造業相關產業表。"
+                ],
+                "evidence_type": "公開資料",
+                "id": "tw-mol-pay-survey",
+                "limitation": "適用於所列來源及樣本範圍。",
+                "market": "臺灣",
+                "name": "勞動部｜114 年職類別薪資調查正式報告",
+                "period": "114 年 7 月經常性薪資及 113 年全年薪資所得",
+                "publisher": "勞動部統計處",
+                "scope": "表 3 是全體職類彙整，另核對製造業相關產業表。",
+                "url": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf"
+              },
+              {
+                "accessed_at": "2026-11-29",
+                "details": [
+                  "臺灣船廠的新造、維修與專案進用管道。"
+                ],
+                "evidence_type": "公開資料",
+                "id": "tw-csbc-recruitment",
+                "limitation": "適用於所列來源及樣本範圍。",
+                "market": "臺灣",
+                "name": "臺船｜公開招考及多元進用",
+                "period": "公開招考頁",
+                "publisher": "臺灣國際造船",
+                "scope": "臺灣船廠的新造、維修與專案進用管道。",
+                "url": "https://www.csbcnet.com.tw/announcement/recruitment/openings?guid=4053ef2f-29ce-4c44-8268-8a93db160064"
               }
             ]
           },
@@ -8790,7 +8771,7 @@
     ],
     "components": {
       "adjacent_career_comparison_table": {
-        "conclusion": "先用可複核的設計與分析交付說明驗證需求界定、資料口徑與方案邊界，再判斷方向，不按收入或人格給唯一排名。",
+        "conclusion": "先用可複查的設計與分析交付說明驗證需求界定、資料口徑與方案邊界，再判斷方向，不按收入或人格給唯一排名。",
         "evidence_links": [
           {
             "href": {
@@ -8803,9 +8784,9 @@
             "label": "本職業來源"
           }
         ],
-        "evidence_note": "相鄰關係只用於方向比較，不代表自動轉崗或資格互認。",
-        "heading": "相鄰職業比較",
-        "intro": "以下按真實物件、核心交付與專業邊界比較船舶工程師與船舶總體設計師及其相鄰崗位，不按標題互換資格。",
+        "evidence_note": "配合船廠修正變更，留下待審項目、試驗結果與交船資料。",
+        "heading": "相近職務比較",
+        "intro": "以下按真實物件、核心交付與專業邊界比較船舶設計與輪機工程師及其相鄰職務，不按標題互換資格。",
         "rows": [
           {
             "关键区别": "負責專案、團隊與預算管理。",
@@ -8841,7 +8822,7 @@
             "职业方向": "土木工程師"
           },
           {
-            "关键区别": "負責電氣系統與裝置。",
+            "关键区别": "負責電氣系統與設備。",
             "更适合什么选择": "偏好電氣系統時比較。",
             "核心工作与产出": {
               "$item": "marine-engineers-and-naval-architects.direction-comparison.adjacent-career-comparison-table.5",
@@ -8861,8 +8842,8 @@
             "应对重点": "練習規範理解與基礎分析。"
           },
           {
-            "人群": "在崗者",
-            "应对重点": "保留原設計/試驗依據；未經授權不向外部AI提交客戶圖紙或船型資料。"
+            "人群": "在職者",
+            "应对重点": "保留原設計/試驗依據；未經授權不向外部AI提交客戶圖面或船型資料。"
           },
           {
             "人群": "管理者",
@@ -8921,7 +8902,7 @@
               "item": "marine-engineers-and-naval-architects.source-register.published.1"
             },
             "类型": "官方或研究來源",
-            "适用范围": "本職業 17-2121.00 工資口徑",
+            "适用范围": "本職業 17-2121.00 薪資口徑",
             "链接": {
               "$source": "onet-wages",
               "block": "source-register",
@@ -8944,9 +8925,9 @@
             "方向": "設計與分析"
           },
           {
-            "AI主要改变": "可能起草文件；圖紙、引數和規範依據需工程複核。",
+            "AI主要改变": "可能起草檔案；圖面、參數和規範依據需工程複查。",
             "仍由人负责": "取捨與責任",
-            "方向": "方案與文件"
+            "方向": "方案與檔案"
           }
         ],
         "evidence_intro": {
@@ -8957,7 +8938,7 @@
         },
         "evidence_rows": [
           {
-            "使用限制": "為本職業美國口徑；不含中國資料。",
+            "使用限制": "臺灣國際造船資料用於查看船舶設計與輪機工程師的公開工作或資格內容。",
             "来源": {
               "$source": "onet-summary",
               "block": "source-register",
@@ -9026,17 +9007,17 @@
             "概念": "技術能力"
           },
           {
-            "含义": "核對資料來源、系統可靠性與複核責任；本頁沒有單職業採用率。",
+            "含义": "核對資料來源、系統可靠性與複查責任；本頁沒有單職業採用率。",
             "概念": "採用條件"
           },
           {
-            "含义": "沒有職業級崗位結果研究就不推導裁員時間、編制變化或錄用機率。",
-            "概念": "崗位結果"
+            "含义": "沒有職業級職務結果研究就不推導裁員時間、編制變化或錄取機率。",
+            "概念": "職務結果"
           }
         ],
         "questions": [
           {
-            "回答": "任務暴露與採用、崗位結果是不同測量物件，不能據此推導裁撤日期。",
+            "回答": "任務暴露與採用、職務結果是不同測量物件，不能據此推導裁撤日期。",
             "来源": {
               "$source": "onet-tasks",
               "block": "source-register",
@@ -9051,10 +9032,10 @@
               "field": "url",
               "item": "marine-engineers-and-naval-architects.source-register.published.1"
             },
-            "问题": "AI 會取代船舶工程師與船舶總體設計師嗎？"
+            "问题": "AI 會取代船舶設計與輪機工程師嗎？"
           },
           {
-            "回答": "僅列任務假設，未取得職業級採用或先後順序研究；試驗、設計批准和發證許可權分別核驗。",
+            "回答": "僅列任務假設，未取得職業級採用或先後順序研究；試驗、設計批准和發證權限分別核對。",
             "来源": {
               "$source": "onet-tasks",
               "block": "source-register",
@@ -9087,7 +9068,7 @@
               "field": "url",
               "item": "marine-engineers-and-naval-architects.source-register.published.1"
             },
-            "问题": "本頁有采用率資料嗎？"
+            "问题": "本頁有採用率資料嗎？"
           }
         ],
         "responsibility_intro": {
@@ -9106,18 +9087,18 @@
             "说明": "只在工程與安全邊界內設計。"
           },
           {
-            "步骤": "人工複核",
-            "说明": "複核假設、計算與試驗。"
+            "步骤": "人工複查",
+            "说明": "複查假設、計算與試驗。"
           },
           {
-            "步骤": "記錄升級",
+            "步骤": "紀錄升級",
             "说明": "合規與安全風險及時上報。"
           }
         ],
         "risk_rows": [
           {
             "为什么重要": "可能影響船舶與人員安全。",
-            "控制方式": "按規範分析與複核。",
+            "控制方式": "按規範分析與複查。",
             "风险": "穩性與結構安全"
           },
           {
@@ -9127,7 +9108,7 @@
           },
           {
             "为什么重要": "可能導致誤判。",
-            "控制方式": "審慎判讀並複核試驗資料。",
+            "控制方式": "審慎判讀並複查試驗資料。",
             "风险": "試驗與資料判讀"
           }
         ],
@@ -9151,7 +9132,7 @@
               "type": "prose"
             },
             "任务": "形成設計方案並編制檔案",
-            "工作方向": "方案與文件",
+            "工作方向": "方案與檔案",
             "当前变化": "可能輔助起草"
           },
           {
@@ -9302,12 +9283,12 @@
       },
       "career_ai_description_block": {
         "body": [
-          "編輯任務假設：經驗證的CAD、計算或模擬工具可能支援船舶分析，生成式AI可起草虛構資料下的文件。傳統CFD/結構模擬不等於生成式AI；未取得本職業採用率或崗位結果。規範版本、邊界條件、工程計算及試驗必須核驗，不能用自動文本代替批准設計或法定證書。"
+          "編輯任務假設：經驗證的CAD、計算或模擬工具可能支援船舶分析，生成式AI可起草情境資料下的檔案。傳統CFD/結構模擬不等於生成式AI；未取得本職業採用率或職務結果。規範版本、邊界條件、工程計算及試驗必須核對，不能用自動文字代替批准設計或法定證書。"
         ],
-        "heading": "船舶工程師與船舶總體設計師的工作物件與 AI 邊界"
+        "heading": "船舶設計與輪機工程師的工作項目與 AI 邊界"
       },
       "career_path_block": {
-        "boundary": "工程執業、註冊與船級社資格按具體法域與主管部門核驗；學位與認證不等於執業授權。",
+        "boundary": "工程執業、註冊與船級社資格按具體法域與主管部門核對；學位與認證不等於執業授權。",
         "competence_ladder": [
           {
             "description": "確認用途、規範與資料口徑。",
@@ -9318,12 +9299,12 @@
             "stage": "過程控制"
           },
           {
-            "description": "形成可複核的設計與驗證記錄。",
+            "description": "形成可複查的設計與驗證紀錄。",
             "stage": "結果復盤"
           },
           {
-            "description": "在授權範圍內擴展船型與系統職責。",
-            "stage": "責任擴展"
+            "description": "在授權範圍內擴充船型與系統職責。",
+            "stage": "擴大負責範圍"
           }
         ],
         "direct_answer": {
@@ -9345,7 +9326,7 @@
             "copy_key": "career.item.career-path-block",
             "type": "prose"
           },
-          "jurisdiction": "美國工程本科與專案實踐，註冊與船級社資格按法域；中國大陸按用人單位與行業要求核對",
+          "jurisdiction": "臺灣",
           "summary": {
             "$item": "marine-engineers-and-naval-architects.path.career-path-block.3",
             "block": "path",
@@ -9371,7 +9352,7 @@
               "field": "name",
               "item": "marine-engineers-and-naval-architects.source-register.published.1"
             },
-            "scope": "身份與範圍；工資就業為本職業口徑。"
+            "scope": "身份與範圍；薪資就業為本職業口徑。"
           },
           {
             "href": {
@@ -9425,11 +9406,11 @@
               "field": "name",
               "item": "marine-engineers-and-naval-architects.source-register.published.1"
             },
-            "scope": "就業規模與預測；不含個人錄用機率。"
+            "scope": "就業規模與預測；不含個人錄取機率。"
           },
           {
             "href": {
-              "$source": "nbs-wages",
+              "$source": "tw-mol-pay-survey",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "url",
@@ -9437,13 +9418,13 @@
             },
             "id": "marine-engineers-and-naval-architects.display.source.nbs-wages",
             "label": {
-              "$source": "nbs-wages",
+              "$source": "tw-mol-pay-survey",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "name",
               "item": "marine-engineers-and-naval-architects.source-register.published.1"
             },
-            "scope": "中國行業工資口徑；不等於本職業精確工資。"
+            "scope": "臺灣國際造船資料用於查看船舶設計與輪機工程師的公開工作或資格內容。"
           }
         ],
         "tracks": [
@@ -9451,7 +9432,7 @@
             "id": "track-0",
             "stages": [
               {
-                "credentials": "按學歷與僱主要求核驗。",
+                "credentials": "按學歷與僱主要求核對。",
                 "next_moves": {
                   "$item": "marine-engineers-and-naval-architects.path.career-path-block.7",
                   "block": "path",
@@ -9473,28 +9454,28 @@
                 "role": "助理工程師"
               },
               {
-                "credentials": "按僱主要求核驗。",
+                "credentials": "按僱主要求核對。",
                 "next_moves": {
                   "$item": "marine-engineers-and-naval-architects.path.career-path-block.8",
                   "block": "path",
                   "copy_key": "career.item.career-path-block",
                   "type": "prose"
                 },
-                "readiness_evidence": "保留設計與驗證記錄。",
-                "responsibility": "獨立完成設計與分析並接受複核。",
-                "role": "船舶工程師與船舶總體設計師"
+                "readiness_evidence": "保留設計與驗證紀錄。",
+                "responsibility": "獨立完成設計與分析並接受複查。",
+                "role": "船舶設計與輪機工程師"
               },
               {
-                "credentials": "按僱主要求核驗。",
-                "next_moves": "補足複雜專案與帶教證據。",
-                "readiness_evidence": "保留複雜專案與驗證記錄。",
+                "credentials": "按僱主要求核對。",
+                "next_moves": "補足複雜專案與指導新人證據。",
+                "readiness_evidence": "保留複雜專案與驗證紀錄。",
                 "responsibility": "負責複雜船型與系統整合。",
                 "role": "資深/主任工程師"
               },
               {
-                "credentials": "按僱主要求核驗。",
+                "credentials": "按僱主要求核對。",
                 "next_moves": "補足治理與技術證據。",
-                "readiness_evidence": "保留標準與合規記錄。",
+                "readiness_evidence": "保留標準與合規紀錄。",
                 "responsibility": "負責標準、合規與技術路線。",
                 "role": "技術負責人"
               }
@@ -9505,30 +9486,30 @@
             "id": "track-1",
             "stages": [
               {
-                "credentials": "按僱主要求核驗。",
+                "credentials": "按僱主要求核對。",
                 "next_moves": "補足輪機與系統知識。",
-                "readiness_evidence": "保留分析記錄。",
+                "readiness_evidence": "保留分析紀錄。",
                 "responsibility": "在監督下參與輪機與系統分析。",
                 "role": "輪機/系統助理"
               },
               {
-                "credentials": "按僱主要求核驗。",
+                "credentials": "按僱主要求核對。",
                 "next_moves": "補足系統整合證據。",
-                "readiness_evidence": "保留系統與驗證記錄。",
+                "readiness_evidence": "保留系統與驗證紀錄。",
                 "responsibility": "獨立負責推進與輔助系統。",
                 "role": "輪機或系統工程師"
               },
               {
-                "credentials": "按僱主要求核驗。",
+                "credentials": "按僱主要求核對。",
                 "next_moves": "補足技術體系證據。",
-                "readiness_evidence": "保留複雜系統記錄。",
+                "readiness_evidence": "保留複雜系統紀錄。",
                 "responsibility": "負責複雜系統與介面。",
                 "role": "高階系統工程師"
               },
               {
-                "credentials": "按僱主要求核驗。",
+                "credentials": "按僱主要求核對。",
                 "next_moves": "補足協調與治理證據。",
-                "readiness_evidence": "保留標準與協調記錄。",
+                "readiness_evidence": "保留標準與協調紀錄。",
                 "responsibility": "負責標準與跨專業協調。",
                 "role": "系統負責人"
               }
@@ -9539,30 +9520,30 @@
             "id": "track-2",
             "stages": [
               {
-                "credentials": "按僱主要求核驗。",
+                "credentials": "按僱主要求核對。",
                 "next_moves": "補足專案與檢驗基礎。",
-                "readiness_evidence": "保留專案與檢驗記錄。",
+                "readiness_evidence": "保留專案與檢驗紀錄。",
                 "responsibility": "在監督下參與專案與檢驗。",
                 "role": "專案/檢驗助理"
               },
               {
                 "credentials": "分別核個人資格、所在機構認可及船旗國具體任務授權。",
                 "next_moves": "補足規範與流程證據。",
-                "readiness_evidence": "保留任務與記錄。",
+                "readiness_evidence": "保留任務與紀錄。",
                 "responsibility": "在核準專案或檢驗授權範圍內承擔任務；工程設計經歷不自動授予法定發證權。",
                 "role": "專案工程師或檢驗員"
               },
               {
-                "credentials": "按僱主要求核驗。",
+                "credentials": "按僱主要求核對。",
                 "next_moves": "補足管理與合規證據。",
-                "readiness_evidence": "保留協調與合規記錄。",
+                "readiness_evidence": "保留協調與合規紀錄。",
                 "responsibility": "負責多方協調與合規把關。",
                 "role": "專案經理或高階檢驗員"
               },
               {
-                "credentials": "按僱主要求核驗。",
+                "credentials": "按僱主要求核對。",
                 "next_moves": "補足戰略與治理證據。",
-                "readiness_evidence": "保留專案組合記錄。",
+                "readiness_evidence": "保留專案組合紀錄。",
                 "responsibility": "負責專案組合與團隊。",
                 "role": "專案總監"
               }
@@ -9602,7 +9583,7 @@
                   "alternate_value": null,
                   "label": "交付",
                   "secondary_value": null,
-                  "value": "可複核的設計與分析結論"
+                  "value": "可複查的設計與分析結論"
                 }
               ]
             }
@@ -9615,7 +9596,7 @@
               "type": "prose"
             },
             "key": "qa2",
-            "question": "怎樣判斷工作閉環？",
+            "question": "怎樣判斷工作流程？",
             "table": {
               "rows": [
                 {
@@ -9652,7 +9633,7 @@
                   "alternate_value": null,
                   "label": "步驟五",
                   "secondary_value": null,
-                  "value": "編制技術檔案與圖紙"
+                  "value": "編制技術檔案與圖面"
                 },
                 {
                   "alternate_value": null,
@@ -9664,7 +9645,7 @@
             }
           },
           {
-            "answer": "BLS 表 1.2 將學士學位列為美國 17-2121 的典型教育，相關工作經驗列為無。O*NET Job Zone 4 是職業準備分組，其新聘教育欄是受訪者回答。具體崗位和進階執業條件另核。",
+            "answer": "編製圖面、內部核准及第三方驗船分屬不同權責。臺船公開資料說明第三方驗船機構參與設計與生產審核。",
             "key": "qa1",
             "question": "資格邊界是什麼？",
             "table": {
@@ -9673,13 +9654,13 @@
                   "alternate_value": null,
                   "label": "邊界",
                   "secondary_value": null,
-                  "value": "按法域、僱主與船級社規範核驗"
+                  "value": "按法域、僱主與船級社規範核對"
                 },
                 {
                   "alternate_value": null,
                   "label": "法域",
                   "secondary_value": null,
-                  "value": "按所在國家或地區規定"
+                  "value": "按適用地區規定"
                 },
                 {
                   "alternate_value": null,
@@ -9691,7 +9672,7 @@
                   "alternate_value": null,
                   "label": "訓練",
                   "secondary_value": null,
-                  "value": "按學歷、經驗與職業培訓確認"
+                  "value": "按學歷、經驗與職業訓練確認"
                 },
                 {
                   "alternate_value": null,
@@ -9703,7 +9684,7 @@
                   "alternate_value": null,
                   "label": "證據",
                   "secondary_value": null,
-                  "value": "保留可複核記錄"
+                  "value": "保留可複查紀錄"
                 }
               ]
             }
@@ -9712,7 +9693,7 @@
         "schema_version": "career.quick_answers.v1"
       },
       "career_risk_cards": {
-        "boundary": "設計評價、船級任務、船旗國法定發證及船員輪機操作是不同許可權；按實際活動、機構和法域核驗，不以學位或職業稱謂互相替代。",
+        "boundary": "設計評價、船級任務、船旗國法定發證及船員輪機操作是不同權限；按實際活動、機構和法域核對，不以學位或職業稱謂互相替代。",
         "context_links": [
           {
             "href": "#career-visual-group-risk",
@@ -9721,16 +9702,16 @@
         ],
         "direct_answer": "風險必須按觸發、後果、控制和升級邊界處理。",
         "evidence_scope": "依據 O*NET 17-2121.00 的任務與工作情境，以及穩性與結構、規範合規、試驗判讀、成本進度與專業邊界中的具體要求；具體規則按僱主與適用法規核對，不跨範圍外推。",
-        "heading": "船舶工程師與船舶總體設計師的工作風險與邊界",
+        "heading": "船舶設計與輪機工程師的工作風險與邊界",
         "risks": [
           {
-            "affected_roles": "設計與分析崗位",
+            "affected_roles": "設計與分析職務",
             "consequence": "可能影響船舶與人員安全。",
             "evidence_refs": [
               "marine-engineers-and-naval-architects.display.source.onet-tasks"
             ],
             "id": "risk-1",
-            "mitigation": "按規範分析並複核。",
+            "mitigation": "按規範分析並複查。",
             "scenario": "穩性或結構分析不足。",
             "title": {
               "$item": "marine-engineers-and-naval-architects.risk.career-risk-cards.1",
@@ -9740,7 +9721,7 @@
             }
           },
           {
-            "affected_roles": "設計與合規崗位",
+            "affected_roles": "設計與合規職務",
             "consequence": "可能影響適航與合法性。",
             "evidence_refs": [
               "marine-engineers-and-naval-architects.display.source.imo-survey-cert"
@@ -9756,13 +9737,13 @@
             }
           },
           {
-            "affected_roles": "試驗與驗證崗位",
+            "affected_roles": "試驗與驗證職務",
             "consequence": "可能導致誤判設計。",
             "evidence_refs": [
               "marine-engineers-and-naval-architects.display.source.onet-tasks"
             ],
             "id": "risk-3",
-            "mitigation": "審慎判讀並複核試驗資料。",
+            "mitigation": "審慎判讀並複查試驗資料。",
             "scenario": "試驗資料判讀或驗證不足。",
             "title": {
               "$item": "marine-engineers-and-naval-architects.risk.career-risk-cards.3",
@@ -9772,14 +9753,14 @@
             }
           },
           {
-            "affected_roles": "設計與專案崗位",
+            "affected_roles": "設計與專案職務",
             "consequence": "可能影響交付與安全。",
             "evidence_refs": [
               "marine-engineers-and-naval-architects.display.source.onet-tasks"
             ],
             "id": "risk-4",
-            "mitigation": "管理範圍與優先順序並保留記錄。",
-            "scenario": "成本或進度壓力影響質量。",
+            "mitigation": "管理範圍與優先順序並保留紀錄。",
+            "scenario": "成本或進度壓力影響品質。",
             "title": {
               "$item": "marine-engineers-and-naval-architects.risk.career-risk-cards.4",
               "block": "risk",
@@ -9788,13 +9769,13 @@
             }
           },
           {
-            "affected_roles": "工程判斷崗位",
+            "affected_roles": "工程判斷職務",
             "consequence": "可能違反工程規範與責任要求。",
             "evidence_refs": [
               "marine-engineers-and-naval-architects.display.source.imo-survey-cert"
             ],
             "id": "risk-5",
-            "mitigation": "核個人工程資格、機構認可和任務授權；法定證書由船旗國或獲其授權者出具，轉交仍須保留自身工程職責與記錄。",
+            "mitigation": "核個人工程資格、機構認可和任務授權；法定證書由船旗國或獲其授權者出具，轉交仍須保留自身工程職責與紀錄。",
             "scenario": "超出專業或授權邊界出具結論。",
             "title": {
               "$item": "marine-engineers-and-naval-architects.risk.career-risk-cards.5",
@@ -9804,14 +9785,14 @@
             }
           },
           {
-            "affected_roles": "設計與協調崗位",
+            "affected_roles": "設計與協調職務",
             "consequence": "可能導致返工或合規風險。",
             "evidence_refs": [
               "marine-engineers-and-naval-architects.display.source.onet-tasks",
               "marine-engineers-and-naval-architects.display.source.imo-survey-cert"
             ],
             "id": "risk-6",
-            "mitigation": "穩性、結構、圖紙版次、試驗驗證或法定要求有未決衝突時，暫停受影響的工程判斷或放行。保留原圖紙和試驗記錄，交有權的設計複核人、船級機構或船旗國授權檢驗主體按職責核清，確認後依授權恢復。N 表只核紙面交接狀態。",
+            "mitigation": "穩性、結構、圖面版次、試驗驗證或法定要求有未決衝突時，暫停受影響的工程判斷或放行。保留原圖面和試驗紀錄，交有權的設計複查人、船級機構或船旗國授權檢驗主體按職責核清，確認後依授權恢復。N 表只核紙筆交接狀態。",
             "scenario": "船東、船廠與監管要求或資料不一致。",
             "title": "多方資訊不一致"
           }
@@ -9894,13 +9875,13 @@
             "href": "https://www.bls.gov/ooh/architecture-and-engineering/marine-engineers-and-naval-architects.htm",
             "id": "marine-engineers-and-naval-architects.display.source.bls-ooh-marine",
             "label": "BLS船舶工程師與船舶設計師職業手冊",
-            "scope": "2025本職業行業工資與最新就業、入門PE/MMC區別、設計與隨船輪機操作邊界。"
+            "scope": "2025本職業產業薪資與最新就業、入門PE/MMC區別、設計與隨船輪機操作邊界。"
           },
           {
             "href": "https://www.imo.org/en/ourwork/msas/pages/surveysandcertification.aspx",
             "id": "marine-engineers-and-naval-architects.display.source.imo-survey-cert",
             "label": "IMO檢驗、核查與發證",
-            "scope": "法定證書由船旗國機關或獲授權的認可組織/調查者按許可權發出；不等於個人工程學位。"
+            "scope": "法定證書由船旗國機關或獲授權的認可組織/調查者按權限發出；不等於個人工程學位。"
           }
         ]
       },
@@ -9908,19 +9889,9 @@
         "salary": {
           "bls_table": [
             {
-              "指标": "中國大陸職業工資",
-              "数值": "證據不足：未單列",
-              "说明": "本次未建立安全職業對映與分佈；不推斷公開資料不存在。"
-            },
-            {
-              "指标": "中國大陸行業代理",
-              "数值": "見行業表",
-              "说明": "製造業為寬行業代理，不等於本職業工資。"
-            },
-            {
-              "指标": "美國職業統計",
-              "数值": "見美國工資表",
-              "说明": "為本職業 17-2121.00 口徑，不能跨市場拼接。"
+              "指标": "主計口徑",
+              "数值": "全時受僱者統計",
+              "说明": "船舶設計與輪機工程師可把「整理船東需求、船級規範和設備廠商資料」的原始資料與交付版本一起整理，方便接手者追查。"
             }
           ],
           "china_ai_row": {
@@ -9937,100 +9908,62 @@
           },
           "china_edu_table": [
             {
-              "学历段": "崗位方向",
-              "岗位方向": "核對任務",
-              "说明": "問是船體總體、結構、動力系統還是試驗支援。"
+              "学历段": "入門",
+              "岗位方向": "船舶設計與輪機工程師",
+              "说明": "先核對職缺要求與工作內容。"
             },
             {
-              "学历段": "入門帶教",
-              "岗位方向": "核對交付",
-              "说明": "問先做圖紙、計算還是測試記錄，誰複核。"
+              "学历段": "經驗",
+              "岗位方向": "負責範圍",
+              "说明": "以「核對船體空間、設備配置與施工圖版本」這類船舶設計與輪機工程師任務觀察工作所需技能。"
             },
             {
-              "学历段": "基本報酬",
-              "岗位方向": "核對計薪",
-              "说明": "分清月薪、年薪和試用期口徑。"
+              "学历段": "進階",
+              "岗位方向": "工作紀錄",
+              "说明": "以「配合船廠修正變更」這類船舶設計與輪機工程師任務觀察工作所需技能。"
             },
             {
-              "学历段": "額外報酬",
-              "岗位方向": "核對條件",
-              "说明": "問明出差、海試和加班如何計薪。"
+              "学历段": "應徵",
+              "岗位方向": "任用條件",
+              "说明": "以「整理船東需求、船級規範和設備廠商資料」這類船舶設計與輪機工程師任務觀察工作所需技能。"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "製造業（非私營）",
-              "需求": "113,594 元/年"
+              "行业": "製造業",
+              "需求": "交叉核對相關產業表"
             },
             {
-              "行业": "製造業（私營）",
-              "需求": "76,055 元/年"
+              "行业": "全體工業及服務業",
+              "需求": "核對表 3 職類口徑"
             },
             {
-              "行业": "全國城鎮非私營單位合計",
-              "需求": "129,441 元/年"
+              "行业": "公開徵才",
+              "需求": "區分任用條件及職責範圍"
             }
           ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "marine-engineers-and-naval-architects.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "marine-engineers-and-naval-architects.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
+          "china_intl": "美國工作分類 https://www.onetonline.org/link/summary/17-2121.00",
           "china_name_row": {
             "$item": "marine-engineers-and-naval-architects.china-salary.career-snapshot-primary-locale.1",
             "block": "china-salary",
             "copy_key": "career.item.career-snapshot-primary-locale",
             "type": "prose"
           },
-          "china_open": "本次未取得中國精確職業工資；製造業均值僅供對應單位背景，不替代職業中位數，不含個體工商戶與自由職業者。",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "marine-engineers-and-naval-architects.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "marine-engineers-and-naval-architects.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "中國大陸行業口徑與美國職業統計分開，不能跨市場拼接。",
+          "china_open": "船舶設計與輪機工程師的薪資要連同職責與聘任條件一起看。",
+          "china_ref": "勞動部薪資調查原表 https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "china_salary_note": "以所列新臺幣口徑讀臺灣資料。美國薪資另見下一節。",
           "china_salary_table": [
             {
-              "城市/区间": "城鎮非私營單位 · 製造業",
-              "年工资参照（行业/岗位大类）": "113,594 元／年"
+              "城市/区间": "機械工程師（含造船、輪機、鑄造）",
+              "月薪参考": "全體職類口徑，見正式報告表 3"
             },
             {
-              "城市/区间": "城鎮私營單位 · 製造業",
-              "年工资参照（行业/岗位大类）": "76,055 元／年"
+              "城市/区间": "製造業",
+              "月薪参考": "核該產業欄，留意職類合併"
             },
             {
-              "城市/区间": "全國城鎮非私營單位 · 全行業",
-              "年工资参照（行业/岗位大类）": "129,441 元／年"
+              "城市/区间": "臺灣職缺",
+              "月薪参考": "船舶設計與輪機工程師可把「整理船東需求、船級規範和設備廠商資料」的原始資料與交付版本一起整理，方便接手者追查。"
             }
           ],
           "china_soc_row": {
@@ -10039,38 +9972,18 @@
             "copy_key": "career.item.career-snapshot-primary-locale",
             "type": "prose"
           },
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "marine-engineers-and-naval-architects.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "marine-engineers-and-naval-architects.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
           "ui": {
             "ai_heading": "AI 與薪資判斷邊界",
             "driver_heading": "影響因素",
-            "official_heading": "2025 年城鎮單位年平均工資背景",
-            "scenario_caption": "崗位與報酬核對項",
-            "scenario_heading": "看招聘時核對哪些條件？",
+            "official_heading": "2025 年城鎮單位年平均薪資背景",
+            "scenario_caption": "職務與報酬核對項",
+            "scenario_heading": "看招募時核對哪些條件？",
             "scenario_interpretation_label": "向用人單位確認",
             "scenario_role_label": "核對範圍",
             "scenario_value_label": "核對項"
           },
-          "us_growth": "不适用本地口径",
-          "us_median": "不适用本地口径"
+          "us_growth": "美國職缺變動另列。",
+          "us_median": "美國統計另見下節。"
         }
       },
       "career_snapshot_secondary_locale": {
@@ -10223,7 +10136,7 @@
           },
           {
             "指标": "就業 · 規模",
-            "数值": "約 8,400 個崗位（2025）",
+            "数值": "約 8,400 個職務（2025）",
             "说明": "來源：BLS 就業預測表 1.2。"
           },
           {
@@ -10237,7 +10150,7 @@
             "说明": "來源：BLS 就業預測表 1.2。"
           }
         ],
-        "boundary": "BLS 表 1.2（美國本職業 17-2121）：2025 年約 8,400 個崗位，2035 年預計約 8,900 個，變化 6.7%，年均約 500 個職位空缺，含人員替補。人數分別取整。",
+        "boundary": "BLS 表 1.2（美國本職業 17-2121）：2025 年約 8,400 個職務，2035 年預計約 8,900 個，變化 6.7%，年均約 500 個職位空缺，含人員替補。人數分別取整。",
         "direct_answer": {
           "$item": "marine-engineers-and-naval-architects.us-salary.career-snapshot-secondary-locale.2",
           "block": "us-salary",
@@ -10250,7 +10163,7 @@
             "factor": "資格"
           },
           {
-            "answer": "核船型、規範和設計/試驗交付，以及僱主具體要求；未取得驗證成果與證書錄用權重比較。",
+            "answer": "核船型、規範和設計/試驗交付，以及僱主具體要求；未取得驗證成果與證書錄取權重比較。",
             "factor": "經驗"
           },
           {
@@ -10292,12 +10205,12 @@
           {
             "industry": "專業、科學和技術服務",
             "median": "$118,630/年",
-            "note": "2025年5月美國本職業；不是個人收入或起薪。"
+            "note": "專業、科學和技術服務僅列勞工統計所採的美國職類資料。"
           },
           {
             "industry": "船舶與艇建造",
             "median": "$104,800/年",
-            "note": "2025年5月美國本職業；不是個人收入或起薪。"
+            "note": "船舶與艇建造僅列勞工統計所採的美國職類資料。"
           }
         ],
         "industry_value_label": "年薪中位數（美元/年）",
@@ -10310,7 +10223,7 @@
         "interpretation_rows": [
           {
             "answer": "2025全國本職業年薪/時薪完整分位，不代表起薪或到手收入。",
-            "question": "工資"
+            "question": "薪資"
           },
           {
             "answer": "2025 年就業基期人數。",
@@ -10321,8 +10234,8 @@
             "question": "展望"
           },
           {
-            "answer": "按 O*NET/BLS 行業口徑列為製造業與專業科學技術服務，不等於全部從業者收入。",
-            "question": "行業"
+            "answer": "按 O*NET/BLS 產業口徑列為製造業與專業科學技術服務，不等於全部從業者收入。",
+            "question": "產業"
           }
         ],
         "median": "$112,230/年（2025）",
@@ -10343,31 +10256,31 @@
         "wage_tiers": [
           {
             "equivalent": "39.91 美元/小時",
-            "interpretation": "2025 年 5 月美國全國工資，年薪與時薪各取原表。",
+            "interpretation": "2025 年 5 月美國全國薪資，年薪與時薪各取原表。",
             "label": "第 10 百分位",
             "value": "83,010 美元/年"
           },
           {
             "equivalent": "47.71 美元/小時",
-            "interpretation": "2025 年 5 月美國全國工資，年薪與時薪各取原表。",
+            "interpretation": "2025 年 5 月美國全國薪資，年薪與時薪各取原表。",
             "label": "第 25 百分位",
             "value": "99,250 美元/年"
           },
           {
             "equivalent": "53.96 美元/小時",
-            "interpretation": "2025 年 5 月美國全國工資，年薪與時薪各取原表。",
+            "interpretation": "在「第 50 百分位」項下，船舶設計與輪機工程師應先對照樣本的工作與計薪條件。",
             "label": "第 50 百分位",
             "value": "112,230 美元/年"
           },
           {
             "equivalent": "66.2 美元/小時",
-            "interpretation": "2025 年 5 月美國全國工資，年薪與時薪各取原表。",
+            "interpretation": "在「第 75 百分位」項下，船舶設計與輪機工程師應先對照樣本的工作與計薪條件。",
             "label": "第 75 百分位",
             "value": "137,690 美元/年"
           },
           {
             "equivalent": "83.33 美元/小時",
-            "interpretation": "2025 年 5 月美國全國工資，年薪與時薪各取原表。",
+            "interpretation": "在「第 90 百分位」項下，船舶設計與輪機工程師應先對照樣本的工作與計薪條件。",
             "label": "第 90 百分位",
             "value": "173,330 美元/年"
           }
@@ -10400,10 +10313,10 @@
           "copy_key": "career.item.fermat-decision-card",
           "type": "prose"
         },
-        "title": "船舶工程師與船舶總體設計師適合什麼樣的人？"
+        "title": "船舶設計與輪機工程師適合什麼樣的人？"
       },
       "fit_decision_checklist": {
-        "boundary": "若不適應反覆改版、跨專業複核或船廠與試驗現場的節奏，先問清設計與現場時間、版本管理和稽核分工。",
+        "boundary": "若不適應反覆改版、跨專業複查或船廠與試驗現場的節奏，先問清設計與現場時間、版本管理和稽核分工。",
         "how": {
           "$item": "marine-engineers-and-naval-architects.quick-decision.fermat-decision-card.3",
           "block": "quick-decision",
@@ -10466,7 +10379,7 @@
             "geography": "美國全國",
             "horizon": "2025–2035",
             "interpretation": "2025–2035",
-            "limitation": "不能作為個人錄用機率。",
+            "limitation": "不能作為個人錄取機率。",
             "metric": "預計年均空缺",
             "occupation_scope": "展示口徑：Marine Engineers and Naval Architects（17-2121.00）",
             "value": "預計年均約 500 個"
@@ -10477,7 +10390,7 @@
             "interpretation": "為 BLS 2025 OEWS 全國中位數，不代表起薪或到手收入。",
             "limitation": "2025完整分位已取得；不含個人到手收入或資歷結論。",
             "metric": "年薪中位數",
-            "occupation_scope": "展示口徑：Marine Engineers and Naval Architects（17-2121.00）",
+            "occupation_scope": "船舶設計與輪機工程師｜機械工程師（含造船、輪機、鑄造）",
             "value": "112,230 美元/年"
           }
         ],
@@ -10499,7 +10412,7 @@
               "field": "name",
               "item": "marine-engineers-and-naval-architects.source-register.published.1"
             },
-            "scope": "就業規模與預測；不提供個人錄用機率。"
+            "scope": "就業規模與預測；不提供個人錄取機率。"
           },
           {
             "href": {
@@ -10517,7 +10430,7 @@
               "field": "name",
               "item": "marine-engineers-and-naval-architects.source-register.published.1"
             },
-            "scope": "行業分佈；不等於需求預測。"
+            "scope": "產業分佈；不等於需求預測。"
           },
           {
             "href": {
@@ -10535,7 +10448,7 @@
               "field": "name",
               "item": "marine-engineers-and-naval-architects.source-register.published.1"
             },
-            "scope": "身份與範圍；不提供個人錄用機率。"
+            "scope": "身份與範圍；不提供個人錄取機率。"
           },
           {
             "href": {
@@ -10570,7 +10483,7 @@
               "copy_key": "career.item.market-signal-card",
               "type": "prose"
             },
-            "target_href": "/zh/career/jobs/architectural-and-engineering-managers",
+            "target_href": "/zh-TW/career/jobs/architectural-and-engineering-managers",
             "target_slug": "architectural-and-engineering-managers",
             "target_title": "建築與工程經理",
             "transition_distance": "需補證據"
@@ -10578,7 +10491,7 @@
           {
             "capability_gaps": "需補足氣動與航空結構。",
             "shared_capabilities": "工程分析與驗證基礎。",
-            "target_href": "/zh/career/jobs/aerospace-engineers",
+            "target_href": "/zh-TW/career/jobs/aerospace-engineers",
             "target_slug": "aerospace-engineers",
             "target_title": "航空航天工程師",
             "transition_distance": "需補證據"
@@ -10586,7 +10499,7 @@
           {
             "capability_gaps": "須補目標土木結構、地基/材料及當地設計規範，按具體專業簽字要求核資格；船體結構經驗不直接替代。",
             "shared_capabilities": "結構與工程分析基礎。",
-            "target_href": "/zh/career/jobs/civil-engineers",
+            "target_href": "/zh-TW/career/jobs/civil-engineers",
             "target_slug": "civil-engineers",
             "target_title": "土木工程師",
             "transition_distance": "需補證據"
@@ -10594,7 +10507,7 @@
           {
             "capability_gaps": "需補足電氣設計深度。",
             "shared_capabilities": "系統介面與設計驗證經驗；不假定每位船舶設計工程師都有電氣設計深度。",
-            "target_href": "/zh/career/jobs/electrical-engineers",
+            "target_href": "/zh-TW/career/jobs/electrical-engineers",
             "target_slug": "electrical-engineers",
             "target_title": "電氣工程師",
             "transition_distance": "需補證據"
@@ -10602,7 +10515,7 @@
           {
             "capability_gaps": "需補足生產系統方法。",
             "shared_capabilities": "系統與效率基礎。",
-            "target_href": "/zh/career/jobs/industrial-engineers",
+            "target_href": "/zh-TW/career/jobs/industrial-engineers",
             "target_slug": "industrial-engineers",
             "target_title": "工業工程師",
             "transition_distance": "需補證據"
@@ -10610,7 +10523,7 @@
           {
             "capability_gaps": "需補足機械設計深度。",
             "shared_capabilities": "機械設計與熱力基礎。",
-            "target_href": "/zh/career/jobs/mechanical-engineers",
+            "target_href": "/zh-TW/career/jobs/mechanical-engineers",
             "target_slug": "mechanical-engineers",
             "target_title": "機械工程師",
             "transition_distance": "需補證據"
@@ -10644,7 +10557,7 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "開始職業興趣試驗",
             "evidence_level": "編輯提示；未提供本職業效度研究",
             "id": "riasec",
@@ -10652,9 +10565,9 @@
             "question": "用工作樣本核對，而不是用標籤替代判斷。",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           },
           {
             "answer": {
@@ -10663,7 +10576,7 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "開始職業興趣試驗",
             "evidence_level": "編輯提示；未提供本職業效度研究",
             "id": "big-five",
@@ -10671,9 +10584,9 @@
             "question": "用工作樣本核對，而不是用標籤替代判斷。",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           },
           {
             "answer": {
@@ -10682,59 +10595,59 @@
               "copy_key": "career.item.personality-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "開始職業興趣試驗",
             "evidence_level": "編輯提示；未提供本職業效度研究",
             "id": "mbti",
             "label": "MBTI",
-            "question": "用工作樣本核對，而不是用標籤替代判斷。",
+            "question": "用什麼工作成果可以瞭解船舶設計與輪機工程師的職務？",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           },
           {
-            "answer": "需要結合真實任務、邊界和可複核交付繼續核對。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "answer": "需要結合真實任務、邊界和可複查交付繼續核對。",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "開始職業興趣試驗",
             "evidence_level": "編輯提示；未提供本職業效度研究",
             "id": "enneagram",
             "label": "九型人格",
-            "question": "用工作樣本核對，而不是用標籤替代判斷。",
+            "question": "用什麼工作成果可以瞭解船舶設計與輪機工程師的職務？",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           },
           {
-            "answer": "需要結合真實任務、邊界和可複核交付繼續核對。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "answer": "需要結合真實任務、邊界和可複查交付繼續核對。",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "開始職業興趣試驗",
             "evidence_level": "編輯提示；未提供本職業效度研究",
             "id": "iq",
             "label": "認知能力",
-            "question": "用工作樣本核對，而不是用標籤替代判斷。",
+            "question": "應徵船舶設計與輪機工程師前，怎麼確認自己想做的工作方向？",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           },
           {
-            "answer": "需要結合真實任務、邊界和可複核交付繼續核對。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "answer": "船舶設計與輪機工程師面試可用「整理船東需求、船級規範和設備廠商資料」的工作例說明怎麼確認內容、記下差異並交接。",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "開始職業興趣試驗",
             "evidence_level": "編輯提示；未提供本職業效度研究",
             "id": "eq",
             "label": "情緒能力",
-            "question": "用工作樣本核對，而不是用標籤替代判斷。",
+            "question": "應徵船舶設計與輪機工程師前，怎麼確認自己想做的工作方向？",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           }
         ],
         "boundary": "RIASEC、人格和能力工具不能替代資格、船級社規範或僱主判斷。",
@@ -10766,8 +10679,8 @@
             "watchouts": "須核對合規與安全。"
           },
           {
-            "direction": "文件與合同",
-            "fit_signals": "能編制技術與合同檔案。",
+            "direction": "檔案與契約",
+            "fit_signals": "能編制技術與契約檔案。",
             "watchouts": "須核對條款與口徑。"
           },
           {
@@ -10784,8 +10697,8 @@
         },
         "questions": [
           {
-            "answer": "用《N 表：圖紙與測試記錄交接》找出待核項，寫清原值和複核人。",
-            "question": "記錄有差異時，你會怎樣交接？"
+            "answer": "用《N 表：圖面與測試紀錄交接》找出待核項，寫清原值和複查人。",
+            "question": "紀錄有差異時，你會怎樣交接？"
           },
           {
             "answer": "按方法要求核對假設與資料。",
@@ -10808,11 +10721,11 @@
             "question": "你能對合規結論負責嗎？"
           },
           {
-            "answer": "用設計與驗證記錄讓他人複核。",
-            "question": "你的工作如何被複核？"
+            "answer": "用設計與驗證紀錄讓他人複查。",
+            "question": "你的工作如何被複查？"
           },
           {
-            "answer": "先用 N 表核對圖紙與測試記錄的版本、複核狀態和交接人，保留原始版本。工程設計和放行由具備相應許可權的人員另行復核。",
+            "answer": "先用 N 表核對圖面與測試紀錄的版本、複查狀態和交接人，保留原始版本。工程設計和放行由具備相應權限的人員另行復核。",
             "question": "下一步如何試驗？"
           }
         ],
@@ -10868,7 +10781,7 @@
               "field": "name",
               "item": "marine-engineers-and-naval-architects.source-register.published.1"
             },
-            "usage": "身份與範圍；工資就業為本職業口徑。"
+            "usage": "身份與範圍；薪資就業為本職業口徑。"
           },
           {
             "href": {
@@ -10902,7 +10815,7 @@
               "field": "name",
               "item": "marine-engineers-and-naval-architects.source-register.published.1"
             },
-            "usage": "工作情境；僅用於提出適配假設。"
+            "usage": "工作情境；僅用於提出適合假設。"
           },
           {
             "href": {
@@ -10919,7 +10832,7 @@
               "field": "name",
               "item": "marine-engineers-and-naval-architects.source-register.published.1"
             },
-            "usage": "美國 2025 工資中位數。"
+            "usage": "美國 2025 薪資中位數。"
           },
           {
             "href": {
@@ -10970,7 +10883,7 @@
               "field": "name",
               "item": "marine-engineers-and-naval-architects.source-register.published.1"
             },
-            "usage": "行業分佈；不等於需求預測。"
+            "usage": "產業分佈；不等於需求預測。"
           },
           {
             "href": {
@@ -10991,37 +10904,37 @@
           },
           {
             "href": {
-              "$source": "nbs-wages",
+              "$source": "tw-mol-pay-survey",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "url",
               "item": "marine-engineers-and-naval-architects.source-register.published.1"
             },
             "label": {
-              "$source": "nbs-wages",
+              "$source": "tw-mol-pay-survey",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "name",
               "item": "marine-engineers-and-naval-architects.source-register.published.1"
             },
-            "usage": "中國行業工資口徑。"
+            "usage": "涉及船舶設計與輪機工程師工作紀錄時，另依使用目的、資料權限及交付對象核對。"
           },
           {
             "href": {
-              "$source": "mohrss-wage",
+              "$source": "tw-mol-pay-survey",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "url",
               "item": "marine-engineers-and-naval-architects.source-register.published.1"
             },
             "label": {
-              "$source": "mohrss-wage",
+              "$source": "tw-mol-pay-survey",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "name",
               "item": "marine-engineers-and-naval-architects.source-register.published.1"
             },
-            "usage": "中國崗位薪酬查詢入口。"
+            "usage": "涉及船舶設計與輪機工程師工作紀錄時，另依使用目的、資料權限及交付對象核對。"
           }
         ]
       },
@@ -11034,7 +10947,7 @@
           "entry": "marine-engineers-and-naval-architects.navigation.1",
           "field": "url"
         },
-        "label": "測我的職業興趣是否適合船舶工程師與船舶總體設計師",
+        "label": "測我的職業興趣是否適合船舶設計與輪機工程師",
         "source_page_type": "career_job_detail",
         "subject_key": {
           "$subject": "canonical_slug"
@@ -11079,7 +10992,7 @@
         }
       ],
       "riasec_fit_block": {
-        "fit_interest": "活動偏好只能幫助設計試驗，不能判斷資格或表現。",
+        "fit_interest": "船舶設計與輪機工程師面試可用「整理船東需求、船級規範和設備廠商資料」的工作例說明怎麼確認內容、記下差異並交接。",
         "interest": "先觀察真實的船舶設計分析、試驗驗證與多方溝通中的興趣、壓力與體驗。",
         "riasec": "RIC（現實型—研究型—常規型）",
         "riasec_short": "不以單一程式碼決定職業。"
@@ -11102,7 +11015,7 @@
             "item": "marine-engineers-and-naval-architects.source-register.published.1"
           }
         },
-        "note": "O*NET 提供任務資訊，OEWS 提供工資，BLS 表 1.2 提供就業預測。"
+        "note": "O*NET 提供任務資訊，OEWS 提供薪資，BLS 表 1.2 提供就業預測。"
       },
       "work_context_block": {
         "$item": "marine-engineers-and-naval-architects.profile.work-context-block.5",
@@ -11114,11 +11027,11 @@
     "contract_version": "career.detail.display.v1",
     "interface": {
       "interface.fit.directions_heading": "你更可能適合哪條船舶與海洋工程方向？",
-      "interface.fit.interest_code_heading": "怎樣理解 RIC 興趣程式碼",
-      "interface.path.promotion_evidence_label": "階段記錄與探索練習",
-      "interface.quick_decision.experiment_heading": "紙面試做能幫你觀察什麼？"
+      "interface.fit.interest_code_heading": "怎樣理解 RIC 興趣代碼",
+      "interface.path.promotion_evidence_label": "階段紀錄與探索練習",
+      "interface.quick_decision.experiment_heading": "紙筆試做能幫你觀察什麼？"
     },
-    "locale": "zh-CN",
+    "locale": "zh-TW",
     "native_items": [
       {
         "block": "source-register",
@@ -11126,23 +11039,37 @@
         "id": "marine-engineers-and-naval-architects.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "marine-engineers-and-naval-architects.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "notice"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "marine-engineers-and-naval-architects.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/zh-TW/career/jobs/marine-engineers-and-naval-architects",
     "section_titles": {
-      "ai-impact": "AI 與人工複核",
-      "china-salary": "中國大陸工資參考",
-      "direction-comparison": "相鄰職業比較",
-      "fit": "適配訊號",
+      "ai-impact": "AI 與人工複查",
+      "china-salary": "臺灣薪資",
+      "direction-comparison": "相近職務比較",
+      "fit": "適合的工作習慣",
       "market-signals": "市場訊號",
-      "navigation": "页面导航",
-      "path": "入行與 N 表：圖紙與測試記錄交接",
+      "navigation": "頁面導航",
+      "path": "入行與 N 表：圖面與測試紀錄交接",
       "profile": "職業定義與職責",
       "quick-decision": "快速判斷",
       "risk": "風險與邊界",
-      "source-register": "來源登錄檔",
+      "source-register": "來源登入檔",
       "sources": "常見問題與邊界",
-      "us-salary": "美國船舶工程與總體設計工資"
+      "us-salary": "美國船舶工程與總體設計薪資"
     }
   },
   "fact_register": {
@@ -11151,8 +11078,8 @@
         "derivation": null,
         "display_value": "112,230 美元/年",
         "fact_id": "us-wage-median",
-        "market": "美国",
-        "measure": "美国年薪中位数（2025 年 5 月）",
+        "market": "美國",
+        "measure": "美國年薪中位數（2025 年 5 月）",
         "occupation_scope": "17-2121",
         "period": "2025-05",
         "source_refs": [
@@ -11161,10 +11088,10 @@
       },
       {
         "derivation": null,
-        "display_value": "約 8,400 個崗位",
+        "display_value": "約 8,400 個職務",
         "fact_id": "us-employment-2024",
-        "market": "美国",
-        "measure": "美国就业岗位（2025）",
+        "market": "美國",
+        "measure": "美國就業職務（2025）",
         "occupation_scope": "17-2121",
         "period": "2025",
         "source_refs": [
@@ -11175,8 +11102,8 @@
         "derivation": null,
         "display_value": "6.7%",
         "fact_id": "us-growth",
-        "market": "美国",
-        "measure": "美国预计就业变化（2025—2035）",
+        "market": "美國",
+        "measure": "美國預計就業變化（2025—2035）",
         "occupation_scope": "17-2121",
         "period": "2025–2035",
         "source_refs": [
@@ -11187,60 +11114,12 @@
         "derivation": null,
         "display_value": "年均約 500 個",
         "fact_id": "us-openings",
-        "market": "美国",
-        "measure": "美国年均职位空缺（2025—2035）",
+        "market": "美國",
+        "measure": "美國年均職位空缺（2025—2035）",
         "occupation_scope": "17-2121",
         "period": "2025–2035",
         "source_refs": [
           "bls-ep-2025-2035"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "113,594 元/年",
-        "fact_id": "cn-manufacturing-nonprivate-wage",
-        "market": "中国大陆全国城镇单位口径（行业门类 制造业，非本职业）",
-        "measure": "城镇非私营单位分行业门类就业人员年平均工资",
-        "occupation_scope": "制造业（行业口径，非本职业）",
-        "period": "2025 年度工资；发布 2026-05-15；查阅 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "76,055 元/年",
-        "fact_id": "cn-manufacturing-private-wage",
-        "market": "中国大陆全国城镇单位口径（行业门类 制造业，非本职业）",
-        "measure": "城镇私营单位分行业门类就业人员年平均工资",
-        "occupation_scope": "制造业（行业口径，非本职业）",
-        "period": "2025 年度工资；发布 2026-05-15；查阅 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "129,441 元/年",
-        "fact_id": "cn-national-nonprivate-wage",
-        "market": "中国大陆全国口径",
-        "measure": "城镇非私营单位就业人员年平均工资（全行业合计）",
-        "occupation_scope": "全国城镇非私营单位合计（非本职业）",
-        "period": "2025 年度工资；发布 2026-05-15；查阅 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "证据不足：未取得中国大陆船舶工程师与船舶总体设计师的全国职业工资中位数（2025 官方公开口径）",
-        "fact_id": "cn-wage-gap",
-        "market": "中国大陆全国口径",
-        "measure": "occupation wage availability",
-        "occupation_scope": "no exact CN mapping for O*NET 17-2121.00",
-        "period": "2025 annual wage; published 2026-05-15; accessed 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
         ]
       }
     ]
@@ -11250,12 +11129,12 @@
       "availability": "missing",
       "fact_ref": null,
       "key": "ai",
-      "label": "AI 與人工複核"
+      "label": "AI 與人工複查"
     },
     "badges": [
-      "船舶工程師與船舶總體設計師",
-      "工資與就業採用不同原表",
-      "中國大陸職業工資分佈缺證"
+      "船舶設計與輪機工程師",
+      "工作內容與入行",
+      "臺灣職缺與薪資"
     ],
     "metrics": [
       {
@@ -11274,19 +11153,19 @@
         "availability": "available",
         "fact_ref": "us-employment-2024",
         "key": "us_employment",
-        "label": "美國就業崗位（2025）"
+        "label": "美國就業職務（2025）"
       },
       {
         "availability": "available",
         "fact_ref": "us-openings",
         "key": "us_openings",
-        "label": "美國年均職位空缺（2025—2035）"
+        "label": "船舶設計與輪機工程師｜機械工程師（含造船、輪機、鑄造）"
       },
       {
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "中國大陸薪資參考"
+        "label": "臺灣薪資見下方"
       }
     ]
   },
@@ -11294,17 +11173,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "瞭解船舶工程師與船舶總體設計師的日常交付、美國工資分位與就業預測，並用紙面練習核對原始記錄。"
+      "text": "船舶設計怎麼從船東需求走到圖審、建造與驗收？比較船體、艤裝和輪機工作，瞭解臺灣船廠的入行方向、計薪口徑與圖面變更練習。也可用一份練習評估入門方向。"
     },
     "title": {
       "availability": "available",
-      "text": "船舶工程師與船舶總體設計師做什麼：任務、工資與入行"
+      "text": "船舶設計與輪機工程師做什麼？圖面與驗船"
     }
   },
-  "source_content_sha256": "0e742aca22bedd9adcaac9b76a6f4a693180daa1d6bf5f95f51e7c077e2d0ef1",
+  "source_content_sha256": "a3c339188b1606d39aa0b0dd0add5036ed74485d8fb73c2e598e4808d37da62b",
   "subject": {
     "canonical_slug": "marine-engineers-and-naval-architects",
-    "name": "船舶工程師與船舶總體設計師",
-    "summary": "本頁覆蓋美國 O*NET 17-2121.00。船舶工程師與船舶總體設計師負責船舶及相關係統的設計和驗證。工作可側重船體佈置與效能，也可側重推進、動力和裝置系統，交付圖紙、計算資料及測試記錄。"
+    "name": "船舶設計與輪機工程師",
+    "summary": "船舶設計與輪機工程師把船東需求轉成能審查、建造和驗證的圖面與規格。船體、輪機、艤裝和電機會依專案分工。"
   }
 }

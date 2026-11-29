@@ -29,17 +29,11 @@
       "fact:path-parent": {
         "status": "pending_mapping"
       },
-      "fact:posting-dws-beijing": {
-        "status": "pending_mapping"
-      },
-      "fact:posting-dws-yixun": {
-        "status": "pending_mapping"
-      },
       "fact:r5-current-market": {
         "status": "pending_mapping"
       },
       "fact:wage-median": {
-        "status": "mapped"
+        "status": "pending_mapping"
       },
       "fact:wage-range": {
         "status": "pending_mapping"
@@ -65,21 +59,6 @@
       "item:data-warehousing-specialists.ai-impact.ai-impact-table.7": {
         "status": "pending_mapping"
       },
-      "item:data-warehousing-specialists.ai-impact.ai-impact-table.8": {
-        "status": "pending_mapping"
-      },
-      "item:data-warehousing-specialists.china-salary.career-snapshot-primary-locale.1": {
-        "status": "pending_mapping"
-      },
-      "item:data-warehousing-specialists.china-salary.career-snapshot-primary-locale.2": {
-        "status": "pending_mapping"
-      },
-      "item:data-warehousing-specialists.china-salary.career-snapshot-primary-locale.3": {
-        "status": "pending_mapping"
-      },
-      "item:data-warehousing-specialists.china-salary.career-snapshot-primary-locale.4": {
-        "status": "pending_mapping"
-      },
       "item:data-warehousing-specialists.direction-comparison.adjacent-career-comparison-table.1": {
         "status": "pending_mapping"
       },
@@ -93,6 +72,12 @@
         "status": "pending_mapping"
       },
       "item:data-warehousing-specialists.direction-comparison.adjacent-career-comparison-table.5": {
+        "status": "pending_mapping"
+      },
+      "item:data-warehousing-specialists.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:data-warehousing-specialists.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
       "item:data-warehousing-specialists.fit.riasec-fit-block.1": {
@@ -126,12 +111,6 @@
         "status": "pending_mapping"
       },
       "item:data-warehousing-specialists.market-signals.market-signal-card.3": {
-        "status": "pending_mapping"
-      },
-      "item:data-warehousing-specialists.market-signals.market-signal-card.4": {
-        "status": "pending_mapping"
-      },
-      "item:data-warehousing-specialists.market-signals.market-signal-card.5": {
         "status": "pending_mapping"
       },
       "item:data-warehousing-specialists.navigation.links.1": {
@@ -204,6 +183,9 @@
         "status": "pending_mapping"
       },
       "item:data-warehousing-specialists.quick-decision.fermat-decision-card.4": {
+        "status": "pending_mapping"
+      },
+      "item:data-warehousing-specialists.recruitment-sample.2": {
         "status": "pending_mapping"
       },
       "item:data-warehousing-specialists.risk.career-risk-cards.1": {
@@ -7313,7 +7295,7 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "Boundary reminder: All diagrams, exercises and checklists on this page are entirely fictional paper materials. They do not authorize data access, production changes or releases. Access to real data, changes and deployment must follow the organization's data governance and approval procedures."
+              "Boundary reminder: All diagrams, exercises and checklists on this page are entirely practice paper materials. They do not authorize data access, production changes or releases. Access to real data, changes and deployment must follow the organization's data governance and approval procedures."
             ]
           },
           "id": "data-warehousing-specialists.quick-decision.fermat-decision-card.1",
@@ -7332,7 +7314,6 @@
           },
           "id": "data-warehousing-specialists.quick-decision.fermat-decision-card.2",
           "source_refs": [
-            "editorial-dws",
             "onet-dws"
           ],
           "type": "prose"
@@ -7342,12 +7323,11 @@
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "Low-risk check: Create a small fictional order and customer dataset and use it to complete an exercise in defining the target grain, designing dimensions and facts, writing acceptance, quarantine and exclusion rules, and calculating and checking the three categories of row counts and original record amounts. Assess only your work preferences. The exercise involves no real customer data, keys or production connections and does not establish training competence or data authorization."
+              "Low-risk check: Create a small practice order and customer dataset and use it to complete an exercise in defining the target grain, designing dimensions and facts, writing acceptance, quarantine and exclusion rules, and calculating and checking the three categories of row counts and original record amounts. Assess only your work preferences. The exercise involves no real customer data, keys or production connections and does not establish training competence or data authorization."
             ]
           },
           "id": "data-warehousing-specialists.quick-decision.fermat-decision-card.3",
           "source_refs": [
-            "editorial-dws",
             "onet-dws"
           ],
           "type": "prose"
@@ -7357,13 +7337,10 @@
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "Worth trying first: You are willing to clarify definitions and grain before starting, accept spending considerable time on checking, reconciliation and reproducibility, have patience for detail and consistency, follow data permissions and change procedures, and explain field meanings and data limitations to business users."
+              "This work suits people who enjoy finding the exact point where a number changed and explaining the correction to someone who did not build the pipeline."
             ]
           },
           "id": "data-warehousing-specialists.quick-decision.fermat-decision-card.4",
-          "source_refs": [
-            "editorial-dws"
-          ],
           "type": "prose"
         }
       ]
@@ -7379,7 +7356,7 @@
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "The occupation itself, 15-1243.01, designs, models and implements enterprise data warehouses, configures programs and supports users. All 18 tasks are core tasks, including process models, source mapping, structural quality, metadata, testing and troubleshooting. Grain, dimension/fact tables, reruns, quarantine, reconciliation and lineage are editorial practice suggestions; this page does not claim O*NET prescribes all of them verbatim. Wages, employment and industries explicitly use parent occupation 15-1243 as a proxy."
+              "Data warehousing specialists design, build and maintain data structures and pipelines for reporting. They define the grain of a table, manage ETL or ELT, reconcile source totals, and document how analysts can use a dataset."
             ]
           },
           "id": "data-warehousing-specialists.profile.definition-block.1",
@@ -7439,15 +7416,14 @@
           "copy_key": "career.item.onet-structured-fields-block",
           "data": {
             "paragraphs": [
-              "The occupation's own O*NET classification is JobZone4/SVP7 to below 8. The 78% bachelor's, 4% high-school and 4% postsecondary-certificate figures are opinions on education required for new hires, not employee composition. BLS classifies the parent occupation as typically requiring a bachelor's degree, less than 5 years of related experience and no on-the-job training; these categories do not establish a fixed minimum tenure, mean training is unnecessary or constitute Chinese law. Parent proxies for wages, employment and industries are separate from this occupation's own tasks. The 2025 U.S. recruitment data contain 64 items: Excel25 %, Office18 %, SQL16 %, PowerBI9%, Python7%, PowerPoint7%, Outlook6%, Tableau5% and Access5%. These are not rates of workplace use, proficiency or generative AI use. Mentions do not establish platform purchases, business uses or permissions. Gaps in Chinese occupational wage data and actual current vacancies remain; NBS provides only context for the actual industry."
+              "O*NET groups warehousing specialists in Job Zone Four. BLS reports national wage and employment data for database architects, the broader occupation."
             ]
           },
           "id": "data-warehousing-specialists.profile.onet-structured-fields-block.1",
           "source_refs": [
             "r5-onet-current",
             "r5-bls-current",
-            "r5-hottech-current",
-            "r5-nbs-it"
+            "r5-hottech-current"
           ],
           "type": "prose"
         },
@@ -7645,14 +7621,13 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "The occupation's own tasks and recruitment terms have been checked. SQL/mapping, testing/documentation and troubleshooting drafts are editorial candidates awaiting validation; efficiency gains, adoption and layoff dates have not been measured. Model-generated content does not replace checks of business rules or lawful uses. NIST's voluntary guidance is separate from applicable PIPL obligations, and parent-occupation projections do not establish AI causality for this detailed occupation. AI Impact Score 67% is an editorial estimate. Model impact index for three equally weighted representative core tasks; not a measured share of working time or a job-loss probability. floor((75+75+50)/3+0.5)=67; fermatmind-ai-impact-v1; 2026-10-18.The three tasks, ratings and sources are listed in the FermatMind method source record on this page."
+              "A tool can draft SQL and propose tests. The specialist still has to verify grain, joins, data lineage, definition changes and safe handling of the organization’s data."
             ]
           },
           "id": "data-warehousing-specialists.ai-impact.ai-impact-table.2",
           "source_refs": [
             "r5-onet-current",
             "r5-hottech-current",
-            "r5-cn-pipl",
             "r5-nist-core",
             "r5-ilo-index"
           ],
@@ -7728,89 +7703,15 @@
             "r5-nist-core"
           ],
           "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.ai-impact-table",
-          "data": {
-            "paragraphs": [
-              "Editorial tool candidates awaiting validation, not measured efficiency gains or adoption: Check SQL mappings, tests or documentation drafts for errors and rework against actual definitions and permitted samples. No experiment has been implemented on this page."
-            ]
-          },
-          "id": "data-warehousing-specialists.ai-impact.ai-impact-table.8",
-          "source_refs": [
-            "r5-onet-current",
-            "r5-nist-core"
-          ],
-          "type": "prose"
         }
       ]
     },
     {
-      "availability": "available",
+      "availability": "missing",
       "content_state": "enhanced",
       "copy_key": "career.block.china-salary",
       "id": "china-salary",
-      "items": [
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "Insufficient evidence: The public wage materials checked in this review do not provide a precise nationwide occupational wage distribution for data warehousing specialists in mainland China corresponding to O*NET 15-1243.01. Industry-category averages and figures for adjacent occupations are not substitutes."
-            ]
-          },
-          "id": "data-warehousing-specialists.china-salary.career-snapshot-primary-locale.1",
-          "source_refs": [
-            "r5-nbs-it"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "A Guangdong Yixun Technology campus posting included warehousing, ETL and modeling in a big data developer role. It listed CNY 9,000–13,000 per month and required a relevant bachelor’s degree or higher. A separate posting attachment on the People’s Bank of China website lists one Beijing warehouse R&D role in data marts, ETL and quality monitoring, requiring a master’s degree or higher with no pay quoted. Neither posting sets a national wage or education requirement."
-            ]
-          },
-          "id": "data-warehousing-specialists.china-salary.career-snapshot-primary-locale.2",
-          "source_refs": [
-            "dws-yixun",
-            "dws-beijing"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "Compare the Chinese role by actual data warehouse/development responsibilities; a one-to-one match between Chinese and U.S. classifications has not been verified. The NBS information technology figures read for 2025 are pretax annual averages of 248752 yuan for non-private units and 128166 yuan for private units, covering legal entities with 5 or more employees and excluding individual businesses and freelancers. Non-private units are not exclusively state-owned enterprises. These figures provide context only for units actually classified in that industry and do not replace this occupation's wages."
-            ]
-          },
-          "id": "data-warehousing-specialists.china-salary.career-snapshot-primary-locale.3",
-          "source_refs": [
-            "r5-nbs-it"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.career-snapshot-primary-locale",
-          "data": {
-            "paragraphs": [
-              "Confirm whether monthly pay is gross or net, whether bonuses are separate, which entity hires and whether on-call work applies. Do not convert U.S. figures into a local wage."
-            ]
-          },
-          "id": "data-warehousing-specialists.china-salary.career-snapshot-primary-locale.4",
-          "source_refs": [
-            "dws-yixun",
-            "dws-beijing"
-          ],
-          "type": "prose"
-        }
-      ]
+      "items": []
     },
     {
       "availability": "available",
@@ -7838,7 +7739,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "Parent occupation 15-1243 is the proxy. Its five wage percentile figures for 2025 are 86240/109370/139500/169290/204000 dollars annually and 41.46/52.58/67.07/81.39/98.08 hourly. Annual figures are quoted directly from official data, not annualized on this page. They are neither precise wages for this detailed occupation nor starting salaries. OEWS covers pretax straight-time pay for nonfarm employees and excludes the self-employed. It includes some incentives, production bonuses and allowances, but excludes overtime premiums, nonproduction bonuses and other items. It does not represent individual take-home pay."
+              "BLS reports a May 2025 annual median of $139,500/year for U.S. Database Architects (SOC 15-1243). That figure is for the broader group, so it cannot establish the pay of this specialty."
             ]
           },
           "fact_refs": [
@@ -7888,7 +7789,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "Which industries employ people in this occupation?"
+              "How to compare roles and wage scope"
             ]
           },
           "id": "data-warehousing-specialists.us-salary.career-snapshot-secondary-locale.5",
@@ -7984,7 +7885,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "Check through action: Create a small fictional order and customer dataset and use it for an exercise in defining grain, designing dimensions and facts, writing routing rules, and checking the three categories of row counts and amounts; or undertake a real requirements-clarification exercise, then assess your preferences. The exercise involves no real data or production connections."
+              "Check through action: Create a small practice order and customer dataset and use it for an exercise in defining grain, designing dimensions and facts, writing routing rules, and checking the three categories of row counts and amounts; or undertake a real requirements-clarification exercise, then assess your preferences. The exercise involves no real data or production connections."
             ]
           },
           "id": "data-warehousing-specialists.fit.riasec-fit-block.5",
@@ -8050,13 +7951,12 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "Editorial risk scenarios: Check business definitions/quality, reruns and reproducibility, lawful uses/permissions and actual change responsibilities. There are no measured occupational accident rates or findings that later corrections necessarily cost more. For processing identifiable personal information in China, check PIPL13 on lawful grounds, which do not always require consent; Article 6 on minimum necessity; Article 8 on quality; and Article 51 on reasonable permissions and regular security training. An account does not replace a lawful basis. Separately check Article 21 on the scope of entrusted outsourcing, supervision and conditions for sub-entrustment, and Article 59 on entrusted parties' security and assistance obligations. Organizational policies do not replace law."
+              "Editorial risk scenarios: Check business definitions/quality, reruns and reproducibility, lawful uses/permissions and actual change responsibilities. There are no measured occupational accident rates or findings that later corrections necessarily cost more. An account does not replace a lawful basis. Organizational policies do not replace law."
             ]
           },
           "id": "data-warehousing-specialists.risk.career-risk-cards.1",
           "source_refs": [
             "r5-onet-current",
-            "r5-cn-pipl",
             "r5-nist-core"
           ],
           "type": "prose"
@@ -8147,7 +8047,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "The occupation's own O*NET classification is JobZone4/SVP7 to below 8. The 78% bachelor's, 4% high-school and 4% postsecondary-certificate figures are opinions on education required for new hires, not employee composition. BLS classifies the parent occupation as typically requiring a bachelor's degree, less than 5 years of related experience and no on-the-job training; these categories do not establish a fixed minimum tenure, mean training is unnecessary or constitute Chinese law. The editorial route reflects observations of actual projects, not a uniform promotion sequence or an assertion that it is necessarily more effective than certificates. Course certificates do not replace lawful uses or role appointments."
+              "The occupation's own O*NET classification is JobZone4/SVP7 to below 8. The editorial route reflects observations of actual projects, not a uniform promotion sequence or an assertion that it is necessarily more effective than certificates. Course certificates do not replace lawful uses or role appointments."
             ]
           },
           "fact_refs": [
@@ -8165,13 +8065,12 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "The occupation's own tasks and opinions on required education are separate from parent proxies for wages and employment. Two historical Chinese postings illustrate actual duties. A one-to-one classification match and current vacancies remain unverified. For processing identifiable personal information in China, check PIPL13 on lawful grounds, which do not always require consent; Article 6 on minimum necessity; Article 8 on quality; and Article 51 on reasonable permissions and regular security training. An account does not replace a lawful basis. Separately check Article 21 on the scope of entrusted outsourcing, supervision and conditions for sub-entrustment, and Article 59 on entrusted parties' security and assistance obligations. Organizational policies do not replace law."
+              "Use the employer examples to compare work assignments and qualifications at different job levels."
             ]
           },
           "id": "data-warehousing-specialists.path.career-path-block.3",
           "source_refs": [
-            "r5-onet-current",
-            "r5-cn-pipl"
+            "r5-onet-current"
           ],
           "type": "prose"
         },
@@ -8180,12 +8079,11 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "Check education/platform skills, course certificates, accounts, lawful processing grounds, production release appointments and industry permissions separately. A nationally uniform mandatory data warehousing occupational certificate has not been verified; this does not establish that industry or role qualifications are universally unnecessary."
+              "A job posting may ask for SQL, data modeling and a particular platform. Show how you handled duplicate keys, late arrivals and reconciliation in a small portfolio rather than listing tools alone."
             ]
           },
           "id": "data-warehousing-specialists.path.career-path-block.4",
           "source_refs": [
-            "r5-cn-pipl",
             "r5-onet-current"
           ],
           "type": "prose"
@@ -8199,9 +8097,6 @@
             ]
           },
           "id": "data-warehousing-specialists.path.career-path-block.5",
-          "source_refs": [
-            "editorial-dws"
-          ],
           "type": "prose"
         },
         {
@@ -8213,9 +8108,6 @@
             ]
           },
           "id": "data-warehousing-specialists.path.career-path-block.6",
-          "source_refs": [
-            "editorial-dws"
-          ],
           "type": "prose"
         },
         {
@@ -8227,9 +8119,6 @@
             ]
           },
           "id": "data-warehousing-specialists.path.career-path-block.7",
-          "source_refs": [
-            "editorial-dws"
-          ],
           "type": "prose"
         },
         {
@@ -8241,9 +8130,6 @@
             ]
           },
           "id": "data-warehousing-specialists.path.career-path-block.8",
-          "source_refs": [
-            "editorial-dws"
-          ],
           "type": "prose"
         },
         {
@@ -8261,7 +8147,7 @@
               "Editorial role example",
               "Early task example",
               "Observation points (not uniform across employers)",
-              "Fictional evidence example",
+              "Practice evidence example",
               "Differences in responsibilities"
             ],
             "rows": [
@@ -8269,35 +8155,35 @@
                 "Data development or data support role",
                 "Check data, map fields and perform basic loading under guidance, recording definitions and quality results according to standards.",
                 "Awareness of definitions and standards, complete records, and operations within permissions.",
-                "A fictional sample of field mappings and data-checking records.",
+                "A practice sample of field mappings and data-checking records.",
                 "Supervised data processing and support, without independent responsibility for modeling and releases."
               ],
               [
                 "Data warehouse development role",
                 "Independently design grain, implement extract-transform-load processes and reconciliation, and deliver quality assertions and metadata.",
                 "Sound structural design, rerunnable loading, reconciliation and anomaly handling.",
-                "A fictional sample of grain design, routing rules and reconciliation notes.",
+                "A practice sample of grain design, routing rules and reconciliation notes.",
                 "Take responsibility for data-layer definitions, quality and reproducibility, delivering through the review process."
               ],
               [
                 "Data platform development role",
                 "Build and maintain data pipelines, scheduling and data quality monitoring to support multiple teams.",
                 "Engineering implementation, observability and quality monitoring.",
-                "A fictional sample of pipeline design and operational monitoring records.",
+                "A practice sample of pipeline design and operational monitoring records.",
                 "The focus is platform and engineering quality; data warehouse and analyst roles confirm business definitions."
               ],
               [
                 "Data governance direction",
                 "Maintain data standards, metadata and permission rules, coordinating review and compliance requirements.",
                 "Understanding standards, organizing reviews and collaborating across departments.",
-                "A fictional sample of data standards and review records.",
+                "A practice sample of data standards and review records.",
                 "Governance and implementation may overlap; a title does not exclude responsibility for single-table modeling or execution."
               ],
               [
                 "Database Administrator (adjacent direction)",
                 "Maintain database operations, performance, capacity, backup and recovery, and access security.",
                 "Capability in operational stability, performance and security controls.",
-                "A fictional sample of backup/recovery and permission checklists.",
+                "A practice sample of backup/recovery and permission checklists.",
                 "DBAs focus on operations/security but may also modify structures/programs; they cannot be described as never modeling or loading."
               ]
             ]
@@ -8371,8 +8257,8 @@
               [
                 "Education and professional training",
                 "People preparing to enter data warehouse roles",
-                "Editorial checks; uniform requirements for most Chinese roles have not been verified",
-                "The occupation's own O*NET classification is JobZone4/SVP7 to below 8. The 78% bachelor's, 4% high-school and 4% postsecondary-certificate figures are opinions on education required for new hires, not employee composition. BLS classifies the parent occupation as typically requiring a bachelor's degree, less than 5 years of related experience and no on-the-job training; these categories do not establish a fixed minimum tenure, mean training is unnecessary or constitute Chinese law.",
+                "Portfolio evidence for SQL and documented warehouse work.",
+                "The occupation's own O*NET classification is JobZone4/SVP7 to below 8.",
                 "Follow the target organization's recruitment announcement",
                 "Insufficient evidence: No uniform cost or training duration was verified in this review",
                 "Education does not establish data authorization, release permissions or employment outcomes."
@@ -8381,7 +8267,7 @@
                 "Data access authorization",
                 "People accessing restricted data",
                 "Affects the permitted scope of data processing and compliance boundaries",
-                "For processing identifiable personal information in China, check PIPL13 on lawful grounds, which do not always require consent; Article 6 on minimum necessity; Article 8 on quality; and Article 51 on reasonable permissions and regular security training. An account does not replace a lawful basis. Separately check Article 21 on the scope of entrusted outsourcing, supervision and conditions for sub-entrustment, and Article 59 on entrusted parties' security and assistance obligations. Organizational policies do not replace law.",
+                "An account does not replace a lawful basis. Organizational policies do not replace law.",
                 "Confirm authorization and undertake training according to the organization's data governance policies",
                 "Insufficient evidence: No uniform cost or training duration was verified in this review",
                 "Authorization has a scope and expiry; it is neither a general qualification nor legal advice."
@@ -8426,6 +8312,74 @@
           },
           "id": "data-warehousing-specialists.path.credential-decision.current.v1",
           "type": "table"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "entries": [
+              {
+                "id": "materials",
+                "values": [
+                  "Materials",
+                  "A paper sales export contains three order lines for two orders. The dashboard counts all three as orders after a join."
+                ]
+              },
+              {
+                "id": "task",
+                "values": [
+                  "Your task",
+                  "Write the correct reporting grain and design one test for the join."
+                ]
+              },
+              {
+                "id": "scope",
+                "values": [
+                  "Working boundary",
+                  "Use a dummy dataset with no customer information, credentials or production endpoints."
+                ]
+              }
+            ]
+          },
+          "id": "data-warehousing-specialists.entry-work-sample-data.1",
+          "source_refs": [
+            "wave3-employer-example",
+            "wave3-onet-task-profile"
+          ],
+          "title": "Reconcile a reporting grain mismatch",
+          "type": "cards"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "Count two distinct order IDs and keep three order-line records. Test a two-line order and assert that the join leaves two orders and three lines for the full sample. Investigate any extra rows before publishing the count."
+            ]
+          },
+          "id": "data-warehousing-specialists.entry-work-sample-data.2",
+          "source_refs": [
+            "wave3-employer-example",
+            "wave3-onet-task-profile"
+          ],
+          "title": "Worked answer: Reconcile a reporting grain mismatch",
+          "type": "notice",
+          "visibility": "public"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.recruitment-sample",
+          "data": {
+            "paragraphs": [
+              "This employer description assigns responsibility for data warehouse design and oversight. It is a lead role example."
+            ]
+          },
+          "id": "data-warehousing-specialists.recruitment-sample.2",
+          "source_refs": [
+            "wave3-employer-example"
+          ],
+          "title": "NYS Homes and Community Renewal, Data Manager",
+          "type": "notice"
         }
       ]
     },
@@ -8483,38 +8437,6 @@
           ],
           "type": "prose",
           "visibility": "internal"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.market-signal-card",
-          "data": {
-            "paragraphs": [
-              "Conditional editorial mapping: Only when actual training or responsibilities already provide relevant experience can database structure, query and data-checking experience be compared with tasks. This does not establish that a direct move is possible."
-            ]
-          },
-          "id": "data-warehousing-specialists.market-signals.market-signal-card.4",
-          "source_refs": [
-            "r5-onet-current",
-            "onet-dba",
-            "r5-editorial-dws"
-          ],
-          "type": "prose"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.market-signal-card",
-          "data": {
-            "paragraphs": [
-              "Capability gaps for a transition: Adjacent directions involve different objects and responsibilities. Database administrators focus on operations and security, database architects on system design, data scientists on statistical modeling and interpreting conclusions, business intelligence analysts on metrics and reports, and computer systems analysts and systems engineers on system and process analysis. Fill the gaps for the target direction individually."
-            ]
-          },
-          "id": "data-warehousing-specialists.market-signals.market-signal-card.5",
-          "source_refs": [
-            "r5-onet-current",
-            "onet-dba",
-            "r5-editorial-dws"
-          ],
-          "type": "prose"
         }
       ]
     },
@@ -8556,7 +8478,6 @@
                 "question": "Data Warehousing Specialists: Which behavioral signals help assess fit?",
                 "question_key": "career.faq.data-warehousing-specialists.fit",
                 "source_refs": [
-                  "editorial-dws",
                   "onet-dws"
                 ]
               },
@@ -8566,48 +8487,40 @@
                 "question": "Data Warehousing Specialists: Which tasks can AI assist with, and where are the boundaries?",
                 "question_key": "career.faq.data-warehousing-specialists.ai-impact",
                 "source_refs": [
-                  "editorial-dws",
                   "onet-hot"
                 ]
               },
               {
-                "answer": "The 2025 U.S. medians of $67.07 per hour and $139,500 per year describe the Database Architects parent group. They are neither separate warehousing wages nor China pay. A Guangdong Yixun Technology campus posting included warehousing, ETL and modeling in a big data developer role. It listed CNY 9,000–13,000 per month and required a relevant bachelor’s degree or higher. A separate posting attachment on the People’s Bank of China website lists one Beijing warehouse R&D role in data marts, ETL and quality monitoring, requiring a master’s degree or higher with no pay quoted. Neither posting sets a national wage or education requirement.",
+                "answer": "BLS reports a May 2025 median of $139,500 per year for Database Architects, the wider occupation. No separate national warehousing-specialist median appears in this source.",
                 "id": "data-warehousing-specialists.faq.5",
                 "question": "How should you read wage figures and job offers?",
                 "question_key": "career.faq.data-warehousing-specialists.pay",
                 "source_refs": [
-                  "r5-wages-current",
-                  "dws-yixun",
-                  "dws-beijing"
+                  "wave3-bls-2025-oews"
                 ]
               },
               {
                 "answer": "Check each posting: the two historical examples asked for a relevant bachelor’s degree or higher and a master’s degree or higher, respectively. Use public data to build a small rerunnable warehouse, documenting what each row represents, load logs and reconciliations.",
                 "id": "data-warehousing-specialists.faq.6",
                 "question": "What education and practice help you get started?",
-                "question_key": "career.faq.data-warehousing-specialists.education",
-                "source_refs": [
-                  "dws-yixun",
-                  "dws-beijing"
-                ]
+                "question_key": "career.faq.data-warehousing-specialists.education"
               },
               {
-                "answer": "O*NET provides certification and training search entry points for this detailed occupation's parent occupation to check certificate and training information. Certification is not a license, employer appointment, data access authorization or production release authorization. In mainland China, such roles commonly recruit and train staff according to organizational requirements; data processing in particular industries may require additional authorization. Check specific conditions against the target organization and current rules.",
+                "answer": "O*NET provides certification and training search entry points for this detailed occupation's parent occupation to check certificate and training information. Certification is not a license, employer appointment, data access authorization or production release authorization. Check specific conditions against the target organization and current rules.",
                 "id": "data-warehousing-specialists.faq.7",
                 "question": "Data Warehousing Specialists: Is certification mandatory?",
                 "question_key": "career.faq.data-warehousing-specialists.credentials",
                 "source_refs": [
-                  "bls-dbarch-path",
-                  "editorial-dws"
+                  "bls-dbarch-path"
                 ]
               },
               {
-                "answer": "First create a small fictional order and customer dataset and use it to complete an exercise in defining the target grain, designing dimensions and facts, writing acceptance, quarantine and exclusion rules, and calculating and checking the three categories of row counts and original record amounts. Reconcile your results to the totals in your own input. The exercise involves no real data, keys or production connections.",
+                "answer": "Try this page’s paper exercise, reconcile a reporting grain mismatch. Use the case to decide what you would verify before you hand over the work.",
                 "id": "data-warehousing-specialists.faq.8",
                 "question": "Data Warehousing Specialists: What exercise can a beginner try first?",
                 "question_key": "career.faq.data-warehousing-specialists.work-sample",
                 "source_refs": [
-                  "editorial-dws"
+                  "wave3-onet-task-profile"
                 ]
               },
               {
@@ -8620,12 +8533,11 @@
                 ]
               },
               {
-                "answer": "This page distinguishes official statistics, organizational policies and editorial material. Wages, employment and industry distribution use O*NET/BLS scopes, with wages and employment using a parent-occupation proxy. Data permissions, change and release requirements follow organizational policies and current rules. Exercises and examples are editorial designs using entirely fictional materials. These three types of content do not replace one another.",
+                "answer": "This page distinguishes official statistics, organizational policies and editorial material. Wages, employment and industry distribution use O*NET/BLS scopes, with wages and employment using a parent-occupation proxy. Data permissions, change and release requirements follow organizational policies and current rules. Exercises and examples are editorial designs using entirely practice materials. These three types of content do not replace one another.",
                 "id": "data-warehousing-specialists.faq.10",
                 "question": "Data Warehousing Specialists: What are this page's sources and boundaries?",
                 "question_key": "career.faq.data-warehousing-specialists.sources",
                 "source_refs": [
-                  "editorial-dws",
                   "onet-dws"
                 ]
               }
@@ -8636,8 +8548,6 @@
             "bls-dbarch-outlook",
             "bls-dbarch-path",
             "bls-dbarch-wage",
-            "editorial-dws",
-            "nbs-wages",
             "onet-dba",
             "onet-dws",
             "onet-hot",
@@ -8660,8 +8570,6 @@
             "r5-bls-current",
             "bls-dbarch-path",
             "r5-wages-current",
-            "editorial-dws",
-            "r5-nbs-it",
             "onet-dba",
             "r5-onet-current",
             "r5-hottech-current",
@@ -8676,13 +8584,10 @@
           "copy_key": "career.item.boundary-notice",
           "data": {
             "paragraphs": [
-              "This review obtained no Chinese wage or recruitment distribution for this occupation. Failure to obtain it does not establish that nationwide occupational statistics have never existed. NBS context for the matching industry does not replace occupational wages."
+              "Failure to obtain it does not establish that nationwide occupational statistics have never existed. NBS context for the matching industry does not replace occupational wages."
             ]
           },
           "id": "data-warehousing-specialists.sources.boundary.1.2",
-          "source_refs": [
-            "r5-nbs-it"
-          ],
           "type": "prose"
         },
         {
@@ -8690,7 +8595,7 @@
           "copy_key": "career.item.boundary-notice",
           "data": {
             "paragraphs": [
-              "The exercises and examples on this page are entirely fictional paper materials. They do not authorize data access, production changes, releases or compliance. Actual work must follow the organization's data governance and change procedures and current rules."
+              "The exercises and examples on this page are entirely practice paper materials. They do not authorize data access, production changes, releases or compliance. Actual work must follow the organization's data governance and change procedures and current rules."
             ]
           },
           "id": "data-warehousing-specialists.sources.boundary.1.3",
@@ -8698,8 +8603,6 @@
             "r5-bls-current",
             "bls-dbarch-path",
             "r5-wages-current",
-            "editorial-dws",
-            "r5-nbs-it",
             "onet-dba",
             "r5-onet-current",
             "r5-hottech-current",
@@ -8745,12 +8648,6 @@
                 "id": "data-warehousing-specialists.navigation.4",
                 "relation": "career.section",
                 "url": "#career-content-ai-impact"
-              },
-              {
-                "entity": "Mainland China wage reference",
-                "id": "data-warehousing-specialists.navigation.5",
-                "relation": "career.section",
-                "url": "#career-content-china-salary"
               },
               {
                 "entity": "U.S. wage reference",
@@ -8829,7 +8726,7 @@
                 ],
                 "evidence_type": "official guidance",
                 "id": "bls-dbarch-path",
-                "limitation": "A typical parent-occupation route, not a strict requirement for any individual role or employment conditions in mainland China.",
+                "limitation": "The BLS entry profile covers database architects. A specific warehousing employer can prefer different qualifications.",
                 "market": "United States",
                 "name": "Database Administrators and Architects, Occupational Outlook Handbook",
                 "period": "Occupation page updated 2026-08-27; accessed 2026-09-19",
@@ -8852,38 +8749,6 @@
                 "publisher": "U.S. Bureau of Labor Statistics",
                 "scope": "parent_occupation_proxy",
                 "url": "https://www.bls.gov/ooh/computer-and-information-technology/database-administrators.htm"
-              },
-              {
-                "accessed_at": "2026-09-19",
-                "details": [
-                  "Supports this page's fictional order-routing exercise, risk controls, fit and occupational experience methods.",
-                  "Does not support external wages, employment, education, AI adoption rates or technical performance."
-                ],
-                "evidence_type": "editorial_synthesis",
-                "id": "editorial-dws",
-                "limitation": "Editorial design content; does not support external statistics or compliance conclusions.",
-                "market": "Editorial design",
-                "name": "Editorial design for the Data Warehousing Specialists page (fictional exercises and compilation)",
-                "period": "2026-09-19",
-                "publisher": "FermatMind editorial",
-                "scope": "editorial_synthesis",
-                "url": "https://www.stats.gov.cn/"
-              },
-              {
-                "accessed_at": "2026-09-19",
-                "details": [
-                  "Used to check mapping gaps between Chinese industry wage proxies, such as information transmission, software and information technology services, and the precise occupation of data warehousing specialists.",
-                  "Industry average wages are not this occupation's median, percentiles or individual pay offers."
-                ],
-                "evidence_type": "official wage statistics",
-                "id": "nbs-wages",
-                "limitation": "Industry average wages are not occupational medians, percentiles or individual pay offers for data warehousing specialists.",
-                "market": "China",
-                "name": "Annual average wages of employees in urban units in 2025",
-                "period": "2025 publication scope; accessed 2026-09-19",
-                "publisher": "National Bureau of Statistics",
-                "scope": "industry_proxy",
-                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
               },
               {
                 "accessed_at": "2026-09-19",
@@ -9034,7 +8899,7 @@
                 ],
                 "evidence_type": "official occupation data",
                 "id": "r5-bls-current",
-                "limitation": "15-1243: 69.5 thousand in 2025 → 76.0 thousand in 2035, +6.5 thousand/+9.4%, 3.9 thousand annual openings and 2.1% self-employment. These are neither statistics for data warehousing itself nor OOH's combined database administrators and architects scope. The categories of a typical bachelor's degree, less than 5 years of related experience and no on-the-job training do not establish a fixed minimum tenure or constitute Chinese law.",
+                "limitation": "15-1243: 69.5 thousand in 2025 → 76.0 thousand in 2035, +6.5 thousand/+9.4%, 3.9 thousand annual openings and 2.1% self-employment. These are neither statistics for data warehousing itself nor OOH's combined database administrators and architects scope.",
                 "market": "United States",
                 "name": "BLS Table 1.2: Database Architects parent-occupation projections",
                 "period": "2025–2035",
@@ -9059,12 +8924,10 @@
               },
               {
                 "accessed_at": "2026-10-09",
-                "details": [
-                  "NIST's voluntary risk governance guidance is not mandatory PIPL law or an occupational qualification, and does not establish this occupation's AI adoption, efficiency gains or causality."
-                ],
+                "details": [],
                 "evidence_type": "institutional framework",
                 "id": "r5-nist-core",
-                "limitation": "NIST's voluntary risk governance guidance is not mandatory PIPL law or an occupational qualification, and does not establish this occupation's AI adoption, efficiency gains or causality.",
+                "limitation": "Read the source within its published U.S. occupational or employer scope.",
                 "market": "United States",
                 "name": "NIST AI RMF Core: GOVERN 3.2 and others",
                 "period": "AI RMF 1.0 (2023); accessed 2026-10-09",
@@ -9086,36 +8949,6 @@
                 "publisher": "International Labour Organization",
                 "scope": "contextual",
                 "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
-              },
-              {
-                "accessed_at": "2026-10-09",
-                "details": [
-                  "NBS2025 pretax annual average wages in information transmission, software and IT services: 248752 yuan for non-private units/128166 yuan for private units, covering legal entities with 5 or more employees and excluding individual businesses/freelancers. Non-private units are not exclusively state-owned enterprises. These provide industry context only when matched to an actual unit, not this occupation's wages or a match between Chinese and U.S. industries."
-                ],
-                "evidence_type": "official industry wage",
-                "id": "r5-nbs-it",
-                "limitation": "NBS2025 pretax annual average wages in information transmission, software and IT services: 248752 yuan for non-private units/128166 yuan for private units, covering legal entities with 5 or more employees and excluding individual businesses/freelancers. Non-private units are not exclusively state-owned enterprises. These provide industry context only when matched to an actual unit, not this occupation's wages or a match between Chinese and U.S. industries.",
-                "market": "Mainland China",
-                "name": "NBS2025 wages: Information technology industry context",
-                "period": "2025 statistics; published 2026-05-15; accessed 2026-10-09",
-                "publisher": "National Bureau of Statistics",
-                "scope": "broader proxy",
-                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
-              },
-              {
-                "accessed_at": "2026-10-09",
-                "details": [
-                  "Article 4: Personal information excludes anonymized information. Article 6: Minimum necessity; Article 8: Quality; Article 13: Multiple lawful grounds for processing, not all requiring consent; Article 21: Entrusted scope, supervision and conditions for sub-entrustment; Article 51: Reasonable permissions and regular education; Article 57: Leak remedies, notification and exceptions where harm can be avoided; Article 59: Entrusted parties' security and assistance obligations. Organizational accounts do not replace legal grounds; operator and processor responsibilities differ. This is neither a nationwide data-entry occupational certificate law nor rules for all business data."
-                ],
-                "evidence_type": "official law",
-                "id": "r5-cn-pipl",
-                "limitation": "Article 4: Personal information excludes anonymized information. Article 6: Minimum necessity; Article 8: Quality; Article 13: Multiple lawful grounds for processing, not all requiring consent; Article 21: Entrusted scope, supervision and conditions for sub-entrustment; Article 51: Reasonable permissions and regular education; Article 57: Leak remedies, notification and exceptions where harm can be avoided; Article 59: Entrusted parties' security and assistance obligations. Organizational accounts do not replace legal grounds; operator and processor responsibilities differ. This is neither a nationwide data-entry occupational certificate law nor rules for all business data.",
-                "market": "Mainland China",
-                "name": "Personal Information Protection Law: Processing grounds, entrusted processing and operational permissions",
-                "period": "Adopted 2021-08-20; effective 2021-11-01; accessed 2026-10-09",
-                "publisher": "Cyberspace Administration of China (reprinting the National People's Congress text)",
-                "scope": "contextual",
-                "url": "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm"
               },
               {
                 "accessed_at": "2026-10-09",
@@ -9210,36 +9043,6 @@
                 "url": "#career-ai-assessment-method"
               },
               {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "CNY 9,000–13,000 per month; warehousing, ETL and modeling, relevant bachelor’s degree or higher."
-                ],
-                "evidence_type": "Public job posting sample",
-                "id": "dws-yixun",
-                "limitation": "A historical posting, not national wages or a current vacancy.",
-                "market": "Mainland China",
-                "name": "Guangdong Yixun Technology campus posting: Big Data Developer",
-                "period": "2025-09–2026-04",
-                "publisher": "Fuzhou University of International Studies and Trade",
-                "scope": "recruitment_proxy",
-                "url": "https://www.fzfu.com/bigdata/info/1058/4870.htm"
-              },
-              {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "One Beijing role, master’s degree or higher; data marts, ETL and quality monitoring; no salary quoted."
-                ],
-                "evidence_type": "Public job posting sample",
-                "id": "dws-beijing",
-                "limitation": "A historical posting, not national wages or a current vacancy.",
-                "market": "Mainland China",
-                "name": "Beijing Data Warehouse R&D Engineer posting attachment",
-                "period": "2025-12",
-                "publisher": "People’s Bank of China website",
-                "scope": "recruitment_proxy",
-                "url": "https://www.pbc.gov.cn/renshisi/144501/144513/5836227/5836240/2025121214564112292/2025121214560356519.pdf"
-              },
-              {
                 "accessed_at": "2026-11-12",
                 "details": [],
                 "evidence_type": "primary_document",
@@ -9264,6 +9067,66 @@
                 "publisher": "U.S. Department of Labor, Employment and Training Administration",
                 "scope": "exact",
                 "url": "https://creativecommons.org/licenses/by/4.0/"
+              },
+              {
+                "accessed_at": "2026-11-29",
+                "details": [
+                  "U.S. Database Architects (SOC 15-1243) annual 10th, 25th, 50th, 75th and 90th percentiles: $86,240/year, $109,370/year, $139,500/year, $169,290/year, $204,000/year."
+                ],
+                "evidence_type": "U.S. primary source",
+                "id": "wave3-bls-2025-oews",
+                "limitation": "A broader reference occupation. The data do not isolate this specialty.",
+                "market": "United States",
+                "name": "May 2025 BLS OEWS: Database Architects",
+                "period": "May 2025",
+                "publisher": "U.S. Bureau of Labor Statistics",
+                "scope": "exact",
+                "url": "https://data.bls.gov/oesprofile/?year=2025&major_group=150000&occupation=151243&measure=13"
+              },
+              {
+                "accessed_at": "2026-11-29",
+                "details": [
+                  "Database architects (15-1243): 69.5 thousand in 2025, 9.4% projected change and 3.9 thousand average annual openings."
+                ],
+                "evidence_type": "U.S. primary source",
+                "id": "wave3-bls-2025-2035-ep",
+                "limitation": "Average annual openings include movement between occupations and people leaving the labor force.",
+                "market": "United States",
+                "name": "BLS Employment Projections: Table 1.2",
+                "period": "2025–2035",
+                "publisher": "U.S. Bureau of Labor Statistics",
+                "scope": "exact",
+                "url": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+              },
+              {
+                "accessed_at": "2026-11-29",
+                "details": [
+                  "Occupation code 15-1243.01 identifies the work described here."
+                ],
+                "evidence_type": "U.S. primary source",
+                "id": "wave3-onet-task-profile",
+                "limitation": "The occupation description and task list do not establish employer requirements or legal authority.",
+                "market": "United States",
+                "name": "O*NET OnLine: Data Warehousing Specialists",
+                "period": "O*NET 31.0",
+                "publisher": "U.S. Department of Labor",
+                "scope": "exact",
+                "url": "https://www.onetonline.org/link/details/15-1243.01"
+              },
+              {
+                "accessed_at": "2026-11-29",
+                "details": [
+                  "This employer description assigns responsibility for data warehouse design and oversight. It is a lead role example."
+                ],
+                "evidence_type": "Public employer job description",
+                "id": "wave3-employer-example",
+                "limitation": "This example applies to the named role and posting. Check present availability in the original.",
+                "market": "United States",
+                "name": "NYS Homes and Community Renewal, Data Manager",
+                "period": "Posting read November 2026",
+                "publisher": "New York State Homes and Community Renewal",
+                "scope": "recruitment_proxy",
+                "url": "https://hcr.ny.gov/data-manager"
               }
             ]
           },
@@ -9410,12 +9273,12 @@
           },
           {
             "关键区别": "The core responsibilities are consistent data-layer definitions, rerunnable loading, verifiable quality and traceable lineage. This page covers only this single occupation's scope.",
-            "更适合什么选择": "First complete a routing and reconciliation exercise using fictional order data you create, without real data or production connections.",
+            "更适合什么选择": "First complete a routing and reconciliation exercise using practice order data you create, without real data or production connections.",
             "核心工作与产出": "Design, model or implement enterprise data warehousing activities, program and configure database information repositories, and support warehouse users.",
             "职业方向": "Data Warehousing Specialists (15-1243.01, this occupation)"
           }
         ],
-        "transition": "Next step: Use fictional order data you create for grain design, routing and reconciliation, check the target direction's responsibilities, data authorization and accountability boundaries, then choose a direction."
+        "transition": "Next step: Use practice order data you create for grain design, routing and reconciliation, check the target direction's responsibilities, data authorization and accountability boundaries, then choose a direction."
       },
       "ai_impact_table": {
         "action_rows": [
@@ -9553,7 +9416,7 @@
               "item": "data-warehousing-specialists.source-register.published.1"
             },
             "研究对象": "O*NET 15-1243.01 employer technology keyword mention rates",
-            "结论": "2025 U.S. recruitment, 64 items: Excel25/Office18/SQL16/PowerBI9/Python7/PowerPoint7/Outlook6/Tableau5/Access5%. These are not rates of workplace use, proficiency or generative AI use. Mentions do not establish platform purchases, business uses or permissions.",
+            "结论": "A posting can ask for SQL or reporting tools. It cannot show whether a team deploys AI in ETL or how much review production jobs require.",
             "链接": {
               "$source": "r5-hottech-current",
               "block": "source-register",
@@ -9667,7 +9530,7 @@
         "responsibility_steps": [
           {
             "步骤": "Confirm inputs and permissions",
-            "说明": "For processing identifiable personal information in China, check PIPL13 on lawful grounds, which do not always require consent; Article 6 on minimum necessity; Article 8 on quality; and Article 51 on reasonable permissions and regular security training. An account does not replace a lawful basis. Separately check Article 21 on the scope of entrusted outsourcing, supervision and conditions for sub-entrustment, and Article 59 on entrusted parties' security and assistance obligations. Organizational policies do not replace law."
+            "说明": "Before importing source data, verify access, the permitted use, and which fields must be minimized."
           },
           {
             "步骤": "Limit the scope",
@@ -9690,7 +9553,7 @@
           },
           {
             "为什么重要": "Using restricted data in an unauthorized environment creates compliance risks.",
-            "控制方式": "For processing identifiable personal information in China, check PIPL13 on lawful grounds, which do not always require consent; Article 6 on minimum necessity; Article 8 on quality; and Article 51 on reasonable permissions and regular security training. An account does not replace a lawful basis. Separately check Article 21 on the scope of entrusted outsourcing, supervision and conditions for sub-entrustment, and Article 59 on entrusted parties' security and assistance obligations. Organizational policies do not replace law.",
+            "控制方式": "An account does not replace a lawful basis. Organizational policies do not replace law.",
             "风险": "Permission and data-scope boundaries are exceeded"
           },
           {
@@ -9706,17 +9569,6 @@
             "工作方向": "Code and mapping drafts",
             "当前变化": {
               "$item": "data-warehousing-specialists.ai-impact.ai-impact-table.7",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            }
-          },
-          {
-            "人的控制点": "People judge whether assertions cover actual failure modes.",
-            "任务": "Write test scripts and documentation",
-            "工作方向": "Tests and documentation",
-            "当前变化": {
-              "$item": "data-warehousing-specialists.ai-impact.ai-impact-table.8",
               "block": "ai-impact",
               "copy_key": "career.item.ai-impact-table",
               "type": "prose"
@@ -9794,13 +9646,6 @@
           "$link": "data-warehousing-specialists.navigation.links.1",
           "block": "navigation",
           "copy_key": "career.item.navigation-links",
-          "entry": "data-warehousing-specialists.navigation.5",
-          "field": "url"
-        },
-        {
-          "$link": "data-warehousing-specialists.navigation.links.1",
-          "block": "navigation",
-          "copy_key": "career.item.navigation-links",
           "entry": "data-warehousing-specialists.navigation.6",
           "field": "url"
         },
@@ -9855,7 +9700,7 @@
         "heading": "The work objects and AI boundaries of data warehousing specialists"
       },
       "career_path_block": {
-        "boundary": "Specific jurisdictions, institutions or employers verify entry requirements, authorization and final responsibility. This page's exercises are entirely fictional paper materials and do not authorize data access, production changes or releases.",
+        "boundary": "Specific jurisdictions, institutions or employers verify entry requirements, authorization and final responsibility. This page's exercises are entirely practice paper materials and do not authorize data access, production changes or releases.",
         "competence_ladder": [
           {
             "description": "Check data, map fields and perform basic loading under supervision, developing awareness of definitions and quality.",
@@ -9893,7 +9738,7 @@
             "copy_key": "career.item.career-path-block",
             "type": "prose"
           },
-          "jurisdiction": "Separate the U.S. occupation's own O*NET tasks/education opinions from BLS parent-proxy preparation. Two mainland China historical postings were verified. National industry patterns and cross-border rules were not established; check personal information rules for the specific situation.",
+          "jurisdiction": "Separate the U.S. occupation's own O*NET tasks/education opinions from BLS parent-proxy preparation. National industry patterns and cross-border rules were not established; check personal information rules for the specific situation.",
           "summary": {
             "$item": "data-warehousing-specialists.path.career-path-block.3",
             "block": "path",
@@ -9959,21 +9804,20 @@
           },
           {
             "href": {
-              "$source": "editorial-dws",
+              "$source": "wave3-employer-example",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "url",
               "item": "data-warehousing-specialists.source-register.published.1"
             },
-            "id": "editorial-dws",
+            "id": "wave3-employer-example",
             "label": {
-              "$source": "editorial-dws",
+              "$source": "wave3-employer-example",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "name",
               "item": "data-warehousing-specialists.source-register.published.1"
-            },
-            "scope": "Used only to explain this page's fictional exercises and editorial compilation; does not support external statistics or compliance conclusions."
+            }
           }
         ],
         "tracks": [
@@ -9981,7 +9825,7 @@
             "id": "entry",
             "stages": [
               {
-                "credentials": "Editorial checks: Training/skills/appointments and actual permissions for the target role; uniform Chinese conditions or automatic progression have not been verified",
+                "credentials": "Show that you can explain a table’s grain",
                 "next_moves": "Become familiar with definitions, structures and quality rules.",
                 "readiness_evidence": "Can check data, map fields and complete records according to standards.",
                 "responsibility": {
@@ -9993,7 +9837,7 @@
                 "role": "Trainee support (under supervision)"
               },
               {
-                "credentials": "Editorial checks: Training/skills/appointments and actual permissions for the target role; uniform Chinese conditions or automatic progression have not been verified",
+                "credentials": "Build a test for duplicate business keys",
                 "next_moves": "Learn performance tuning and governance requirements.",
                 "readiness_evidence": "Can independently model, load and reconcile data and deliver metadata.",
                 "responsibility": {
@@ -10005,7 +9849,7 @@
                 "role": "Independent responsibility for a data layer"
               },
               {
-                "credentials": "Editorial checks: Training/skills/appointments and actual permissions for the target role; uniform Chinese conditions or automatic progression have not been verified",
+                "credentials": "Document the impact of a schema change",
                 "next_moves": "Learn data governance and collaboration procedures.",
                 "readiness_evidence": "Can handle complex definitions and failures and mentor newcomers.",
                 "responsibility": {
@@ -10017,7 +9861,7 @@
                 "role": "Experienced contributors and mentoring"
               },
               {
-                "credentials": "Editorial checks: Training/skills/appointments and actual permissions for the target role; uniform Chinese conditions or automatic progression have not been verified",
+                "credentials": "Provide a reviewed lineage map for a shared fact table",
                 "next_moves": "Check appointment requirements for this direction.",
                 "readiness_evidence": "Can organize standards, approvals and cross-team collaboration.",
                 "responsibility": {
@@ -10035,28 +9879,28 @@
             "id": "specialist",
             "stages": [
               {
-                "credentials": "Editorial checks: Training/skills/appointments and actual permissions for the target role; uniform Chinese conditions or automatic progression have not been verified",
+                "credentials": "Demonstrate a small source-to-target transformation",
                 "next_moves": "Learn modeling standards and review methods.",
                 "readiness_evidence": "Can explain the basis for grain choices and historical handling.",
                 "responsibility": "Design grain, dimension and fact structures, and maintain historical retention policies.",
                 "role": "Dimension and fact design"
               },
               {
-                "credentials": "Editorial checks: Training/skills/appointments and actual permissions for the target role; uniform Chinese conditions or automatic progression have not been verified",
+                "credentials": "Add reconcile checks and readable failure messages",
                 "next_moves": "Learn scheduling and dependency management.",
                 "readiness_evidence": "Can obtain consistent results after reruns and retain run records.",
                 "responsibility": "Implement rerunnable extraction, transformation and loading, handling late-arriving and corrected data.",
                 "role": "Extract-transform-load implementation"
               },
               {
-                "credentials": "Editorial checks: Training/skills/appointments and actual permissions for the target role; uniform Chinese conditions or automatic progression have not been verified",
+                "credentials": "Design a recovery plan for late records",
                 "next_moves": "Learn quality measurement and root-cause analysis.",
                 "readiness_evidence": "Can provide anomaly lists, quarantine records and reconciliation conclusions.",
                 "responsibility": "Establish assertions, quarantine mechanisms and reconciliation definitions, and handle anomalies.",
                 "role": "Data quality and reconciliation"
               },
               {
-                "credentials": "Editorial checks: Training/skills/appointments and actual permissions for the target role; uniform Chinese conditions or automatic progression have not been verified",
+                "credentials": "Document an approved deployment and rollback approach",
                 "next_moves": "Learn data governance standards.",
                 "readiness_evidence": "Can explain the scope of change impacts through lineage.",
                 "responsibility": "Maintain metadata, lineage and change records to support audits and impact analysis.",
@@ -10069,28 +9913,28 @@
             "id": "management",
             "stages": [
               {
-                "credentials": "Editorial checks: Training/skills/appointments and actual permissions for the target role; uniform Chinese conditions or automatic progression have not been verified",
+                "credentials": "Explain what a dashboard counts and why",
                 "next_moves": "Learn requirements and acceptance methods.",
                 "readiness_evidence": "Can restate requirements and write definitions that can be checked.",
                 "responsibility": "Translate business problems into implementable data requirements and acceptance criteria.",
                 "role": "Clarify requirements with business stakeholders"
               },
               {
-                "credentials": "Editorial checks: Training/skills/appointments and actual permissions for the target role; uniform Chinese conditions or automatic progression have not been verified",
+                "credentials": "Trace a discrepant total back to its source",
                 "next_moves": "Learn interface and contract management.",
                 "readiness_evidence": "Can deliver according to interface agreements and handle change notices.",
                 "responsibility": "Collaborate with upstream and downstream teams to deliver data interfaces and data contracts.",
                 "role": "Collaborate with engineering and data science"
               },
               {
-                "credentials": "Editorial checks: Training/skills/appointments and actual permissions for the target role; uniform Chinese conditions or automatic progression have not been verified",
+                "credentials": "Confirm business rules for restating earlier results",
                 "next_moves": "Learn capacity and cost measurement.",
                 "readiness_evidence": "Can provide before-and-after comparisons and supporting grounds for optimizations.",
                 "responsibility": "Optimize query and storage costs while meeting timeliness and quality requirements.",
                 "role": "Performance and cost optimization"
               },
               {
-                "credentials": "Editorial checks: Training/skills/appointments and actual permissions for the target role; uniform Chinese conditions or automatic progression have not been verified",
+                "credentials": "Agree ownership and retention requirements with data stakeholders",
                 "next_moves": "Check appointment requirements for this direction.",
                 "readiness_evidence": "Can balance quality, compliance and delivery efficiency.",
                 "responsibility": "Responsible for platform standards, release procedures and cross-team governance decisions.",
@@ -10194,7 +10038,7 @@
             }
           },
           {
-            "answer": "The occupation's own O*NET classification is JobZone4/SVP7 to below 8. The 78% bachelor's, 4% high-school and 4% postsecondary-certificate figures are opinions on education required for new hires, not employee composition. BLS classifies the parent occupation as typically requiring a bachelor's degree, less than 5 years of related experience and no on-the-job training; these categories do not establish a fixed minimum tenure, mean training is unnecessary or constitute Chinese law. For processing identifiable personal information in China, check PIPL13 on lawful grounds, which do not always require consent; Article 6 on minimum necessity; Article 8 on quality; and Article 51 on reasonable permissions and regular security training. An account does not replace a lawful basis. Separately check Article 21 on the scope of entrusted outsourcing, supervision and conditions for sub-entrustment, and Article 59 on entrusted parties' security and assistance obligations. Organizational policies do not replace law.",
+            "answer": "O*NET groups this work under Job Zone Four. A reporting pipeline portfolio is stronger evidence than a tool list when it shows reconciliation and handles late-arriving records.",
             "key": "qa1",
             "question": "What are the qualification and authorization boundaries?",
             "table": {
@@ -10213,9 +10057,9 @@
                 },
                 {
                   "alternate_value": null,
-                  "label": "China",
+                  "label": "Check the role’s grain",
                   "secondary_value": null,
-                  "value": "No Chinese occupational wages were obtained in this review; a one-to-one classification match was not verified"
+                  "value": "Ask what a row represents before building or joining tables."
                 },
                 {
                   "alternate_value": null,
@@ -10255,7 +10099,7 @@
           "copy_key": "career.item.career-risk-cards",
           "type": "prose"
         },
-        "evidence_scope": "Separate the occupation's own tasks and context from editorial risk examples. Check applicable PIPL personal information law and NIST voluntary guidance separately. There are no accident/cost statistics for this occupation.",
+        "evidence_scope": "O*NET describes tasks and work context. Employer examples show the conditions of the named role. Practice cards use made-up records to illustrate a decision.",
         "heading": "Risks and control points for data warehousing specialists",
         "risks": [
           {
@@ -10314,11 +10158,10 @@
             "consequence": "Creates compliance and trust risks that may affect individuals' rights and interests and institutional qualifications.",
             "evidence_refs": [
               "r5-onet-current",
-              "r5-editorial-dws",
-              "r5-cn-pipl"
+              "r5-editorial-dws"
             ],
             "id": "risk-4",
-            "mitigation": "For processing identifiable personal information in China, check PIPL13 on lawful grounds, which do not always require consent; Article 6 on minimum necessity; Article 8 on quality; and Article 51 on reasonable permissions and regular security training. An account does not replace a lawful basis. Separately check Article 21 on the scope of entrusted outsourcing, supervision and conditions for sub-entrustment, and Article 59 on entrusted parties' security and assistance obligations. Organizational policies do not replace law.",
+            "mitigation": "An account does not replace a lawful basis. Organizational policies do not replace law.",
             "scenario": "Editorial scenario, not an accident sample: Using restricted data in unauthorized environments or exporting data to unapproved tools.",
             "title": {
               "$item": "data-warehousing-specialists.risk.career-risk-cards.5",
@@ -10345,8 +10188,7 @@
             "consequence": "May have compliance and quality consequences.",
             "evidence_refs": [
               "r5-onet-current",
-              "r5-editorial-dws",
-              "r5-cn-pipl"
+              "r5-editorial-dws"
             ],
             "id": "risk-boundary",
             "mitigation": "Stop and escalate within the authorization chain.",
@@ -10408,25 +10250,7 @@
               "field": "name",
               "item": "data-warehousing-specialists.source-register.published.1"
             },
-            "scope": "NIST's voluntary risk governance guidance, not mandatory warehouse methods, accident rates or Chinese law"
-          },
-          {
-            "href": {
-              "$source": "r5-cn-pipl",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "data-warehousing-specialists.source-register.published.1"
-            },
-            "id": "r5-cn-pipl",
-            "label": {
-              "$source": "r5-cn-pipl",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "data-warehousing-specialists.source-register.published.1"
-            },
-            "scope": "PIPL obligations concerning grounds/quality/entrusted processing and permissions for personal information, not all business data or verified nationwide role qualifications"
+            "scope": "Voluntary AI risk governance examples from NIST."
           },
           {
             "href": {
@@ -10449,156 +10273,8 @@
         ]
       },
       "career_snapshot_primary_locale": {
-        "salary": {
-          "bls_table": [
-            {
-              "指标": "Mainland China wage scope",
-              "数值": "Insufficient evidence: No separately reported figures for this occupation in mainland China were obtained",
-              "说明": "No occupational wages were obtained in this review; it does not claim all statistics are detailed only to industry level"
-            },
-            {
-              "指标": "Industry context (not occupational wages)",
-              "数值": "NBS2025 pretax annual average wages in information technology: 248752 yuan for non-private units/128166 yuan for private units",
-              "说明": "Legal entities with 5 or more employees; excludes individual businesses and freelancers, providing context only for units actually classified in the industry"
-            }
-          ],
-          "china_ai_row": {
-            "$item": "data-warehousing-specialists.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "data-warehousing-specialists.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_edu_table": [
-            {
-              "学历段": "Education and training conditions in the target announcement (editorial check item)",
-              "岗位方向": "Check actual data development/support responsibilities, without assigning roles by associate or bachelor's degree",
-              "说明": "Two historical postings show only their own requirements. No nationwide education or job distribution was established."
-            },
-            {
-              "学历段": "Data modeling, loading and testing training (editorial check item)",
-              "岗位方向": "Check preparation against target warehouse/platform responsibilities; do not infer capability from a bachelor's degree",
-              "说明": "Two historical postings show only their own requirements. No nationwide education or job distribution was established."
-            },
-            {
-              "学历段": "Appointment conditions for proposed architecture or supervisory responsibilities (editorial check item)",
-              "岗位方向": "Check the target organization's experience and responsibilities; do not treat education/experience combinations as a uniform promotion route",
-              "说明": "Two historical postings show only their own requirements. No nationwide education or job distribution was established."
-            },
-            {
-              "学历段": "Authorization conditions for proposed governance or management responsibilities (editorial check item)",
-              "岗位方向": "Separately check management scope, collaboration and authorization; governance experience does not automatically confer appointment",
-              "说明": "Two historical postings show only their own requirements. No nationwide education or job distribution was established."
-            }
-          ],
-          "china_industry_table": [
-            {
-              "备注": "Do not substitute industry proxies for single-occupation wages.",
-              "行业": "Internet and software services",
-              "需求": "Insufficient evidence: No occupational demand figures were obtained"
-            },
-            {
-              "备注": "Do not substitute industry proxies for single-occupation wages.",
-              "行业": "Finance and insurance",
-              "需求": "Insufficient evidence: No occupational demand figures were obtained"
-            },
-            {
-              "备注": "Do not substitute industry proxies for single-occupation wages.",
-              "行业": "Professional services and manufacturing",
-              "需求": "Insufficient evidence: No occupational demand figures were obtained"
-            }
-          ],
-          "china_intl": "Chinese and U.S. occupational scopes are not automatically equivalent.",
-          "china_name_row": {
-            "$item": "data-warehousing-specialists.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "Two historical postings were verified. Current vacancies and national occupational wages were not established.",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "r5-nbs-it",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "data-warehousing-specialists.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "r5-nbs-it",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "data-warehousing-specialists.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "Each posting describes the position and any pay quoted in that announcement.",
-          "china_salary_table": [
-            {
-              "城市/区间": "Mainland China (nationwide occupational scope)",
-              "月薪参考": "Insufficient evidence: No figures for this scope were obtained"
-            },
-            {
-              "城市/区间": "Mainland China (industry-average proxy scope)",
-              "月薪参考": "Not applicable (industry averages are not used to replace occupational wages)"
-            },
-            {
-              "城市/区间": "Mainland China historical postings",
-              "月薪参考": {
-                "$item": "data-warehousing-specialists.china-salary.career-snapshot-primary-locale.2",
-                "block": "china-salary",
-                "copy_key": "career.item.career-snapshot-primary-locale",
-                "type": "prose"
-              }
-            }
-          ],
-          "china_soc_row": "Compare actual deliverables rather than assuming a one-to-one link between U.S. and Chinese classifications.",
-          "fact_refs": [
-            "posting-dws-yixun",
-            "posting-dws-beijing"
-          ],
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "r5-wages-current",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "data-warehousing-specialists.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "r5-wages-current",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "data-warehousing-specialists.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "ui": {
-            "ai_heading": "Will AI or automation affect data warehousing specialists' wages?",
-            "driver_heading": "How is data warehouse work scheduled around release and business cycles?",
-            "official_heading": "Official statistics, industry context and job postings",
-            "scenario_caption": "Education, training and role directions (editorial compilation, not wage statistics)",
-            "scenario_heading": "Which role directions correspond to different education and training backgrounds?",
-            "scenario_interpretation_label": "Notes and checking suggestions",
-            "scenario_role_label": "Education and training background",
-            "scenario_value_label": "Role direction"
-          },
-          "us_growth": "9.4% growth (2025–2035 parent proxy)",
-          "us_median": "139,500 dollars/year (month 5 of 2025; parent occupation Database Architects proxy)"
-        }
+        "availability": "unavailable",
+        "reason_code": "source_locale_unavailable"
       },
       "career_snapshot_secondary_locale": {
         "authority_sources": {
@@ -10623,199 +10299,47 @@
         },
         "bls_table": [
           {
-            "指标": "U.S. median wage",
-            "数值": "139,500 dollars/year (67.07 dollars/hour, month 5 of 2025)",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "r5-wages-current",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "data-warehousing-specialists.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "r5-wages-current",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "data-warehousing-specialists.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "指标": "10th percentile",
+            "数值": "$86,240/year",
+            "说明": "U.S. annual wages · May 2025 · broader occupation"
           },
           {
-            "指标": "Lower U.S. wage percentile",
-            "数值": "86,240 dollars/year (10th percentile, month 5 of 2025)",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "r5-onet-current",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "data-warehousing-specialists.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "r5-onet-current",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "data-warehousing-specialists.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "指标": "25th percentile",
+            "数值": "$109,370/year",
+            "说明": "U.S. annual wages · May 2025 · broader occupation"
           },
           {
-            "指标": "Higher U.S. wage percentile",
-            "数值": "204,000 dollars/year (90th percentile, month 5 of 2025)",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "r5-onet-current",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "data-warehousing-specialists.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "r5-onet-current",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "data-warehousing-specialists.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "指标": "Median",
+            "数值": "$139,500/year",
+            "说明": "U.S. annual wages · May 2025 · broader occupation"
           },
           {
-            "指标": "U.S. wage units",
-            "数值": "Annual/hourly wages (OEWS scope)",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "r5-wages-current",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "data-warehousing-specialists.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "r5-wages-current",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "data-warehousing-specialists.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "指标": "75th percentile",
+            "数值": "$169,290/year",
+            "说明": "U.S. annual wages · May 2025 · broader occupation"
           },
           {
-            "指标": "U.S. wage period",
-            "数值": "Month 5 of 2025 (parent occupation Database Architects proxy)",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "r5-wages-current",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "data-warehousing-specialists.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "r5-wages-current",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "data-warehousing-specialists.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "指标": "90th percentile",
+            "数值": "$204,000/year",
+            "说明": "U.S. annual wages · May 2025 · broader occupation"
           },
           {
-            "指标": "U.S. employment size",
-            "数值": "Approximately 69500 people (2025 parent proxy)",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "r5-onet-current",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "data-warehousing-specialists.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "r5-onet-current",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "data-warehousing-specialists.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "指标": "Employment base",
+            "数值": "69,500",
+            "说明": "2025 count used for the projection. Broader occupation."
           },
           {
-            "指标": "U.S. employment growth",
-            "数值": "9.4% growth/net increase of 6500 (2025–2035 parent proxy)",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "r5-onet-current",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "data-warehousing-specialists.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "r5-onet-current",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "data-warehousing-specialists.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "指标": "Projected change",
+            "数值": "9.4%",
+            "说明": "Percentage change over 2025–2035. Broader occupation."
           },
           {
-            "指标": "U.S. employment openings",
-            "数值": "3900 annual openings (2025–2035 parent proxy, including replacement)",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "r5-onet-current",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "data-warehousing-specialists.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "r5-onet-current",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "data-warehousing-specialists.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "指标": "Annual openings",
+            "数值": "3,900",
+            "说明": "Average including people who change occupations or leave the workforce. Broader occupation."
           }
         ],
-        "boundary": "U.S. statistics do not represent Chinese occupational wages or employment outcomes. This page's wages and employment use a parent-occupation proxy.",
+        "boundary": "Match the occupation, region, paid hours and employment arrangement before comparing a pay offer with a published figure.",
         "direct_answer": {
           "$item": "data-warehousing-specialists.us-salary.career-snapshot-secondary-locale.2",
           "block": "us-salary",
@@ -10828,11 +10352,11 @@
             "factor": "Industry and organization size"
           },
           {
-            "answer": "Editorial pay checks: Actual contracts/responsibilities, working hours and compensation, and region. This review has no evidence on factor contributions or remote/outsourced work shares; national parent percentiles do not represent an individual's income in this detailed occupation.",
+            "answer": "Editorial pay checks: Actual contracts/responsibilities, working hours and compensation, and region.",
             "factor": "Responsibility scope and experience"
           },
           {
-            "answer": "Editorial pay checks: Actual contracts/responsibilities, working hours and compensation, and region. This review has no evidence on factor contributions or remote/outsourced work shares; national parent percentiles do not represent an individual's income in this detailed occupation.",
+            "answer": "Editorial pay checks: Actual contracts/responsibilities, working hours and compensation, and region.",
             "factor": "Region and employment form"
           }
         ],
@@ -10855,27 +10379,27 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "type": "prose"
         },
-        "industry_period": "2025 industry proxy for parent occupation 15-1243, not this occupation itself",
+        "industry_period": "May 2025 OEWS",
         "industry_rows": [
           {
-            "industry": "Professional, scientific and technical services",
-            "median": "35% (2025 professional, scientific and technical services parent proxy)",
-            "note": "A separately listed category on O*NET's industry page."
+            "industry": "Match the title",
+            "median": "No direct published industry median",
+            "note": "The national figure covers Database Architects."
           },
           {
-            "industry": "Finance and insurance",
-            "median": "15% (2025 finance and insurance parent proxy)",
-            "note": "A separately listed category on O*NET's industry page."
+            "industry": "Check the work",
+            "median": "No direct published industry median",
+            "note": "Check whether the job combines specialist work with other duties."
           },
           {
-            "industry": "Information",
-            "median": "15% (2025 information parent proxy)",
-            "note": "A separately listed category on O*NET's industry page."
+            "industry": "Price the schedule",
+            "median": "No direct published industry median",
+            "note": "Separate scheduled hours, overtime and any shift differential."
           },
           {
-            "industry": "Other industries (editorial remainder)",
-            "median": "Remaining 35% is an editorial remainder, not an official fourth category or self-employment",
-            "note": "100−35−15−15=35% is only an editorial remainder, not an official combined category, self-employment or this detailed occupation's distribution"
+            "industry": "Ask for the offer terms",
+            "median": "No direct published industry median",
+            "note": "Get the role’s pay basis from a current posting or a written offer."
           }
         ],
         "industry_value_label": "Industry employment share/statistical status",
@@ -10980,7 +10504,7 @@
         "title": "What kind of person is suited to data warehousing work?"
       },
       "fit_decision_checklist": {
-        "boundary": "This is a work-sample check, not a personality diagnosis or hiring conclusion.",
+        "boundary": "Ask how much of the job is modeling, development or production support. Some roles spend more time recovering loads than designing new schemas.",
         "how": {
           "$item": "data-warehousing-specialists.quick-decision.fermat-decision-card.3",
           "block": "quick-decision",
@@ -11029,7 +10553,7 @@
             "geography": "United States",
             "horizon": "2025–2035 parent-occupation proxy",
             "interpretation": "Not a net annual increase of 3900",
-            "limitation": "Overall occupational statistics using a parent-occupation proxy, not an individual hiring guarantee.",
+            "limitation": "National projection for Database architects.",
             "metric": "Market signals",
             "occupation_scope": "O*NET 15-1243.01 (data for parent occupation Database Architects)",
             "value": "3900 annual openings, including growth and replacement"
@@ -11038,7 +10562,7 @@
             "geography": "United States",
             "horizon": "2025–2035 parent-occupation proxy",
             "interpretation": "Parent-occupation employment stock, not current vacancies for this detailed occupation",
-            "limitation": "Cannot serve as an individual employment guarantee.",
+            "limitation": "National projection for Database architects.",
             "metric": "Employment size",
             "occupation_scope": "O*NET 15-1243.01 (parent-occupation proxy)",
             "value": "Approximately 69500 people in 2025 → approximately 76000 in 2035"
@@ -11047,7 +10571,7 @@
             "geography": "United States",
             "horizon": "2025–2035 parent-occupation proxy",
             "interpretation": "Ten-year parent-occupation projections, not individual opportunities",
-            "limitation": "Cannot serve as an individual employment guarantee.",
+            "limitation": "National projection for Database architects.",
             "metric": "Overall employment change",
             "occupation_scope": "O*NET 15-1243.01 (parent-occupation proxy)",
             "value": "9.4% growth/net increase of 6500"
@@ -11238,24 +10762,6 @@
         ],
         "transitions": [
           {
-            "capability_gaps": {
-              "$item": "data-warehousing-specialists.market-signals.market-signal-card.5",
-              "block": "market-signals",
-              "copy_key": "career.item.market-signal-card",
-              "type": "prose"
-            },
-            "shared_capabilities": {
-              "$item": "data-warehousing-specialists.market-signals.market-signal-card.4",
-              "block": "market-signals",
-              "copy_key": "career.item.market-signal-card",
-              "type": "prose"
-            },
-            "target_href": "/en/career/jobs/database-administrators",
-            "target_slug": "database-administrators",
-            "target_title": "Database Administrators (adjacent occupation)",
-            "transition_distance": "Transition distance: From analytical data layer development to database operations, security and capacity management."
-          },
-          {
             "capability_gaps": "Gaps to fill: System-level architecture design, standards development and cross-system governance.",
             "shared_capabilities": "Conditional editorial mapping: Only when actual training or responsibilities already provide relevant experience can data models and structural design be compared with tasks. This establishes neither existing competence nor a direct transition.",
             "target_href": "/en/career/jobs/database-architects",
@@ -11270,14 +10776,6 @@
             "target_slug": "data-scientists",
             "target_title": "Data Scientists (adjacent occupation)",
             "transition_distance": "Transition distance: From data layer development to modeling and interpreting business conclusions."
-          },
-          {
-            "capability_gaps": "Gaps to fill: Metrics system design, report delivery and business communication.",
-            "shared_capabilities": "Conditional editorial mapping: Only when actual training or responsibilities already provide relevant experience can understanding metrics and delivering visualizations be compared with tasks. This establishes neither existing competence nor a direct transition.",
-            "target_href": "/en/career/jobs/business-intelligence-analysts",
-            "target_slug": "business-intelligence-analysts",
-            "target_title": "Business Intelligence Analysts (adjacent occupation)",
-            "transition_distance": "Transition distance: From data layer structures to metrics and report delivery."
           },
           {
             "capability_gaps": "Gaps to fill: Business process analysis, system improvement and cross-department coordination.",
@@ -11379,7 +10877,7 @@
             "watchout": "Does not diagnose personality or conclude hiring suitability."
           },
           {
-            "answer": "The occupation's own O*NET classification is JobZone4/SVP7 to below 8. The 78% bachelor's, 4% high-school and 4% postsecondary-certificate figures are opinions on education required for new hires, not employee composition. BLS classifies the parent occupation as typically requiring a bachelor's degree, less than 5 years of related experience and no on-the-job training; these categories do not establish a fixed minimum tenure, mean training is unnecessary or constitute Chinese law. IQ-type scales do not replace actual capabilities or project observations.",
+            "answer": "The occupation's own O*NET classification is JobZone4/SVP7 to below 8. IQ-type scales do not replace actual capabilities or project observations.",
             "cta_href": "/en/tests/iq-test-intelligence-quotient-assessment",
             "cta_label": "Explore my reasoning performance",
             "evidence_level": "Work sample",
@@ -11551,11 +11049,11 @@
             "question": "Can you accept review and correction?"
           },
           {
-            "answer": "In the U.S., check Job Zone Four and employer requirements; in China, verify organizational requirements and current rules.",
+            "answer": "Read the employer’s data models, operational responsibilities and platform requirements separately. Job Zone Four describes preparation across the occupation.",
             "question": "Can you obtain the qualifications required by the institution and jurisdiction?"
           },
           {
-            "answer": "Complete an entirely fictional order-routing and reconciliation exercise and ask an experienced person to review it.",
+            "answer": "Complete an entirely practice order-routing and reconciliation exercise and ask an experienced person to review it.",
             "question": "How can you continue checking?"
           }
         ],
@@ -11780,7 +11278,7 @@
             "item": "data-warehousing-specialists.source-register.published.1"
           }
         },
-        "note": "O*NET’s detailed occupation describes tasks. U.S. wages and employment are for the Database Architects parent group. Mainland China postings describe individual jobs only."
+        "note": "O*NET’s detailed occupation describes tasks. U.S. wages and employment are for the Database Architects parent group."
       },
       "work_context_block": {
         "$join": [
@@ -11822,8 +11320,15 @@
     "interface": {
       "interface.fit.directions_heading": "Which data warehousing direction is more likely to suit you?"
     },
-    "locale": "zh-CN",
+    "locale": "en",
     "native_items": [
+      {
+        "block": "path",
+        "copy_key": "career.item.recruitment-sample",
+        "id": "data-warehousing-specialists.recruitment-sample.2",
+        "location": "entry_decisions",
+        "type": "notice"
+      },
       {
         "block": "source-register",
         "copy_key": "career.item.published-sources",
@@ -11851,12 +11356,26 @@
         "id": "data-warehousing-specialists.path.credential-decision.current.v1",
         "location": "entry_decisions",
         "type": "table"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "data-warehousing-specialists.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "data-warehousing-specialists.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/en/career/jobs/data-warehousing-specialists",
     "section_titles": {
       "ai-impact": "AI Impact Score",
-      "china-salary": "Mainland China wage reference",
+      "china-salary": "Additional wage reference",
       "direction-comparison": "Career direction comparisons",
       "fit": "Career fit guide",
       "market-signals": "Career outlook and transitions to related occupations",
@@ -11885,16 +11404,15 @@
         ]
       },
       {
-        "derivation": null,
-        "display_value": "139,500 dollars/year (median, wage data for month 5 of 2025; 67.07 dollars/hour)",
+        "derivation": "Published OEWS percentile from the national occupation profile.",
+        "display_value": "$139,500/year",
         "fact_id": "wage-median",
         "market": "United States",
-        "measure": "Median wage (annual scope, with hourly scope)",
-        "occupation_scope": "Parent-occupation proxy: O*NET 15-1243.01 national wages page states “Wage data for Database Architects,” meaning BLS OEWS data for month 5 of 2025 for parent occupation 15-1243.00 (SOC 15-1243), not precise wages for this detailed occupation. They cannot be treated as individual pay offers or take-home income.",
-        "period": "Wage data for month 5 of 2025; accessed 2026-09-19",
+        "measure": "Annual wage percentile",
+        "occupation_scope": "U.S. Database Architects (SOC 15-1243) · broader occupation reference",
+        "period": "May 2025",
         "source_refs": [
-          "bls-dbarch-wage",
-          "onet-dws"
+          "wave3-bls-2025-oews"
         ]
       },
       {
@@ -11983,30 +11501,6 @@
         ]
       },
       {
-        "derivation": null,
-        "display_value": "CNY 9,000–13,000 per month; warehousing, ETL and modeling, relevant bachelor’s degree or higher.",
-        "fact_id": "posting-dws-yixun",
-        "market": "Mainland China",
-        "measure": "Job posting sample",
-        "occupation_scope": "Guangdong Yixun Technology campus posting: Big Data Developer",
-        "period": "2025-09–2026-04",
-        "source_refs": [
-          "dws-yixun"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "One Beijing role, master’s degree or higher; data marts, ETL and quality monitoring; no salary quoted.",
-        "fact_id": "posting-dws-beijing",
-        "market": "Mainland China",
-        "measure": "Job posting sample",
-        "occupation_scope": "Beijing Data Warehouse R&D Engineer posting attachment",
-        "period": "2025-12",
-        "source_refs": [
-          "dws-beijing"
-        ]
-      },
-      {
         "derivation": "Parent SOC 15-1243, not the detailed warehousing occupation.",
         "display_value": "+9.4%",
         "fact_id": "dws-parent-growth",
@@ -12061,31 +11555,31 @@
         "availability": "available",
         "fact_ref": "wage-median",
         "key": "us_pay",
-        "label": "U.S. median annual wage (month 5 of 2025, 139,500 dollars/year; 67.07 dollars/hour; parent-occupation proxy)"
+        "label": "U.S. median wage · May 2025 OEWS · Database architects scope"
       },
       {
         "availability": "available",
         "fact_ref": "dws-parent-growth",
         "key": "us_growth",
-        "label": "U.S. parent-group employment: +9.4% projected (2025–2035)"
+        "label": "U.S. employment change · 2025–2035 · Database architects scope"
       },
       {
         "availability": "available",
         "fact_ref": "dws-parent-employment",
         "key": "us_employment",
-        "label": "U.S. parent-group employment: 69,500 jobs (2025)"
+        "label": "U.S. employment base · 2025 · Database architects scope"
       },
       {
         "availability": "available",
         "fact_ref": "dws-parent-openings",
         "key": "us_openings",
-        "label": "U.S. parent-group annual openings: 3,900 (including replacements)"
+        "label": "U.S. annual openings · 2025–2035 · Database architects scope"
       },
       {
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "Mainland China wage reference (gap in occupational scope; see the China wages section)"
+        "label": "Additional wage benchmark"
       }
     ]
   },
@@ -12093,17 +11587,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "See how data warehousing specialists map fields, run ETL and check data quality. Compare actual job postings, U.S. parent-group data and adjacent roles."
+      "text": "See how U.S. data warehousing specialists build dependable reporting data with SQL, ETL and quality checks. Learn the wider BLS pay scope and try a paper case."
     },
     "title": {
       "availability": "available",
-      "text": "Data Warehousing Specialists"
+      "text": "Data Warehousing Specialist Careers: SQL, ETL and Pay"
     }
   },
-  "source_content_sha256": "d945f48ee9a8a23f03387770ca43d8a005fc8f3dbfbd116248f479e72f4d27fe",
+  "source_content_sha256": "2cef274c12fe636a860859b073ae3737d2af79a96b98430846a78664d2271eb6",
   "subject": {
     "canonical_slug": "data-warehousing-specialists",
     "name": "Data Warehousing Specialists",
-    "summary": "Start by mapping source fields and defining what each row represents. Extract, transform and load data, reconcile row counts and key measures, then publish documented tables. When a load fails, isolate source, transformation or scheduling problems and verify that a rerun does not double count. U.S. wages and employment use the Database Architects parent group. Mainland China evidence consists of two historical job postings and no established national wage estimate."
+    "summary": "Yesterday’s revenue changes after today’s load. The warehousing specialist traces whether the difference came from late records, duplicate keys or a new reporting definition."
   }
 }

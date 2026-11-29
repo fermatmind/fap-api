@@ -131,46 +131,77 @@ final class CareerConfirmReviewedOnetCrosswalksTest extends TestCase
         }
     }
 
-    public function test_batch_five_dry_run_binds_evidence_and_is_idempotent(): void
+    public function test_batch_five_dry_run_binds_unchanged_evidence_and_is_idempotent(): void
     {
-        $path = database_path('data/career_onet_crosswalk_review_batch51_20261111.json');
-        $report = json_decode(file_get_contents($path), true, flags: JSON_THROW_ON_ERROR);
+        $originalPath = database_path('data/career_onet_crosswalk_review_batch51_20261111.json');
+        $report = json_decode(file_get_contents($originalPath), true, flags: JSON_THROW_ON_ERROR);
         $this->bindHistoricalManifest($report['career_manifest_sha256']);
-        $rows = $report['rows'];
-        $selected = array_map(fn (array $row) => $this->occupation($row['slug'], $row['onet']), $rows);
-        $args = ['--report' => $path, '--sha256' => hash_file('sha256', $path)];
-
-        $this->assertSame(0, Artisan::call('career:confirm-reviewed-onet-crosswalks', $args));
-        $receipt = json_decode(Artisan::output(), true, flags: JSON_THROW_ON_ERROR);
-        $this->assertSame(6, $receipt['selected']);
-        $this->assertCount(6, $receipt['changed_or_planned']);
-        $this->assertSame([], $receipt['held']);
-        foreach ($selected as $item) {
-            $this->assertSame('directory_candidate', $item->fresh()->mapping_type);
+        $entries = app(CareerContentV3CanonicalReader::class)->authority()['entries'];
+        $eligible = [];
+        $stale = [];
+        foreach ($report['rows'] as &$row) {
+            $crosswalk = $this->occupation($row['slug'], $row['onet']);
+            $entry = $entries[$row['slug']];
+            if ($row['body_fingerprints']['en'] === $entry['en']['source_content_sha256']
+                && $row['body_fingerprints']['zh-CN'] === $entry['zh-CN']['source_content_sha256']) {
+                $eligible[] = $crosswalk;
+            } else {
+                $row['status'] = 'hold';
+                $stale[] = $crosswalk;
+            }
         }
-
-        $invalid = tempnam(sys_get_temp_dir(), 'career-batch-five-');
-        try {
-            $coreId = $report['rows'][0]['official_core_task_ids'][0];
-            $report['rows'][0]['task_bindings']['zh-CN'][$coreId] = '/blocks/0/items/0/data/entries/999';
-            file_put_contents($invalid, json_encode($report, JSON_THROW_ON_ERROR));
+        unset($row);
+        $this->assertNotEmpty($eligible);
+        if ($stale !== []) {
             $this->assertSame(1, Artisan::call('career:confirm-reviewed-onet-crosswalks', [
-                '--report' => $invalid,
-                '--sha256' => hash_file('sha256', $invalid),
+                '--report' => $originalPath,
+                '--sha256' => hash_file('sha256', $originalPath),
                 '--apply' => true,
             ]));
-        } finally {
-            unlink($invalid);
+            $this->assertStringContainsString('Invalid mapping evidence', Artisan::output());
         }
+        $report['review_pass'] = count($eligible);
 
-        $this->assertSame(0, Artisan::call('career:confirm-reviewed-onet-crosswalks', $args + ['--apply' => true]));
-        foreach ($selected as $item) {
-            $this->assertSame('direct_match', $item->fresh()->mapping_type);
+        $path = tempnam(sys_get_temp_dir(), 'career-batch-five-');
+        try {
+            file_put_contents($path, json_encode($report, JSON_THROW_ON_ERROR));
+            $args = ['--report' => $path, '--sha256' => hash_file('sha256', $path)];
+            $this->assertSame(0, Artisan::call('career:confirm-reviewed-onet-crosswalks', $args));
+            $receipt = json_decode(Artisan::output(), true, flags: JSON_THROW_ON_ERROR);
+            $this->assertSame(count($eligible), $receipt['selected']);
+            $this->assertCount(count($eligible), $receipt['changed_or_planned']);
+            $this->assertSame([], $receipt['held']);
+            foreach ([...$eligible, ...$stale] as $item) {
+                $this->assertSame('directory_candidate', $item->fresh()->mapping_type);
+            }
+
+            $invalidReport = $report;
+            $index = array_search('review_pass', array_column($report['rows'], 'status'), true);
+            $coreId = $report['rows'][$index]['official_core_task_ids'][0];
+            $invalidReport['rows'][$index]['task_bindings']['zh-CN'][$coreId] = '/blocks/0/items/0/data/entries/999';
+            file_put_contents($path, json_encode($invalidReport, JSON_THROW_ON_ERROR));
+            $this->assertSame(1, Artisan::call('career:confirm-reviewed-onet-crosswalks', [
+                '--report' => $path,
+                '--sha256' => hash_file('sha256', $path),
+                '--apply' => true,
+            ]));
+
+            file_put_contents($path, json_encode($report, JSON_THROW_ON_ERROR));
+            $this->assertSame(0, Artisan::call('career:confirm-reviewed-onet-crosswalks', $args + ['--apply' => true]));
+            foreach ($eligible as $item) {
+                $this->assertSame('direct_match', $item->fresh()->mapping_type);
+            }
+            foreach ($stale as $item) {
+                $this->assertSame('directory_candidate', $item->fresh()->mapping_type);
+            }
+
+            $this->assertSame(0, Artisan::call('career:confirm-reviewed-onet-crosswalks', $args + ['--apply' => true]));
+            $receipt = json_decode(Artisan::output(), true, flags: JSON_THROW_ON_ERROR);
+            $this->assertSame([], $receipt['changed_or_planned']);
+            $this->assertSame(count($eligible), $receipt['already_confirmed']);
+        } finally {
+            unlink($path);
         }
-        $this->assertSame(0, Artisan::call('career:confirm-reviewed-onet-crosswalks', $args + ['--apply' => true]));
-        $receipt = json_decode(Artisan::output(), true, flags: JSON_THROW_ON_ERROR);
-        $this->assertSame([], $receipt['changed_or_planned']);
-        $this->assertSame(6, $receipt['already_confirmed']);
     }
 
     public function test_second_batch_five_requires_fresh_evidence_for_updated_pages(): void

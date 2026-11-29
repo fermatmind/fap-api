@@ -2,15 +2,6 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
-      "fact:cn-industry-wage-science": {
-        "status": "pending_mapping"
-      },
-      "fact:credential-boundary": {
-        "status": "pending_mapping"
-      },
-      "fact:credential-cn": {
-        "status": "pending_mapping"
-      },
       "fact:credential-us": {
         "status": "pending_mapping"
       },
@@ -146,6 +137,9 @@
       "item:non-destructive-testing-specialists.path.career-path-block.6": {
         "status": "mapped"
       },
+      "item:non-destructive-testing-specialists.path.career-path-block.tw": {
+        "status": "pending_mapping"
+      },
       "item:non-destructive-testing-specialists.path.credential-boundary.5": {
         "status": "pending_mapping"
       },
@@ -160,6 +154,12 @@
       },
       "item:non-destructive-testing-specialists.path.entry-role-comparison.9": {
         "status": "mapped"
+      },
+      "item:non-destructive-testing-specialists.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:non-destructive-testing-specialists.path.entry-work-sample-data.2": {
+        "status": "pending_mapping"
       },
       "item:non-destructive-testing-specialists.path.interview-probation.4": {
         "status": "mapped"
@@ -182,19 +182,40 @@
       "item:non-destructive-testing-specialists.profile.career-quick-answers-block.8": {
         "status": "pending_mapping"
       },
+      "item:non-destructive-testing-specialists.profile.career-quick-answers-block.tw": {
+        "status": "pending_mapping"
+      },
+      "item:non-destructive-testing-specialists.profile.career-quick-answers-block.tw-entry": {
+        "status": "pending_mapping"
+      },
+      "item:non-destructive-testing-specialists.profile.career-quick-answers-block.tw-role": {
+        "status": "pending_mapping"
+      },
       "item:non-destructive-testing-specialists.profile.definition-block.1": {
         "status": "mapped"
+      },
+      "item:non-destructive-testing-specialists.profile.definition-block.tw": {
+        "status": "pending_mapping"
       },
       "item:non-destructive-testing-specialists.profile.onet-structured-fields-block.5": {
         "status": "mapped"
       },
+      "item:non-destructive-testing-specialists.profile.onet-structured-fields-block.tw": {
+        "status": "pending_mapping"
+      },
       "item:non-destructive-testing-specialists.profile.responsibilities-block.2": {
         "status": "mapped"
+      },
+      "item:non-destructive-testing-specialists.profile.responsibilities-block.tw": {
+        "status": "pending_mapping"
       },
       "item:non-destructive-testing-specialists.profile.work-context-block.3": {
         "status": "mapped"
       },
       "item:non-destructive-testing-specialists.profile.work-context-block.7": {
+        "status": "pending_mapping"
+      },
+      "item:non-destructive-testing-specialists.profile.work-context-block.tw": {
         "status": "pending_mapping"
       },
       "item:non-destructive-testing-specialists.quick-decision.fermat-decision-card.1": {
@@ -2636,20 +2657,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.01.table.rows.02.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            0,
-            "table",
-            "rows",
-            1,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.01.table.rows.02.secondary_value": {
         "ref": null,
@@ -2684,20 +2693,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.01.table.rows.03.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            0,
-            "table",
-            "rows",
-            2,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.01.table.rows.03.secondary_value": {
         "ref": null,
@@ -2757,20 +2754,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.02.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            1,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.02.secondary_value": {
         "ref": null,
@@ -2785,20 +2770,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.03.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            2,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.03.secondary_value": {
         "ref": null,
@@ -2813,20 +2786,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.04.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            3,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.04.secondary_value": {
         "ref": null,
@@ -2841,20 +2802,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.05.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            4,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.05.secondary_value": {
         "ref": null,
@@ -2869,20 +2818,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.06.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            5,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.06.secondary_value": {
         "ref": null,
@@ -2897,20 +2834,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.07.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            6,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.07.secondary_value": {
         "ref": null,
@@ -2970,20 +2895,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.02.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            1,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.02.secondary_value": {
         "ref": null,
@@ -2998,20 +2911,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.03.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            2,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.03.secondary_value": {
         "ref": null,
@@ -3026,20 +2927,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.04.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            3,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.04.secondary_value": {
         "ref": null,
@@ -3054,20 +2943,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.05.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            4,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.05.secondary_value": {
         "ref": null,
@@ -3082,20 +2959,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.06.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            5,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.06.secondary_value": {
         "ref": null,
@@ -3627,18 +3492,8 @@
         "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.02.metric": {
-        "ref": {
-          "path": [
-            "components",
-            "career_snapshot_primary_locale",
-            "salary",
-            "bls_table",
-            1,
-            "指标"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.02.value": {
         "ref": null,
@@ -3661,18 +3516,8 @@
         "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.03.metric": {
-        "ref": {
-          "path": [
-            "components",
-            "career_snapshot_primary_locale",
-            "salary",
-            "bls_table",
-            2,
-            "指标"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.03.value": {
         "ref": null,
@@ -8186,17 +8031,8 @@
         "status": "unfilled"
       },
       "onet_structured_fields_block.rows.02.label": {
-        "ref": {
-          "path": [
-            "components",
-            "onet_structured_fields_block",
-            "rows",
-            1,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "onet_structured_fields_block.rows.02.secondary_value": {
         "ref": null,
@@ -8211,17 +8047,8 @@
         "status": "unfilled"
       },
       "onet_structured_fields_block.rows.03.label": {
-        "ref": {
-          "path": [
-            "components",
-            "onet_structured_fields_block",
-            "rows",
-            2,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "onet_structured_fields_block.rows.03.secondary_value": {
         "ref": null,
@@ -8236,17 +8063,8 @@
         "status": "unfilled"
       },
       "onet_structured_fields_block.rows.04.label": {
-        "ref": {
-          "path": [
-            "components",
-            "onet_structured_fields_block",
-            "rows",
-            3,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "onet_structured_fields_block.rows.04.secondary_value": {
         "ref": null,
@@ -8261,17 +8079,8 @@
         "status": "unfilled"
       },
       "onet_structured_fields_block.rows.05.label": {
-        "ref": {
-          "path": [
-            "components",
-            "onet_structured_fields_block",
-            "rows",
-            4,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "onet_structured_fields_block.rows.05.secondary_value": {
         "ref": null,
@@ -9864,69 +9673,24 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.02.accessed_at": {
-        "ref": {
-          "id": "non-destructive-testing-specialists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "mee-radiation-rule"
-            },
-            "accessed_at"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.details.01": {
-        "ref": {
-          "id": "non-destructive-testing-specialists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "mee-radiation-rule"
-            },
-            "details",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.details.02": {
         "ref": null,
         "status": "unfilled"
       },
       "sources.published-sources.entries.02.evidence_type": {
-        "ref": {
-          "id": "non-destructive-testing-specialists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "mee-radiation-rule"
-            },
-            "evidence_type"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.limitation": {
-        "ref": {
-          "id": "non-destructive-testing-specialists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "mee-radiation-rule"
-            },
-            "limitation"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.market": {
         "ref": {
@@ -9942,144 +9706,44 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.02.name": {
-        "ref": {
-          "id": "non-destructive-testing-specialists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "mee-radiation-rule"
-            },
-            "name"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.period": {
-        "ref": {
-          "id": "non-destructive-testing-specialists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "mee-radiation-rule"
-            },
-            "period"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.publisher": {
-        "ref": {
-          "id": "non-destructive-testing-specialists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "mee-radiation-rule"
-            },
-            "publisher"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.scope": {
-        "ref": {
-          "id": "non-destructive-testing-specialists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "mee-radiation-rule"
-            },
-            "scope"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.url": {
-        "ref": {
-          "id": "non-destructive-testing-specialists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "mee-radiation-rule"
-            },
-            "url"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.03.accessed_at": {
-        "ref": {
-          "id": "non-destructive-testing-specialists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages-2025"
-            },
-            "accessed_at"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.03.details.01": {
-        "ref": {
-          "id": "non-destructive-testing-specialists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages-2025"
-            },
-            "details",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.03.details.02": {
         "ref": null,
         "status": "unfilled"
       },
       "sources.published-sources.entries.03.evidence_type": {
-        "ref": {
-          "id": "non-destructive-testing-specialists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages-2025"
-            },
-            "evidence_type"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.03.limitation": {
-        "ref": {
-          "id": "non-destructive-testing-specialists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages-2025"
-            },
-            "limitation"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.03.market": {
         "ref": {
@@ -10095,79 +9759,24 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.03.name": {
-        "ref": {
-          "id": "non-destructive-testing-specialists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages-2025"
-            },
-            "name"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.03.period": {
-        "ref": {
-          "id": "non-destructive-testing-specialists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages-2025"
-            },
-            "period"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.03.publisher": {
-        "ref": {
-          "id": "non-destructive-testing-specialists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages-2025"
-            },
-            "publisher"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.03.scope": {
-        "ref": {
-          "id": "non-destructive-testing-specialists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages-2025"
-            },
-            "scope"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.03.url": {
-        "ref": {
-          "id": "non-destructive-testing-specialists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages-2025"
-            },
-            "url"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.04.accessed_at": {
         "ref": {
@@ -10790,69 +10399,24 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.08.accessed_at": {
-        "ref": {
-          "id": "non-destructive-testing-specialists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "samr-ndt-rule"
-            },
-            "accessed_at"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.08.details.01": {
-        "ref": {
-          "id": "non-destructive-testing-specialists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "samr-ndt-rule"
-            },
-            "details",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.08.details.02": {
         "ref": null,
         "status": "unfilled"
       },
       "sources.published-sources.entries.08.evidence_type": {
-        "ref": {
-          "id": "non-destructive-testing-specialists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "samr-ndt-rule"
-            },
-            "evidence_type"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.08.limitation": {
-        "ref": {
-          "id": "non-destructive-testing-specialists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "samr-ndt-rule"
-            },
-            "limitation"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.08.market": {
         "ref": {
@@ -10868,79 +10432,24 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.08.name": {
-        "ref": {
-          "id": "non-destructive-testing-specialists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "samr-ndt-rule"
-            },
-            "name"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.08.period": {
-        "ref": {
-          "id": "non-destructive-testing-specialists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "samr-ndt-rule"
-            },
-            "period"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.08.publisher": {
-        "ref": {
-          "id": "non-destructive-testing-specialists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "samr-ndt-rule"
-            },
-            "publisher"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.08.scope": {
-        "ref": {
-          "id": "non-destructive-testing-specialists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "samr-ndt-rule"
-            },
-            "scope"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.08.url": {
-        "ref": {
-          "id": "non-destructive-testing-specialists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "samr-ndt-rule"
-            },
-            "url"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.09.accessed_at": {
         "ref": {
@@ -11959,17 +11468,8 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.16.accessed_at": {
-        "ref": {
-          "id": "non-destructive-testing-specialists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            15,
-            "accessed_at"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.16.details.01": {
         "ref": {
@@ -12012,17 +11512,8 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.16.market": {
-        "ref": {
-          "id": "non-destructive-testing-specialists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            15,
-            "market"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.16.name": {
         "ref": {
@@ -12287,7 +11778,7 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "一句話判斷｜如果你願意長期在車間、現場或檢測室按程式操作裝置，能在噪聲、輻射與戶外條件下守住安全要求，並願意把每一條判讀結論都寫明標準依據與複核記錄，這個職業才值得繼續驗證。"
+              "一句話判斷｜如果你願意長期在車間、現場或檢測室依程序操作設備，能在噪聲、輻射與戶外條件下守住安全要求，並願意把每一條判讀結論都寫明標準依據與複查紀錄，這個職業才值得繼續驗證。"
             ]
           },
           "id": "non-destructive-testing-specialists.quick-decision.fermat-decision-card.1",
@@ -12301,7 +11792,7 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "核心產出｜把被檢物件、方法、裝置與引數、原始訊號或影像、標準依據和判讀結論連成可追溯的檢測報告：缺陷位置與性質判斷、合格與不合格結論、限制說明與升級建議，而不是隻給一個結果。"
+              "核心產出｜把被檢物件、方法、設備與參數、原始訊號或影像、標準依據和判讀結論連成可追溯的檢測報告：缺陷位置與性質判斷、合格與不合格結論、限制說明與通報上級建議，而不是隻給一個結果。"
             ]
           },
           "id": "non-destructive-testing-specialists.quick-decision.fermat-decision-card.2",
@@ -12315,7 +11806,7 @@
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "20—120 分鐘安全試做｜用公開教學影像或虛構資料做一次非現場演練：說明所選檢測方法與理由，寫出一份校準與引數記錄表頭，標註兩處缺陷候選並寫出標準依據與複核要求；不得據此對任何真實部件作出放行或不合格結論。"
+              "20—120 分鐘安全試做｜用公開教學影像或情境資料做一次非現場演練：說明所選檢測方法與理由，寫出一份校準與參數紀錄表頭，標註兩處缺陷候選並寫出標準依據與複查要求；不得據此對任何真實部件作出核准使用或不合格結論。"
             ]
           },
           "id": "non-destructive-testing-specialists.quick-decision.fit-decision-checklist.3",
@@ -12329,13 +11820,12 @@
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "第一道門檻｜先確認授權邊界：誰可以操作射線裝置、誰可以評定結果並簽發報告。中國大陸特種裝置無損檢測須取得《特種裝置檢驗檢測人員證（無損檢測人員）》，按方法與Ⅰ／Ⅱ／Ⅲ級分級，Ⅰ級只能在指導下操作並記錄；使用伽瑪射線移動探傷裝置等作業還須接受中級或高階輻射安全培訓。"
+              "非破壞檢測人員按指定規範檢查材料或構件，保留量測、判讀與樣件識別資訊。"
             ]
           },
           "id": "non-destructive-testing-specialists.quick-decision.fit-decision-checklist.4",
           "source_refs": [
-            "samr-ndt-rule",
-            "mee-radiation-rule"
+            "tw-local-reference"
           ],
           "type": "prose"
         }
@@ -12352,24 +11842,25 @@
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "無損檢測專員（O*NET-SOC 17-3029.01）在不破壞被檢物件的前提下檢查結構與裝置缺陷：按標準、規範與程式選擇、校準並操作超聲、射線、磁粉、滲透、渦流、聲發射等檢測裝置，判讀訊號與影像並依據規範評估結果，記錄方法與過程並編寫檢測報告，同時承擔輻射與現場作業安全要求。"
+              "非破壞檢測人員（O*NET-SOC 17-3029.01）在不破壞被檢物件的前提下檢查結構與設備缺陷：按標準、規範與程式選擇、校準並操作超聲、射線、磁粉、滲透、渦流、聲發射等檢測設備，判讀訊號與影像並依據規範評估結果，紀錄方法與過程並編寫檢測報告，同時承擔輻射與現場作業安全要求。"
             ]
           },
           "id": "non-destructive-testing-specialists.profile.definition-block.1",
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "方法選擇與裝置校準｜按物件、材料與標準要求選擇檢測方法，校準或操作裝置並記錄引數。",
+              "方法選擇與設備校準｜按物件、材料與標準要求選擇檢測方法，校準或操作設備並紀錄參數。",
               "無損檢測實施｜執行超聲、射線、磁粉、滲透、渦流、聲發射、目視或熱成像等檢測，包括內窺鏡與閉路電視輔助的目視檢查。",
               "訊號與影像判讀｜解讀各方法的檢測結果，依據適用的規範、標準、規格或程式評估缺陷性質與位置。",
-              "結果記錄與報告｜記錄檢測方法、流程與結果，並編寫無損檢測報告。",
+              "結果紀錄與報告｜紀錄檢測方法、流程與結果，並編寫無損檢測報告。",
               "物件覆蓋｜檢查飛機、火車、核反應堆、橋梁、大壩、管道等結構或交通工具。",
               "指導與協作｜監督或指導無損檢測實習生與員工，並配合專案與業主或監管方溝通。"
             ]
@@ -12378,7 +11869,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12392,7 +11884,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12406,6 +11899,98 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "能力重點在「方法與標準的對應關係」：能把物件、材料、幾何與缺陷類型對照到合適的方法與參數，並說明為什麼該方法的檢出能力與限制適用於本次檢測。"
+            ]
+          },
+          "id": "non-destructive-testing-specialists.profile.onet-structured-fields-block.5",
+          "source_refs": [
+            "source-pack-onet-details"
+          ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "品質以方法選擇與標準依據可追溯、設備校準與參數紀錄完整、原始訊號或影像可複查、限制與不可檢區域寫明、異常與不合格按流程通報上級衡量，而不是以檢測數量衡量。"
+            ]
+          },
+          "id": "non-destructive-testing-specialists.profile.work-context-block.7",
+          "source_refs": [
+            "source-pack-onet-details"
+          ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "責任邊界｜方法、級別、僱主授權與專案簽字權是不同狀態：持證不等於可對任意物件核准使用；Ⅰ級人員在指導下操作並紀錄，Ⅱ級可實施檢測與評定，Ⅲ級負責工藝與稽核；射線作業還須符合輻射安全訓練與再訓練要求，僱主授權與業主或監管方的接受條件同樣構成約束。"
+            ]
+          },
+          "id": "non-destructive-testing-specialists.profile.career-quick-answers-block.8",
+          "source_refs": [
+            "tw-local-reference"
+          ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "非破壞檢測人員按指定規範檢查材料或構件，保留量測、判讀與樣件識別資訊。不同方法和等級對應不同責任。"
+            ]
+          },
+          "id": "non-destructive-testing-specialists.profile.definition-block.tw",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "entries": [
+              "核對零件編號、委託範圍、設備狀態及現場條件。",
+              "依受訓方法和核可的程式執行檢測，紀錄異常訊號。",
+              "將報告交具資格及權責的人員複查，留下複驗及結果更新紀錄。"
+            ]
+          },
+          "id": "non-destructive-testing-specialists.profile.responsibilities-block.tw",
+          "type": "list"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "可能在廠內品保、工程現場或外勤檢測單位工作。現場地點、夜間停機時段及差旅會影響班表。"
+            ]
+          },
+          "id": "non-destructive-testing-specialists.profile.work-context-block.tw",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "同一支構件有兩組檢測紀錄，但設備欄或檢測面不同。先寫哪幾項差異才好請人複查？"
+            ]
+          },
+          "id": "non-destructive-testing-specialists.profile.career-quick-answers-block.tw",
           "type": "prose"
         },
         {
@@ -12413,42 +11998,32 @@
           "copy_key": "career.item.onet-structured-fields-block",
           "data": {
             "paragraphs": [
-              "能力重點在「方法與標準的對應關係」：能把物件、材料、幾何與缺陷型別對映到合適的方法與引數，並說明為什麼該方法的檢出能力與限制適用於本次檢測。"
+              "O*NET 17-3029.01 提供美國的職類參考。"
             ]
           },
-          "id": "non-destructive-testing-specialists.profile.onet-structured-fields-block.5",
-          "source_refs": [
-            "source-pack-onet-details"
-          ],
+          "id": "non-destructive-testing-specialists.profile.onet-structured-fields-block.tw",
           "type": "prose"
         },
         {
           "availability": "available",
-          "copy_key": "career.item.definition-block",
+          "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "質量以方法選擇與標準依據可追溯、裝置校準與引數記錄完整、原始訊號或影像可複核、限制與不可檢區域寫明、異常與不合格按流程升級衡量，而不是以檢測數量衡量。"
+              "證書要看方法、等級和應用範圍。可執行檢測、可判讀及可簽署的權責須按適用規範及委託條件確認。"
             ]
           },
-          "id": "non-destructive-testing-specialists.profile.work-context-block.7",
-          "source_refs": [
-            "source-pack-onet-details"
-          ],
+          "id": "non-destructive-testing-specialists.profile.career-quick-answers-block.tw-role",
           "type": "prose"
         },
         {
           "availability": "available",
-          "copy_key": "career.item.definition-block",
+          "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "責任邊界｜方法、級別、僱主授權與專案簽字權是不同狀態：持證不等於可對任意物件放行；Ⅰ級人員在指導下操作並記錄，Ⅱ級可實施檢測與評定，Ⅲ級負責工藝與稽核；射線作業還須符合輻射安全培訓與再培訓要求，僱主授權與業主或監管方的接受條件同樣構成約束。"
+              "看工作是否要求特定方法、產業和等級，再核對臺灣非破壞檢測協會的驗證範圍及職缺安排。"
             ]
           },
-          "id": "non-destructive-testing-specialists.profile.career-quick-answers-block.8",
-          "source_refs": [
-            "samr-ndt-rule",
-            "mee-radiation-rule"
-          ],
+          "id": "non-destructive-testing-specialists.profile.career-quick-answers-block.tw-entry",
           "type": "prose"
         }
       ]
@@ -12464,7 +12039,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "質量檢驗員與檢測技師｜以尺寸、外觀與常規效能檢驗為主，通常不承擔射線、超聲等方法的判讀與報告簽發；本職業以多種無損檢測方法的實施、判讀與報告為核心。"
+              "品質檢驗員與檢測技師｜以尺寸、外觀與常規效能檢驗為主，通常不承擔射線、超聲等方法的判讀與報告簽發；本職業以多種無損檢測方法的實施、判讀與報告為核心。"
             ]
           },
           "id": "non-destructive-testing-specialists.direction-comparison.adjacent-career-comparison-table.1",
@@ -12478,7 +12053,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "焊接檢驗師｜以焊接工藝與外觀質量檢驗為主，可能使用滲透與磁粉等表面方法；本職業覆蓋體積方法與聲學、電磁等方法，並承擔相應裝置與輻射安全要求。"
+              "焊接檢驗師｜以焊接工藝與外觀品質檢驗為主，可能使用滲透與磁粉等表面方法；本職業覆蓋體積方法與聲學、電磁等方法，並承擔相應設備與輻射安全要求。"
             ]
           },
           "id": "non-destructive-testing-specialists.direction-comparison.adjacent-career-comparison-table.2",
@@ -12520,7 +12095,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "更希望做常規質量檢驗與工藝核對時比較質量檢驗方向；更希望承擔多種方法判讀與報告簽發、並願意接受輻射安全與資格分級要求時比較本職業。"
+              "更希望做常規品質檢驗與工藝核對時比較品質檢驗方向；更希望承擔多種方法判讀與報告簽發、並願意接受輻射安全與資格分級要求時比較本職業。"
             ]
           },
           "id": "non-destructive-testing-specialists.direction-comparison.adjacent-career-comparison-table.5",
@@ -12542,7 +12117,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "先拆任務｜任務的生成式 AI 暴露不等於實際採用、自動化機率或崗位消失；ILO 2025 年報告指出全球約四分之一勞動者處於有一定暴露的職業，但因多數任務仍需人工投入，崗位更可能被重組而非直接消失。本頁只用 O*NET 17-3029.01 的任務與工作情境逐項分析，不編造「替代率」。"
+              "先拆任務｜任務的生成式 AI 暴露不等於實際採用、自動化機率或職務消失；ILO 2025 年報告指出全球約四分之一勞動者處於有一定暴露的職業，但因多數任務仍需人工投入，職務更可能被重組而非直接消失。本頁只用 O*NET 17-3029.01 的任務與工作情境逐項分析，不編造「替代率」。"
             ]
           },
           "id": "non-destructive-testing-specialists.ai-impact.ai-impact-table.1",
@@ -12556,7 +12131,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "輔助候選（編輯分析）｜授權環境下程式草稿、標準檢索、記錄與格式檢查可評估工具輔助；缺陷標註需檢測演算法專項驗證，Hot清單不證明生成式模型具備檢測效能。"
+              "輔助候選（編輯分析）｜授權環境下程式草稿、標準檢索、紀錄與格式檢查可評估工具輔助；缺陷標註需檢測演算法專項驗證，Hot清單不證明生成式模型具備檢測效能。"
             ]
           },
           "id": "non-destructive-testing-specialists.ai-impact.ai-impact-table.2",
@@ -12570,7 +12145,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "數字化檢測輔助｜相控陣與數字成像等裝置自帶分析功能可輔助成像與定位；引數設定、覆蓋範圍與缺陷評定仍須按標準與程式由有資格人員判斷。"
+              "數字化檢測輔助｜相控陣與數字成像等設備自帶分析功能可輔助成像與定位；參數設定、覆蓋範圍與缺陷評定仍須按標準與程式由有資格人員判斷。"
             ]
           },
           "id": "non-destructive-testing-specialists.ai-impact.ai-impact-table.3",
@@ -12584,7 +12159,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "條件性編輯建議｜規則校驗可檢查引數和缺欄位；實際部署、誤報率與生成式AI效果本輪未取得，不能替代原始訊號與現場判讀。"
+              "條件性編輯建議｜規則校驗可檢查參數和缺欄位；實際部署、誤報率與生成式AI效果這裡未取得，不能替代原始訊號與現場判讀。"
             ]
           },
           "id": "non-destructive-testing-specialists.ai-impact.ai-impact-table.4",
@@ -12598,7 +12173,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "不可交給 AI｜評定缺陷性質與合格結論、簽發檢測報告、決定是否放行或返修、決定輻射防護措施與作業時間安排。"
+              "不可交給 AI｜評定缺陷性質與合格結論、簽發檢測報告、決定是否核准使用或返修、決定輻射防護措施與作業時間安排。"
             ]
           },
           "id": "non-destructive-testing-specialists.ai-impact.ai-impact-table.5",
@@ -12612,12 +12187,12 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "人的控制點｜核對物件與檢測範圍、確認方法與標準版本、核驗裝置校準狀態、由有資格人員評定結果並簽署，異常與不合格按流程升級。"
+              "人的控制點｜核對物件與檢測範圍、確認方法與標準版本、核對設備校準狀態、由有資格人員評定結果並簽署，異常與不合格按流程通報上級。"
             ]
           },
           "id": "non-destructive-testing-specialists.ai-impact.ai-impact-table.6",
           "source_refs": [
-            "samr-ndt-rule"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -12626,7 +12201,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "資料使用先核分類、合同及業主授權；涉及核電、國防等保密資訊按適用制度處理，不把所有公開教學尺寸與影像一律稱秘密或受控。不得上傳未獲授權資料。"
+              "資料使用先核分類、契約及業主授權；涉及核電、國防等保密資訊按適用制度處理，不把所有公開教學尺寸與影像一律稱秘密或受控。不得上傳未獲授權資料。"
             ]
           },
           "id": "non-destructive-testing-specialists.ai-impact.ai-impact-table.7",
@@ -12640,7 +12215,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "能力升級｜值得積累的是方法原理與標準應用、裝置操作與校準、缺陷判讀與限制說明、現場安全與輻射防護，而不是更快生成報告。"
+              "能力通報上級｜值得積累的是方法原理與標準應用、設備操作與校準、缺陷判讀與限制說明、現場安全與輻射防護，而不是更快生成報告。"
             ]
           },
           "id": "non-destructive-testing-specialists.ai-impact.ai-impact-table.8",
@@ -12662,12 +12237,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "名稱與範圍｜本職業對應 O*NET-SOC 17-3029.01（Non-Destructive Testing Specialists）。中國大陸在特種裝置領域按《特種裝置無損檢測人員考核規則》（TSG Z8001—2019）管理：方法含射線、超聲、磁粉、滲透、聲發射、渦流與漏磁檢測，級別分Ⅰ、Ⅱ、Ⅲ級，須取得《特種裝置檢驗檢測人員證（無損檢測人員）》方可從事相應工作。"
+              "外勤與駐廠待遇要分開讀：底薪、夜班、出差費和停機期間加班各自比，別把方法資格當成固定加薪承諾。"
             ]
           },
           "id": "non-destructive-testing-specialists.china-salary.career-snapshot-primary-locale.1",
           "source_refs": [
-            "samr-ndt-rule"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -12676,12 +12251,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "口徑對照｜國家統計局按行業門類公佈城鎮單位就業人員平均工資，未單列無損檢測專員；本頁以「科學研究和技術服務業」行業門類平均值作參照，並附製造業門類均值。"
+              "對照勞動部職類別薪資調查表 3 的相關職類，再看製造業、營建工程業及專業技術服務業產業表。"
             ]
           },
           "id": "non-destructive-testing-specialists.china-salary.career-snapshot-primary-locale.2",
           "source_refs": [
-            "nbs-wages-2025"
+            "tw-mol-pay-survey"
           ],
           "type": "prose"
         },
@@ -12690,12 +12265,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "可核對參照｜2025 年城鎮非私營單位科學研究和技術服務業就業人員年平均工資 182,064 元、城鎮私營單位同門類 83,560 元；製造業門類非私營 113,594 元、私營 76,055 元。統計範圍為城鎮地域內就業人數 5 人及以上的法人單位，調查物件不包括個體工商戶和自由職業者。"
+              "比較職缺時先確認是否屬於工業檢測與品管職務，以及受僱、約聘或承攬等不同方式。"
             ]
           },
           "id": "non-destructive-testing-specialists.china-salary.career-snapshot-primary-locale.3",
           "source_refs": [
-            "nbs-wages-2025"
+            "tw-mol-pay-survey"
           ],
           "type": "prose"
         },
@@ -12704,13 +12279,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "證據不足：本輪未取得中國對應全國職業工資分佈；科研技術服務及製造行業均值僅相關僱主參考，不推職業中位或個人收入。自2020年起按生態環境部2019第57號公告參加平臺考核，不能把舊四年培訓證規則當所有新人員統一要求；僅從事Ⅲ類射線裝置銷售、使用的人員按2021第9號公告由單位自行考核，結果有效五年、到期再培訓考核。其他類別核平臺及成績報告具體要求。"
+              "全國認證基金會的公告列出人員驗證範圍。實際薪資依檢測方法、輪班、出勤與僱主公告核對。"
             ]
           },
           "id": "non-destructive-testing-specialists.china-salary.career-snapshot-primary-locale.4",
           "source_refs": [
-            "nbs-wages-2025",
-            "mee-exam-2020"
+            "tw-local-reference"
           ],
           "type": "prose"
         }
@@ -12769,7 +12343,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "OEWS為稅前正常工時工資，不含自僱及未法人化企業業主/合夥人；含危險津貼、激勵與生產獎金，排加班、輪班差額、食宿支付等，不籠統排所有駐場或浮動部分。"
+              "OEWS為稅前正常工時薪資，不含自僱及未法人化企業業主/合夥人；含危險津貼、激勵與生產獎金，排加班、輪班差額、食宿支付等，不籠統排所有駐場或浮動部分。"
             ]
           },
           "id": "non-destructive-testing-specialists.us-salary.career-snapshot-secondary-locale.4",
@@ -12783,7 +12357,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "低分位不是學徒或新人起薪，分佈資料也不能用於推算個人到手工資或稅後收入。"
+              "低分位不是學徒或新人起薪，分佈資料也不能用於推算個人到手薪資或稅後收入。"
             ]
           },
           "id": "non-destructive-testing-specialists.us-salary.career-snapshot-secondary-locale.5",
@@ -12797,7 +12371,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "不同行業的差異很大：核電、油氣與航空航天專案的資格與津貼結構不同於常規制造檢驗，應以具體行業、僱主與專案條件核對；美國數字不能換算為中國大陸個人收入。"
+              "證書要看方法、等級和應用範圍。"
             ]
           },
           "id": "non-destructive-testing-specialists.us-salary.career-snapshot-secondary-locale.6",
@@ -12819,8 +12393,8 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "entries": [
-              "適合訊號｜你願意長期按程式操作裝置並保持引數與記錄的一致性，能接受重複性現場作業。",
-              "把訊號與具體工作樣本、帶教反饋和崗位要求對照。"
+              "適合的工作習慣｜你願意長期依程序操作設備並保持參數與紀錄的一致性，能接受重複性現場作業。",
+              "把訊號與具體工作樣本、指導新人反饋和職務要求對照。"
             ]
           },
           "id": "non-destructive-testing-specialists.fit.riasec-fit-block.1",
@@ -12834,8 +12408,8 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "entries": [
-              "適合訊號｜你能把原始訊號或影像與解釋分開陳述，習慣用標準條款支撐結論並保留複核痕跡。",
-              "把訊號與具體工作樣本、帶教反饋和崗位要求對照。"
+              "適合的工作習慣｜你能把原始訊號或影像與解釋分開陳述，習慣用標準條款支撐結論並保留複查痕跡。",
+              "把訊號與具體工作樣本、指導新人反饋和職務要求對照。"
             ]
           },
           "id": "non-destructive-testing-specialists.fit.personality-fit-block.2",
@@ -12849,8 +12423,8 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "entries": [
-              "適合訊號｜按目標專案噪聲、戶外或射線等具體安全條件遵守規程；射線隔離警示只外推相關作業，不將所有方法概括有輻射。",
-              "把訊號與具體工作樣本、帶教反饋和崗位要求對照。"
+              "適合的工作習慣｜按目標專案噪聲、戶外或射線等具體安全條件遵守規程；射線隔離警示只外推相關作業，不將所有方法概括有輻射。",
+              "不同方法和等級對應不同責任。"
             ]
           },
           "id": "non-destructive-testing-specialists.fit.personality-fit-block.3",
@@ -12864,8 +12438,8 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "entries": [
-              "適合訊號｜你願意長期積累方法與標準知識，接受按方法逐項取證與分級、並承擔判讀責任。",
-              "把訊號與具體工作樣本、帶教反饋和崗位要求對照。"
+              "適合的工作習慣｜你願意長期積累方法與標準知識，接受按方法逐項取證與分級、並承擔判讀責任。",
+              "不同方法和等級對應不同責任。"
             ]
           },
           "id": "non-destructive-testing-specialists.fit.personality-fit-block.4",
@@ -12879,8 +12453,8 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "entries": [
-              "慎選訊號｜你傾向只報結論而不留原始訊號與標準依據，或以經驗代替校準與複核。",
-              "把訊號與具體工作樣本、帶教反饋和崗位要求對照。"
+              "慎選訊號｜你傾向只報結論而不留原始訊號與標準依據，或以經驗代替校準與複查。",
+              "不同方法和等級對應不同責任。"
             ]
           },
           "id": "non-destructive-testing-specialists.fit.riasec-fit-block.5",
@@ -12895,7 +12469,7 @@
           "data": {
             "entries": [
               "慎選訊號｜你難以接受不規律的現場排班、長時間站立與可能的輻射作業要求。",
-              "把訊號與具體工作樣本、帶教反饋和崗位要求對照。"
+              "不同方法和等級對應不同責任。"
             ]
           },
           "id": "non-destructive-testing-specialists.fit.personality-fit-block.6",
@@ -12909,7 +12483,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "慎選訊號｜你主要被「技術裝置」吸引，卻不願承擔安全責任與輻射防護要求，或傾向誇大證書與授權範圍。"
+              "慎選訊號｜你主要被「技術設備」吸引，卻不願承擔安全責任與輻射防護要求，或傾向誇大證書與授權範圍。"
             ]
           },
           "id": "non-destructive-testing-specialists.fit.personality-fit-block.7",
@@ -12923,7 +12497,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "驗證方法｜人格與興趣標籤不能決定適配；用公開教學影像完成一次方法選擇與判讀演練，並在合規教學環境中接受有資格人員的評價。"
+              "驗證方法｜人格與興趣標籤不能決定適合；用公開教學影像完成一次方法選擇與判讀演練，並在合規教學環境中接受有資格人員的評價。"
             ]
           },
           "id": "non-destructive-testing-specialists.fit.personality-fit-block.8",
@@ -12945,7 +12519,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "邊界宣告｜本清單不能替代機構輻射安全制度、特種裝置作業要求、現場作業許可與業主或監管方的規定。主要風險集中在：方法選擇與標準適用錯誤、裝置校準與引數記錄缺失、缺陷誤判或漏檢、輻射與現場安全措施不到位，以及超出方法級別或授權範圍簽發結論；控制要求應按方法、行業與轄區裁剪。"
+              "邊界宣告｜本清單不能替代機構輻射安全制度、特種設備作業要求、現場作業許可與業主或監管方的規定。主要風險集中在：方法選擇與標準適用錯誤、設備校準與參數紀錄缺失、缺陷誤判或漏檢、輻射與現場安全措施不到位，以及超出方法級別或授權範圍簽發結論；控制要求應按方法、產業與轄區裁剪。"
             ]
           },
           "id": "non-destructive-testing-specialists.risk.career-risk-cards.1",
@@ -12959,13 +12533,12 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "直接回答｜本職業的主要風險是方法或標準選擇不適合物件導致漏檢、引數與校準記錄缺失使結論無法複核、對缺陷性質與尺寸的誤判、在噪聲與疲勞條件下的判讀偏差、射線作業中的輻射防護疏漏，以及超出資質或授權範圍作出合格結論；控制依賴程式化作業、獨立複核、劑量監測與安全交底。"
+              "直接回答｜本職業的主要風險是方法或標準選擇不適合物件導致漏檢、參數與校準紀錄缺失使結論無法複查、對缺陷性質與尺寸的誤判、在噪聲與疲勞條件下的判讀偏差、射線作業中的輻射防護疏漏，以及超出資格或授權範圍作出合格結論；控制依賴程式化作業、獨立複查、劑量監測與安全交底。"
             ]
           },
           "id": "non-destructive-testing-specialists.risk.career-risk-cards.2",
           "source_refs": [
-            "mee-radiation-rule",
-            "samr-ndt-rule"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -12974,13 +12547,13 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "證據範圍｜風險項來自 O*NET 17-3029.01 的任務與工作情境（59% 認為精確性極其重要、38% 報告錯誤後果極其嚴重、41% 對他人健康與安全承擔極高責任、23% 每天暴露於輻射），以及 TSG Z8001—2019 對方法／級別與職責的劃分和生態環境部對輻射安全培訓與再培訓的要求；控制要求應按方法、行業與轄區裁剪。"
+              "O*NET 17-3029.01 說明美國職務風險和作業背景。臺灣方法驗證與涉及輻射的要求，分別按全國認證基金會範圍及適用輻防法規查核。"
             ]
           },
           "id": "non-destructive-testing-specialists.risk.career-risk-cards.3",
           "source_refs": [
             "source-pack-onet-details",
-            "samr-ndt-rule"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -12989,12 +12562,12 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "方法選擇、操作記錄、判讀簽發及現場/輻射/質量崗位均可能受影響；指導不足可能造成偏差，未取得Ⅰ級最容易出錯的群體比較證據。"
+              "方法選擇、操作紀錄、判讀簽發及現場/輻射/品質職務均可能受影響；指導不足可能造成偏差，未取得Ⅰ級最容易出錯的群體比較證據。"
             ]
           },
           "id": "non-destructive-testing-specialists.risk.career-risk-cards.4",
           "source_refs": [
-            "samr-ndt-rule"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -13003,12 +12576,12 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "可能後果｜漏檢或誤判可能導致壓力容器、管道、橋梁與軌道部件失效並危及公共安全；輻射防護不到位會造成職業照射超限；記錄缺失會使結論無法複核並導致責任無法追溯。"
+              "可能後果｜漏檢或誤判可能導致壓力容器、管道、橋梁與軌道部件失效並危及公共安全；輻射防護不到位會造成職業照射超限；紀錄缺失會使結論無法複查並導致責任無法追溯。"
             ]
           },
           "id": "non-destructive-testing-specialists.risk.career-risk-cards.5",
           "source_refs": [
-            "mee-radiation-rule"
+            "tw-local-reference"
           ],
           "type": "prose"
         }
@@ -13025,13 +12598,14 @@
           "copy_key": "career.item.recruitment-sample",
           "data": {
             "paragraphs": [
-              "招聘樣本（編輯整理）｜本頁不復制任何單一僱主的招聘公告；以下為按 O*NET 任務與行業慣例整理的崗位樣本要點，用於理解崗位實際要求，不代表在招職位。典型要求包括：熟悉至少一種無損檢測方法的操作與記錄，能按標準判讀結果並編寫報告，接受現場作業與出差安排，並在取得相應資格後承擔評定與簽發責任；不同行業還會附加輻射安全培訓、行業專用規範或保密要求。"
+              "不同方法和等級對應不同責任。"
             ]
           },
           "id": "non-destructive-testing-specialists.path.recruitment-sample.1",
           "source_refs": [
-            "source-pack-onet-localtraining"
+            "tw-local-reference"
           ],
+          "title": "職缺與任用資料",
           "type": "notice"
         },
         {
@@ -13044,22 +12618,22 @@
                 "values": [
                   "公開教學影像的缺陷標註",
                   "展示訊號解釋與標準引用",
-                  "不證明真實部件放行能力"
+                  "不證明真實部件核准使用能力"
                 ]
               },
               {
                 "id": "non-destructive-testing-specialists.employer-evidence.2",
                 "values": [
-                  "模擬校準與引數記錄",
-                  "展示裝置核對與可追溯性",
-                  "不替代現場實操與裝置授權"
+                  "模擬校準與參數紀錄",
+                  "展示設備核對與可追溯性",
+                  "不替代現場實操與設備授權"
                 ]
               },
               {
                 "id": "non-destructive-testing-specialists.employer-evidence.3",
                 "values": [
-                  "虛構檢測報告與異常交接單",
-                  "展示異常處置與升級路徑",
+                  "情境檢測報告與異常交接單",
+                  "展示異常處置與通報上級路徑",
                   "不賦予檢測簽字權"
                 ]
               }
@@ -13080,21 +12654,21 @@
                 "id": "portfolio-signal",
                 "values": [
                   "訊號判讀樣本",
-                  "保留原始影像、缺陷候選、標準依據與複核記錄。"
+                  "保留原始影像、缺陷候選、標準依據與複查紀錄。"
                 ]
               },
               {
                 "id": "portfolio-calibration",
                 "values": [
-                  "校準記錄樣本",
-                  "寫明裝置、參考塊、引數、環境條件與校準有效期。"
+                  "校準紀錄樣本",
+                  "寫明設備、參考塊、參數、環境條件與校準有效期。"
                 ]
               },
               {
                 "id": "portfolio-report",
                 "values": [
                   "檢測報告樣本",
-                  "用虛構物件寫方法、範圍、結果、限制與升級條件。"
+                  "用情境物件寫方法、範圍、結果、限制與通報上級條件。"
                 ]
               }
             ]
@@ -13118,45 +12692,45 @@
             ],
             "rows": [
               [
-                "輔助與培訓階段",
-                "在指導下完成裝置準備、清潔與引數記錄",
+                "輔助與訓練階段",
+                "在指導下完成設備準備、清潔與參數紀錄",
                 "不獨立評定結果或簽發報告",
-                "操作記錄與帶教評價",
+                "操作紀錄與指導新人評價",
                 "取得相應方法Ⅰ級後按指導書操作，判讀報告另核級別與授權"
               ],
               [
                 "獨立操作階段",
-                "按操作指導書實施特定方法檢測並記錄資料",
+                "按操作指導書實施特定方法檢測並紀錄資料",
                 "只在該方法與級別範圍內實施",
-                "原始資料與引數記錄",
+                "原始資料與參數紀錄",
                 "準備Ⅱ級資格考核"
               ],
               [
                 "判讀與報告階段",
                 "依據標準評定結果並編寫檢測報告",
                 "按僱主授權範圍簽發結論",
-                "報告樣本與複核意見",
+                "報告樣本與複查意見",
                 "承擔複雜物件或專項方法"
               ],
               [
                 "工藝與技術負責階段",
                 "編制工藝、稽核報告並指導人員",
-                "對方法與質量體系負責",
-                "工藝檔案與質控指標",
-                "參與標準、培訓與體系事務"
+                "對方法與品質制度負責",
+                "工藝檔案與品管指標",
+                "參與標準、訓練與制度事務"
               ],
               [
-                "行業專項方向",
+                "產業專項方向",
                 "承擔核電、航空航天或數字化檢測等專項任務",
-                "按行業規範另行取證或授權",
+                "按產業規範另行取證或授權",
                 "專項資格與專案評價",
-                "按行業路徑繼續發展"
+                "按產業路徑繼續發展"
               ]
             ]
           },
           "id": "non-destructive-testing-specialists.path.entry-role-comparison.9",
           "source_refs": [
-            "samr-ndt-rule"
+            "tw-local-reference"
           ],
           "type": "table"
         },
@@ -13165,16 +12739,15 @@
           "copy_key": "career.item.credential-boundary",
           "data": {
             "paragraphs": [
-              "邊界說明一｜學歷、在崗培訓、方法資格、級別與僱主授權是不同狀態：完成培訓不產生資格，取得資格也不自動獲得特定專案的簽字權。",
-              "方法、專案覆蓋按TSG表1核，不隨意互換：UT覆蓋UT(AUTO)、ECT覆蓋ECT(AUTO)，PA/TOFD/RT(D)按各自專案核；不能說所有專項一律另需證。",
-              "自2020年起按生態環境部2019第57號公告參加平臺考核，不能把舊四年培訓證規則當所有新人員統一要求；僅從事Ⅲ類射線裝置銷售、使用的人員按2021第9號公告由單位自行考核，結果有效五年、到期再培訓考核。其他類別核平臺及成績報告具體要求。",
-              "邊界說明四｜檢測結論的效力取決於專案接受條件：業主、監理或行業的驗收要求可能高於法定最低要求，應按合同與專案質量計劃核對。"
+              "邊界說明一｜學歷、在職訓練、方法資格、級別與僱主授權是不同狀態：完成訓練不產生資格，取得資格也不自動獲得特定專案的簽字權。",
+              "依全國認證基金會公告查方法及等級，執行與簽署範圍另依契約、法令及機構授權。",
+              "涉及遊離輻射的工作，另依臺灣輻射防護法規及工作場所程序查訓練和授權。",
+              "邊界說明四｜檢測結論的效力取決於專案接受條件：業主、監理或產業的驗收要求可能高於法定最低要求，應按契約與專案品質計劃核對。"
             ]
           },
           "id": "non-destructive-testing-specialists.path.credential-boundary.5",
           "source_refs": [
-            "samr-ndt-rule",
-            "mee-exam-2020"
+            "tw-local-reference"
           ],
           "type": "notice"
         },
@@ -13183,14 +12756,15 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "能力進階應從受監督的裝置準備與記錄開始，再獨立完成特定方法檢測，隨後處理複雜幾何、制定工藝並監督人員；每一步的前提是相應方法與級別的資格、僱主授權與安全培訓記錄。"
+              "能力進階應從受監督的設備準備與紀錄開始，再獨立完成特定方法檢測，隨後處理複雜幾何、制定工藝並監督人員；每一步的前提是相應方法與級別的資格、僱主授權與安全訓練紀錄。"
             ]
           },
           "id": "non-destructive-testing-specialists.path.career-path-block.6",
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -13208,21 +12782,21 @@
                 "id": "trial-day-2-3",
                 "values": [
                   "第2—3天",
-                  "建立校準、原始訊號與標準引用記錄"
+                  "建立校準、原始訊號與標準引用紀錄"
                 ]
               },
               {
                 "id": "trial-day-4-5",
                 "values": [
                   "第4—5天",
-                  "標記缺陷候選並寫出複核與異常處置路徑"
+                  "標記缺陷候選並寫出複查與異常處置路徑"
                 ]
               },
               {
                 "id": "trial-day-6-7",
                 "values": [
                   "第6—7天",
-                  "完成虛構報告、升級說明與安全復盤"
+                  "完成情境報告、通報上級說明與安全復盤"
                 ]
               }
             ]
@@ -13231,27 +12805,29 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "timeline"
+          "type": "timeline",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.seven-day-decision",
           "data": {
             "entries": [
-              "能否按程式完成裝置檢查與引數記錄並說明校準依據",
+              "能否依程序完成設備檢查與參數紀錄並說明校準依據",
               "能否把原始訊號或影像與解釋分開陳述，並用標準條款支撐結論",
-              "能否主動識別輻射與現場安全風險並按程式落實防護措施",
-              "能否在疲勞、噪聲與時間壓力下仍保留完整記錄並守住級別與授權邊界",
+              "能否主動識別輻射與現場安全風險並依程序落實防護措施",
+              "能否在疲勞、噪聲與時間壓力下仍保留完整紀錄並守住級別與授權邊界",
               "能否說明所選方法的檢出限制與不可檢區域",
-              "能否在發現超標缺陷或異常情形時按流程升級而非自行結論",
-              "能否在報告中寫明覆核人與複核結論"
+              "能否在發現超標缺陷或異常情形時按流程通報上級而非自行結論",
+              "能否在報告中寫明覆核人與複查結論"
             ]
           },
           "id": "non-destructive-testing-specialists.path.seven-day-decision.8",
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -13266,34 +12842,33 @@
             "rows": [
               [
                 "原始訊號或影像出現可疑顯示",
-                "回到原始資料複核並說明標準依據",
-                "由Ⅱ級或Ⅲ級人員複核",
-                "複核記錄與判讀依據"
+                "回到原始資料複查並說明標準依據",
+                "由Ⅱ級或Ⅲ級人員複查",
+                "複查紀錄與判讀依據"
               ],
               [
-                "裝置校準狀態或引數記錄缺失",
-                "暫停出具結論並補做校準與記錄",
+                "設備校準狀態或參數紀錄缺失",
+                "暫停出具結論並補做校準與紀錄",
                 "由技術負責人確認是否複檢",
-                "校準記錄與複檢說明"
+                "校準紀錄與複檢說明"
               ],
               [
                 "現場出現輻射安全異常",
-                "立即停止作業並按程式隔離與報告",
+                "立即停止作業並依程序隔離與報告",
                 "由輻射防護負責人處置",
-                "安全記錄與處置結果"
+                "安全紀錄與處置結果"
               ],
               [
                 "被要求對超出方法級別或授權的物件出具結論",
                 "說明資格與授權邊界並轉交有資格人員",
                 "由專案技術負責人確認",
-                "溝通記錄與授權檔案"
+                "溝通紀錄與授權檔案"
               ]
             ]
           },
           "id": "non-destructive-testing-specialists.path.interview-probation.4",
           "source_refs": [
-            "samr-ndt-rule",
-            "mee-radiation-rule"
+            "tw-local-reference"
           ],
           "type": "table"
         },
@@ -13313,8 +12888,8 @@
             "rows": [
               [
                 "方法Ⅰ級資格",
-                "按操作指導書實施檢測並記錄資料",
-                "由省級或國家級發證機關按專案批准頒發",
+                "按操作指導書實施檢測並紀錄資料",
+                "由省級或國家級發證機關按專案核准頒發",
                 "按學歷與經歷條件核對",
                 "Ⅰ級不能獨立評定或簽發報告",
                 "發證機關與僱主",
@@ -13323,7 +12898,7 @@
               [
                 "方法Ⅱ級資格",
                 "獨立實施檢測、評定結果並簽發報告",
-                "由發證機關按專案批准頒發",
+                "由發證機關按專案核准頒發",
                 "按持證年限與學歷條件核對",
                 "Ⅱ級不等於可覆蓋所有專案",
                 "發證機關與僱主",
@@ -13332,46 +12907,44 @@
               [
                 "方法Ⅲ級資格",
                 "編制工藝、稽核報告並承擔全面技術工作",
-                "由國家級發證機關批准頒發",
+                "由國家級發證機關核准頒發",
                 "按更高學歷與經歷條件核對",
                 "工藝並非僅Ⅲ級：Ⅱ級持證四年以上可編審，未設Ⅲ級專案由Ⅱ級承擔",
                 "發證機關與機構",
                 "核對職責與任命範圍"
               ],
               [
-                "輻射安全考核記錄",
-                "相關射線作業按類別上崗考核要求",
-                "平臺考核；僅Ⅲ類裝置銷售使用由單位自行考核",
-                "按2019/2021公告及作業類別核，不統一套舊初中高培訓證",
-                "Ⅲ類裝置自行考核有效五年，其他按報告及平臺要求核",
+                "輻射安全考核紀錄",
+                "相關射線作業按類別到職考核要求",
+                "平臺考核；僅Ⅲ類設備銷售使用由單位自行考核",
+                "按2019/2021公告及作業類別核，不統一套舊初中高訓練證",
+                "Ⅲ類設備自行考核有效五年，其他按報告及平臺要求核",
                 "生態環境主管部門與單位",
-                "核作業類別、考核記錄及有效期"
+                "核作業類別、考核紀錄及有效期"
               ],
               [
                 "僱主與專案授權",
                 "決定實際可實施的方法範圍與簽字權",
-                "由僱主與專案質量計劃確定",
-                "按崗位、方法與專案條件核對",
+                "由僱主與專案品質計劃確定",
+                "按職務、方法與專案條件核對",
                 "授權範圍不得外推",
                 "僱主與專案負責人",
                 "核對授權檔案與限額"
               ],
               [
-                "行業專項規範要求",
-                "核電、航空航天等行業的附加條件",
-                "由行業主管部門或業主規定",
-                "按行業規範與合同核對",
-                "不滿足則不得進入該行業作業",
-                "行業主管與業主",
-                "核對行業准入條件"
+                "產業專項規範要求",
+                "核電、航空航天等產業的附加條件",
+                "由產業主管部門或業主規定",
+                "按產業規範與契約核對",
+                "不滿足則不得進入該產業作業",
+                "產業主管與業主",
+                "核對產業准入條件"
               ]
             ]
           },
           "id": "non-destructive-testing-specialists.path.credential-decision.10",
           "source_refs": [
-            "samr-ndt-rule",
-            "mee-exam-2020",
-            "samr-ndt-amend-2025"
+            "tw-local-reference"
           ],
           "type": "table"
         },
@@ -13380,15 +12953,53 @@
           "copy_key": "career.item.entry-work-sample-data",
           "data": {
             "paragraphs": [
-              "只看虛構記錄。檢驗單 T8 需工件編號及原始檢測記錄。報告甲有指示位置但未標工件，報告乙工件正確但原始附件空缺。指出缺項，準備交給獲授權的檢測複核人。"
+              "只看情境紀錄。檢驗單 T8 需工件編號及原始檢測紀錄。報告甲有指示位置但未標工件，報告乙工件正確但原始附件空缺。指出缺項，準備交給獲授權的檢測複查人。"
             ]
           },
           "id": "non-destructive-testing-specialists.path.work-sample-draft-20261110.1",
           "source_refs": [
             "onet-17302901"
           ],
-          "title": "核無損檢測記錄能否追溯",
+          "title": "核無損檢測紀錄能否追溯",
           "type": "notice"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "兩份教學紀錄都寫同一構件，但一份缺檢測面，一份設備校驗日期不清。請寫待核欄、資料來源及複查人。變式：甲找到原始標記照片。"
+            ]
+          },
+          "id": "non-destructive-testing-specialists.path.entry-work-sample-data.1",
+          "title": "紙筆試做",
+          "type": "notice"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "用構件編號及照片回證檢測面，將設備紀錄另向保管人確認。原始結果和後補內容分欄，交權責人員判定是否複驗。"
+            ]
+          },
+          "id": "non-destructive-testing-specialists.path.entry-work-sample-data.2",
+          "title": "示範答案",
+          "type": "notice"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-path-block",
+          "data": {
+            "paragraphs": [
+              "看工作是否要求特定方法、產業和等級，再核對臺灣非破壞檢測協會的驗證範圍及職缺安排。"
+            ]
+          },
+          "id": "non-destructive-testing-specialists.path.career-path-block.tw",
+          "source_refs": [
+            "tw-local-reference"
+          ],
+          "type": "prose"
         }
       ]
     },
@@ -13403,7 +13014,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "BLS17-3029合併職業：2025就業62,400，2035預計64,100，增長2.8%，年均5,400空缺；非無損檢測單列或中國需求。O*NET當前分類顯示平均3%—4%，與BLS精確值分開。"
+              "外勤與駐廠待遇要分開讀：底薪、夜班、出差費和停機期間加班各自比，別把方法資格當成固定加薪承諾。"
             ]
           },
           "id": "non-destructive-testing-specialists.market-signals.market-signal-card.1",
@@ -13417,7 +13028,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "地理範圍｜美國全國，與工資、就業資料同源；頁面標註為 Engineering Technologists and Technicians, Except Drafters, All Other 合併口徑。"
+              "地理範圍｜美國全國，與薪資、就業資料同源；頁面標註為 Engineering Technologists and Technicians, Except Drafters, All Other 合併口徑。"
             ]
           },
           "id": "non-destructive-testing-specialists.market-signals.market-signal-card.2",
@@ -13431,7 +13042,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "工資OEWS2025，預測BLS2025—2035，行業詳情2025；獨立子頁未標年度。"
+              "薪資OEWS2025，預測BLS2025—2035，產業詳情2025；獨立子頁未標年度。"
             ]
           },
           "id": "non-destructive-testing-specialists.market-signals.market-signal-card.3",
@@ -13445,7 +13056,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "合併職業增長2.8%與年均5,400空缺同時存在；空缺含替換，非當前招聘、個人錄用率或AI因果。具體在役/延壽/新能源需求未單獨核。"
+              "合併職業增長2.8%與年均5,400空缺同時存在；空缺含替換，非當前招募、個人錄取率或AI因果。具體在役/延壽/新能源需求未單獨核。"
             ]
           },
           "id": "non-destructive-testing-specialists.market-signals.market-signal-card.4",
@@ -13459,7 +13070,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "限制｜宏觀預測不是個人錄用保證，合併口徑也不能說明具體方法、級別或行業的用人結構。"
+              "限制｜宏觀預測不是個人錄取保證，合併口徑也不能說明具體方法、級別或產業的用人結構。"
             ]
           },
           "id": "non-destructive-testing-specialists.market-signals.market-signal-card.5",
@@ -13482,61 +13093,61 @@
           "data": {
             "entries": [
               {
-                "answer": "按 O*NET 17-3029.01，核心工作包括依據規範、標準或程式選擇、校準並操作檢測裝置；實施超聲、射線、磁粉、滲透、渦流、聲發射與目視等檢測，並用內窺鏡或閉路電視輔助檢查腐蝕、疲勞與裂紋；判讀訊號或影像並評估缺陷性質與位置；記錄方法、流程與結果並編寫檢測報告；檢查飛機、火車、核反應堆、橋梁、大壩與管道等結構；同時承擔輻射與現場作業安全要求，並指導實習生與員工。",
+                "answer": "按 O*NET 17-3029.01，核心工作包括依據規範、標準或程式選擇、校準並操作檢測設備；實施超聲、射線、磁粉、滲透、渦流、聲發射與目視等檢測，並用內窺鏡或閉路電視輔助檢查腐蝕、疲勞與裂紋；判讀訊號或影像並評估缺陷性質與位置；紀錄方法、流程與結果並編寫檢測報告；檢查飛機、火車、核反應堆、橋梁、大壩與管道等結構；同時承擔輻射與現場作業安全要求，並指導實習生與員工。",
                 "id": "non-destructive-testing-specialists.faq.1",
-                "question": "無損檢測專員每天做什麼？",
+                "question": "非破壞檢測人員每天做什麼？",
                 "question_key": "career.faq.non-destructive-testing-specialists.daily-work",
                 "source_refs": [
                   "source-pack-onet-details"
                 ]
               },
               {
-                "answer": "質量檢驗員以尺寸、外觀與常規效能檢驗為主，通常不承擔射線或超聲體積檢測的判讀與報告簽發；焊接檢驗師以焊接工藝與外觀質量檢驗為主，可能使用滲透與磁粉等表面方法。本職業覆蓋多種無損檢測方法，承擔裝置校準、訊號判讀與報告責任，並受方法級別、輻射安全培訓與僱主授權的約束。",
+                "answer": "品質檢驗員以尺寸、外觀與常規效能檢驗為主，通常不承擔射線或超聲體積檢測的判讀與報告簽發；焊接檢驗師以焊接工藝與外觀品質檢驗為主，可能使用滲透與磁粉等表面方法。本職業覆蓋多種無損檢測方法，承擔設備校準、訊號判讀與報告責任，並受方法級別、輻射安全訓練與僱主授權的約束。",
                 "id": "non-destructive-testing-specialists.faq.2",
-                "question": "和質量檢驗員、焊接檢驗師有什麼區別？",
+                "question": "和品質檢驗員、焊接檢驗師有什麼區別？",
                 "question_key": "career.faq.non-destructive-testing-specialists.comparison",
                 "source_refs": [
                   "source-pack-onet-details"
                 ]
               },
               {
-                "answer": "現有證據不支援替代結論：O*NET 未提供本職業的生成式 AI 採用率；ILO 2025 年報告指出全球約四分之一勞動者處於有一定生成式 AI 暴露的職業，但因多數任務仍需人工投入，崗位更可能被重組而非直接消失。數字化檢測裝置的分析功能可輔助成像與定位，但方法選擇、引數設定、缺陷評定與報告簽發仍須由有資格人員按標準完成。",
+                "answer": "現有證據不支援替代結論：O*NET 未提供本職業的生成式 AI 採用率；ILO 2025 年報告指出全球約四分之一勞動者處於有一定生成式 AI 暴露的職業，但因多數任務仍需人工投入，職務更可能被重組而非直接消失。數字化檢測設備的分析功能可輔助成像與定位，但方法選擇、參數設定、缺陷評定與報告簽發仍須由有資格人員按標準完成。",
                 "id": "non-destructive-testing-specialists.faq.3",
-                "question": "AI 會取代無損檢測專員嗎？",
+                "question": "AI 會取代非破壞檢測人員嗎？",
                 "question_key": "career.faq.non-destructive-testing-specialists.ai-replacement",
                 "source_refs": [
                   "ilo-genai-2025"
                 ]
               },
               {
-                "answer": "檢測方案與程式草稿、標準與規範檢索、報告格式與欄位檢查、校準與引數記錄整理，以及缺陷候選的初步排序；相控陣與數字成像裝置可提供成像與分析輔助。這些環節仍需人工核對標準版本、覆蓋範圍與檢出限制，不能替代原始訊號判讀與現場條件確認。",
+                "answer": "檢測方案與程式草稿、標準與規範檢索、報告格式與欄位檢查、校準與參數紀錄整理，以及缺陷候選的初步排序；相控陣與數字成像設備可提供成像與分析輔助。這些環節仍需人工核對標準版本、覆蓋範圍與檢出限制，不能替代原始訊號判讀與現場條件確認。",
                 "id": "non-destructive-testing-specialists.faq.4",
-                "question": "哪些任務可能先被工具或數字化裝置輔助？",
+                "question": "哪些任務可能先被工具或數字化設備輔助？",
                 "question_key": "career.faq.non-destructive-testing-specialists.automatable-tasks",
                 "source_refs": [
                   "source-pack-onet-hot_tech"
                 ]
               },
               {
-                "answer": "評定缺陷性質與合格結論、簽發檢測報告、決定放行或返修、決定輻射防護措施與作業時間安排，以及方法選擇與不可檢區域的說明。可觀察的驗證方式是：報告能追溯到標準條款、裝置校準狀態與原始記錄，限制與複核過程寫明，並由取得相應方法級別資格的人員簽署。",
+                "answer": "評定缺陷性質與合格結論、簽發檢測報告、決定核准使用或返修、決定輻射防護措施與作業時間安排，以及方法選擇與不可檢區域的說明。可觀察的驗證方式是：報告能追溯到標準條款、設備校準狀態與原始紀錄，限制與複查過程寫明，並由取得相應方法級別資格的人員簽署。",
                 "id": "non-destructive-testing-specialists.faq.5",
                 "question": "哪些判斷必須由人負責？",
                 "question_key": "career.faq.non-destructive-testing-specialists.human-skills",
                 "source_refs": [
-                  "samr-ndt-rule"
+                  "tw-local-reference"
                 ]
               },
               {
-                "answer": "O*NET 展示的 2025 BLS OEWS 按 17-3029 合併職業口徑給出中位年薪 78,350 美元、中位時薪 37.67 美元，年薪分位 47,030—118,330 美元；該調查不含自僱與合夥收入，也不是個人到手收入。中國大陸未公佈對應的全國職業工資分佈，本頁只展示科學研究和技術服務業與製造業行業門類 2025 年均值作為參照。",
+                "answer": "證書要看方法、等級和應用範圍。可執行檢測、可判讀及可簽署的權責須按適用規範及委託條件確認。",
                 "id": "non-destructive-testing-specialists.faq.6",
-                "question": "工資和實際收入怎麼理解？",
+                "question": "薪資和實際收入怎麼理解？",
                 "question_key": "career.faq.non-destructive-testing-specialists.salary",
                 "source_refs": [
                   "onet-wages-17302901"
                 ]
               },
               {
-                "answer": "O*NET 將本職業列為 Job Zone 1-2（SVP 低於 6.0），教育調查顯示 68% 為高中文憑、9% 為部分大學教育、9% 為副學士或其他兩年制學位，頁面同時列出經批准的學徒職位名稱。頁面提示該分級與本職業實際的專業化要求不一致，因此實際門檻主要來自方法資格、輻射安全培訓與僱主授權。",
+                "answer": "O*NET 將本職業列為 Job Zone 1-2（SVP 低於 6.0），教育調查顯示 68% 為高中文憑、9% 為部分大學教育、9% 為副學士或其他兩年制學位，頁面同時列出經核准的學徒職位名稱。頁面提示該分級與本職業實際的專業化要求不一致，因此實際門檻主要來自方法資格、輻射安全訓練與僱主授權。",
                 "id": "non-destructive-testing-specialists.faq.7",
                 "question": "需要什麼學歷和訓練？",
                 "question_key": "career.faq.non-destructive-testing-specialists.education",
@@ -13545,16 +13156,16 @@
                 ]
               },
               {
-                "answer": "美國沒有統一州級執照，行業認證以 ASNT 的 NDT Level II／Level III、ACCP 各級別與工業射線照相輻射安全人員（IRSSP）等為主，實際放行仍由僱主與專案授權決定。中國大陸特種裝置無損檢測須取得《特種裝置檢驗檢測人員證（無損檢測人員）》，按方法與Ⅰ／Ⅱ／Ⅲ級分級，證書有效期 5 年；射線類作業還須完成輻射安全培訓並每四年再培訓。",
+                "answer": "不同方法和等級對應不同責任。",
                 "id": "non-destructive-testing-specialists.faq.8",
                 "question": "是否必須取得專門資格？",
                 "question_key": "career.faq.non-destructive-testing-specialists.credentials",
                 "source_refs": [
-                  "samr-ndt-rule"
+                  "tw-local-reference"
                 ]
               },
               {
-                "answer": "可先以公開教學影像完成一次方法選擇與判讀演練，確認自己能否接受程式化操作、記錄紀律與現場安全要求；再核對目標行業的方法資格、級別與輻射安全培訓要求。演練不構成真實檢測或放行結論，也不能替代體檢、培訓與僱主的作業授權。",
+                "answer": "可先以公開教學影像完成一次方法選擇與判讀演練，確認自己能否接受程式化操作、紀錄紀律與現場安全要求；再核對目標產業的方法資格、級別與輻射安全訓練要求。演練不構成真實檢測或核准使用結論，也不能替代體檢、訓練與僱主的作業授權。",
                 "id": "non-destructive-testing-specialists.faq.9",
                 "question": "零基礎想轉進來先做什麼？",
                 "question_key": "career.faq.non-destructive-testing-specialists.career-change",
@@ -13563,7 +13174,7 @@
                 ]
               },
               {
-                "answer": "把興趣、現實條件與崗位特徵放在一起判斷：該職業需要長期積累方法與標準知識，工作環境含噪聲、戶外與輻射作業，排班不規律且周工時較長（O*NET 顯示 77% 日程不規律、73% 超過 40 小時）；就業總量接近持平但年均仍有空缺，需求以替換為主。下一步應核對目標行業的資格路徑、級別晉升要求與僱主授權範圍。",
+                "answer": "把興趣、現實條件與職務特徵放在一起判斷：該職業需要長期積累方法與標準知識，工作環境含噪聲、戶外與輻射作業，排班不規律且周工時較長（O*NET 顯示 77% 日程不規律、73% 超過 40 小時）；就業總量接近持平但年均仍有空缺，需求以替換為主。下一步應核對目標產業的資格路徑、級別晉升要求與僱主授權範圍。",
                 "id": "non-destructive-testing-specialists.faq.10",
                 "question": "現在是否值得進入，下一步核對什麼？",
                 "question_key": "career.faq.non-destructive-testing-specialists.career-worth",
@@ -13584,7 +13195,7 @@
           "copy_key": "career.item.boundary-notice",
           "data": {
             "paragraphs": [
-              "中国与美国数据分栏，不能互相改写。；AI 推演不等于真实采用证据。；纸面演练不构成真实检测、评定或放行授权。"
+              "不同方法和等級對應不同責任。"
             ]
           },
           "id": "non-destructive-testing-specialists.sources.boundary-notice.2",
@@ -13607,40 +13218,40 @@
           "data": {
             "entries": [
               {
-                "entity": "无损检测专员",
+                "entity": "無損檢測專員",
                 "id": "navigation-1",
                 "relation": "career.section",
                 "url": "/zh/tests/holland-career-interest-test-riasec"
               },
               {
-                "entity": "无损检测专员",
+                "entity": "無損檢測專員",
                 "id": "navigation-2",
                 "relation": "career.section",
-                "url": "/en/tests/mbti-personality-test-16-personality-types"
+                "url": "/zh-TW/tests/mbti-personality-test-16-personality-types"
               },
               {
-                "entity": "无损检测专员",
+                "entity": "無損檢測專員",
                 "id": "navigation-3",
                 "relation": "career.section",
-                "url": "/en/tests/big-five-personality-test-ocean-model"
+                "url": "/zh-TW/tests/big-five-personality-test-ocean-model"
               },
               {
-                "entity": "无损检测专员",
+                "entity": "無損檢測專員",
                 "id": "navigation-4",
                 "relation": "career.section",
-                "url": "/zh/tests/mbti-personality-test-16-personality-types"
+                "url": "/zh-TW/tests/mbti-personality-test-16-personality-types"
               },
               {
-                "entity": "无损检测专员",
+                "entity": "無損檢測專員",
                 "id": "navigation-5",
                 "relation": "career.section",
-                "url": "/zh/tests/big-five-personality-test-ocean-model"
+                "url": "/zh-TW/tests/big-five-personality-test-ocean-model"
               },
               {
-                "entity": "无损检测专员",
+                "entity": "無損檢測專員",
                 "id": "navigation-6",
                 "relation": "career.section",
-                "url": "/zh/career/jobs/non-destructive-testing-specialists"
+                "url": "/zh-TW/career/jobs/non-destructive-testing-specialists"
               }
             ]
           },
@@ -13663,47 +13274,17 @@
               {
                 "accessed_at": "2026-09-26",
                 "details": [
-                  "以 29,753 項任務的代表性樣本、1,640 份從業者調查與專家德爾菲討論構建四檔暴露梯度；結論為全球約四分之一勞動者處於有一定生成式 AI 暴露的職業，因多數任務仍需人工投入，崗位更可能被重組而非直接消失。"
+                  "以 29,753 項任務的代表性樣本、1,640 份從業者調查與專家德爾菲討論構建四檔暴露梯度；結論為全球約四分之一勞動者處於有一定生成式 AI 暴露的職業，因多數任務仍需人工投入，職務更可能被重組而非直接消失。"
                 ],
                 "evidence_type": "international research report",
                 "id": "ilo-genai-2025",
-                "limitation": "任務級暴露不等於實際採用、自動化機率或崗位減少；不針對本職業單獨給出數值。",
+                "limitation": "任務級暴露不等於實際採用、自動化機率或職務減少；不針對本職業單獨給出數值。",
                 "market": "GLOBAL",
                 "name": "ILO Working Paper 140 — Generative AI and Jobs: A Refined Global Index of Occupational Exposure",
-                "period": "2025-05-20 釋出；accessed 2026-09-26",
+                "period": "2025-05-20 公佈；accessed 2026-09-26",
                 "publisher": "International Labour Organization",
                 "scope": "contextual",
                 "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
-              },
-              {
-                "accessed_at": "2026-09-26",
-                "details": [
-                  "規定使用伽瑪射線移動探傷裝置等活動的輻射工作人員應接受中級或高階輻射安全培訓；取得輻射安全培訓合格證書的人員應每四年接受一次再培訓，不參加或再培訓不合格的證書自動失效。"
-                ],
-                "evidence_type": "official radiation safety regulation",
-                "id": "mee-radiation-rule",
-                "limitation": "規定輻射安全培訓與再培訓要求；不規定無損檢測方法級別資格，也不替代機構安全制度。",
-                "market": "CN",
-                "name": "放射性同位素與射線裝置安全和防護管理辦法",
-                "period": "現行有效；accessed 2026-09-26",
-                "publisher": "中華人民共和國生態環境部",
-                "scope": "exact",
-                "url": "https://www.mee.gov.cn/gkml/hbb/bl/201104/t20110425_209684.htm"
-              },
-              {
-                "accessed_at": "2026-09-26",
-                "details": [
-                  "科學研究和技術服務業：城鎮非私營單位 182,064 元/年、城鎮私營單位 83,560 元/年；製造業：非私營 113,594 元/年、私營 76,055 元/年。"
-                ],
-                "evidence_type": "official industry wage statistics",
-                "id": "nbs-wages-2025",
-                "limitation": "行業門類平均工資，未單列無損檢測專員；調查物件不含個體工商戶與自由職業者。",
-                "market": "CN",
-                "name": "2025年城鎮單位就業人員年平均工資情況",
-                "period": "2025 年資料，2026-05-15 釋出；accessed 2026-09-26",
-                "publisher": "國家統計局",
-                "scope": "industry_proxy",
-                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
               },
               {
                 "accessed_at": "2026-09-26",
@@ -13712,7 +13293,7 @@
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "onet-17302901",
-                "limitation": "美國職業範圍，不設定中國資格；同一頁面亦登記為 source-pack-onet-details。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "US",
                 "name": "O*NET OnLine — Non-Destructive Testing Specialists 17-3029.01（職業檔案）",
                 "period": "current page; accessed 2026-09-26",
@@ -13727,7 +13308,7 @@
                 ],
                 "evidence_type": "official certification discovery",
                 "id": "onet-cert-17302901",
-                "limitation": "認證為行業與僱主認可的憑證，不替代僱主授權；具體報考條件以發證機構現行規則為準。",
+                "limitation": "認證為產業與僱主認可的憑證，不替代僱主授權；具體報考條件以發證機構現行規則為準。",
                 "market": "US",
                 "name": "National Certifications: 17-3029.01 - Non-Destructive Testing Specialists",
                 "period": "current page; accessed 2026-09-26",
@@ -13738,11 +13319,11 @@
               {
                 "accessed_at": "2026-09-26",
                 "details": [
-                  "興趣程式碼 RIC；Job Zone 1-2（SVP <6.0）；教育調查 68% 高中文憑、9% 部分大學教育、9% 副學士或其他兩年制學位；工資與就業按 17-3029 合併職業口徑給出。"
+                  "興趣代碼 RIC；Job Zone 1-2（SVP <6.0）；教育調查 68% 高中文憑、9% 部分大學教育、9% 副學士或其他兩年制學位；薪資與就業按 17-3029 合併職業口徑給出。"
                 ],
                 "evidence_type": "official occupation summary",
                 "id": "onet-summary-17302901",
-                "limitation": "工資與就業為合併職業口徑，不是本職業單列值；摘要需與詳細職業範圍合併解釋。",
+                "limitation": "薪資與就業為合併職業口徑，不是本職業單列值；摘要需與詳細職業範圍合併解釋。",
                 "market": "US",
                 "name": "O*NET OnLine — Non-Destructive Testing Specialists 17-3029.01（概要）",
                 "period": "current page; accessed 2026-09-26",
@@ -13757,7 +13338,7 @@
                 ],
                 "evidence_type": "official wage statistics",
                 "id": "onet-wages-17302901",
-                "limitation": "合併職業口徑；OEWS 為機構工資薪金僱員調查，不含自僱與合夥收入，也不是個人到手收入。",
+                "limitation": "合併職業口徑；OEWS 為機構薪資薪金僱員調查，不含自僱與合夥收入，也不是個人到手收入。",
                 "market": "US",
                 "name": "National Wages: 17-3029.01 - Non-Destructive Testing Specialists（頁面按 Engineering Technologists and Technicians, Except Drafters, All Other 口徑給出）",
                 "period": "2025 BLS OEWS wage data displayed by O*NET OnLine; accessed 2026-09-26",
@@ -13768,26 +13349,11 @@
               {
                 "accessed_at": "2026-09-26",
                 "details": [
-                  "規定從事《特種裝置目錄》範圍內無損檢測工作應取得《特種裝置檢驗檢測人員證（無損檢測人員）》；方法含射線、超聲、磁粉、滲透、聲發射、渦流與漏磁檢測，級別分Ⅰ、Ⅱ、Ⅲ級；RT／UT／MT／PT 的Ⅰ、Ⅱ級向省級發證機關申請，其他專案與級別向國家市場監督管理總局申請；證書有效期為 5 年。第Ⅰ級按操作指導書操作並記錄，第Ⅱ級可除錯校準裝置、實施檢測與評定，第Ⅲ級負責工藝、稽核與全面技術工作。"
-                ],
-                "evidence_type": "official safety technical regulation",
-                "id": "samr-ndt-rule",
-                "limitation": "適用於特種裝置目錄範圍內的無損檢測；其他行業（如航空航天、核電）另有資格與授權要求。",
-                "market": "CN",
-                "name": "特種裝置無損檢測人員考核規則（TSG Z8001—2019）",
-                "period": "2019 年釋出，現行有效；accessed 2026-09-26",
-                "publisher": "國家市場監督管理總局（福建省人民政府轉載）",
-                "scope": "exact",
-                "url": "https://www.fujian.gov.cn/zcwjk/sscjgj/202103/t20210322_5553807.htm"
-              },
-              {
-                "accessed_at": "2026-09-26",
-                "details": [
                   "O*NET 為該職業提供的自定義欄位組合入口，用於核對職業程式碼、任務與工作情境的一致表述。"
                 ],
                 "evidence_type": "official custom occupation profile",
                 "id": "source-pack-onet-custom",
-                "limitation": "僅用於所列 O*NET 職業與美國市場；不建立中國對映或法定授權。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "US",
                 "name": "17-3029.01 - Non-Destructive Testing Specialists（自定義檔案）",
                 "period": "current page; accessed 2026-09-26",
@@ -13802,7 +13368,7 @@
                 ],
                 "evidence_type": "official occupation details",
                 "id": "source-pack-onet-details",
-                "limitation": "僅用於所列 O*NET 職業與美國市場；不含中國資格或工資結論。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "US",
                 "name": "17-3029.01 - Non-Destructive Testing Specialists（任務與工作情境）",
                 "period": "current page; accessed 2026-09-26",
@@ -13828,14 +13394,14 @@
               {
                 "accessed_at": "2026-09-26",
                 "details": [
-                  "政府部門 30%、專業科學與技術服務 29%、製造業 26%、其他行業 15%（2024）。"
+                  "政府部門 30%、專業科學與技術服務 29%、製造業 26%、其他產業 15%（2024）。"
                 ],
                 "evidence_type": "official industry distribution",
                 "id": "source-pack-onet-industry",
-                "limitation": "行業分佈不說明具體僱主的方法範圍、級別要求或輻射安全條件。",
+                "limitation": "產業分佈不說明具體僱主的方法範圍、級別要求或輻射安全條件。",
                 "market": "US",
                 "name": "Industries: 17-3029.01 - Non-Destructive Testing Specialists",
-                "period": "2024 年行業分佈；accessed 2026-09-26",
+                "period": "2024 年產業分佈；accessed 2026-09-26",
                 "publisher": "O*NET OnLine",
                 "scope": "exact",
                 "url": "https://www.onetonline.org/link/industry/17-3029.01"
@@ -13847,7 +13413,7 @@
                 ],
                 "evidence_type": "official certification discovery",
                 "id": "source-pack-onet-localcert",
-                "limitation": "認證查詢入口不授予任何執業許可權。",
+                "limitation": "認證查詢入口不授予任何執業權限。",
                 "market": "US",
                 "name": "National Certifications（O*NET 認證查詢入口）: 17-3029.01",
                 "period": "current page; accessed 2026-09-26",
@@ -13858,11 +13424,11 @@
               {
                 "accessed_at": "2026-09-26",
                 "details": [
-                  "頁面為按州或郵編檢索相關學位與證書專案的工具，並列出經批准的學徒職位名稱 Nondestructive Tester 等。"
+                  "頁面為按州或郵編檢索相關學位與證書專案的工具，並列出經核准的學徒職位名稱 Nondestructive Tester 等。"
                 ],
                 "evidence_type": "official training program discovery",
                 "id": "source-pack-onet-localtraining",
-                "limitation": "專案清單不等於崗位準入、僱主授權或輻射安全資格。",
+                "limitation": "專案清單不等於職務入行、僱主授權或輻射安全資格。",
                 "market": "US",
                 "name": "National Training: 17-3029.01 - Non-Destructive Testing Specialists",
                 "period": "current page; accessed 2026-09-26",
@@ -13873,37 +13439,22 @@
               {
                 "accessed_at": "2026-09-26",
                 "details": [
-                  "與本頁 onet-wages-17302901 指向同一工資頁面，按 17-3029 合併職業口徑給出中位與五分位工資。"
+                  "與本頁 onet-wages-17302901 指向同一薪資頁面，按 17-3029 合併職業口徑給出中位與五分位薪資。"
                 ],
                 "evidence_type": "official wage statistics",
                 "id": "source-pack-onet-localwages",
                 "limitation": "合併職業口徑；不含自僱收入，也不是個人到手收入。",
                 "market": "US",
-                "name": "National Wages（O*NET 工資查詢入口）: 17-3029.01",
+                "name": "National Wages（O*NET 薪資查詢入口）: 17-3029.01",
                 "period": "2025 BLS OEWS；accessed 2026-09-26",
                 "publisher": "O*NET / U.S. Bureau of Labor Statistics",
                 "scope": "parent_occupation_proxy",
                 "url": "https://www.onetonline.org/link/localwages/17-3029.01"
               },
               {
-                "accessed_at": "2026-09-26",
-                "details": [
-                  "直接從事放射源與射線裝置操作的人員及輻射防護負責人須參加輻射安全培訓並取得培訓合格證書方可上崗；自 2020 年起通過國家核技術利用輻射安全與防護培訓平臺報名參加考核；僅從事Ⅲ類射線裝置銷售、使用活動的人員可由單位自行組織考核。"
-                ],
-                "evidence_type": "official regulator Q&A",
-                "id": "bsee-radiation-license",
-                "limitation": "為監管部門的公開答覆，用於說明培訓與考核路徑；具體執行以現行公告與機構制度為準。",
-                "market": "CN",
-                "name": "輻射安全許可證辦理與輻射工作人員培訓考核常見問題（生態環境部門公開答覆）",
-                "period": "2022—2025 年公開答覆；accessed 2026-09-26",
-                "publisher": "地方生態環境主管部門（公開政務答覆彙編）",
-                "scope": "exact",
-                "url": "https://www.fujian.gov.cn/hdjl/hdjlzsk/hjbht/jypx/202211/t20221110_6043542.htm"
-              },
-              {
                 "accessed_at": "2026-10-11",
                 "details": [
-                  "BLS17-3029合併職業：2025就業62,400，2035預計64,100，增長2.8%，年均5,400空缺；非無損檢測單列或中國需求。O*NET當前分類顯示平均3%—4%，與BLS精確值分開。"
+                  "限定統計口徑或檔案主體行為，不證明個人授權或全部法域"
                 ],
                 "evidence_type": "official",
                 "id": "bls-ep-2025-2035",
@@ -13918,67 +13469,22 @@
               {
                 "accessed_at": "2026-10-11",
                 "details": [
-                  "OEWS為稅前正常工時工資，不含自僱及未法人化企業業主/合夥人；含危險津貼、激勵與生產獎金，排加班、輪班差額、食宿支付等，不籠統排所有駐場或浮動部分。"
+                  "OEWS為稅前正常工時薪資，不含自僱及未法人化企業業主/合夥人；含危險津貼、激勵與生產獎金，排加班、輪班差額、食宿支付等，不籠統排所有駐場或浮動部分。"
                 ],
                 "evidence_type": "official",
                 "id": "bls-oews-definitions",
                 "limitation": "限定統計口徑或檔案主體行為，不證明個人授權或全部法域",
                 "market": "US",
-                "name": "BLS OEWS工資定義",
+                "name": "BLS OEWS薪資定義",
                 "period": "2026-10-11查閱；檔案時期見標題",
-                "publisher": "BLS OEWS工資定義",
+                "publisher": "BLS OEWS薪資定義",
                 "scope": "contextual",
                 "url": "https://www.bls.gov/oes/oes_ques.htm"
               },
               {
                 "accessed_at": "2026-10-11",
                 "details": [
-                  "2025釋出即施行，申請年齡及免考/考試換證視窗修改；原表2方法經歷條件需合讀。"
-                ],
-                "evidence_type": "official",
-                "id": "samr-ndt-amend-2025",
-                "limitation": "限定統計口徑或檔案主體行為，不證明個人授權或全部法域",
-                "market": "CN",
-                "name": "TSG Z8001—2019第1號修改單",
-                "period": "2026-10-11查閱；檔案時期見標題",
-                "publisher": "TSG Z8001—2019第1號修改單",
-                "scope": "contextual",
-                "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/tzsbs/art/2025/art_43bc707de5a54c11b3ecbb1bf6031d0a.html"
-              },
-              {
-                "accessed_at": "2026-10-11",
-                "details": [
-                  "2020起平臺考核替代推薦培訓單位模式，原有效培訓證到期前有效。"
-                ],
-                "evidence_type": "official",
-                "id": "mee-exam-2020",
-                "limitation": "限定統計口徑或檔案主體行為，不證明個人授權或全部法域",
-                "market": "CN",
-                "name": "生態環境部2019第57號公告",
-                "period": "2026-10-11查閱；檔案時期見標題",
-                "publisher": "生態環境部2019第57號公告",
-                "scope": "contextual",
-                "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk01/201912/t20191225_751572.html"
-              },
-              {
-                "accessed_at": "2026-10-11",
-                "details": [
-                  "僅Ⅲ類裝置銷售使用單位自考，有效五年，到期再培訓考核。"
-                ],
-                "evidence_type": "official",
-                "id": "mee-exam-class3",
-                "limitation": "限定統計口徑或檔案主體行為，不證明個人授權或全部法域",
-                "market": "CN",
-                "name": "生態環境部2021第9號公告",
-                "period": "2026-10-11查閱；檔案時期見標題",
-                "publisher": "生態環境部2021第9號公告",
-                "scope": "contextual",
-                "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk01/202103/t20210312_824510.html"
-              },
-              {
-                "accessed_at": "2026-10-11",
-                "details": [
-                  "機構考試外仍須僱主視力、實操及必要崗位考試，不自動完整僱主認證。"
+                  "機構考試外仍須僱主視力、實操及必要職務考試，不自動完整僱主認證。"
                 ],
                 "evidence_type": "official",
                 "id": "asnt-ndt-ii-current",
@@ -13993,19 +13499,49 @@
               {
                 "details": [
                   "三項代表核心任務等權的模型影響指數，非實際工時佔比或失業機率。floor((0+25+50)/3+0.5)=25; fermatmind-ai-impact-v1; 2026-10-18.",
-                  "檔位：0幾乎無影響；25準備或記錄輔助；50實質輔助；75大部分資訊產出可由AI形成並複核；100所選任務近乎全可由AI完成且可獨立驗證。",
-                  "校準並操作檢測裝置 — 0/100; weight=1/3; display.ai_impact_table.task_rows.1[0]",
+                  "檔位：0幾乎無影響；25準備或紀錄輔助；50實質輔助；75大部分資訊產出可由AI形成並複查；100所選任務近乎全可由AI完成且可獨立驗證。",
+                  "校準並操作檢測設備 — 0/100; weight=1/3; display.ai_impact_table.task_rows.1[0]",
                   "實施超聲、射線與表面方法檢測 — 25/100; weight=1/3; display.ai_impact_table.task_rows.2[0]",
                   "判讀結果並評估缺陷 — 50/100; weight=1/3; display.ai_impact_table.task_rows.3[0]"
                 ],
                 "evidence_type": "編輯模型估算方法",
                 "id": "source-fermatmind-ai-rubric",
-                "limitation": "依據本頁既有職業職責與AI任務分析作檔位判斷；不代表採用率、實測效果、崗位消失或個人失業機率，也不是斯坦福或其他外部機構官方分數；未使用實際工時權重，不假定未來機器人部署。",
+                "limitation": "依據本頁既有職業職責與AI任務分析作檔位判斷；不代表採用率、實測效果、職務消失或個人失業機率，也不是斯坦福或其他外部機構官方分數；未使用實際工時權重，不假定未來機器人部署。",
                 "name": "FermatMind AI影響度估算方法 v1",
                 "period": "2026-10-18",
                 "publisher": "FermatMind / 費馬測試",
                 "scope": "本職業三項代表核心任務",
                 "url": "#career-ai-assessment-method"
+              },
+              {
+                "accessed_at": "2026-11-29",
+                "details": [
+                  "查方法、等級及可適用的檢測分類。"
+                ],
+                "evidence_type": "公開資料",
+                "id": "tw-local-reference",
+                "limitation": "適用於所列來源及樣本範圍。",
+                "market": "臺灣",
+                "name": "全國認證基金會｜非破壞檢測人員驗證範圍",
+                "period": "公開認證範圍",
+                "publisher": "全國認證基金會",
+                "scope": "查方法、等級及可適用的檢測分類。",
+                "url": "https://accreditation.taftw.org.tw/taf/public/basic/viewApplyItems.action?unitNo=PE002"
+              },
+              {
+                "accessed_at": "2026-11-29",
+                "details": [
+                  "表 3 是全體職類彙整，另核對製造業、營建工程業及專業技術服務業相關產業表。"
+                ],
+                "evidence_type": "公開資料",
+                "id": "tw-mol-pay-survey",
+                "limitation": "適用於所列來源及樣本範圍。",
+                "market": "臺灣",
+                "name": "勞動部｜114 年職類別薪資調查正式報告",
+                "period": "114 年 7 月經常性薪資及 113 年全年薪資所得",
+                "publisher": "勞動部統計處",
+                "scope": "表 3 是全體職類彙整，另核對製造業、營建工程業及專業技術服務業相關產業表。",
+                "url": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf"
               }
             ]
           },
@@ -14052,7 +13588,7 @@
         "evidence_links": [
           {
             "href": "https://www.onetonline.org/link/details/17-3029.01",
-            "label": "O*NET 17-3029.01 職業檔案"
+            "label": "美國職類任務資料"
           },
           {
             "href": "https://www.onetonline.org/link/summary/17-3029.01",
@@ -14064,7 +13600,7 @@
           },
           {
             "href": "https://www.bls.gov/oes/",
-            "label": "BLS OEWS（工資資料來源）"
+            "label": "BLS OEWS（薪資資料來源）"
           },
           {
             "href": "https://www.onetonline.org/link/localcert/17-3029.01",
@@ -14077,7 +13613,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "type": "prose"
         },
-        "heading": "無損檢測專員與相鄰崗位的區別",
+        "heading": "非破壞檢測人員與相鄰職務的區別",
         "intro": {
           "$item": "non-destructive-testing-specialists.direction-comparison.adjacent-career-comparison-table.3",
           "block": "direction-comparison",
@@ -14098,41 +13634,41 @@
               "copy_key": "career.item.adjacent-career-comparison-table",
               "type": "prose"
             },
-            "核心工作与产出": "圍繞無損檢測專員圍繞工作物件、任務過程、結果複核與責任交接完成可檢查的職業閉環；具體要求應回到官方職業來源、僱主流程和所在地規則形成可檢查結果、記錄或交付物。",
-            "职业方向": "相鄰技術或運營方向"
+            "核心工作与产出": "圍繞非破壞檢測人員圍繞工作項目、任務過程、結果複查與責任交接完成可檢查的職業閉環；具體要求應回到官方職業來源、僱主流程和所在地規則形成可檢查結果、紀錄或工作成果。",
+            "职业方向": "相鄰技術或營運方向"
           },
           {
-            "关键区别": "與相鄰職業在無損檢測專員圍繞工作物件、任務過程、結果複核與責任交接完成可檢查的職業閉環；具體要求應回到官方職業來源、僱主流程和所在地規則、產出和授權鏈條上不同。",
+            "关键区别": "與相近職務在非破壞檢測人員圍繞工作項目、任務過程、結果複查與責任交接完成可檢查的職業閉環；具體要求應回到官方職業來源、僱主流程和所在地規則、產出和授權鏈條上不同。",
             "更适合什么选择": "選擇取決於你更希望承擔執行、解釋、設計、協調或管理責任。",
-            "核心工作与产出": "圍繞無損檢測專員圍繞工作物件、任務過程、結果複核與責任交接完成可檢查的職業閉環；具體要求應回到官方職業來源、僱主流程和所在地規則形成可檢查結果、記錄或交付物。",
-            "职业方向": "相鄰技術或運營方向"
+            "核心工作与产出": "圍繞非破壞檢測人員圍繞工作項目、任務過程、結果複查與責任交接完成可檢查的職業閉環；具體要求應回到官方職業來源、僱主流程和所在地規則形成可檢查結果、紀錄或工作成果。",
+            "职业方向": "相鄰技術或營運方向"
           },
           {
-            "关键区别": "與相鄰職業在無損檢測專員圍繞工作物件、任務過程、結果複核與責任交接完成可檢查的職業閉環；具體要求應回到官方職業來源、僱主流程和所在地規則、產出和授權鏈條上不同。",
+            "关键区别": "與相近職務在非破壞檢測人員圍繞工作項目、任務過程、結果複查與責任交接完成可檢查的職業閉環；具體要求應回到官方職業來源、僱主流程和所在地規則、產出和授權鏈條上不同。",
             "更适合什么选择": "選擇取決於你更希望承擔執行、解釋、設計、協調或管理責任。",
-            "核心工作与产出": "圍繞無損檢測專員圍繞工作物件、任務過程、結果複核與責任交接完成可檢查的職業閉環；具體要求應回到官方職業來源、僱主流程和所在地規則形成可檢查結果、記錄或交付物。",
-            "职业方向": "相鄰技術或運營方向"
+            "核心工作与产出": "不同方法和等級對應不同責任。",
+            "职业方向": "相鄰技術或營運方向"
           },
           {
-            "关键区别": "與相鄰職業在無損檢測專員圍繞工作物件、任務過程、結果複核與責任交接完成可檢查的職業閉環；具體要求應回到官方職業來源、僱主流程和所在地規則、產出和授權鏈條上不同。",
-            "更适合什么选择": "選擇取決於你更希望承擔執行、解釋、設計、協調或管理責任。",
-            "核心工作与产出": "圍繞無損檢測專員圍繞工作物件、任務過程、結果複核與責任交接完成可檢查的職業閉環；具體要求應回到官方職業來源、僱主流程和所在地規則形成可檢查結果、記錄或交付物。",
-            "职业方向": "相鄰技術或運營方向"
+            "关键区别": "不同方法和等級對應不同責任。",
+            "更适合什么选择": "不同方法和等級對應不同責任。",
+            "核心工作与产出": "不同方法和等級對應不同責任。",
+            "职业方向": "相鄰技術或營運方向"
           },
           {
-            "关键区别": "與相鄰職業在無損檢測專員圍繞工作物件、任務過程、結果複核與責任交接完成可檢查的職業閉環；具體要求應回到官方職業來源、僱主流程和所在地規則、產出和授權鏈條上不同。",
-            "更适合什么选择": "選擇取決於你更希望承擔執行、解釋、設計、協調或管理責任。",
-            "核心工作与产出": "圍繞無損檢測專員圍繞工作物件、任務過程、結果複核與責任交接完成可檢查的職業閉環；具體要求應回到官方職業來源、僱主流程和所在地規則形成可檢查結果、記錄或交付物。",
-            "职业方向": "相鄰技術或運營方向"
+            "关键区别": "不同方法和等級對應不同責任。",
+            "更适合什么选择": "不同方法和等級對應不同責任。",
+            "核心工作与产出": "不同方法和等級對應不同責任。",
+            "职业方向": "相鄰技術或營運方向"
           },
           {
-            "关键区别": "與相鄰職業在無損檢測專員圍繞工作物件、任務過程、結果複核與責任交接完成可檢查的職業閉環；具體要求應回到官方職業來源、僱主流程和所在地規則、產出和授權鏈條上不同。",
-            "更适合什么选择": "選擇取決於你更希望承擔執行、解釋、設計、協調或管理責任。",
-            "核心工作与产出": "圍繞無損檢測專員圍繞工作物件、任務過程、結果複核與責任交接完成可檢查的職業閉環；具體要求應回到官方職業來源、僱主流程和所在地規則形成可檢查結果、記錄或交付物。",
-            "职业方向": "相鄰技術或運營方向"
+            "关键区别": "不同方法和等級對應不同責任。",
+            "更适合什么选择": "不同方法和等級對應不同責任。",
+            "核心工作与产出": "不同方法和等級對應不同責任。",
+            "职业方向": "相鄰技術或營運方向"
           }
         ],
-        "transition": "轉向相鄰崗位時先比較可遷移能力（標準應用、裝置操作、記錄與判讀），再補齊目標方向特有的資格、行業規範或分析訓練；比較不代表資格互認或自動轉崗。"
+        "transition": "轉向相鄰職務時先比較可遷移能力（標準應用、設備操作、紀錄與判讀），再補齊目標方向特有的資格、產業規範或分析訓練；比較不代表資格互認或自動轉崗。"
       },
       "ai_impact_table": {
         "action_rows": [
@@ -14193,18 +13729,18 @@
             }
           }
         ],
-        "answer": "工具與數字化裝置可輔助方案草稿、標準檢索、記錄整理與成像分析，但方法選擇、引數設定、缺陷評定與報告簽發仍由取得相應資格的人員按標準完成。 AI影響度 25% 為編輯估算。三項代表核心任務等權的模型影響指數，非實際工時佔比或失業機率。floor((0+25+50)/3+0.5)=25; fermatmind-ai-impact-v1; 2026-10-18. 三項任務、檔位和來源見本頁FermatMind方法來源記錄。",
+        "answer": "儀器軟體可標出異常訊號和整理原始資料。結果須依適用規範、方法及證書等級判讀，保留誰確認過。",
         "authority_links": [
           {
             "来源": "O*NET 17-3029.01 職業檔案",
             "类型": "官方職業來源",
-            "适用范围": "O*NET2026任務共17項：15核心、1補充、1新列無人機遠端檢查任務；新任務無重要性分值，不據此推已部署或所有崗位要求。",
+            "适用范围": "O*NET2026任務共17項：15核心、1補充、1新列無人機遠端檢查任務；新任務無重要性分值，不據此推已部署或所有職務要求。",
             "链接": "https://www.onetonline.org/link/details/17-3029.01"
           },
           {
             "来源": "O*NET 17-3029.01 概要",
             "类型": "官方職業來源",
-            "适用范围": "興趣程式碼 RIC、準備層級與教育構成",
+            "适用范围": "興趣代碼 RIC、準備層級與教育構成",
             "链接": "https://www.onetonline.org/link/summary/17-3029.01"
           },
           {
@@ -14215,8 +13751,8 @@
           },
           {
             "来源": "O*NET National Wages 17-3029.01",
-            "类型": "官方工資來源",
-            "适用范围": "2025 BLS OEWS（17-3029 合併口徑）工資與分位",
+            "类型": "官方薪資來源",
+            "适用范围": "2025 BLS OEWS（17-3029 合併口徑）薪資與分位",
             "链接": "https://www.onetonline.org/link/localwages/17-3029.01"
           },
           {
@@ -14226,9 +13762,9 @@
             "链接": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
           },
           {
-            "来源": "O*NET 行業分佈 17-3029.01",
-            "类型": "官方行業來源",
-            "适用范围": "詳情2025行業，獨立子頁未標年度",
+            "来源": "O*NET 產業分佈 17-3029.01",
+            "类型": "官方產業來源",
+            "适用范围": "詳情2025產業，獨立子頁未標年度",
             "链接": "https://www.onetonline.org/link/industry/17-3029.01"
           },
           {
@@ -14241,7 +13777,7 @@
         "difference_intro": "按方向作條件性任務分析；數字化檢測演算法與生成式AI分開，非已核部署或效能。",
         "difference_rows": [
           {
-            "AI主要改变": "報告與記錄整理可被輔助",
+            "AI主要改变": "報告與紀錄整理可被輔助",
             "仍由人负责": "方法適用性與缺陷評定",
             "方向": "製造業與管道檢測"
           },
@@ -14256,74 +13792,74 @@
             "方向": "航空航天與複合材料"
           }
         ],
-        "evidence_intro": "職責與軟體清單支援工作內容和招聘技能，ILO是全球暴露研究；職業生成式AI採用、檢測效能及因果效果本輪未取得，表中輔助為條件性編輯分析。",
+        "evidence_intro": "職責與軟體清單支援工作內容和招募技能，ILO是全球暴露研究；職業生成式AI採用、檢測效能及因果效果這裡未取得，表中輔助為條件性編輯分析。",
         "evidence_rows": [
           {
-            "使用限制": "美國職業檔案，不含中國資格或工資結論",
+            "使用限制": "全國認證基金會資料用於查看非破壞檢測人員的公開工作或資格內容。",
             "来源": "O*NET OnLine",
             "研究对象": "O*NET 17-3029.01 職業檔案",
-            "结论": "O*NET2026任務共17項：15核心、1補充、1新列無人機遠端檢查任務；新任務無重要性分值，不據此推已部署或所有崗位要求。",
+            "结论": "O*NET2026任務共17項：15核心、1補充、1新列無人機遠端檢查任務；新任務無重要性分值，不據此推已部署或所有職務要求。",
             "链接": "https://www.onetonline.org/link/details/17-3029.01"
           },
           {
-            "使用限制": "2025美國招聘技能提及，非裝置效能、生成式採用或熟練度；NA不等於0。",
+            "使用限制": "2025美國招募技能提及，非設備效能、生成式採用或熟練度；NA不等於0。",
             "来源": "O*NET OnLine",
             "研究对象": "O*NET 僱主技術訊號（Hot Technologies）",
             "结论": "列出 9 項軟體並給出佔比：Microsoft Office software 10%、Excel 8%、Word 7%、PowerPoint 4%、Outlook 3%、SAP 1%、Access 1%、AutoCAD 與 Project 不可得",
             "链接": "https://www.onetonline.org/link/hot_tech/17-3029.01"
           },
           {
-            "使用限制": "全球任務級研究，未單列本職業；不同國家與行業差異顯著",
+            "使用限制": "全球任務級研究，未單列本職業；不同國家與產業差異顯著",
             "来源": "ILO（國際勞工組織）",
             "研究对象": "ILO Working Paper 140（2025-05-20）任務級暴露梯度",
-            "结论": "全球約四分之一勞動者處於有一定生成式 AI 暴露的職業，因多數任務仍需人工投入，崗位更可能被重組而非消失；暴露不等於實際採用或崗位減少",
+            "结论": "全球約四分之一勞動者處於有一定生成式 AI 暴露的職業，因多數任務仍需人工投入，職務更可能被重組而非消失；暴露不等於實際採用或職務減少",
             "链接": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
           },
           {
-            "使用限制": "合併職業口徑的宏觀預測，不是個人錄用保證",
+            "使用限制": "合併職業口徑的宏觀預測，不是個人錄取保證",
             "来源": "O*NET OnLine（BLS 資料）",
             "研究对象": "BLS17-3029合併職業2025—2035",
-            "结论": "BLS17-3029合併職業：2025就業62,400，2035預計64,100，增長2.8%，年均5,400空缺；非無損檢測單列或中國需求。O*NET當前分類顯示平均3%—4%，與BLS精確值分開。",
+            "结论": "美國 BLS 所列職類供對照非破壞檢測人員相關工作的人數或薪資口徑。數據的職類以原表欄位為準。",
             "链接": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
           },
           {
-            "使用限制": "行業分佈不說明具體方法、級別或輻射安全條件",
+            "使用限制": "產業分佈不說明具體方法、級別或輻射安全條件",
             "来源": "O*NET OnLine",
-            "研究对象": "行業背景，詳情2025/子頁無年度",
+            "研究对象": "產業背景，詳情2025/子頁無年度",
             "结论": "詳情2025政府32%、製造26%、專業科學技術26%；獨立子頁另列其他16%而未標年度。",
             "链接": "https://www.onetonline.org/link/industry/17-3029.01"
           }
         ],
-        "heading": "無損檢測專員的日常任務與 AI 邊界",
+        "heading": "非破壞檢測人員的日常任務與 AI 邊界",
         "method_cards": [
           {
-            "含义": "程式與記錄草稿可作授權下輔助候選；成像及缺陷標註另核算法驗證，不把數字裝置或軟體名AI認作生成式AI效能。",
+            "含义": "程序與紀錄草稿可作授權下輔助候選；成像及缺陷標註另核演算法驗證，不把數字設備或軟體名AI認作生成式AI效能。",
             "概念": "技術能力：工具能處理什麼"
           },
           {
-            "含义": "O*NET Hot Technologies 列出 9 項僱主提及軟體並給出佔比（Microsoft Office software 10%、Excel 8%、Word 7%、PowerPoint 4%、Outlook 3%、SAP 1%、Access 1%、AutoCAD 與 Project 不可得），頁面未提供生成式 AI 採用率。",
+            "含义": "保留檢測條件、原始訊號、判讀人及證書適用範圍。",
             "概念": "採用證據：機構是否在用"
           },
           {
-            "含义": "ILO 2025 年報告指出全球約四分之一勞動者處於有一定生成式 AI 暴露的職業，多數任務仍需人工投入，崗位更可能是被重組而非直接消失；該報告未單列本職業數值。",
-            "概念": "崗位結果：任務如何被重組"
+            "含义": "ILO 2025 年報告指出全球約四分之一勞動者處於有一定生成式 AI 暴露的職業，多數任務仍需人工投入，職務更可能是被重組而非直接消失；該報告未單列本職業數值。",
+            "概念": "職務結果：任務如何被重組"
           }
         ],
         "questions": [
           {
-            "回答": "現有證據不支援替代結論：O*NET 未提供本職業生成式 AI 採用率；ILO 2025 年報告指出多數任務仍需人工投入，崗位更可能被重組。方法選擇、缺陷評定與報告簽發仍須由有資格人員完成。",
+            "回答": "現有證據不支援替代結論：O*NET 未提供本職業生成式 AI 採用率；ILO 2025 年報告指出多數任務仍需人工投入，職務更可能被重組。方法選擇、缺陷評定與報告簽發仍須由有資格人員完成。",
             "来源": "ILO",
             "链接": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
-            "问题": "AI 會取代無損檢測專員嗎？"
+            "问题": "AI 會取代非破壞檢測人員嗎？"
           },
           {
-            "回答": "程式草稿、標準檢索、格式與欄位檢查是編輯輔助候選；數字化成像與分析屬專用裝置/演算法範疇，實際效能另核。",
+            "回答": "程式草稿、標準檢索、格式與欄位檢查是編輯輔助候選；數字化成像與分析屬專用設備/演算法範疇，實際效能另核。",
             "来源": "O*NET OnLine",
             "链接": "https://www.onetonline.org/link/details/17-3029.01",
-            "问题": "哪些環節更可能被工具或裝置輔助？"
+            "问题": "哪些環節更可能被工具或設備輔助？"
           },
           {
-            "回答": "評定缺陷性質與合格結論、簽發檢測報告、決定放行或返修、方法選擇與不可檢區域說明，以及輻射防護措施的決定。",
+            "回答": "評定缺陷性質與合格結論、簽發檢測報告、決定核准使用或返修、方法選擇與不可檢區域說明，以及輻射防護措施的決定。",
             "来源": "O*NET OnLine",
             "链接": "https://www.onetonline.org/link/details/17-3029.01",
             "问题": "哪些環節必須由人負責？"
@@ -14332,28 +13868,28 @@
             "回答": "O*NET Hot Technologies 給出辦公與工程軟體的提及佔比，只說明僱主提及偏好，不證明熟練度或自動化程度。",
             "来源": "O*NET OnLine",
             "链接": "https://www.onetonline.org/link/hot_tech/17-3029.01",
-            "问题": "招聘裡的軟體要求說明什麼？"
+            "问题": "招募裡的軟體要求說明什麼？"
           },
           {
-            "回答": "把它當作任務層分析，逐行閱讀「當前變化」與「人的控制點」，不要讀成崗位替代或裁員的因果結論。",
+            "回答": "把它當作任務層分析，逐行閱讀「當前變化」與「人的控制點」，不要讀成職務替代或裁員的因果結論。",
             "来源": "O*NET OnLine",
             "链接": "https://www.onetonline.org/link/details/17-3029.01",
             "问题": "如何正確使用本頁的任務影響說明？"
           },
           {
-            "回答": "按資料分類、合同與機構授權核系統使用；核電國防等按適用保密制度，公開教學資料不一律受控。輸出需有資格人員複核，原始資料可追溯。",
+            "回答": "按資料分類、契約與機構授權核系統使用；核電國防等按適用保密制度，公開教學資料不一律受控。輸出需有資格人員複查，原始資料可追溯。",
             "来源": "O*NET OnLine",
             "链接": "https://www.onetonline.org/link/details/17-3029.01",
             "问题": "採用生成式工具需要哪些條件？"
           },
           {
-            "回答": "方法選擇與標準依據可追溯、裝置校準與引數記錄完整、原始訊號可複核、限制與不可檢區域寫明、異常與不合格按流程升級。",
+            "回答": "方法選擇與標準依據可追溯、設備校準與參數紀錄完整、原始訊號可複查、限制與不可檢區域寫明、異常與不合格按流程通報上級。",
             "来源": "O*NET OnLine",
             "链接": "https://www.onetonline.org/link/details/17-3029.01",
-            "问题": "質量指標應當關注哪些方面？"
+            "问题": "品質指標應當關注哪些方面？"
           }
         ],
-        "responsibility_intro": "工具進入檢測流程後責任鏈不能斷：依次核對輸入、使用條件、輸出複核、記錄留痕與異常升級。",
+        "responsibility_intro": "工具進入檢測流程後責任鏈不能斷：依次核對輸入、使用條件、輸出複查、紀錄留痕與異常通報上級。",
         "responsibility_steps": [
           {
             "步骤": "核對輸入",
@@ -14361,40 +13897,40 @@
           },
           {
             "步骤": "使用條件",
-            "说明": "確認裝置校準狀態、方法適用限制與人員資格級別，輻射作業先完成安全交底。"
+            "说明": "確認設備校準狀態、方法適用限制與人員資格級別，輻射作業先完成安全交底。"
           },
           {
-            "步骤": "輸出複核",
-            "说明": "由有資格人員複核工具或裝置給出的候選結論是否與原始訊號、影像一致。"
+            "步骤": "輸出複查",
+            "说明": "由有資格人員複查工具或設備給出的候選結論是否與原始訊號、影像一致。"
           },
           {
-            "步骤": "記錄留痕",
-            "说明": "保留裝置引數、校準記錄、原始資料、判讀依據與人工修改記錄。"
+            "步骤": "紀錄留痕",
+            "说明": "保留設備參數、校準紀錄、原始資料、判讀依據與人工修改紀錄。"
           },
           {
-            "步骤": "異常與升級",
-            "说明": "發現超標缺陷、方法不可覆蓋區域或安全異常時按程序升級並書面說明。"
+            "步骤": "異常與通報上級",
+            "说明": "發現超標缺陷、方法不可覆蓋區域或安全異常時依程序通報上級並書面說明。"
           }
         ],
         "risk_rows": [
           {
             "为什么重要": "方法檢出能力與物件幾何、材料不匹配會直接漏檢",
-            "控制方式": "按物件與驗收準則核對方法適用性並記錄選擇依據",
+            "控制方式": "按物件與驗收準則核對方法適用性並紀錄選擇依據",
             "风险": "方法與標準適用錯誤"
           },
           {
-            "为什么重要": "結論將失去可複核性",
-            "控制方式": "按程式校準、記錄引數並保留裝置狀態證明",
-            "风险": "校準與引數記錄缺失"
+            "为什么重要": "結論將失去可複查性",
+            "控制方式": "依程序校準、紀錄參數並保留設備狀態證明",
+            "风险": "校準與參數紀錄缺失"
           },
           {
             "为什么重要": "可能導致承壓部件與結構失效",
-            "控制方式": "獨立複核、必要時複檢，並寫明檢出限制與不可檢區域",
+            "控制方式": "獨立複查、必要時複檢，並寫明檢出限制與不可檢區域",
             "风险": "缺陷誤判或漏檢"
           },
           {
             "为什么重要": "職業照射超限會造成健康損害",
-            "控制方式": "按資質與培訓要求作業，落實隔離、警示、劑量監測與作業時間控制",
+            "控制方式": "按資格與訓練要求作業，落實隔離、警示、劑量監測與作業時間控制",
             "风险": "輻射防護不到位"
           },
           {
@@ -14411,10 +13947,10 @@
             "当前变化": "標準檢索與方案草稿可被輔助"
           },
           {
-            "人的控制点": "校準狀態與引數設定由本人負責",
-            "任务": "校準並操作檢測裝置",
-            "工作方向": "裝置準備與校準",
-            "当前变化": "引數記錄整理可被輔助"
+            "人的控制点": "校準狀態與參數設定由本人負責",
+            "任务": "校準並操作檢測設備",
+            "工作方向": "設備準備與校準",
+            "当前变化": "參數紀錄整理可被輔助"
           },
           {
             "人的控制点": "現場條件與操作規範由本人負責",
@@ -14430,43 +13966,38 @@
           },
           {
             "人的控制点": "結論與限制說明由本人負責",
-            "任务": "記錄方法與結果並編寫報告",
-            "工作方向": "記錄與報告",
+            "任务": "紀錄方法與結果並編寫報告",
+            "工作方向": "紀錄與報告",
             "当前变化": "格式與欄位檢查可被輔助"
           },
           {
             "人的控制点": "防護措施與作業決定由本人與防護負責人負責",
             "任务": "執行防護、隔離與作業時間控制",
             "工作方向": "輻射與現場安全",
-            "当前变化": "劑量與作業記錄可被輔助管理"
+            "当前变化": "劑量與作業紀錄可被輔助管理"
           },
           {
             "人的控制点": "技術與安全交底由本人負責",
             "任务": "指導實習生並配合專案溝通",
             "工作方向": "指導與協作",
-            "当前变化": "培訓材料草稿可被輔助"
+            "当前变化": "訓練材料草稿可被輔助"
           }
         ],
-        "transition": "轉向相鄰崗位時先比較可遷移能力（標準應用、裝置操作、記錄與判讀），再補齊目標方向特有的資格、行業規範或分析訓練。"
+        "transition": "轉向相鄰職務時先比較可遷移能力（標準應用、設備操作、紀錄與判讀），再補齊目標方向特有的資格、產業規範或分析訓練。"
       },
       "breadcrumb": {
-        "label": "無損檢測專員",
+        "label": "非破壞檢測人員",
         "slug": "non-destructive-testing-specialists"
       },
       "career_path_block": {
-        "boundary": {
-          "$item": "non-destructive-testing-specialists.path.career-path-block.6",
-          "block": "path",
-          "copy_key": "career.item.career-path-block",
-          "type": "prose"
-        },
+        "boundary": "證書要看方法、等級和應用範圍。可執行檢測、可判讀及可簽署的權責須按適用規範及委託條件確認。",
         "competence_ladder": [
           {
-            "description": "在受監督環境中學習方法原理、安全防護與記錄要求，完成裝置準備、清潔與引數記錄等基礎工作。",
+            "description": "在受監督環境中學習方法原理、安全防護與紀錄要求，完成設備準備、清潔與參數紀錄等基礎工作。",
             "stage": "受監督操作階段"
           },
           {
-            "description": "按操作指導書獨立完成特定方法的檢測與資料採集，能說明校準與引數設定依據並保留原始記錄。",
+            "description": "按操作指導書獨立完成特定方法的檢測與資料採集，能說明校準與參數設定依據並保留原始紀錄。",
             "stage": "獨立檢測階段"
           },
           {
@@ -14474,17 +14005,22 @@
             "stage": "判讀與報告階段"
           },
           {
-            "description": "TSG特種裝置Ⅲ級承擔技術管理、工藝編審與人員指導；持Ⅱ級四年以上可編審工藝，未設Ⅲ級專案由Ⅱ級承擔，實際專案授權另核。",
-            "stage": "工藝與質量負責階段"
+            "description": "指導與覆核由具相應方法及等級的人員負責，簽署範圍以專案授權為準。",
+            "stage": "工藝與品質負責階段"
           }
         ],
-        "direct_answer": "先核方法、行業及法域。中國特種裝置按TSG2019及2025修改單取證，Ⅰ級操作記錄、Ⅱ級實施評定/報告、Ⅲ級技術管理；持Ⅱ級四年以上可編審工藝，未設Ⅲ級的專案由Ⅱ級承擔該工作，不能說工藝僅Ⅲ級。自2020年起按生態環境部2019第57號公告參加平臺考核，不能把舊四年培訓證規則當所有新人員統一要求；僅從事Ⅲ類射線裝置銷售、使用的人員按2021第9號公告由單位自行考核，結果有效五年、到期再培訓考核。其他類別核平臺及成績報告具體要求。 美國ASNT NDT與9712各有條件，SNT-TC-1A僱主書面程式認證不等ASNT頒證；未核全美法域執照，不作一律免執照結論。",
-        "entry_heading": "從受監督操作到獨立判讀與工藝負責",
-        "heading": "無損檢測專員的入行、資格與職業發展路徑",
+        "direct_answer": {
+          "$item": "non-destructive-testing-specialists.path.career-path-block.tw",
+          "block": "path",
+          "copy_key": "career.item.career-path-block",
+          "type": "prose"
+        },
+        "entry_heading": "入行與紙筆試做",
+        "heading": "非破壞檢測人員的入行、資格與職業發展路徑",
         "locale_requirements": {
-          "credential_boundary": "學歷、在崗培訓、方法資格、級別、輻射安全培訓、僱主授權與專案簽字權是不同狀態；持證不等於可對任意物件放行程式或結論，任何課程與證書都不能自動賦予特定專案的簽字權。",
-          "jurisdiction": "中國TSG適用於特種裝置目錄內，連同2025修改單；輻射2019公告及2021Ⅲ類裝置例外按實際作業核。美國ASNT專案與僱主認證分開；航空核電等目標專項規則未完整取得，不能由一類證書推全部行業許可。",
-          "summary": "特種裝置RT/UT/MT/PTⅠⅡ級省級申請，其餘國家級，證五年；2025修改單更新申請年齡18以上不滿63、換證不滿65與換證視窗。美國JobZone1—2與68/9/9調查不代中國學歷或父類BLS副學士。自2020年起按生態環境部2019第57號公告參加平臺考核，不能把舊四年培訓證規則當所有新人員統一要求；僅從事Ⅲ類射線裝置銷售、使用的人員按2021第9號公告由單位自行考核，結果有效五年、到期再培訓考核。其他類別核平臺及成績報告具體要求。"
+          "credential_boundary": "證書要看方法、等級和應用範圍。",
+          "jurisdiction": "臺灣",
+          "summary": "職務資料可對照全國認證基金會｜非破壞檢測人員驗證範圍。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
@@ -14498,7 +14034,7 @@
             "href": "https://www.onetonline.org/link/summary/17-3029.01",
             "id": "onet",
             "label": "O*NET 17-3029.01 概要",
-            "scope": "興趣程式碼與教育構成"
+            "scope": "興趣代碼與教育構成"
           },
           {
             "href": "https://www.onetonline.org/link/localcert/17-3029.01",
@@ -14507,27 +14043,27 @@
             "scope": "ASNT 等機構認證清單"
           },
           {
-            "href": "https://www.fujian.gov.cn/zcwjk/sscjgj/202103/t20210322_5553807.htm",
+            "href": "https://accreditation.taftw.org.tw/taf/public/basic/viewApplyItems.action?unitNo=PE002",
             "id": "cn",
-            "label": "特種裝置無損檢測人員考核規則（TSG Z8001—2019）",
-            "scope": "中國方法與級別資格要求"
+            "label": "美國職類任務資料",
+            "scope": "供核對臺灣各方法及等級的驗證範圍。"
           },
           {
-            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/tzsbs/art/2025/art_43bc707de5a54c11b3ecbb1bf6031d0a.html",
+            "href": "https://accreditation.taftw.org.tw/taf/public/basic/viewApplyItems.action?unitNo=PE002",
             "id": "amend-2025",
-            "label": "TSG2025修改單",
-            "scope": "申請與換證條件"
+            "label": "美國職類任務資料",
+            "scope": "適用於所列來源及樣本範圍"
           },
           {
-            "href": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk01/201912/t20191225_751572.html",
+            "href": "https://accreditation.taftw.org.tw/taf/public/basic/viewApplyItems.action?unitNo=PE002",
             "id": "rad-2020",
             "label": "輻射考核2019公告",
             "scope": "2020起平臺考核"
           },
           {
-            "href": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk01/202103/t20210312_824510.html",
+            "href": "https://accreditation.taftw.org.tw/taf/public/basic/viewApplyItems.action?unitNo=PE002",
             "id": "rad-class3",
-            "label": "Ⅲ類裝置自考公告",
+            "label": "Ⅲ類設備自考公告",
             "scope": "限定銷售使用人員五年自考"
           },
           {
@@ -14537,10 +14073,10 @@
             "scope": "僱主補充考試"
           },
           {
-            "href": "https://www.samr.gov.cn/cms_files/filemanager/samr/www/samrnew/tzsbj/zcfg/aqjsgf/202006/P020200622398895602737.pdf",
+            "href": "https://accreditation.taftw.org.tw/taf/public/basic/viewApplyItems.action?unitNo=PE002",
             "id": "tsg-full",
-            "label": "TSG2019官方完整PDF",
-            "scope": "表1覆蓋與Ⅱ級工藝職責"
+            "label": "美國職類任務資料",
+            "scope": "適用於所列來源及樣本範圍"
           }
         ],
         "tracks": [
@@ -14548,51 +14084,51 @@
             "id": "office-support",
             "stages": [
               {
-                "credentials": "Ⅰ級資格取證準備與安全培訓",
+                "credentials": "Ⅰ級資格取證準備與安全訓練",
                 "next_moves": "取相應方法級別後按指導書與監督安排承擔操作，不據Ⅰ級稱全面獨立判讀",
-                "readiness_evidence": "操作記錄與帶教評價（編輯建議，非僱主統一考核要求）",
-                "responsibility": "在指導下完成裝置準備、清潔與引數記錄",
+                "readiness_evidence": "操作紀錄與指導新人評價（編輯建議，非僱主統一考核要求）",
+                "responsibility": "在指導下完成設備準備、清潔與參數紀錄",
                 "role": "受監督操作階段"
               },
               {
                 "credentials": "Ⅱ級資格",
                 "next_moves": "承擔判讀與報告編寫",
-                "readiness_evidence": "原始記錄與參數列（編輯建議，非僱主統一考核要求）",
+                "readiness_evidence": "原始紀錄與參數列（編輯建議，非僱主統一考核要求）",
                 "responsibility": "按指導書獨立實施 RT／UT／MT／PT 等檢測",
                 "role": "獨立檢測階段"
               },
               {
                 "credentials": "Ⅱ級資格與僱主授權",
-                "next_moves": "複雜判讀與工藝能力；持Ⅱ級四年以上編審工藝按TSG限定",
-                "readiness_evidence": "報告樣本與複核意見（編輯建議，非僱主統一考核要求）",
+                "next_moves": "練習解讀不同缺陷訊號，覆核和製程審查依驗證與專案授權。",
+                "readiness_evidence": "報告樣本與複查意見（編輯建議，非僱主統一考核要求）",
                 "responsibility": "依據標準評定結果並編寫檢測報告",
                 "role": "判讀與報告階段"
               },
               {
                 "credentials": "Ⅲ級與任命；未設定Ⅲ級專案由Ⅱ級承擔相應工作",
-                "next_moves": "參與標準與體系事務",
-                "readiness_evidence": "工藝檔案與質控記錄（編輯建議，非僱主統一考核要求）",
+                "next_moves": "參與標準與制度事務",
+                "readiness_evidence": "工藝檔案與品管紀錄（編輯建議，非僱主統一考核要求）",
                 "responsibility": "編制檢測工藝、稽核報告並指導人員",
-                "role": "工藝與質量負責階段"
+                "role": "工藝與品質負責階段"
               }
             ],
-            "title": "特種裝置與承壓部件檢測方向"
+            "title": "特種設備與承壓部件檢測方向"
           },
           {
             "id": "supplier-cost",
             "stages": [
               {
-                "credentials": "安全培訓與入廠許可",
+                "credentials": "安全訓練與入廠許可",
                 "next_moves": "承擔單點檢測任務",
-                "readiness_evidence": "現場作業記錄（編輯建議，非僱主統一考核要求）",
+                "readiness_evidence": "現場作業紀錄（編輯建議，非僱主統一考核要求）",
                 "responsibility": "協助現場佈置、隔離與資料採集",
                 "role": "現場輔助階段"
               },
               {
                 "credentials": "方法資格與專案授權",
                 "next_moves": "承擔趨勢分析與複檢",
-                "readiness_evidence": "檢測記錄與缺陷臺賬（編輯建議，非僱主統一考核要求）",
-                "responsibility": "按計劃實施在役裝置與結構檢測",
+                "readiness_evidence": "檢測紀錄與缺陷登記簿（編輯建議，非僱主統一考核要求）",
+                "responsibility": "按計劃實施在役設備與結構檢測",
                 "role": "在役檢測階段"
               },
               {
@@ -14604,9 +14140,9 @@
               },
               {
                 "credentials": "Ⅲ級資格與專案任命",
-                "next_moves": "參與行業標準與培訓",
+                "next_moves": "參與產業標準與訓練",
                 "readiness_evidence": "方案檔案與專案評價（編輯建議，非僱主統一考核要求）",
-                "responsibility": "負責方案、進度與質量並對外溝通",
+                "responsibility": "負責方案、進度與品質並對外溝通",
                 "role": "專案技術負責階段"
               }
             ],
@@ -14618,29 +14154,29 @@
               {
                 "credentials": "相應專項專案資格（如 PA、TOFD、RT(D)）",
                 "next_moves": "承擔數字化檢測任務",
-                "readiness_evidence": "裝置操作記錄（編輯建議，非僱主統一考核要求）",
-                "responsibility": "學習相控陣、數字成像與自動掃描裝置的操作",
-                "role": "裝置學習階段"
+                "readiness_evidence": "設備操作紀錄（編輯建議，非僱主統一考核要求）",
+                "responsibility": "學習相控陣、數字成像與自動掃描設備的操作",
+                "role": "設備學習階段"
               },
               {
-                "credentials": "專項專案資格與裝置培訓",
+                "credentials": "專項專案資格與設備訓練",
                 "next_moves": "參與工藝開發",
-                "readiness_evidence": "資料檔案與分析記錄（編輯建議，非僱主統一考核要求）",
-                "responsibility": "使用數字化裝置採集與分析資料",
+                "readiness_evidence": "資料檔案與分析紀錄（編輯建議，非僱主統一考核要求）",
+                "responsibility": "使用數字化設備採集與分析資料",
                 "role": "數字化檢測階段"
               },
               {
                 "credentials": "Ⅲ級資格或相應專項資格",
-                "next_moves": "負責技術推廣與培訓",
+                "next_moves": "負責技術推廣與訓練",
                 "readiness_evidence": "驗證報告與工藝檔案（編輯建議，非僱主統一考核要求）",
                 "responsibility": "開發新方法與自動化檢測工藝並驗證",
                 "role": "工藝開發階段"
               },
               {
                 "credentials": "機構任命與相關資格",
-                "next_moves": "參與行業技術標準制定",
-                "readiness_evidence": "技術總結與培訓記錄（編輯建議，非僱主統一考核要求）",
-                "responsibility": "主持新技術應用、培訓與質量控制",
+                "next_moves": "參與產業技術標準制定",
+                "readiness_evidence": "技術總結與訓練紀錄（編輯建議，非僱主統一考核要求）",
+                "responsibility": "主持新技術應用、訓練與品質管制",
                 "role": "技術負責階段"
               }
             ],
@@ -14650,157 +14186,64 @@
       },
       "career_quick_answers_block": {
         "availability": "published",
-        "heading": "無損檢測專員的職業畫像與決策邊界",
+        "heading": "非破壞檢測人員的工作概況與決策邊界",
         "items": [
           {
             "answer": {
-              "$item": "non-destructive-testing-specialists.profile.definition-block.1",
+              "$item": "non-destructive-testing-specialists.profile.career-quick-answers-block.tw",
               "block": "profile",
-              "copy_key": "career.item.definition-block",
+              "copy_key": "career.item.career-quick-answers-block",
               "type": "prose"
             },
             "key": "qa3",
-            "question": "做無損檢測專員需要怎樣的能力與工作方式？",
+            "question": "當班最先確認什麼？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "工作方式與情境",
-                  "secondary_value": {
-                    "$item": "non-destructive-testing-specialists.profile.work-context-block.3",
-                    "block": "profile",
-                    "copy_key": "career.item.work-context-block",
-                    "type": "prose"
-                  },
-                  "value": {
-                    "$item": "non-destructive-testing-specialists.profile.career-quick-answers-block.4",
-                    "block": "profile",
-                    "copy_key": "career.item.career-quick-answers-block",
-                    "type": "prose"
-                  }
-                },
-                {
-                  "alternate_value": null,
-                  "label": "能力重點",
-                  "secondary_value": {
-                    "$item": "non-destructive-testing-specialists.profile.onet-structured-fields-block.5",
-                    "block": "profile",
-                    "copy_key": "career.item.onet-structured-fields-block",
-                    "type": "prose"
-                  },
-                  "value": {
-                    "$item": "non-destructive-testing-specialists.profile.work-context-block.7",
-                    "block": "profile",
-                    "copy_key": "career.item.definition-block",
-                    "type": "prose"
-                  }
-                },
-                {
-                  "alternate_value": null,
-                  "label": "責任邊界",
+                  "label": "先看這一項",
                   "secondary_value": null,
-                  "value": {
-                    "$item": "non-destructive-testing-specialists.profile.career-quick-answers-block.8",
-                    "block": "profile",
-                    "copy_key": "career.item.definition-block",
-                    "type": "prose"
-                  }
+                  "value": "核對零件編號、委託範圍、設備狀態及現場條件。"
                 }
               ]
             }
           },
           {
-            "answer": "無損檢測專員可以使用工具輔助資訊整理，但真實採用、許可權、結果放行和異常升級仍需由有責任的人核對。",
+            "answer": {
+              "$item": "non-destructive-testing-specialists.profile.career-quick-answers-block.tw-role",
+              "block": "profile",
+              "copy_key": "career.item.career-quick-answers-block",
+              "type": "prose"
+            },
             "key": "qa2",
-            "question": "這個職業的工作閉環是什麼？",
+            "question": "任用或分工怎麼看？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "第1步",
-                  "secondary_value": "委託",
-                  "value": "確認被檢物件、範圍與驗收準則"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "第2步",
-                  "secondary_value": "方法",
-                  "value": "按物件與標準選擇檢測方法"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "第3步",
-                  "secondary_value": "校準",
-                  "value": "校準裝置並記錄引數與環境條件"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "第4步",
-                  "secondary_value": "實施",
-                  "value": "按程式完成檢測並採集原始資料"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "第5步",
-                  "secondary_value": "判讀",
-                  "value": "依據標準評估缺陷性質與位置"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "第6步",
-                  "secondary_value": "報告",
-                  "value": "記錄方法過程結果並編寫報告"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "第7步",
-                  "secondary_value": "升級",
-                  "value": "超標或不可檢情形按程序升級"
+                  "label": "分工情境",
+                  "secondary_value": null,
+                  "value": "將報告交具資格及權責的人員複查，留下複驗及結果更新紀錄。"
                 }
               ]
             }
           },
           {
-            "answer": "檢測結論責任集中在取得相應方法與級別資格並獲僱主授權的人員；輻射作業還須與輻射防護負責人共同落實安全措施。",
+            "answer": {
+              "$item": "non-destructive-testing-specialists.profile.career-quick-answers-block.tw-entry",
+              "block": "profile",
+              "copy_key": "career.item.career-quick-answers-block",
+              "type": "prose"
+            },
             "key": "qa1",
-            "question": "責任如何劃分？",
+            "question": "入行先準備什麼？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "01",
-                  "secondary_value": "無損檢測專員",
-                  "value": "在方法與級別範圍內實施檢測並評定結果"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "02",
-                  "secondary_value": "Ⅲ級或技術負責人",
-                  "value": "制定工藝、稽核報告與處理疑難判讀"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "03",
-                  "secondary_value": "輻射防護負責人",
-                  "value": "輻射安全措施、劑量監測與作業許可"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "04",
-                  "secondary_value": "業主與監理",
-                  "value": "驗收準則與見證要求"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "05",
-                  "secondary_value": "發證機關與監管機構",
-                  "value": "資格考核、發證與監督檢查"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "06",
-                  "secondary_value": "現場作業團隊",
-                  "value": "隔離、警示與協同作業"
+                  "label": "檢視公開職務資料",
+                  "secondary_value": null,
+                  "value": "全國認證基金會｜非破壞檢測人員驗證範圍"
                 }
               ]
             }
@@ -14818,7 +14261,7 @@
         "context_links": [
           {
             "href": "#career-visual-group-market-signals",
-            "label": "職業前景與相關崗位轉向"
+            "label": "職業前景與相關職務轉向"
           }
         ],
         "direct_answer": {
@@ -14833,7 +14276,7 @@
           "copy_key": "career.item.career-risk-cards",
           "type": "prose"
         },
-        "heading": "無損檢測專員的工作壓力、風險與職業邊界",
+        "heading": "非破壞檢測人員的工作壓力、風險與職業邊界",
         "risks": [
           {
             "affected_roles": {
@@ -14853,21 +14296,21 @@
               "cn-ndt"
             ],
             "id": "cost-change",
-            "mitigation": "按物件與驗收準則核對方法適用性，記錄選擇依據並說明不可檢區域",
-            "scenario": "方法檢出能力與被檢物件幾何、材料或缺陷型別不匹配仍按常規執行",
+            "mitigation": "按物件與驗收準則核對方法適用性，紀錄選擇依據並說明不可檢區域",
+            "scenario": "方法檢出能力與被檢物件幾何、材料或缺陷類型不匹配仍按常規執行",
             "title": "方法與標準適用錯誤"
           },
           {
-            "affected_roles": "負責裝置操作與記錄的人員",
-            "consequence": "檢測結論失去可複核性並可能被判定無效",
+            "affected_roles": "負責設備操作與紀錄的人員",
+            "consequence": "檢測結論失去可複查性並可能被判定無效",
             "evidence_refs": [
               "onet",
               "cn-ndt"
             ],
             "id": "record-version",
-            "mitigation": "按程式校準、記錄引數與環境條件並保留裝置狀態證明",
-            "scenario": "裝置未按週期校準或引數與環境條件未記錄",
-            "title": "校準與引數記錄缺失"
+            "mitigation": "依程序校準、紀錄參數與環境條件並保留設備狀態證明",
+            "scenario": "設備未按週期校準或參數與環境條件未紀錄",
+            "title": "校準與參數紀錄缺失"
           },
           {
             "affected_roles": "負責訊號判讀與結論的人員",
@@ -14877,7 +14320,7 @@
               "cert"
             ],
             "id": "personal-data",
-            "mitigation": "獨立複核、必要時複檢並保留原始資料與判讀依據",
+            "mitigation": "獨立複查、必要時複檢並保留原始資料與判讀依據",
             "scenario": "在噪聲、疲勞或時間壓力下判讀原始訊號與影像",
             "title": "缺陷誤判或漏檢"
           },
@@ -14889,21 +14332,21 @@
               "onet"
             ],
             "id": "technical-boundary",
-            "mitigation": "按資質與培訓要求作業，落實隔離、警示、劑量監測與作業時間控制",
+            "mitigation": "按資格與訓練要求作業，落實隔離、警示、劑量監測與作業時間控制",
             "scenario": "射線作業中隔離、警示或劑量監測措施缺失或未落實",
             "title": "輻射防護不到位"
           },
           {
             "affected_roles": "所有實施檢測與編寫報告的人員",
-            "consequence": "質量責任無法追溯，複檢與驗收產生爭議",
+            "consequence": "品質責任無法追溯，複檢與驗收產生爭議",
             "evidence_refs": [
               "cn-ndt",
               "onet"
             ],
             "id": "single-coverage",
-            "mitigation": "按專案要求即時記錄並儲存原始資料與複核痕跡",
-            "scenario": "檢測部位、引數與判讀過程未完整記錄或被事後補記",
-            "title": "記錄不可追溯"
+            "mitigation": "按專案要求即時紀錄並儲存原始資料與複查痕跡",
+            "scenario": "檢測部位、參數與判讀過程未完整紀錄或被事後補記",
+            "title": "紀錄不可追溯"
           },
           {
             "affected_roles": "負責報告簽發與專案技術負責的人員",
@@ -14930,19 +14373,19 @@
             "href": "https://www.onetonline.org/link/localwages/17-3029.01",
             "id": "bls",
             "label": "O*NET National Wages 17-3029.01（2025 BLS OEWS）",
-            "scope": "美國工資與分位（合併口徑）"
+            "scope": "美國薪資與分位（合併口徑）"
           },
           {
-            "href": "https://www.fujian.gov.cn/zcwjk/sscjgj/202103/t20210322_5553807.htm",
+            "href": "https://accreditation.taftw.org.tw/taf/public/basic/viewApplyItems.action?unitNo=PE002",
             "id": "cn-ndt",
-            "label": "特種裝置無損檢測人員考核規則（TSG Z8001—2019）",
-            "scope": "方法級別與職責劃分"
+            "label": "美國職類任務資料",
+            "scope": "適用於所列來源及樣本範圍"
           },
           {
-            "href": "https://www.mee.gov.cn/gkml/hbb/bl/201104/t20110425_209684.htm",
+            "href": "https://accreditation.taftw.org.tw/taf/public/basic/viewApplyItems.action?unitNo=PE002",
             "id": "cn-radiation",
-            "label": "放射性同位素與射線裝置安全和防護管理辦法",
-            "scope": "輻射安全培訓與再培訓要求"
+            "label": "放射性同位素與射線設備安全和防護管理辦法",
+            "scope": "輻射安全訓練與再訓練要求"
           },
           {
             "href": "https://www.onetonline.org/link/localcert/17-3029.01",
@@ -14956,19 +14399,9 @@
         "salary": {
           "bls_table": [
             {
-              "指标": "中國職業工資資料",
-              "数值": "未提供精確職業值",
-              "说明": "未取得與 O*NET 17-3029.01 精確對應的全國職業工資分佈。"
-            },
-            {
-              "指标": "行業門類（科學研究和技術服務業，非私營單位）",
-              "数值": "182,064 元/年（2025 均值）",
-              "说明": "國家統計局 2025 年城鎮單位就業人員平均工資，行業門類均值，非本職業單列。"
-            },
-            {
-              "指标": "行業門類（製造業，非私營單位）",
-              "数值": "113,594 元/年（2025 均值）",
-              "说明": "同一次統計的製造業門類口徑，供製造現場檢測崗位參照。"
+              "指标": "主計口徑",
+              "数值": "全時受僱者統計",
+              "说明": "非破壞檢測人員可把「核對零件編號、委託範圍、設備狀態及現場條件」的原始資料與交付版本一起整理，方便接手者追查。"
             }
           ],
           "china_ai_row": {
@@ -14985,63 +14418,62 @@
           },
           "china_edu_table": [
             {
-              "学历段": "高中或同等學歷",
-              "岗位方向": "進入檢測輔助與Ⅰ級取證準備",
-              "说明": "中國按TSG表2及目標機構招聘核，美國68%高中調查不是中國多數崗位要求。"
+              "学历段": "入門",
+              "岗位方向": "非破壞檢測人員",
+              "说明": "先核對職缺要求與工作內容。"
             },
             {
-              "学历段": "中專或大專相關專業",
-              "岗位方向": "承擔裝置操作、記錄與Ⅱ級取證準備",
-              "说明": "學歷不替代方法資格與安全培訓。"
+              "学历段": "經驗",
+              "岗位方向": "負責範圍",
+              "说明": "以「依受訓方法和核可的程序執行檢測」這類非破壞檢測人員任務觀察工作所需技能。"
             },
             {
-              "学历段": "方法資格取證與分級",
-              "岗位方向": "按方法與Ⅰ／Ⅱ／Ⅲ級承擔相應職責",
-              "说明": "特種裝置證五年，2025修改單區分免考換證到期前3—6個月、考試換證前6—12個月；非所有行業同證。"
+              "学历段": "進階",
+              "岗位方向": "工作紀錄",
+              "说明": "以「將報告交具資格及權責的人員複核」這類非破壞檢測人員任務觀察工作所需技能。"
             },
             {
-              "学历段": "輻射安全培訓",
-              "岗位方向": "射線類作業上崗前提",
-              "说明": "自2020年起按生態環境部2019第57號公告參加平臺考核，不能把舊四年培訓證規則當所有新人員統一要求；僅從事Ⅲ類射線裝置銷售、使用的人員按2021第9號公告由單位自行考核，結果有效五年、到期再培訓考核。其他類別核平臺及成績報告具體要求。"
+              "学历段": "應徵",
+              "岗位方向": "任用條件",
+              "说明": "證書要看方法、等級和應用範圍。"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "特種裝置檢驗檢測機構",
-              "需求": "需核對方法範圍、級別配置與專案授權。"
+              "行业": "製造業、營建工程業及專業技術服務業",
+              "需求": "交叉核對相關產業表"
             },
             {
-              "行业": "石油化工與電力建設現場",
-              "需求": "需核對輻射作業許可、出差與駐場安排。"
+              "行业": "全體工業及服務業",
+              "需求": "核對表 3 職類口徑"
             },
             {
-              "行业": "航空航天與軌道交通製造",
-              "需求": "需核對行業專用規範、認證與保密要求。"
+              "行业": "公開徵才",
+              "需求": "區分任用條件及職責範圍"
             }
           ],
-          "china_intl": "O*NET National Wages 17-3029.01（2025 BLS OEWS，合併口徑）｜https://www.onetonline.org/link/localwages/17-3029.01",
+          "china_intl": "美國工作分類 https://www.onetonline.org/link/details/17-3029.01",
           "china_name_row": {
             "$item": "non-destructive-testing-specialists.china-salary.career-snapshot-primary-locale.1",
             "block": "china-salary",
             "copy_key": "career.item.career-snapshot-primary-locale",
             "type": "prose"
           },
-          "china_open": "可用公開職責、資格規則與安全要求資訊做職業探索，但不能據此推導中國大陸個人收入。",
-          "china_open_note": "如需收入判斷，應回到具體行業、專案型別、方法級別與合同條件核對。",
-          "china_ref": "國家統計局：2025 年城鎮單位就業人員平均工資情況｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
-          "china_salary_note": "證據不足：本輪未取得中國同口徑職業工資；匹配檢測服務/製造僱主的行業均值不代職業分佈。",
+          "china_open": "非破壞檢測人員的薪資要連同職責與聘任條件一起看。",
+          "china_ref": "勞動部薪資調查原表 https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "china_salary_note": "以所列新臺幣口徑讀臺灣資料。美國薪資另見下一節。",
           "china_salary_table": [
             {
-              "城市/区间": "職業精確工資",
-              "月薪参考": "未取得，不代填"
+              "城市/区间": "工業檢測與品管職務",
+              "月薪参考": "全體職類口徑，見正式報告表 3"
             },
             {
-              "城市/区间": "行業門類（科學研究和技術服務業，非私營單位均值）",
-              "月薪参考": "182,064 元/年（2025）"
+              "城市/区间": "製造業、營建工程業及專業技術服務業",
+              "月薪参考": "核該產業欄，留意職類合併"
             },
             {
-              "城市/区间": "行業門類（製造業，非私營單位均值）",
-              "月薪参考": "113,594 元/年（2025）"
+              "城市/区间": "臺灣職缺",
+              "月薪参考": "非破壞檢測人員可把「核對零件編號、委託範圍、設備狀態及現場條件」的原始資料與交付版本一起整理，方便接手者追查。"
             }
           ],
           "china_soc_row": {
@@ -15050,19 +14482,18 @@
             "copy_key": "career.item.career-snapshot-primary-locale",
             "type": "prose"
           },
-          "sources_note": "NBS2025科研技術服務及製造行業均值；TSG2019需連同2025第1號修改單，輻射考核連同2019/2021公告。美國OEWS2025合併工資、BLS2025—2035合併預測。",
           "ui": {
             "ai_heading": "工具與責任邊界",
             "driver_heading": "影響因素",
-            "official_heading": "中國工資資料狀態",
-            "scenario_caption": "學歷、方法資格與輻射考核分別核，不代中國統一招聘要求。",
+            "official_heading": "外勤與駐廠待遇要分開讀：底薪、夜班、出差費和停機期間加班各自比，別把方法資格當成固定加薪承諾。",
+            "scenario_caption": "適用於所列來源及樣本範圍。",
             "scenario_heading": "場景化判斷",
             "scenario_interpretation_label": "解釋",
             "scenario_role_label": "學歷或資格",
-            "scenario_value_label": "崗位方向"
+            "scenario_value_label": "職務方向"
           },
-          "us_growth": "BLS增长2.8%（2025—2035，17-3029合并）",
-          "us_median": "78,350 美元/年（2025，合并口径）"
+          "us_growth": "美國職缺變動另列。",
+          "us_median": "美國統計另見下節。"
         }
       },
       "career_snapshot_secondary_locale": {
@@ -15104,12 +14535,12 @@
             "说明": "BLS合併職業精確值；O*NET平均3%—4%為分類｜https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
           },
           {
-            "指标": "年均崗位空缺2025—2035",
+            "指标": "年均職務空缺2025—2035",
             "数值": "5,400個/年",
-            "说明": "增長及替換年均空缺，不是錄用保證｜https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+            "说明": "增長及替換年均空缺，不是錄取保證｜https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
           }
         ],
-        "boundary": "美國資料只適用於所列期間與 17-3029 合併職業口徑；OEWS 為機構工資薪金僱員調查，不含自僱與合夥收入，也不能換算為中國大陸個人收入。",
+        "boundary": "本節採美國職類資料，臺灣任用及職缺條件請分開核對。",
         "direct_answer": {
           "$join": [
             "美國 O*NET 轉發的 BLS 口徑為 17-3029 合併職業：2025 年中位年薪 78,350 美元、中位時薪 37.67 美元，年薪分位 47,030—118,330 美元",
@@ -15128,8 +14559,8 @@
             "factor": "方法資格與級別"
           },
           {
-            "answer": "核對核電、油氣、航空航天或常規制造的准入條件與津貼結構。",
-            "factor": "行業與專案型別"
+            "answer": "核對核電、油氣、航空航天或常規製造的准入條件與津貼結構。",
+            "factor": "產業與專案類型"
           },
           {
             "answer": "核對駐場時長、夜班與週末安排、輻射作業防護與帶薪休息安排。",
@@ -15137,39 +14568,39 @@
           }
         ],
         "factors_heading": "影響實際報價的因素",
-        "growth": "BLS增长2.8%（17-3029合并）",
-        "heading": "無損檢測專員的美國薪資與就業資料邊界",
-        "industry_heading": "行業與崗位差異",
-        "industry_period": "2025（详情；独立页无年度）",
+        "growth": "BLS增長2.8%（17-3029合併）",
+        "heading": "非破壞檢測人員的美國薪資與就業資料邊界",
+        "industry_heading": "產業與職務差異",
+        "industry_period": "2025（詳情；獨立頁無年度）",
         "industry_rows": [
           {
             "industry": "政府部門",
-            "median": "需核對具體崗位",
+            "median": "需核對具體職務",
             "note": "詳情2025政府32%，比例不能證明其中具體部門和任務。"
           },
           {
             "industry": "專業科學與技術服務",
-            "median": "需核對具體崗位",
+            "median": "需核對具體職務",
             "note": "詳情2025專業科學技術26%；具體派駐、出差比例未核，不將全部機構外推。"
           },
           {
             "industry": "製造業",
-            "median": "需核對具體崗位",
-            "note": "詳情2025製造26%，非行業工資。"
+            "median": "需核對具體職務",
+            "note": "詳情2025製造26%，非產業薪資。"
           },
           {
-            "industry": "其他行業與專項領域",
-            "median": "需核對具體崗位",
+            "industry": "其他產業與專項領域",
+            "median": "需核對具體職務",
             "note": "獨立子頁其他16%未標年度，不能把核電航空專項全部歸入這16%。"
           }
         ],
-        "industry_value_label": "行業背景，非行業工資",
+        "industry_value_label": "產業背景，非產業薪資",
         "interpretation_heading": "如何解讀",
         "interpretation_rows": [
           {
             "answer": {
               "$join": [
-                "中位工資不是起薪，也不是個人收入承諾。",
+                "非破壞檢測人員的美國行業薪資依表列統計，臺灣任用條件另查本地僱主。",
                 {
                   "$item": "non-destructive-testing-specialists.us-salary.career-snapshot-secondary-locale.5",
                   "block": "us-salary",
@@ -15179,7 +14610,7 @@
               ],
               "separator": "；"
             },
-            "question": "中位工資代表什麼？"
+            "question": "中位薪資代表什麼？"
           },
           {
             "answer": {
@@ -15197,11 +14628,11 @@
             "question": "如何解讀分位數？"
           },
           {
-            "answer": "BLS17-3029合併職業：2025就業62,400，2035預計64,100，增長2.8%，年均5,400空缺；非無損檢測單列或中國需求。O*NET當前分類顯示平均3%—4%，與BLS精確值分開。",
+            "answer": "證書要看方法、等級和應用範圍。",
             "question": "就業人數與變化代表什麼？"
           },
           {
-            "answer": "該口徑覆蓋多種工程技師與技術員崗位，不能當作本職業單列工資；方法級別、行業與專案條件會顯著改變實際收入。",
+            "answer": "該口徑覆蓋多種工程技師與技術員職務，不能當作本職業單列薪資；方法級別、產業與專案條件會顯著改變實際收入。",
             "question": "合併口徑如何使用？"
           }
         ],
@@ -15209,12 +14640,12 @@
         "outlook_heading": "就業前景",
         "outlook_period": "2025—2035",
         "wage_column_labels": [
-          "工資層級",
+          "薪資層級",
           "年薪參考",
           "時薪等值",
           "解釋"
         ],
-        "wage_heading": "工資資料",
+        "wage_heading": "薪資資料",
         "wage_tiers": [
           {
             "equivalent": "$37.67/小時",
@@ -15254,7 +14685,7 @@
             "equivalent": "$22.61—$56.89/小時",
             "interpretation": {
               "$join": [
-                "已核全國第10—90分位，非個人報價或稅後工資",
+                "已核全國第10—90分位，非個人報價或稅後薪資",
                 {
                   "$item": "non-destructive-testing-specialists.us-salary.career-snapshot-secondary-locale.4",
                   "block": "us-salary",
@@ -15269,7 +14700,12 @@
           }
         ]
       },
-      "definition_block": "無損檢測專員（O*NET-SOC 17-3029.01）使用射線、超聲、磁粉、滲透、渦流、聲發射、目視與熱成像等方法，在不破壞被檢物件的前提下檢查結構、車輛或裝置的安全性；工作包括選擇與校準裝置、實施檢測、判讀訊號與影像、依據規範評估結果、記錄過程並編寫報告；實際可執行範圍由方法級別資格、相應安全要求與僱主授權決定。 輻射要求適用於射線等相關作業，不外推全部方法。",
+      "definition_block": {
+        "$item": "non-destructive-testing-specialists.profile.definition-block.tw",
+        "block": "profile",
+        "copy_key": "career.item.definition-block",
+        "type": "prose"
+      },
       "faq_block": {
         "items": {
           "$item": "non-destructive-testing-specialists.sources.faq-block.1",
@@ -15285,8 +14721,8 @@
           "copy_key": "career.item.fit-decision-checklist",
           "type": "prose"
         },
-        "summary": "用公開教學影像或虛構資料完成一次非現場演練：說明所選檢測方法與理由，寫出一份校準與引數記錄表頭，標註兩處缺陷候選並寫出標準依據與複核要求；演練不構成真實檢測、評定或放行授權。",
-        "title": "無損檢測專員"
+        "summary": "可能在廠內品保、工程現場或外勤檢測單位工作。現場地點、夜間停機時段及差旅會影響班表。",
+        "title": "證書要看方法、等級和應用範圍。可執行檢測、可判讀及可簽署的權責須按適用規範及委託條件確認。"
       },
       "fit_decision_checklist": {
         "boundary": {
@@ -15309,9 +14745,9 @@
         }
       },
       "hero": {
-        "h1": "无损检测专员",
-        "quick_answer": "无损检测专员在不破坏对象的前提下检查材料与结构缺陷：按标准与程序选择、校准并操作超声、射线、磁粉、渗透、涡流与目视等检测设备，判读信号与图像并依据规范评估结果，记录过程并编写检测报告，同时承担辐射与现场作业安全要求；适合能长期按程序作业、愿意保留完整记录并在安全约束下工作的人。",
-        "title": "无损检测专员"
+        "h1": "無損檢測專員",
+        "quick_answer": "無損檢測專員在不破壞物件的前提下檢查材料與結構缺陷：按標準與程式選擇、校準並操作超聲、射線、磁粉、滲透、渦流與目視等檢測設備，判讀訊號與影象並依據規範評估結果，紀錄過程並編寫檢測報告，同時承擔輻射與現場作業安全要求；適合能長期依程序作業、願意保留完整紀錄並在安全約束下工作的人。",
+        "title": "無損檢測專員"
       },
       "market_signal_card": {
         "context_links": [
@@ -15330,7 +14766,7 @@
           "copy_key": "career.item.market-signal-card",
           "type": "prose"
         },
-        "heading": "無損檢測專員的職業前景與相關崗位轉向",
+        "heading": "非破壞檢測人員的職業前景與相關職務轉向",
         "outlook_evidence": [
           {
             "geography": {
@@ -15364,23 +14800,23 @@
           },
           {
             "geography": "美國全國（合併職業口徑）",
-            "horizon": "2025 年工資資料",
-            "interpretation": "該頁按 17-3029 合併口徑給出中位與五分位工資，不是 17-3029.01 單列值。",
-            "limitation": "OEWS為稅前正常工時工資，不含自僱及未法人化企業業主/合夥人；含危險津貼、激勵與生產獎金，排加班、輪班差額、食宿支付等，不籠統排所有駐場或浮動部分。",
-            "metric": "職業工資分佈（美國）",
+            "horizon": "2025 年薪資資料",
+            "interpretation": "該頁按 17-3029 合併口徑給出中位與五分位薪資，不是 17-3029.01 單列值。",
+            "limitation": "OEWS為稅前正常工時薪資，不含自僱及未法人化企業業主/合夥人；含危險津貼、激勵與生產獎金，排加班、輪班差額、食宿支付等，不籠統排所有駐場或浮動部分。",
+            "metric": "職業薪資分佈（美國）",
             "occupation_scope": "O*NET National Wages 17-3029.01（2025 BLS OEWS，17-3029 合併口徑）",
             "source_id": "bls",
             "value": "中位 78,350 美元/年；年薪分位 47,030—118,330 美元"
           },
           {
-            "geography": "中國大陸（行業門類口徑）",
-            "horizon": "2025 年資料（2026-05-15 釋出）",
-            "interpretation": "國家統計局按行業門類公佈平均工資，該門類覆蓋多種工程技術服務崗位，未單列無損檢測專員。",
-            "limitation": "行業門類均值不單列本職業，且不含個體工商戶與自由職業者。",
-            "metric": "中國行業門類工資均值（代理值）",
-            "occupation_scope": "國家統計局 2025 年城鎮單位就業人員平均工資，科學研究和技術服務業門類",
-            "source_id": "nbs",
-            "value": "非私營 182,064 元/年、私營 83,560 元/年（2025）"
+            "geography": "臺灣",
+            "horizon": "公開認證範圍",
+            "interpretation": "適用於所列來源及樣本範圍。",
+            "limitation": "全國認證基金會的這份原件提供非破壞檢測人員的工作背景，未提供整體職缺數預測。",
+            "metric": "工作分工與任用原件",
+            "occupation_scope": "工業檢測與品管職務",
+            "source_id": "tw-local-reference",
+            "value": "全國認證基金會｜非破壞檢測人員驗證範圍"
           }
         ],
         "schema_version": "career.outlook_transitions.v1",
@@ -15389,7 +14825,7 @@
             "href": "https://www.onetonline.org/link/localwages/17-3029.01",
             "id": "bls",
             "label": "O*NET National Wages 17-3029.01（2025 BLS OEWS，合併口徑）",
-            "scope": "美國工資與分位"
+            "scope": "美國薪資與分位"
           },
           {
             "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
@@ -15398,31 +14834,37 @@
             "scope": "合併就業及空缺"
           },
           {
-            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "href": "https://accreditation.taftw.org.tw/taf/public/basic/viewApplyItems.action?unitNo=PE002",
             "id": "nbs",
-            "label": "國家統計局：2025 年城鎮單位就業人員平均工資情況",
-            "scope": "中國行業門類工資均值（代理）"
+            "label": "臺灣工作條件",
+            "scope": "全國認證基金會資料用於查看非破壞檢測人員的公開工作或資格內容。"
           },
           {
             "href": "https://www.onetonline.org/link/details/17-3029.01",
             "id": "onet",
             "label": "O*NET 17-3029.01 Non-Destructive Testing Specialists",
             "scope": "職業定義、任務與工作情境"
+          },
+          {
+            "href": "https://accreditation.taftw.org.tw/taf/public/basic/viewApplyItems.action?unitNo=PE002",
+            "id": "tw-local-reference",
+            "label": "美國職類任務資料",
+            "scope": "工業檢測與品管職務"
           }
         ],
         "transitions": [
           {
             "capability_gaps": "需補常規量具與工藝檢驗方法",
-            "shared_capabilities": "標準應用與檢驗記錄",
-            "target_href": "/zh/career/jobs/quality-control-inspectors",
+            "shared_capabilities": "標準應用與檢驗紀錄",
+            "target_href": "/zh-TW/career/jobs/quality-control-inspectors",
             "target_slug": "quality-control-inspectors",
-            "target_title": "質量檢驗員（工業）",
+            "target_title": "品質檢驗員（工業）",
             "transition_distance": "相鄰"
           },
           {
-            "capability_gaps": "需補焊接操作資質與技能",
+            "capability_gaps": "需補焊接操作資格與技能",
             "shared_capabilities": "現場作業與工藝理解",
-            "target_href": "/zh/career/jobs/welders-cutters-solderers-and-brazers",
+            "target_href": "/zh-TW/career/jobs/welders-cutters-solderers-and-brazers",
             "target_slug": "welders-cutters-solderers-and-brazers",
             "target_title": "焊接、釺焊與軟釺焊工",
             "transition_distance": "較遠（需操作技能訓練）"
@@ -15430,47 +14872,47 @@
           {
             "capability_gaps": "需補工藝設計與流程最佳化訓練",
             "shared_capabilities": "工藝理解與資料分析",
-            "target_href": "/zh/career/jobs/industrial-engineering-technologists-and-technicians",
+            "target_href": "/zh-TW/career/jobs/industrial-engineering-technologists-and-technicians",
             "target_slug": "industrial-engineering-technologists-and-technicians",
             "target_title": "工業工程技術員",
             "transition_distance": "相鄰"
           },
           {
-            "capability_gaps": "電氣控制與機械系統另補，不僅電氣技師",
-            "shared_capabilities": "裝置操作與故障判斷",
-            "target_href": "/zh/career/jobs/electro-mechanical-and-mechatronics-technologists-and-technicians",
+            "capability_gaps": "電氣控制與機械繫統另補，不僅電氣技師",
+            "shared_capabilities": "設備操作與故障判斷",
+            "target_href": "/zh-TW/career/jobs/electro-mechanical-and-mechatronics-technologists-and-technicians",
             "target_slug": "electro-mechanical-and-mechatronics-technologists-and-technicians",
             "target_title": "機電與機電一體化工程技師和技術人員",
             "transition_distance": "相鄰"
           },
           {
-            "capability_gaps": "目標寬於輻射防護，按崗位教育、現場安全和許可另核",
+            "capability_gaps": "目標寬於輻射防護，按職務教育、現場安全和許可另核",
             "shared_capabilities": "安全規程與劑量管理意識",
-            "target_href": "/zh/career/jobs/occupational-health-and-safety-specialists",
+            "target_href": "/zh-TW/career/jobs/occupational-health-and-safety-specialists",
             "target_slug": "occupational-health-and-safety-specialists",
             "target_title": "職業健康與安全專員",
             "transition_distance": "相鄰"
           },
           {
-            "capability_gaps": "核工程專業教育及目標崗位條件另核；該連結不是中國註冊核安全工程師資格頁",
+            "capability_gaps": "適用於所列來源及樣本範圍。",
             "shared_capabilities": "核技術應用基礎",
-            "target_href": "/zh/career/jobs/nuclear-engineers",
+            "target_href": "/zh-TW/career/jobs/nuclear-engineers",
             "target_slug": "nuclear-engineers",
             "target_title": "核工程師",
             "transition_distance": "較遠（需專業教育路徑）"
           },
           {
             "capability_gaps": "需補結構設計與施工規範知識",
-            "shared_capabilities": "結構檢查與現場記錄",
-            "target_href": "/zh/career/jobs/civil-engineering-technologists-and-technicians",
+            "shared_capabilities": "結構檢查與現場紀錄",
+            "target_href": "/zh-TW/career/jobs/civil-engineering-technologists-and-technicians",
             "target_slug": "civil-engineering-technologists-and-technicians",
             "target_title": "土木工程技術員",
             "transition_distance": "相鄰"
           },
           {
-            "capability_gaps": "目標包含一般維護修理，不是校準專屬職業；按具體裝置補技能",
-            "shared_capabilities": "裝置操作與校準意識",
-            "target_href": "/zh/career/jobs/maintenance-and-repair-workers-general",
+            "capability_gaps": "目標包含一般維護修理，不是校準專屬職業；按具體設備補技能",
+            "shared_capabilities": "設備操作與校準意識",
+            "target_href": "/zh-TW/career/jobs/maintenance-and-repair-workers-general",
             "target_slug": "maintenance-and-repair-workers-general",
             "target_title": "一般維護與修理工",
             "transition_distance": "相鄰"
@@ -15479,37 +14921,18 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "無損檢測專員的職業畫像與決策邊界",
+        "heading": "非破壞檢測人員的工作概況與決策邊界",
         "rows": [
           {
             "alternate_value": null,
-            "label": "職業程式碼",
+            "label": "職類資料與使用範圍",
             "secondary_value": null,
-            "value": "O*NET 17-3029.01（Non-Destructive Testing Specialists）"
-          },
-          {
-            "alternate_value": null,
-            "label": "興趣程式碼",
-            "secondary_value": null,
-            "value": "RIC（現實型、研究型、常規型）"
-          },
-          {
-            "alternate_value": null,
-            "label": "準備層級",
-            "secondary_value": null,
-            "value": "Job Zone 1-2：SVP 低於 6.0；教育調查顯示 68% 高中文憑、9% 部分大學教育、9% 副學士"
-          },
-          {
-            "alternate_value": null,
-            "label": "美國就業（2025）",
-            "secondary_value": null,
-            "value": "62,400人（17-3029合併）"
-          },
-          {
-            "alternate_value": null,
-            "label": "美國就業變化（2025—2035）",
-            "secondary_value": null,
-            "value": "BLS增長2.8%，年均5,400空缺（合併口徑）"
+            "value": {
+              "$item": "non-destructive-testing-specialists.profile.onet-structured-fields-block.tw",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
           }
         ],
         "schema_version": "career.onet_structured_fields.v1"
@@ -15523,7 +14946,7 @@
               "copy_key": "career.item.personality-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "檢視 RIASEC 興趣測評",
             "evidence_level": {
               "$item": "non-destructive-testing-specialists.fit.personality-fit-block.8",
@@ -15532,56 +14955,56 @@
               "type": "prose"
             },
             "id": "riasec",
-            "label": "RIASEC 興趣型別程式碼",
-            "question": "做無損檢測專員需要怎樣的能力與工作方式？",
+            "label": "RIASEC 興趣類型程式碼",
+            "question": "做非破壞檢測人員需要怎樣的能力與工作方式？",
             "signals": {
               "$item": "non-destructive-testing-specialists.fit.riasec-fit-block.1",
               "block": "fit",
               "copy_key": "career.item.riasec-fit-block",
               "type": "list"
             },
-            "watchout": "興趣程式碼只描述活動偏好，不能決定檢測能力、資格或錄用結果。"
+            "watchout": "興趣代碼只描述活動偏好，不能決定檢測能力、資格或錄取結果。"
           },
           {
-            "answer": "你可以把它當作反思現場作業耐受度與記錄紀律的參照，但不能替代對安全要求與判讀責任的核對。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "answer": "你可以把它當作反思現場作業耐受度與紀錄紀律的參照，但不能替代對安全要求與判讀責任的核對。",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "檢視 RIASEC 興趣測評",
             "evidence_level": "探索性證據：該框架為自我反思工具，不是本職業的選拔或准入標準。",
             "id": "big-five",
             "label": "大五人格五因素模型",
-            "question": "做無損檢測專員需要怎樣的能力與工作方式？",
+            "question": "做非破壞檢測人員需要怎樣的能力與工作方式？",
             "signals": {
               "$item": "non-destructive-testing-specialists.fit.personality-fit-block.2",
               "block": "fit",
               "copy_key": "career.item.riasec-fit-block",
               "type": "list"
             },
-            "watchout": "人格標籤不能決定檢測能力或錄用結果。"
+            "watchout": "人格標籤不能決定檢測能力或錄取結果。"
           },
           {
-            "answer": "測評結果只作自我探索，不構成檢測資格、授權或錄用證據。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "answer": "測評結果只作自我探索，不構成檢測資格、授權或錄取證據。",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "檢視 RIASEC 興趣測評",
             "evidence_level": "探索性證據：該框架為自我反思工具，不是本職業的選拔或准入標準。",
             "id": "mbti",
-            "label": "MBTI 十六型人格型別測驗",
-            "question": "做無損檢測專員需要怎樣的能力與工作方式？",
+            "label": "MBTI 十六型人格類型測驗",
+            "question": "用什麼工作成果可以瞭解非破壞檢測人員的職務？",
             "signals": {
               "$item": "non-destructive-testing-specialists.fit.personality-fit-block.3",
               "block": "fit",
               "copy_key": "career.item.riasec-fit-block",
               "type": "list"
             },
-            "watchout": "型別標籤不能決定判讀質量或錄用結果。"
+            "watchout": "類型標籤不能決定判讀品質或錄取結果。"
           },
           {
-            "answer": "測評結果只作自我探索，不構成檢測資格、授權或錄用證據。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "answer": "測評結果只作自我探索，不構成檢測資格、授權或錄取證據。",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "檢視 RIASEC 興趣測評",
-            "evidence_level": "探索性證據：該框架為自我反思工具，不是本職業的選拔或准入標準。",
+            "evidence_level": "不同方法和等級對應不同責任。",
             "id": "enneagram",
-            "label": "九型人格型別測驗",
-            "question": "做無損檢測專員需要怎樣的能力與工作方式？",
+            "label": "九型人格類型測驗",
+            "question": "用什麼工作成果可以瞭解非破壞檢測人員的職務？",
             "signals": {
               "$item": "non-destructive-testing-specialists.fit.personality-fit-block.4",
               "block": "fit",
@@ -15591,29 +15014,29 @@
             "watchout": "標籤不能預測現場協作與安全表現。"
           },
           {
-            "answer": "測評結果只作自我探索，不構成檢測資格、授權或錄用證據。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "answer": "不同方法和等級對應不同責任。",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "檢視 RIASEC 興趣測評",
-            "evidence_level": "探索性證據：該框架為自我反思工具，不是本職業的選拔或准入標準。",
+            "evidence_level": "不同方法和等級對應不同責任。",
             "id": "iq",
             "label": "認知能力與推理測驗",
-            "question": "做無損檢測專員需要怎樣的能力與工作方式？",
+            "question": "應徵非破壞檢測人員前，怎麼確認自己想做的工作方向？",
             "signals": {
               "$item": "non-destructive-testing-specialists.fit.riasec-fit-block.5",
               "block": "fit",
               "copy_key": "career.item.riasec-fit-block",
               "type": "list"
             },
-            "watchout": "一次測驗不能推斷職業勝任或錄用結果。"
+            "watchout": "一次測驗不能推斷職業勝任或錄取結果。"
           },
           {
-            "answer": "測評結果只作自我探索，不構成檢測資格、授權或錄用證據。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "answer": "不同方法和等級對應不同責任。",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "檢視 RIASEC 興趣測評",
-            "evidence_level": "探索性證據：該框架為自我反思工具，不是本職業的選拔或准入標準。",
+            "evidence_level": "不同方法和等級對應不同責任。",
             "id": "eq",
             "label": "情緒與協作能力測驗",
-            "question": "做無損檢測專員需要怎樣的能力與工作方式？",
+            "question": "應徵非破壞檢測人員前，怎麼確認自己想做的工作方向？",
             "signals": {
               "$item": "non-destructive-testing-specialists.fit.personality-fit-block.6",
               "block": "fit",
@@ -15623,16 +15046,16 @@
             "watchout": "測驗結果不能決定現場溝通或團隊協作表現。"
           }
         ],
-        "boundary": "本頁的適配訊號與工具說明只用於自我探索，不構成能力測評、選拔標準、檢測資格或錄用承諾；興趣與人格框架的證據定位見下方說明。",
-        "direct_answer": "方法標準知識、程式化裝置操作、原始記錄與判讀可追溯是適配線索；現場約束按方法與專案核，射線安全不外推全部NDT。培訓與資格、實際授權分別取得。",
+        "boundary": "本頁的適合的工作習慣與工具說明只用於自我探索，不構成能力測評、選拔標準、檢測資格或錄取承諾；興趣與人格框架的證據定位見下方說明。",
+        "direct_answer": "方法標準知識、程式化設備操作、原始紀錄與判讀可追溯是適合線索；現場約束按方法與專案核，射線安全不外推全部NDT。訓練與資格、實際授權分別取得。",
         "directions": [
           {
-            "direction": "質量檢驗員（工業）",
+            "direction": "品質檢驗員（工業）",
             "fit_signals": "常規量具與工藝檢驗",
             "target": {
-              "href": "/zh/career/jobs/quality-control-inspectors",
+              "href": "/zh-TW/career/jobs/quality-control-inspectors",
               "slug": "quality-control-inspectors",
-              "title": "質量檢驗員（工業）"
+              "title": "品質檢驗員（工業）"
             },
             "watchouts": "若你更偏好尺寸外觀檢驗而非體積方法判讀"
           },
@@ -15640,7 +15063,7 @@
             "direction": "工業工程技術員",
             "fit_signals": "工藝理解與流程最佳化",
             "target": {
-              "href": "/zh/career/jobs/industrial-engineering-technologists-and-technicians",
+              "href": "/zh-TW/career/jobs/industrial-engineering-technologists-and-technicians",
               "slug": "industrial-engineering-technologists-and-technicians",
               "title": "工業工程技術員"
             },
@@ -15648,9 +15071,9 @@
           },
           {
             "direction": "機電與機電一體化工程技師和技術人員",
-            "fit_signals": "裝置維護與故障判斷",
+            "fit_signals": "設備維護與故障判斷",
             "target": {
-              "href": "/zh/career/jobs/electro-mechanical-and-mechatronics-technologists-and-technicians",
+              "href": "/zh-TW/career/jobs/electro-mechanical-and-mechatronics-technologists-and-technicians",
               "slug": "electro-mechanical-and-mechatronics-technologists-and-technicians",
               "title": "機電與機電一體化工程技師和技術人員"
             },
@@ -15660,7 +15083,7 @@
             "direction": "職業健康與安全專員",
             "fit_signals": "安全規程與風險管理",
             "target": {
-              "href": "/zh/career/jobs/occupational-health-and-safety-specialists",
+              "href": "/zh-TW/career/jobs/occupational-health-and-safety-specialists",
               "slug": "occupational-health-and-safety-specialists",
               "title": "職業健康與安全專員"
             },
@@ -15668,9 +15091,9 @@
           },
           {
             "direction": "土木工程技術員",
-            "fit_signals": "結構檢查與現場記錄",
+            "fit_signals": "結構檢查與現場紀錄",
             "target": {
-              "href": "/zh/career/jobs/civil-engineering-technologists-and-technicians",
+              "href": "/zh-TW/career/jobs/civil-engineering-technologists-and-technicians",
               "slug": "civil-engineering-technologists-and-technicians",
               "title": "土木工程技術員"
             },
@@ -15678,31 +15101,31 @@
           },
           {
             "direction": "一般維護與修理工",
-            "fit_signals": "裝置校準與維修",
+            "fit_signals": "設備校準與維修",
             "target": {
-              "href": "/zh/career/jobs/maintenance-and-repair-workers-general",
+              "href": "/zh-TW/career/jobs/maintenance-and-repair-workers-general",
               "slug": "maintenance-and-repair-workers-general",
               "title": "一般維護與修理工"
             },
-            "watchouts": "目標寬於檢測裝置校準，具體維修範圍另核"
+            "watchouts": "目標寬於檢測設備校準，具體維修範圍另核"
           }
         ],
-        "heading": "無損檢測專員的職業適配指南",
+        "heading": "非破壞檢測人員的職涯探索指南",
         "questions": [
           {
-            "answer": "方法原理與標準應用、裝置操作與校準、訊號與影像判讀、記錄與報告寫作、現場安全與輻射防護。",
+            "answer": "方法原理與標準應用、設備操作與校準、訊號與影像判讀、紀錄與報告寫作、現場安全與輻射防護。",
             "question": "做這個職業主要靠什麼能力？"
           },
           {
-            "answer": "不能；興趣程式碼只描述活動偏好，適配應由培訓表現、操作評價與判讀複核結果判斷。",
-            "question": "興趣程式碼 RIC 能決定我適不適合嗎？"
+            "answer": "不能；興趣代碼只描述活動偏好，適合應由訓練表現、操作評價與判讀複查結果判斷。",
+            "question": "興趣代碼 RIC 能決定我適不適合嗎？"
           },
           {
-            "answer": "O*NET美國調查68%高中、9%部分大學無學位、9%副學士及JobZone1—2，未見原文宣告分級與專業要求不一致。BLS父類典型副學士為不同口徑；中國按TSG表2及招聘要求核。",
+            "answer": "證書要看方法、等級和應用範圍。",
             "question": "需要什麼學歷？"
           },
           {
-            "answer": "中國特種裝置方法專案/級別取證，按TSG2019及2025修改單；美國ASNT NDT與9712等專案各有條件，SNT-TC-1A僱主認證與ASNT證書分開，不能由認證列表證明全法域無執照。",
+            "answer": "證書要看方法、等級和應用範圍。",
             "question": "需要哪些資格？"
           },
           {
@@ -15714,16 +15137,16 @@
             "question": "工作環境和排班如何？"
           },
           {
-            "answer": "BLS17-3029合併職業：2025就業62,400，2035預計64,100，增長2.8%，年均5,400空缺；非無損檢測單列或中國需求。O*NET當前分類顯示平均3%—4%，與BLS精確值分開。",
+            "answer": "證書要看方法、等級和應用範圍。",
             "question": "這個職業的前景如何？"
           },
           {
-            "answer": "保留資格證與級別記錄、裝置校準與引數記錄、檢測報告與複核意見、輻射安全培訓與劑量監測記錄。",
-            "question": "如何積累可複核的專業證據？"
+            "answer": "保留資格證與級別紀錄、設備校準與參數紀錄、檢測報告與複查意見、輻射安全訓練與劑量監測紀錄。",
+            "question": "如何積累可複查的專業證據？"
           },
           {
-            "answer": "不能；測評只作自我探索，不構成能力證明、檢測資格或錄用證據。",
-            "question": "測評結果能作為錄用證據嗎？"
+            "answer": "不能；測評只作自我探索，不構成能力證明、檢測資格或錄取證據。",
+            "question": "測評結果能作為錄取證據嗎？"
           },
           {
             "answer": "用公開教學影像完成一次方法選擇與判讀演練，並請有資格人員反饋，避免直接接觸真實輻射作業。",
@@ -15733,9 +15156,9 @@
         "schema_version": "career.fit_decision_center.v1",
         "signals": [
           {
-            "body": "能長期按程式操作裝置、保持引數與記錄一致，習慣用標準條款支撐結論並接受複核與安全約束。",
+            "body": "能長期依程序操作設備、保持參數與紀錄一致，習慣用標準條款支撐結論並接受複查與安全約束。",
             "id": "fit",
-            "label": "適配訊號",
+            "label": "適合的工作習慣",
             "tone": "positive"
           },
           {
@@ -15754,18 +15177,18 @@
         "source_links": [
           {
             "href": "https://www.onetonline.org/link/details/17-3029.01",
-            "label": "O*NET 17-3029.01 職業檔案",
+            "label": "美國職類任務資料",
             "usage": "職業定義、任務與工作情境"
           },
           {
             "href": "https://www.onetonline.org/link/summary/17-3029.01",
             "label": "O*NET 17-3029.01 概要",
-            "usage": "興趣程式碼 RIC 與準備層級"
+            "usage": "興趣代碼 RIC 與準備層級"
           },
           {
             "href": "https://www.onetonline.org/link/localwages/17-3029.01",
             "label": "O*NET National Wages 17-3029.01",
-            "usage": "2025 BLS OEWS 工資與分位（合併口徑）"
+            "usage": "2025 BLS OEWS 薪資與分位（合併口徑）"
           },
           {
             "href": "https://www.onetonline.org/link/hot_tech/17-3029.01",
@@ -15778,14 +15201,14 @@
             "usage": "ASNT 等機構認證清單"
           },
           {
-            "href": "https://www.fujian.gov.cn/zcwjk/sscjgj/202103/t20210322_5553807.htm",
-            "label": "特種裝置無損檢測人員考核規則（TSG Z8001—2019）",
-            "usage": "中國方法與級別資格要求"
+            "href": "https://accreditation.taftw.org.tw/taf/public/basic/viewApplyItems.action?unitNo=PE002",
+            "label": "美國職類任務資料",
+            "usage": "供核對臺灣各方法及等級的驗證範圍。"
           },
           {
-            "href": "https://www.mee.gov.cn/gkml/hbb/bl/201104/t20110425_209684.htm",
-            "label": "放射性同位素與射線裝置安全和防護管理辦法",
-            "usage": "輻射安全培訓與再培訓要求"
+            "href": "https://accreditation.taftw.org.tw/taf/public/basic/viewApplyItems.action?unitNo=PE002",
+            "label": "放射性同位素與射線設備安全和防護管理辦法",
+            "usage": "輻射安全訓練與再訓練要求"
           },
           {
             "href": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
@@ -15795,7 +15218,7 @@
         ]
       },
       "primary_cta": {
-        "entry_surface": "无损检测专员以方法选择与设备校准、检测实施、信号判读、记录与报告、异常升级形成可复核的检测闭环。",
+        "entry_surface": "無損檢測專員以方法選擇與設備校準、檢測實施、訊號判讀、紀錄與報告、異常通報上級形成可複查的檢測閉環。",
         "href": {
           "$link": "non-destructive-testing-specialists.navigation.links.1",
           "block": "navigation",
@@ -15803,22 +15226,22 @@
           "entry": "navigation-1",
           "field": "url"
         },
-        "label": "測我的職業興趣是否適合無損檢測專員",
-        "source_page_type": "官方职业档案、资格规则与工资统计",
+        "label": "測我的職業興趣是否適合非破壞檢測人員",
+        "source_page_type": "官方職業檔案、資格規則與薪資統計",
         "subject_key": "non-destructive-testing-specialists",
-        "subject_kind": "受监管的特种设备与工程检测岗位",
-        "target_action": "用真实任务核对方法级别、辐射安全与报告签发边界",
+        "subject_kind": "受監管的特種設備與工程檢測職務",
+        "target_action": "用真實任務核對方法級別、輻射安全與報告簽發邊界",
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": {
-        "$item": "non-destructive-testing-specialists.profile.responsibilities-block.2",
+        "$item": "non-destructive-testing-specialists.profile.responsibilities-block.tw",
         "block": "profile",
         "copy_key": "career.item.responsibilities-block",
         "type": "list"
       },
       "riasec_fit_block": {
-        "fit_interest": "把興趣訊號與真實經歷對照：你是否願意長期按程式操作裝置、在噪聲與戶外條件下保持記錄紀律，並把判讀結論與標準條款對應起來，而不是只看興趣分數或自我標籤。",
-        "interest": "O*NET 將本職業的興趣程式碼標為 RIC：現實型偏好操作裝置、材料與戶外作業；研究型偏好研究材料與物理現象；常規型偏好按程式與規範組織資訊。興趣只說明你願意持續做哪類活動，不能預測檢測能力或錄用結果。",
+        "fit_interest": "把興趣訊號與真實經歷對照：你是否願意長期依程序操作設備、在噪聲與戶外條件下保持紀錄紀律，並把判讀結論與標準條款對應起來，而不是隻考量興趣分數或自我標籤。",
+        "interest": "O*NET 將本職業的興趣代碼標為 RIC：現實型偏好操作設備、材料與戶外作業；研究型偏好研究材料與物理現象；常規型偏好依程序與規範組織資訊。興趣只說明你願意持續做哪類活動，不能預測檢測能力或錄取結果。",
         "riasec": "RIC（現實型、研究型、常規型）",
         "riasec_short": "RIC"
       },
@@ -15830,10 +15253,10 @@
             "copy_key": "career.item.boundary-notice",
             "type": "prose"
           },
-          "source": "區域性O*NET2026任務17（15核心/1補充/1新）、2025工資五分位與BLS2025—2035合併預測2.8%/5,400已核；NBS2025相關行業均值核原表。資格合讀TSG2019完整PDF與2025修改單，輻射2019/2021考核公告，ASNT機構與僱主認證區分。保護FAQ/快答仍含歷史資料與舊資格摘要，未作全頁同步。",
-          "updated_at": "本轮查阅2026-10-11；局部工资行业2025，预测2025—2035；保护历史元数据保持。"
+          "source": "全國認證基金會 PE002 列出臺灣方法與等級驗證範圍。美國職務及就業採 O*NET 與 BLS。",
+          "updated_at": "這裡查閱2026-10-11；區域性薪資產業2025，預測2025—2035；保護歷史後設資料保持。"
         },
-        "note": "證據只支援在標註市場、職業口徑與期間內的範圍性判斷，不構成個人收入、錄用或檢測授權；檢測實施、結果評定與報告簽發須由取得相應方法級別資格並獲授權的人員執行。",
+        "note": "證據只支援在標註市場、職業口徑與期間內的範圍性判斷，不構成個人收入、錄取或檢測授權；檢測實施、結果評定與報告簽發須由取得相應方法級別資格並獲授權的人員執行。",
         "secondary_links": [
           {
             "href": {
@@ -15877,17 +15300,23 @@
           }
         ]
       },
-      "work_context_block": "美國O*NET工作情境調查：23%每天輻射、32%專業防護、77%常見防護、32%噪聲、14%戶外無遮蔽；77%日程不規律、73%周工時超過40；精確性59%、極嚴重錯誤38%、極高他人安全責任41%。這些是受訪回應，非中國僱主比例或事故率；方法與專案決定具體輻射條件，不能據此證明全部以現場車間為主。"
+      "work_context_block": {
+        "$item": "non-destructive-testing-specialists.profile.work-context-block.tw",
+        "block": "profile",
+        "copy_key": "career.item.work-context-block",
+        "type": "prose"
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
       "interface.fit.directions_heading": "相鄰方向與比較維度",
-      "interface.fit.interest_code_heading": "興趣程式碼與適配訊號",
-      "interface.us_salary.industry.industry_header": "行業",
+      "interface.fit.interest_code_heading": "興趣代碼與適合的工作習慣",
+      "interface.us_salary.industry.industry_header": "產業",
       "interface.us_salary.industry.interpretation_header": "說明",
       "interface.us_salary.section_label": "美國薪資與就業",
       "interface.us_salary.sources_label": "來源與口徑"
     },
+    "locale": "zh-TW",
     "native_items": [
       {
         "block": "path",
@@ -15916,20 +15345,6 @@
         "id": "non-destructive-testing-specialists.path.interview-probation.4",
         "location": "entry_decisions",
         "type": "table"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.seven-day-trial",
-        "id": "non-destructive-testing-specialists.path.seven-day-trial.7",
-        "location": "entry_decisions",
-        "type": "timeline"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.seven-day-decision",
-        "id": "non-destructive-testing-specialists.path.seven-day-decision.8",
-        "location": "entry_decisions",
-        "type": "list"
       },
       {
         "block": "path",
@@ -15965,6 +15380,20 @@
         "id": "non-destructive-testing-specialists.path.work-sample-draft-20261110.1",
         "location": "entry_decisions",
         "type": "notice"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "non-destructive-testing-specialists.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "notice"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "non-destructive-testing-specialists.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": {
@@ -15976,13 +15405,13 @@
     },
     "section_titles": {
       "ai-impact": "AI影響度",
-      "china-salary": "中國大陸薪資參考",
+      "china-salary": "臺灣薪資",
       "direction-comparison": "職業方向比較",
-      "fit": "職業適配指南",
+      "fit": "職涯探索指南",
       "market-signals": "職業前景與相關職業轉向",
-      "navigation": "下一步与相关入口",
+      "navigation": "下一步與相關入口",
       "path": "入行、資格與職業發展",
-      "profile": "職業畫像",
+      "profile": "工作概況",
       "quick-decision": "快速判斷",
       "risk": "工作壓力、風險與職業邊界",
       "source-register": "資料來源",
@@ -15996,34 +15425,34 @@
         "derivation": null,
         "display_value": "O*NET 17-3029.01",
         "fact_id": "onet-code-17-3029-01",
-        "market": "美国",
-        "measure": "职业代码与身份",
-        "occupation_scope": "无损检测专员（Non-Destructive Testing Specialists）/ 17-3029.01",
-        "period": "O*NET 2026 职业档案；访问 2026-09-26",
+        "market": "美國",
+        "measure": "職業程式碼與身份",
+        "occupation_scope": "無損檢測專員（Non-Destructive Testing Specialists）/ 17-3029.01",
+        "period": "O*NET 2026 職業檔案；訪問 2026-09-26",
         "source_refs": [
           "onet-summary-17302901"
         ]
       },
       {
         "derivation": null,
-        "display_value": "RIC（现实型、研究型、常规型）",
+        "display_value": "RIC（現實型、研究型、常規型）",
         "fact_id": "interest-code",
-        "market": "美国",
-        "measure": "RIASEC 兴趣代码",
-        "occupation_scope": "精确职业 17-3029.01",
-        "period": "O*NET 2026 职业档案；访问 2026-09-26",
+        "market": "美國",
+        "measure": "RIASEC 興趣代碼",
+        "occupation_scope": "精確職業 17-3029.01",
+        "period": "O*NET 2026 職業檔案；訪問 2026-09-26",
         "source_refs": [
           "onet-summary-17302901"
         ]
       },
       {
         "derivation": null,
-        "display_value": "Job Zone 1-2：SVP <6.0；教育调查 68% 高中文凭、9% 部分大学教育、9% 副学士",
+        "display_value": "Job Zone 1-2：SVP <6.0；教育調查 68% 高中文憑、9% 部分大學教育、9% 副學士",
         "fact_id": "us-entry-preparation-2026",
-        "market": "美国",
-        "measure": "典型入门准备",
-        "occupation_scope": "精确职业 17-3029.01",
-        "period": "O*NET 2026 职业档案与教育调查；访问 2026-09-26",
+        "market": "美國",
+        "measure": "典型入門準備",
+        "occupation_scope": "精確職業 17-3029.01",
+        "period": "O*NET 2026 職業檔案與教育調查；訪問 2026-09-26",
         "source_refs": [
           "onet-summary-17302901"
         ]
@@ -16032,22 +15461,22 @@
         "derivation": null,
         "display_value": "78,350 美元/年",
         "fact_id": "us-median-wage-2025",
-        "market": "美国",
-        "measure": "年薪中位数",
-        "occupation_scope": "Engineering Technologists and Technicians, Except Drafters, All Other（17-3029）合并口径",
-        "period": "2025 BLS OEWS，经 O*NET 转发；访问 2026-09-26",
+        "market": "美國",
+        "measure": "年薪中位數",
+        "occupation_scope": "Engineering Technologists and Technicians, Except Drafters, All Other（17-3029）合併口徑",
+        "period": "2025 BLS OEWS，經 O*NET 轉發；訪問 2026-09-26",
         "source_refs": [
           "onet-wages-17302901"
         ]
       },
       {
         "derivation": null,
-        "display_value": "37.67 美元/小时",
+        "display_value": "37.67 美元/小時",
         "fact_id": "us-hourly-wage-2025",
-        "market": "美国",
-        "measure": "时薪中位数",
-        "occupation_scope": "17-3029 合并口径",
-        "period": "2025 BLS OEWS，经 O*NET 转发；访问 2026-09-26",
+        "market": "美國",
+        "measure": "時薪中位數",
+        "occupation_scope": "17-3029 合併口徑",
+        "period": "2025 BLS OEWS，經 O*NET 轉發；訪問 2026-09-26",
         "source_refs": [
           "onet-wages-17302901"
         ]
@@ -16056,10 +15485,10 @@
         "derivation": null,
         "display_value": "47,030—118,330 美元/年（第10—90分位）",
         "fact_id": "us-wage-range-2025",
-        "market": "美国",
-        "measure": "年薪分位区间",
-        "occupation_scope": "17-3029 合并口径",
-        "period": "2025 BLS OEWS，经 O*NET 转发；访问 2026-09-26",
+        "market": "美國",
+        "measure": "年薪分位區間",
+        "occupation_scope": "17-3029 合併口徑",
+        "period": "2025 BLS OEWS，經 O*NET 轉發；訪問 2026-09-26",
         "source_refs": [
           "onet-wages-17302901"
         ]
@@ -16068,10 +15497,10 @@
         "derivation": null,
         "display_value": "67,300 人（2024）",
         "fact_id": "us-parent-employment-2024",
-        "market": "美国",
-        "measure": "就业存量",
-        "occupation_scope": "17-3029 合并口径",
-        "period": "2024 年就业，经 O*NET 转发；访问 2026-09-26",
+        "market": "美國",
+        "measure": "就業存量",
+        "occupation_scope": "17-3029 合併口徑",
+        "period": "2024 年就業，經 O*NET 轉發；訪問 2026-09-26",
         "source_refs": [
           "onet-summary-17302901"
         ]
@@ -16080,10 +15509,10 @@
         "derivation": null,
         "display_value": "低於平均（2%，2024—2034）",
         "fact_id": "us-parent-outlook-2024-2034",
-        "market": "美国",
-        "measure": "就业预测",
-        "occupation_scope": "17-3029 合并口径",
-        "period": "BLS 2024—2034 预测，经 O*NET 转发；访问 2026-09-26",
+        "market": "美國",
+        "measure": "就業預測",
+        "occupation_scope": "17-3029 合併口徑",
+        "period": "BLS 2024—2034 預測，經 O*NET 轉發；訪問 2026-09-26",
         "source_refs": [
           "onet-summary-17302901"
         ]
@@ -16092,84 +15521,46 @@
         "derivation": null,
         "display_value": "5,700 個（2024—2034 年均）",
         "fact_id": "us-parent-openings-2024-2034",
-        "market": "美国",
-        "measure": "预计职位空缺",
-        "occupation_scope": "17-3029 合并口径；含增长与替换需求",
-        "period": "BLS 2024—2034 预测，经 O*NET 转发；访问 2026-09-26",
+        "market": "美國",
+        "measure": "預計職位空缺",
+        "occupation_scope": "17-3029 合併口徑；含增長與替換需求",
+        "period": "BLS 2024—2034 預測，經 O*NET 轉發；訪問 2026-09-26",
         "source_refs": [
           "onet-summary-17302901"
         ]
       },
       {
         "derivation": null,
-        "display_value": "182,064 元/年（2025 非私營單位科學研究和技術服務業均值）",
-        "fact_id": "cn-industry-wage-science",
-        "market": "中国大陆",
-        "measure": "行业门类年平均工资（代理值）",
-        "occupation_scope": "科学研究和技术服务业门类均值，非本职业精确口径",
-        "period": "2025 年数据，2026-05-15 发布；访问 2026-09-26",
-        "source_refs": [
-          "nbs-wages-2025"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "美国无统一州级执照；行业认证为 ASNT 的 NDT Level II／Level III、ACCP 与 IRSSP 等，实际放行由雇主与项目授权决定",
+        "display_value": "美國無統一州級執照；產業認證為 ASNT 的 NDT Level II／Level III、ACCP 與 IRSSP 等，實際核准使用由僱主與專案授權決定",
         "fact_id": "credential-us",
-        "market": "美国",
-        "measure": "美国资格与认证路径",
-        "occupation_scope": "精确职业 17-3029.01 相关的认证与授权",
-        "period": "O*NET 认证查询页面；访问 2026-09-26",
+        "market": "美國",
+        "measure": "美國資格與認證路徑",
+        "occupation_scope": "精確職業 17-3029.01 相關的認證與授權",
+        "period": "O*NET 認證查詢頁面；訪問 2026-09-26",
         "source_refs": [
           "onet-cert-17302901"
         ]
       },
       {
         "derivation": null,
-        "display_value": "中国特种设备无损检测须取得《特种设备检验检测人员证（无损检测人员）》并按方法与Ⅰ／Ⅱ／Ⅲ级分级；射线类作业另须辐射安全培训合格后上岗",
-        "fact_id": "credential-cn",
-        "market": "中国大陆",
-        "measure": "中国资格与培训路径",
-        "occupation_scope": "特种设备无损检测与辐射安全",
-        "period": "TSG Z8001—2019 与生态环境部辐射安全规定；访问 2026-09-26",
-        "source_refs": [
-          "samr-ndt-rule",
-          "mee-radiation-rule"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "方法、级别、雇主授权与项目签字权是不同状态；持证不等于可对任意对象放行，也不免除辐射安全与现场安全责任",
-        "fact_id": "credential-boundary",
-        "market": "中国大陆",
-        "measure": "职业权限边界",
-        "occupation_scope": "证书、级别与授权边界",
-        "period": "现行法规与行业规则；访问 2026-09-26",
-        "source_refs": [
-          "samr-ndt-rule",
-          "mee-radiation-rule"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "O*NET 工作情境：23% 每天暴露于辐射、32% 每天佩戴专业防护装备、77% 每天佩戴常见防护装备",
+        "display_value": "O*NET 工作情境：23% 每天暴露於輻射、32% 每天佩戴專業防護裝備、77% 每天佩戴常見防護裝備",
         "fact_id": "safety-radiation-exposure",
-        "market": "美国",
-        "measure": "辐射与现场安全情境",
-        "occupation_scope": "精确职业 17-3029.01 工作情境",
-        "period": "O*NET 2026 工作情境；访问 2026-09-26",
+        "market": "美國",
+        "measure": "輻射與現場安全情境",
+        "occupation_scope": "精確職業 17-3029.01 工作情境",
+        "period": "O*NET 2026 工作情境；訪問 2026-09-26",
         "source_refs": [
           "source-pack-onet-details"
         ]
       },
       {
         "derivation": null,
-        "display_value": "工资与就业为 17-3029 合并职业口径；O*NET 亦提示该职业 Job Zone 分级与专业化要求不一致",
+        "display_value": "薪資與就業為 17-3029 合併職業口徑；O*NET 亦提示該職業 Job Zone 分級與專業化要求不一致",
         "fact_id": "data-boundary",
-        "market": "美国",
-        "measure": "数据与口径边界",
-        "occupation_scope": "17-3029 合并职业口径与 O*NET 分级说明",
-        "period": "2025 BLS OEWS 与 2026 O*NET 档案；访问 2026-09-26",
+        "market": "美國",
+        "measure": "資料與口徑邊界",
+        "occupation_scope": "17-3029 合併職業口徑與 O*NET 分級說明",
+        "period": "2025 BLS OEWS 與 2026 O*NET 檔案；訪問 2026-09-26",
         "source_refs": [
           "onet-wages-17302901",
           "onet-summary-17302901"
@@ -16179,10 +15570,10 @@
         "derivation": "三項代表核心任務等權的模型影響指數，非實際工時佔比或失業機率。floor((0+25+50)/3+0.5)=25; fermatmind-ai-impact-v1; 2026-10-18.",
         "display_value": "25%",
         "fact_id": "fermatmind-ai-impact-estimate",
-        "market": "不限定单一地区；依赖具体组织场景",
-        "measure": "AI影响度（编辑估算）",
-        "occupation_scope": "无损检测专员",
-        "period": "2026-10-18 评估；2026年前后工具能力边界",
+        "market": "不限定單一地區；依賴具體組織場景",
+        "measure": "AI影響度（編輯估算）",
+        "occupation_scope": "無損檢測專員",
+        "period": "2026-10-18 評估；2026年前後工具能力邊界",
         "source_refs": [
           "source-fermatmind-ai-rubric"
         ]
@@ -16197,9 +15588,9 @@
       "label": "AI影響度"
     },
     "badges": [
-      "不破壞物件的缺陷檢查",
-      "訊號判讀、標準依據與檢測報告",
-      "方法級別、輻射安全與簽字邊界"
+      "非破壞檢測人員",
+      "工作內容與入行",
+      "臺灣職缺與薪資"
     ],
     "metrics": [
       {
@@ -16218,7 +15609,7 @@
         "availability": "available",
         "fact_ref": "us-parent-employment-2024",
         "key": "us_employment",
-        "label": "美國在崗人數"
+        "label": "美國在職人數"
       },
       {
         "availability": "available",
@@ -16227,10 +15618,10 @@
         "label": "美國年均職位空缺"
       },
       {
-        "availability": "available",
-        "fact_ref": "cn-industry-wage-science",
+        "availability": "missing",
+        "fact_ref": null,
         "key": "china_pay",
-        "label": "中國大陸薪資參考"
+        "label": "臺灣薪資見下方"
       }
     ]
   },
@@ -16238,17 +15629,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "無損檢測專員（O*NET 17-3029.01）以超聲、射線、磁粉、滲透與目視等方法在不破壞物件的前提下檢查材料與結構缺陷，依據標準判讀訊號、記錄過程並編寫報告；本頁說明其任務、準備要求、中美資格與輻射安全邊界，以及工資就業口徑。"
+      "text": "焊道或零件要檢查卻不能拆壞時，誰選檢測方法、判讀和簽署？從臺灣非破壞檢測的分級與檢測範圍瞭解入行、輪班和待遇。非破壞檢測人員在「核對零件編號、委託範圍、設備狀態及現場條件」時如何分工？"
     },
     "title": {
       "availability": "available",
-      "text": "無損檢測專員"
+      "text": "非破壞檢測人員做什麼？品檢、報告與分級"
     }
   },
-  "source_content_sha256": "80867961d28168d9af2028335cffe3c8f7fbff0048817357248c52a6da5ef019",
+  "source_content_sha256": "33ffd2169363cedc957193b9d92d4e76761e7203644db60a355cdc6fb8ac0481",
   "subject": {
     "canonical_slug": "non-destructive-testing-specialists",
-    "name": "無損檢測專員",
-    "summary": "無損檢測專員（O*NET-SOC 17-3029.01）在不破壞被檢物件的前提下檢查結構與裝置缺陷：按標準與程式選擇、校準並操作超聲、射線、磁粉、滲透、渦流、聲發射等檢測裝置，判讀檢測訊號與影像，依據規範評估結果、記錄方法與過程並編寫檢測報告，同時承擔輻射與現場作業安全要求。本頁只用官方來源說明職業範圍、任務、準備要求、中美統計口徑與授權邊界。"
+    "name": "非破壞檢測人員",
+    "summary": "非破壞檢測人員按指定規範檢查材料或構件，保留量測、判讀與樣件識別資訊。不同方法和等級對應不同責任。"
   }
 }

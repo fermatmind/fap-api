@@ -2,18 +2,6 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
-      "fact:cn-national-nonprivate-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-transport-nonprivate-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-transport-private-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-wage-gap": {
-        "status": "pending_mapping"
-      },
       "fact:us-employment-2024": {
         "status": "pending_mapping"
       },
@@ -153,6 +141,12 @@
         "status": "pending_mapping"
       },
       "item:locomotive-engineers.path.career-path-block.8": {
+        "status": "pending_mapping"
+      },
+      "item:locomotive-engineers.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:locomotive-engineers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
       "item:locomotive-engineers.profile.career-quick-answers-block.8": {
@@ -7217,7 +7211,7 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "以下判斷針對機車工程師的現場工作方式，不預測錄用、資格、授權或合同結果。"
+              "接勤桌上有一筆故障註記沒簽收。你能先分清楚自己查了什麼、哪一項仍待機務人員確認嗎？"
             ]
           },
           "id": "locomotive-engineers.quick-decision.fermat-decision-card.1",
@@ -7231,7 +7225,7 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "機車工程師的核心是按行車規章安全完成運輸交付：接收發車訊號並通過油門與空氣制動器操縱機車，在車站間運輸乘客或貨物或在調車場編組與解編列車；執行中監控速度、電流、電池與制動管路氣壓等儀表並觀察軌道，解讀排程命令與訊號並與列車長、排程中心溝通；執行前後檢查機車狀態，處理緊急情況與故障並按規程報告。"
+              "一趟勤務從核對車次與車況開始。列車在途時要維持對號誌、速度和儀表的注意力，遇到號誌或車況異常則要依機構程序聯絡行控。通報要讓下一班能回查。"
             ]
           },
           "id": "locomotive-engineers.quick-decision.fermat-decision-card.2",
@@ -7245,7 +7239,7 @@
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "見「入行、資格與職業發展」的紙面練習《R 班次：執行記錄交接》。"
+              "喜歡動態工作的人，先想想自己是否也能接受長段時間做規律檢查。夜勤與長時間專注可能同時出現。"
             ]
           },
           "id": "locomotive-engineers.quick-decision.fermat-decision-card.3",
@@ -7259,7 +7253,7 @@
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "樣本輸出與反思：檢查是否按規章解讀排程命令與訊號、是否在異常時按程式制動並報告、是否保留行車記錄；再問自己能否長時間保持警覺並對速度與訊號負責、能否承受輪班與線上作業節奏，以及是否願意為乘客與貨物安全承擔責任。"
+              "入行區有一張待交班的紀錄卡。練習把已核對、待回覆與版本有誤三種狀態分開。"
             ]
           },
           "id": "locomotive-engineers.quick-decision.fermat-decision-card.4",
@@ -7281,7 +7275,7 @@
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "鐵路機車司機在鐵路運輸中駕駛機車，核對執行計劃、訊號和裝置狀態，按規程與排程、乘務及檢修人員交接異常。"
+              "在臺鐵的職稱是司機員。工作涵蓋駕駛室內的列車操作、行車前後檢查與異常通報，並和行控、車掌及機務人員維持資訊一致。"
             ]
           },
           "id": "locomotive-engineers.profile.definition-block.1",
@@ -7295,7 +7289,7 @@
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "投入物件：電力、柴電、蒸汽或燃氣輪機機車、列車排程命令與訊號、鐵路規章與限速、機車儀表與制動系統、燃料沙水等執行供給、列車編組與線路狀況。"
+              "接勤時核對車次、車輛狀態與交班備註。出車前的檢查依任職單位和車種辦理。"
             ]
           },
           "id": "locomotive-engineers.profile.responsibilities-block.2",
@@ -7309,7 +7303,7 @@
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "可檢查產出：按規章完成的執行前檢查記錄、按排程命令執行的行車與編組記錄、儀表與訊號監控記錄、異常與故障處置記錄、事故、訊號問題與延誤報告。"
+              "在途持續留意號誌、行車指示與車上儀表。遇到異常，依機構程序通報並記下當時條件。"
             ]
           },
           "id": "locomotive-engineers.profile.responsibilities-block.3",
@@ -7323,7 +7317,7 @@
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "完整工作流程：接班核對排程命令與機車狀態 → 執行前檢查燃料、沙、水與機械 → 接收發車訊號並操縱列車 → 監控儀表與軌道、按訊號執行 → 到站或調車場編組與解編 → 執行後檢查與故障報告 → 記錄與交接。"
+              "交班時留下可追溯的車號、異常現象與處理狀態，讓接手人員能定位未完事項。"
             ]
           },
           "id": "locomotive-engineers.profile.responsibilities-block.4",
@@ -7337,7 +7331,7 @@
           "copy_key": "career.item.work-context-block",
           "data": {
             "paragraphs": [
-              "關鍵判斷：排程命令與訊號是否明確、機車儀表與制動狀態是否正常、線路與限速條件是否滿足、何時減速或停車、哪些故障須報告並交由檢修處理，以及緊急情況下按哪條安全程式處置。"
+              "駕駛室工作有很長的個人專注時段，但資訊得在站務、車掌、行控與機務之間準確交接。"
             ]
           },
           "id": "locomotive-engineers.profile.work-context-block.5",
@@ -7351,7 +7345,7 @@
           "copy_key": "career.item.work-context-block",
           "data": {
             "paragraphs": [
-              "环境与节奏：以驾驶室与线上作业为主，长时间保持对速度、信号与轨道的持续注意；常需轮班与夜间作业，受调度与线路条件影响，安全后果严重。"
+              "環境與節奏：以駕駛室與在線路上作業為主，長時間保持對速度、訊號與軌道的持續注意；常需輪班與夜間作業，受排程與線路條件影響，安全後果嚴重。"
             ]
           },
           "id": "locomotive-engineers.profile.work-context-block.6",
@@ -7366,7 +7360,7 @@
           "copy_key": "career.item.onet-structured-fields-block",
           "data": {
             "paragraphs": [
-              "O*NET 53-4011.00 說明本職業任務和工作情境。美國工資採用 OEWS，就業預測採用 BLS 表 1.2。"
+              "O*NET 53-4011.00 描述美國鐵路駕駛的任務。臺灣駕駛資格另查鐵道局給證規則及臺鐵甄試簡章。"
             ]
           },
           "id": "locomotive-engineers.profile.onet-structured-fields-block.7",
@@ -7382,7 +7376,7 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "先核對的內容：接班排程命令與交接事項、機車燃料沙水與機械狀態、制動與訊號系統是否正常、線路限速與作業條件，以及需要報告與留存的記錄。"
+              "先看上一班交接有沒有未解除的警告、哪張紀錄是最新版，以及由誰確認。"
             ]
           },
           "id": "locomotive-engineers.profile.career-quick-answers-block.8",
@@ -7396,7 +7390,7 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "工作閉環：從接班核對與執行前檢查開始，經過接收訊號與操縱、儀表與軌道監控、到站或調車作業，到執行後檢查、故障報告與記錄交接；任一命令、訊號或機車狀態未確認前不推進。"
+              "交班完成要看接手方是否拿得到原始紀錄及待辦事項。只寫「已處理」會讓故障難以追蹤。"
             ]
           },
           "id": "locomotive-engineers.profile.career-quick-answers-block.9",
@@ -7410,7 +7404,7 @@
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "相邻职责边界：本页只覆盖机车工程师；列车长与调车场场长负责列车指挥与编组协调、信号与道岔维修员负责信号与道岔维护、地铁与有轨电车操作员操作城市轨道车辆，行车指挥与设备维护权限不得与本页互换。"
+              "相鄰職責邊界：本頁只覆蓋鐵路司機員；列車長與調車場場長負責列車指揮與編組協調、訊號與道岔維修員負責訊號與道岔維護、地鐵與有軌電車操作員操作城市軌道車輛，行車指揮與設備維護權限不得與本頁互換。"
             ]
           },
           "id": "locomotive-engineers.profile.definition-block.10",
@@ -7437,31 +7431,31 @@
                 "entity": "railroad-conductors-and-yardmasters",
                 "id": "locomotive-engineers.parity.adjacent.1",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/railroad-conductors-and-yardmasters"
+                "url": "/zh-TW/career/jobs/railroad-conductors-and-yardmasters"
               },
               {
                 "entity": "signal-and-track-switch-repairers",
                 "id": "locomotive-engineers.parity.adjacent.2",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/signal-and-track-switch-repairers"
+                "url": "/zh-TW/career/jobs/signal-and-track-switch-repairers"
               },
               {
                 "entity": "heavy-and-tractor-trailer-truck-drivers",
                 "id": "locomotive-engineers.parity.adjacent.3",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/heavy-and-tractor-trailer-truck-drivers"
+                "url": "/zh-TW/career/jobs/heavy-and-tractor-trailer-truck-drivers"
               },
               {
                 "entity": "subway-and-streetcar-operators",
                 "id": "locomotive-engineers.parity.adjacent.4",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/subway-and-streetcar-operators"
+                "url": "/zh-TW/career/jobs/subway-and-streetcar-operators"
               },
               {
                 "entity": "ship-engineers",
                 "id": "locomotive-engineers.parity.adjacent.5",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/ship-engineers"
+                "url": "/zh-TW/career/jobs/ship-engineers"
               }
             ]
           },
@@ -7476,7 +7470,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "鐵路列車長與調車場場長負責列車與調車作業的指揮協調與人員安排，通常不直接操縱機車；機車工程師負責駕駛與操縱機車並監控儀表與訊號。"
+              "鐵路列車長與調車場場長負責列車與調車作業的指揮協調與人員安排，通常不直接操縱機車；鐵路司機員負責駕駛與操縱機車並監控儀表與訊號。"
             ]
           },
           "id": "locomotive-engineers.direction-comparison.adjacent-career-comparison-table.2",
@@ -7490,7 +7484,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "訊號與軌道道岔維修員負責訊號、道岔與軌道電路的維護檢修；機車工程師解讀並遵守訊號與命令，不承擔訊號裝置的維護。"
+              "訊號與軌道道岔維修員負責訊號、道岔與軌道電路的維護檢修；鐵路司機員解讀並遵守訊號與命令，不承擔訊號設備的維護。"
             ]
           },
           "id": "locomotive-engineers.direction-comparison.adjacent-career-comparison-table.3",
@@ -7504,7 +7498,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "重型與牽引掛車卡車司機在公路運輸貨物；機車工程師在鐵路線路上駕駛機車運輸乘客或貨物，作業環境、規章與授權不同。"
+              "重型與牽引掛車卡車司機在公路運輸貨物；鐵路司機員在鐵路線路上駕駛機車運輸乘客或貨物，作業環境、規章與授權不同。"
             ]
           },
           "id": "locomotive-engineers.direction-comparison.adjacent-career-comparison-table.4",
@@ -7518,7 +7512,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "地鐵與有軌電車操作員操作城市軌道客運車輛，線路與執行規則不同；機車工程師駕駛幹線或調車機車運輸乘客與貨物，規章與作業範圍不同。"
+              "地鐵與有軌電車操作員操作城市軌道客運車輛，線路與執行規則不同；鐵路司機員駕駛幹線或調車機車運輸乘客與貨物，規章與作業範圍不同。"
             ]
           },
           "id": "locomotive-engineers.direction-comparison.adjacent-career-comparison-table.5",
@@ -7540,7 +7534,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "機車工程師的 AI 影響邊界"
+              "鐵路司機員的 AI 影響邊界"
             ]
           },
           "id": "locomotive-engineers.ai-impact.ai-impact-table.1",
@@ -7555,7 +7549,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "編輯試驗候選：用虛構行車記錄測試狀態資料整理與報告草稿；列車防護、訊號和排程系統不等於AI採用證據，也不允許模型建議改變已批准行車規則。操縱、異常處置與報告按資格、系統和鐵路規章由責任人執行。"
+              "編輯試驗候選：用情境行車紀錄測試狀態資料整理與報告草稿；列車防護、訊號和排程系統不等於AI採用證據，也不允許模型建議改變已批准行車規則。操縱、異常處置與報告按資格、系統和鐵路規章由責任人執行。"
             ]
           },
           "id": "locomotive-engineers.ai-impact.ai-impact-table.2",
@@ -7569,7 +7563,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "職業來源說明該職業實際處理的任務與物件（機車操縱、訊號與命令、儀表監控、線路觀察、執行檢查與事故報告）；工具能力、組織採用與崗位結果分別記錄，不用工資或就業資料替代 AI 證據。"
+              "職業來源說明該職業實際處理的任務與物件（機車操縱、訊號與命令、儀表監控、線路觀察、執行檢查與事故報告）；工具能力、組織採用與職務結果分別紀錄，不用薪資或就業資料替代 AI 證據。"
             ]
           },
           "id": "locomotive-engineers.ai-impact.ai-impact-table.3",
@@ -7583,7 +7577,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "編輯任務拆分：上述輔助步驟是待驗證候選。本輪未取得各環節自動化難度排序或實際採用效果，現場判斷和授權責任由崗位責任人確認。"
+              "編輯任務拆分：上述輔助步驟是待驗證候選。這裡未取得各環節自動化難度排序或實際採用效果，現場判斷和授權責任由職務責任人確認。"
             ]
           },
           "id": "locomotive-engineers.ai-impact.ai-impact-table.4",
@@ -7597,7 +7591,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "人的控制點：按批准規章核排程命令、訊號、速度制動與線路儀表；異常依已受訓程式和指揮鏈處置報告，不能由本頁提供統一停車或減速規則。"
+              "人的控制點：按批准規章核調度指示、訊號、速度煞車與線路儀表；異常依已受訓程序和指揮鏈處置報告，不能由本頁提供統一停車或減速規則。"
             ]
           },
           "id": "locomotive-engineers.ai-impact.ai-impact-table.5",
@@ -7611,7 +7605,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "先用完全虛構的行車情境與排程命令做離線核對演練，記錄判斷與升級路徑，不依賴未經核實的自動化提示替代規章與現場判斷。"
+              "先用教學用行車情境與調度指示做離線核對演練，紀錄判斷與升級路徑，不依賴未經核實的自動化提示替代規章與現場判斷。"
             ]
           },
           "id": "locomotive-engineers.ai-impact.ai-impact-table.6",
@@ -7625,7 +7619,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "編輯建議：工具可輔助限速提示、狀態記錄與排程協同；當前資料不證明鐵路企業普遍採用這些系統。"
+              "編輯建議：工具可輔助限速提示、狀態紀錄與排程協同；當前資料不證明鐵路企業普遍採用這些系統。"
             ]
           },
           "id": "locomotive-engineers.ai-impact.ai-impact-table.7",
@@ -7639,7 +7633,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "系統狀態、排程命令或現場資訊不一致時按鐵路已批准規則處置報告；不得依本頁自行決定繞過或關閉防護系統。"
+              "系統狀態、調度指示或現場資訊不一致時按鐵路已批准規則處置報告；不得依本頁自行決定繞過或關閉防護系統。"
             ]
           },
           "id": "locomotive-engineers.ai-impact.ai-impact-table.8",
@@ -7661,12 +7655,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "中國大陸工資邊界：國家統計局交通運輸倉儲郵政業年平均僅作鐵路企業寬行業參考，本輪未建立機車司機單列工資對應，不能用行業平均代表職業中位數。"
+              "交通部轉載臺鐵 115 年甄試資訊，技術員初期起薪約新臺幣 42,580 元，取得執照且實際派任司機員後，起薪約 50,280 元。駕駛工作另有按規定給付的危險加給和夜點費。"
             ]
           },
           "id": "locomotive-engineers.china-salary.career-snapshot-primary-locale.1",
           "source_refs": [
-            "nbs-wages"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -7675,12 +7669,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "口徑說明：國家統計局 2025 年交通運輸、倉儲和郵政業就業人員年平均工資，城鎮非私營單位為 {{fact:cn-transport-nonprivate-wage}}、城鎮私營單位為 {{fact:cn-transport-private-wage}}；全國城鎮非私營單位合計為 {{fact:cn-national-nonprivate-wage}}。均為行業口徑，不等於本職業中位數或起薪。"
+              "單次招考反映該批職缺的起薪。比較產業時，可分別查勞動部職類別薪資調查表 3 的全體職類，以及表 10 的鐵路及捷運運輸業欄。兩表的經常性薪資與全年薪資所得須分開讀。"
             ]
           },
           "id": "locomotive-engineers.china-salary.career-snapshot-primary-locale.2",
           "source_refs": [
-            "nbs-wages"
+            "tw-mol-pay-survey"
           ],
           "type": "prose"
         },
@@ -7689,12 +7683,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "類別邊界：人力資源社會保障部企業薪酬調查資訊按職業/崗位分類釋出，可用於查詢相關鐵路運輸崗位薪酬，但本頁未取得與 O*NET 53-4011.00 精確對應的條目，不作為本職業全國中位數；具體以主管部門與鐵路企業釋出為準。"
+              "比較職缺時先確認是否屬於列車駕駛相關職類，以及受僱、約聘或承攬等不同方式。"
             ]
           },
           "id": "locomotive-engineers.china-salary.career-snapshot-primary-locale.3",
           "source_refs": [
-            "mohrss-wage"
+            "tw-mol-pay-survey"
           ],
           "type": "prose"
         },
@@ -7703,12 +7697,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "證據不足：未取得中國大陸機車工程師對應的全國職業工資中位數、統計期與口徑；本頁僅展示行業代理並標明其為行業口徑，不使用代理數字或美國數字填補。"
+              "臺灣職缺樣本請對照交通部｜臺鐵 115 年司機員甄試，職缺內容或刊登狀態可能更新。"
             ]
           },
           "id": "locomotive-engineers.china-salary.career-snapshot-primary-locale.4",
           "source_refs": [
-            "nbs-wages"
+            "tw-local-reference"
           ],
           "type": "prose"
         }
@@ -7725,7 +7719,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "美國全國工資採用 O*NET 展示的 2025 年 5 月 BLS OEWS（53-4011）。"
+              "美國全國薪資採用 O*NET 展示的 2025 年 5 月 BLS OEWS（53-4011）。"
             ]
           },
           "id": "locomotive-engineers.us-salary.career-snapshot-secondary-locale.1",
@@ -7753,7 +7747,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "2025 OEWS職業工資分位不是個人到手收入；本輪未核實工資表包含加班或輪班津貼的說法，具體合同、津貼與計酬制度逐崗核驗。"
+              "2025 OEWS職業薪資分位不是個人到手收入；這裡未核實薪資表包含加班或輪班津貼的說法，具體契約、津貼與計酬制度逐崗核對。"
             ]
           },
           "id": "locomotive-engineers.us-salary.career-snapshot-secondary-locale.3",
@@ -7767,7 +7761,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "第10與90百分位是美國全國該職業工資分佈邊界，不對應新手或資深等級；分位表不能分解學歷、經驗、地區或僱主等因素的作用。"
+              "第10與90百分位是美國全國該職業薪資分佈邊界，不對應新手或資深等級；分位表不能分解學歷、經驗、地區或僱主等因素的作用。"
             ]
           },
           "id": "locomotive-engineers.us-salary.career-snapshot-secondary-locale.4",
@@ -7781,7 +7775,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "O*NET2025行業就業份額：運輸與倉儲97%。是本職業就業場景資訊，非工資、招聘需求或個人機會。"
+              "O*NET2025產業就業份額：運輸與倉儲97%。是本職業就業場景資訊，非薪資、招募需求或個人機會。"
             ]
           },
           "id": "locomotive-engineers.us-salary.career-snapshot-secondary-locale.5",
@@ -7795,7 +7789,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "2025就業27,400人、2025—2035增長1%。年均空缺2,000包含替補，並非當前在招崗位或每年新增人數；不推導個人機會或AI因果。"
+              "鐵路司機員的薪資因素"
             ]
           },
           "id": "locomotive-engineers.us-salary.career-snapshot-secondary-locale.6",
@@ -7817,7 +7811,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "適配訊號：先看可觀察的工作行為"
+              "適合的工作習慣：先看可觀察的工作行為"
             ]
           },
           "id": "locomotive-engineers.fit.riasec-fit-block.1",
@@ -7873,7 +7867,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "試驗動作：用完全虛構的行車情境與排程命令，完成一次執行前檢查、操縱與監控要點、異常處置與報告演練，請他人按記錄複核。"
+              "試驗動作：用教學用行車情境與調度指示，完成一次執行前檢查、操縱與監控要點、異常處置與報告演練，請他人按紀錄複查。"
             ]
           },
           "id": "locomotive-engineers.fit.riasec-fit-block.5",
@@ -7887,7 +7881,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "RIASEC 興趣程式碼為 RCI（現實型—常規型—研究型）：偏操作運輸機械、按規章處理資訊並分析裝置與線路狀況；相關標籤只描述活動偏好，不能決定勝任或資格授權。"
+              "RIASEC 興趣代碼為 RCI（現實型—常規型—研究型）：偏操作運輸機械、按規章處理資訊並分析設備與線路狀況；相關標籤只描述活動偏好，不能決定勝任或資格授權。"
             ]
           },
           "id": "locomotive-engineers.fit.riasec-fit-block.6",
@@ -7901,7 +7895,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "證據不足：本輪未取得機車司機人格預測效度研究。虛構規章與記錄樣本僅作興趣觀察，不能證明健康、駕駛適應性或安全勝任；正式適任條件須按法域與企業要求檢查。"
+              "資料範圍：這裡未取得機車司機人格預測效度研究。情境規章與紀錄樣本僅作興趣觀察，不能證明健康、駕駛適應性或安全勝任；正式適任條件須按法域與企業要求檢查。"
             ]
           },
           "id": "locomotive-engineers.fit.riasec-fit-block.7",
@@ -7979,7 +7973,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "緊急情況與故障處置風險"
+              "緊急狀況與故障處置風險"
             ]
           },
           "id": "locomotive-engineers.risk.career-risk-cards.4",
@@ -7993,7 +7987,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "事故與延誤報告記錄風險"
+              "事故與延誤報告紀錄風險"
             ]
           },
           "id": "locomotive-engineers.risk.career-risk-cards.5",
@@ -8030,12 +8024,12 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "美國 BLS 將高中或同等學歷、少於五年相關經驗和中期在崗訓練列為典型準備。車輛類別、培訓和駕駛資格以適用機構的要求為準。"
+              "臺鐵 115 年甄試先以技術員進用。透過訓練與檢定、取得國營鐵路客貨動力車駕駛執照且實際擔任駕駛工作後，才派任司機員。"
             ]
           },
           "id": "locomotive-engineers.path.career-path-block.2",
           "source_refs": [
-            "bls-ep-2025-2035"
+            "tw-local-qualification"
           ],
           "type": "prose"
         },
@@ -8044,12 +8038,12 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "國家鐵路局解讀說明，修訂的資格許可實施細則自 2025 年 7 月 1 日起施行。申請時查對應駕駛類別和現行細則。"
+              "臺灣任用資訊請對照交通部｜臺鐵 115 年司機員甄試。可從一份公開資料練習整理工作成果。"
             ]
           },
           "id": "locomotive-engineers.path.career-path-block.3",
           "source_refs": [
-            "cn-work-example"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -8058,12 +8052,12 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "培訓證明、企業認證與駕駛授權是不同狀態：培訓完成不自動授予獨立操縱機車的許可權；超出授權範圍的操作應交由有資格的人員。"
+              "列車駕駛和調車、維修屬不同工作。"
             ]
           },
           "id": "locomotive-engineers.path.career-path-block.4",
           "source_refs": [
-            "onet-education"
+            "tw-local-qualification"
           ],
           "type": "prose"
         },
@@ -8072,7 +8066,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "入口階段：在監督下學習鐵路規章與訊號、進行模擬操縱與執行檢查練習，並保留學習與觀察記錄。"
+              "入口階段：在監督下學習鐵路規章與訊號、進行模擬操縱與執行檢查練習，並保留學習與觀察紀錄。"
             ]
           },
           "id": "locomotive-engineers.path.career-path-block.5",
@@ -8086,12 +8080,12 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "紙面練習《R 班次：執行記錄交接》。 虛構班次記錄 V2 中，R1 和 R2 的記錄已複核，R3 的裝置狀態報告待檢修人員確認，R4 的記錄是舊版。舊臺賬把四項全標完成。重算記錄齊全的專案並寫交接。變式只把 R4 改為已核新版。"
+              "以下用紙筆整理資料與交接重點。"
             ]
           },
           "id": "locomotive-engineers.path.career-path-block.6",
           "source_refs": [
-            "paper-exercise"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -8100,12 +8094,12 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "先做原題和變式，儲存第一稿。再到「常見問題與資料來源」開啟「紙面練習參考解（完成後開啟）」。複核能否追溯原值、待核原因和交接物件。"
+              "完成初稿後再對照本節的參考答案，補上原稿遺漏的欄位。"
             ]
           },
           "id": "locomotive-engineers.path.career-path-block.7",
           "source_refs": [
-            "paper-exercise"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -8114,7 +8108,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "編輯目標示例：複雜線路或帶教須核新的適任與任用條件；排程、運輸管理、檢修是獨立目標崗位，不由駕駛證自動覆蓋。"
+              "編輯目標示例：複雜線路或指導新人須核新的適任與任用條件；排程、運輸管理、檢修是獨立目標職務，不由駕駛證自動覆蓋。"
             ]
           },
           "id": "locomotive-engineers.path.career-path-block.8",
@@ -8122,6 +8116,30 @@
             "onet-summary"
           ],
           "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "交班卡上，甲車次註記行車紀錄已簽收，乙車次的異常單還差機務回覆，丙車次附的是昨日版本。寫給接勤者三行摘要，各列狀態、待確認人與所用版本。變式：乙的機務只回電話，書面單據仍未更新，摘要要改哪一行？"
+            ]
+          },
+          "id": "locomotive-engineers.path.entry-work-sample-data.1",
+          "title": "紙筆試做",
+          "type": "notice"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "甲已有簽收，可交代紀錄位置。乙在待追蹤欄寫機務視窗，電話後可補口頭回覆，仍保留待更新註記。丙先索取當班版本。這張卡只供交班整理。"
+            ]
+          },
+          "id": "locomotive-engineers.path.entry-work-sample-data.2",
+          "title": "示範答案",
+          "type": "notice"
         }
       ]
     },
@@ -8150,7 +8168,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "BLS 表 1.2（53-4011）：2025 年美國約 27,400 個崗位，2035 年預計約 27,600 個，變化 0.5%，年均約 2,000 個職位空缺，含人員替補。人數分別取整。"
+              "BLS 表 1.2（53-4011）：2025 年美國約 27,400 個職務，2035 年預計約 27,600 個，變化 0.5%，年均約 2,000 個職位空缺，含人員替補。人數分別取整。"
             ]
           },
           "id": "locomotive-engineers.market-signals.market-signal-card.2",
@@ -8164,7 +8182,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "O*NET2025行業就業份額：運輸與倉儲97%。是本職業就業場景資訊，非工資、招聘需求或個人機會。"
+              "O*NET2025產業就業份額：運輸與倉儲97%。是本職業就業場景資訊，非薪資、招募需求或個人機會。"
             ]
           },
           "id": "locomotive-engineers.market-signals.market-signal-card.3",
@@ -8178,7 +8196,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "可遷移能力：機車操縱與制動、訊號與規章解讀、儀表與線路監控、執行檢查與故障報告、輪班下的注意力管理。"
+              "可遷移能力：機車操縱與煞車、訊號與規章解讀、儀表與線路監控、執行檢查與故障報告、輪班下的注意力管理。"
             ]
           },
           "id": "locomotive-engineers.market-signals.market-signal-card.4",
@@ -8192,7 +8210,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "轉列車長/調車場管理需補行車組織、編組協同與目標崗位專門訓練和認證；機車駕駛資格不自動覆蓋列車長、排程或檢修。"
+              "轉列車長/調車場管理需補行車組織、編組協同與目標職務專門訓練和認證；機車駕駛資格不自動覆蓋列車長、排程或檢修。"
             ]
           },
           "id": "locomotive-engineers.market-signals.market-signal-card.5",
@@ -8215,7 +8233,7 @@
           "data": {
             "entries": [
               {
-                "answer": "本頁機車工程師指 O*NET 53-4011.00：駕駛電力、柴電、蒸汽或燃氣輪機機車運輸乘客或貨物，接收發車訊號並操縱列車，監控儀表與軌道、解讀排程命令與訊號，執行前後檢查機車並報告事故與延誤；工作以駕駛室與線上作業為主，常見輪班與夜間作業並承擔重大安全責任。它不等同於列車長、訊號維修員或地鐵電車操作員。",
+                "answer": "本頁鐵路司機員指 O*NET 53-4011.00：駕駛電力、柴電、蒸汽或燃氣輪機機車運輸乘客或貨物，接收發車訊號並操縱列車，監控儀表與軌道、解讀調度指示與訊號，執行前後檢查機車並報告事故與延誤；工作以駕駛室與在線路上作業為主，常見輪班與夜間作業並承擔重大安全責任。它不等同於列車長、訊號維修員或地鐵電車操作員。",
                 "id": "locomotive-engineers.faq.1",
                 "question": "日常工作和工時如何？",
                 "question_key": "career.faq.locomotive-engineers.daily-work",
@@ -8225,9 +8243,9 @@
                 ]
               },
               {
-                "answer": "列車長與調車場場長負責指揮與人員協調；訊號與道岔維修員維護訊號與道岔；重型卡車司機在公路運輸；地鐵與有軌電車操作員操作城市軌道車輛；船舶工程師負責船舶動力與機械。機車工程師以駕駛與操縱幹線或調車機車為核心，區分應比較作業物件、規章與授權。",
+                "answer": "列車長與調車場場長負責指揮與人員協調；訊號與道岔維修員維護訊號與道岔；重型卡車司機在公路運輸；地鐵與有軌電車操作員操作城市軌道車輛；船舶工程師負責船舶動力與機械。鐵路司機員以駕駛與操縱幹線或調車機車為核心，區分應比較作業物件、規章與授權。",
                 "id": "locomotive-engineers.faq.2",
-                "question": "這個職業與相鄰職業如何區分？",
+                "question": "這個職業與相近職務如何區分？",
                 "question_key": "career.faq.locomotive-engineers.role-comparison",
                 "source_refs": [
                   "onet-summary",
@@ -8235,7 +8253,7 @@
                 ]
               },
               {
-                "answer": "可觀察訊號：注意力穩定、能按規章與命令作業、面對異常保持冷靜並如實報告、願意承擔行車安全責任；O*NET 興趣程式碼 RCI 只描述活動偏好，不能決定勝任或資格授權。",
+                "answer": "可觀察訊號：注意力穩定、能按規章與命令作業、面對異常保持冷靜並如實報告、願意承擔行車安全責任；O*NET 興趣代碼 RCI 只描述活動偏好，不能決定勝任或資格授權。",
                 "id": "locomotive-engineers.faq.3",
                 "question": "什麼訊號說明我可能適合？",
                 "question_key": "career.faq.locomotive-engineers.fit",
@@ -8244,7 +8262,7 @@
                 ]
               },
               {
-                "answer": "列車自動防護、正線監控與排程系統可輔助限速提示、狀態記錄與排程協同，但操縱機車、判斷訊號與線路狀況、異常處置與安全責任仍由機車工程師與排程承擔；本頁只把工具用途寫成任務假設，不代表鐵路企業普遍採用。",
+                "answer": "列車自動防護、正線監控與排程系統可輔助限速提示、狀態紀錄與排程協同，但操縱機車、判斷訊號與線路狀況、異常處置與安全責任仍由鐵路司機員與排程承擔；本頁只把工具用途寫成任務假設，不代表鐵路企業普遍採用。",
                 "id": "locomotive-engineers.faq.4",
                 "question": "AI 會如何影響這個職業？",
                 "question_key": "career.faq.locomotive-engineers.ai-impact",
@@ -8253,7 +8271,7 @@
                 ]
               },
               {
-                "answer": "必須由人負責的包括：核對排程命令與訊號、判斷速度與制動、觀察線路與儀表、異常時按程式停車與報告，以及如實記錄行車與故障資訊。",
+                "answer": "必須由人負責的包括：核對調度指示與訊號、判斷速度與煞車、觀察線路與儀表、異常時依程序停車與報告，以及如實紀錄行車與故障資訊。",
                 "id": "locomotive-engineers.faq.5",
                 "question": "哪些判斷必須由人負責？",
                 "question_key": "career.faq.locomotive-engineers.human-control",
@@ -8262,17 +8280,17 @@
                 ]
               },
               {
-                "answer": "國家統計局按行業門類釋出城鎮單位就業人員年平均工資，未單列本職業，因此無法建立可安全對映的全國職業工資中位數；頁面僅展示行業代理並標明其為行業口徑：2025 年交通運輸、倉儲和郵政業城鎮非私營單位為 133,981 元/年、城鎮私營單位為 73,133 元/年，全國城鎮非私營單位合計為 129,441 元/年，均不等於本職業中位數或起薪，並使用人力資源社會保障部企業薪酬調查資訊作為查詢入口。",
+                "answer": "交通部轉載臺鐵 115 年甄試資訊，技術員初期起薪約新臺幣 42,580 元，取得執照且實際派任司機員後，起薪約 50,280 元。駕駛工作另有按規定給付的危險加給和夜點費。",
                 "id": "locomotive-engineers.faq.6",
-                "question": "中國大陸薪資證據是什麼？",
+                "question": "臺灣薪資要看哪些條件？",
                 "question_key": "career.faq.locomotive-engineers.china-pay",
                 "source_refs": [
-                  "nbs-wages",
-                  "mohrss-wage"
+                  "tw-local-reference",
+                  "tw-mol-pay-survey"
                 ]
               },
               {
-                "answer": "2025 年 5 月美國全國年薪中位數 81,410 美元，時薪中位數 39.14 美元。年薪第 10、25、50、75、90 分位依次為 60,680、75,190、81,410、93,260、109,220 美元。",
+                "answer": "美國職類的薪資統計為81,410 美元/年（2025-05）。",
                 "id": "locomotive-engineers.faq.7",
                 "question": "美國薪資證據是什麼？",
                 "question_key": "career.faq.locomotive-engineers.us-pay",
@@ -8281,17 +8299,16 @@
                 ]
               },
               {
-                "answer": "美國 BLS 將高中或同等學歷、少於五年相關經驗和中期在崗訓練列為典型準備。車輛類別、培訓和駕駛資格以適用機構的要求為準。 國家鐵路局解讀說明，修訂的資格許可實施細則自 2025 年 7 月 1 日起施行。申請時查對應駕駛類別和現行細則。",
+                "answer": "臺鐵 115 年甄試先以技術員進用。透過訓練與檢定、取得國營鐵路客貨動力車駕駛執照且實際擔任駕駛工作後，才派任司機員。",
                 "id": "locomotive-engineers.faq.8",
-                "question": "入行和訓練路徑是什麼？",
+                "question": "臺灣入行如何準備？",
                 "question_key": "career.faq.locomotive-engineers.education-path",
                 "source_refs": [
-                  "bls-ep-2025-2035",
-                  "cn-work-example"
+                  "tw-local-reference"
                 ]
               },
               {
-                "answer": "主要風險包括行車安全與訊號誤判、執行檢查與機械故障、疲勞與輪班、緊急情況與故障處置、事故與延誤報告記錄；控制方式是按規章與命令作業、執行前後按清單檢查、異常時按程式停車與報告並保留記錄；法律與授權事項按適用法域核對。",
+                "answer": "主要風險包括行車安全與訊號誤判、執行檢查與機械故障、疲勞與輪班、緊急狀況與故障處置、事故與延誤報告紀錄；控制方式是按規章與命令作業、執行前後按清單檢查、異常時依程序停車與報告並保留紀錄；法律與授權事項按適用法域核對。",
                 "id": "locomotive-engineers.faq.9",
                 "question": "主要風險和控制邊界是什麼？",
                 "question_key": "career.faq.locomotive-engineers.risk-boundary",
@@ -8301,7 +8318,7 @@
                 ]
               },
               {
-                "answer": "BLS 表 1.2（53-4011）：2025 年美國約 27,400 個崗位，2035 年預計約 27,600 個，變化 0.5%，年均約 2,000 個職位空缺，含人員替補。人數分別取整。",
+                "answer": "BLS 表 1.2（53-4011）：2025 年美國約 27,400 個職務，2035 年預計約 27,600 個，變化 0.5%，年均約 2,000 個職位空缺，含人員替補。人數分別取整。",
                 "id": "locomotive-engineers.faq.10",
                 "question": "市場訊號應如何理解？",
                 "question_key": "career.faq.locomotive-engineers.outlook-transition",
@@ -8310,7 +8327,7 @@
                 ]
               },
               {
-                "answer": "若能在長時間行車上保持警覺、願意嚴格按規章與命令作業並如實報告，值得用一份完全虛構的行車情境做一次低成本的規章與注意力演練；轉向排程、運輸管理或機車檢修需要補足對應的資格、經驗與責任證據。",
+                "answer": "若能在長時間行車上保持警覺、願意嚴格按規章與命令作業並如實報告，值得用一份教學用行車情境做一次低成本的規章與注意力演練；轉向排程、運輸管理或機車檢修需要補足對應的資格、經驗與責任證據。",
                 "id": "locomotive-engineers.faq.11",
                 "question": "這個職業值得進一步試驗嗎？",
                 "question_key": "career.faq.locomotive-engineers.career-worth",
@@ -8319,18 +8336,13 @@
                 ]
               },
               {
-                "answer": "中國、美國與具體機構口徑的證據分別陳述：工資、就業、資格、安全與 AI 結論不得跨範圍拼接。；機車工程師頁面提供職業判斷與安全演練資訊，不替代所在地法律、鐵路規章或其他專業意見。；任何「證據不足」只表示在有界檢索後未建立安全對應的資料，不使用代理或記憶偽造數字。",
+                "answer": "兩邊的薪資、聘任或資格要個別讀。",
                 "id": "locomotive-engineers.faq.boundary",
-                "question": "頁面使用邊界是什麼？",
-                "question_key": "career.faq.locomotive-engineers.boundary"
-              },
-              {
-                "answer": "原題 R1、R2 共 2 項齊全。變式加 R4，共 3 項。R3 始終待核，兩題都不決定開車或放行。",
-                "id": "locomotive-engineers.faq.paper-exercise",
-                "question": "紙面練習參考解（完成後開啟）",
-                "question_key": "career.faq.locomotive-engineers.paper-exercise",
+                "question": "怎麼比對臺灣職缺和國外統計？",
+                "question_key": "career.faq.locomotive-engineers.boundary",
                 "source_refs": [
-                  "paper-exercise"
+                  "tw-local-reference",
+                  "tw-mol-pay-survey"
                 ]
               }
             ]
@@ -8343,9 +8355,9 @@
           "copy_key": "career.item.boundary-notice",
           "data": {
             "entries": [
-              "中國、美國與具體機構口徑的證據分別陳述：工資、就業、資格、安全與 AI 結論不得跨範圍拼接。",
-              "機車工程師頁面提供職業判斷與安全演練資訊，不替代所在地法律、鐵路規章或其他專業意見。",
-              "任何「證據不足」只表示在有界檢索後未建立安全對應的資料，不使用代理或記憶偽造數字。"
+              "適用於所列來源及樣本範圍。",
+              "鐵路司機員頁面提供職業判斷與安全演練資訊，不替代所在地法律、鐵路規章或其他專業意見。",
+              "在臺鐵的職稱是司機員。"
             ]
           },
           "id": "locomotive-engineers.sources.boundary.1",
@@ -8365,67 +8377,67 @@
           "data": {
             "entries": [
               {
-                "entity": "机车工程师",
+                "entity": "鐵路司機員",
                 "id": "locomotive-engineers.navigation.1",
                 "relation": "career.section",
                 "url": "/zh/tests/holland-career-interest-test-riasec"
               },
               {
-                "entity": "机车工程师",
+                "entity": "鐵路司機員",
                 "id": "locomotive-engineers.navigation.2",
                 "relation": "career.section",
                 "url": "#career-content-profile"
               },
               {
-                "entity": "机车工程师",
+                "entity": "鐵路司機員",
                 "id": "locomotive-engineers.navigation.3",
                 "relation": "career.section",
                 "url": "#career-content-direction-comparison"
               },
               {
-                "entity": "机车工程师",
+                "entity": "鐵路司機員",
                 "id": "locomotive-engineers.navigation.4",
                 "relation": "career.section",
                 "url": "#career-content-ai-impact"
               },
               {
-                "entity": "机车工程师",
+                "entity": "鐵路司機員",
                 "id": "locomotive-engineers.navigation.5",
                 "relation": "career.section",
                 "url": "#career-content-china-salary"
               },
               {
-                "entity": "机车工程师",
+                "entity": "鐵路司機員",
                 "id": "locomotive-engineers.navigation.6",
                 "relation": "career.section",
                 "url": "#career-content-us-salary"
               },
               {
-                "entity": "机车工程师",
+                "entity": "鐵路司機員",
                 "id": "locomotive-engineers.navigation.7",
                 "relation": "career.section",
                 "url": "#career-content-fit"
               },
               {
-                "entity": "机车工程师",
+                "entity": "鐵路司機員",
                 "id": "locomotive-engineers.navigation.8",
                 "relation": "career.section",
                 "url": "#career-content-risk"
               },
               {
-                "entity": "机车工程师",
+                "entity": "鐵路司機員",
                 "id": "locomotive-engineers.navigation.9",
                 "relation": "career.section",
                 "url": "#career-content-path"
               },
               {
-                "entity": "机车工程师",
+                "entity": "鐵路司機員",
                 "id": "locomotive-engineers.navigation.10",
                 "relation": "career.section",
                 "url": "#career-content-market-signals"
               },
               {
-                "entity": "机车工程师",
+                "entity": "鐵路司機員",
                 "id": "locomotive-engineers.navigation.11",
                 "relation": "career.section",
                 "url": "#career-content-sources"
@@ -8451,14 +8463,14 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "提供 53-4011.00 的職業身份、描述、任務、興趣程式碼、教育與相關職業。",
+                  "提供 53-4011.00 的職業身份、描述、任務、興趣代碼、教育與相關職業。",
                   "摘要與詳細檔案需合併解釋。"
                 ],
                 "evidence_type": "official occupation summary",
                 "id": "onet-summary",
-                "limitation": "僅用於 53-4011.00 與美國市場；不建立中國對映或法律授權。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "美國",
-                "name": "O*NET 53-4011.00 機車工程師（摘要）",
+                "name": "O*NET 53-4011.00 鐵路司機員（摘要）",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
                 "publisher": "O*NET OnLine, U.S. Department of Labor",
                 "scope": "exact",
@@ -8483,12 +8495,11 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "提供駕駛與操縱、監控與觀察、規章解讀、執行前後檢查與事故報告等任務清單。",
-                  "任務樣本不代表每個崗位執行全部任務。"
+                  "提供駕駛與操縱、監控與觀察、規章解讀、執行前後檢查與事故報告等任務清單。"
                 ],
                 "evidence_type": "official occupation task list",
                 "id": "onet-tasks",
-                "limitation": "任務樣本不代表每個崗位執行全部任務；不建立中國對映。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "美國",
                 "name": "O*NET 53-4011.00 任務（Tasks）",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
@@ -8499,12 +8510,11 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "描述駕駛室環境、持續性注意、時間壓力與安全後果等情境。",
-                  "美國工作情境不替代中國法規與企業規程。"
+                  "描述駕駛室環境、持續性注意、時間壓力與安全後果等情境。"
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "onet-context",
-                "limitation": "美國工作情境不替代中國法規與企業規程。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "美國",
                 "name": "O*NET 53-4011.00 工作情境（Work Context）",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
@@ -8521,7 +8531,7 @@
                 "id": "onet-wages",
                 "limitation": "全國職業分佈，地區及具體僱主報價另核。",
                 "market": "美國",
-                "name": "O*NET 53-4011.00 全國工資（BLS OEWS 展示）",
+                "name": "O*NET 53-4011.00 全國薪資（BLS OEWS 展示）",
                 "period": "2025-05",
                 "publisher": "O*NET OnLine using U.S. Bureau of Labor Statistics data",
                 "scope": "exact",
@@ -8535,7 +8545,7 @@
                 ],
                 "evidence_type": "official employment data",
                 "id": "onet-trends",
-                "limitation": "預測不是錄用保證；不含個人錄用機率。",
+                "limitation": "預測不是錄取保證；不含個人錄取機率。",
                 "market": "美國",
                 "name": "O*NET 53-4011.00 全國就業趨勢",
                 "period": "職業資料或動態查詢",
@@ -8546,12 +8556,12 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "53-4011.00 的行業分佈（運輸與倉儲業約 97%）。",
-                  "行業分佈是僱主場景訊號，不是增長或需求預測。"
+                  "53-4011.00 的產業分佈（運輸與倉儲業約 97%）。",
+                  "產業分佈是僱主場景訊號，不是增長或需求預測。"
                 ],
                 "evidence_type": "official industry distribution",
                 "id": "onet-industry",
-                "limitation": "行業分佈是僱主場景訊號，不是增長或需求預測。",
+                "limitation": "產業分佈是僱主場景訊號，不是增長或需求預測。",
                 "market": "美國",
                 "name": "Industries: 53-4011.00",
                 "period": "O*NET industry data current 2026; accessed 2026-09-25",
@@ -8567,7 +8577,7 @@
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "onet-education",
-                "limitation": "教育分佈不等於每個僱主的硬性要求；不建立中國對映。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "美國",
                 "name": "O*NET 53-4011.00 教育與職業準備",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
@@ -8578,46 +8588,14 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "提供城鎮非私營與私營單位分行業門類年平均工資，用於核對中國工資公開口徑。",
-                  "行業平均不是職業中位數，且不含個體工商戶與自由職業者。"
-                ],
-                "evidence_type": "official industry wage statistics",
-                "id": "nbs-wages",
-                "limitation": "行業平均不是職業中位數，且不含個體工商戶與自由職業者；未建立與精確職業對應的全國工資分佈。",
-                "market": "中國大陸全國口徑",
-                "name": "2025年城鎮單位就業人員年平均工資情況",
-                "period": "2025 年度工資；釋出 2026-05-15；查閱 2026-09-25",
-                "publisher": "國家統計局",
-                "scope": "industry_proxy",
-                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
-              },
-              {
-                "accessed_at": "2026-09-25",
-                "details": [
-                  "人力資源和社會保障部企業薪酬調查資訊，按職業/崗位分類的薪酬查詢入口。",
-                  "覆蓋城鎮企業，不含機關事業單位；本頁未取得與 53-4011.00 精確對應的條目。"
-                ],
-                "evidence_type": "official enterprise wage survey",
-                "id": "mohrss-wage",
-                "limitation": "覆蓋城鎮企業，不含機關事業單位；本頁未取得與本職業精確對應的條目，不作為全國中位數。",
-                "market": "中國大陸城鎮企業",
-                "name": "企業薪酬調查資訊（2024年）",
-                "period": "2024 年度；釋出 2025-06；查閱 2026-09-25",
-                "publisher": "人力資源和社會保障部",
-                "scope": "parent_occupation_proxy",
-                "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/laodongguanxi_/fwyd/202506/t20250627_544623.html"
-              },
-              {
-                "accessed_at": "2026-09-25",
-                "details": [
-                  "工具只能輔助整理記錄，關鍵內容須回到原件複核。",
-                  "工具只能輔助整理記錄，關鍵內容須回到原件複核。"
+                  "工具只能輔助整理紀錄，關鍵內容須回到原件複查。",
+                  "工具只能輔助整理紀錄，關鍵內容須回到原件複查。"
                 ],
                 "evidence_type": "編輯說明",
                 "id": "internal-rubric",
                 "limitation": "本說明不證明採用率或工作結果。",
                 "market": "適用於本頁",
-                "name": "本站任務與人工複核說明",
+                "name": "本站任務與人工複查說明",
                 "period": "本頁",
                 "publisher": "FermatMind",
                 "scope": "本頁任務",
@@ -8629,23 +8607,8 @@
                   "機車駕駛專門資格、認證與監管邊界；不作為行車操作指令"
                 ],
                 "evidence_type": "official railway authority",
-                "id": "nra-driver-2025",
-                "limitation": "兩地制度不得互認推斷；車型線路與實際崗位要求另核",
-                "market": "中國大陸",
-                "name": "國家鐵路局鐵路機車車輛駕駛人員資格許可實施細則2025",
-                "period": "當前，2026-10-11核查",
-                "publisher": "國家鐵路局",
-                "scope": "中國大陸機車駕駛",
-                "url": "https://source.nra.gov.cn/xxgk/gkml/ztjg/gfzd/gfxw/zuti/xzxk/202503/t20250326_348317.shtml"
-              },
-              {
-                "accessed_at": "2026-10-11",
-                "details": [
-                  "機車駕駛專門資格、認證與監管邊界；不作為行車操作指令"
-                ],
-                "evidence_type": "official railway authority",
                 "id": "fra-engineer-cert",
-                "limitation": "兩地制度不得互認推斷；車型線路與實際崗位要求另核",
+                "limitation": "兩地制度不得互認推斷；車型線路與實際職務要求另核",
                 "market": "美國",
                 "name": "FRA機車司機資格與認證監管",
                 "period": "當前，2026-10-11核查",
@@ -8656,8 +8619,8 @@
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "BLS 表 1.2（53-4011）：2025 年美國約 27,400 個崗位，2035 年預計約 27,600 個，變化 0.5%，年均約 2,000 個職位空缺，含人員替補。人數分別取整。",
-                  "美國 BLS 將高中或同等學歷、少於五年相關經驗和中期在崗訓練列為典型準備。車輛類別、培訓和駕駛資格以適用機構的要求為準。"
+                  "人數分別取整。",
+                  "美國 BLS 將高中或同等學歷、少於五年相關經驗和中期在職訓練列為典型準備。車輛類別、訓練和駕駛資格以適用機構的要求為準。"
                 ],
                 "id": "bls-ep-2025-2035",
                 "limitation": "就業和空缺人數分別取整，空缺含替補。",
@@ -8669,31 +8632,62 @@
                 "url": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
               },
               {
-                "accessed_at": "2026-11-09",
                 "details": [
-                  "國家鐵路局解讀說明，修訂的資格許可實施細則自 2025 年 7 月 1 日起施行。申請時查對應駕駛類別和現行細則。"
-                ],
-                "id": "cn-work-example",
-                "limitation": "適用於檔案覆蓋的中國鐵路駕駛資格；不用於換算美國崗位。",
-                "market": "中國大陸",
-                "name": "國家鐵路局：鐵路機車車輛駕駛資格實施細則解讀",
-                "period": "2025",
-                "publisher": "國家鐵路局",
-                "scope": "具名工作例項",
-                "url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/gfzd/zcjd/202503/t20250326_348321.shtml"
-              },
-              {
-                "details": [
-                  "記錄與結果均為虛構。"
+                  "紀錄與結果均為情境。"
                 ],
                 "id": "paper-exercise",
-                "limitation": "用於複核紙面記錄。",
+                "limitation": "用於複查紙筆紀錄。",
                 "market": "適用於本頁",
-                "name": "R 班次：執行記錄交接",
+                "name": "R 班次：執行紀錄交接",
                 "period": "本頁",
                 "publisher": "FermatMind",
-                "scope": "紙面練習",
+                "scope": "紙筆練習",
                 "url": "#career-content-path"
+              },
+              {
+                "accessed_at": "2026-11-29",
+                "details": [
+                  "本次招考的起薪、訓練和派任資訊。"
+                ],
+                "evidence_type": "公開資料",
+                "id": "tw-local-reference",
+                "limitation": "適用於所列來源及樣本範圍。",
+                "market": "臺灣",
+                "name": "交通部｜臺鐵 115 年司機員甄試",
+                "period": "2026 年甄試",
+                "publisher": "交通部",
+                "scope": "本次招考的起薪、訓練和派任資訊。",
+                "url": "https://www.motc.gov.tw/ch/app/news_list/view?id=14&module=news&serno=b6983190-457c-4eb6-8116-1ccaff35985a"
+              },
+              {
+                "accessed_at": "2026-11-29",
+                "details": [
+                  "表 3 是全體職類彙整，另核對運輸及倉儲業的鐵路及捷運運輸業相關產業表。"
+                ],
+                "evidence_type": "公開資料",
+                "id": "tw-mol-pay-survey",
+                "limitation": "適用於所列來源及樣本範圍。",
+                "market": "臺灣",
+                "name": "勞動部｜114 年職類別薪資調查正式報告",
+                "period": "114 年 7 月經常性薪資及 113 年全年薪資所得",
+                "publisher": "勞動部統計處",
+                "scope": "表 3 是全體職類彙整，另核對運輸及倉儲業的鐵路及捷運運輸業相關產業表。",
+                "url": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf"
+              },
+              {
+                "accessed_at": "2026-11-29",
+                "details": [
+                  "查閱鐵路列車駕駛人員的執照類別及適用條件。"
+                ],
+                "evidence_type": "公開資料",
+                "id": "tw-local-qualification",
+                "limitation": "適用於所列來源及樣本範圍。",
+                "market": "臺灣",
+                "name": "鐵路列車駕駛人員檢定給證管理規則",
+                "period": "現行法規",
+                "publisher": "全國法規資料庫",
+                "scope": "查閱鐵路列車駕駛人員的執照類別及適用條件。",
+                "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0030020"
               }
             ]
           },
@@ -8733,7 +8727,7 @@
     ],
     "components": {
       "adjacent_career_comparison_table": {
-        "conclusion": "先用可複核的執行檢查清單、規章學習記錄與模擬操縱說明驗證物件、方法與邊界，再判斷方向，不按收入或人格給唯一排名。",
+        "conclusion": "先用可複查的執行檢查清單、規章學習紀錄與模擬操縱說明驗證物件、方法與邊界，再判斷方向，不按收入或人格給唯一排名。",
         "evidence_links": [
           {
             "href": {
@@ -8747,8 +8741,8 @@
           }
         ],
         "evidence_note": "相鄰關係只用於方向比較，不代表自動轉崗、資格互認或駕駛授權。",
-        "heading": "相鄰職業比較",
-        "intro": "以下按真實工作物件、核心交付與責任邊界比較機車工程師及其相鄰崗位，不按標題互換資格。",
+        "heading": "相近職務比較",
+        "intro": "以下按真實工作項目、核心交付與責任邊界比較鐵路司機員及其相鄰職務，不按標題互換資格。",
         "rows": [
           {
             "关键区别": "負責列車與調車作業的指揮協調與人員安排。",
@@ -8763,7 +8757,7 @@
           },
           {
             "关键区别": "負責訊號、道岔與軌道電路的維護檢修。",
-            "更适合什么选择": "偏好裝置維護時比較。",
+            "更适合什么选择": "偏好設備維護時比較。",
             "核心工作与产出": {
               "$item": "locomotive-engineers.direction-comparison.adjacent-career-comparison-table.3",
               "block": "direction-comparison",
@@ -8804,8 +8798,8 @@
             "应对重点": "學習規章與訊號並練習檢查。"
           },
           {
-            "人群": "在崗者",
-            "应对重点": "保留行車與異常記錄。"
+            "人群": "在職者",
+            "应对重点": "保留行車與異常紀錄。"
           },
           {
             "人群": "管理者",
@@ -8882,14 +8876,14 @@
         },
         "difference_rows": [
           {
-            "AI主要改变": "編輯待驗證候選：限速提示與狀態記錄",
+            "AI主要改变": "編輯待驗證候選：限速提示與狀態紀錄",
             "仍由人负责": "操縱與安全判斷",
             "方向": "操縱與監控"
           },
           {
             "AI主要改变": "編輯待驗證候選：狀態整理",
             "仍由人负责": "事故與故障報告",
-            "方向": "記錄與報告"
+            "方向": "紀錄與報告"
           }
         ],
         "evidence_intro": {
@@ -8900,7 +8894,7 @@
         },
         "evidence_rows": [
           {
-            "使用限制": "美國精確職業；不含中國執照或工資口徑。",
+            "使用限制": "交通部資料用於查看鐵路司機員的公開工作或資格內容。",
             "来源": {
               "$source": "onet-summary",
               "block": "source-register",
@@ -8938,7 +8932,7 @@
             }
           },
           {
-            "使用限制": "不含個人錄用機率。",
+            "使用限制": "不含個人錄取機率。",
             "来源": {
               "$source": "onet-trends",
               "block": "source-register",
@@ -8969,17 +8963,17 @@
             "概念": "技術能力"
           },
           {
-            "含义": "核對資料來源、系統可靠性與複核責任；本頁沒有單職業採用率。",
+            "含义": "核對資料來源、系統可靠性與複查責任；本頁沒有單職業採用率。",
             "概念": "採用條件"
           },
           {
-            "含义": "沒有職業級崗位結果研究就不推導裁員時間、編制變化或錄用機率。",
-            "概念": "崗位結果"
+            "含义": "沒有職業級職務結果研究就不推導裁員時間、編制變化或錄取機率。",
+            "概念": "職務結果"
           }
         ],
         "questions": [
           {
-            "回答": "任務暴露與採用、崗位結果是不同測量物件，不能據此推導裁撤日期。",
+            "回答": "任務暴露與採用、職務結果是不同測量物件，不能據此推導裁撤日期。",
             "来源": {
               "$source": "onet-context",
               "block": "source-register",
@@ -8994,10 +8988,10 @@
               "field": "url",
               "item": "locomotive-engineers.source-register.published.1"
             },
-            "问题": "AI 會取代機車工程師嗎？"
+            "问题": "AI 會取代鐵路司機員嗎？"
           },
           {
-            "回答": "編輯試驗候選：用虛構行車記錄測試狀態資料整理與報告草稿；列車防護、訊號和排程系統不等於AI採用證據，也不允許模型建議改變已批准行車規則。操縱、異常處置與報告按資格、系統和鐵路規章由責任人執行。",
+            "回答": "工具可協助整理「接勤時核對車次、車輛狀態與交班備註」所需的欄位，結果交由具責任的人複查。",
             "来源": {
               "$source": "onet-details",
               "block": "source-register",
@@ -9015,7 +9009,7 @@
             "问题": "數字化工具可在哪些步驟做受控試驗？"
           },
           {
-            "回答": "證據不足：本輪未取得該職業AI採用率、節省工時或因果就業研究。",
+            "回答": "資料範圍：這裡未取得該職業AI採用率、節省工時或因果就業研究。",
             "来源": {
               "$source": "onet-details",
               "block": "source-register",
@@ -9030,7 +9024,7 @@
               "field": "url",
               "item": "locomotive-engineers.source-register.published.1"
             },
-            "问题": "本頁有采用率資料嗎？"
+            "问题": "本頁有採用率資料嗎？"
           }
         ],
         "responsibility_intro": {
@@ -9042,18 +9036,18 @@
         "responsibility_steps": [
           {
             "步骤": "核對輸入",
-            "说明": "確認排程命令、訊號與機車狀態。"
+            "说明": "確認調度指示、訊號與機車狀態。"
           },
           {
             "步骤": "限定任務",
             "说明": "只在授權與規章範圍內操縱。"
           },
           {
-            "步骤": "人工複核",
-            "说明": "複核儀表、制動與線路狀況。"
+            "步骤": "人工複查",
+            "说明": "複查儀表、煞車與線路狀況。"
           },
           {
-            "步骤": "記錄升級",
+            "步骤": "紀錄升級",
             "说明": "異常按已受訓、已批准行車規章處置並報告。"
           }
         ],
@@ -9065,7 +9059,7 @@
           },
           {
             "为什么重要": "可能導致機械故障。",
-            "控制方式": "按清單檢查並記錄。",
+            "控制方式": "按清單檢查並紀錄。",
             "风险": "執行檢查不到位"
           },
           {
@@ -9076,7 +9070,7 @@
         ],
         "task_rows": [
           {
-            "人的控制点": "核對訊號、速度與制動狀態。",
+            "人的控制点": "核對訊號、速度與煞車狀態。",
             "任务": "操縱機車並監控儀表",
             "工作方向": "操縱與監控",
             "当前变化": {
@@ -9106,8 +9100,8 @@
           {
             "人的控制点": "由值班與排程確認結論。",
             "任务": "執行檢查與事故報告",
-            "工作方向": "檢查與記錄",
-            "当前变化": "可能輔助狀態記錄"
+            "工作方向": "檢查與紀錄",
+            "当前变化": "可能輔助狀態紀錄"
           }
         ],
         "transition": {
@@ -9245,28 +9239,28 @@
       },
       "career_ai_description_block": {
         "body": [
-          "編輯試驗候選：用虛構行車記錄測試狀態資料整理與報告草稿；列車防護、訊號和排程系統不等於AI採用證據，也不允許模型建議改變已批准行車規則。操縱、異常處置與報告按資格、系統和鐵路規章由責任人執行。"
+          "編輯試驗候選：用情境行車紀錄測試狀態資料整理與報告草稿；列車防護、訊號和排程系統不等於AI採用證據，也不允許模型建議改變已批准行車規則。操縱、異常處置與報告按資格、系統和鐵路規章由責任人執行。"
         ],
-        "heading": "機車工程師的工作物件與 AI 邊界"
+        "heading": "鐵路司機員的工作項目與 AI 邊界"
       },
       "career_path_block": {
-        "boundary": "三路線為編輯目標比較，非固定晉升序列。中國相應準駕駕駛證、健康及崗前培訓，美國Part240認證與線路適任，和排程/檢修崗位授權分別核驗。",
+        "boundary": "列車駕駛和調車、維修屬不同工作。駕駛資格涉及檢定、執照類別及機構派任，應按鐵道局規則及招考簡章逐項確認。",
         "competence_ladder": [
           {
-            "description": "確認排程命令、訊號與機車狀態。",
+            "description": "確認調度指示、訊號與機車狀態。",
             "stage": "核對輸入"
           },
           {
-            "description": "按規章操縱、監控並保留記錄。",
+            "description": "按規章操縱、監控並保留紀錄。",
             "stage": "過程控制"
           },
           {
-            "description": "形成可複核的行車、檢查與報告記錄。",
+            "description": "形成可複查的行車、檢查與報告紀錄。",
             "stage": "結果復盤"
           },
           {
-            "description": "在授權範圍內擴展指導與組織職責。",
-            "stage": "責任擴展"
+            "description": "在授權範圍內擴充指導與組織職責。",
+            "stage": "擴大負責範圍"
           }
         ],
         "direct_answer": {
@@ -9288,7 +9282,7 @@
             "copy_key": "career.item.career-path-block",
             "type": "prose"
           },
-          "jurisdiction": "美國鐵路企業與聯邦規定；中國大陸按鐵路企業與主管部門要求核對",
+          "jurisdiction": "臺灣",
           "summary": {
             "$item": "locomotive-engineers.path.career-path-block.3",
             "block": "path",
@@ -9314,7 +9308,7 @@
               "field": "name",
               "item": "locomotive-engineers.source-register.published.1"
             },
-            "scope": "身份與官方範圍；不建立中國對映。"
+            "scope": "交通部資料用於查看鐵路司機員的公開工作或資格內容。"
           },
           {
             "href": {
@@ -9350,11 +9344,11 @@
               "field": "name",
               "item": "locomotive-engineers.source-register.published.1"
             },
-            "scope": "就業規模與預測；不含個人錄用機率。"
+            "scope": "就業規模與預測；不含個人錄取機率。"
           },
           {
             "href": {
-              "$source": "nbs-wages",
+              "$source": "tw-mol-pay-survey",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "url",
@@ -9362,13 +9356,13 @@
             },
             "id": "locomotive-engineers.display.source.nbs-wages",
             "label": {
-              "$source": "nbs-wages",
+              "$source": "tw-mol-pay-survey",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "name",
               "item": "locomotive-engineers.source-register.published.1"
             },
-            "scope": "中國行業工資口徑；不等於本職業精確工資。"
+            "scope": "適用於所列來源及樣本範圍"
           }
         ],
         "tracks": [
@@ -9376,7 +9370,7 @@
             "id": "track-0",
             "stages": [
               {
-                "credentials": "按企業培訓與認證要求核驗。",
+                "credentials": "按企業訓練與認證要求核對。",
                 "next_moves": {
                   "$item": "locomotive-engineers.path.career-path-block.7",
                   "block": "path",
@@ -9405,23 +9399,23 @@
                   "copy_key": "career.item.career-path-block",
                   "type": "prose"
                 },
-                "readiness_evidence": "保留執行檢查與行車記錄。",
+                "readiness_evidence": "保留執行檢查與行車紀錄。",
                 "responsibility": "按授權獨立操縱並完成行車交付。",
                 "role": "機車司機"
               },
               {
-                "credentials": "按企業與崗位要求核驗。",
-                "next_moves": "補足複雜作業與帶教證據。",
-                "readiness_evidence": "保留複雜行車與帶教記錄。",
-                "responsibility": "負責複雜線路或編組作業並帶教新人。",
+                "credentials": "按企業與職務要求核對。",
+                "next_moves": "補足複雜作業與指導新人證據。",
+                "readiness_evidence": "保留複雜行車與指導新人紀錄。",
+                "responsibility": "負責複雜線路或編組作業並指導新人。",
                 "role": "資深機車司機"
               },
               {
-                "credentials": "按企業與崗位要求核驗。",
+                "credentials": "按企業與職務要求核對。",
                 "next_moves": "補足管理與安全責任證據。",
-                "readiness_evidence": "保留指導與質量檢查記錄。",
-                "responsibility": "負責執行指導與安全質量。",
-                "role": "執行指導/帶教崗位"
+                "readiness_evidence": "保留指導與品質檢查紀錄。",
+                "responsibility": "負責執行指導與安全品質。",
+                "role": "執行指導/指導新人職務"
               }
             ],
             "title": "機車駕駛與運輸交付"
@@ -9430,30 +9424,30 @@
             "id": "track-1",
             "stages": [
               {
-                "credentials": "按企業要求核驗。",
+                "credentials": "按企業要求核對。",
                 "next_moves": "補足規章與線路知識。",
-                "readiness_evidence": "保留學習與觀察記錄。",
+                "readiness_evidence": "保留學習與觀察紀錄。",
                 "responsibility": "在監督下學習排程與行車組織。",
                 "role": "排程助理"
               },
               {
-                "credentials": "按企業與主管部門要求核驗。",
+                "credentials": "按企業與主管部門要求核對。",
                 "next_moves": "補足排程與應急知識。",
-                "readiness_evidence": "保留排程與異常處置記錄。",
+                "readiness_evidence": "保留排程與異常處置紀錄。",
                 "responsibility": "獨立組織行車併發布命令。",
                 "role": "排程員"
               },
               {
-                "credentials": "按企業要求核驗。",
-                "next_moves": "補足運營與協調知識。",
-                "readiness_evidence": "保留組織最佳化與協調記錄。",
+                "credentials": "按企業要求核對。",
+                "next_moves": "補足營運與協調知識。",
+                "readiness_evidence": "保留組織最佳化與協調紀錄。",
                 "responsibility": "負責線路能力與運輸組織最佳化。",
                 "role": "運輸組織骨幹"
               },
               {
-                "credentials": "按企業要求核驗。",
+                "credentials": "按企業要求核對。",
                 "next_moves": "補足管理責任證據。",
-                "readiness_evidence": "保留團隊與安全管理記錄。",
+                "readiness_evidence": "保留團隊與安全管理紀錄。",
                 "responsibility": "負責團隊與運輸安全組織。",
                 "role": "運輸/排程主管"
               }
@@ -9464,31 +9458,31 @@
             "id": "track-2",
             "stages": [
               {
-                "credentials": "按企業要求核驗。",
+                "credentials": "按企業要求核對。",
                 "next_moves": "補足機械與電氣知識。",
-                "readiness_evidence": "保留維護與檢查記錄。",
+                "readiness_evidence": "保留維護與檢查紀錄。",
                 "responsibility": "在監督下參與機車維護與檢查。",
                 "role": "檢修助理"
               },
               {
-                "credentials": "按企業與崗位要求核驗。",
+                "credentials": "按企業與職務要求核對。",
                 "next_moves": "補足故障診斷與標準知識。",
-                "readiness_evidence": "保留檢修與試驗記錄。",
+                "readiness_evidence": "保留檢修與試驗紀錄。",
                 "responsibility": "獨立完成檢修與試驗。",
                 "role": "機車檢修技術員"
               },
               {
-                "credentials": "按企業要求核驗。",
+                "credentials": "按企業要求核對。",
                 "next_moves": "補足系統與標準知識。",
-                "readiness_evidence": "保留複雜檢修與維護記錄。",
-                "responsibility": "在檢修授權內處理複雜機車故障；訊號裝置維護需另核專門知識與任用。",
+                "readiness_evidence": "保留複雜檢修與維護紀錄。",
+                "responsibility": "在檢修授權內處理複雜機車故障；訊號設備維護需另核專門知識與任用。",
                 "role": "機車檢修骨幹"
               },
               {
-                "credentials": "按企業要求核驗。",
+                "credentials": "按企業要求核對。",
                 "next_moves": "補足管理責任證據。",
-                "readiness_evidence": "保留質量與安全記錄。",
-                "responsibility": "負責檢修質量與安全管理。",
+                "readiness_evidence": "保留品質與安全紀錄。",
+                "responsibility": "負責檢修品質與安全管理。",
                 "role": "檢修主管"
               }
             ],
@@ -9521,13 +9515,13 @@
                   "alternate_value": null,
                   "label": "輸入",
                   "secondary_value": null,
-                  "value": "排程命令、訊號與規章"
+                  "value": "調度指示、訊號與規章"
                 },
                 {
                   "alternate_value": null,
                   "label": "交付",
                   "secondary_value": null,
-                  "value": "可複核的行車與報告記錄"
+                  "value": "可複查的行車與報告紀錄"
                 }
               ]
             }
@@ -9540,20 +9534,20 @@
               "type": "prose"
             },
             "key": "qa2",
-            "question": "怎樣判斷工作閉環？",
+            "question": "怎樣判斷工作流程？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
                   "label": "閉環",
                   "secondary_value": null,
-                  "value": "從接班檢查到記錄交接"
+                  "value": "從接勤檢查到紀錄交接"
                 },
                 {
                   "alternate_value": null,
                   "label": "步驟一",
                   "secondary_value": null,
-                  "value": "接班核對排程與機車狀態"
+                  "value": "接勤核對排程與機車狀態"
                 },
                 {
                   "alternate_value": null,
@@ -9583,13 +9577,13 @@
                   "alternate_value": null,
                   "label": "步驟六",
                   "secondary_value": null,
-                  "value": "記錄與交接"
+                  "value": "紀錄與交接"
                 }
               ]
             }
           },
           {
-            "answer": "美國側該職業通常屬 Job Zone 1—2，多以高中文憑或同等學歷為起點並在崗培訓，鐵路企業另有內部培訓與資格認證；培訓不等於獨立駕駛授權；本頁不判斷個人是否符合條件。",
+            "answer": "列車駕駛和調車、維修屬不同工作。駕駛資格涉及檢定、執照類別及機構派任，應按鐵道局規則及招考簡章逐項確認。",
             "key": "qa1",
             "question": "資格邊界是什麼？",
             "table": {
@@ -9598,13 +9592,13 @@
                   "alternate_value": null,
                   "label": "邊界",
                   "secondary_value": null,
-                  "value": "按崗位與授權核驗"
+                  "value": "按職務與授權核對"
                 },
                 {
                   "alternate_value": null,
                   "label": "法域",
                   "secondary_value": null,
-                  "value": "按所在國家或地區規定"
+                  "value": "按適用地區規定"
                 },
                 {
                   "alternate_value": null,
@@ -9616,7 +9610,7 @@
                   "alternate_value": null,
                   "label": "訓練",
                   "secondary_value": null,
-                  "value": "按企業培訓與認證要求確認"
+                  "value": "按企業訓練與認證要求確認"
                 },
                 {
                   "alternate_value": null,
@@ -9628,7 +9622,7 @@
                   "alternate_value": null,
                   "label": "證據",
                   "secondary_value": null,
-                  "value": "保留可複核記錄"
+                  "value": "保留可複查紀錄"
                 }
               ]
             }
@@ -9645,18 +9639,18 @@
           }
         ],
         "direct_answer": "風險必須按觸發、後果、控制和升級邊界處理。",
-        "evidence_scope": "基於駕駛、訊號解讀、檢查、報告任務的編輯風險情境，不是事故率或行車操作規程。駕駛制度按NRA中國細則或FRA美國Part240分別核，實際異常動作與系統使用以鐵路已批准規章為準。",
-        "heading": "機車工程師的工作風險與邊界",
+        "evidence_scope": "列車駕駛和調車、維修屬不同工作。",
+        "heading": "鐵路司機員的工作風險與邊界",
         "risks": [
           {
-            "affected_roles": "行車操縱崗位",
+            "affected_roles": "行車操縱職務",
             "consequence": "可能造成行車事故與重大後果。",
             "evidence_refs": [
               "locomotive-engineers.display.source.onet-tasks"
             ],
             "id": "risk-1",
             "mitigation": "訊號或排程資訊不確定時按鐵路已批准規章確認、處置和報告；本頁不指定通用減速或停車動作。",
-            "scenario": "訊號或排程命令被誤判或未複誦確認時。",
+            "scenario": "訊號或調度指示被誤判或未複誦確認時。",
             "title": {
               "$item": "locomotive-engineers.risk.career-risk-cards.1",
               "block": "risk",
@@ -9665,13 +9659,13 @@
             }
           },
           {
-            "affected_roles": "執行檢查崗位",
+            "affected_roles": "執行檢查職務",
             "consequence": "可能導致途中故障或安全風險。",
             "evidence_refs": [
               "locomotive-engineers.display.source.onet-tasks"
             ],
             "id": "risk-2",
-            "mitigation": "按清單檢查燃料、沙、水與機械並保留記錄。",
+            "mitigation": "按清單檢查燃料、沙、水與機械並保留紀錄。",
             "scenario": "執行前檢查不充分導致帶故障行車時。",
             "title": {
               "$item": "locomotive-engineers.risk.career-risk-cards.2",
@@ -9681,7 +9675,7 @@
             }
           },
           {
-            "affected_roles": "行車操縱與值班崗位",
+            "affected_roles": "行車操縱與值班職務",
             "consequence": "可能影響判斷與反應速度。",
             "evidence_refs": [
               "locomotive-engineers.display.source.onet-context"
@@ -9697,14 +9691,14 @@
             }
           },
           {
-            "affected_roles": "行車操縱崗位",
+            "affected_roles": "行車操縱職務",
             "consequence": "可能擴大事故後果。",
             "evidence_refs": [
               "locomotive-engineers.display.source.onet-context"
             ],
             "id": "risk-4",
-            "mitigation": "按安全程式處置並立即報告排程。",
-            "scenario": "緊急情況或故障處置未按程式時。",
+            "mitigation": "按安全程序處置並立即報告排程。",
+            "scenario": "緊急狀況或故障處置未依程序時。",
             "title": {
               "$item": "locomotive-engineers.risk.career-risk-cards.4",
               "block": "risk",
@@ -9713,14 +9707,14 @@
             }
           },
           {
-            "affected_roles": "記錄與報告崗位",
+            "affected_roles": "紀錄與報告職務",
             "consequence": "可能影響調查與後續處置。",
             "evidence_refs": [
               "locomotive-engineers.display.source.onet-details"
             ],
             "id": "risk-5",
-            "mitigation": "按規程及時填寫報告並儲存記錄。",
-            "scenario": "事故、訊號問題或延誤未如實記錄時。",
+            "mitigation": "按規程及時填寫報告並儲存紀錄。",
+            "scenario": "事故、訊號問題或延誤未如實紀錄時。",
             "title": {
               "$item": "locomotive-engineers.risk.career-risk-cards.5",
               "block": "risk",
@@ -9729,13 +9723,13 @@
             }
           },
           {
-            "affected_roles": "行車操縱崗位",
+            "affected_roles": "行車操縱職務",
             "consequence": "可能在系統與現場不一致時作出錯誤判斷。",
             "evidence_refs": [
               "locomotive-engineers.display.source.onet-details"
             ],
             "id": "risk-6",
-            "mitigation": "資訊衝突按批准規則與指揮鏈處置，核防護系統使用要求並留記錄；不因本頁內容而停用或越過防護。",
+            "mitigation": "資訊衝突按批准規則與指揮鏈處置，核防護系統使用要求並留紀錄；不因本頁內容而停用或越過防護。",
             "scenario": "把自動防護或提示未經核對當作行車依據時。",
             "title": "自動化提示或防護系統的直接依賴"
           }
@@ -9820,19 +9814,9 @@
         "salary": {
           "bls_table": [
             {
-              "指标": "中國大陸職業工資",
-              "数值": "證據不足：未單列",
-              "说明": "本輪國家統計局行業資料未建立本職業單列對應；不表示所有公開渠道均無資料。"
-            },
-            {
-              "指标": "中國大陸行業代理",
-              "数值": "見行業表",
-              "说明": "交通運輸、倉儲和郵政業為寬行業代理，不等於本職業工資。"
-            },
-            {
-              "指标": "美國職業統計",
-              "数值": "見美國工資表",
-              "说明": "O*NET/BLS 另列，不能跨市場拼接。"
+              "指标": "主計口徑",
+              "数值": "全時受僱者統計",
+              "说明": "鐵路司機員可把「接勤時核對車次、車輛狀態與交班備註」的原始資料與交付版本一起整理，方便接手者追查。"
             }
           ],
           "china_ai_row": {
@@ -9849,100 +9833,62 @@
           },
           "china_edu_table": [
             {
-              "学历段": "不單獨統計",
-              "岗位方向": "按鐵路企業與崗位聘任",
-              "说明": "國家統計局工資統計按行業與登記註冊型別，不按本職業學歷分檔。"
+              "学历段": "入門",
+              "岗位方向": "鐵路司機員",
+              "说明": "先核對職缺要求與工作內容。"
             },
             {
-              "学历段": "不單獨統計",
-              "岗位方向": "按鐵路企業與崗位聘任",
-              "说明": "國家統計局工資統計按行業與登記註冊型別，不按本職業學歷分檔。"
+              "学历段": "經驗",
+              "岗位方向": "負責範圍",
+              "说明": "接勤時核對車次、車輛狀態與交班備註。出車前的檢查依任職單位和車種辦理。"
             },
             {
-              "学历段": "不單獨統計",
-              "岗位方向": "按鐵路企業與崗位聘任",
-              "说明": "國家統計局工資統計按行業與登記註冊型別，不按本職業學歷分檔。"
+              "学历段": "進階",
+              "岗位方向": "工作紀錄",
+              "说明": "交班時留下可追溯的車號、異常現象與處理狀態，讓接手人員能定位未完事項。"
             },
             {
-              "学历段": "不單獨統計",
-              "岗位方向": "按鐵路企業與崗位聘任",
-              "说明": "國家統計局工資統計按行業與登記註冊型別，不按本職業學歷分檔。"
+              "学历段": "應徵",
+              "岗位方向": "任用條件",
+              "说明": "列車駕駛和調車、維修屬不同工作。駕駛資格涉及檢定、執照類別及機構派任，應按鐵道局規則及招考簡章逐項確認。"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "交通運輸、倉儲和郵政業（非私營）",
-              "需求": "133,981 元/年"
+              "行业": "運輸及倉儲業的鐵路及捷運運輸業",
+              "需求": "交叉核對相關產業表"
             },
             {
-              "行业": "交通運輸、倉儲和郵政業（私營）",
-              "需求": "73,133 元/年"
+              "行业": "全體工業及服務業",
+              "需求": "核對表 3 職類口徑"
             },
             {
-              "行业": "全國城鎮非私營單位合計",
-              "需求": "129,441 元/年"
+              "行业": "公開徵才",
+              "需求": "區分任用條件及職責範圍"
             }
           ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "locomotive-engineers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "locomotive-engineers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
+          "china_intl": "美國工作分類 https://www.onetonline.org/link/summary/53-4011.00",
           "china_name_row": {
             "$item": "locomotive-engineers.china-salary.career-snapshot-primary-locale.1",
             "block": "china-salary",
             "copy_key": "career.item.career-snapshot-primary-locale",
             "type": "prose"
           },
-          "china_open": "證據不足：本輪未建立本職業單列工資對應；下列行業平均僅作寬口徑代理，非職業中位數、起薪或到手收入。",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "locomotive-engineers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "locomotive-engineers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "中國大陸行業口徑與美國職業統計分開，不能跨市場拼接。",
+          "china_open": "鐵路司機員的薪資要連同職責與聘任條件一起看。",
+          "china_ref": "勞動部薪資調查原表 https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "china_salary_note": "以所列新臺幣口徑讀臺灣資料。美國薪資另見下一節。",
           "china_salary_table": [
             {
-              "城市/区间": "全國·交通運輸業（非私營）",
-              "月薪参考": "僅釋出年平均工資"
+              "城市/区间": "技術員進用",
+              "月薪参考": "約新臺幣 42,580 元／月"
             },
             {
-              "城市/区间": "全國·交通運輸業（私營）",
-              "月薪参考": "僅釋出年平均工資"
+              "城市/区间": "取得執照且派任司機員",
+              "月薪参考": "約新臺幣 50,280 元／月"
             },
             {
-              "城市/区间": "本職業精確工資",
-              "月薪参考": "證據不足：未單列"
+              "城市/区间": "危險加給與夜點費",
+              "月薪参考": "依實際駕駛工作與給付規定"
             }
           ],
           "china_soc_row": {
@@ -9951,38 +9897,18 @@
             "copy_key": "career.item.career-snapshot-primary-locale",
             "type": "prose"
           },
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "locomotive-engineers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "locomotive-engineers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
           "ui": {
             "ai_heading": "AI 與薪資判斷邊界",
             "driver_heading": "影響因素",
             "official_heading": "官方統計口徑",
-            "scenario_caption": "本情景僅用於說明口徑，不是個人報價。",
-            "scenario_heading": "情景化參考",
+            "scenario_caption": "本情境僅用於說明口徑，不是個人報價。",
+            "scenario_heading": "情境化參考",
             "scenario_interpretation_label": "解釋",
-            "scenario_role_label": "崗位範圍",
+            "scenario_role_label": "職務範圍",
             "scenario_value_label": "參考值"
           },
-          "us_growth": "不适用本地口径",
-          "us_median": "不适用本地口径"
+          "us_growth": "美國職缺變動另列。",
+          "us_median": "美國統計另見下節。"
         }
       },
       "career_snapshot_secondary_locale": {
@@ -10200,7 +10126,7 @@
             }
           }
         ],
-        "boundary": "美國全國：2025 OEWS工資與2025—2035就業預測分別解釋，不跨職業/法域拼接，不作為個人報價。",
+        "boundary": "美國全國：2025 OEWS薪資與2025—2035就業預測分別解釋，不跨職業/法域拼接，不作為個人報價。",
         "direct_answer": {
           "$item": "locomotive-engineers.us-salary.career-snapshot-secondary-locale.2",
           "block": "us-salary",
@@ -10209,15 +10135,15 @@
         },
         "factor_rows": [
           {
-            "answer": "美國FRA Part240認證要求、中國相應駕駛證及企業崗前培訓分別核驗；教育調查不是資格許可。",
+            "answer": "本節採美國職類資料，臺灣任用及職缺條件請分開核對。",
             "factor": "資格"
           },
           {
-            "answer": "編輯建議：展示正式訓練、規章學習與受監督執行檢查記錄；經驗不替代駕駛資格、車型線路適任或健康條件，不比較其與課程的錄用效度。",
+            "answer": "編輯建議：展示正式訓練、規章學習與受監督執行檢查紀錄；經驗不替代駕駛資格、車型線路適任或健康條件，不比較其與課程的錄取效度。",
             "factor": "經驗"
           },
           {
-            "answer": "目標企業、線路與工資合同單獨核，全國分位未分解其收入影響。",
+            "answer": "目標企業、線路與薪資契約單獨核，全國分位未分解其收入影響。",
             "factor": "地區"
           }
         ],
@@ -10245,25 +10171,25 @@
           {
             "industry": "運輸與倉儲業",
             "median": "未單列",
-            "note": "證據不足：本輪未取得該職業×行業工資子表；整體分位不能冒充分行業中位工資。"
+            "note": "資料範圍：這裡未取得該職業×產業薪資子表；整體分位不能冒充分產業中位薪資。"
           },
           {
-            "industry": "其他行業",
+            "industry": "其他產業",
             "median": "未單列",
-            "note": "證據不足：本輪未取得該職業×行業工資子表；整體分位不能冒充分行業中位工資。"
+            "note": "資料範圍：這裡未取得該職業×產業薪資子表；整體分位不能冒充分產業中位薪資。"
           },
           {
-            "industry": "行業口徑說明一",
+            "industry": "產業口徑說明一",
             "median": "見就業行",
-            "note": "證據不足：本輪未取得該職業×行業工資子表；整體分位不能冒充分行業中位工資。"
+            "note": "產業口徑說明一僅列勞工統計所採的美國職類資料。"
           },
           {
-            "industry": "行業口徑說明二",
+            "industry": "產業口徑說明二",
             "median": "見就業行",
-            "note": "證據不足：本輪未取得該職業×行業工資子表；整體分位不能冒充分行業中位工資。"
+            "note": "產業口徑說明二僅列勞工統計所採的美國職類資料。"
           }
         ],
-        "industry_value_label": "行業值",
+        "industry_value_label": "產業值",
         "interpretation_heading": {
           "$item": "locomotive-engineers.us-salary.career-snapshot-secondary-locale.4",
           "block": "us-salary",
@@ -10273,19 +10199,19 @@
         "interpretation_rows": [
           {
             "answer": "美元/年；為 BLS 2025 OEWS 全國口徑，不含個人到手收入。",
-            "question": "工資"
+            "question": "薪資"
           },
           {
             "answer": "2025就業人數，不是當前在招職位。",
             "question": "就業"
           },
           {
-            "answer": "2025—2035增長1%；不推導個人錄用機率或AI因果。",
+            "answer": "2025—2035增長1%；不推導個人錄取機率或AI因果。",
             "question": "展望"
           },
           {
-            "answer": "按 O*NET/BLS 行業口徑單列，不等於全部從業者收入。",
-            "question": "行業"
+            "answer": "按 O*NET/BLS 產業口徑單列，不等於全部從業者收入。",
+            "question": "產業"
           }
         ],
         "median": "$81,410/年（2025）",
@@ -10351,10 +10277,10 @@
           "copy_key": "career.item.fermat-decision-card",
           "type": "prose"
         },
-        "title": "機車工程師適合什麼樣的人？"
+        "title": "鐵路司機員適合什麼樣的人？"
       },
       "fit_decision_checklist": {
-        "boundary": "這是完全虛構的行車樣本核對，不是人格診斷、錄用結論或資格評估。",
+        "boundary": "這是教學用行車樣本核對，不是人格診斷、錄取結論或資格評估。",
         "how": {
           "$item": "locomotive-engineers.quick-decision.fermat-decision-card.3",
           "block": "quick-decision",
@@ -10416,8 +10342,8 @@
           {
             "geography": "美國全國",
             "horizon": "2025—2035",
-            "interpretation": "含替代與新增需求，不等於在招崗位數。",
-            "limitation": "不能作為個人錄用機率。",
+            "interpretation": "含替代與新增需求，不等於在招職務數。",
+            "limitation": "不能作為個人錄取機率。",
             "metric": "年均職位空缺",
             "occupation_scope": "O*NET 53-4011.00（美國全國）",
             "value": "2,000個/年（增長與替補）"
@@ -10428,7 +10354,7 @@
             "interpretation": "為 BLS 2025 OEWS 全國中位數，不代表起薪或到手收入。",
             "limitation": "不含個人到手收入。",
             "metric": "年薪中位數",
-            "occupation_scope": "O*NET 53-4011.00（美國全國）",
+            "occupation_scope": "美國職類任務資料",
             "value": "$81,410/年"
           }
         ],
@@ -10450,7 +10376,7 @@
               "field": "name",
               "item": "locomotive-engineers.source-register.published.1"
             },
-            "scope": "就業規模與預測；不提供個人錄用機率。"
+            "scope": "就業規模與預測；不提供個人錄取機率。"
           },
           {
             "href": {
@@ -10468,7 +10394,7 @@
               "field": "name",
               "item": "locomotive-engineers.source-register.published.1"
             },
-            "scope": "行業分佈；不等於需求預測。"
+            "scope": "產業分佈；不等於需求預測。"
           },
           {
             "href": {
@@ -10486,7 +10412,7 @@
               "field": "name",
               "item": "locomotive-engineers.source-register.published.1"
             },
-            "scope": "身份與任務；不提供個人錄用機率。"
+            "scope": "身份與任務；不提供個人錄取機率。"
           },
           {
             "href": {
@@ -10521,7 +10447,7 @@
               "copy_key": "career.item.market-signal-card",
               "type": "prose"
             },
-            "target_href": "/zh/career/jobs/railroad-conductors-and-yardmasters",
+            "target_href": "/zh-TW/career/jobs/railroad-conductors-and-yardmasters",
             "target_slug": "railroad-conductors-and-yardmasters",
             "target_title": "鐵路列車長與調車場場長",
             "transition_distance": "需補證據"
@@ -10529,7 +10455,7 @@
           {
             "capability_gaps": "需補足訊號與軌道電路維護技能。",
             "shared_capabilities": "規章與訊號基礎。",
-            "target_href": "/zh/career/jobs/signal-and-track-switch-repairers",
+            "target_href": "/zh-TW/career/jobs/signal-and-track-switch-repairers",
             "target_slug": "signal-and-track-switch-repairers",
             "target_title": "訊號與軌道道岔維修員",
             "transition_distance": "需補證據"
@@ -10537,7 +10463,7 @@
           {
             "capability_gaps": "需補足公路運輸與車輛操作。",
             "shared_capabilities": "運輸與安全作業基礎。",
-            "target_href": "/zh/career/jobs/heavy-and-tractor-trailer-truck-drivers",
+            "target_href": "/zh-TW/career/jobs/heavy-and-tractor-trailer-truck-drivers",
             "target_slug": "heavy-and-tractor-trailer-truck-drivers",
             "target_title": "重型與牽引掛車卡車司機",
             "transition_distance": "需補證據"
@@ -10545,7 +10471,7 @@
           {
             "capability_gaps": "需補足城市軌道線路與車型知識。",
             "shared_capabilities": "軌道駕駛與規章基礎。",
-            "target_href": "/zh/career/jobs/subway-and-streetcar-operators",
+            "target_href": "/zh-TW/career/jobs/subway-and-streetcar-operators",
             "target_slug": "subway-and-streetcar-operators",
             "target_title": "地鐵與有軌電車操作員",
             "transition_distance": "需補證據"
@@ -10553,17 +10479,17 @@
           {
             "capability_gaps": "需補足船舶動力與海上作業要求。",
             "shared_capabilities": "動力與機械操作基礎。",
-            "target_href": "/zh/career/jobs/ship-engineers",
+            "target_href": "/zh-TW/career/jobs/ship-engineers",
             "target_slug": "ship-engineers",
             "target_title": "船舶工程師",
             "transition_distance": "需補證據"
           },
           {
-            "capability_gaps": "需補足土方與起重裝置操作。",
+            "capability_gaps": "需補足土方與起重灌置操作。",
             "shared_capabilities": "機械操作與安全基礎。",
-            "target_href": "/zh/career/jobs/operating-engineers-and-other-construction-equipment-operators",
+            "target_href": "/zh-TW/career/jobs/operating-engineers-and-other-construction-equipment-operators",
             "target_slug": "operating-engineers-and-other-construction-equipment-operators",
-            "target_title": "操作工程師及其他建築裝置操作員",
+            "target_title": "操作工程師及其他建築設備操作員",
             "transition_distance": "需補證據"
           }
         ]
@@ -10595,7 +10521,7 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "開始職業興趣試驗",
             "evidence_level": "工作樣本",
             "id": "riasec",
@@ -10603,9 +10529,9 @@
             "question": "用工作樣本核對，而不是用標籤替代判斷。",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           },
           {
             "answer": {
@@ -10614,7 +10540,7 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "開始職業興趣試驗",
             "evidence_level": "工作樣本",
             "id": "big-five",
@@ -10622,9 +10548,9 @@
             "question": "用工作樣本核對，而不是用標籤替代判斷。",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           },
           {
             "answer": {
@@ -10633,59 +10559,59 @@
               "copy_key": "career.item.personality-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "開始職業興趣試驗",
             "evidence_level": "工作樣本",
             "id": "mbti",
             "label": "MBTI",
-            "question": "用工作樣本核對，而不是用標籤替代判斷。",
+            "question": "用什麼工作成果可以瞭解鐵路司機員的職務？",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           },
           {
-            "answer": "需要結合真實任務、責任邊界和可複核交付繼續核對。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "answer": "需要結合真實任務、責任邊界和可複查交付繼續核對。",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "開始職業興趣試驗",
             "evidence_level": "工作樣本",
             "id": "enneagram",
             "label": "九型人格",
-            "question": "用工作樣本核對，而不是用標籤替代判斷。",
+            "question": "用什麼工作成果可以瞭解鐵路司機員的職務？",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           },
           {
-            "answer": "需要結合真實任務、責任邊界和可複核交付繼續核對。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "answer": "需要結合真實任務、責任邊界和可複查交付繼續核對。",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "開始職業興趣試驗",
             "evidence_level": "工作樣本",
             "id": "iq",
             "label": "認知能力",
-            "question": "用工作樣本核對，而不是用標籤替代判斷。",
+            "question": "應徵鐵路司機員前，怎麼確認自己想做的工作方向？",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           },
           {
-            "answer": "需要結合真實任務、責任邊界和可複核交付繼續核對。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "answer": "在臺鐵的職稱是司機員。",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "開始職業興趣試驗",
             "evidence_level": "工作樣本",
             "id": "eq",
             "label": "情緒能力",
-            "question": "用工作樣本核對，而不是用標籤替代判斷。",
+            "question": "應徵鐵路司機員前，怎麼確認自己想做的工作方向？",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           }
         ],
         "boundary": "RIASEC、人格和能力工具不能替代資格、僱主判斷或鐵路規章。",
@@ -10713,12 +10639,12 @@
           },
           {
             "direction": "執行檢查與維護協同",
-            "fit_signals": "能按清單檢查並記錄機車狀態。",
+            "fit_signals": "能按清單檢查並紀錄機車狀態。",
             "watchouts": "故障須交由檢修處理。"
           },
           {
             "direction": "應急處置",
-            "fit_signals": "能在緊急情況下按程式處置。",
+            "fit_signals": "能在緊急狀況下依程序處置。",
             "watchouts": "須如實報告。"
           },
           {
@@ -10739,7 +10665,7 @@
             "question": "你能長時間保持警覺嗎？"
           },
           {
-            "answer": "按崗位規程核對執行與記錄要求。",
+            "answer": "按職務規程核對執行與紀錄要求。",
             "question": "你能嚴格按規章作業嗎？"
           },
           {
@@ -10747,7 +10673,7 @@
             "question": "面對訊號不確定你如何反應？"
           },
           {
-            "answer": "按程式報告並交由檢修處理。",
+            "answer": "依程序報告並交由檢修處理。",
             "question": "遇到故障會怎麼做？"
           },
           {
@@ -10759,11 +10685,11 @@
             "question": "你能承擔行車安全責任嗎？"
           },
           {
-            "answer": "用執行檢查與行車記錄讓他人複核。",
-            "question": "你的工作如何被複核？"
+            "answer": "用執行檢查與行車紀錄讓他人複查。",
+            "question": "你的工作如何被複查？"
           },
           {
-            "answer": "用完全虛構的行車情境完成一次規章與注意力練習。",
+            "answer": "用教學用行車情境完成一次規章與注意力練習。",
             "question": "下一步如何試驗？"
           }
         ],
@@ -10870,7 +10796,7 @@
               "field": "name",
               "item": "locomotive-engineers.source-register.published.1"
             },
-            "usage": "工作情境；僅用於提出適配假設。"
+            "usage": "工作情境；僅用於提出適合假設。"
           },
           {
             "href": {
@@ -10887,7 +10813,7 @@
               "field": "name",
               "item": "locomotive-engineers.source-register.published.1"
             },
-            "usage": "美國 2025 工資分位。"
+            "usage": "美國 2025 薪資分位。"
           },
           {
             "href": {
@@ -10938,41 +10864,41 @@
               "field": "name",
               "item": "locomotive-engineers.source-register.published.1"
             },
-            "usage": "行業分佈；不等於需求預測。"
+            "usage": "產業分佈；不等於需求預測。"
           },
           {
             "href": {
-              "$source": "nbs-wages",
+              "$source": "tw-mol-pay-survey",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "url",
               "item": "locomotive-engineers.source-register.published.1"
             },
             "label": {
-              "$source": "nbs-wages",
+              "$source": "tw-mol-pay-survey",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "name",
               "item": "locomotive-engineers.source-register.published.1"
             },
-            "usage": "中國行業工資口徑。"
+            "usage": "涉及鐵路司機員工作紀錄時，另依使用目的、資料權限及交付對象核對。"
           },
           {
             "href": {
-              "$source": "mohrss-wage",
+              "$source": "tw-mol-pay-survey",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "url",
               "item": "locomotive-engineers.source-register.published.1"
             },
             "label": {
-              "$source": "mohrss-wage",
+              "$source": "tw-mol-pay-survey",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "name",
               "item": "locomotive-engineers.source-register.published.1"
             },
-            "usage": "中國崗位薪酬查詢入口。"
+            "usage": "涉及鐵路司機員工作紀錄時，另依使用目的、資料權限及交付對象核對。"
           }
         ]
       },
@@ -10985,7 +10911,7 @@
           "entry": "locomotive-engineers.navigation.1",
           "field": "url"
         },
-        "label": "測我的職業興趣是否適合機車工程師",
+        "label": "測我的職業興趣是否適合鐵路司機員",
         "source_page_type": "career_job_detail",
         "subject_key": {
           "$subject": "canonical_slug"
@@ -11030,7 +10956,7 @@
         }
       ],
       "riasec_fit_block": {
-        "fit_interest": "活動偏好只能幫助設計試驗，不能判斷資格或表現。",
+        "fit_interest": "在臺鐵的職稱是司機員。",
         "interest": "先觀察真實模擬操縱、規章學習與輪班體驗中的興趣、壓力與體驗。",
         "riasec": "RCI（現實型—常規型—研究型）",
         "riasec_short": "不以單一程式碼決定職業。"
@@ -11039,21 +10965,21 @@
         "eeat_signals": {
           "author": "FermatMind research workflow",
           "source": {
-            "$source": "nbs-wages",
+            "$source": "tw-mol-pay-survey",
             "block": "source-register",
             "copy_key": "career.item.published-sources",
             "field": "name",
             "item": "locomotive-engineers.source-register.published.1"
           },
           "updated_at": {
-            "$source": "nbs-wages",
+            "$source": "tw-mol-pay-survey",
             "block": "source-register",
             "copy_key": "career.item.published-sources",
             "field": "period",
             "item": "locomotive-engineers.source-register.published.1"
           }
         },
-        "note": "O*NET 提供任務資訊，OEWS 提供工資，BLS 表 1.2 提供就業預測。"
+        "note": "O*NET 提供任務資訊，OEWS 提供薪資，BLS 表 1.2 提供就業預測。"
       },
       "work_context_block": {
         "$item": "locomotive-engineers.profile.work-context-block.5",
@@ -11063,7 +10989,7 @@
       }
     },
     "contract_version": "career.detail.display.v1",
-    "locale": "zh-CN",
+    "locale": "zh-TW",
     "native_items": [
       {
         "block": "source-register",
@@ -11071,21 +10997,35 @@
         "id": "locomotive-engineers.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "locomotive-engineers.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "notice"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "locomotive-engineers.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/zh-TW/career/jobs/locomotive-engineers",
     "section_titles": {
-      "ai-impact": "AI 與人工複核",
-      "china-salary": "中國大陸薪資",
-      "direction-comparison": "相鄰職業比較",
-      "fit": "適配訊號",
+      "ai-impact": "AI 與人工複查",
+      "china-salary": "臺灣薪資",
+      "direction-comparison": "相近職務比較",
+      "fit": "適合的工作習慣",
       "market-signals": "市場訊號",
-      "navigation": "页面导航",
+      "navigation": "頁面導航",
       "path": "入行路徑",
       "profile": "職業定義與職責",
       "quick-decision": "快速判斷",
       "risk": "風險與邊界",
-      "source-register": "來源登錄檔",
+      "source-register": "來源登入檔",
       "sources": "常見問題與邊界",
       "us-salary": "美國薪資"
     }
@@ -11096,8 +11036,8 @@
         "derivation": null,
         "display_value": "81,410 美元/年",
         "fact_id": "us-wage-median",
-        "market": "美国",
-        "measure": "美国年薪中位数（2025 年 5 月）",
+        "market": "美國",
+        "measure": "美國年薪中位數（2025 年 5 月）",
         "occupation_scope": "53-4011",
         "period": "2025-05",
         "source_refs": [
@@ -11108,10 +11048,10 @@
         "derivation": null,
         "display_value": "60,680 美元/年",
         "fact_id": "us-wage-p10-2025",
-        "market": "美国",
+        "market": "美國",
         "measure": "年薪第 10 分位",
         "occupation_scope": "O*NET 53-4011.00",
-        "period": "2025 BLS OEWS；查阅 2026-09-25",
+        "period": "2025 BLS OEWS；查閱 2026-09-25",
         "source_refs": [
           "onet-wages"
         ]
@@ -11120,10 +11060,10 @@
         "derivation": null,
         "display_value": "75,190 美元/年",
         "fact_id": "us-wage-p25-2025",
-        "market": "美国",
+        "market": "美國",
         "measure": "年薪第 25 分位",
         "occupation_scope": "O*NET 53-4011.00",
-        "period": "2025 BLS OEWS；查阅 2026-09-25",
+        "period": "2025 BLS OEWS；查閱 2026-09-25",
         "source_refs": [
           "onet-wages"
         ]
@@ -11132,10 +11072,10 @@
         "derivation": null,
         "display_value": "93,260 美元/年",
         "fact_id": "us-wage-p75-2025",
-        "market": "美国",
+        "market": "美國",
         "measure": "年薪第 75 分位",
         "occupation_scope": "O*NET 53-4011.00",
-        "period": "2025 BLS OEWS；查阅 2026-09-25",
+        "period": "2025 BLS OEWS；查閱 2026-09-25",
         "source_refs": [
           "onet-wages"
         ]
@@ -11144,20 +11084,20 @@
         "derivation": null,
         "display_value": "109,220 美元/年",
         "fact_id": "us-wage-p90-2025",
-        "market": "美国",
+        "market": "美國",
         "measure": "年薪第 90 分位",
         "occupation_scope": "O*NET 53-4011.00",
-        "period": "2025 BLS OEWS；查阅 2026-09-25",
+        "period": "2025 BLS OEWS；查閱 2026-09-25",
         "source_refs": [
           "onet-wages"
         ]
       },
       {
         "derivation": null,
-        "display_value": "約 27,400 個崗位",
+        "display_value": "約 27,400 個職務",
         "fact_id": "us-employment-2024",
-        "market": "美国",
-        "measure": "美国就业岗位（2025）",
+        "market": "美國",
+        "measure": "美國就業職務（2025）",
         "occupation_scope": "53-4011",
         "period": "2025",
         "source_refs": [
@@ -11168,8 +11108,8 @@
         "derivation": null,
         "display_value": "0.5%",
         "fact_id": "us-growth",
-        "market": "美国",
-        "measure": "美国预计就业变化（2025—2035）",
+        "market": "美國",
+        "measure": "美國預計就業變化（2025—2035）",
         "occupation_scope": "53-4011",
         "period": "2025–2035",
         "source_refs": [
@@ -11180,60 +11120,12 @@
         "derivation": null,
         "display_value": "年均約 2,000 個",
         "fact_id": "us-openings",
-        "market": "美国",
-        "measure": "美国年均职位空缺（2025—2035）",
+        "market": "美國",
+        "measure": "美國年均職位空缺（2025—2035）",
         "occupation_scope": "53-4011",
         "period": "2025–2035",
         "source_refs": [
           "bls-ep-2025-2035"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "133,981 元/年",
-        "fact_id": "cn-transport-nonprivate-wage",
-        "market": "中国大陆全国口径（行业）",
-        "measure": "城镇非私营单位分行业门类就业人员年平均工资",
-        "occupation_scope": "交通运输、仓储和邮政业（行业口径，非本职业）",
-        "period": "2025 年度工资；发布 2026-05-15；查阅 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "73,133 元/年",
-        "fact_id": "cn-transport-private-wage",
-        "market": "中国大陆全国口径（行业）",
-        "measure": "城镇私营单位分行业门类就业人员年平均工资",
-        "occupation_scope": "交通运输、仓储和邮政业（行业口径，非本职业）",
-        "period": "2025 年度工资；发布 2026-05-15；查阅 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "129,441 元/年",
-        "fact_id": "cn-national-nonprivate-wage",
-        "market": "中国大陆全国口径",
-        "measure": "城镇非私营单位就业人员年平均工资（全行业合计）",
-        "occupation_scope": "全国城镇非私营单位合计（非本职业）",
-        "period": "2025 年度工资；发布 2026-05-15；查阅 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "证据不足：未取得中国大陆机车工程师的全国职业工资中位数（2025 官方公开口径）",
-        "fact_id": "cn-wage-gap",
-        "market": "中国大陆全国口径",
-        "measure": "occupation wage availability",
-        "occupation_scope": "no exact CN mapping for O*NET 53-4011.00",
-        "period": "2025 annual wage; published 2026-05-15; accessed 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
         ]
       }
     ]
@@ -11243,12 +11135,12 @@
       "availability": "missing",
       "fact_ref": null,
       "key": "ai",
-      "label": "AI 與人工複核"
+      "label": "AI 與人工複查"
     },
     "badges": [
-      "鐵路機車司機",
-      "工資與就業採用不同原表",
-      "中國大陸職業工資分佈缺證"
+      "鐵路司機員",
+      "工作內容與入行",
+      "臺灣職缺與薪資"
     ],
     "metrics": [
       {
@@ -11267,19 +11159,19 @@
         "availability": "available",
         "fact_ref": "us-employment-2024",
         "key": "us_employment",
-        "label": "美國就業崗位（2025）"
+        "label": "美國就業職務（2025）"
       },
       {
         "availability": "available",
         "fact_ref": "us-openings",
         "key": "us_openings",
-        "label": "美國年均職位空缺（2025—2035）"
+        "label": "鐵路司機員｜列車駕駛相關職類"
       },
       {
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "中國大陸薪資參考"
+        "label": "臺灣薪資見下方"
       }
     ]
   },
@@ -11287,17 +11179,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "瞭解鐵路機車司機的日常交付、美國工資分位與就業預測，並用紙面練習核對原始記錄。"
+      "text": "想報考臺鐵司機員？從出車前檢查、號誌與行控聯絡，看懂駕駛室的輪班節奏。對照實際甄試的訓練與派任薪資，再做一題紙筆交接練習。"
     },
     "title": {
       "availability": "available",
-      "text": "鐵路機車司機做什麼：任務、工資與入行"
+      "text": "鐵路司機員做什麼？工作、薪資與考照"
     }
   },
-  "source_content_sha256": "642b420bc2f4a16045a829207b68478affa7b5c68d561c45ce14434043f5a4db",
+  "source_content_sha256": "6f1fdd9a674906c5dcdea206c432e95c4357658740e4f49da2e595909a74e30c",
   "subject": {
     "canonical_slug": "locomotive-engineers",
-    "name": "鐵路機車司機",
-    "summary": "鐵路機車司機在鐵路運輸中駕駛機車，核對執行計劃、訊號和裝置狀態，按規程與排程、乘務及檢修人員交接異常。"
+    "name": "鐵路司機員",
+    "summary": "鐵路司機員負責駕駛客運或貨運列車。出車前查車況，途中依行車指示與號誌運轉，有異常時與行控及相關人員通報交接。"
   }
 }

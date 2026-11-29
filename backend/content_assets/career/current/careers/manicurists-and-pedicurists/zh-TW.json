@@ -2,18 +2,6 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
-      "fact:cn-national-nonprivate-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-residential-nonprivate-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-residential-private-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-wage-gap": {
-        "status": "pending_mapping"
-      },
       "fact:us-employment-2024": {
         "status": "pending_mapping"
       },
@@ -141,6 +129,12 @@
         "status": "pending_mapping"
       },
       "item:manicurists-and-pedicurists.path.career-path-block.8": {
+        "status": "pending_mapping"
+      },
+      "item:manicurists-and-pedicurists.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:manicurists-and-pedicurists.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
       "item:manicurists-and-pedicurists.profile.career-quick-answers-block.8": {
@@ -7205,7 +7199,7 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "以下判斷針對美甲與修腳師的日常服務方式，不預測錄用、執照、資格或收入結果。"
+              "客人臨時從單色改成手繪，下一位已約好。你會如何重估操作時間、價格和清潔緩衝？"
             ]
           },
           "id": "manicurists-and-pedicurists.quick-decision.fermat-decision-card.1",
@@ -7219,7 +7213,7 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "美甲與修腳師的核心是在衛生前提下為顧客清潔並修整手指甲與腳趾甲：清潔消毒工具與環境，用水和油處理甲緣角質，修剪與打磨甲形，塗底油並上色或做裝飾，必要時做延長或包裹加固，同時評估手部與甲面狀況、就護理與產品給建議、維護用品庫存與服務記錄、安排預約並收款。"
+              "美甲師做指甲整理、裝飾及手足指甲的非醫療保養。從確認款式、時間和價格開始，完成服務後也要交代保養與卸甲安排。"
             ]
           },
           "id": "manicurists-and-pedicurists.quick-decision.fermat-decision-card.2",
@@ -7233,7 +7227,7 @@
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "見「入行、資格與職業發展」的紙面練習《N 表：預約與工具記錄》。"
+              "靠近節日前，預約可能集中；長時間操作需要近距離看手部細節。若款式變更，得重新估時間並協調後續預約。"
             ]
           },
           "id": "manicurists-and-pedicurists.quick-decision.fermat-decision-card.3",
@@ -7247,7 +7241,7 @@
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "樣本輸出與反思：檢查是否先確認需求與禁忌、是否把清潔消毒放在步驟之前、是否說明用具與化學品的安全使用、是否寫清記錄與升級路徑；再問自己能否長時間站立與重複精細手部動作、能否在高峰預約下保持衛生標準，以及是否願意就護理與產品向顧客解釋。"
+              "非醫療美甲的重點是保養與彩繪。遇到傷口、疑似發炎或病變，不宜承諾治療，應建議就醫。"
             ]
           },
           "id": "manicurists-and-pedicurists.quick-decision.fermat-decision-card.4",
@@ -7269,7 +7263,7 @@
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "手足美甲師核對客戶選擇，進行手部或足部的指甲修整和裝飾，並記錄服務專案、工具清潔狀態及需要暫停或轉交的問題。"
+              "按店內流程整理操作區與器具，於不同顧客間執行清潔及必要消毒。"
             ]
           },
           "id": "manicurists-and-pedicurists.profile.definition-block.1",
@@ -7283,7 +7277,7 @@
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "投入物件：顧客的手指甲與腳趾甲及其狀況、預約與需求說明、美甲工具與一次性耗材、消毒用品與化學品（甲油、溶劑、粉末、卸甲液）、產品與色卡、服務與庫存記錄、收款與預約系統。"
+              "和顧客確認款式、預約時段及卸甲或補甲是否另計。"
             ]
           },
           "id": "manicurists-and-pedicurists.profile.responsibilities-block.2",
@@ -7297,7 +7291,7 @@
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "可檢查產出：清潔修整並完成上色或裝飾的指甲、完成消毒的工具與工位、甲面與手部狀況的評估與護理建議、服務與庫存記錄、預約與收款記錄、需要轉介或升級時的說明。"
+              "按店內流程整理操作區與器具，於不同顧客間執行清潔及必要消毒。"
             ]
           },
           "id": "manicurists-and-pedicurists.profile.responsibilities-block.3",
@@ -7311,7 +7305,7 @@
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "完整工作流程：核對預約與需求 → 檢查手部與甲面狀況並確認禁忌 → 清潔消毒工具與工位 → 處理甲緣角質並修剪打磨甲形 → 塗底油與上色或裝飾（必要時延長或加固）→ 檢查成品與顧客確認 → 記錄服務與庫存並收款。"
+              "提供服務後保養說明，記下同款重做所需的色號、工時及材料。"
             ]
           },
           "id": "manicurists-and-pedicurists.profile.responsibilities-block.4",
@@ -7325,7 +7319,7 @@
           "copy_key": "career.item.work-context-block",
           "data": {
             "paragraphs": [
-              "關鍵判斷：顧客是否存在不宜服務的手部或甲面狀況需要轉介、工具與工位是否達到清潔消毒要求、化學品使用與通風是否安全、甲形與裝飾是否符合顧客需求，以及遇到異常時是否暫停並升級。"
+              "靠近節日前，預約可能集中；長時間操作需要近距離看手部細節。若款式變更，得重新估時間並協調後續預約。"
             ]
           },
           "id": "manicurists-and-pedicurists.profile.work-context-block.5",
@@ -7339,7 +7333,7 @@
           "copy_key": "career.item.work-context-block",
           "data": {
             "paragraphs": [
-              "环境与节奏：通常在美甲店或沙龙长时间坐姿服务，可能前倾并反复进行精细手部动作；接触产品蒸气与粉尘。全职常见，也有兼职、晚间及周末排班；按工位、通风和预约流程核对实际负荷。"
+              "環境與節奏：通常在美甲店或沙龍長時間坐姿服務，可能前傾並反覆進行精細手部動作；接觸產品蒸氣與粉塵。全職常見，也有兼職、晚間及週末排班；按工位、通風和預約流程核對實際負荷。"
             ]
           },
           "id": "manicurists-and-pedicurists.profile.work-context-block.6",
@@ -7355,7 +7349,7 @@
           "copy_key": "career.item.onet-structured-fields-block",
           "data": {
             "paragraphs": [
-              "O*NET 39-5092.00 說明本職業任務和工作情境。美國工資採用 OEWS，就業預測採用 BLS 表 1.2。"
+              "O*NET 39-5092.00 提供美國職務與工作情境分類。臺灣分工、任用與薪資可分別對照本頁來源。"
             ]
           },
           "id": "manicurists-and-pedicurists.profile.onet-structured-fields-block.7",
@@ -7371,7 +7365,7 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "先核對的內容：職業官方範圍、真實僱主要求、教育或訓練、所在地區執照與衛生規定、受監督任務，以及工具、化學品與顧客安全的邊界。"
+              "和顧客確認款式、預約時段及卸甲或補甲是否另計。"
             ]
           },
           "id": "manicurists-and-pedicurists.profile.career-quick-answers-block.8",
@@ -7385,7 +7379,7 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "工作閉環：從核對預約與需求開始，經過檢查甲面狀況、清潔消毒、修剪打磨與上色裝飾，到檢查成品、記錄服務並收款；任一衛生或安全條件未滿足前不開始服務，任一甲面或皮膚異常未確認前不繼續。"
+              "提供服務後保養說明，記下同款重做所需的色號、工時及材料。"
             ]
           },
           "id": "manicurists-and-pedicurists.profile.career-quick-answers-block.9",
@@ -7399,7 +7393,7 @@
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "相邻职责边界：本页只覆盖美甲与修脚师；理发师负责理发与剃须、美发师与美容师负责剪发染发与面部护理、护肤专家负责面部皮肤护理、洗发师负责洗发与头皮护理；各岗位的服务对象与授权不得与本页互换。"
+              "相鄰職責邊界：本頁只覆蓋美甲與修腳師；理髮師負責理髮與剃鬚、美髮師與美容師負責剪髮染髮與面部護理、護膚專家負責面部皮膚護理、洗髮師負責洗髮與頭皮護理；各職務的服務物件與授權不得與本頁互換。"
             ]
           },
           "id": "manicurists-and-pedicurists.profile.definition-block.10",
@@ -7426,31 +7420,31 @@
                 "entity": "barbers",
                 "id": "manicurists-and-pedicurists.parity.adjacent.1",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/barbers"
+                "url": "/zh-TW/career/jobs/barbers"
               },
               {
                 "entity": "barbers-hairstylists-and-cosmetologists",
                 "id": "manicurists-and-pedicurists.parity.adjacent.2",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/barbers-hairstylists-and-cosmetologists"
+                "url": "/zh-TW/career/jobs/barbers-hairstylists-and-cosmetologists"
               },
               {
                 "entity": "skincare-specialists",
                 "id": "manicurists-and-pedicurists.parity.adjacent.3",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/skincare-specialists"
+                "url": "/zh-TW/career/jobs/skincare-specialists"
               },
               {
                 "entity": "shampooers",
                 "id": "manicurists-and-pedicurists.parity.adjacent.4",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/shampooers"
+                "url": "/zh-TW/career/jobs/shampooers"
               },
               {
                 "entity": "makeup-artists-theatrical-and-performance",
                 "id": "manicurists-and-pedicurists.parity.adjacent.5",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/makeup-artists-theatrical-and-performance"
+                "url": "/zh-TW/career/jobs/makeup-artists-theatrical-and-performance"
               }
             ]
           },
@@ -7544,7 +7538,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "編輯任務假設：經驗證的工具可能輔助預約、庫存記錄或款式參考，生成式AI可用於虛構資料下的溝通草稿。普通排程軟體不等於生成式AI；本頁未取得美甲職業採用率或崗位結果研究，產品與健康建議仍需人工核驗。"
+              "編輯任務假設：經驗證的工具可能輔助預約、庫存紀錄或款式參考，生成式AI可用於情境資料下的溝通草稿。普通排程軟體不等於生成式AI；本頁未取得美甲職業採用率或職務結果研究，產品與健康建議仍需人工核對。"
             ]
           },
           "id": "manicurists-and-pedicurists.ai-impact.ai-impact-table.2",
@@ -7558,7 +7552,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "職業來源說明該職業實際處理的任務與物件（甲面與手部、工具與消毒、化學品與產品、預約與記錄）；工具能力、機構採用與崗位結果分別記錄，不用工資或就業資料替代 AI 證據。"
+              "職業來源說明該職業實際處理的任務與物件（甲面與手部、工具與消毒、化學品與產品、預約與紀錄）；工具能力、機構採用與職務結果分別紀錄，不用薪資或就業資料替代 AI 證據。"
             ]
           },
           "id": "manicurists-and-pedicurists.ai-impact.ai-impact-table.3",
@@ -7572,7 +7566,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "編輯比較：資訊整理和草稿可能獲得輔助，具體是否採用取決於系統、資料授權和複核條件；甲面處理與消毒不能據此省略現場操作及責任。"
+              "編輯比較：資訊整理和草稿可能獲得輔助，具體是否採用取決於系統、資料授權和複查條件；甲面處理與消毒不能據此省略現場操作及責任。"
             ]
           },
           "id": "manicurists-and-pedicurists.ai-impact.ai-impact-table.4",
@@ -7600,7 +7594,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "先用完全虛構的預約與需求記錄做一次離線演練，寫出服務步驟、消毒流程、化學品安全與升級邊界，不依賴未核實的自動建議替代現場判斷。"
+              "先用教學用預約與需求紀錄做一次離線演練，寫出服務步驟、消毒流程、化學品安全與升級邊界，不依賴未核實的自動建議替代現場判斷。"
             ]
           },
           "id": "manicurists-and-pedicurists.ai-impact.ai-impact-table.6",
@@ -7614,7 +7608,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "編輯假設：先用虛構預約記錄檢驗工具輸出；軟體技能清單不證明生成式AI採用或效果。"
+              "編輯假設：先用情境預約紀錄檢驗工具輸出；軟體技能清單不證明生成式AI採用或效果。"
             ]
           },
           "id": "manicurists-and-pedicurists.ai-impact.ai-impact-table.7",
@@ -7650,15 +7644,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "證據不足：本次未取得可與美甲與修腳師安全對應的中國全國職業工資分佈；國家統計局居民服務、修理和其他服務業僅作對應僱主行業背景，不能據此斷言所有國內來源都未釋出職業資料。"
+              "受僱時先分底薪、抽成、加班及材料負擔。工作室則把收費扣掉耗材、場地、平臺費和空檔再看收入。美容相關統計涵蓋的服務比美甲更廣。"
             ]
           },
-          "fact_refs": [
-            "cn-residential-nonprivate-wage"
-          ],
           "id": "manicurists-and-pedicurists.china-salary.career-snapshot-primary-locale.1",
           "source_refs": [
-            "nbs-wages"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -7667,17 +7658,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "口徑說明：國家統計局 2025 年居民服務、修理和其他服務業就業人員年平均工資，城鎮非私營單位為 {{fact:cn-residential-nonprivate-wage}}、城鎮私營單位為 {{fact:cn-residential-private-wage}}；全國城鎮非私營單位合計為 {{fact:cn-national-nonprivate-wage}}。均為行業口徑，不等於本職業中位數或起薪。"
+              "對照勞動部職類別薪資調查表 3 的相關職類，再看其他服務業產業表。"
             ]
           },
-          "fact_refs": [
-            "cn-residential-nonprivate-wage",
-            "cn-residential-private-wage",
-            "cn-national-nonprivate-wage"
-          ],
           "id": "manicurists-and-pedicurists.china-salary.career-snapshot-primary-locale.2",
           "source_refs": [
-            "nbs-wages"
+            "tw-mol-pay-survey"
           ],
           "type": "prose"
         },
@@ -7686,15 +7672,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "類別邊界：人力資源社會保障部企業薪酬調查資訊按職業/崗位分類釋出，可用於查詢居民服務相關崗位薪酬，但本頁未取得與 O*NET 39-5092.00 精確對應的條目，不作為本職業全國中位數；具體以主管部門釋出為準。"
+              "比較職缺時先確認是否屬於美髮美容及造型設計人員，以及受僱、約聘或承攬等不同方式。"
             ]
           },
-          "fact_refs": [
-            "cn-wage-gap"
-          ],
           "id": "manicurists-and-pedicurists.china-salary.career-snapshot-primary-locale.3",
           "source_refs": [
-            "mohrss-wage"
+            "tw-mol-pay-survey"
           ],
           "type": "prose"
         },
@@ -7703,15 +7686,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "證據不足：未取得中國大陸美甲與修腳師對應的全國職業工資中位數、統計期與口徑；本頁僅展示行業代理並標明其為行業口徑，不使用代理數字或美國數字填補。"
+              "臺灣職缺樣本請對照斯朵利桃園中正店｜美甲師與美甲助理職缺，職缺內容或刊登狀態可能更新。"
             ]
           },
-          "fact_refs": [
-            "cn-wage-gap"
-          ],
           "id": "manicurists-and-pedicurists.china-salary.career-snapshot-primary-locale.4",
           "source_refs": [
-            "nbs-wages"
+            "tw-local-reference"
           ],
           "type": "prose"
         }
@@ -7728,7 +7708,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "美國全國工資採用 O*NET 展示的 2025 年 5 月 BLS OEWS（39-5092）。"
+              "美國全國薪資採用 O*NET 展示的 2025 年 5 月 BLS OEWS（39-5092）。"
             ]
           },
           "fact_refs": [
@@ -7765,7 +7745,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "工資統計位置：2025年BLS OEWS、美國全國39-5092.00；年薪與時薪按原表分別列示，不代表個人年工作時數、到手收入或新手等級。"
+              "薪資統計位置：2025年BLS OEWS、美國全國39-5092.00；年薪與時薪按原表分別列示，不代表個人年工作時數、到手收入或新手等級。"
             ]
           },
           "fact_refs": [
@@ -7782,7 +7762,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "P10/25/50/75/90是工資分佈位置，不能解釋為資歷等級；年薪和時薪分位不是個人工時換算。就業人數、預測年均空缺及個人錄用機會分別解釋。"
+              "P10/25/50/75/90是薪資分佈位置，不能解釋為資歷等級；年薪和時薪分位不是個人工時換算。就業人數、預測年均空缺及個人錄取機會分別解釋。"
             ]
           },
           "fact_refs": [
@@ -7799,7 +7779,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "同職業分行業參考：BLS職業手冊2025年5月個人護理服務業小時工資中位數17.19美元。未取得其餘行業精確工資，不借整體中位數填補；行業僱主佔比也不等於工資或需求增長。"
+              "同職業分產業參考：BLS職業手冊2025年5月個人護理服務業小時薪資中位數17.19美元。未取得其餘產業精確薪資，不借整體中位數填補；產業僱主佔比也不等於薪資或需求增長。"
             ]
           },
           "fact_refs": [
@@ -7816,7 +7796,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "BLS 表 1.2（39-5092）：2025 年美國約 201,800 個崗位，2035 年預計約 220,400 個，變化 9.2%，年均約 21,900 個職位空缺，含人員替補。人數分別取整。"
+              "美甲服務的計薪條件"
             ]
           },
           "fact_refs": [
@@ -7842,7 +7822,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "適配訊號：先看可觀察的工作行為"
+              "適合的工作習慣：先看可觀察的工作行為"
             ]
           },
           "id": "manicurists-and-pedicurists.fit.riasec-fit-block.1",
@@ -7856,7 +7836,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "判斷是否適合，先觀察衛生流程、精細手部動作、需求溝通與異常升級；核對久坐、前傾重複動作及化學品接觸的實際負荷。興趣工具和紙面演練不能證明身體耐受、操作勝任或資格。"
+              "判斷是否適合，先觀察衛生流程、精細手部動作、需求溝通與異常升級；核對久坐、前傾重複動作及化學品接觸的實際負荷。興趣工具和紙筆演練不能證明身體耐受、操作勝任或資格。"
             ]
           },
           "id": "manicurists-and-pedicurists.fit.riasec-fit-block.2",
@@ -7900,7 +7880,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "試驗動作：用完全虛構的預約與需求記錄，完成一次服務步驟、消毒流程與升級邊界的演練，請他人按記錄複核。"
+              "試驗動作：用教學用預約與需求紀錄，完成一次服務步驟、消毒流程與升級邊界的演練，請他人按紀錄複查。"
             ]
           },
           "id": "manicurists-and-pedicurists.fit.riasec-fit-block.5",
@@ -7914,7 +7894,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "O*NET 興趣程式碼為 RC（現實型—常規型）：偏動手操作與按規程組織資訊；相關標籤只描述活動偏好，不能決定勝任或資格。"
+              "O*NET 興趣代碼為 RC（現實型—常規型）：偏動手操作與按規程組織資訊；相關標籤只描述活動偏好，不能決定勝任或資格。"
             ]
           },
           "id": "manicurists-and-pedicurists.fit.riasec-fit-block.6",
@@ -7928,7 +7908,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "大五等通用人格量表不提供本職業的崗位證據，只能用於自我反思；應結合真實的美甲與修腳操作、顧客溝通與衛生落實體驗繼續核對。"
+              "大五等通用人格量表不提供本職業的職務證據，只能用於自我反思；應結合真實的美甲與修腳操作、顧客溝通與衛生落實體驗繼續核對。"
             ]
           },
           "id": "manicurists-and-pedicurists.fit.riasec-fit-block.7",
@@ -8057,12 +8037,12 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "美國 BLS 將高中後非學位證書列為典型入門教育。證照適用範圍與門店培訓須按地區和服務專案分別核對。"
+              "可以先從甲片作品集與助理職缺瞭解入行。樣本重點應含卸甲與基礎保養，並說清楚操作時的清潔紀錄。"
             ]
           },
           "id": "manicurists-and-pedicurists.path.career-path-block.2",
           "source_refs": [
-            "bls-ep-2025-2035"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -8071,12 +8051,12 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "上海長寧一則門店招聘把美甲與美睫組合在同一崗位。應聘時另核實際服務專案。"
+              "臺灣任用資訊請對照斯朵利桃園中正店｜美甲師與美甲助理職缺。可從一份公開資料練習整理工作成果。"
             ]
           },
           "id": "manicurists-and-pedicurists.path.career-path-block.3",
           "source_refs": [
-            "cn-work-example"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -8085,13 +8065,12 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "學歷、培訓、認證與執照是不同狀態：完成培訓或取得行業認證不自動授予執業執照；可獨立接客與收款的執照要求須按州與所在地核對，涉及衛生與安全的結論以主管部門規定為準。"
+              "非醫療美甲的重點是保養與彩繪。"
             ]
           },
           "id": "manicurists-and-pedicurists.path.career-path-block.4",
           "source_refs": [
-            "onet-cert",
-            "onet-education"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -8100,7 +8079,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "入口階段：在監督下練習工具準備與消毒、甲緣處理、修剪打磨與基礎上色，學習衛生與化學品安全規程並保留過程記錄。"
+              "入口階段：在監督下練習工具準備與消毒、甲緣處理、修剪打磨與基礎上色，學習衛生與化學品安全規程並保留過程紀錄。"
             ]
           },
           "id": "manicurists-and-pedicurists.path.career-path-block.5",
@@ -8114,12 +8093,12 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "紙面練習《N 表：預約與工具記錄》。 虛構預約表 V2 中，N1 和 N2 的專案已確認且工具記錄齊全，N3 工具記錄缺失，N4 客戶尚未確認專案。舊錶記四項都就緒。重算紙面就緒數量。變式只給 N3 補上已核實的工具記錄。"
+              "以下用紙筆整理資料與交接重點。"
             ]
           },
           "id": "manicurists-and-pedicurists.path.career-path-block.6",
           "source_refs": [
-            "paper-exercise"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -8128,12 +8107,12 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "先做原題和變式，儲存第一稿。再到「常見問題與資料來源」開啟「紙面練習參考解（完成後開啟）」。複核能否追溯原值、待核原因和交接物件。"
+              "完成初稿後再對照本節的參考答案，補上原稿遺漏的欄位。"
             ]
           },
           "id": "manicurists-and-pedicurists.path.career-path-block.7",
           "source_refs": [
-            "paper-exercise"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -8142,7 +8121,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "向更高責任過渡：積累經驗後可負責預約管理與顧客關係、帶教新人或負責衛生與質量規範，或轉向美甲店經營、教育與產品方向。"
+              "向更高責任過渡：積累經驗後可負責預約管理與顧客關係、指導新人或負責衛生與品質規範，或轉向美甲店經營、教育與產品方向。"
             ]
           },
           "id": "manicurists-and-pedicurists.path.career-path-block.8",
@@ -8150,6 +8129,30 @@
             "onet-summary"
           ],
           "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "單色預約六十分鐘，客人加選三十分鐘的手繪，下一位到店前只多二十分鐘。請列兩個可告知客人的方案，把服務、清潔與價格分開寫。變式：客人同意保留原款式。"
+            ]
+          },
+          "id": "manicurists-and-pedicurists.path.entry-work-sample-data.1",
+          "title": "紙筆試做",
+          "type": "notice"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "可以保留原款，或先重約足夠時段再做手繪。加選的價差要在開始前說明，原款安排也須留清潔時間。顧客確認後更新預約備註，別把後續等待當成預設。"
+            ]
+          },
+          "id": "manicurists-and-pedicurists.path.entry-work-sample-data.2",
+          "title": "示範答案",
+          "type": "notice"
         }
       ]
     },
@@ -8178,7 +8181,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "BLS 表 1.2（39-5092）：2025 年美國約 201,800 個崗位，2035 年預計約 220,400 個，變化 9.2%，年均約 21,900 個職位空缺，含人員替補。人數分別取整。"
+              "BLS 表 1.2（39-5092）：2025 年美國約 201,800 個職務，2035 年預計約 220,400 個，變化 9.2%，年均約 21,900 個職位空缺，含人員替補。人數分別取整。"
             ]
           },
           "id": "manicurists-and-pedicurists.market-signals.market-signal-card.2",
@@ -8192,7 +8195,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "該頁 2024 年主要行業為 Other Services (Except Public Administration)；就業與空缺為統計預測，須與個人機會分開解釋。"
+              "該頁 2024 年主要產業為 Other Services (Except Public Administration)；就業與空缺為統計預測，須與個人機會分開解釋。"
             ]
           },
           "id": "manicurists-and-pedicurists.market-signals.market-signal-card.3",
@@ -8206,7 +8209,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "可遷移能力：衛生與消毒規程、精細手部操作、顧客溝通與需求確認、產品與化學品安全使用、預約與庫存記錄管理、審美與細節把控。"
+              "可遷移能力：衛生與消毒規程、精細手部操作、顧客溝通與需求確認、產品與化學品安全使用、預約與庫存紀錄管理、審美與細節把控。"
             ]
           },
           "id": "manicurists-and-pedicurists.market-signals.market-signal-card.4",
@@ -8243,7 +8246,7 @@
           "data": {
             "entries": [
               {
-                "answer": "本頁美甲與修腳師指 O*NET 39-5092.00：清潔並修整顧客的手指甲與腳趾甲，可拋光或裝飾；工作包括清潔消毒工具與環境、處理甲緣角質、修剪與打磨甲形、塗底油與上色、做延長或包裹加固、評估手部與甲面狀況、就護理與產品給建議、維護庫存與服務記錄、安排預約與收款。工作以室內美甲店或沙龍為主。它不等同於理髮師、美髮師與美容師、護膚專家或洗髮師。",
+                "answer": "本頁美甲與修腳師指 O*NET 39-5092.00：清潔並修整顧客的手指甲與腳趾甲，可拋光或裝飾；工作包括清潔消毒工具與環境、處理甲緣角質、修剪與打磨甲形、塗底油與上色、做延長或包裹加固、評估手部與甲面狀況、就護理與產品給建議、維護庫存與服務紀錄、安排預約與收款。工作以室內美甲店或沙龍為主。它不等同於理髮師、美髮師與美容師、護膚專家或洗髮師。",
                 "id": "manicurists-and-pedicurists.faq.1",
                 "question": "日常工作和工時如何？",
                 "question_key": "career.faq.manicurists-and-pedicurists.daily-work",
@@ -8255,7 +8258,7 @@
               {
                 "answer": "理髮師負責理髮與剃鬚；美髮師、髮型師與美容師負責剪髮染髮與面部護理；護膚專家聚焦面部皮膚；洗髮師負責洗髮與頭皮。美甲與修腳師聚焦手指甲與腳趾甲的清潔、修整、上色與裝飾，區分應比較服務物件、工具、執照與責任邊界。",
                 "id": "manicurists-and-pedicurists.faq.2",
-                "question": "這個職業與相鄰職業如何區分？",
+                "question": "這個職業與相近職務如何區分？",
                 "question_key": "career.faq.manicurists-and-pedicurists.role-comparison",
                 "source_refs": [
                   "onet-summary",
@@ -8263,7 +8266,7 @@
                 ]
               },
               {
-                "answer": "可觀察訊號：願意按衛生規程操作、手部精細且穩定、耐心細緻、樂於與顧客溝通、能識別異常並主動升級；O*NET 興趣程式碼 RC 只描述活動偏好，不能決定勝任或資格。",
+                "answer": "可觀察訊號：願意按衛生規程操作、手部精細且穩定、耐心細緻、樂於與顧客溝通、能識別異常並主動升級；O*NET 興趣代碼 RC 只描述活動偏好，不能決定勝任或資格。",
                 "id": "manicurists-and-pedicurists.faq.3",
                 "question": "什麼訊號說明我可能適合？",
                 "question_key": "career.faq.manicurists-and-pedicurists.fit",
@@ -8273,7 +8276,7 @@
                 ]
               },
               {
-                "answer": "預約排程、記錄與諮詢問答等工具可輔助管理預約、維護記錄並生成護理建議草稿，但指甲的清潔修整、上色裝飾、清潔消毒與顧客溝通仍由人負責；本頁只把工具用途寫成任務假設，不代表機構普遍採用。",
+                "answer": "預約排程、紀錄與諮詢問答等工具可輔助管理預約、維護紀錄並生成護理建議草稿，但指甲的清潔修整、上色裝飾、清潔消毒與顧客溝通仍由人負責；本頁只把工具用途寫成任務假設，不代表機構普遍採用。",
                 "id": "manicurists-and-pedicurists.faq.4",
                 "question": "AI 會如何影響這個職業？",
                 "question_key": "career.faq.manicurists-and-pedicurists.ai-impact",
@@ -8291,17 +8294,17 @@
                 ]
               },
               {
-                "answer": "國家統計局按行業門類釋出城鎮單位就業人員年平均工資，未單列本職業，因此無法建立可安全對映的全國職業工資中位數；頁面僅展示行業代理並標明其為行業口徑：2025 年居民服務、修理和其他服務業城鎮非私營單位為 70,226 元/年、城鎮私營單位為 52,059 元/年，全國城鎮非私營單位合計為 129,441 元/年，均不等於本職業中位數或起薪，並使用人力資源和社會保障部企業薪酬調查資訊作為查詢入口。",
+                "answer": "受僱時先分底薪、抽成、加班及材料負擔。工作室則把收費扣掉耗材、場地、平臺費和空檔再看收入。美容相關統計涵蓋的服務比美甲更廣。",
                 "id": "manicurists-and-pedicurists.faq.6",
-                "question": "中國大陸薪資證據是什麼？",
+                "question": "臺灣薪資要看哪些條件？",
                 "question_key": "career.faq.manicurists-and-pedicurists.china-pay",
                 "source_refs": [
-                  "nbs-wages",
-                  "mohrss-wage"
+                  "tw-local-reference",
+                  "tw-mol-pay-survey"
                 ]
               },
               {
-                "answer": "2025 年 5 月美國全國年薪中位數 35,760 美元，時薪中位數 17.19 美元。年薪第 10、25、50、75、90 分位依次為 28,920、34,010、35,760、41,650、50,140 美元。",
+                "answer": "美國職類的薪資統計為35,760 美元/年（2025-05）。",
                 "id": "manicurists-and-pedicurists.faq.7",
                 "question": "美國薪資證據是什麼？",
                 "question_key": "career.faq.manicurists-and-pedicurists.us-pay",
@@ -8310,27 +8313,25 @@
                 ]
               },
               {
-                "answer": "美國 BLS 將高中後非學位證書列為典型入門教育。證照適用範圍與門店培訓須按地區和服務專案分別核對。 上海長寧一則門店招聘把美甲與美睫組合在同一崗位。應聘時另核實際服務專案。",
+                "answer": "可以先從甲片作品集與助理職缺瞭解入行。樣本重點應含卸甲與基礎保養，並說清楚操作時的清潔紀錄。",
                 "id": "manicurists-and-pedicurists.faq.8",
-                "question": "入行和訓練路徑是什麼？",
+                "question": "臺灣入行如何準備？",
                 "question_key": "career.faq.manicurists-and-pedicurists.education-path",
                 "source_refs": [
-                  "bls-ep-2025-2035",
-                  "cn-work-example"
+                  "tw-local-reference"
                 ]
               },
               {
-                "answer": "主要風險包括衛生與感染控制、化學品與通風暴露、甲面與皮膚異常處置、顧客溝通與定價糾紛以及執業資格與用工邊界；控制方式是執行清潔消毒、按標籤安全使用化學品、對異常轉介、明確報價與用工關係並在需要時按所在地規定處理；具體規則按僱主與適用法規核對。",
+                "answer": "留出每位顧客之間的器具清潔時間，依產品標示處理材料。遇到甲面傷口或疑似病變時先停止美容服務；價格及加項在操作前說明。",
                 "id": "manicurists-and-pedicurists.faq.9",
                 "question": "主要風險和控制邊界是什麼？",
                 "question_key": "career.faq.manicurists-and-pedicurists.risk-boundary",
                 "source_refs": [
-                  "onet-tasks",
-                  "onet-context"
+                  "tw-local-reference"
                 ]
               },
               {
-                "answer": "BLS 表 1.2（39-5092）：2025 年美國約 201,800 個崗位，2035 年預計約 220,400 個，變化 9.2%，年均約 21,900 個職位空缺，含人員替補。人數分別取整。",
+                "answer": "BLS 表 1.2（39-5092）：2025 年美國約 201,800 個職務，2035 年預計約 220,400 個，變化 9.2%，年均約 21,900 個職位空缺，含人員替補。人數分別取整。",
                 "id": "manicurists-and-pedicurists.faq.10",
                 "question": "市場訊號應如何理解？",
                 "question_key": "career.faq.manicurists-and-pedicurists.outlook-transition",
@@ -8339,7 +8340,7 @@
                 ]
               },
               {
-                "answer": "若能在衛生標準下耐心完成精細手部動作並與顧客溝通，值得用一份完全虛構的預約與需求記錄做一次低成本演練；轉向美髮、護膚或門店運營方向需要補足對應授權、技能與責任證據。",
+                "answer": "若能在衛生標準下耐心完成精細手部動作並與顧客溝通，值得用一份教學用預約與需求紀錄做一次低成本演練；轉向美髮、護膚或門店營運方向需要補足對應授權、技能與責任證據。",
                 "id": "manicurists-and-pedicurists.faq.11",
                 "question": "這個職業值得進一步試驗嗎？",
                 "question_key": "career.faq.manicurists-and-pedicurists.career-worth",
@@ -8348,18 +8349,13 @@
                 ]
               },
               {
-                "answer": "中國、美國與具體機構口徑的證據分別陳述：工資、就業、資格/執照、安全與 AI 結論不得跨範圍拼接。；美甲與修腳師頁面提供職業判斷與服務演練資訊，不替代所在地法律、衛生規範或其他專業意見。；任何「證據不足」只表示在有界檢索後未建立安全對應的資料，不使用代理或記憶偽造數字。",
+                "answer": "兩邊的薪資、聘任或資格要個別讀。",
                 "id": "manicurists-and-pedicurists.faq.boundary",
-                "question": "頁面使用邊界是什麼？",
-                "question_key": "career.faq.manicurists-and-pedicurists.boundary"
-              },
-              {
-                "answer": "原題 2 項紙面就緒，變式 3 項。N4 繼續待客戶確認；保留舊記錄，紙面狀態不代替現場核對。",
-                "id": "manicurists-and-pedicurists.faq.paper-exercise",
-                "question": "紙面練習參考解（完成後開啟）",
-                "question_key": "career.faq.manicurists-and-pedicurists.paper-exercise",
+                "question": "怎麼比對臺灣職缺和國外統計？",
+                "question_key": "career.faq.manicurists-and-pedicurists.boundary",
                 "source_refs": [
-                  "paper-exercise"
+                  "tw-local-reference",
+                  "tw-mol-pay-survey"
                 ]
               }
             ]
@@ -8372,9 +8368,9 @@
           "copy_key": "career.item.boundary-notice",
           "data": {
             "entries": [
-              "中國、美國與具體機構口徑的證據分別陳述：工資、就業、資格/執照、安全與 AI 結論不得跨範圍拼接。",
+              "適用於所列來源及樣本範圍。",
               "美甲與修腳師頁面提供職業判斷與服務演練資訊，不替代所在地法律、衛生規範或其他專業意見。",
-              "任何「證據不足」只表示在有界檢索後未建立安全對應的資料，不使用代理或記憶偽造數字。"
+              "職務若包含「和顧客確認款式、預約時段及卸甲或補甲是否另計」，美甲師可用成果及交班記錄說明實際負責的範圍。"
             ]
           },
           "id": "manicurists-and-pedicurists.sources.boundary.1",
@@ -8394,67 +8390,67 @@
           "data": {
             "entries": [
               {
-                "entity": "美甲与修脚师",
+                "entity": "美甲與修腳師",
                 "id": "manicurists-and-pedicurists.navigation.1",
                 "relation": "career.section",
                 "url": "/zh/tests/holland-career-interest-test-riasec"
               },
               {
-                "entity": "美甲与修脚师",
+                "entity": "美甲與修腳師",
                 "id": "manicurists-and-pedicurists.navigation.2",
                 "relation": "career.section",
                 "url": "#career-content-profile"
               },
               {
-                "entity": "美甲与修脚师",
+                "entity": "美甲與修腳師",
                 "id": "manicurists-and-pedicurists.navigation.3",
                 "relation": "career.section",
                 "url": "#career-content-direction-comparison"
               },
               {
-                "entity": "美甲与修脚师",
+                "entity": "美甲與修腳師",
                 "id": "manicurists-and-pedicurists.navigation.4",
                 "relation": "career.section",
                 "url": "#career-content-ai-impact"
               },
               {
-                "entity": "美甲与修脚师",
+                "entity": "美甲與修腳師",
                 "id": "manicurists-and-pedicurists.navigation.5",
                 "relation": "career.section",
                 "url": "#career-content-china-salary"
               },
               {
-                "entity": "美甲与修脚师",
+                "entity": "美甲與修腳師",
                 "id": "manicurists-and-pedicurists.navigation.6",
                 "relation": "career.section",
                 "url": "#career-content-us-salary"
               },
               {
-                "entity": "美甲与修脚师",
+                "entity": "美甲與修腳師",
                 "id": "manicurists-and-pedicurists.navigation.7",
                 "relation": "career.section",
                 "url": "#career-content-fit"
               },
               {
-                "entity": "美甲与修脚师",
+                "entity": "美甲與修腳師",
                 "id": "manicurists-and-pedicurists.navigation.8",
                 "relation": "career.section",
                 "url": "#career-content-risk"
               },
               {
-                "entity": "美甲与修脚师",
+                "entity": "美甲與修腳師",
                 "id": "manicurists-and-pedicurists.navigation.9",
                 "relation": "career.section",
                 "url": "#career-content-path"
               },
               {
-                "entity": "美甲与修脚师",
+                "entity": "美甲與修腳師",
                 "id": "manicurists-and-pedicurists.navigation.10",
                 "relation": "career.section",
                 "url": "#career-content-market-signals"
               },
               {
-                "entity": "美甲与修脚师",
+                "entity": "美甲與修腳師",
                 "id": "manicurists-and-pedicurists.navigation.11",
                 "relation": "career.section",
                 "url": "#career-content-sources"
@@ -8480,12 +8476,12 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "提供 39-5092.00 的職業身份、官方描述、興趣程式碼、Job Zone、技能與知識。",
-                  "該頁工資與就業資料為本職業（39-5092.00）口徑。"
+                  "提供 39-5092.00 的職業身份、官方描述、興趣代碼、Job Zone、技能與知識。",
+                  "該頁薪資與就業資料為本職業（39-5092.00）口徑。"
                 ],
                 "evidence_type": "official occupation summary",
                 "id": "onet-summary",
-                "limitation": "僅用於 39-5092.00 與美國市場；不建立中國對映。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "美國",
                 "name": "O*NET 39-5092.00 美甲與修腳師（摘要）",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
@@ -8496,12 +8492,11 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "提供清潔消毒工具與環境、處理甲緣角質、修剪與打磨甲形、塗底油與上色、做延長或包裹加固、評估手部狀況、就護理與產品給建議、維護庫存與記錄、安排預約與收款等任務清單。",
-                  "任務樣本不代表每個崗位執行全部任務。"
+                  "提供清潔消毒工具與環境、處理甲緣角質、修剪與打磨甲形、塗底油與上色、做延長或包裹加固、評估手部狀況、就護理與產品給建議、維護庫存與紀錄、安排預約與收款等任務清單。"
                 ],
                 "evidence_type": "official occupation task list",
                 "id": "onet-tasks",
-                "limitation": "任務樣本不代表每個崗位執行全部任務；不建立中國對映。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "美國",
                 "name": "O*NET 39-5092.00 任務（Tasks）",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
@@ -8512,12 +8507,11 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "描述受控室內環境、接觸汙染物、身體接近與重複性手部動作、對他人健康與安全的責任、決策自由度等工作情境。",
-                  "美國工作情境不替代中國法律與僱主規程。"
+                  "描述受控室內環境、接觸汙染物、身體接近與重複性手部動作、對他人健康與安全的責任、決策自由度等工作情境。"
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "onet-context",
-                "limitation": "美國工作情境不替代中國法律與僱主規程。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "美國",
                 "name": "O*NET 39-5092.00 工作情境（Work Context）",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
@@ -8534,7 +8528,7 @@
                 "id": "onet-wages",
                 "limitation": "全國職業分佈，地區及具體僱主報價另核。",
                 "market": "美國",
-                "name": "O*NET 39-5092.00 全國工資（BLS OEWS 展示）",
+                "name": "O*NET 39-5092.00 全國薪資（BLS OEWS 展示）",
                 "period": "2025-05",
                 "publisher": "O*NET OnLine using U.S. Bureau of Labor Statistics data",
                 "scope": "exact",
@@ -8548,7 +8542,7 @@
                 ],
                 "evidence_type": "official employment data",
                 "id": "onet-trends",
-                "limitation": "預測不是錄用保證；“遠快於平均”不等於個人機會必然增加。",
+                "limitation": "預測不是錄取保證；“遠快於平均”不等於個人機會必然增加。",
                 "market": "美國",
                 "name": "O*NET 39-5092.00 全國就業趨勢",
                 "period": "職業資料或動態查詢",
@@ -8559,12 +8553,12 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "該頁 2024 年主要行業為 Other Services (Except Public Administration)。",
-                  "行業分佈是僱主場景訊號，不是增長或需求預測。"
+                  "該頁 2024 年主要產業為 Other Services (Except Public Administration)。",
+                  "產業分佈是僱主場景訊號，不是增長或需求預測。"
                 ],
                 "evidence_type": "official industry distribution",
                 "id": "onet-industry",
-                "limitation": "行業分佈是僱主場景訊號，不是增長或需求預測。",
+                "limitation": "產業分佈是僱主場景訊號，不是增長或需求預測。",
                 "market": "美國",
                 "name": "Industries: 39-5092.00",
                 "period": "O*NET industry data current 2026; accessed 2026-09-25",
@@ -8575,12 +8569,12 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "Job Zone 1-2（所需準備很少至一些）：通常需要高中文憑或 GED，部分崗位無學歷要求；在職培訓從數天到一年不等，多數州要求執照。",
+                  "Job Zone 1-2（所需準備很少至一些）：通常需要高中文憑或 GED，部分職務無學歷要求；在職訓練從數天到一年不等，多數州要求執照。",
                   "教育分佈不等於每個僱主的硬性要求。"
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "onet-education",
-                "limitation": "教育分佈不等於每個僱主的硬性要求；不建立中國對映。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "美國",
                 "name": "O*NET 39-5092.00 教育與職業準備",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
@@ -8592,11 +8586,11 @@
                 "accessed_at": "2026-09-25",
                 "details": [
                   "O*NET 提供的美國州執照與全國認證查詢入口（該職業通常需要州級執照）。",
-                  "證書與培訓不等於執業授權或僱主錄用條件。"
+                  "證書與訓練不等於執業授權或僱主錄取條件。"
                 ],
                 "evidence_type": "official license and certification directory",
                 "id": "onet-cert",
-                "limitation": "認證與培訓不等於執業範圍或僱主錄用；按適用法域核對。",
+                "limitation": "認證與訓練不等於執業範圍或僱主錄取；按適用法域核對。",
                 "market": "美國",
                 "name": "Licenses & Certifications: 39-5092.00",
                 "period": "current page; accessed 2026-09-25",
@@ -8608,7 +8602,7 @@
                 "accessed_at": "2026-09-25",
                 "details": [
                   "按任務層面評估生成式 AI 的職業暴露，用於任務級討論。",
-                  "暴露指數不等於採用率、崗位結果或錄用機率。"
+                  "暴露指數不等於採用率、職務結果或錄取機率。"
                 ],
                 "evidence_type": "official research report",
                 "id": "ilo-genai",
@@ -8623,46 +8617,14 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "提供城鎮非私營與私營單位分行業門類年平均工資（含居民服務、修理和其他服務業），用於核對中國工資公開口徑。",
-                  "行業平均不是職業中位數，且不含個體工商戶與自由職業者。"
-                ],
-                "evidence_type": "official industry wage statistics",
-                "id": "nbs-wages",
-                "limitation": "行業平均不是職業中位數，且不含個體工商戶與自由職業者；未建立與精確職業對應的全國工資分佈。",
-                "market": "中國大陸全國口徑",
-                "name": "2025年城鎮單位就業人員年平均工資情況",
-                "period": "2025 年度工資；釋出 2026-05-15；查閱 2026-09-25",
-                "publisher": "國家統計局",
-                "scope": "industry_proxy",
-                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
-              },
-              {
-                "accessed_at": "2026-09-25",
-                "details": [
-                  "人力資源和社會保障部企業薪酬調查資訊，按職業/崗位分類的薪酬查詢入口。",
-                  "覆蓋城鎮企業，不含機關事業單位；本頁未取得與 39-5092.00 精確對應的條目。"
-                ],
-                "evidence_type": "official enterprise wage survey",
-                "id": "mohrss-wage",
-                "limitation": "覆蓋城鎮企業，不含機關事業單位；本頁未取得與本職業精確對應的條目，不作為全國中位數。",
-                "market": "中國大陸城鎮企業",
-                "name": "企業薪酬調查資訊（2024年）",
-                "period": "2024 年度；釋出 2025-06；查閱 2026-09-25",
-                "publisher": "人力資源和社會保障部",
-                "scope": "parent_occupation_proxy",
-                "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/laodongguanxi_/fwyd/202506/t20250627_544623.html"
-              },
-              {
-                "accessed_at": "2026-09-25",
-                "details": [
-                  "工具只能輔助整理記錄，關鍵內容須回到原件複核。",
-                  "工具只能輔助整理記錄，關鍵內容須回到原件複核。"
+                  "工具只能輔助整理紀錄，關鍵內容須回到原件複查。",
+                  "工具只能輔助整理紀錄，關鍵內容須回到原件複查。"
                 ],
                 "evidence_type": "編輯說明",
                 "id": "internal-rubric",
                 "limitation": "本說明不證明採用率或工作結果。",
                 "market": "適用於本頁",
-                "name": "本站任務與人工複核說明",
+                "name": "本站任務與人工複查說明",
                 "period": "本頁",
                 "publisher": "FermatMind",
                 "scope": "本頁任務",
@@ -8671,14 +8633,14 @@
               {
                 "accessed_at": "2026-10-11",
                 "details": [
-                  "坐姿、培訓執照及同職業個人護理服務業小時工資。"
+                  "坐姿、訓練執照及同職業個人護理服務業小時薪資。"
                 ],
                 "evidence_type": "official occupation safety guidance",
                 "id": "bls-ooh-nail",
-                "limitation": "美國資料；不建立中國資格或所有崗位實際採用率。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "美國",
                 "name": "BLS美甲與修腳師職業手冊",
-                "period": "2025工資/2025—2035預測",
+                "period": "2025薪資/2025—2035預測",
                 "publisher": "BLS",
                 "scope": "exact",
                 "url": "https://www.bls.gov/ooh/personal-care-and-service/manicurists-and-pedicurists.htm"
@@ -8686,11 +8648,11 @@
               {
                 "accessed_at": "2026-10-11",
                 "details": [
-                  "感染與傷口服務暫停、每位顧客後工具及足浴裝置清潔消毒。"
+                  "感染與傷口服務暫停、每位顧客後工具及足浴設備清潔消毒。"
                 ],
                 "evidence_type": "official occupation safety guidance",
                 "id": "osha-nail-bio",
-                "limitation": "美國資料；不建立中國資格或所有崗位實際採用率。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "美國",
                 "name": "OSHA美甲店生物危害",
                 "period": "現行網頁",
@@ -8705,7 +8667,7 @@
                 ],
                 "evidence_type": "official occupation safety guidance",
                 "id": "osha-nail-chem",
-                "limitation": "美國資料；不建立中國資格或所有崗位實際採用率。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "美國",
                 "name": "OSHA美甲店化學危害",
                 "period": "現行網頁",
@@ -8716,8 +8678,8 @@
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "BLS 表 1.2（39-5092）：2025 年美國約 201,800 個崗位，2035 年預計約 220,400 個，變化 9.2%，年均約 21,900 個職位空缺，含人員替補。人數分別取整。",
-                  "美國 BLS 將高中後非學位證書列為典型入門教育。證照適用範圍與門店培訓須按地區和服務專案分別核對。"
+                  "人數分別取整。",
+                  "美國 BLS 將高中後非學位證書列為典型入門教育。證照適用範圍與門店訓練須按地區和服務專案分別核對。"
                 ],
                 "id": "bls-ep-2025-2035",
                 "limitation": "就業和空缺人數分別取整，空缺含替補。",
@@ -8729,31 +8691,47 @@
                 "url": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
               },
               {
-                "accessed_at": "2026-11-09",
                 "details": [
-                  "上海長寧一則門店招聘把美甲與美睫組合在同一崗位。應聘時另核實際服務專案。"
-                ],
-                "id": "cn-work-example",
-                "limitation": "案例不代表全國職業工資、入行或招聘。",
-                "market": "中國大陸",
-                "name": "長寧區：美甲美睫招聘樣本",
-                "period": "2025-05-09",
-                "publisher": "上海市長寧區人民政府",
-                "scope": "具名工作例項",
-                "url": "https://www.shanghai.gov.cn/nw17239/20250509/49c4292bf425466b831bb8e83eeed1ae.html"
-              },
-              {
-                "details": [
-                  "記錄與結果均為虛構。"
+                  "紀錄與結果均為情境。"
                 ],
                 "id": "paper-exercise",
-                "limitation": "用於複核紙面記錄。",
+                "limitation": "用於複查紙筆紀錄。",
                 "market": "適用於本頁",
-                "name": "N 表：預約與工具記錄",
+                "name": "N 表：預約與工具紀錄",
                 "period": "本頁",
                 "publisher": "FermatMind",
-                "scope": "紙面練習",
+                "scope": "紙筆練習",
                 "url": "#career-content-path"
+              },
+              {
+                "accessed_at": "2026-11-29",
+                "details": [
+                  "列美甲師、助理與訓練、材料及抽成安排。"
+                ],
+                "evidence_type": "公開資料",
+                "id": "tw-local-reference",
+                "limitation": "適用於所列來源及樣本範圍。",
+                "market": "臺灣",
+                "name": "斯朵利桃園中正店｜美甲師與美甲助理職缺",
+                "period": "公開職缺樣本",
+                "publisher": "斯朵利專業髮型美容店",
+                "scope": "列美甲師、助理與訓練、材料及抽成安排。",
+                "url": "https://www.1111.com.tw/job/113008861/"
+              },
+              {
+                "accessed_at": "2026-11-29",
+                "details": [
+                  "表 3 是全體職類彙整，另核對其他服務業相關產業表。"
+                ],
+                "evidence_type": "公開資料",
+                "id": "tw-mol-pay-survey",
+                "limitation": "適用於所列來源及樣本範圍。",
+                "market": "臺灣",
+                "name": "勞動部｜114 年職類別薪資調查正式報告",
+                "period": "114 年 7 月經常性薪資及 113 年全年薪資所得",
+                "publisher": "勞動部統計處",
+                "scope": "表 3 是全體職類彙整，另核對其他服務業相關產業表。",
+                "url": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf"
               }
             ]
           },
@@ -8793,7 +8771,7 @@
     ],
     "components": {
       "adjacent_career_comparison_table": {
-        "conclusion": "先用可複核的服務記錄驗證衛生規程、甲面判斷與服務邊界，再判斷方向，不按收入或人格給唯一排名。",
+        "conclusion": "先用可複查的服務紀錄驗證衛生規程、甲面判斷與服務邊界，再判斷方向，不按收入或人格給唯一排名。",
         "evidence_links": [
           {
             "href": {
@@ -8806,9 +8784,9 @@
             "label": "本職業來源"
           }
         ],
-        "evidence_note": "相鄰關係只用於方向比較，不代表自動轉崗或資格互認。",
-        "heading": "相鄰職業比較",
-        "intro": "以下按真實服務物件、核心交付與責任邊界比較美甲與修腳師及其相鄰崗位，不按標題互換資格。",
+        "evidence_note": "美甲師可把「和顧客確認款式、預約時段及卸甲或補甲是否另計」的原始資料與交付版本一起整理，方便接手者追查。",
+        "heading": "相近職務比較",
+        "intro": "以下按真實服務物件、核心交付與責任邊界比較美甲與修腳師及其相鄰職務，不按標題互換資格。",
         "rows": [
           {
             "关键区别": "提供剪髮、修面與剃鬚。",
@@ -8861,11 +8839,11 @@
         "action_rows": [
           {
             "人群": "入行者",
-            "应对重点": "先演練虛構記錄與衛生流程；實際接觸顧客或使用工具須經過訓練、監督與必要授權。"
+            "应对重点": "先演練情境紀錄與衛生流程；實際接觸顧客或使用工具須經過訓練、監督與必要授權。"
           },
           {
-            "人群": "在崗者",
-            "应对重点": "保留服務與消毒記錄。"
+            "人群": "在職者",
+            "应对重点": "保留服務與消毒紀錄。"
           },
           {
             "人群": "管理者",
@@ -8924,7 +8902,7 @@
               "item": "manicurists-and-pedicurists.source-register.published.1"
             },
             "类型": "官方或研究來源",
-            "适用范围": "本職業 39-5092.00 工資口徑",
+            "适用范围": "本職業 39-5092.00 薪資口徑",
             "链接": {
               "$source": "onet-wages",
               "block": "source-register",
@@ -8942,9 +8920,9 @@
         },
         "difference_rows": [
           {
-            "AI主要改变": "可能輔助排程和記錄整理；須驗證系統。",
+            "AI主要改变": "可能輔助排程和紀錄整理；須驗證系統。",
             "仍由人负责": "顧客資訊核對",
-            "方向": "預約與記錄"
+            "方向": "預約與紀錄"
           },
           {
             "AI主要改变": "可能輔助溝通草稿；不診斷甲面或皮膚。",
@@ -8960,7 +8938,7 @@
         },
         "evidence_rows": [
           {
-            "使用限制": "為本職業美國口徑；不含中國資料。",
+            "使用限制": "斯朵利專業髮型美容店資料用於查看美甲師的公開工作或資格內容。",
             "来源": {
               "$source": "onet-summary",
               "block": "source-register",
@@ -9029,17 +9007,17 @@
             "概念": "技術能力"
           },
           {
-            "含义": "核對資料來源、系統可靠性與複核責任；本頁沒有單職業採用率。",
+            "含义": "核對資料來源、系統可靠性與複查責任；本頁沒有單職業採用率。",
             "概念": "採用條件"
           },
           {
-            "含义": "沒有職業級崗位結果研究就不推導裁員時間、編制變化或錄用機率。",
-            "概念": "崗位結果"
+            "含义": "沒有職業級職務結果研究就不推導裁員時間、編制變化或錄取機率。",
+            "概念": "職務結果"
           }
         ],
         "questions": [
           {
-            "回答": "任務暴露與採用、崗位結果是不同測量物件，不能據此推導裁撤日期。",
+            "回答": "任務暴露與採用、職務結果是不同測量物件，不能據此推導裁撤日期。",
             "来源": {
               "$source": "onet-tasks",
               "block": "source-register",
@@ -9090,7 +9068,7 @@
               "field": "url",
               "item": "manicurists-and-pedicurists.source-register.published.1"
             },
-            "问题": "本頁有采用率資料嗎？"
+            "问题": "本頁有採用率資料嗎？"
           }
         ],
         "responsibility_intro": {
@@ -9109,11 +9087,11 @@
             "说明": "只在衛生與安全邊界內服務。"
           },
           {
-            "步骤": "人工複核",
-            "说明": "複核甲面狀況、產品與成品。"
+            "步骤": "人工複查",
+            "说明": "複查甲面狀況、產品與成品。"
           },
           {
-            "步骤": "記錄升級",
+            "步骤": "紀錄升級",
             "说明": "異常與越界及時轉介上報。"
           }
         ],
@@ -9137,8 +9115,8 @@
         "task_rows": [
           {
             "人的控制点": "核對顧客與產品資訊。",
-            "任务": "管理預約並維護服務與庫存記錄",
-            "工作方向": "預約與記錄",
+            "任务": "管理預約並維護服務與庫存紀錄",
+            "工作方向": "預約與紀錄",
             "当前变化": {
               "$item": "manicurists-and-pedicurists.ai-impact.ai-impact-table.7",
               "block": "ai-impact",
@@ -9305,12 +9283,12 @@
       },
       "career_ai_description_block": {
         "body": [
-          "編輯任務假設：經驗證的工具可能輔助預約、庫存記錄或款式參考，生成式AI可用於虛構資料下的溝通草稿。普通排程軟體不等於生成式AI；本頁未取得美甲職業採用率或崗位結果研究，產品與健康建議仍需人工核驗。"
+          "編輯任務假設：經驗證的工具可能輔助預約、庫存紀錄或款式參考，生成式AI可用於情境資料下的溝通草稿。普通排程軟體不等於生成式AI；本頁未取得美甲職業採用率或職務結果研究，產品與健康建議仍需人工核對。"
         ],
-        "heading": "美甲與修腳師的工作物件與 AI 邊界"
+        "heading": "美甲與修腳師的工作項目與 AI 邊界"
       },
       "career_path_block": {
-        "boundary": "執業執照與衛生合規責任由具體法域與具備資格的機構或人員核驗；培訓與認證不等於執業授權。",
+        "boundary": "營業及衛生規範與衛生合規責任由具體法域與具備資格的機構或人員核對；訓練與認證不等於執業授權。",
         "competence_ladder": [
           {
             "description": "確認顧客需求、禁忌與衛生條件。",
@@ -9321,12 +9299,12 @@
             "stage": "過程控制"
           },
           {
-            "description": "形成可複核的服務與消毒記錄。",
+            "description": "形成可複查的服務與消毒紀錄。",
             "stage": "結果復盤"
           },
           {
-            "description": "在授權範圍內擴展款型與顧客職責。",
-            "stage": "責任擴展"
+            "description": "在授權範圍內擴充款型與顧客職責。",
+            "stage": "擴大負責範圍"
           }
         ],
         "direct_answer": {
@@ -9348,7 +9326,7 @@
             "copy_key": "career.item.career-path-block",
             "type": "prose"
           },
-          "jurisdiction": "美國按州批准培訓、考試及執照要求核對；中國按實際服務與所在地要求核對",
+          "jurisdiction": "臺灣",
           "summary": {
             "$item": "manicurists-and-pedicurists.path.career-path-block.3",
             "block": "path",
@@ -9374,7 +9352,7 @@
               "field": "name",
               "item": "manicurists-and-pedicurists.source-register.published.1"
             },
-            "scope": "身份與範圍；工資就業為本職業口徑。"
+            "scope": "身份與範圍；薪資就業為本職業口徑。"
           },
           {
             "href": {
@@ -9428,11 +9406,11 @@
               "field": "name",
               "item": "manicurists-and-pedicurists.source-register.published.1"
             },
-            "scope": "就業規模與預測；不含個人錄用機率。"
+            "scope": "就業規模與預測；不含個人錄取機率。"
           },
           {
             "href": {
-              "$source": "nbs-wages",
+              "$source": "tw-mol-pay-survey",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "url",
@@ -9440,13 +9418,13 @@
             },
             "id": "manicurists-and-pedicurists.display.source.nbs-wages",
             "label": {
-              "$source": "nbs-wages",
+              "$source": "tw-mol-pay-survey",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "name",
               "item": "manicurists-and-pedicurists.source-register.published.1"
             },
-            "scope": "中國行業工資口徑；不等於本職業精確工資。"
+            "scope": "斯朵利專業髮型美容店資料用於查看美甲師的公開工作或資格內容。"
           }
         ],
         "tracks": [
@@ -9454,7 +9432,7 @@
             "id": "track-0",
             "stages": [
               {
-                "credentials": "按培訓與執照要求核驗。",
+                "credentials": "按訓練與執照要求核對。",
                 "next_moves": {
                   "$item": "manicurists-and-pedicurists.path.career-path-block.7",
                   "block": "path",
@@ -9476,28 +9454,28 @@
                 "role": "學徒/助理"
               },
               {
-                "credentials": "按執照與僱主要求核驗。",
+                "credentials": "按執照與僱主要求核對。",
                 "next_moves": {
                   "$item": "manicurists-and-pedicurists.path.career-path-block.8",
                   "block": "path",
                   "copy_key": "career.item.career-path-block",
                   "type": "prose"
                 },
-                "readiness_evidence": "保留服務與消毒記錄。",
-                "responsibility": "獨立完成清潔、修整、上色與裝飾並接受複核。",
+                "readiness_evidence": "保留服務與消毒紀錄。",
+                "responsibility": "獨立完成清潔、修整、上色與裝飾並接受複查。",
                 "role": "美甲與修腳師"
               },
               {
-                "credentials": "按僱主要求核驗。",
-                "next_moves": "補足帶教與質量記錄。",
-                "readiness_evidence": "保留複雜款型與帶教記錄。",
-                "responsibility": "負責複雜款型、帶教與質量把關。",
-                "role": "資深技師/帶教"
+                "credentials": "按僱主要求核對。",
+                "next_moves": "補足指導新人與品質紀錄。",
+                "readiness_evidence": "保留複雜款型與指導新人紀錄。",
+                "responsibility": "負責複雜款型、指導新人與品質把關。",
+                "role": "資深技師/指導新人"
               },
               {
-                "credentials": "按僱主要求核驗。",
-                "next_moves": "補足運營與衛生管理證據。",
-                "readiness_evidence": "保留規範與排班記錄。",
+                "credentials": "按僱主要求核對。",
+                "next_moves": "補足營運與衛生管理證據。",
+                "readiness_evidence": "保留規範與排班紀錄。",
                 "responsibility": "負責衛生規範與排班管理。",
                 "role": "門店主管"
               }
@@ -9508,30 +9486,30 @@
             "id": "track-1",
             "stages": [
               {
-                "credentials": "按培訓與執照要求核驗。",
-                "next_moves": "補足美髮或美容培訓。",
-                "readiness_evidence": "保留輔助服務記錄。",
+                "credentials": "按訓練與執照要求核對。",
+                "next_moves": "補足美髮或美容訓練。",
+                "readiness_evidence": "保留輔助服務紀錄。",
                 "responsibility": "在監督下參與洗髮、護理與美容輔助。",
                 "role": "美髮/美容助理"
               },
               {
-                "credentials": "按執照要求核驗。",
+                "credentials": "按執照要求核對。",
                 "next_moves": "補足對應執照與技能。",
-                "readiness_evidence": "保留服務與作品記錄。",
+                "readiness_evidence": "保留服務與作品紀錄。",
                 "responsibility": "獨立完成剪髮染燙或面部護理。",
                 "role": "美髮師或美容師"
               },
               {
-                "credentials": "按執照要求核驗。",
+                "credentials": "按執照要求核對。",
                 "next_moves": "補足客戶與作品證據。",
-                "readiness_evidence": "保留造型與客戶記錄。",
+                "readiness_evidence": "保留造型與客戶紀錄。",
                 "responsibility": "負責複雜造型與客戶關係。",
                 "role": "資深美髮或美容師"
               },
               {
-                "credentials": "按僱主要求核驗。",
+                "credentials": "按僱主要求核對。",
                 "next_moves": "補足管理責任證據。",
-                "readiness_evidence": "保留團隊與標準記錄。",
+                "readiness_evidence": "保留團隊與標準紀錄。",
                 "responsibility": "負責團隊與服務標準。",
                 "role": "沙龍主管"
               }
@@ -9542,35 +9520,35 @@
             "id": "track-2",
             "stages": [
               {
-                "credentials": "按僱主要求核驗。",
-                "next_moves": "補足運營與成本知識。",
-                "readiness_evidence": "保留運營記錄。",
+                "credentials": "按僱主要求核對。",
+                "next_moves": "補足營運與成本知識。",
+                "readiness_evidence": "保留營運紀錄。",
                 "responsibility": "在監督下參與排班、庫存與訂貨。",
-                "role": "門店運營助理"
+                "role": "門店營運助理"
               },
               {
-                "credentials": "按僱主要求核驗。",
+                "credentials": "按僱主要求核對。",
                 "next_moves": "補足成本與營銷知識。",
-                "readiness_evidence": "保留運營與顧客記錄。",
+                "readiness_evidence": "保留營運與顧客紀錄。",
                 "responsibility": "獨立負責排班、庫存與顧客關係。",
-                "role": "門店運營專員"
+                "role": "門店營運專員"
               },
               {
-                "credentials": "按僱主要求核驗。",
+                "credentials": "按僱主要求核對。",
                 "next_moves": "補足經營與治理能力。",
-                "readiness_evidence": "保留經營與團隊記錄。",
+                "readiness_evidence": "保留經營與團隊紀錄。",
                 "responsibility": "負責經營指標與團隊。",
                 "role": "門店經理"
               },
               {
-                "credentials": "按僱主要求核驗。",
-                "next_moves": "補足培訓與產品證據。",
-                "readiness_evidence": "保留培訓與產品記錄。",
-                "responsibility": "負責培訓體系與產品方向。",
-                "role": "培訓或品牌主理人"
+                "credentials": "按僱主要求核對。",
+                "next_moves": "補足訓練與產品證據。",
+                "readiness_evidence": "保留訓練與產品紀錄。",
+                "responsibility": "負責訓練體系與產品方向。",
+                "role": "訓練或品牌主理人"
               }
             ],
-            "title": "轉向門店運營與教育"
+            "title": "轉向門店營運與教育"
           }
         ]
       },
@@ -9605,7 +9583,7 @@
                   "alternate_value": null,
                   "label": "交付",
                   "secondary_value": null,
-                  "value": "可複核的服務與消毒記錄"
+                  "value": "可複查的服務與消毒紀錄"
                 }
               ]
             }
@@ -9618,14 +9596,14 @@
               "type": "prose"
             },
             "key": "qa2",
-            "question": "怎樣判斷工作閉環？",
+            "question": "怎樣判斷工作流程？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
                   "label": "閉環",
                   "secondary_value": null,
-                  "value": "從核對需求到記錄交付"
+                  "value": "從核對需求到紀錄交付"
                 },
                 {
                   "alternate_value": null,
@@ -9661,13 +9639,13 @@
                   "alternate_value": null,
                   "label": "步驟六",
                   "secondary_value": null,
-                  "value": "記錄服務與庫存並收款"
+                  "value": "紀錄服務與庫存並收款"
                 }
               ]
             }
           },
           {
-            "answer": "美國側該職業屬 Job Zone 1-2，通常需要高中文憑、在職培訓並多數州要求執照；培訓或認證不等於執業授權；本頁不判斷個人是否符合條件。",
+            "answer": "非醫療美甲的重點是保養與彩繪。遇到傷口、疑似發炎或病變，不宜承諾治療，應建議就醫。",
             "key": "qa1",
             "question": "資格邊界是什麼？",
             "table": {
@@ -9676,13 +9654,13 @@
                   "alternate_value": null,
                   "label": "邊界",
                   "secondary_value": null,
-                  "value": "按法域、僱主與衛生規範核驗"
+                  "value": "按法域、僱主與衛生規範核對"
                 },
                 {
                   "alternate_value": null,
                   "label": "法域",
                   "secondary_value": null,
-                  "value": "按所在國家或地區規定"
+                  "value": "按適用地區規定"
                 },
                 {
                   "alternate_value": null,
@@ -9694,7 +9672,7 @@
                   "alternate_value": null,
                   "label": "訓練",
                   "secondary_value": null,
-                  "value": "按培訓與執照要求確認"
+                  "value": "按訓練與執照要求確認"
                 },
                 {
                   "alternate_value": null,
@@ -9706,7 +9684,7 @@
                   "alternate_value": null,
                   "label": "證據",
                   "secondary_value": null,
-                  "value": "保留可複核記錄"
+                  "value": "保留可複查紀錄"
                 }
               ]
             }
@@ -9715,7 +9693,7 @@
         "schema_version": "career.quick_answers.v1"
       },
       "career_risk_cards": {
-        "boundary": "本職業為手足指甲美容服務；不能以美甲資質替代醫療診治。服務人員與僱主各按職責落實衛生、安全及授權要求，轉介不免除自身責任。",
+        "boundary": "本職業為手足指甲美容服務；不能以美甲資格替代醫療診治。服務人員與僱主各按職責落實衛生、安全及授權要求，轉介不免除自身責任。",
         "context_links": [
           {
             "href": "#career-visual-group-risk",
@@ -9723,17 +9701,17 @@
           }
         ],
         "direct_answer": "風險必須按觸發、後果、控制和升級邊界處理。",
-        "evidence_scope": "職業任務用於風險情境；OSHA美甲店檔案支援美國生物與化學暴露控制，BLS支援州執照路徑。中國要求須按實際服務所在地核對。",
+        "evidence_scope": "非醫療美甲的重點是保養與彩繪。",
         "heading": "美甲與修腳師的工作風險與邊界",
         "risks": [
           {
-            "affected_roles": "美甲與修腳服務崗位",
+            "affected_roles": "美甲與修腳服務職務",
             "consequence": "可能造成交叉感染或衛生問題。",
             "evidence_refs": [
               "manicurists-and-pedicurists.display.source.osha-nail-bio"
             ],
             "id": "risk-1",
-            "mitigation": "每位顧客後按當地規程及產品說明清潔消毒工具、工位和足浴裝置；UV儲存盒不等於工具消毒。",
+            "mitigation": "每位顧客後按當地規程及產品說明清潔消毒工具、工位和足浴設備；UV儲存盒不等於工具消毒。",
             "scenario": "工具或工位未達到清潔消毒要求。",
             "title": {
               "$item": "manicurists-and-pedicurists.risk.career-risk-cards.1",
@@ -9743,7 +9721,7 @@
             }
           },
           {
-            "affected_roles": "美甲與修腳服務崗位",
+            "affected_roles": "美甲與修腳服務職務",
             "consequence": "可能引起顧客或從業者不適與傷害。",
             "evidence_refs": [
               "manicurists-and-pedicurists.display.source.osha-nail-chem"
@@ -9759,7 +9737,7 @@
             }
           },
           {
-            "affected_roles": "美甲與修腳服務崗位",
+            "affected_roles": "美甲與修腳服務職務",
             "consequence": "可能延誤轉介或加重問題。",
             "evidence_refs": [
               "manicurists-and-pedicurists.display.source.osha-nail-bio"
@@ -9775,7 +9753,7 @@
             }
           },
           {
-            "affected_roles": "顧客溝通崗位",
+            "affected_roles": "顧客溝通職務",
             "consequence": "可能引發糾紛與差評。",
             "evidence_refs": [
               "manicurists-and-pedicurists.display.source.onet-summary"
@@ -9791,13 +9769,13 @@
             }
           },
           {
-            "affected_roles": "獨立執業崗位",
+            "affected_roles": "獨立執業職務",
             "consequence": "可能違反所在地衛生與執業規定。",
             "evidence_refs": [
               "manicurists-and-pedicurists.display.source.bls-ooh-nail"
             ],
             "id": "risk-5",
-            "mitigation": "按所在地要求核驗執照與許可。",
+            "mitigation": "按所在地要求核對執照與許可。",
             "scenario": "在無相應執照或許可的地點獨立接客收款。",
             "title": {
               "$item": "manicurists-and-pedicurists.risk.career-risk-cards.5",
@@ -9807,8 +9785,8 @@
             }
           },
           {
-            "affected_roles": "門店運營崗位",
-            "consequence": "可能影響衛生與服務質量。",
+            "affected_roles": "門店營運職務",
+            "consequence": "可能影響衛生與服務品質。",
             "evidence_refs": [
               "manicurists-and-pedicurists.display.source.onet-context"
             ],
@@ -9896,13 +9874,13 @@
             "href": "https://www.bls.gov/ooh/personal-care-and-service/manicurists-and-pedicurists.htm",
             "id": "manicurists-and-pedicurists.display.source.bls-ooh-nail",
             "label": "BLS美甲與修腳師職業手冊",
-            "scope": "坐姿、培訓執照及同職業個人護理服務業小時工資。"
+            "scope": "坐姿、訓練執照及同職業個人護理服務業小時薪資。"
           },
           {
             "href": "https://www.osha.gov/nail-salons/biological-hazards",
             "id": "manicurists-and-pedicurists.display.source.osha-nail-bio",
             "label": "OSHA美甲店生物危害",
-            "scope": "感染與傷口服務暫停、每位顧客後工具及足浴裝置清潔消毒。"
+            "scope": "感染與傷口服務暫停、每位顧客後工具及足浴設備清潔消毒。"
           },
           {
             "href": "https://www.osha.gov/nail-salons/chemical-hazards",
@@ -9916,19 +9894,9 @@
         "salary": {
           "bls_table": [
             {
-              "指标": "中國大陸職業工資",
-              "数值": "證據不足：未單列",
-              "说明": "本次未建立可靠職業對映與工資分佈；不推斷公開資料不存在。"
-            },
-            {
-              "指标": "中國大陸行業代理",
-              "数值": "見行業表",
-              "说明": "居民服務、修理和其他服務業為寬行業代理，不等於本職業工資。"
-            },
-            {
-              "指标": "美國職業統計",
-              "数值": "見美國工資表",
-              "说明": "為本職業 39-5092.00 口徑，不能跨市場拼接。"
+              "指标": "主計口徑",
+              "数值": "全時受僱者統計",
+              "说明": "美甲師可把「和顧客確認款式、預約時段及卸甲或補甲是否另計」的原始資料與交付版本一起整理，方便接手者追查。"
             }
           ],
           "china_ai_row": {
@@ -9945,100 +9913,62 @@
           },
           "china_edu_table": [
             {
-              "学历段": "不單獨統計",
-              "岗位方向": "按僱主與崗位聘任",
-              "说明": "國家統計局工資統計按行業與登記註冊型別，不按本職業學歷分檔。"
+              "学历段": "入門",
+              "岗位方向": "美甲師",
+              "说明": "先核對職缺要求與工作內容。"
             },
             {
-              "学历段": "不單獨統計",
-              "岗位方向": "按僱主與崗位聘任",
-              "说明": "國家統計局工資統計按行業與登記註冊型別，不按本職業學歷分檔。"
+              "学历段": "經驗",
+              "岗位方向": "負責範圍",
+              "说明": "以「按店內流程整理操作區與器具」這類美甲師任務觀察工作所需技能。"
             },
             {
-              "学历段": "不單獨統計",
-              "岗位方向": "按僱主與崗位聘任",
-              "说明": "國家統計局工資統計按行業與登記註冊型別，不按本職業學歷分檔。"
+              "学历段": "進階",
+              "岗位方向": "工作紀錄",
+              "说明": "以「提供服務後保養說明」這類美甲師任務觀察工作所需技能。"
             },
             {
-              "学历段": "不單獨統計",
-              "岗位方向": "按僱主與崗位聘任",
-              "说明": "國家統計局工資統計按行業與登記註冊型別，不按本職業學歷分檔。"
+              "学历段": "應徵",
+              "岗位方向": "任用條件",
+              "说明": "非醫療美甲的重點是保養與彩繪。"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "居民服務、修理和其他服務業（非私營）",
-              "需求": "70,226 元/年"
+              "行业": "其他服務業",
+              "需求": "交叉核對相關產業表"
             },
             {
-              "行业": "居民服務、修理和其他服務業（私營）",
-              "需求": "52,059 元/年"
+              "行业": "全體工業及服務業",
+              "需求": "核對表 3 職類口徑"
             },
             {
-              "行业": "全國城鎮非私營單位合計",
-              "需求": "129,441 元/年"
+              "行业": "公開徵才",
+              "需求": "區分任用條件及職責範圍"
             }
           ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "manicurists-and-pedicurists.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "manicurists-and-pedicurists.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
+          "china_intl": "美國工作分類 https://www.onetonline.org/link/summary/39-5092.00",
           "china_name_row": {
             "$item": "manicurists-and-pedicurists.china-salary.career-snapshot-primary-locale.1",
             "block": "china-salary",
             "copy_key": "career.item.career-snapshot-primary-locale",
             "type": "prose"
           },
-          "china_open": "證據不足：本次未取得精確職業工資；行業均值僅供相應單位僱主背景，不含個體工商戶和自由職業者。",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "manicurists-and-pedicurists.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "manicurists-and-pedicurists.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "中國大陸行業口徑與美國職業統計分開，不能跨市場拼接。",
+          "china_open": "美甲師的薪資要連同職責與聘任條件一起看。",
+          "china_ref": "勞動部薪資調查原表 https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "china_salary_note": "以所列新臺幣口徑讀臺灣資料。美國薪資另見下一節。",
           "china_salary_table": [
             {
-              "城市/区间": "全國·居民服務、修理和其他服務業（非私營）",
-              "月薪参考": "僅釋出年平均工資"
+              "城市/区间": "美髮美容及造型設計人員",
+              "月薪参考": "全體職類口徑，見正式報告表 3"
             },
             {
-              "城市/区间": "全國·居民服務、修理和其他服務業（私營）",
-              "月薪参考": "僅釋出年平均工資"
+              "城市/区间": "其他服務業",
+              "月薪参考": "核該產業欄，留意職類合併"
             },
             {
-              "城市/区间": "本職業精確工資",
-              "月薪参考": "證據不足：未取得安全對應分佈"
+              "城市/区间": "臺灣職缺",
+              "月薪参考": "美甲師面試可用「和顧客確認款式、預約時段及卸甲或補甲是否另計」的工作例說明怎麼確認內容、記下差異並交接。"
             }
           ],
           "china_soc_row": {
@@ -10047,38 +9977,18 @@
             "copy_key": "career.item.career-snapshot-primary-locale",
             "type": "prose"
           },
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "manicurists-and-pedicurists.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "manicurists-and-pedicurists.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
           "ui": {
             "ai_heading": "AI 與薪資判斷邊界",
             "driver_heading": "影響因素",
             "official_heading": "官方統計口徑",
-            "scenario_caption": "本情景僅用於說明口徑，不是個人報價。",
-            "scenario_heading": "情景化參考",
+            "scenario_caption": "本情境僅用於說明口徑，不是個人報價。",
+            "scenario_heading": "情境化參考",
             "scenario_interpretation_label": "解釋",
-            "scenario_role_label": "崗位範圍",
+            "scenario_role_label": "職務範圍",
             "scenario_value_label": "參考值"
           },
-          "us_growth": "不适用本地口径",
-          "us_median": "不适用本地口径"
+          "us_growth": "美國職缺變動另列。",
+          "us_median": "美國統計另見下節。"
         }
       },
       "career_snapshot_secondary_locale": {
@@ -10302,7 +10212,7 @@
             }
           }
         ],
-        "boundary": "BLS 表 1.2（39-5092）：2025 年美國約 201,800 個崗位，2035 年預計約 220,400 個，變化 9.2%，年均約 21,900 個職位空缺，含人員替補。人數分別取整。",
+        "boundary": "BLS 表 1.2（39-5092）：2025 年美國約 201,800 個職務，2035 年預計約 220,400 個，變化 9.2%，年均約 21,900 個職位空缺，含人員替補。人數分別取整。",
         "direct_answer": {
           "$item": "manicurists-and-pedicurists.us-salary.career-snapshot-secondary-locale.2",
           "block": "us-salary",
@@ -10311,11 +10221,11 @@
         },
         "factor_rows": [
           {
-            "answer": "美國通常完成州批准的美容或美甲課程並通過執照考試；高中與最低年齡要求按州核，不以Job Zone組描述代替。",
+            "answer": "美國通常完成州批准的美容或美甲課程並透過執照考試；高中與最低年齡要求按州核，不以Job Zone組描述代替。",
             "factor": "資格"
           },
           {
-            "answer": "核可複核的衛生、精細操作與顧客溝通經歷，以及目標僱主要求；未取得作品與證書錄用權重比較。",
+            "answer": "核可複查的衛生、精細操作與顧客溝通經歷，以及目標僱主要求；未取得作品與證書錄取權重比較。",
             "factor": "經驗"
           },
           {
@@ -10347,25 +10257,25 @@
           {
             "industry": "Personal care services（個人護理服務業）",
             "median": "$17.19/小時",
-            "note": "2025年5月、本職業僱員工資；不換算為個人年收入。"
+            "note": "2025年5月、本職業僱員薪資；不換算為個人年收入。"
           },
           {
-            "industry": "其他細分僱主行業",
-            "median": "證據不足：未取得",
-            "note": "不能由寬行業僱主佔比推導工資。"
+            "industry": "其他細分僱主產業",
+            "median": "資料範圍：未取得",
+            "note": "不能由寬產業僱主佔比推導薪資。"
           },
           {
             "industry": "自僱服務收入",
-            "median": "不屬於OEWS僱員工資",
+            "median": "不屬於OEWS僱員薪資",
             "note": "業務收入、成本和利潤需分別核算。"
           },
           {
-            "industry": "地區細分行業",
-            "median": "證據不足：未取得",
+            "industry": "地區細分產業",
+            "median": "資料範圍：未取得",
             "note": "不借全國中位數替代。"
           }
         ],
-        "industry_value_label": "小時工資中位數（美元/小時）",
+        "industry_value_label": "小時薪資中位數（美元/小時）",
         "interpretation_heading": {
           "$item": "manicurists-and-pedicurists.us-salary.career-snapshot-secondary-locale.4",
           "block": "us-salary",
@@ -10375,10 +10285,10 @@
         "interpretation_rows": [
           {
             "answer": "2025年美國全國本職業年薪/時薪分位；不是起薪、資歷或個人收入承諾。",
-            "question": "工資"
+            "question": "薪資"
           },
           {
-            "answer": "2024 年在崗人數，不是招聘職位數。",
+            "answer": "2024 年在職人數，不是招募職位數。",
             "question": "就業"
           },
           {
@@ -10386,8 +10296,8 @@
             "question": "展望"
           },
           {
-            "answer": "按 O*NET/BLS 行業口徑列為其他服務（不含公共管理），不等於全部從業者收入。",
-            "question": "行業"
+            "answer": "按 O*NET/BLS 產業口徑列為其他服務（不含公共管理），不等於全部從業者收入。",
+            "question": "產業"
           }
         ],
         "median": "$35,760/年（2025）",
@@ -10420,19 +10330,19 @@
           },
           {
             "equivalent": "$17.19/小時",
-            "interpretation": "2025美國全國本職業分佈位置；非資歷或個人工時換算。",
+            "interpretation": "在「P50（中位數）」項下，美甲師應先對照樣本的工作與計薪條件。",
             "label": "P50（中位數）",
             "value": "$35,760/年"
           },
           {
             "equivalent": "$20.03/小時",
-            "interpretation": "2025美國全國本職業分佈位置；非資歷或個人工時換算。",
+            "interpretation": "在「P75」項下，美甲師應先對照樣本的工作與計薪條件。",
             "label": "P75",
             "value": "$41,650/年"
           },
           {
             "equivalent": "$24.10/小時",
-            "interpretation": "2025美國全國本職業分佈位置；非資歷或個人工時換算。",
+            "interpretation": "在「P90」項下，美甲師應先對照樣本的工作與計薪條件。",
             "label": "P90",
             "value": "$50,140/年"
           }
@@ -10468,7 +10378,7 @@
         "title": "美甲與修腳師適合什麼樣的人？"
       },
       "fit_decision_checklist": {
-        "boundary": "這是完全虛構的美甲與修腳服務情境核對，不是人格診斷、錄用結論或資格評估。",
+        "boundary": "這是教學用美甲與修腳服務情境核對，不是人格診斷、錄取結論或資格評估。",
         "how": {
           "$item": "manicurists-and-pedicurists.quick-decision.fermat-decision-card.3",
           "block": "quick-decision",
@@ -10531,7 +10441,7 @@
             "geography": "美國全國",
             "horizon": "2025–2035",
             "interpretation": "2025–2035",
-            "limitation": "不能作為個人錄用機率。",
+            "limitation": "不能作為個人錄取機率。",
             "metric": "預測年均職位空缺",
             "occupation_scope": "展示口徑：Manicurists and Pedicurists（39-5092.00）",
             "value": "約24,800個/年（舊版）"
@@ -10540,9 +10450,9 @@
             "geography": "美國全國",
             "horizon": "2025",
             "interpretation": "為 BLS 2025 OEWS 全國中位數，不代表起薪或到手收入。",
-            "limitation": "已取得2025分位表；為僱員工資，不是自僱營業收入。",
+            "limitation": "已取得2025分位表；為僱員薪資，不是自僱營業收入。",
             "metric": "年薪中位數",
-            "occupation_scope": "展示口徑：Manicurists and Pedicurists（39-5092.00）",
+            "occupation_scope": "美甲師｜美髮美容及造型設計人員",
             "value": "$35,760/年"
           }
         ],
@@ -10564,7 +10474,7 @@
               "field": "name",
               "item": "manicurists-and-pedicurists.source-register.published.1"
             },
-            "scope": "就業規模與預測；不提供個人錄用機率。"
+            "scope": "就業規模與預測；不提供個人錄取機率。"
           },
           {
             "href": {
@@ -10582,7 +10492,7 @@
               "field": "name",
               "item": "manicurists-and-pedicurists.source-register.published.1"
             },
-            "scope": "行業分佈；不等於需求預測。"
+            "scope": "產業分佈；不等於需求預測。"
           },
           {
             "href": {
@@ -10600,7 +10510,7 @@
               "field": "name",
               "item": "manicurists-and-pedicurists.source-register.published.1"
             },
-            "scope": "身份與範圍；不提供個人錄用機率。"
+            "scope": "身份與範圍；不提供個人錄取機率。"
           },
           {
             "href": {
@@ -10635,7 +10545,7 @@
               "copy_key": "career.item.market-signal-card",
               "type": "prose"
             },
-            "target_href": "/zh/career/jobs/barbers",
+            "target_href": "/zh-TW/career/jobs/barbers",
             "target_slug": "barbers",
             "target_title": "理髮師",
             "transition_distance": "需補證據"
@@ -10643,7 +10553,7 @@
           {
             "capability_gaps": "需補足剪髮染燙與對應的執照。",
             "shared_capabilities": "顧客溝通與門店服務基礎。",
-            "target_href": "/zh/career/jobs/barbers-hairstylists-and-cosmetologists",
+            "target_href": "/zh-TW/career/jobs/barbers-hairstylists-and-cosmetologists",
             "target_slug": "barbers-hairstylists-and-cosmetologists",
             "target_title": "美髮師、髮型師與美容師",
             "transition_distance": "需補證據"
@@ -10651,15 +10561,15 @@
           {
             "capability_gaps": "需補足面部皮膚護理與對應執照。",
             "shared_capabilities": "手部操作與顧客服務基礎。",
-            "target_href": "/zh/career/jobs/skincare-specialists",
+            "target_href": "/zh-TW/career/jobs/skincare-specialists",
             "target_slug": "skincare-specialists",
             "target_title": "護膚專家",
             "transition_distance": "需補證據"
           },
           {
-            "capability_gaps": "須補頭髮與頭皮清潔、沖洗、產品使用及工位衛生操作，並核目標崗位的當地培訓與授權要求。",
+            "capability_gaps": "須補頭髮與頭皮清潔、沖洗、產品使用及工位衛生操作，並核目標職務的當地訓練與授權要求。",
             "shared_capabilities": "門店服務與體驗基礎。",
-            "target_href": "/zh/career/jobs/shampooers",
+            "target_href": "/zh-TW/career/jobs/shampooers",
             "target_slug": "shampooers",
             "target_title": "洗髮師",
             "transition_distance": "需補證據"
@@ -10667,15 +10577,15 @@
           {
             "capability_gaps": "需補足化妝與造型技能。",
             "shared_capabilities": "審美與造型基礎。",
-            "target_href": "/zh/career/jobs/makeup-artists-theatrical-and-performance",
+            "target_href": "/zh-TW/career/jobs/makeup-artists-theatrical-and-performance",
             "target_slug": "makeup-artists-theatrical-and-performance",
             "target_title": "舞臺化妝師",
             "transition_distance": "需補證據"
           },
           {
-            "capability_gaps": "須補住宿前臺與客房運營、預算和入住業務、酒店團隊管理經歷，門店服務經驗不能直接替代。",
-            "shared_capabilities": "顧客需求溝通與服務記錄經驗，不能假定所有美甲工已有經營管理經歷。",
-            "target_href": "/zh/career/jobs/lodging-managers",
+            "capability_gaps": "須補住宿櫃檯與客房營運、預算和入住業務、酒店團隊管理經歷，門店服務經驗不能直接替代。",
+            "shared_capabilities": "顧客需求溝通與服務紀錄經驗，不能假定所有美甲工已有經營管理經歷。",
+            "target_href": "/zh-TW/career/jobs/lodging-managers",
             "target_slug": "lodging-managers",
             "target_title": "住宿經理",
             "transition_distance": "需補證據"
@@ -10709,7 +10619,7 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "開始職業興趣試驗",
             "evidence_level": "編輯提示；未提供本職業效度研究",
             "id": "riasec",
@@ -10717,9 +10627,9 @@
             "question": "用工作樣本核對，而不是用標籤替代判斷。",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           },
           {
             "answer": {
@@ -10728,7 +10638,7 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "開始職業興趣試驗",
             "evidence_level": "編輯提示；未提供本職業效度研究",
             "id": "big-five",
@@ -10736,9 +10646,9 @@
             "question": "用工作樣本核對，而不是用標籤替代判斷。",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           },
           {
             "answer": {
@@ -10747,59 +10657,59 @@
               "copy_key": "career.item.personality-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "開始職業興趣試驗",
             "evidence_level": "編輯提示；未提供本職業效度研究",
             "id": "mbti",
             "label": "MBTI",
-            "question": "用工作樣本核對，而不是用標籤替代判斷。",
+            "question": "用什麼工作成果可以瞭解美甲師的職務？",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           },
           {
-            "answer": "需要結合真實任務、邊界和可複核交付繼續核對。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "answer": "需要結合真實任務、邊界和可複查交付繼續核對。",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "開始職業興趣試驗",
             "evidence_level": "編輯提示；未提供本職業效度研究",
             "id": "enneagram",
             "label": "九型人格",
-            "question": "用工作樣本核對，而不是用標籤替代判斷。",
+            "question": "用什麼工作成果可以瞭解美甲師的職務？",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           },
           {
-            "answer": "需要結合真實任務、邊界和可複核交付繼續核對。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "answer": "需要結合真實任務、邊界和可複查交付繼續核對。",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "開始職業興趣試驗",
             "evidence_level": "編輯提示；未提供本職業效度研究",
             "id": "iq",
             "label": "認知能力",
-            "question": "用工作樣本核對，而不是用標籤替代判斷。",
+            "question": "應徵美甲師前，怎麼確認自己想做的工作方向？",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           },
           {
-            "answer": "需要結合真實任務、邊界和可複核交付繼續核對。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "answer": "職務若包含「和顧客確認款式、預約時段及卸甲或補甲是否另計」，美甲師可用成果及交班記錄說明實際負責的範圍。",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "開始職業興趣試驗",
             "evidence_level": "編輯提示；未提供本職業效度研究",
             "id": "eq",
             "label": "情緒能力",
-            "question": "用工作樣本核對，而不是用標籤替代判斷。",
+            "question": "應徵美甲師前，怎麼確認自己想做的工作方向？",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           }
         ],
         "boundary": "RIASEC、人格和能力工具不能替代資格、執照或僱主判斷。",
@@ -10813,7 +10723,7 @@
           {
             "direction": "衛生與消毒",
             "fit_signals": "能按規程清潔消毒工具與工位。",
-            "watchouts": "須核對規程與記錄。"
+            "watchouts": "須核對規程與紀錄。"
           },
           {
             "direction": "甲面處理",
@@ -10836,8 +10746,8 @@
             "watchouts": "須核對通風與防護。"
           },
           {
-            "direction": "預約與記錄",
-            "fit_signals": "能管理預約與維護記錄。",
+            "direction": "預約與紀錄",
+            "fit_signals": "能管理預約與維護紀錄。",
             "watchouts": "須核對顧客資訊保護。"
           }
         ],
@@ -10873,11 +10783,11 @@
             "question": "你能在預約高峰保持流程嗎？"
           },
           {
-            "answer": "用服務與消毒記錄讓他人複核。",
-            "question": "你的工作如何被複核？"
+            "answer": "用服務與消毒紀錄讓他人複查。",
+            "question": "你的工作如何被複查？"
           },
           {
-            "answer": "用完全虛構的預約與需求記錄完成一次演練。",
+            "answer": "用教學用預約與需求紀錄完成一次演練。",
             "question": "下一步如何試驗？"
           }
         ],
@@ -10933,7 +10843,7 @@
               "field": "name",
               "item": "manicurists-and-pedicurists.source-register.published.1"
             },
-            "usage": "身份與範圍；工資就業為本職業口徑。"
+            "usage": "身份與範圍；薪資就業為本職業口徑。"
           },
           {
             "href": {
@@ -10967,7 +10877,7 @@
               "field": "name",
               "item": "manicurists-and-pedicurists.source-register.published.1"
             },
-            "usage": "工作情境；僅用於提出適配假設。"
+            "usage": "工作情境；僅用於提出適合假設。"
           },
           {
             "href": {
@@ -10984,7 +10894,7 @@
               "field": "name",
               "item": "manicurists-and-pedicurists.source-register.published.1"
             },
-            "usage": "美國 2025 工資中位數。"
+            "usage": "美國 2025 薪資中位數。"
           },
           {
             "href": {
@@ -11035,7 +10945,7 @@
               "field": "name",
               "item": "manicurists-and-pedicurists.source-register.published.1"
             },
-            "usage": "行業分佈；不等於需求預測。"
+            "usage": "產業分佈；不等於需求預測。"
           },
           {
             "href": {
@@ -11056,37 +10966,37 @@
           },
           {
             "href": {
-              "$source": "nbs-wages",
+              "$source": "tw-mol-pay-survey",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "url",
               "item": "manicurists-and-pedicurists.source-register.published.1"
             },
             "label": {
-              "$source": "nbs-wages",
+              "$source": "tw-mol-pay-survey",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "name",
               "item": "manicurists-and-pedicurists.source-register.published.1"
             },
-            "usage": "中國行業工資口徑。"
+            "usage": "涉及美甲師工作紀錄時，另依使用目的、資料權限及交付對象核對。"
           },
           {
             "href": {
-              "$source": "mohrss-wage",
+              "$source": "tw-mol-pay-survey",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "url",
               "item": "manicurists-and-pedicurists.source-register.published.1"
             },
             "label": {
-              "$source": "mohrss-wage",
+              "$source": "tw-mol-pay-survey",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "name",
               "item": "manicurists-and-pedicurists.source-register.published.1"
             },
-            "usage": "中國崗位薪酬查詢入口。"
+            "usage": "涉及美甲師工作紀錄時，另依使用目的、資料權限及交付對象核對。"
           }
         ]
       },
@@ -11144,7 +11054,7 @@
         }
       ],
       "riasec_fit_block": {
-        "fit_interest": "活動偏好只能幫助設計試驗，不能判斷資格或表現。",
+        "fit_interest": "美甲師面試可用「和顧客確認款式、預約時段及卸甲或補甲是否另計」的工作例說明怎麼確認內容、記下差異並交接。",
         "interest": "先觀察真實美甲與修腳操作、顧客溝通與衛生落實中的興趣、壓力與體驗。",
         "riasec": "RC（現實型—常規型）",
         "riasec_short": "不以單一程式碼決定職業。"
@@ -11167,7 +11077,7 @@
             "item": "manicurists-and-pedicurists.source-register.published.1"
           }
         },
-        "note": "O*NET 提供任務資訊，OEWS 提供工資，BLS 表 1.2 提供就業預測。"
+        "note": "O*NET 提供任務資訊，OEWS 提供薪資，BLS 表 1.2 提供就業預測。"
       },
       "work_context_block": {
         "$item": "manicurists-and-pedicurists.profile.work-context-block.5",
@@ -11179,9 +11089,9 @@
     "contract_version": "career.detail.display.v1",
     "interface": {
       "interface.fit.directions_heading": "你更可能適合哪條美甲與服務方向？",
-      "interface.fit.interest_code_heading": "怎樣理解 RC 興趣程式碼"
+      "interface.fit.interest_code_heading": "怎樣理解 RC 興趣代碼"
     },
-    "locale": "zh-CN",
+    "locale": "zh-TW",
     "native_items": [
       {
         "block": "source-register",
@@ -11189,21 +11099,35 @@
         "id": "manicurists-and-pedicurists.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "manicurists-and-pedicurists.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "notice"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "manicurists-and-pedicurists.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/zh-TW/career/jobs/manicurists-and-pedicurists",
     "section_titles": {
-      "ai-impact": "AI 與人工複核",
-      "china-salary": "中國大陸薪資",
-      "direction-comparison": "相鄰職業比較",
-      "fit": "適配訊號",
+      "ai-impact": "AI 與人工複查",
+      "china-salary": "臺灣薪資",
+      "direction-comparison": "相近職務比較",
+      "fit": "適合的工作習慣",
       "market-signals": "市場訊號",
-      "navigation": "页面导航",
+      "navigation": "頁面導航",
       "path": "入行路徑",
       "profile": "職業定義與職責",
       "quick-decision": "快速判斷",
       "risk": "風險與邊界",
-      "source-register": "來源登錄檔",
+      "source-register": "來源登入檔",
       "sources": "常見問題與邊界",
       "us-salary": "美國薪資"
     }
@@ -11214,8 +11138,8 @@
         "derivation": null,
         "display_value": "35,760 美元/年",
         "fact_id": "us-wage-median",
-        "market": "美国",
-        "measure": "美国年薪中位数（2025 年 5 月）",
+        "market": "美國",
+        "measure": "美國年薪中位數（2025 年 5 月）",
         "occupation_scope": "39-5092",
         "period": "2025-05",
         "source_refs": [
@@ -11224,10 +11148,10 @@
       },
       {
         "derivation": null,
-        "display_value": "約 201,800 個崗位",
+        "display_value": "約 201,800 個職務",
         "fact_id": "us-employment-2024",
-        "market": "美国",
-        "measure": "美国就业岗位（2025）",
+        "market": "美國",
+        "measure": "美國就業職務（2025）",
         "occupation_scope": "39-5092",
         "period": "2025",
         "source_refs": [
@@ -11238,8 +11162,8 @@
         "derivation": null,
         "display_value": "9.2%",
         "fact_id": "us-growth",
-        "market": "美国",
-        "measure": "美国预计就业变化（2025—2035）",
+        "market": "美國",
+        "measure": "美國預計就業變化（2025—2035）",
         "occupation_scope": "39-5092",
         "period": "2025–2035",
         "source_refs": [
@@ -11250,60 +11174,12 @@
         "derivation": null,
         "display_value": "年均約 21,900 個",
         "fact_id": "us-openings",
-        "market": "美国",
-        "measure": "美国年均职位空缺（2025—2035）",
+        "market": "美國",
+        "measure": "美國年均職位空缺（2025—2035）",
         "occupation_scope": "39-5092",
         "period": "2025–2035",
         "source_refs": [
           "bls-ep-2025-2035"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "70,226 元/年",
-        "fact_id": "cn-residential-nonprivate-wage",
-        "market": "中国大陆全国城镇单位口径（行业门类 居民服务、修理和其他服务业，非本职业）",
-        "measure": "城镇非私营单位分行业门类就业人员年平均工资",
-        "occupation_scope": "居民服务、修理和其他服务业（行业口径，非本职业）",
-        "period": "2025 年度工资；发布 2026-05-15；查阅 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "52,059 元/年",
-        "fact_id": "cn-residential-private-wage",
-        "market": "中国大陆全国城镇单位口径（行业门类 居民服务、修理和其他服务业，非本职业）",
-        "measure": "城镇私营单位分行业门类就业人员年平均工资",
-        "occupation_scope": "居民服务、修理和其他服务业（行业口径，非本职业）",
-        "period": "2025 年度工资；发布 2026-05-15；查阅 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "129,441 元/年",
-        "fact_id": "cn-national-nonprivate-wage",
-        "market": "中国大陆全国口径",
-        "measure": "城镇非私营单位就业人员年平均工资（全行业合计）",
-        "occupation_scope": "全国城镇非私营单位合计（非本职业）",
-        "period": "2025 年度工资；发布 2026-05-15；查阅 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "证据不足：未取得中国大陆美甲与修脚师的全国职业工资中位数（2025 官方公开口径）",
-        "fact_id": "cn-wage-gap",
-        "market": "中国大陆全国口径",
-        "measure": "occupation wage availability",
-        "occupation_scope": "no exact CN mapping for O*NET 39-5092.00",
-        "period": "2025 annual wage; published 2026-05-15; accessed 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
         ]
       }
     ]
@@ -11313,12 +11189,12 @@
       "availability": "missing",
       "fact_ref": null,
       "key": "ai",
-      "label": "AI 與人工複核"
+      "label": "AI 與人工複查"
     },
     "badges": [
-      "手足美甲師",
-      "工資與就業採用不同原表",
-      "中國大陸職業工資分佈缺證"
+      "美甲師",
+      "工作內容與入行",
+      "臺灣職缺與薪資"
     ],
     "metrics": [
       {
@@ -11337,19 +11213,19 @@
         "availability": "available",
         "fact_ref": "us-employment-2024",
         "key": "us_employment",
-        "label": "美國就業崗位（2025）"
+        "label": "美國就業職務（2025）"
       },
       {
         "availability": "available",
         "fact_ref": "us-openings",
         "key": "us_openings",
-        "label": "美國年均職位空缺（2025—2035）"
+        "label": "美甲師｜美髮美容及造型設計人員"
       },
       {
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "中國大陸薪資參考"
+        "label": "臺灣薪資見下方"
       }
     ]
   },
@@ -11357,17 +11233,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "瞭解手足美甲師的日常交付、美國工資分位與就業預測，並用紙面練習核對原始記錄。"
+      "text": "想入行美甲？從預約溝通、手足指甲保養、凝膠與卸甲，看工作節奏和衛生要求。再試算受僱與工作室的收入差異，讀懂臺灣美甲職缺。"
     },
     "title": {
       "availability": "available",
-      "text": "手足美甲師做什麼：任務、工資與入行"
+      "text": "美甲師做什麼？凝膠、衛生與抽成怎麼看"
     }
   },
-  "source_content_sha256": "961213085a5e09c499e90a8409fa4cc12f3240b8238411c069438b8caa39e11f",
+  "source_content_sha256": "877e5e7d7bc871161de34cf26502cabfdc29dcc08ee85cc6f346e88b41af6982",
   "subject": {
     "canonical_slug": "manicurists-and-pedicurists",
-    "name": "手足美甲師",
-    "summary": "手足美甲師核對客戶選擇，進行手部或足部的指甲修整和裝飾，並記錄服務專案、工具清潔狀態及需要暫停或轉交的問題。"
+    "name": "美甲師",
+    "summary": "美甲師做指甲整理、裝飾及手足指甲的非醫療保養。從確認款式、時間和價格開始，完成服務後也要交代保養與卸甲安排。"
   }
 }

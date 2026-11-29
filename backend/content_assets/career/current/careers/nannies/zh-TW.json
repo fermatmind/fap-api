@@ -5,9 +5,6 @@
       "fact:adjacent-boundary": {
         "status": "mapped"
       },
-      "fact:cn-wage-median": {
-        "status": "pending_mapping"
-      },
       "fact:employment-2024": {
         "status": "pending_mapping"
       },
@@ -161,11 +158,20 @@
       "item:nannies.path.career-path-block.8": {
         "status": "pending_mapping"
       },
+      "item:nannies.path.career-path-block.tw": {
+        "status": "pending_mapping"
+      },
       "item:nannies.path.credential-decision.11": {
         "status": "mapped"
       },
       "item:nannies.path.entry-role-comparison.9": {
         "status": "mapped"
+      },
+      "item:nannies.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:nannies.path.entry-work-sample-data.2": {
+        "status": "pending_mapping"
       },
       "item:nannies.path.interview-probation.10": {
         "status": "mapped"
@@ -179,16 +185,34 @@
       "item:nannies.profile.career-quick-answers-block.9": {
         "status": "pending_mapping"
       },
+      "item:nannies.profile.career-quick-answers-block.tw": {
+        "status": "pending_mapping"
+      },
+      "item:nannies.profile.career-quick-answers-block.tw-entry": {
+        "status": "pending_mapping"
+      },
+      "item:nannies.profile.career-quick-answers-block.tw-role": {
+        "status": "pending_mapping"
+      },
       "item:nannies.profile.definition-block.1": {
         "status": "mapped"
       },
       "item:nannies.profile.definition-block.10": {
         "status": "pending_mapping"
       },
+      "item:nannies.profile.definition-block.tw": {
+        "status": "pending_mapping"
+      },
       "item:nannies.profile.onet-structured-fields-block.7": {
         "status": "mapped"
       },
+      "item:nannies.profile.onet-structured-fields-block.tw": {
+        "status": "pending_mapping"
+      },
       "item:nannies.profile.responsibilities-block.2": {
+        "status": "pending_mapping"
+      },
+      "item:nannies.profile.responsibilities-block.tw": {
         "status": "pending_mapping"
       },
       "item:nannies.profile.work-context-block.5": {
@@ -196,6 +220,9 @@
       },
       "item:nannies.profile.work-context-block.6": {
         "status": "mapped"
+      },
+      "item:nannies.profile.work-context-block.tw": {
+        "status": "pending_mapping"
       },
       "item:nannies.quick-decision.fermat-decision-card.1": {
         "status": "mapped"
@@ -2636,20 +2663,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.01.table.rows.02.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            0,
-            "table",
-            "rows",
-            1,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.01.table.rows.02.secondary_value": {
         "ref": null,
@@ -2684,20 +2699,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.01.table.rows.03.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            0,
-            "table",
-            "rows",
-            2,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.01.table.rows.03.secondary_value": {
         "ref": null,
@@ -2757,20 +2760,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.02.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            1,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.02.secondary_value": {
         "ref": null,
@@ -2785,20 +2776,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.03.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            2,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.03.secondary_value": {
         "ref": null,
@@ -2813,20 +2792,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.04.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            3,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.04.secondary_value": {
         "ref": null,
@@ -2841,20 +2808,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.05.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            4,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.05.secondary_value": {
         "ref": null,
@@ -2869,20 +2824,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.06.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            5,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.06.secondary_value": {
         "ref": null,
@@ -2897,20 +2840,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.07.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            6,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.07.secondary_value": {
         "ref": null,
@@ -2970,20 +2901,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.02.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            1,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.02.secondary_value": {
         "ref": null,
@@ -2998,20 +2917,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.03.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            2,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.03.secondary_value": {
         "ref": null,
@@ -3026,20 +2933,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.04.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            3,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.04.secondary_value": {
         "ref": null,
@@ -3054,20 +2949,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.05.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            4,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.05.secondary_value": {
         "ref": null,
@@ -3082,20 +2965,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.06.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            5,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.06.secondary_value": {
         "ref": null,
@@ -3178,18 +3049,8 @@
         "status": "mapped"
       },
       "career_risk_cards.risks.01.evidence_refs.02": {
-        "ref": {
-          "path": [
-            "components",
-            "career_risk_cards",
-            "risks",
-            0,
-            "evidence_refs",
-            1
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_risk_cards.risks.01.mitigation": {
         "ref": null,
@@ -3235,18 +3096,8 @@
         "status": "mapped"
       },
       "career_risk_cards.risks.02.evidence_refs.02": {
-        "ref": {
-          "path": [
-            "components",
-            "career_risk_cards",
-            "risks",
-            1,
-            "evidence_refs",
-            1
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_risk_cards.risks.02.mitigation": {
         "ref": null,
@@ -3292,18 +3143,8 @@
         "status": "mapped"
       },
       "career_risk_cards.risks.03.evidence_refs.02": {
-        "ref": {
-          "path": [
-            "components",
-            "career_risk_cards",
-            "risks",
-            2,
-            "evidence_refs",
-            1
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_risk_cards.risks.03.mitigation": {
         "ref": null,
@@ -3349,18 +3190,8 @@
         "status": "mapped"
       },
       "career_risk_cards.risks.04.evidence_refs.02": {
-        "ref": {
-          "path": [
-            "components",
-            "career_risk_cards",
-            "risks",
-            3,
-            "evidence_refs",
-            1
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_risk_cards.risks.04.mitigation": {
         "ref": null,
@@ -3463,18 +3294,8 @@
         "status": "mapped"
       },
       "career_risk_cards.risks.06.evidence_refs.02": {
-        "ref": {
-          "path": [
-            "components",
-            "career_risk_cards",
-            "risks",
-            5,
-            "evidence_refs",
-            1
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_risk_cards.risks.06.mitigation": {
         "ref": null,
@@ -3627,18 +3448,8 @@
         "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.02.metric": {
-        "ref": {
-          "path": [
-            "components",
-            "career_snapshot_primary_locale",
-            "salary",
-            "bls_table",
-            1,
-            "指标"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.02.value": {
         "ref": null,
@@ -3661,18 +3472,8 @@
         "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.03.metric": {
-        "ref": {
-          "path": [
-            "components",
-            "career_snapshot_primary_locale",
-            "salary",
-            "bls_table",
-            2,
-            "指标"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.03.value": {
         "ref": null,
@@ -7950,17 +7751,8 @@
         "status": "unfilled"
       },
       "onet_structured_fields_block.rows.02.label": {
-        "ref": {
-          "path": [
-            "components",
-            "onet_structured_fields_block",
-            "rows",
-            1,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "onet_structured_fields_block.rows.02.secondary_value": {
         "ref": null,
@@ -7975,17 +7767,8 @@
         "status": "unfilled"
       },
       "onet_structured_fields_block.rows.03.label": {
-        "ref": {
-          "path": [
-            "components",
-            "onet_structured_fields_block",
-            "rows",
-            2,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "onet_structured_fields_block.rows.03.secondary_value": {
         "ref": null,
@@ -8000,17 +7783,8 @@
         "status": "unfilled"
       },
       "onet_structured_fields_block.rows.04.label": {
-        "ref": {
-          "path": [
-            "components",
-            "onet_structured_fields_block",
-            "rows",
-            3,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "onet_structured_fields_block.rows.04.secondary_value": {
         "ref": null,
@@ -8025,17 +7799,8 @@
         "status": "unfilled"
       },
       "onet_structured_fields_block.rows.05.label": {
-        "ref": {
-          "path": [
-            "components",
-            "onet_structured_fields_block",
-            "rows",
-            4,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "onet_structured_fields_block.rows.05.secondary_value": {
         "ref": null,
@@ -9604,69 +9369,24 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.02.accessed_at": {
-        "ref": {
-          "id": "nannies.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "mohrss-wage"
-            },
-            "accessed_at"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.details.01": {
-        "ref": {
-          "id": "nannies.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "mohrss-wage"
-            },
-            "details",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.details.02": {
         "ref": null,
         "status": "unfilled"
       },
       "sources.published-sources.entries.02.evidence_type": {
-        "ref": {
-          "id": "nannies.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "mohrss-wage"
-            },
-            "evidence_type"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.limitation": {
-        "ref": {
-          "id": "nannies.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "mohrss-wage"
-            },
-            "limitation"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.market": {
         "ref": {
@@ -9682,79 +9402,24 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.02.name": {
-        "ref": {
-          "id": "nannies.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "mohrss-wage"
-            },
-            "name"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.period": {
-        "ref": {
-          "id": "nannies.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "mohrss-wage"
-            },
-            "period"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.publisher": {
-        "ref": {
-          "id": "nannies.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "mohrss-wage"
-            },
-            "publisher"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.scope": {
-        "ref": {
-          "id": "nannies.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "mohrss-wage"
-            },
-            "scope"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.url": {
-        "ref": {
-          "id": "nannies.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "mohrss-wage"
-            },
-            "url"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.03.accessed_at": {
         "ref": {
@@ -12027,7 +11692,7 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "範圍與邊界：本頁只覆蓋 O*NET 39-9011.01 保姆（在私人家庭中照護兒童），不含學前教育機構教學、保育機構管理與家政綜合服務等相鄰職業；僱傭形式、工時、休息與未成年人在場的安全責任須以僱傭合同與所在地法規為準。"
+              "範圍與邊界：本頁只覆蓋 O*NET 39-9011.01 居家托育人員（在私人家庭中照護兒童），不含學前教育機構教學、保育機構管理與家政綜合服務等相近職務；僱傭形式、工時、休息與未成年人在場的安全責任須以僱傭契約與所在地法規為準。"
             ]
           },
           "id": "nannies.quick-decision.fermat-decision-card.1",
@@ -12041,7 +11706,7 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "怎麼判斷：用完全虛構的兒童與家庭情境做紙面推演，寫出一天的時間表、安全核對項、與家長的交接要點與三處異常升級路徑；不使用真實兒童與家庭資訊。"
+              "怎麼判斷：用教學用兒童與家庭情境做紙筆推演，寫出一天的時間表、安全核對項、與家長的交接要點與三處異常通報上級路徑；不使用真實兒童與家庭資訊。"
             ]
           },
           "id": "nannies.quick-decision.fermat-decision-card.2",
@@ -12069,7 +11734,7 @@
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "注意：以上為編輯設計的紙面推演，不涉及真實兒童照護、急救處置或僱傭關係，也不構成從業或執業授權；涉及兒童安全、急救與勞動關係的事項須回到僱主與所在地法規。"
+              "注意：以上為編輯設計的紙筆推演，不涉及真實兒童照護、急救處置或僱傭關係，也不構成從業或執業授權；涉及兒童安全、急救與勞動關係的事項須回到僱主與所在地法規。"
             ]
           },
           "id": "nannies.quick-decision.fermat-decision-card.4",
@@ -12091,7 +11756,7 @@
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "保姆（O*NET 39-9011.01，Nannies）的官方定義是：在私人家庭中照護兒童，併為家長提供支援與專業協助以滿足兒童的身體、情感、智力與社會需要；職責可包含膳食計劃與製作、洗衣與衣物照護、遊戲活動與外出安排、紀律、智力啟發、語言活動與接送。範圍不含機構學前教育教學與保育機構管理。"
+              "居家托育人員（O*NET 39-9011.01，Nannies）的官方定義是：在私人家庭中照護兒童，併為家長提供支援與專業協助以滿足兒童的身體、情感、智力與社會需要；職責可包含膳食計劃與製作、洗衣與衣物照護、遊戲活動與外出安排、紀律、智力啟發、語言活動與接送。範圍不含機構學前教育教學與保育機構管理。"
             ]
           },
           "id": "nannies.profile.definition-block.1",
@@ -12099,7 +11764,8 @@
             "onet-summary",
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12111,49 +11777,52 @@
               "活動與智力啟發：組織適齡遊戲、閱讀與手工等活動，示範社交行為並鼓勵對他人的關心。",
               "健康觀察與就醫協助：觀察兒童行為異常、測量體溫、按指示給藥並陪同就醫或接送。",
               "家務與採購：完成與兒童照護相關的家務清潔，並採購食品、衣物與其他所需物品。",
-              "家長溝通與記錄：定期與家長討論兒童活動與發展，記錄遊戲、飲食與作息並協助家庭日程。"
+              "家長溝通與紀錄：定期與家長討論兒童活動與發展，紀錄遊戲、飲食與作息並協助家庭日程。"
             ]
           },
           "id": "nannies.profile.responsibilities-block.2",
           "source_refs": [
             "onet-tasks"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.work-context-block",
           "data": {
             "paragraphs": [
-              "工作情境（O*NET 工作情境調查）：84% 的受訪者處於非常接近的物理距離，81% 每天進行面對面討論，80% 的工作周超過 40 小時，71% 表示持續與他人接觸，64% 每天在環境可控的室內工作，60% 表示有較多決策自由，56% 站立時間超過一半，52% 每天做決策，50% 每天在封閉車輛中或操作封閉裝置，44% 認為錯誤的後果極其嚴重，40% 表示他人健康與安全責任很高，40% 每天暴露於噪聲，40% 每週一次以上在戶外經歷各種天氣，32% 跪蹲彎腰時間超過一半，40% 行走或奔跑時間超過一半。"
+              "工作情境（O*NET 工作情境調查）：84% 的受訪者處於非常接近的物理距離，81% 每天進行面對面討論，80% 的工作周超過 40 小時，71% 表示持續與他人接觸，64% 每天在環境可控的室內工作，60% 表示有較多決策自由，56% 站立時間超過一半，52% 每天做決策，50% 每天在封閉車輛中或操作封閉設備，44% 認為錯誤的後果極其嚴重，40% 表示他人健康與安全責任很高，40% 每天暴露於噪聲，40% 每週一次以上在戶外經歷各種天氣，32% 跪蹲彎腰時間超過一半，40% 行走或奔跑時間超過一半。"
             ]
           },
           "id": "nannies.profile.work-context-block.5",
           "source_refs": [
             "onet-context"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "能力重點：能持續觀察兒童狀態並在異常時及時響應、按約定組織一日流程、與家長清楚交接事實，並掌握基本的安全防護與急救常識；需要客戶與個人服務、教育與培訓知識，以及耐心與責任心。"
+              "能力重點：能持續觀察兒童狀態並在異常時及時響應、按約定組織一日流程、與家長清楚交接事實，並掌握基本的安全防護與急救常識；需要客戶與個人服務、教育與訓練知識，以及耐心與責任心。"
             ]
           },
           "id": "nannies.profile.work-context-block.6",
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.onet-structured-fields-block",
           "data": {
             "paragraphs": [
-              "準備與訓練：O*NET 將本職業列為準備層級 1—2（SVP 低於 6.0），通常要求高中文憑或同等學歷，部分崗位可能不作要求；相關經驗從中等偏少到數月不等，在職培訓從數天到一年。該職業頁面未釋出培訓專案數量與具體認證清單，實際要求以僱主與所在地規定為準。"
+              "準備與訓練：O*NET 將本職業列為準備層級 1—2（SVP 低於 6.0），通常要求高中文憑或同等學歷，部分職務可能不作要求；相關經驗從中等偏少到數月不等，在職訓練從數天到一年。該職業頁面未公佈訓練專案數量與具體認證清單，實際要求以僱主與所在地規定為準。"
             ]
           },
           "id": "nannies.profile.onet-structured-fields-block.7",
@@ -12161,48 +11830,131 @@
             "onet-details",
             "onet-education"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "職業判斷：關鍵判斷在於兒童當時的狀態是否安全、家長約定與臨場情況衝突時如何處理、藥物或就醫是否獲得明確授權，以及異常情況向誰升級；不確定時先保護兒童並聯系家長或緊急服務。"
+              "職業判斷：關鍵判斷在於兒童當時的狀態是否安全、家長約定與臨場情況衝突時如何處理、藥物或就醫是否獲得明確授權，以及異常情況向誰通報上級；不確定時先保護兒童並聯系家長或緊急服務。"
             ]
           },
           "id": "nannies.profile.career-quick-answers-block.8",
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "主要產出：可交接的一日記錄（飲食、作息、活動與異常）、與家長的溝通與約定記錄，以及按僱主安排完成的家務與採購事項。"
+              "主要產出：可交接的一日紀錄（飲食、作息、活動與異常）、與家長的溝通與約定紀錄，以及按僱主安排完成的家務與採購事項。"
             ]
           },
           "id": "nannies.profile.career-quick-answers-block.9",
           "source_refs": [
             "onet-tasks"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "相鄰職業邊界：保姆以私人家庭中的兒童日常照護為核心；學前教育教學以課程與集體教學為核心，保育機構管理以機構運營與人員管理為核心，家政綜合服務覆蓋不以兒童照護為主的家庭事務。"
+              "相近職務邊界：居家托育人員以私人家庭中的兒童日常照護為核心；學前教育教學以課程與集體教學為核心，保育機構管理以機構營運與人員管理為核心，家政綜合服務覆蓋不以兒童照護為主的家庭事務。"
             ]
           },
           "id": "nannies.profile.definition-block.10",
           "source_refs": [
             "onet-summary"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "居家托育人員依約在自己的服務處所或到兒童住所提供托育，照顧日常生活與安全，並和家長維持交接和紀錄。"
+            ]
+          },
+          "id": "nannies.profile.definition-block.tw",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "entries": [
+              "和家長確認接送、照顧時間、飲食及緊急聯絡方式。",
+              "按兒童年齡與需求安排照顧和活動，維護環境衛生及安全。",
+              "紀錄當天作息和需要回報的事項，交給家長或約定的接手人。"
+            ]
+          },
+          "id": "nannies.profile.responsibilities-block.tw",
+          "type": "list"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "到宅和在宅的空間、工作時段及交接安排不同。工作需長時間專注，碰到延時接送或臨時請假也要有事前約定。"
+            ]
+          },
+          "id": "nannies.profile.work-context-block.tw",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "家長臨時請親友代接，但對方不在原約定名單。哪一些資訊要先確認，而且要記在哪裡？"
+            ]
+          },
+          "id": "nannies.profile.career-quick-answers-block.tw",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "O*NET 39-9011.01 提供美國的職類參考。"
+            ]
+          },
+          "id": "nannies.profile.onet-structured-fields-block.tw",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "臺灣居家式托育依兒少法及相關辦法辦理登記，托育人員要核資格、服務型態和收託規範。短期陪伴與登記托育不可只按職稱判斷。"
+            ]
+          },
+          "id": "nannies.profile.career-quick-answers-block.tw-role",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "先找所在地居家托育服務中心，逐項核對符合的資格路徑、申請登記和服務處所條件，再比較在宅及到宅工作。"
+            ]
+          },
+          "id": "nannies.profile.career-quick-answers-block.tw-entry",
           "type": "prose"
         }
       ]
@@ -12218,7 +11970,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "結論：保姆的核心產出是私人家庭中兒童的日常照護與可交接記錄；學前教育教師以機構課程與集體教學為核心，幼教管理者以機構運營與人員管理為核心，家政服務人員以家庭事務與清潔為主，兒童照護中心工作者以機構內成組照護為核心。相鄰關係只用於比較，不代表自動轉崗或資格互認。"
+              "結論：居家托育人員的核心產出是私人家庭中兒童的日常照護與可交接紀錄；學前教育教師以機構課程與集體教學為核心，幼教管理者以機構營運與人員管理為核心，家政服務人員以家庭事務與清潔為主，兒童照護中心工作者以機構內成組照護為核心。相鄰關係只用於比較，不代表自動轉崗或資格互認。"
             ]
           },
           "id": "nannies.direction-comparison.adjacent-career-comparison-table.1",
@@ -12232,7 +11984,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "比較依據為 O*NET 39-9011.01 官方描述與任務，以及相鄰職業的 O*NET 檔案；屬編輯歸納，不構成崗位推薦。"
+              "比較依據為 O*NET 39-9011.01 官方描述與任務，以及相近職務的 O*NET 檔案；屬編輯歸納，不構成職務推薦。"
             ]
           },
           "id": "nannies.direction-comparison.adjacent-career-comparison-table.2",
@@ -12246,7 +11998,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "比較維度：本頁從核心工作與產出、與保姆的關鍵區別，以及更適合什麼選擇三個角度比較，幫助判斷方向偏好。"
+              "比較維度：本頁從核心工作與產出、與居家托育人員的關鍵區別，以及更適合什麼選擇三個角度比較，幫助判斷方向偏好。"
             ]
           },
           "id": "nannies.direction-comparison.adjacent-career-comparison-table.3",
@@ -12260,7 +12012,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "與學前教育教師（Preschool Teachers）區別：保姆在私人家庭中圍繞單個或少數兒童的日常照護展開，學前教育教師按課程與班級組織集體教學並承擔學習評價責任。"
+              "與學前教育教師（Preschool Teachers）區別：居家托育人員在私人家庭中圍繞單個或少數兒童的日常照護展開，學前教育教師按課程與班級組織集體教學並承擔學習評價責任。"
             ]
           },
           "id": "nannies.direction-comparison.adjacent-career-comparison-table.4",
@@ -12274,7 +12026,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "如果更願意在機構做課程與集體教學，可比較學前教育教師；如果更願意做機構運營與人員管理，可比較教育機構管理者；如果更願意做家庭事務與清潔為主的服務，可比較家政服務人員；如果更願意做兒童健康與照護的臨床支援，可比較兒童照護相關健康職業。"
+              "如果更願意在機構做課程與集體教學，可比較學前教育教師；如果更願意做機構營運與人員管理，可比較教育機構管理者；如果更願意做家庭事務與清潔為主的服務，可比較家政服務人員；如果更願意做兒童健康與照護的臨床支援，可比較兒童照護相關健康職業。"
             ]
           },
           "id": "nannies.direction-comparison.adjacent-career-comparison-table.5",
@@ -12296,7 +12048,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "在家庭中照護兒童的人員：先建立安全核對、一日流程與交接記錄的基本功，再談工具；AI 可用於查資料與整理記錄，但兒童狀態判斷與安全處置必須由本人完成。"
+              "在家庭中照護兒童的人員：先建立安全核對、一日流程與交接紀錄的基本功，再談工具；AI 可用於查資料與整理紀錄，但兒童狀態判斷與安全處置必須由本人完成。"
             ]
           },
           "id": "nannies.ai-impact.ai-impact-table.1",
@@ -12324,7 +12076,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "與家長協作的照護者：把 AI 用在活動點子、選單草擬與記錄整理上，涉及兒童健康、用藥與緊急處置的判斷仍由本人與家長確認。"
+              "與家長協作的照護者：把 AI 用在活動點子、選單草擬與紀錄整理上，涉及兒童健康、用藥與緊急處置的判斷仍由本人與家長確認。"
             ]
           },
           "id": "nannies.ai-impact.ai-impact-table.3",
@@ -12338,7 +12090,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "編輯試用建議：資料/記錄候選逐項核，實際加速效果未取得；兒童姓名、照片、健康與家庭住址不提交未授權服務。"
+              "編輯試用建議：資料/紀錄候選逐項核，實際加速效果未取得；兒童姓名、照片、健康與家庭住址不提交未授權服務。"
             ]
           },
           "id": "nannies.ai-impact.ai-impact-table.4",
@@ -12367,7 +12119,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "責任不因工具改變：兒童安全、緊急情況識別與交接準確性仍由照護者承擔。"
+              "責任不因工具改變：兒童安全、緊急狀況識別與交接準確性仍由照護者承擔。"
             ]
           },
           "id": "nannies.ai-impact.ai-impact-table.6",
@@ -12395,7 +12147,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "BLS39-9011 Childcare Workers分組2025就業1010300→2035年990400，下降2%淨減19900，年均空缺150300（替換）；非保姆單列、非AI因果。 ILO全球暴露不可作本職因果。"
+              "BLS39-9011 Childcare Workers分組2025就業1010300→2035年990400，下降2%淨減19900，年均空缺150300（替換）；非居家托育人員單列、非AI因果。 ILO全球暴露不可作本職因果。"
             ]
           },
           "id": "nannies.ai-impact.ai-impact-table.8",
@@ -12418,12 +12170,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "證據不足：未取得中國保姆全國職業工資；人社2024居民服務人員企業從業者中類五分位僅寬口徑參考，不代家庭直接僱傭或保姆細類。"
+              "家長支付的托育費、補助和托育人員的工作收入應分欄讀。比較時要算服務時數、收託安排、延託費和自付成本。"
             ]
           },
           "id": "nannies.china-salary.career-snapshot-primary-locale.1",
           "source_refs": [
-            "mohrss-wage"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -12432,12 +12184,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "口徑對照：人力資源和社會保障部《企業薪酬調查資訊（2024年）》按職業中類公佈工資價位，未單列“保姆”。"
+              "安排「和家長確認接送、照顧時間、飲食及緊急聯絡方式」時，居家托育人員依約在自己的服務處所或到兒童住所提供托育，照顧日常生活與安全，並和家長維持交接和紀錄。"
             ]
           },
           "id": "nannies.china-salary.career-snapshot-primary-locale.2",
           "source_refs": [
-            "mohrss-wage"
+            "tw-mol-pay-survey"
           ],
           "type": "prose"
         },
@@ -12446,12 +12198,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "人社2024企業調查居民服務人員五分位30100/38400/50100/66400/88000元年薪，覆蓋多種企業居民服務崗位；非私人家庭直接僱傭或自僱。現金結算本身不是排除標準。"
+              "比較職缺時先確認是否屬於居家托育與照顧服務，以及受僱、約聘或承攬等不同方式。"
             ]
           },
           "id": "nannies.china-salary.career-snapshot-primary-locale.3",
           "source_refs": [
-            "mohrss-wage"
+            "tw-mol-pay-survey"
           ],
           "type": "prose"
         },
@@ -12460,12 +12212,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "證據不足：未取得中國保姆全國職業工資；人社2024居民服務人員企業從業者中類五分位僅寬口徑參考，不代家庭直接僱傭或保姆細類。"
+              "臺灣職務、資格或技術範圍可核對「居家式托育服務提供者登記及管理辦法」。"
             ]
           },
           "id": "nannies.china-salary.career-snapshot-primary-locale.4",
           "source_refs": [
-            "mohrss-wage"
+            "tw-local-reference"
           ],
           "type": "prose"
         }
@@ -12482,7 +12234,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "O*NET 在該職業頁面展示的 2025 BLS OEWS 全國中位年薪為 34,980 美元、中位時薪為 16.82 美元；該頁原文標註工資與就業資料為 Childcare Workers 合併職業口徑，不等於 39-9011.01 單列值，也不代表起薪、資深崗位工資或個人報價。"
+              "O*NET 在該職業頁面展示的 2025 BLS OEWS 全國中位年薪為 34,980 美元、中位時薪為 16.82 美元；該頁原文標註薪資與就業資料為 Childcare Workers 合併職業口徑，不等於 39-9011.01 單列值，也不代表起薪、資深職務薪資或個人報價。"
             ]
           },
           "id": "nannies.us-salary.career-snapshot-secondary-locale.1",
@@ -12524,7 +12276,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "O*NET保姆受訪80%超過40小時是情境；2025 OEWS為Childcare Workers分組，排除私人家庭僱員及自僱；不是住家或通勤私人家庭保姆工資，現金支付方式本身不是排除標準。 不據該比例把分組年薪推住家收入。"
+              "O*NET居家托育人員受訪80%超過40小時是情境；2025 OEWS為Childcare Workers分組，排除私人家庭僱員及自僱；不是住家或通勤私人家庭居家托育人員薪資，現金支付方式本身不是排除標準。 不據該比例把分組年薪推住家收入。"
             ]
           },
           "id": "nannies.us-salary.career-snapshot-secondary-locale.4",
@@ -12539,7 +12291,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "2025 OEWS為Childcare Workers分組，排除私人家庭僱員及自僱；不是住家或通勤私人家庭保姆工資，現金支付方式本身不是排除標準。 分位不是起薪或個人淨收入；核實際工時及食宿合同。"
+              "2025 OEWS為Childcare Workers分組，排除私人家庭僱員及自僱；不是住家或通勤私人家庭居家托育人員薪資，現金支付方式本身不是排除標準。 分位不是起薪或個人淨收入；核實際工時及食宿契約。"
             ]
           },
           "id": "nannies.us-salary.career-snapshot-secondary-locale.5",
@@ -12553,7 +12305,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "應以具體城市、僱主家庭與合同條件核對實際待遇，不把總體統計當作個人薪資承諾。"
+              "應以具體城市、僱主家庭與契約條件核對實際待遇，不把總體統計當作個人薪資承諾。"
             ]
           },
           "id": "nannies.us-salary.career-snapshot-secondary-locale.6",
@@ -12575,7 +12327,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "entries": [
-              "興趣程式碼 S 描述的是活動偏好：願意幫助、照護與教導他人。把訊號與真實照護經歷與家長反饋對照，而不是只看興趣分數。",
+              "興趣代碼 S 描述的是活動偏好：願意幫助、照護與教導他人。把訊號與真實照護經歷與家長反饋對照，而不是隻考量興趣分數。",
               "把訊號與具體工作樣本、家長反饋和僱主要求對照。"
             ]
           },
@@ -12618,7 +12370,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "entries": [
-              "型別標籤不預測照護能力與安全判斷，也不能替代培訓與在崗經驗。"
+              "類型標籤不預測照護能力與安全判斷，也不能替代訓練與在職經驗。"
             ]
           },
           "id": "nannies.fit.riasec-fit-block.4",
@@ -12646,7 +12398,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "entries": [
-              "情緒覺察對處理兒童情緒與家長溝通有幫助，但自評量表不作錄用或從業依據。"
+              "情緒覺察對處理兒童情緒與家長溝通有幫助，但自評量表不作錄取或從業依據。"
             ]
           },
           "id": "nannies.fit.riasec-fit-block.6",
@@ -12660,7 +12412,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "S描述幫助、照護和教導活動偏好，不決定能力、安全或錄用；照護交接記錄可作編輯觀察，比較效度未取得。"
+              "S描述幫助、照護和教導活動偏好，不決定能力、安全或錄取；照護交接紀錄可作編輯觀察，比較效度未取得。"
             ]
           },
           "id": "nannies.fit.riasec-fit-block.7",
@@ -12674,7 +12426,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "探索性證據：興趣與人格框架用於自我反思，不是本職業的選拔、錄用或從業要求。"
+              "探索性證據：興趣與人格框架用於自我反思，不是本職業的選拔、錄取或從業要求。"
             ]
           },
           "id": "nannies.fit.riasec-fit-block.8",
@@ -12725,7 +12477,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "證據範圍：工作情境比例為 O*NET 受訪口徑（美國），不外推到其他地區；工資與就業為頁面標註的 Childcare Workers 合併口徑；AI 任務暴露參考 ILO 2025 全球暴露指數。"
+              "證據範圍：工作情境比例為 O*NET 受訪口徑（美國），不外推到其他地區；薪資與就業為頁面標註的 Childcare Workers 合併口徑；AI 任務暴露參考 ILO 2025 全球暴露指數。"
             ]
           },
           "id": "nannies.risk.career-risk-cards.3",
@@ -12740,7 +12492,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "受影響的崗位與任務：承擔兒童看護、接送、戶外活動與家務清潔的人員。"
+              "受影響的職務與任務：承擔兒童看護、接送、戶外活動與家務清潔的人員。"
             ]
           },
           "id": "nannies.risk.career-risk-cards.4",
@@ -12776,21 +12528,22 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "邊界：本頁入行路徑與能力階梯為編輯整理，用於說明準備順序，不是行業統一職級或保證晉升的年限表；兒童安全、急救處置、用藥與僱傭條款須在僱主約定與所在地法規下確認。"
+              "邊界：本頁入行路徑與能力階梯為編輯整理，用於說明準備順序，不是產業統一職級或保證晉升的年限表；兒童安全、急救處置、用藥與僱傭條款須在僱主約定與所在地法規下確認。"
             ]
           },
           "id": "nannies.path.career-path-block.1",
           "source_refs": [
             "source-pack-onet-localtraining"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "能在帶教或家長說明下完成基礎照護流程：熟悉兒童作息、飲食與安全要求並如實記錄。"
+              "能在指導新人或家長說明下完成基礎照護流程：熟悉兒童作息、飲食與安全要求並如實紀錄。"
             ]
           },
           "id": "nannies.path.career-path-block.2",
@@ -12804,7 +12557,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "帶教照護"
+              "指導新人照護"
             ]
           },
           "id": "nannies.path.career-path-block.3",
@@ -12874,7 +12627,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "能統籌家庭日程、採購與家務安排，與家長建立穩定的溝通機制並對交接質量負責。"
+              "能統籌家庭日程、採購與家務安排，與家長建立穩定的溝通機制並對交接品質負責。"
             ]
           },
           "id": "nannies.path.career-path-block.8",
@@ -12896,39 +12649,39 @@
             ],
             "rows": [
               [
-                "帶教照護者",
-                "在家長或資深照護者說明下完成基礎照護與記錄",
+                "指導新人照護者",
+                "在家長或資深照護者說明下完成基礎照護與紀錄",
                 "不自行決定常規用藥；緊急危險立即求助並按訓練與排程指示處理",
-                "照護記錄與家長反饋",
-                "擴展到獨立執行一日流程"
+                "照護紀錄與家長反饋",
+                "擴充到獨立執行一日流程"
               ],
               [
                 "獨立照護者",
                 "獨立執行膳食、活動、午休與接送並按約定交接",
                 "涉及健康與用藥須按書面授權",
-                "一日記錄與家長確認",
-                "擴展到多兒童或特殊需要場景"
+                "一日紀錄與家長確認",
+                "擴充到多兒童或特殊需要場景"
               ],
               [
                 "複雜場景照護者",
                 "在多兒童或特殊需要場景中安排活動與情緒支援",
                 "超出能力範圍時須聯絡家長或專業人員",
-                "場景記錄與培訓證書",
-                "擴展到家庭日程統籌"
+                "場景紀錄與訓練證書",
+                "擴充到家庭日程統籌"
               ],
               [
                 "家庭事務統籌者",
                 "統籌日程、採購與家務安排並建立溝通機制",
                 "不替代監護人的法定監護責任",
-                "日程與採購記錄",
-                "按規則擴展合作範圍"
+                "日程與採購紀錄",
+                "按規則擴充合作範圍"
               ],
               [
                 "長期合作照護者",
-                "長期穩定承擔照護並對交接質量負責",
-                "僱傭與休息條款按合同與法規",
-                "長期記錄與家庭評價",
-                "按規則擴展業務範圍"
+                "長期穩定承擔照護並對交接品質負責",
+                "僱傭與休息條款按契約與法規",
+                "長期紀錄與家庭評價",
+                "按規則擴充業務範圍"
               ]
             ]
           },
@@ -12953,26 +12706,26 @@
               [
                 "兒童出現異常症狀",
                 "先按家長書面說明處理並立即聯絡家長，必要時求助緊急服務",
-                "由僱主確認聯絡與轉診方式",
-                "異常記錄與聯絡記錄"
+                "由僱主確認聯絡與轉介方式",
+                "異常紀錄與聯絡紀錄"
               ],
               [
                 "家長要求與安全規則衝突",
                 "先說明風險並請求書面確認，必要時拒絕執行",
                 "由僱主確認責任歸屬",
-                "溝通記錄與書面確認"
+                "溝通紀錄與書面確認"
               ],
               [
                 "用藥或就醫要求不明確",
                 "暫停執行並要求家長提供書面授權與劑量說明",
                 "由僱主確認授權形式",
-                "授權記錄與用藥記錄"
+                "授權紀錄與用藥紀錄"
               ],
               [
                 "超出能力範圍的照護需求",
-                "如實說明並建議尋求專業支援或額外培訓",
+                "如實說明並建議尋求專業支援或額外訓練",
                 "由僱主確認替代安排",
-                "說明與培訓計劃"
+                "說明與訓練計劃"
               ]
             ]
           },
@@ -12999,36 +12752,36 @@
             "rows": [
               [
                 "學歷要求",
-                "O*NET 準備層級 1—2，通常要求高中文憑或同等學歷，部分崗位不作要求",
+                "O*NET 準備層級 1—2，通常要求高中文憑或同等學歷，部分職務不作要求",
                 "僱主",
-                "按崗位與僱主核驗",
+                "按職務與僱主核對",
                 "低學歷門檻不等於無經驗要求",
                 "僱主",
-                "核對目標崗位要求"
+                "核對目標職務要求"
               ],
               [
-                "急救與安全培訓",
+                "急救與安全訓練",
                 "編輯求職核對急救/CPR訓練：本次未採集家庭僱主偏好樣本，法定機構要求不可自動套私人家庭",
-                "培訓與認證機構",
-                "按僱主要求核驗",
-                "培訓證書不等同執業許可",
+                "訓練與認證機構",
+                "按僱主要求核對",
+                "訓練證書不等同執業許可",
                 "僱主",
                 "核對是否要求證書"
               ],
               [
                 "背景與身份審查",
-                "按實際法域、家庭/機構崗位核背景審查和推薦，不推所有私人家庭統一必需",
+                "按實際法域、家庭/機構職務核背景審查和推薦，不推所有私人家庭統一必需",
                 "僱主與主管部門",
-                "按所在地法規核驗",
+                "按所在地法規核對",
                 "審查要求不能由其他資格替代",
                 "僱主",
                 "核對審查與推薦要求"
               ],
               [
                 "僱傭與工時",
-                "按實際用工/服務關係與法域核工時及休息；私人家庭聘用不能只憑崗位名認定勞動關係",
-                "合同相對方與主管部門",
-                "按合同與法規核驗",
+                "按實際用工/服務關係與法域核工時及休息；私人家庭聘用不能只憑職務名認定勞動關係",
+                "契約相對方與主管部門",
+                "按契約與法規核對",
                 "口頭約定核證據與適用法律，不證明無法主張；編輯建議書面確認",
                 "僱主與本人",
                 "書面確認工時與休息"
@@ -13037,19 +12790,19 @@
                 "兒童健康與用藥授權",
                 "用藥、就醫與特殊照護須獲得監護人的明確授權",
                 "監護人",
-                "按書面授權核驗",
+                "按書面授權核對",
                 "常規藥物不得擅自決定；急救求助不以等待監護人授權為前提",
                 "監護人",
                 "取得書面授權與緊急聯絡方式"
               ],
               [
                 "經驗證據",
-                "可複核的照護記錄、家長評價與培訓證書",
+                "可複查的照護紀錄、家長評價與訓練證書",
                 "僱主",
-                "按崗位核驗",
+                "按職務核對",
                 "經驗不等於認證或資格",
                 "僱主",
-                "準備記錄與推薦材料"
+                "準備紀錄與推薦材料"
               ]
             ]
           },
@@ -13065,7 +12818,7 @@
           "copy_key": "career.item.entry-work-sample-data",
           "data": {
             "paragraphs": [
-              "只看虛構記錄。家長留言說由 A 接孩子，日程表還寫 B。列出應向家長確認的接送人和時間，交班記錄保留變更來源。"
+              "只看情境紀錄。家長留言說由 A 接孩子，日程表還寫 B。列出應向家長確認的接送人和時間，交班紀錄保留變更來源。"
             ]
           },
           "id": "nannies.path.work-sample-draft-20261110.1",
@@ -13074,6 +12827,44 @@
           ],
           "title": "核照護交班的接送安排",
           "type": "notice"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "托育交接卡寫明固定接送者。下午家長傳訊請另一人代接，但聯絡人欄還沒更新。請寫核對順序、待完成項和回報家長的文字。變式：家長電話一時聯絡不上。"
+            ]
+          },
+          "id": "nannies.path.entry-work-sample-data.1",
+          "title": "紙筆試做",
+          "type": "notice"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "先依約定的方式向家長核身與確認帶領人，未確認時保留待核註記並按托育安全政策辦理。補登時間、連絡視窗和確認內容。"
+            ]
+          },
+          "id": "nannies.path.entry-work-sample-data.2",
+          "title": "示範答案",
+          "type": "notice"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-path-block",
+          "data": {
+            "paragraphs": [
+              "先找所在地居家托育服務中心，逐項核對符合的資格路徑、申請登記和服務處所條件，再比較在宅及到宅工作。"
+            ]
+          },
+          "id": "nannies.path.career-path-block.tw",
+          "source_refs": [
+            "tw-local-reference"
+          ],
+          "type": "prose"
         }
       ]
     },
@@ -13088,7 +12879,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "BLS39-9011 Childcare Workers分組2025就業1010300→2035年990400，下降2%淨減19900，年均空缺150300（替換）；非保姆單列、非AI因果。 中國企業調查居民服務中類只參考，精確保姆工資未取得。"
+              "適用於所列來源及樣本範圍。"
             ]
           },
           "id": "nannies.market-signals.market-signal-card.1",
@@ -13102,7 +12893,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "美國39-9011分組；中國2024企業居民服務中類，不含私人家庭直接僱傭樣本。"
+              "臺灣"
             ]
           },
           "id": "nannies.market-signals.market-signal-card.2",
@@ -13116,7 +12907,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "預測2025—2035；美國工資2025；中國2024資料釋出2025-06-27。"
+              "現行法規"
             ]
           },
           "id": "nannies.market-signals.market-signal-card.3",
@@ -13130,7 +12921,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "BLS39-9011 Childcare Workers分組2025就業1010300→2035年990400，下降2%淨減19900，年均空缺150300（替換）；非保姆單列、非AI因果。"
+              "適用於所列來源及樣本範圍。"
             ]
           },
           "id": "nannies.market-signals.market-signal-card.4",
@@ -13144,7 +12935,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "2025 OEWS為Childcare Workers分組，排除私人家庭僱員及自僱；不是住家或通勤私人家庭保姆工資，現金支付方式本身不是排除標準。 中國企業職業中類非保姆細類或家庭直接僱傭。"
+              "全國法規資料庫的這份原件提供居家托育人員的工作背景，未提供整體職缺數預測。"
             ]
           },
           "id": "nannies.market-signals.market-signal-card.5",
@@ -13167,17 +12958,16 @@
           "data": {
             "entries": [
               {
-                "answer": "保姆（O*NET 39-9011.01）在私人家庭中照護兒童，支援家長滿足兒童的身體、情感、智力與社會需要；典型工作含安全防護與急救、膳食與作息安排、遊戲與外出組織、學業輔導、家務與採購，以及與家長定期溝通與記錄。",
+                "answer": "居家托育人員依約在自己的服務處所或到兒童住所提供托育，照顧日常生活與安全，並和家長維持交接和紀錄。",
                 "id": "nannies.faq.1",
-                "question": "保姆具體做什麼？",
+                "question": "居家托育人員具體做什麼？",
                 "question_key": "career.faq.nannies.1",
                 "source_refs": [
-                  "onet-summary",
-                  "onet-details"
+                  "tw-local-reference"
                 ]
               },
               {
-                "answer": "場景與責任核心不同：保姆在私人家庭中圍繞單個或少數兒童的日常照護展開；學前教育教師按課程與班級組織集體教學；保育員在機構中執行成組照護規範。",
+                "answer": "場景與責任核心不同：居家托育人員在私人家庭中圍繞單個或少數兒童的日常照護展開；學前教育教師按課程與班級組織集體教學；保育員在機構中執行成組照護規範。",
                 "id": "nannies.faq.2",
                 "question": "這個職業與學前教育教師、保育員有什麼不同？",
                 "question_key": "career.faq.nannies.2",
@@ -13188,24 +12978,23 @@
               {
                 "answer": "願意長期與兒童相處、能按約定執行作息與規則、對安全細節敏感並承擔照護責任；這些是行為訊號，不是人格診斷。",
                 "id": "nannies.faq.3",
-                "question": "什麼樣的人更適合保姆？",
+                "question": "什麼樣的人更適合居家托育人員？",
                 "question_key": "career.faq.nannies.3",
                 "source_refs": [
                   "onet-details"
                 ]
               },
               {
-                "answer": "O*NET 準備層級為 1—2（SVP 低於 6.0），通常要求高中文憑或同等學歷，部分崗位可能不作要求；相關經驗與在職培訓從數天到一年不等。僱主常偏好急救與心肺復甦培訓，涉及未成年人的崗位通常需要背景審查或推薦信。",
+                "answer": "記錄當天作息和需要回報的事項，交給家長或約定的接手人。",
                 "id": "nannies.faq.4",
-                "question": "入行通常需要什麼學歷、訓練和資格？",
+                "question": "臺灣入行如何準備？",
                 "question_key": "career.faq.nannies.4",
                 "source_refs": [
-                  "onet-details",
-                  "onet-education"
+                  "tw-local-reference"
                 ]
               },
               {
-                "answer": "不能。興趣與人格框架只描述活動偏好與一般傾向，不能判斷照護能力與安全判斷；更可靠的證據是照護記錄、家長評價與培訓證書。",
+                "answer": "不能。興趣與人格框架只描述活動偏好與一般傾向，不能判斷照護能力與安全判斷；更可靠的證據是照護紀錄、家長評價與訓練證書。",
                 "id": "nannies.faq.5",
                 "question": "興趣或人格測評能決定我適不適合嗎？",
                 "question_key": "career.faq.nannies.5",
@@ -13214,9 +13003,9 @@
                 ]
               },
               {
-                "answer": "證據顯示多數職業更可能被改造而非裁減：資料檢索、活動點子與記錄整理可被輔助，但兒童照護、安全判斷與家長溝通仍由照護者承擔。",
+                "answer": "證據顯示多數職業更可能被改造而非裁減：資料檢索、活動點子與紀錄整理可被輔助，但兒童照護、安全判斷與家長溝通仍由照護者承擔。",
                 "id": "nannies.faq.6",
-                "question": "AI 會取代保姆嗎？",
+                "question": "AI 會取代居家托育人員嗎？",
                 "question_key": "career.faq.nannies.6",
                 "source_refs": [
                   "ilo-genai",
@@ -13224,9 +13013,9 @@
                 ]
               },
               {
-                "answer": "主要是私人家庭，包括住家與通勤兩種形式；O*NET 行業分佈顯示該職業出現在醫療與社會援助、其他服務業（公共行政除外）。",
+                "answer": "主要是私人家庭，包括住家與通勤兩種形式；O*NET 產業分佈顯示該職業出現在醫療與社會援助、其他服務業（公共行政除外）。",
                 "id": "nannies.faq.7",
-                "question": "保姆通常在什麼場景工作？",
+                "question": "居家托育人員通常在什麼場景工作？",
                 "question_key": "career.faq.nannies.7",
                 "source_refs": [
                   "onet-industry",
@@ -13234,18 +13023,18 @@
                 ]
               },
               {
-                "answer": "美國 O*NET/BLS 顯示該職業 2024 年就業 991,600 人、2024—2034 年下降 3%、年均約 160,200 個空缺，2025 年中位 34,980 美元/年與 16.82 美元/小時；這些數字為 Childcare Workers 合併職業口徑。中國大陸的相關參照為人社部 2024 年企業薪酬調查的居民服務人員職業中類工資價位（中位 5.01 萬元/年）。",
+                "answer": "臺灣居家式托育依兒少法及相關辦法辦理登記，托育人員要核資格、服務型態和收託規範。短期陪伴與登記托育不可只按職稱判斷。",
                 "id": "nannies.faq.8",
-                "question": "這個職業的就業前景與工資資料怎麼看？",
+                "question": "這個職業的就業前景與薪資資料怎麼看？",
                 "question_key": "career.faq.nannies.8",
                 "source_refs": [
                   "onet-trends",
                   "onet-wages",
-                  "mohrss-wage"
+                  "tw-mol-pay-survey"
                 ]
               },
               {
-                "answer": "該頁未列出具體認證名稱；僱主常偏好急救與心肺復甦培訓，具體是否要求取決於僱主與所在地規定。",
+                "answer": "該頁未列出具體認證名稱；僱主常偏好急救與心肺復甦訓練，具體是否要求取決於僱主與所在地規定。",
                 "id": "nannies.faq.9",
                 "question": "需要哪些證書？",
                 "question_key": "career.faq.nannies.9",
@@ -13254,7 +13043,7 @@
                 ]
               },
               {
-                "answer": "住家與通勤崗位在工作時長、休息安排與生活邊界上差別很大；O*NET 調查顯示 80% 的受訪者工作周超過 40 小時，實際安排鬚以合同與法規為準。",
+                "answer": "住家與通勤職務在工作時長、休息安排與生活邊界上差別很大；O*NET 調查顯示 80% 的受訪者工作周超過 40 小時，實際安排鬚以契約與法規為準。",
                 "id": "nannies.faq.10",
                 "question": "住家與通勤有什麼差別？",
                 "question_key": "career.faq.nannies.10",
@@ -13264,7 +13053,7 @@
                 ]
               },
               {
-                "answer": "涉及兒童安全、用藥與就醫的事項須獲得監護人明確授權；照護者應保留書面授權、用藥記錄與異常報告。",
+                "answer": "涉及兒童安全、用藥與就醫的事項須獲得監護人明確授權；照護者應保留書面授權、用藥紀錄與異常報告。",
                 "id": "nannies.faq.11",
                 "question": "用藥與就醫需要什麼授權？",
                 "question_key": "career.faq.nannies.11",
@@ -13285,7 +13074,7 @@
           "copy_key": "career.item.boundary-notice",
           "data": {
             "paragraphs": [
-              "本页职业身份是美国 O*NET 39-9011.01 Nannies；中国与美国的工资、资格和用工条件必须按各自地区与时期另核。；练习只使用虚构材料，不接触真实儿童、家庭隐私、用药、驾驶或急救实操；真实异常按家长计划和所在地紧急程序处理。；暂无可安全使用的数据仅表示本轮指定材料没有精确对应值，不表示客观不存在数据。"
+              "比較時要算服務時數、收託安排、延託費和自付成本。"
             ]
           },
           "id": "nannies.sources.boundary-notice.2",
@@ -13308,40 +13097,40 @@
           "data": {
             "entries": [
               {
-                "entity": "保姆",
+                "entity": "居家托育人員",
                 "id": "navigation-1",
                 "relation": "career.section",
                 "url": "/zh/tests/holland-career-interest-test-riasec"
               },
               {
-                "entity": "保姆",
+                "entity": "居家托育人員",
                 "id": "navigation-2",
                 "relation": "career.section",
-                "url": "/en/tests/mbti-personality-test-16-personality-types"
+                "url": "/zh-TW/tests/mbti-personality-test-16-personality-types"
               },
               {
-                "entity": "保姆",
+                "entity": "居家托育人員",
                 "id": "navigation-3",
                 "relation": "career.section",
-                "url": "/en/tests/big-five-personality-test-ocean-model"
+                "url": "/zh-TW/tests/big-five-personality-test-ocean-model"
               },
               {
-                "entity": "保姆",
+                "entity": "居家托育人員",
                 "id": "navigation-4",
                 "relation": "career.section",
-                "url": "/zh/tests/mbti-personality-test-16-personality-types"
+                "url": "/zh-TW/tests/mbti-personality-test-16-personality-types"
               },
               {
-                "entity": "保姆",
+                "entity": "居家托育人員",
                 "id": "navigation-5",
                 "relation": "career.section",
-                "url": "/zh/tests/big-five-personality-test-ocean-model"
+                "url": "/zh-TW/tests/big-five-personality-test-ocean-model"
               },
               {
-                "entity": "保姆",
+                "entity": "居家托育人員",
                 "id": "navigation-6",
                 "relation": "career.section",
-                "url": "/zh/career/jobs/nannies"
+                "url": "/zh-TW/career/jobs/nannies"
               }
             ]
           },
@@ -13368,28 +13157,13 @@
                 ],
                 "evidence_type": "institutional task research",
                 "id": "ilo-genai",
-                "limitation": "全球任務級暴露估計，不是本職業採用率、自動化率或崗位預測。",
+                "limitation": "全球任務級暴露估計，不是本職業採用率、自動化率或職務預測。",
                 "market": "GLOBAL",
                 "name": "Generative AI and Jobs: A Refined Global Index of Occupational Exposure（ILO Working Paper 140）",
                 "period": "2025-05-20; accessed 2026-09-25",
                 "publisher": "International Labour Organization",
                 "scope": "contextual",
                 "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
-              },
-              {
-                "accessed_at": "2026-09-25",
-                "details": [
-                  "按職業中類公佈企業從業人員工資價位（分位值，單位萬元/年）；本頁使用“居民服務人員”作代理口徑，2024 年中位 5.01 萬元/年。"
-                ],
-                "evidence_type": "official occupation and labor-market source",
-                "id": "mohrss-wage",
-                "limitation": "職業中類不單列保姆，且不含自僱與現金結算部分。",
-                "market": "CN",
-                "name": "企業薪酬調查資訊",
-                "period": "2024 enterprise wage survey; published 2025-06-27; accessed 2026-09-25",
-                "publisher": "中華人民共和國人力資源和社會保障部",
-                "scope": "parent_occupation_proxy",
-                "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/laodongguanxi_/fwyd/202506/t20250627_544623.html"
               },
               {
                 "accessed_at": "2026-09-25",
@@ -13413,7 +13187,7 @@
                 ],
                 "evidence_type": "official occupation and labor-market source",
                 "id": "onet-context",
-                "limitation": "美國受訪口徑，不替代中國或其他地區的勞動與安全法規。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "US",
                 "name": "Nannies work context",
                 "period": "O*NET 31.0 profile; accessed 2026-08-31",
@@ -13424,11 +13198,11 @@
               {
                 "accessed_at": "2026-08-31",
                 "details": [
-                  "官方職責原文、樣本崗位名與準備要求彙總。"
+                  "官方職責原文、樣本職務名與準備要求彙總。"
                 ],
                 "evidence_type": "official occupation and labor-market source",
                 "id": "onet-custom",
-                "limitation": "僅用於所列 O*NET 職業與美國市場，不建立中國對映。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "US",
                 "name": "Nannies custom report",
                 "period": "O*NET 31.0 profile; accessed 2026-08-31",
@@ -13443,7 +13217,7 @@
                 ],
                 "evidence_type": "official occupation and labor-market source",
                 "id": "onet-details",
-                "limitation": "美國職業口徑；不含中國職業分類對映。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "US",
                 "name": "Nannies 39-9011.01",
                 "period": "O*NET 31.0 profile; accessed 2026-08-31",
@@ -13454,7 +13228,7 @@
               {
                 "accessed_at": "2026-08-31",
                 "details": [
-                  "教育要求：通常要求高中文憑或同等學歷，部分崗位可能不作要求。"
+                  "教育要求：通常要求高中文憑或同等學歷，部分職務可能不作要求。"
                 ],
                 "evidence_type": "official occupation and labor-market source",
                 "id": "onet-education",
@@ -13473,7 +13247,7 @@
                 ],
                 "evidence_type": "official technology profile",
                 "id": "onet-hot",
-                "limitation": "常見技術不是採用率、自動化率或崗位結果。",
+                "limitation": "常見技術不是採用率、自動化率或職務結果。",
                 "market": "US",
                 "name": "Hot Technologies 39-9011.01 Nannies",
                 "period": "current 2026; accessed 2026-09-25",
@@ -13484,11 +13258,11 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "主要行業為醫療與社會援助、其他服務業（公共行政除外）；頁面未提供佔比。"
+                  "主要產業為醫療與社會援助、其他服務業（公共行政除外）；頁面未提供佔比。"
                 ],
                 "evidence_type": "official industry distribution",
                 "id": "onet-industry",
-                "limitation": "行業分佈是僱主場景訊號，不是需求預測。",
+                "limitation": "產業分佈是僱主場景訊號，不是需求預測。",
                 "market": "US",
                 "name": "Industries 39-9011.01 Nannies",
                 "period": "2024; accessed 2026-09-25",
@@ -13499,11 +13273,11 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "該職業頁面未釋出培訓專案數量，僅提供按州與郵編查詢入口。"
+                  "該職業頁面未公佈訓練專案數量，僅提供按州與郵編查詢入口。"
                 ],
                 "evidence_type": "official training directory",
                 "id": "onet-localtraining",
-                "limitation": "訓練機會因地區而異，不等於錄用或資格。",
+                "limitation": "訓練機會因地區而異，不等於錄取或資格。",
                 "market": "US",
                 "name": "National Training 39-9011.01 Nannies",
                 "period": "current 2026; accessed 2026-09-25",
@@ -13514,11 +13288,11 @@
               {
                 "accessed_at": "2026-08-31",
                 "details": [
-                  "職業概要與興趣程式碼 S（社會型）。"
+                  "職業概要與興趣代碼 S（社會型）。"
                 ],
                 "evidence_type": "official occupation and labor-market source",
                 "id": "onet-summary",
-                "limitation": "相鄰職業連結不代表授權等同；非精確對映時僅作父職業代理。",
+                "limitation": "相近職務連結不代表授權等同；非精確對照時僅作父職業代理。",
                 "market": "US",
                 "name": "Nannies summary",
                 "period": "O*NET 31.0 profile; accessed 2026-08-31",
@@ -13533,7 +13307,7 @@
                 ],
                 "evidence_type": "official occupation and labor-market source",
                 "id": "onet-tasks",
-                "limitation": "任務樣本不代表每個崗位執行全部任務。",
+                "limitation": "任務樣本不代表每個職務執行全部任務。",
                 "market": "US",
                 "name": "Nannies tasks",
                 "period": "O*NET 31.0 profile; accessed 2026-08-31",
@@ -13548,7 +13322,7 @@
                 ],
                 "evidence_type": "official employment projection",
                 "id": "onet-trends",
-                "limitation": "預測不等於保證；合併口徑不是本職業單列值，年均空缺不等於個人錄用機率。",
+                "limitation": "預測不等於保證；合併口徑不是本職業單列值，年均空缺不等於個人錄取機率。",
                 "market": "US",
                 "name": "National Employment Trends 39-9011.01 Nannies",
                 "period": "2024—2034 BLS projections; accessed 2026-09-25",
@@ -13574,11 +13348,11 @@
               {
                 "accessed_at": "2026-09-01",
                 "details": [
-                  "官方職責原文、樣本崗位名與準備要求彙總。"
+                  "官方職責原文、樣本職務名與準備要求彙總。"
                 ],
                 "evidence_type": "official custom occupation profile",
                 "id": "source-pack-onet-custom",
-                "limitation": "僅用於所列 O*NET 職業與美國市場，不建立中國對映。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "US",
                 "name": "39-9011.01 - Nannies",
                 "period": "current page; accessed 2026-09-01",
@@ -13593,7 +13367,7 @@
                 ],
                 "evidence_type": "official occupation details",
                 "id": "source-pack-onet-details",
-                "limitation": "僅用於所列 O*NET 職業與美國市場，不建立中國對映。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "US",
                 "name": "39-9011.01 - Nannies",
                 "period": "current page; accessed 2026-09-01",
@@ -13608,7 +13382,7 @@
                 ],
                 "evidence_type": "official technology profile",
                 "id": "source-pack-onet-hot_tech",
-                "limitation": "常見技術不是採用率、自動化率或崗位結果。",
+                "limitation": "常見技術不是採用率、自動化率或職務結果。",
                 "market": "US",
                 "name": "Hot Technologies: 39-9011.01 - Nannies",
                 "period": "current page; accessed 2026-09-01",
@@ -13619,11 +13393,11 @@
               {
                 "accessed_at": "2026-09-01",
                 "details": [
-                  "主要行業為醫療與社會援助、其他服務業（公共行政除外）；O*NET 行業頁面未提供佔比。"
+                  "主要產業為醫療與社會援助、其他服務業（公共行政除外）；O*NET 產業頁面未提供佔比。"
                 ],
                 "evidence_type": "official industry distribution",
                 "id": "source-pack-onet-industry",
-                "limitation": "行業分佈是僱主場景訊號，不是需求預測。",
+                "limitation": "產業分佈是僱主場景訊號，不是需求預測。",
                 "market": "US",
                 "name": "Industries: 39-9011.01 - Nannies",
                 "period": "current page; accessed 2026-09-01",
@@ -13649,11 +13423,11 @@
               {
                 "accessed_at": "2026-09-01",
                 "details": [
-                  "全國訓練與學徒查詢入口；該職業頁面未釋出專案數量。"
+                  "全國訓練與學徒查詢入口；該職業頁面未公佈專案數量。"
                 ],
                 "evidence_type": "official local training discovery",
                 "id": "source-pack-onet-localtraining",
-                "limitation": "訓練機會因地區而異，不等於錄用或資格。",
+                "limitation": "訓練機會因地區而異，不等於錄取或資格。",
                 "market": "US",
                 "name": "National Training: 39-9011.01 - Nannies",
                 "period": "current page; accessed 2026-09-01",
@@ -13683,7 +13457,7 @@
                 ],
                 "evidence_type": "official occupation summary",
                 "id": "source-pack-onet-summary",
-                "limitation": "僅用於所列 O*NET 職業與美國市場，不建立中國對映。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "US",
                 "name": "39-9011.01 - Nannies",
                 "period": "2025 BLS OEWS wage data displayed by O*NET OnLine",
@@ -13694,19 +13468,47 @@
               {
                 "details": [
                   "三項代表核心任務等權的模型影響指數，非實際工時佔比或失業機率。floor((0+25+50)/3+0.5)=25; fermatmind-ai-impact-v1; 2026-10-18.",
-                  "檔位：0幾乎無影響；25準備或記錄輔助；50實質輔助；75大部分資訊產出可由AI形成並複核；100所選任務近乎全可由AI完成且可獨立驗證。",
+                  "檔位：0幾乎無影響；25準備或紀錄輔助；50實質輔助；75大部分資訊產出可由AI形成並複查；100所選任務近乎全可由AI完成且可獨立驗證。",
                   "指導兒童安全行為、清除危險源並建立規則與界限 — 0/100; weight=1/3; display.ai_impact_table.task_rows.0[0]",
                   "組織適齡遊戲、閱讀、手工與戶外活動 — 25/100; weight=1/3; display.ai_impact_table.task_rows.2[0]",
-                  "定期與家長討論兒童活動與發展並記錄一日情況 — 50/100; weight=1/3; display.ai_impact_table.task_rows.4[0]"
+                  "定期與家長討論兒童活動與發展並紀錄一日情況 — 50/100; weight=1/3; display.ai_impact_table.task_rows.4[0]"
                 ],
                 "evidence_type": "編輯模型估算方法",
                 "id": "source-fermatmind-ai-rubric",
-                "limitation": "依據本頁既有職業職責與AI任務分析作檔位判斷；不代表採用率、實測效果、崗位消失或個人失業機率，也不是斯坦福或其他外部機構官方分數；未使用實際工時權重，不假定未來機器人部署。",
+                "limitation": "依據本頁既有職業職責與AI任務分析作檔位判斷；不代表採用率、實測效果、職務消失或個人失業機率，也不是斯坦福或其他外部機構官方分數；未使用實際工時權重，不假定未來機器人部署。",
                 "name": "FermatMind AI影響度估算方法 v1",
                 "period": "2026-10-18",
                 "publisher": "FermatMind / 費馬測試",
                 "scope": "本職業三項代表核心任務",
                 "url": "#career-ai-assessment-method"
+              },
+              {
+                "accessed_at": "2026-11-29",
+                "details": [
+                  "居家托育服務類型、登記及管理。"
+                ],
+                "evidence_type": "公開資料",
+                "id": "tw-local-reference",
+                "limitation": "適用於所列來源及樣本範圍。",
+                "market": "臺灣",
+                "name": "居家式托育服務提供者登記及管理辦法",
+                "period": "現行法規",
+                "publisher": "全國法規資料庫",
+                "scope": "居家托育服務類型、登記及管理。",
+                "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050195"
+              },
+              {
+                "accessed_at": "2026-11-29",
+                "details": [],
+                "evidence_type": "公開資料",
+                "id": "tw-mol-pay-survey",
+                "limitation": "適用於所列來源及樣本範圍。",
+                "market": "臺灣",
+                "name": "勞動部｜114 年職類別薪資調查正式報告",
+                "period": "114 年 7 月經常性薪資及 113 年全年薪資所得",
+                "publisher": "勞動部統計處",
+                "scope": "適用於所列來源及樣本範圍",
+                "url": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf"
               }
             ]
           },
@@ -13778,7 +13580,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "type": "prose"
         },
-        "heading": "保姆與相鄰職業的區別",
+        "heading": "居家托育人員與相近職務的區別",
         "intro": {
           "$item": "nannies.direction-comparison.adjacent-career-comparison-table.3",
           "block": "direction-comparison",
@@ -13824,7 +13626,7 @@
             "关键区别": "以臨床護理與醫療判斷為核心，需要專業教育與執業資格",
             "更适合什么选择": "更願意做臨床護理時比較該方向",
             "核心工作与产出": "提供臨床護理、健康評估與治療配合",
-            "职业方向": "註冊護士"
+            "职业方向": "護理師"
           },
           {
             "关键区别": "以家庭事務與清潔為主，不以兒童照護為核心職責",
@@ -13833,7 +13635,7 @@
             "职业方向": "家政服務人員"
           }
         ],
-        "transition": "轉向相鄰職業時先比較可遷移能力（兒童觀察、日常照護、家長溝通），再補齊目標方向特有的知識、資格與實務要求；比較不代表資格互認或自動轉崗。"
+        "transition": "轉向相近職務時先比較可遷移能力（兒童觀察、日常照護、家長溝通），再補齊目標方向特有的知識、資格與實務要求；比較不代表資格互認或自動轉崗。"
       },
       "ai_impact_table": {
         "action_rows": [
@@ -13894,7 +13696,7 @@
             }
           }
         ],
-        "answer": "任務暴露不等於機構已採用：查資料、活動點子與記錄整理可被輔助，但兒童狀態判斷、安全處置、急救與與家長的溝通責任仍由照護者承擔。 AI影響度 25% 為編輯估算。三項代表核心任務等權的模型影響指數，非實際工時佔比或失業機率。floor((0+25+50)/3+0.5)=25; fermatmind-ai-impact-v1; 2026-10-18. 三項任務、檔位和來源見本頁FermatMind方法來源記錄。",
+        "answer": "數位日誌能彙整作息和接送訊息。照顧者仍須當面確認交接、留意兒童狀況並依託育安全規則處理。",
         "authority_links": [
           {
             "来源": "O*NET 職業檔案（39-9011.01）",
@@ -13905,7 +13707,7 @@
           {
             "来源": "O*NET 職業概要（39-9011.01）",
             "类型": "官方職業來源",
-            "适用范围": "僅按來源原始口徑使用，含興趣程式碼 S",
+            "适用范围": "僅按來源原始口徑使用，含興趣代碼 S",
             "链接": "https://www.onetonline.org/link/summary/39-9011.01"
           },
           {
@@ -13922,24 +13724,24 @@
           },
           {
             "来源": "O*NET National Wages 39-9011.01",
-            "类型": "官方工資來源",
+            "类型": "官方薪資來源",
             "适用范围": "2025 BLS OEWS，Childcare Workers 合併口徑",
             "链接": "https://www.onetonline.org/link/localwages/39-9011.01"
           },
           {
             "来源": "ILO：Generative AI and Jobs — A Refined Global Index of Occupational Exposure",
             "类型": "全球任務暴露研究",
-            "适用范围": "為全球任務級暴露估計，不是崗位數量預測",
+            "适用范围": "為全球任務級暴露估計，不是職務數量預測",
             "链接": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
           },
           {
             "来源": "O*NET National Training 39-9011.01",
             "类型": "職業訓練來源",
-            "适用范围": "當前752相關分組訓練專案，非全部保姆必需",
+            "适用范围": "當前752相關分組訓練專案，非全部居家托育人員必需",
             "链接": "https://www.onetonline.org/link/localtraining/39-9011.01"
           }
         ],
-        "difference_intro": "保姆的不同工作方向受到的影響不同，下表比較本職業內的真實方向。",
+        "difference_intro": "居家托育人員的不同工作方向受到的影響不同，下表比較本職業內的真實方向。",
         "difference_rows": [
           {
             "AI主要改变": "編輯分析：育兒資料檢索與活動點子整理可被輔助；未取得方向級實測",
@@ -13952,18 +13754,18 @@
             "方向": "飲食與作息安排"
           },
           {
-            "AI主要改变": "編輯分析：一日記錄草擬與家長溝通材料整理可被輔助；未取得方向級實測",
+            "AI主要改变": "編輯分析：一日紀錄草擬與家長溝通材料整理可被輔助；未取得方向級實測",
             "仍由人负责": "事實準確性、異常報告與溝通口徑",
-            "方向": "記錄與家長溝通"
+            "方向": "紀錄與家長溝通"
           }
         ],
-        "evidence_intro": "以下證據分別說明技術能力、實際採用與崗位結果，樣本、指標與限制隨條目寫明。",
+        "evidence_intro": "以下證據分別說明技術能力、實際採用與職務結果，樣本、指標與限制隨條目寫明。",
         "evidence_rows": [
           {
-            "使用限制": "為美國職業檔案，不含中國崗位結論",
+            "使用限制": "全國法規資料庫資料用於查看居家托育人員的公開工作或資格內容。",
             "来源": "O*NET OnLine",
             "研究对象": "O*NET 39-9011.01 職業檔案",
-            "结论": "列出 19 項任務與興趣程式碼 S（社會型）",
+            "结论": "列出 19 項任務與興趣代碼 S（社會型）",
             "链接": "https://www.onetonline.org/link/details/39-9011.01"
           },
           {
@@ -13977,28 +13779,28 @@
             "使用限制": "為 Childcare Workers 合併職業口徑，不作為個人機會承諾",
             "来源": "O*NET OnLine",
             "研究对象": "39-9011分組就業2025—2035",
-            "结论": "BLS39-9011 Childcare Workers分組2025就業1010300→2035年990400，下降2%淨減19900，年均空缺150300（替換）；非保姆單列、非AI因果。",
+            "结论": "數位日誌能彙整作息和接送訊息。",
             "链接": "https://www.onetonline.org/link/localtrends/39-9011.01"
           },
           {
-            "使用限制": "為全球任務暴露評估，不是中國或美國的崗位增長率",
+            "使用限制": "全國法規資料庫資料用於查看居家托育人員的公開工作或資格內容。",
             "来源": "ILO",
             "研究对象": "《Generative AI and Jobs: A Refined Global Index of Occupational Exposure》（2025 更新）",
             "结论": "全球約四分之一工人處於某種程度的生成式 AI 暴露；需要身體在場與面對面照護的任務暴露較低，多數職業更可能被改造而非裁減",
             "链接": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
           },
           {
-            "使用限制": "2025 OEWS為Childcare Workers分組，排除私人家庭僱員及自僱；不是住家或通勤私人家庭保姆工資，現金支付方式本身不是排除標準。",
+            "使用限制": "2025 OEWS為Childcare Workers分組，排除私人家庭僱員及自僱；不是住家或通勤私人家庭居家托育人員薪資，現金支付方式本身不是排除標準。",
             "来源": "O*NET OnLine",
             "研究对象": "O*NET National Wages（2025 BLS OEWS，Childcare Workers 合併口徑）",
             "结论": "中位 34,980 美元/年、16.82 美元/小時",
             "链接": "https://www.onetonline.org/link/localwages/39-9011.01"
           }
         ],
-        "heading": "保姆的任務結構與 AI 邊界",
+        "heading": "居家托育人員的任務結構與 AI 邊界",
         "method_cards": [
           {
-            "含义": "可輔助查詢育兒資料、草擬活動方案與選單、整理一日記錄與採購清單；能否保住現場觀察、安全判斷與兒童個體差異的把握仍取決於照護者。",
+            "含义": "可輔助查詢育兒資料、草擬活動方案與選單、整理一日紀錄與採購清單；能否保住現場觀察、安全判斷與兒童個體差異的把握仍取決於照護者。",
             "概念": "技術能力：工具能處理什麼"
           },
           {
@@ -14006,8 +13808,8 @@
             "概念": "採用證據：實際是否在用"
           },
           {
-            "含义": "BLS39-9011 Childcare Workers分組2025就業1010300→2035年990400，下降2%淨減19900，年均空缺150300（替換）；非保姆單列、非AI因果。 本職AI採用/效率未取得。",
-            "概念": "崗位結果：任務如何重組"
+            "含义": "本職AI採用/效率未取得。",
+            "概念": "職務結果：任務如何重組"
           }
         ],
         "questions": [
@@ -14015,10 +13817,10 @@
             "回答": "現有證據不支援統一替代結論：兒童的日常照護、安全判斷與面對面互動需要人的在場，ILO 全球評估也顯示多數職業更可能被改造而非裁減。",
             "来源": "ILO",
             "链接": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
-            "问题": "AI 會取代保姆嗎？"
+            "问题": "AI 會取代居家托育人員嗎？"
           },
           {
-            "回答": "育兒資料檢索、活動點子、選單草擬、一日記錄與採購清單整理。",
+            "回答": "育兒資料檢索、活動點子、選單草擬、一日紀錄與採購清單整理。",
             "来源": "O*NET OnLine",
             "链接": "https://www.onetonline.org/link/details/39-9011.01",
             "问题": "哪些環節更可能被工具輔助？"
@@ -14033,10 +13835,10 @@
             "回答": "O*NET 對該職業僅列出 2 項通用辦公軟體，只說明僱主的技術偏好，不證明家庭已採用生成式 AI。",
             "来源": "O*NET OnLine（Hot Technologies）",
             "链接": "https://www.onetonline.org/link/hot_tech/39-9011.01",
-            "问题": "招聘裡的軟體要求說明什麼？"
+            "问题": "招募裡的軟體要求說明什麼？"
           },
           {
-            "回答": "按方向逐行閱讀「AI 主要改變」與「仍由人負責」，把它當作任務層分析，不要讀成崗位替代結論。",
+            "回答": "按方向逐行閱讀「AI 主要改變」與「仍由人負責」，把它當作任務層分析，不要讀成職務替代結論。",
             "来源": "O*NET OnLine",
             "链接": "https://www.onetonline.org/link/details/39-9011.01",
             "问题": "如何使用本頁的任務影響說明？"
@@ -14048,13 +13850,13 @@
             "问题": "採用生成式工具需要哪些條件？"
           },
           {
-            "回答": "兒童是否安全與情緒穩定、飲食與作息是否按約定執行、異常是否及時報告、以及一日記錄是否準確可用。",
+            "回答": "兒童是否安全與情緒穩定、飲食與作息是否按約定執行、異常是否及時報告、以及一日紀錄是否準確可用。",
             "来源": "O*NET Tasks（編輯檢查建議）",
             "链接": "https://www.onetonline.org/link/details/39-9011.01#Tasks",
-            "问题": "質量指標應當關注哪些方面？"
+            "问题": "品質指標應當關注哪些方面？"
           }
         ],
-        "responsibility_intro": "AI 進入家庭照護工作流程後，責任鏈不能斷：依次核對輸入、使用條件、輸出複核、記錄留痕與異常升級。",
+        "responsibility_intro": "AI 進入家庭照護工作流程後，責任鏈不能斷：依次核對輸入、使用條件、輸出複查、紀錄留痕與異常通報上級。",
         "responsibility_steps": [
           {
             "步骤": "核對輸入",
@@ -14065,15 +13867,15 @@
             "说明": "僅在工具條款允許時使用，兒童的姓名、照片、健康資訊與家庭住址不得提交未授權服務。"
           },
           {
-            "步骤": "輸出複核",
-            "说明": "由照護者複核生成的活動與選單是否符合兒童年齡、能力和家庭約定。"
+            "步骤": "輸出複查",
+            "说明": "由照護者複查生成的活動與選單是否符合兒童年齡、能力和家庭約定。"
           },
           {
-            "步骤": "記錄留痕",
-            "说明": "保留一日記錄、用藥與異常記錄，並標明與家長確認的時間與內容。"
+            "步骤": "紀錄留痕",
+            "说明": "保留一日紀錄、用藥與異常紀錄，並標明與家長確認的時間與內容。"
           },
           {
-            "步骤": "異常升級",
+            "步骤": "異常通報上級",
             "说明": "出現兒童受傷、突發疾病或安全風險時立即處置並聯系家長，必要時求助緊急服務。"
           }
         ],
@@ -14100,7 +13902,7 @@
           },
           {
             "为什么重要": "兒童個人資訊與家庭隱私敏感，不當處理可能造成隱私風險",
-            "控制方式": "不向第三方披露兒童與家庭資訊，不將照片上傳未授權服務，按約定儲存記錄",
+            "控制方式": "不向第三方披露兒童與家庭資訊，不將照片上傳未授權服務，按約定儲存紀錄",
             "风险": "兒童與家庭隱私"
           }
         ],
@@ -14118,7 +13920,7 @@
             "当前变化": "編輯建議：選單草擬與採購清單整理可被輔助；本職業實際採用與效果未驗證"
           },
           {
-            "人的控制点": "活動適配與現場引導由照護者負責",
+            "人的控制点": "活動適合與現場引導由照護者負責",
             "任务": "組織適齡遊戲、閱讀、手工與戶外活動",
             "工作方向": "活動與智力啟發",
             "当前变化": "編輯建議：活動點子檢索與材料準備清單可被輔助；本職業實際採用與效果未驗證"
@@ -14131,9 +13933,9 @@
           },
           {
             "人的控制点": "交接準確性與事實描述由照護者負責",
-            "任务": "定期與家長討論兒童活動與發展並記錄一日情況",
-            "工作方向": "家長溝通與記錄",
-            "当前变化": "編輯建議：記錄草擬與日程整理可被輔助；本職業實際採用與效果未驗證"
+            "任务": "定期與家長討論兒童活動與發展並紀錄一日情況",
+            "工作方向": "家長溝通與紀錄",
+            "当前变化": "編輯建議：紀錄草擬與日程整理可被輔助；本職業實際採用與效果未驗證"
           },
           {
             "人的控制点": "作業輔導與學習支援由照護者負責",
@@ -14148,19 +13950,14 @@
             "当前变化": "編輯建議：清單整理與比價資訊可被輔助；本職業實際採用與效果未驗證"
           }
         ],
-        "transition": "從保姆轉向相鄰職業，優先比較可遷移能力，再補齊目標方向特有的知識、資格與實務要求。"
+        "transition": "從居家托育人員轉向相近職務，優先比較可遷移能力，再補齊目標方向特有的知識、資格與實務要求。"
       },
       "breadcrumb": {
-        "label": "保姆",
+        "label": "居家托育人員",
         "slug": "nannies"
       },
       "career_path_block": {
-        "boundary": {
-          "$item": "nannies.path.career-path-block.1",
-          "block": "path",
-          "copy_key": "career.item.career-path-block",
-          "type": "prose"
-        },
+        "boundary": "臺灣居家式托育依兒少法及相關辦法辦理登記，托育人員要核資格、服務型態和收託規範。短期陪伴與登記托育不可只按職稱判斷。",
         "competence_ladder": [
           {
             "description": {
@@ -14214,20 +14011,25 @@
             "stage": "家庭事務統籌與長期合作"
           }
         ],
-        "direct_answer": "進入本職業通常從帶教或家長說明下的基礎照護開始，通過獨立執行一日流程逐步承擔多兒童與複雜場景；急救培訓、背景審查與僱傭條款按僱主與所在地規定核驗。",
-        "entry_heading": "從帶教照護到複雜場景與家庭事務統籌",
-        "heading": "保姆的入行、資格與職業發展路徑",
+        "direct_answer": {
+          "$item": "nannies.path.career-path-block.tw",
+          "block": "path",
+          "copy_key": "career.item.career-path-block",
+          "type": "prose"
+        },
+        "entry_heading": "入行與紙筆試做",
+        "heading": "居家托育人員的入行、資格與職業發展路徑",
         "locale_requirements": {
-          "credential_boundary": "學歷、協會認證、急救訓練、背景審查分開；3美國協會認證不等中國或美國法定許可，僱主偏好不是統一要求。",
-          "jurisdiction": "本頁採用美國 O*NET/BLS 口徑說明職業事實；中國大陸的僱傭、休息與未成年人相關要求以當地法規與合同為準。",
-          "summary": "JobZone1—2；新聘60%高中/16%大學未獲學位/8%中等後證書；752相關分組訓練、3US Nanny Association認證。準備組時長不作每人固定訓練；中國急救、用工關係及兒童規則按實際場所/法域核。"
+          "credential_boundary": "居家托育人員遇到「和家長確認接送、照顧時間、飲食及緊急聯絡方式」時，依分工找出要回覆的人及需留下的紀錄。",
+          "jurisdiction": "臺灣",
+          "summary": "職務資料可對照居家式托育服務提供者登記及管理辦法。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
             "href": "https://www.onetonline.org/link/details/39-9011.01",
             "id": "onet-details",
-            "label": "O*NET 職業檔案（39-9011.01）",
+            "label": "美國職類任務資料",
             "scope": "職業範圍與訓練要求"
           },
           {
@@ -14246,7 +14048,7 @@
             "href": "https://www.onetonline.org/link/industry/39-9011.01",
             "id": "source-pack-onet-industry",
             "label": "O*NET Industries 39-9011.01",
-            "scope": "行業分佈與僱主場景"
+            "scope": "產業分佈與僱主場景"
           }
         ],
         "tracks": [
@@ -14254,30 +14056,30 @@
             "id": "family-daycare",
             "stages": [
               {
-                "credentials": "入門訓練或在崗帶教",
-                "next_moves": "擴展到獨立執行一日流程",
-                "readiness_evidence": "照護記錄與家長反饋",
-                "responsibility": "在家長或資深照護者說明下完成基礎照護與記錄",
-                "role": "帶教照護者"
+                "credentials": "入門訓練或在職指導新人",
+                "next_moves": "擴充到獨立執行一日流程",
+                "readiness_evidence": "照護紀錄與家長反饋",
+                "responsibility": "在家長或資深照護者說明下完成基礎照護與紀錄",
+                "role": "指導新人照護者"
               },
               {
-                "credentials": "按僱主核驗",
-                "next_moves": "擴展到多兒童場景",
-                "readiness_evidence": "一日記錄與家長確認",
+                "credentials": "按僱主核對",
+                "next_moves": "擴充到多兒童場景",
+                "readiness_evidence": "一日紀錄與家長確認",
                 "responsibility": "獨立執行膳食、活動、午休與接送並按約定交接",
                 "role": "獨立照護者"
               },
               {
-                "credentials": "急救與安全培訓",
-                "next_moves": "擴展到家庭日程統籌",
-                "readiness_evidence": "場景記錄與培訓證書",
+                "credentials": "急救與安全訓練",
+                "next_moves": "擴充到家庭日程統籌",
+                "readiness_evidence": "場景紀錄與訓練證書",
                 "responsibility": "在多兒童或特殊需要場景中安排活動與情緒支援",
                 "role": "複雜場景照護者"
               },
               {
                 "credentials": "由僱主授權決定",
-                "next_moves": "按規則擴展合作範圍",
-                "readiness_evidence": "日程與採購記錄",
+                "next_moves": "按規則擴充合作範圍",
+                "readiness_evidence": "日程與採購紀錄",
                 "responsibility": "統籌日程、採購與家務安排並建立溝通機制",
                 "role": "家庭事務統籌者"
               }
@@ -14289,30 +14091,30 @@
             "stages": [
               {
                 "credentials": "入門訓練",
-                "next_moves": "擴展到獨立安排隨行日程",
-                "readiness_evidence": "隨行記錄與家庭反饋",
+                "next_moves": "擴充到獨立安排隨行日程",
+                "readiness_evidence": "隨行紀錄與家庭反饋",
                 "responsibility": "隨家庭出差與旅行時執行既定照護流程",
                 "role": "隨行助理"
               },
               {
-                "credentials": "按家庭要求核驗",
-                "next_moves": "擴展到特殊需要照護",
-                "readiness_evidence": "隨行日程與安全記錄",
+                "credentials": "按家庭要求核對",
+                "next_moves": "擴充到特殊需要照護",
+                "readiness_evidence": "隨行日程與安全紀錄",
                 "responsibility": "獨立安排隨行期間的作息、活動與安全事項",
                 "role": "隨行照護者"
               },
               {
-                "credentials": "相關培訓與經驗",
-                "next_moves": "擴展到方案協作",
-                "readiness_evidence": "支援記錄與專業反饋",
-                "responsibility": "按專業方案支援有特殊需要的兒童並記錄反應",
+                "credentials": "相關訓練與經驗",
+                "next_moves": "擴充到方案協作",
+                "readiness_evidence": "支援紀錄與專業反饋",
+                "responsibility": "按專業方案支援有特殊需要的兒童並紀錄反應",
                 "role": "特殊需要照護者"
               },
               {
                 "credentials": "由僱主授權決定",
-                "next_moves": "按規則擴展業務範圍",
-                "readiness_evidence": "長期記錄與家庭評價",
-                "responsibility": "長期穩定承擔照護並對交接質量負責",
+                "next_moves": "按規則擴充業務範圍",
+                "readiness_evidence": "長期紀錄與家庭評價",
+                "responsibility": "長期穩定承擔照護並對交接品質負責",
                 "role": "長期合作照護者"
               }
             ],
@@ -14323,29 +14125,29 @@
             "stages": [
               {
                 "credentials": "入門訓練",
-                "next_moves": "擴展到獨立設計活動",
-                "readiness_evidence": "活動記錄與反饋",
+                "next_moves": "擴充到獨立設計活動",
+                "readiness_evidence": "活動紀錄與反饋",
                 "responsibility": "協助組織遊戲、閱讀與手工活動",
                 "role": "活動助理"
               },
               {
-                "credentials": "按家庭要求核驗",
-                "next_moves": "擴展到學習計劃設計",
-                "readiness_evidence": "作業記錄與家長反饋",
-                "responsibility": "輔導兒童完成作業並記錄學習情況",
+                "credentials": "按家庭要求核對",
+                "next_moves": "擴充到學習計劃設計",
+                "readiness_evidence": "作業紀錄與家長反饋",
+                "responsibility": "輔導兒童完成作業並紀錄學習情況",
                 "role": "學業輔導者"
               },
               {
-                "credentials": "相關培訓",
-                "next_moves": "擴展到多兒童統籌",
-                "readiness_evidence": "方案與效果記錄",
+                "credentials": "相關訓練",
+                "next_moves": "擴充到多兒童統籌",
+                "readiness_evidence": "方案與效果紀錄",
                 "responsibility": "按兒童發展需要設計活動與學習支援方案",
                 "role": "活動與學習設計者"
               },
               {
                 "credentials": "由僱主授權決定",
-                "next_moves": "按規則擴展授權範圍",
-                "readiness_evidence": "協調記錄與評價",
+                "next_moves": "按規則擴充授權範圍",
+                "readiness_evidence": "協調紀錄與評價",
                 "responsibility": "協調家庭成員、學校與外部資源的教育安排",
                 "role": "家庭教育協調者"
               }
@@ -14356,162 +14158,64 @@
       },
       "career_quick_answers_block": {
         "availability": "published",
-        "heading": "保姆的職業畫像與決策邊界",
+        "heading": "居家托育人員的工作概況與決策邊界",
         "items": [
           {
             "answer": {
-              "$item": "nannies.profile.definition-block.1",
+              "$item": "nannies.profile.career-quick-answers-block.tw",
               "block": "profile",
-              "copy_key": "career.item.definition-block",
+              "copy_key": "career.item.career-quick-answers-block",
               "type": "prose"
             },
             "key": "qa3",
-            "question": "做保姆需要怎樣的能力與工作方式？",
+            "question": "當班最先確認什麼？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "工作方式與情境",
-                  "secondary_value": {
-                    "$item": "nannies.profile.work-context-block.5",
-                    "block": "profile",
-                    "copy_key": "career.item.work-context-block",
-                    "type": "prose"
-                  },
-                  "value": {
-                    "$item": "nannies.profile.work-context-block.6",
-                    "block": "profile",
-                    "copy_key": "career.item.career-quick-answers-block",
-                    "type": "prose"
-                  }
-                },
-                {
-                  "alternate_value": null,
-                  "label": "能力重點",
-                  "secondary_value": {
-                    "$item": "nannies.profile.onet-structured-fields-block.7",
-                    "block": "profile",
-                    "copy_key": "career.item.onet-structured-fields-block",
-                    "type": "prose"
-                  },
-                  "value": {
-                    "$item": "nannies.profile.career-quick-answers-block.8",
-                    "block": "profile",
-                    "copy_key": "career.item.definition-block",
-                    "type": "prose"
-                  }
-                },
-                {
-                  "alternate_value": null,
-                  "label": "責任邊界",
+                  "label": "先看這一項",
                   "secondary_value": null,
-                  "value": {
-                    "$item": "nannies.profile.career-quick-answers-block.9",
-                    "block": "profile",
-                    "copy_key": "career.item.definition-block",
-                    "type": "prose"
-                  }
+                  "value": "和家長確認接送、照顧時間、飲食及緊急聯絡方式。"
                 }
               ]
             }
           },
           {
             "answer": {
-              "$item": "nannies.profile.definition-block.10",
+              "$item": "nannies.profile.career-quick-answers-block.tw-role",
               "block": "profile",
-              "copy_key": "career.item.definition-block",
+              "copy_key": "career.item.career-quick-answers-block",
               "type": "prose"
             },
             "key": "qa2",
-            "question": "保姆的工作閉環包含哪些可檢查步驟？",
+            "question": "任用或分工怎麼看？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "第1步",
-                  "secondary_value": "約定",
-                  "value": "家長要求、作息與禁忌"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "第2步",
-                  "secondary_value": "準備",
-                  "value": "餐食、活動與安全環境"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "第3步",
-                  "secondary_value": "照護",
-                  "value": "進食、活動、午休與接送"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "第4步",
-                  "secondary_value": "觀察",
-                  "value": "狀態、情緒與異常訊號"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "第5步",
-                  "secondary_value": "處理",
-                  "value": "異常處置與聯絡家長"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "第6步",
-                  "secondary_value": "記錄",
-                  "value": "一日記錄與用藥記錄"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "第7步",
-                  "secondary_value": "交接",
-                  "value": "與家長溝通並確認次日安排"
+                  "label": "分工情境",
+                  "secondary_value": null,
+                  "value": "紀錄當天作息和需要回報的事項，交給家長或約定的接手人。"
                 }
               ]
             }
           },
           {
-            "answer": "照護執行與記錄由本人負責，兒童健康、用藥與就醫決定由監護人授權，工時與僱傭條款由僱主與本人書面確認；工具只作輔助，不改變責任歸屬。",
+            "answer": {
+              "$item": "nannies.profile.career-quick-answers-block.tw-entry",
+              "block": "profile",
+              "copy_key": "career.item.career-quick-answers-block",
+              "type": "prose"
+            },
             "key": "qa1",
-            "question": "保姆的責任如何劃分？",
+            "question": "入行先準備什麼？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "01",
-                  "secondary_value": "本人",
-                  "value": "一日照護執行與異常觀察記錄"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "02",
-                  "secondary_value": "本人",
-                  "value": "安全核對、交接記錄與事實描述"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "03",
-                  "secondary_value": "監護人（家長）",
-                  "value": "用藥、就醫與特殊照護授權"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "04",
-                  "secondary_value": "僱主與家庭",
-                  "value": "工時、休息與僱傭條款約定"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "05",
-                  "secondary_value": "培訓與認證機構",
-                  "value": "急救與心肺復甦培訓證明"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "06",
-                  "secondary_value": "主管部門",
-                  "value": "未成年人保護與勞動法規要求"
+                  "label": "檢視公開職務資料",
+                  "secondary_value": null,
+                  "value": "居家式托育服務提供者登記及管理辦法"
                 }
               ]
             }
@@ -14544,7 +14248,7 @@
           "copy_key": "career.item.career-risk-cards",
           "type": "prose"
         },
-        "heading": "保姆的工作壓力、風險與職業邊界",
+        "heading": "居家托育人員的工作壓力、風險與職業邊界",
         "risks": [
           {
             "affected_roles": {
@@ -14560,7 +14264,6 @@
               "type": "prose"
             },
             "evidence_refs": [
-              "onet-details",
               "onet-details"
             ],
             "id": "cost-change",
@@ -14572,7 +14275,6 @@
             "affected_roles": "承擔用藥、就醫與特殊照護的人員",
             "consequence": "與越權處置、健康風險及責任爭議相關",
             "evidence_refs": [
-              "onet-details",
               "onet-details"
             ],
             "id": "record-version",
@@ -14584,7 +14286,6 @@
             "affected_roles": "住家或長時間連續照護的人員",
             "consequence": "編輯風險情境：需核休息、搬抱與連續在場；未取得本職勞損或注意力下降因果及發生率。",
             "evidence_refs": [
-              "onet-details",
               "onet-details"
             ],
             "id": "personal-data",
@@ -14596,7 +14297,6 @@
             "affected_roles": "住家或與家庭長期合作的人員",
             "consequence": "與工時、休息、職責範圍爭議相關",
             "evidence_refs": [
-              "onet-details",
               "onet-details"
             ],
             "id": "technical-boundary",
@@ -14612,19 +14312,18 @@
               "onet-summary"
             ],
             "id": "single-coverage",
-            "mitigation": "編輯建議只用必要資料、未授權不上傳；中國個保法依法適用時健康及未滿14資訊屬敏感、監護人同意和專門規則另核；72條個人家庭事務例外及商業服務主體須分開，緊急求助必要資訊按實際規則。",
+            "mitigation": "處理「和家長確認接送、照顧時間、飲食及緊急聯絡方式」若遇資料不同步，責任人須在交接單標出版本和待確認欄。",
             "scenario": "兒童照片、健康資訊或家庭情況被不當披露",
             "title": "兒童與家庭隱私"
           },
           {
             "affected_roles": "承接特殊需要或複雜照護需求的人員",
-            "consequence": "與照護質量下降及兒童風險相關",
+            "consequence": "與照護品質下降及兒童風險相關",
             "evidence_refs": [
-              "onet-details",
               "onet-details"
             ],
             "id": "delivery-acceptance",
-            "mitigation": "如實說明並建議尋求專業支援或額外培訓，必要時聯絡家長調整安排",
+            "mitigation": "如實說明並建議尋求專業支援或額外訓練，必要時聯絡家長調整安排",
             "scenario": "遇到超出經驗或能力的特殊照護需求仍自行處理",
             "title": "超出能力的照護需求"
           }
@@ -14634,13 +14333,13 @@
           {
             "href": "https://www.onetonline.org/link/details/39-9011.01",
             "id": "onet-details",
-            "label": "O*NET 職業檔案（39-9011.01）",
+            "label": "美國職類任務資料",
             "scope": "職業範圍、任務與工作情境"
           },
           {
-            "href": "https://www.samr.gov.cn/wljys/gzzd/art/2023/art_3ef1e889c1e644d4b65b5f5c7f432386.html",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050195",
             "id": "onet-summary",
-            "label": "中國個人資訊保護法",
+            "label": "臺灣工作條件",
             "scope": "依法適用時28—31敏感/未滿14及72個人家庭事務例外；商業服務另核"
           },
           {
@@ -14656,10 +14355,10 @@
             "scope": "2025 BLS OEWS（合併口徑）"
           },
           {
-            "href": "https://www.mohrss.gov.cn/SYrlzyhshbzb/laodongguanxi_/fwyd/202506/t20250627_544623.html",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050195",
             "id": "mohrss-wage",
-            "label": "人力資源社會保障部《企業薪酬調查資訊（2024年）》",
-            "scope": "中國職業中類工資價位"
+            "label": "臺灣工作條件",
+            "scope": "適用於所列來源及樣本範圍"
           }
         ]
       },
@@ -14667,19 +14366,9 @@
         "salary": {
           "bls_table": [
             {
-              "指标": "中國職業工資資料",
-              "数值": "未提供精確職業值",
-              "说明": "未取得與 O*NET 39-9011.01 精確對應的全國職業工資。"
-            },
-            {
-              "指标": "職業中類（居民服務人員）",
-              "数值": "50,100 元/年（2024，中位）",
-              "说明": "人力資源社會保障部 2024 年企業薪酬調查，職業中類代理口徑。"
-            },
-            {
-              "指标": "職業中類分位（居民服務人員）",
-              "数值": "30,100—88,000 元/年（10%—90%）",
-              "说明": "同一次調查的分位值，覆蓋家政、清潔等多種居民服務崗位。"
+              "指标": "主計口徑",
+              "数值": "全時受僱者統計",
+              "说明": "職務若包含「和家長確認接送、照顧時間、飲食及緊急聯絡方式」，居家托育人員可用成果及交班記錄說明實際負責的範圍。"
             }
           ],
           "china_ai_row": {
@@ -14696,63 +14385,62 @@
           },
           "china_edu_table": [
             {
-              "学历段": "基礎訓練",
-              "岗位方向": "家庭照護輔助與帶教崗位",
-              "说明": "按僱主與家庭要求核對訓練與經驗背景。"
+              "学历段": "入門",
+              "岗位方向": "居家托育人員",
+              "说明": "先核對職缺要求與工作內容。"
             },
             {
-              "学历段": "相關專業",
-              "岗位方向": "幼兒保育、學前教育或家政服務相關專業",
-              "说明": "學歷不等同急救能力、從業授權或執業資格。"
+              "学历段": "經驗",
+              "岗位方向": "負責範圍",
+              "说明": "以「按兒童年齡與需求安排照顧和活動」這類居家托育人員任務觀察工作所需技能。"
             },
             {
-              "学历段": "經驗階段",
-              "岗位方向": "獨立執行一日流程的照護崗位",
-              "说明": "用可複核的一日照護與交接記錄證明能力。"
+              "学历段": "進階",
+              "岗位方向": "工作紀錄",
+              "说明": "以「記錄當天作息和需要回報的事項」這類居家托育人員任務觀察工作所需技能。"
             },
             {
-              "学历段": "進階階段",
-              "岗位方向": "多兒童、特殊需要或家庭事務統籌",
-              "说明": "具體要求以僱主約定與所在地規定為準。"
+              "学历段": "應徵",
+              "岗位方向": "任用條件",
+              "说明": "以「和家長確認接送、照顧時間、飲食及緊急聯絡方式」這類居家托育人員任務觀察工作所需技能。"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "私人家庭（住家或通勤）",
-              "需求": "需核對照護範圍、工時休息、包食宿與隱私約定。"
+              "行业": "醫療保健及社會工作服務業",
+              "需求": "交叉核對相關產業表"
             },
             {
-              "行业": "隨行與旅行照護",
-              "需求": "需核對出差安排、臨時工時與安全責任劃分。"
+              "行业": "全體工業及服務業",
+              "需求": "核對表 3 職類口徑"
             },
             {
-              "行业": "托育與家庭服務機構",
-              "需求": "需核對機構規範、成組照護比例與用工關係。"
+              "行业": "公開徵才",
+              "需求": "區分任用條件及職責範圍"
             }
           ],
-          "china_intl": "O*NET National Wages 39-9011.01｜https://www.onetonline.org/link/localwages/39-9011.01",
+          "china_intl": "美國工作分類 https://www.onetonline.org/link/summary/39-9011.01",
           "china_name_row": {
             "$item": "nannies.china-salary.career-snapshot-primary-locale.1",
             "block": "china-salary",
             "copy_key": "career.item.career-snapshot-primary-locale",
             "type": "prose"
           },
-          "china_open": "可用公開職責與技能資訊做職業探索，但不能據此推導中國大陸個人收入。",
-          "china_open_note": "如需收入判斷，應回到具體城市、家庭與合同條件核對。",
-          "china_ref": "人力資源社會保障部：企業薪酬調查資訊（2024年）｜https://www.mohrss.gov.cn/SYrlzyhshbzb/laodongguanxi_/fwyd/202506/t20250627_544623.html",
-          "china_salary_note": "證據不足：本次未取得中國保姆細類工資；2024企業調查中類50100年薪中位及分位僅參考，非私人家庭僱員。",
+          "china_open": "居家托育人員的薪資要連同職責與聘任條件一起看。",
+          "china_ref": "勞動部薪資調查原表 https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "china_salary_note": "以所列新臺幣口徑讀臺灣資料。美國薪資另見下一節。",
           "china_salary_table": [
             {
-              "城市/区间": "職業精確工資",
-              "月薪参考": "未取得，不代填"
+              "城市/区间": "居家托育與照顧服務",
+              "月薪参考": "全體職類口徑，見正式報告表 3"
             },
             {
-              "城市/区间": "職業中類（居民服務人員，中位）",
-              "月薪参考": "50,100 元/年（2024）"
+              "城市/区间": "醫療保健及社會工作服務業",
+              "月薪参考": "核該產業欄，留意職類合併"
             },
             {
-              "城市/区间": "職業中類分位區間（10%—90%）",
-              "月薪参考": "30,100—88,000 元/年（2024）"
+              "城市/区间": "臺灣職缺",
+              "月薪参考": "職務若包含「和家長確認接送、照顧時間、飲食及緊急聯絡方式」，居家托育人員可用成果及交班記錄說明實際負責的範圍。"
             }
           ],
           "china_soc_row": {
@@ -14761,19 +14449,18 @@
             "copy_key": "career.item.career-snapshot-primary-locale",
             "type": "prose"
           },
-          "sources_note": "美國2025分組工資排除私人家庭僱員/自僱，就業2025—2035；中國2024企業調查職業中類工資，非私人家庭保姆。",
           "ui": {
             "ai_heading": "工具與責任邊界",
             "driver_heading": "影響實際待遇的因素",
-            "official_heading": "中國大陸薪資參考與統計口徑",
-            "scenario_caption": "照護訓練與能力階段，非工資預測",
-            "scenario_heading": "崗位準備參考",
+            "official_heading": "家長支付的托育費、補助和托育人員的工作收入應分欄讀。比較時要算服務時數、收託安排、延託費和自付成本。",
+            "scenario_caption": "照護訓練與能力階段，非薪資預測",
+            "scenario_heading": "職務準備參考",
             "scenario_interpretation_label": "解釋",
             "scenario_role_label": "準備階段",
             "scenario_value_label": "準備方向"
           },
-          "us_growth": "下降2%（2025—2035，Childcare Workers分组）",
-          "us_median": "16.82 美元/小时（34,980 美元/年，2025，合并口径）"
+          "us_growth": "美國職缺變動另列。",
+          "us_median": "美國統計另見下節。"
         }
       },
       "career_snapshot_secondary_locale": {
@@ -14807,23 +14494,23 @@
           {
             "指标": "就業人數（2025，分組）",
             "数值": "1010300人",
-            "说明": "BLS39-9011 Childcare Workers分組2025就業1010300→2035年990400，下降2%淨減19900，年均空缺150300（替換）；非保姆單列、非AI因果。｜https://www.bls.gov/ooh/personal-care-and-service/childcare-workers.htm"
+            "说明": "這份資料由美國職類統計提供。"
           },
           {
             "指标": "就業變化（2025—2035，分組）",
             "数值": "下降2%（淨減19900）",
-            "说明": "BLS39-9011 Childcare Workers分組2025就業1010300→2035年990400，下降2%淨減19900，年均空缺150300（替換）；非保姆單列、非AI因果。｜https://www.bls.gov/ooh/personal-care-and-service/childcare-workers.htm"
+            "说明": "全國人數與預測不可互換。"
           },
           {
             "指标": "年均空缺（2025—2035，分組）",
             "数值": "150300個/年",
-            "说明": "BLS39-9011 Childcare Workers分組2025就業1010300→2035年990400，下降2%淨減19900，年均空缺150300（替換）；非保姆單列、非AI因果。｜https://www.bls.gov/ooh/personal-care-and-service/childcare-workers.htm"
+            "说明": "年均職缺包含替補需求。"
           }
         ],
-        "boundary": "2025 OEWS為Childcare Workers分組，排除私人家庭僱員及自僱；不是住家或通勤私人家庭保姆工資，現金支付方式本身不是排除標準。 美國與中國不可外推。",
+        "boundary": "本節採美國職類資料，臺灣任用及職缺條件請分開核對。",
         "direct_answer": {
           "$join": [
-            "2025分組年薪中位34980、小時16.82美元；2025 OEWS為Childcare Workers分組，排除私人家庭僱員及自僱；不是住家或通勤私人家庭保姆工資，現金支付方式本身不是排除標準。",
+            "2025分組年薪中位34980、小時16.82美元；2025 OEWS為Childcare Workers分組，排除私人家庭僱員及自僱；不是住家或通勤私人家庭居家托育人員薪資，現金支付方式本身不是排除標準。",
             {
               "$item": "nannies.us-salary.career-snapshot-secondary-locale.1",
               "block": "us-salary",
@@ -14843,44 +14530,44 @@
             "factor": "職責範圍"
           },
           {
-            "answer": "核城市、兒童數量及特殊照護需求；2025 OEWS為Childcare Workers分組，排除私人家庭僱員及自僱；不是住家或通勤私人家庭保姆工資，現金支付方式本身不是排除標準。",
+            "answer": "核城市、兒童數量及特殊照護需求；2025 OEWS為Childcare Workers分組，排除私人家庭僱員及自僱；不是住家或通勤私人家庭居家托育人員薪資，現金支付方式本身不是排除標準。",
             "factor": "地區與家庭規模"
           }
         ],
         "factors_heading": "影響實際報價的因素",
-        "growth": "下降2%（分组）",
-        "heading": "保姆的美國薪資與就業資料邊界",
-        "industry_heading": "行業與崗位差異",
+        "growth": "下降2%（分組）",
+        "heading": "居家托育人員的美國薪資與就業資料邊界",
+        "industry_heading": "產業與職務差異",
         "industry_period": "2025",
         "industry_rows": [
           {
             "industry": "地方中小學",
             "median": "18.15美元/小時（2025分組中位）",
-            "note": "39-9011 Childcare Workers分組本行業僱員，不是保姆細類/私人家庭工資。｜https://www.bls.gov/ooh/personal-care-and-service/childcare-workers.htm"
+            "note": "39-9011 Childcare Workers分組本產業僱員，不是居家托育人員細類/私人家庭薪資。｜https://www.bls.gov/ooh/personal-care-and-service/childcare-workers.htm"
           },
           {
-            "industry": "兒童日托服務",
+            "industry": "兒童日託服務",
             "median": "16.43美元/小時（2025分組中位）",
-            "note": "39-9011 Childcare Workers分組本行業僱員，不是保姆細類/私人家庭工資。｜https://www.bls.gov/ooh/personal-care-and-service/childcare-workers.htm"
+            "note": "39-9011 Childcare Workers分組本產業僱員，不是居家托育人員細類/私人家庭薪資。｜https://www.bls.gov/ooh/personal-care-and-service/childcare-workers.htm"
           },
           {
             "industry": "宗教、資助、公民及專業等組織",
             "median": "16.23美元/小時（2025分組中位）",
-            "note": "39-9011 Childcare Workers分組本行業僱員，不是保姆細類/私人家庭工資。｜https://www.bls.gov/ooh/personal-care-and-service/childcare-workers.htm"
+            "note": "宗教、資助、公民及專業等組織僅列勞工統計所採的美國職類資料。"
           },
           {
             "industry": "地區與僱傭形態",
-            "median": "證據不足：未取得私人家庭保姆全國分佈",
-            "note": "O*NET2025行業33%醫療社會援助/25%其他服務/13%教育/29%其他均為39-9011組，非私人家庭保姆精確行業或工資。"
+            "median": "資料範圍：未取得私人家庭居家托育人員全國分佈",
+            "note": "O*NET2025產業33%醫療社會援助/25%其他服務/13%教育/29%其他均為39-9011組，非私人家庭居家托育人員精確產業或薪資。"
           }
         ],
-        "industry_value_label": "崗位資料（Childcare Workers 合併口徑）",
+        "industry_value_label": "職務資料（Childcare Workers 合併口徑）",
         "interpretation_heading": "如何解讀",
         "interpretation_rows": [
           {
             "answer": {
               "$join": [
-                "中位工資是分佈中心，不是起薪或個人收入承諾；該值為 Childcare Workers 合併口徑，",
+                "中位薪資是分佈中心，不是起薪或個人收入承諾；該值為 Childcare Workers 合併口徑，",
                 {
                   "$item": "nannies.us-salary.career-snapshot-secondary-locale.5",
                   "block": "us-salary",
@@ -14890,12 +14577,12 @@
               ],
               "separator": "；"
             },
-            "question": "中位工資代表什麼？"
+            "question": "中位薪資代表什麼？"
           },
           {
             "answer": {
               "$join": [
-                "分位用於瞭解工資分佈範圍，不代表經驗或職級；該值為合併口徑，",
+                "分位用於瞭解薪資分佈範圍，不代表經驗或職級；該值為合併口徑，",
                 {
                   "$item": "nannies.us-salary.career-snapshot-secondary-locale.6",
                   "block": "us-salary",
@@ -14908,11 +14595,11 @@
             "question": "分位數怎麼用？"
           },
           {
-            "answer": "BLS39-9011 Childcare Workers分組2025就業1010300→2035年990400，下降2%淨減19900，年均空缺150300（替換）；非保姆單列、非AI因果。",
+            "answer": "居家托育人員的美國行業薪資依表列統計，臺灣任用條件另查本地僱主。",
             "question": "就業人數代表什麼？"
           },
           {
-            "answer": "就業變化預測與年均空缺是市場訊號，不是個人錄用機率。",
+            "answer": "就業變化預測與年均空缺是市場訊號，不是個人錄取機率。",
             "question": "變化與空缺如何使用？"
           }
         ],
@@ -14920,12 +14607,12 @@
         "outlook_heading": "就業前景",
         "outlook_period": "2025—2035",
         "wage_column_labels": [
-          "工資層級",
+          "薪資層級",
           "年薪參考",
           "時薪參考",
           "解釋"
         ],
-        "wage_heading": "工資資料",
+        "wage_heading": "薪資資料",
         "wage_tiers": [
           {
             "equivalent": "$16.82/小時",
@@ -14948,7 +14635,7 @@
             "equivalent": "$14.12—$18.55/小時",
             "interpretation": {
               "$join": [
-                "中間 50% 的工資落在該區間，僅描述分佈，不代表經驗或職級；",
+                "中間 50% 的薪資落在該區間，僅描述分佈，不代表經驗或職級；",
                 {
                   "$item": "nannies.us-salary.career-snapshot-secondary-locale.3",
                   "block": "us-salary",
@@ -14965,7 +14652,7 @@
             "equivalent": "$11.66—$22.12/小時",
             "interpretation": {
               "$join": [
-                "兩端分位描述工資分佈範圍，低分位不是起薪，分佈資料也不能推算個人到手工資；",
+                "兩端分位描述薪資分佈範圍，低分位不是起薪，分佈資料也不能推算個人到手薪資；",
                 {
                   "$item": "nannies.us-salary.career-snapshot-secondary-locale.4",
                   "block": "us-salary",
@@ -14980,7 +14667,12 @@
           }
         ]
       },
-      "definition_block": "保姆（O*NET 39-9011.01）在私人家庭中照護兒童，支援家長滿足兒童的身體、情感、智力與社會需要：安排膳食與作息、組織遊戲與外出、輔導作業、協助習慣養成與安全防護，並與家長定期溝通與交接記錄。",
+      "definition_block": {
+        "$item": "nannies.profile.definition-block.tw",
+        "block": "profile",
+        "copy_key": "career.item.definition-block",
+        "type": "prose"
+      },
       "faq_block": {
         "items": {
           "$item": "nannies.sources.faq-block.1",
@@ -14996,8 +14688,8 @@
           "copy_key": "career.item.fit-decision-checklist",
           "type": "prose"
         },
-        "summary": "用完全虛構的兒童與家庭情境做紙面推演，寫出時間表、安全核對項與異常升級路徑；推演不構成從業或執業授權。",
-        "title": "保姆"
+        "summary": "到宅和在宅的空間、工作時段及交接安排不同。工作需長時間專注，碰到延時接送或臨時請假也要有事前約定。",
+        "title": "臺灣居家式托育依兒少法及相關辦法辦理登記，托育人員要核資格、服務型態和收託規範。短期陪伴與登記托育不可只按職稱判斷。"
       },
       "fit_decision_checklist": {
         "boundary": {
@@ -15020,9 +14712,9 @@
         }
       },
       "hero": {
-        "h1": "保姆",
-        "quick_answer": "保姆在私人家庭中照护儿童，围绕膳食、衣物、作息、活动与出行持续观察并与家长交接；适合愿意承担现场照护责任、记录变化并在安全边界处及时求助的人。",
-        "title": "保姆"
+        "h1": "居家托育人員",
+        "quick_answer": "居家托育人員在私人家庭中照護兒童，圍繞膳食、衣物、作息、活動與出行持續觀察並與家長交接；適合願意承擔現場照護責任、紀錄變化並在安全邊界處及時求助的人。",
+        "title": "居家托育人員"
       },
       "market_signal_card": {
         "context_links": [
@@ -15041,7 +14733,7 @@
           "copy_key": "career.item.market-signal-card",
           "type": "prose"
         },
-        "heading": "保姆的職業前景與相關職業轉向",
+        "heading": "居家托育人員的職業前景與相關職業轉向",
         "outlook_evidence": [
           {
             "geography": {
@@ -15068,30 +14760,30 @@
               "copy_key": "career.item.market-signal-card",
               "type": "prose"
             },
-            "metric": "美國就業變化",
-            "occupation_scope": "BLS/O*NET Childcare Workers 合併職業口徑（頁面標明）",
-            "source_id": "ep",
-            "value": "BLS39-9011 Childcare Workers分組2025就業1010300→2035年990400，下降2%淨減19900，年均空缺150300（替換）；非保姆單列、非AI因果。"
+            "metric": "工作分工與任用原件",
+            "occupation_scope": "居家托育與照顧服務",
+            "source_id": "tw-local-reference",
+            "value": "居家式托育服務提供者登記及管理辦法"
           },
           {
-            "geography": "中國大陸（居民服務人員職業中類口徑）",
-            "horizon": "2024 年",
-            "interpretation": "人力資源和社會保障部企業薪酬調查按職業中類公佈工資價位，該口徑覆蓋家政、清潔等多種居民服務崗位，未單列保姆。",
-            "limitation": "企業從業者職業中類包含多類居民服務；非私人家庭直接僱傭或自僱，現金支付本身非排除標準；不代保姆細類。",
-            "metric": "職業中類工資價位（代理值）",
-            "occupation_scope": "人力資源社會保障部《企業薪酬調查資訊（2024年）》居民服務人員",
-            "source_id": "mohrss",
-            "value": "中位 5.01 萬元/年（10% 分位 3.01 萬、90% 分位 8.80 萬元/年）"
+            "geography": "臺灣",
+            "horizon": "現行法規",
+            "interpretation": "家長支付的托育費、補助和托育人員的工作收入應分欄讀。",
+            "limitation": "全國法規資料庫的這份原件提供居家托育人員的工作背景，未提供整體職缺數預測。",
+            "metric": "工作地點、條件與責任",
+            "occupation_scope": "居家托育與照顧服務",
+            "source_id": "tw-local-reference",
+            "value": "適用於所列來源及樣本範圍。"
           },
           {
             "geography": "全球（跨經濟體）",
-            "horizon": "研究釋出時點（2025 年）",
-            "interpretation": "ILO全球約四分之一工人有某程度暴露，多數職業主要任務變革；本頁文書/照護分析是編輯判斷，不作本職採用、臨床或淨崗位結果。",
-            "limitation": "為全球任務層面的暴露評估，不是中國或美國保姆的崗位增長率、自動化率或裁員預測，也不能與本頁的 BLS 預測相加。",
+            "horizon": "研究公佈時點（2025 年）",
+            "interpretation": "ILO全球約四分之一工人有某程度暴露，多數職業主要任務變革；本頁文書/照護分析是編輯判斷，不作本職採用、臨床或淨職務結果。",
+            "limitation": "各來源適用於其原有的地區、職類與用途。",
             "metric": "生成式 AI 的任務暴露",
-            "occupation_scope": "ILO 全球職業暴露指數（ISCO-08 任務層，非崗位數量預測）",
+            "occupation_scope": "ILO 全球職業暴露指數（ISCO-08 任務層，非職務數量預測）",
             "source_id": "ilo",
-            "value": "任務變化證據，未提供崗位數量預測"
+            "value": "任務變化證據，未提供職務數量預測"
           }
         ],
         "schema_version": "career.outlook_transitions.v1",
@@ -15100,13 +14792,13 @@
             "href": "https://www.onetonline.org/link/localwages/39-9011.01",
             "id": "bls",
             "label": "O*NET National Wages 39-9011.01（2025 BLS OEWS，Childcare Workers 合併口徑）",
-            "scope": "美國工資與分位"
+            "scope": "美國薪資與分位"
           },
           {
-            "href": "https://www.mohrss.gov.cn/SYrlzyhshbzb/laodongguanxi_/fwyd/202506/t20250627_544623.html",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050195",
             "id": "mohrss",
-            "label": "人力資源社會保障部：企業薪酬調查資訊（2024年）",
-            "scope": "中國職業中類工資價位"
+            "label": "臺灣工作條件",
+            "scope": "適用於所列來源及樣本範圍"
           },
           {
             "href": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
@@ -15118,20 +14810,26 @@
             "href": "https://www.onetonline.org/link/summary/39-9011.01",
             "id": "onet",
             "label": "O*NET 39-9011.01 Nannies",
-            "scope": "任務、興趣程式碼與準備要求"
+            "scope": "任務、興趣代碼與準備要求"
           },
           {
             "href": "https://www.onetonline.org/link/localtrends/39-9011.01",
             "id": "ep",
             "label": "O*NET 39-9011.01 就業趨勢（BLS 預測）",
             "scope": "美國就業規模與增長預測"
+          },
+          {
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050195",
+            "id": "tw-local-reference",
+            "label": "居家托育人員｜居家托育與照顧服務",
+            "scope": "居家托育與照顧服務"
           }
         ],
         "transitions": [
           {
             "capability_gaps": "需補課程設計、班級管理與教師資格",
             "shared_capabilities": "兒童觀察、活動組織與家長溝通",
-            "target_href": "/zh/career/jobs/preschool-teachers",
+            "target_href": "/zh-TW/career/jobs/preschool-teachers",
             "target_slug": "preschool-teachers",
             "target_title": "學前教育教師",
             "transition_distance": "相鄰"
@@ -15139,7 +14837,7 @@
           {
             "capability_gaps": "需補個別化教育計劃與課堂支援方法",
             "shared_capabilities": "個體支援與日常照護",
-            "target_href": "/zh/career/jobs/teaching-assistants-special-education",
+            "target_href": "/zh-TW/career/jobs/teaching-assistants-special-education",
             "target_slug": "teaching-assistants-special-education",
             "target_title": "教學助理（特殊教育）",
             "transition_distance": "相鄰"
@@ -15147,7 +14845,7 @@
           {
             "capability_gaps": "需補機構照護規範與成組管理",
             "shared_capabilities": "日常照護流程與安全核對",
-            "target_href": "/zh/career/jobs/childcare-workers",
+            "target_href": "/zh-TW/career/jobs/childcare-workers",
             "target_slug": "childcare-workers",
             "target_title": "保育員與兒童照護工作者",
             "transition_distance": "相鄰"
@@ -15155,7 +14853,7 @@
           {
             "capability_gaps": "需補諮詢理論、評估工具與受督時數",
             "shared_capabilities": "傾聽與情緒支援",
-            "target_href": "/zh/career/jobs/mental-health-counselors",
+            "target_href": "/zh-TW/career/jobs/mental-health-counselors",
             "target_slug": "mental-health-counselors",
             "target_title": "心理健康諮詢師",
             "transition_distance": "較遠"
@@ -15163,15 +14861,15 @@
           {
             "capability_gaps": "需補護理專業教育與執業資格",
             "shared_capabilities": "健康觀察與照護經驗",
-            "target_href": "/zh/career/jobs/registered-nurses",
+            "target_href": "/zh-TW/career/jobs/registered-nurses",
             "target_slug": "registered-nurses",
-            "target_title": "註冊護士",
+            "target_title": "護理師",
             "transition_distance": "較遠"
           },
           {
             "capability_gaps": "需補學科教學、班級管理與教師資格",
             "shared_capabilities": "與兒童相處與家長溝通",
-            "target_href": "/zh/career/jobs/kindergarten-and-elementary-school-teachers",
+            "target_href": "/zh-TW/career/jobs/kindergarten-and-elementary-school-teachers",
             "target_slug": "kindergarten-and-elementary-school-teachers",
             "target_title": "小學教師",
             "transition_distance": "較遠"
@@ -15179,7 +14877,7 @@
           {
             "capability_gaps": "需補社會工作方案、個案管理與執業要求",
             "shared_capabilities": "家庭溝通與兒童支援經驗",
-            "target_href": "/zh/career/jobs/child-family-and-school-social-workers",
+            "target_href": "/zh-TW/career/jobs/child-family-and-school-social-workers",
             "target_slug": "child-family-and-school-social-workers",
             "target_title": "兒童、家庭與學校社會工作者",
             "transition_distance": "較遠"
@@ -15187,7 +14885,7 @@
           {
             "capability_gaps": "需補個別化教育計劃、行為支援與教師資格",
             "shared_capabilities": "個體照護與耐心支援",
-            "target_href": "/zh/career/jobs/special-education-teachers",
+            "target_href": "/zh-TW/career/jobs/special-education-teachers",
             "target_slug": "special-education-teachers",
             "target_title": "特殊教育教師",
             "transition_distance": "較遠"
@@ -15196,37 +14894,18 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "保姆的職業畫像與決策邊界",
+        "heading": "居家托育人員的工作概況與決策邊界",
         "rows": [
           {
             "alternate_value": null,
-            "label": "職業程式碼",
+            "label": "職類資料與使用範圍",
             "secondary_value": null,
-            "value": "O*NET 39-9011.01（Nannies）"
-          },
-          {
-            "alternate_value": null,
-            "label": "興趣程式碼",
-            "secondary_value": null,
-            "value": "S（社會型）"
-          },
-          {
-            "alternate_value": null,
-            "label": "準備層級",
-            "secondary_value": null,
-            "value": "JobZone1—2組準備參考；本職新聘回應60%高中、16%大學未獲學位、8%中等後證書。當前752相關分組訓練，3項US Nanny Association認證，均非中國許可。"
-          },
-          {
-            "alternate_value": null,
-            "label": "美國就業（2025，分組）",
-            "secondary_value": null,
-            "value": "1010300人（Childcare Workers）"
-          },
-          {
-            "alternate_value": null,
-            "label": "美國就業變化（2025—2035，分組）",
-            "secondary_value": null,
-            "value": "下降2%；淨減19900；空缺150300/年"
+            "value": {
+              "$item": "nannies.profile.onet-structured-fields-block.tw",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
           }
         ],
         "schema_version": "career.onet_structured_fields.v1"
@@ -15240,7 +14919,7 @@
               "copy_key": "career.item.personality-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "開始測評並檢視結果",
             "evidence_level": {
               "$item": "nannies.fit.riasec-fit-block.8",
@@ -15249,7 +14928,7 @@
               "type": "prose"
             },
             "id": "riasec",
-            "label": "RIASEC 興趣型別程式碼",
+            "label": "RIASEC 興趣類型程式碼",
             "question": "S興趣能決定照護勝任嗎？",
             "signals": {
               "$item": "nannies.fit.riasec-fit-block.1",
@@ -15257,11 +14936,11 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "list"
             },
-            "watchout": "興趣與人格標籤不能決定照護能力、安全判斷或錄用結果。"
+            "watchout": "興趣與人格標籤不能決定照護能力、安全判斷或錄取結果。"
           },
           {
-            "answer": "大五用於反思耐心、盡責與情緒狀態，不能預測兒童安全、急救或錄用。",
-            "cta_href": "/zh/tests/big-five-personality-test-ocean-model",
+            "answer": "大五用於反思耐心、盡責與情緒狀態，不能預測兒童安全、急救或錄取。",
+            "cta_href": "/zh-TW/tests/big-five-personality-test-ocean-model",
             "cta_label": "開始測評並檢視結果",
             "evidence_level": "探索性證據：人格維度為一般性描述，不是本職業的選拔標準。",
             "id": "big-five",
@@ -15273,31 +14952,31 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "list"
             },
-            "watchout": "興趣與人格標籤不能決定照護能力、安全判斷或錄用結果。"
+            "watchout": "興趣與人格標籤不能決定照護能力、安全判斷或錄取結果。"
           },
           {
             "answer": "MBTI僅反思，交接和觀察為編輯建議，比較效度未取得。",
-            "cta_href": "/zh/tests/mbti-personality-test-16-personality-types",
+            "cta_href": "/zh-TW/tests/mbti-personality-test-16-personality-types",
             "cta_label": "開始測評並檢視結果",
-            "evidence_level": "探索性證據：型別學用於自我反思，不作錄用依據。",
+            "evidence_level": "探索性證據：類型學用於自我反思，不作錄取依據。",
             "id": "mbti",
-            "label": "MBTI 十六型人格型別測驗",
-            "question": "MBTI型別能預測照護能力嗎？",
+            "label": "MBTI 十六型人格類型測驗",
+            "question": "MBTI類型能預測照護能力嗎？",
             "signals": {
               "$item": "nannies.fit.riasec-fit-block.3",
               "block": "fit",
               "copy_key": "career.item.riasec-fit-block",
               "type": "list"
             },
-            "watchout": "興趣與人格標籤不能決定照護能力、安全判斷或錄用結果。"
+            "watchout": "記錄當天作息和需要回報的事項，交給家長或約定的接手人。"
           },
           {
             "answer": "九型討論動機，可反思長期照護投入，不預測照護勝任。",
-            "cta_href": "/zh/tests/enneagram-personality-test-nine-types",
+            "cta_href": "/zh-TW/tests/enneagram-personality-test-nine-types",
             "cta_label": "開始測評並檢視結果",
-            "evidence_level": "探索性證據：型別學用於自我反思，不作錄用或授權依據。",
+            "evidence_level": "探索性證據：類型學用於自我反思，不作錄取或授權依據。",
             "id": "enneagram",
-            "label": "九型人格型別與動機測試",
+            "label": "九型人格類型與動機測試",
             "question": "九型動機怎樣用於反思？",
             "signals": {
               "$item": "nannies.fit.riasec-fit-block.4",
@@ -15305,13 +14984,13 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "list"
             },
-            "watchout": "興趣與人格標籤不能決定照護能力、安全判斷或錄用結果。"
+            "watchout": "居家托育人員可把「和家長確認接送、照顧時間、飲食及緊急聯絡方式」的原始資料與交付版本一起整理，方便接手者追查。"
           },
           {
             "answer": "部分推理記憶分數不能替代觀察、急救訓練及現場流程。",
-            "cta_href": "/zh/tests/iq-test-intelligence-quotient-assessment",
+            "cta_href": "/zh-TW/tests/iq-test-intelligence-quotient-assessment",
             "cta_label": "開始測評並檢視結果",
-            "evidence_level": "有限證據：分數受練習與狀態影響，不作錄用依據。",
+            "evidence_level": "有限證據：分數受練習與狀態影響，不作錄取依據。",
             "id": "iq",
             "label": "認知能力與推理測驗",
             "question": "認知分數能代實際照護嗎？",
@@ -15321,13 +15000,13 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "list"
             },
-            "watchout": "興趣與人格標籤不能決定照護能力、安全判斷或錄用結果。"
+            "watchout": "居家托育人員可把「和家長確認接送、照顧時間、飲食及緊急聯絡方式」的原始資料與交付版本一起整理，方便接手者追查。"
           },
           {
-            "answer": "EQ用於反思溝通與情緒，自評不決定照護、協作或錄用。",
-            "cta_href": "/zh/tests/eq-test-emotional-intelligence-assessment",
+            "answer": "EQ用於反思溝通與情緒，自評不決定照護、協作或錄取。",
+            "cta_href": "/zh-TW/tests/eq-test-emotional-intelligence-assessment",
             "cta_label": "開始測評並檢視結果",
-            "evidence_level": "有限證據：自評量表受狀態影響，不作錄用依據。",
+            "evidence_level": "有限證據：自評量表受狀態影響，不作錄取依據。",
             "id": "eq",
             "label": "情緒智力與協作能力測驗",
             "question": "EQ自評能決定協作嗎？",
@@ -15337,17 +15016,17 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "list"
             },
-            "watchout": "興趣與人格標籤不能決定照護能力、安全判斷或錄用結果。"
+            "watchout": "居家托育人員面試可用「和家長確認接送、照顧時間、飲食及緊急聯絡方式」的工作例說明怎麼確認內容、記下差異並交接。"
           }
         ],
         "boundary": "本頁僅用於職業探索；兒童安全、急救處置、用藥與僱傭條款須以僱主約定、專業意見與所在地法規為準。",
-        "direct_answer": "編輯探索：照護交接與訓練記錄作任務觀察，S僅社會活動興趣；未取得與測評比較效度，不稱強匹配。",
+        "direct_answer": "編輯探索：照護交接與訓練紀錄作任務觀察，S僅社會活動興趣；未取得與測評比較效度，不稱強匹配。",
         "directions": [
           {
             "direction": "學前教育教師",
             "fit_signals": "偏好課程設計與集體教學",
             "target": {
-              "href": "/zh/career/jobs/preschool-teachers",
+              "href": "/zh-TW/career/jobs/preschool-teachers",
               "slug": "preschool-teachers",
               "title": "學前教育教師"
             },
@@ -15357,7 +15036,7 @@
             "direction": "教學助理（特殊教育）",
             "fit_signals": "偏好個體支援與課堂配合",
             "target": {
-              "href": "/zh/career/jobs/teaching-assistants-special-education",
+              "href": "/zh-TW/career/jobs/teaching-assistants-special-education",
               "slug": "teaching-assistants-special-education",
               "title": "教學助理（特殊教育）"
             },
@@ -15367,7 +15046,7 @@
             "direction": "保育員與兒童照護工作者",
             "fit_signals": "偏好機構內成組照護",
             "target": {
-              "href": "/zh/career/jobs/childcare-workers",
+              "href": "/zh-TW/career/jobs/childcare-workers",
               "slug": "childcare-workers",
               "title": "保育員與兒童照護工作者"
             },
@@ -15377,7 +15056,7 @@
             "direction": "兒童、家庭與學校社會工作者",
             "fit_signals": "偏好家庭溝通與兒童支援",
             "target": {
-              "href": "/zh/career/jobs/child-family-and-school-social-workers",
+              "href": "/zh-TW/career/jobs/child-family-and-school-social-workers",
               "slug": "child-family-and-school-social-workers",
               "title": "兒童、家庭與學校社會工作者"
             },
@@ -15387,35 +15066,35 @@
             "direction": "特殊教育教師",
             "fit_signals": "偏好個體化支援與耐心陪伴",
             "target": {
-              "href": "/zh/career/jobs/special-education-teachers",
+              "href": "/zh-TW/career/jobs/special-education-teachers",
               "slug": "special-education-teachers",
               "title": "特殊教育教師"
             },
             "watchouts": "需補個別化教育計劃、行為支援與教師資格"
           },
           {
-            "direction": "註冊護士",
+            "direction": "護理師",
             "fit_signals": "偏好健康觀察與照護",
             "target": {
-              "href": "/zh/career/jobs/registered-nurses",
+              "href": "/zh-TW/career/jobs/registered-nurses",
               "slug": "registered-nurses",
-              "title": "註冊護士"
+              "title": "護理師"
             },
             "watchouts": "需補護理專業教育與執業資格"
           }
         ],
-        "heading": "適配訊號、人格工具邊界與實際使用方法",
+        "heading": "適合的工作習慣、人格工具邊界與實際使用方法",
         "questions": [
           {
             "answer": "持續觀察兒童狀態、按約定執行一日流程、安全防護與急救常識，以及與家長清楚交接事實。",
-            "question": "做保姆主要靠什麼能力？"
+            "question": "做居家托育人員主要靠什麼能力？"
           },
           {
-            "answer": "不能；S（社會型）只描述願意幫助與照護他人的活動偏好，適配應由照護經歷與家長反饋判斷。",
-            "question": "S 興趣程式碼能決定我適不適合嗎？"
+            "answer": "不能；S（社會型）只描述願意幫助與照護他人的活動偏好，適合應由照護經歷與家長反饋判斷。",
+            "question": "S 興趣代碼能決定我適不適合嗎？"
           },
           {
-            "answer": "O*NET 將本職業列為準備層級 1—2，通常要求高中文憑或同等學歷，部分崗位不作要求；相關經驗與在職培訓從數天到一年不等，實際以僱主要求為準。",
+            "answer": "O*NET 將本職業列為準備層級 1—2，通常要求高中文憑或同等學歷，部分職務不作要求；相關經驗與在職訓練從數天到一年不等，實際以僱主要求為準。",
             "question": "沒有專業訓練可以入行嗎？"
           },
           {
@@ -15427,23 +15106,23 @@
             "question": "入行通常需要什麼學歷、訓練和資格條件？"
           },
           {
-            "answer": "不能；測評只作自我探索，不構成錄用、從業或執業資質證據。",
-            "question": "測評結果能作為錄用或授權證據嗎？"
+            "answer": "不能；測評只作自我探索，不構成錄取、從業或執業資格證據。",
+            "question": "測評結果能作為錄取或授權證據嗎？"
           },
           {
-            "answer": "目錄現有3項US Nanny Association認證：專業保姆與兒童照護、新生兒與嬰兒照護、保姆與兒童照護。不是中國准入或統一法定許可，急救/背景審查按場所與法域核。",
+            "answer": "按兒童年齡與需求安排照顧和活動，維護環境衛生及安全。",
             "question": "有專業認證是必需的嗎？"
           },
           {
             "answer": "兒童安全責任、長時間連續在場、與家長的邊界與溝通，以及住家或通勤等場景差異。",
-            "question": "工作中哪些因素對適配影響較大？"
+            "question": "工作中哪些因素對適合影響較大？"
           },
           {
-            "answer": "保留一日照護記錄、家長評價、培訓與急救證書，以及可核對的交接與異常處理記錄。",
-            "question": "如何積累可複核的專業證據？"
+            "answer": "保留一日照護紀錄、家長評價、訓練與急救證書，以及可核對的交接與異常處理紀錄。",
+            "question": "如何積累可複查的專業證據？"
           },
           {
-            "answer": "用完全虛構的兒童與家庭情境寫出一日時間表、安全核對項與三處異常升級路徑，再請有照護經驗的人按真實標準反饋。",
+            "answer": "用教學用兒童與家庭情境寫出一日時間表、安全核對項與三處異常通報上級路徑，再請有照護經驗的人按真實標準反饋。",
             "question": "適合先做哪一類低成本試驗？"
           }
         ],
@@ -15452,7 +15131,7 @@
           {
             "body": "你會持續留意兒童的狀態與安全細節，能按約定穩定執行作息與規則，並在異常或資訊缺失時及時求助而不是自行決定。",
             "id": "fit",
-            "label": "適配訊號",
+            "label": "適合的工作習慣",
             "tone": "positive"
           },
           {
@@ -15462,7 +15141,7 @@
             "tone": "caution"
           },
           {
-            "body": "用虛構情境做一次紙面推演：寫出一天從起床到就寢的時間表、五項安全核對項、與家長的交接要點，以及兒童受傷、發燒、家長要求與安全規則衝突三種情況的升級路徑。",
+            "body": "用情境情境做一次紙筆推演：寫出一天從起床到就寢的時間表、五項安全核對項、與家長的交接要點，以及兒童受傷、發燒、家長要求與安全規則衝突三種情況的通報上級路徑。",
             "id": "experiment",
             "label": "低成本試驗",
             "tone": "action"
@@ -15477,7 +15156,7 @@
           {
             "href": "https://www.onetonline.org/link/summary/39-9011.01",
             "label": "O*NET 職業概要（39-9011.01）",
-            "usage": "職業標識與興趣程式碼 S"
+            "usage": "職業標識與興趣代碼 S"
           },
           {
             "href": "https://www.onetonline.org/link/localtraining/39-9011.01",
@@ -15491,7 +15170,7 @@
           },
           {
             "href": "https://www.onetonline.org/link/hot_tech/39-9011.01",
-            "label": "O*NET 僱主技術訊號（Hot Technologies）",
+            "label": "美國職類任務資料",
             "usage": "僱主技術偏好與軟體清單"
           },
           {
@@ -15500,9 +15179,9 @@
             "usage": "2025—2035Childcare Workers分組預測"
           },
           {
-            "href": "https://www.mohrss.gov.cn/SYrlzyhshbzb/laodongguanxi_/fwyd/202506/t20250627_544623.html",
-            "label": "人力資源社會保障部《企業薪酬調查資訊（2024年）》",
-            "usage": "中國職業中類工資價位"
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050195",
+            "label": "臺灣工作條件",
+            "usage": "涉及居家托育人員工作紀錄時，另依使用目的、資料權限及交付對象核對。"
           },
           {
             "href": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
@@ -15512,7 +15191,7 @@
         ]
       },
       "primary_cta": {
-        "entry_surface": "保姆围绕家长约定、一日照护执行、异常处理与交接记录完成可检查的职业闭环。",
+        "entry_surface": "居家托育人員圍繞家長約定、一日照護執行、異常處理與交接紀錄完成可檢查的職業閉環。",
         "href": {
           "$link": "nannies.navigation.links.1",
           "block": "navigation",
@@ -15520,22 +15199,22 @@
           "entry": "navigation-1",
           "field": "url"
         },
-        "label": "測我的職業興趣是否適合保姆",
-        "source_page_type": "官方职业任务、工作情境与工资统计档案",
+        "label": "測我的職業興趣是否適合居家托育人員",
+        "source_page_type": "官方職業任務、工作情境與薪資統計檔案",
         "subject_key": "nannies",
-        "subject_kind": "家庭照护岗位",
-        "target_action": "用真实任务核对照护、安全与交接边界",
+        "subject_kind": "家庭照護職務",
+        "target_action": "用真實任務核對照護、安全與交接邊界",
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": {
-        "$item": "nannies.profile.responsibilities-block.2",
+        "$item": "nannies.profile.responsibilities-block.tw",
         "block": "profile",
         "copy_key": "career.item.responsibilities-block",
         "type": "list"
       },
       "riasec_fit_block": {
-        "fit_interest": "把興趣訊號與真實照護經歷對照：你是否願意長期與兒童相處、按約定執行流程並承擔安全責任，而不是只看興趣分數或自我標籤。",
-        "interest": "O*NET 將保姆的興趣程式碼標為 S（社會型）：偏好幫助、教導、協助或為他人提供服務，涉及社會服務、個人服務與教學教育。興趣只說明你是否願意持續做這類活動，不能預測能力、錄用或從業資格。",
+        "fit_interest": "把興趣訊號與真實照護經歷對照：你是否願意長期與兒童相處、按約定執行流程並承擔安全責任，而不是隻考量興趣分數或自我標籤。",
+        "interest": "O*NET 將居家托育人員的興趣代碼標為 S（社會型）：偏好幫助、教導、協助或為他人提供服務，涉及社會服務、個人服務與教學教育。興趣只說明你是否願意持續做這類活動，不能預測能力、錄取或從業資格。",
         "riasec": "S（社會型）",
         "riasec_short": "S"
       },
@@ -15547,10 +15226,10 @@
             "copy_key": "career.item.boundary-notice",
             "type": "prose"
           },
-          "source": "O*NET39-9011.01保姆19Tasks/S/工作現實及60/16/8教育；工資/就業/行業/752訓練為Childcare Workers39-9011分組，3US Nanny Association認證。2025五工資24260/29360/34980/38570/46010正確，但OEWS排除私人家庭僱員/自僱；分組2025—2035下降2%淨減19900/150300空缺，33/25/13/29份額。人社2024企業居民服務五分位30100/38400/50100/66400/88000正確寬口徑；本次原頁開啟失敗，官方搜尋全文表取得，不冒充成功直連。中國個保法28—31及72家庭事務例外分開。",
-          "updated_at": "O*NET2026；工资2025/预测2025—2035；人社2024发布2025-06-27；查阅2026-10-11。"
+          "source": "居家托育人員面試可用「和家長確認接送、照顧時間、飲食及緊急聯絡方式」的工作例說明怎麼確認內容、記下差異並交接。",
+          "updated_at": "O*NET2026；薪資2025/預測2025—2035；人社2024公佈2025-06-27；查閱2026-10-11。"
         },
-        "note": "證據只支援保姆在標註市場、職業口徑與期間內的範圍性判斷，不構成個人收入、錄用或僱傭承諾。",
+        "note": "證據只支援居家托育人員在標註市場、職業口徑與期間內的範圍性判斷，不構成個人收入、錄取或僱傭承諾。",
         "secondary_links": [
           {
             "href": {
@@ -15594,17 +15273,23 @@
           }
         ]
       },
-      "work_context_block": "工作情境（O*NET 工作情境調查）：84% 的受訪者處於非常接近的物理距離，81% 每天進行面對面討論，80% 的工作周超過 40 小時，71% 持續與他人接觸，64% 每天在環境可控的室內工作，60% 表示有較多決策自由，56% 站立時間超過一半，52% 每天做決策，50% 每天在封閉車輛中或操作封閉裝置，44% 認為錯誤後果極其嚴重，40% 表示他人健康與安全責任很高。"
+      "work_context_block": {
+        "$item": "nannies.profile.work-context-block.tw",
+        "block": "profile",
+        "copy_key": "career.item.work-context-block",
+        "type": "prose"
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
       "interface.fit.directions_heading": "相鄰方向與比較維度",
-      "interface.fit.interest_code_heading": "興趣程式碼與適配訊號",
-      "interface.us_salary.industry.industry_header": "行業",
+      "interface.fit.interest_code_heading": "興趣代碼與適合的工作習慣",
+      "interface.us_salary.industry.industry_header": "產業",
       "interface.us_salary.industry.interpretation_header": "說明",
       "interface.us_salary.section_label": "美國薪資與就業",
       "interface.us_salary.sources_label": "來源與口徑"
     },
+    "locale": "zh-TW",
     "native_items": [
       {
         "block": "path",
@@ -15640,6 +15325,20 @@
         "id": "nannies.path.work-sample-draft-20261110.1",
         "location": "entry_decisions",
         "type": "notice"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "nannies.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "notice"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "nannies.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": {
@@ -15651,13 +15350,13 @@
     },
     "section_titles": {
       "ai-impact": "AI影響度",
-      "china-salary": "中國大陸薪資參考",
+      "china-salary": "臺灣薪資",
       "direction-comparison": "職業方向比較",
-      "fit": "職業適配指南",
+      "fit": "職涯探索指南",
       "market-signals": "職業前景與相關職業轉向",
-      "navigation": "下一步与相关入口",
+      "navigation": "下一步與相關入口",
       "path": "入行、資格與職業發展",
-      "profile": "職業畫像",
+      "profile": "工作概況",
       "quick-decision": "快速判斷",
       "risk": "工作壓力、風險與職業邊界",
       "source-register": "資料來源",
@@ -15669,11 +15368,11 @@
     "facts": [
       {
         "derivation": null,
-        "display_value": "在私人家庭中照护儿童；不含学前教育的机构教学与保育机构管理",
+        "display_value": "在私人家庭中照護兒童；不含學前教育的機構教學與保育機構管理",
         "fact_id": "adjacent-boundary",
-        "market": "美国",
-        "measure": "来源支持的职业事实",
-        "occupation_scope": "精确职业数据：美国 O*NET 39-9011.01 Nannies",
+        "market": "美國",
+        "measure": "來源支援的職業事實",
+        "occupation_scope": "精確職業資料：美國 O*NET 39-9011.01 Nannies",
         "period": "O*NET 31.0 profile; accessed 2026-08-31",
         "source_refs": [
           "onet-summary"
@@ -15681,11 +15380,11 @@
       },
       {
         "derivation": null,
-        "display_value": "进入前应把雇主要求、岗位培训与法定授权分开核对",
+        "display_value": "進入前應把僱主要求、職務訓練與法定授權分開核對",
         "fact_id": "entry-boundary",
-        "market": "美国",
-        "measure": "来源支持的职业事实",
-        "occupation_scope": "精确职业数据：美国 O*NET 39-9011.01 Nannies",
+        "market": "美國",
+        "measure": "來源支援的職業事實",
+        "occupation_scope": "精確職業資料：美國 O*NET 39-9011.01 Nannies",
         "period": "O*NET 31.0 profile; accessed 2026-08-31",
         "source_refs": [
           "onet-education"
@@ -15693,11 +15392,11 @@
       },
       {
         "derivation": null,
-        "display_value": "能持续留意儿童状态、按家长约定安排一日流程，并在安全风险或信息缺失时及时求助",
+        "display_value": "能持續留意兒童狀態、按家長約定安排一日流程，並在安全風險或資訊缺失時及時求助",
         "fact_id": "fit-signals",
-        "market": "美国",
-        "measure": "来源支持的职业事实",
-        "occupation_scope": "精确职业数据：美国 O*NET 39-9011.01 Nannies",
+        "market": "美國",
+        "measure": "來源支援的職業事實",
+        "occupation_scope": "精確職業資料：美國 O*NET 39-9011.01 Nannies",
         "period": "O*NET 31.0 profile; accessed 2026-08-31",
         "source_refs": [
           "onet-context"
@@ -15707,8 +15406,8 @@
         "derivation": null,
         "display_value": "O*NET 39-9011.01",
         "fact_id": "occupation-identity",
-        "market": "美国",
-        "measure": "来源支持的职业事实",
+        "market": "美國",
+        "measure": "來源支援的職業事實",
         "occupation_scope": "Nannies exact occupation",
         "period": "O*NET 31.0 profile; accessed 2026-08-31",
         "source_refs": [
@@ -15717,11 +15416,11 @@
       },
       {
         "derivation": null,
-        "display_value": "围绕膳食、作息、活动、出行与持续观察开展日常照护并形成可交接的记录",
+        "display_value": "圍繞膳食、作息、活動、出行與持續觀察開展日常照護並形成可交接的紀錄",
         "fact_id": "occupation-workflow",
-        "market": "美国",
-        "measure": "来源支持的职业事实",
-        "occupation_scope": "精确职业数据：美国 O*NET 39-9011.01 Nannies",
+        "market": "美國",
+        "measure": "來源支援的職業事實",
+        "occupation_scope": "精確職業資料：美國 O*NET 39-9011.01 Nannies",
         "period": "O*NET 31.0 profile; accessed 2026-08-31",
         "source_refs": [
           "onet-tasks"
@@ -15731,22 +15430,22 @@
         "derivation": null,
         "display_value": "34,980 美元/年",
         "fact_id": "us-wage",
-        "market": "美国",
+        "market": "美國",
         "measure": "annual median wage",
-        "occupation_scope": "Childcare Workers 合并职业口径（O*NET 39-9011.01 页面标明）",
-        "period": "2025 BLS OEWS（经 O*NET 转发）; accessed 2026-09-25",
+        "occupation_scope": "Childcare Workers 合併職業口徑（O*NET 39-9011.01 頁面標明）",
+        "period": "2025 BLS OEWS（經 O*NET 轉發）; accessed 2026-09-25",
         "source_refs": [
           "onet-wages"
         ]
       },
       {
         "derivation": null,
-        "display_value": "16.82 美元/小时",
+        "display_value": "16.82 美元/小時",
         "fact_id": "us-hourly-wage",
-        "market": "美国",
+        "market": "美國",
         "measure": "hourly median wage",
-        "occupation_scope": "Childcare Workers 合并职业口径（O*NET 39-9011.01 页面标明）",
-        "period": "2025 BLS OEWS（经 O*NET 转发）; accessed 2026-09-25",
+        "occupation_scope": "Childcare Workers 合併職業口徑（O*NET 39-9011.01 頁面標明）",
+        "period": "2025 BLS OEWS（經 O*NET 轉發）; accessed 2026-09-25",
         "source_refs": [
           "onet-wages"
         ]
@@ -15755,9 +15454,9 @@
         "derivation": null,
         "display_value": "991,600 人（2024）",
         "fact_id": "employment-2024",
-        "market": "美国",
+        "market": "美國",
         "measure": "employment level",
-        "occupation_scope": "Childcare Workers 合并职业口径",
+        "occupation_scope": "Childcare Workers 合併職業口徑",
         "period": "2024 employment; accessed 2026-09-25",
         "source_refs": [
           "onet-trends"
@@ -15767,9 +15466,9 @@
         "derivation": null,
         "display_value": "下降 3%（2024—2034，Decline）",
         "fact_id": "employment-projection",
-        "market": "美国",
+        "market": "美國",
         "measure": "employment projection",
-        "occupation_scope": "Childcare Workers 合并职业口径",
+        "occupation_scope": "Childcare Workers 合併職業口徑",
         "period": "2024—2034 projection; accessed 2026-09-25",
         "source_refs": [
           "onet-trends"
@@ -15779,9 +15478,9 @@
         "derivation": null,
         "display_value": "年均約 160,200 個空缺（2024—2034）",
         "fact_id": "us-openings",
-        "market": "美国",
+        "market": "美國",
         "measure": "annual job openings",
-        "occupation_scope": "Childcare Workers 合并职业口径",
+        "occupation_scope": "Childcare Workers 合併職業口徑",
         "period": "2024—2034 projection; accessed 2026-09-25",
         "source_refs": [
           "onet-trends"
@@ -15789,9 +15488,9 @@
       },
       {
         "derivation": null,
-        "display_value": "S（社会型）",
+        "display_value": "S（社會型）",
         "fact_id": "interest-code",
-        "market": "美国",
+        "market": "美國",
         "measure": "RIASEC interest code",
         "occupation_scope": "Nannies exact occupation",
         "period": "O*NET 2026 occupational profile; accessed 2026-09-25",
@@ -15801,9 +15500,9 @@
       },
       {
         "derivation": null,
-        "display_value": "Job Zone 1—2（SVP 低于 6.0）",
+        "display_value": "Job Zone 1—2（SVP 低於 6.0）",
         "fact_id": "job-zone",
-        "market": "美国",
+        "market": "美國",
         "measure": "preparation level",
         "occupation_scope": "Nannies exact occupation",
         "period": "O*NET 2026 occupational profile; accessed 2026-09-25",
@@ -15812,25 +15511,13 @@
         ]
       },
       {
-        "derivation": null,
-        "display_value": "50,100 元/年",
-        "fact_id": "cn-wage-median",
-        "market": "中国大陆全国口径",
-        "measure": "occupational category wage percentile",
-        "occupation_scope": "居民服务人员职业中类（2024 年企业薪酬调查，非本职业精确口径）",
-        "period": "2024 enterprise wage survey; published 2025-06-27; accessed 2026-09-25",
-        "source_refs": [
-          "mohrss-wage"
-        ]
-      },
-      {
         "derivation": "三項代表核心任務等權的模型影響指數，非實際工時佔比或失業機率。floor((0+25+50)/3+0.5)=25; fermatmind-ai-impact-v1; 2026-10-18.",
         "display_value": "25%",
         "fact_id": "fermatmind-ai-impact-estimate",
-        "market": "不限定单一地区；依赖具体组织场景",
-        "measure": "AI影响度（编辑估算）",
-        "occupation_scope": "保姆",
-        "period": "2026-10-18 评估；2026年前后工具能力边界",
+        "market": "不限定單一地區；依賴具體組織場景",
+        "measure": "AI影響度（編輯估算）",
+        "occupation_scope": "居家托育人員",
+        "period": "2026-10-18 評估；2026年前後工具能力邊界",
         "source_refs": [
           "source-fermatmind-ai-rubric"
         ]
@@ -15845,9 +15532,9 @@
       "label": "AI影響度"
     },
     "badges": [
-      "日常照護與安全",
-      "一日流程安排",
-      "與家長交接記錄"
+      "居家托育人員",
+      "工作內容與入行",
+      "臺灣職缺與薪資"
     ],
     "metrics": [
       {
@@ -15866,7 +15553,7 @@
         "availability": "available",
         "fact_ref": "employment-2024",
         "key": "us_employment",
-        "label": "美國在崗人數"
+        "label": "美國在職人數"
       },
       {
         "availability": "available",
@@ -15875,10 +15562,10 @@
         "label": "美國年均職位空缺"
       },
       {
-        "availability": "available",
-        "fact_ref": "cn-wage-median",
+        "availability": "missing",
+        "fact_ref": null,
         "key": "china_pay",
-        "label": "中國大陸薪資參考"
+        "label": "臺灣薪資見下方"
       }
     ]
   },
@@ -15886,17 +15573,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "保姆（O*NET 39-9011.01）在私人家庭中照護兒童，支援家長滿足兒童的身體、情感、智力與社會需要：安排膳食與作息、組織遊戲與外出、輔導作業、協助習慣養成與安全防護，並與家長定期溝通與交接記錄。本頁只用官方來源說明職業範圍、任務、準備要求、中美統計口徑與授權邊界。"
+      "text": "想從事居家托育？先看在宅與到宅的服務差異、生活照顧與家長交接，再核對臺灣的登記流程、收託條件與報酬怎麼比較。居家托育人員在「和家長確認接送、照顧時間、飲食及緊急聯絡方式」時如何分工？"
     },
     "title": {
       "availability": "available",
-      "text": "保姆"
+      "text": "居家托育人員做什麼？保母登記與收託"
     }
   },
-  "source_content_sha256": "f4e1b3798adce4569ad733c562e91946c8adc8d1aa3b85f13c98b76ec1c68e21",
+  "source_content_sha256": "8a182ec0cc48811d64d02b6965f42b1aa6bba31f47e0d73cbfaf0fc2956e2a78",
   "subject": {
     "canonical_slug": "nannies",
-    "name": "保姆",
-    "summary": "保姆（O*NET 39-9011.01）在私人家庭中照護兒童，支援家長滿足兒童的身體、情感、智力與社會需要：安排膳食與作息、組織遊戲與外出、輔導作業、協助習慣養成與安全防護，並與家長定期溝通與交接記錄。本頁只用官方來源說明職業範圍、任務、準備要求、中美統計口徑與授權邊界。"
+    "name": "居家托育人員",
+    "summary": "居家托育人員依約在自己的服務處所或到兒童住所提供托育，照顧日常生活與安全，並和家長維持交接和紀錄。"
   }
 }

@@ -2,12 +2,6 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
-      "fact:cn-optician-retail-nonprivate-2025": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-optician-retail-private-2025": {
-        "status": "pending_mapping"
-      },
       "fact:fermatmind-ai-impact-estimate": {
         "status": "pending_mapping"
       },
@@ -125,6 +119,9 @@
       "item:opticians-dispensing.path.career-path-block.12": {
         "status": "mapped"
       },
+      "item:opticians-dispensing.path.career-path-block.tw": {
+        "status": "pending_mapping"
+      },
       "item:opticians-dispensing.path.credential-boundary.11": {
         "status": "mapped"
       },
@@ -139,6 +136,12 @@
       },
       "item:opticians-dispensing.path.entry-role-comparison.4": {
         "status": "mapped"
+      },
+      "item:opticians-dispensing.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:opticians-dispensing.path.entry-work-sample-data.2": {
+        "status": "pending_mapping"
       },
       "item:opticians-dispensing.path.entry-work-sample-data.3": {
         "status": "pending_mapping"
@@ -164,17 +167,38 @@
       "item:opticians-dispensing.profile.career-quick-answers-block.7": {
         "status": "mapped"
       },
+      "item:opticians-dispensing.profile.career-quick-answers-block.tw": {
+        "status": "pending_mapping"
+      },
+      "item:opticians-dispensing.profile.career-quick-answers-block.tw-entry": {
+        "status": "pending_mapping"
+      },
+      "item:opticians-dispensing.profile.career-quick-answers-block.tw-role": {
+        "status": "pending_mapping"
+      },
       "item:opticians-dispensing.profile.definition-block.1": {
         "status": "mapped"
+      },
+      "item:opticians-dispensing.profile.definition-block.tw": {
+        "status": "pending_mapping"
       },
       "item:opticians-dispensing.profile.onet-structured-fields-block.8": {
         "status": "mapped"
       },
+      "item:opticians-dispensing.profile.onet-structured-fields-block.tw": {
+        "status": "pending_mapping"
+      },
       "item:opticians-dispensing.profile.responsibilities-block.2": {
         "status": "mapped"
       },
+      "item:opticians-dispensing.profile.responsibilities-block.tw": {
+        "status": "pending_mapping"
+      },
       "item:opticians-dispensing.profile.work-context-block.6": {
         "status": "mapped"
+      },
+      "item:opticians-dispensing.profile.work-context-block.tw": {
+        "status": "pending_mapping"
       },
       "item:opticians-dispensing.quick-decision.fermat-decision-card.1": {
         "status": "mapped"
@@ -2615,20 +2639,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.01.table.rows.02.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            0,
-            "table",
-            "rows",
-            1,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.01.table.rows.02.secondary_value": {
         "ref": null,
@@ -2663,20 +2675,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.01.table.rows.03.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            0,
-            "table",
-            "rows",
-            2,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.01.table.rows.03.secondary_value": {
         "ref": null,
@@ -2736,20 +2736,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.02.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            1,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.02.secondary_value": {
         "ref": null,
@@ -2764,20 +2752,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.03.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            2,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.03.secondary_value": {
         "ref": null,
@@ -2792,20 +2768,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.04.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            3,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.04.secondary_value": {
         "ref": null,
@@ -2820,20 +2784,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.05.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            4,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.05.secondary_value": {
         "ref": null,
@@ -2848,20 +2800,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.06.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            5,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.06.secondary_value": {
         "ref": null,
@@ -2876,20 +2816,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.07.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            6,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.07.secondary_value": {
         "ref": null,
@@ -2949,20 +2877,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.02.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            1,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.02.secondary_value": {
         "ref": null,
@@ -2977,20 +2893,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.03.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            2,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.03.secondary_value": {
         "ref": null,
@@ -3005,20 +2909,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.04.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            3,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.04.secondary_value": {
         "ref": null,
@@ -3033,20 +2925,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.05.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            4,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.05.secondary_value": {
         "ref": null,
@@ -3061,20 +2941,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.06.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            5,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.06.secondary_value": {
         "ref": null,
@@ -3157,18 +3025,8 @@
         "status": "mapped"
       },
       "career_risk_cards.risks.01.evidence_refs.02": {
-        "ref": {
-          "path": [
-            "components",
-            "career_risk_cards",
-            "risks",
-            0,
-            "evidence_refs",
-            1
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_risk_cards.risks.01.mitigation": {
         "ref": null,
@@ -3214,18 +3072,8 @@
         "status": "mapped"
       },
       "career_risk_cards.risks.02.evidence_refs.02": {
-        "ref": {
-          "path": [
-            "components",
-            "career_risk_cards",
-            "risks",
-            1,
-            "evidence_refs",
-            1
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_risk_cards.risks.02.mitigation": {
         "ref": null,
@@ -3271,18 +3119,8 @@
         "status": "mapped"
       },
       "career_risk_cards.risks.03.evidence_refs.02": {
-        "ref": {
-          "path": [
-            "components",
-            "career_risk_cards",
-            "risks",
-            2,
-            "evidence_refs",
-            1
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_risk_cards.risks.03.mitigation": {
         "ref": null,
@@ -3328,18 +3166,8 @@
         "status": "mapped"
       },
       "career_risk_cards.risks.04.evidence_refs.02": {
-        "ref": {
-          "path": [
-            "components",
-            "career_risk_cards",
-            "risks",
-            3,
-            "evidence_refs",
-            1
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_risk_cards.risks.04.mitigation": {
         "ref": null,
@@ -3385,18 +3213,8 @@
         "status": "mapped"
       },
       "career_risk_cards.risks.05.evidence_refs.02": {
-        "ref": {
-          "path": [
-            "components",
-            "career_risk_cards",
-            "risks",
-            4,
-            "evidence_refs",
-            1
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_risk_cards.risks.05.mitigation": {
         "ref": null,
@@ -3442,18 +3260,8 @@
         "status": "mapped"
       },
       "career_risk_cards.risks.06.evidence_refs.02": {
-        "ref": {
-          "path": [
-            "components",
-            "career_risk_cards",
-            "risks",
-            5,
-            "evidence_refs",
-            1
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_risk_cards.risks.06.mitigation": {
         "ref": null,
@@ -3606,18 +3414,8 @@
         "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.02.metric": {
-        "ref": {
-          "path": [
-            "components",
-            "career_snapshot_primary_locale",
-            "salary",
-            "bls_table",
-            1,
-            "指标"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.02.value": {
         "ref": null,
@@ -3640,18 +3438,8 @@
         "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.03.metric": {
-        "ref": {
-          "path": [
-            "components",
-            "career_snapshot_primary_locale",
-            "salary",
-            "bls_table",
-            2,
-            "指标"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.03.value": {
         "ref": null,
@@ -6277,34 +6065,12 @@
         "status": "mapped"
       },
       "faq_block.items.06.answer": {
-        "ref": {
-          "id": "opticians-dispensing.sources.faq-block.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "opticians-dispensing.faq.6"
-            },
-            "answer"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "faq_block.items.06.question": {
-        "ref": {
-          "id": "opticians-dispensing.sources.faq-block.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "opticians-dispensing.faq.6"
-            },
-            "question"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "faq_block.items.07.answer": {
         "ref": {
@@ -7973,17 +7739,8 @@
         "status": "unfilled"
       },
       "onet_structured_fields_block.rows.02.label": {
-        "ref": {
-          "path": [
-            "components",
-            "onet_structured_fields_block",
-            "rows",
-            1,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "onet_structured_fields_block.rows.02.secondary_value": {
         "ref": null,
@@ -7998,17 +7755,8 @@
         "status": "unfilled"
       },
       "onet_structured_fields_block.rows.03.label": {
-        "ref": {
-          "path": [
-            "components",
-            "onet_structured_fields_block",
-            "rows",
-            2,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "onet_structured_fields_block.rows.03.secondary_value": {
         "ref": null,
@@ -8023,17 +7771,8 @@
         "status": "unfilled"
       },
       "onet_structured_fields_block.rows.04.label": {
-        "ref": {
-          "path": [
-            "components",
-            "onet_structured_fields_block",
-            "rows",
-            3,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "onet_structured_fields_block.rows.04.secondary_value": {
         "ref": null,
@@ -8048,17 +7787,8 @@
         "status": "unfilled"
       },
       "onet_structured_fields_block.rows.05.label": {
-        "ref": {
-          "path": [
-            "components",
-            "onet_structured_fields_block",
-            "rows",
-            4,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "onet_structured_fields_block.rows.05.secondary_value": {
         "ref": null,
@@ -9777,69 +9507,24 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.03.accessed_at": {
-        "ref": {
-          "id": "opticians-dispensing.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages"
-            },
-            "accessed_at"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.03.details.01": {
-        "ref": {
-          "id": "opticians-dispensing.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages"
-            },
-            "details",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.03.details.02": {
         "ref": null,
         "status": "unfilled"
       },
       "sources.published-sources.entries.03.evidence_type": {
-        "ref": {
-          "id": "opticians-dispensing.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages"
-            },
-            "evidence_type"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.03.limitation": {
-        "ref": {
-          "id": "opticians-dispensing.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages"
-            },
-            "limitation"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.03.market": {
         "ref": {
@@ -9855,79 +9540,24 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.03.name": {
-        "ref": {
-          "id": "opticians-dispensing.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages"
-            },
-            "name"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.03.period": {
-        "ref": {
-          "id": "opticians-dispensing.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages"
-            },
-            "period"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.03.publisher": {
-        "ref": {
-          "id": "opticians-dispensing.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages"
-            },
-            "publisher"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.03.scope": {
-        "ref": {
-          "id": "opticians-dispensing.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages"
-            },
-            "scope"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.03.url": {
-        "ref": {
-          "id": "opticians-dispensing.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages"
-            },
-            "url"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.04.accessed_at": {
         "ref": {
@@ -9945,20 +9575,8 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.04.details.01": {
-        "ref": {
-          "id": "opticians-dispensing.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "onet-context"
-            },
-            "details",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.04.evidence_type": {
         "ref": {
@@ -10094,20 +9712,8 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.05.details.01": {
-        "ref": {
-          "id": "opticians-dispensing.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "onet-details"
-            },
-            "details",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.05.details.02": {
         "ref": null,
@@ -10718,20 +10324,8 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.09.details.01": {
-        "ref": {
-          "id": "opticians-dispensing.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "onet-tasks"
-            },
-            "details",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.09.details.02": {
         "ref": null,
@@ -10871,20 +10465,8 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.10.details.01": {
-        "ref": {
-          "id": "opticians-dispensing.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "onet-wages"
-            },
-            "details",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.10.details.02": {
         "ref": null,
@@ -11024,20 +10606,8 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.11.details.01": {
-        "ref": {
-          "id": "opticians-dispensing.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "source-pack-onet-custom"
-            },
-            "details",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.11.details.02": {
         "ref": null,
@@ -11177,20 +10747,8 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.12.details.01": {
-        "ref": {
-          "id": "opticians-dispensing.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "source-pack-onet-details"
-            },
-            "details",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.12.details.02": {
         "ref": null,
@@ -11330,20 +10888,8 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.13.details.01": {
-        "ref": {
-          "id": "opticians-dispensing.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "source-pack-onet-hot_tech"
-            },
-            "details",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.13.details.02": {
         "ref": null,
@@ -11470,18 +11016,8 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.14.details.01": {
-        "ref": {
-          "id": "opticians-dispensing.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            13,
-            "details",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.14.evidence_type": {
         "ref": {
@@ -11601,18 +11137,8 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.15.details.01": {
-        "ref": {
-          "id": "opticians-dispensing.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            14,
-            "details",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.15.evidence_type": {
         "ref": {
@@ -12047,7 +11573,7 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "直接判斷：喜歡把光學處方、面部測量和顧客需求轉為舒適準確的眼鏡，並願反覆調整，可探索配鏡師"
+              "直接判斷：喜歡把光學處方、面部測量和顧客需求轉為舒適準確的眼鏡，並願反覆調整，可探索眼鏡配鏡人員"
             ]
           },
           "id": "opticians-dispensing.quick-decision.fermat-decision-card.1",
@@ -12061,7 +11587,7 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "正向證據：能核左右眼、瞳距、鏡片引數和佩戴反饋，不把銷售話術代替處方要求。"
+              "正向證據：能核左右眼、瞳距、鏡片參數和佩戴反饋，不把銷售話術代替處方要求。"
             ]
           },
           "id": "opticians-dispensing.quick-decision.fermat-decision-card.2",
@@ -12075,7 +11601,7 @@
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "安全試作：用虛構處方和鏡架尺寸製作配鏡單與成鏡核驗清單；不為真實顧客開處方"
+              "安全試作：用情境處方和鏡架尺寸製作配鏡單與成鏡核對清單；不為真實顧客開處方"
             ]
           },
           "id": "opticians-dispensing.quick-decision.fit-decision-checklist.3",
@@ -12089,7 +11615,7 @@
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "復盤時核書面處方、瞳距、鏡架適配和成鏡質量，並確認職責和授權邊界。"
+              "復盤時核書面處方、瞳距、鏡架適合和成鏡品質，並確認職責和授權邊界。"
             ]
           },
           "id": "opticians-dispensing.quick-decision.fit-decision-checklist.4",
@@ -12111,22 +11637,23 @@
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "本頁對應O*NET 29-2081.00 Opticians, Dispensing；核心是依據書面光學處方測量顧客面部與瞳距，幫助選擇鏡架和鏡片，向實驗室下達加工單，核成鏡引數並調整佩戴；不獨立診斷或開處方。"
+              "本頁對應O*NET 29-2081.00 Opticians, Dispensing；核心是依據書面光學處方測量顧客面部與瞳距，幫助選擇鏡架和鏡片，向實驗室下達加工單，核成鏡參數並調整佩戴；不獨立診斷或開處方。"
             ]
           },
           "id": "opticians-dispensing.profile.definition-block.1",
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "核書面處方和左右眼鏡片引數。",
-              "量瞳距、鼻梁、鏡腿和鏡片中心。",
+              "核書面處方和左右眼鏡片參數。",
+              "量瞳距、鼻樑、鏡腿和鏡片中心。",
               "按處方、臉型和佩戴需求選鏡架。",
               "把鏡片材料與尺寸寫給實驗室。"
             ]
@@ -12135,21 +11662,23 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.work-context-block",
           "data": {
             "paragraphs": [
-              "核心流程為：核書面處方和左右眼鏡片引數。；量瞳距、鼻梁、鏡腿和鏡片中心。；按處方、臉型和佩戴需求選鏡架。；把鏡片材料與尺寸寫給實驗室。。"
+              "核心流程為：核書面處方和左右眼鏡片參數。；量瞳距、鼻樑、鏡腿和鏡片中心。；按處方、臉型和佩戴需求選鏡架。；把鏡片材料與尺寸寫給實驗室。。"
             ]
           },
           "id": "opticians-dispensing.profile.work-context-block.6",
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12163,7 +11692,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12177,6 +11707,86 @@
           "source_refs": [
             "onet-details"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "眼鏡配鏡人員協助依有效資料選擇鏡片與鏡框，確認訂單和成品，並安排交件及調整。涉及驗光時須按臺灣法定業務分工。"
+            ]
+          },
+          "id": "opticians-dispensing.profile.definition-block.tw",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "entries": [
+              "依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間。",
+              "核對送單資料、鏡片品項和成品，安排取件及鏡框調整。",
+              "遇到驗光、視力疑義或眼睛不適時，向持證人員或眼科轉介適當的問題。"
+            ]
+          },
+          "id": "opticians-dispensing.profile.responsibilities-block.tw",
+          "type": "list"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "在門市要並行接待、商品說明、訂單查詢和售後服務。週末或晚間可能較忙，部分職缺同時有銷售目標。"
+            ]
+          },
+          "id": "opticians-dispensing.profile.work-context-block.tw",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "成品標籤的鏡片型號和原訂單不同。試著整理要先查哪張原件，再決定如何向顧客說明延後交付。"
+            ]
+          },
+          "id": "opticians-dispensing.profile.career-quick-answers-block.tw",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "O*NET 29-2081.00 提供美國的職類參考。"
+            ]
+          },
+          "id": "opticians-dispensing.profile.onet-structured-fields-block.tw",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "配鏡服務與法定驗光業務分開看。驗光師及驗光生須具相應資格，且應遵守年齡等執業限制；門市職稱不能當成驗光資格。"
+            ]
+          },
+          "id": "opticians-dispensing.profile.career-quick-answers-block.tw-role",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "看職缺是門市配鏡與銷售，還是要求驗光師或驗光生身分。可用教學訂單練查驗及售後交接，驗光資格另查應考和執業條件。"
+            ]
+          },
+          "id": "opticians-dispensing.profile.career-quick-answers-block.tw-entry",
           "type": "prose"
         }
       ]
@@ -12234,7 +11844,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "驗光師與本職業區別：配鏡師依書面處方執行。"
+              "驗光師與本職業區別：眼鏡配鏡人員依書面處方執行。"
             ]
           },
           "id": "opticians-dispensing.direction-comparison.adjacent-career-comparison-table.4",
@@ -12284,7 +11894,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "用虛構樣本認識處方核對。"
+              "用情境樣本認識處方核對。"
             ]
           },
           "id": "opticians-dispensing.ai-impact.ai-impact-table.2",
@@ -12298,7 +11908,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "在崗者"
+              "在職者"
             ]
           },
           "id": "opticians-dispensing.ai-impact.ai-impact-table.3",
@@ -12312,7 +11922,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "核配鏡單、測量記錄、成鏡引數和佩戴調整記錄並守授權。"
+              "核配鏡單、測量紀錄、成鏡參數和佩戴調整紀錄並守授權。"
             ]
           },
           "id": "opticians-dispensing.ai-impact.ai-impact-table.4",
@@ -12340,7 +11950,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "檢查處方核對、配鏡尺寸、成鏡放行和異常轉診責任和異常升級。"
+              "檢查處方核對、配鏡尺寸、成鏡核准使用和異常轉介責任和異常通報上級。"
             ]
           },
           "id": "opticians-dispensing.ai-impact.ai-impact-table.6",
@@ -12368,7 +11978,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "補目標裝置或崗位訓練，核資格。"
+              "補目標設備或職務訓練，核資格。"
             ]
           },
           "id": "opticians-dispensing.ai-impact.ai-impact-table.8",
@@ -12390,12 +12000,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "證據不足：中國配鏡師全國同口徑中位數未取得。2025批發和零售業城鎮非私營135,749元、私營69,622元年稅前年均，僅眼鏡零售僱主方向寬行業，含其他批零崗位非本職工資個人區間，不含個體店主自由職業或店鋪利潤；診所僱主和製造任務另核。"
+              "門市受僱待遇常要分底薪及業績獎金。勞動部表 3 將「配鏡、驗光技術員」合併統計，不能直接讀出只做門市配鏡的薪資。"
             ]
           },
           "id": "opticians-dispensing.china-salary.career-snapshot-primary-locale.1",
           "source_refs": [
-            "nbs-wages"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -12404,12 +12014,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "中國崗位應另核地區、單位、職責、班制和資格；美國29-2081.00年薪不可直接換算。"
+              "對照勞動部職類別薪資調查表 3 的相關職類，再看零售業及相關醫療服務業產業表。"
             ]
           },
           "id": "opticians-dispensing.china-salary.career-snapshot-primary-locale.2",
           "source_refs": [
-            "nbs-wages"
+            "tw-mol-pay-survey"
           ],
           "type": "prose"
         },
@@ -12418,12 +12028,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "證據不足：缺中國同職業全國工資分位及統一起薪，不以寬行業均值代填。"
+              "比較職缺時先確認是否屬於配鏡、驗光技術員，以及受僱、約聘或承攬等不同方式。"
             ]
           },
           "id": "opticians-dispensing.china-salary.career-snapshot-primary-locale.3",
           "source_refs": [
-            "nbs-wages"
+            "tw-mol-pay-survey"
           ],
           "type": "prose"
         },
@@ -12432,12 +12042,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "核查提示：處方核對、測量、鏡架調整和成鏡交付按所在地經營規則與機構授權核；國家統計局工資不證明驗光診斷、開方或醫療許可。"
+              "臺灣職務、資格或技術範圍可核對「驗光人員法」。"
             ]
           },
           "id": "opticians-dispensing.china-salary.career-snapshot-primary-locale.4",
           "source_refs": [
-            "nbs-wages"
+            "tw-local-reference"
           ],
           "type": "prose"
         }
@@ -12454,7 +12064,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "BLS精確職業29-2081.00在2025年薪中位數為47,260美元；統計分佈不代表個人合同。"
+              "BLS精確職業29-2081.00在2025年薪中位數為47,260美元；統計分佈不代表個人契約。"
             ]
           },
           "id": "opticians-dispensing.us-salary.career-snapshot-secondary-locale.1",
@@ -12468,7 +12078,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "工資分位以同職業官方明細為準，不能把父類或相鄰職業的分位搬來。"
+              "薪資分位以同職業官方明細為準，不能把父類或相近職務的分位搬來。"
             ]
           },
           "id": "opticians-dispensing.us-salary.career-snapshot-secondary-locale.2",
@@ -12482,7 +12092,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "地區、行業、班制、工時、經驗和資格可改變實際報價。"
+              "地區、產業、班制、工時、經驗和資格可改變實際報價。"
             ]
           },
           "id": "opticians-dispensing.us-salary.career-snapshot-secondary-locale.3",
@@ -12496,7 +12106,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "2025年美國在崗約74300人，統計範圍為29-2081.00。"
+              "2025年美國在職約74300人，統計範圍為29-2081.00。"
             ]
           },
           "id": "opticians-dispensing.us-salary.career-snapshot-secondary-locale.4",
@@ -12510,7 +12120,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "美國29-2081精確職業2025—2035總體增長4.2%、官方淨增3100人，年均5600空缺含替補；非淨變化當前招聘，非AI採用替代或個人失業。"
+              "美國29-2081精確職業2025—2035總體增長4.2%、官方淨增3100人，年均5600空缺含替補；非淨變化當前招募，非AI採用替代或個人失業。"
             ]
           },
           "id": "opticians-dispensing.us-salary.career-snapshot-secondary-locale.5",
@@ -12524,7 +12134,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "美國工資與預測不能代替中國工資或個人錄用機率。"
+              "門市受僱待遇常要分底薪及業績獎金。"
             ]
           },
           "id": "opticians-dispensing.us-salary.career-snapshot-secondary-locale.6",
@@ -12546,8 +12156,8 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "entries": [
-              "能核左右眼、瞳距、鏡片引數和佩戴反饋，不把銷售話術代替處方要求。",
-              "能核左右眼、瞳距、鏡片引數和佩戴反饋，不把銷售話術代替處方要求。"
+              "能核左右眼、瞳距、鏡片參數和佩戴反饋，不把銷售話術代替處方要求。",
+              "安排「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」時，遇到驗光、視力疑義或眼睛不適時，向持證人員或眼科轉介適當的問題。"
             ]
           },
           "id": "opticians-dispensing.fit.riasec-fit-block.1",
@@ -12576,7 +12186,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "entries": [
-              "能把配鏡單、測量記錄、成鏡引數和佩戴調整記錄交給下一責任人。"
+              "能把配鏡單、測量紀錄、成鏡參數和佩戴調整紀錄交給下一責任人。"
             ]
           },
           "id": "opticians-dispensing.fit.personality-fit-block.3",
@@ -12590,7 +12200,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "entries": [
-              "異常時按程式停下並升級。"
+              "異常時依程序停下並通報上級。"
             ]
           },
           "id": "opticians-dispensing.fit.personality-fit-block.4",
@@ -12618,8 +12228,8 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "entries": [
-              "忽視處方核對、配鏡尺寸、成鏡放行和異常轉診責任不宜獨立工作。",
-              "忽視處方核對、配鏡尺寸、成鏡放行和異常轉診責任不宜獨立工作。"
+              "忽視處方核對、配鏡尺寸、成鏡核准使用和異常轉介責任不宜獨立工作。",
+              "忽視處方核對、配鏡尺寸、成鏡核准使用和異常轉介責任不宜獨立工作。"
             ]
           },
           "id": "opticians-dispensing.fit.personality-fit-block.6",
@@ -12633,7 +12243,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "能力判斷可觀察受監督處方核對、測量記錄及顧客交接反饋；興趣僅探索，不證明臨床診斷、開方或法域許可。"
+              "能力判斷可觀察受監督處方核對、測量紀錄及顧客交接反饋；興趣僅探索，不證明臨床診斷、開方或法域許可。"
             ]
           },
           "id": "opticians-dispensing.fit.personality-fit-block.7",
@@ -12647,7 +12257,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "試作只使用虛構資訊，真實任務須按資格和監督邊界。"
+              "試作只使用情境資訊，真實任務須按資格和監督邊界。"
             ]
           },
           "id": "opticians-dispensing.fit.personality-fit-block.8",
@@ -12697,7 +12307,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "鏡架不合：鼻托或鏡腿壓迫。；可能導致佩戴不適。。控制：試戴調整和回訪。"
+              "鏡架不合：鼻託或鏡腿壓迫。；可能導致佩戴不適。。控制：試戴調整和回訪。"
             ]
           },
           "id": "opticians-dispensing.risk.career-risk-cards.3",
@@ -12725,7 +12335,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "共同升級：遇到裝置、人員、資料或授權異常先暫停，留痕並交有許可權人員。"
+              "共同通報上級：遇到設備、人員、資料或授權異常先暫停，留痕並交有權限人員。"
             ]
           },
           "id": "opticians-dispensing.risk.career-risk-cards.5",
@@ -12747,13 +12357,14 @@
           "copy_key": "career.item.recruitment-sample",
           "data": {
             "paragraphs": [
-              "安全探索僅用虛構處方標籤和鏡架尺寸做配鏡單與成鏡核驗清單；不為真實顧客開方或配鏡。紙面代號僅編輯練習，非真實度數、醫學閾值或光學公差；真實工作須訓練授權。"
+              "安排「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」時，核對送單資料、鏡片品項和成品，安排取件及鏡框調整。"
             ]
           },
           "id": "opticians-dispensing.path.recruitment-sample.1",
           "source_refs": [
-            "internal-ai-rubric"
+            "tw-local-reference"
           ],
+          "title": "職缺與任用資料",
           "type": "notice"
         },
         {
@@ -12761,28 +12372,30 @@
           "copy_key": "career.item.recruitment-signals",
           "data": {
             "paragraphs": [
-              "BLS列高中畢業或同等學歷、通常長期在崗訓練；部分美國州要求執照，中國配鏡崗位按當地職業和經營規則核。；真實職責依當地規則和僱主授權，轉崗須補目標崗位訓練。"
+              "配鏡服務與法定驗光業務分開看。"
             ]
           },
           "id": "opticians-dispensing.path.recruitment-signals.2",
           "source_refs": [
             "onet-education"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.entry-work-sample-data",
           "data": {
             "paragraphs": [
-              "題面：虛構G單要求左眼L1、右眼R2、鏡架F1，成鏡標籤卻左眼R2、右眼L1、鏡架F1；H單三標籤吻合，但記錄瞳距空白，新人想直接交付。練習規則：左右標籤必須對應原單且測量記錄完整。只核紙面標籤，列每單暫停交付理由與上報物件，不猜填測量或改處方。"
+              "題面：情境G單要求左眼L1、右眼R2、鏡架F1，成鏡標籤卻左眼R2、右眼L1、鏡架F1；H單三標籤吻合，但紀錄瞳距空白，新人想直接交付。練習規則：左右標籤必須對應原單且測量紀錄完整。只核紙筆標籤，列每單暫停交付理由與上報物件，不猜填測量或改處方。"
             ]
           },
           "id": "opticians-dispensing.path.entry-work-sample-data.3",
           "source_refs": [
             "internal-ai-rubric"
           ],
-          "type": "notice"
+          "type": "notice",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12798,38 +12411,38 @@
             "rows": [
               [
                 "處方核對",
-                "核書面處方和左右眼鏡片引數。",
-                "處方核對、配鏡尺寸、成鏡放行和異常轉診責任",
-                "配鏡單、測量記錄、成鏡引數和佩戴調整記錄",
-                "核處方核對記錄"
+                "核書面處方和左右眼鏡片參數。",
+                "眼鏡配鏡人員協助依有效資料選擇鏡片與鏡框，確認訂單和成品，並安排交件及調整。",
+                "眼鏡配鏡人員面試可用「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」的工作例說明怎麼確認內容、記下差異並交接。",
+                "核處方核對紀錄"
               ],
               [
                 "面部測量",
-                "量瞳距、鼻梁、鏡腿和鏡片中心。",
-                "處方核對、配鏡尺寸、成鏡放行和異常轉診責任",
-                "配鏡單、測量記錄、成鏡引數和佩戴調整記錄",
-                "核面部測量記錄"
+                "量瞳距、鼻樑、鏡腿和鏡片中心。",
+                "涉及驗光時須按臺灣法定業務分工。",
+                "職務若包含「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」，眼鏡配鏡人員可用成果及交班記錄說明實際負責的範圍。",
+                "核面部測量紀錄"
               ],
               [
                 "鏡架選配",
                 "按處方、臉型和佩戴需求選鏡架。",
-                "處方核對、配鏡尺寸、成鏡放行和異常轉診責任",
-                "配鏡單、測量記錄、成鏡引數和佩戴調整記錄",
-                "核鏡架選配記錄"
+                "眼鏡配鏡人員可把「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」的原始資料與交付版本一起整理，方便接手者追查。",
+                "職務若包含「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」，眼鏡配鏡人員可用成果及交班記錄說明實際負責的範圍。",
+                "核鏡架選配紀錄"
               ],
               [
                 "加工下單",
                 "把鏡片材料與尺寸寫給實驗室。",
-                "處方核對、配鏡尺寸、成鏡放行和異常轉診責任",
-                "配鏡單、測量記錄、成鏡引數和佩戴調整記錄",
-                "核加工下單記錄"
+                "眼鏡配鏡人員可把「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」的原始資料與交付版本一起整理，方便接手者追查。",
+                "安排「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」時，眼鏡配鏡人員協助依有效資料選擇鏡片與鏡框，確認訂單和成品，並安排交件及調整。",
+                "核加工下單紀錄"
               ],
               [
                 "成鏡檢驗",
                 "用儀器核鏡片度數與裝配。",
-                "處方核對、配鏡尺寸、成鏡放行和異常轉診責任",
-                "配鏡單、測量記錄、成鏡引數和佩戴調整記錄",
-                "核成鏡檢驗記錄"
+                "眼鏡配鏡人員面試可用「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」的工作例說明怎麼確認內容、記下差異並交接。",
+                "安排「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」時，眼鏡配鏡人員協助依有效資料選擇鏡片與鏡框，確認訂單和成品，並安排交件及調整。",
+                "核成鏡檢驗紀錄"
               ]
             ]
           },
@@ -12848,7 +12461,7 @@
                 "id": "opticians-dispensing.employer-evidence.1",
                 "values": [
                   "G/H暫緩與轉交參考",
-                  "參考：G左右標籤互換先暫緩並核原單與成鏡記錄；H測量缺項標不完整交授權人核記錄或複測，不以標籤吻合直接交付。兩單都保原輸入和異常留痕，不擅自交換實物或填瞳距。"
+                  "參考：G左右標籤互換先暫緩並核原單與成鏡紀錄；H測量缺項標不完整交授權人核紀錄或複測，不以標籤吻合直接交付。兩單都保原輸入和異常留痕，不擅自交換實物或填瞳距。"
                 ]
               }
             ]
@@ -12868,7 +12481,7 @@
                 "id": "path-6-1",
                 "values": [
                   "兩單核對錶與解釋草稿",
-                  "交兩行核對表：虛構單號、原左右標籤、成鏡左右標籤、鏡架、瞳距完整性、異常、授權轉交和模擬複核；附更正留痕與顧客解釋草稿，說明未放行、不診斷開方或實際調整。"
+                  "交兩行核對表：情境單號、原左右標籤、成鏡左右標籤、鏡架、瞳距完整性、異常、授權轉交和模擬複查；附更正留痕與顧客解釋草稿，說明未核准使用、不診斷開方或實際調整。"
                 ]
               }
             ]
@@ -12904,7 +12517,7 @@
               ],
               [
                 "鏡架不合",
-                "鼻托或鏡腿壓迫。",
+                "鼻託或鏡腿壓迫。",
                 "試戴調整和回訪。",
                 "核鏡架不合處置"
               ],
@@ -12930,8 +12543,8 @@
               {
                 "id": "path-8-1",
                 "values": [
-                  "G/H七日紙面計劃",
-                  "第1天抄G/H虛構輸入與邊界；第2—3天建兩行原單/成鏡核對表；第4—5天核G左右互換及H缺瞳距，寫暫緩與轉交；第6—7天交表、異常與解釋草稿、許可權說明。保處方錯配、瞳距、鏡架不合、過度銷售四風險，不給真實顧客配鏡。"
+                  "G/H七日紙筆計劃",
+                  "第1天抄G/H情境輸入與邊界；第2—3天建兩行原單/成鏡核對表；第4—5天核G左右互換及H缺瞳距，寫暫緩與轉交；第6—7天交表、異常與解釋草稿、權限說明。保處方錯配、瞳距、鏡架不合、過度銷售四風險，不給真實顧客配鏡。"
                 ]
               }
             ]
@@ -12940,21 +12553,23 @@
           "source_refs": [
             "internal-ai-rubric"
           ],
-          "type": "timeline"
+          "type": "timeline",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.seven-day-decision",
           "data": {
             "entries": [
-              "入門補處方標籤、尺寸測量、鏡架選配、成鏡核驗和顧客解釋基礎，在監督下儲存低風險練習記錄；學歷、證書、經營許可和機構授權分別核，紙面G/H不證明臨床或加工能力。"
+              "入門補處方標籤、尺寸測量、鏡架選配、成鏡核對和顧客解釋基礎，在監督下儲存低風險練習紀錄；學歷、證書、經營許可和機構授權分別核，紙筆G/H不證明臨床或加工能力。"
             ]
           },
           "id": "opticians-dispensing.path.seven-day-decision.9",
           "source_refs": [
             "onet-education"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12971,56 +12586,56 @@
             ],
             "rows": [
               [
-                "崗位觀察",
-                "配鏡單、測量記錄、成鏡引數和佩戴調整記錄",
-                "BLS列高中畢業或同等學歷、通常長期在崗訓練；部分美國州要求執照，中國配鏡崗位按當地職業和經營規則核。",
+                "職務觀察",
+                "眼鏡配鏡人員協助依有效資料選擇鏡片與鏡框，確認訂單和成品，並安排交件及調整，面試時也可說明「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」所需的資料。",
+                "安排「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」時，依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間。",
                 "按地區及僱主",
-                "培訓不自動授獨立許可權",
+                "訓練不自動授獨立權限",
                 "學習者",
                 "核課程、授權和反饋"
               ],
               [
                 "基礎訓練",
-                "配鏡單、測量記錄、成鏡引數和佩戴調整記錄",
-                "BLS列高中畢業或同等學歷、通常長期在崗訓練；部分美國州要求執照，中國配鏡崗位按當地職業和經營規則核。",
+                "眼鏡配鏡人員協助依有效資料選擇鏡片與鏡框，確認訂單和成品，並安排交件及調整，面試時也可說明「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」所需的資料。",
+                "安排「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」時，核對送單資料、鏡片品項和成品，安排取件及鏡框調整。",
                 "按地區及僱主",
-                "培訓不自動授獨立許可權",
+                "訓練不自動授獨立權限",
                 "學習者",
                 "核課程、授權和反饋"
               ],
               [
-                "受監督實踐",
-                "配鏡單、測量記錄、成鏡引數和佩戴調整記錄",
-                "BLS列高中畢業或同等學歷、通常長期在崗訓練；部分美國州要求執照，中國配鏡崗位按當地職業和經營規則核。",
+                "受監督實作",
+                "安排「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」時，涉及驗光時須按臺灣法定業務分工。",
+                "安排「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」時，依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間。",
                 "按地區及僱主",
-                "培訓不自動授獨立許可權",
+                "訓練不自動授獨立權限",
                 "學習者",
                 "核課程、授權和反饋"
               ],
               [
-                "資格核驗",
-                "配鏡單、測量記錄、成鏡引數和佩戴調整記錄",
-                "BLS列高中畢業或同等學歷、通常長期在崗訓練；部分美國州要求執照，中國配鏡崗位按當地職業和經營規則核。",
+                "資格核對",
+                "安排「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」時，涉及驗光時須按臺灣法定業務分工。",
+                "核對送單資料、鏡片品項和成品，安排取件及鏡框調整，面試時也可說明「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」所需的資料。",
                 "按地區及僱主",
-                "培訓不自動授獨立許可權",
+                "訓練不自動授獨立權限",
                 "從業者",
                 "核課程、授權和反饋"
               ],
               [
                 "獨立交接",
-                "配鏡單、測量記錄、成鏡引數和佩戴調整記錄",
-                "BLS列高中畢業或同等學歷、通常長期在崗訓練；部分美國州要求執照，中國配鏡崗位按當地職業和經營規則核。",
+                "涉及驗光時須按臺灣法定業務分工，面試時也可說明「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」所需的資料。",
+                "核對送單資料、鏡片品項和成品，安排取件及鏡框調整，面試時也可說明「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」所需的資料。",
                 "按地區及僱主",
-                "培訓不自動授獨立許可權",
+                "訓練不自動授獨立權限",
                 "從業者",
                 "核課程、授權和反饋"
               ],
               [
                 "進階復盤",
-                "配鏡單、測量記錄、成鏡引數和佩戴調整記錄",
-                "BLS列高中畢業或同等學歷、通常長期在崗訓練；部分美國州要求執照，中國配鏡崗位按當地職業和經營規則核。",
+                "涉及驗光時須按臺灣法定業務分工，面試時也可說明「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」所需的資料。",
+                "依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間，面試時也可說明「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」所需的資料。",
                 "按地區及僱主",
-                "培訓不自動授獨立許可權",
+                "訓練不自動授獨立權限",
                 "從業者",
                 "核課程、授權和反饋"
               ]
@@ -13037,7 +12652,7 @@
           "copy_key": "career.item.credential-boundary",
           "data": {
             "paragraphs": [
-              "BLS列高中畢業或同等學歷、通常長期在崗訓練；部分美國州要求執照，中國配鏡崗位按當地職業和經營規則核。；真實職責依當地規則和僱主授權，轉崗須補目標崗位訓練。"
+              "配鏡服務與法定驗光業務分開看。"
             ]
           },
           "id": "opticians-dispensing.path.credential-boundary.11",
@@ -13051,7 +12666,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "BLS列高中畢業或同等學歷、通常長期在崗訓練；部分美國州要求執照，中國配鏡崗位按當地職業和經營規則核。；真實職責依當地規則和僱主授權，轉崗須補目標崗位訓練。 紙面G/H只核標籤與測量記錄完整性，不授真實配鏡許可權。"
+              "驗光師及驗光生須具相應資格，且應遵守年齡等執業限制；門市職稱不能當成驗光資格。"
             ]
           },
           "id": "opticians-dispensing.path.career-path-block.12",
@@ -13065,7 +12680,7 @@
           "copy_key": "career.item.entry-work-sample-data",
           "data": {
             "paragraphs": [
-              "只看虛構記錄。訂單確認了鏡架型號，但顧客試戴記錄用了另一尺寸。寫下要核的訂單欄位、實物標籤和要交接給誰。"
+              "只看情境紀錄。訂單確認了鏡架型號，但顧客試戴紀錄取了另一尺寸。寫下要核的訂單欄位、實物標籤和要交接給誰。"
             ]
           },
           "id": "opticians-dispensing.path.work-sample-draft-20261110.1",
@@ -13074,6 +12689,44 @@
           ],
           "title": "核配鏡訂單與鏡架交接",
           "type": "notice"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "教學訂單甲的鏡框已到，鏡片型號與送單相符；乙的鏡片未標批次，交件時間已約。分列確認、待查與通知事項。變式：乙補標籤但顧客想改鏡框。"
+            ]
+          },
+          "id": "opticians-dispensing.path.entry-work-sample-data.1",
+          "title": "紙筆試做",
+          "type": "notice"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "甲照原流程查驗，乙先留標示疑點和供應商視窗。改框後確認新訂單與交件時間，避免拿舊單計費。"
+            ]
+          },
+          "id": "opticians-dispensing.path.entry-work-sample-data.2",
+          "title": "示範答案",
+          "type": "notice"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-path-block",
+          "data": {
+            "paragraphs": [
+              "看職缺是門市配鏡與銷售，還是要求驗光師或驗光生身分。可用教學訂單練查驗及售後交接，驗光資格另查應考和執業條件。"
+            ]
+          },
+          "id": "opticians-dispensing.path.career-path-block.tw",
+          "source_refs": [
+            "tw-local-reference"
+          ],
+          "type": "prose"
         }
       ]
     },
@@ -13102,7 +12755,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "同期年均5600空缺含替補，非十年淨增3100或當前招聘，不作為AI採用替代或中國需求。"
+              "適用於所列來源及樣本範圍。"
             ]
           },
           "id": "opticians-dispensing.market-signals.market-signal-card.2",
@@ -13116,7 +12769,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "實際機會隨地區、專案、行業和資格變化。"
+              "實際機會隨地區、專案、產業和資格變化。"
             ]
           },
           "id": "opticians-dispensing.market-signals.market-signal-card.3",
@@ -13144,7 +12797,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "相鄰職業要比較依據處方選配眼鏡，不獨立驗光診斷；鏡片切磨通常由光學實驗室技師承擔及具體訓練。"
+              "相近職務要比較依據處方選配眼鏡，不獨立驗光診斷；鏡片切磨通常由光學實驗室技師承擔及具體訓練。"
             ]
           },
           "id": "opticians-dispensing.market-signals.market-signal-card.5",
@@ -13167,16 +12820,16 @@
           "data": {
             "entries": [
               {
-                "answer": "依據書面光學處方測量顧客面部與瞳距，幫助選擇鏡架和鏡片，向實驗室下達加工單，核成鏡引數並調整佩戴；不獨立診斷或開處方。",
+                "answer": "依據書面光學處方測量顧客面部與瞳距，幫助選擇鏡架和鏡片，向實驗室下達加工單，核成鏡參數並調整佩戴；不獨立診斷或開處方。",
                 "id": "opticians-dispensing.faq.1",
-                "question": "配鏡師做什麼？",
+                "question": "眼鏡配鏡人員做什麼？",
                 "question_key": "career.faq.opticians-dispensing.1",
                 "source_refs": [
                   "onet-details"
                 ]
               },
               {
-                "answer": "核書面處方和左右眼鏡片引數。；量瞳距、鼻梁、鏡腿和鏡片中心。；按處方、臉型和佩戴需求選鏡架。；把鏡片材料與尺寸寫給實驗室。",
+                "answer": "核書面處方和左右眼鏡片參數。；量瞳距、鼻樑、鏡腿和鏡片中心。；按處方、臉型和佩戴需求選鏡架。；把鏡片材料與尺寸寫給實驗室。",
                 "id": "opticians-dispensing.faq.2",
                 "question": "關鍵任務有哪些？",
                 "question_key": "career.faq.opticians-dispensing.2",
@@ -13185,12 +12838,12 @@
                 ]
               },
               {
-                "answer": "BLS列高中畢業或同等學歷、通常長期在崗訓練；部分美國州要求執照，中國配鏡崗位按當地職業和經營規則核。",
+                "answer": "依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間，面試時也可說明「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」所需的資料。",
                 "id": "opticians-dispensing.faq.3",
                 "question": "入行需要什麼？",
                 "question_key": "career.faq.opticians-dispensing.3",
                 "source_refs": [
-                  "onet-details"
+                  "tw-local-reference"
                 ]
               },
               {
@@ -13203,7 +12856,7 @@
                 ]
               },
               {
-                "answer": "不能；處方核對、配鏡尺寸、成鏡放行和異常轉診責任由有許可權人員核。",
+                "answer": "不能；處方核對、配鏡尺寸、成鏡核准使用和異常轉介責任由有權限人員核。",
                 "id": "opticians-dispensing.faq.5",
                 "question": "AI能獨立完成嗎？",
                 "question_key": "career.faq.opticians-dispensing.5",
@@ -13212,25 +12865,16 @@
                 ]
               },
               {
-                "answer": "證據不足：中國同職業全國中位分位起薪未取得。2025批零城鎮非私營135749/私營69622元年稅前年均，僅眼鏡零售僱主寬行業，含其他批零崗位非本職工資個人區間，不含個體店主自由職業店鋪利潤，診所製造方向另核。",
-                "id": "opticians-dispensing.faq.6",
-                "question": "中國工資是多少？",
-                "question_key": "career.faq.opticians-dispensing.6",
-                "source_refs": [
-                  "nbs-wages"
-                ]
-              },
-              {
-                "answer": "美國29-2081精確職業2025中位年薪47260美元；2025—2035總體4.2%、官方淨增3100、年均5600空缺含替補，非當前招聘、AI採用替代或個人失業。",
+                "answer": "美國薪資的期間和分類見美國薪資節。臺灣聘任樣本有不同工作內容、保障與給付條件。",
                 "id": "opticians-dispensing.faq.7",
-                "question": "美國工資和前景？",
+                "question": "美國薪資和前景？",
                 "question_key": "career.faq.opticians-dispensing.7",
                 "source_refs": [
                   "bls-2025-35-29-2081"
                 ]
               },
               {
-                "answer": "用虛構處方和鏡架尺寸製作配鏡單與成鏡核驗清單；不為真實顧客開處方",
+                "answer": "用情境處方和鏡架尺寸製作配鏡單與成鏡核對清單；不為真實顧客開處方",
                 "id": "opticians-dispensing.faq.8",
                 "question": "如何安全探索？",
                 "question_key": "career.faq.opticians-dispensing.8",
@@ -13251,7 +12895,7 @@
           "copy_key": "career.item.boundary-notice",
           "data": {
             "paragraphs": [
-              "美国29-2081.00精确职业与中国岗位分开；工资和预测保留年份及统计范围。"
+              "適用於所列來源及樣本範圍。"
             ]
           },
           "id": "opticians-dispensing.sources.boundary-notice.2",
@@ -13274,40 +12918,40 @@
           "data": {
             "entries": [
               {
-                "entity": "配镜师",
+                "entity": "配鏡師",
                 "id": "navigation-1",
                 "relation": "career.section",
                 "url": "/zh/tests/holland-career-interest-test-riasec"
               },
               {
-                "entity": "配镜师",
+                "entity": "配鏡師",
                 "id": "navigation-2",
                 "relation": "career.section",
-                "url": "/en/tests/mbti-personality-test-16-personality-types"
+                "url": "/zh-TW/tests/mbti-personality-test-16-personality-types"
               },
               {
-                "entity": "配镜师",
+                "entity": "配鏡師",
                 "id": "navigation-3",
                 "relation": "career.section",
-                "url": "/en/tests/big-five-personality-test-ocean-model"
+                "url": "/zh-TW/tests/big-five-personality-test-ocean-model"
               },
               {
-                "entity": "配镜师",
+                "entity": "配鏡師",
                 "id": "navigation-4",
                 "relation": "career.section",
-                "url": "/zh/tests/mbti-personality-test-16-personality-types"
+                "url": "/zh-TW/tests/mbti-personality-test-16-personality-types"
               },
               {
-                "entity": "配镜师",
+                "entity": "配鏡師",
                 "id": "navigation-5",
                 "relation": "career.section",
-                "url": "/zh/tests/big-five-personality-test-ocean-model"
+                "url": "/zh-TW/tests/big-five-personality-test-ocean-model"
               },
               {
-                "entity": "配镜师",
+                "entity": "配鏡師",
                 "id": "navigation-6",
                 "relation": "career.section",
-                "url": "/zh/career/jobs/opticians-dispensing"
+                "url": "/zh-TW/career/jobs/opticians-dispensing"
               }
             ]
           },
@@ -13331,7 +12975,7 @@
                 "accessed_at": "2026-08-31",
                 "details": [
                   "不是外部採用率、替代率或就業預測。",
-                  "2026-10-02作者虛構G左右標籤互換/H瞳距記錄缺項，兩單核對題面參考作品七日，非真實處方、公差或許可。"
+                  "2026-10-02作者情境G左右標籤互換/H瞳距紀錄缺項，兩單核對題面參考作品七日，非真實處方、公差或許可。"
                 ],
                 "evidence_type": "versioned internal task rubric",
                 "id": "internal-ai-rubric",
@@ -13346,11 +12990,11 @@
               {
                 "accessed_at": "2026-08-31",
                 "details": [
-                  "用於職業探索，不是個人適配診斷。"
+                  "用於職業探索，不是個人適合診斷。"
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "mynextmove",
-                "limitation": "用於職業探索，不是個人適配診斷。",
+                "limitation": "用於職業探索，不是個人適合診斷。",
                 "market": "US",
                 "name": "Opticians, Dispensing at My Next Move",
                 "period": "current O*NET-based profile; accessed 2026-08-31",
@@ -13359,28 +13003,11 @@
                 "url": "https://www.mynextmove.org/profile/summary/29-2081.00"
               },
               {
-                "accessed_at": "2026-10-02",
-                "details": [
-                  "表2/5批零城鎮非私營135749/私營69622元年稅前年均；作者按鏡架選配商品銷售及顧客交付任務僅眼鏡零售僱主方向。"
-                ],
-                "evidence_type": "official wage statistics",
-                "id": "nbs-wages",
-                "limitation": "含其他批零崗位非配鏡師工資個人區間，兩人口分列，不含個體店主自由職業利潤，診所製造另核，不證明執業許可。",
-                "market": "CN",
-                "name": "2025年城鎮單位就業人員年平均工資情況",
-                "period": "2025年工資；2026-05-15釋出",
-                "publisher": "國家統計局",
-                "scope": "industry_proxy",
-                "url": "https://www.stats.gov.cn/zwfwck/sjfb/202605/t20260515_1963707.html"
-              },
-              {
                 "accessed_at": "2026-08-31",
-                "details": [
-                  "美國工作情境不替代中國安全法規。"
-                ],
+                "details": [],
                 "evidence_type": "official occupation profile",
                 "id": "onet-context",
-                "limitation": "美國工作情境不替代中國安全法規。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "US",
                 "name": "Opticians, Dispensing work context",
                 "period": "O*NET 2026 occupational profile; accessed 2026-08-31",
@@ -13390,12 +13017,10 @@
               },
               {
                 "accessed_at": "2026-08-31",
-                "details": [
-                  "美國職業定義不建立中國准入或工資口徑。"
-                ],
+                "details": [],
                 "evidence_type": "official occupation profile",
                 "id": "onet-details",
-                "limitation": "美國職業定義不建立中國准入或工資口徑。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "US",
                 "name": "Opticians, Dispensing 29-2081.00",
                 "period": "O*NET 2026 occupational profile; accessed 2026-08-31",
@@ -13436,11 +13061,11 @@
               {
                 "accessed_at": "2026-10-02",
                 "details": [
-                  "29-2081精確21任務：處方規格下尺寸測量鏡架鏡片選配成鏡核驗、調整顧客佩戴、眼鏡商品銷售訂單記錄，亦含部分鏡片加工任務；作者中國零售參考只覆蓋零售僱主方向。"
+                  "相近職務仍需按各自責任和資格核對。"
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "onet-summary",
-                "limitation": "相鄰職業仍需按各自責任和資格核對。",
+                "limitation": "相近職務仍需按各自責任和資格核對。",
                 "market": "US",
                 "name": "Opticians, Dispensing summary",
                 "period": "O*NET 2026 occupational profile; accessed 2026-08-31",
@@ -13450,12 +13075,10 @@
               },
               {
                 "accessed_at": "2026-08-31",
-                "details": [
-                  "任務樣本不代表每個崗位執行全部任務。"
-                ],
+                "details": [],
                 "evidence_type": "official occupation profile",
                 "id": "onet-tasks",
-                "limitation": "任務樣本不代表每個崗位執行全部任務。",
+                "limitation": "任務樣本不代表每個職務執行全部任務。",
                 "market": "US",
                 "name": "Opticians, Dispensing tasks",
                 "period": "O*NET 2026 occupational profile; accessed 2026-08-31",
@@ -13465,12 +13088,10 @@
               },
               {
                 "accessed_at": "2026-08-31",
-                "details": [
-                  "美國統計不能外推中國；中位數不是起薪。"
-                ],
+                "details": [],
                 "evidence_type": "official occupation profile",
                 "id": "onet-wages",
-                "limitation": "美國統計不能外推中國；中位數不是起薪。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "US",
                 "name": "Opticians, Dispensing wages and trends",
                 "period": "2025 wages and 2025–2035 projections; checked 2026-10-12",
@@ -13480,9 +13101,7 @@
               },
               {
                 "accessed_at": "2026-09-01",
-                "details": [
-                  "Use only for the stated O*NET occupation, US market and page subject. It does not establish a China mapping, China pay, or legal authorization."
-                ],
+                "details": [],
                 "evidence_type": "official custom occupation profile",
                 "id": "source-pack-onet-custom",
                 "limitation": "Use only for the stated O*NET occupation, US market and page subject. It does not establish a China mapping, China pay, or legal authorization.",
@@ -13495,9 +13114,7 @@
               },
               {
                 "accessed_at": "2026-09-01",
-                "details": [
-                  "Use only for the stated O*NET occupation, US market and page subject. It does not establish a China mapping, China pay, or legal authorization."
-                ],
+                "details": [],
                 "evidence_type": "official occupation details",
                 "id": "source-pack-onet-details",
                 "limitation": "Use only for the stated O*NET occupation, US market and page subject. It does not establish a China mapping, China pay, or legal authorization.",
@@ -13510,9 +13127,7 @@
               },
               {
                 "accessed_at": "2026-09-01",
-                "details": [
-                  "Use only for the stated O*NET occupation, US market and page subject. It does not establish a China mapping, China pay, or legal authorization."
-                ],
+                "details": [],
                 "evidence_type": "official technology profile",
                 "id": "source-pack-onet-hot_tech",
                 "limitation": "Use only for the stated O*NET occupation, US market and page subject. It does not establish a China mapping, China pay, or legal authorization.",
@@ -13525,9 +13140,7 @@
               },
               {
                 "accessed_at": "2026-09-01",
-                "details": [
-                  "Use only for the stated O*NET occupation, US market and page subject. It does not establish a China mapping, China pay, or legal authorization."
-                ],
+                "details": [],
                 "evidence_type": "official industry distribution",
                 "id": "source-pack-onet-industry",
                 "limitation": "Use only for the stated O*NET occupation, US market and page subject. It does not establish a China mapping, China pay, or legal authorization.",
@@ -13540,9 +13153,7 @@
               },
               {
                 "accessed_at": "2026-09-01",
-                "details": [
-                  "Use only for the stated O*NET occupation, US market and page subject. It does not establish a China mapping, China pay, or legal authorization."
-                ],
+                "details": [],
                 "evidence_type": "official certification discovery",
                 "id": "source-pack-onet-localcert",
                 "limitation": "Use only for the stated O*NET occupation, US market and page subject. It does not establish a China mapping, China pay, or legal authorization.",
@@ -13555,9 +13166,7 @@
               },
               {
                 "accessed_at": "2026-09-01",
-                "details": [
-                  "Use only for the stated O*NET occupation, US market and page subject. It does not establish a China mapping, China pay, or legal authorization."
-                ],
+                "details": [],
                 "evidence_type": "official local training discovery",
                 "id": "source-pack-onet-localtraining",
                 "limitation": "Use only for the stated O*NET occupation, US market and page subject. It does not establish a China mapping, China pay, or legal authorization.",
@@ -13585,9 +13194,7 @@
               },
               {
                 "accessed_at": "2026-09-01",
-                "details": [
-                  "Use only for the stated O*NET occupation, US market and page subject. It does not establish a China mapping, China pay, or legal authorization."
-                ],
+                "details": [],
                 "evidence_type": "official occupation summary",
                 "id": "source-pack-onet-summary",
                 "limitation": "Use only for the stated O*NET occupation, US market and page subject. It does not establish a China mapping, China pay, or legal authorization.",
@@ -13601,11 +13208,11 @@
               {
                 "accessed_at": "2026-10-02",
                 "details": [
-                  "29-2081精確2025中位47260美元就業74.3千至77.4千；2025—2035總體4.2%、官方淨3.1千、年均5.6千含替補；高中同等長期在崗訓練。"
+                  "29-2081精確2025中位47260美元就業74.3千至77.4千；2025—2035總體4.2%、官方淨3.1千、年均5.6千含替補；高中同等長期在職訓練。"
                 ],
                 "evidence_type": "official occupational statistics",
                 "id": "bls-2025-35-29-2081",
-                "limitation": "空缺非淨變化當前招聘，非AI採用替代個人失業中國需求；本表不提供四工資分位或證明法域許可。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "US",
                 "name": "Occupational projections and worker characteristics",
                 "period": "2025 wage; 2025–2035 projections",
@@ -13616,19 +13223,64 @@
               {
                 "details": [
                   "三項代表核心任務等權的模型影響指數，非實際工時佔比或失業機率。floor((0+25+0)/3+0.5)=8; fermatmind-ai-impact-v1; 2026-10-18.",
-                  "檔位：0幾乎無影響；25準備或記錄輔助；50實質輔助；75大部分資訊產出可由AI形成並複核；100所選任務近乎全可由AI完成且可獨立驗證。",
-                  "量瞳距、鼻梁、鏡腿和鏡片中心。 — 0/100; weight=1/3; display.ai_impact_table.task_rows.1[0]",
+                  "檔位：0幾乎無影響；25準備或紀錄輔助；50實質輔助；75大部分資訊產出可由AI形成並複查；100所選任務近乎全可由AI完成且可獨立驗證。",
+                  "量瞳距、鼻樑、鏡腿和鏡片中心。 — 0/100; weight=1/3; display.ai_impact_table.task_rows.1[0]",
                   "按處方、臉型和佩戴需求選鏡架。 — 25/100; weight=1/3; display.ai_impact_table.task_rows.2[0]",
-                  "調鏡腿與鼻托並記錄反饋。 — 0/100; weight=1/3; display.ai_impact_table.task_rows.5[0]"
+                  "調鏡腿與鼻託並紀錄反饋。 — 0/100; weight=1/3; display.ai_impact_table.task_rows.5[0]"
                 ],
                 "evidence_type": "編輯模型估算方法",
                 "id": "source-fermatmind-ai-rubric",
-                "limitation": "依據本頁既有職業職責與AI任務分析作檔位判斷；不代表採用率、實測效果、崗位消失或個人失業機率，也不是斯坦福或其他外部機構官方分數；未使用實際工時權重，不假定未來機器人部署。",
+                "limitation": "依據本頁既有職業職責與AI任務分析作檔位判斷；不代表採用率、實測效果、職務消失或個人失業機率，也不是斯坦福或其他外部機構官方分數；未使用實際工時權重，不假定未來機器人部署。",
                 "name": "FermatMind AI影響度估算方法 v1",
                 "period": "2026-10-18",
                 "publisher": "FermatMind / 費馬測試",
                 "scope": "本職業三項代表核心任務",
                 "url": "#career-ai-assessment-method"
+              },
+              {
+                "accessed_at": "2026-11-29",
+                "details": [
+                  "驗光師及驗光生的資格、業務及限制。"
+                ],
+                "evidence_type": "公開資料",
+                "id": "tw-local-reference",
+                "limitation": "適用於所列來源及樣本範圍。",
+                "market": "臺灣",
+                "name": "驗光人員法",
+                "period": "現行法規",
+                "publisher": "全國法規資料庫",
+                "scope": "驗光師及驗光生的資格、業務及限制。",
+                "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020190"
+              },
+              {
+                "accessed_at": "2026-11-29",
+                "details": [
+                  "表 3 是全體職類彙整，另核對零售業及相關醫療服務業相關產業表。"
+                ],
+                "evidence_type": "公開資料",
+                "id": "tw-mol-pay-survey",
+                "limitation": "適用於所列來源及樣本範圍。",
+                "market": "臺灣",
+                "name": "勞動部｜114 年職類別薪資調查正式報告",
+                "period": "114 年 7 月經常性薪資及 113 年全年薪資所得",
+                "publisher": "勞動部統計處",
+                "scope": "表 3 是全體職類彙整，另核對零售業及相關醫療服務業相關產業表。",
+                "url": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf"
+              },
+              {
+                "accessed_at": "2026-11-29",
+                "details": [
+                  "查驗光所及眼鏡業涉及驗光時的規範。"
+                ],
+                "evidence_type": "公開資料",
+                "id": "tw-local-qualification",
+                "limitation": "適用於所列來源及樣本範圍。",
+                "market": "臺灣",
+                "name": "驗光人員法施行細則",
+                "period": "現行法規",
+                "publisher": "全國法規資料庫",
+                "scope": "查驗光所及眼鏡業涉及驗光時的規範。",
+                "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020194"
               }
             ]
           },
@@ -13679,7 +13331,7 @@
           },
           {
             "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
-            "label": "相鄰職業"
+            "label": "相近職務"
           },
           {
             "href": "https://www.onetonline.org/link/details/29-2081.00",
@@ -13700,7 +13352,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "type": "prose"
         },
-        "heading": "配鏡師與相鄰職業",
+        "heading": "眼鏡配鏡人員與相近職務",
         "intro": {
           "$item": "opticians-dispensing.direction-comparison.adjacent-career-comparison-table.3",
           "block": "direction-comparison",
@@ -13725,13 +13377,13 @@
             "职业方向": "驗光師"
           },
           {
-            "关键区别": "配鏡師更重顧客測量與調整",
+            "关键区别": "眼鏡配鏡人員更重顧客測量與調整",
             "更适合什么选择": "喜歡精密加工",
             "核心工作与产出": "鏡片切磨與裝框",
             "职业方向": "眼鏡光學實驗室技師"
           },
           {
-            "关键区别": "配鏡師不做臨床診斷輔助",
+            "关键区别": "眼鏡配鏡人員不做臨床診斷輔助",
             "更适合什么选择": "喜歡患者檢查",
             "核心工作与产出": "眼科臨床檢查",
             "职业方向": "眼科醫療技術員"
@@ -13743,7 +13395,7 @@
             "职业方向": "眼科醫生"
           },
           {
-            "关键区别": "配鏡師需讀處方與測量",
+            "关键区别": "眼鏡配鏡人員需讀處方與測量",
             "更适合什么选择": "喜歡零售服務",
             "核心工作与产出": "一般商品銷售",
             "职业方向": "零售銷售員"
@@ -13816,7 +13468,7 @@
             }
           }
         ],
-        "answer": "工具可輔助款式推薦、訂單錄入校驗和庫存查詢；處方核對、配鏡尺寸、成鏡放行和異常轉診責任必須由有許可權人員核實。 AI影響度 8% 為編輯估算。三項代表核心任務等權的模型影響指數，非實際工時佔比或失業機率。floor((0+25+0)/3+0.5)=8; fermatmind-ai-impact-v1; 2026-10-18. 三項任務、檔位和來源見本頁FermatMind方法來源記錄。",
+        "answer": "門市軟體能核料號、追交期或比對加工單。成品配戴與售後處理須現場查驗，驗光事項交由具資格的人員。",
         "authority_links": [
           {
             "来源": "職業任務",
@@ -13825,7 +13477,7 @@
             "链接": "https://www.onetonline.org/link/details/29-2081.00"
           },
           {
-            "来源": "工資就業",
+            "来源": "薪資就業",
             "类型": "官方職業資料",
             "适用范围": "美國29-2081.00精確職業；不含AI替代率",
             "链接": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
@@ -13833,49 +13485,49 @@
           {
             "来源": "工作環境",
             "类型": "官方職業資料",
-            "适用范围": "美國29-2081.00精確職業；不含AI替代率",
+            "适用范围": "按來源所列美國職類及年度核對眼鏡配鏡人員的薪資或職務。",
             "链接": "https://www.onetonline.org/link/details/29-2081.00"
           },
           {
             "来源": "資格",
             "类型": "官方職業資料",
-            "适用范围": "美國29-2081.00精確職業；不含AI替代率",
+            "适用范围": "按來源所列美國職類及年度核對眼鏡配鏡人員的薪資或職務。",
             "链接": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
           },
           {
             "来源": "職業預測",
             "类型": "官方職業資料",
-            "适用范围": "美國29-2081.00精確職業；不含AI替代率",
+            "适用范围": "眼鏡配鏡人員如引用美國合併職類，須連同表列的職類範圍閱讀。",
             "链接": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
           },
           {
             "来源": "技能任務",
             "类型": "官方職業資料",
-            "适用范围": "美國29-2081.00精確職業；不含AI替代率",
+            "适用范围": "眼鏡配鏡人員如引用美國合併職類，須連同表列的職類範圍閱讀。",
             "链接": "https://www.onetonline.org/link/details/29-2081.00"
           },
           {
             "来源": "工作邊界",
             "类型": "官方職業資料",
-            "适用范围": "美國29-2081.00精確職業；不含AI替代率",
+            "适用范围": "全國法規資料庫資料用於查看眼鏡配鏡人員的公開工作或資格內容。",
             "链接": "https://www.onetonline.org/link/details/29-2081.00"
           }
         ],
-        "difference_intro": "款式候選、錄單校驗與庫存查詢為編輯試用建議；須人工核處方、尺寸、成鏡放行和異常，未取得單項提效實測。",
+        "difference_intro": "款式候選、錄單校驗與庫存查詢為編輯試用建議；須人工核處方、尺寸、成鏡核准使用和異常，未取得單項提效實測。",
         "difference_rows": [
           {
-            "AI主要改变": "輔助歸納記錄與候選",
-            "仍由人负责": "處方核對、配鏡尺寸、成鏡放行和異常轉診責任",
+            "AI主要改变": "輔助歸納紀錄與候選",
+            "仍由人负责": "處方核對、配鏡尺寸、成鏡核准使用和異常轉介責任",
             "方向": "處方核對"
           },
           {
-            "AI主要改变": "輔助歸納記錄與候選",
-            "仍由人负责": "處方核對、配鏡尺寸、成鏡放行和異常轉診責任",
+            "AI主要改变": "輔助歸納紀錄與候選",
+            "仍由人负责": "處方核對、配鏡尺寸、成鏡核准使用和異常轉介責任",
             "方向": "面部測量"
           },
           {
-            "AI主要改变": "輔助歸納記錄與候選",
-            "仍由人负责": "處方核對、配鏡尺寸、成鏡放行和異常轉診責任",
+            "AI主要改变": "輔助歸納紀錄與候選",
+            "仍由人负责": "成品配戴與售後處理須現場查驗，驗光事項交由具資格的人員。",
             "方向": "鏡架選配"
           }
         ],
@@ -13884,48 +13536,48 @@
           {
             "使用限制": "描述職業任務，不測AI效果。",
             "来源": "官方職業任務",
-            "研究对象": "配鏡師",
+            "研究对象": "眼鏡配鏡人員",
             "结论": "美國29-2081.00精確職業",
             "链接": "https://www.onetonline.org/link/details/29-2081.00"
           },
           {
             "使用限制": "統計範圍和期間須保留。",
-            "来源": "官方工資就業",
-            "研究对象": "配鏡師",
+            "来源": "官方薪資就業",
+            "研究对象": "眼鏡配鏡人員",
             "结论": "2025中位年薪47,260美元、2025—2035就業增長4.2%。",
             "链接": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
           },
           {
             "使用限制": "工作環境因機構而異。",
             "来源": "任務與工作環境",
-            "研究对象": "配鏡師",
+            "研究对象": "眼鏡配鏡人員",
             "结论": "在眼鏡零售店、視光門診或配鏡中心面對顧客工作，兼顧測量、產品解釋和售後調整。",
             "链接": "https://www.onetonline.org/link/details/29-2081.00"
           },
           {
             "使用限制": "具體授權按所在地和僱主。",
             "来源": "教育與資格",
-            "研究对象": "配鏡師",
-            "结论": "BLS列高中畢業或同等學歷、通常長期在崗訓練；部分美國州要求執照，中國配鏡崗位按當地職業和經營規則核。",
+            "研究对象": "眼鏡配鏡人員",
+            "结论": "美國 BLS 所列職類供對照眼鏡配鏡人員相關工作的人數或薪資口徑。數據的職類以原表欄位為準。",
             "链接": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
           },
           {
             "source_ref": "bls-2025-35-29-2081",
-            "使用限制": "非當前招聘、AI採用替代、個人失業或中國需求。",
+            "使用限制": "全國法規資料庫資料用於查看眼鏡配鏡人員的公開工作或資格內容。",
             "来源": "BLS精確職業總體預測",
             "研究对象": "美國29-2081；2025—2035年",
             "结论": "總體4.2%、官方淨增3100、年均5600空缺含替補。",
             "链接": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
           }
         ],
-        "heading": "配鏡師：工具輔助與人的控制",
+        "heading": "眼鏡配鏡人員：工具輔助與人的控制",
         "method_cards": [
           {
             "含义": "工具可輔助部分資訊整理；任務描述不等於自動化率。",
             "概念": "任務輔助"
           },
           {
-            "含义": "須先核許可權、可靠性、複核人和失敗處理。",
+            "含义": "須先核權限、可靠性、複查人和失敗處理。",
             "概念": "機構採用"
           },
           {
@@ -13935,25 +13587,25 @@
         ],
         "questions": [
           {
-            "回答": "不能；處方核對、配鏡尺寸、成鏡放行和異常轉診責任須人工核。",
+            "回答": "不能；處方核對、配鏡尺寸、成鏡核准使用和異常轉介責任須人工核。",
             "来源": "官方職業資料",
             "链接": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
             "问题": "AI可獨立操作嗎？"
           },
           {
-            "回答": "回到原始記錄並暫停高風險操作。",
+            "回答": "回到原始紀錄並暫停高風險操作。",
             "来源": "官方職業資料",
             "链接": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
             "问题": "輸入錯誤怎麼辦？"
           },
           {
-            "回答": "只用獲准系統和許可權。",
+            "回答": "只用獲準系統和權限。",
             "来源": "官方職業資料",
             "链接": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
             "问题": "可上傳真實資料嗎？"
           },
           {
-            "回答": "對照配鏡單、測量記錄、成鏡引數和佩戴調整記錄和現場。",
+            "回答": "對照配鏡單、測量紀錄、成鏡參數和佩戴調整紀錄和現場。",
             "来源": "官方職業資料",
             "链接": "https://www.onetonline.org/link/details/29-2081.00",
             "问题": "如何檢查輸出？"
@@ -13962,10 +13614,10 @@
             "回答": "官方就業表不能推導單項替代率。",
             "来源": "官方職業資料",
             "链接": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
-            "问题": "AI會替代多少崗位？"
+            "问题": "AI會替代多少職務？"
           },
           {
-            "回答": "處方核對、配鏡尺寸、成鏡放行和異常轉診責任",
+            "回答": "工具可協助整理「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」所需的欄位，結果交由具責任的人複查。",
             "来源": "官方職業資料",
             "链接": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
             "问题": "誰承擔結果責任？"
@@ -13974,22 +13626,22 @@
             "回答": "逐項核原始處方。",
             "来源": "官方職業資料",
             "链接": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
-            "问题": "何時升級？"
+            "问题": "何時通報上級？"
           }
         ],
-        "responsibility_intro": "只用虛構樣本試工具，真實業務核書面處方、顧客資料許可權及成鏡人工核對。",
+        "responsibility_intro": "只用情境樣本試工具，真實業務核書面處方、顧客資料權限及成鏡人工核對。",
         "responsibility_steps": [
           {
-            "步骤": "核對象",
-            "说明": "核書面處方和左右眼鏡片引數。"
+            "步骤": "核物件",
+            "说明": "核書面處方和左右眼鏡片參數。"
           },
           {
             "步骤": "核任務",
-            "说明": "量瞳距、鼻梁、鏡腿和鏡片中心。"
+            "说明": "量瞳距、鼻樑、鏡腿和鏡片中心。"
           },
           {
-            "步骤": "核記錄",
-            "说明": "配鏡單、測量記錄、成鏡引數和佩戴調整記錄"
+            "步骤": "核紀錄",
+            "说明": "配鏡單、測量紀錄、成鏡參數和佩戴調整紀錄"
           },
           {
             "步骤": "核異常",
@@ -13997,7 +13649,7 @@
           },
           {
             "步骤": "核授權",
-            "说明": "處方核對、配鏡尺寸、成鏡放行和異常轉診責任"
+            "说明": "工具可協助整理「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」所需的欄位，結果交由具責任的人複查。"
           }
         ],
         "risk_rows": [
@@ -14029,61 +13681,56 @@
         ],
         "task_rows": [
           {
-            "人的控制点": "處方核對、配鏡尺寸、成鏡放行和異常轉診責任",
-            "任务": "核書面處方和左右眼鏡片引數。",
+            "人的控制点": "「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」的原始資料及版本宜保留，讓眼鏡配鏡人員可辨認工具整理後的差異。",
+            "任务": "核書面處方和左右眼鏡片參數。",
             "工作方向": "處方核對",
-            "当前变化": "輔助歸納記錄與候選"
+            "当前变化": "輔助歸納紀錄與候選"
           },
           {
-            "人的控制点": "處方核對、配鏡尺寸、成鏡放行和異常轉診責任",
-            "任务": "量瞳距、鼻梁、鏡腿和鏡片中心。",
+            "人的控制点": "「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」的原始資料及版本宜保留，讓眼鏡配鏡人員可辨認工具整理後的差異。",
+            "任务": "量瞳距、鼻樑、鏡腿和鏡片中心。",
             "工作方向": "面部測量",
-            "当前变化": "輔助歸納記錄與候選"
+            "当前变化": "輔助歸納紀錄與候選"
           },
           {
-            "人的控制点": "處方核對、配鏡尺寸、成鏡放行和異常轉診責任",
+            "人的控制点": "工具可協助整理「核對送單資料、鏡片品項和成品」所需的欄位，結果交由具責任的人複查。",
             "任务": "按處方、臉型和佩戴需求選鏡架。",
             "工作方向": "鏡架選配",
-            "当前变化": "輔助歸納記錄與候選"
+            "当前变化": "輔助歸納紀錄與候選"
           },
           {
-            "人的控制点": "處方核對、配鏡尺寸、成鏡放行和異常轉診責任",
+            "人的控制点": "工具可協助整理「核對送單資料、鏡片品項和成品」所需的欄位，結果交由具責任的人複查。",
             "任务": "把鏡片材料與尺寸寫給實驗室。",
             "工作方向": "加工下單",
-            "当前变化": "輔助歸納記錄與候選"
+            "当前变化": "輔助歸納紀錄與候選"
           },
           {
-            "人的控制点": "處方核對、配鏡尺寸、成鏡放行和異常轉診責任",
+            "人的控制点": "「核對送單資料、鏡片品項和成品」的原始資料及版本宜保留，讓眼鏡配鏡人員可辨認工具整理後的差異。",
             "任务": "用儀器核鏡片度數與裝配。",
             "工作方向": "成鏡檢驗",
-            "当前变化": "輔助歸納記錄與候選"
+            "当前变化": "輔助歸納紀錄與候選"
           },
           {
-            "人的控制点": "處方核對、配鏡尺寸、成鏡放行和異常轉診責任",
-            "任务": "調鏡腿與鼻托並記錄反饋。",
+            "人的控制点": "「核對送單資料、鏡片品項和成品」的原始資料及版本宜保留，讓眼鏡配鏡人員可辨認工具整理後的差異。",
+            "任务": "調鏡腿與鼻託並紀錄反饋。",
             "工作方向": "佩戴調整",
-            "当前变化": "輔助歸納記錄與候選"
+            "当前变化": "輔助歸納紀錄與候選"
           },
           {
-            "人的控制点": "處方核對、配鏡尺寸、成鏡放行和異常轉診責任",
+            "人的控制点": "工具可協助整理「遇到驗光、視力疑義或眼睛不適時」所需的欄位，結果交由具責任的人複查。",
             "任务": "說明鏡片和隱形眼鏡使用護理。",
             "工作方向": "護理指導",
-            "当前变化": "輔助歸納記錄與候選"
+            "当前变化": "輔助歸納紀錄與候選"
           }
         ],
-        "transition": "轉相鄰崗位需補目標職業訓練和資格。"
+        "transition": "轉相鄰職務需補目標職業訓練和資格。"
       },
       "breadcrumb": {
-        "label": "配鏡師",
+        "label": "眼鏡配鏡人員",
         "slug": "opticians-dispensing"
       },
       "career_path_block": {
-        "boundary": {
-          "$item": "opticians-dispensing.path.recruitment-signals.2",
-          "block": "path",
-          "copy_key": "career.item.recruitment-signals",
-          "type": "prose"
-        },
+        "boundary": "配鏡服務與法定驗光業務分開看。驗光師及驗光生須具相應資格，且應遵守年齡等執業限制；門市職稱不能當成驗光資格。",
         "competence_ladder": [
           {
             "description": {
@@ -14092,36 +13739,41 @@
               "copy_key": "career.item.career-path-block",
               "type": "prose"
             },
-            "stage": "訓練與許可權"
+            "stage": "訓練與權限"
           },
           {
-            "description": "G要求左L1右R2框F1，成鏡左右互換；H標籤吻合但瞳距記錄空白。原單與標籤對應且測量完整是紙面規則，列暫停原因。",
-            "stage": "虛構標籤題面"
+            "description": "G要求左L1右R2框F1，成鏡左右互換；H標籤吻合但瞳距紀錄空白。原單與標籤對應且測量完整是紙筆規則，列暫停原因。",
+            "stage": "情境標籤題面"
           },
           {
-            "description": "G左右錯配暫緩核原單，H缺測量交授權核記錄或複測不猜填；交兩行核對表、異常和模擬複核留痕，不換實物或改處方。",
+            "description": "G左右錯配暫緩核原單，H缺測量交授權核紀錄或複測不猜填；交兩行核對表、異常和模擬複查留痕，不換實物或改處方。",
             "stage": "暫緩轉交參考"
           },
           {
-            "description": "1輸入邊界，2—3核對表，4—5錯配缺測量暫緩轉交，6—7交表異常顧客解釋草稿及許可權；四原風險保，不為真實顧客配鏡。",
-            "stage": "七日紙面作品"
+            "description": "1輸入邊界，2—3核對表，4—5錯配缺測量暫緩轉交，6—7交表異常顧客解釋草稿及權限；四原風險保，不為真實顧客配鏡。",
+            "stage": "七日紙筆作品"
           }
         ],
-        "direct_answer": "BLS列高中畢業或同等學歷、通常長期在崗訓練；部分美國州要求執照，中國配鏡崗位按當地職業和經營規則核。",
-        "entry_heading": "先學基礎任務，再受監督實踐",
-        "heading": "配鏡師訓練與資格路徑",
+        "direct_answer": {
+          "$item": "opticians-dispensing.path.career-path-block.tw",
+          "block": "path",
+          "copy_key": "career.item.career-path-block",
+          "type": "prose"
+        },
+        "entry_heading": "入行與紙筆試做",
+        "heading": "眼鏡配鏡人員訓練與資格路徑",
         "locale_requirements": {
-          "credential_boundary": "課程或興趣分數不自動授獨立工作許可權。",
-          "jurisdiction": "美國29-2081.00與中國崗位資格分別核。",
-          "summary": "BLS列高中畢業或同等學歷、通常長期在崗訓練；部分美國州要求執照，中國配鏡崗位按當地職業和經營規則核。"
+          "credential_boundary": "配鏡服務與法定驗光業務分開看。",
+          "jurisdiction": "臺灣",
+          "summary": "職務資料可對照驗光人員法。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
             "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
             "id": "bls",
-            "label": "BLS典型教育與在崗訓練",
-            "scope": "美國29-2081典型高中同等與長期在崗訓練；部分州執照須查州規則，學歷訓練不自動授診斷開方許可權。"
+            "label": "BLS典型教育與在職訓練",
+            "scope": "美國29-2081典型高中同等與長期在職訓練；部分州執照須查州規則，學歷訓練不自動授診斷開方權限。"
           },
           {
             "href": "https://www.onetonline.org/link/details/29-2081.00",
@@ -14147,32 +13799,32 @@
             "id": "office-support",
             "stages": [
               {
-                "credentials": "BLS列高中畢業或同等學歷、通常長期在崗訓練；部分美國州要求執照，中國配鏡崗位按當地職業和經營規則核。",
-                "next_moves": "先核質量和許可權，再擴大任務範圍。",
-                "readiness_evidence": "配鏡單、測量記錄、成鏡引數和佩戴調整記錄",
-                "responsibility": "核書面處方和左右眼鏡片引數。；按崗位授權。",
+                "credentials": "配鏡服務與法定驗光業務分開看。",
+                "next_moves": "先核品質和權限，再擴大任務範圍。",
+                "readiness_evidence": "配鏡單、測量紀錄、成鏡參數和佩戴調整紀錄",
+                "responsibility": "核書面處方和左右眼鏡片參數。；按職務授權。",
                 "role": "觀察學習"
               },
               {
-                "credentials": "BLS列高中畢業或同等學歷、通常長期在崗訓練；部分美國州要求執照，中國配鏡崗位按當地職業和經營規則核。",
-                "next_moves": "先核質量和許可權，再擴大任務範圍。",
-                "readiness_evidence": "配鏡單、測量記錄、成鏡引數和佩戴調整記錄",
-                "responsibility": "核書面處方和左右眼鏡片引數。；按崗位授權。",
+                "credentials": "配鏡服務與法定驗光業務分開看。",
+                "next_moves": "先核品質和權限，再擴大任務範圍。",
+                "readiness_evidence": "配鏡服務與法定驗光業務分開看。",
+                "responsibility": "核書面處方和左右眼鏡片參數。；按職務授權。",
                 "role": "受訓執行"
               },
               {
-                "credentials": "BLS列高中畢業或同等學歷、通常長期在崗訓練；部分美國州要求執照，中國配鏡崗位按當地職業和經營規則核。",
-                "next_moves": "先核質量和許可權，再擴大任務範圍。",
-                "readiness_evidence": "配鏡單、測量記錄、成鏡引數和佩戴調整記錄",
-                "responsibility": "核書面處方和左右眼鏡片引數。；按崗位授權。",
+                "credentials": "配鏡服務與法定驗光業務分開看。",
+                "next_moves": "先核品質和權限，再擴大任務範圍。",
+                "readiness_evidence": "配鏡服務與法定驗光業務分開看。",
+                "responsibility": "核書面處方和左右眼鏡片參數。；按職務授權。",
                 "role": "獨立交接"
               },
               {
-                "credentials": "BLS列高中畢業或同等學歷、通常長期在崗訓練；部分美國州要求執照，中國配鏡崗位按當地職業和經營規則核。",
-                "next_moves": "先核質量和許可權，再擴大任務範圍。",
-                "readiness_evidence": "配鏡單、測量記錄、成鏡引數和佩戴調整記錄",
-                "responsibility": "核書面處方和左右眼鏡片引數。；按崗位授權。",
-                "role": "進階複核"
+                "credentials": "配鏡服務與法定驗光業務分開看。",
+                "next_moves": "先核品質和權限，再擴大任務範圍。",
+                "readiness_evidence": "配鏡服務與法定驗光業務分開看。",
+                "responsibility": "核書面處方和左右眼鏡片參數。；按職務授權。",
+                "role": "進階複查"
               }
             ],
             "title": "處方核對"
@@ -14181,32 +13833,32 @@
             "id": "supplier-cost",
             "stages": [
               {
-                "credentials": "BLS列高中畢業或同等學歷、通常長期在崗訓練；部分美國州要求執照，中國配鏡崗位按當地職業和經營規則核。",
-                "next_moves": "先核質量和許可權，再擴大任務範圍。",
-                "readiness_evidence": "配鏡單、測量記錄、成鏡引數和佩戴調整記錄",
-                "responsibility": "按處方、臉型和佩戴需求選鏡架。；按崗位授權。",
+                "credentials": "配鏡服務與法定驗光業務分開看。",
+                "next_moves": "先核品質和權限，再擴大任務範圍。",
+                "readiness_evidence": "配鏡服務與法定驗光業務分開看。",
+                "responsibility": "按處方、臉型和佩戴需求選鏡架。；按職務授權。",
                 "role": "觀察學習"
               },
               {
-                "credentials": "BLS列高中畢業或同等學歷、通常長期在崗訓練；部分美國州要求執照，中國配鏡崗位按當地職業和經營規則核。",
-                "next_moves": "先核質量和許可權，再擴大任務範圍。",
-                "readiness_evidence": "配鏡單、測量記錄、成鏡引數和佩戴調整記錄",
-                "responsibility": "按處方、臉型和佩戴需求選鏡架。；按崗位授權。",
+                "credentials": "配鏡服務與法定驗光業務分開看。",
+                "next_moves": "先核品質和權限，再擴大任務範圍。",
+                "readiness_evidence": "配鏡服務與法定驗光業務分開看。",
+                "responsibility": "按處方、臉型和佩戴需求選鏡架。；按職務授權。",
                 "role": "受訓執行"
               },
               {
-                "credentials": "BLS列高中畢業或同等學歷、通常長期在崗訓練；部分美國州要求執照，中國配鏡崗位按當地職業和經營規則核。",
-                "next_moves": "先核質量和許可權，再擴大任務範圍。",
-                "readiness_evidence": "配鏡單、測量記錄、成鏡引數和佩戴調整記錄",
-                "responsibility": "按處方、臉型和佩戴需求選鏡架。；按崗位授權。",
+                "credentials": "核對送單資料、鏡片品項和成品，安排取件及鏡框調整。",
+                "next_moves": "先核品質和權限，再擴大任務範圍。",
+                "readiness_evidence": "配鏡服務與法定驗光業務分開看。",
+                "responsibility": "按處方、臉型和佩戴需求選鏡架。；按職務授權。",
                 "role": "獨立交接"
               },
               {
-                "credentials": "BLS列高中畢業或同等學歷、通常長期在崗訓練；部分美國州要求執照，中國配鏡崗位按當地職業和經營規則核。",
-                "next_moves": "先核質量和許可權，再擴大任務範圍。",
-                "readiness_evidence": "配鏡單、測量記錄、成鏡引數和佩戴調整記錄",
-                "responsibility": "按處方、臉型和佩戴需求選鏡架。；按崗位授權。",
-                "role": "進階複核"
+                "credentials": "配鏡服務與法定驗光業務分開看。",
+                "next_moves": "先核品質和權限，再擴大任務範圍。",
+                "readiness_evidence": "配鏡服務與法定驗光業務分開看。",
+                "responsibility": "按處方、臉型和佩戴需求選鏡架。；按職務授權。",
+                "role": "進階複查"
               }
             ],
             "title": "鏡架選配"
@@ -14215,32 +13867,32 @@
             "id": "records-information",
             "stages": [
               {
-                "credentials": "BLS列高中畢業或同等學歷、通常長期在崗訓練；部分美國州要求執照，中國配鏡崗位按當地職業和經營規則核。",
-                "next_moves": "先核質量和許可權，再擴大任務範圍。",
-                "readiness_evidence": "配鏡單、測量記錄、成鏡引數和佩戴調整記錄",
-                "responsibility": "用儀器核鏡片度數與裝配。；按崗位授權。",
+                "credentials": "配鏡服務與法定驗光業務分開看。",
+                "next_moves": "先核品質和權限，再擴大任務範圍。",
+                "readiness_evidence": "配鏡服務與法定驗光業務分開看。",
+                "responsibility": "用儀器核鏡片度數與裝配。；按職務授權。",
                 "role": "觀察學習"
               },
               {
-                "credentials": "BLS列高中畢業或同等學歷、通常長期在崗訓練；部分美國州要求執照，中國配鏡崗位按當地職業和經營規則核。",
-                "next_moves": "先核質量和許可權，再擴大任務範圍。",
-                "readiness_evidence": "配鏡單、測量記錄、成鏡引數和佩戴調整記錄",
-                "responsibility": "用儀器核鏡片度數與裝配。；按崗位授權。",
+                "credentials": "配鏡服務與法定驗光業務分開看。",
+                "next_moves": "先核品質和權限，再擴大任務範圍。",
+                "readiness_evidence": "配鏡服務與法定驗光業務分開看。",
+                "responsibility": "用儀器核鏡片度數與裝配。；按職務授權。",
                 "role": "受訓執行"
               },
               {
-                "credentials": "BLS列高中畢業或同等學歷、通常長期在崗訓練；部分美國州要求執照，中國配鏡崗位按當地職業和經營規則核。",
-                "next_moves": "先核質量和許可權，再擴大任務範圍。",
-                "readiness_evidence": "配鏡單、測量記錄、成鏡引數和佩戴調整記錄",
-                "responsibility": "用儀器核鏡片度數與裝配。；按崗位授權。",
+                "credentials": "配鏡服務與法定驗光業務分開看。",
+                "next_moves": "先核品質和權限，再擴大任務範圍。",
+                "readiness_evidence": "配鏡服務與法定驗光業務分開看。",
+                "responsibility": "用儀器核鏡片度數與裝配。；按職務授權。",
                 "role": "獨立交接"
               },
               {
-                "credentials": "BLS列高中畢業或同等學歷、通常長期在崗訓練；部分美國州要求執照，中國配鏡崗位按當地職業和經營規則核。",
-                "next_moves": "先核質量和許可權，再擴大任務範圍。",
-                "readiness_evidence": "配鏡單、測量記錄、成鏡引數和佩戴調整記錄",
-                "responsibility": "用儀器核鏡片度數與裝配。；按崗位授權。",
-                "role": "進階複核"
+                "credentials": "配鏡服務與法定驗光業務分開看。",
+                "next_moves": "先核品質和權限，再擴大任務範圍。",
+                "readiness_evidence": "配鏡服務與法定驗光業務分開看。",
+                "responsibility": "用儀器核鏡片度數與裝配。；按職務授權。",
+                "role": "進階複查"
               }
             ],
             "title": "成鏡檢驗"
@@ -14249,147 +13901,64 @@
       },
       "career_quick_answers_block": {
         "availability": "published",
-        "heading": "配鏡師：任務、能力與資格",
+        "heading": "眼鏡配鏡人員：任務、能力與資格",
         "items": [
           {
             "answer": {
-              "$item": "opticians-dispensing.profile.definition-block.1",
+              "$item": "opticians-dispensing.profile.career-quick-answers-block.tw",
               "block": "profile",
-              "copy_key": "career.item.definition-block",
+              "copy_key": "career.item.career-quick-answers-block",
               "type": "prose"
             },
             "key": "qa3",
-            "question": "每天做什麼？",
+            "question": "當班最先確認什麼？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "配鏡師：配鏡師圍繞工作物件、任務過程、結果複核與責任交接完成可檢查的職業閉環；具體要求應回到官方職業來源、僱主流程和所在地規則",
-                  "secondary_value": {
-                    "$item": "opticians-dispensing.profile.work-context-block.6",
-                    "block": "profile",
-                    "copy_key": "career.item.work-context-block",
-                    "type": "prose"
-                  },
-                  "value": {
-                    "$item": "opticians-dispensing.profile.career-quick-answers-block.7",
-                    "block": "profile",
-                    "copy_key": "career.item.career-quick-answers-block",
-                    "type": "prose"
-                  }
-                },
-                {
-                  "alternate_value": null,
-                  "label": "配鏡師：配鏡師圍繞工作物件、任務過程、結果複核與責任交接完成可檢查的職業閉環；具體要求應回到官方職業來源、僱主流程和所在地規則",
-                  "secondary_value": {
-                    "$item": "opticians-dispensing.profile.onet-structured-fields-block.8",
-                    "block": "profile",
-                    "copy_key": "career.item.onet-structured-fields-block",
-                    "type": "prose"
-                  },
-                  "value": "配鏡師：配鏡師圍繞工作物件、任務過程、結果複核與責任交接完成可檢查的職業閉環；具體要求應回到官方職業來源、僱主流程和所在地規則"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "配鏡師：配鏡師圍繞工作物件、任務過程、結果複核與責任交接完成可檢查的職業閉環；具體要求應回到官方職業來源、僱主流程和所在地規則",
+                  "label": "先看這一項",
                   "secondary_value": null,
-                  "value": "配鏡師：配鏡師圍繞工作物件、任務過程、結果複核與責任交接完成可檢查的職業閉環；具體要求應回到官方職業來源、僱主流程和所在地規則"
+                  "value": "依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間。"
                 }
               ]
             }
           },
           {
-            "answer": "核心是依據書面光學處方測量顧客面部與瞳距，幫助選擇鏡架和鏡片，向實驗室下達加工單，核成鏡引數並調整佩戴；不獨立診斷或開處方。；能力靠監督反饋和交付記錄驗證。",
+            "answer": {
+              "$item": "opticians-dispensing.profile.career-quick-answers-block.tw-role",
+              "block": "profile",
+              "copy_key": "career.item.career-quick-answers-block",
+              "type": "prose"
+            },
             "key": "qa2",
-            "question": "需要哪些能力？",
+            "question": "任用或分工怎麼看？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "處方核對",
-                  "secondary_value": "處方核對、配鏡尺寸、成鏡放行和異常轉診責任",
-                  "value": "核書面處方和左右眼鏡片引數。"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "面部測量",
-                  "secondary_value": "處方核對、配鏡尺寸、成鏡放行和異常轉診責任",
-                  "value": "量瞳距、鼻梁、鏡腿和鏡片中心。"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "鏡架選配",
-                  "secondary_value": "處方核對、配鏡尺寸、成鏡放行和異常轉診責任",
-                  "value": "按處方、臉型和佩戴需求選鏡架。"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "加工下單",
-                  "secondary_value": "處方核對、配鏡尺寸、成鏡放行和異常轉診責任",
-                  "value": "把鏡片材料與尺寸寫給實驗室。"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "成鏡檢驗",
-                  "secondary_value": "處方核對、配鏡尺寸、成鏡放行和異常轉診責任",
-                  "value": "用儀器核鏡片度數與裝配。"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "佩戴調整",
-                  "secondary_value": "處方核對、配鏡尺寸、成鏡放行和異常轉診責任",
-                  "value": "調鏡腿與鼻托並記錄反饋。"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "護理指導",
-                  "secondary_value": "處方核對、配鏡尺寸、成鏡放行和異常轉診責任",
-                  "value": "說明鏡片和隱形眼鏡使用護理。"
+                  "label": "分工情境",
+                  "secondary_value": null,
+                  "value": "遇到驗光、視力疑義或眼睛不適時，向持證人員或眼科轉介適當的問題。"
                 }
               ]
             }
           },
           {
-            "answer": "BLS列高中畢業或同等學歷、通常長期在崗訓練；部分美國州要求執照，中國配鏡崗位按當地職業和經營規則核。",
+            "answer": {
+              "$item": "opticians-dispensing.profile.career-quick-answers-block.tw-entry",
+              "block": "profile",
+              "copy_key": "career.item.career-quick-answers-block",
+              "type": "prose"
+            },
             "key": "qa1",
-            "question": "怎樣入行？",
+            "question": "入行先準備什麼？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "基礎教育",
-                  "secondary_value": "核招聘",
-                  "value": "BLS列高中畢業或同等學歷、通常長期在崗訓練；部分美國州要求執照，中國配鏡崗位按當地職業和經營規則核。"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "技能訓練",
-                  "secondary_value": "核崗位",
-                  "value": "BLS列高中畢業或同等學歷、通常長期在崗訓練；部分美國州要求執照，中國配鏡崗位按當地職業和經營規則核。"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "受監督實踐",
-                  "secondary_value": "核反饋",
-                  "value": "BLS列高中畢業或同等學歷、通常長期在崗訓練；部分美國州要求執照，中國配鏡崗位按當地職業和經營規則核。"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "職業資格",
-                  "secondary_value": "核地區",
-                  "value": "BLS列高中畢業或同等學歷、通常長期在崗訓練；部分美國州要求執照，中國配鏡崗位按當地職業和經營規則核。"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "機構授權",
-                  "secondary_value": "核有效期",
-                  "value": "BLS列高中畢業或同等學歷、通常長期在崗訓練；部分美國州要求執照，中國配鏡崗位按當地職業和經營規則核。"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "中國崗位",
-                  "secondary_value": "核本地規則",
-                  "value": "BLS列高中畢業或同等學歷、通常長期在崗訓練；部分美國州要求執照，中國配鏡崗位按當地職業和經營規則核。"
+                  "label": "檢視公開職務資料",
+                  "secondary_value": null,
+                  "value": "驗光人員法"
                 }
               ]
             }
@@ -14422,12 +13991,12 @@
           "copy_key": "career.item.career-risk-cards",
           "type": "prose"
         },
-        "heading": "配鏡師的主要風險",
+        "heading": "眼鏡配鏡人員的主要風險",
         "risks": [
           {
             "affected_roles": {
               "$join": [
-                "錄單與成鏡複核人員及顧客。任務背景：",
+                "錄單與成鏡複查人員及顧客。任務背景：",
                 {
                   "$item": "opticians-dispensing.risk.career-risk-cards.4",
                   "block": "risk",
@@ -14439,7 +14008,7 @@
             },
             "consequence": {
               "$join": [
-                "可能導致佩戴不適或視力問題。升級邊界：",
+                "可能導致佩戴不適或視力問題。通報上級邊界：",
                 {
                   "$item": "opticians-dispensing.risk.career-risk-cards.5",
                   "block": "risk",
@@ -14450,7 +14019,6 @@
               "separator": "；"
             },
             "evidence_refs": [
-              "onet",
               "onet"
             ],
             "id": "cost-change",
@@ -14459,10 +14027,9 @@
             "title": "處方錯配"
           },
           {
-            "affected_roles": "測量與成鏡檢驗的配鏡師及顧客。",
+            "affected_roles": "測量與成鏡檢驗的眼鏡配鏡人員及顧客。",
             "consequence": "可能發生視覺疲勞或佩戴問題。",
             "evidence_refs": [
-              "onet",
               "onet"
             ],
             "id": "record-version",
@@ -14471,22 +14038,20 @@
             "title": "瞳距偏差"
           },
           {
-            "affected_roles": "配鏡師、顧客及售後人員。",
+            "affected_roles": "眼鏡配鏡人員、顧客及售後人員。",
             "consequence": "可能出現壓迫與佩戴不適。",
             "evidence_refs": [
-              "onet",
               "onet"
             ],
             "id": "personal-data",
             "mitigation": "試戴調整和回訪。",
-            "scenario": "鼻托或鏡腿壓迫。",
+            "scenario": "鼻託或鏡腿壓迫。",
             "title": "鏡架不合"
           },
           {
-            "affected_roles": "顧客、配鏡師和銷售管理人員。",
+            "affected_roles": "顧客、眼鏡配鏡人員和銷售管理人員。",
             "consequence": "可能造成不合需求的購買及經濟損失。",
             "evidence_refs": [
-              "onet",
               "onet"
             ],
             "id": "technical-boundary",
@@ -14495,10 +14060,9 @@
             "title": "過度銷售"
           },
           {
-            "affected_roles": "顧客、接待配鏡師和接收轉診的臨床人員。",
+            "affected_roles": "顧客、接待眼鏡配鏡人員和接收轉介的臨床人員。",
             "consequence": "可能延誤醫療評估。",
             "evidence_refs": [
-              "onet",
               "onet"
             ],
             "id": "single-coverage",
@@ -14507,14 +14071,13 @@
             "title": "異常漏轉"
           },
           {
-            "affected_roles": "顧客、配鏡師及訂單資料管理人員。",
+            "affected_roles": "顧客、眼鏡配鏡人員及訂單資料管理人員。",
             "consequence": "可能洩露處方和個人資料。",
             "evidence_refs": [
-              "onet",
               "onet"
             ],
             "id": "delivery-acceptance",
-            "mitigation": "限系統許可權。",
+            "mitigation": "限系統權限。",
             "scenario": "處方或顧客資訊外傳。",
             "title": "隱私洩露"
           }
@@ -14537,19 +14100,19 @@
             "href": "https://www.onetonline.org/link/details/29-2081.00",
             "id": "facilities",
             "label": "工作環境",
-            "scope": "O*NET支援處方、測量、成鏡檢驗與顧客服務背景；風險為編輯提示，非光學公差、臨床閾值、發生率或當地許可規則。"
+            "scope": "適用於所列來源及樣本範圍"
           },
           {
             "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
             "id": "privacy",
             "label": "就業資料",
-            "scope": "O*NET支援處方、測量、成鏡檢驗與顧客服務背景；風險為編輯提示，非光學公差、臨床閾值、發生率或當地許可規則。"
+            "scope": "適用於所列來源及樣本範圍"
           },
           {
             "href": "https://www.onetonline.org/link/details/29-2081.00",
             "id": "onet",
             "label": "職業活動",
-            "scope": "O*NET支援處方、測量、成鏡檢驗與顧客服務背景；風險為編輯提示，非光學公差、臨床閾值、發生率或當地許可規則。"
+            "scope": "適用於所列來源及樣本範圍"
           }
         ]
       },
@@ -14557,29 +14120,9 @@
         "salary": {
           "bls_table": [
             {
-              "指标": "中國職業工資資料",
-              "数值": "未提供",
-              "说明": "未取得與該職業精確對應的全國工資分佈。"
-            },
-            {
-              "指标": "行業平均工資",
-              "数值": "不替代職業工資",
-              "说明": "行業平均不能直接當作職業中位數。"
-            },
-            {
-              "指标": "統一起薪",
-              "数值": "未提供",
-              "说明": "沒有同範圍、同地區、同崗位的可比資料。"
-            },
-            {
-              "指标": "2025批發和零售業·城鎮非私營",
-              "数值": "135,749元/年（稅前）",
-              "说明": "僅眼鏡零售僱主方向，含其他批零崗位非配鏡師工資個人區間。"
-            },
-            {
-              "指标": "2025批發和零售業·城鎮私營",
-              "数值": "69,622元/年（稅前）",
-              "说明": "兩人口分列不合個人區間，不含個體店主自由職業店鋪利潤；診所製造另核。"
+              "指标": "主計口徑",
+              "数值": "全時受僱者統計",
+              "说明": "安排「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」時，看職缺是門市配鏡與銷售，還是要求驗光師或驗光生身分。"
             }
           ],
           "china_ai_row": {
@@ -14596,63 +14139,62 @@
           },
           "china_edu_table": [
             {
-              "学历段": "基礎訓練",
-              "岗位方向": "處方和鏡片知識",
-              "说明": "按招聘。"
+              "学历段": "入門",
+              "岗位方向": "眼鏡配鏡人員",
+              "说明": "先核對職缺要求與工作內容。"
             },
             {
-              "学历段": "測量訓練",
-              "岗位方向": "瞳距和鏡架調整",
-              "说明": "受監督。"
+              "学历段": "經驗",
+              "岗位方向": "負責範圍",
+              "说明": "以「核對送單資料、鏡片品項和成品」這類眼鏡配鏡人員任務觀察工作所需技能。"
             },
             {
-              "学历段": "資格核驗",
-              "岗位方向": "當地許可與經營要求",
-              "说明": "按地區。"
+              "学历段": "進階",
+              "岗位方向": "工作紀錄",
+              "说明": "以「遇到驗光、視力疑義或眼睛不適時」這類眼鏡配鏡人員任務觀察工作所需技能。"
             },
             {
-              "学历段": "進階服務",
-              "岗位方向": "特殊鏡片和售後",
-              "说明": "按授權。"
+              "学历段": "應徵",
+              "岗位方向": "任用條件",
+              "说明": "配鏡服務與法定驗光業務分開看。"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "眼鏡零售",
-              "需求": "選配與調整。"
+              "行业": "零售業及相關醫療服務業",
+              "需求": "交叉核對相關產業表"
             },
             {
-              "行业": "視光中心",
-              "需求": "處方核對與服務。"
+              "行业": "全體工業及服務業",
+              "需求": "核對表 3 職類口徑"
             },
             {
-              "行业": "眼科門診",
-              "需求": "配鏡與轉診協作。"
+              "行业": "公開徵才",
+              "需求": "區分任用條件及職責範圍"
             }
           ],
-          "china_intl": "O*NET美國職業任務｜https://www.onetonline.org/link/details/29-2081.00",
-          "china_name_row": "中國工資：眼鏡零售寬行業參考",
-          "china_open": "中國崗位與美國29-2081.00不一一對映。",
-          "china_open_note": "核地區、僱主、資格、工時與福利。",
-          "china_ref": "2025年城鎮單位就業人員年平均工資情況｜https://www.stats.gov.cn/zwfwck/sjfb/202605/t20260515_1963707.html",
-          "china_salary_note": "證據不足：全國同職業中位分位起薪未取得；2025批零非私營135749/私營69622年稅前年均僅眼鏡零售僱主寬行業，含其他崗非本職工資個人區間，不含個體店主自由職業或利潤，診所製造另核。",
+          "china_intl": "美國工作分類 https://www.onetonline.org/link/summary/29-2081.00",
+          "china_name_row": {
+            "$item": "opticians-dispensing.china-salary.career-snapshot-primary-locale.1",
+            "block": "china-salary",
+            "copy_key": "career.item.career-snapshot-primary-locale",
+            "type": "prose"
+          },
+          "china_open": "眼鏡配鏡人員的薪資要連同職責與聘任條件一起看。",
+          "china_ref": "勞動部薪資調查原表 https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "china_salary_note": "以所列新臺幣口徑讀臺灣資料。美國薪資另見下一節。",
           "china_salary_table": [
             {
-              "城市/区间": "中國資料狀態",
-              "月薪参考": {
-                "$item": "opticians-dispensing.china-salary.career-snapshot-primary-locale.1",
-                "block": "china-salary",
-                "copy_key": "career.item.career-snapshot-primary-locale",
-                "type": "prose"
-              }
+              "城市/区间": "配鏡、驗光技術員",
+              "月薪参考": "全體職類口徑，見正式報告表 3"
             },
             {
-              "城市/区间": "公開來源覆蓋",
-              "月薪参考": "不足以支援該職業的精確工資"
+              "城市/区间": "零售業及相關醫療服務業",
+              "月薪参考": "核該產業欄，留意職類合併"
             },
             {
-              "城市/区间": "使用邊界",
-              "月薪参考": "不得用其他職業或泛崗位數字替代"
+              "城市/区间": "臺灣職缺",
+              "月薪参考": "安排「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」時，看職缺是門市配鏡與銷售，還是要求驗光師或驗光生身分。"
             }
           ],
           "china_soc_row": {
@@ -14661,48 +14203,47 @@
             "copy_key": "career.item.career-snapshot-primary-locale",
             "type": "prose"
           },
-          "sources_note": "2025年城鎮單位就業人員年平均工資情況｜https://www.stats.gov.cn/zwfwck/sjfb/202605/t20260515_1963707.html",
           "ui": {
             "ai_heading": "工具與責任邊界",
             "driver_heading": "影響因素",
-            "official_heading": "中國工資資料狀態",
+            "official_heading": "門市受僱待遇常要分底薪及業績獎金。勞動部表 3 將「配鏡、驗光技術員」合併統計，不能直接讀出只做門市配鏡的薪資。",
             "scenario_caption": "不以不可得的精確數字替代證據。",
             "scenario_heading": "場景化判斷",
             "scenario_interpretation_label": "說明",
             "scenario_role_label": "學歷段",
-            "scenario_value_label": "崗位方向"
+            "scenario_value_label": "職務方向"
           },
-          "us_growth": "4.2%",
-          "us_median": "$47,260"
+          "us_growth": "美國職缺變動另列。",
+          "us_median": "美國統計另見下節。"
         }
       },
       "career_snapshot_secondary_locale": {
-        "authority_sources": "BLS精確職業統計｜https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm；BLS行業中位年薪及州許可概述｜https://www.bls.gov/ooh/healthcare/opticians-dispensing.htm；O*NET工資分位｜https://www.onetonline.org/link/localwages/29-2081.00",
+        "authority_sources": "BLS精確職業統計｜https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm；BLS產業中位年薪及州許可概述｜https://www.bls.gov/ooh/healthcare/opticians-dispensing.htm；O*NET薪資分位｜https://www.onetonline.org/link/localwages/29-2081.00",
         "bls_table": [
           {
             "指标": "薪資第10百分位",
             "数值": "$35,610",
-            "说明": "2025美國29-2081精確職業工資分佈；分位非起薪個人合同。"
+            "说明": "2025美國29-2081精確職業薪資分佈；分位非起薪個人契約。"
           },
           {
             "指标": "薪資第25百分位",
             "数值": "$38,820",
-            "说明": "2025美國29-2081精確職業工資分佈；分位非起薪個人合同。"
+            "说明": "2025美國29-2081精確職業薪資分佈；分位非起薪個人契約。"
           },
           {
             "指标": "薪資中位數",
             "数值": "$47,260",
-            "说明": "2025美國29-2081精確職業工資分佈；分位非起薪個人合同。"
+            "说明": "眼鏡配鏡人員的美國行業薪資依表列統計，臺灣任用條件另查本地僱主。"
           },
           {
             "指标": "薪資第75百分位",
             "数值": "$61,700",
-            "说明": "2025美國29-2081精確職業工資分佈；分位非起薪個人合同。"
+            "说明": "「薪資第75百分位」應連同該列的統計期間和表列職類解讀。"
           },
           {
             "指标": "薪資第90百分位",
             "数值": "$76,750",
-            "说明": "2025美國29-2081精確職業工資分佈；分位非起薪個人合同。"
+            "说明": "「薪資第90百分位」應連同該列的統計期間和表列職類解讀。"
           },
           {
             "指标": "就業人數",
@@ -14715,9 +14256,9 @@
             "说明": "精確總體4.2%、官方淨增3100，非AI歸因。"
           },
           {
-            "指标": "就業崗位空缺（平均年度）",
+            "指标": "就業職務空缺（平均年度）",
             "数值": "約5600",
-            "说明": "年均5600含替補，非淨增3100或當前招聘。"
+            "说明": "年均5600含替補，非淨增3100或當前招募。"
           }
         ],
         "boundary": "僅適用美國29-2081.00；不能跨國換算、代替個人報價或混用父類統計。",
@@ -14749,29 +14290,29 @@
         ],
         "factors_heading": "影響實際報價的因素",
         "growth": "4.2%",
-        "heading": "美國29-2081.00：2025工資與就業",
-        "industry_heading": "行業與崗位差異",
+        "heading": "美國29-2081.00：2025薪資與就業",
+        "industry_heading": "產業與職務差異",
         "industry_period": "2025年5月",
         "industry_rows": [
           {
             "industry": "健康與個人護理零售商",
             "median": "$47,460",
-            "note": "BLS OOH2025美國29-2081行業中位年薪；非起薪、個人報價或店鋪利潤。"
+            "note": "BLS OOH2025美國29-2081產業中位年薪；非起薪、個人報價或店鋪利潤。"
           },
           {
             "industry": "驗光師診所",
             "median": "$45,320",
-            "note": "BLS OOH2025美國29-2081行業中位年薪；非起薪、個人報價或店鋪利潤。"
+            "note": "BLS OOH2025美國29-2081產業中位年薪；非起薪、個人報價或店鋪利潤。"
           },
           {
             "industry": "醫師診所",
             "median": "$48,590",
-            "note": "BLS OOH2025美國29-2081行業中位年薪；非起薪、個人報價或店鋪利潤。"
+            "note": "醫師診所僅列勞工統計所採的美國職類資料。"
           },
           {
             "industry": "綜合商品零售商",
             "median": "$60,000",
-            "note": "BLS OOH2025美國29-2081行業中位年薪；非起薪、個人報價或店鋪利潤。"
+            "note": "綜合商品零售商僅列勞工統計所採的美國職類資料。"
           }
         ],
         "industry_value_label": "年薪中位數（美元）",
@@ -14780,7 +14321,7 @@
           {
             "answer": {
               "$join": [
-                "不能；市場和崗位口徑不同。",
+                "不能；市場和職務口徑不同。",
                 {
                   "$item": "opticians-dispensing.us-salary.career-snapshot-secondary-locale.5",
                   "block": "us-salary",
@@ -14790,12 +14331,12 @@
               ],
               "separator": "；"
             },
-            "question": "美國數值可換算中國工資嗎？"
+            "question": "本節採美國職類資料，臺灣任用及職缺條件請分開核對。"
           },
           {
             "answer": {
               "$join": [
-                "不是，工資分佈中點。",
+                "不是，薪資分佈中點。",
                 {
                   "$item": "opticians-dispensing.us-salary.career-snapshot-secondary-locale.6",
                   "block": "us-salary",
@@ -14809,7 +14350,7 @@
           },
           {
             "answer": "不是；年均5600空缺含替補，非十年淨增3100。",
-            "question": "年均空缺是當前招聘嗎？"
+            "question": "年均空缺是當前招募嗎？"
           },
           {
             "answer": "不能從總體預測推導單項技術因果。",
@@ -14820,18 +14361,18 @@
         "outlook_heading": "就業前景",
         "outlook_period": "2025—2035年",
         "wage_column_labels": [
-          "工資層級",
+          "薪資層級",
           "年薪參考",
           "月度等值",
           "解釋"
         ],
-        "wage_heading": "工資資料",
+        "wage_heading": "薪資資料",
         "wage_tiers": [
           {
-            "equivalent": "不換算中國月薪",
+            "equivalent": "勞動部表 3 將「配鏡、驗光技術員」合併統計，不能直接讀出只做門市配鏡的薪資。",
             "interpretation": {
               "$join": [
-                "工資分位不等於個人合同或起薪。",
+                "薪資分位不等於個人契約或起薪。",
                 {
                   "$item": "opticians-dispensing.us-salary.career-snapshot-secondary-locale.2",
                   "block": "us-salary",
@@ -14841,14 +14382,14 @@
               ],
               "separator": "；"
             },
-            "label": "低工資分位",
+            "label": "低薪資分位",
             "value": "$35,610"
           },
           {
-            "equivalent": "不換算中國月薪",
+            "equivalent": "在「中位數」項下，眼鏡配鏡人員應先對照樣本的工作與計薪條件。",
             "interpretation": {
               "$join": [
-                "工資分位不等於個人合同或起薪。",
+                "薪資分位不等於個人契約或起薪。",
                 {
                   "$item": "opticians-dispensing.us-salary.career-snapshot-secondary-locale.3",
                   "block": "us-salary",
@@ -14862,10 +14403,10 @@
             "value": "$47,260"
           },
           {
-            "equivalent": "不換算中國月薪",
+            "equivalent": "在「高薪資分位」項下，眼鏡配鏡人員應先對照樣本的工作與計薪條件。",
             "interpretation": {
               "$join": [
-                "工資分位不等於個人合同或起薪。",
+                "薪資分位不等於個人契約或起薪。",
                 {
                   "$item": "opticians-dispensing.us-salary.career-snapshot-secondary-locale.4",
                   "block": "us-salary",
@@ -14875,12 +14416,17 @@
               ],
               "separator": "；"
             },
-            "label": "高工資分位",
+            "label": "高薪資分位",
             "value": "$76,750"
           }
         ]
       },
-      "definition_block": "依據書面光學處方測量顧客面部與瞳距，幫助選擇鏡架和鏡片，向實驗室下達加工單，核成鏡引數並調整佩戴；不獨立診斷或開處方。",
+      "definition_block": {
+        "$item": "opticians-dispensing.profile.definition-block.tw",
+        "block": "profile",
+        "copy_key": "career.item.definition-block",
+        "type": "prose"
+      },
       "faq_block": {
         "items": {
           "$item": "opticians-dispensing.sources.faq-block.1",
@@ -14896,8 +14442,8 @@
           "copy_key": "career.item.fit-decision-checklist",
           "type": "prose"
         },
-        "summary": "喜歡把光學處方、面部測量和顧客需求轉為舒適準確的眼鏡，並願反覆調整，可探索配鏡師；可用虛構樣本核配鏡單、測量記錄、成鏡引數和佩戴調整記錄。",
-        "title": "配鏡師"
+        "summary": "在門市要並行接待、商品說明、訂單查詢和售後服務。週末或晚間可能較忙，部分職缺同時有銷售目標。",
+        "title": "配鏡服務與法定驗光業務分開看。驗光師及驗光生須具相應資格，且應遵守年齡等執業限制；門市職稱不能當成驗光資格。"
       },
       "fit_decision_checklist": {
         "boundary": {
@@ -14920,9 +14466,9 @@
         }
       },
       "hero": {
-        "h1": "配镜师",
-        "quick_answer": "依据书面光学处方测量顾客面部与瞳距，帮助选择镜架和镜片，向实验室下达加工单，核成镜参数并调整佩戴；不独立诊断或开处方。",
-        "title": "配镜师"
+        "h1": "配鏡師",
+        "quick_answer": "依據書面光學處方測量顧客面部與瞳距，幫助選擇鏡架和鏡片，向實驗室下達加工單，核成鏡參數並調整佩戴；不獨立診斷或開處方。",
+        "title": "配鏡師"
       },
       "market_signal_card": {
         "context_links": [
@@ -14976,8 +14522,8 @@
               ],
               "separator": "；"
             },
-            "limitation": "29-2081配鏡師單項規模；非當前招聘、AI歸因或中國需求。",
-            "metric": "2025在崗",
+            "limitation": "各來源適用於其原有的地區、職類與用途。",
+            "metric": "2025在職",
             "occupation_scope": "美國29-2081.00",
             "source_id": "bls",
             "value": "約74,300人"
@@ -14986,7 +14532,7 @@
             "geography": "美國29-2081精確職業",
             "horizon": "2025—2035年",
             "interpretation": "總體4.2%、官方淨增3100人。",
-            "limitation": "非AI採用替代、個人失業或中國需求。",
+            "limitation": "各來源適用於其原有的地區、職類與用途。",
             "metric": "2025—2035增長",
             "occupation_scope": "BLS精確職業",
             "source_id": "bls",
@@ -14995,8 +14541,8 @@
           {
             "geography": "美國29-2081精確職業",
             "horizon": "2025—2035年",
-            "interpretation": "年均5600含替補，非淨增3100或當前招聘。",
-            "limitation": "非AI採用替代、個人失業或中國需求。",
+            "interpretation": "年均5600含替補，非淨增3100或當前招募。",
+            "limitation": "各來源適用於其原有的地區、職類與用途。",
             "metric": "年均空缺",
             "occupation_scope": "預測含替代",
             "source_id": "bls",
@@ -15020,7 +14566,7 @@
           {
             "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
             "id": "nbs",
-            "label": "工資口徑",
+            "label": "薪資口徑",
             "scope": "美國29-2081.00精確職業"
           },
           {
@@ -15032,65 +14578,65 @@
         ],
         "transitions": [
           {
-            "capability_gaps": "配鏡師依書面處方執行",
+            "capability_gaps": "眼鏡配鏡人員依書面處方執行",
             "shared_capabilities": "光學處方核對、精密測量、鏡架調整、顧客溝通和質檢",
-            "target_href": "/zh/career/jobs/optometrists",
+            "target_href": "/zh-TW/career/jobs/optometrists",
             "target_slug": "optometrists",
             "target_title": "驗光師",
             "transition_distance": "按目標職業另核訓練和授權。"
           },
           {
-            "capability_gaps": "配鏡師更重顧客測量與調整",
+            "capability_gaps": "眼鏡配鏡人員更重顧客測量與調整",
             "shared_capabilities": "光學處方核對、精密測量、鏡架調整、顧客溝通和質檢",
-            "target_href": "/zh/career/jobs/ophthalmic-laboratory-technicians",
+            "target_href": "/zh-TW/career/jobs/ophthalmic-laboratory-technicians",
             "target_slug": "ophthalmic-laboratory-technicians",
             "target_title": "眼鏡光學實驗室技師",
             "transition_distance": "按目標職業另核訓練和授權。"
           },
           {
-            "capability_gaps": "配鏡師不做臨床診斷輔助",
-            "shared_capabilities": "光學處方核對、精密測量、鏡架調整、顧客溝通和質檢",
-            "target_href": "/zh/career/jobs/ophthalmic-medical-technicians",
+            "capability_gaps": "眼鏡配鏡人員不做臨床診斷輔助",
+            "shared_capabilities": "適用於所列來源及樣本範圍。",
+            "target_href": "/zh-TW/career/jobs/ophthalmic-medical-technicians",
             "target_slug": "ophthalmic-medical-technicians",
             "target_title": "眼科醫療技術員",
             "transition_distance": "按目標職業另核訓練和授權。"
           },
           {
             "capability_gaps": "需醫師資格",
-            "shared_capabilities": "光學處方核對、精密測量、鏡架調整、顧客溝通和質檢",
-            "target_href": "/zh/career/jobs/ophthalmologists-except-pediatric",
+            "shared_capabilities": "適用於所列來源及樣本範圍。",
+            "target_href": "/zh-TW/career/jobs/ophthalmologists-except-pediatric",
             "target_slug": "ophthalmologists-except-pediatric",
             "target_title": "眼科醫生",
             "transition_distance": "按目標職業另核訓練和授權。"
           },
           {
-            "capability_gaps": "配鏡師需讀處方與測量",
-            "shared_capabilities": "光學處方核對、精密測量、鏡架調整、顧客溝通和質檢",
-            "target_href": "/zh/career/jobs/retail-salespersons",
+            "capability_gaps": "眼鏡配鏡人員需讀處方與測量",
+            "shared_capabilities": "適用於所列來源及樣本範圍。",
+            "target_href": "/zh-TW/career/jobs/retail-salespersons",
             "target_slug": "retail-salespersons",
             "target_title": "零售銷售員",
             "transition_distance": "按目標職業另核訓練和授權。"
           },
           {
             "capability_gaps": "服務產品更專門",
-            "shared_capabilities": "光學處方核對、精密測量、鏡架調整、顧客溝通和質檢",
-            "target_href": "/zh/career/jobs/contact-lens-technicians",
+            "shared_capabilities": "適用於所列來源及樣本範圍。",
+            "target_href": "/zh-TW/career/jobs/contact-lens-technicians",
             "target_slug": "contact-lens-technicians",
             "target_title": "隱形眼鏡技術員",
             "transition_distance": "按目標職業另核訓練和授權。"
           },
           {
-            "capability_gaps": "配鏡師依書面處方執行",
-            "shared_capabilities": "光學處方核對、精密測量、鏡架調整、顧客溝通和質檢",
-            "target_href": "/zh/career/jobs/optometrists",
+            "capability_gaps": "眼鏡配鏡人員依書面處方執行",
+            "shared_capabilities": "適用於所列來源及樣本範圍。",
+            "target_href": "/zh-TW/career/jobs/optometrists",
             "target_slug": "optometrists",
             "target_title": "驗光師",
             "transition_distance": "按目標職業另核訓練和授權。"
           },
           {
-            "capability_gaps": "配鏡師更重顧客測量與調整",
-            "shared_capabilities": "光學處方核對、精密測量、鏡架調整、顧客溝通和質檢",
-            "target_href": "/zh/career/jobs/ophthalmic-laboratory-technicians",
+            "capability_gaps": "適用於所列來源及樣本範圍。",
+            "shared_capabilities": "適用於所列來源及樣本範圍。",
+            "target_href": "/zh-TW/career/jobs/ophthalmic-laboratory-technicians",
             "target_slug": "ophthalmic-laboratory-technicians",
             "target_title": "眼鏡光學實驗室技師",
             "transition_distance": "按目標職業另核訓練和授權。"
@@ -15099,37 +14645,18 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "O*NET 29-2081.00：配鏡師",
+        "heading": "O*NET 29-2081.00：眼鏡配鏡人員",
         "rows": [
           {
             "alternate_value": null,
-            "label": "職業程式碼",
+            "label": "職類資料與使用範圍",
             "secondary_value": null,
-            "value": "29-2081.00；Opticians, Dispensing"
-          },
-          {
-            "alternate_value": null,
-            "label": "任務",
-            "secondary_value": null,
-            "value": "依據書面光學處方測量顧客面部與瞳距，幫助選擇鏡架和鏡片，向實驗室下達加工單，核成鏡引數並調整佩戴；不獨立診斷或開處方。"
-          },
-          {
-            "alternate_value": null,
-            "label": "技能",
-            "secondary_value": null,
-            "value": "光學處方核對、精密測量、鏡架調整、顧客溝通和質檢"
-          },
-          {
-            "alternate_value": null,
-            "label": "任務相關知識（編輯歸納）",
-            "secondary_value": null,
-            "value": "鏡片光學、鏡架結構、面部測量、隱形眼鏡護理與零售服務"
-          },
-          {
-            "alternate_value": null,
-            "label": "場景",
-            "secondary_value": null,
-            "value": "在眼鏡零售店、視光門診或配鏡中心面對顧客工作，兼顧測量、產品解釋和售後調整。"
+            "value": {
+              "$item": "opticians-dispensing.profile.onet-structured-fields-block.tw",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
           }
         ],
         "schema_version": "career.onet_structured_fields.v1"
@@ -15143,7 +14670,7 @@
               "copy_key": "career.item.personality-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "檢視霍蘭德興趣測評",
             "evidence_level": {
               "$item": "opticians-dispensing.fit.personality-fit-block.8",
@@ -15153,104 +14680,104 @@
             },
             "id": "riasec",
             "label": "職業興趣",
-            "question": "做配鏡師需要怎樣的能力與工作方式？",
+            "question": "做眼鏡配鏡人員需要怎樣的能力與工作方式？",
             "signals": {
               "$item": "opticians-dispensing.fit.riasec-fit-block.1",
               "block": "fit",
               "copy_key": "career.item.riasec-fit-block",
               "type": "list"
             },
-            "watchout": "興趣測評不證明處方核對、配鏡尺寸、成鏡放行和異常轉診責任能力或資格。"
+            "watchout": "興趣測評不證明處方核對、配鏡尺寸、成鏡核准使用和異常轉介責任能力或資格。"
           },
           {
             "answer": "對照原處方核左右眼、鏡片標籤和瞳距完整性，觀察能否發現矛盾。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "檢視霍蘭德興趣測評",
             "evidence_level": "根據職業任務的編輯探索建議；本頁自評預測績效或安全的效度未取得。",
             "id": "big-five",
             "label": "細節能力",
-            "question": "做配鏡師需要怎樣的能力與工作方式？",
+            "question": "做眼鏡配鏡人員需要怎樣的能力與工作方式？",
             "signals": {
               "$item": "opticians-dispensing.fit.riasec-fit-block.2",
               "block": "fit",
               "copy_key": "career.item.riasec-fit-block",
               "type": "list"
             },
-            "watchout": "興趣測評不證明處方核對、配鏡尺寸、成鏡放行和異常轉診責任能力或資格。"
+            "watchout": "興趣測評不證明處方核對、配鏡尺寸、成鏡核准使用和異常轉介責任能力或資格。"
           },
           {
             "answer": "遇測量缺項、成鏡不符或顧客急性視力變化，練暫停並交授權人員。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "檢視霍蘭德興趣測評",
             "evidence_level": "根據職業任務的編輯探索建議；本頁自評預測績效或安全的效度未取得。",
             "id": "mbti",
             "label": "風險處理",
-            "question": "做配鏡師需要怎樣的能力與工作方式？",
+            "question": "用什麼工作成果可以瞭解眼鏡配鏡人員的職務？",
             "signals": {
               "$item": "opticians-dispensing.fit.personality-fit-block.3",
               "block": "fit",
               "copy_key": "career.item.riasec-fit-block",
               "type": "list"
             },
-            "watchout": "興趣測評不證明處方核對、配鏡尺寸、成鏡放行和異常轉診責任能力或資格。"
+            "watchout": "遇到驗光、視力疑義或眼睛不適時，向持證人員或眼科轉介適當的問題，面試時也可說明「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」所需的資料。"
           },
           {
             "answer": "比較精密測量、顧客解釋、售後與銷售目標是否符合工作價值。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "檢視霍蘭德興趣測評",
-            "evidence_level": "根據職業任務的編輯探索建議；本頁自評預測績效或安全的效度未取得。",
+            "evidence_level": "在門市要並行接待、商品說明、訂單查詢和售後服務，面試時也可說明「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」所需的資料。",
             "id": "enneagram",
             "label": "工作價值",
-            "question": "做配鏡師需要怎樣的能力與工作方式？",
+            "question": "用什麼工作成果可以瞭解眼鏡配鏡人員的職務？",
             "signals": {
               "$item": "opticians-dispensing.fit.personality-fit-block.4",
               "block": "fit",
               "copy_key": "career.item.riasec-fit-block",
               "type": "list"
             },
-            "watchout": "興趣測評不證明處方核對、配鏡尺寸、成鏡放行和異常轉診責任能力或資格。"
+            "watchout": "安排「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」時，在門市要並行接待、商品說明、訂單查詢和售後服務。"
           },
           {
             "answer": "核面對顧客、重複精細核對、鏡架調整與零售班次是否適合。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "檢視霍蘭德興趣測評",
-            "evidence_level": "根據職業任務的編輯探索建議；本頁自評預測績效或安全的效度未取得。",
+            "evidence_level": "安排「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」時，週末或晚間可能較忙，部分職缺同時有銷售目標。",
             "id": "iq",
             "label": "場景偏好",
-            "question": "做配鏡師需要怎樣的能力與工作方式？",
+            "question": "應徵眼鏡配鏡人員前，怎麼確認自己想做的工作方向？",
             "signals": {
               "$item": "opticians-dispensing.fit.personality-fit-block.5",
               "block": "fit",
               "copy_key": "career.item.riasec-fit-block",
               "type": "list"
             },
-            "watchout": "興趣測評不證明處方核對、配鏡尺寸、成鏡放行和異常轉診責任能力或資格。"
+            "watchout": "安排「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」時，在門市要並行接待、商品說明、訂單查詢和售後服務。"
           },
           {
-            "answer": "沿既有G/H紙面題核錯配及缺測量，不猜填尺寸，不放行真實成鏡。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "answer": "沿既有G/H紙筆題核錯配及缺測量，不猜填尺寸，不核准使用真實成鏡。",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "檢視霍蘭德興趣測評",
-            "evidence_level": "根據職業任務的編輯探索建議；本頁自評預測績效或安全的效度未取得。",
+            "evidence_level": "安排「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」時，週末或晚間可能較忙，部分職缺同時有銷售目標。",
             "id": "eq",
-            "label": "虛構案例",
-            "question": "做配鏡師需要怎樣的能力與工作方式？",
+            "label": "情境案例",
+            "question": "應徵眼鏡配鏡人員前，怎麼確認自己想做的工作方向？",
             "signals": {
               "$item": "opticians-dispensing.fit.personality-fit-block.6",
               "block": "fit",
               "copy_key": "career.item.riasec-fit-block",
               "type": "list"
             },
-            "watchout": "興趣測評不證明處方核對、配鏡尺寸、成鏡放行和異常轉診責任能力或資格。"
+            "watchout": "在門市要並行接待、商品說明、訂單查詢和售後服務，面試時也可說明「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」所需的資料。"
           }
         ],
-        "boundary": "興趣測評不證明處方核對、配鏡尺寸、成鏡放行和異常轉診責任能力或資格。",
-        "direct_answer": "能核左右眼、瞳距、鏡片引數和佩戴反饋，不把銷售話術代替處方要求。",
+        "boundary": "興趣測評不證明處方核對、配鏡尺寸、成鏡核准使用和異常轉介責任能力或資格。",
+        "direct_answer": "能核左右眼、瞳距、鏡片參數和佩戴反饋，不把銷售話術代替處方要求。",
         "directions": [
           {
             "direction": "驗光師",
             "fit_signals": "喜歡臨床檢查",
             "target": {
-              "href": "/zh/career/jobs/optometrists",
+              "href": "/zh-TW/career/jobs/optometrists",
               "slug": "optometrists",
               "title": "驗光師"
             },
@@ -15260,7 +14787,7 @@
             "direction": "眼鏡光學實驗室技師",
             "fit_signals": "喜歡精密加工",
             "target": {
-              "href": "/zh/career/jobs/ophthalmic-laboratory-technicians",
+              "href": "/zh-TW/career/jobs/ophthalmic-laboratory-technicians",
               "slug": "ophthalmic-laboratory-technicians",
               "title": "眼鏡光學實驗室技師"
             },
@@ -15270,96 +14797,96 @@
             "direction": "眼科醫療技術員",
             "fit_signals": "喜歡患者檢查",
             "target": {
-              "href": "/zh/career/jobs/ophthalmic-medical-technicians",
+              "href": "/zh-TW/career/jobs/ophthalmic-medical-technicians",
               "slug": "ophthalmic-medical-technicians",
               "title": "眼科醫療技術員"
             },
-            "watchouts": "目標職業教育、資格和責任範圍另核。"
+            "watchouts": "週末或晚間可能較忙，部分職缺同時有銷售目標，面試時也可說明「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」所需的資料。"
           },
           {
             "direction": "眼科醫生",
             "fit_signals": "喜歡醫學決策",
             "target": {
-              "href": "/zh/career/jobs/ophthalmologists-except-pediatric",
+              "href": "/zh-TW/career/jobs/ophthalmologists-except-pediatric",
               "slug": "ophthalmologists-except-pediatric",
               "title": "眼科醫生"
             },
-            "watchouts": "目標職業教育、資格和責任範圍另核。"
+            "watchouts": "週末或晚間可能較忙，部分職缺同時有銷售目標，面試時也可說明「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」所需的資料。"
           },
           {
             "direction": "零售銷售員",
             "fit_signals": "喜歡零售服務",
             "target": {
-              "href": "/zh/career/jobs/retail-salespersons",
+              "href": "/zh-TW/career/jobs/retail-salespersons",
               "slug": "retail-salespersons",
               "title": "零售銷售員"
             },
-            "watchouts": "目標職業教育、資格和責任範圍另核。"
+            "watchouts": "安排「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」時，配鏡服務與法定驗光業務分開看。"
           },
           {
             "direction": "隱形眼鏡技術員",
             "fit_signals": "喜歡接觸鏡服務",
             "target": {
-              "href": "/zh/career/jobs/contact-lens-technicians",
+              "href": "/zh-TW/career/jobs/contact-lens-technicians",
               "slug": "contact-lens-technicians",
               "title": "隱形眼鏡技術員"
             },
-            "watchouts": "目標職業教育、資格和責任範圍另核。"
+            "watchouts": "安排「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」時，配鏡服務與法定驗光業務分開看。"
           }
         ],
-        "heading": "誰適合配鏡師？",
+        "heading": "誰適閤眼鏡配鏡人員？",
         "questions": [
           {
-            "answer": "用虛構樣本和監督反饋驗證；真實工作依資格授權。",
+            "answer": "用情境樣本和監督反饋驗證；真實工作依資格授權。",
             "question": "我願執行處方核對嗎？"
           },
           {
-            "answer": "用虛構樣本和監督反饋驗證；真實工作依資格授權。",
+            "answer": "用情境樣本和監督反饋驗證；真實工作依資格授權。",
             "question": "我願執行面部測量嗎？"
           },
           {
-            "answer": "用虛構樣本和監督反饋驗證；真實工作依資格授權。",
+            "answer": "配鏡服務與法定驗光業務分開看，面試時也可說明「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」所需的資料。",
             "question": "我願執行鏡架選配嗎？"
           },
           {
-            "answer": "用虛構樣本和監督反饋驗證；真實工作依資格授權。",
+            "answer": "配鏡服務與法定驗光業務分開看，面試時也可說明「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」所需的資料。",
             "question": "我願執行加工下單嗎？"
           },
           {
-            "answer": "用虛構樣本和監督反饋驗證；真實工作依資格授權。",
+            "answer": "若交付包含「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」，可用工作紀錄說明分工。配鏡服務與法定驗光業務分開看。",
             "question": "我願執行成鏡檢驗嗎？"
           },
           {
-            "answer": "用虛構樣本和監督反饋驗證；真實工作依資格授權。",
+            "answer": "若交付包含「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」，可用工作紀錄說明分工。配鏡服務與法定驗光業務分開看。",
             "question": "我願執行佩戴調整嗎？"
           },
           {
-            "answer": "用虛構樣本和監督反饋驗證；真實工作依資格授權。",
+            "answer": "安排「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」時，驗光師及驗光生須具相應資格，且應遵守年齡等執業限制；門市職稱不能當成驗光資格。",
             "question": "我願執行護理指導嗎？"
           },
           {
-            "answer": "用虛構樣本和監督反饋驗證；真實工作依資格授權。",
+            "answer": "安排「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」時，驗光師及驗光生須具相應資格，且應遵守年齡等執業限制；門市職稱不能當成驗光資格。",
             "question": "我能處理處方錯配嗎？"
           },
           {
-            "answer": "用虛構樣本和監督反饋驗證；真實工作依資格授權。",
+            "answer": "驗光師及驗光生須具相應資格，且應遵守年齡等執業限制；門市職稱不能當成驗光資格，面試時也可說明「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」所需的資料。",
             "question": "我能處理瞳距偏差嗎？"
           },
           {
-            "answer": "用虛構樣本和監督反饋驗證；真實工作依資格授權。",
+            "answer": "驗光師及驗光生須具相應資格，且應遵守年齡等執業限制；門市職稱不能當成驗光資格，面試時也可說明「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」所需的資料。",
             "question": "我能處理鏡架不合嗎？"
           }
         ],
         "schema_version": "career.fit_decision_center.v1",
         "signals": [
           {
-            "body": "核書面處方和左右眼鏡片引數。",
+            "body": "核書面處方和左右眼鏡片參數。",
             "id": "fit",
             "label": "處方核對",
             "tone": "positive"
           },
           {
-            "body": "量瞳距、鼻梁、鏡腿和鏡片中心。",
+            "body": "量瞳距、鼻樑、鏡腿和鏡片中心。",
             "id": "caution",
             "label": "面部測量",
             "tone": "caution"
@@ -15385,37 +14912,37 @@
           {
             "href": "https://www.onetonline.org/link/details/29-2081.00",
             "label": "O*NET 29-2081.00",
-            "usage": "職業任務與能力；興趣解釋僅供探索。"
+            "usage": "適用於所列來源及樣本範圍"
           },
           {
             "href": "https://www.onetonline.org/link/details/29-2081.00",
             "label": "O*NET 29-2081.00",
-            "usage": "職業任務與能力；興趣解釋僅供探索。"
+            "usage": "適用於所列來源及樣本範圍"
           },
           {
             "href": "https://www.onetonline.org/link/details/29-2081.00",
             "label": "O*NET 29-2081.00",
-            "usage": "職業任務與能力；興趣解釋僅供探索。"
+            "usage": "適用於所列來源及樣本範圍"
           },
           {
             "href": "https://www.onetonline.org/link/details/29-2081.00",
             "label": "O*NET 29-2081.00",
-            "usage": "職業任務與能力；興趣解釋僅供探索。"
+            "usage": "適用於所列來源及樣本範圍"
           },
           {
             "href": "https://www.onetonline.org/link/details/29-2081.00",
             "label": "O*NET 29-2081.00",
-            "usage": "職業任務與能力；興趣解釋僅供探索。"
+            "usage": "適用於所列來源及樣本範圍"
           },
           {
             "href": "https://www.onetonline.org/link/details/29-2081.00",
             "label": "O*NET 29-2081.00",
-            "usage": "職業任務與能力；興趣解釋僅供探索。"
+            "usage": "適用於所列來源及樣本範圍"
           }
         ]
       },
       "primary_cta": {
-        "entry_surface": "职业资料与兴趣测评入口",
+        "entry_surface": "職業資料與興趣測評入口",
         "href": {
           "$link": "opticians-dispensing.navigation.links.1",
           "block": "navigation",
@@ -15423,23 +14950,23 @@
           "entry": "navigation-1",
           "field": "url"
         },
-        "label": "用虛構配鏡單練核對",
-        "source_page_type": "职业资料页",
+        "label": "用情境配鏡單練核對",
+        "source_page_type": "職業資料頁",
         "subject_key": "opticians-dispensing",
-        "subject_kind": "配镜师",
-        "target_action": "用虚构处方和镜架尺寸制作配镜单与成镜核验清单；不为真实顾客开处方",
+        "subject_kind": "配鏡師",
+        "target_action": "用情境處方和鏡架尺寸製作配鏡單與成鏡核對清單；不為真實顧客開處方",
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": {
-        "$item": "opticians-dispensing.profile.responsibilities-block.2",
+        "$item": "opticians-dispensing.profile.responsibilities-block.tw",
         "block": "profile",
         "copy_key": "career.item.responsibilities-block",
         "type": "list"
       },
       "riasec_fit_block": {
-        "fit_interest": "能核左右眼、瞳距、鏡片引數和佩戴反饋，不把銷售話術代替處方要求。",
-        "interest": "能核左右眼、瞳距、鏡片引數和佩戴反饋，不把銷售話術代替處方要求。",
-        "riasec": "職業興趣可用於探索；量表不證明崗位能力或授權。",
+        "fit_interest": "安排「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」時，遇到驗光、視力疑義或眼睛不適時，向持證人員或眼科轉介適當的問題。",
+        "interest": "遇到驗光、視力疑義或眼睛不適時，向持證人員或眼科轉介適當的問題，面試時也可說明「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」所需的資料。",
+        "riasec": "職業興趣可用於探索；量表不證明職務能力或授權。",
         "riasec_short": "處方核對、鏡架選配與調整"
       },
       "source_card": {
@@ -15450,10 +14977,10 @@
             "copy_key": "career.item.boundary-notice",
             "type": "prose"
           },
-          "source": "O*NET精確任務及BLS2025單項工資分位；BLS行業工資與2025—2035單項預測；NBS批零寬行業背景。",
+          "source": "O*NET精確任務及BLS2025單項薪資分位；BLS產業薪資與2025—2035單項預測；NBS批零寬產業背景。",
           "updated_at": "2026-10-12"
         },
-        "note": "證據只支援配鏡師在標註市場和期間內的範圍性判斷，不構成個人收入、錄用或適配保證。",
+        "note": "證據只支援眼鏡配鏡人員在標註市場和期間內的範圍性判斷，不構成個人收入、錄取或適合保證。",
         "secondary_links": [
           {
             "href": {
@@ -15497,17 +15024,23 @@
           }
         ]
       },
-      "work_context_block": "在眼鏡零售店、視光門診或配鏡中心面對顧客工作，兼顧測量、產品解釋和售後調整。"
+      "work_context_block": {
+        "$item": "opticians-dispensing.profile.work-context-block.tw",
+        "block": "profile",
+        "copy_key": "career.item.work-context-block",
+        "type": "prose"
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
-      "interface.fit.directions_heading": "相鄰職業方向",
+      "interface.fit.directions_heading": "相近職務方向",
       "interface.fit.interest_code_heading": "興趣傾向",
-      "interface.us_salary.industry.industry_header": "行業",
+      "interface.us_salary.industry.industry_header": "產業",
       "interface.us_salary.industry.interpretation_header": "解讀邊界",
-      "interface.us_salary.section_label": "美國工資",
+      "interface.us_salary.section_label": "美國薪資",
       "interface.us_salary.sources_label": "資料來源"
     },
+    "locale": "zh-TW",
     "native_items": [
       {
         "block": "path",
@@ -15525,13 +15058,6 @@
       },
       {
         "block": "path",
-        "copy_key": "career.item.entry-work-sample-data",
-        "id": "opticians-dispensing.path.entry-work-sample-data.3",
-        "location": "entry_decisions",
-        "type": "notice"
-      },
-      {
-        "block": "path",
         "copy_key": "career.item.entry-portfolio",
         "id": "opticians-dispensing.path.entry-portfolio.6",
         "location": "entry_decisions",
@@ -15543,20 +15069,6 @@
         "id": "opticians-dispensing.path.interview-probation.7",
         "location": "entry_decisions",
         "type": "table"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.seven-day-trial",
-        "id": "opticians-dispensing.path.seven-day-trial.8",
-        "location": "entry_decisions",
-        "type": "timeline"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.seven-day-decision",
-        "id": "opticians-dispensing.path.seven-day-decision.9",
-        "location": "entry_decisions",
-        "type": "list"
       },
       {
         "block": "path",
@@ -15592,6 +15104,20 @@
         "id": "opticians-dispensing.path.work-sample-draft-20261110.1",
         "location": "entry_decisions",
         "type": "notice"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "opticians-dispensing.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "notice"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "opticians-dispensing.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": {
@@ -15603,13 +15129,13 @@
     },
     "section_titles": {
       "ai-impact": "AI影響度",
-      "china-salary": "中國大陸薪資參考",
+      "china-salary": "臺灣薪資",
       "direction-comparison": "職業方向比較",
-      "fit": "職業適配指南",
+      "fit": "職涯探索指南",
       "market-signals": "職業前景與相關職業轉向",
-      "navigation": "下一步与相关入口",
+      "navigation": "下一步與相關入口",
       "path": "入行、資格與職業發展",
-      "profile": "職業畫像",
+      "profile": "工作概況",
       "quick-decision": "快速判斷",
       "risk": "工作壓力、風險與職業邊界",
       "source-register": "資料來源",
@@ -15623,8 +15149,8 @@
         "derivation": null,
         "display_value": "29-2081.00",
         "fact_id": "official-code",
-        "market": "美国",
-        "measure": "O*NET-SOC 职业代码",
+        "market": "美國",
+        "measure": "O*NET-SOC 職業程式碼",
         "occupation_scope": "O*NET 29-2081.00 Opticians, Dispensing",
         "period": "O*NET 2026 occupational profile; accessed 2026-08-31",
         "source_refs": [
@@ -15633,10 +15159,10 @@
       },
       {
         "derivation": null,
-        "display_value": "官方职责范围已冻结",
+        "display_value": "官方職責範圍已凍結",
         "fact_id": "official-scope",
-        "market": "美国",
-        "measure": "职业身份范围",
+        "market": "美國",
+        "measure": "職業身份範圍",
         "occupation_scope": "O*NET 29-2081.00 Opticians, Dispensing",
         "period": "O*NET 2026 occupational profile; accessed 2026-08-31",
         "source_refs": [
@@ -15647,8 +15173,8 @@
         "derivation": null,
         "display_value": "47,260美元/年",
         "fact_id": "us-annual-2025",
-        "market": "美国",
-        "measure": "2025 年年薪中位数",
+        "market": "美國",
+        "measure": "2025 年年薪中位數",
         "occupation_scope": "O*NET 29-2081.00 Opticians, Dispensing",
         "period": "2025年5月",
         "source_refs": [
@@ -15659,8 +15185,8 @@
         "derivation": "官方74.3千人乘1000。",
         "display_value": "74,300人",
         "fact_id": "us-employment-2024",
-        "market": "美国",
-        "measure": "精确职业总体就业存量",
+        "market": "美國",
+        "measure": "精確職業總體就業存量",
         "occupation_scope": "O*NET 29-2081.00 Opticians, Dispensing",
         "period": "2025年",
         "source_refs": [
@@ -15671,9 +15197,9 @@
         "derivation": null,
         "display_value": "增長4.2%",
         "fact_id": "us-growth-2024-2034",
-        "market": "美国",
-        "measure": "总体就业预计变化，非AI归因",
-        "occupation_scope": "29-2081精确职业，官方净增3100，非个人失业",
+        "market": "美國",
+        "measure": "總體就業預計變化，非AI歸因",
+        "occupation_scope": "29-2081精確職業，官方淨增3100，非個人失業",
         "period": "2025—2035年",
         "source_refs": [
           "bls-2025-35-29-2081"
@@ -15683,8 +15209,8 @@
         "derivation": "官方5.6千人乘1000。",
         "display_value": "5,600/年",
         "fact_id": "us-openings-2024-2034",
-        "market": "美国",
-        "measure": "年均空缺含替补，非净增3100",
+        "market": "美國",
+        "measure": "年均空缺含替補，非淨增3100",
         "occupation_scope": "O*NET 29-2081.00 Opticians, Dispensing",
         "period": "2025—2035年",
         "source_refs": [
@@ -15692,37 +15218,13 @@
         ]
       },
       {
-        "derivation": null,
-        "display_value": "135,749元/年（稅前）",
-        "fact_id": "cn-optician-retail-nonprivate-2025",
-        "market": "中国大陆",
-        "measure": "批发零售业城镇非私营年平均工资",
-        "occupation_scope": "仅眼镜零售雇主宽行业含其他批零岗位非本职个人区间",
-        "period": "2025年",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "69,622元/年（税前）",
-        "fact_id": "cn-optician-retail-private-2025",
-        "market": "中国大陆",
-        "measure": "批发零售业城镇私营年平均工资",
-        "occupation_scope": "眼镜零售雇主宽行业，两人口非区间，个体店主自由职业利润排除，诊所制造另核",
-        "period": "2025年",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
         "derivation": "三項代表核心任務等權的模型影響指數，非實際工時佔比或失業機率。floor((0+25+0)/3+0.5)=8; fermatmind-ai-impact-v1; 2026-10-18.",
         "display_value": "8%",
         "fact_id": "fermatmind-ai-impact-estimate",
-        "market": "不限定单一地区；依赖具体组织场景",
-        "measure": "AI影响度（编辑估算）",
-        "occupation_scope": "配镜师",
-        "period": "2026-10-18 评估；2026年前后工具能力边界",
+        "market": "不限定單一地區；依賴具體組織場景",
+        "measure": "AI影響度（編輯估算）",
+        "occupation_scope": "配鏡師",
+        "period": "2026-10-18 評估；2026年前後工具能力邊界",
         "source_refs": [
           "source-fermatmind-ai-rubric"
         ]
@@ -15737,9 +15239,9 @@
       "label": "AI影響度"
     },
     "badges": [
-      "配鏡師 · O*NET 29-2081.00",
-      "處方核對、鏡架選配與調整",
-      "美國29-2081單項統計"
+      "眼鏡配鏡人員",
+      "工作內容與入行",
+      "臺灣職缺與薪資"
     ],
     "metrics": [
       {
@@ -15767,10 +15269,10 @@
         "label": "年均空缺（含替補）"
       },
       {
-        "availability": "available",
-        "fact_ref": "cn-optician-retail-nonprivate-2025",
+        "availability": "missing",
+        "fact_ref": null,
         "key": "china_pay",
-        "label": "零售寬行業·非私營"
+        "label": "臺灣薪資見下方"
       }
     ]
   },
@@ -15778,17 +15280,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "瞭解配鏡師的真實任務、美國2025職業工資與2025—2035就業預測，以及中國工資證據邊界。"
+      "text": "眼鏡門市的配鏡、人員驗光和眼科診療有哪些界線？認識鏡框調整、訂單查驗與臺灣驗光人員資格，並分辨門市收入的組成。眼鏡配鏡人員在「依眼鏡用途和已有資料說明鏡框、鏡片與訂做時間」時如何分工？"
     },
     "title": {
       "availability": "available",
-      "text": "配鏡師：工作、工資與入行路徑"
+      "text": "眼鏡配鏡人員做什麼？鏡片、驗光與薪資"
     }
   },
-  "source_content_sha256": "1db961e12caa7f76d02ee31a227cf1f10a74947ae7e2f3e133dd8170ca9d42ee",
+  "source_content_sha256": "002454455922e53ac9a4ee265b9032acacd17e2d6c60a168661e52106f5b7001",
   "subject": {
     "canonical_slug": "opticians-dispensing",
-    "name": "配鏡師",
-    "summary": "依據書面光學處方測量顧客面部與瞳距，幫助選擇鏡架和鏡片，向實驗室下達加工單，核成鏡引數並調整佩戴；不獨立診斷或開處方。"
+    "name": "眼鏡配鏡人員",
+    "summary": "眼鏡配鏡人員協助依有效資料選擇鏡片與鏡框，確認訂單和成品，並安排交件及調整。涉及驗光時須按臺灣法定業務分工。"
   }
 }

@@ -2,18 +2,6 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
-      "fact:cn-national-nonprivate-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-retail-nonprivate-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-retail-private-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-wage-gap": {
-        "status": "pending_mapping"
-      },
       "fact:us-employment-2024": {
         "status": "pending_mapping"
       },
@@ -153,6 +141,12 @@
         "status": "pending_mapping"
       },
       "item:loss-prevention-managers.path.career-path-block.8": {
+        "status": "pending_mapping"
+      },
+      "item:loss-prevention-managers.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:loss-prevention-managers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
       "item:loss-prevention-managers.profile.career-quick-answers-block.8": {
@@ -7217,7 +7211,7 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "以下判斷針對損失預防經理的現場工作方式，不預測錄用、資格、授權或合同結果。"
+              "盤點少了兩件商品，前一班卻有未同步的退貨憑證。先找哪張單據，可以避免把庫存差額誤寫成偷竊？"
             ]
           },
           "id": "loss-prevention-managers.quick-decision.fermat-decision-card.1",
@@ -7231,7 +7225,7 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "適合能在意見衝突時仍逐項核對庫存和記錄、留存證據，並按許可權把未決差異交給複核人員的人。"
+              "零售防損主管追蹤商品、現金與流程損失。工作常從例外報表、門市巡查和交接紀錄找缺口，再推動可追蹤的改善。"
             ]
           },
           "id": "loss-prevention-managers.quick-decision.fermat-decision-card.2",
@@ -7245,7 +7239,7 @@
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "到「入行與 L 表：盤點差異複核」做紙面練習。"
+              "區域防損人員可能要跨店巡查，平日整理門市報表，遇到重大差異則把已知紀錄交給有權處理的主管。"
             ]
           },
           "id": "loss-prevention-managers.quick-decision.fermat-decision-card.3",
@@ -7259,7 +7253,7 @@
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "觀察自己能否把已核數量差異和仍待查的原因分開記錄。"
+              "門市防損和保全勤務不同。誰可調閱紀錄、處理個資或決定懲處，要按公司授權和規定分工。"
             ]
           },
           "id": "loss-prevention-managers.quick-decision.fermat-decision-card.4",
@@ -7281,7 +7275,7 @@
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "防損經理組織差異復盤、門店培訓與異常交接，查明記錄、庫存或流程異常並推進整改。盤點差異需要複核，單條記錄無法確定責任。"
+              "依公司規範進行門市巡查，紀錄需改善的位置及後續負責人。"
             ]
           },
           "id": "loss-prevention-managers.profile.definition-block.1",
@@ -7295,7 +7289,7 @@
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "投入物件：例外報告與現金差異資料、庫存與賬務記錄、監控與門禁等防損系統、防損專案與培訓材料、調查證據與訪談記錄、執法與行業合作渠道、相關法規與公司政策。"
+              "比對盤點差異、退貨和現金交班紀錄，辨別作業錯誤與待查事件。"
             ]
           },
           "id": "loss-prevention-managers.profile.responsibilities-block.2",
@@ -7309,7 +7303,7 @@
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "可檢查產出：經審查的例外報告與現金審計結論、內部調查與訪談記錄、庫存控制與安全專案方案、員工培訓與合規建議記錄、與執法協作的案件材料、防損資料庫與趨勢分析。"
+              "依公司規範進行門市巡查，紀錄需改善的位置及後續負責人。"
             ]
           },
           "id": "loss-prevention-managers.profile.responsibilities-block.3",
@@ -7323,7 +7317,7 @@
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "完整工作流程：收集例外報告與差異資料 → 初判風險並確認調查授權 → 現場核查與證據固定 → 訪談與協作調查 → 形成結論與處理建議 → 落實控制措施與培訓 → 更新資料庫並跟蹤效果。"
+              "核對改善是否落實，用同口徑追蹤差異有沒有再出現。"
             ]
           },
           "id": "loss-prevention-managers.profile.responsibilities-block.4",
@@ -7337,7 +7331,7 @@
           "copy_key": "career.item.work-context-block",
           "data": {
             "paragraphs": [
-              "關鍵判斷：哪些差異屬於錯誤、流程缺陷或可疑行為、何時啟動內部調查、證據鏈與訪談是否合規、哪些案件須移交執法、以及在保護隱私與員工權利前提下如何處理。"
+              "區域防損人員可能要跨店巡查，平日整理門市報表，遇到重大差異則把已知紀錄交給有權處理的主管。"
             ]
           },
           "id": "loss-prevention-managers.profile.work-context-block.5",
@@ -7351,7 +7345,7 @@
           "copy_key": "career.item.work-context-block",
           "data": {
             "paragraphs": [
-              "环境与节奏：以门店与仓库现场巡视、监控复核与办公室分析结合为主，需与员工、顾客和执法机构沟通；可能面对冲突与危机情境，需要轮班与节假日覆盖。"
+              "環境與節奏：以門店與倉庫現場巡視、監控複查與辦公室分析結合為主，需與員工、顧客和執法機構溝通；可能面對衝突與危機情境，需要輪班與節假日覆蓋。"
             ]
           },
           "id": "loss-prevention-managers.profile.work-context-block.6",
@@ -7366,7 +7360,7 @@
           "copy_key": "career.item.onet-structured-fields-block",
           "data": {
             "paragraphs": [
-              "O*NET 11-9199.08 說明本職業任務和工作情境。美國工資採用 OEWS，就業預測採用 BLS 表 1.2。"
+              "O*NET 11-9199.08 提供美國職務與工作情境分類。臺灣分工、任用與薪資可分別對照本頁來源。"
             ]
           },
           "id": "loss-prevention-managers.profile.onet-structured-fields-block.7",
@@ -7382,7 +7376,7 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "先核對的內容：調查授權與公司政策、例外報告與差異資料口徑、證據與訪談的合規要求、涉及金額與影響範圍、需要移交給執法的邊界，以及需要留存的記錄。"
+              "比對盤點差異、退貨和現金交班紀錄，辨別作業錯誤與待查事件。"
             ]
           },
           "id": "loss-prevention-managers.profile.career-quick-answers-block.8",
@@ -7396,7 +7390,7 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "工作閉環：從收集差異資料與確認授權開始，經過現場核查與證據固定、訪談與協作調查、結論與處理建議，到控制措施與培訓落地、資料庫更新與效果跟蹤；任一授權或證據合規未確認前不推進。"
+              "核對改善是否落實，用同口徑追蹤差異有沒有再出現。"
             ]
           },
           "id": "loss-prevention-managers.profile.career-quick-answers-block.9",
@@ -7410,7 +7404,7 @@
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "相邻职责边界：本页只覆盖损失预防经理；安全经理负责安保体系与人员、合规经理负责合规体系、应急管理总监负责应急预案、欺诈审查员负责欺诈调查，调查与处置权限及最终责任不得与本页互换。"
+              "相鄰職責邊界：本頁只覆蓋損失預防經理；安全經理負責安保體系與人員、合規經理負責合規體系、應急管理總監負責應急預案、欺詐審查員負責欺詐調查，調查與處置權限及最終責任不得與本頁互換。"
             ]
           },
           "id": "loss-prevention-managers.profile.definition-block.10",
@@ -7437,31 +7431,31 @@
                 "entity": "security-managers",
                 "id": "loss-prevention-managers.parity.adjacent.1",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/security-managers"
+                "url": "/zh-TW/career/jobs/security-managers"
               },
               {
                 "entity": "compliance-managers",
                 "id": "loss-prevention-managers.parity.adjacent.2",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/compliance-managers"
+                "url": "/zh-TW/career/jobs/compliance-managers"
               },
               {
                 "entity": "emergency-management-directors",
                 "id": "loss-prevention-managers.parity.adjacent.3",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/emergency-management-directors"
+                "url": "/zh-TW/career/jobs/emergency-management-directors"
               },
               {
                 "entity": "fraud-examiners-investigators-and-analysts",
                 "id": "loss-prevention-managers.parity.adjacent.4",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/fraud-examiners-investigators-and-analysts"
+                "url": "/zh-TW/career/jobs/fraud-examiners-investigators-and-analysts"
               },
               {
                 "entity": "business-continuity-planners",
                 "id": "loss-prevention-managers.parity.adjacent.5",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/business-continuity-planners"
+                "url": "/zh-TW/career/jobs/business-continuity-planners"
               }
             ]
           },
@@ -7518,7 +7512,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "欺詐審查員側重欺詐案件的調查與認定；損失預防經理在零售與物流場景中兼顧預防、培訓與內控，調查只是其職責的一部分。"
+              "欺詐審查員側重欺詐案件的調查與認定；損失預防經理在零售與物流場景中兼顧預防、訓練與內控，調查只是其職責的一部分。"
             ]
           },
           "id": "loss-prevention-managers.direction-comparison.adjacent-career-comparison-table.5",
@@ -7555,7 +7549,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "編輯試驗候選：用虛構例外交易與庫存差異整理複核線索和報告。影片分析或異常檢測不證明職業AI採用與準確率；標記非盜竊認定，不據此指控、約束人員或越權處理個人資訊。"
+              "編輯試驗候選：用情境例外交易與庫存差異整理複查線索和報告。影片分析或異常檢測不證明職業AI採用與準確率；標記非盜竊認定，不據此指控、約束人員或越權處理個人資訊。"
             ]
           },
           "id": "loss-prevention-managers.ai-impact.ai-impact-table.2",
@@ -7569,7 +7563,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "職業來源說明該職業實際處理的任務與物件（例外報告與差異、庫存與賬務、監控系統、調查與訪談、培訓與合規、執法協作）；工具能力、組織採用與崗位結果分別記錄，不用工資或就業資料替代 AI 證據。"
+              "職業來源說明該職業實際處理的任務與物件（例外報告與差異、庫存與賬務、監控系統、調查與訪談、訓練與合規、執法協作）；工具能力、組織採用與職務結果分別紀錄，不用薪資或就業資料替代 AI 證據。"
             ]
           },
           "id": "loss-prevention-managers.ai-impact.ai-impact-table.3",
@@ -7583,7 +7577,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "編輯任務拆分：上述輔助步驟是待驗證候選。本輪未取得各環節自動化難度排序或實際採用效果，現場判斷和授權責任由崗位責任人確認。"
+              "編輯任務拆分：上述輔助步驟是待驗證候選。這裡未取得各環節自動化難度排序或實際採用效果，現場判斷和授權責任由職務責任人確認。"
             ]
           },
           "id": "loss-prevention-managers.ai-impact.ai-impact-table.4",
@@ -7597,7 +7591,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "人的控制點是確認調查授權、核對證據鏈與資料口徑、在合規前提下開展訪談與處置，並對調查結論與記錄承擔責任。"
+              "人的控制點是確認調查授權、核對證據鏈與資料口徑、在合規前提下開展訪談與處置，並對調查結論與紀錄承擔責任。"
             ]
           },
           "id": "loss-prevention-managers.ai-impact.ai-impact-table.5",
@@ -7611,7 +7605,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "先用完全虛構的例外報告與案件情境做離線分析演練，記錄授權、證據與合規邊界，不依賴未經核實的自動標記替代調查判斷。"
+              "先用教學用例外報告與案件情境做離線分析演練，紀錄授權、證據與合規邊界，不依賴未經核實的自動標記替代調查判斷。"
             ]
           },
           "id": "loss-prevention-managers.ai-impact.ai-impact-table.6",
@@ -7639,7 +7633,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "以授權、證據與合規要求為準，保留人工判斷與記錄。"
+              "以授權、證據與合規要求為準，保留人工判斷與紀錄。"
             ]
           },
           "id": "loss-prevention-managers.ai-impact.ai-impact-table.8",
@@ -7661,15 +7655,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "中國大陸工資：行業參考"
+              "看區域防損的待遇時，分開比較月薪、跨店交通補助和是否負直接管理責任。屈臣氏公開樣本是區域督導型工作，不能代表主管的統一薪級。"
             ]
           },
-          "fact_refs": [
-            "cn-retail-nonprivate-wage"
-          ],
           "id": "loss-prevention-managers.china-salary.career-snapshot-primary-locale.1",
           "source_refs": [
-            "nbs-wages"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -7678,15 +7669,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "口徑說明：國家統計局 2025 年批發和零售業就業人員年平均工資，城鎮非私營單位為 {{fact:cn-retail-nonprivate-wage}}、城鎮私營單位為 {{fact:cn-retail-private-wage}}；全國城鎮非私營單位合計為 {{fact:cn-national-nonprivate-wage}}。均為行業口徑，不等於本職業中位數或起薪。"
+              "對照勞動部職類別薪資調查表 3 的相關職類，再看零售業產業表。"
             ]
           },
-          "fact_refs": [
-            "cn-retail-private-wage"
-          ],
           "id": "loss-prevention-managers.china-salary.career-snapshot-primary-locale.2",
           "source_refs": [
-            "nbs-wages"
+            "tw-mol-pay-survey"
           ],
           "type": "prose"
         },
@@ -7695,15 +7683,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "類別邊界：人力資源社會保障部企業薪酬調查資訊按職業/崗位分類釋出，可用於查詢相關零售與安全管理崗位薪酬，但本頁未取得與 O*NET 11-9199.08 精確對應的條目，不作為本職業全國中位數；具體以主管部門釋出為準。"
+              "比較職缺時先確認是否屬於主管及監督人員、稽核人員，以及受僱、約聘或承攬等不同方式。"
             ]
           },
-          "fact_refs": [
-            "cn-retail-nonprivate-wage"
-          ],
           "id": "loss-prevention-managers.china-salary.career-snapshot-primary-locale.3",
           "source_refs": [
-            "mohrss-wage"
+            "tw-mol-pay-survey"
           ],
           "type": "prose"
         },
@@ -7712,15 +7697,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "證據不足：未取得中國大陸損失預防經理對應的全國職業工資中位數、統計期與口徑；本頁僅展示行業代理並標明其為行業口徑，不使用代理數字或美國數字填補。"
+              "臺灣職缺樣本請對照屈臣氏｜稽核管理部防損人員職缺，職缺內容或刊登狀態可能更新。"
             ]
           },
-          "fact_refs": [
-            "cn-retail-private-wage"
-          ],
           "id": "loss-prevention-managers.china-salary.career-snapshot-primary-locale.4",
           "source_refs": [
-            "nbs-wages"
+            "tw-local-reference"
           ],
           "type": "prose"
         }
@@ -7737,7 +7719,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "美國工資（上位職業 11-9199）"
+              "美國薪資（上位職業 11-9199）"
             ]
           },
           "fact_refs": [
@@ -7774,7 +7756,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "工資統計位置：以上為美國全國口徑且屬 Managers, All Other 廣義類別；分位不代表起薪或個人到手收入。"
+              "薪資統計位置：以上為美國全國口徑且屬 Managers, All Other 廣義類別；分位不代表起薪或個人到手收入。"
             ]
           },
           "fact_refs": [
@@ -7791,7 +7773,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "廣義管理類全國第10/90百分位為74300/238270美元，不能對應新手資深或單列防損分佈，不能分解地區行業職責的因果。"
+              "廣義管理類全國第10/90百分位為74300/238270美元，不能對應新手資深或單列防損分佈，不能分解地區產業職責的因果。"
             ]
           },
           "fact_refs": [
@@ -7809,7 +7791,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "2025本頁行業為Managers, All Other廣義管理類：政府11%，不是損失預防經理單列行業或需求，不據此推定多數防損崗位在政府。"
+              "2025本頁產業為Managers, All Other廣義管理類：政府11%，不是損失預防經理單列產業或需求，不據此推定多數防損職務在政府。"
             ]
           },
           "fact_refs": [
@@ -7826,7 +7808,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "BLS 表 1.2（美國上位職業 11-9199）：2025 年約 1,338,800 個崗位，2035 年預計約 1,404,400 個，變化 4.9%，年均約 100,900 個職位空缺，含人員替補。人數分別取整。"
+              "零售防損主管的美國行業薪資依表列統計，臺灣任用條件另查本地僱主。"
             ]
           },
           "fact_refs": [
@@ -7852,7 +7834,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "適配訊號：先看可觀察的工作行為"
+              "適合的工作習慣：先看可觀察的工作行為"
             ]
           },
           "id": "loss-prevention-managers.fit.riasec-fit-block.1",
@@ -7866,7 +7848,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "判斷是否適合，先看能否在衝突與壓力下保持冷靜與誠信、能否在授權與合規邊界內開展調查、能否客觀記錄證據並接受複核，以及是否願意為調查結論與防損建議承擔責任；RIASEC 等工具只能提出假設，不能替代真實任務體驗。"
+              "判斷是否適合，先看能否在衝突與壓力下保持冷靜與誠信、能否在授權與合規邊界內開展調查、能否客觀紀錄證據並接受複查，以及是否願意為調查結論與防損建議承擔責任；RIASEC 等工具只能提出假設，不能替代真實任務體驗。"
             ]
           },
           "id": "loss-prevention-managers.fit.riasec-fit-block.2",
@@ -7880,7 +7862,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "積極訊號：關注細節並能發現異常、願意按政策與法規行事、能在訪談與衝突中保持冷靜、堅持誠信並如實記錄。"
+              "積極訊號：關注細節並能發現異常、願意按政策與法規行事、能在訪談與衝突中保持冷靜、堅持誠信並如實紀錄。"
             ]
           },
           "id": "loss-prevention-managers.fit.riasec-fit-block.3",
@@ -7908,7 +7890,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "試驗動作：用完全虛構的例外報告與案件情境，完成一次調查步驟、證據清單、訪談要點與合規邊界演練，請他人按記錄複核。"
+              "試驗動作：用教學用例外報告與案件情境，完成一次調查步驟、證據清單、訪談要點與合規邊界演練，請他人按紀錄複查。"
             ]
           },
           "id": "loss-prevention-managers.fit.riasec-fit-block.5",
@@ -7922,7 +7904,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "RIASEC 興趣程式碼為 CE（常規型—企業型）：偏按規程處理資料與記錄、在管理情境中推動控制措施；相關標籤只描述活動偏好，不能決定勝任或資格授權。"
+              "RIASEC 興趣代碼為 CE（常規型—企業型）：偏按規程處理資料與紀錄、在管理情境中推動控制措施；相關標籤只描述活動偏好，不能決定勝任或資格授權。"
             ]
           },
           "id": "loss-prevention-managers.fit.riasec-fit-block.6",
@@ -7936,7 +7918,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "本輪未取得防損經理人格效度研究；用虛構差異和證據清單觀察客觀記錄與升級邊界，不用量表判斷調查資格或員工誠信。"
+              "這裡未取得零售防損主管人格效度研究；用情境差異和證據清單觀察客觀紀錄與升級邊界，不用量表判斷調查資格或員工誠信。"
             ]
           },
           "id": "loss-prevention-managers.fit.riasec-fit-block.7",
@@ -8050,7 +8032,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "入行與 L 表：盤點差異複核"
+              "入行與 L 表：盤點差異複查"
             ]
           },
           "id": "loss-prevention-managers.path.career-path-block.1",
@@ -8065,14 +8047,12 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "在中國大陸，可先區分門店防損員與防損風控主管。開平人社局 2026 年 3 月一則防損員招聘列日常巡查、應急和溝通，相關安保或防損經驗優先。鄭州麥德龍鄭西商場 2025 年 11 月的防損風控部主管招聘要求三年及以上相關經歷，僅適用於該次崗位。先向目標僱主核對崗位分工、帶教和調查升級許可權。美國 BLS 本科及相關工作經歷口徑屬於 11-9199 上位職業。"
+              "有門市、盤點或營運經驗，可用一頁案例呈現如何核對異常，而後比較稽核人員、區域督導與直接帶人的主管職缺。"
             ]
           },
           "id": "loss-prevention-managers.path.career-path-block.2",
           "source_refs": [
-            "cn-kaiping-loss-prevention",
-            "cn-work-example",
-            "bls-ep-2025-2035"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -8081,12 +8061,12 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "2025 年 11 月 20 日，鄭州市個體私營經濟發展促進中心在市市場監管局網站釋出麥德龍鄭西商場防損風控部主管招聘，要求零售防損、風險控制、安全和調查領域相關經歷三年及以上。僅適用於該次招聘。"
+              "臺灣任用資訊請對照屈臣氏｜稽核管理部防損人員職缺。可從一份公開資料練習整理工作成果。"
             ]
           },
           "id": "loss-prevention-managers.path.career-path-block.3",
           "source_refs": [
-            "cn-work-example"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -8095,12 +8075,12 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "證書與公司調查許可權不等於執法權。中國適用保安服務中不得限制他人人身自由、搜身或扣押證件財物，僱主指令不能突破法定限制；美國需按實際州法核，不把中國規則外推。"
+              "門市防損和保全勤務不同。"
             ]
           },
           "id": "loss-prevention-managers.path.career-path-block.4",
           "source_refs": [
-            "cn-security-service-regulation"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -8109,7 +8089,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "入口階段：在監督下練習例外報告複核、現場巡視記錄與基礎訪談，學習公司政策與合規邊界並保留過程記錄。"
+              "入口階段：在監督下練習例外報告複查、現場巡視紀錄與基礎訪談，學習公司政策與合規邊界並保留過程紀錄。"
             ]
           },
           "id": "loss-prevention-managers.path.career-path-block.5",
@@ -8123,12 +8103,12 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "紙面練習《L 表：盤點差異複核》。 虛構門店規定同批次可比的兩份獨立清點一致才可報告數量差異。L1 兩次均比賬面少 3 件，L2 只盤了一次、少 2 件，L3 兩次盤點批次不同。舊錶把三項都結為已核。寫交接並分清已核與待核。變式只為 L2 補同批獨立復點，仍少 2 件。 題設中復點員負責獨立清點，庫存記錄負責人核對批次。"
+              "以下用紙筆整理資料與交接重點。"
             ]
           },
           "id": "loss-prevention-managers.path.career-path-block.6",
           "source_refs": [
-            "paper-exercise"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -8137,12 +8117,12 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "先做原題和變式，儲存第一稿。再到「常見問題與邊界」開啟「紙面練習參考解（完成後開啟）」。複核能否追溯原值、待核原因和交接物件。 對照 L 表核對兩次清點、批次、待核原因和交接物件。"
+              "完成初稿後再對照本節的參考答案，補上原稿遺漏的欄位。"
             ]
           },
           "id": "loss-prevention-managers.path.career-path-block.7",
           "source_refs": [
-            "paper-exercise"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -8151,7 +8131,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "向更高責任過渡：積累經驗後可負責區域或跨店防損、帶教新人，或轉向安全管理、合規與風險控制方向。"
+              "向更高責任過渡：積累經驗後可負責區域或跨店防損、指導新人，或轉向安全管理、合規與風險控制方向。"
             ]
           },
           "id": "loss-prevention-managers.path.career-path-block.8",
@@ -8159,6 +8139,30 @@
             "onet-summary"
           ],
           "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "同一品項有一筆跨店調撥尚未入帳，一張顧客退貨單沒有門市簽收，夜班盤點少兩件。列出三張應保留的紀錄，標出下一個核對人。變式：調撥已確認，退貨仍無簽收。"
+            ]
+          },
+          "id": "loss-prevention-managers.path.entry-work-sample-data.1",
+          "title": "紙筆試做",
+          "type": "notice"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "保留盤點表、調撥單及退貨單，向來源店核對調撥，退貨由負責人追簽收。調撥確認後重算差額，未解的退貨個別標待查，先避免推論人員責任。"
+            ]
+          },
+          "id": "loss-prevention-managers.path.entry-work-sample-data.2",
+          "title": "示範答案",
+          "type": "notice"
         }
       ]
     },
@@ -8187,7 +8191,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "BLS 表 1.2（美國上位職業 11-9199）：2025 年約 1,338,800 個崗位，2035 年預計約 1,404,400 個，變化 4.9%，年均約 100,900 個職位空缺，含人員替補。人數分別取整。"
+              "BLS 表 1.2（美國上位職業 11-9199）：2025 年約 1,338,800 個職務，2035 年預計約 1,404,400 個，變化 4.9%，年均約 100,900 個職位空缺，含人員替補。人數分別取整。"
             ]
           },
           "id": "loss-prevention-managers.market-signals.market-signal-card.2",
@@ -8201,7 +8205,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "2025 年約 1,338,800 個崗位，2035 年預計約 1,404,400 個，變化 4.9%。"
+              "2025 年約 1,338,800 個職務，2035 年預計約 1,404,400 個，變化 4.9%。"
             ]
           },
           "id": "loss-prevention-managers.market-signals.market-signal-card.3",
@@ -8215,7 +8219,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "可遷移能力：例外報告與差異分析、調查與訪談、庫存與現金審計、培訓與合規溝通、執法與行業協作。"
+              "可遷移能力：例外報告與差異分析、調查與訪談、庫存與現金審計、訓練與合規溝通、執法與產業協作。"
             ]
           },
           "id": "loss-prevention-managers.market-signals.market-signal-card.4",
@@ -8252,7 +8256,7 @@
           "data": {
             "entries": [
               {
-                "answer": "本頁損失預防經理指 O*NET 11-9199.08：規劃並指導防止資產損失的政策、程式或系統，確定風險敞口並制定風險控制措施；工作包括內部調查與訪談、庫存控制與安全專案管理、例外報告與現金差異審查、員工培訓、執法協作與趨勢分析。工作以現場巡視、調查訪談與資料分析結合為主。它不等同於安全經理、合規經理、應急管理總監或欺詐審查員。",
+                "answer": "本頁損失預防經理指 O*NET 11-9199.08：規劃並指導防止資產損失的政策、程式或系統，確定風險敞口並制定風險控制措施；工作包括內部調查與訪談、庫存控制與安全專案管理、例外報告與現金差異審查、員工訓練、執法協作與趨勢分析。工作以現場巡視、調查訪談與資料分析結合為主。它不等同於安全經理、合規經理、應急管理總監或欺詐審查員。",
                 "id": "loss-prevention-managers.faq.1",
                 "question": "日常工作包括哪些任務？",
                 "question_key": "career.faq.loss-prevention-managers.daily-work",
@@ -8262,9 +8266,9 @@
                 ]
               },
               {
-                "answer": "安全經理負責安保體系與人員；合規經理負責合規制度與監管溝通；應急管理總監負責應急預案與響應；欺詐審查員側重欺詐案件調查；業務連續性規劃師負責業務連續性方案。損失預防經理以資產損失識別、調查與內控措施為核心，區分應比較授權與交付物。",
+                "answer": "安全經理負責安保體系與人員；合規經理負責合規制度與監管溝通；應急管理總監負責應急預案與響應；欺詐審查員側重欺詐案件調查；業務連續性規劃師負責業務連續性方案。損失預防經理以資產損失識別、調查與內控措施為核心，區分應比較授權與工作成果。",
                 "id": "loss-prevention-managers.faq.2",
-                "question": "這個職業與相鄰職業如何區分？",
+                "question": "這個職業與相近職務如何區分？",
                 "question_key": "career.faq.loss-prevention-managers.role-comparison",
                 "source_refs": [
                   "onet-summary",
@@ -8272,7 +8276,7 @@
                 ]
               },
               {
-                "answer": "可觀察訊號：關注細節並能發現異常、願意按政策與法規行事、能在訪談與衝突中保持冷靜、堅持誠信並如實記錄；O*NET 興趣程式碼 CE 只描述活動偏好，不能決定勝任或資格授權。",
+                "answer": "可觀察訊號：關注細節並能發現異常、願意按政策與法規行事、能在訪談與衝突中保持冷靜、堅持誠信並如實紀錄；O*NET 興趣代碼 CE 只描述活動偏好，不能決定勝任或資格授權。",
                 "id": "loss-prevention-managers.faq.3",
                 "question": "什麼訊號說明我可能適合？",
                 "question_key": "career.faq.loss-prevention-managers.fit",
@@ -8290,7 +8294,7 @@
                 ]
               },
               {
-                "answer": "必須由人負責的包括：確認調查授權、核對證據鏈與資料口徑、在合規前提下開展訪談與處置、按流程移交執法，以及如實記錄調查過程與結論。",
+                "answer": "必須由人負責的包括：確認調查授權、核對證據鏈與資料口徑、在合規前提下開展訪談與處置、按流程移交執法，以及如實紀錄調查過程與結論。",
                 "id": "loss-prevention-managers.faq.5",
                 "question": "哪些判斷必須由人負責？",
                 "question_key": "career.faq.loss-prevention-managers.human-control",
@@ -8299,17 +8303,17 @@
                 ]
               },
               {
-                "answer": "國家統計局按行業門類釋出城鎮單位就業人員年平均工資，未單列本職業，因此無法建立可安全對映的全國職業工資中位數；頁面僅展示行業代理並標明其為行業口徑：2025 年批發和零售業城鎮非私營單位為 135,749 元/年、城鎮私營單位為 69,622 元/年，全國城鎮非私營單位合計為 129,441 元/年，均不等於本職業中位數或起薪，並使用人力資源社會保障部企業薪酬調查資訊作為查詢入口。",
+                "answer": "看區域防損的待遇時，分開比較月薪、跨店交通補助和是否負直接管理責任。屈臣氏公開樣本是區域督導型工作，不能代表主管的統一薪級。",
                 "id": "loss-prevention-managers.faq.6",
-                "question": "中國大陸薪資證據是什麼？",
+                "question": "臺灣薪資要看哪些條件？",
                 "question_key": "career.faq.loss-prevention-managers.china-pay",
                 "source_refs": [
-                  "nbs-wages",
-                  "mohrss-wage"
+                  "tw-local-reference",
+                  "tw-mol-pay-survey"
                 ]
               },
               {
-                "answer": "2025 年 5 月美國上位職業 11-9199全國年薪中位數 141,900 美元，時薪中位數 68.22 美元。年薪第 10、25、50、75、90 分位依次為 74,300、102,880、141,900、186,300、238,270 美元。",
+                "answer": "美國職類的薪資統計為141,900 美元/年（2025-05）。",
                 "id": "loss-prevention-managers.faq.7",
                 "question": "美國薪資證據是什麼？",
                 "question_key": "career.faq.loss-prevention-managers.us-pay",
@@ -8318,17 +8322,16 @@
                 ]
               },
               {
-                "answer": "O*NET 單列防損經理任務。BLS 的本科及相關工作經歷屬於 11-9199 上位職業；目標崗位按行業和僱主核對具體要求。 2025 年 11 月 20 日，鄭州市個體私營經濟發展促進中心在市市場監管局網站釋出麥德龍鄭西商場防損風控部主管招聘，要求零售防損、風險控制、安全和調查領域相關經歷三年及以上。僅適用於該次招聘。",
+                "answer": "有門市、盤點或營運經驗，可用一頁案例呈現如何核對異常，而後比較稽核人員、區域督導與直接帶人的主管職缺。",
                 "id": "loss-prevention-managers.faq.8",
-                "question": "入行和訓練路徑是什麼？",
+                "question": "臺灣入行如何準備？",
                 "question_key": "career.faq.loss-prevention-managers.education-path",
                 "source_refs": [
-                  "bls-ep-2025-2035",
-                  "cn-work-example"
+                  "tw-local-reference"
                 ]
               },
               {
-                "answer": "主要風險包括調查授權與證據鏈、訪談與員工權利、現金與庫存差異誤判、衝突與人身安全、合規與隱私資訊；控制方式是確認授權與政策依據、按合規要求取證與訪談、保留完整記錄並在衝突或越界時升級；法律與執法事項按適用法域核對。",
+                "answer": "主要風險包括調查授權與證據鏈、訪談與員工權利、現金與庫存差異誤判、衝突與人身安全、合規與隱私資訊；控制方式是確認授權與政策依據、按合規要求取證與訪談、保留完整紀錄並在衝突或越界時升級；法律與執法事項按適用法域核對。",
                 "id": "loss-prevention-managers.faq.9",
                 "question": "主要風險和控制邊界是什麼？",
                 "question_key": "career.faq.loss-prevention-managers.risk-boundary",
@@ -8338,7 +8341,7 @@
                 ]
               },
               {
-                "answer": "BLS 表 1.2（美國上位職業 11-9199）：2025 年約 1,338,800 個崗位，2035 年預計約 1,404,400 個，變化 4.9%，年均約 100,900 個職位空缺，含人員替補。人數分別取整。",
+                "answer": "BLS 表 1.2（美國上位職業 11-9199）：2025 年約 1,338,800 個職務，2035 年預計約 1,404,400 個，變化 4.9%，年均約 100,900 個職位空缺，含人員替補。人數分別取整。",
                 "id": "loss-prevention-managers.faq.10",
                 "question": "市場訊號應如何理解？",
                 "question_key": "career.faq.loss-prevention-managers.outlook-transition",
@@ -8347,7 +8350,7 @@
                 ]
               },
               {
-                "answer": "若能在衝突與壓力下保持冷靜與誠信、願意在授權與合規邊界內開展調查並如實記錄，值得用一份完全虛構的案件情境做一次低成本的調查與合規演練；轉向安全管理、合規或風險控制需要補足對應的授權、法規與責任證據。",
+                "answer": "若能在衝突與壓力下保持冷靜與誠信、願意在授權與合規邊界內開展調查並如實紀錄，值得用一份教學用案件情境做一次低成本的調查與合規演練；轉向安全管理、合規或風險控制需要補足對應的授權、法規與責任證據。",
                 "id": "loss-prevention-managers.faq.11",
                 "question": "這個職業值得進一步試驗嗎？",
                 "question_key": "career.faq.loss-prevention-managers.career-worth",
@@ -8356,18 +8359,13 @@
                 ]
               },
               {
-                "answer": "中國、美國與具體機構口徑的證據分別陳述：工資、就業、資格、安全與 AI 結論不得跨範圍拼接。；損失預防經理頁面提供職業判斷與合規演練資訊，不替代所在地法律、執法程式或其他專業意見。；任何「證據不足」只表示在有界檢索後未建立安全對應的資料，不使用代理或記憶偽造數字。",
+                "answer": "兩邊的薪資、聘任或資格要個別讀。",
                 "id": "loss-prevention-managers.faq.boundary",
-                "question": "頁面使用邊界是什麼？",
-                "question_key": "career.faq.loss-prevention-managers.boundary"
-              },
-              {
-                "answer": "原題僅 L1 的數量差異已核，少 3 件。變式增加 L2，合計兩項分別少 3 件和 2 件；L3 仍待核。記錄只支援數量結論，原因與責任分別待查。 L2 原題缺獨立復點，交復點員。L3 兩次批次不同，交庫存記錄負責人核對，變式也不關閉。",
-                "id": "loss-prevention-managers.faq.paper-exercise",
-                "question": "紙面練習參考解（完成後開啟）",
-                "question_key": "career.faq.loss-prevention-managers.paper-exercise",
+                "question": "怎麼比對臺灣職缺和國外統計？",
+                "question_key": "career.faq.loss-prevention-managers.boundary",
                 "source_refs": [
-                  "paper-exercise"
+                  "tw-local-reference",
+                  "tw-mol-pay-survey"
                 ]
               }
             ]
@@ -8380,9 +8378,9 @@
           "copy_key": "career.item.boundary-notice",
           "data": {
             "entries": [
-              "中國、美國與具體機構口徑的證據分別陳述：工資、就業、資格、安全與 AI 結論不得跨範圍拼接。",
+              "適用於所列來源及樣本範圍。",
               "損失預防經理頁面提供職業判斷與合規演練資訊，不替代所在地法律、執法程式或其他專業意見。",
-              "任何「證據不足」只表示在有界檢索後未建立安全對應的資料，不使用代理或記憶偽造數字。"
+              "職務若包含「比對盤點差異、退貨和現金交班紀錄」，零售防損主管可用成果及交班記錄說明實際負責的範圍。"
             ]
           },
           "id": "loss-prevention-managers.sources.boundary.1",
@@ -8402,67 +8400,67 @@
           "data": {
             "entries": [
               {
-                "entity": "损失预防经理",
+                "entity": "損失預防經理",
                 "id": "loss-prevention-managers.navigation.1",
                 "relation": "career.section",
                 "url": "/zh/tests/holland-career-interest-test-riasec"
               },
               {
-                "entity": "损失预防经理",
+                "entity": "損失預防經理",
                 "id": "loss-prevention-managers.navigation.2",
                 "relation": "career.section",
                 "url": "#career-content-profile"
               },
               {
-                "entity": "损失预防经理",
+                "entity": "損失預防經理",
                 "id": "loss-prevention-managers.navigation.3",
                 "relation": "career.section",
                 "url": "#career-content-direction-comparison"
               },
               {
-                "entity": "损失预防经理",
+                "entity": "損失預防經理",
                 "id": "loss-prevention-managers.navigation.4",
                 "relation": "career.section",
                 "url": "#career-content-ai-impact"
               },
               {
-                "entity": "损失预防经理",
+                "entity": "損失預防經理",
                 "id": "loss-prevention-managers.navigation.5",
                 "relation": "career.section",
                 "url": "#career-content-china-salary"
               },
               {
-                "entity": "损失预防经理",
+                "entity": "損失預防經理",
                 "id": "loss-prevention-managers.navigation.6",
                 "relation": "career.section",
                 "url": "#career-content-us-salary"
               },
               {
-                "entity": "损失预防经理",
+                "entity": "損失預防經理",
                 "id": "loss-prevention-managers.navigation.7",
                 "relation": "career.section",
                 "url": "#career-content-fit"
               },
               {
-                "entity": "损失预防经理",
+                "entity": "損失預防經理",
                 "id": "loss-prevention-managers.navigation.8",
                 "relation": "career.section",
                 "url": "#career-content-risk"
               },
               {
-                "entity": "损失预防经理",
+                "entity": "損失預防經理",
                 "id": "loss-prevention-managers.navigation.9",
                 "relation": "career.section",
                 "url": "#career-content-path"
               },
               {
-                "entity": "损失预防经理",
+                "entity": "損失預防經理",
                 "id": "loss-prevention-managers.navigation.10",
                 "relation": "career.section",
                 "url": "#career-content-market-signals"
               },
               {
-                "entity": "损失预防经理",
+                "entity": "損失預防經理",
                 "id": "loss-prevention-managers.navigation.11",
                 "relation": "career.section",
                 "url": "#career-content-sources"
@@ -8488,12 +8486,12 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "提供 11-9199.08 的職業身份、描述、任務、興趣程式碼、教育與相關職業。",
-                  "該頁的工資與就業資料由 O*NET 標註為 Managers, All Other 廣義類別。"
+                  "提供 11-9199.08 的職業身份、描述、任務、興趣代碼、教育與相關職業。",
+                  "該頁的薪資與就業資料由 O*NET 標註為 Managers, All Other 廣義類別。"
                 ],
                 "evidence_type": "official occupation summary",
                 "id": "onet-summary",
-                "limitation": "僅用於 11-9199.08 與美國市場；其工資就業展示口徑為廣義管理類，不建立中國對映。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "美國",
                 "name": "O*NET 11-9199.08 損失預防經理（摘要）",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
@@ -8520,12 +8518,11 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "提供內部調查、防損專案與庫存控制、例外報告審查、員工培訓、訪談與執法協作、現金審計與資料庫維護等任務清單。",
-                  "任務樣本不代表每個崗位執行全部任務。"
+                  "提供內部調查、防損專案與庫存控制、例外報告審查、員工訓練、訪談與執法協作、現金審計與資料庫維護等任務清單。"
                 ],
                 "evidence_type": "official occupation task list",
                 "id": "onet-tasks",
-                "limitation": "任務樣本不代表每個崗位執行全部任務；不建立中國對映。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "美國",
                 "name": "O*NET 11-9199.08 任務（Tasks）",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
@@ -8536,12 +8533,11 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "描述與員工及外部人員接觸、決策頻率、衝突與安全風險等情境。",
-                  "美國工作情境不替代中國法律與僱主規程。"
+                  "描述與員工及外部人員接觸、決策頻率、衝突與安全風險等情境。"
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "onet-context",
-                "limitation": "美國工作情境不替代中國法律與僱主規程。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "美國",
                 "name": "O*NET 11-9199.08 工作情境（Work Context）",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
@@ -8558,7 +8554,7 @@
                 "id": "onet-wages",
                 "limitation": "全國職業分佈，地區及具體僱主報價另核。",
                 "market": "美國",
-                "name": "O*NET 11-9199.08 全國工資（BLS OEWS 展示，名義為 Managers, All Other）",
+                "name": "O*NET 11-9199.08 全國薪資（BLS OEWS 展示，名義為 Managers, All Other）",
                 "period": "2025-05",
                 "publisher": "O*NET OnLine using U.S. Bureau of Labor Statistics data",
                 "scope": "parent_occupation_proxy",
@@ -8567,11 +8563,11 @@
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "BLS 表 1.2（美國上位職業 11-9199）：2025 年約 1,338,800 個崗位，2035 年預計約 1,404,400 個，變化 4.9%，年均約 100,900 個職位空缺，含人員替補。人數分別取整。"
+                  "人數分別取整。"
                 ],
                 "evidence_type": "official employment data",
                 "id": "onet-trends",
-                "limitation": "O*NET 將該頁就業資料標註為 Managers, All Other 廣義類別；預測不是錄用保證。",
+                "limitation": "O*NET 將該頁就業資料標註為 Managers, All Other 廣義類別；預測不是錄取保證。",
                 "market": "美國",
                 "name": "BLS Employment Projections, Table 1.2",
                 "period": "2025–2035",
@@ -8582,12 +8578,12 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "O*NET 所列 2025 年美國上位職業 11-9199 中，政府部門約佔就業的 11%。防損經理沒有單列行業佔比。",
-                  "行業分佈是僱主場景訊號，不是增長或需求預測。"
+                  "O*NET 所列 2025 年美國上位職業 11-9199 中，政府部門約佔就業的 11%。零售防損主管沒有單列產業佔比。",
+                  "產業分佈是僱主場景訊號，不是增長或需求預測。"
                 ],
                 "evidence_type": "official industry distribution",
                 "id": "onet-industry",
-                "limitation": "行業分佈沿用 Managers, All Other 口徑，是僱主場景訊號，不是增長或需求預測。",
+                "limitation": "產業分佈沿用 Managers, All Other 口徑，是僱主場景訊號，不是增長或需求預測。",
                 "market": "美國",
                 "name": "Industries: 11-9199.08",
                 "period": "O*NET industry data current 2026; accessed 2026-09-25",
@@ -8603,7 +8599,7 @@
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "onet-education",
-                "limitation": "教育分佈不等於每個僱主的硬性要求；不建立中國對映。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "美國",
                 "name": "O*NET 11-9199.08 教育與職業準備",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
@@ -8614,71 +8610,24 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "提供城鎮非私營與私營單位分行業門類年平均工資，用於核對中國工資公開口徑。",
-                  "行業平均不是職業中位數，且不含個體工商戶與自由職業者。"
-                ],
-                "evidence_type": "official industry wage statistics",
-                "id": "nbs-wages",
-                "limitation": "行業平均不是職業中位數，且不含個體工商戶與自由職業者；未建立與精確職業對應的全國工資分佈。",
-                "market": "中國大陸全國口徑",
-                "name": "2025年城鎮單位就業人員年平均工資情況",
-                "period": "2025 年度工資；釋出 2026-05-15；查閱 2026-09-25",
-                "publisher": "國家統計局",
-                "scope": "industry_proxy",
-                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
-              },
-              {
-                "accessed_at": "2026-09-25",
-                "details": [
-                  "人力資源和社會保障部企業薪酬調查資訊，按職業/崗位分類的薪酬查詢入口。",
-                  "覆蓋城鎮企業，不含機關事業單位；本頁未取得與 11-9199.08 精確對應的條目。"
-                ],
-                "evidence_type": "official enterprise wage survey",
-                "id": "mohrss-wage",
-                "limitation": "覆蓋城鎮企業，不含機關事業單位；本頁未取得與本職業精確對應的條目，不作為全國中位數。",
-                "market": "中國大陸城鎮企業",
-                "name": "企業薪酬調查資訊（2024年）",
-                "period": "2024 年度；釋出 2025-06；查閱 2026-09-25",
-                "publisher": "人力資源和社會保障部",
-                "scope": "parent_occupation_proxy",
-                "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/laodongguanxi_/fwyd/202506/t20250627_544623.html"
-              },
-              {
-                "accessed_at": "2026-09-25",
-                "details": [
-                  "工具只能輔助整理記錄，關鍵內容須回到原件複核。",
-                  "工具只能輔助整理記錄，關鍵內容須回到原件複核。"
+                  "工具只能輔助整理紀錄，關鍵內容須回到原件複查。",
+                  "工具只能輔助整理紀錄，關鍵內容須回到原件複查。"
                 ],
                 "evidence_type": "編輯說明",
                 "id": "internal-rubric",
                 "limitation": "本說明不證明採用率或工作結果。",
                 "market": "適用於本頁",
-                "name": "本站任務與人工複核說明",
+                "name": "本站任務與人工複查說明",
                 "period": "本頁",
                 "publisher": "FermatMind",
                 "scope": "本頁任務",
                 "url": null
               },
               {
-                "accessed_at": "2026-10-11",
-                "details": [
-                  "適用保安服務範圍、人員培訓與禁止行為"
-                ],
-                "evidence_type": "official regulation",
-                "id": "cn-security-service-regulation",
-                "limitation": "不能將全部防損經理等同保安員，不外推美國州法",
-                "market": "中國大陸",
-                "name": "保安服務管理條例（2022修訂）",
-                "period": "2022修訂，2026-10-11核查",
-                "publisher": "國務院；司法部國家行政法規庫",
-                "scope": "中國適用保安服務",
-                "url": "https://xzfg.moj.gov.cn/front/law/detail?LawID=1458"
-              },
-              {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "BLS 表 1.2（美國上位職業 11-9199）：2025 年約 1,338,800 個崗位，2035 年預計約 1,404,400 個，變化 4.9%，年均約 100,900 個職位空缺，含人員替補。人數分別取整。",
-                  "O*NET 單列防損經理任務。BLS 的本科及相關工作經歷屬於 11-9199 上位職業；目標崗位按行業和僱主核對具體要求。"
+                  "人數分別取整。",
+                  "O*NET 單列零售防損主管任務。BLS 的本科及相關工作經歷屬於 11-9199 上位職業；目標職務按產業和僱主核對具體要求。"
                 ],
                 "id": "bls-ep-2025-2035",
                 "limitation": "就業和空缺人數分別取整，空缺含替補。",
@@ -8690,41 +8639,47 @@
                 "url": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
               },
               {
-                "accessed_at": "2026-11-09",
                 "details": [
-                  "2025 年 11 月 20 日，鄭州市個體私營經濟發展促進中心在市市場監管局網站釋出麥德龍鄭西商場防損風控部主管招聘，要求零售防損、風險控制、安全和調查領域相關經歷三年及以上。僅適用於該次招聘。"
-                ],
-                "id": "cn-work-example",
-                "limitation": "案例不代表全國職業工資、入行或招聘。",
-                "market": "中國大陸",
-                "name": "鄭州：麥德龍鄭西商場招聘",
-                "period": "2025-11-20",
-                "publisher": "鄭州市個體私營經濟發展促進中心",
-                "scope": "具名工作例項",
-                "url": "https://amr.zhengzhou.gov.cn/jycyzl/9738501.jhtml"
-              },
-              {
-                "details": [
-                  "記錄與結果均為虛構。"
+                  "紀錄與結果均為情境。"
                 ],
                 "id": "paper-exercise",
-                "limitation": "用於複核紙面記錄。",
+                "limitation": "用於複查紙筆紀錄。",
                 "market": "適用於本頁",
-                "name": "L 表：盤點差異複核",
+                "name": "L 表：盤點差異複查",
                 "period": "本頁",
                 "publisher": "FermatMind",
-                "scope": "紙面練習",
+                "scope": "紙筆練習",
                 "url": "#career-content-path"
               },
               {
+                "accessed_at": "2026-11-29",
                 "details": [
-                  "第 126 家企業的防損員崗位列日常巡查、應急及溝通，相關安保或防損經驗優先。歷史基層崗位樣本。"
+                  "例外報表、門市巡查與區域督導的分工案例。"
                 ],
-                "id": "cn-kaiping-loss-prevention",
-                "market": "中國大陸",
-                "name": "開平人社局 2026 年第九十二期企業崗位資訊",
-                "publisher": "開平市人力資源和社會保障局",
-                "url": "https://www.kaiping.gov.cn/kpsrlzyhshbzj/jycyxx/zpxx/content/post_3463860.html"
+                "evidence_type": "公開資料",
+                "id": "tw-local-reference",
+                "limitation": "適用於所列來源及樣本範圍。",
+                "market": "臺灣",
+                "name": "屈臣氏｜稽核管理部防損人員職缺",
+                "period": "2026-10-29 公開職缺",
+                "publisher": "臺灣屈臣氏",
+                "scope": "例外報表、門市巡查與區域督導的分工案例。",
+                "url": "https://www.1111.com.tw/job/132841098/?mid=searchlist"
+              },
+              {
+                "accessed_at": "2026-11-29",
+                "details": [
+                  "表 3 是全體職類彙整，另核對零售業相關產業表。"
+                ],
+                "evidence_type": "公開資料",
+                "id": "tw-mol-pay-survey",
+                "limitation": "適用於所列來源及樣本範圍。",
+                "market": "臺灣",
+                "name": "勞動部｜114 年職類別薪資調查正式報告",
+                "period": "114 年 7 月經常性薪資及 113 年全年薪資所得",
+                "publisher": "勞動部統計處",
+                "scope": "表 3 是全體職類彙整，另核對零售業相關產業表。",
+                "url": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf"
               }
             ]
           },
@@ -8764,7 +8719,7 @@
     ],
     "components": {
       "adjacent_career_comparison_table": {
-        "conclusion": "先用可複核的差異分析說明、調查步驟與證據清單驗證物件、方法與邊界，再判斷方向，不按收入或人格給唯一排名。",
+        "conclusion": "先用可複查的差異分析說明、調查步驟與證據清單驗證物件、方法與邊界，再判斷方向，不按收入或人格給唯一排名。",
         "evidence_links": [
           {
             "href": {
@@ -8777,13 +8732,13 @@
             "label": "本職業來源"
           }
         ],
-        "evidence_note": "相鄰關係只用於方向比較，不代表自動轉崗或資格互認。",
-        "heading": "相鄰職業比較",
-        "intro": "以下按真實工作物件、核心交付與責任邊界比較損失預防經理及其相鄰崗位，不按標題互換資格。",
+        "evidence_note": "零售防損主管可把「比對盤點差異、退貨和現金交班紀錄」的原始資料與交付版本一起整理，方便接手者追查。",
+        "heading": "相近職務比較",
+        "intro": "以下按真實工作項目、核心交付與責任邊界比較損失預防經理及其相鄰職務，不按標題互換資格。",
         "rows": [
           {
             "关键区别": "負責安保體系、人員與門禁監控執行。",
-            "更适合什么选择": "偏好安保運營時比較。",
+            "更适合什么选择": "偏好安保營運時比較。",
             "核心工作与产出": {
               "$item": "loss-prevention-managers.direction-comparison.adjacent-career-comparison-table.2",
               "block": "direction-comparison",
@@ -8832,11 +8787,11 @@
         "action_rows": [
           {
             "人群": "入行者",
-            "应对重点": "練習差異複核與合規記錄。"
+            "应对重点": "練習差異複查與合規紀錄。"
           },
           {
-            "人群": "在崗者",
-            "应对重点": "保留調查與訪談記錄。"
+            "人群": "在職者",
+            "应对重点": "保留調查與訪談紀錄。"
           },
           {
             "人群": "管理者",
@@ -8919,8 +8874,8 @@
           },
           {
             "AI主要改变": "編輯待驗證候選：線索整理",
-            "仍由人负责": "調查判斷與記錄",
-            "方向": "調查與記錄"
+            "仍由人负责": "調查判斷與紀錄",
+            "方向": "調查與紀錄"
           }
         ],
         "evidence_intro": {
@@ -8931,7 +8886,7 @@
         },
         "evidence_rows": [
           {
-            "使用限制": "工資就業展示為廣義管理類；不含中國資料。",
+            "使用限制": "臺灣屈臣氏資料用於查看零售防損主管的公開工作或資格內容。",
             "来源": {
               "$source": "onet-summary",
               "block": "source-register",
@@ -8969,7 +8924,7 @@
             }
           },
           {
-            "使用限制": "為廣義口徑，不含個人錄用機率。",
+            "使用限制": "為廣義口徑，不含個人錄取機率。",
             "来源": {
               "$source": "onet-trends",
               "block": "source-register",
@@ -9000,17 +8955,17 @@
             "概念": "技術能力"
           },
           {
-            "含义": "核對資料來源、系統可靠性與複核責任；本頁沒有單職業採用率。",
+            "含义": "核對資料來源、系統可靠性與複查責任；本頁沒有單職業採用率。",
             "概念": "採用條件"
           },
           {
-            "含义": "沒有職業級崗位結果研究就不推導裁員時間、編制變化或錄用機率。",
-            "概念": "崗位結果"
+            "含义": "沒有職業級職務結果研究就不推導裁員時間、編制變化或錄取機率。",
+            "概念": "職務結果"
           }
         ],
         "questions": [
           {
-            "回答": "任務暴露與採用、崗位結果是不同測量物件，不能據此推導裁撤日期。",
+            "回答": "任務暴露與採用、職務結果是不同測量物件，不能據此推導裁撤日期。",
             "来源": {
               "$source": "onet-context",
               "block": "source-register",
@@ -9028,7 +8983,7 @@
             "问题": "AI 會取代損失預防經理嗎？"
           },
           {
-            "回答": "編輯試驗候選：用虛構例外交易與庫存差異整理複核線索和報告。影片分析或異常檢測不證明職業AI採用與準確率；標記非盜竊認定，不據此指控、約束人員或越權處理個人資訊。",
+            "回答": "工具可協助整理「比對盤點差異、退貨和現金交班紀錄」所需的欄位，結果交由具責任的人複查。",
             "来源": {
               "$source": "onet-details",
               "block": "source-register",
@@ -9046,7 +9001,7 @@
             "问题": "數字化工具可在哪些步驟做受控試驗？"
           },
           {
-            "回答": "證據不足：本輪未取得該職業AI採用率、節省工時或因果就業研究。",
+            "回答": "資料範圍：這裡未取得該職業AI採用率、節省工時或因果就業研究。",
             "来源": {
               "$source": "onet-details",
               "block": "source-register",
@@ -9061,7 +9016,7 @@
               "field": "url",
               "item": "loss-prevention-managers.source-register.published.1"
             },
-            "问题": "本頁有采用率資料嗎？"
+            "问题": "本頁有採用率資料嗎？"
           }
         ],
         "responsibility_intro": {
@@ -9080,11 +9035,11 @@
             "说明": "只在授權與合規範圍內調查。"
           },
           {
-            "步骤": "人工複核",
-            "说明": "複核證據鏈與訪談記錄。"
+            "步骤": "人工複查",
+            "说明": "複查證據鏈與訪談紀錄。"
           },
           {
-            "步骤": "記錄升級",
+            "步骤": "紀錄升級",
             "说明": "衝突與越界事項立即上報。"
           }
         ],
@@ -9136,8 +9091,8 @@
           },
           {
             "人的控制点": "由授權管理層確認結論。",
-            "任务": "培訓員工並維護資料庫",
-            "工作方向": "培訓與記錄",
+            "任务": "訓練員工並維護資料庫",
+            "工作方向": "訓練與紀錄",
             "当前变化": "可能輔助彙總"
           }
         ],
@@ -9276,28 +9231,28 @@
       },
       "career_ai_description_block": {
         "body": [
-          "編輯試驗候選：用虛構例外交易與庫存差異整理複核線索和報告。影片分析或異常檢測不證明職業AI採用與準確率；標記非盜竊認定，不據此指控、約束人員或越權處理個人資訊。"
+          "編輯試驗候選：用情境例外交易與庫存差異整理複查線索和報告。影片分析或異常檢測不證明職業AI採用與準確率；標記非盜竊認定，不據此指控、約束人員或越權處理個人資訊。"
         ],
-        "heading": "損失預防經理的工作物件與 AI 邊界"
+        "heading": "損失預防經理的工作項目與 AI 邊界"
       },
       "career_path_block": {
-        "boundary": "三路線為編輯目標示例非固定晉升；門店防損、安保管理與零售合規分別核業務範圍和任用，公司許可權不產生執法權。",
+        "boundary": "三路線為編輯目標示例非固定晉升；門店防損、安保管理與零售合規分別核業務範圍和任用，公司權限不產生執法權。",
         "competence_ladder": [
           {
             "description": "確認授權、政策與資料口徑。",
             "stage": "核對輸入"
           },
           {
-            "description": "按程式取證、訪談與處置並保留記錄。",
+            "description": "依程序取證、訪談與處置並保留紀錄。",
             "stage": "過程控制"
           },
           {
-            "description": "形成可複核的調查、審計與培訓記錄。",
+            "description": "形成可複查的調查、審計與訓練紀錄。",
             "stage": "結果復盤"
           },
           {
-            "description": "在授權範圍內擴展區域與體系職責。",
-            "stage": "責任擴展"
+            "description": "在授權範圍內擴充區域與體系職責。",
+            "stage": "擴大負責範圍"
           }
         ],
         "direct_answer": {
@@ -9319,7 +9274,7 @@
             "copy_key": "career.item.career-path-block",
             "type": "prose"
           },
-          "jurisdiction": "美國僱主與州規定；中國大陸按僱主與執法程式要求核對",
+          "jurisdiction": "臺灣",
           "summary": {
             "$item": "loss-prevention-managers.path.career-path-block.3",
             "block": "path",
@@ -9345,7 +9300,7 @@
               "field": "name",
               "item": "loss-prevention-managers.source-register.published.1"
             },
-            "scope": "身份與範圍；工資就業為廣義口徑。"
+            "scope": "身份與範圍；薪資就業為廣義口徑。"
           },
           {
             "href": {
@@ -9381,11 +9336,11 @@
               "field": "name",
               "item": "loss-prevention-managers.source-register.published.1"
             },
-            "scope": "就業規模與預測（廣義口徑）；不含個人錄用機率。"
+            "scope": "就業規模與預測（廣義口徑）；不含個人錄取機率。"
           },
           {
             "href": {
-              "$source": "nbs-wages",
+              "$source": "tw-mol-pay-survey",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "url",
@@ -9393,17 +9348,17 @@
             },
             "id": "loss-prevention-managers.display.source.nbs-wages",
             "label": {
-              "$source": "nbs-wages",
+              "$source": "tw-mol-pay-survey",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "name",
               "item": "loss-prevention-managers.source-register.published.1"
             },
-            "scope": "中國行業工資口徑；不等於本職業精確工資。"
+            "scope": "臺灣屈臣氏資料用於查看零售防損主管的公開工作或資格內容。"
           },
           {
             "href": {
-              "$source": "cn-kaiping-loss-prevention",
+              "$source": "tw-local-reference",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "url",
@@ -9411,7 +9366,7 @@
             },
             "id": "cn-kaiping-loss-prevention",
             "label": {
-              "$source": "cn-kaiping-loss-prevention",
+              "$source": "tw-local-reference",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "name",
@@ -9421,7 +9376,7 @@
           },
           {
             "href": {
-              "$source": "cn-work-example",
+              "$source": "tw-local-reference",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "url",
@@ -9429,7 +9384,7 @@
             },
             "id": "cn-work-example",
             "label": {
-              "$source": "cn-work-example",
+              "$source": "tw-local-reference",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "name",
@@ -9443,7 +9398,7 @@
             "id": "track-0",
             "stages": [
               {
-                "credentials": "按僱主與培訓要求核驗。",
+                "credentials": "按僱主與訓練要求核對。",
                 "next_moves": {
                   "$item": "loss-prevention-managers.path.career-path-block.7",
                   "block": "path",
@@ -9465,28 +9420,28 @@
                 "role": "防損專員/助理"
               },
               {
-                "credentials": "按崗位與行業要求核驗。",
+                "credentials": "按職務與產業要求核對。",
                 "next_moves": {
                   "$item": "loss-prevention-managers.path.career-path-block.8",
                   "block": "path",
                   "copy_key": "career.item.career-path-block",
                   "type": "prose"
                 },
-                "readiness_evidence": "保留調查與專案記錄。",
-                "responsibility": "獨立管理防損專案、調查與培訓。",
+                "readiness_evidence": "保留調查與專案紀錄。",
+                "responsibility": "獨立管理防損專案、調查與訓練。",
                 "role": "損失預防經理"
               },
               {
-                "credentials": "按企業與崗位要求核驗。",
+                "credentials": "按企業與職務要求核對。",
                 "next_moves": "補足區域與團隊管理證據。",
-                "readiness_evidence": "保留區域與案件記錄。",
+                "readiness_evidence": "保留區域與案件紀錄。",
                 "responsibility": "負責多店防損與團隊管理。",
-                "role": "區域防損經理"
+                "role": "區域零售防損主管"
               },
               {
-                "credentials": "按企業與崗位要求核驗。",
+                "credentials": "按企業與職務要求核對。",
                 "next_moves": "補足戰略與治理責任證據。",
-                "readiness_evidence": "保留戰略與合規記錄。",
+                "readiness_evidence": "保留戰略與合規紀錄。",
                 "responsibility": "負責防損戰略與合規標準。",
                 "role": "防損總監"
               }
@@ -9497,30 +9452,30 @@
             "id": "track-1",
             "stages": [
               {
-                "credentials": "按僱主要求核驗。",
+                "credentials": "按僱主要求核對。",
                 "next_moves": "補足安保體系知識。",
-                "readiness_evidence": "保留值班與裝置記錄。",
+                "readiness_evidence": "保留值班與設備紀錄。",
                 "responsibility": "在監督下參與門禁與監控管理。",
                 "role": "安全助理"
               },
               {
-                "credentials": "按崗位與僱主要求核驗。",
+                "credentials": "按職務與僱主要求核對。",
                 "next_moves": "補足風險評估與指揮知識。",
-                "readiness_evidence": "保留體系與事件記錄。",
+                "readiness_evidence": "保留體系與事件紀錄。",
                 "responsibility": "負責安保體系、人員與門禁監控。",
                 "role": "安全經理"
               },
               {
-                "credentials": "按企業要求核驗。",
+                "credentials": "按企業要求核對。",
                 "next_moves": "補足區域管理與合規知識。",
-                "readiness_evidence": "保留區域與人員記錄。",
+                "readiness_evidence": "保留區域與人員紀錄。",
                 "responsibility": "負責多場所安保與人員管理。",
                 "role": "區域安全負責人"
               },
               {
-                "credentials": "按企業要求核驗。",
+                "credentials": "按企業要求核對。",
                 "next_moves": "補足治理責任證據。",
-                "readiness_evidence": "保留戰略與合規記錄。",
+                "readiness_evidence": "保留戰略與合規紀錄。",
                 "responsibility": "負責安全戰略與合規。",
                 "role": "安全總監"
               }
@@ -9531,14 +9486,14 @@
             "id": "track-2",
             "stages": [
               {
-                "credentials": "僱主資料許可權與業務訓練核",
+                "credentials": "僱主資料權限與業務訓練核",
                 "next_moves": "學習目標業態隱私及庫存控制要求",
-                "readiness_evidence": "檢查依據、差異複核與整改追蹤記錄",
-                "responsibility": "整理門店政策、現金庫存檢查和整改臺賬",
+                "readiness_evidence": "檢查依據、差異複查與整改追蹤紀錄",
+                "responsibility": "整理門店政策、現金庫存檢查和整改登記簿",
                 "role": "零售合規助理"
               },
               {
-                "credentials": "專業法規及崗位許可權單獨核",
+                "credentials": "專業法規及職務權限單獨核",
                 "next_moves": "補跨店一致性與根因分析",
                 "readiness_evidence": "儲存取證範圍、檢查與關閉依據",
                 "responsibility": "在授權內檢查門店流程並跟蹤整改",
@@ -9546,15 +9501,15 @@
               },
               {
                 "credentials": "專項負責人任用核",
-                "next_moves": "補監督帶教與制度修訂",
-                "readiness_evidence": "專項範圍、抽查、整改效果複核",
+                "next_moves": "補監督指導新人與制度修訂",
+                "readiness_evidence": "專項範圍、抽查、整改效果複查",
                 "responsibility": "開展跨店現金庫存與資訊保護專項檢查",
                 "role": "零售合規專案骨幹"
               },
               {
-                "credentials": "企業合規任用與外部溝通許可權核",
+                "credentials": "企業合規任用與外部溝通權限核",
                 "next_moves": "持續核監管變化與流程實施效果",
-                "readiness_evidence": "制度版本、復盤與團隊培訓記錄",
+                "readiness_evidence": "制度版本、復盤與團隊訓練紀錄",
                 "responsibility": "組織門店控制、整改跟蹤與升級機制",
                 "role": "零售合規負責人"
               }
@@ -9594,7 +9549,7 @@
                   "alternate_value": null,
                   "label": "交付",
                   "secondary_value": null,
-                  "value": "可複核的調查與控制記錄"
+                  "value": "可複查的調查與控制紀錄"
                 }
               ]
             }
@@ -9607,7 +9562,7 @@
               "type": "prose"
             },
             "key": "qa2",
-            "question": "怎樣判斷工作閉環？",
+            "question": "怎樣判斷工作流程？",
             "table": {
               "rows": [
                 {
@@ -9644,7 +9599,7 @@
                   "alternate_value": null,
                   "label": "步驟五",
                   "secondary_value": null,
-                  "value": "落實控制與培訓"
+                  "value": "落實控制與訓練"
                 },
                 {
                   "alternate_value": null,
@@ -9656,7 +9611,7 @@
             }
           },
           {
-            "answer": "O*NET 調查中，55% 的回答者認為新入職者需要學士學位。Job Zone 4 是一組職業的準備程度說明；具體要求按崗位核對。",
+            "answer": "門市防損和保全勤務不同。誰可調閱紀錄、處理個資或決定懲處，要按公司授權和規定分工。",
             "key": "qa1",
             "question": "資格邊界是什麼？",
             "table": {
@@ -9665,13 +9620,13 @@
                   "alternate_value": null,
                   "label": "邊界",
                   "secondary_value": null,
-                  "value": "按崗位與授權核驗"
+                  "value": "按職務與授權核對"
                 },
                 {
                   "alternate_value": null,
                   "label": "法域",
                   "secondary_value": null,
-                  "value": "按所在國家或地區規定"
+                  "value": "按適用地區規定"
                 },
                 {
                   "alternate_value": null,
@@ -9683,7 +9638,7 @@
                   "alternate_value": null,
                   "label": "訓練",
                   "secondary_value": null,
-                  "value": "按僱主與培訓要求確認"
+                  "value": "按僱主與訓練要求確認"
                 },
                 {
                   "alternate_value": null,
@@ -9695,7 +9650,7 @@
                   "alternate_value": null,
                   "label": "證據",
                   "secondary_value": null,
-                  "value": "保留可複核記錄"
+                  "value": "保留可複查紀錄"
                 }
               ]
             }
@@ -9712,17 +9667,17 @@
           }
         ],
         "direct_answer": "風險必須按觸發、後果、控制和升級邊界處理。",
-        "evidence_scope": "六情境為防損任務與訪談複核的編輯風險，非侵權率或完整法律依據。中國適用保安服務核條例，美國另核州法；公司授權不能突破法律限制。",
+        "evidence_scope": "門市防損和保全勤務不同。",
         "heading": "損失預防經理的工作風險與邊界",
         "risks": [
           {
-            "affected_roles": "調查與防損崗位",
+            "affected_roles": "調查與防損職務",
             "consequence": "可能導致調查無效或侵權。",
             "evidence_refs": [
               "loss-prevention-managers.display.source.onet-tasks"
             ],
             "id": "risk-1",
-            "mitigation": "核合法依據、調查範圍與公司許可權，證據不足先補核；僱主授權不能授予搜身、限制自由等超法定許可權。",
+            "mitigation": "核合法依據、調查範圍與公司權限，證據不足先補核；僱主授權不能授予搜身、限制自由等超法定權限。",
             "scenario": "未獲授權或證據不足即啟動調查時。",
             "title": {
               "$item": "loss-prevention-managers.risk.career-risk-cards.1",
@@ -9732,13 +9687,13 @@
             }
           },
           {
-            "affected_roles": "訪談與調查崗位",
+            "affected_roles": "訪談與調查職務",
             "consequence": "可能侵犯員工或顧客權利。",
             "evidence_refs": [
               "loss-prevention-managers.display.source.onet-context"
             ],
             "id": "risk-2",
-            "mitigation": "按政策與法規開展訪談並保留記錄。",
+            "mitigation": "按政策與法規開展訪談並保留紀錄。",
             "scenario": "訪談中越界或未告知權利時。",
             "title": {
               "$item": "loss-prevention-managers.risk.career-risk-cards.2",
@@ -9748,14 +9703,14 @@
             }
           },
           {
-            "affected_roles": "差異審查崗位",
+            "affected_roles": "差異審查職務",
             "consequence": "可能造成錯誤指控與糾紛。",
             "evidence_refs": [
               "loss-prevention-managers.display.source.onet-tasks"
             ],
             "id": "risk-3",
-            "mitigation": "先排除資料與流程原因並請複核。",
-            "scenario": "把流程或記錄錯誤誤判為盜竊時。",
+            "mitigation": "先排除資料與流程原因並請複查。",
+            "scenario": "把流程或紀錄錯誤誤判為盜竊時。",
             "title": {
               "$item": "loss-prevention-managers.risk.career-risk-cards.3",
               "block": "risk",
@@ -9764,7 +9719,7 @@
             }
           },
           {
-            "affected_roles": "現場巡視與處置崗位",
+            "affected_roles": "現場巡視與處置職務",
             "consequence": "可能危及人身安全。",
             "evidence_refs": [
               "loss-prevention-managers.display.source.onet-context"
@@ -9780,13 +9735,13 @@
             }
           },
           {
-            "affected_roles": "合規與資訊管理崗位",
+            "affected_roles": "合規與資訊管理職務",
             "consequence": "可能違反隱私與資料保護要求。",
             "evidence_refs": [
               "loss-prevention-managers.display.source.onet-context"
             ],
             "id": "risk-5",
-            "mitigation": "按最小必要原則訪問並保留訪問記錄。",
+            "mitigation": "按最小必要原則訪問並保留訪問紀錄。",
             "scenario": "客戶或員工隱私資訊被越權使用或洩露時。",
             "title": {
               "$item": "loss-prevention-managers.risk.career-risk-cards.5",
@@ -9796,13 +9751,13 @@
             }
           },
           {
-            "affected_roles": "差異審查與調查崗位",
+            "affected_roles": "差異審查與調查職務",
             "consequence": "可能在誤報時作出錯誤處置。",
             "evidence_refs": [
               "loss-prevention-managers.display.source.onet-details"
             ],
             "id": "risk-6",
-            "mitigation": "以人工核實、證據鏈與政策判斷為準，保留複核記錄。",
+            "mitigation": "以人工核實、證據鏈與政策判斷為準，保留複查紀錄。",
             "scenario": "把影片分析或異常檢測標記未經核實當作結論時。",
             "title": "系統標記或分析結果未經核實的直接採信"
           }
@@ -9887,19 +9842,9 @@
         "salary": {
           "bls_table": [
             {
-              "指标": "中國大陸職業工資",
-              "数值": "證據不足：未單列",
-              "说明": "本輪國家統計局行業資料未建立本職業單列對應；不表示所有公開渠道均無資料。"
-            },
-            {
-              "指标": "中國大陸行業代理",
-              "数值": "見行業表",
-              "说明": "批發和零售業為寬行業代理，不等於本職業工資。"
-            },
-            {
-              "指标": "美國職業統計",
-              "数值": "見美國工資表",
-              "说明": "展示口徑為 Managers, All Other，不能跨市場拼接。"
+              "指标": "主計口徑",
+              "数值": "全時受僱者統計",
+              "说明": "零售防損主管可把「比對盤點差異、退貨和現金交班紀錄」的原始資料與交付版本一起整理，方便接手者追查。"
             }
           ],
           "china_ai_row": {
@@ -9916,100 +9861,62 @@
           },
           "china_edu_table": [
             {
-              "学历段": "不單獨統計",
-              "岗位方向": "按僱主與崗位聘任",
-              "说明": "國家統計局工資統計按行業與登記註冊型別，不按本職業學歷分檔。"
+              "学历段": "入門",
+              "岗位方向": "零售防損主管",
+              "说明": "先核對職缺要求與工作內容。"
             },
             {
-              "学历段": "不單獨統計",
-              "岗位方向": "按僱主與崗位聘任",
-              "说明": "國家統計局工資統計按行業與登記註冊型別，不按本職業學歷分檔。"
+              "学历段": "經驗",
+              "岗位方向": "負責範圍",
+              "说明": "以「依公司規範進行門市巡查」這類零售防損主管任務觀察工作所需技能。"
             },
             {
-              "学历段": "不單獨統計",
-              "岗位方向": "按僱主與崗位聘任",
-              "说明": "國家統計局工資統計按行業與登記註冊型別，不按本職業學歷分檔。"
+              "学历段": "進階",
+              "岗位方向": "工作紀錄",
+              "说明": "以「核對改善是否落實」這類零售防損主管任務觀察工作所需技能。"
             },
             {
-              "学历段": "不單獨統計",
-              "岗位方向": "按僱主與崗位聘任",
-              "说明": "國家統計局工資統計按行業與登記註冊型別，不按本職業學歷分檔。"
+              "学历段": "應徵",
+              "岗位方向": "任用條件",
+              "说明": "門市防損和保全勤務不同。"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "批發和零售業（非私營）",
-              "需求": "135,749 元/年"
+              "行业": "零售業",
+              "需求": "交叉核對相關產業表"
             },
             {
-              "行业": "批發和零售業（私營）",
-              "需求": "69,622 元/年"
+              "行业": "全體工業及服務業",
+              "需求": "核對表 3 職類口徑"
             },
             {
-              "行业": "全國城鎮非私營單位合計",
-              "需求": "129,441 元/年"
+              "行业": "公開徵才",
+              "需求": "區分任用條件及職責範圍"
             }
           ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "loss-prevention-managers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "loss-prevention-managers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
+          "china_intl": "美國工作分類 https://www.onetonline.org/link/summary/11-9199.08",
           "china_name_row": {
             "$item": "loss-prevention-managers.china-salary.career-snapshot-primary-locale.1",
             "block": "china-salary",
             "copy_key": "career.item.career-snapshot-primary-locale",
             "type": "prose"
           },
-          "china_open": "證據不足：本輪未建立本職業單列工資對應；下列行業平均僅作寬口徑代理，非職業中位數、起薪或到手收入。",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "loss-prevention-managers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "loss-prevention-managers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "中國大陸行業口徑與美國職業統計分開，不能跨市場拼接。",
+          "china_open": "零售防損主管的薪資要連同職責與聘任條件一起看。",
+          "china_ref": "勞動部薪資調查原表 https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "china_salary_note": "以所列新臺幣口徑讀臺灣資料。美國薪資另見下一節。",
           "china_salary_table": [
             {
-              "城市/区间": "全國·批發零售業（非私營）",
-              "月薪参考": "僅釋出年平均工資"
+              "城市/区间": "主管及監督人員、稽核人員",
+              "月薪参考": "全體職類口徑，見正式報告表 3"
             },
             {
-              "城市/区间": "全國·批發零售業（私營）",
-              "月薪参考": "僅釋出年平均工資"
+              "城市/区间": "零售業",
+              "月薪参考": "核該產業欄，留意職類合併"
             },
             {
-              "城市/区间": "本職業精確工資",
-              "月薪参考": "證據不足：未單列"
+              "城市/区间": "臺灣職缺",
+              "月薪参考": "零售防損主管面試可用「比對盤點差異、退貨和現金交班紀錄」的工作例說明怎麼確認內容、記下差異並交接。"
             }
           ],
           "china_soc_row": {
@@ -10018,38 +9925,18 @@
             "copy_key": "career.item.career-snapshot-primary-locale",
             "type": "prose"
           },
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "loss-prevention-managers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "loss-prevention-managers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
           "ui": {
             "ai_heading": "AI 與薪資判斷邊界",
             "driver_heading": "影響因素",
             "official_heading": "官方統計口徑",
-            "scenario_caption": "本情景僅用於說明口徑，不是個人報價。",
-            "scenario_heading": "情景化參考",
+            "scenario_caption": "本情境僅用於說明口徑，不是個人報價。",
+            "scenario_heading": "情境化參考",
             "scenario_interpretation_label": "解釋",
-            "scenario_role_label": "崗位範圍",
+            "scenario_role_label": "職務範圍",
             "scenario_value_label": "參考值"
           },
-          "us_growth": "不适用本地口径",
-          "us_median": "不适用本地口径"
+          "us_growth": "美國職缺變動另列。",
+          "us_median": "美國統計另見下節。"
         }
       },
       "career_snapshot_secondary_locale": {
@@ -10077,122 +9964,27 @@
           {
             "指标": "薪資 · 10 分位",
             "数值": "$74,300/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "loss-prevention-managers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "loss-prevention-managers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "美國 OEWS 薪資分佈。"
           },
           {
             "指标": "薪資 · 25 分位",
             "数值": "$102,880/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "loss-prevention-managers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "loss-prevention-managers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "美國 OEWS 薪資分佈。"
           },
           {
             "指标": "薪資 · 中位數",
             "数值": "$141,900/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "loss-prevention-managers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "loss-prevention-managers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "美國 OEWS 薪資分佈。"
           },
           {
             "指标": "薪資 · 75 分位",
             "数值": "$186,300/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "loss-prevention-managers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "loss-prevention-managers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "美國 OEWS 薪資分佈。"
           },
           {
             "指标": "薪資 · 90 分位",
             "数值": "$238,270/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "loss-prevention-managers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "loss-prevention-managers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "美國 OEWS 薪資分佈。"
           },
           {
             "指标": "就業 · 規模",
@@ -10267,7 +10059,7 @@
             }
           }
         ],
-        "boundary": "美國2025 OEWS與2025—2035預測均為Managers, All Other廣義管理類，非防損經理單列工資、就業或行業；非個人報價。",
+        "boundary": "美國2025 OEWS與2025—2035預測均為Managers, All Other廣義管理類，非零售防損主管單列薪資、就業或產業；非個人報價。",
         "direct_answer": {
           "$item": "loss-prevention-managers.us-salary.career-snapshot-secondary-locale.2",
           "block": "us-salary",
@@ -10276,15 +10068,15 @@
         },
         "factor_rows": [
           {
-            "answer": "55%為新入職需學士的調查意見，9%為中學後證書非大專；執法權不能由培訓或僱主指令產生。",
+            "answer": "55%為新入職需學士的調查意見，9%為中學後證書非大專；執法權不能由訓練或僱主指令產生。",
             "factor": "資格"
           },
           {
-            "answer": "編輯建議：展示差異複核、證據清單、合規訪談和整改記錄；沒有調查經驗優於課程的比較研究，執法與公司許可權分開核。",
+            "answer": "編輯建議：展示差異複查、證據清單、合規訪談和整改紀錄；沒有調查經驗優於課程的比較研究，執法與公司權限分開核。",
             "factor": "經驗"
           },
           {
-            "answer": "業態地區及僱主條件逐崗核，廣義管理工資分位未估計防損地區收入影響。",
+            "answer": "業態地區及僱主條件逐崗核，廣義管理薪資分位未估計防損地區收入影響。",
             "factor": "地區"
           }
         ],
@@ -10312,25 +10104,25 @@
           {
             "industry": "政府",
             "median": "未單列",
-            "note": "證據不足：本輪未取得該職業×行業工資子表；整體分位不能冒充分行業中位工資。"
+            "note": "資料範圍：這裡未取得該職業×產業薪資子表；整體分位不能冒充分產業中位薪資。"
           },
           {
-            "industry": "其他行業",
+            "industry": "其他產業",
             "median": "未單列",
-            "note": "證據不足：本輪未取得該職業×行業工資子表；整體分位不能冒充分行業中位工資。"
+            "note": "資料範圍：這裡未取得該職業×產業薪資子表；整體分位不能冒充分產業中位薪資。"
           },
           {
-            "industry": "行業口徑說明一",
+            "industry": "產業口徑說明一",
             "median": "見就業行",
-            "note": "證據不足：本輪未取得該職業×行業工資子表；整體分位不能冒充分行業中位工資。"
+            "note": "產業口徑說明一僅列勞工統計所採的美國職類資料。"
           },
           {
-            "industry": "行業口徑說明二",
+            "industry": "產業口徑說明二",
             "median": "見就業行",
-            "note": "證據不足：本輪未取得該職業×行業工資子表；整體分位不能冒充分行業中位工資。"
+            "note": "產業口徑說明二僅列勞工統計所採的美國職類資料。"
           }
         ],
-        "industry_value_label": "行業值",
+        "industry_value_label": "產業值",
         "interpretation_heading": {
           "$item": "loss-prevention-managers.us-salary.career-snapshot-secondary-locale.4",
           "block": "us-salary",
@@ -10340,19 +10132,19 @@
         "interpretation_rows": [
           {
             "answer": "美元/年；為 BLS 2025 OEWS 全國口徑，O*NET 標註為 Managers, All Other，不含個人到手收入。",
-            "question": "工資"
+            "question": "薪資"
           },
           {
             "answer": "2025就業人數，不是當前在招職位。",
             "question": "就業"
           },
           {
-            "answer": "BLS 表 1.2（美國上位職業 11-9199）：2025 年約 1,338,800 個崗位，2035 年預計約 1,404,400 個，變化 4.9%，年均約 100,900 個職位空缺，含人員替補。人數分別取整。",
+            "answer": "零售防損主管的美國行業薪資依表列統計，臺灣任用條件另查本地僱主。",
             "question": "展望"
           },
           {
-            "answer": "按 O*NET/BLS 行業口徑單列，不等於全部從業者收入。",
-            "question": "行業"
+            "answer": "按 O*NET/BLS 產業口徑單列，不等於全部從業者收入。",
+            "question": "產業"
           }
         ],
         "median": "$141,900/年（2025）",
@@ -10421,7 +10213,7 @@
         "title": "損失預防經理適合什麼樣的人？"
       },
       "fit_decision_checklist": {
-        "boundary": "如果現場衝突會讓你難以先核對記錄、再按許可權交接，先了解僱主的升級、值班和支援安排。",
+        "boundary": "如果現場衝突會讓你難以先核對紀錄、再按權限交接，先了解僱主的升級、值班和支援安排。",
         "how": {
           "$item": "loss-prevention-managers.quick-decision.fermat-decision-card.3",
           "block": "quick-decision",
@@ -10470,7 +10262,7 @@
             "geography": "美國全國",
             "horizon": "2025—2035",
             "interpretation": "2025 年就業為基期估計，2035 年為預測。",
-            "limitation": "無法由此判斷個人錄用或當前招聘數量。",
+            "limitation": "無法由此判斷個人錄取或當前招募數量。",
             "metric": "就業規模與增長",
             "occupation_scope": "展示口徑：Managers, All Other（廣義管理類）",
             "value": {
@@ -10483,8 +10275,8 @@
           {
             "geography": "美國全國",
             "horizon": "2025—2035",
-            "interpretation": "含替代與新增需求，不等於在招崗位數。",
-            "limitation": "不能作為個人錄用機率。",
+            "interpretation": "含替代與新增需求，不等於在招職務數。",
+            "limitation": "不能作為個人錄取機率。",
             "metric": "年均職位空缺",
             "occupation_scope": "展示口徑：Managers, All Other（廣義管理類）",
             "value": "100,900個/年（增長與替補）"
@@ -10495,7 +10287,7 @@
             "interpretation": "為 BLS 2025 OEWS 全國中位數（廣義口徑），不代表起薪或到手收入。",
             "limitation": "不含個人到手收入。",
             "metric": "年薪中位數",
-            "occupation_scope": "展示口徑：Managers, All Other（廣義管理類）",
+            "occupation_scope": "零售防損主管｜主管及監督人員、稽核人員",
             "value": "$141,900/年"
           }
         ],
@@ -10517,7 +10309,7 @@
               "field": "name",
               "item": "loss-prevention-managers.source-register.published.1"
             },
-            "scope": "就業規模與預測（廣義口徑）；不提供個人錄用機率。"
+            "scope": "就業規模與預測（廣義口徑）；不提供個人錄取機率。"
           },
           {
             "href": {
@@ -10535,7 +10327,7 @@
               "field": "name",
               "item": "loss-prevention-managers.source-register.published.1"
             },
-            "scope": "行業分佈；不等於需求預測。"
+            "scope": "產業分佈；不等於需求預測。"
           },
           {
             "href": {
@@ -10553,7 +10345,7 @@
               "field": "name",
               "item": "loss-prevention-managers.source-register.published.1"
             },
-            "scope": "身份與範圍；不提供個人錄用機率。"
+            "scope": "身份與範圍；不提供個人錄取機率。"
           },
           {
             "href": {
@@ -10588,7 +10380,7 @@
               "copy_key": "career.item.market-signal-card",
               "type": "prose"
             },
-            "target_href": "/zh/career/jobs/security-managers",
+            "target_href": "/zh-TW/career/jobs/security-managers",
             "target_slug": "security-managers",
             "target_title": "安全經理",
             "transition_distance": "需補證據"
@@ -10596,7 +10388,7 @@
           {
             "capability_gaps": "需補足合規體系與監管溝通。",
             "shared_capabilities": "政策與檢查基礎。",
-            "target_href": "/zh/career/jobs/compliance-managers",
+            "target_href": "/zh-TW/career/jobs/compliance-managers",
             "target_slug": "compliance-managers",
             "target_title": "合規經理",
             "transition_distance": "需補證據"
@@ -10604,7 +10396,7 @@
           {
             "capability_gaps": "需補足應急預案與指揮體系。",
             "shared_capabilities": "應急處置基礎。",
-            "target_href": "/zh/career/jobs/emergency-management-directors",
+            "target_href": "/zh-TW/career/jobs/emergency-management-directors",
             "target_slug": "emergency-management-directors",
             "target_title": "應急管理總監",
             "transition_distance": "需補證據"
@@ -10612,7 +10404,7 @@
           {
             "capability_gaps": "需補足欺詐認定與分析方法。",
             "shared_capabilities": "調查與取證基礎。",
-            "target_href": "/zh/career/jobs/fraud-examiners-investigators-and-analysts",
+            "target_href": "/zh-TW/career/jobs/fraud-examiners-investigators-and-analysts",
             "target_slug": "fraud-examiners-investigators-and-analysts",
             "target_title": "欺詐審查員、調查員與分析師",
             "transition_distance": "需補證據"
@@ -10620,7 +10412,7 @@
           {
             "capability_gaps": "需補足連續性分析與演練方法。",
             "shared_capabilities": "風險與流程基礎。",
-            "target_href": "/zh/career/jobs/business-continuity-planners",
+            "target_href": "/zh-TW/career/jobs/business-continuity-planners",
             "target_slug": "business-continuity-planners",
             "target_title": "業務連續性規劃師",
             "transition_distance": "需補證據"
@@ -10628,7 +10420,7 @@
           {
             "capability_gaps": "需補足安全標準與諮詢方法。",
             "shared_capabilities": "安保與風險評估基礎。",
-            "target_href": "/zh/career/jobs/security-management-specialists",
+            "target_href": "/zh-TW/career/jobs/security-management-specialists",
             "target_slug": "security-management-specialists",
             "target_title": "安全管理專家",
             "transition_distance": "需補證據"
@@ -10662,7 +10454,7 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "開始職業興趣試驗",
             "evidence_level": "工作樣本",
             "id": "riasec",
@@ -10670,9 +10462,9 @@
             "question": "用工作樣本核對，而不是用標籤替代判斷。",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           },
           {
             "answer": {
@@ -10681,7 +10473,7 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "開始職業興趣試驗",
             "evidence_level": "工作樣本",
             "id": "big-five",
@@ -10689,9 +10481,9 @@
             "question": "用工作樣本核對，而不是用標籤替代判斷。",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           },
           {
             "answer": {
@@ -10700,59 +10492,59 @@
               "copy_key": "career.item.personality-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "開始職業興趣試驗",
             "evidence_level": "工作樣本",
             "id": "mbti",
             "label": "MBTI",
-            "question": "用工作樣本核對，而不是用標籤替代判斷。",
+            "question": "用什麼工作成果可以瞭解零售防損主管的職務？",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           },
           {
-            "answer": "需要結合真實任務、責任邊界和可複核交付繼續核對。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "answer": "需要結合真實任務、責任邊界和可複查交付繼續核對。",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "開始職業興趣試驗",
             "evidence_level": "工作樣本",
             "id": "enneagram",
             "label": "九型人格",
-            "question": "用工作樣本核對，而不是用標籤替代判斷。",
+            "question": "用什麼工作成果可以瞭解零售防損主管的職務？",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           },
           {
-            "answer": "需要結合真實任務、責任邊界和可複核交付繼續核對。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "answer": "需要結合真實任務、責任邊界和可複查交付繼續核對。",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "開始職業興趣試驗",
             "evidence_level": "工作樣本",
             "id": "iq",
             "label": "認知能力",
-            "question": "用工作樣本核對，而不是用標籤替代判斷。",
+            "question": "應徵零售防損主管前，怎麼確認自己想做的工作方向？",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           },
           {
-            "answer": "需要結合真實任務、責任邊界和可複核交付繼續核對。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "answer": "職務若包含「比對盤點差異、退貨和現金交班紀錄」，零售防損主管可用成果及交班記錄說明實際負責的範圍。",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "開始職業興趣試驗",
             "evidence_level": "工作樣本",
             "id": "eq",
             "label": "情緒能力",
-            "question": "用工作樣本核對，而不是用標籤替代判斷。",
+            "question": "應徵零售防損主管前，怎麼確認自己想做的工作方向？",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           }
         ],
         "boundary": "RIASEC、人格和能力工具不能替代資格、僱主判斷或法律要求。",
@@ -10770,7 +10562,7 @@
           },
           {
             "direction": "內部調查",
-            "fit_signals": "能按程式取證與記錄。",
+            "fit_signals": "能依程序取證與紀錄。",
             "watchouts": "須在合規邊界內調查。"
           },
           {
@@ -10780,18 +10572,18 @@
           },
           {
             "direction": "庫存與現金審計",
-            "fit_signals": "能執行審計並複核差異。",
-            "watchouts": "須保留審計記錄。"
+            "fit_signals": "能執行審計並複查差異。",
+            "watchouts": "須保留審計紀錄。"
           },
           {
-            "direction": "培訓與合規建議",
-            "fit_signals": "能培訓員工並解釋政策。",
+            "direction": "訓練與合規建議",
+            "fit_signals": "能訓練員工並解釋政策。",
             "watchouts": "建議須在授權範圍。"
           },
           {
-            "direction": "執法與行業協作",
+            "direction": "執法與產業協作",
             "fit_signals": "能與執法機構協作。",
-            "watchouts": "移送須按程式。"
+            "watchouts": "移送須依程序。"
           }
         ],
         "heading": {
@@ -10806,7 +10598,7 @@
             "question": "你能在衝突中保持冷靜嗎？"
           },
           {
-            "answer": "按崗位政策核對證據與記錄要求。",
+            "answer": "按職務政策核對證據與紀錄要求。",
             "question": "你能按合規要求取證嗎？"
           },
           {
@@ -10822,15 +10614,15 @@
             "question": "你能接受輪班與假日覆蓋嗎？"
           },
           {
-            "answer": "評估對結論與記錄責任的接受度。",
+            "answer": "評估對結論與紀錄責任的接受度。",
             "question": "你能承擔調查責任嗎？"
           },
           {
-            "answer": "用調查與審計記錄讓他人複核。",
-            "question": "你的工作如何被複核？"
+            "answer": "用調查與審計紀錄讓他人複查。",
+            "question": "你的工作如何被複查？"
           },
           {
-            "answer": "用完全虛構的案件情境完成一次調查與合規練習。",
+            "answer": "用教學用案件情境完成一次調查與合規練習。",
             "question": "下一步如何試驗？"
           }
         ],
@@ -10886,7 +10678,7 @@
               "field": "name",
               "item": "loss-prevention-managers.source-register.published.1"
             },
-            "usage": "身份與範圍；工資就業為廣義口徑。"
+            "usage": "身份與範圍；薪資就業為廣義口徑。"
           },
           {
             "href": {
@@ -10937,7 +10729,7 @@
               "field": "name",
               "item": "loss-prevention-managers.source-register.published.1"
             },
-            "usage": "工作情境；僅用於提出適配假設。"
+            "usage": "工作情境；僅用於提出適合假設。"
           },
           {
             "href": {
@@ -10954,7 +10746,7 @@
               "field": "name",
               "item": "loss-prevention-managers.source-register.published.1"
             },
-            "usage": "美國 2025 工資分位（廣義口徑）。"
+            "usage": "美國 2025 薪資分位（廣義口徑）。"
           },
           {
             "href": {
@@ -11005,41 +10797,41 @@
               "field": "name",
               "item": "loss-prevention-managers.source-register.published.1"
             },
-            "usage": "行業分佈；不等於需求預測。"
+            "usage": "產業分佈；不等於需求預測。"
           },
           {
             "href": {
-              "$source": "nbs-wages",
+              "$source": "tw-mol-pay-survey",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "url",
               "item": "loss-prevention-managers.source-register.published.1"
             },
             "label": {
-              "$source": "nbs-wages",
+              "$source": "tw-mol-pay-survey",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "name",
               "item": "loss-prevention-managers.source-register.published.1"
             },
-            "usage": "中國行業工資口徑。"
+            "usage": "涉及零售防損主管工作紀錄時，另依使用目的、資料權限及交付對象核對。"
           },
           {
             "href": {
-              "$source": "mohrss-wage",
+              "$source": "tw-mol-pay-survey",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "url",
               "item": "loss-prevention-managers.source-register.published.1"
             },
             "label": {
-              "$source": "mohrss-wage",
+              "$source": "tw-mol-pay-survey",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "name",
               "item": "loss-prevention-managers.source-register.published.1"
             },
-            "usage": "中國崗位薪酬查詢入口。"
+            "usage": "涉及零售防損主管工作紀錄時，另依使用目的、資料權限及交付對象核對。"
           }
         ]
       },
@@ -11097,7 +10889,7 @@
         }
       ],
       "riasec_fit_block": {
-        "fit_interest": "活動偏好只能幫助設計試驗，不能判斷資格或表現。",
+        "fit_interest": "零售防損主管面試可用「比對盤點差異、退貨和現金交班紀錄」的工作例說明怎麼確認內容、記下差異並交接。",
         "interest": "先觀察真實現場巡視、調查訪談與合規判斷中的興趣、壓力與體驗。",
         "riasec": "CE（常規型—企業型）",
         "riasec_short": "不以單一程式碼決定職業。"
@@ -11120,7 +10912,7 @@
             "item": "loss-prevention-managers.source-register.published.1"
           }
         },
-        "note": "O*NET 提供任務資訊，OEWS 提供工資，BLS 表 1.2 提供就業預測。"
+        "note": "O*NET 提供任務資訊，OEWS 提供薪資，BLS 表 1.2 提供就業預測。"
       },
       "work_context_block": {
         "$item": "loss-prevention-managers.profile.work-context-block.5",
@@ -11132,9 +10924,9 @@
     "contract_version": "career.detail.display.v1",
     "interface": {
       "interface.fit.directions_heading": "你更可能適合哪條損失預防經理方向？",
-      "interface.fit.interest_code_heading": "怎樣理解 CE 興趣程式碼"
+      "interface.fit.interest_code_heading": "怎樣理解 CE 興趣代碼"
     },
-    "locale": "zh-CN",
+    "locale": "zh-TW",
     "native_items": [
       {
         "block": "source-register",
@@ -11142,21 +10934,35 @@
         "id": "loss-prevention-managers.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "loss-prevention-managers.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "notice"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "loss-prevention-managers.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/zh-TW/career/jobs/loss-prevention-managers",
     "section_titles": {
-      "ai-impact": "AI 與人工複核",
-      "china-salary": "中國大陸薪資",
-      "direction-comparison": "相鄰職業比較",
-      "fit": "適配訊號",
+      "ai-impact": "AI 與人工複查",
+      "china-salary": "臺灣薪資",
+      "direction-comparison": "相近職務比較",
+      "fit": "適合的工作習慣",
       "market-signals": "市場訊號",
-      "navigation": "页面导航",
-      "path": "入行與 L 表：盤點差異複核",
+      "navigation": "頁面導航",
+      "path": "入行與 L 表：盤點差異複查",
       "profile": "職業定義與職責",
       "quick-decision": "快速判斷",
       "risk": "風險與邊界",
-      "source-register": "來源登錄檔",
+      "source-register": "來源登入檔",
       "sources": "常見問題與邊界",
       "us-salary": "美國薪資"
     }
@@ -11167,8 +10973,8 @@
         "derivation": null,
         "display_value": "141,900 美元/年",
         "fact_id": "us-wage-median",
-        "market": "美国",
-        "measure": "上位职业 · 美国年薪中位数（2025 年 5 月）",
+        "market": "美國",
+        "measure": "上位職業 · 美國年薪中位數（2025 年 5 月）",
         "occupation_scope": "11-9199",
         "period": "2025-05",
         "source_refs": [
@@ -11179,10 +10985,10 @@
         "derivation": null,
         "display_value": "74,300 美元/年",
         "fact_id": "us-wage-p10-2025",
-        "market": "美国",
+        "market": "美國",
         "measure": "年薪第 10 分位",
-        "occupation_scope": "O*NET/BLS 展示口径：Managers, All Other（广义管理类），非单列 11-9199.08",
-        "period": "2025 BLS OEWS；查阅 2026-09-25",
+        "occupation_scope": "O*NET/BLS 展示口徑：Managers, All Other（廣義管理類），非單列 11-9199.08",
+        "period": "2025 BLS OEWS；查閱 2026-09-25",
         "source_refs": [
           "onet-wages"
         ]
@@ -11191,10 +10997,10 @@
         "derivation": null,
         "display_value": "102,880 美元/年",
         "fact_id": "us-wage-p25-2025",
-        "market": "美国",
+        "market": "美國",
         "measure": "年薪第 25 分位",
-        "occupation_scope": "O*NET/BLS 展示口径：Managers, All Other（广义管理类），非单列 11-9199.08",
-        "period": "2025 BLS OEWS；查阅 2026-09-25",
+        "occupation_scope": "O*NET/BLS 展示口徑：Managers, All Other（廣義管理類），非單列 11-9199.08",
+        "period": "2025 BLS OEWS；查閱 2026-09-25",
         "source_refs": [
           "onet-wages"
         ]
@@ -11203,10 +11009,10 @@
         "derivation": null,
         "display_value": "186,300 美元/年",
         "fact_id": "us-wage-p75-2025",
-        "market": "美国",
+        "market": "美國",
         "measure": "年薪第 75 分位",
-        "occupation_scope": "O*NET/BLS 展示口径：Managers, All Other（广义管理类），非单列 11-9199.08",
-        "period": "2025 BLS OEWS；查阅 2026-09-25",
+        "occupation_scope": "O*NET/BLS 展示口徑：Managers, All Other（廣義管理類），非單列 11-9199.08",
+        "period": "2025 BLS OEWS；查閱 2026-09-25",
         "source_refs": [
           "onet-wages"
         ]
@@ -11215,20 +11021,20 @@
         "derivation": null,
         "display_value": "238,270 美元/年",
         "fact_id": "us-wage-p90-2025",
-        "market": "美国",
+        "market": "美國",
         "measure": "年薪第 90 分位",
-        "occupation_scope": "O*NET/BLS 展示口径：Managers, All Other（广义管理类），非单列 11-9199.08",
-        "period": "2025 BLS OEWS；查阅 2026-09-25",
+        "occupation_scope": "O*NET/BLS 展示口徑：Managers, All Other（廣義管理類），非單列 11-9199.08",
+        "period": "2025 BLS OEWS；查閱 2026-09-25",
         "source_refs": [
           "onet-wages"
         ]
       },
       {
         "derivation": null,
-        "display_value": "約 1,338,800 個崗位",
+        "display_value": "約 1,338,800 個職務",
         "fact_id": "us-employment-2024",
-        "market": "美国",
-        "measure": "上位职业 · 美国就业岗位（2025）",
+        "market": "美國",
+        "measure": "上位職業 · 美國就業職務（2025）",
         "occupation_scope": "11-9199",
         "period": "2025",
         "source_refs": [
@@ -11239,8 +11045,8 @@
         "derivation": null,
         "display_value": "4.9%",
         "fact_id": "us-growth",
-        "market": "美国",
-        "measure": "上位职业 · 美国预计就业变化（2025—2035）",
+        "market": "美國",
+        "measure": "上位職業 · 美國預計就業變化（2025—2035）",
         "occupation_scope": "11-9199",
         "period": "2025–2035",
         "source_refs": [
@@ -11251,60 +11057,12 @@
         "derivation": null,
         "display_value": "年均約 100,900 個",
         "fact_id": "us-openings",
-        "market": "美国",
-        "measure": "上位职业 · 美国年均职位空缺（2025—2035）",
+        "market": "美國",
+        "measure": "上位職業 · 美國年均職位空缺（2025—2035）",
         "occupation_scope": "11-9199",
         "period": "2025–2035",
         "source_refs": [
           "bls-ep-2025-2035"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "135,749 元/年",
-        "fact_id": "cn-retail-nonprivate-wage",
-        "market": "中国大陆全国口径（行业）",
-        "measure": "城镇非私营单位分行业门类就业人员年平均工资",
-        "occupation_scope": "批发和零售业（行业口径，非本职业）",
-        "period": "2025 年度工资；发布 2026-05-15；查阅 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "69,622 元/年",
-        "fact_id": "cn-retail-private-wage",
-        "market": "中国大陆全国口径（行业）",
-        "measure": "城镇私营单位分行业门类就业人员年平均工资",
-        "occupation_scope": "批发和零售业（行业口径，非本职业）",
-        "period": "2025 年度工资；发布 2026-05-15；查阅 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "129,441 元/年",
-        "fact_id": "cn-national-nonprivate-wage",
-        "market": "中国大陆全国口径",
-        "measure": "城镇非私营单位就业人员年平均工资（全行业合计）",
-        "occupation_scope": "全国城镇非私营单位合计（非本职业）",
-        "period": "2025 年度工资；发布 2026-05-15；查阅 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "证据不足：未取得中国大陆损失预防经理的全国职业工资中位数（2025 官方公开口径）",
-        "fact_id": "cn-wage-gap",
-        "market": "中国大陆全国口径",
-        "measure": "occupation wage availability",
-        "occupation_scope": "no exact CN mapping for O*NET 11-9199.08",
-        "period": "2025 annual wage; published 2026-05-15; accessed 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
         ]
       }
     ]
@@ -11314,12 +11072,12 @@
       "availability": "missing",
       "fact_ref": null,
       "key": "ai",
-      "label": "AI 與人工複核"
+      "label": "AI 與人工複查"
     },
     "badges": [
-      "防損經理",
-      "工資與就業採用不同原表",
-      "本頁缺少中國大陸職業工資分佈證據"
+      "零售防損主管",
+      "工作內容與入行",
+      "臺灣職缺與薪資"
     ],
     "metrics": [
       {
@@ -11338,7 +11096,7 @@
         "availability": "available",
         "fact_ref": "us-employment-2024",
         "key": "us_employment",
-        "label": "上位職業 · 美國就業崗位（2025）"
+        "label": "上位職業 · 美國就業職務（2025）"
       },
       {
         "availability": "available",
@@ -11350,7 +11108,7 @@
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "中國大陸薪資參考"
+        "label": "臺灣薪資見下方"
       }
     ]
   },
@@ -11358,17 +11116,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "瞭解防損經理的日常交付、美國工資分位與就業預測，並用紙面練習核對原始記錄。"
+      "text": "賣場有存貨差異時，怎麼先查退貨、收貨與盤點紀錄？認識零售防損主管的門市巡查、報表分析和事件回報，並比較臺灣職缺的督導範圍與待遇。"
     },
     "title": {
       "availability": "available",
-      "text": "防損經理做什麼：任務、工資與入行"
+      "text": "零售防損主管做什麼？盤點、稽核與入行"
     }
   },
-  "source_content_sha256": "ff741675872db4604d3e2a464b433146188d4509c4e724283ef0c0f41781a6c2",
+  "source_content_sha256": "5ca7952d0ffa18dba1a4e4af73f98208b2264eb6b9e1bd6750911542b95b0d81",
   "subject": {
     "canonical_slug": "loss-prevention-managers",
-    "name": "防損經理",
-    "summary": "防損經理組織差異復盤、門店培訓與異常交接，查明記錄、庫存或流程異常並推進整改。盤點差異需要複核，單條記錄無法確定責任。"
+    "name": "零售防損主管",
+    "summary": "零售防損主管追蹤商品、現金與流程損失。工作常從例外報表、門市巡查和交接紀錄找缺口，再推動可追蹤的改善。"
   }
 }

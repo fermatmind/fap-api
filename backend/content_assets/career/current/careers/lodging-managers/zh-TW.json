@@ -2,18 +2,6 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
-      "fact:cn-hospitality-nonprivate-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-hospitality-private-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-national-nonprivate-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-wage-gap": {
-        "status": "pending_mapping"
-      },
       "fact:fermatmind-ai-impact-estimate": {
         "status": "pending_mapping"
       },
@@ -156,6 +144,12 @@
         "status": "pending_mapping"
       },
       "item:lodging-managers.path.career-path-block.8": {
+        "status": "pending_mapping"
+      },
+      "item:lodging-managers.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:lodging-managers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
       "item:lodging-managers.profile.career-quick-answers-block.8": {
@@ -7220,7 +7214,7 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "以下判斷針對住宿經理的現場工作方式，不預測錄用、資格、授權或合同結果。"
+              "入住高峰前有兩間房還在清潔。你會先確認哪間房能交付、請誰回報時間，以及櫃檯如何向旅客說明？"
             ]
           },
           "id": "lodging-managers.quick-decision.fermat-decision-card.1",
@@ -7234,7 +7228,7 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "住宿經理的核心是把住宿服務與營收目標變成可交付的運營結果：協調前臺與客房、安排員工職責與輪班並培訓考核；設定房價與預算、監控營收並記錄資金；檢查客房與公共區域、採購物資與外部服務；處理住客投訴，並與會議客戶協調會議、宴會與活動。"
+              "旅館營運主管協調房況、櫃檯接待及住客問題。客務部主管偏向櫃檯服務與班別交接，整館經營還要承擔營收、成本和人力配置。"
             ]
           },
           "id": "lodging-managers.quick-decision.fermat-decision-card.2",
@@ -7248,7 +7242,7 @@
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "完全虛構的運營樣本：給出一份虛構的住宿場所班次情境（含 1 份入住與前臺賬務摘要、1 處超訂或房態衝突、1 位住客投訴與 1 項會議場地需求），要求在 60 分鐘內寫出前臺協調、房價與營收處理、投訴處置與會議安排要點；不使用真實住客資訊或僱主機密。"
+              "連假前，大批旅客提早到店，現場要同時處理寄放行李、清潔進度與櫃檯人力。有大夜主管的飯店，夜班也可能處理住客詢問與隔日交班。"
             ]
           },
           "id": "lodging-managers.quick-decision.fermat-decision-card.3",
@@ -7262,7 +7256,7 @@
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "樣本輸出與反思：檢查是否先核對房態與賬務、是否按政策處理超訂與投訴、是否保留交接與營收記錄；再問自己能否在高峰時段與輪班下保持冷靜、能否帶團隊完成服務標準，以及是否願意為營收與服務質量承擔責任。"
+              "先確認職缺管的是整館、客務部還是單一班別。櫃檯主任的管理範圍與整館經理不同。"
             ]
           },
           "id": "lodging-managers.quick-decision.fermat-decision-card.4",
@@ -7284,14 +7278,13 @@
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "住宿運營經理協調前臺、房務、維護等團隊，跟蹤房間可用情況、服務質量和經營指標，處理需要跨部門決策的異常。職責隨物業規模和組織結構而變。"
+              "客務部主管偏向前臺服務與班別交接，整館經營還要承擔營收、成本和人力配置。"
             ]
           },
           "id": "lodging-managers.profile.definition-block.1",
           "source_refs": [
             "onet-summary",
-            "cn-ys-manager",
-            "cn-yd-hotel"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -7300,7 +7293,7 @@
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "投入物件：客房與公共區域、前臺與預訂系統、房價與預算、營收與賬務記錄、員工與排班、採購物資與外部服務、住客投訴與會議活動需求。"
+              "比對訂房系統的預計抵達名單與房務回報的可售房，處理房況變更。"
             ]
           },
           "id": "lodging-managers.profile.responsibilities-block.2",
@@ -7314,7 +7307,7 @@
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "可檢查產出：達標的前臺與客房服務、經核對的房價與營收記錄、按政策執行的排班與培訓、採購與檢查記錄、投訴處置與會議活動協調記錄。"
+              "安排櫃檯班表和交班，追蹤仍待回覆的客訴或帳務異常。"
             ]
           },
           "id": "lodging-managers.profile.responsibilities-block.3",
@@ -7328,7 +7321,7 @@
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "完整工作流程：接班核對房態與賬務 → 協調前臺與客房服務 → 安排排班與分工並培訓 → 設定與執行房價、監控營收 → 採購與檢查設施 → 處理住客投訴與會議需求 → 記錄與交接。"
+              "與房務、工程及訂房同仁協調，確認房間恢復可售時間和告知旅客的方案。"
             ]
           },
           "id": "lodging-managers.profile.responsibilities-block.4",
@@ -7342,7 +7335,7 @@
           "copy_key": "career.item.work-context-block",
           "data": {
             "paragraphs": [
-              "關鍵判斷：房態與預訂是否衝突、房價與營收是否符合政策、員工排班與成本是否平衡、投訴與設施問題何時上報或升級，以及在保障服務質量與客戶體驗前提下如何取捨。"
+              "連假前，大批旅客提早到店，現場要同時處理寄放行李、清潔進度與櫃檯人力。有大夜主管的飯店，夜班也可能處理住客詢問與隔日交班。"
             ]
           },
           "id": "lodging-managers.profile.work-context-block.5",
@@ -7356,7 +7349,7 @@
           "copy_key": "career.item.work-context-block",
           "data": {
             "paragraphs": [
-              "环境与节奏：以住宿场所现场管理为主，常需长时间在岗、轮班与周末节假日高峰；需频繁与住客、员工和供应商沟通并现场决策，时间压力较大。"
+              "環境與節奏：以住宿場所現場管理為主，常需長時間在職、輪班與週末節假日高峰；需頻繁與住客、員工和供應商溝通並現場決策，時間壓力較大。"
             ]
           },
           "id": "lodging-managers.profile.work-context-block.6",
@@ -7371,7 +7364,7 @@
           "copy_key": "career.item.onet-structured-fields-block",
           "data": {
             "paragraphs": [
-              "研究輸入：O*NET 11-9081.00 的職業身份、任務、工作活動、工作情境、興趣程式碼與工具技術資訊；研究結論按美國精確職業範圍使用，不據此推定中國大陸的資格、工資或就業口徑。"
+              "O*NET 11-9081.00 提供美國職務與工作情境分類。臺灣分工、任用與薪資可分別對照本頁來源。"
             ]
           },
           "id": "lodging-managers.profile.onet-structured-fields-block.7",
@@ -7385,14 +7378,13 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "用虛構週末滿房案例，寫出房態、清潔人員、房間維修和客人等候等衝突，列負責人和復盤指標。對照具名招聘的職責，辨認管理範圍。"
+              "準備一份入住高峰的排班表，再附一筆房況或帳務異常的交班紀錄。面試時說明如何確認可售房，以及誰負責通知旅客。"
             ]
           },
           "id": "lodging-managers.profile.career-quick-answers-block.8",
           "source_refs": [
             "onet-summary",
-            "cn-ys-manager",
-            "cn-yd-hotel"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -7401,13 +7393,13 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "前臺主管主要負責前臺班組與服務流程；住宿運營經理往往還協調房務、設施、排班和成本。檢視崗位彙報關係、預算許可權與覆蓋部門。"
+              "值班主管先顧當班住房、帳務與客訴。整館主管還須管營收、預算與各部門人力。"
             ]
           },
           "id": "lodging-managers.profile.career-quick-answers-block.9",
           "source_refs": [
             "onet-summary",
-            "cn-ys-manager"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -7416,7 +7408,7 @@
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "职业范围按住宿机构运营功能界定，而非仅看职称。酒店总经理可能执行本页住宿管理任务；跨行业General and Operations Managers、行政支持或餐饮管理不能整体套入本页。预算、用工和多部门责任由具体机构任用决定。"
+              "職業範圍按住宿機構營運功能界定，而非僅看職稱。酒店總經理可能執行本頁住宿管理任務；跨產業General and Operations Managers、行政支援或餐飲管理不能整體套入本頁。預算、用工和多部門責任由具體機構任用決定。"
             ]
           },
           "id": "lodging-managers.profile.definition-block.10",
@@ -7443,31 +7435,31 @@
                 "entity": "general-and-operations-managers",
                 "id": "lodging-managers.parity.adjacent.1",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/general-and-operations-managers"
+                "url": "/zh-TW/career/jobs/general-and-operations-managers"
               },
               {
                 "entity": "administrative-services-managers",
                 "id": "lodging-managers.parity.adjacent.2",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/administrative-services-managers"
+                "url": "/zh-TW/career/jobs/administrative-services-managers"
               },
               {
                 "entity": "facilities-managers",
                 "id": "lodging-managers.parity.adjacent.3",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/facilities-managers"
+                "url": "/zh-TW/career/jobs/facilities-managers"
               },
               {
                 "entity": "food-service-managers",
                 "id": "lodging-managers.parity.adjacent.4",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/food-service-managers"
+                "url": "/zh-TW/career/jobs/food-service-managers"
               },
               {
                 "entity": "entertainment-and-recreation-managers-except-gambling",
                 "id": "lodging-managers.parity.adjacent.5",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/entertainment-and-recreation-managers-except-gambling"
+                "url": "/zh-TW/career/jobs/entertainment-and-recreation-managers-except-gambling"
               }
             ]
           },
@@ -7482,7 +7474,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "總經理與運營經理負責機構整體戰略、多部門協調與最終經營結果；住宿經理通常聚焦單一住宿場所或部門的運營與服務，許可權範圍更窄。"
+              "總經理與營運經理負責機構整體戰略、多部門協調與最終經營結果；住宿經理通常聚焦單一住宿場所或部門的營運與服務，權限範圍更窄。"
             ]
           },
           "id": "lodging-managers.direction-comparison.adjacent-career-comparison-table.2",
@@ -7496,7 +7488,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "行政服務經理負責行政、採購與支援性事務；住宿經理同時承擔前臺、客房、營收與團隊管理，客戶接觸與現場運營更集中。"
+              "行政服務經理負責行政、採購與支援性事務；住宿經理同時承擔櫃檯、客房、營收與團隊管理，客戶接觸與現場營運更集中。"
             ]
           },
           "id": "lodging-managers.direction-comparison.adjacent-career-comparison-table.3",
@@ -7510,7 +7502,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "設施經理負責建築與裝置的維護執行；住宿經理對客房與公共區域的清潔與外觀負責，設施維修通常由設施或工程崗位承擔。"
+              "設施經理負責建築與設備的維護執行；住宿經理對客房與公共區域的清潔與外觀負責，設施維修通常由設施或工程職務承擔。"
             ]
           },
           "id": "lodging-managers.direction-comparison.adjacent-career-comparison-table.4",
@@ -7524,7 +7516,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "餐飲服務經理負責餐飲運營與後廚管理；住宿經理負責住宿服務與前廳運營，餐飲通常作為配套或由餐飲崗位負責。"
+              "餐飲服務經理負責餐飲營運與後廚管理；住宿經理負責住宿服務與前廳營運，餐飲通常作為配套或由餐飲職務負責。"
             ]
           },
           "id": "lodging-managers.direction-comparison.adjacent-career-comparison-table.5",
@@ -7561,7 +7553,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "編輯試驗候選：以虛構房態、賬務與班次資料測試統計整理、排班比較和價格方案草稿；物業或收益系統存在不證明生成式AI採用或收益提升。房態、價格政策、投訴與人員安排由責任人核驗。 AI影響度 42% 為編輯估算。三項代表核心任務等權的模型影響指數，非實際工時佔比或失業機率。floor((75+25+25)/3+0.5)=42; fermatmind-ai-impact-v1; 2026-10-18. 三項任務、檔位和來源見本頁FermatMind方法來源記錄。"
+              "編輯試驗候選：以情境房態、賬務與班次資料測試統計整理、排班比較和價格方案草稿；物業或收益系統存在不證明生成式AI採用或收益提升。房態、價格政策、投訴與人員安排由責任人核對。 AI影響度 42% 為編輯估算。三項代表核心任務等權的模型影響指數，非實際工時佔比或失業機率。floor((75+25+25)/3+0.5)=42; fermatmind-ai-impact-v1; 2026-10-18. 三項任務、檔位和來源見本頁FermatMind方法來源紀錄。"
             ]
           },
           "id": "lodging-managers.ai-impact.ai-impact-table.2",
@@ -7575,7 +7567,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "職業來源說明該職業實際處理的任務與物件（前臺與客房、房價與預算、營收與賬務、員工排班與培訓、採購與檢查、投訴與活動協調）；工具能力、組織採用與崗位結果分別記錄，不用工資或就業資料替代 AI 證據。"
+              "職業來源說明該職業實際處理的任務與物件（櫃檯與客房、房價與預算、營收與賬務、員工排班與訓練、採購與檢查、投訴與活動協調）；工具能力、組織採用與職務結果分別紀錄，不用薪資或就業資料替代 AI 證據。"
             ]
           },
           "id": "lodging-managers.ai-impact.ai-impact-table.3",
@@ -7589,7 +7581,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "編輯任務拆分：上述輔助步驟是待驗證候選。本輪未取得各環節自動化難度排序或實際採用效果，現場判斷和授權責任由崗位責任人確認。"
+              "編輯任務拆分：上述輔助步驟是待驗證候選。這裡未取得各環節自動化難度排序或實際採用效果，現場判斷和授權責任由職務責任人確認。"
             ]
           },
           "id": "lodging-managers.ai-impact.ai-impact-table.4",
@@ -7603,7 +7595,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "人的控制點是核對房態與賬務、判斷房價與政策執行、處理投訴與突發情況，並對服務質量與營收記錄承擔責任。"
+              "人的控制點是核對房態與賬務、判斷房價與政策執行、處理投訴與突發情況，並對服務品質與營收紀錄承擔責任。"
             ]
           },
           "id": "lodging-managers.ai-impact.ai-impact-table.5",
@@ -7617,7 +7609,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "先用完全虛構的班次情境與賬務摘要做離線核對演練，記錄判斷與升級路徑，不依賴未經核實的系統建議替代現場管理。"
+              "先用教學用班次情境與賬務摘要做離線核對演練，紀錄判斷與升級路徑，不依賴未經核實的系統建議替代現場管理。"
             ]
           },
           "id": "lodging-managers.ai-impact.ai-impact-table.6",
@@ -7645,7 +7637,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "以房態、賬務與現場服務為準，保留人工判斷與記錄。"
+              "以房態、賬務與現場服務為準，保留人工判斷與紀錄。"
             ]
           },
           "id": "lodging-managers.ai-impact.ai-impact-table.8",
@@ -7667,15 +7659,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "中國大陸工資邊界：本輪國家統計局行業資料未建立住宿經理單列對應。住宿餐飲業年平均為相關住宿企業的寬行業代理，不能代表管理崗位中位數。"
+              "比較旅館主管薪資時，把月薪、夜班津貼及績效獎金分列。櫃檯主任職缺只反映櫃檯主管的條件，整館總經理另有營收及成本責任。"
             ]
           },
-          "fact_refs": [
-            "cn-hospitality-nonprivate-wage"
-          ],
           "id": "lodging-managers.china-salary.career-snapshot-primary-locale.1",
           "source_refs": [
-            "nbs-wages"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -7684,15 +7673,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "口徑說明：國家統計局 2025 年住宿和餐飲業就業人員年平均工資，城鎮非私營單位為 {{fact:cn-hospitality-nonprivate-wage}}、城鎮私營單位為 {{fact:cn-hospitality-private-wage}}；全國城鎮非私營單位合計為 {{fact:cn-national-nonprivate-wage}}。均為行業口徑，不等於本職業中位數或起薪。"
+              "對照勞動部職類別薪資調查表 3 的相關職類，再看住宿及餐飲業產業表。"
             ]
           },
-          "fact_refs": [
-            "cn-hospitality-private-wage"
-          ],
           "id": "lodging-managers.china-salary.career-snapshot-primary-locale.2",
           "source_refs": [
-            "nbs-wages"
+            "tw-mol-pay-survey"
           ],
           "type": "prose"
         },
@@ -7701,15 +7687,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "類別邊界：人力資源社會保障部企業薪酬調查資訊按職業/崗位分類釋出，可用於查詢相關住宿服務與管理崗位薪酬，但本頁未取得與 O*NET 11-9081.00 精確對應的條目，不作為本職業全國中位數；具體以主管部門釋出為準。"
+              "比較職缺時先確認是否屬於主管及監督人員，以及受僱、約聘或承攬等不同方式。"
             ]
           },
-          "fact_refs": [
-            "cn-hospitality-nonprivate-wage"
-          ],
           "id": "lodging-managers.china-salary.career-snapshot-primary-locale.3",
           "source_refs": [
-            "mohrss-wage"
+            "tw-mol-pay-survey"
           ],
           "type": "prose"
         },
@@ -7718,15 +7701,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "證據不足：未取得中國大陸住宿經理對應的全國職業工資中位數、統計期與口徑；本頁僅展示行業代理並標明其為行業口徑，不使用代理數字或美國數字填補。"
+              "臺灣職缺樣本請對照臺灣就業通｜大夜班櫃檯主任樣本，職缺內容或刊登狀態可能更新。"
             ]
           },
-          "fact_refs": [
-            "cn-hospitality-private-wage"
-          ],
           "id": "lodging-managers.china-salary.career-snapshot-primary-locale.4",
           "source_refs": [
-            "nbs-wages"
+            "tw-local-reference"
           ],
           "type": "prose"
         }
@@ -7760,7 +7740,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "美國全國2025 OEWS工資分位見下表；工資中位數與小時值按原職業來源分別使用。就業預測另為2025年54,800人、2035年56,900人，2025—2035增長4%，年均空缺5,500個（增長與替補）。"
+              "美國全國2025 OEWS薪資分位見下表；薪資中位數與小時值按原職業來源分別使用。就業預測另為2025年54,800人、2035年56,900人，2025—2035增長4%，年均空缺5,500個（增長與替補）。"
             ]
           },
           "fact_refs": [
@@ -7780,7 +7760,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "2025 OEWS美國職業工資分位不是個人到手收入或經營所得；本輪未核實所有崗位按年薪含獎金的說法，薪酬組成按目標合同核驗。"
+              "2025 OEWS美國職業薪資分位不是個人到手收入或經營所得；這裡未核實所有職務按年薪含獎金的說法，薪資組成按目標契約核對。"
             ]
           },
           "fact_refs": [
@@ -7797,7 +7777,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "第10與90百分位是美國全國該職業工資分佈邊界，不對應新手或資深等級；分位表不能分解學歷、經驗、地區或僱主等因素的作用。"
+              "第10與90百分位是美國全國該職業薪資分佈邊界，不對應新手或資深等級；分位表不能分解學歷、經驗、地區或僱主等因素的作用。"
             ]
           },
           "fact_refs": [
@@ -7815,7 +7795,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "O*NET2025本職業住宿餐飲行業就業份額70%；這是僱主場景，非工資或未來招聘需求。BLS OOH細行業中位工資另列，不和行業份額拼接。"
+              "O*NET2025本職業住宿餐飲產業就業份額70%；這是僱主場景，非薪資或未來招募需求。BLS OOH細產業中位薪資另列，不和產業份額拼接。"
             ]
           },
           "fact_refs": [
@@ -7833,7 +7813,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "2025就業54,800人、2025—2035增長4%。年均空缺5,500包含替補，並非當前在招崗位或每年新增人數；不推導個人機會或AI因果。"
+              "2025就業54,800人、2025—2035增長4%。年均空缺5,500包含替補，並非當前在招職務或每年新增人數；不推導個人機會或AI因果。"
             ]
           },
           "fact_refs": [
@@ -7859,7 +7839,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "適配訊號：先看可觀察的工作行為"
+              "適合的工作習慣：先看可觀察的工作行為"
             ]
           },
           "id": "lodging-managers.fit.riasec-fit-block.1",
@@ -7873,7 +7853,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "判斷是否適合，先看能否在高峰與輪班下保持冷靜並現場決策、能否帶團隊執行服務標準、能否兼顧客戶體驗與營收目標，以及是否願意為服務質量與經營結果承擔責任；RIASEC 等工具只能提出假設，不能替代真實任務體驗。"
+              "判斷是否適合，先看能否在高峰與輪班下保持冷靜並現場決策、能否帶團隊執行服務標準、能否兼顧客戶體驗與營收目標，以及是否願意為服務品質與經營結果承擔責任；RIASEC 等工具只能提出假設，不能替代真實任務體驗。"
             ]
           },
           "id": "lodging-managers.fit.riasec-fit-block.2",
@@ -7887,7 +7867,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "積極訊號：願意與人打交道、能在壓力下保持冷靜、善於安排分工與培訓、關注服務細節並願意對經營結果負責。"
+              "積極訊號：願意與人打交道、能在壓力下保持冷靜、善於安排分工與訓練、關注服務細節並願意對經營結果負責。"
             ]
           },
           "id": "lodging-managers.fit.riasec-fit-block.3",
@@ -7901,7 +7881,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "謹慎條件：不習慣高頻客戶與員工溝通、在高峰時段容易情緒化、不願承擔營收與人員管理責任，或難以適應輪班與長期在崗的人需謹慎。"
+              "謹慎條件：不習慣高頻客戶與員工溝通、在高峰時段容易情緒化、不願承擔營收與人員管理責任，或難以適應輪班與長期在職的人需謹慎。"
             ]
           },
           "id": "lodging-managers.fit.riasec-fit-block.4",
@@ -7915,7 +7895,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "試驗動作：用完全虛構的班次情境與賬務摘要，完成一次前臺協調、房價與營收處理、投訴處置與會議安排演練，請他人按記錄複核。"
+              "試驗動作：用教學用班次情境與賬務摘要，完成一次櫃檯協調、房價與營收處理、投訴處置與會議安排演練，請他人按紀錄複查。"
             ]
           },
           "id": "lodging-managers.fit.riasec-fit-block.5",
@@ -7929,7 +7909,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "RIASEC 興趣程式碼為 ECS（企業型—常規型—社會型）：偏管理協調與業務推進、按規程處理運營資料並服務他人；相關標籤只描述活動偏好，不能決定勝任或資格授權。"
+              "RIASEC 興趣代碼為 ECS（企業型—常規型—社會型）：偏管理協調與業務推進、按規程處理營運資料並服務他人；相關標籤只描述活動偏好，不能決定勝任或資格授權。"
             ]
           },
           "id": "lodging-managers.fit.riasec-fit-block.6",
@@ -7943,7 +7923,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "證據不足：本輪未取得住宿經理人格預測效度或量表比較研究。通過虛構超訂、賬務與排班樣本觀察溝通、權衡與留記錄行為，人格工具只作反思。"
+              "資料範圍：這裡未取得住宿經理人格預測效度或量表比較研究。透過情境超訂、賬務與排班樣本觀察溝通、權衡與留紀錄行為，人格工具只作反思。"
             ]
           },
           "id": "lodging-managers.fit.riasec-fit-block.7",
@@ -8072,12 +8052,12 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "O*NET教育問題中72%受訪者認為新入職者需要學士學位，不是72%在崗人員已經取得學士。JobZone4為準備組別，不構成本職業固定經驗年限或統一僱主要求。具體學歷、住宿服務經驗和管理任用逐崗核驗。"
+              "有櫃檯或房務經驗的人，可比較客務主任、值班主管和副理職缺，核對獨立處理客訴、排班及跨部門協調的範圍。"
             ]
           },
           "id": "lodging-managers.path.career-path-block.2",
           "source_refs": [
-            "onet-education"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -8086,12 +8066,12 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "美國與中國大陸分別核驗住宿機構經營條件、崗位入職要求，以及預算、簽約、用工與定價的機構授權。證據不足：本輪未建立本職業與兩地完整個人准入要求的對應，不能從職業程式碼斷言中國無統一資格；培訓或學歷不自動授予管理許可權。"
+              "臺灣任用資訊請對照臺灣就業通｜大夜班櫃檯主任樣本。可從一份公開資料練習整理工作成果。"
             ]
           },
           "id": "lodging-managers.path.career-path-block.3",
           "source_refs": [
-            "onet-education"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -8100,12 +8080,12 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "培訓證明與崗位管理授權是不同狀態：培訓完成不自動授予預算、用工或簽約許可權；超出崗位與授權範圍的決策應交由有許可權的人員。"
+              "前臺主任的管理範圍與整館經理不同。"
             ]
           },
           "id": "lodging-managers.path.career-path-block.4",
           "source_refs": [
-            "onet-education"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -8114,7 +8094,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "入口階段：在監督下學習前臺與客房流程、排班與賬務處理，參與檢查與投訴處置並保留記錄。"
+              "入口階段：在監督下學習櫃檯與客房流程、排班與賬務處理，參與檢查與投訴處置並保留紀錄。"
             ]
           },
           "id": "lodging-managers.path.career-path-block.5",
@@ -8128,12 +8108,12 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "展示證據：用一份可複核的班次執行記錄、營收與賬務處理說明，以及一次投訴或會議協調的處置記錄，展示服務與經營兼顧能力。"
+              "以下用紙筆整理資料與交接重點。"
             ]
           },
           "id": "lodging-managers.path.career-path-block.6",
           "source_refs": [
-            "onet-education"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -8142,12 +8122,12 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "下一步：核對目標僱主的崗位職責、預算與用工許可權、所需系統與培訓，並在受監督的真實班次中驗證協調、營收與投訴處置能力。"
+              "完成初稿後再對照本節的參考答案，補上原稿遺漏的欄位。"
             ]
           },
           "id": "lodging-managers.path.career-path-block.7",
           "source_refs": [
-            "onet-education"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -8156,7 +8136,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "編輯目標示例：更大場所、區域運營或收益管理須補多部門預算、渠道分析及目標管理任用；餐飲路線另補食品衛生與後廚協同，不是住宿資歷自動覆蓋。"
+              "編輯目標示例：更大場所、區域營運或收益管理須補多部門預算、渠道分析及目標管理任用；餐飲路線另補食品衛生與後廚協同，不是住宿資歷自動覆蓋。"
             ]
           },
           "id": "lodging-managers.path.career-path-block.8",
@@ -8164,6 +8144,30 @@
             "onet-summary"
           ],
           "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "入住表顯示兩組客人提前到店。雙人房還在清潔，另一組的家庭房已驗房；只剩一位櫃檯人員。寫下櫃檯、房務各自的下一步和開房判斷。變式：家庭房突然通報冷氣故障，怎麼更新？"
+            ]
+          },
+          "id": "lodging-managers.path.entry-work-sample-data.1",
+          "title": "紙筆試做",
+          "type": "notice"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "先按驗房紀錄處理家庭房，再協調雙人房回報可入住時間。冷氣故障後把家庭房轉為工程確認中，更新櫃檯話術與待交班紀錄，並依館方規範確認備案。"
+            ]
+          },
+          "id": "lodging-managers.path.entry-work-sample-data.2",
+          "title": "示範答案",
+          "type": "notice"
         }
       ]
     },
@@ -8192,7 +8196,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "美國O*NET/BLS：2025就業54,800、2035預計56,900，2025—2035增長4%，年均空缺5,500（增長與替補）。職業預測非當前招聘樣本或個人錄用機率。"
+              "美國O*NET/BLS：2025就業54,800、2035預計56,900，2025—2035增長4%，年均空缺5,500（增長與替補）。職業預測非當前招募樣本或個人錄取機率。"
             ]
           },
           "id": "lodging-managers.market-signals.market-signal-card.2",
@@ -8206,7 +8210,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "O*NET2025本職業住宿餐飲行業就業份額70%；這是僱主場景，非工資或未來招聘需求。BLS OOH細行業中位工資另列，不和行業份額拼接。"
+              "O*NET2025本職業住宿餐飲產業就業份額70%；這是僱主場景，非薪資或未來招募需求。BLS OOH細產業中位薪資另列，不和產業份額拼接。"
             ]
           },
           "id": "lodging-managers.market-signals.market-signal-card.3",
@@ -8220,7 +8224,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "可遷移能力：客戶服務與投訴處置、團隊排班與培訓、營收與賬務處理、採購與設施檢查、會議與活動協調。"
+              "可遷移能力：客戶服務與投訴處置、團隊排班與訓練、營收與賬務處理、採購與設施檢查、會議與活動協調。"
             ]
           },
           "id": "lodging-managers.market-signals.market-signal-card.4",
@@ -8234,7 +8238,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "轉跨行業總經理/運營經理需補目標業務模型、多部門預算、人員與績效責任，以及機構任用授權；住宿營收經驗不能自動覆蓋其他行業。"
+              "轉跨產業總經理/營運經理需補目標業務模型、多部門預算、人員與績效責任，以及機構任用授權；住宿營收經驗不能自動覆蓋其他產業。"
             ]
           },
           "id": "lodging-managers.market-signals.market-signal-card.5",
@@ -8257,7 +8261,7 @@
           "data": {
             "entries": [
               {
-                "answer": "本頁住宿經理指 O*NET 11-9081.00：規劃、指導或協調住宿機構或部門活動，負責前臺與客房協調、房價與預算、營收監控、員工排班培訓、採購與檢查、投訴處置以及與會議客戶的活動協調；工作以住宿場所現場管理為主，常見輪班與高峰時段並承擔營收與服務質量責任。它不等同於總經理、行政服務經理或餐飲服務經理。",
+                "answer": "本頁住宿經理指 O*NET 11-9081.00：規劃、指導或協調住宿機構或部門活動，負責櫃檯與客房協調、房價與預算、營收監控、員工排班訓練、採購與檢查、投訴處置以及與會議客戶的活動協調；工作以住宿場所現場管理為主，常見輪班與高峰時段並承擔營收與服務品質責任。它不等同於總經理、行政服務經理或餐飲服務經理。",
                 "id": "lodging-managers.faq.1",
                 "question": "日常工作和工時如何？",
                 "question_key": "career.faq.lodging-managers.daily-work",
@@ -8267,9 +8271,9 @@
                 ]
               },
               {
-                "answer": "總經理與運營經理負責整體戰略與多部門；行政服務經理負責行政與採購支援；設施經理負責建築裝置維護；餐飲服務經理負責餐飲運營；娛樂與休閒經理負責休閒娛樂業務。住宿經理以住宿場所運營與服務為核心，區分應比較許可權、客戶與經營責任。",
+                "answer": "總經理與營運經理負責整體戰略與多部門；行政服務經理負責行政與採購支援；設施經理負責建築設備維護；餐飲服務經理負責餐飲營運；娛樂與休閒經理負責休閒娛樂業務。住宿經理以住宿場所營運與服務為核心，區分應比較權限、客戶與經營責任。",
                 "id": "lodging-managers.faq.2",
-                "question": "這個職業與相鄰職業如何區分？",
+                "question": "這個職業與相近職務如何區分？",
                 "question_key": "career.faq.lodging-managers.role-comparison",
                 "source_refs": [
                   "onet-summary",
@@ -8277,7 +8281,7 @@
                 ]
               },
               {
-                "answer": "可觀察訊號：願意與人打交道、能在壓力下保持冷靜、善於安排分工與培訓、關注服務細節並願意對經營結果負責；O*NET 興趣程式碼 ECS 只描述活動偏好，不能決定勝任或資格授權。",
+                "answer": "可觀察訊號：願意與人打交道、能在壓力下保持冷靜、善於安排分工與訓練、關注服務細節並願意對經營結果負責；O*NET 興趣代碼 ECS 只描述活動偏好，不能決定勝任或資格授權。",
                 "id": "lodging-managers.faq.3",
                 "question": "什麼訊號說明我可能適合？",
                 "question_key": "career.faq.lodging-managers.fit",
@@ -8295,7 +8299,7 @@
                 ]
               },
               {
-                "answer": "必須由人負責的包括：核對房態與賬務、判斷房價與政策執行、處理投訴與突發情況、安排排班與分工，以及如實記錄營收與交接資訊。",
+                "answer": "必須由人負責的包括：核對房態與賬務、判斷房價與政策執行、處理投訴與突發情況、安排排班與分工，以及如實紀錄營收與交接資訊。",
                 "id": "lodging-managers.faq.5",
                 "question": "哪些判斷必須由人負責？",
                 "question_key": "career.faq.lodging-managers.human-control",
@@ -8304,17 +8308,17 @@
                 ]
               },
               {
-                "answer": "國家統計局按行業門類釋出城鎮單位就業人員年平均工資，未單列本職業，因此無法建立可安全對映的全國職業工資中位數；頁面僅展示行業代理並標明其為行業口徑：2025 年住宿和餐飲業城鎮非私營單位為 62,461 元/年、城鎮私營單位為 55,123 元/年，全國城鎮非私營單位合計為 129,441 元/年，均不等於本職業中位數或起薪，並使用人力資源社會保障部企業薪酬調查資訊作為查詢入口。",
+                "answer": "比較旅館主管薪資時，把月薪、夜班津貼及績效獎金分列。櫃檯主任職缺只反映櫃檯主管的條件，整館總經理另有營收及成本責任。",
                 "id": "lodging-managers.faq.6",
-                "question": "中國大陸薪資證據是什麼？",
+                "question": "臺灣薪資要看哪些條件？",
                 "question_key": "career.faq.lodging-managers.china-pay",
                 "source_refs": [
-                  "nbs-wages",
-                  "mohrss-wage"
+                  "tw-local-reference",
+                  "tw-mol-pay-survey"
                 ]
               },
               {
-                "answer": "BLS 2025 年 OEWS（經 O*NET 展示）顯示該職業年薪中位數 69,250 美元（約 33.29 美元/小時），第 10 至第 90 分位為 40,070—128,880 美元。這是全國統計口徑，不含個人到手收入或起薪；該職業常按年薪並含獎金或績效，實際收入受場所檔次、規模與業績影響。",
+                "answer": "美國職類的薪資統計為69,250 美元/年（2025 BLS OEWS；查閱 2026-09-25）。",
                 "id": "lodging-managers.faq.7",
                 "question": "美國薪資證據是什麼？",
                 "question_key": "career.faq.lodging-managers.us-pay",
@@ -8323,17 +8327,16 @@
                 ]
               },
               {
-                "answer": "美國側該職業通常屬 Job Zone 4（相當準備），多數受訪者（約 72%）具備學士學位，並常需數年相關經驗與在職訓練；相關培訓不等於管理授權。中國大陸：無與該 O*NET 精確對應的統一職業資格，崗位多按僱主與住宿機構要求確定。",
+                "answer": "有櫃檯或房務經驗的人，可比較客務主任、值班主管和副理職缺，核對獨立處理客訴、排班及跨部門協調的範圍。",
                 "id": "lodging-managers.faq.8",
-                "question": "入行和訓練路徑是什麼？",
+                "question": "臺灣入行如何準備？",
                 "question_key": "career.faq.lodging-managers.education-path",
                 "source_refs": [
-                  "onet-summary",
-                  "onet-education"
+                  "tw-local-reference"
                 ]
               },
               {
-                "answer": "主要風險包括營收與賬務差錯、房態與預訂衝突、住客投訴與衝突升級、設施與衛生不達標、排班與用工合規；控制方式是按政策核對賬務與房態、按規程檢查設施、及時處置投訴並保留記錄；法律與用工事項按適用法域核對。",
+                "answer": "主要風險包括營收與賬務差錯、房態與預訂衝突、住客投訴與衝突升級、設施與衛生不達標、排班與用工合規；控制方式是按政策核對賬務與房態、按規程檢查設施、及時處置投訴並保留紀錄；法律與用工事項按適用法域核對。",
                 "id": "lodging-managers.faq.9",
                 "question": "主要風險和控制邊界是什麼？",
                 "question_key": "career.faq.lodging-managers.risk-boundary",
@@ -8343,7 +8346,7 @@
                 ]
               },
               {
-                "answer": "美國 BLS 表1.2：11-9081 2025 年就業約 54,800 人，預計 2035 年約 56,900 人，2025—2035 年變化 +3.8%，年均約 5,500 個空缺。人數為獨立取整，空缺包含替換，不是當前招聘。",
+                "answer": "美國 BLS 表1.2：11-9081 2025 年就業約 54,800 人，預計 2035 年約 56,900 人，2025—2035 年變化 +3.8%，年均約 5,500 個空缺。人數為獨立取整，空缺包含替換，不是當前招募。",
                 "id": "lodging-managers.faq.10",
                 "question": "市場訊號應如何理解？",
                 "question_key": "career.faq.lodging-managers.outlook-transition",
@@ -8353,7 +8356,7 @@
                 ]
               },
               {
-                "answer": "若能在高峰與輪班下保持冷靜、願意帶團隊執行服務標準併兼顧營收目標，值得用一份完全虛構的班次情境做一次低成本的服務與營收核對演練；轉向更大規模場所或區域運營需要補足預算、收益管理與團隊管理經驗。",
+                "answer": "若能在高峰與輪班下保持冷靜、願意帶團隊執行服務標準併兼顧營收目標，值得用一份教學用班次情境做一次低成本的服務與營收核對演練；轉向更大規模場所或區域營運需要補足預算、收益管理與團隊管理經驗。",
                 "id": "lodging-managers.faq.11",
                 "question": "這個職業值得進一步試驗嗎？",
                 "question_key": "career.faq.lodging-managers.career-worth",
@@ -8362,10 +8365,14 @@
                 ]
               },
               {
-                "answer": "中國、美國與具體機構口徑的證據分別陳述：工資、就業、資格、安全與 AI 結論不得跨範圍拼接。；住宿經理頁面提供職業判斷與管理演練資訊，不替代所在地法律、勞動法規或其他專業意見。；任何「證據不足」只表示在有界檢索後未建立安全對應的資料，不使用代理或記憶偽造數字。",
+                "answer": "兩邊的薪資、聘任或資格要個別讀。",
                 "id": "lodging-managers.faq.boundary",
-                "question": "頁面使用邊界是什麼？",
-                "question_key": "career.faq.lodging-managers.boundary"
+                "question": "怎麼比對臺灣職缺和國外統計？",
+                "question_key": "career.faq.lodging-managers.boundary",
+                "source_refs": [
+                  "tw-local-reference",
+                  "tw-mol-pay-survey"
+                ]
               }
             ]
           },
@@ -8377,9 +8384,9 @@
           "copy_key": "career.item.boundary-notice",
           "data": {
             "entries": [
-              "中國、美國與具體機構口徑的證據分別陳述：工資、就業、資格、安全與 AI 結論不得跨範圍拼接。",
+              "單一飯店、單一班別的職缺明細。",
               "住宿經理頁面提供職業判斷與管理演練資訊，不替代所在地法律、勞動法規或其他專業意見。",
-              "任何「證據不足」只表示在有界檢索後未建立安全對應的資料，不使用代理或記憶偽造數字。"
+              "旅館營運主管可把「比對訂房系統的預計抵達名單與房務回報的可售房」的原始資料與交付版本一起整理，方便接手者追查。"
             ]
           },
           "id": "lodging-managers.sources.boundary.1",
@@ -8399,67 +8406,67 @@
           "data": {
             "entries": [
               {
-                "entity": "住宿经理",
+                "entity": "住宿經理",
                 "id": "lodging-managers.navigation.1",
                 "relation": "career.section",
                 "url": "/zh/tests/holland-career-interest-test-riasec"
               },
               {
-                "entity": "住宿经理",
+                "entity": "住宿經理",
                 "id": "lodging-managers.navigation.2",
                 "relation": "career.section",
                 "url": "#career-content-profile"
               },
               {
-                "entity": "住宿经理",
+                "entity": "住宿經理",
                 "id": "lodging-managers.navigation.3",
                 "relation": "career.section",
                 "url": "#career-content-direction-comparison"
               },
               {
-                "entity": "住宿经理",
+                "entity": "住宿經理",
                 "id": "lodging-managers.navigation.4",
                 "relation": "career.section",
                 "url": "#career-content-ai-impact"
               },
               {
-                "entity": "住宿经理",
+                "entity": "住宿經理",
                 "id": "lodging-managers.navigation.5",
                 "relation": "career.section",
                 "url": "#career-content-china-salary"
               },
               {
-                "entity": "住宿经理",
+                "entity": "住宿經理",
                 "id": "lodging-managers.navigation.6",
                 "relation": "career.section",
                 "url": "#career-content-us-salary"
               },
               {
-                "entity": "住宿经理",
+                "entity": "住宿經理",
                 "id": "lodging-managers.navigation.7",
                 "relation": "career.section",
                 "url": "#career-content-fit"
               },
               {
-                "entity": "住宿经理",
+                "entity": "住宿經理",
                 "id": "lodging-managers.navigation.8",
                 "relation": "career.section",
                 "url": "#career-content-risk"
               },
               {
-                "entity": "住宿经理",
+                "entity": "住宿經理",
                 "id": "lodging-managers.navigation.9",
                 "relation": "career.section",
                 "url": "#career-content-path"
               },
               {
-                "entity": "住宿经理",
+                "entity": "住宿經理",
                 "id": "lodging-managers.navigation.10",
                 "relation": "career.section",
                 "url": "#career-content-market-signals"
               },
               {
-                "entity": "住宿经理",
+                "entity": "住宿經理",
                 "id": "lodging-managers.navigation.11",
                 "relation": "career.section",
                 "url": "#career-content-sources"
@@ -8485,12 +8492,12 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "提供 11-9081.00 的職業身份、描述、任務、興趣程式碼、教育與相關職業。",
+                  "提供 11-9081.00 的職業身份、描述、任務、興趣代碼、教育與相關職業。",
                   "摘要與詳細檔案需合併解釋。"
                 ],
                 "evidence_type": "official occupation summary",
                 "id": "onet-summary",
-                "limitation": "僅用於 11-9081.00 與美國市場；不建立中國對映或法律授權。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "美國",
                 "name": "O*NET 11-9081.00 住宿經理（摘要）",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
@@ -8517,12 +8524,11 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "提供前臺協調、營收與預算、員工排班培訓、採購與檢查、會議協調與營銷等任務清單。",
-                  "任務樣本不代表每個崗位執行全部任務。"
+                  "提供櫃檯協調、營收與預算、員工排班訓練、採購與檢查、會議協調與營銷等任務清單。"
                 ],
                 "evidence_type": "official occupation task list",
                 "id": "onet-tasks",
-                "limitation": "任務樣本不代表每個崗位執行全部任務；不建立中國對映。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "美國",
                 "name": "O*NET 11-9081.00 任務（Tasks）",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
@@ -8533,12 +8539,11 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "描述與客戶及員工接觸、決策頻率、時間壓力與在崗時長等情境。",
-                  "美國工作情境不替代中國法規與機構規程。"
+                  "描述與客戶及員工接觸、決策頻率、時間壓力與在職時長等情境。"
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "onet-context",
-                "limitation": "美國工作情境不替代中國法規與機構規程。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "美國",
                 "name": "O*NET 11-9081.00 工作情境（Work Context）",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
@@ -8549,15 +8554,15 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "2025 BLS OEWS 分位與中位工資（美國全國）。",
+                  "2025 BLS OEWS 分位與中位薪資（美國全國）。",
                   "分位不是起薪；保留所示時期、人群與單位。"
                 ],
                 "evidence_type": "O*NET display of BLS OEWS wage data",
                 "id": "onet-wages",
-                "limitation": "展示 BLS OEWS 工資資料；分位不是起薪，保留所示時期、人群、地域與單位。",
+                "limitation": "展示 BLS OEWS 薪資資料；分位不是起薪，保留所示時期、人群、地域與單位。",
                 "market": "美國",
-                "name": "O*NET 11-9081.00 全國工資（BLS OEWS 展示）",
-                "period": "2025 BLS OEWS 工資資料；查閱 2026-09-25",
+                "name": "O*NET 11-9081.00 全國薪資（BLS OEWS 展示）",
+                "period": "2025 BLS OEWS 薪資資料；查閱 2026-09-25",
                 "publisher": "O*NET OnLine using U.S. Bureau of Labor Statistics data",
                 "scope": "exact",
                 "url": "https://www.onetonline.org/link/localwages/11-9081.00"
@@ -8565,12 +8570,12 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "美國 BLS 表1.2：11-9081 2025 年就業約 54,800 人，預計 2035 年約 56,900 人，2025—2035 年變化 +3.8%，年均約 5,500 個空缺。人數為獨立取整，空缺包含替換，不是當前招聘。",
-                  "預測不是錄用保證。"
+                  "美國 BLS 表1.2：11-9081 2025 年就業約 54,800 人，預計 2035 年約 56,900 人，2025—2035 年變化 +3.8%，年均約 5,500 個空缺。人數為獨立取整，空缺包含替換，不是當前招募。",
+                  "預測不是錄取保證。"
                 ],
                 "evidence_type": "official employment data",
                 "id": "onet-trends",
-                "limitation": "預測不是錄用保證；不含個人錄用機率。",
+                "limitation": "預測不是錄取保證；不含個人錄取機率。",
                 "market": "美國",
                 "name": "美國 BLS 表1.2：就業預測",
                 "period": "2025–2035",
@@ -8581,12 +8586,12 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "11-9081.00 的行業分佈（住宿和餐飲服務業約 73%）。",
-                  "行業分佈是僱主場景訊號，不是增長或需求預測。"
+                  "11-9081.00 的產業分佈（住宿和餐飲服務業約 73%）。",
+                  "產業分佈是僱主場景訊號，不是增長或需求預測。"
                 ],
                 "evidence_type": "official industry distribution",
                 "id": "onet-industry",
-                "limitation": "行業分佈是僱主場景訊號，不是增長或需求預測。",
+                "limitation": "產業分佈是僱主場景訊號，不是增長或需求預測。",
                 "market": "美國",
                 "name": "Industries: 11-9081.00",
                 "period": "O*NET industry data current 2026; accessed 2026-09-25",
@@ -8602,7 +8607,7 @@
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "onet-education",
-                "limitation": "教育分佈不等於每個僱主的硬性要求；不建立中國對映。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "美國",
                 "name": "O*NET 11-9081.00 教育與職業準備",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
@@ -8613,39 +8618,7 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "提供城鎮非私營與私營單位分行業門類年平均工資，用於核對中國工資公開口徑。",
-                  "行業平均不是職業中位數，且不含個體工商戶與自由職業者。"
-                ],
-                "evidence_type": "official industry wage statistics",
-                "id": "nbs-wages",
-                "limitation": "行業平均不是職業中位數，且不含個體工商戶與自由職業者；未建立與精確職業對應的全國工資分佈。",
-                "market": "中國大陸全國口徑",
-                "name": "2025年城鎮單位就業人員年平均工資情況",
-                "period": "2025 年度工資；釋出 2026-05-15；查閱 2026-09-25",
-                "publisher": "國家統計局",
-                "scope": "industry_proxy",
-                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
-              },
-              {
-                "accessed_at": "2026-09-25",
-                "details": [
-                  "人力資源和社會保障部企業薪酬調查資訊，按職業/崗位分類的薪酬查詢入口。",
-                  "覆蓋城鎮企業，不含機關事業單位；本頁未取得與 11-9081.00 精確對應的條目。"
-                ],
-                "evidence_type": "official enterprise wage survey",
-                "id": "mohrss-wage",
-                "limitation": "覆蓋城鎮企業，不含機關事業單位；本頁未取得與本職業精確對應的條目，不作為全國中位數。",
-                "market": "中國大陸城鎮企業",
-                "name": "企業薪酬調查資訊（2024年）",
-                "period": "2024 年度；釋出 2025-06；查閱 2026-09-25",
-                "publisher": "人力資源和社會保障部",
-                "scope": "parent_occupation_proxy",
-                "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/laodongguanxi_/fwyd/202506/t20250627_544623.html"
-              },
-              {
-                "accessed_at": "2026-09-25",
-                "details": [
-                  "整理可輔助任務與人工控制點，用於任務級 AI 與適配討論。",
+                  "整理可輔助任務與人工控制點，用於任務級 AI 與適合討論。",
                   "編輯量表不等於採用率、裁員、法規或證照證據。"
                 ],
                 "evidence_type": "internal task rubric",
@@ -8661,14 +8634,14 @@
               {
                 "accessed_at": "2026-10-11",
                 "details": [
-                  "2025住宿經理×細行業中位工資；就業與工作時間邊界"
+                  "2025住宿經理×細產業中位薪資；就業與工作時間邊界"
                 ],
                 "evidence_type": "official occupation handbook",
                 "id": "bls-ooh-lodging",
-                "limitation": "不含自僱所得，不建立中國資格對應",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "美國",
                 "name": "BLS OOH Lodging Managers",
-                "period": "2025工資、2025—2035預測，2026-10-11查閱",
+                "period": "2025薪資、2025—2035預測，2026-10-11查閱",
                 "publisher": "U.S. Bureau of Labor Statistics",
                 "scope": "美國住宿經理",
                 "url": "https://www.bls.gov/ooh/management/lodging-managers.htm"
@@ -8676,14 +8649,14 @@
               {
                 "details": [
                   "三項代表核心任務等權的模型影響指數，非實際工時佔比或失業機率。floor((75+25+25)/3+0.5)=42; fermatmind-ai-impact-v1; 2026-10-18.",
-                  "檔位：0幾乎無影響；25準備或記錄輔助；50實質輔助；75大部分資訊產出可由AI形成並複核；100所選任務近乎全可由AI完成且可獨立驗證。",
+                  "檔位：0幾乎無影響；25準備或紀錄輔助；50實質輔助；75大部分資訊產出可由AI形成並複查；100所選任務近乎全可由AI完成且可獨立驗證。",
                   "管理房態與賬務 — 75/100; weight=1/3; display.ai_impact_table.task_rows.0[0]",
-                  "安排排班與培訓員工 — 25/100; weight=1/3; display.ai_impact_table.task_rows.1[0]",
+                  "安排排班與訓練員工 — 25/100; weight=1/3; display.ai_impact_table.task_rows.1[0]",
                   "處理住客投訴 — 25/100; weight=1/3; display.ai_impact_table.task_rows.2[0]"
                 ],
                 "evidence_type": "編輯模型估算方法",
                 "id": "source-fermatmind-ai-rubric",
-                "limitation": "依據本頁既有職業職責與AI任務分析作檔位判斷；不代表採用率、實測效果、崗位消失或個人失業機率，也不是斯坦福或其他外部機構官方分數；未使用實際工時權重，不假定未來機器人部署。",
+                "limitation": "依據本頁既有職業職責與AI任務分析作檔位判斷；不代表採用率、實測效果、職務消失或個人失業機率，也不是斯坦福或其他外部機構官方分數；未使用實際工時權重，不假定未來機器人部署。",
                 "name": "FermatMind AI影響度估算方法 v1",
                 "period": "2026-10-18",
                 "publisher": "FermatMind / 費馬測試",
@@ -8693,35 +8666,7 @@
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "歷史崗位區分大堂管理與前臺接待。"
-                ],
-                "id": "cn-ys-manager",
-                "limitation": "樣本已過期；不能推整個酒店管理許可權。",
-                "market": "中國大陸",
-                "name": "甘肅御景國際酒店大堂副理崗位",
-                "period": "2025",
-                "publisher": "河西學院就業服務平臺",
-                "scope": "具名崗位或制度",
-                "url": "https://jiuyezp.hxu.edu.cn/job/view/id/1805395"
-              },
-              {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "煙臺機場國際酒店樣本寫明為客人辦理入住登記。"
-                ],
-                "id": "cn-yd-hotel",
-                "limitation": "歷史樣本，不代表正在招聘。",
-                "market": "中國大陸",
-                "name": "煙臺黃渤海新區崗位資訊",
-                "period": "2026",
-                "publisher": "煙臺黃渤海新區",
-                "scope": "具名崗位或制度",
-                "url": "https://www.yeda.gov.cn/col/col106126/art/2026/art_51a855edb3f8464f8d5fde3602ad3cf0.html"
-              },
-              {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "美國 BLS 表1.2：11-9081 2025 年就業約 54,800 人，預計 2035 年約 56,900 人，2025—2035 年變化 +3.8%，年均約 5,500 個空缺。人數為獨立取整，空缺包含替換，不是當前招聘。"
+                  "人數為獨立取整，空缺包含替換，不是當前招募。"
                 ],
                 "id": "bls-design-ep",
                 "market": "美國",
@@ -8729,6 +8674,36 @@
                 "period": "2025–2035",
                 "publisher": "U.S. Bureau of Labor Statistics",
                 "url": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+              },
+              {
+                "accessed_at": "2026-11-29",
+                "details": [
+                  "大夜班櫃檯主管職務樣本，不能推算全體旅館經理薪資。"
+                ],
+                "evidence_type": "公開資料",
+                "id": "tw-local-reference",
+                "limitation": "單一飯店、單一班別的職缺明細。",
+                "market": "臺灣",
+                "name": "臺灣就業通｜大夜班櫃檯主任樣本",
+                "period": "115 年公開徵才頁",
+                "publisher": "林口爵怡溫德姆酒店",
+                "scope": "林口客務部大夜班櫃檯主任職缺，列夜間帳務稽核、夜班開關班及顧客事件紀錄。",
+                "url": "https://job.taiwanjobs.gov.tw/Internet/index/JobDetail.aspx?EMPLOYER_ID=2451217&HIRE_ID=14800925&R2=11"
+              },
+              {
+                "accessed_at": "2026-11-29",
+                "details": [
+                  "表 3 是全體職類彙整，另核對住宿及餐飲業相關產業表。"
+                ],
+                "evidence_type": "公開資料",
+                "id": "tw-mol-pay-survey",
+                "limitation": "適用於所列來源及樣本範圍。",
+                "market": "臺灣",
+                "name": "勞動部｜114 年職類別薪資調查正式報告",
+                "period": "114 年 7 月經常性薪資及 113 年全年薪資所得",
+                "publisher": "勞動部統計處",
+                "scope": "表 3 是全體職類彙整，另核對住宿及餐飲業相關產業表。",
+                "url": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf"
               }
             ]
           },
@@ -8768,7 +8743,7 @@
     ],
     "components": {
       "adjacent_career_comparison_table": {
-        "conclusion": "先用可複核的班次執行記錄、營收處理說明與投訴處置記錄驗證物件、方法與邊界，再判斷方向，不按收入或人格給唯一排名。",
+        "conclusion": "先用可複查的班次執行紀錄、營收處理說明與投訴處置紀錄驗證物件、方法與邊界，再判斷方向，不按收入或人格給唯一排名。",
         "evidence_links": [
           {
             "href": {
@@ -8781,9 +8756,9 @@
             "label": "本職業來源"
           }
         ],
-        "evidence_note": "相鄰關係只用於方向比較，不代表自動轉崗或資格互認。",
-        "heading": "相鄰職業比較",
-        "intro": "以下按真實工作物件、核心交付與責任邊界比較住宿經理及其相鄰崗位，不按標題互換資格。",
+        "evidence_note": "客務部主管偏向前臺服務與班別交接，整館經營還要承擔營收、成本和人力配置。",
+        "heading": "相近職務比較",
+        "intro": "以下按真實工作項目、核心交付與責任邊界比較住宿經理及其相鄰職務，不按標題互換資格。",
         "rows": [
           {
             "关键区别": "負責機構整體戰略、多部門協調與最終經營結果。",
@@ -8794,7 +8769,7 @@
               "copy_key": "career.item.adjacent-career-comparison-table",
               "type": "prose"
             },
-            "职业方向": "總經理與運營經理"
+            "职业方向": "總經理與營運經理"
           },
           {
             "关键区别": "負責行政、採購與支援性事務。",
@@ -8808,7 +8783,7 @@
             "职业方向": "行政服務經理"
           },
           {
-            "关键区别": "負責建築與裝置的維護執行。",
+            "关键区别": "負責建築與設備的維護執行。",
             "更适合什么选择": "偏好設施工程時比較。",
             "核心工作与产出": {
               "$item": "lodging-managers.direction-comparison.adjacent-career-comparison-table.4",
@@ -8819,8 +8794,8 @@
             "职业方向": "設施經理"
           },
           {
-            "关键区别": "負責餐飲運營與後廚管理。",
-            "更适合什么选择": "偏好餐飲運營時比較。",
+            "关键区别": "負責餐飲營運與後廚管理。",
+            "更适合什么选择": "偏好餐飲營運時比較。",
             "核心工作与产出": {
               "$item": "lodging-managers.direction-comparison.adjacent-career-comparison-table.5",
               "block": "direction-comparison",
@@ -8836,11 +8811,11 @@
         "action_rows": [
           {
             "人群": "入行者",
-            "应对重点": "練習前臺、賬務與排班流程。"
+            "应对重点": "練習櫃檯、賬務與排班流程。"
           },
           {
-            "人群": "在崗者",
-            "应对重点": "保留營收與服務記錄。"
+            "人群": "在職者",
+            "应对重点": "保留營收與服務紀錄。"
           },
           {
             "人群": "管理者",
@@ -8922,7 +8897,7 @@
             "方向": "房態與營收"
           },
           {
-            "AI主要改变": "編輯待驗證候選：排班與記錄整理",
+            "AI主要改变": "編輯待驗證候選：排班與紀錄整理",
             "仍由人负责": "投訴處置與團隊管理",
             "方向": "服務與團隊"
           }
@@ -8935,7 +8910,7 @@
         },
         "evidence_rows": [
           {
-            "使用限制": "美國精確職業；不含中國執照或工資口徑。",
+            "使用限制": "林口爵怡溫德姆酒店資料用於查看旅館營運主管的公開工作或資格內容。",
             "来源": {
               "$source": "onet-summary",
               "block": "source-register",
@@ -8973,7 +8948,7 @@
             }
           },
           {
-            "使用限制": "不含個人錄用機率。",
+            "使用限制": "不含個人錄取機率。",
             "来源": {
               "$source": "onet-trends",
               "block": "source-register",
@@ -9004,17 +8979,17 @@
             "概念": "技術能力"
           },
           {
-            "含义": "核對資料來源、系統可靠性與複核責任；本頁沒有單職業採用率。",
+            "含义": "核對資料來源、系統可靠性與複查責任；本頁沒有單職業採用率。",
             "概念": "採用條件"
           },
           {
-            "含义": "沒有職業級崗位結果研究就不推導裁員時間、編制變化或錄用機率。",
-            "概念": "崗位結果"
+            "含义": "沒有職業級職務結果研究就不推導裁員時間、編制變化或錄取機率。",
+            "概念": "職務結果"
           }
         ],
         "questions": [
           {
-            "回答": "任務暴露與採用、崗位結果是不同測量物件，不能據此推導裁撤日期。",
+            "回答": "任務暴露與採用、職務結果是不同測量物件，不能據此推導裁撤日期。",
             "来源": {
               "$source": "onet-context",
               "block": "source-register",
@@ -9032,7 +9007,7 @@
             "问题": "AI 會取代住宿經理嗎？"
           },
           {
-            "回答": "編輯試驗候選：以虛構房態、賬務與班次資料測試統計整理、排班比較和價格方案草稿；物業或收益系統存在不證明生成式AI採用或收益提升。房態、價格政策、投訴與人員安排由責任人核驗。",
+            "回答": "工具可協助整理「比對訂房系統的預計抵達名單與房務回報的可售房」所需的欄位，結果交由具責任的人複查。",
             "来源": {
               "$source": "onet-details",
               "block": "source-register",
@@ -9050,7 +9025,7 @@
             "问题": "數字化工具可在哪些步驟做受控試驗？"
           },
           {
-            "回答": "證據不足：本輪未取得該職業AI採用率、節省工時或因果就業研究。",
+            "回答": "資料範圍：這裡未取得該職業AI採用率、節省工時或因果就業研究。",
             "来源": {
               "$source": "onet-details",
               "block": "source-register",
@@ -9065,7 +9040,7 @@
               "field": "url",
               "item": "lodging-managers.source-register.published.1"
             },
-            "问题": "本頁有采用率資料嗎？"
+            "问题": "本頁有採用率資料嗎？"
           }
         ],
         "responsibility_intro": {
@@ -9081,21 +9056,21 @@
           },
           {
             "步骤": "限定任務",
-            "说明": "只在崗位授權與預算內處理。"
+            "说明": "只在職務授權與預算內處理。"
           },
           {
-            "步骤": "人工複核",
-            "说明": "複核營收、排班與服務結果。"
+            "步骤": "人工複查",
+            "说明": "複查營收、排班與服務結果。"
           },
           {
-            "步骤": "記錄升級",
+            "步骤": "紀錄升級",
             "说明": "投訴與設施問題及時上報。"
           }
         ],
         "risk_rows": [
           {
             "为什么重要": "影響經營與合規。",
-            "控制方式": "按政策核對並保留記錄。",
+            "控制方式": "按政策核對並保留紀錄。",
             "风险": "營收或賬務差錯"
           },
           {
@@ -9111,7 +9086,7 @@
         ],
         "task_rows": [
           {
-            "人的控制点": "核對房態與賬務記錄。",
+            "人的控制点": "核對房態與賬務紀錄。",
             "任务": "管理房態與賬務",
             "工作方向": "房態與營收",
             "当前变化": {
@@ -9128,8 +9103,8 @@
               "copy_key": "career.item.ai-impact-table",
               "type": "prose"
             },
-            "任务": "安排排班與培訓員工",
-            "工作方向": "排班與培訓",
+            "任务": "安排排班與訓練員工",
+            "工作方向": "排班與訓練",
             "当前变化": "可能輔助排班統計"
           },
           {
@@ -9142,7 +9117,7 @@
             "人的控制点": "由業主或上級確認結論。",
             "任务": "採購與設施檢查",
             "工作方向": "採購與檢查",
-            "当前变化": "可能輔助記錄與提醒"
+            "当前变化": "可能輔助紀錄與提醒"
           }
         ],
         "transition": {
@@ -9280,28 +9255,28 @@
       },
       "career_ai_description_block": {
         "body": [
-          "編輯試驗候選：以虛構房態、賬務與班次資料測試統計整理、排班比較和價格方案草稿；物業或收益系統存在不證明生成式AI採用或收益提升。房態、價格政策、投訴與人員安排由責任人核驗。"
+          "編輯試驗候選：以情境房態、賬務與班次資料測試統計整理、排班比較和價格方案草稿；物業或收益系統存在不證明生成式AI採用或收益提升。房態、價格政策、投訴與人員安排由責任人核對。"
         ],
-        "heading": "住宿經理的工作物件與 AI 邊界"
+        "heading": "住宿經理的工作項目與 AI 邊界"
       },
       "career_path_block": {
-        "boundary": "三路線為編輯目標比較，非固定晉升序列；預算、用工、簽約與經營條件分別核驗，培訓不等於任用授權。",
+        "boundary": "三路線為編輯目標比較，非固定晉升序列；預算、用工、簽約與經營條件分別核對，訓練不等於任用授權。",
         "competence_ladder": [
           {
             "description": "確認房態、賬務與政策。",
             "stage": "核對輸入"
           },
           {
-            "description": "按政策協調服務、營收與排班並保留記錄。",
+            "description": "按政策協調服務、營收與排班並保留紀錄。",
             "stage": "過程控制"
           },
           {
-            "description": "形成可複核的營收、服務與班次記錄。",
+            "description": "形成可複查的營收、服務與班次紀錄。",
             "stage": "結果復盤"
           },
           {
-            "description": "在授權範圍內擴展預算與團隊管理職責。",
-            "stage": "責任擴展"
+            "description": "在授權範圍內擴充預算與團隊管理職責。",
+            "stage": "擴大負責範圍"
           }
         ],
         "direct_answer": {
@@ -9323,7 +9298,7 @@
             "copy_key": "career.item.career-path-block",
             "type": "prose"
           },
-          "jurisdiction": "美國僱主與州規定；中國大陸按僱主與住宿機構要求核對",
+          "jurisdiction": "臺灣",
           "summary": {
             "$item": "lodging-managers.path.career-path-block.3",
             "block": "path",
@@ -9349,7 +9324,7 @@
               "field": "name",
               "item": "lodging-managers.source-register.published.1"
             },
-            "scope": "身份與官方範圍；不建立中國對映。"
+            "scope": "林口爵怡溫德姆酒店資料用於查看旅館營運主管的公開工作或資格內容。"
           },
           {
             "href": {
@@ -9385,11 +9360,11 @@
               "field": "name",
               "item": "lodging-managers.source-register.published.1"
             },
-            "scope": "就業規模與預測；不含個人錄用機率。"
+            "scope": "就業規模與預測；不含個人錄取機率。"
           },
           {
             "href": {
-              "$source": "nbs-wages",
+              "$source": "tw-mol-pay-survey",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "url",
@@ -9397,13 +9372,13 @@
             },
             "id": "lodging-managers.display.source.nbs-wages",
             "label": {
-              "$source": "nbs-wages",
+              "$source": "tw-mol-pay-survey",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "name",
               "item": "lodging-managers.source-register.published.1"
             },
-            "scope": "中國行業工資口徑；不等於本職業精確工資。"
+            "scope": "單一飯店、單一班別的職缺明細"
           }
         ],
         "tracks": [
@@ -9411,7 +9386,7 @@
             "id": "track-0",
             "stages": [
               {
-                "credentials": "按僱主與崗位要求核驗。",
+                "credentials": "按僱主與職務要求核對。",
                 "next_moves": {
                   "$item": "lodging-managers.path.career-path-block.7",
                   "block": "path",
@@ -9430,65 +9405,65 @@
                   "copy_key": "career.item.career-path-block",
                   "type": "prose"
                 },
-                "role": "前臺/客房主管"
+                "role": "櫃檯/客房主管"
               },
               {
-                "credentials": "按僱主與崗位要求核驗。",
+                "credentials": "按僱主與職務要求核對。",
                 "next_moves": {
                   "$item": "lodging-managers.path.career-path-block.8",
                   "block": "path",
                   "copy_key": "career.item.career-path-block",
                   "type": "prose"
                 },
-                "readiness_evidence": "保留運營、營收與班次記錄。",
-                "responsibility": "負責場所運營、營收與團隊管理。",
+                "readiness_evidence": "保留營運、營收與班次紀錄。",
+                "responsibility": "負責場所營運、營收與團隊管理。",
                 "role": "住宿經理"
               },
               {
-                "credentials": "按僱主與崗位要求核驗。",
+                "credentials": "按僱主與職務要求核對。",
                 "next_moves": "補足預算與團隊管理證據。",
-                "readiness_evidence": "保留多部門協調與業績記錄。",
+                "readiness_evidence": "保留多部門協調與業績紀錄。",
                 "responsibility": "負責更大規模場所與多部門協調。",
                 "role": "大型場所/連鎖經理"
               },
               {
-                "credentials": "按機構與崗位要求核驗。",
+                "credentials": "按機構與職務要求核對。",
                 "next_moves": "補足區域管理責任證據。",
-                "readiness_evidence": "保留區域運營與審計記錄。",
-                "responsibility": "負責多場所運營標準與業績。",
-                "role": "區域運營經理"
+                "readiness_evidence": "保留區域營運與審計紀錄。",
+                "responsibility": "負責多場所營運標準與業績。",
+                "role": "區域營運經理"
               }
             ],
-            "title": "住宿運營管理"
+            "title": "住宿營運管理"
           },
           {
             "id": "track-1",
             "stages": [
               {
-                "credentials": "按僱主要求核驗。",
+                "credentials": "按僱主要求核對。",
                 "next_moves": "補足收益管理與資料分析知識。",
-                "readiness_evidence": "保留資料與報表記錄。",
+                "readiness_evidence": "保留資料與報表紀錄。",
                 "responsibility": "在監督下整理營收與市場資料。",
                 "role": "收益分析助理"
               },
               {
-                "credentials": "按崗位與僱主要求核驗。",
+                "credentials": "按職務與僱主要求核對。",
                 "next_moves": "補足渠道與預測知識。",
-                "readiness_evidence": "保留分析與定價記錄。",
+                "readiness_evidence": "保留分析與定價紀錄。",
                 "responsibility": "負責定價與渠道收益分析。",
                 "role": "收益分析師"
               },
               {
-                "credentials": "按崗位與僱主要求核驗。",
+                "credentials": "按職務與僱主要求核對。",
                 "next_moves": "補足策略與商業分析知識。",
-                "readiness_evidence": "保留策略與效果記錄。",
+                "readiness_evidence": "保留策略與效果紀錄。",
                 "responsibility": "負責收益策略與市場組合。",
                 "role": "收益管理骨幹"
               },
               {
-                "credentials": "按機構要求核驗。",
+                "credentials": "按機構要求核對。",
                 "next_moves": "補足管理責任證據。",
-                "readiness_evidence": "保留團隊與策略記錄。",
+                "readiness_evidence": "保留團隊與策略紀錄。",
                 "responsibility": "負責收益與市場團隊管理。",
                 "role": "收益/市場主管"
               }
@@ -9499,32 +9474,32 @@
             "id": "track-2",
             "stages": [
               {
-                "credentials": "核目標餐飲衛生培訓與僱主任用要求。",
+                "credentials": "核目標餐飲衛生訓練與僱主任用要求。",
                 "next_moves": "補餐飲成本、選單與後廚協同知識。",
-                "readiness_evidence": "以班次分工、交付差錯與整改記錄展示協作。",
+                "readiness_evidence": "以班次分工、交付差錯與整改紀錄展示協作。",
                 "responsibility": "協調前廳班次、餐品交付與投訴轉接。",
                 "role": "餐飲班次主管"
               },
               {
-                "credentials": "核場所經營條件及個人培訓、預算和用工許可權。",
+                "credentials": "核場所經營條件及個人訓練、預算和用工權限。",
                 "next_moves": "補庫存損耗、供應商與經營分析。",
-                "readiness_evidence": "提供食品衛生檢查、採購與人員安排記錄。",
+                "readiness_evidence": "提供食品衛生檢查、採購與人員安排紀錄。",
                 "responsibility": "在授權內負責服務、排班、採購與餐品流程。",
                 "role": "餐飲服務經理"
               },
               {
-                "credentials": "核目標餐飲運營崗位職責及跨店資料許可權。",
+                "credentials": "核目標餐飲營運職務職責及跨店資料權限。",
                 "next_moves": "補跨店標準、供應鏈和團隊協調。",
-                "readiness_evidence": "記錄資料口徑、成本差異與整改結果。",
+                "readiness_evidence": "紀錄資料口徑、成本差異與整改結果。",
                 "responsibility": "比較班次服務、成本與庫存損耗並跟蹤改進。",
-                "role": "餐飲運營骨幹"
+                "role": "餐飲營運骨幹"
               },
               {
                 "credentials": "核任用、簽約和經營管理範圍，不以資歷代授權。",
                 "next_moves": "按目標機構需要評估跨店管理，非必經晉升。",
-                "readiness_evidence": "保留預算執行、培訓、檢查及問題閉環記錄。",
+                "readiness_evidence": "保留預算執行、訓練、檢查及問題閉環紀錄。",
                 "responsibility": "在機構授權內管理餐飲團隊、成本與服務標準。",
-                "role": "餐飲運營主管"
+                "role": "餐飲營運主管"
               }
             ],
             "title": "轉向餐飲服務管理"
@@ -9543,14 +9518,14 @@
               "type": "prose"
             },
             "key": "qa3",
-            "question": "沒有酒店管理頭銜怎樣展示運營能力？",
+            "question": "沒有酒店管理頭銜怎樣展示營運能力？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
                   "label": "物件",
                   "secondary_value": null,
-                  "value": "客房、前臺與住客"
+                  "value": "排班表及交班紀錄"
                 },
                 {
                   "alternate_value": null,
@@ -9562,7 +9537,7 @@
                   "alternate_value": null,
                   "label": "交付",
                   "secondary_value": null,
-                  "value": "可複核的服務與營收記錄"
+                  "value": "可複查的服務與營收紀錄"
                 }
               ]
             }
@@ -9575,32 +9550,32 @@
               "type": "prose"
             },
             "key": "qa2",
-            "question": "住宿運營經理和前臺主管有什麼區別？",
+            "question": "旅館營運主管和櫃檯主管有什麼區別？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
                   "label": "閉環",
                   "secondary_value": null,
-                  "value": "從接班核對到記錄交接"
+                  "value": "單班與整館的營運範圍"
                 },
                 {
                   "alternate_value": null,
                   "label": "步驟一",
                   "secondary_value": null,
-                  "value": "接班核對房態與賬務"
+                  "value": "接勤核對房態與賬務"
                 },
                 {
                   "alternate_value": null,
                   "label": "步驟二",
                   "secondary_value": null,
-                  "value": "協調前臺與客房服務"
+                  "value": "協調櫃檯與客房服務"
                 },
                 {
                   "alternate_value": null,
                   "label": "步驟三",
                   "secondary_value": null,
-                  "value": "安排排班與培訓"
+                  "value": "安排排班與訓練"
                 },
                 {
                   "alternate_value": null,
@@ -9618,13 +9593,13 @@
                   "alternate_value": null,
                   "label": "步驟六",
                   "secondary_value": null,
-                  "value": "處理投訴與交接記錄"
+                  "value": "處理投訴與交接紀錄"
                 }
               ]
             }
           },
           {
-            "answer": "美國側該職業通常屬 Job Zone 4，多數受訪者具備學士學位並需數年經驗；相關培訓不等於預算、用工或簽約授權；本頁不判斷個人是否符合條件。",
+            "answer": "先確認職缺管的是整館、客務部還是單一班別。櫃檯主任的管理範圍與整館經理不同。",
             "key": "qa1",
             "question": "資格邊界是什麼？",
             "table": {
@@ -9633,13 +9608,13 @@
                   "alternate_value": null,
                   "label": "邊界",
                   "secondary_value": null,
-                  "value": "按崗位與授權核驗"
+                  "value": "按職務與授權核對"
                 },
                 {
                   "alternate_value": null,
                   "label": "法域",
                   "secondary_value": null,
-                  "value": "按所在國家或地區規定"
+                  "value": "按適用地區規定"
                 },
                 {
                   "alternate_value": null,
@@ -9651,7 +9626,7 @@
                   "alternate_value": null,
                   "label": "訓練",
                   "secondary_value": null,
-                  "value": "按僱主與培訓要求確認"
+                  "value": "按僱主與訓練要求確認"
                 },
                 {
                   "alternate_value": null,
@@ -9663,7 +9638,7 @@
                   "alternate_value": null,
                   "label": "證據",
                   "secondary_value": null,
-                  "value": "保留可複核記錄"
+                  "value": "保留可複查紀錄"
                 }
               ]
             }
@@ -9680,18 +9655,18 @@
           }
         ],
         "direct_answer": "風險必須按觸發、後果、控制和升級邊界處理。",
-        "evidence_scope": "基於房態賬務、員工排班、設施檢查與投訴任務的編輯風險情境；不是事故率、法律義務清單或完整經營規程。具體用工、衛生與設施標準按所在地與機構政策核驗。",
+        "evidence_scope": "基於房態賬務、員工排班、設施檢查與投訴任務的編輯風險情境；不是事故率、法律義務清單或完整經營規程。具體用工、衛生與設施標準按所在地與機構政策核對。",
         "heading": "住宿經理的工作風險與邊界",
         "risks": [
           {
-            "affected_roles": "前臺與營收管理崗位",
+            "affected_roles": "櫃檯與營收管理職務",
             "consequence": "可能影響經營與合規。",
             "evidence_refs": [
               "lodging-managers.display.source.onet-tasks"
             ],
             "id": "risk-1",
-            "mitigation": "按政策核對賬務並保留記錄，差異未澄清前不結賬。",
-            "scenario": "房價、營收或賬務記錄與實際不符時。",
+            "mitigation": "按政策核對賬務並保留紀錄，差異未澄清前不結賬。",
+            "scenario": "房價、營收或賬務紀錄與實際不符時。",
             "title": {
               "$item": "lodging-managers.risk.career-risk-cards.1",
               "block": "risk",
@@ -9700,7 +9675,7 @@
             }
           },
           {
-            "affected_roles": "前臺與客房協調崗位",
+            "affected_roles": "櫃檯與客房協調職務",
             "consequence": "可能影響客戶體驗與收入。",
             "evidence_refs": [
               "lodging-managers.display.source.onet-tasks"
@@ -9716,7 +9691,7 @@
             }
           },
           {
-            "affected_roles": "客戶關係與前廳崗位",
+            "affected_roles": "客戶關係與前廳職務",
             "consequence": "可能升級為衝突並影響口碑。",
             "evidence_refs": [
               "lodging-managers.display.source.onet-context"
@@ -9732,7 +9707,7 @@
             }
           },
           {
-            "affected_roles": "客房與設施檢查崗位",
+            "affected_roles": "客房與設施檢查職務",
             "consequence": "可能影響住客健康與評價。",
             "evidence_refs": [
               "lodging-managers.display.source.onet-context"
@@ -9748,13 +9723,13 @@
             }
           },
           {
-            "affected_roles": "團隊排班與用工崗位",
+            "affected_roles": "團隊排班與用工職務",
             "consequence": "可能引發勞動爭議。",
             "evidence_refs": [
               "lodging-managers.display.source.onet-details"
             ],
             "id": "risk-5",
-            "mitigation": "按用工規定排班並保留記錄，異常諮詢上級。",
+            "mitigation": "按用工規定排班並保留紀錄，異常諮詢上級。",
             "scenario": "排班或用工安排不符合規定時。",
             "title": {
               "$item": "lodging-managers.risk.career-risk-cards.5",
@@ -9764,13 +9739,13 @@
             }
           },
           {
-            "affected_roles": "營收與前臺管理崗位",
+            "affected_roles": "營收與櫃檯管理職務",
             "consequence": "可能導致房價或房態與政策不符。",
             "evidence_refs": [
               "lodging-managers.display.source.onet-details"
             ],
             "id": "risk-6",
-            "mitigation": "以政策、房態與賬務核對為準，保留人工判斷與記錄。",
+            "mitigation": "以政策、房態與賬務核對為準，保留人工判斷與紀錄。",
             "scenario": "把收益管理系統建議未經核對當作執行依據時。",
             "title": "系統價格或房態建議的直接採信"
           }
@@ -9855,19 +9830,9 @@
         "salary": {
           "bls_table": [
             {
-              "指标": "中國大陸職業工資",
-              "数值": "證據不足：未單列",
-              "说明": "本輪國家統計局行業資料未建立本職業單列對應；不表示所有公開渠道均無資料。"
-            },
-            {
-              "指标": "中國大陸行業代理",
-              "数值": "見行業表",
-              "说明": "住宿和餐飲業為寬行業代理，不等於本職業工資。"
-            },
-            {
-              "指标": "美國職業統計",
-              "数值": "見美國工資表",
-              "说明": "O*NET/BLS 另列，不能跨市場拼接。"
+              "指标": "主計口徑",
+              "数值": "全時受僱者統計",
+              "说明": "櫃檯主任職缺只反映前臺主管的條件，整館總經理另有營收及成本責任。"
             }
           ],
           "china_ai_row": {
@@ -9884,100 +9849,62 @@
           },
           "china_edu_table": [
             {
-              "学历段": "不單獨統計",
-              "岗位方向": "按住宿機構與崗位聘任",
-              "说明": "國家統計局工資統計按行業與登記註冊型別，不按本職業學歷分檔。"
+              "学历段": "入門",
+              "岗位方向": "旅館營運主管",
+              "说明": "先核對職缺要求與工作內容。"
             },
             {
-              "学历段": "不單獨統計",
-              "岗位方向": "按住宿機構與崗位聘任",
-              "说明": "國家統計局工資統計按行業與登記註冊型別，不按本職業學歷分檔。"
+              "学历段": "經驗",
+              "岗位方向": "負責範圍",
+              "说明": "比對訂房系統的預計抵達名單與房務回報的可售房，處理房況變更。"
             },
             {
-              "学历段": "不單獨統計",
-              "岗位方向": "按住宿機構與崗位聘任",
-              "说明": "國家統計局工資統計按行業與登記註冊型別，不按本職業學歷分檔。"
+              "学历段": "進階",
+              "岗位方向": "工作紀錄",
+              "说明": "與房務、工程及訂房同仁協調，確認房間恢復可售時間和告知旅客的方案。"
             },
             {
-              "学历段": "不單獨統計",
-              "岗位方向": "按住宿機構與崗位聘任",
-              "说明": "國家統計局工資統計按行業與登記註冊型別，不按本職業學歷分檔。"
+              "学历段": "應徵",
+              "岗位方向": "任用條件",
+              "说明": "以「比對訂房系統的預計抵達名單與房務回報的可售房」這類旅館營運主管任務觀察工作所需技能。"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "住宿和餐飲業（非私營）",
-              "需求": "62,461 元/年"
+              "行业": "住宿及餐飲業",
+              "需求": "交叉核對相關產業表"
             },
             {
-              "行业": "住宿和餐飲業（私營）",
-              "需求": "55,123 元/年"
+              "行业": "全體工業及服務業",
+              "需求": "核對表 3 職類口徑"
             },
             {
-              "行业": "全國城鎮非私營單位合計",
-              "需求": "129,441 元/年"
+              "行业": "公開徵才",
+              "需求": "區分任用條件及職責範圍"
             }
           ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "lodging-managers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "lodging-managers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
+          "china_intl": "美國工作分類 https://www.onetonline.org/link/summary/11-9081.00",
           "china_name_row": {
             "$item": "lodging-managers.china-salary.career-snapshot-primary-locale.1",
             "block": "china-salary",
             "copy_key": "career.item.career-snapshot-primary-locale",
             "type": "prose"
           },
-          "china_open": "證據不足：本輪未建立本職業單列工資對應；下列行業平均僅作寬口徑代理，非職業中位數、起薪或到手收入。",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "lodging-managers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "lodging-managers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "中國大陸行業口徑與美國職業統計分開，不能跨市場拼接。",
+          "china_open": "旅館營運主管的薪資要連同職責與聘任條件一起看。",
+          "china_ref": "勞動部薪資調查原表 https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "china_salary_note": "以所列新臺幣口徑讀臺灣資料。美國薪資另見下一節。",
           "china_salary_table": [
             {
-              "城市/区间": "全國·住宿餐飲業（非私營）",
-              "月薪参考": "僅釋出年平均工資"
+              "城市/区间": "主管及監督人員",
+              "月薪参考": "全體職類口徑，見正式報告表 3"
             },
             {
-              "城市/区间": "全國·住宿餐飲業（私營）",
-              "月薪参考": "僅釋出年平均工資"
+              "城市/区间": "住宿及餐飲業",
+              "月薪参考": "核該產業欄，留意職類合併"
             },
             {
-              "城市/区间": "本職業精確工資",
-              "月薪参考": "證據不足：未單列"
+              "城市/区间": "臺灣職缺",
+              "月薪参考": "櫃檯主任職缺只反映前臺主管的條件，整館總經理另有營收及成本責任。"
             }
           ],
           "china_soc_row": {
@@ -9986,38 +9913,18 @@
             "copy_key": "career.item.career-snapshot-primary-locale",
             "type": "prose"
           },
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "lodging-managers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "lodging-managers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
           "ui": {
             "ai_heading": "AI 與薪資判斷邊界",
             "driver_heading": "影響因素",
             "official_heading": "官方統計口徑",
-            "scenario_caption": "本情景僅用於說明口徑，不是個人報價。",
-            "scenario_heading": "情景化參考",
+            "scenario_caption": "本情境僅用於說明口徑，不是個人報價。",
+            "scenario_heading": "情境化參考",
             "scenario_interpretation_label": "解釋",
-            "scenario_role_label": "崗位範圍",
+            "scenario_role_label": "職務範圍",
             "scenario_value_label": "參考值"
           },
-          "us_growth": "不适用本地口径",
-          "us_median": "不适用本地口径"
+          "us_growth": "美國職缺變動另列。",
+          "us_median": "美國統計另見下節。"
         }
       },
       "career_snapshot_secondary_locale": {
@@ -10235,7 +10142,7 @@
             }
           }
         ],
-        "boundary": "美國全國：2025 OEWS工資與2025—2035就業預測分別解釋，不跨職業/法域拼接，不作為個人報價。",
+        "boundary": "美國全國：2025 OEWS薪資與2025—2035就業預測分別解釋，不跨職業/法域拼接，不作為個人報價。",
         "direct_answer": {
           "$item": "lodging-managers.us-salary.career-snapshot-secondary-locale.2",
           "block": "us-salary",
@@ -10244,15 +10151,15 @@
         },
         "factor_rows": [
           {
-            "answer": "72%選擇學士是新入職教育需要調查，不能認作在崗學歷或所有僱主要求；管理授權另核。",
+            "answer": "72%選擇學士是新入職教育需要調查，不能認作在職學歷或所有僱主要求；管理授權另核。",
             "factor": "資格"
           },
           {
-            "answer": "編輯建議：展示班次執行、賬務複核、投訴與員工協調記錄；不比較這些經驗與課程的錄用效度，具體管理任用另核。",
+            "answer": "編輯建議：展示班次執行、賬務複查、投訴與員工協調紀錄；不比較這些經驗與課程的錄取效度，具體管理任用另核。",
             "factor": "經驗"
           },
           {
-            "answer": "客流、場所和薪酬制度須逐崗核，全國分位未估計各因素收入效應。",
+            "answer": "客流、場所和薪資制度須逐崗核，全國分位未估計各因素收入效應。",
             "factor": "地區"
           }
         ],
@@ -10280,25 +10187,25 @@
           {
             "industry": "旅行住宿業",
             "median": "$67,550/年",
-            "note": "BLS OOH2025住宿經理×行業中位工資。"
+            "note": "BLS OOH2025住宿經理×產業中位薪資。"
           },
           {
             "industry": "房車公園與休閒營地",
             "median": "$59,330/年",
-            "note": "BLS OOH2025住宿經理×行業中位工資。"
+            "note": "BLS OOH2025住宿經理×產業中位薪資。"
           },
           {
-            "industry": "其他未列細行業",
+            "industry": "其他未列細產業",
             "median": "證據不足",
-            "note": "本輪未取得其他職業×行業工資，整體分位不能代填。"
+            "note": "這裡未取得其他職業×產業薪資，整體分位不能代填。"
           },
           {
             "industry": "經營所得邊界",
             "median": "不適用",
-            "note": "OEWS不含自僱經營所得，不用職業工資表示業主利潤。"
+            "note": "OEWS不含自僱經營所得，不用職業薪資表示業主利潤。"
           }
         ],
-        "industry_value_label": "行業值",
+        "industry_value_label": "產業值",
         "interpretation_heading": {
           "$item": "lodging-managers.us-salary.career-snapshot-secondary-locale.4",
           "block": "us-salary",
@@ -10308,19 +10215,19 @@
         "interpretation_rows": [
           {
             "answer": "美元/年；為 BLS 2025 OEWS 全國口徑，不含個人到手收入。",
-            "question": "工資"
+            "question": "薪資"
           },
           {
             "answer": "2025就業人數，不是當前在招職位。",
             "question": "就業"
           },
           {
-            "answer": "2025—2035增長4%；不推導個人錄用機率或AI因果。",
+            "answer": "2025—2035增長4%；不推導個人錄取機率或AI因果。",
             "question": "展望"
           },
           {
-            "answer": "按 O*NET/BLS 行業口徑單列，不等於全部從業者收入。",
-            "question": "行業"
+            "answer": "按 O*NET/BLS 產業口徑單列，不等於全部從業者收入。",
+            "question": "產業"
           }
         ],
         "median": "$69,250/年（2025）",
@@ -10389,7 +10296,7 @@
         "title": "住宿經理適合什麼樣的人？"
       },
       "fit_decision_checklist": {
-        "boundary": "這是完全虛構的運營樣本核對，不是人格診斷、錄用結論或資格評估。",
+        "boundary": "這是教學用營運樣本核對，不是人格診斷、錄取結論或資格評估。",
         "how": {
           "$item": "lodging-managers.quick-decision.fermat-decision-card.3",
           "block": "quick-decision",
@@ -10451,8 +10358,8 @@
           {
             "geography": "美國全國",
             "horizon": "2025—2035",
-            "interpretation": "含替代與新增需求，不等於在招崗位數。",
-            "limitation": "不能作為個人錄用機率。",
+            "interpretation": "含替代與新增需求，不等於在招職務數。",
+            "limitation": "不能作為個人錄取機率。",
             "metric": "年均職位空缺",
             "occupation_scope": "O*NET 11-9081.00（美國全國）",
             "value": "5,500個/年（增長與替補）"
@@ -10463,7 +10370,7 @@
             "interpretation": "為 BLS 2025 OEWS 全國中位數，不代表起薪或到手收入。",
             "limitation": "不含個人到手收入。",
             "metric": "年薪中位數",
-            "occupation_scope": "O*NET 11-9081.00（美國全國）",
+            "occupation_scope": "美國職類任務資料",
             "value": "$69,250/年"
           }
         ],
@@ -10485,7 +10392,7 @@
               "field": "name",
               "item": "lodging-managers.source-register.published.1"
             },
-            "scope": "就業規模與預測；不提供個人錄用機率。"
+            "scope": "就業規模與預測；不提供個人錄取機率。"
           },
           {
             "href": {
@@ -10503,7 +10410,7 @@
               "field": "name",
               "item": "lodging-managers.source-register.published.1"
             },
-            "scope": "行業分佈；不等於需求預測。"
+            "scope": "產業分佈；不等於需求預測。"
           },
           {
             "href": {
@@ -10521,7 +10428,7 @@
               "field": "name",
               "item": "lodging-managers.source-register.published.1"
             },
-            "scope": "身份與任務；不提供個人錄用機率。"
+            "scope": "身份與任務；不提供個人錄取機率。"
           },
           {
             "href": {
@@ -10556,49 +10463,49 @@
               "copy_key": "career.item.market-signal-card",
               "type": "prose"
             },
-            "target_href": "/zh/career/jobs/general-and-operations-managers",
+            "target_href": "/zh-TW/career/jobs/general-and-operations-managers",
             "target_slug": "general-and-operations-managers",
-            "target_title": "總經理與運營經理",
+            "target_title": "總經理與營運經理",
             "transition_distance": "需補證據"
           },
           {
             "capability_gaps": "需補足行政與預算管理。",
             "shared_capabilities": "行政與採購基礎。",
-            "target_href": "/zh/career/jobs/administrative-services-managers",
+            "target_href": "/zh-TW/career/jobs/administrative-services-managers",
             "target_slug": "administrative-services-managers",
             "target_title": "行政服務經理",
             "transition_distance": "需補證據"
           },
           {
-            "capability_gaps": "需補足建築裝置與工程管理。",
+            "capability_gaps": "需補足建築設備與工程管理。",
             "shared_capabilities": "設施與檢查基礎。",
-            "target_href": "/zh/career/jobs/facilities-managers",
+            "target_href": "/zh-TW/career/jobs/facilities-managers",
             "target_slug": "facilities-managers",
             "target_title": "設施經理",
             "transition_distance": "需補證據"
           },
           {
-            "capability_gaps": "需補足餐飲運營與後廚管理。",
+            "capability_gaps": "需補足餐飲營運與後廚管理。",
             "shared_capabilities": "客戶服務與排班基礎。",
-            "target_href": "/zh/career/jobs/food-service-managers",
+            "target_href": "/zh-TW/career/jobs/food-service-managers",
             "target_slug": "food-service-managers",
             "target_title": "餐飲服務經理",
             "transition_distance": "需補證據"
           },
           {
             "capability_gaps": "需補足休閒專案與安全管理。",
-            "shared_capabilities": "服務運營與團隊基礎。",
-            "target_href": "/zh/career/jobs/entertainment-and-recreation-managers-except-gambling",
+            "shared_capabilities": "服務營運與團隊基礎。",
+            "target_href": "/zh-TW/career/jobs/entertainment-and-recreation-managers-except-gambling",
             "target_slug": "entertainment-and-recreation-managers-except-gambling",
             "target_title": "娛樂與休閒經理",
             "transition_distance": "需補證據"
           },
           {
-            "capability_gaps": "補前臺預訂、住客登記、支付與退款核對、具體PMS系統操作；經理經驗不等於已熟悉每家前臺流程。",
-            "shared_capabilities": "前臺與客戶服務基礎。",
-            "target_href": "/zh/career/jobs/hotel-motel-and-resort-desk-clerks",
+            "capability_gaps": "補櫃檯預訂、住客登記、支付與退款核對、具體PMS系統操作；經理經驗不等於已熟悉每家櫃檯流程。",
+            "shared_capabilities": "櫃檯與客戶服務基礎。",
+            "target_href": "/zh-TW/career/jobs/hotel-motel-and-resort-desk-clerks",
             "target_slug": "hotel-motel-and-resort-desk-clerks",
-            "target_title": "酒店、汽車旅館與度假村前臺",
+            "target_title": "酒店、汽車旅館與度假村櫃檯",
             "transition_distance": "需補證據"
           }
         ]
@@ -10630,7 +10537,7 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "開始職業興趣試驗",
             "evidence_level": "工作樣本",
             "id": "riasec",
@@ -10638,9 +10545,9 @@
             "question": "用工作樣本核對，而不是用標籤替代判斷。",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           },
           {
             "answer": {
@@ -10649,7 +10556,7 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "開始職業興趣試驗",
             "evidence_level": "工作樣本",
             "id": "big-five",
@@ -10657,9 +10564,9 @@
             "question": "用工作樣本核對，而不是用標籤替代判斷。",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           },
           {
             "answer": {
@@ -10668,59 +10575,59 @@
               "copy_key": "career.item.personality-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "開始職業興趣試驗",
             "evidence_level": "工作樣本",
             "id": "mbti",
             "label": "MBTI",
-            "question": "用工作樣本核對，而不是用標籤替代判斷。",
+            "question": "用什麼工作成果可以瞭解旅館營運主管的職務？",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           },
           {
-            "answer": "需要結合真實任務、責任邊界和可複核交付繼續核對。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "answer": "需要結合真實任務、責任邊界和可複查交付繼續核對。",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "開始職業興趣試驗",
             "evidence_level": "工作樣本",
             "id": "enneagram",
             "label": "九型人格",
-            "question": "用工作樣本核對，而不是用標籤替代判斷。",
+            "question": "用什麼工作成果可以瞭解旅館營運主管的職務？",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           },
           {
-            "answer": "需要結合真實任務、責任邊界和可複核交付繼續核對。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "answer": "需要結合真實任務、責任邊界和可複查交付繼續核對。",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "開始職業興趣試驗",
             "evidence_level": "工作樣本",
             "id": "iq",
             "label": "認知能力",
-            "question": "用工作樣本核對，而不是用標籤替代判斷。",
+            "question": "應徵旅館營運主管前，怎麼確認自己想做的工作方向？",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           },
           {
-            "answer": "需要結合真實任務、責任邊界和可複核交付繼續核對。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "answer": "旅館營運主管可把「比對訂房系統的預計抵達名單與房務回報的可售房」的原始資料與交付版本一起整理，方便接手者追查。",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "開始職業興趣試驗",
             "evidence_level": "工作樣本",
             "id": "eq",
             "label": "情緒能力",
-            "question": "用工作樣本核對，而不是用標籤替代判斷。",
+            "question": "應徵旅館營運主管前，怎麼確認自己想做的工作方向？",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           }
         ],
         "boundary": "RIASEC、人格和能力工具不能替代資格、僱主判斷或勞動法規。",
@@ -10732,18 +10639,18 @@
         },
         "directions": [
           {
-            "direction": "前臺與客房運營",
-            "fit_signals": "能協調前臺與客房服務。",
+            "direction": "櫃檯與客房營運",
+            "fit_signals": "能協調櫃檯與客房服務。",
             "watchouts": "須按政策處理房態。"
           },
           {
             "direction": "營收與預算",
             "fit_signals": "能執行房價與預算並監控營收。",
-            "watchouts": "須核對賬務記錄。"
+            "watchouts": "須核對賬務紀錄。"
           },
           {
-            "direction": "團隊排班與培訓",
-            "fit_signals": "能安排分工與培訓員工。",
+            "direction": "團隊排班與訓練",
+            "fit_signals": "能安排分工與訓練員工。",
             "watchouts": "須遵守用工規定。"
           },
           {
@@ -10774,7 +10681,7 @@
             "question": "你能在高峰時段保持冷靜嗎？"
           },
           {
-            "answer": "按崗位流程核對排班與培訓要求。",
+            "answer": "按職務流程核對排班與訓練要求。",
             "question": "你能帶團隊執行標準嗎？"
           },
           {
@@ -10782,23 +10689,23 @@
             "question": "面對投訴你如何反應？"
           },
           {
-            "answer": "按政策協調並如實記錄。",
+            "answer": "按政策協調並如實紀錄。",
             "question": "遇到超訂或房態衝突會怎麼做？"
           },
           {
             "answer": "評估對班次與節奏的適應度。",
-            "question": "你能接受輪班與長時在崗嗎？"
+            "question": "你能接受輪班與長時在職嗎？"
           },
           {
             "answer": "評估對預算與賬務要求的接受度。",
             "question": "你能承擔營收責任嗎？"
           },
           {
-            "answer": "用營收與班次記錄讓他人複核。",
-            "question": "你的工作如何被複核？"
+            "answer": "用營收與班次紀錄讓他人複查。",
+            "question": "你的工作如何被複查？"
           },
           {
-            "answer": "用完全虛構的班次情境完成一次服務與營收練習。",
+            "answer": "用教學用班次情境完成一次服務與營收練習。",
             "question": "下一步如何試驗？"
           }
         ],
@@ -10905,7 +10812,7 @@
               "field": "name",
               "item": "lodging-managers.source-register.published.1"
             },
-            "usage": "工作情境；僅用於提出適配假設。"
+            "usage": "工作情境；僅用於提出適合假設。"
           },
           {
             "href": {
@@ -10922,7 +10829,7 @@
               "field": "name",
               "item": "lodging-managers.source-register.published.1"
             },
-            "usage": "美國 2025 工資分位。"
+            "usage": "美國 2025 薪資分位。"
           },
           {
             "href": {
@@ -10973,41 +10880,41 @@
               "field": "name",
               "item": "lodging-managers.source-register.published.1"
             },
-            "usage": "行業分佈；不等於需求預測。"
+            "usage": "產業分佈；不等於需求預測。"
           },
           {
             "href": {
-              "$source": "nbs-wages",
+              "$source": "tw-mol-pay-survey",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "url",
               "item": "lodging-managers.source-register.published.1"
             },
             "label": {
-              "$source": "nbs-wages",
+              "$source": "tw-mol-pay-survey",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "name",
               "item": "lodging-managers.source-register.published.1"
             },
-            "usage": "中國行業工資口徑。"
+            "usage": "涉及旅館營運主管工作紀錄時，另依使用目的、資料權限及交付對象核對。"
           },
           {
             "href": {
-              "$source": "mohrss-wage",
+              "$source": "tw-mol-pay-survey",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "url",
               "item": "lodging-managers.source-register.published.1"
             },
             "label": {
-              "$source": "mohrss-wage",
+              "$source": "tw-mol-pay-survey",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "name",
               "item": "lodging-managers.source-register.published.1"
             },
-            "usage": "中國崗位薪酬查詢入口。"
+            "usage": "涉及旅館營運主管工作紀錄時，另依使用目的、資料權限及交付對象核對。"
           }
         ]
       },
@@ -11065,7 +10972,7 @@
         }
       ],
       "riasec_fit_block": {
-        "fit_interest": "活動偏好只能幫助設計試驗，不能判斷資格或表現。",
+        "fit_interest": "安排櫃檯班表和交班，追蹤仍待回覆的客訴或帳務異常。",
         "interest": "先觀察真實排班、營收處理與投訴處置中的興趣、壓力與體驗。",
         "riasec": "ECS（企業型—常規型—社會型）",
         "riasec_short": "不以單一程式碼決定職業。"
@@ -11074,21 +10981,21 @@
         "eeat_signals": {
           "author": "FermatMind research workflow",
           "source": {
-            "$source": "nbs-wages",
+            "$source": "tw-mol-pay-survey",
             "block": "source-register",
             "copy_key": "career.item.published-sources",
             "field": "name",
             "item": "lodging-managers.source-register.published.1"
           },
           "updated_at": {
-            "$source": "nbs-wages",
+            "$source": "tw-mol-pay-survey",
             "block": "source-register",
             "copy_key": "career.item.published-sources",
             "field": "period",
             "item": "lodging-managers.source-register.published.1"
           }
         },
-        "note": "當前O*NET11-9081.00工資2025五分位40070/49530/69250/94030/128880；2025—2035就業54800→56900、4%、空缺5500；2025住宿餐飲就業70%。72%學士為新入職教育需要調查，非在崗學位。NBS2025住宿餐飲62461/55123、全國非私營129441為寬行業代理。BLS OOH2025職業細行業工資旅行住宿67550、房車營地休閒營地59330。AI、人格及中國精確職業工資和完整個人准入未取得。原共享source/fact被保護FAQ/hero消費，舊預測行業學歷解釋未改，衝突留待獨立複核。"
+        "note": "前臺主任的管理範圍與整館經理不同。"
       },
       "work_context_block": {
         "$item": "lodging-managers.profile.work-context-block.5",
@@ -11098,7 +11005,7 @@
       }
     },
     "contract_version": "career.detail.display.v1",
-    "locale": "zh-CN",
+    "locale": "zh-TW",
     "native_items": [
       {
         "block": "source-register",
@@ -11106,21 +11013,35 @@
         "id": "lodging-managers.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "lodging-managers.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "notice"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "lodging-managers.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/zh-TW/career/jobs/lodging-managers",
     "section_titles": {
       "ai-impact": "AI影響度",
-      "china-salary": "中國大陸薪資",
-      "direction-comparison": "相鄰職業比較",
-      "fit": "適配訊號",
+      "china-salary": "臺灣薪資",
+      "direction-comparison": "相近職務比較",
+      "fit": "適合的工作習慣",
       "market-signals": "市場訊號",
-      "navigation": "页面导航",
+      "navigation": "頁面導航",
       "path": "入行路徑",
       "profile": "職業定義與職責",
       "quick-decision": "快速判斷",
       "risk": "風險與邊界",
-      "source-register": "來源登錄檔",
+      "source-register": "來源登入檔",
       "sources": "常見問題與邊界",
       "us-salary": "美國薪資"
     }
@@ -11131,10 +11052,10 @@
         "derivation": null,
         "display_value": "69,250 美元/年",
         "fact_id": "us-wage-median",
-        "market": "美国",
-        "measure": "2025 年全国年薪中位数（约 33.29 美元/小时）",
-        "occupation_scope": "O*NET 11-9081.00（美国全国）",
-        "period": "2025 BLS OEWS；查阅 2026-09-25",
+        "market": "美國",
+        "measure": "2025 年全國年薪中位數（約 33.29 美元/小時）",
+        "occupation_scope": "O*NET 11-9081.00（美國全國）",
+        "period": "2025 BLS OEWS；查閱 2026-09-25",
         "source_refs": [
           "onet-wages"
         ]
@@ -11143,10 +11064,10 @@
         "derivation": null,
         "display_value": "40,070 美元/年",
         "fact_id": "us-wage-p10-2025",
-        "market": "美国",
+        "market": "美國",
         "measure": "年薪第 10 分位",
         "occupation_scope": "O*NET 11-9081.00",
-        "period": "2025 BLS OEWS；查阅 2026-09-25",
+        "period": "2025 BLS OEWS；查閱 2026-09-25",
         "source_refs": [
           "onet-wages"
         ]
@@ -11155,10 +11076,10 @@
         "derivation": null,
         "display_value": "49,530 美元/年",
         "fact_id": "us-wage-p25-2025",
-        "market": "美国",
+        "market": "美國",
         "measure": "年薪第 25 分位",
         "occupation_scope": "O*NET 11-9081.00",
-        "period": "2025 BLS OEWS；查阅 2026-09-25",
+        "period": "2025 BLS OEWS；查閱 2026-09-25",
         "source_refs": [
           "onet-wages"
         ]
@@ -11167,10 +11088,10 @@
         "derivation": null,
         "display_value": "94,030 美元/年",
         "fact_id": "us-wage-p75-2025",
-        "market": "美国",
+        "market": "美國",
         "measure": "年薪第 75 分位",
         "occupation_scope": "O*NET 11-9081.00",
-        "period": "2025 BLS OEWS；查阅 2026-09-25",
+        "period": "2025 BLS OEWS；查閱 2026-09-25",
         "source_refs": [
           "onet-wages"
         ]
@@ -11179,106 +11100,58 @@
         "derivation": null,
         "display_value": "128,880 美元/年",
         "fact_id": "us-wage-p90-2025",
-        "market": "美国",
+        "market": "美國",
         "measure": "年薪第 90 分位",
         "occupation_scope": "O*NET 11-9081.00",
-        "period": "2025 BLS OEWS；查阅 2026-09-25",
+        "period": "2025 BLS OEWS；查閱 2026-09-25",
         "source_refs": [
           "onet-wages"
         ]
       },
       {
-        "derivation": "美国 BLS 表1.2：11-9081 2025 年就业约 54,800 人，预计 2035 年约 56,900 人，2025—2035 年变化 +3.8%，年均约 5,500 个空缺。人数为独立取整，空缺包含替换，不是当前招聘。",
+        "derivation": "從「美國 BLS 表1.2：就業預測」的「2025 年基期就業規模」欄讀取表列結果：約 54,800 人。人數為獨立取整，空缺包含替換，不是當前招募。",
         "display_value": "約 54,800 人",
         "fact_id": "us-employment-2024",
-        "market": "美国",
-        "measure": "2024 年在岗人数",
-        "occupation_scope": "O*NET 11-9081.00（美国全国）",
+        "market": "美國",
+        "measure": "2024 年在職人數",
+        "occupation_scope": "O*NET 11-9081.00（美國全國）",
         "period": "2025",
         "source_refs": [
           "bls-design-ep"
         ]
       },
       {
-        "derivation": "美国 BLS 表1.2：11-9081 2025 年就业约 54,800 人，预计 2035 年约 56,900 人，2025—2035 年变化 +3.8%，年均约 5,500 个空缺。人数为独立取整，空缺包含替换，不是当前招聘。",
+        "derivation": "從「美國 BLS 表1.2：就業預測」的「預測期就業變動率」欄讀取表列結果：+3.8%。人數為獨立取整，空缺包含替換，不是當前招募。",
         "display_value": "+3.8%",
         "fact_id": "us-growth",
-        "market": "美国",
-        "measure": "就业增长预测",
-        "occupation_scope": "O*NET 11-9081.00（美国全国）",
+        "market": "美國",
+        "measure": "就業增長預測",
+        "occupation_scope": "O*NET 11-9081.00（美國全國）",
         "period": "2025–2035",
         "source_refs": [
           "bls-design-ep"
         ]
       },
       {
-        "derivation": "美国 BLS 表1.2：11-9081 2025 年就业约 54,800 人，预计 2035 年约 56,900 人，2025—2035 年变化 +3.8%，年均约 5,500 个空缺。人数为独立取整，空缺包含替换，不是当前招聘。",
+        "derivation": "從「美國 BLS 表1.2：就業預測」的「預測期年均職缺」欄讀取表列結果：年均約 5,500 個。人數為獨立取整，空缺包含替換，不是當前招募。",
         "display_value": "年均約 5,500 個",
         "fact_id": "us-openings",
-        "market": "美国",
-        "measure": "预计年均职位空缺",
-        "occupation_scope": "O*NET 11-9081.00（美国全国）",
+        "market": "美國",
+        "measure": "預計年均職位空缺",
+        "occupation_scope": "O*NET 11-9081.00（美國全國）",
         "period": "2025–2035",
         "source_refs": [
           "bls-design-ep"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "62,461 元/年",
-        "fact_id": "cn-hospitality-nonprivate-wage",
-        "market": "中国大陆全国口径（行业）",
-        "measure": "城镇非私营单位分行业门类就业人员年平均工资",
-        "occupation_scope": "住宿和餐饮业（行业口径，非本职业）",
-        "period": "2025 年度工资；发布 2026-05-15；查阅 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "55,123 元/年",
-        "fact_id": "cn-hospitality-private-wage",
-        "market": "中国大陆全国口径（行业）",
-        "measure": "城镇私营单位分行业门类就业人员年平均工资",
-        "occupation_scope": "住宿和餐饮业（行业口径，非本职业）",
-        "period": "2025 年度工资；发布 2026-05-15；查阅 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "129,441 元/年",
-        "fact_id": "cn-national-nonprivate-wage",
-        "market": "中国大陆全国口径",
-        "measure": "城镇非私营单位就业人员年平均工资（全行业合计）",
-        "occupation_scope": "全国城镇非私营单位合计（非本职业）",
-        "period": "2025 年度工资；发布 2026-05-15；查阅 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "证据不足：未取得中国大陆住宿经理的全国职业工资中位数（2025 官方公开口径）",
-        "fact_id": "cn-wage-gap",
-        "market": "中国大陆全国口径",
-        "measure": "occupation wage availability",
-        "occupation_scope": "no exact CN mapping for O*NET 11-9081.00",
-        "period": "2025 annual wage; published 2026-05-15; accessed 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
         ]
       },
       {
         "derivation": "三項代表核心任務等權的模型影響指數，非實際工時佔比或失業機率。floor((75+25+25)/3+0.5)=42; fermatmind-ai-impact-v1; 2026-10-18.",
         "display_value": "42%",
         "fact_id": "fermatmind-ai-impact-estimate",
-        "market": "不限定单一地区；依赖具体组织场景",
-        "measure": "AI影响度（编辑估算）",
-        "occupation_scope": "住宿经理",
-        "period": "2026-10-18 评估；2026年前后工具能力边界",
+        "market": "不限定單一地區；依賴具體組織場景",
+        "measure": "AI影響度（編輯估算）",
+        "occupation_scope": "住宿經理",
+        "period": "2026-10-18 評估；2026年前後工具能力邊界",
         "source_refs": [
           "source-fermatmind-ai-rubric"
         ]
@@ -11293,9 +11166,9 @@
       "label": "AI影響度"
     },
     "badges": [
-      "前臺與客房協調",
-      "營收與預算管理",
-      "團隊排班與服務標準"
+      "旅館營運主管",
+      "工作內容與入行",
+      "臺灣職缺與薪資"
     ],
     "metrics": [
       {
@@ -11326,7 +11199,7 @@
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "中國大陸薪資參考"
+        "label": "臺灣薪資見下方"
       }
     ]
   },
@@ -11334,17 +11207,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "瞭解住宿運營經理的日常決策、案例練習，以及與前臺接待或單部門主管的區別。"
+      "text": "旅館營運主管怎麼處理房況落差、旅客改房與夜班交接？從櫃檯、房務到訂房管理看懂工作分工，並對照臺灣客務主管職缺與住宿業薪資統計。"
     },
     "title": {
       "availability": "available",
-      "text": "酒店與住宿運營經理做什麼：排班、房態和服務復盤"
+      "text": "旅館營運主管做什麼？客務、排班與薪資"
     }
   },
-  "source_content_sha256": "6a1ab8e8e532522b6947043d51e80f4fb2ede1101ab6e1b35fb5f2e80a7a5863",
+  "source_content_sha256": "ec7f389116cece1896f672997c7d84d0eee61314fc271123f763d7253cd9a285",
   "subject": {
     "canonical_slug": "lodging-managers",
-    "name": "住宿運營經理",
-    "summary": "住宿運營經理協調前臺、房務、維護等團隊，跟蹤房間可用情況、服務質量和經營指標，處理需要跨部門決策的異常。職責隨物業規模和組織結構而變。"
+    "name": "旅館營運主管",
+    "summary": "旅館營運主管協調房況、櫃檯接待及住客問題。客務部主管偏向櫃檯服務與班別交接，整館經營還要承擔營收、成本和人力配置。"
   }
 }

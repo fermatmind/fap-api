@@ -125,6 +125,9 @@
       "item:medical-records-and-health-information-technicians.path.career-path-block.9": {
         "status": "mapped"
       },
+      "item:medical-records-and-health-information-technicians.path.career-path-block.tw": {
+        "status": "pending_mapping"
+      },
       "item:medical-records-and-health-information-technicians.path.credential-boundary.8": {
         "status": "mapped"
       },
@@ -140,6 +143,12 @@
       "item:medical-records-and-health-information-technicians.path.entry-role-comparison.2": {
         "status": "pending_mapping"
       },
+      "item:medical-records-and-health-information-technicians.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:medical-records-and-health-information-technicians.path.entry-work-sample-data.2": {
+        "status": "pending_mapping"
+      },
       "item:medical-records-and-health-information-technicians.path.interview-probation.5": {
         "status": "pending_mapping"
       },
@@ -152,22 +161,43 @@
       "item:medical-records-and-health-information-technicians.profile.career-quick-answers-block.4": {
         "status": "mapped"
       },
+      "item:medical-records-and-health-information-technicians.profile.career-quick-answers-block.tw": {
+        "status": "pending_mapping"
+      },
+      "item:medical-records-and-health-information-technicians.profile.career-quick-answers-block.tw-entry": {
+        "status": "pending_mapping"
+      },
+      "item:medical-records-and-health-information-technicians.profile.career-quick-answers-block.tw-role": {
+        "status": "pending_mapping"
+      },
       "item:medical-records-and-health-information-technicians.profile.definition-block.1": {
         "status": "mapped"
       },
       "item:medical-records-and-health-information-technicians.profile.definition-block.6": {
         "status": "pending_mapping"
       },
+      "item:medical-records-and-health-information-technicians.profile.definition-block.tw": {
+        "status": "pending_mapping"
+      },
       "item:medical-records-and-health-information-technicians.profile.onet-structured-fields-block.5": {
         "status": "mapped"
       },
+      "item:medical-records-and-health-information-technicians.profile.onet-structured-fields-block.tw": {
+        "status": "pending_mapping"
+      },
       "item:medical-records-and-health-information-technicians.profile.responsibilities-block.2": {
+        "status": "pending_mapping"
+      },
+      "item:medical-records-and-health-information-technicians.profile.responsibilities-block.tw": {
         "status": "pending_mapping"
       },
       "item:medical-records-and-health-information-technicians.profile.work-context-block.3": {
         "status": "mapped"
       },
       "item:medical-records-and-health-information-technicians.profile.work-context-block.8": {
+        "status": "pending_mapping"
+      },
+      "item:medical-records-and-health-information-technicians.profile.work-context-block.tw": {
         "status": "pending_mapping"
       },
       "item:medical-records-and-health-information-technicians.quick-decision.fermat-decision-card.1": {
@@ -204,7 +234,7 @@
         "status": "pending_mapping"
       },
       "item:medical-records-and-health-information-technicians.sources.faq-block.1": {
-        "status": "pending_mapping"
+        "status": "mapped"
       },
       "item:medical-records-and-health-information-technicians.us-salary.career-snapshot-secondary-locale.1": {
         "status": "mapped"
@@ -2609,20 +2639,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.01.table.rows.02.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            0,
-            "table",
-            "rows",
-            1,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.01.table.rows.02.secondary_value": {
         "ref": null,
@@ -2657,20 +2675,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.01.table.rows.03.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            0,
-            "table",
-            "rows",
-            2,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.01.table.rows.03.secondary_value": {
         "ref": null,
@@ -2730,20 +2736,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.02.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            1,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.02.secondary_value": {
         "ref": null,
@@ -2758,20 +2752,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.03.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            2,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.03.secondary_value": {
         "ref": null,
@@ -2786,20 +2768,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.04.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            3,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.04.secondary_value": {
         "ref": null,
@@ -2814,20 +2784,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.05.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            4,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.05.secondary_value": {
         "ref": null,
@@ -2842,20 +2800,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.06.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            5,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.06.secondary_value": {
         "ref": null,
@@ -2870,20 +2816,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.07.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            6,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.07.secondary_value": {
         "ref": null,
@@ -2943,20 +2877,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.02.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            1,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.02.secondary_value": {
         "ref": null,
@@ -2971,20 +2893,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.03.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            2,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.03.secondary_value": {
         "ref": null,
@@ -2999,20 +2909,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.04.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            3,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.04.secondary_value": {
         "ref": null,
@@ -3027,20 +2925,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.05.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            4,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.05.secondary_value": {
         "ref": null,
@@ -3055,20 +2941,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.06.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            5,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.06.secondary_value": {
         "ref": null,
@@ -3600,18 +3474,8 @@
         "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.02.metric": {
-        "ref": {
-          "path": [
-            "components",
-            "career_snapshot_primary_locale",
-            "salary",
-            "bls_table",
-            1,
-            "指标"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.02.value": {
         "ref": null,
@@ -3634,18 +3498,8 @@
         "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.03.metric": {
-        "ref": {
-          "path": [
-            "components",
-            "career_snapshot_primary_locale",
-            "salary",
-            "bls_table",
-            2,
-            "指标"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.03.value": {
         "ref": null,
@@ -8079,17 +7933,8 @@
         "status": "unfilled"
       },
       "onet_structured_fields_block.rows.02.label": {
-        "ref": {
-          "path": [
-            "components",
-            "onet_structured_fields_block",
-            "rows",
-            1,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "onet_structured_fields_block.rows.02.secondary_value": {
         "ref": null,
@@ -8104,17 +7949,8 @@
         "status": "unfilled"
       },
       "onet_structured_fields_block.rows.03.label": {
-        "ref": {
-          "path": [
-            "components",
-            "onet_structured_fields_block",
-            "rows",
-            2,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "onet_structured_fields_block.rows.03.secondary_value": {
         "ref": null,
@@ -8129,17 +7965,8 @@
         "status": "unfilled"
       },
       "onet_structured_fields_block.rows.04.label": {
-        "ref": {
-          "path": [
-            "components",
-            "onet_structured_fields_block",
-            "rows",
-            3,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "onet_structured_fields_block.rows.04.secondary_value": {
         "ref": null,
@@ -8154,17 +7981,8 @@
         "status": "unfilled"
       },
       "onet_structured_fields_block.rows.05.label": {
-        "ref": {
-          "path": [
-            "components",
-            "onet_structured_fields_block",
-            "rows",
-            4,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "onet_structured_fields_block.rows.05.secondary_value": {
         "ref": null,
@@ -9757,69 +9575,24 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.02.accessed_at": {
-        "ref": {
-          "id": "medical-records-and-health-information-technicians.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages"
-            },
-            "accessed_at"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.details.01": {
-        "ref": {
-          "id": "medical-records-and-health-information-technicians.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages"
-            },
-            "details",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.details.02": {
         "ref": null,
         "status": "unfilled"
       },
       "sources.published-sources.entries.02.evidence_type": {
-        "ref": {
-          "id": "medical-records-and-health-information-technicians.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages"
-            },
-            "evidence_type"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.limitation": {
-        "ref": {
-          "id": "medical-records-and-health-information-technicians.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages"
-            },
-            "limitation"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.market": {
         "ref": {
@@ -9835,79 +9608,24 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.02.name": {
-        "ref": {
-          "id": "medical-records-and-health-information-technicians.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages"
-            },
-            "name"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.period": {
-        "ref": {
-          "id": "medical-records-and-health-information-technicians.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages"
-            },
-            "period"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.publisher": {
-        "ref": {
-          "id": "medical-records-and-health-information-technicians.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages"
-            },
-            "publisher"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.scope": {
-        "ref": {
-          "id": "medical-records-and-health-information-technicians.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages"
-            },
-            "scope"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.url": {
-        "ref": {
-          "id": "medical-records-and-health-information-technicians.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "nbs-wages"
-            },
-            "url"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.03.accessed_at": {
         "ref": {
@@ -12180,7 +11898,7 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "這項工作適合願意按標準整理病案、逐項核對依據並保留複核記錄的人。"
+              "這項工作適合願意按標準整理病案、逐項核對依據並保留複查紀錄的人。"
             ]
           },
           "id": "medical-records-and-health-information-technicians.quick-decision.fermat-decision-card.1",
@@ -12195,7 +11913,7 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "先試著標出哪份記錄需補材料、哪份可以交給下一位同事。"
+              "先試著標出哪份紀錄需補材料、哪份可以交給下一位同事。"
             ]
           },
           "id": "medical-records-and-health-information-technicians.quick-decision.fit-decision-checklist.2",
@@ -12209,7 +11927,7 @@
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "常見要求是在重複任務和時間壓力下保持核對一致，處理隱私資訊時遵循許可權。"
+              "常見要求是在重複任務和時間壓力下保持核對一致，處理隱私資訊時遵循權限。"
             ]
           },
           "id": "medical-records-and-health-information-technicians.quick-decision.fit-decision-checklist.3",
@@ -12223,7 +11941,7 @@
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "到「入行與 U 檔：歸屬與分類複核」做紙面練習。"
+              "到「入行與 U 檔：歸屬與分類複查」做紙筆練習。"
             ]
           },
           "id": "medical-records-and-health-information-technicians.quick-decision.fermat-decision-card.4",
@@ -12245,27 +11963,28 @@
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "病案與衛生資訊記錄專員核對病歷歸屬、整理記錄、按採用的規則分類或編碼，並把記錄缺項和歸屬爭議交給相應人員。 中國大陸《職業分類大典》的病案資訊技師涵蓋病案管理、統計和編碼。具體工作和許可權以崗位及機構流程為準。"
+              "病歷資訊與疾病分類人員面試可用「整理出院病歷及未完文件」的工作例說明怎麼確認內容、記下差異並交接。"
             ]
           },
           "id": "medical-records-and-health-information-technicians.profile.definition-block.1",
           "source_refs": [
             "onet-details",
-            "cn-occupation-classification"
+            "tw-local-reference"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "記錄彙總與索引：編譯並維護患者醫療記錄，維護健康記錄索引與儲存檢索系統。",
+              "紀錄彙總與索引：編譯並維護患者醫療紀錄，維護健康紀錄索引與儲存檢索系統。",
               "資料錄入與校驗：錄入人口學、病史與診療資料，並處理入院與出院檔案。",
               "編碼與分類：識別、彙總並編碼患者資料，按標準分類系統分類診斷與操作。",
-              "記錄稽核與釋出：核對完整性、準確與合規，並按規定向授權方釋出資訊。",
-              "保密與安全：保護記錄保密與資料安全，控制訪問與披露。",
-              "記錄檢索：為醫護與技術人員檢索並調取所需記錄。",
+              "紀錄稽核與公佈：核對完整性、準確與合規，並按規定向授權方公佈資訊。",
+              "保密與安全：保護紀錄保密與資料安全，控制訪問與披露。",
+              "紀錄檢索：為醫護與技術人員檢索並調取所需紀錄。",
               "表單與流程：處理業務或政府表單，並配合入院與出院流程。"
             ]
           },
@@ -12273,14 +11992,15 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.work-context-block",
           "data": {
             "paragraphs": [
-              "O*NET美國受訪者各題選項：88%每天郵件、89%每天面對面討論、79%每天電話；72%認為團隊極其重要、78%認為精確極其重要、48%認為重複同樣任務極其重要、78%每天受控室內、47%持續與人接觸；53%每週而非每天有時間壓力，71%有一些決策自由，33%認為決策對同事/公司結果的影響重要，79%典型工作周40小時。各數來自不同題目，不是事故率或中國調查。BLS描述多數全職，在全天營業醫院等可能需夜班或週末。"
+              "職務若包含「整理出院病歷及未完文件」，病歷資訊與疾病分類人員可用成果及交班記錄說明實際負責的範圍。"
             ]
           },
           "id": "medical-records-and-health-information-technicians.profile.work-context-block.3",
@@ -12288,6 +12008,103 @@
             "onet-summary",
             "bls-ooh"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "能力與工作方式：需要醫學術語與編碼知識，能按標準分類系統與手冊核對，重視紀錄完整性與隱私，並能在重複任務與時間壓力下保持一致。"
+            ]
+          },
+          "id": "medical-records-and-health-information-technicians.profile.career-quick-answers-block.4",
+          "source_refs": [
+            "source-pack-onet-details"
+          ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "職務若包含「整理出院病歷及未完文件」，病歷資訊與疾病分類人員可用成果及交班記錄說明實際負責的範圍。"
+            ]
+          },
+          "id": "medical-records-and-health-information-technicians.profile.onet-structured-fields-block.5",
+          "source_refs": [
+            "tw-local-reference",
+            "bls-ooh"
+          ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "投入物件：患者就診紀錄、診斷與操作資訊、標準分類系統與編碼手冊，以及機構紀錄與公佈流程。"
+            ]
+          },
+          "id": "medical-records-and-health-information-technicians.profile.definition-block.6",
+          "source_refs": [
+            "source-pack-onet-details"
+          ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "可檢查產出：編碼完整的醫療紀錄、完整性與合規稽核紀錄、索引與檢索結果，以及按授權公佈的紀錄或摘要。"
+            ]
+          },
+          "id": "medical-records-and-health-information-technicians.profile.work-context-block.8",
+          "source_refs": [
+            "source-pack-onet-details"
+          ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "病歷資訊人員整理病歷檔案、檢查完整性並依分工辦理疾病分類或調閱。病歷管理、醫務行政和系統維運會有不同職掌。"
+            ]
+          },
+          "id": "medical-records-and-health-information-technicians.profile.definition-block.tw",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "entries": [
+              "整理出院病歷及未完檔案，按院內規則追蹤缺件。",
+              "依編碼規定和已完成的診療原件做疾病分類，遇到資料疑義請權責視窗釐清。",
+              "辦理授權內的查詢或交接，保留作業時間、變更原因和適用檔案。"
+            ]
+          },
+          "id": "medical-records-and-health-information-technicians.profile.responsibilities-block.tw",
+          "type": "list"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "住院病歷在出院後要完成整理。部分班次會集中處理未結案檔案或跨科聯絡；日常工作多在醫院行政區和資料系統。"
+            ]
+          },
+          "id": "medical-records-and-health-information-technicians.profile.work-context-block.tw",
           "type": "prose"
         },
         {
@@ -12295,13 +12112,10 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "能力與工作方式：需要醫學術語與編碼知識，能按標準分類系統與手冊核對，重視記錄完整性與隱私，並能在重複任務與時間壓力下保持一致。"
+              "出院摘要缺了一頁，其他檔案卻已有程式碼。怎麼留下待補專案，又讓下位接手的人知道依據還不齊？"
             ]
           },
-          "id": "medical-records-and-health-information-technicians.profile.career-quick-answers-block.4",
-          "source_refs": [
-            "source-pack-onet-details"
-          ],
+          "id": "medical-records-and-health-information-technicians.profile.career-quick-answers-block.tw",
           "type": "prose"
         },
         {
@@ -12309,42 +12123,32 @@
           "copy_key": "career.item.onet-structured-fields-block",
           "data": {
             "paragraphs": [
-              "在中國大陸，可先查醫院病案科的病案資訊或編碼崗。四川大學華西醫院 2023 年病案疾病編碼崗要求碩士及以上學歷和醫學背景，工作包括核對病案首頁、向科室查證缺項並編碼。這是單院歷史崗位。看當前公告時，分別核對專業、學歷和實際授權。 美國 BLS 將高中後非學位教育列為典型入門準備。部分崗位接受高中學歷和醫療機構工作經驗，部分要求副學士或本科。是否需要認證以崗位要求為準。"
+              "O*NET 29-2072.00 提供美國的職類參考。"
             ]
           },
-          "id": "medical-records-and-health-information-technicians.profile.onet-structured-fields-block.5",
-          "source_refs": [
-            "cn-west-china-coding",
-            "bls-ooh"
-          ],
+          "id": "medical-records-and-health-information-technicians.profile.onet-structured-fields-block.tw",
           "type": "prose"
         },
         {
           "availability": "available",
-          "copy_key": "career.item.definition-block",
+          "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "投入物件：患者就診記錄、診斷與操作資訊、標準分類系統與編碼手冊，以及機構記錄與釋出流程。"
+              "病歷屬受保護的個資。病歷管理和編碼工作按機構權限進行；診療內容的增補要循有權限的作業程序。"
             ]
           },
-          "id": "medical-records-and-health-information-technicians.profile.definition-block.6",
-          "source_refs": [
-            "source-pack-onet-details"
-          ],
+          "id": "medical-records-and-health-information-technicians.profile.career-quick-answers-block.tw-role",
           "type": "prose"
         },
         {
           "availability": "available",
-          "copy_key": "career.item.definition-block",
+          "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "可檢查產出：編碼完整的醫療記錄、完整性與合規稽核記錄、索引與檢索結果，以及按授權釋出的記錄或摘要。"
+              "先比較醫院病歷組、疾病分類和健康資訊職缺。從公開教學資料練習追蹤缺件，並就職缺核對指定證明、醫務行政或編碼經驗。"
             ]
           },
-          "id": "medical-records-and-health-information-technicians.profile.work-context-block.8",
-          "source_refs": [
-            "source-pack-onet-details"
-          ],
+          "id": "medical-records-and-health-information-technicians.profile.career-quick-answers-block.tw-entry",
           "type": "prose"
         }
       ]
@@ -12360,7 +12164,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "相鄰關係只用於方向比較：本職業負責記錄彙總、編碼、稽核與釋出，健康資訊學專員更偏系統與資料架構，文件管理專員面向通用文件生命週期，管理分析師面向流程分析，醫師助理與註冊護士面向臨床照護，各崗位資格與責任不得互換。"
+              "相鄰關係只用於方向比較：本職業負責紀錄彙總、編碼、稽核與公佈，健康資訊學專員更偏系統與資料架構，檔案管理專員面向通用檔案生命週期，管理分析師面向流程分析，醫師助理與護理師面向臨床照護，各職務資格與責任不得互換。"
             ]
           },
           "id": "medical-records-and-health-information-technicians.direction-comparison.adjacent-career-comparison-table.1",
@@ -12374,7 +12178,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "比較時逐項核對：誰定義記錄與編碼標準、誰執行分類與稽核、誰解釋結果、誰擁有釋出或臨床責任；名稱相近不等於職責與授權一致。"
+              "比較時逐項核對：誰定義紀錄與編碼標準、誰執行分類與稽核、誰解釋結果、誰擁有公佈或臨床責任；名稱相近不等於職責與授權一致。"
             ]
           },
           "id": "medical-records-and-health-information-technicians.direction-comparison.adjacent-career-comparison-table.2",
@@ -12388,7 +12192,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "健康資訊學專家官方定義為結合護理與資訊學協助健康系統設計、開發和修改，並支援實施；本職業側重記錄整理、分類編碼、完整性查詢與合規處理。"
+              "健康資訊學專家官方定義為結合護理與資訊學協助健康系統設計、開發和修改，並支援實施；本職業側重紀錄整理、分類編碼、完整性查詢與合規處理。"
             ]
           },
           "id": "medical-records-and-health-information-technicians.direction-comparison.adjacent-career-comparison-table.3",
@@ -12402,7 +12206,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "文件管理專員實施企業文件系統及電子記錄儲存、檢索、共享和銷燬程式；本職業以醫療記錄與編碼要求為物件。兩者實際隱私責任按崗位核，不憑名稱免除。"
+              "檔案管理專員實施企業檔案系統及電子紀錄儲存、檢索、共享和銷燬程式；本職業以醫療紀錄與編碼要求為物件。兩者實際隱私責任按職務核，不憑名稱免除。"
             ]
           },
           "id": "medical-records-and-health-information-technicians.direction-comparison.adjacent-career-comparison-table.4",
@@ -12416,7 +12220,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "與醫師助理、註冊護士區別：後兩者提供臨床診療與照護並需相應執業資格；本職業以記錄、編碼與合規為主，不承擔臨床判斷。"
+              "與醫師助理、護理師區別：後兩者提供臨床診療與照護並需相應執業資格；本職業以紀錄、編碼與合規為主，不承擔臨床判斷。"
             ]
           },
           "id": "medical-records-and-health-information-technicians.direction-comparison.adjacent-career-comparison-table.5",
@@ -12452,7 +12256,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "用U101/U102/U103普通檔案紙面題核對歸屬、字典與未決項，不聲稱真實醫療編碼能力。"
+              "用U101/U102/U103普通檔案紙筆題核對歸屬、字典與未決項，不聲稱真實醫療編碼能力。"
             ]
           },
           "id": "medical-records-and-health-information-technicians.ai-impact.ai-impact-table.2",
@@ -12466,7 +12270,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "在崗編碼與記錄人員"
+              "在職編碼與紀錄人員"
             ]
           },
           "id": "medical-records-and-health-information-technicians.ai-impact.ai-impact-table.3",
@@ -12480,7 +12284,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "保留編碼依據、稽核與釋出記錄。"
+              "保留編碼依據、稽核與公佈紀錄。"
             ]
           },
           "id": "medical-records-and-health-information-technicians.ai-impact.ai-impact-table.4",
@@ -12508,7 +12312,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "先定隱私、釋出與稽核邊界。"
+              "先定隱私、公佈與稽核邊界。"
             ]
           },
           "id": "medical-records-and-health-information-technicians.ai-impact.ai-impact-table.6",
@@ -12522,7 +12326,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "培訓與帶教者"
+              "訓練與指導新人者"
             ]
           },
           "id": "medical-records-and-health-information-technicians.ai-impact.ai-impact-table.7",
@@ -12536,7 +12340,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "示範按依據分類、查詢矛盾資料及許可權核對；紙面練習不替代正式編碼訓練。"
+              "示範按依據分類、查詢矛盾資料及權限核對；紙筆練習不替代正式編碼訓練。"
             ]
           },
           "id": "medical-records-and-health-information-technicians.ai-impact.ai-impact-table.8",
@@ -12558,12 +12362,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "中國大陸全國職業工資：本頁所核資料未取得"
+              "臺灣醫院多依職稱、契約或編制職等敘薪。病歷整理、疾病分類及健康資訊系統三類工作可各自查職缺，避免和醫師、醫檢師薪資混在一起。"
             ]
           },
           "id": "medical-records-and-health-information-technicians.china-salary.career-snapshot-primary-locale.1",
           "source_refs": [
-            "nbs-wages"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -12572,12 +12376,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "口徑說明：公開工資資料為行業或人員大類聚合口徑，衛生與社會工作均值不能替代本職業工資；在建立精確對映前不使用代理數字。"
+              "病歷資訊與疾病分類人員面試可用「整理出院病歷及未完文件」的工作例說明怎麼確認內容、記下差異並交接。"
             ]
           },
           "id": "medical-records-and-health-information-technicians.china-salary.career-snapshot-primary-locale.2",
           "source_refs": [
-            "nbs-wages"
+            "tw-mol-pay-survey"
           ],
           "type": "prose"
         },
@@ -12586,12 +12390,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "類別邊界：zh-CN 只是頁面語言，不是本職業在中國大陸存在精確等價職業的證明；不得用行業均值或美國工資跨法域外推起薪、中位數或個人收入。"
+              "比較職缺時先確認是否屬於病歷管理和醫務事務人員，以及受僱、約聘或承攬等不同方式。"
             ]
           },
           "id": "medical-records-and-health-information-technicians.china-salary.career-snapshot-primary-locale.3",
           "source_refs": [
-            "nbs-wages"
+            "tw-mol-pay-survey"
           ],
           "type": "prose"
         },
@@ -12600,12 +12404,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "如需比較崗位，應保留招聘公告、地區與時間，並核對其是否真的對應該職業與編碼職責。"
+              "新北市立聯合醫院病歷組說明病歷整理與疾病分類等職掌。聘僱條件可另查院所徵才公告。"
             ]
           },
           "id": "medical-records-and-health-information-technicians.china-salary.career-snapshot-primary-locale.4",
           "source_refs": [
-            "nbs-wages"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -12614,14 +12418,15 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "證據不足：未取得中國大陸病案與衛生資訊記錄專員的全國職業工資（本輪公開口徑）；本頁明確標註缺失，不使用行業代理或美國數字填補。"
+              "全時受僱者的統計範圍與單一職缺不同。"
             ]
           },
           "id": "medical-records-and-health-information-technicians.china-salary.career-snapshot-primary-locale.5",
           "source_refs": [
-            "nbs-wages"
+            "tw-mol-pay-survey"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -12636,7 +12441,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "美國全國工資採用 O*NET 展示的 2025 年 5 月 BLS OEWS（美國本職業 29-2072）。"
+              "美國全國薪資採用 O*NET 展示的 2025 年 5 月 BLS OEWS（美國本職業 29-2072）。"
             ]
           },
           "id": "medical-records-and-health-information-technicians.us-salary.career-snapshot-secondary-locale.1",
@@ -12664,7 +12469,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "BLS 表 1.2（美國本職業 29-2072）：2025 年約 200,700 個崗位，2035 年預計約 216,300 個，變化 7.8%，年均約 14,000 個職位空缺，含人員替補。人數分別取整。"
+              "BLS 表 1.2（美國本職業 29-2072）：2025 年約 200,700 個職務，2035 年預計約 216,300 個，變化 7.8%，年均約 14,000 個職位空缺，含人員替補。人數分別取整。"
             ]
           },
           "id": "medical-records-and-health-information-technicians.us-salary.career-snapshot-secondary-locale.3",
@@ -12678,7 +12483,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "2025 年美國病案與衛生資訊記錄人員的就業分佈：醫療保健和社會援助 63%，專業、科學和技術服務 10%，其他行業 27%。 分行業工資另見 BLS 工資資料。"
+              "2025 年美國病案與衛生資訊紀錄人員的就業分佈：醫療保健和社會援助 63%，專業、科學和技術服務 10%，其他產業 27%。 分產業薪資另見 BLS 薪資資料。"
             ]
           },
           "id": "medical-records-and-health-information-technicians.us-salary.career-snapshot-secondary-locale.4",
@@ -12706,7 +12511,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "比較崗位還要核對行業、工時、福利與責任範圍；機構與地區差異較大，不得跨地區外推。"
+              "比較職務還要核對產業、工時、福利與責任範圍；機構與地區差異較大，不得跨地區外推。"
             ]
           },
           "id": "medical-records-and-health-information-technicians.us-salary.career-snapshot-secondary-locale.6",
@@ -12728,8 +12533,8 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "entries": [
-              "RIASEC（CI）：常規型偏好按規程處理資料與記錄，研究型偏好分析與核對；只用於提出假設，不能據此推導錄用或勝任。",
-              "把訊號與具體工作樣本、編碼記錄和僱主反饋對照。"
+              "RIASEC（CI）：常規型偏好按規程處理資料與紀錄，研究型偏好分析與核對；只用於提出假設，不能據此推導錄取或勝任。",
+              "把訊號與具體工作樣本、編碼紀錄和僱主反饋對照。"
             ]
           },
           "id": "medical-records-and-health-information-technicians.fit.riasec-fit-block.1",
@@ -12759,7 +12564,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "entries": [
-              "MBTI 等型別標籤：不能判斷是否勝任記錄整理與編碼工作。",
+              "MBTI 等類型標籤：不能判斷是否勝任紀錄整理與編碼工作。",
               "先核對真實任務、標準與責任邊界，再判斷是否繼續。"
             ]
           },
@@ -12805,7 +12610,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "entries": [
-              "綜合建議：把訊號與具體工作樣本、監督反饋和崗位要求對照。",
+              "綜合建議：把訊號與具體工作樣本、監督反饋和職務要求對照。",
               "不以任何單一測評代替資格與合規核對。"
             ]
           },
@@ -12820,7 +12625,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "適配訊號：願意反覆核對患者身份與編碼依據、遵守隱私與記錄規範、能在重複任務與時間壓力下保持一致。謹慎條件：若難以承受高精確要求或不願長期做記錄留痕，可先比較相鄰方向。"
+              "適合的工作習慣：願意反覆核對患者身份與編碼依據、遵守隱私與紀錄規範、能在重複任務與時間壓力下保持一致。謹慎條件：若難以承受高精確要求或不願長期做紀錄留痕，可先比較相鄰方向。"
             ]
           },
           "id": "medical-records-and-health-information-technicians.fit.riasec-fit-block.7",
@@ -12834,7 +12639,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "到「入行與 U 檔：歸屬與分類複核」做紙面練習。"
+              "到「入行與 U 檔：歸屬與分類複查」做紙筆練習。"
             ]
           },
           "id": "medical-records-and-health-information-technicians.fit.personality-fit-block.8",
@@ -12856,7 +12661,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "編碼或分類錯誤：編碼與分類時，觸發條件為未按編碼規則複核或未保留依據；可能影響報銷、統計與診療追溯；控制為按規則複核並由責任人確認。"
+              "編碼或分類錯誤：編碼與分類時，觸發條件為未按編碼規則複查或未保留依據；可能影響報銷、統計與診療追溯；控制為按規則複查並由責任人確認。"
             ]
           },
           "id": "medical-records-and-health-information-technicians.risk.career-risk-cards.1",
@@ -12870,7 +12675,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "記錄缺失或不完整：核對完整性清單，向醫生或其他相關人員請求確認、補資料並按機構更正流程留痕；不得憑猜測補寫病歷原始內容。"
+              "紀錄缺失或不完整：核對完整性清單，向醫生或其他相關人員請求確認、補資料並按機構更正流程留痕；不得憑猜測補寫病歷原始內容。"
             ]
           },
           "id": "medical-records-and-health-information-technicians.risk.career-risk-cards.2",
@@ -12884,7 +12689,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "越權釋出或披露：資訊釋出時，觸發條件為未按授權與法規確認範圍；可能違反隱私法規與機構政策；控制為按授權與法規確認釋出範圍。"
+              "越權公佈或披露：資訊公佈時，觸發條件為未按授權與法規確認範圍；可能違反隱私法規與機構政策；控制為按授權與法規確認公佈範圍。"
             ]
           },
           "id": "medical-records-and-health-information-technicians.risk.career-risk-cards.3",
@@ -12898,7 +12703,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "患者身份混淆：錄入與索引時，觸發條件為未按身份核對流程確認記錄歸屬；可能把資訊關聯到錯誤患者；控制為按身份核對流程確認。"
+              "患者身份混淆：錄入與索引時，觸發條件為未按身份核對流程確認紀錄歸屬；可能把資訊關聯到錯誤患者；控制為按身份核對流程確認。"
             ]
           },
           "id": "medical-records-and-health-information-technicians.risk.career-risk-cards.4",
@@ -12912,7 +12717,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "共同升級規則：一旦記錄、編碼或隱私狀態出現疑問，先隔離相關記錄，把事實、影響和待決問題交有許可權者確認後再繼續；時間壓力下也不跳過稽核。"
+              "共同通報上級規則：一旦紀錄、編碼或隱私狀態出現疑問，先隔離相關紀錄，把事實、影響和待決問題交有權限者確認後再繼續；時間壓力下也不跳過稽核。"
             ]
           },
           "id": "medical-records-and-health-information-technicians.risk.career-risk-cards.5",
@@ -12934,13 +12739,14 @@
           "copy_key": "career.item.recruitment-sample",
           "data": {
             "paragraphs": [
-              "廣西具名高層次招聘列病案資訊管理科技師崗，崗位號 36，要求範圍屬於該醫院與招聘層級。"
+              "病歷管理、醫務行政和系統維運會有不同職掌。"
             ]
           },
           "id": "medical-records-and-health-information-technicians.path.recruitment-sample.1",
           "source_refs": [
-            "cn-work-example"
+            "tw-local-reference"
           ],
+          "title": "職缺與任用資料",
           "type": "notice"
         },
         {
@@ -12957,45 +12763,45 @@
             "column_labels": [
               "能力階段",
               "任務",
-              "許可權邊界",
+              "權限邊界",
               "可核對證據",
               "下一步條件"
             ],
             "rows": [
               [
                 "監督學習",
-                "在監督下整理記錄並錄入資料",
-                "不得越權釋出記錄",
-                "整理與錄入記錄",
-                "依訓練、質量評價與具體崗位授權，不按固定年限晉級。"
+                "在監督下整理紀錄並錄入資料",
+                "不得越權公佈紀錄",
+                "整理與錄入紀錄",
+                "依訓練、品質評價與具體職務授權，不按固定年限晉級。"
               ],
               [
-                "記錄整理",
-                "獨立完成常見記錄的整理與資料校驗",
-                "編碼與釋出由責任人確認",
-                "資料校驗記錄",
-                "依訓練、質量評價與具體崗位授權，不按固定年限晉級。"
+                "紀錄整理",
+                "獨立完成常見紀錄的整理與資料校驗",
+                "編碼與公佈由責任人確認",
+                "資料校驗紀錄",
+                "依訓練、品質評價與具體職務授權，不按固定年限晉級。"
               ],
               [
                 "分類編碼訓練",
                 "按編碼規則分類診斷與操作並保留依據",
-                "編碼結論須經複核",
-                "編碼與依據記錄",
-                "依訓練、質量評價與具體崗位授權，不按固定年限晉級。"
+                "編碼結論須經複查",
+                "編碼與依據紀錄",
+                "依編碼規定和已完成的診療原件做疾病分類，遇到資料疑義請權責窗口釐清。"
               ],
               [
-                "稽核能力核驗",
+                "稽核能力核對",
                 "負責完整性與合規稽核",
-                "釋出範圍由機構確認",
-                "稽核與缺項記錄",
-                "依訓練、質量評價與具體崗位授權，不按固定年限晉級。"
+                "公佈範圍由機構確認",
+                "稽核與缺項紀錄",
+                "辦理授權內的查詢或交接，保留作業時間、變更原因和適用文件。"
               ],
               [
-                "帶教/流程改進",
-                "在授權範圍內帶教與改進流程",
+                "指導新人/流程改進",
+                "在授權範圍內指導新人與改進流程",
                 "不得替代機構管理與法規判斷",
-                "帶教與流程改進記錄",
-                "依訓練、質量評價與具體崗位授權，不按固定年限晉級。"
+                "指導新人與流程改進紀錄",
+                "辦理授權內的查詢或交接，保留作業時間、變更原因和適用文件。"
               ]
             ]
           },
@@ -13014,22 +12820,22 @@
               {
                 "id": "medical-records-and-health-information-technicians.employer-evidence.1",
                 "values": [
-                  "準備核驗",
-                  "美國 BLS 將高中後非學位證書列為典型入門教育。機構的編碼培訓、證書偏好和病歷訪問許可權另核。"
+                  "準備核對",
+                  "美國 BLS 將高中後非學位證書列為典型入門教育。機構的編碼訓練、證書偏好和病歷訪問權限另核。"
                 ]
               },
               {
                 "id": "medical-records-and-health-information-technicians.employer-evidence.2",
                 "values": [
                   "編輯證據建議",
-                  "若崗位用數量或質量指標評價，先核取樣、欄位與稽核方式；本頁未核僱主樣本，不聲稱行業普遍採用。"
+                  "若職務用數量或品質指標評價，先核取樣、欄位與稽核方式；本頁未核僱主樣本，不聲稱產業普遍採用。"
                 ]
               },
               {
                 "id": "medical-records-and-health-information-technicians.employer-evidence.3",
                 "values": [
                   "邊界",
-                  "證書、編碼認證與機構授權不是同一狀態；能否釋出記錄取決於僱主政策與法規。"
+                  "證書、編碼認證與機構授權不是同一狀態；能否公佈紀錄取決於僱主政策與法規。"
                 ]
               }
             ]
@@ -13050,16 +12856,16 @@
               {
                 "id": "medical-records-and-health-information-technicians.portfolio.one",
                 "values": [
-                  "U 檔：歸屬與分類複核",
-                  "紙面題設 D2 把 K 對映到 C1、L 對映到 C2。只有編號一致、標籤有效且批准為是才可轉下一步。U101 為 K、附件 U101、已批；U102 為 L、附件 U120、已批；U103 標籤未知、附件 U103、待批。變式只把 U102 的附件號改為 U102。",
-                  "不使用真實或所謂脫敏患者資料；純虛構普通檔案題。"
+                  "U 檔：歸屬與分類複查",
+                  "紙筆題設 D2 把 K 對照到 C1、L 對照到 C2。只有編號一致、標籤有效且核准為是才可轉下一步。U101 為 K、附件 U101、已批；U102 為 L、附件 U120、已批；U103 標籤未知、附件 U103、待批。變式只把 U102 的附件號改為 U102。",
+                  "不使用真實或所謂脫敏患者資料；純情境普通檔案題。"
                 ]
               },
               {
                 "id": "medical-records-and-health-information-technicians.portfolio.two",
                 "values": [
                   "可檢查產出",
-                  "三張檔案核對表、分類依據、歸屬/標籤/批准未決請求與糾錯版。",
+                  "三張檔案核對表、分類依據、歸屬/標籤/核准未決請求與糾錯版。",
                   "保留原值，寫更正依據、待核事項和交接物件。完成後到常見問題開啟摺疊參考解。"
                 ]
               }
@@ -13084,7 +12890,7 @@
             "column_labels": [
               "場景",
               "行動",
-              "複核",
+              "複查",
               "證據"
             ],
             "rows": [
@@ -13098,19 +12904,19 @@
                 "面試現場",
                 "說明如何按分類系統核對編碼依據",
                 "由面試方確認結論邏輯",
-                "結論與升級路徑說明"
+                "結論與通報上級路徑說明"
               ],
               [
                 "監督學習階段",
-                "在監督下完成記錄整理與編碼",
-                "由主管複核編碼質量",
-                "整理與編碼記錄"
+                "在監督下完成紀錄整理與編碼",
+                "由主管複查編碼品質",
+                "整理與編碼紀錄"
               ],
               [
                 "試用階段評價",
-                "由僱主核實際體系訓練與質量",
+                "由僱主核實際制度訓練與品質",
                 "獨立範圍依機構授權，不由試用結束自動取得",
-                "監督反饋與許可權範圍說明"
+                "監督反饋與權限範圍說明"
               ]
             ]
           },
@@ -13137,7 +12943,7 @@
                 "id": "medical-records-and-health-information-technicians.trial.day3",
                 "values": [
                   "第3—5天，每天30—60分鐘",
-                  "核對編號、分類和批准記錄，並保留原值。"
+                  "核對編號、分類和核準紀錄，並保留原值。"
                 ]
               },
               {
@@ -13153,7 +12959,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "timeline"
+          "type": "timeline",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -13171,7 +12978,7 @@
             "column_labels": [
               "狀態",
               "證明",
-              "核驗來源",
+              "核對來源",
               "條件",
               "邊界",
               "責任方",
@@ -13181,19 +12988,19 @@
               [
                 "學歷",
                 "BLS通常高中後證書；部分高中+醫療經驗，另一些需副學士或更高教育",
-                "用人單位與院校",
-                "按崗位核驗",
+                "用人機構與院校",
+                "按職務核對",
                 "學歷不等同執業或授權",
-                "用人單位",
-                "按崗位要求核對"
+                "用人機構",
+                "按職務要求核對"
               ],
               [
-                "編碼培訓",
-                "編碼課程與結業記錄",
-                "培訓機構",
-                "按編碼體系核驗",
-                "課程不等同獨立釋出",
-                "培訓機構與僱主",
+                "編碼訓練",
+                "編碼課程與結業紀錄",
+                "訓練機構",
+                "按編碼制度核對",
+                "課程不等同獨立公佈",
+                "訓練機構與僱主",
                 "核對課程範圍"
               ],
               [
@@ -13207,28 +13014,28 @@
               ],
               [
                 "如法域適用註冊/執照",
-                "僅在具體職位和法域確實要求時核驗，不由職業分類推定",
+                "僅在具體職位和法域確實要求時核對，不由職業分類推定",
                 "主管部門",
-                "按所在地規則核驗",
-                "註冊不等同機構釋出授權",
+                "按所在地規則核對",
+                "註冊不等同機構公佈授權",
                 "主管部門",
                 "核對適用範圍"
               ],
               [
                 "機構授權",
-                "崗位授權與許可權說明",
-                "用人單位",
-                "按機構流程核驗",
+                "職務授權與權限說明",
+                "用人機構",
+                "按機構流程核對",
                 "授權不等同臨床判斷權",
-                "用人單位",
+                "用人機構",
                 "核對授權鏈"
               ],
               [
-                "資訊釋出權",
-                "釋出與披露流程記錄",
+                "資訊公佈權",
+                "公佈與披露流程紀錄",
                 "機構與責任人",
-                "按記錄型別與流程核驗",
-                "釋出不等同醫療決策",
+                "按紀錄類型與流程核對",
+                "公佈不等同醫療決策",
                 "機構責任人",
                 "按流程確認"
               ]
@@ -13247,7 +13054,7 @@
           "copy_key": "career.item.credential-boundary",
           "data": {
             "paragraphs": [
-              "資格邊界：證書、學位、編碼認證、機構授權與資訊釋出不是同一狀態；真實要求必須回到僱主、記錄系統與所在地隱私法規，認證不等於釋出授權。"
+              "資格邊界：證書、學位、編碼認證、機構授權與資訊公佈不是同一狀態；真實要求必須回到僱主、紀錄系統與所在地隱私法規，認證不等於公佈授權。"
             ]
           },
           "id": "medical-records-and-health-information-technicians.path.credential-boundary.8",
@@ -13262,13 +13069,51 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "能力階梯：進入本職業前應核對官方職業範圍、真實僱主要求、教育與訓練、所在地醫療資訊與隱私規則，以及在監督下的任務；晉級依據是可複核的編碼、稽核與釋出記錄，不是保證年限。"
+              "能力階梯：進入本職業前應核對官方職業範圍、真實僱主要求、教育與訓練、所在地醫療資訊與隱私規則，以及在監督下的任務；晉級依據是可複查的編碼、稽核與公佈紀錄，不是保證年限。"
             ]
           },
           "id": "medical-records-and-health-information-technicians.path.career-path-block.9",
           "source_refs": [
             "bls-ooh",
             "onet-summary"
+          ],
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "用三筆教學資料分別標示已歸檔、缺出院摘要、姓名欄不一致。為每筆寫出待辦和接手視窗。變式：其中一筆有兩個不同日期的摘要版本。"
+            ]
+          },
+          "id": "medical-records-and-health-information-technicians.path.entry-work-sample-data.1",
+          "title": "紙筆試做",
+          "type": "notice"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "分開列缺件和身分疑義，交還相應單位確認。遇版本差異先記日期和來源，等有權責人員核定後再更新狀態；練習用資料無須個資。"
+            ]
+          },
+          "id": "medical-records-and-health-information-technicians.path.entry-work-sample-data.2",
+          "title": "示範答案",
+          "type": "notice"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-path-block",
+          "data": {
+            "paragraphs": [
+              "先比較醫院病歷組、疾病分類和健康資訊職缺。從公開教學資料練習追蹤缺件，並就職缺核對指定證明、醫務行政或編碼經驗。"
+            ]
+          },
+          "id": "medical-records-and-health-information-technicians.path.career-path-block.tw",
+          "source_refs": [
+            "tw-local-reference"
           ],
           "type": "prose"
         }
@@ -13299,7 +13144,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "BLS 表 1.2（美國本職業 29-2072）：2025 年約 200,700 個崗位，2035 年預計約 216,300 個，變化 7.8%，年均約 14,000 個職位空缺，含人員替補。人數分別取整。"
+              "適用於所列來源及樣本範圍。"
             ]
           },
           "id": "medical-records-and-health-information-technicians.market-signals.market-signal-card.2",
@@ -13313,7 +13158,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "招聘樣本只能說明取樣時間、地區和崗位組合中的需求，不是全國需求率；電子病歷與編碼系統改變的是部分任務而非全部責任。"
+              "招募樣本只能說明取樣時間、地區和職務組閤中的需求，不是全國需求率；電子病歷與編碼系統改變的是部分任務而非全部責任。"
             ]
           },
           "id": "medical-records-and-health-information-technicians.market-signals.market-signal-card.3",
@@ -13327,7 +13172,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "BLS本職業手冊預計AI驅動的編碼提高效率可能影響人員需求，這是職業預測中的判斷，未給機構採用率、裁員比例或替代日期。O*NET任務和招聘軟體是職責/技能背景；ILO全球暴露研究不等於本職業採用實測。紙面練習只使用虛構材料。可讓工具整理輸入，再由人核對編號、字典、批准和交接依據。"
+              "BLS本職業手冊預計AI驅動的編碼提高效率可能影響人員需求，這是職業預測中的判斷，未給機構採用率、裁員比例或替代日期。O*NET任務和招募軟體是職責/技能背景；ILO全球暴露研究不等於本職業採用實測。紙筆練習只使用情境材料。可讓工具整理輸入，再由人核對編號、字典、核准和交接依據。"
             ]
           },
           "id": "medical-records-and-health-information-technicians.market-signals.market-signal-card.4",
@@ -13341,7 +13186,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "相鄰轉型：向健康資訊學、文件管理或醫療行政方向轉型，需逐項核對工具、資格與責任差異；每條路徑都要補齊與新輸出相對應的證據。"
+              "相鄰轉型：向健康資訊學、檔案管理或醫療行政方向轉型，需逐項核對工具、資格與責任差異；每條路徑都要補齊與新輸出相對應的證據。"
             ]
           },
           "id": "medical-records-and-health-information-technicians.market-signals.market-signal-card.5",
@@ -13364,19 +13209,18 @@
           "data": {
             "entries": [
               {
-                "answer": "O*NET美國受訪者各題選項：88%每天郵件、89%每天面對面討論、79%每天電話；72%認為團隊極其重要、78%認為精確極其重要、48%認為重複同樣任務極其重要、78%每天受控室內、47%持續與人接觸；53%每週而非每天有時間壓力，71%有一些決策自由，33%認為決策對同事/公司結果的影響重要，79%典型工作周40小時。各數來自不同題目，不是事故率或中國調查。BLS描述多數全職，在全天營業醫院等可能需夜班或週末。",
+                "answer": "住院病歷在出院後要完成整理。部分班次會集中處理未結案文件或跨科聯繫；日常工作多在醫院行政區和資料系統。整理出院病歷及未完文件，按院內規則追蹤缺件。",
                 "id": "medical-records-and-health-information-technicians.faq.1",
-                "question": "病案與衛生資訊記錄專員的日常工作與工時如何？",
+                "question": "病歷資訊與疾病分類人員的日常工作與工時如何？",
                 "question_key": "career.faq.medical-records-and-health-information-technicians.1",
                 "source_refs": [
-                  "onet-summary",
-                  "bls-ooh"
+                  "tw-local-reference"
                 ]
               },
               {
-                "answer": "本職業以醫療記錄整理、分類編碼與合規處理為主；健康資訊學專家結合護理/資訊學協助健康系統設計與實施；文件管理專員實施企業電子記錄系統和流程；管理諮詢分析師研究組織與流程。醫師助理在醫師監督下提供診療，註冊護士承擔護理評估和照護並需執照或註冊。各方向準備與許可權不互換。",
+                "answer": "本職業以醫療紀錄整理、分類編碼與合規處理為主；健康資訊學專家結合護理/資訊學協助健康系統設計與實施；檔案管理專員實施企業電子紀錄系統和流程；管理諮詢分析師研究組織與流程。醫師助理在醫師監督下提供診療，護理師承擔護理評估和照護並需執照或註冊。各方向準備與權限不互換。",
                 "id": "medical-records-and-health-information-technicians.faq.2",
-                "question": "這個職業與相鄰職業如何區分？",
+                "question": "這個職業與相近職務如何區分？",
                 "question_key": "career.faq.medical-records-and-health-information-technicians.2",
                 "source_refs": [
                   "adj-15-1211.01",
@@ -13387,7 +13231,7 @@
                 ]
               },
               {
-                "answer": "看可觀察行為：能否按標準分類系統與手冊核對編碼依據、能否按清單核對記錄完整性與合規、能否按隱私要求處理訪問與披露、能否在重複任務與時間壓力下保持一致；CI 興趣程式碼只描述活動偏好，不能決定勝任或資格。",
+                "answer": "看可觀察行為：能否按標準分類系統與手冊核對編碼依據、能否按清單核對紀錄完整性與合規、能否按隱私要求處理訪問與披露、能否在重複任務與時間壓力下保持一致；CI 興趣代碼只描述活動偏好，不能決定勝任或資格。",
                 "id": "medical-records-and-health-information-technicians.faq.3",
                 "question": "什麼訊號說明我可能適合？",
                 "question_key": "career.faq.medical-records-and-health-information-technicians.3",
@@ -13396,7 +13240,7 @@
                 ]
               },
               {
-                "answer": "BLS 認為，採用提高編碼效率的 AI 工具可能影響美國崗位需求。實際使用時，獲准的工具可協助整理資料或提示缺項，工作人員仍需核對歸屬、編碼依據和披露許可權。BLS 未給本職業的採用率或裁員比例。",
+                "answer": "BLS 認為，採用提高編碼效率的 AI 工具可能影響美國職務需求。實際使用時，獲準的工具可協助整理資料或提示缺項，工作人員仍需核對歸屬、編碼依據和披露權限。BLS 未給本職業的採用率或裁員比例。",
                 "id": "medical-records-and-health-information-technicians.faq.4",
                 "question": "AI 會如何影響這個職業的工作？",
                 "question_key": "career.faq.medical-records-and-health-information-technicians.4",
@@ -13406,7 +13250,7 @@
                 ]
               },
               {
-                "answer": "編碼判斷與依據、記錄完整性與合規結論、隱私披露範圍與釋出授權，必須由有許可權的人按職責負責；ILO 的暴露度框架不能解釋為崗位流失機率，使用工具仍需核對資料許可、隱私與安全以及驗證。",
+                "answer": "編碼判斷與依據、紀錄完整性與合規結論、隱私披露範圍與公佈授權，必須由有權限的人按職責負責；ILO 的暴露度框架不能解釋為職務流失機率，使用工具仍需核對資料許可、隱私與安全以及驗證。",
                 "id": "medical-records-and-health-information-technicians.faq.5",
                 "question": "哪些關鍵判斷必須由專業人員負責？",
                 "question_key": "career.faq.medical-records-and-health-information-technicians.5",
@@ -13416,16 +13260,17 @@
                 ]
               },
               {
-                "answer": "本頁未取得中國大陸全國本職業工資分佈；國家統計局為行業聚合，不用其均值或美國數字補填，也不推斷全國不存在公開資料。",
+                "answer": "臺灣醫院多依職稱、契約或編制職等敘薪。病歷整理、疾病分類及健康資訊系統三類工作可各自查職缺，避免和醫師、醫檢師薪資混在一起。",
                 "id": "medical-records-and-health-information-technicians.faq.6",
-                "question": "中國大陸薪資證據是什麼？",
+                "question": "臺灣薪資要看哪些條件？",
                 "question_key": "career.faq.medical-records-and-health-information-technicians.6",
                 "source_refs": [
-                  "nbs-wages"
+                  "tw-local-reference",
+                  "tw-mol-pay-survey"
                 ]
               },
               {
-                "answer": "2025 年 5 月美國本職業 29-2072全國年薪中位數 51,140 美元，時薪中位數 24.59 美元。年薪第 10、25、50、75、90 分位依次為 37,000、43,490、51,140、64,820、81,150 美元。",
+                "answer": "美國職類表列薪資為 51,140 美元/年（2025-05）。",
                 "id": "medical-records-and-health-information-technicians.faq.7",
                 "question": "美國薪資證據是什麼？",
                 "question_key": "career.faq.medical-records-and-health-information-technicians.7",
@@ -13434,24 +13279,12 @@
                 ]
               },
               {
-                "answer": "在中國大陸，可先查醫院病案科的病案資訊或編碼崗。四川大學華西醫院 2023 年病案疾病編碼崗要求碩士及以上學歷和醫學背景，工作包括核對病案首頁、向科室查證缺項並編碼。這是單院歷史崗位。看當前公告時，分別核對專業、學歷和實際授權。 美國 BLS 將高中後非學位教育列為典型入門準備。部分崗位接受高中學歷和醫療機構工作經驗，部分要求副學士或本科。是否需要認證以崗位要求為準。",
+                "answer": "病歷資訊人員整理病歷文件、檢查完整性並依分工辦理疾病分類或調閱。",
                 "id": "medical-records-and-health-information-technicians.faq.8",
-                "question": "入行和訓練路徑通常是什麼樣的？",
+                "question": "臺灣入行如何準備？",
                 "question_key": "career.faq.medical-records-and-health-information-technicians.8",
                 "source_refs": [
-                  "cn-west-china-coding",
-                  "bls-ooh",
-                  "bls-ep-2025-2035",
-                  "cn-work-example"
-                ]
-              },
-              {
-                "answer": "原題：U101 的 K 對應 C1，附件 U101 與檔案號一致，且已批准，可以流轉。U102 的 L 對應 C2 且已批准，但附件 U120 與檔案號 U102 不符，暫停並請檔案登記人員核對歸屬。U103 編號一致，但標籤未知、批准待定，暫停分類和流轉，分別向標籤維護人員和批准人核對。變式：只把 U102 的附件號更正為 U102，三項條件均滿足，按 C2 流轉。U101 和 U103 的判斷不變。保留原附件號 U120，在糾錯版記錄新值與核對依據。",
-                "id": "medical-records-and-health-information-technicians.faq.paper-exercise",
-                "question": "紙面練習參考解（完成後開啟）",
-                "question_key": "career.faq.medical-records-and-health-information-technicians.paper-exercise",
-                "source_refs": [
-                  "paper-exercise"
+                  "tw-local-reference"
                 ]
               }
             ]
@@ -13467,13 +13300,13 @@
           "copy_key": "career.item.boundary-notice",
           "data": {
             "paragraphs": [
-              "本頁用於美國29-2072.00職業探索，醫學文件解釋服務於編碼，不授臨床診斷權；實際編碼、改正記錄、訪問與披露依適用規則、訓練和機構授權。試做僅用下列編輯虛構的普通檔案，不含患者資訊，也不是真實醫療編碼、釋出或資格考核。"
+              "本頁用於美國29-2072.00職業探索，醫學檔案解釋服務於編碼，不授臨床診斷權；實際編碼、改正紀錄、訪問與披露依適用規則、訓練和機構授權。試做僅用下列編輯情境的普通檔案，不含患者資訊，也不是真實醫療編碼、公佈或資格考核。"
             ]
           },
           "id": "medical-records-and-health-information-technicians.sources.boundary-notice.2",
           "source_refs": [
             "source-pack-onet-details",
-            "nbs-wages"
+            "tw-mol-pay-survey"
           ],
           "type": "prose"
         }
@@ -13491,40 +13324,40 @@
           "data": {
             "entries": [
               {
-                "entity": "病案与卫生信息记录专员",
+                "entity": "病案與衛生資訊紀錄專員",
                 "id": "navigation-1",
                 "relation": "career.section",
                 "url": "/zh/tests/holland-career-interest-test-riasec"
               },
               {
-                "entity": "病案与卫生信息记录专员",
+                "entity": "病案與衛生資訊紀錄專員",
                 "id": "navigation-2",
                 "relation": "career.section",
-                "url": "/zh/tests/mbti-personality-test-16-personality-types"
+                "url": "/zh-TW/tests/mbti-personality-test-16-personality-types"
               },
               {
-                "entity": "病案与卫生信息记录专员",
+                "entity": "病案與衛生資訊紀錄專員",
                 "id": "navigation-3",
                 "relation": "career.section",
-                "url": "/zh/tests/big-five-personality-test-ocean-model"
+                "url": "/zh-TW/tests/big-five-personality-test-ocean-model"
               },
               {
-                "entity": "病案与卫生信息记录专员",
+                "entity": "病案與衛生資訊紀錄專員",
                 "id": "navigation-4",
                 "relation": "career.section",
-                "url": "/zh/tests/mbti-personality-test-16-personality-types"
+                "url": "/zh-TW/tests/mbti-personality-test-16-personality-types"
               },
               {
-                "entity": "病案与卫生信息记录专员",
+                "entity": "病案與衛生資訊紀錄專員",
                 "id": "navigation-5",
                 "relation": "career.section",
-                "url": "/zh/tests/big-five-personality-test-ocean-model"
+                "url": "/zh-TW/tests/big-five-personality-test-ocean-model"
               },
               {
-                "entity": "病案与卫生信息记录专员",
+                "entity": "病案與衛生資訊紀錄專員",
                 "id": "navigation-6",
                 "relation": "career.section",
-                "url": "/zh/career/jobs/medical-records-and-health-information-technicians"
+                "url": "/zh-TW/career/jobs/medical-records-and-health-information-technicians"
               }
             ]
           },
@@ -13554,7 +13387,7 @@
                 "limitation": "全球任務暴露研究不提供採用率、失業機率或監管與授權依據。",
                 "market": "GLOBAL",
                 "name": "Generative AI and Jobs: A Refined Global Index of Occupational Exposure",
-                "period": "ILO2025；本輪讀出版概覽與摘要",
+                "period": "ILO2025；這裡讀出版概覽與摘要",
                 "publisher": "International Labour Organization",
                 "scope": "market_signal",
                 "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
@@ -13562,22 +13395,7 @@
               {
                 "accessed_at": "2026-10-03",
                 "details": [
-                  "本視窗核官方行業聚合，無安全的本職業全國工資對映。"
-                ],
-                "evidence_type": "official industry wage statistics",
-                "id": "nbs-wages",
-                "limitation": "中文頁面語言不證明該美國職業分類在中國大陸存在精確等價對映；不使用行業均值或美國資料填補。",
-                "market": "CN",
-                "name": "2025年城鎮單位就業人員年平均工資情況",
-                "period": "2025行業工資；2026釋出",
-                "publisher": "國家統計局",
-                "scope": "industry_proxy",
-                "url": "https://www.stats.gov.cn/english/PressRelease/202605/t20260518_1963740.html"
-              },
-              {
-                "accessed_at": "2026-10-03",
-                "details": [
-                  "本輪核25項認證目錄，含CCA/CPC/CMC等；RHIT是報告職位名，不在本次25項列表；目錄由CareerOneStop供數，不證明個人資格或統一強制。"
+                  "這裡核25項認證目錄，含CCA/CPC/CMC等；RHIT是報告職位名，不在本次25項列表；目錄由CareerOneStop供數，不證明個人資格或統一強制。"
                 ],
                 "evidence_type": "official credential directory",
                 "id": "onet-cert",
@@ -13607,14 +13425,14 @@
               {
                 "accessed_at": "2026-10-03",
                 "details": [
-                  "本輪讀23項：8項≥1%、6項不足1%、9項無比例；不是採用率。"
+                  "這裡讀23項：8項≥1%、6項不足1%、9項無比例；不是採用率。"
                 ],
                 "evidence_type": "official job-posting technology summary",
                 "id": "onet-hot",
-                "limitation": "招聘資訊中的工具提及不能衡量熟練度、採用率或自動化率。",
+                "limitation": "招募資訊中的工具提及不能衡量熟練度、採用率或自動化率。",
                 "market": "US",
                 "name": "Hot Technologies 29-2072.00 Medical Records Specialists",
-                "period": "2025美國Lightcast招聘提及",
+                "period": "2025美國Lightcast招募提及",
                 "publisher": "O*NET OnLine, U.S. Department of Labor",
                 "scope": "exact",
                 "url": "https://www.onetonline.org/link/hot_tech/29-2072.00"
@@ -13622,11 +13440,11 @@
               {
                 "accessed_at": "2026-10-03",
                 "details": [
-                  "就業預測採用 BLS 表 1.2。具名招聘按原樣本解讀。"
+                  "就業預測採用 BLS 表 1.2。具名招募按原樣本解讀。"
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "onet-summary",
-                "limitation": "本資料用於美國職業。中國大陸的職業對應和授權須另行核對。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "US",
                 "name": "29-2072.00 Medical Records Specialists",
                 "period": "O*NET2026職業摘要；查閱2026-10-03",
@@ -13641,7 +13459,7 @@
                 ],
                 "evidence_type": "official employment data",
                 "id": "onet-trends",
-                "limitation": "本職業舊期預測，非BLS新期，不是錄用機率。",
+                "limitation": "本職業舊期預測，非BLS新期，不是錄取機率。",
                 "market": "US",
                 "name": "National Employment Trends 29-2072.00 Medical Records Specialists",
                 "period": "職業資料或動態查詢",
@@ -13671,7 +13489,7 @@
                 ],
                 "evidence_type": "official custom occupation profile",
                 "id": "source-pack-onet-custom",
-                "limitation": "本資料適用於所列美國職業。中國大陸職業對應、工資和法定授權另查當地原證。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "US",
                 "name": "29-2072.00 - Medical Records Specialists",
                 "period": "current page; accessed 2026-09-02",
@@ -13686,7 +13504,7 @@
                 ],
                 "evidence_type": "official occupation details",
                 "id": "source-pack-onet-details",
-                "limitation": "本資料適用於所列美國職業。中國大陸職業對應、工資和法定授權另查當地原證。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "US",
                 "name": "29-2072.00 - Medical Records Specialists",
                 "period": "current page; accessed 2026-09-02",
@@ -13697,14 +13515,14 @@
               {
                 "accessed_at": "2026-10-03",
                 "details": [
-                  "本輪讀23項：8項≥1%、6項不足1%、9項無比例；不是採用率。"
+                  "這裡讀23項：8項≥1%、6項不足1%、9項無比例；不是採用率。"
                 ],
                 "evidence_type": "official technology profile",
                 "id": "source-pack-onet-hot_tech",
-                "limitation": "本資料適用於所列美國職業。中國大陸職業對應、工資和法定授權另查當地原證。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "US",
                 "name": "Hot Technologies: 29-2072.00 - Medical Records Specialists",
-                "period": "2025美國Lightcast招聘提及",
+                "period": "2025美國Lightcast招募提及",
                 "publisher": "O*NET OnLine",
                 "scope": "exact",
                 "url": "https://www.onetonline.org/link/hot_tech/29-2072.00"
@@ -13712,11 +13530,11 @@
               {
                 "accessed_at": "2026-11-10",
                 "details": [
-                  "2025 年美國病案與衛生資訊記錄人員的就業分佈：醫療保健和社會援助 63%，專業、科學和技術服務 10%，其他行業 27%。 這些是就業佔比。"
+                  "這些是就業佔比。"
                 ],
                 "evidence_type": "official industry distribution",
                 "id": "source-pack-onet-industry",
-                "limitation": "僅用於美國 29-2072.00 就業分佈。工資與就業預測另查對應原表。",
+                "limitation": "僅用於美國 29-2072.00 就業分佈。薪資與就業預測另查對應原表。",
                 "market": "US",
                 "name": "Industries: 29-2072.00 - Medical Records Specialists",
                 "period": "2025 年美國就業",
@@ -13727,11 +13545,11 @@
               {
                 "accessed_at": "2026-10-03",
                 "details": [
-                  "本輪核25項認證目錄，含CCA/CPC/CMC等；RHIT是報告職位名，不在本次25項列表；目錄由CareerOneStop供數，不證明個人資格或統一強制。"
+                  "這裡核25項認證目錄，含CCA/CPC/CMC等；RHIT是報告職位名，不在本次25項列表；目錄由CareerOneStop供數，不證明個人資格或統一強制。"
                 ],
                 "evidence_type": "official certification discovery",
                 "id": "source-pack-onet-localcert",
-                "limitation": "本資料適用於所列美國職業。中國大陸職業對應、工資和法定授權另查當地原證。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "US",
                 "name": "National Certifications: 29-2072.00 - Medical Records Specialists",
                 "period": "CareerOneStop認證目錄；查閱2026-10-03",
@@ -13742,11 +13560,11 @@
               {
                 "accessed_at": "2026-10-03",
                 "details": [
-                  "本輪核1013課程目錄計數、前列記錄技術/編碼/記錄管理類別及證書至碩士等層次和供數日期；未逐一核全部招生/認可。"
+                  "這裡核1013課程目錄計數、前列紀錄技術/編碼/紀錄管理類別及證書至碩士等層次和供數日期；未逐一核全部招生/認可。"
                 ],
                 "evidence_type": "official local training discovery",
                 "id": "source-pack-onet-localtraining",
-                "limitation": "本資料適用於所列美國職業。中國大陸職業對應、工資和法定授權另查當地原證。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "US",
                 "name": "National Training: 29-2072.00 - Medical Records Specialists",
                 "period": "IPEDS2025—26目錄/2024—25授予情況",
@@ -13757,14 +13575,14 @@
               {
                 "accessed_at": "2026-10-03",
                 "details": [
-                  "本輪完整核五年薪/時薪：37,000/43,490/51,140/64,820/81,150；17.79/20.91/24.59/31.17/39.01。"
+                  "這裡完整核五年薪/時薪：37,000/43,490/51,140/64,820/81,150；17.79/20.91/24.59/31.17/39.01。"
                 ],
                 "evidence_type": "O*NET display of BLS OEWS wage data",
                 "id": "source-pack-onet-localwages",
-                "limitation": "美國29-2072.00全國本職業；分位不是起薪，不換成中國工資。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "US",
                 "name": "National Wages: 29-2072.00 - Medical Records Specialists",
-                "period": "2025BLS工資；查閱2026-10-03",
+                "period": "2025BLS薪資；查閱2026-10-03",
                 "publisher": "O*NET / U.S. Bureau of Labor Statistics",
                 "scope": "exact",
                 "url": "https://www.onetonline.org/link/localwages/29-2072.00"
@@ -13772,11 +13590,11 @@
               {
                 "accessed_at": "2026-10-03",
                 "details": [
-                  "就業預測採用 BLS 表 1.2。具名招聘按原樣本解讀。"
+                  "就業預測採用 BLS 表 1.2。具名招募按原樣本解讀。"
                 ],
                 "evidence_type": "official occupation summary",
                 "id": "source-pack-onet-summary",
-                "limitation": "本資料適用於所列美國職業。中國大陸職業對應、工資和法定授權另查當地原證。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "US",
                 "name": "29-2072.00 - Medical Records Specialists",
                 "period": "O*NET2026職業摘要；查閱2026-10-03",
@@ -13787,13 +13605,13 @@
               {
                 "accessed_at": "2026-10-03",
                 "details": [
-                  "本輪核教育/認證偏好、夜班週末、AI編碼預期、五行業工資及2025—2035預測。"
+                  "這裡核教育/認證偏好、夜班週末、AI編碼預期、五產業薪資及2025—2035預測。"
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "bls-ooh",
-                "limitation": "本資料用於美國職業。中國大陸的職業對應和授權須另行核對。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "US",
-                "name": "BLS 美國病案與衛生資訊記錄專員職業手冊",
+                "name": "BLS 美國病歷資訊與疾病分類人員職業手冊",
                 "period": "查閱2026-10-03",
                 "publisher": "U.S. Bureau of Labor Statistics",
                 "scope": "exact",
@@ -13802,11 +13620,11 @@
               {
                 "accessed_at": "2026-10-03",
                 "details": [
-                  "本輪實讀目標定義；編輯遷移建議不表示互認。"
+                  "這裡實讀目標定義；編輯遷移建議不表示互認。"
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "adj-15-1211.01",
-                "limitation": "本資料用於美國職業。中國大陸的職業對應和授權須另行核對。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "US",
                 "name": "O*NET目標定義：健康資訊學專家",
                 "period": "查閱2026-10-03",
@@ -13817,13 +13635,13 @@
               {
                 "accessed_at": "2026-10-03",
                 "details": [
-                  "本輪實讀目標定義；編輯遷移建議不表示互認。"
+                  "這裡實讀目標定義；編輯遷移建議不表示互認。"
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "adj-15-1299.03",
-                "limitation": "本資料用於美國職業。中國大陸的職業對應和授權須另行核對。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "US",
-                "name": "O*NET目標定義：文件管理專員",
+                "name": "O*NET目標定義：檔案管理專員",
                 "period": "查閱2026-10-03",
                 "publisher": "O*NET OnLine, U.S. Department of Labor",
                 "scope": "exact",
@@ -13831,12 +13649,10 @@
               },
               {
                 "accessed_at": "2026-10-03",
-                "details": [
-                  "本輪實讀目標定義；編輯遷移建議不表示互認。"
-                ],
+                "details": [],
                 "evidence_type": "official occupation profile",
                 "id": "adj-13-1111.00",
-                "limitation": "本資料用於美國職業。中國大陸的職業對應和授權須另行核對。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "US",
                 "name": "O*NET目標定義：管理諮詢分析師",
                 "period": "查閱2026-10-03",
@@ -13846,12 +13662,10 @@
               },
               {
                 "accessed_at": "2026-10-03",
-                "details": [
-                  "本輪實讀目標定義；編輯遷移建議不表示互認。"
-                ],
+                "details": [],
                 "evidence_type": "official occupation profile",
                 "id": "adj-43-6013.00",
-                "limitation": "本資料用於美國職業。中國大陸的職業對應和授權須另行核對。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "US",
                 "name": "O*NET目標定義：秘書與行政助理（含醫務方向）",
                 "period": "查閱2026-10-03",
@@ -13861,12 +13675,10 @@
               },
               {
                 "accessed_at": "2026-10-03",
-                "details": [
-                  "本輪實讀目標定義；編輯遷移建議不表示互認。"
-                ],
+                "details": [],
                 "evidence_type": "official occupation profile",
                 "id": "adj-11-9111.00",
-                "limitation": "本資料用於美國職業。中國大陸的職業對應和授權須另行核對。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "US",
                 "name": "O*NET目標定義：醫療與健康服務經理",
                 "period": "查閱2026-10-03",
@@ -13876,14 +13688,12 @@
               },
               {
                 "accessed_at": "2026-10-03",
-                "details": [
-                  "本輪實讀目標定義；編輯遷移建議不表示互認。"
-                ],
+                "details": [],
                 "evidence_type": "official occupation profile",
                 "id": "adj-29-1141.00",
-                "limitation": "本資料用於美國職業。中國大陸的職業對應和授權須另行核對。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "US",
-                "name": "O*NET目標定義：註冊護士",
+                "name": "O*NET目標定義：護理師",
                 "period": "查閱2026-10-03",
                 "publisher": "O*NET OnLine, U.S. Department of Labor",
                 "scope": "exact",
@@ -13891,12 +13701,10 @@
               },
               {
                 "accessed_at": "2026-10-03",
-                "details": [
-                  "本輪實讀目標定義；編輯遷移建議不表示互認。"
-                ],
+                "details": [],
                 "evidence_type": "official occupation profile",
                 "id": "adj-29-1071.00",
-                "limitation": "本資料用於美國職業。中國大陸的職業對應和授權須另行核對。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "US",
                 "name": "O*NET目標定義：醫師助理",
                 "period": "查閱2026-10-03",
@@ -13906,12 +13714,10 @@
               },
               {
                 "accessed_at": "2026-10-03",
-                "details": [
-                  "本輪實讀目標定義；編輯遷移建議不表示互認。"
-                ],
+                "details": [],
                 "evidence_type": "official occupation profile",
                 "id": "adj-15-1242.00",
-                "limitation": "本資料用於美國職業。中國大陸的職業對應和授權須另行核對。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "US",
                 "name": "O*NET目標定義：資料庫管理員",
                 "period": "查閱2026-10-03",
@@ -13922,8 +13728,8 @@
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "BLS 表 1.2（美國本職業 29-2072）：2025 年約 200,700 個崗位，2035 年預計約 216,300 個，變化 7.8%，年均約 14,000 個職位空缺，含人員替補。人數分別取整。",
-                  "美國 BLS 將高中後非學位證書列為典型入門教育。機構的編碼培訓、證書偏好和病歷訪問許可權另核。"
+                  "BLS 表 1.2（美國本職業 29-2072）：2025 年約 200,700 個職務，2035 年預計約 216,300 個，變化 7.8%，年均約 14,000 個職位空缺，含人員替補。人數分別取整。",
+                  "美國 BLS 將高中後非學位證書列為典型入門教育。機構的編碼訓練、證書偏好和病歷訪問權限另核。"
                 ],
                 "id": "bls-ep-2025-2035",
                 "limitation": "就業和空缺人數分別取整，空缺含替補。",
@@ -13935,53 +13741,60 @@
                 "url": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
               },
               {
-                "accessed_at": "2026-11-09",
                 "details": [
-                  "廣西具名高層次招聘列病案資訊管理科技師崗，崗位號 36，要求範圍屬於該醫院與招聘層級。"
-                ],
-                "id": "cn-work-example",
-                "limitation": "案例不代表全國職業工資、入行或招聘。",
-                "market": "中國大陸",
-                "name": "廣西壯族自治區人民醫院：2026 年病案資訊管理科技師招聘",
-                "period": "2026",
-                "publisher": "廣西壯族自治區衛生健康委員會",
-                "scope": "具名工作例項",
-                "url": "https://wsjkw.gxzf.gov.cn/xxgk_49493/fdzdgk/rsxx/klzp/P020260127604838581182.pdf"
-              },
-              {
-                "details": [
-                  "記錄與結果均為虛構。"
+                  "紀錄與結果均為情境。"
                 ],
                 "id": "paper-exercise",
-                "limitation": "用於複核紙面記錄。",
+                "limitation": "用於複查紙筆紀錄。",
                 "market": "適用於本頁",
-                "name": "U 檔：歸屬與分類複核",
+                "name": "U 檔：歸屬與分類複查",
                 "period": "本頁",
                 "publisher": "FermatMind",
-                "scope": "紙面練習",
+                "scope": "紙筆練習",
                 "url": "#career-content-path"
               },
               {
+                "accessed_at": "2026-11-29",
                 "details": [
-                  "印刷第 116 頁 2-05-07-14 病案資訊技師，列病案整理、醫療工作量統計和疾病及手術操作編碼。"
+                  "列有出院病歷整理、品質審查及疾病分類。"
                 ],
-                "id": "cn-occupation-classification",
-                "market": "中國大陸",
-                "name": "《中華人民共和國職業分類大典（2022年版）》",
-                "period": "2022 年版",
-                "publisher": "國家職業分類大典修訂工作委員會",
-                "url": "https://www.jsit.edu.cn/__local/1/6D/7B/3C866BA2AC94690A8C54B3097EF_88F102CF_93A7ED.pdf"
+                "evidence_type": "公開資料",
+                "id": "tw-local-reference",
+                "limitation": "適用於所列來源及樣本範圍。",
+                "market": "臺灣",
+                "name": "新北市立聯合醫院｜醫療事務室病歷組",
+                "period": "公開單位職掌",
+                "publisher": "新北市立聯合醫院",
+                "scope": "列有出院病歷整理、品質審查及疾病分類。",
+                "url": "https://www.ntch.ntpc.gov.tw/home.jsp?id=096c5b58b3338d88"
               },
               {
+                "accessed_at": "2026-11-29",
+                "details": [],
+                "evidence_type": "公開資料",
+                "id": "tw-mol-pay-survey",
+                "limitation": "適用於所列來源及樣本範圍。",
+                "market": "臺灣",
+                "name": "勞動部｜114 年職類別薪資調查正式報告",
+                "period": "114 年 7 月經常性薪資及 113 年全年薪資所得",
+                "publisher": "勞動部統計處",
+                "scope": "適用於所列來源及樣本範圍",
+                "url": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf"
+              },
+              {
+                "accessed_at": "2026-11-29",
                 "details": [
-                  "病案疾病編碼崗的崗位職責與應聘要求。僅說明該院該次招聘。"
+                  "查病歷及醫療個人資料處理的法律範圍。"
                 ],
-                "id": "cn-west-china-coding",
-                "market": "中國大陸",
-                "name": "四川大學華西醫院病案科招聘公告",
-                "period": "2023 年 6 月 14 日",
-                "publisher": "四川大學華西醫院",
-                "url": "https://www.wchscu.cn/public/notice/recruit/74130.html"
+                "evidence_type": "公開資料",
+                "id": "tw-local-qualification",
+                "limitation": "適用於所列來源及樣本範圍。",
+                "market": "臺灣",
+                "name": "個人資料保護法",
+                "period": "現行法規",
+                "publisher": "全國法規資料庫",
+                "scope": "查病歷及醫療個人資料處理的法律範圍。",
+                "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?Pcode=I0050021"
               }
             ]
           },
@@ -14044,7 +13857,7 @@
               "field": "url",
               "item": "medical-records-and-health-information-technicians.source-register.published.1"
             },
-            "label": "文件管理專員"
+            "label": "檔案管理專員"
           },
           {
             "href": {
@@ -14074,7 +13887,7 @@
               "field": "url",
               "item": "medical-records-and-health-information-technicians.source-register.published.1"
             },
-            "label": "註冊護士"
+            "label": "護理師"
           }
         ],
         "evidence_note": {
@@ -14083,7 +13896,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "type": "prose"
         },
-        "heading": "相鄰職業比較與方向差異說明",
+        "heading": "相近職務比較與方向差異說明",
         "intro": {
           "$join": [
             {
@@ -14115,13 +13928,13 @@
             "职业方向": "健康資訊學專家"
           },
           {
-            "关键区别": "面向企業文件系統和電子記錄流程；具體資料責任依崗位，不能斷言不涉隱私。",
-            "更适合什么选择": "按記錄生命週期職責比較。",
-            "核心工作与产出": "管理組織檔案與記錄生命週期，產出歸檔、保留與檢索規範。",
-            "职业方向": "文件管理專員"
+            "关键区别": "面向企業檔案系統和電子紀錄流程；具體資料責任依職務，不能斷言不涉隱私。",
+            "更适合什么选择": "按紀錄生命週期職責比較。",
+            "核心工作与产出": "管理組織檔案與紀錄生命週期，產出歸檔、保留與檢索規範。",
+            "职业方向": "檔案管理專員"
           },
           {
-            "关键区别": "側重組織與流程分析，不承擔記錄完整性與編碼合規責任。",
+            "关键区别": "側重組織與流程分析，不承擔紀錄完整性與編碼合規責任。",
             "更适合什么选择": "按分析與流程物件比較。",
             "核心工作与产出": "分析業務流程與組織問題，產出改進方案與決策支援。",
             "职业方向": "管理諮詢分析師"
@@ -14129,23 +13942,23 @@
           {
             "关键区别": "以臨床診療與照護為主，需要相應執業資格與監督。",
             "更适合什么选择": "按臨床與編碼分工比較。",
-            "核心工作与产出": "在監督下參與診療與病歷記錄，產出臨床評估與處置記錄。",
+            "核心工作与产出": "在監督下參與診療與病歷紀錄，產出臨床評估與處置紀錄。",
             "职业方向": "醫師助理"
           },
           {
             "关键区别": "以直接照護為主，需要執照與臨床授權。",
-            "更适合什么选择": "按照護與記錄分工比較。",
-            "核心工作与产出": "執行護理與患者照護，產出臺班照護與護理記錄。",
-            "职业方向": "註冊護士"
+            "更适合什么选择": "按照護與紀錄分工比較。",
+            "核心工作与产出": "執行護理與患者照護，產出臺班照護與護理紀錄。",
+            "职业方向": "護理師"
           },
           {
-            "关键区别": "管理服務與資源不同於逐條記錄編碼",
+            "关键区别": "管理服務與資源不同於逐條紀錄編碼",
             "更适合什么选择": "願補管理、教育與經驗者",
             "核心工作与产出": "規劃、指導或協調醫療健康服務",
             "职业方向": "醫療與健康服務經理"
           }
         ],
-        "transition": "相鄰關係只用於方向比較，不代表自動轉崗或資格互認。"
+        "transition": "病歷資訊人員整理病歷文件、檢查完整性並依分工辦理疾病分類或調閱。"
       },
       "ai_impact_table": {
         "action_rows": [
@@ -14206,7 +14019,7 @@
             }
           }
         ],
-        "answer": "獲准的工具可整理資料或提示缺項。病案歸屬、編碼依據和披露許可權仍由有許可權的工作人員核對。",
+        "answer": "編碼工具可提示缺項或比對代碼。病歷文件歸屬、疾病分類依據與可調閱範圍仍取決於原件及院內權限。",
         "authority_links": [
           {
             "来源": "29-2072.00 Medical Records Specialists",
@@ -14251,75 +14064,75 @@
             "链接": "https://www.bls.gov/ooh/healthcare/medical-records-and-health-information-technicians.htm"
           }
         ],
-        "difference_intro": "AI 對記錄彙總、編碼、稽核與釋出的影響不同，剩餘責任也不同。",
+        "difference_intro": "AI 對紀錄彙總、編碼、稽核與公佈的影響不同，剩餘責任也不同。",
         "difference_rows": [
           {
-            "AI主要改变": "編輯假設：虛構檔案整理與差異提示，需人工核驗。",
+            "AI主要改变": "編輯假設：情境檔案整理與差異提示，需人工核對。",
             "仍由人负责": "編碼判斷與依據確認",
             "方向": "編碼與分類"
           },
           {
-            "AI主要改变": "編輯假設：虛構檔案整理與差異提示，需人工核驗。",
+            "AI主要改变": "編輯假設：情境檔案整理與差異提示，需人工核對。",
             "仍由人负责": "完整性與合規結論",
-            "方向": "記錄稽核"
+            "方向": "紀錄稽核"
           },
           {
-            "AI主要改变": "編輯假設：虛構檔案整理與差異提示，需人工核驗。",
-            "仍由人负责": "釋出範圍與法規責任",
-            "方向": "資訊釋出"
+            "AI主要改变": "編碼工具可提示缺項或比對代碼。",
+            "仍由人负责": "公佈範圍與法規責任",
+            "方向": "資訊公佈"
           }
         ],
-        "evidence_intro": "三類證據分開核對：任務能力、組織採用與崗位結果不能互相替代。",
+        "evidence_intro": "三類證據分開核對：任務能力、組織採用與職務結果不能互相替代。",
         "evidence_rows": [
           {
             "使用限制": "為全球暴露度指標，不構成地區採用率或替代結論。",
             "来源": "Generative AI and Jobs: A Refined Global Index of Occupational Exposure",
             "研究对象": "生成式 AI 暴露度（ILO 全球職業指數）",
-            "结论": "暴露度為任務層面指標，不等於採用率或崗位結果",
+            "结论": "暴露度為任務層面指標，不等於採用率或職務結果",
             "链接": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
           },
           {
-            "使用限制": "Lightcast職業關聯招聘技能提及，不是系統安裝率或GenAI採用。",
+            "使用限制": "Lightcast職業關聯招募技能提及，不是系統安裝率或GenAI採用。",
             "来源": "Hot Technologies 29-2072.00 Medical Records Specialists",
             "研究对象": "在需求軟體技能（O*NET Hot Technologies）",
-            "结论": "2025美國招聘軟體提及：Excel13%、Office12%、Epic8%、Outlook7%、Word4%、PowerPoint3%、eClinicalWorks1%、MEDITECH1%；另6項不足1%、9項無比例。",
+            "结论": "2025美國招募軟體提及：Excel13%、Office12%、Epic8%、Outlook7%、Word4%、PowerPoint3%、eClinicalWorks1%、MEDITECH1%；另6項不足1%、9項無比例。",
             "链接": "https://www.onetonline.org/link/hot_tech/29-2072.00"
           },
           {
-            "使用限制": "為美國職業口徑，不推定中國大陸對應關係。",
+            "使用限制": "新北市立聯合醫院資料用於查看病歷資訊與疾病分類人員的公開工作或資格內容。",
             "来源": "29-2072.00 Medical Records Specialists",
             "研究对象": "職業身份與職責範圍（O*NET 29-2072.00）",
-            "结论": "職責為彙總、維護記錄並編入編碼系統",
+            "结论": "職責為彙總、維護紀錄並編入編碼系統",
             "链接": "https://www.onetonline.org/link/summary/29-2072.00"
           },
           {
-            "使用限制": "行業分佈是僱主場景訊號，不是需求預測。",
+            "使用限制": "產業分佈是僱主場景訊號，不是需求預測。",
             "来源": "Industries: 29-2072.00 - Medical Records Specialists",
-            "研究对象": "行業分佈（O*NET Industries）",
-            "结论": "2025 年美國病案與衛生資訊記錄人員的就業分佈：醫療保健和社會援助 63%，專業、科學和技術服務 10%，其他行業 27%。 行業佔比不衡量生成式 AI 採用或人員變化。",
+            "研究对象": "產業分佈（O*NET Industries）",
+            "结论": "2025 年美國病案與衛生資訊紀錄人員的就業分佈：醫療保健和社會援助 63%，專業、科學和技術服務 10%，其他產業 27%。 產業佔比不衡量生成式 AI 採用或人員變化。",
             "链接": "https://www.onetonline.org/link/industry/29-2072.00"
           },
           {
             "使用限制": "預測判斷，不是裁員/機構採用實測或替代日期。",
-            "来源": "BLS 美國病案與衛生資訊記錄專員職業手冊",
+            "来源": "BLS 美國病歷資訊與疾病分類人員職業手冊",
             "研究对象": "2025—2035本職業就業展望",
             "结论": "BLS 職業展望提到編碼效率可能影響人員需求。手冊將預計增長取整為 8%，表 1.2 列 7.8%，年均空缺約 14,000 個。",
             "链接": "https://www.bls.gov/ooh/healthcare/medical-records-and-health-information-technicians.htm"
           }
         ],
-        "heading": "病案與衛生資訊記錄專員的記錄任務與 AI 邊界",
+        "heading": "病歷資訊與疾病分類人員的紀錄任務與 AI 邊界",
         "method_cards": [
           {
             "含义": "BLS預計AI編碼效率可能影響需求；本頁任務提示為編輯假設，未實測工具準確率。",
             "概念": "任務層面的可被輔助能力"
           },
           {
-            "含义": "現有招聘提及不證明機構採用。編輯核對建議：確認資料許可、許可權、系統驗證及異常處理。",
+            "含义": "現有招募提及不證明機構採用。編輯核對建議：確認資料許可、權限、系統驗證及異常處理。",
             "概念": "機構採用的前置條件與驗證"
           },
           {
             "含义": "BLS就業預測、ILO全球暴露指數與機構採用率是不同證據，不能推出本職業裁員比例。",
-            "概念": "崗位結果與淨就業結論邊界"
+            "概念": "職務結果與淨就業結論邊界"
           }
         ],
         "questions": [
@@ -14330,19 +14143,19 @@
             "问题": "AI會取代這個職業嗎？"
           },
           {
-            "回答": "編輯建議：按適用規則與文件核對；缺失、矛盾或不清楚的資訊向相關人員查詢，不猜疾病/操作。",
+            "回答": "編輯建議：按適用規則與檔案核對；缺失、矛盾或不清楚的資訊向相關人員查詢，不猜疾病/操作。",
             "来源": "O*NET職責背景",
             "链接": "https://www.onetonline.org/link/summary/29-2072.00",
-            "问题": "編碼建議如何核驗？"
+            "问题": "編碼建議如何核對？"
           },
           {
-            "回答": "實際披露須核記錄型別、用途、接收方和機構許可權；題內批准不能轉成真實授權。",
+            "回答": "實際披露須核紀錄類型、用途、接收方和機構權限；題內核准不能轉成真實授權。",
             "来源": "O*NET職責背景",
             "链接": "https://www.onetonline.org/link/summary/29-2072.00",
-            "问题": "批准意味著可自動披露嗎？"
+            "问题": "核准意味著可自動披露嗎？"
           },
           {
-            "回答": "BLS職業預測、ILO全球任務暴露、招聘軟體提及和本頁紙面假設分別使用。",
+            "回答": "BLS職業預測、ILO全球任務暴露、招募軟體提及和本頁紙筆假設分別使用。",
             "来源": "BLS職業預測",
             "链接": "https://www.bls.gov/ooh/healthcare/medical-records-and-health-information-technicians.htm",
             "问题": "不同證據如何區分？"
@@ -14354,7 +14167,7 @@
             "问题": "缺項能讓工具補寫嗎？"
           },
           {
-            "回答": "先核記錄歸屬、訪問許可權、來源與用途；檢索並不授披露許可權。",
+            "回答": "先核紀錄歸屬、訪問權限、來源與用途；檢索並不授披露權限。",
             "来源": "O*NET職責背景",
             "链接": "https://www.onetonline.org/link/summary/29-2072.00",
             "问题": "檢索結果能直接使用嗎？"
@@ -14366,111 +14179,111 @@
             "问题": "怎樣試驗工具？"
           }
         ],
-        "responsibility_intro": "人的責任鏈：從核對輸入、限定任務，到人工複核與記錄升級。",
+        "responsibility_intro": "人的責任鏈：從核對輸入、限定任務，到人工複查與紀錄通報上級。",
         "responsibility_steps": [
           {
             "步骤": "核對輸入",
-            "说明": "確認患者身份、就診記錄與來源。"
+            "说明": "確認患者身份、就診紀錄與來源。"
           },
           {
             "步骤": "限定任務",
             "说明": "只在已驗證的編碼與資訊系統內輔助。"
           },
           {
-            "步骤": "人工複核",
-            "说明": "由有資質者確認編碼、稽核與釋出。"
+            "步骤": "人工複查",
+            "说明": "由有資格者確認編碼、稽核與公佈。"
           },
           {
             "步骤": "隱私優先",
             "说明": "按隱私與安全要求處理訪問與披露。"
           },
           {
-            "步骤": "記錄並升級",
-            "说明": "偏差與異常立即記錄並按流程升級。"
+            "步骤": "紀錄並通報上級",
+            "说明": "偏差與異常立即紀錄並按流程通報上級。"
           }
         ],
         "risk_rows": [
           {
             "为什么重要": "可能影響報銷、統計與診療追溯。",
-            "控制方式": "按編碼規則複核並由責任人確認。",
+            "控制方式": "按編碼規則複查並由責任人確認。",
             "风险": "編碼或分類錯誤"
           },
           {
             "为什么重要": "影響連續照護與合規審計。",
-            "控制方式": "核完整性，向相關人員請求補資料並保留更正記錄，不編造原始內容。",
-            "风险": "記錄缺失或不完整"
+            "控制方式": "核完整性，向相關人員請求補資料並保留更正紀錄，不編造原始內容。",
+            "风险": "紀錄缺失或不完整"
           },
           {
             "为什么重要": "可能違反隱私法規與機構政策。",
-            "控制方式": "按授權與法規確認釋出範圍。",
-            "风险": "越權釋出或披露資訊"
+            "控制方式": "按授權與法規確認公佈範圍。",
+            "风险": "越權公佈或披露資訊"
           },
           {
             "为什么重要": "可能把資訊關聯到錯誤患者。",
-            "控制方式": "按身份核對流程確認記錄歸屬。",
-            "风险": "身份混淆或記錄錯配"
+            "控制方式": "按身份核對流程確認紀錄歸屬。",
+            "风险": "身份混淆或紀錄錯配"
           },
           {
             "为什么重要": "可能放大差錯並影響合規。",
-            "控制方式": "保留稽核留痕並按流程升級。",
+            "控制方式": "保留稽核留痕並按流程通報上級。",
             "风险": "時間壓力下跳過稽核"
           }
         ],
         "task_rows": [
           {
-            "人的控制点": "由責任人確認記錄真實與來源",
-            "任务": "彙總並維護患者醫療記錄與索引",
-            "工作方向": "記錄彙總與索引",
-            "当前变化": "編輯假設：可試驗虛構文件整理或核對提示，人工驗證結果；不聲稱已自動執行。"
+            "人的控制点": "由責任人確認紀錄真實與來源",
+            "任务": "彙總並維護患者醫療紀錄與索引",
+            "工作方向": "紀錄彙總與索引",
+            "当前变化": "編輯假設：可試驗情境檔案整理或核對提示，人工驗證結果；不聲稱已自動執行。"
           },
           {
             "人的控制点": "核對欄位定義與資料來源",
             "任务": "錄入人口學、病史與診療資料",
             "工作方向": "資料錄入",
-            "当前变化": "編輯假設：可試驗虛構文件整理或核對提示，人工驗證結果；不聲稱已自動執行。"
+            "当前变化": "編輯假設：可試驗情境檔案整理或核對提示，人工驗證結果；不聲稱已自動執行。"
           },
           {
-            "人的控制点": "由有資質者確認編碼與依據",
+            "人的控制点": "由有資格者確認編碼與依據",
             "任务": "把診斷與操作編入標準編碼系統",
             "工作方向": "編碼與分類",
-            "当前变化": "編輯假設：可試驗虛構文件整理或核對提示，人工驗證結果；不聲稱已自動執行。"
+            "当前变化": "編碼工具可提示缺項或比對代碼。"
           },
           {
             "人的控制点": "由稽核人確認完整性與合規",
-            "任务": "核對記錄完整性、準確與合規",
-            "工作方向": "記錄稽核",
-            "当前变化": "編輯假設：可試驗虛構文件整理或核對提示，人工驗證結果；不聲稱已自動執行。"
+            "任务": "核對紀錄完整性、準確與合規",
+            "工作方向": "紀錄稽核",
+            "当前变化": "編碼工具可提示缺項或比對代碼。"
           },
           {
-            "人的控制点": "由授權人確認釋出範圍與法規",
-            "任务": "按法規向授權方釋出資訊",
-            "工作方向": "資訊釋出",
-            "当前变化": "編輯假設：可試驗虛構文件整理或核對提示，人工驗證結果；不聲稱已自動執行。"
+            "人的控制点": "由授權人確認公佈範圍與法規",
+            "任务": "按法規向授權方公佈資訊",
+            "工作方向": "資訊公佈",
+            "当前变化": "編碼工具可提示缺項或比對代碼。"
           },
           {
-            "人的控制点": "核對調取許可權與用途",
-            "任务": "為醫護與技術人員調取記錄",
-            "工作方向": "記錄檢索",
-            "当前变化": "編輯假設：可試驗虛構文件整理或核對提示，人工驗證結果；不聲稱已自動執行。"
+            "人的控制点": "核對調取權限與用途",
+            "任务": "為醫護與技術人員調取紀錄",
+            "工作方向": "紀錄檢索",
+            "当前变化": "編碼工具可提示缺項或比對代碼。"
           },
           {
             "人的控制点": "由責任人確認保密與處置",
-            "任务": "保護記錄保密與資料安全",
+            "任务": "保護紀錄保密與資料安全",
             "工作方向": "保密與合規",
-            "当前变化": "編輯假設：可試驗虛構文件整理或核對提示，人工驗證結果；不聲稱已自動執行。"
+            "当前变化": "編碼工具可提示缺項或比對代碼。"
           }
         ],
-        "transition": "從病案與衛生資訊記錄專員轉向相鄰方向，優先比較可遷移能力，再補齊目標方向特有的知識與資格要求。"
+        "transition": "從病歷資訊與疾病分類人員轉向相鄰方向，優先比較可遷移能力，再補齊目標方向特有的知識與資格要求。"
       },
       "breadcrumb": {
-        "label": "病案與衛生資訊記錄專員",
+        "label": "病歷資訊與疾病分類人員",
         "slug": "medical-records-and-health-information-technicians"
       },
       "career_path_block": {
-        "boundary": "本頁用於美國29-2072.00職業探索，醫學文件解釋服務於編碼，不授臨床診斷權；實際編碼、改正記錄、訪問與披露依適用規則、訓練和機構授權。試做僅用下列編輯虛構的普通檔案，不含患者資訊，也不是真實醫療編碼、釋出或資格考核。",
+        "boundary": "病歷屬受保護的個資。病歷管理和編碼工作按機構權限進行；診療內容的增補要循有權限的作業程序。",
         "competence_ladder": [
           {
-            "description": "確認患者身份、就診記錄與來源。",
+            "description": "確認患者身份、就診紀錄與來源。",
             "stage": "核對輸入"
           },
           {
@@ -14479,7 +14292,7 @@
           },
           {
             "description": "按清單核對完整性、合規並處理髮布。",
-            "stage": "稽核與釋出"
+            "stage": "稽核與公佈"
           },
           {
             "description": {
@@ -14488,54 +14301,35 @@
               "copy_key": "career.item.career-path-block",
               "type": "prose"
             },
-            "stage": "責任擴展"
+            "stage": "擴大負責範圍"
           }
         ],
-        "direct_answer": "在中國大陸，可先查醫院病案科的病案資訊或編碼崗。四川大學華西醫院 2023 年病案疾病編碼崗要求碩士及以上學歷和醫學背景，工作包括核對病案首頁、向科室查證缺項並編碼。這是單院歷史崗位。看當前公告時，分別核對專業、學歷和實際授權。 美國 BLS 將高中後非學位教育列為典型入門準備。部分崗位接受高中學歷和醫療機構工作經驗，部分要求副學士或本科。是否需要認證以崗位要求為準。",
-        "entry_heading": "入行路徑與可檢查證據",
-        "heading": "入行與 U 檔：歸屬與分類複核",
+        "direct_answer": {
+          "$item": "medical-records-and-health-information-technicians.path.career-path-block.tw",
+          "block": "path",
+          "copy_key": "career.item.career-path-block",
+          "type": "prose"
+        },
+        "entry_heading": "入行與紙筆試做",
+        "heading": "入行與 U 檔：歸屬與分類複查",
         "locale_requirements": {
-          "credential_boundary": "證書、學位、編碼認證、機構授權與資訊釋出不是同一狀態；能否釋出記錄取決於僱主政策與法規授權。",
-          "jurisdiction": "美國BLS本職業教育路徑與O*NET職業群分開；中國具體要求按實際職位和所在地規則核驗。",
-          "summary": "在中國大陸，可先查醫院病案科的病案資訊或編碼崗。四川大學華西醫院 2023 年病案疾病編碼崗要求碩士及以上學歷和醫學背景，工作包括核對病案首頁、向科室查證缺項並編碼。這是單院歷史崗位。看當前公告時，分別核對專業、學歷和實際授權。 美國 BLS 將高中後非學位教育列為典型入門準備。部分崗位接受高中學歷和醫療機構工作經驗，部分要求副學士或本科。是否需要認證以崗位要求為準。 認證與培訓目錄僅供尋找專案，具體資格和認可須另核。"
+          "credential_boundary": "病歷屬受保護的個資。病歷管理和編碼工作按機構權限進行；診療內容的增補要循有權限的作業程序。",
+          "jurisdiction": "臺灣",
+          "summary": "職務資料可對照新北市立聯合醫院｜醫療事務室病歷組。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "cn-west-china-coding",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "medical-records-and-health-information-technicians.source-register.published.1"
-            },
+            "href": "https://www.ntch.ntpc.gov.tw/home.jsp?id=096c5b58b3338d88",
             "id": "cn-west-china-coding",
-            "label": {
-              "$source": "cn-west-china-coding",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "medical-records-and-health-information-technicians.source-register.published.1"
-            },
-            "scope": "華西醫院 2023 年單崗招聘"
+            "label": "新北市立聯合醫院｜醫療事務室病歷組",
+            "scope": "具名院所的病歷整理、分類及醫務行政分工。"
           },
           {
-            "href": {
-              "$source": "cn-occupation-classification",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "medical-records-and-health-information-technicians.source-register.published.1"
-            },
+            "href": "https://www.ntch.ntpc.gov.tw/home.jsp?id=096c5b58b3338d88",
             "id": "cn-occupation-classification",
-            "label": {
-              "$source": "cn-occupation-classification",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "medical-records-and-health-information-technicians.source-register.published.1"
-            },
-            "scope": "大陸職業定義和任務範圍"
+            "label": "病歷資訊與疾病分類人員｜病歷管理和醫務事務人員",
+            "scope": "新北市立聯合醫院病歷組的工作職掌。"
           },
           {
             "href": {
@@ -14553,7 +14347,7 @@
               "field": "name",
               "item": "medical-records-and-health-information-technicians.source-register.published.1"
             },
-            "scope": "美國教育、認證偏好及工作時間，非中國准入"
+            "scope": "適用於所列來源及樣本範圍"
           },
           {
             "href": {
@@ -14589,7 +14383,7 @@
               "field": "name",
               "item": "medical-records-and-health-information-technicians.source-register.published.1"
             },
-            "scope": "當前1013混合課程候選，僅發現非招生/認可/錄用"
+            "scope": "當前1013混合課程候選，僅發現非招生/認可/錄取"
           },
           {
             "href": {
@@ -14615,66 +14409,66 @@
             "id": "office-support",
             "stages": [
               {
-                "credentials": "按具體法域、機構與僱主規則核驗。",
-                "next_moves": "依實際訓練、任務評價與授權擴展，不保證自動晉級。",
-                "readiness_evidence": "保留整理與錄入練習記錄。",
-                "responsibility": "在監督下整理記錄並錄入資料。",
+                "credentials": "按具體法域、機構與僱主規則核對。",
+                "next_moves": "依實際訓練、任務評價與授權擴充，不保證自動晉級。",
+                "readiness_evidence": "保留整理與錄入練習紀錄。",
+                "responsibility": "在監督下整理紀錄並錄入資料。",
                 "role": "整理學習"
               },
               {
-                "credentials": "按具體法域、機構與僱主規則核驗。",
-                "next_moves": "依實際訓練、任務評價與授權擴展，不保證自動晉級。",
-                "readiness_evidence": "出示資料校驗與整理記錄。",
-                "responsibility": "獨立完成常見記錄的整理與資料校驗。",
+                "credentials": "按具體法域、機構與僱主規則核對。",
+                "next_moves": "依實際訓練、任務評價與授權擴充，不保證自動晉級。",
+                "readiness_evidence": "出示資料校驗與整理紀錄。",
+                "responsibility": "獨立完成常見紀錄的整理與資料校驗。",
                 "role": "獨立整理"
               },
               {
-                "credentials": "按具體法域、機構與僱主規則核驗。",
-                "next_moves": "依實際訓練、任務評價與授權擴展，不保證自動晉級。",
-                "readiness_evidence": "出示編碼與依據記錄。",
+                "credentials": "按具體法域、機構與僱主規則核對。",
+                "next_moves": "病歷屬受保護的個資。",
+                "readiness_evidence": "出示編碼與依據紀錄。",
                 "responsibility": "按編碼規則分類並保留依據。",
                 "role": "編碼負責"
               },
               {
-                "credentials": "按具體法域、機構與僱主規則核驗。",
-                "next_moves": "依實際訓練、任務評價與授權擴展，不保證自動晉級。",
-                "readiness_evidence": "出示複核與帶教記錄。",
-                "responsibility": "在授權範圍內複核並帶教編碼。",
-                "role": "編碼帶教"
+                "credentials": "按具體法域、機構與僱主規則核對。",
+                "next_moves": "病歷屬受保護的個資。",
+                "readiness_evidence": "出示複查與指導新人紀錄。",
+                "responsibility": "在授權範圍內複查並指導新人編碼。",
+                "role": "編碼指導新人"
               }
             ],
-            "title": "記錄與編碼能力"
+            "title": "紀錄與編碼能力"
           },
           {
             "id": "supplier-cost",
             "stages": [
               {
-                "credentials": "按具體法域、機構與僱主規則核驗。",
-                "next_moves": "依實際訓練、任務評價與授權擴展，不保證自動晉級。",
-                "readiness_evidence": "保留合規練習記錄。",
-                "responsibility": "學習隱私與記錄合規要求。",
+                "credentials": "按具體法域、機構與僱主規則核對。",
+                "next_moves": "病歷屬受保護的個資。",
+                "readiness_evidence": "保留合規練習紀錄。",
+                "responsibility": "學習隱私與紀錄合規要求。",
                 "role": "合規學習"
               },
               {
-                "credentials": "按具體法域、機構與僱主規則核驗。",
-                "next_moves": "依實際訓練、任務評價與授權擴展，不保證自動晉級。",
-                "readiness_evidence": "出示稽核與缺項記錄。",
-                "responsibility": "獨立核對記錄完整性與合規。",
+                "credentials": "按具體法域、機構與僱主規則核對。",
+                "next_moves": "病歷屬受保護的個資。",
+                "readiness_evidence": "出示稽核與缺項紀錄。",
+                "responsibility": "獨立核對紀錄完整性與合規。",
                 "role": "獨立稽核"
               },
               {
-                "credentials": "按具體法域、機構與僱主規則核驗。",
-                "next_moves": "依實際訓練、任務評價與授權擴展，不保證自動晉級。",
-                "readiness_evidence": "出示合規改進與整改記錄。",
+                "credentials": "按具體法域、機構與僱主規則核對。",
+                "next_moves": "病歷屬受保護的個資。",
+                "readiness_evidence": "出示合規改進與整改紀錄。",
                 "responsibility": "參與合規與審計流程改進。",
-                "role": "合規體系支援"
+                "role": "合規制度支援"
               },
               {
-                "credentials": "按具體法域、機構與僱主規則核驗。",
-                "next_moves": "依實際訓練、任務評價與授權擴展，不保證自動晉級。",
-                "readiness_evidence": "出示規範與培訓記錄。",
+                "credentials": "按具體法域、機構與僱主規則核對。",
+                "next_moves": "病歷屬受保護的個資。",
+                "readiness_evidence": "出示規範與訓練紀錄。",
                 "responsibility": "在授權範圍內維護合規規範。",
-                "role": "規範與帶教"
+                "role": "規範與指導新人"
               }
             ],
             "title": "稽核與合規能力"
@@ -14683,32 +14477,32 @@
             "id": "records-information",
             "stages": [
               {
-                "credentials": "按具體法域、機構與僱主規則核驗。",
-                "next_moves": "依實際訓練、任務評價與授權擴展，不保證自動晉級。",
-                "readiness_evidence": "保留溝通與交接練習記錄。",
+                "credentials": "按具體法域、機構與僱主規則核對。",
+                "next_moves": "病歷屬受保護的個資。",
+                "readiness_evidence": "保留溝通與交接練習紀錄。",
                 "responsibility": "學習與醫護和編碼部門的交接要求。",
                 "role": "溝通學習"
               },
               {
-                "credentials": "按具體法域、機構與僱主規則核驗。",
-                "next_moves": "依實際訓練、任務評價與授權擴展，不保證自動晉級。",
-                "readiness_evidence": "出示溝通與複核記錄。",
-                "responsibility": "向醫護人員說明記錄狀態與流程。",
+                "credentials": "按具體法域、機構與僱主規則核對。",
+                "next_moves": "病歷屬受保護的個資。",
+                "readiness_evidence": "出示溝通與複查紀錄。",
+                "responsibility": "向醫護人員說明紀錄狀態與流程。",
                 "role": "獨立溝通"
               },
               {
-                "credentials": "按具體法域、機構與僱主規則核驗。",
-                "next_moves": "依實際訓練、任務評價與授權擴展，不保證自動晉級。",
-                "readiness_evidence": "出示釋出與索引記錄。",
-                "responsibility": "管理釋出、索引與保留安排。",
-                "role": "資訊與釋出管理"
+                "credentials": "按具體法域、機構與僱主規則核對。",
+                "next_moves": "病歷屬受保護的個資。",
+                "readiness_evidence": "出示公佈與索引紀錄。",
+                "responsibility": "管理公佈、索引與保留安排。",
+                "role": "資訊與公佈管理"
               },
               {
-                "credentials": "按具體法域、機構與僱主規則核驗。",
-                "next_moves": "依實際訓練、任務評價與授權擴展，不保證自動晉級。",
-                "readiness_evidence": "出示資訊管理與評估記錄。",
+                "credentials": "按具體法域、機構與僱主規則核對。",
+                "next_moves": "病歷屬受保護的個資。",
+                "readiness_evidence": "出示資訊管理與評估紀錄。",
                 "responsibility": "在授權範圍內支援資訊管理職責。",
-                "role": "責任擴展"
+                "role": "擴大負責範圍"
               }
             ],
             "title": "協作與資訊管理"
@@ -14717,147 +14511,64 @@
       },
       "career_quick_answers_block": {
         "availability": "published",
-        "heading": "病案與衛生資訊記錄專員快速回答",
+        "heading": "病歷資訊與疾病分類人員快速回答",
         "items": [
           {
             "answer": {
-              "$item": "medical-records-and-health-information-technicians.profile.career-quick-answers-block.4",
+              "$item": "medical-records-and-health-information-technicians.profile.career-quick-answers-block.tw",
               "block": "profile",
               "copy_key": "career.item.career-quick-answers-block",
               "type": "prose"
             },
             "key": "qa3",
-            "question": "這個職業先核對什麼？",
+            "question": "當班最先確認什麼？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "需要核對的物件",
-                  "secondary_value": "逐項核對記錄來源、身份、適用規則版本與自己的許可權。",
-                  "value": {
-                    "$item": "medical-records-and-health-information-technicians.profile.definition-block.6",
-                    "block": "profile",
-                    "copy_key": "career.item.definition-block",
-                    "type": "prose"
-                  }
-                },
-                {
-                  "alternate_value": null,
-                  "label": "交付產出",
-                  "secondary_value": "保留分類依據、核對記錄、未決查詢、變更和交接狀態。",
-                  "value": {
-                    "$item": "medical-records-and-health-information-technicians.profile.work-context-block.8",
-                    "block": "profile",
-                    "copy_key": "career.item.definition-block",
-                    "type": "prose"
-                  }
-                },
-                {
-                  "alternate_value": null,
-                  "label": "責任邊界",
+                  "label": "先看這一項",
                   "secondary_value": null,
-                  "value": "本頁用於美國29-2072.00職業探索，醫學文件解釋服務於編碼，不授臨床診斷權；實際編碼、改正記錄、訪問與披露依適用規則、訓練和機構授權。試做僅用下列編輯虛構的普通檔案，不含患者資訊，也不是真實醫療編碼、釋出或資格考核。"
-                }
-              ]
-            }
-          },
-          {
-            "answer": "閉環看輸入歸屬、分類依據、完整性查詢、訪問/披露條件和記錄交接；遇到缺失、矛盾或不清楚的診斷/編碼資料，應向醫生或其他相關人員確認。",
-            "key": "qa2",
-            "question": "怎樣判斷這項工作是否形成閉環？",
-            "table": {
-              "rows": [
-                {
-                  "alternate_value": null,
-                  "label": "核輸入",
-                  "secondary_value": "不得誤掛他人記錄",
-                  "value": "身份與記錄來源"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "錄入核對",
-                  "secondary_value": "保留原始來源",
-                  "value": "按欄位定義錄入"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "分類編碼",
-                  "secondary_value": "不以編碼代臨床診斷",
-                  "value": "按適用標準與文件依據"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "稽核查詢",
-                  "secondary_value": "缺失或矛盾向相關人員確認",
-                  "value": "核完整性、準確與合規"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "訪問披露",
-                  "secondary_value": "不由題內批准推實際授權",
-                  "value": "核用途、許可權與範圍"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "儲存檢索",
-                  "secondary_value": "按機構流程",
-                  "value": "索引、儲存、調取與變更留痕"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "交接未決項",
-                  "secondary_value": "不憑猜測補資料",
-                  "value": "記錄問題、狀態與責任人"
+                  "value": "整理出院病歷及未完檔案，按院內規則追蹤缺件。"
                 }
               ]
             }
           },
           {
             "answer": {
-              "$item": "medical-records-and-health-information-technicians.profile.onet-structured-fields-block.5",
+              "$item": "medical-records-and-health-information-technicians.profile.career-quick-answers-block.tw-role",
               "block": "profile",
-              "copy_key": "career.item.onet-structured-fields-block",
+              "copy_key": "career.item.career-quick-answers-block",
               "type": "prose"
             },
-            "key": "qa1",
-            "question": "資格邊界",
+            "key": "qa2",
+            "question": "任用或分工怎麼看？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "教育",
-                  "secondary_value": "分別取得和核驗",
-                  "value": "證書/學歷按職位要求"
-                },
+                  "label": "分工情境",
+                  "secondary_value": null,
+                  "value": "辦理授權內的查詢或交接，保留作業時間、變更原因和適用檔案。"
+                }
+              ]
+            }
+          },
+          {
+            "answer": {
+              "$item": "medical-records-and-health-information-technicians.profile.career-quick-answers-block.tw-entry",
+              "block": "profile",
+              "copy_key": "career.item.career-quick-answers-block",
+              "type": "prose"
+            },
+            "key": "qa1",
+            "question": "入行先準備什麼？",
+            "table": {
+              "rows": [
                 {
                   "alternate_value": null,
-                  "label": "培訓",
-                  "secondary_value": "分別取得和核驗",
-                  "value": "醫學術語與適用編碼體系"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "認證",
-                  "secondary_value": "分別取得和核驗",
-                  "value": "僱主可能要求或偏好；核申請條件"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "記錄更正",
-                  "secondary_value": "分別取得和核驗",
-                  "value": "依機構更正流程與責任人"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "機構許可權",
-                  "secondary_value": "分別取得和核驗",
-                  "value": "訪問、錄入、稽核範圍分別確認"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "披露許可權",
-                  "secondary_value": "分別取得和核驗",
-                  "value": "記錄型別、用途、接收方與批准流程"
+                  "label": "檢視公開職務資料",
+                  "secondary_value": null,
+                  "value": "新北市立聯合醫院｜醫療事務室病歷組"
                 }
               ]
             }
@@ -14878,19 +14589,19 @@
             "label": "風險與責任邊界"
           }
         ],
-        "direct_answer": "風險看具體觸發條件、涉及記錄及許可權，出現歸屬、編碼或披露疑問按機構流程暫停相關處理並查詢，不推全部臨床服務停止。",
-        "evidence_scope": "官方任務與情境支援風險背景，後果和控制為編輯歸納，非差錯機率、完整法條或機構操作規範。只暫停有疑問記錄的相關處理並交許可權責任人確認，不推全部臨床服務停止；未取得具體法域隱私條款和真實僱主規則。",
+        "direct_answer": "風險看具體觸發條件、涉及紀錄及權限，出現歸屬、編碼或披露疑問按機構流程暫停相關處理並查詢，不推全部臨床服務停止。",
+        "evidence_scope": "官方任務與情境支援風險背景，後果和控制為編輯歸納，非差錯機率、完整法條或機構操作規範。只暫停有疑問紀錄的相關處理並交權限責任人確認，不推全部臨床服務停止；未取得具體法域隱私條款和真實僱主規則。",
         "heading": "工作壓力、風險與職業責任邊界",
         "risks": [
           {
-            "affected_roles": "涉及該記錄的錄入、編碼、稽核或授權人員",
-            "consequence": "分類錯誤可能影響統計、報銷或記錄追溯；本頁未核事故發生率。",
+            "affected_roles": "涉及該紀錄的錄入、編碼、稽核或授權人員",
+            "consequence": "分類錯誤可能影響統計、報銷或紀錄追溯；本頁未核事故發生率。",
             "evidence_refs": [
               "onet-details",
               "source-pack-onet-custom"
             ],
             "id": "cost-change",
-            "mitigation": "按編碼規則複核並由責任人確認。",
+            "mitigation": "按編碼規則複查並由責任人確認。",
             "scenario": {
               "$item": "medical-records-and-health-information-technicians.risk.career-risk-cards.1",
               "block": "risk",
@@ -14900,7 +14611,7 @@
             "title": "編碼依據與分類錯誤"
           },
           {
-            "affected_roles": "涉及該記錄的錄入、編碼、稽核或授權人員",
+            "affected_roles": "涉及該紀錄的錄入、編碼、稽核或授權人員",
             "consequence": "影響連續照護、報銷與合規審計。",
             "evidence_refs": [
               "onet-details",
@@ -14917,14 +14628,14 @@
             "title": "缺失資料的確認與更正"
           },
           {
-            "affected_roles": "涉及該記錄的錄入、編碼、稽核或授權人員",
+            "affected_roles": "病歷屬受保護的個資。",
             "consequence": "可能違反隱私法規與機構政策。",
             "evidence_refs": [
               "onet-details",
               "source-pack-onet-custom"
             ],
             "id": "personal-data",
-            "mitigation": "按授權與法規確認釋出範圍。",
+            "mitigation": "按授權與法規確認公佈範圍。",
             "scenario": {
               "$item": "medical-records-and-health-information-technicians.risk.career-risk-cards.3",
               "block": "risk",
@@ -14934,14 +14645,14 @@
             "title": "訪問與披露越權"
           },
           {
-            "affected_roles": "涉及該記錄的錄入、編碼、稽核或授權人員",
+            "affected_roles": "病歷屬受保護的個資。",
             "consequence": "可能把資訊關聯到錯誤患者。",
             "evidence_refs": [
               "onet-details",
               "source-pack-onet-custom"
             ],
             "id": "technical-boundary",
-            "mitigation": "按身份核對流程確認記錄歸屬。",
+            "mitigation": "按身份核對流程確認紀錄歸屬。",
             "scenario": {
               "$item": "medical-records-and-health-information-technicians.risk.career-risk-cards.4",
               "block": "risk",
@@ -14951,14 +14662,14 @@
             "title": "身份與附件錯配"
           },
           {
-            "affected_roles": "涉及該記錄的錄入、編碼、稽核或授權人員",
+            "affected_roles": "病歷屬受保護的個資。",
             "consequence": "可能放大差錯並影響合規。",
             "evidence_refs": [
               "onet-details",
               "source-pack-onet-custom"
             ],
             "id": "single-coverage",
-            "mitigation": "保留稽核留痕並按流程升級。",
+            "mitigation": "保留稽核留痕並按流程通報上級。",
             "scenario": {
               "$item": "medical-records-and-health-information-technicians.risk.career-risk-cards.5",
               "block": "risk",
@@ -14968,16 +14679,16 @@
             "title": "時間壓力下遺漏核對"
           },
           {
-            "affected_roles": "技術與管理崗位",
+            "affected_roles": "技術與管理職務",
             "consequence": "可能導致授權與責任錯配。",
             "evidence_refs": [
               "onet-details",
               "source-pack-onet-custom"
             ],
             "id": "delivery-acceptance",
-            "mitigation": "按 O*NET 29-2072.00 的範圍區分相鄰崗位。",
-            "scenario": "把本職業與健康資訊學專員、文件管理專員等相鄰崗位混為一談。",
-            "title": "相鄰角色與許可權混用"
+            "mitigation": "按 O*NET 29-2072.00 的範圍區分相鄰職務。",
+            "scenario": "把本職業與健康資訊學專員、檔案管理專員等相鄰職務混為一談。",
+            "title": "相鄰角色與權限混用"
           }
         ],
         "schema_version": "career.work_risk.v1",
@@ -14998,7 +14709,7 @@
               "field": "name",
               "item": "medical-records-and-health-information-technicians.source-register.published.1"
             },
-            "scope": "記錄保密/完整性/查詢/釋出任務"
+            "scope": "紀錄保密/完整性/查詢/公佈任務"
           },
           {
             "href": {
@@ -15016,7 +14727,7 @@
               "field": "name",
               "item": "medical-records-and-health-information-technicians.source-register.published.1"
             },
-            "scope": "當前重複核對、協作與每週時間壓力選項，非差錯率"
+            "scope": "當前重複查對、協作與每週時間壓力選項，非差錯率"
           },
           {
             "href": {
@@ -15052,7 +14763,7 @@
               "field": "name",
               "item": "medical-records-and-health-information-technicians.source-register.published.1"
             },
-            "scope": "職業範圍，不授相鄰崗位許可權"
+            "scope": "職業範圍，不授相鄰職務權限"
           },
           {
             "href": {
@@ -15078,19 +14789,9 @@
         "salary": {
           "bls_table": [
             {
-              "指标": "中國職業工資資料",
-              "数值": "未提供",
-              "说明": "未取得與該職業精確對應的全國工資分佈。"
-            },
-            {
-              "指标": "行業平均工資",
-              "数值": "不替代職業工資",
-              "说明": "行業平均不能直接當作職業中位數。"
-            },
-            {
-              "指标": "統一起薪",
-              "数值": "未提供",
-              "说明": "沒有同範圍、同地區、同崗位的可比資料。"
+              "指标": "主計口徑",
+              "数值": "全時受僱者統計",
+              "说明": "病歷資訊與疾病分類人員可把「整理出院病歷及未完文件」的原始資料與交付版本一起整理，方便接手者追查。"
             }
           ],
           "china_ai_row": {
@@ -15107,110 +14808,62 @@
           },
           "china_edu_table": [
             {
-              "学历段": "基礎訓練",
-              "岗位方向": "記錄歸屬與欄位核對",
-              "说明": "編輯核對清單，不是中國統一學歷要求"
+              "学历段": "入門",
+              "岗位方向": "病歷資訊與疾病分類人員",
+              "说明": "先核對職缺要求與工作內容。"
             },
             {
-              "学历段": "相關課程",
-              "岗位方向": "醫學術語與分類編碼",
-              "说明": "核具體院校、崗位和所用體系"
+              "学历段": "經驗",
+              "岗位方向": "負責範圍",
+              "说明": "以「依編碼規定和已完成的診療原件做疾病分類」這類病歷資訊與疾病分類人員任務觀察工作所需技能。"
             },
             {
-              "学历段": "經驗核驗",
-              "岗位方向": "記錄質量稽核與查詢",
-              "说明": "不提交真實患者資料；按機構許可權評價"
+              "学历段": "進階",
+              "岗位方向": "工作紀錄",
+              "说明": "以「辦理授權內的查詢或交接」這類病歷資訊與疾病分類人員任務觀察工作所需技能。"
             },
             {
-              "学历段": "責任擴展",
-              "岗位方向": "資訊流程與帶教",
-              "说明": "以崗位聘任、訓練和許可權為準"
+              "学历段": "應徵",
+              "岗位方向": "任用條件",
+              "说明": "病歷屬受保護的個資。"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "醫院與診所",
-              "需求": "核病歷歸屬、記錄質量和訪問/披露範圍"
+              "行业": "醫療保健及社會工作服務業",
+              "需求": "交叉核對相關產業表"
             },
             {
-              "行业": "醫療資訊與編碼服務",
-              "需求": "核委託範圍、所用分類體系和資料處理許可權"
+              "行业": "全體工業及服務業",
+              "需求": "核對表 3 職類口徑"
             },
             {
-              "行业": "機構記錄與行政支援",
-              "需求": "核是否實際承擔本職業職責，不憑名稱對映"
+              "行业": "公開徵才",
+              "需求": "區分任用條件及職責範圍"
             }
           ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "onet-summary",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "medical-records-and-health-information-technicians.source-register.published.1"
-              },
-              {
-                "$source": "onet-summary",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "medical-records-and-health-information-technicians.source-register.published.1"
-              }
-            ],
-            "separator": "｜"
-          },
+          "china_intl": "美國工作分類 https://www.onetonline.org/link/summary/29-2072.00",
           "china_name_row": {
             "$item": "medical-records-and-health-information-technicians.china-salary.career-snapshot-primary-locale.1",
             "block": "china-salary",
             "copy_key": "career.item.career-snapshot-primary-locale",
             "type": "prose"
           },
-          "china_open": "可用公開職責與技能資訊做職業探索，但不能據此推導中國市場工資。",
-          "china_open_note": "如需薪資判斷，應回到具體城市、僱主、崗位級別和公開招聘條件核對。",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "medical-records-and-health-information-technicians.source-register.published.1"
-              },
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "medical-records-and-health-information-technicians.source-register.published.1"
-              }
-            ],
-            "separator": "｜"
-          },
-          "china_salary_note": {
-            "$join": [
-              "本頁未取得中國精確職業工資，不換算美國工資補缺",
-              {
-                "$item": "medical-records-and-health-information-technicians.china-salary.career-snapshot-primary-locale.5",
-                "block": "china-salary",
-                "copy_key": "career.item.career-snapshot-primary-locale",
-                "type": "prose"
-              }
-            ],
-            "separator": "；"
-          },
+          "china_open": "病歷資訊與疾病分類人員的薪資要連同職責與聘任條件一起看。",
+          "china_ref": "勞動部薪資調查原表 https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "china_salary_note": "以所列新臺幣口徑讀臺灣資料。美國薪資另見下一節。",
           "china_salary_table": [
             {
-              "城市/区间": "中國資料狀態",
-              "月薪参考": "不展示數字"
+              "城市/区间": "病歷管理和醫務事務人員",
+              "月薪参考": "全體職類口徑，見正式報告表 3"
             },
             {
-              "城市/区间": "公開來源覆蓋",
-              "月薪参考": "不足以支援該職業的精確工資"
+              "城市/区间": "醫療保健及社會工作服務業",
+              "月薪参考": "核該產業欄，留意職類合併"
             },
             {
-              "城市/区间": "使用邊界",
-              "月薪参考": "不得用其他職業或泛崗位數字替代"
+              "城市/区间": "臺灣職缺",
+              "月薪参考": "病歷資訊與疾病分類人員可把「整理出院病歷及未完文件」的原始資料與交付版本一起整理，方便接手者追查。"
             }
           ],
           "china_soc_row": {
@@ -15219,19 +14872,18 @@
             "copy_key": "career.item.career-snapshot-primary-locale",
             "type": "prose"
           },
-          "sources_note": "國家統計局為行業聚合，O*NET為美國職責背景；都不建立中國本職業工資或資格互認。",
           "ui": {
             "ai_heading": "工具與責任邊界",
             "driver_heading": "影響因素",
-            "official_heading": "中國工資資料狀態",
+            "official_heading": "臺灣醫院多依職稱、契約或編制職等敘薪。病歷整理、疾病分類及健康資訊系統三類工作可各自查職缺，避免和醫師、醫檢師薪資混在一起。",
             "scenario_caption": "不以不可得的精確數字替代證據。",
             "scenario_heading": "場景化判斷",
             "scenario_interpretation_label": "解釋",
-            "scenario_role_label": "崗位方向",
+            "scenario_role_label": "職務方向",
             "scenario_value_label": "資料狀態"
           },
-          "us_growth": "不适用于中国",
-          "us_median": "不适用于中国"
+          "us_growth": "美國職缺變動另列。",
+          "us_median": "美國統計另見下節。"
         }
       },
       "career_snapshot_secondary_locale": {
@@ -15275,27 +14927,27 @@
           {
             "指标": "薪資第10百分位",
             "数值": "$37,000",
-            "说明": "美國29-2072.00；2025全國工資；時薪$17.79"
+            "说明": "美國29-2072.00；2025全國薪資；時薪$17.79"
           },
           {
             "指标": "薪資第25百分位",
             "数值": "$43,490",
-            "说明": "美國29-2072.00；2025全國工資；時薪$20.91"
+            "说明": "美國29-2072.00；2025全國薪資；時薪$20.91"
           },
           {
             "指标": "薪資中位數",
             "数值": "$51,140",
-            "说明": "美國29-2072.00；2025全國工資；時薪$24.59"
+            "说明": "美國29-2072.00；2025全國薪資；時薪$24.59"
           },
           {
             "指标": "薪資第75百分位",
             "数值": "$64,820",
-            "说明": "美國29-2072.00；2025全國工資；時薪$31.17"
+            "说明": "美國29-2072.00；2025全國薪資；時薪$31.17"
           },
           {
             "指标": "薪資第90百分位",
             "数值": "$81,150",
-            "说明": "美國29-2072.00；2025全國工資；時薪$39.01"
+            "说明": "美國29-2072.00；2025全國薪資；時薪$39.01"
           },
           {
             "指标": "就業人數",
@@ -15308,12 +14960,12 @@
             "说明": "BLS 就業預測表 1.2。"
           },
           {
-            "指标": "就業崗位空缺（年均）",
+            "指标": "就業職務空缺（年均）",
             "数值": "14,000",
-            "说明": "BLS2025—2035；含替換需求，非現有招聘"
+            "说明": "BLS2025—2035；含替換需求，非現有招募"
           }
         ],
-        "boundary": "本頁用於美國29-2072.00職業探索，醫學文件解釋服務於編碼，不授臨床診斷權；實際編碼、改正記錄、訪問與披露依適用規則、訓練和機構授權。試做僅用下列編輯虛構的普通檔案，不含患者資訊，也不是真實醫療編碼、釋出或資格考核。 BLS另列專業、科學和技術服務年薪中位數46,800美元；五全國分位與五行業中位數口徑不同。",
+        "boundary": "本頁用於美國29-2072.00職業探索，醫學檔案解釋服務於編碼，不授臨床診斷權；實際編碼、改正紀錄、訪問與披露依適用規則、訓練和機構授權。試做僅用下列編輯情境的普通檔案，不含患者資訊，也不是真實醫療編碼、公佈或資格考核。 BLS另列專業、科學和技術服務年薪中位數46,800美元；五全國分位與五產業中位數口徑不同。",
         "direct_answer": {
           "$join": [
             {
@@ -15333,11 +14985,11 @@
         },
         "factor_rows": [
           {
-            "answer": "核編碼體系、記錄型別、質量稽核和訪問/披露範圍",
-            "factor": "任務與許可權"
+            "answer": "核編碼制度、紀錄類型、品質稽核和訪問/披露範圍",
+            "factor": "任務與權限"
           },
           {
-            "answer": "核地區、合同工時、夜班或週末及福利",
+            "answer": "核地區、契約工時、夜班或週末及福利",
             "factor": "地點與班次"
           },
           {
@@ -15347,46 +14999,46 @@
               "copy_key": "career.item.career-snapshot-secondary-locale",
               "type": "prose"
             },
-            "factor": "準備與具體崗位"
+            "factor": "準備與具體職務"
           }
         ],
         "factors_heading": "影響實際報價的因素",
         "growth": "7.8%",
-        "heading": "病案與衛生資訊記錄專員的美國薪資與就業資料邊界",
-        "industry_heading": "行業與崗位差異",
+        "heading": "病歷資訊與疾病分類人員的美國薪資與就業資料邊界",
+        "industry_heading": "產業與職務差異",
         "industry_period": "2025",
         "industry_rows": [
           {
             "industry": "企業管理",
             "median": "$60,980",
-            "note": "BLS本職業2025各行業年薪中位數；不是行業就業份額。"
+            "note": "BLS本職業2025各產業年薪中位數；不是產業就業份額。"
           },
           {
             "industry": "醫院",
             "median": "$59,120",
-            "note": "BLS本職業2025各行業年薪中位數；不是行業就業份額。"
+            "note": "BLS本職業2025各產業年薪中位數；不是產業就業份額。"
           },
           {
             "industry": "行政與支援服務",
             "median": "$49,490",
-            "note": "BLS本職業2025各行業年薪中位數；不是行業就業份額。"
+            "note": "行政與支援服務僅列勞工統計所採的美國職類資料。"
           },
           {
             "industry": "醫生診所",
             "median": "$47,120",
-            "note": "BLS本職業2025各行業年薪中位數；不是行業就業份額。"
+            "note": "醫生診所僅列勞工統計所採的美國職類資料。"
           },
           {
             "industry": "專業、科學和技術服務",
             "median": "46,800美元/年",
-            "note": "BLS2025本職業×行業年薪中位，非行業就業份額。"
+            "note": "BLS2025本職業×產業年薪中位，非產業就業份額。"
           }
         ],
         "industry_value_label": "2025年薪中位數（美元）",
         "interpretation_heading": "如何解讀",
         "interpretation_rows": [
           {
-            "answer": "同職業全國工資分佈位置，不代表統一起薪、年限或個人到手收入。",
+            "answer": "同職業全國薪資分佈位置，不代表統一起薪、年限或個人到手收入。",
             "question": "分位數說明什麼？"
           },
           {
@@ -15396,7 +15048,7 @@
               "copy_key": "career.item.career-snapshot-secondary-locale",
               "type": "prose"
             },
-            "question": "行業份額和行業工資相同嗎？"
+            "question": "產業份額和產業薪資相同嗎？"
           },
           {
             "answer": {
@@ -15419,18 +15071,18 @@
         ],
         "median": "$51,140",
         "outlook_heading": "就業前景",
-        "outlook_period": "2025—2035，当前O*NET与BLS一致",
+        "outlook_period": "2025—2035，當前O*NET與BLS一致",
         "wage_column_labels": [
           "統計位置",
           "年薪（美元）",
           "官網時薪（美元）",
           "解釋"
         ],
-        "wage_heading": "工資資料",
+        "wage_heading": "薪資資料",
         "wage_tiers": [
           {
             "equivalent": "$17.79/小時",
-            "interpretation": "統計位置，不是固定入門工資",
+            "interpretation": "統計位置，不是固定入門薪資",
             "label": "第10百分位",
             "value": "$37,000"
           },
@@ -15449,7 +15101,7 @@
         ]
       },
       "definition_block": {
-        "$item": "medical-records-and-health-information-technicians.profile.definition-block.1",
+        "$item": "medical-records-and-health-information-technicians.profile.definition-block.tw",
         "block": "profile",
         "copy_key": "career.item.definition-block",
         "type": "prose"
@@ -15463,7 +15115,7 @@
         }
       },
       "fermat_decision_card": {
-        "caveat": "練習使用虛構檔案。實際編碼、改正記錄和披露需按規則與機構授權執行。",
+        "caveat": "出院摘要缺了一頁，其他檔案卻已有程式碼。怎麼留下待補專案，又讓下位接手的人知道依據還不齊？",
         "summary": {
           "$join": [
             {
@@ -15481,10 +15133,10 @@
           ],
           "separator": "\n"
         },
-        "title": "病案與衛生資訊記錄專員適合什麼樣的人？"
+        "title": "病歷屬受保護的個資。病歷管理和編碼工作按機構權限進行；診療內容的增補要循有權限的作業程序。"
       },
       "fit_decision_checklist": {
-        "boundary": "若核對遇到編號衝突或審批缺項，先練習記錄疑點並交給負責人員複核。",
+        "boundary": "若核對遇到編號衝突或審核缺項，先練習紀錄疑點並交給負責人員複查。",
         "how": {
           "$item": "medical-records-and-health-information-technicians.quick-decision.fermat-decision-card.4",
           "block": "quick-decision",
@@ -15499,15 +15151,15 @@
         }
       },
       "hero": {
-        "h1": "病案与卫生信息记录专员",
-        "quick_answer": "中国大陆《职业分类大典》称相关职业为病案信息技师（2-05-07-14），医院也有病案编码岗。病案整理和编码职责与美国 29-2072.00 部分对应。工作重点是核对归属、按规则分类编码，并把缺项交给相应人员核实。",
-        "title": "病案与卫生信息记录专员"
+        "h1": "病案與衛生資訊紀錄專員",
+        "quick_answer": "依編碼規定和已完成的診療原件做疾病分類，遇到資料疑義請權責窗口釐清。",
+        "title": "病案與衛生資訊紀錄專員"
       },
       "market_signal_card": {
         "context_links": [
           {
             "href": "#career-visual-group-us-salary",
-            "label": "美國工資與當前期預測"
+            "label": "美國薪資與當前期預測"
           },
           {
             "href": "#career-visual-group-path",
@@ -15553,8 +15205,8 @@
         "outlook_evidence": [
           {
             "geography": "美國全國",
-            "horizon": "2025工資",
-            "interpretation": "同職業全國工資中位數，不是起薪",
+            "horizon": "2025薪資",
+            "interpretation": "同職業全國薪資中位數，不是起薪",
             "limitation": "不跨地區推個人收入",
             "metric": "年薪中位數（2025）",
             "occupation_scope": "展示口徑：Medical Records Specialists（O*NET 29-2072.00）",
@@ -15565,7 +15217,7 @@
             "geography": "美國全國",
             "horizon": "2025—2035",
             "interpretation": "BLS新期年均空缺，含增長和替換，不是現有在招",
-            "limitation": "不能作為個人錄用機率。",
+            "limitation": "不能作為個人錄取機率。",
             "metric": "年均職位空缺",
             "occupation_scope": "展示口徑：29-2072.00",
             "source_id": "bls",
@@ -15600,7 +15252,7 @@
               "field": "name",
               "item": "medical-records-and-health-information-technicians.source-register.published.1"
             },
-            "scope": "當前2025工資及2025—2035預測；AI效率預期非採用實測"
+            "scope": "當前2025薪資及2025—2035預測；AI效率預期非採用實測"
           },
           {
             "href": {
@@ -15636,7 +15288,7 @@
               "field": "name",
               "item": "medical-records-and-health-information-technicians.source-register.published.1"
             },
-            "scope": "任務與CI，非中國工資或轉崗互認"
+            "scope": "新北市立聯合醫院資料用於查看病歷資訊與疾病分類人員的公開工作或資格內容。"
           },
           {
             "href": {
@@ -15654,70 +15306,70 @@
               "field": "name",
               "item": "medical-records-and-health-information-technicians.source-register.published.1"
             },
-            "scope": "職業範圍，目標準備和許可權分別核"
+            "scope": "職業範圍，目標準備和權限分別核"
           }
         ],
         "transitions": [
           {
-            "capability_gaps": "補目標方向護理與資訊學知識、健康系統設計實施及目標崗位準備；不是補回病歷編碼。",
-            "shared_capabilities": "可能遷移記錄核對、依據留痕和溝通習慣；不推已具目標實操或臨床照護經驗。",
-            "target_href": "/zh/career/jobs/health-informatics-specialists",
+            "capability_gaps": "補目標方向護理與資訊學知識、健康系統設計實施及目標職務準備；不是補回病歷編碼。",
+            "shared_capabilities": "可能遷移紀錄核對、依據留痕和溝通習慣；不推已具目標實操或臨床照護經驗。",
+            "target_href": "/zh-TW/career/jobs/health-informatics-specialists",
             "target_slug": "health-informatics-specialists",
             "target_title": "健康資訊學專家",
             "transition_distance": "需補證據"
           },
           {
-            "capability_gaps": "補目標方向企業文件系統、電子記錄儲存檢索/共享/銷燬規程；不是補回病歷編碼。",
-            "shared_capabilities": "可能遷移記錄核對、依據留痕和溝通習慣；不推已具目標實操或臨床照護經驗。",
-            "target_href": "/zh/career/jobs/document-management-specialists",
+            "capability_gaps": "補目標方向企業檔案系統、電子紀錄儲存檢索/共享/銷燬規程；不是補回病歷編碼。",
+            "shared_capabilities": "可能遷移紀錄核對、依據留痕和溝通習慣；不推已具目標實操或臨床照護經驗。",
+            "target_href": "/zh-TW/career/jobs/document-management-specialists",
             "target_slug": "document-management-specialists",
-            "target_title": "文件管理專員",
+            "target_title": "檔案管理專員",
             "transition_distance": "需補證據"
           },
           {
             "capability_gaps": "補目標方向組織研究、測量、流程設計與管理建議；不是補回病歷編碼。",
-            "shared_capabilities": "可能遷移記錄核對、依據留痕和溝通習慣；不推已具目標實操或臨床照護經驗。",
-            "target_href": "/zh/career/jobs/management-analysts",
+            "shared_capabilities": "適用於所列來源及樣本範圍。",
+            "target_href": "/zh-TW/career/jobs/management-analysts",
             "target_slug": "management-analysts",
             "target_title": "管理諮詢分析師",
             "transition_distance": "需補證據"
           },
           {
             "capability_gaps": "補目標方向預約、賬務、報告/通訊等醫務行政任務；本地頁為合併職業；不是補回病歷編碼。",
-            "shared_capabilities": "可能遷移記錄核對、依據留痕和溝通習慣；不推已具目標實操或臨床照護經驗。",
-            "target_href": "/zh/career/jobs/secretaries-and-administrative-assistants",
+            "shared_capabilities": "適用於所列來源及樣本範圍。",
+            "target_href": "/zh-TW/career/jobs/secretaries-and-administrative-assistants",
             "target_slug": "secretaries-and-administrative-assistants",
             "target_title": "秘書與行政助理（含醫務方向）",
             "transition_distance": "需補證據"
           },
           {
-            "capability_gaps": "補目標方向服務規劃、組織管理和目標崗位教育/經驗；不是補回病歷編碼。",
-            "shared_capabilities": "可能遷移記錄核對、依據留痕和溝通習慣；不推已具目標實操或臨床照護經驗。",
-            "target_href": "/zh/career/jobs/medical-and-health-services-managers",
+            "capability_gaps": "補目標方向服務規劃、組織管理和目標職務教育/經驗；不是補回病歷編碼。",
+            "shared_capabilities": "適用於所列來源及樣本範圍。",
+            "target_href": "/zh-TW/career/jobs/medical-and-health-services-managers",
             "target_slug": "medical-and-health-services-managers",
             "target_title": "醫療與健康服務經理",
             "transition_distance": "需補證據"
           },
           {
-            "capability_gaps": "補目標方向護理評估、照護實踐與目標執照或註冊；不是補回病歷編碼。",
-            "shared_capabilities": "可能遷移記錄核對、依據留痕和溝通習慣；不推已具目標實操或臨床照護經驗。",
-            "target_href": "/zh/career/jobs/registered-nurses",
+            "capability_gaps": "補目標方向護理評估、照護實作與目標執照或註冊；不是補回病歷編碼。",
+            "shared_capabilities": "適用於所列來源及樣本範圍。",
+            "target_href": "/zh-TW/career/jobs/registered-nurses",
             "target_slug": "registered-nurses",
-            "target_title": "註冊護士",
+            "target_title": "護理師",
             "transition_distance": "需補證據"
           },
           {
             "capability_gaps": "補目標方向認可的醫師助理教育、醫師監督下診療及適用執業要求；不是補回病歷編碼。",
-            "shared_capabilities": "可能遷移記錄核對、依據留痕和溝通習慣；不推已具目標實操或臨床照護經驗。",
-            "target_href": "/zh/career/jobs/physician-assistants",
+            "shared_capabilities": "適用於所列來源及樣本範圍。",
+            "target_href": "/zh-TW/career/jobs/physician-assistants",
             "target_slug": "physician-assistants",
             "target_title": "醫師助理",
             "transition_distance": "需補證據"
           },
           {
-            "capability_gaps": "補目標方向資料庫系統管理、效能/容量/擴充套件性和安全措施；不是補回病歷編碼。",
-            "shared_capabilities": "可能遷移記錄核對、依據留痕和溝通習慣；不推已具目標實操或臨床照護經驗。",
-            "target_href": "/zh/career/jobs/database-administrators",
+            "capability_gaps": "補目標方向資料庫系統管理、效能/容量/擴充性和安全措施；不是補回病歷編碼。",
+            "shared_capabilities": "適用於所列來源及樣本範圍。",
+            "target_href": "/zh-TW/career/jobs/database-administrators",
             "target_slug": "database-administrators",
             "target_title": "資料庫管理員",
             "transition_distance": "需補證據"
@@ -15730,33 +15382,14 @@
         "rows": [
           {
             "alternate_value": null,
-            "label": "職業程式碼",
+            "label": "職類資料與使用範圍",
             "secondary_value": null,
-            "value": "O*NET 29-2072.00（Medical Records Specialists）"
-          },
-          {
-            "alternate_value": null,
-            "label": "興趣程式碼",
-            "secondary_value": null,
-            "value": "CI（常規型 + 研究型）"
-          },
-          {
-            "alternate_value": null,
-            "label": "準備層級",
-            "secondary_value": null,
-            "value": "Job Zone Three：中等準備，通常需要職業培訓、相關在職經驗或副學士學位"
-          },
-          {
-            "alternate_value": null,
-            "label": "美國就業（2025）",
-            "secondary_value": null,
-            "value": "200,700人（本職業）"
-          },
-          {
-            "alternate_value": null,
-            "label": "美國增長（2025—2035）",
-            "secondary_value": null,
-            "value": "BLS 表 1.2 預計增長 7.8%，淨增約 15,600 個崗位。"
+            "value": {
+              "$item": "medical-records-and-health-information-technicians.profile.onet-structured-fields-block.tw",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
           }
         ],
         "schema_version": "career.onet_structured_fields.v1"
@@ -15770,23 +15403,23 @@
               "copy_key": "career.item.personality-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "前往職業興趣試驗，設計觀察",
             "evidence_level": "編輯自查；非本職業效度證據",
             "id": "riasec",
-            "label": "RIASEC 興趣程式碼（CI）",
-            "question": "做病案與衛生資訊記錄專員需要怎樣的能力與工作方式？",
+            "label": "RIASEC 興趣代碼（CI）",
+            "question": "做病歷資訊與疾病分類人員需要怎樣的能力與工作方式？",
             "signals": {
               "$item": "medical-records-and-health-information-technicians.fit.riasec-fit-block.1",
               "block": "fit",
               "copy_key": "career.item.riasec-fit-block",
               "type": "list"
             },
-            "watchout": "興趣程式碼只描述活動偏好，不能替代真實任務、編碼規則與僱主判斷。"
+            "watchout": "興趣代碼只描述活動偏好，不能替代真實任務、編碼規則與僱主判斷。"
           },
           {
-            "answer": "用盡責、壓力和協作自述提出假設，再核題面是否遺漏歸屬或批准。",
-            "cta_href": "/zh/tests/big-five-personality-test-ocean-model",
+            "answer": "用盡責、壓力和協作自述提出假設，再核題面是否遺漏歸屬或核准。",
+            "cta_href": "/zh-TW/tests/big-five-personality-test-ocean-model",
             "cta_label": "前往職業興趣試驗，設計觀察",
             "evidence_level": "編輯自查；非本職業效度證據",
             "id": "big-five",
@@ -15801,12 +15434,12 @@
             "watchout": "標籤只描述傾向，不能替代真實任務、合規要求與僱主判斷。"
           },
           {
-            "answer": "型別不能證明編碼訓練、精確性或許可權；用具體核對行為評估。",
-            "cta_href": "/zh/tests/mbti-personality-test-16-personality-types",
+            "answer": "類型不能證明編碼訓練、精確性或權限；用具體核對行為評估。",
+            "cta_href": "/zh-TW/tests/mbti-personality-test-16-personality-types",
             "cta_label": "前往職業興趣試驗，設計觀察",
             "evidence_level": "編輯自查；非本職業效度證據",
             "id": "mbti",
-            "label": "MBTI 十六型人格型別測試",
+            "label": "MBTI 十六型人格類型測試",
             "question": "MBTI能決定編碼勝任嗎？",
             "signals": {
               "$item": "medical-records-and-health-information-technicians.fit.personality-fit-block.3",
@@ -15814,11 +15447,11 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "list"
             },
-            "watchout": "型別標籤不能判斷是否勝任編碼或記錄稽核工作。"
+            "watchout": "類型標籤不能判斷是否勝任編碼或紀錄稽核工作。"
           },
           {
-            "answer": "只反思面對重複核對、催促和出錯時的行為；不能授資格。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "answer": "只反思面對重複查對、催促和出錯時的行為；不能授資格。",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "前往職業興趣試驗，設計觀察",
             "evidence_level": "編輯自查；非本職業效度證據",
             "id": "enneagram",
@@ -15826,13 +15459,13 @@
             "question": "九型如何用於反思？",
             "signals": [
               "編輯反思：遇到錯配是否先求證，而不是迎合催促。",
-              "型別不預測編碼準確率或合規能力。"
+              "類型不預測編碼準確率或合規能力。"
             ],
-            "watchout": "型別標籤不構成臨床溝通或合規能力證據。"
+            "watchout": "類型標籤不構成臨床溝通或合規能力證據。"
           },
           {
-            "answer": "不能覆蓋醫學術語、編碼體系訓練和合規經驗。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "answer": "不能覆蓋醫學術語、編碼制度訓練和合規經驗。",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "前往職業興趣試驗，設計觀察",
             "evidence_level": "編輯自查；非本職業效度證據",
             "id": "iq",
@@ -15848,7 +15481,7 @@
           },
           {
             "answer": "看能否準確傳遞未決問題和許可權限制；溝通順暢不免除隱私責任。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "前往職業興趣試驗，設計觀察",
             "evidence_level": "編輯自查；非本職業效度證據",
             "id": "eq",
@@ -15874,53 +15507,53 @@
           ],
           "separator": "\n"
         },
-        "direct_answer": "適配看可觀察行為：能否按編碼規則分類並保留依據、能否堅持記錄完整性與隱私、能否在重複任務與時間壓力下保持準確。",
+        "direct_answer": "適合看可觀察行為：能否按編碼規則分類並保留依據、能否堅持紀錄完整性與隱私、能否在重複任務與時間壓力下保持準確。",
         "directions": [
           {
-            "direction": "記錄彙總與索引",
-            "fit_signals": "能按索引與保留規則彙總並儲存記錄。",
+            "direction": "紀錄彙總與索引",
+            "fit_signals": "能按索引與保留規則彙總並儲存紀錄。",
             "target": {
-              "href": "/zh/career/jobs/document-management-specialists",
+              "href": "/zh-TW/career/jobs/document-management-specialists",
               "slug": "document-management-specialists",
-              "title": "文件管理專員"
+              "title": "檔案管理專員"
             },
-            "watchouts": "僅為編輯探索比較；須補目標方向企業文件系統、電子記錄儲存檢索/共享/銷燬規程，不表示直接轉崗或當前具備實操。"
+            "watchouts": "僅為編輯探索比較；須補目標方向企業檔案系統、電子紀錄儲存檢索/共享/銷燬規程，不表示直接轉崗或當前具備實操。"
           },
           {
             "direction": "資料錄入與校驗",
             "fit_signals": "能按欄位定義錄入並校驗資料。",
             "target": {
-              "href": "/zh/career/jobs/database-administrators",
+              "href": "/zh-TW/career/jobs/database-administrators",
               "slug": "database-administrators",
               "title": "資料庫管理員"
             },
-            "watchouts": "僅為編輯探索比較；須補目標方向資料庫系統管理、效能/容量/擴充套件性和安全措施，不表示直接轉崗或當前具備實操。"
+            "watchouts": "僅為編輯探索比較；須補目標方向資料庫系統管理、效能/容量/擴充性和安全措施，不表示直接轉崗或當前具備實操。"
           },
           {
             "direction": "編碼與分類",
             "fit_signals": "能按編碼規則分類並保留依據。",
             "target": {
-              "href": "/zh/career/jobs/health-informatics-specialists",
+              "href": "/zh-TW/career/jobs/health-informatics-specialists",
               "slug": "health-informatics-specialists",
               "title": "健康資訊學專家"
             },
-            "watchouts": "僅為編輯探索比較；須補目標方向護理與資訊學知識、健康系統設計實施及目標崗位準備，不表示直接轉崗或當前具備實操。"
+            "watchouts": "僅為編輯探索比較；須補目標方向護理與資訊學知識、健康系統設計實施及目標職務準備，不表示直接轉崗或當前具備實操。"
           },
           {
-            "direction": "記錄稽核",
+            "direction": "紀錄稽核",
             "fit_signals": "能按清單核對完整性、準確與合規。",
             "target": {
-              "href": "/zh/career/jobs/management-analysts",
+              "href": "/zh-TW/career/jobs/management-analysts",
               "slug": "management-analysts",
               "title": "管理諮詢分析師"
             },
             "watchouts": "僅為編輯探索比較；須補目標方向組織研究、測量、流程設計與管理建議，不表示直接轉崗或當前具備實操。"
           },
           {
-            "direction": "資訊釋出與隱私",
-            "fit_signals": "能按授權與法規處理釋出與披露。",
+            "direction": "資訊公佈與隱私",
+            "fit_signals": "能按授權與法規處理公佈與披露。",
             "target": {
-              "href": "/zh/career/jobs/secretaries-and-administrative-assistants",
+              "href": "/zh-TW/career/jobs/secretaries-and-administrative-assistants",
               "slug": "secretaries-and-administrative-assistants",
               "title": "秘書與行政助理（含醫務方向）"
             },
@@ -15930,33 +15563,33 @@
             "direction": "跨部門協作",
             "fit_signals": "能與醫護、編碼與資訊部門清晰交接。",
             "target": {
-              "href": "/zh/career/jobs/medical-and-health-services-managers",
+              "href": "/zh-TW/career/jobs/medical-and-health-services-managers",
               "slug": "medical-and-health-services-managers",
               "title": "醫療與健康服務經理"
             },
-            "watchouts": "僅為編輯探索比較；須補目標方向服務規劃、組織管理和目標崗位教育/經驗，不表示直接轉崗或當前具備實操。"
+            "watchouts": "僅為編輯探索比較；須補目標方向服務規劃、組織管理和目標職務教育/經驗，不表示直接轉崗或當前具備實操。"
           }
         ],
-        "heading": "適配訊號、人格工具邊界與實際使用方法",
+        "heading": "適合的工作習慣、人格工具邊界與實際使用方法",
         "questions": [
           {
-            "answer": "常規型偏資料規程，研究型偏分析核對；美國職業興趣不是個人錄用分數。",
+            "answer": "常規型偏資料規程，研究型偏分析核對；美國職業興趣不是個人錄取分數。",
             "question": "CI說明什麼？"
           },
           {
-            "answer": "先不看參考解，逐項核對檔案編號、標籤和批准，再寫出流轉決定及待核原因。",
+            "answer": "先不看參考解，逐項核對檔案編號、標籤和核準，再寫出流轉決定及待核原因。",
             "question": "怎樣觀察精確性？"
           },
           {
-            "answer": "還需醫學術語、所用體系訓練、監督表現與許可權核驗。",
-            "question": "喜歡重複記錄足夠嗎？"
+            "answer": "還需醫學術語、所用制度訓練、監督表現與權限核對。",
+            "question": "喜歡重複紀錄足夠嗎？"
           },
           {
             "answer": "保留原值，向相關人員查詢，不自己編造原始病歷。",
             "question": "怎樣處理缺項？"
           },
           {
-            "answer": "不能替代任務、準備和許可權條件。",
+            "answer": "不能替代任務、準備和權限條件。",
             "question": "MBTI能篩選職業嗎？"
           },
           {
@@ -15964,7 +15597,7 @@
             "question": "大五怎樣幫助探索？"
           },
           {
-            "answer": "不能。須實際體系訓練、文件理解和崗位評價。",
+            "answer": "不能。須實際制度訓練、檔案理解和職務評價。",
             "question": "認知測驗高分能獨立編碼嗎？"
           },
           {
@@ -15977,19 +15610,19 @@
           },
           {
             "answer": "只代表按題面完成普通檔案規則，不是真實醫療編碼或披露資格。",
-            "question": "試做通過代表什麼？"
+            "question": "試做透過代表什麼？"
           }
         ],
         "schema_version": "career.fit_decision_center.v1",
         "signals": [
           {
-            "body": "觀察是否逐項核對身份、字典、來源與批准；願意保留原值並提出缺失或矛盾查詢。",
+            "body": "觀察是否逐項核對身份、字典、來源與核准；願意保留原值並提出缺失或矛盾查詢。",
             "id": "fit",
             "label": "積極訊號",
             "tone": "positive"
           },
           {
-            "body": "若經提示仍跳過歸屬/許可權，或總用猜測補缺項，先補訓練並再試；一次紙面表現不決定職業資格。",
+            "body": "若經提示仍跳過歸屬/權限，或總用猜測補缺項，先補訓練並再試；一次紙筆表現不決定職業資格。",
             "id": "caution",
             "label": "需謹慎的條件",
             "tone": "caution"
@@ -16039,7 +15672,7 @@
               "field": "name",
               "item": "medical-records-and-health-information-technicians.source-register.published.1"
             },
-            "usage": "保密、完整性、查詢及釋出任務"
+            "usage": "保密、完整性、查詢及公佈任務"
           },
           {
             "href": {
@@ -16078,7 +15711,7 @@
         ]
       },
       "primary_cta": {
-        "entry_surface": "病案与卫生信息记录专员把诊疗信息整理为完整、准确、可追溯的医疗记录，并按标准编码系统分类，同时保护保密性、数据安全与合规。",
+        "entry_surface": "病案與衛生資訊紀錄專員把診療資訊整理為完整、準確、可追溯的醫療紀錄，並按標準編碼系統分類，同時保護保密性、資料安全與合規。",
         "href": {
           "$link": "medical-records-and-health-information-technicians.navigation.links.1",
           "block": "navigation",
@@ -16086,32 +15719,32 @@
           "entry": "navigation-1",
           "field": "url"
         },
-        "label": "測我的職業興趣是否適合病案與衛生資訊記錄專員",
-        "source_page_type": "职业任务、工作情境与合规边界档案",
+        "label": "測我的職業興趣是否適合病歷資訊與疾病分類人員",
+        "source_page_type": "職業任務、工作情境與合規邊界檔案",
         "subject_key": "medical-records-and-health-information-technicians",
-        "subject_kind": "医疗信息与编码合规岗位",
-        "target_action": "用工作样本核对编码、审核与保密边界",
+        "subject_kind": "醫療資訊與編碼合規職務",
+        "target_action": "用工作樣本核對編碼、稽核與保密邊界",
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": {
-        "$item": "medical-records-and-health-information-technicians.profile.responsibilities-block.2",
+        "$item": "medical-records-and-health-information-technicians.profile.responsibilities-block.tw",
         "block": "profile",
         "copy_key": "career.item.responsibilities-block",
         "type": "list"
       },
       "riasec_fit_block": {
-        "fit_interest": "活動偏好只能幫助設計試驗，不能判斷資格或表現。",
+        "fit_interest": "整理出院病歷及未完文件，按院內規則追蹤缺件。",
         "interest": "先觀察真實任務中的興趣、壓力與協作體驗。",
         "riasec": "CI（常規型 + 研究型）",
         "riasec_short": "CI 只描述活動偏好，不能決定資格。"
       },
       "source_card": {
         "eeat_signals": {
-          "author": "FermatMind编辑核查：事实、预测与纸面假设分开",
-          "source": "O*NET2026摘要/2025工資與招聘/2025—2035趨勢；BLS同職業當前手冊",
-          "updated_at": "本轮查阅2026-10-11"
+          "author": "FermatMind編輯核查：事實、預測與紙筆假設分開",
+          "source": "O*NET2026摘要/2025薪資與招募/2025—2035趨勢；BLS同職業當前手冊",
+          "updated_at": "這裡查閱2026-10-11"
         },
-        "note": "O*NET 提供任務資訊，OEWS 提供工資，BLS 表 1.2 提供就業預測。",
+        "note": "O*NET 提供任務資訊，OEWS 提供薪資，BLS 表 1.2 提供就業預測。",
         "secondary_links": [
           {
             "href": {
@@ -16156,7 +15789,7 @@
         ]
       },
       "work_context_block": {
-        "$item": "medical-records-and-health-information-technicians.profile.work-context-block.3",
+        "$item": "medical-records-and-health-information-technicians.profile.work-context-block.tw",
         "block": "profile",
         "copy_key": "career.item.work-context-block",
         "type": "prose"
@@ -16164,13 +15797,14 @@
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
-      "interface.fit.directions_heading": "適配方向與謹慎條件",
-      "interface.fit.interest_code_heading": "興趣程式碼與活動偏好",
-      "interface.us_salary.industry.industry_header": "行業分佈",
+      "interface.fit.directions_heading": "適合方向與謹慎條件",
+      "interface.fit.interest_code_heading": "興趣代碼與活動偏好",
+      "interface.us_salary.industry.industry_header": "產業分佈",
       "interface.us_salary.industry.interpretation_header": "如何理解這些數字",
       "interface.us_salary.section_label": "美國薪資參考",
       "interface.us_salary.sources_label": "來源口徑與限制"
     },
+    "locale": "zh-TW",
     "native_items": [
       {
         "block": "path",
@@ -16202,13 +15836,6 @@
       },
       {
         "block": "path",
-        "copy_key": "career.item.seven-day-trial",
-        "id": "medical-records-and-health-information-technicians.path.seven-day-trial.6",
-        "location": "entry_decisions",
-        "type": "timeline"
-      },
-      {
-        "block": "path",
         "copy_key": "career.item.credential-decision",
         "id": "medical-records-and-health-information-technicians.path.credential-decision.7",
         "location": "entry_decisions",
@@ -16234,6 +15861,20 @@
         "id": "medical-records-and-health-information-technicians.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "medical-records-and-health-information-technicians.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "notice"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "medical-records-and-health-information-technicians.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": {
@@ -16244,14 +15885,14 @@
       "field": "url"
     },
     "section_titles": {
-      "ai-impact": "AI 與人工複核",
-      "china-salary": "中國大陸薪資參考",
+      "ai-impact": "AI 與人工複查",
+      "china-salary": "臺灣薪資",
       "direction-comparison": "職業方向比較",
-      "fit": "職業適配指南",
+      "fit": "職涯探索指南",
       "market-signals": "職業前景與相關職業轉向",
-      "navigation": "下一步与相关入口",
-      "path": "入行與 U 檔：歸屬與分類複核",
-      "profile": "職業畫像",
+      "navigation": "下一步與相關入口",
+      "path": "入行與 U 檔：歸屬與分類複查",
+      "profile": "工作概況",
       "quick-decision": "快速判斷",
       "risk": "工作壓力、風險與職業邊界",
       "source-register": "資料來源",
@@ -16265,10 +15906,10 @@
         "derivation": null,
         "display_value": "O*NET 29-2072.00",
         "fact_id": "occupation-identity",
-        "market": "美国",
+        "market": "美國",
         "measure": "occupation identity",
-        "occupation_scope": "精确职业数据；O*NET 29-2072.00",
-        "period": "O*NET 2026 职业档案；查阅2026-10-03",
+        "occupation_scope": "精確職業資料；O*NET 29-2072.00",
+        "period": "O*NET 2026 職業檔案；查閱2026-10-03",
         "source_refs": [
           "source-pack-onet-summary"
         ]
@@ -16277,8 +15918,8 @@
         "derivation": null,
         "display_value": "51,140 美元/年",
         "fact_id": "us-median",
-        "market": "美国",
-        "measure": "美国年薪中位数（2025 年 5 月）",
+        "market": "美國",
+        "measure": "美國年薪中位數（2025 年 5 月）",
         "occupation_scope": "29-2072",
         "period": "2025-05",
         "source_refs": [
@@ -16286,35 +15927,35 @@
         ]
       },
       {
-        "derivation": "O*NET 全国工资页 10 分位。",
-        "display_value": "37,000 美元/年（约 17.79 美元/小时）",
+        "derivation": "O*NET 全國薪資頁 10 分位。",
+        "display_value": "37,000 美元/年（約 17.79 美元/小時）",
         "fact_id": "us-p10",
-        "market": "美国",
+        "market": "美國",
         "measure": "10 分位年薪",
-        "occupation_scope": "O*NET 29-2072.00 本职业口径",
-        "period": "2025 年工资数据；查阅2026-10-03",
+        "occupation_scope": "O*NET 29-2072.00 本職業口徑",
+        "period": "2025 年薪資資料；查閱2026-10-03",
         "source_refs": [
           "onet-wages"
         ]
       },
       {
-        "derivation": "O*NET 全国工资页 90 分位。",
-        "display_value": "81,150 美元/年（39.01 美元/小时）",
+        "derivation": "O*NET 全國薪資頁 90 分位。",
+        "display_value": "81,150 美元/年（39.01 美元/小時）",
         "fact_id": "us-p90",
-        "market": "美国",
+        "market": "美國",
         "measure": "90 分位年薪",
-        "occupation_scope": "O*NET 29-2072.00 本职业口径",
-        "period": "2025 年工资数据；查阅2026-10-03",
+        "occupation_scope": "O*NET 29-2072.00 本職業口徑",
+        "period": "2025 年薪資資料；查閱2026-10-03",
         "source_refs": [
           "onet-wages"
         ]
       },
       {
         "derivation": null,
-        "display_value": "約 200,700 個崗位",
+        "display_value": "約 200,700 個職務",
         "fact_id": "employment",
-        "market": "美国",
-        "measure": "美国就业岗位（2025）",
+        "market": "美國",
+        "measure": "美國就業職務（2025）",
         "occupation_scope": "29-2072",
         "period": "2025",
         "source_refs": [
@@ -16325,8 +15966,8 @@
         "derivation": null,
         "display_value": "7.8%",
         "fact_id": "growth",
-        "market": "美国",
-        "measure": "美国预计就业变化（2025—2035）",
+        "market": "美國",
+        "measure": "美國預計就業變化（2025—2035）",
         "occupation_scope": "29-2072",
         "period": "2025–2035",
         "source_refs": [
@@ -16337,8 +15978,8 @@
         "derivation": null,
         "display_value": "年均約 14,000 個",
         "fact_id": "openings",
-        "market": "美国",
-        "measure": "美国年均职位空缺（2025—2035）",
+        "market": "美國",
+        "measure": "美國年均職位空缺（2025—2035）",
         "occupation_scope": "29-2072",
         "period": "2025–2035",
         "source_refs": [
@@ -16349,10 +15990,10 @@
         "derivation": null,
         "display_value": "O*NET 29-2072.00",
         "fact_id": "occupation-code",
-        "market": "美国",
-        "measure": "职业代码",
+        "market": "美國",
+        "measure": "職業程式碼",
         "occupation_scope": "Medical Records Specialists",
-        "period": "O*NET 2026 职业档案",
+        "period": "O*NET 2026 職業檔案",
         "source_refs": [
           "source-pack-onet-summary"
         ]
@@ -16364,12 +16005,12 @@
       "availability": "missing",
       "fact_ref": null,
       "key": "ai",
-      "label": "AI 與人工複核"
+      "label": "AI 與人工複查"
     },
     "badges": [
-      "病案與衛生資訊記錄專員",
-      "工資與就業採用不同原表",
-      "中國大陸職業工資分佈缺證"
+      "病歷資訊與疾病分類人員",
+      "工作內容與入行",
+      "臺灣職缺與薪資"
     ],
     "metrics": [
       {
@@ -16388,19 +16029,19 @@
         "availability": "available",
         "fact_ref": "employment",
         "key": "us_employment",
-        "label": "美國就業崗位（2025）"
+        "label": "美國就業職務（2025）"
       },
       {
         "availability": "available",
         "fact_ref": "openings",
         "key": "us_openings",
-        "label": "美國年均職位空缺（2025—2035）"
+        "label": "病歷資訊與疾病分類人員｜病歷管理和醫務事務人員"
       },
       {
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "中國大陸薪資參考"
+        "label": "臺灣薪資見下方"
       }
     ]
   },
@@ -16408,17 +16049,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "瞭解病案與衛生資訊記錄專員的日常交付、美國工資分位與就業預測，並用紙面練習核對原始記錄。"
+      "text": "醫院病歷組如何整理出院病歷、完成疾病分類並管控調閱？用臺灣醫院工作分工與個資法看入行能力、交班習慣和聘任條件。從出院病歷追蹤和疾病編碼工作看起，再比較醫務行政與資訊系統的分工。"
     },
     "title": {
       "availability": "available",
-      "text": "病案與衛生資訊記錄專員做什麼：任務、工資與入行"
+      "text": "病歷資訊人員做什麼？疾病分類與病歷管理"
     }
   },
-  "source_content_sha256": "9e972f3b375e8e4319bbf98fa12814f83de4cd2e85151fa72502237ad832dee2",
+  "source_content_sha256": "7f6861d37aef471bbc172842af625f1c6b23418ecac7cbe808904a68b4c0cd8b",
   "subject": {
     "canonical_slug": "medical-records-and-health-information-technicians",
-    "name": "病案與衛生資訊記錄專員",
-    "summary": "中國大陸《職業分類大典》中的病案資訊技師（2-05-07-14）負責病案管理、統計和編碼。病案整理和編碼與美國 29-2072.00 的職責部分對應。實際工作先核對歸屬，再按規則分類編碼，遇到缺項交給相應人員核實。"
+    "name": "病歷資訊與疾病分類人員",
+    "summary": "病歷資訊人員整理病歷檔案、檢查完整性並依分工辦理疾病分類或調閱。病歷管理、醫務行政和系統維運會有不同職掌。"
   }
 }

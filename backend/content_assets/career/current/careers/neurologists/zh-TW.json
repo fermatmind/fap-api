@@ -2,18 +2,6 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
-      "fact:cn-wage-private": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-wage-proxy": {
-        "status": "pending_mapping"
-      },
-      "fact:credential-boundary": {
-        "status": "pending_mapping"
-      },
-      "fact:credential-cn": {
-        "status": "pending_mapping"
-      },
       "fact:credential-us": {
         "status": "pending_mapping"
       },
@@ -179,11 +167,20 @@
       "item:neurologists.path.career-path-block.8": {
         "status": "pending_mapping"
       },
+      "item:neurologists.path.career-path-block.tw": {
+        "status": "pending_mapping"
+      },
       "item:neurologists.path.credential-decision.11": {
         "status": "mapped"
       },
       "item:neurologists.path.entry-role-comparison.9": {
         "status": "mapped"
+      },
+      "item:neurologists.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:neurologists.path.entry-work-sample-data.2": {
+        "status": "pending_mapping"
       },
       "item:neurologists.path.interview-probation.10": {
         "status": "mapped"
@@ -194,20 +191,41 @@
       "item:neurologists.profile.career-quick-answers-block.7": {
         "status": "mapped"
       },
+      "item:neurologists.profile.career-quick-answers-block.tw": {
+        "status": "pending_mapping"
+      },
+      "item:neurologists.profile.career-quick-answers-block.tw-entry": {
+        "status": "pending_mapping"
+      },
+      "item:neurologists.profile.career-quick-answers-block.tw-role": {
+        "status": "pending_mapping"
+      },
       "item:neurologists.profile.definition-block.1": {
         "status": "mapped"
+      },
+      "item:neurologists.profile.definition-block.tw": {
+        "status": "pending_mapping"
       },
       "item:neurologists.profile.onet-structured-fields-block.8": {
         "status": "pending_mapping"
       },
+      "item:neurologists.profile.onet-structured-fields-block.tw": {
+        "status": "pending_mapping"
+      },
       "item:neurologists.profile.responsibilities-block.2": {
         "status": "mapped"
+      },
+      "item:neurologists.profile.responsibilities-block.tw": {
+        "status": "pending_mapping"
       },
       "item:neurologists.profile.work-context-block.5": {
         "status": "mapped"
       },
       "item:neurologists.profile.work-context-block.6": {
         "status": "mapped"
+      },
+      "item:neurologists.profile.work-context-block.tw": {
+        "status": "pending_mapping"
       },
       "item:neurologists.quick-decision.fermat-decision-card.1": {
         "status": "mapped"
@@ -2648,20 +2666,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.01.table.rows.02.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            0,
-            "table",
-            "rows",
-            1,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.01.table.rows.02.secondary_value": {
         "ref": null,
@@ -2696,20 +2702,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.01.table.rows.03.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            0,
-            "table",
-            "rows",
-            2,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.01.table.rows.03.secondary_value": {
         "ref": null,
@@ -2769,20 +2763,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.02.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            1,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.02.secondary_value": {
         "ref": null,
@@ -2797,20 +2779,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.03.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            2,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.03.secondary_value": {
         "ref": null,
@@ -2825,20 +2795,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.04.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            3,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.04.secondary_value": {
         "ref": null,
@@ -2853,20 +2811,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.05.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            4,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.05.secondary_value": {
         "ref": null,
@@ -2881,20 +2827,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.06.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            5,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.06.secondary_value": {
         "ref": null,
@@ -2909,20 +2843,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.07.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            6,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.07.secondary_value": {
         "ref": null,
@@ -2982,20 +2904,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.02.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            1,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.02.secondary_value": {
         "ref": null,
@@ -3010,20 +2920,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.03.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            2,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.03.secondary_value": {
         "ref": null,
@@ -3038,20 +2936,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.04.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            3,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.04.secondary_value": {
         "ref": null,
@@ -3066,20 +2952,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.05.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            4,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.05.secondary_value": {
         "ref": null,
@@ -3094,20 +2968,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.06.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            5,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.06.secondary_value": {
         "ref": null,
@@ -3639,18 +3501,8 @@
         "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.02.metric": {
-        "ref": {
-          "path": [
-            "components",
-            "career_snapshot_primary_locale",
-            "salary",
-            "bls_table",
-            1,
-            "指标"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.02.value": {
         "ref": null,
@@ -3673,18 +3525,8 @@
         "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.03.metric": {
-        "ref": {
-          "path": [
-            "components",
-            "career_snapshot_primary_locale",
-            "salary",
-            "bls_table",
-            2,
-            "指标"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_snapshot_primary_locale.salary.bls_table.03.value": {
         "ref": null,
@@ -6222,34 +6064,12 @@
         "status": "mapped"
       },
       "faq_block.items.06.answer": {
-        "ref": {
-          "id": "neurologists.sources.faq-block.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "neurologists.faq.6"
-            },
-            "answer"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "faq_block.items.06.question": {
-        "ref": {
-          "id": "neurologists.sources.faq-block.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "neurologists.faq.6"
-            },
-            "question"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "faq_block.items.07.answer": {
         "ref": {
@@ -6312,34 +6132,12 @@
         "status": "mapped"
       },
       "faq_block.items.09.answer": {
-        "ref": {
-          "id": "neurologists.sources.faq-block.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "neurologists.faq.9"
-            },
-            "answer"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "faq_block.items.09.question": {
-        "ref": {
-          "id": "neurologists.sources.faq-block.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "neurologists.faq.9"
-            },
-            "question"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "faq_block.items.10.answer": {
         "ref": {
@@ -7962,17 +7760,8 @@
         "status": "unfilled"
       },
       "onet_structured_fields_block.rows.02.label": {
-        "ref": {
-          "path": [
-            "components",
-            "onet_structured_fields_block",
-            "rows",
-            1,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "onet_structured_fields_block.rows.02.secondary_value": {
         "ref": null,
@@ -7987,17 +7776,8 @@
         "status": "unfilled"
       },
       "onet_structured_fields_block.rows.03.label": {
-        "ref": {
-          "path": [
-            "components",
-            "onet_structured_fields_block",
-            "rows",
-            2,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "onet_structured_fields_block.rows.03.secondary_value": {
         "ref": null,
@@ -8012,17 +7792,8 @@
         "status": "unfilled"
       },
       "onet_structured_fields_block.rows.04.label": {
-        "ref": {
-          "path": [
-            "components",
-            "onet_structured_fields_block",
-            "rows",
-            3,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "onet_structured_fields_block.rows.04.secondary_value": {
         "ref": null,
@@ -8037,17 +7808,8 @@
         "status": "unfilled"
       },
       "onet_structured_fields_block.rows.05.label": {
-        "ref": {
-          "path": [
-            "components",
-            "onet_structured_fields_block",
-            "rows",
-            4,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "onet_structured_fields_block.rows.05.secondary_value": {
         "ref": null,
@@ -9487,69 +9249,24 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.01.accessed_at": {
-        "ref": {
-          "id": "neurologists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "cn-wage-attempt"
-            },
-            "accessed_at"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.01.details.01": {
-        "ref": {
-          "id": "neurologists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "cn-wage-attempt"
-            },
-            "details",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.01.details.02": {
         "ref": null,
         "status": "unfilled"
       },
       "sources.published-sources.entries.01.evidence_type": {
-        "ref": {
-          "id": "neurologists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "cn-wage-attempt"
-            },
-            "evidence_type"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.01.limitation": {
-        "ref": {
-          "id": "neurologists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "cn-wage-attempt"
-            },
-            "limitation"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.01.market": {
         "ref": {
@@ -9565,79 +9282,24 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.01.name": {
-        "ref": {
-          "id": "neurologists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "cn-wage-attempt"
-            },
-            "name"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.01.period": {
-        "ref": {
-          "id": "neurologists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "cn-wage-attempt"
-            },
-            "period"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.01.publisher": {
-        "ref": {
-          "id": "neurologists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "cn-wage-attempt"
-            },
-            "publisher"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.01.scope": {
-        "ref": {
-          "id": "neurologists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "cn-wage-attempt"
-            },
-            "scope"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.01.url": {
-        "ref": {
-          "id": "neurologists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "cn-wage-attempt"
-            },
-            "url"
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.accessed_at": {
         "ref": {
@@ -9655,20 +9317,8 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.02.details.01": {
-        "ref": {
-          "id": "neurologists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "source-pack-onet-custom"
-            },
-            "details",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.02.details.02": {
         "ref": null,
@@ -9808,20 +9458,8 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.03.details.01": {
-        "ref": {
-          "id": "neurologists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "source-pack-onet-details"
-            },
-            "details",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.03.details.02": {
         "ref": null,
@@ -9961,20 +9599,8 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.04.details.01": {
-        "ref": {
-          "id": "neurologists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "source-pack-onet-hot_tech"
-            },
-            "details",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.04.evidence_type": {
         "ref": {
@@ -10110,20 +9736,8 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.05.details.01": {
-        "ref": {
-          "id": "neurologists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "source-pack-onet-industry"
-            },
-            "details",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.05.details.02": {
         "ref": null,
@@ -10275,20 +9889,8 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.06.details.01": {
-        "ref": {
-          "id": "neurologists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "source-pack-onet-localcert"
-            },
-            "details",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.06.details.02": {
         "ref": null,
@@ -10428,20 +10030,8 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.07.details.01": {
-        "ref": {
-          "id": "neurologists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "source-pack-onet-localtraining"
-            },
-            "details",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.07.details.02": {
         "ref": null,
@@ -10734,20 +10324,8 @@
         "status": "mapped"
       },
       "sources.published-sources.entries.09.details.01": {
-        "ref": {
-          "id": "neurologists.source-register.published.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "source-pack-onet-summary"
-            },
-            "details",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "sources.published-sources.entries.09.details.02": {
         "ref": null,
@@ -11365,7 +10943,7 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "一句話判斷｜如果你願意接受長期醫學教育與住院醫師訓練、在門診與病房之間持續處理資訊不完整且後果嚴重的神經系統疾病，並能把每一次判斷寫成可複核的病歷與溝通記錄，這個職業才值得繼續驗證。"
+              "一句話判斷｜如果你願意接受長期醫學教育與住院醫師訓練、在門診與病房之間持續處理資訊不完整且後果嚴重的神經系統疾病，並能把每一次判斷寫成可複查的病歷與溝通紀錄，這個職業才值得繼續驗證。"
             ]
           },
           "id": "neurologists.quick-decision.fermat-decision-card.1",
@@ -11379,7 +10957,7 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "核心產出｜把病史、神經系統查體、實驗室與影像結果、用藥反應與隨訪轉成可追溯的診療記錄：鑑別診斷、治療計劃、風險溝通、轉診與多學科交接，而不是隻給一個結論。"
+              "核心產出｜把病史、神經系統查體、實驗室與影像結果、用藥反應與追蹤轉成可追溯的診療紀錄：鑑別診斷、治療計劃、風險溝通、轉介與多學科交接，而不是隻給一個結論。"
             ]
           },
           "id": "neurologists.quick-decision.fermat-decision-card.2",
@@ -11393,7 +10971,7 @@
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "20—120 分鐘安全試做｜用虛構病例做一次非臨床演練：整理主訴與病程時間軸、列出神經系統查體要點、寫出三項需要影像或電生理檢查的理由以及兩個必須立即升級的紅旗；不得據此對任何真實患者作出診斷或治療建議。"
+              "20—120 分鐘安全試做｜用情境病例做一次非臨床演練：整理主訴與病程時間軸、列出神經系統查體要點、寫出三項需要影像或電生理檢查的理由以及兩個必須立即通報上級的紅旗；不得據此對任何真實患者作出診斷或治療建議。"
             ]
           },
           "id": "neurologists.quick-decision.fit-decision-checklist.3",
@@ -11407,7 +10985,7 @@
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "第一道門檻｜先確認授權邊界：誰可以作出診斷、開具處方、判讀影像與簽發報告、判定腦死亡。美國需州級醫師執照與機構授權，中國大陸需醫師資格、執業註冊並在註冊範圍內執業；技術、研究與助理角色不獲得這些許可權。"
+              "神經內科醫師在醫療機構評估和照護神經系統疾病，從問診、檢查及追蹤判讀線索，並和其他科別協作。"
             ]
           },
           "id": "neurologists.quick-decision.fit-decision-checklist.4",
@@ -11429,14 +11007,15 @@
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "神經科醫師（O*NET-SOC 29-1217.00）以非手術方式診斷、管理並治療腦、脊髓與周圍神經的疾病與病症：面談採集病史與家族史、完成神經系統檢查、開具並解讀實驗室與神經影像檢查、作出診斷、制定並調整治療方案並監測用藥反應。"
+              "神經內科醫師（O*NET-SOC 29-1217.00）以非手術方式診斷、管理並治療腦、脊髓與周圍神經的疾病與病症：面談採集病史與家族史、完成神經系統檢查、開具並解讀實驗室與神經影像檢查、作出診斷、制定並調整治療方案並監測用藥反應。"
             ]
           },
           "id": "neurologists.profile.definition-block.1",
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -11447,15 +11026,16 @@
               "檢查與影像判讀｜開具並解讀腰椎穿刺、腦電圖、肌電圖、神經傳導速度、血液與腦脊液分析，以及 MRI、SPECT、PET 等神經影像。",
               "診斷與治療決策｜綜合病史與檢查結果作出神經系統診斷，開具或施用藥物並監測行為與認知不良反應，必要時使用經顱磁刺激、迷走神經刺激或深部腦刺激等治療。",
               "溝通與共同決策｜向患者與家屬說明診斷、預後以及各方案的利益、風險與成本，並就危險因素與遺傳或環境問題提供諮詢。",
-              "協作、轉診與記錄｜協調神經科服務與其他醫療團隊活動，必要時轉診，安排物理治療、專業護理與社會服務等支援性照護，維護病歷並參與繼續教育與研究。",
-              "教學、培訓與質量管理｜為醫學生與工作人員提供培訓，監督醫療技術人員執行神經診斷或治療活動，參與質量改進、繼續教育與神經科學研究。"
+              "協作、轉介與紀錄｜協調神經科服務與其他醫療團隊活動，必要時轉介，安排物理治療、專業護理與社會服務等支援性照護，維護病歷並參與繼續教育與研究。",
+              "教學、訓練與品質管理｜為醫學生與工作人員提供訓練，監督醫療技術人員執行神經診斷或治療活動，參與品質改進、繼續教育與神經科學研究。"
             ]
           },
           "id": "neurologists.profile.responsibilities-block.2",
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -11469,6 +11049,87 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "決策責任高度集中：O*NET 顯示 92% 報告有大量決策自由度，同時 75% 認為錯誤的後果極其嚴重、57% 對他人健康與安全承擔非常高的責任，因此核對、複查與紀錄要求不因資歷放寬。"
+            ]
+          },
+          "id": "neurologists.profile.work-context-block.6",
+          "source_refs": [
+            "source-pack-onet-details"
+          ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "品質以診斷推理可追溯、檢查與影像判讀有依據、用藥不良反應被監測、患者與家屬理解方案，以及交接紀錄完整來衡量，而不是以接診速度衡量。"
+            ]
+          },
+          "id": "neurologists.profile.career-quick-answers-block.7",
+          "source_refs": [
+            "source-pack-onet-details"
+          ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "工作流程依次是：採集病史與查體 → 開具並解讀檢查與影像 → 形成診斷與鑑別 → 制定並調整治療並監測反應 → 溝通、轉介與多學科交接 → 紀錄與追蹤；職業邊界｜本職業不等同於神經外科醫師、臨床神經心理學家或神經電生理技師，手術、心理測量與技術操作的權限與訓練路徑不同。"
+            ]
+          },
+          "id": "neurologists.profile.onet-structured-fields-block.8",
+          "source_refs": [
+            "source-pack-onet-details"
+          ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "神經內科醫師在醫療機構評估和照護神經系統疾病，從問診、檢查及追蹤判讀線索，並和其他科別協作。"
+            ]
+          },
+          "id": "neurologists.profile.definition-block.tw",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "entries": [
+              "問診並整理發生時間、病程及檢查資料，把關鍵變化寫入病歷。",
+              "和急診、影像、復健等團隊確認會診與追蹤分工。",
+              "依臨床情況及院內機制回覆檢查和照護事項。"
+            ]
+          },
+          "id": "neurologists.profile.responsibilities-block.tw",
+          "type": "list"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "同一週可能輪流門診、照護住院病人、處理急會診與值班。某些訓練單位設有中風或神經重症輪訓。"
+            ]
+          },
+          "id": "neurologists.profile.work-context-block.tw",
           "type": "prose"
         },
         {
@@ -11476,13 +11137,10 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "決策責任高度集中：O*NET 顯示 92% 報告有大量決策自由度，同時 75% 認為錯誤的後果極其嚴重、57% 對他人健康與安全承擔非常高的責任，因此核對、複核與記錄要求不因資歷放寬。"
+              "會診單的症狀日期和轉出紀錄不一致。先釐清哪些原始資料，才能讓接勤者知道哪些結論尚未確認？"
             ]
           },
-          "id": "neurologists.profile.work-context-block.6",
-          "source_refs": [
-            "source-pack-onet-details"
-          ],
+          "id": "neurologists.profile.career-quick-answers-block.tw",
           "type": "prose"
         },
         {
@@ -11490,27 +11148,32 @@
           "copy_key": "career.item.onet-structured-fields-block",
           "data": {
             "paragraphs": [
-              "質量以診斷推理可追溯、檢查與影像判讀有依據、用藥不良反應被監測、患者與家屬理解方案，以及交接記錄完整來衡量，而不是以接診速度衡量。"
+              "O*NET 29-1217.00 提供美國的職類參考。"
             ]
           },
-          "id": "neurologists.profile.career-quick-answers-block.7",
-          "source_refs": [
-            "source-pack-onet-details"
-          ],
+          "id": "neurologists.profile.onet-structured-fields-block.tw",
           "type": "prose"
         },
         {
           "availability": "available",
-          "copy_key": "career.item.definition-block",
+          "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "工作閉環依次是：採集病史與查體 → 開具並解讀檢查與影像 → 形成診斷與鑑別 → 制定並調整治療並監測反應 → 溝通、轉診與多學科交接 → 記錄與隨訪；職業邊界｜本職業不等同於神經外科醫師、臨床神經心理學家或神經電生理技師，手術、心理測量與技術操作的許可權與訓練路徑不同。"
+              "神經內科、神經外科和復健各有訓練與臨床權責。臺灣需先具醫師資格，專科認定另按衛福部規定辦理。"
             ]
           },
-          "id": "neurologists.profile.onet-structured-fields-block.8",
-          "source_refs": [
-            "source-pack-onet-details"
-          ],
+          "id": "neurologists.profile.career-quick-answers-block.tw-role",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "先核醫師資格與執業登記，接著看衛福部神經科專科課程及認定訓練院所。不同入訓年度要以適用的課程為準。"
+            ]
+          },
+          "id": "neurologists.profile.career-quick-answers-block.tw-entry",
           "type": "prose"
         }
       ]
@@ -11540,7 +11203,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "臨床神經心理學家｜以標準化認知與心理評估出具報告，不承擔藥物處方與神經系統疾病的內科治療；神經電生理技師執行檢查操作與技術記錄，不作出診斷或簽發報告。"
+              "臨床神經心理學家｜以標準化認知與心理評估出具報告，不承擔藥物處方與神經系統疾病的內科治療；神經電生理技師執行檢查操作與技術紀錄，不作出診斷或簽發報告。"
             ]
           },
           "id": "neurologists.direction-comparison.adjacent-career-comparison-table.2",
@@ -11554,7 +11217,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "選擇訊號｜不要只比較“都處理神經系統疾病”，要比較是否有手術許可權、是否出具心理測量報告、由誰作出診斷與處方決定，以及受何種監督與執業範圍限制。"
+              "選擇訊號｜不要只比較“都處理神經系統疾病”，要比較是否有手術權限、是否出具心理測量報告、由誰作出診斷與處方決定，以及受何種監督與執業範圍限制。"
             ]
           },
           "id": "neurologists.direction-comparison.adjacent-career-comparison-table.3",
@@ -11604,7 +11267,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "先拆任務｜生成式 AI 的任務暴露不等於實際採用、自動化機率或崗位消失；本頁只用 O*NET 29-1217.00 的任務與工作情境逐項分析，不給本職業編造“替代率”。"
+              "先拆任務｜生成式 AI 的任務暴露不等於實際採用、自動化機率或職務消失；本頁只用 O*NET 29-1217.00 的任務與工作情境逐項分析，不給本職業編造“替代率”。"
             ]
           },
           "id": "neurologists.ai-impact.ai-impact-table.1",
@@ -11618,7 +11281,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "編輯場景（限授權、脫敏與人工核驗）：較適合輔助｜病歷摘要草稿、檢查與用藥清單核對、鑑別診斷提示清單、患者教育材料草稿與隨訪問題整理。"
+              "編輯場景（限授權、脫敏與人工核對）：較適合輔助｜病歷摘要草稿、檢查與用藥清單核對、鑑別診斷提示清單、患者教育材料草稿與追蹤問題整理。"
             ]
           },
           "id": "neurologists.ai-impact.ai-impact-table.2",
@@ -11632,7 +11295,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "編輯場景（限授權、脫敏與人工核驗）：資料檢索輔助｜可幫助形成檢索式並整理指南或文獻候選；引用、版本、研究設計、適用人群與結論強度必須人工複核。"
+              "編輯場景（限授權、脫敏與人工核對）：資料檢索輔助｜可幫助形成檢索式並整理指南或文獻候選；引用、版本、研究設計、適用人群與結論強度必須人工複查。"
             ]
           },
           "id": "neurologists.ai-impact.ai-impact-table.3",
@@ -11646,7 +11309,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "編輯場景：整理人工確認的影像描述和用藥清單，核缺失欄位；本輪未取得AI候選病灶或藥物相互作用識別效能資料，不把文字輔助代臨床篩查。"
+              "編輯場景：整理人工確認的影像描述和用藥清單，核缺失欄位；這裡未取得AI候選病灶或藥物相互作用識別效能資料，不把文字輔助代臨床篩查。"
             ]
           },
           "id": "neurologists.ai-impact.ai-impact-table.4",
@@ -11660,7 +11323,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "不可交給 AI｜作出神經系統診斷、開具或調整處方、判定腦死亡、解釋影像結論、決定檢查是否繼續或延遲轉診。"
+              "不可交給 AI｜作出神經系統診斷、開具或調整處方、判定腦死亡、解釋影像結論、決定檢查是否繼續或延遲轉介。"
             ]
           },
           "id": "neurologists.ai-impact.ai-impact-table.5",
@@ -11674,7 +11337,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "人的控制點｜核驗患者身份與原始資料，確認適應證、禁忌與相互作用，說明執業範圍，由有執照者簽署並執行緊急升級。"
+              "人的控制點｜核對患者身份與原始資料，確認適應證、禁忌與相互作用，說明執業範圍，由有執照者簽署並執行緊急通報上級。"
             ]
           },
           "id": "neurologists.ai-impact.ai-impact-table.6",
@@ -11702,7 +11365,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "編輯練習：積累受監督病史、查體、判讀、共同決策與交接記錄；不聲稱其效果優於生成文字速度。"
+              "編輯練習：積累受監督病史、查體、判讀、共同決策與交接紀錄；不聲稱其效果優於生成文字速度。"
             ]
           },
           "id": "neurologists.ai-impact.ai-impact-table.8",
@@ -11724,12 +11387,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "名稱與範圍｜神經科醫師對應 O*NET-SOC 29-1217.00（Neurologists，非手術方向）。中國大陸對應的臨床崗位為醫院神經內科醫師；《中華人民共和國醫師法》要求依法取得醫師資格、經註冊取得醫師執業證書，並按註冊的執業地點、類別與範圍執業。中文頁面語言不證明兩個分類可以等同。"
+              "住院醫師、總醫師及主治醫師的給付方式不同。可分別看本薪、值班或績效專案及門診、病房工作配置。"
             ]
           },
           "id": "neurologists.china-salary.career-snapshot-primary-locale.1",
           "source_refs": [
-            "china-law-current"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -11738,12 +11401,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "口徑對照｜國家統計局按行業門類公佈城鎮單位就業人員平均工資，未單列“神經內科醫師”或“神經科醫師”，因此本頁只以“衛生和社會工作”行業門類平均值作參照。"
+              "安排「問診並整理發生時間、病程及檢查資料」時，神經內科醫師在醫療機構評估和照護神經系統疾病，從問診、檢查及追蹤判讀線索，並和其他科別協作。"
             ]
           },
           "id": "neurologists.china-salary.career-snapshot-primary-locale.2",
           "source_refs": [
-            "nbs-wages"
+            "tw-mol-pay-survey"
           ],
           "type": "prose"
         },
@@ -11752,12 +11415,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "可核對參照｜2025 年城鎮非私營單位衛生和社會工作行業就業人員年平均工資 146,266 元、城鎮私營單位同門類 75,631 元；統計範圍為城鎮地域內就業人數 5 人及以上的法人單位，調查物件不包括個體工商戶和自由職業者。"
+              "比較職缺時先確認是否屬於醫師合併職類及神經科職缺，以及受僱、約聘或承攬等不同方式。"
             ]
           },
           "id": "neurologists.china-salary.career-snapshot-primary-locale.3",
           "source_refs": [
-            "nbs-wages"
+            "tw-mol-pay-survey"
           ],
           "type": "prose"
         },
@@ -11766,14 +11429,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "證據不足：本輪未取得中國同口徑全國職業工資分佈，行業均值不推醫師分位或個人收入。資格、住培、職稱與專培分開核；2016專培為制度試點檔案，一般2—4年不能推當前所有神經內科崗位統一必需。2026目錄列神經內科學308中級，其他層級按當年當地規定核。"
+              "衛福部神經科專科醫師訓練基準可用來核對專科課程，實際聘任與待遇另查院所公告。"
             ]
           },
           "id": "neurologists.china-salary.career-snapshot-primary-locale.4",
           "source_refs": [
-            "nbs-wages",
-            "nhc-specialist-training",
-            "china-tech-2026"
+            "tw-local-reference"
           ],
           "type": "prose"
         }
@@ -11790,7 +11451,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "O*NET 展示的 2025 BLS OEWS 資料以精確職業 29-1217.00 Neurologists 口徑給出：中位時薪 119.50 美元、中位年薪 248,560 美元；該口徑不是入學工資或個人報價。"
+              "O*NET 展示的 2025 BLS OEWS 資料以精確職業 29-1217.00 Neurologists 口徑給出：中位時薪 119.50 美元、中位年薪 248,560 美元；該口徑不是入學薪資或個人報價。"
             ]
           },
           "id": "neurologists.us-salary.career-snapshot-secondary-locale.1",
@@ -11832,7 +11493,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "OEWS為僱員工資統計，不含自僱與合夥所得；值班、會診、學術任職和加班等專案須核統計定義與具體報價，不能一概說全部不反映。"
+              "OEWS為僱員薪資統計，不含自僱與合夥所得；值班、會診、學術任職和加班等專案須核統計定義與具體報價，不能一概說全部不反映。"
             ]
           },
           "id": "neurologists.us-salary.career-snapshot-secondary-locale.4",
@@ -11846,7 +11507,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "低分位不是住院醫師或新人起薪，分佈資料也不能用於推算個人到手工資或稅後收入。"
+              "低分位不是住院醫師或新人起薪，分佈資料也不能用於推算個人到手薪資或稅後收入。"
             ]
           },
           "id": "neurologists.us-salary.career-snapshot-secondary-locale.5",
@@ -11860,7 +11521,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "學術醫療中心、私立醫院與專科診所的排班、值班與績效結構會改變實際收入，應以具體僱主、地區與崗位級別核對；美國數字不能換算為中國大陸個人收入。"
+              "神經內科醫師的美國行業薪資依表列統計，臺灣任用條件另查本地僱主。"
             ]
           },
           "id": "neurologists.us-salary.career-snapshot-secondary-locale.6",
@@ -11882,8 +11543,8 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "entries": [
-              "適合訊號｜你能在資訊不完整時先建立鑑別框架，並明確寫下哪些假設等待檢查與隨訪驗證。",
-              "把訊號與具體工作樣本、監督反饋和崗位要求對照。"
+              "適合的工作習慣｜你能在資訊不完整時先建立鑑別框架，並明確寫下哪些假設等待檢查與追蹤驗證。",
+              "把訊號與具體工作樣本、監督反饋和職務要求對照。"
             ]
           },
           "id": "neurologists.fit.riasec-fit-block.1",
@@ -11897,8 +11558,8 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "entries": [
-              "適合訊號｜你願意完成系統而重複的神經系統查體，並在疲勞與時間壓力下仍保持核對習慣。",
-              "把訊號與具體工作樣本、監督反饋和崗位要求對照。"
+              "適合的工作習慣｜你願意完成系統而重複的神經系統查體，並在疲勞與時間壓力下仍保持核對習慣。",
+              "把訊號與具體工作樣本、監督反饋和職務要求對照。"
             ]
           },
           "id": "neurologists.fit.riasec-fit-block.2",
@@ -11912,8 +11573,8 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "entries": [
-              "適合訊號｜你能向患者與家屬解釋不確定性、預後與風險，而不把溝通簡化成結論或保證。",
-              "把訊號與具體工作樣本、監督反饋和崗位要求對照。"
+              "適合的工作習慣｜你能向患者與家屬解釋不確定性、預後與風險，而不把溝通簡化成結論或保證。",
+              "神經內科醫師可把「問診並整理發生時間、病程及檢查資料」的原始資料與交付版本一起整理，方便接手者追查。"
             ]
           },
           "id": "neurologists.fit.riasec-fit-block.3",
@@ -11927,8 +11588,8 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "entries": [
-              "適合訊號｜你願意記錄藥物不良反應、隨訪與轉診閉環，並接受同行複核與繼續教育要求。",
-              "把訊號與具體工作樣本、監督反饋和崗位要求對照。"
+              "適合的工作習慣｜你願意紀錄藥物不良反應、追蹤與轉介閉環，並接受同行複查與繼續教育要求。",
+              "神經內科醫師面試可用「問診並整理發生時間、病程及檢查資料」的工作例說明怎麼確認內容、記下差異並交接。"
             ]
           },
           "id": "neurologists.fit.riasec-fit-block.4",
@@ -11943,7 +11604,7 @@
           "data": {
             "entries": [
               "慎選訊號｜你傾向用自信語氣填補證據缺口，或把影像與檢查報告直接當作診斷結論。",
-              "把訊號與具體工作樣本、監督反饋和崗位要求對照。"
+              "神經內科醫師面試可用「問診並整理發生時間、病程及檢查資料」的工作例說明怎麼確認內容、記下差異並交接。"
             ]
           },
           "id": "neurologists.fit.personality-fit-block.5",
@@ -11958,7 +11619,7 @@
           "data": {
             "entries": [
               "慎選訊號｜你不願在錯誤後果極其嚴重的前提下承擔值班、會診與夜間決策責任。",
-              "把訊號與具體工作樣本、監督反饋和崗位要求對照。"
+              "職務若包含「問診並整理發生時間、病程及檢查資料」，神經內科醫師可用成果及交班記錄說明實際負責的範圍。"
             ]
           },
           "id": "neurologists.fit.personality-fit-block.6",
@@ -11986,7 +11647,7 @@
           "copy_key": "career.item.personality-fit-block",
           "data": {
             "paragraphs": [
-              "驗證方法｜人格標籤不能決定適配；用虛構病例完成病史結構化、鑑別診斷與風險溝通演練，並在合規教學環境中接受有執照臨床人員評價。"
+              "驗證方法｜人格標籤不能決定適合；用情境病例完成病史結構化、鑑別診斷與風險溝通演練，並在合規教學環境中接受有執照臨床人員評價。"
             ]
           },
           "id": "neurologists.fit.personality-fit-block.8",
@@ -12008,7 +11669,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "邊界宣告｜本清單不能替代機構診療規範、感染控制、隱私與患者安全要求。主要風險集中在：診斷推理中的證據缺口與延誤升級、影像與檢查判讀錯誤、藥物不良反應與相互作用、知情溝通不充分、以及跨專業交接中資訊丟失；控制要求應按機構範圍裁剪。"
+              "邊界宣告｜本清單不能替代機構診療規範、感染控制、隱私與患者安全要求。主要風險集中在：診斷推理中的證據缺口與延誤通報上級、影像與檢查判讀錯誤、藥物不良反應與相互作用、知情溝通不充分、以及跨專業交接中資訊丟失；控制要求應按機構範圍裁剪。"
             ]
           },
           "id": "neurologists.risk.career-risk-cards.1",
@@ -12022,7 +11683,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "直接回答｜本職業的主要風險是證據不足卻過早收斂結論、影像或電生理判讀錯誤、藥物不良反應未被監測、紅旗未及時升級，以及跨專業交接資訊丟失；控制依賴結構化病歷、明確的升級閾值、同行複核與閉環隨訪。"
+              "直接回答｜本職業的主要風險是證據不足卻過早收斂結論、影像或電生理判讀錯誤、藥物不良反應未被監測、紅旗未及時通報上級，以及跨專業交接資訊丟失；控制依賴結構化病歷、明確的通報上級閾值、同行複查與閉環追蹤。"
             ]
           },
           "id": "neurologists.risk.career-risk-cards.2",
@@ -12052,7 +11713,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "受影響角色｜負責門急診與病房診療決策、檢查與影像判讀、處方與用藥監測、值班會診的神經科醫師，以及參與其交接的護理、影像與神經電生理團隊；錯誤後果在培訓階段同樣嚴重，因此監督與複核要求不因資歷放寬。"
+              "受影響角色｜負責門急診與病房診療決策、檢查與影像判讀、處方與用藥監測、值班會診的神經內科醫師，以及參與其交接的護理、影像與神經電生理團隊；錯誤後果在訓練階段同樣嚴重，因此監督與複查要求不因資歷放寬。"
             ]
           },
           "id": "neurologists.risk.career-risk-cards.4",
@@ -12066,7 +11727,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "可能後果｜診斷延誤或錯誤會造成不可逆神經功能損害與治療視窗錯過；用藥相關不良事件可能危及生命；交接或記錄缺失會導致重複檢查與責任無法追溯。"
+              "可能後果｜診斷延誤或錯誤會造成不可逆神經功能損害與治療視窗錯過；用藥相關不良事件可能危及生命；交接或紀錄缺失會導致重複檢查與責任無法追溯。"
             ]
           },
           "id": "neurologists.risk.career-risk-cards.5",
@@ -12088,7 +11749,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "第 0 步：確定執業轄區與授權範圍｜先明確計劃執業的國家或地區，查清受保護稱謂、醫學教育、研究生醫學訓練、執照、專科認證與繼續認證要求；本頁路徑為編輯歸納，不代表統一準入條件，也不構成任何診斷、處方或簽字授權。"
+              "第 0 步：確定執業轄區與授權範圍｜先明確計劃執業的國家或地區，查清受保護稱謂、醫學教育、研究生醫學訓練、執照、專科認證與繼續認證要求；本頁路徑為編輯歸納，不代表統一入行條件，也不構成任何診斷、處方或簽字授權。"
             ]
           },
           "id": "neurologists.path.career-path-block.1",
@@ -12096,14 +11757,15 @@
             "source-pack-onet-details",
             "fsmb-current"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "在受監督環境中完成病史採集、神經系統查體、病歷書寫、檢查開具與結果解讀、並接受臨床技能評估與帶教反饋，而不是對真實患者作出獨立診療決定。"
+              "在受監督環境中完成病史採集、神經系統查體、病歷書寫、檢查開具與結果解讀、並接受臨床技能評估與指導新人反饋，而不是對真實患者作出獨立診療決定。"
             ]
           },
           "id": "neurologists.path.career-path-block.2",
@@ -12133,7 +11795,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "在住院醫師階段承擔常見神經系統疾病的初步診斷與處理，識別需要升級或轉科的病例，並按規定完成臨床技能評估與輪轉要求。"
+              "在住院醫師階段承擔常見神經系統疾病的初步診斷與處理，識別需要通報上級或轉科的病例，並按規定完成臨床技能評估與輪轉要求。"
             ]
           },
           "id": "neurologists.path.career-path-block.4",
@@ -12148,7 +11810,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "住院醫師在訓練許可、監督和機構放行範圍內值班與處理"
+              "住院醫師在訓練許可、監督和機構核准使用範圍內值班與處理"
             ]
           },
           "id": "neurologists.path.career-path-block.5",
@@ -12163,7 +11825,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "取得適用執照和機構許可權後承擔診療；專科認證按僱主及機構要求核，不把ABPN當統一獨立執業法律前提。"
+              "取得適用執照和機構權限後承擔診療；專科認證按僱主及機構要求核，不把ABPN當統一獨立執業法律前提。"
             ]
           },
           "id": "neurologists.path.career-path-block.6",
@@ -12193,7 +11855,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "參與亞專科方向（癲癇、腦血管病、神經肌肉、睡眠、神經重症等）、帶教、質量改進與臨床研究，並對流程與培訓承擔責任。"
+              "參與亞專科方向（癲癇、腦血管病、神經肌肉、睡眠、神經重症等）、指導新人、品質改進與臨床研究，並對流程與訓練承擔責任。"
             ]
           },
           "id": "neurologists.path.career-path-block.8",
@@ -12217,37 +11879,37 @@
             "rows": [
               [
                 "醫學生與實習階段",
-                "在帶教下完成病史採集、神經系統查體與病歷書寫",
+                "在指導新人下完成病史採集、神經系統查體與病歷書寫",
                 "不獨立作出診斷或開具處方",
-                "帶教評價與病歷樣本",
+                "指導新人評價與病歷樣本",
                 "進入住院醫師訓練"
               ],
               [
                 "住院醫師（受監督）",
-                "處理常見神經系統疾病並在閾值處升級或轉科",
+                "處理常見神經系統疾病並在閾值處通報上級或轉科",
                 "按訓練許可與監督範圍操作",
-                "輪轉評價與臨床技能評估記錄",
+                "輪轉評價與臨床技能評估紀錄",
                 "申請執照與專科認證考試"
               ],
               [
                 "執照與專科認證",
-                "取得州級執照與機構許可權後執業；ABPN按僱主/醫院要求另核",
+                "取得州級執照與機構權限後執業；ABPN按僱主/醫院要求另核",
                 "只在該州與機構授權範圍內執業",
-                "執照、認證與機構許可權記錄",
+                "執照、認證與機構權限紀錄",
                 "承擔複雜病例與亞專科方向"
               ],
               [
                 "主治或亞專科醫師",
-                "獨立處理複雜病例並參與帶教與多學科協作",
-                "對診療決策與記錄負責",
-                "病例記錄、併發症複核與帶教記錄",
-                "參與質量與流程改進"
+                "獨立處理複雜病例並參與指導新人與多學科協作",
+                "對診療決策與紀錄負責",
+                "病例紀錄、併發症複查與指導新人紀錄",
+                "參與品質與流程改進"
               ],
               [
-                "亞專科負責人或學術崗位",
-                "主持亞專科方向、質量改進與臨床研究",
-                "對流程、培訓與研究合規負責",
-                "專案檔案、質控指標與研究成果",
+                "亞專科負責人或學術職務",
+                "主持亞專科方向、品質改進與臨床研究",
+                "對流程、訓練與研究合規負責",
+                "專案檔案、品管指標與研究成果",
                 "參與機構治理與標準制定"
               ]
             ]
@@ -12272,27 +11934,27 @@
             "rows": [
               [
                 "患者出現急性神經功能缺失",
-                "按卒中或急症流程立即啟動評估與升級",
+                "按卒中或急症流程立即啟動評估與通報上級",
                 "由上級或急診團隊確認處置",
-                "時間軸記錄與影像結果"
+                "時間軸紀錄與影像結果"
               ],
               [
                 "影像或電生理結果與臨床不符",
-                "回到原始影像與記錄複核並申請複查",
-                "由影像科或神經電生理複核",
-                "複核意見與複查記錄"
+                "回到原始影像與紀錄複查並申請複查",
+                "由影像科或神經電生理複查",
+                "複查意見與複查紀錄"
               ],
               [
                 "懷疑藥物不良反應",
-                "記錄症狀、時間關係與合併用藥並評估停藥指徵",
+                "紀錄症狀、時間關係與合併用藥並評估停藥指徵",
                 "由上級醫師或藥師會診確認",
-                "不良反應記錄與用藥調整說明"
+                "不良反應紀錄與用藥調整說明"
               ],
               [
                 "接到超出執業範圍的請求",
                 "說明執業範圍與監管要求並轉交相應專業",
                 "由機構制度與主管部門確認",
-                "請求記錄與職責說明"
+                "請求紀錄與職責說明"
               ]
             ]
           },
@@ -12332,7 +11994,7 @@
                 "由 ACGME 認證專案提供",
                 "按 PGY-1 與三年神經內科訓練結構核對",
                 "訓練完成不等於自動認證",
-                "ACGME 與培訓專案",
+                "ACGME 與訓練專案",
                 "核對專案認證與訓練時長"
               ],
               [
@@ -12354,17 +12016,17 @@
                 "核對考試與維護認證要求"
               ],
               [
-                "亞專科培訓與認證",
+                "亞專科訓練與認證",
                 "證明某一亞專科方向的訓練與能力",
                 "由 ABPN 或 UCNS 授予",
-                "按亞專科培訓年限與考試要求核對",
+                "按亞專科訓練年限與考試要求核對",
                 "不同亞專科路徑不同",
                 "ABPN 或 UCNS",
                 "核對亞專科認證條件"
               ],
               [
-                "中國醫師資格與執業註冊",
-                "在中國大陸合法從事診療活動的前提",
+                "和急診、影像、復健等團隊確認會診與追蹤分工。",
+                "神經內科醫師可把「問診並整理發生時間、病程及檢查資料」的原始資料與交付版本一起整理，方便接手者追查。",
                 "由衛生健康主管部門依據《醫師法》認定",
                 "按執業地點、類別與範圍註冊",
                 "美國學位或認證不能替代",
@@ -12387,15 +12049,53 @@
           "copy_key": "career.item.entry-work-sample-data",
           "data": {
             "paragraphs": [
-              "只看虛構記錄。轉診單說症狀上週開始，病史表寫本月初。分別註明來源與原話，並寫一句請臨床人員核實的問題。"
+              "只看情境紀錄。轉介單說症狀上週開始，病史表寫本月初。分別註明來源與原話，並寫一句請臨床人員核實的問題。"
             ]
           },
           "id": "neurologists.path.work-sample-draft-20261110.1",
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "title": "整理症狀時間線供複核",
+          "title": "整理症狀時間線供複查",
           "type": "notice"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "用教學用會診單比對兩份紀錄。甲的症狀時間是家屬口述，乙採用病房紀錄，醫師尚未確認。寫下資料差異與交接人。變式：拿到有時間戳的原始來診資料。"
+            ]
+          },
+          "id": "neurologists.path.entry-work-sample-data.1",
+          "title": "紙筆試做",
+          "type": "notice"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "分列兩個來源與可能差異，保留原始紀錄。拿到新原件後附上來源和時間，讓權責醫師確認，不自行判定臨床結論。"
+            ]
+          },
+          "id": "neurologists.path.entry-work-sample-data.2",
+          "title": "示範答案",
+          "type": "notice"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-path-block",
+          "data": {
+            "paragraphs": [
+              "不同入訓年度要以適用的課程為準。"
+            ]
+          },
+          "id": "neurologists.path.career-path-block.tw",
+          "source_refs": [
+            "tw-local-reference"
+          ],
+          "type": "prose"
         }
       ]
     },
@@ -12410,7 +12110,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "美國SOC29-1217：2025就業11,400→2035年12,100人，增長6.4%，年均約300空缺含增長與替換；非中國需求、當前招聘數量或個人錄用機率。"
+              "先核醫師資格與執業登記，接著看衛福部神經科專科課程及認定訓練院所。"
             ]
           },
           "id": "neurologists.market-signals.market-signal-card.1",
@@ -12424,7 +12124,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "地理範圍｜美國全國，與工資、就業資料同源；頁面標註為 29-1217.00 Neurologists 精確職業口徑。"
+              "地理範圍｜美國全國，與薪資、就業資料同源；頁面標註為 29-1217.00 Neurologists 精確職業口徑。"
             ]
           },
           "id": "neurologists.market-signals.market-signal-card.2",
@@ -12438,7 +12138,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "期間：工資2025，就業預測2025—2035，詳情行業2025衛生與社會援助88%；獨立子頁88/12未列年度，不僅憑摘要給子頁補2024年。"
+              "期間：薪資2025，就業預測2025—2035，詳情產業2025衛生與社會援助88%；獨立子頁88/12未列年度，不僅憑摘要給子頁補2024年。"
             ]
           },
           "id": "neurologists.market-signals.market-signal-card.3",
@@ -12466,7 +12166,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "限制｜宏觀預測不是個人錄用保證，行業列舉與中國行業門類代理都不能說明具體機構的班次、許可權與亞專科結構。"
+              "此列統計適用「O*NET 29-1217.00 Neurologists 精確職業口徑」及表列期間。"
             ]
           },
           "id": "neurologists.market-signals.market-signal-card.5",
@@ -12489,16 +12189,16 @@
           "data": {
             "entries": [
               {
-                "answer": "按 O*NET 29-1217.00，本職業以非手術方式診斷、管理和治療腦、脊髓與周圍神經的疾病與病症：面談採集病史與家族史、完成神經系統檢查、開具並解讀實驗室與電生理檢查以及 MRI、SPECT、PET 等神經影像、作出診斷、開具並監測藥物反應、制定與調整治療方案、判定腦死亡、協調支援性照護、必要時轉診，並與多學科團隊溝通和記錄。",
+                "answer": "按 O*NET 29-1217.00，本職業以非手術方式診斷、管理和治療腦、脊髓與周圍神經的疾病與病症：面談採集病史與家族史、完成神經系統檢查、開具並解讀實驗室與電生理檢查以及 MRI、SPECT、PET 等神經影像、作出診斷、開具並監測藥物反應、制定與調整治療方案、判定腦死亡、協調支援性照護、必要時轉介，並與多學科團隊溝通和紀錄。",
                 "id": "neurologists.faq.1",
-                "question": "神經科醫師每天做什麼？",
+                "question": "神經內科醫師每天做什麼？",
                 "question_key": "career.faq.neurologists.daily-work",
                 "source_refs": [
                   "source-pack-onet-details"
                 ]
               },
               {
-                "answer": "神經外科醫師以手術方式處理顱腦、脊柱與周圍神經問題並承擔手術與圍手術期責任；臨床神經心理學家以標準化認知與心理評估出具報告，不承擔藥物處方與內科治療；神經電生理技師執行檢查操作並整理技術資料，不作出診斷或簽發報告。本職業以非手術診療與長期藥物管理為中心，分類鄰近不代表資格與許可權可互換。",
+                "answer": "神經外科醫師以手術方式處理顱腦、脊柱與周圍神經問題並承擔手術與圍手術期責任；臨床神經心理學家以標準化認知與心理評估出具報告，不承擔藥物處方與內科治療；神經電生理技師執行檢查操作並整理技術資料，不作出診斷或簽發報告。本職業以非手術診療與長期藥物管理為中心，分類鄰近不代表資格與權限可互換。",
                 "id": "neurologists.faq.2",
                 "question": "和神經外科醫師、臨床神經心理學家有什麼區別？",
                 "question_key": "career.faq.neurologists.role-comparison",
@@ -12507,7 +12207,7 @@
                 ]
               },
               {
-                "answer": "適合能在資訊不完整時建立結構化鑑別框架、願意完成系統而重複的神經系統查體、能把不確定性與風險講清楚、願意記錄並接受同行複核，並能承擔錯誤後果嚴重所帶來的值班與決策壓力的人；興趣程式碼或人格標籤不能決定適配或錄用。",
+                "answer": "適合能在資訊不完整時建立結構化鑑別框架、願意完成系統而重複的神經系統查體、能把不確定性與風險講清楚、願意紀錄並接受同行複查，並能承擔錯誤後果嚴重所帶來的值班與決策壓力的人；興趣代碼或人格標籤不能決定適合或錄取。",
                 "id": "neurologists.faq.3",
                 "question": "適合什麼樣的人？",
                 "question_key": "career.faq.neurologists.fit",
@@ -12525,34 +12225,25 @@
                 ]
               },
               {
-                "answer": "任何摘要、分診提示、影像候選或相互作用提示都必須回到原始記錄、完整影像、用藥清單與檢查時序核對，並由有執照的臨床人員複核；工具輸出不能成為自動診斷或治療指令。",
+                "answer": "任何摘要、分診提示、影像候選或相互作用提示都必須回到原始紀錄、完整影像、用藥清單與檢查時序核對，並由有執照的臨床人員複查；工具輸出不能成為自動診斷或治療指令。",
                 "id": "neurologists.faq.5",
-                "question": "哪些環節必須保留人工複核？",
+                "question": "哪些環節必須保留人工複查？",
                 "question_key": "career.faq.neurologists.human-control",
                 "source_refs": [
                   "source-pack-onet-details"
                 ]
               },
               {
-                "answer": "沒有與本職業精確對應的全國職業工資分佈。國家統計局 2025 年按行業門類公佈：城鎮非私營單位衛生和社會工作行業年平均工資 146,266 元，城鎮私營單位為 75,631 元；這是行業平均，不含個體工商戶與自由職業者，不能解釋為該崗位起薪或分位數。",
-                "id": "neurologists.faq.6",
-                "question": "中國大陸有對應的工資資料嗎？",
-                "question_key": "career.faq.neurologists.china-pay",
-                "source_refs": [
-                  "nbs-wages"
-                ]
-              },
-              {
-                "answer": "O*NET 展示的 2025 BLS OEWS 為 29-1217.00 精確職業口徑：中位時薪 119.50 美元、中位年薪 248,560 美元，年薪分位 83,370—450,780 美元；該調查不含自僱與合夥收入，也不反映值班與學術任職的報酬結構，不能當作個人到手收入。",
+                "answer": "美國職類表列薪資為 248,560 美元/年（2025 BLS OEWS，經 O*NET 轉發；訪問 2026-09-26）。",
                 "id": "neurologists.faq.7",
-                "question": "美國工資資料怎麼看？",
+                "question": "美國薪資資料怎麼看？",
                 "question_key": "career.faq.neurologists.us-pay",
                 "source_refs": [
-                  "source-pack-onet-details"
+                  "source-pack-onet-localwages"
                 ]
               },
               {
-                "answer": "O*NET 將本職業列為 Job Zone 5（SVP 8.0 及以上），教育調查顯示 64% 為博士後、29% 為博士、5% 為碩士。美國常見路徑為醫學院校學位（MD 或 DO）、ACGME 認證專案的神經內科住院醫師訓練（PGY-1 一年加三年）、由各州醫學委員會分別簽發的醫師執照，以及 ABPN 專科認證；執照與認證要求各州不同，專科認證為自願性專業憑證，不構成統一的全國門檻。中國大陸需依《醫師法》取得醫師資格並註冊，並通常需完成住院醫師與專科醫師規範化培訓。",
+                "answer": "神經內科、神經外科和復健各有訓練與臨床權責。臺灣需先具醫師資格，專科認定另按衛福部規定辦理。",
                 "id": "neurologists.faq.8",
                 "question": "需要什麼學歷和認證？",
                 "question_key": "career.faq.neurologists.education-path",
@@ -12561,20 +12252,7 @@
                   "abpn-neurology",
                   "acgme-residency",
                   "fsmb-licensure",
-                  "china-physician-law",
-                  "nhc-specialist-training",
-                  "nhc-residency"
-                ]
-              },
-              {
-                "answer": "《中華人民共和國醫師法》要求依法取得醫師資格、經註冊取得醫師執業證書，並按註冊的執業地點、類別與範圍執業。臨床培養通常包含住院醫師規範化培訓與專科醫師規範化培訓（依據專科標準一般為 2—4 年），中級及以上職稱實行全國統一考試製度；具體條件以當年國家與地方衛生健康主管部門公告為準。",
-                "id": "neurologists.faq.9",
-                "question": "中國大陸怎麼成為神經內科醫師？",
-                "question_key": "career.faq.neurologists.credentials",
-                "source_refs": [
-                  "china-physician-law",
-                  "nhc-specialist-training",
-                  "nhc-residency"
+                  "tw-local-reference"
                 ]
               },
               {
@@ -12599,7 +12277,7 @@
           "copy_key": "career.item.boundary-notice",
           "data": {
             "paragraphs": [
-              "中国与美国数据分栏，不能互相改写。；AI 推演不等于真实采用证据。；纸面演练不构成真实诊断、处方或执业授权。"
+              "適用於所列來源及樣本範圍。"
             ]
           },
           "id": "neurologists.sources.boundary-notice.2",
@@ -12622,40 +12300,40 @@
           "data": {
             "entries": [
               {
-                "entity": "神经科医师",
+                "entity": "神經科醫師",
                 "id": "navigation-1",
                 "relation": "career.section",
                 "url": "/zh/tests/holland-career-interest-test-riasec"
               },
               {
-                "entity": "神经科医师",
+                "entity": "神經科醫師",
                 "id": "navigation-2",
                 "relation": "career.section",
-                "url": "/en/tests/mbti-personality-test-16-personality-types"
+                "url": "/zh-TW/tests/mbti-personality-test-16-personality-types"
               },
               {
-                "entity": "神经科医师",
+                "entity": "神經科醫師",
                 "id": "navigation-3",
                 "relation": "career.section",
-                "url": "/en/tests/big-five-personality-test-ocean-model"
+                "url": "/zh-TW/tests/big-five-personality-test-ocean-model"
               },
               {
-                "entity": "神经科医师",
+                "entity": "神經科醫師",
                 "id": "navigation-4",
                 "relation": "career.section",
-                "url": "/zh/tests/mbti-personality-test-16-personality-types"
+                "url": "/zh-TW/tests/mbti-personality-test-16-personality-types"
               },
               {
-                "entity": "神经科医师",
+                "entity": "神經科醫師",
                 "id": "navigation-5",
                 "relation": "career.section",
-                "url": "/zh/tests/big-five-personality-test-ocean-model"
+                "url": "/zh-TW/tests/big-five-personality-test-ocean-model"
               },
               {
-                "entity": "神经科医师",
+                "entity": "神經科醫師",
                 "id": "navigation-6",
                 "relation": "career.section",
-                "url": "/zh/career/jobs/neurologists"
+                "url": "/zh-TW/career/jobs/neurologists"
               }
             ]
           },
@@ -12677,27 +12355,10 @@
             "entries": [
               {
                 "accessed_at": "2026-08-31",
-                "details": [
-                  "檢索頁未提供與美國 O*NET 29-1217.00 凍結職業完全對應的中國大陸全國工資分佈。"
-                ],
-                "evidence_type": "official wage discovery attempt",
-                "id": "cn-wage-attempt",
-                "limitation": "檢索頁未提供與美國 O*NET 29-1217.00 凍結職業完全對應的中國大陸全國工資分佈。",
-                "market": "CN",
-                "name": "人社部工資資訊有界檢索",
-                "period": "bounded search; accessed 2026-08-31",
-                "publisher": "中華人民共和國人力資源和社會保障部",
-                "scope": "exact",
-                "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/laodongguanxi_/fwyd/"
-              },
-              {
-                "accessed_at": "2026-08-31",
-                "details": [
-                  "僅用於所列 O*NET 職業、美國市場與頁面主題；不建立中國對映、中國工資或法定授權。"
-                ],
+                "details": [],
                 "evidence_type": "official custom occupation profile",
                 "id": "source-pack-onet-custom",
-                "limitation": "僅用於所列 O*NET 職業、美國市場與頁面主題；不建立中國對映、中國工資或法定授權。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "US",
                 "name": "29-1217.00 - Neurologists",
                 "period": "current page; accessed 2026-08-31",
@@ -12707,12 +12368,10 @@
               },
               {
                 "accessed_at": "2026-08-31",
-                "details": [
-                  "僅用於所列 O*NET 職業、美國市場與頁面主題；不建立中國對映、中國工資或法定授權。"
-                ],
+                "details": [],
                 "evidence_type": "official occupation details",
                 "id": "source-pack-onet-details",
-                "limitation": "僅用於所列 O*NET 職業、美國市場與頁面主題；不建立中國對映、中國工資或法定授權。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "US",
                 "name": "29-1217.00 - Neurologists",
                 "period": "current page; accessed 2026-08-31",
@@ -12722,12 +12381,10 @@
               },
               {
                 "accessed_at": "2026-08-31",
-                "details": [
-                  "僅用於所列 O*NET 職業、美國市場與頁面主題；不建立中國對映、中國工資或法定授權。"
-                ],
+                "details": [],
                 "evidence_type": "official technology profile",
                 "id": "source-pack-onet-hot_tech",
-                "limitation": "僅用於所列 O*NET 職業、美國市場與頁面主題；不建立中國對映、中國工資或法定授權。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "US",
                 "name": "Hot Technologies: 29-1217.00 - Neurologists",
                 "period": "current page; accessed 2026-08-31",
@@ -12737,12 +12394,10 @@
               },
               {
                 "accessed_at": "2026-08-31",
-                "details": [
-                  "僅用於所列 O*NET 職業、美國市場與頁面主題；不建立中國對映、中國工資或法定授權。"
-                ],
+                "details": [],
                 "evidence_type": "official industry distribution",
                 "id": "source-pack-onet-industry",
-                "limitation": "僅用於所列 O*NET 職業、美國市場與頁面主題；不建立中國對映、中國工資或法定授權。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "US",
                 "name": "Industries: 29-1217.00 - Neurologists",
                 "period": "current page; accessed 2026-08-31",
@@ -12752,12 +12407,10 @@
               },
               {
                 "accessed_at": "2026-08-31",
-                "details": [
-                  "僅用於所列 O*NET 職業、美國市場與頁面主題；不建立中國對映、中國工資或法定授權。"
-                ],
+                "details": [],
                 "evidence_type": "official certification discovery",
                 "id": "source-pack-onet-localcert",
-                "limitation": "僅用於所列 O*NET 職業、美國市場與頁面主題；不建立中國對映、中國工資或法定授權。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "US",
                 "name": "National Certifications: 29-1217.00 - Neurologists",
                 "period": "current page; accessed 2026-08-31",
@@ -12767,12 +12420,10 @@
               },
               {
                 "accessed_at": "2026-08-31",
-                "details": [
-                  "僅用於所列 O*NET 職業、美國市場與頁面主題；不建立中國對映、中國工資或法定授權。"
-                ],
+                "details": [],
                 "evidence_type": "official local training discovery",
                 "id": "source-pack-onet-localtraining",
-                "limitation": "僅用於所列 O*NET 職業、美國市場與頁面主題；不建立中國對映、中國工資或法定授權。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "US",
                 "name": "National Training: 29-1217.00 - Neurologists",
                 "period": "current page; accessed 2026-08-31",
@@ -12797,12 +12448,10 @@
               },
               {
                 "accessed_at": "2026-08-31",
-                "details": [
-                  "僅用於所列 O*NET 職業、美國市場與頁面主題；不建立中國對映、中國工資或法定授權。"
-                ],
+                "details": [],
                 "evidence_type": "official occupation summary",
                 "id": "source-pack-onet-summary",
-                "limitation": "僅用於所列 O*NET 職業、美國市場與頁面主題；不建立中國對映、中國工資或法定授權。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "US",
                 "name": "29-1217.00 - Neurologists",
                 "period": "2025 BLS OEWS wage data displayed by O*NET OnLine",
@@ -12813,37 +12462,7 @@
               {
                 "accessed_at": "2026-09-26",
                 "details": [
-                  "衛生和社會工作行業門類：城鎮非私營單位 146,266 元/年、城鎮私營單位 75,631 元/年。"
-                ],
-                "evidence_type": "official industry wage statistics",
-                "id": "nbs-wages",
-                "limitation": "行業門類平均工資，未單列神經內科醫師；調查物件不含個體工商戶與自由職業者。",
-                "market": "CN",
-                "name": "2025年城鎮單位就業人員年平均工資情況",
-                "period": "2025 年資料，2026-05-15 釋出；accessed 2026-09-26",
-                "publisher": "國家統計局",
-                "scope": "industry_proxy",
-                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
-              },
-              {
-                "accessed_at": "2026-09-26",
-                "details": [
-                  "第十三條規定未註冊取得醫師執業證書不得從事醫師執業活動；第十四條規定按註冊的執業地點、類別與範圍執業。"
-                ],
-                "evidence_type": "national law",
-                "id": "china-physician-law",
-                "limitation": "規定的是醫師資格與執業註冊；不定義其他衛生技術崗位的資格。",
-                "market": "CN",
-                "name": "中華人民共和國醫師法",
-                "period": "2021-08-20 通過，2022-03-01 施行；accessed 2026-09-26",
-                "publisher": "全國人民代表大會常務委員會（北京市衛生健康委員會轉載）",
-                "scope": "combined_official",
-                "url": "https://wjw.beijing.gov.cn/zwgk_20040/zcwj2022/flfg/202304/t20230407_2992842.html"
-              },
-              {
-                "accessed_at": "2026-09-26",
-                "details": [
-                  "成人神經內科需完成 ACGME 認證的 PGY-1 一年與隨後三年神經內外科住院醫師訓練，並通過初始認證考試；認證按維護認證週期更新。"
+                  "成人神經內科需完成 ACGME 認證的 PGY-1 一年與隨後三年神經內外科住院醫師訓練，並透過初始認證考試；認證按維護認證週期更新。"
                 ],
                 "evidence_type": "professional board certification requirements",
                 "id": "abpn-neurology",
@@ -12858,11 +12477,11 @@
               {
                 "accessed_at": "2026-09-30",
                 "details": [
-                  "美國神經內科住院醫師訓練須在 ACGME 認證專案內完成並滿足其專案要求；該頁彙總 Review Committee for Neurology 的專案要求與常見問題，並連結專案要求文本。"
+                  "美國神經內科住院醫師訓練須在 ACGME 認證專案內完成並滿足其專案要求；該頁彙總 Review Committee for Neurology 的專案要求與常見問題，並連結專案要求文字。"
                 ],
                 "evidence_type": "programmatic accreditation body",
                 "id": "acgme-residency",
-                "limitation": "認證物件是培訓專案而非個人；專案認證不替代州級醫師執照與 ABPN 專科認證。",
+                "limitation": "認證物件是訓練專案而非個人；專案認證不替代州級醫師執照與 ABPN 專科認證。",
                 "market": "US",
                 "name": "ACGME — 神經內科住院醫師專案要求與認證",
                 "period": "Neurology Program Requirements 現行（頁面列 2026-07-01 生效版本）；accessed 2026-09-30",
@@ -12871,39 +12490,9 @@
                 "url": "https://www.acgme.org/Specialties/Neurology/Program-Requirements-and-FAQs-and-Applications"
               },
               {
-                "accessed_at": "2026-09-26",
-                "details": [
-                  "專科醫師規範化培訓以臨床實踐能力培訓為主，依據各專科標準，培訓年限一般為 2—4 年；完成培訓並通過結業考核者頒發《專科醫師規範化培訓合格證書》。"
-                ],
-                "evidence_type": "official training policy",
-                "id": "nhc-specialist-training",
-                "limitation": "政策檔案規定培訓制度；不規定個人執業範圍或工資。",
-                "market": "CN",
-                "name": "關於開展專科醫師規範化培訓制度試點的指導意見",
-                "period": "2016-01 釋出；accessed 2026-09-26",
-                "publisher": "國家衛生健康委員會",
-                "scope": "exact",
-                "url": "https://www.nhc.gov.cn/qjjys/c100016/201601/d1d1b98e3b57484984af3e0bc459a25d.shtml"
-              },
-              {
-                "accessed_at": "2026-09-26",
-                "details": [
-                  "住院醫師規範化培訓是畢業後醫學教育的重要組成部分，以培養能獨立、規範承擔本專業常見病診療的臨床醫師為目標。"
-                ],
-                "evidence_type": "official training policy",
-                "id": "nhc-residency",
-                "limitation": "制度檔案不替代《醫師法》規定的資格與註冊要求。",
-                "market": "CN",
-                "name": "住院醫師規範化培訓管理辦法（試行）",
-                "period": "國衛科教發〔2014〕49 號；accessed 2026-09-26",
-                "publisher": "國家衛生健康委員會（內蒙古自治區衛生健康委員會轉載）",
-                "scope": "exact",
-                "url": "https://wjw.nmg.gov.cn/nmgzzqwsgbjypxzx/zcfg/202401/t20240102_2435336.html"
-              },
-              {
                 "accessed_at": "2026-09-30",
                 "details": [
-                  "美國醫學執業由各州分別許可，由各州醫學委員會簽發醫師執照；通用條件包括醫學院校學位（MD 或 DO）、研究生（住院醫師）訓練與通過 USMLE／COMLEX 國家考試。",
+                  "美國醫學執業由各州分別許可，由各州醫學委員會簽發醫師執照；通用條件包括醫學院校學位（MD 或 DO）、研究生（住院醫師）訓練與透過 USMLE／COMLEX 國家考試。",
                   "各轄區對研究生訓練年限等具體要求不同；專科認證（如 ABMS 成員委員會）不是取得醫師執照的法定前提。"
                 ],
                 "evidence_type": "official credential guidance",
@@ -12919,11 +12508,11 @@
               {
                 "accessed_at": "2026-10-11",
                 "details": [
-                  "美國SOC29-1217：2025就業11,400→2035年12,100人，增長6.4%，年均約300空缺含增長與替換；非中國需求、當前招聘數量或個人錄用機率。"
+                  "僅所標範圍，不作個人錄取或許可證明"
                 ],
                 "evidence_type": "official",
                 "id": "bls-ep-2025-2035",
-                "limitation": "僅所標範圍，不作個人錄用或許可證明",
+                "limitation": "僅所標範圍，不作個人錄取或許可證明",
                 "market": "US",
                 "name": "BLS2025—2035預測",
                 "period": "2025—2035",
@@ -12934,11 +12523,11 @@
               {
                 "accessed_at": "2026-10-11",
                 "details": [
-                  "許可由州委員會授予，專業認證非取得許可必需，機構許可權可能要求。"
+                  "許可由州委員會授予，專業認證非取得許可必需，機構權限可能要求。"
                 ],
                 "evidence_type": "official",
                 "id": "fsmb-current",
-                "limitation": "僅所標範圍，不作個人錄用或許可證明",
+                "limitation": "僅所標範圍，不作個人錄取或許可證明",
                 "market": "US",
                 "name": "FSMB Physician Licensure當前地址",
                 "period": "現行",
@@ -12947,51 +12536,49 @@
                 "url": "https://www.fsmb.org/guide-to-medical-regulation-in-the-united-states/about-physician-licensure"
               },
               {
-                "accessed_at": "2026-10-11",
-                "details": [
-                  "中級神經內科學308；不代高階職稱政策。"
-                ],
-                "evidence_type": "official",
-                "id": "china-tech-2026",
-                "limitation": "僅所標範圍，不作個人錄用或許可證明",
-                "market": "CN",
-                "name": "2026衛生資格目錄",
-                "period": "2026",
-                "publisher": "2026衛生資格目錄",
-                "scope": "contextual",
-                "url": "https://rshj.yantai.gov.cn/art/2025/12/3/art_60250_2910313.html"
-              },
-              {
-                "accessed_at": "2026-10-11",
-                "details": [
-                  "醫師資格註冊及按範圍執業。"
-                ],
-                "evidence_type": "official",
-                "id": "china-law-current",
-                "limitation": "僅所標範圍，不作個人錄用或許可證明",
-                "market": "CN",
-                "name": "中華人民共和國醫師法官方轉載",
-                "period": "2022-03-01施行",
-                "publisher": "中華人民共和國醫師法官方轉載",
-                "scope": "contextual",
-                "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202204/t20220412_2674457.html"
-              },
-              {
                 "details": [
                   "三項代表核心任務等權的模型影響指數，非實際工時佔比或失業機率。floor((25+75+50)/3+0.5)=50; fermatmind-ai-impact-v1; 2026-10-18.",
-                  "檔位：0幾乎無影響；25準備或記錄輔助；50實質輔助；75大部分資訊產出可由AI形成並複核；100所選任務近乎全可由AI完成且可獨立驗證。",
+                  "檔位：0幾乎無影響；25準備或紀錄輔助；50實質輔助；75大部分資訊產出可由AI形成並複查；100所選任務近乎全可由AI完成且可獨立驗證。",
                   "面談採集病史並完成神經系統檢查 — 25/100; weight=1/3; display.ai_impact_table.task_rows.0[0]",
                   "開具並解讀實驗室、電生理與神經影像檢查 — 75/100; weight=1/3; display.ai_impact_table.task_rows.1[0]",
                   "作出診斷並制定、調整治療方案 — 50/100; weight=1/3; display.ai_impact_table.task_rows.2[0]"
                 ],
                 "evidence_type": "編輯模型估算方法",
                 "id": "source-fermatmind-ai-rubric",
-                "limitation": "依據本頁既有職業職責與AI任務分析作檔位判斷；不代表採用率、實測效果、崗位消失或個人失業機率，也不是斯坦福或其他外部機構官方分數；未使用實際工時權重，不假定未來機器人部署。",
+                "limitation": "依據本頁既有職業職責與AI任務分析作檔位判斷；不代表採用率、實測效果、職務消失或個人失業機率，也不是斯坦福或其他外部機構官方分數；未使用實際工時權重，不假定未來機器人部署。",
                 "name": "FermatMind AI影響度估算方法 v1",
                 "period": "2026-10-18",
                 "publisher": "FermatMind / 費馬測試",
                 "scope": "本職業三項代表核心任務",
                 "url": "#career-ai-assessment-method"
+              },
+              {
+                "accessed_at": "2026-11-29",
+                "details": [
+                  "查專科訓練內容與年度。"
+                ],
+                "evidence_type": "公開資料",
+                "id": "tw-local-reference",
+                "limitation": "適用於所列來源及樣本範圍。",
+                "market": "臺灣",
+                "name": "衛福部｜神經科專科醫師訓練課程基準",
+                "period": "115 年課程資料",
+                "publisher": "衛生福利部",
+                "scope": "查專科訓練內容與年度。",
+                "url": "https://www.mohw.gov.tw/dl-86775-0b391f56-7353-41a6-92da-8a910210025d.html"
+              },
+              {
+                "accessed_at": "2026-11-29",
+                "details": [],
+                "evidence_type": "公開資料",
+                "id": "tw-mol-pay-survey",
+                "limitation": "適用於所列來源及樣本範圍。",
+                "market": "臺灣",
+                "name": "勞動部｜114 年職類別薪資調查正式報告",
+                "period": "114 年 7 月經常性薪資及 113 年全年薪資所得",
+                "publisher": "勞動部統計處",
+                "scope": "適用於所列來源及樣本範圍",
+                "url": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf"
               }
             ]
           },
@@ -13038,7 +12625,7 @@
         "evidence_links": [
           {
             "href": "https://www.onetonline.org/link/details/29-1217.00",
-            "label": "O*NET 29-1217.00 職業檔案"
+            "label": "美國職類任務資料"
           },
           {
             "href": "https://www.onetonline.org/link/summary/29-1217.00",
@@ -13063,7 +12650,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "type": "prose"
         },
-        "heading": "神經科醫師與相鄰職業的區別",
+        "heading": "神經內科醫師與相近職務的區別",
         "intro": {
           "$item": "neurologists.direction-comparison.adjacent-career-comparison-table.3",
           "block": "direction-comparison",
@@ -13094,20 +12681,20 @@
             "职业方向": "臨床神經心理學家"
           },
           {
-            "关键区别": "以檢查操作與技術記錄為主，不作出診斷或簽發報告",
-            "更适合什么选择": "更偏好裝置操作與技術記錄而不承擔診斷責任時比較該方向",
+            "关键区别": "以檢查操作與技術紀錄為主，不作出診斷或簽發報告",
+            "更适合什么选择": "更偏好設備操作與技術紀錄而不承擔診斷責任時比較該方向",
             "核心工作与产出": "執行腦電圖、誘發電位與術中監測等檢查並整理技術資料",
             "职业方向": "神經電生理技師"
           },
           {
-            "关键区别": "在協作結構下執業，診斷與處方許可權受監督關係與州法限制",
+            "关键区别": "在協作結構下執業，診斷與處方權限受監督關係與州法限制",
             "更适合什么选择": "更偏好團隊化臨床路徑與明確監督結構時比較該方向",
-            "核心工作与产出": "在醫師監督或協作體系內提供診療服務",
+            "核心工作与产出": "在醫師監督或協作制度內提供診療服務",
             "职业方向": "醫師助理"
           },
           {
-            "关键区别": "訓練與授權路徑以護理體系為基礎，執業範圍按州法不同",
-            "更适合什么选择": "更偏好護理體系的連續照護與患者教育時比較該方向",
+            "关键区别": "訓練與授權路徑以護理制度為基礎，執業範圍按州法不同",
+            "更适合什么选择": "更偏好護理制度的連續照護與患者教育時比較該方向",
             "核心工作与产出": "以護理與研究生教育為基礎提供評估、處方與照護協調",
             "职业方向": "執業護士"
           },
@@ -13118,7 +12705,7 @@
             "职业方向": "物理醫學與康復醫師"
           }
         ],
-        "transition": "轉向相鄰職業時先比較可遷移能力（病史結構化、神經系統檢查、證據分級與溝通記錄），再補齊目標方向特有的手術、心理測量或技術操作訓練與授權；比較不代表資格互認或自動轉崗。"
+        "transition": "轉向相近職務時先比較可遷移能力（病史結構化、神經系統檢查、證據分級與溝通紀錄），再補齊目標方向特有的手術、心理測量或技術操作訓練與授權；比較不代表資格互認或自動轉崗。"
       },
       "ai_impact_table": {
         "action_rows": [
@@ -13179,7 +12766,7 @@
             }
           }
         ],
-        "answer": "工具可輔助病歷摘要、清單核對、資料檢索與患者教育材料草稿，但診斷判斷、處方與調整、影像結論、腦死亡判定與轉診決定仍由取得資格並註冊的醫師負責。 AI影響度 50% 為編輯估算。三項代表核心任務等權的模型影響指數，非實際工時佔比或失業機率。floor((25+75+50)/3+0.5)=50; fermatmind-ai-impact-v1; 2026-10-18. 三項任務、檔位和來源見本頁FermatMind方法來源記錄。",
+        "answer": "工作站可提示前次檢查、整理會診紀錄。症狀時間、神經學檢查及臨床診斷仍由資格與權責符合的醫師評估。",
         "authority_links": [
           {
             "来源": "O*NET 29-1217.00 職業檔案",
@@ -13190,7 +12777,7 @@
           {
             "来源": "O*NET 29-1217.00 概要",
             "类型": "官方職業來源",
-            "适用范围": "興趣程式碼 IS、Job Zone 5 與教育構成",
+            "适用范围": "興趣代碼 IS、Job Zone 5 與教育構成",
             "链接": "https://www.onetonline.org/link/summary/29-1217.00"
           },
           {
@@ -13201,8 +12788,8 @@
           },
           {
             "来源": "O*NET National Wages 29-1217.00",
-            "类型": "官方工資來源",
-            "适用范围": "2025 BLS OEWS 精確職業工資與分位",
+            "类型": "官方薪資來源",
+            "适用范围": "2025 BLS OEWS 精確職業薪資與分位",
             "链接": "https://www.onetonline.org/link/localwages/29-1217.00"
           },
           {
@@ -13212,15 +12799,15 @@
             "链接": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
           },
           {
-            "来源": "O*NET 行業分佈 29-1217.00",
-            "类型": "官方行業來源",
+            "来源": "O*NET 產業分佈 29-1217.00",
+            "类型": "官方產業來源",
             "适用范围": "獨立子頁88/12未列年度；詳情2025衛生與社會援助88%",
             "链接": "https://www.onetonline.org/link/industry/29-1217.00"
           },
           {
             "来源": "O*NET National Certifications 29-1217.00",
             "类型": "認證查詢入口",
-            "适用范围": "與本職業相關的認證查詢（不授予執業許可權）",
+            "适用范围": "與本職業相關的認證查詢（不授予執業權限）",
             "链接": "https://www.onetonline.org/link/localcert/29-1217.00"
           }
         ],
@@ -13232,67 +12819,67 @@
             "方向": "門診與病房診療"
           },
           {
-            "AI主要改变": "人工確認的影像描述與報告格式可嘗試整理；本輪未核候選病灶識別效能",
+            "AI主要改变": "人工確認的影像描述與報告格式可嘗試整理；這裡未核候選病灶識別效能",
             "仍由人负责": "結合原始影像、檢查時序與臨床表現作出結論",
             "方向": "檢查與影像判讀"
           },
           {
             "AI主要改变": "時間線與清單整理可被輔助",
-            "仍由人负责": "急性期決策、升級閾值與家屬溝通",
+            "仍由人负责": "急性期決策、通報上級閾值與家屬溝通",
             "方向": "神經重症與急診會診"
           }
         ],
-        "evidence_intro": "任務、2025美國招聘及總體預測分別讀；證據不足：本輪未取得職業AI採用、臨床效果及就業因果。用途為條件化編輯分析，不承諾藥物或影像篩查效能。",
+        "evidence_intro": "任務、2025美國招募及總體預測分別讀；資料範圍：這裡未取得職業AI採用、臨床效果及就業因果。用途為條件化編輯分析，不承諾藥物或影像篩查效能。",
         "evidence_rows": [
           {
-            "使用限制": "美國職業檔案，不含中國執業資格或工資結論",
+            "使用限制": "衛生福利部資料用於查看神經內科醫師的公開工作或資格內容。",
             "来源": "O*NET OnLine",
             "研究对象": "O*NET 29-1217.00 職業檔案",
             "结论": "給出官方定義、22 項核心任務與 2 項補充任務，以及工作情境中的錯誤後果與精確性要求",
             "链接": "https://www.onetonline.org/link/details/29-1217.00"
           },
           {
-            "使用限制": "招聘提及不證明熟練度、生成式 AI 採用率或自動化程度",
+            "使用限制": "招募提及不證明熟練度、生成式 AI 採用率或自動化程度",
             "来源": "O*NET OnLine",
             "研究对象": "O*NET 僱主技術訊號（Hot Technologies）",
-            "结论": "2025美國全國招聘6項軟體，Epic6%、Office低於1%、其餘4項NA；不是實際採用、生成式AI率或臨床效能。",
+            "结论": "2025美國全國招募6項軟體，Epic6%、Office低於1%、其餘4項NA；不是實際採用、生成式AI率或臨床效能。",
             "链接": "https://www.onetonline.org/link/hot_tech/29-1217.00"
           },
           {
-            "使用限制": "精確職業口徑但為宏觀預測，不是個人錄用保證",
+            "使用限制": "精確職業口徑但為宏觀預測，不是個人錄取保證",
             "来源": "O*NET OnLine（BLS 資料）",
             "研究对象": "29-1217.00 就業與預測（2025—2035）",
-            "结论": "美國SOC29-1217：2025就業11,400→2035年12,100人，增長6.4%，年均約300空缺含增長與替換；非中國需求、當前招聘數量或個人錄用機率。",
+            "结论": "美國 BLS 所列職類供對照神經內科醫師相關工作的人數或薪資口徑。數據的職類以原表欄位為準。",
             "链接": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
           },
           {
             "使用限制": "僱員調查，不含自僱與合夥收入，也不是個人到手收入",
             "来源": "O*NET OnLine（BLS 資料）",
-            "研究对象": "29-1217.00 全國工資（2025 BLS OEWS）",
+            "研究对象": "29-1217.00 全國薪資（2025 BLS OEWS）",
             "结论": "中位時薪 119.50 美元、中位年薪 248,560 美元；年薪分位 83,370—450,780 美元",
             "链接": "https://www.onetonline.org/link/localwages/29-1217.00"
           },
           {
-            "使用限制": "行業分佈不說明具體僱主的班次、亞專科結構或許可權",
+            "使用限制": "產業分佈不說明具體僱主的班次、亞專科結構或權限",
             "来源": "O*NET OnLine",
-            "研究对象": "29-1217行業佔比，子頁無年度、詳情2025",
-            "结论": "子頁88/12；詳情Top industries(2025)衛生與社會援助88%，不從佔比推工資。",
+            "研究对象": "29-1217產業佔比，子頁無年度、詳情2025",
+            "结论": "子頁88/12；詳情Top industries(2025)衛生與社會援助88%，不從佔比推薪資。",
             "链接": "https://www.onetonline.org/link/industry/29-1217.00"
           }
         ],
-        "heading": "神經科醫師的日常任務與 AI 邊界",
+        "heading": "神經內科醫師的日常任務與 AI 邊界",
         "method_cards": [
           {
-            "含义": "限獲授權、脫敏與臨床人工複核，可嘗試病歷草稿、文獻檢索和格式核對；不承諾診斷提示準確性。",
+            "含义": "限獲授權、脫敏與臨床人工複查，可嘗試病歷草稿、文獻檢索和格式核對；不承諾診斷提示準確性。",
             "概念": "技術能力：工具能處理什麼"
           },
           {
-            "含义": "2025美國全國招聘6項軟體，Epic6%、Office低於1%、其餘4項NA；不是實際採用、生成式AI率或臨床效能。",
+            "含义": "2025美國全國招募6項軟體，Epic6%、Office低於1%、其餘4項NA；不是實際採用、生成式AI率或臨床效能。",
             "概念": "採用證據：機構是否在用"
           },
           {
-            "含义": "美國SOC29-1217：2025就業11,400→2035年12,100人，增長6.4%，年均約300空缺含增長與替換；非中國需求、當前招聘數量或個人錄用機率。不作AI因果判斷。",
-            "概念": "崗位結果：任務如何被重組"
+            "含义": "症狀時間、神經學檢查及臨床診斷仍由資格與權責符合的醫師評估。",
+            "概念": "職務結果：任務如何被重組"
           }
         ],
         "questions": [
@@ -13300,16 +12887,16 @@
             "回答": "現有證據不支援替代結論：O*NET 未提供本職業的生成式 AI 採用率或自動化率；診斷、處方、影像結論、腦死亡判定與急診決策仍須由取得資格並註冊的醫師承擔。",
             "来源": "O*NET OnLine",
             "链接": "https://www.onetonline.org/link/details/29-1217.00",
-            "问题": "AI 會取代神經科醫師嗎？"
+            "问题": "AI 會取代神經內科醫師嗎？"
           },
           {
-            "回答": "限獲授權、脫敏與臨床人工複核，可嘗試病歷草稿、文獻檢索和格式核對；不承諾診斷提示準確性。",
+            "回答": "限獲授權、脫敏與臨床人工複查，可嘗試病歷草稿、文獻檢索和格式核對；不承諾診斷提示準確性。",
             "来源": "O*NET OnLine",
             "链接": "https://www.onetonline.org/link/details/29-1217.00",
             "问题": "哪些環節更可能被工具輔助？"
           },
           {
-            "回答": "作出診斷、開具與調整處方、判讀影像與電生理結論、判定腦死亡、決定檢查延續或轉診，以及簽署醫療文書。",
+            "回答": "作出診斷、開具與調整處方、判讀影像與電生理結論、判定腦死亡、決定檢查延續或轉介，以及簽署醫療文書。",
             "来源": "O*NET OnLine",
             "链接": "https://www.onetonline.org/link/details/29-1217.00",
             "问题": "哪些環節必須由人負責？"
@@ -13318,28 +12905,28 @@
             "回答": "O*NET Hot Technologies 列出醫療電子病歷與辦公軟體技能並給出部分提及情況，只說明技術偏好，不證明熟練度或自動化程度。",
             "来源": "O*NET OnLine",
             "链接": "https://www.onetonline.org/link/hot_tech/29-1217.00",
-            "问题": "招聘裡的軟體要求說明什麼？"
+            "问题": "招募裡的軟體要求說明什麼？"
           },
           {
-            "回答": "把它當作任務層分析，逐行閱讀“AI 主要改變”與“仍由人負責”，不要讀成崗位替代或裁員預測。",
+            "回答": "把它當作任務層分析，逐行閱讀“AI 主要改變”與“仍由人負責”，不要讀成職務替代或裁員預測。",
             "来源": "O*NET OnLine",
             "链接": "https://www.onetonline.org/link/details/29-1217.00",
             "问题": "如何正確使用本頁的任務影響說明？"
           },
           {
-            "回答": "編輯建議：先核所在地法源、機構資料與工具授權，在允許系統最少處理並複核；O*NET任務資料不是機構許可或隱私法規。",
+            "回答": "編輯建議：先核所在地法源、機構資料與工具授權，在允許系統最少處理並複查；O*NET任務資料不是機構許可或隱私法規。",
             "来源": "O*NET OnLine",
             "链接": "https://www.onetonline.org/link/details/29-1217.00",
             "问题": "採用生成式工具需要哪些條件？"
           },
           {
-            "回答": "編輯觀察：推理依據、用藥監測、升級、風險溝通與交接；不是統一本職業量表，無比較研究證明其效果優於接診速度。",
+            "回答": "編輯觀察：推理依據、用藥監測、通報上級、風險溝通與交接；不是統一本職業量表，無比較研究證明其效果優於接診速度。",
             "来源": "O*NET OnLine",
             "链接": "https://www.onetonline.org/link/details/29-1217.00",
-            "问题": "質量指標應當關注哪些方面？"
+            "问题": "品質指標應當關注哪些方面？"
           }
         ],
-        "responsibility_intro": "工具進入診療流程後責任鏈不能斷：依次核對輸入、使用條件、輸出複核、記錄留痕與異常升級。",
+        "responsibility_intro": "工具進入診療流程後責任鏈不能斷：依次核對輸入、使用條件、輸出複查、紀錄留痕與異常通報上級。",
         "responsibility_steps": [
           {
             "步骤": "核對輸入",
@@ -13350,42 +12937,42 @@
             "说明": "只在獲授權系統與工具中處理最少必要患者資訊，遵守機構隱私與審計規則。"
           },
           {
-            "步骤": "輸出複核",
-            "说明": "由有執照者核對工具產出的摘要、提示與候選結論是否與原始記錄和影像一致。"
+            "步骤": "輸出複查",
+            "说明": "由有執照者核對工具產出的摘要、提示與候選結論是否與原始紀錄和影像一致。"
           },
           {
-            "步骤": "記錄留痕",
-            "说明": "保留診斷依據、治療計劃、風險溝通、用藥調整與人工修改記錄。"
+            "步骤": "紀錄留痕",
+            "说明": "保留診斷依據、治療計劃、風險溝通、用藥調整與人工修改紀錄。"
           },
           {
-            "步骤": "異常與升級",
-            "说明": "出現紅旗、急性神經功能缺失或超範圍請求時按機構流程立即升級。"
+            "步骤": "異常與通報上級",
+            "说明": "出現紅旗、急性神經功能缺失或超範圍請求時按機構流程立即通報上級。"
           }
         ],
         "risk_rows": [
           {
             "为什么重要": "神經系統疾病的治療視窗有限，延誤可能造成不可逆損害",
-            "控制方式": "結構化鑑別、明確升級閾值、及時影像與電生理檢查並記錄推理",
+            "控制方式": "結構化鑑別、明確通報上級閾值、及時影像與電生理檢查並紀錄推理",
             "风险": "診斷延誤或錯誤"
           },
           {
             "为什么重要": "結論錯誤會直接改變治療方向",
-            "控制方式": "結合原始影像、檢查時序與臨床表現複核，必要時申請複查與會診",
+            "控制方式": "結合原始影像、檢查時序與臨床表現複查，必要時申請複查與會診",
             "风险": "影像與檢查判讀錯誤"
           },
           {
             "为什么重要": "抗癲癇等藥物可能影響行為與認知並有相互作用風險",
-            "控制方式": "用藥清單核對、定期監測與不良反應記錄",
+            "控制方式": "用藥清單核對、定期監測與不良反應紀錄",
             "风险": "藥物不良反應與相互作用"
           },
           {
             "为什么重要": "患者與家屬未理解預後與風險會影響共同決策與依從性",
-            "控制方式": "說明收益、風險與替代方案並保留溝通記錄",
+            "控制方式": "說明收益、風險與替代方案並保留溝通紀錄",
             "风险": "知情溝通不充分"
           },
           {
             "为什么重要": "交接缺失會導致重複檢查與責任無法追溯",
-            "控制方式": "標準化交班內容、閉環隨訪與記錄歸檔",
+            "控制方式": "標準化交班內容、閉環追蹤與紀錄歸檔",
             "风险": "跨專業交接資訊丟失"
           }
         ],
@@ -13394,7 +12981,7 @@
             "人的控制点": "查體發現與病史解釋由醫師負責",
             "任务": "面談採集病史並完成神經系統檢查",
             "工作方向": "病史採集與查體",
-            "当前变化": "結構化記錄草稿可被輔助"
+            "当前变化": "結構化紀錄草稿可被輔助"
           },
           {
             "人的控制点": "結論必須結合原始影像與臨床背景作出",
@@ -13412,7 +12999,7 @@
             "人的控制点": "停藥與調整由醫師評估後決定",
             "任务": "開具或施用藥物並監測行為與認知不良反應",
             "工作方向": "用藥監測",
-            "当前变化": "可整理人工複核的用藥清單；相互作用自動篩查須另核工具證據"
+            "当前变化": "可整理人工複查的用藥清單；相互作用自動篩查須另核工具證據"
           },
           {
             "人的控制点": "風險溝通與知情同意由醫師本人完成",
@@ -13421,31 +13008,26 @@
             "当前变化": "教育材料草稿可被輔助"
           },
           {
-            "人的控制点": "轉診決定與交接內容由主管醫師負責",
-            "任务": "協調多學科團隊並安排轉診與支援性照護",
-            "工作方向": "協作與轉診",
-            "当前变化": "轉診文書草稿可被輔助"
+            "人的控制点": "轉介決定與交接內容由主管醫師負責",
+            "任务": "協調多學科團隊並安排轉介與支援性照護",
+            "工作方向": "協作與轉介",
+            "当前变化": "轉介文書草稿可被輔助"
           },
           {
-            "人的控制点": "記錄準確性與隨訪閉環由本人負責",
-            "任务": "維護病歷、隨訪結果並參與繼續教育",
-            "工作方向": "記錄與隨訪",
+            "人的控制点": "紀錄準確性與追蹤閉環由本人負責",
+            "任务": "維護病歷、追蹤結果並參與繼續教育",
+            "工作方向": "紀錄與追蹤",
             "当前变化": "摘要與清單整理可被輔助"
           }
         ],
-        "transition": "轉向相鄰職業時先比較可遷移能力（病史結構化、神經系統檢查、證據分級與溝通記錄），再補齊目標方向特有的手術、心理測量或技術操作訓練與授權。"
+        "transition": "轉向相近職務時先比較可遷移能力（病史結構化、神經系統檢查、證據分級與溝通紀錄），再補齊目標方向特有的手術、心理測量或技術操作訓練與授權。"
       },
       "breadcrumb": {
-        "label": "神經科醫師",
+        "label": "神經內科醫師",
         "slug": "neurologists"
       },
       "career_path_block": {
-        "boundary": {
-          "$item": "neurologists.path.career-path-block.1",
-          "block": "path",
-          "copy_key": "career.item.career-path-block",
-          "type": "prose"
-        },
+        "boundary": "神經內科、神經外科和復健各有訓練與臨床權責。臺灣需先具醫師資格，專科認定另按衛福部規定辦理。",
         "competence_ladder": [
           {
             "description": {
@@ -13496,16 +13078,21 @@
               "copy_key": "career.item.career-path-block",
               "type": "prose"
             },
-            "stage": "亞專科或質量負責人"
+            "stage": "亞專科或品質負責人"
           }
         ],
-        "direct_answer": "先核工作轄區醫學教育、訓練、執照與機構許可權。ABPN成人神經內科認證要求PGY-1一年及隨後三年ACGME神經內科訓練、臨床技能評估與考試；這是認證條件，不是所有州許可條件。中國醫師資格與註冊、住培、職稱、專培分別核，2016試點一般2—4年不外推所有崗位。",
-        "entry_heading": "從受監督訓練到亞專科與質量負責",
-        "heading": "神經科醫師的入行、資格與職業發展路徑",
+        "direct_answer": {
+          "$item": "neurologists.path.career-path-block.tw",
+          "block": "path",
+          "copy_key": "career.item.career-path-block",
+          "type": "prose"
+        },
+        "entry_heading": "入行與紙筆試做",
+        "heading": "神經內科醫師的入行、資格與職業發展路徑",
         "locale_requirements": {
-          "credential_boundary": "醫學學位、研究生醫學訓練、州級醫師執照、ABPN 專科認證與機構授權是不同狀態；專科認證為自願性專業憑證，不替代執照與機構授權。中國還需區分醫師資格與執業註冊；其他衛生技術崗位資格不等於診斷與處方許可權。",
-          "jurisdiction": "本頁職業事實採用美國 O*NET 29-1217.00 口徑；美國執照與認證參考州醫學委員會、ABPN 與 ACGME；中國資格與培訓參考《中華人民共和國醫師法》與國家衛生健康委員會的住院醫師、專科醫師規範化培訓政策。其他轄區與機構要求須另查現行法規與制度。",
-          "summary": "O*NET教育調查64%博士後訓練、29%博士、5%碩士，不是碩士即可獲執照。ABPN成人認證一年PGY-1+三年神經內科、五次臨床技能評估；美國州級執照與認證不同，中國專培2016試點須按現行適用專案核。"
+          "credential_boundary": "神經內科醫師遇到「問診並整理發生時間、病程及檢查資料」時，依分工找出要回覆的人及需留下的紀錄。",
+          "jurisdiction": "臺灣",
+          "summary": "職務資料可對照衛福部｜神經科專科醫師訓練課程基準。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
@@ -13519,7 +13106,7 @@
             "href": "https://www.onetonline.org/link/summary/29-1217.00",
             "id": "onet",
             "label": "O*NET 29-1217.00 概要",
-            "scope": "興趣程式碼與教育構成"
+            "scope": "興趣代碼與教育構成"
           },
           {
             "href": "https://abpn.org/become-certified-2/neurology",
@@ -13528,16 +13115,16 @@
             "scope": "專科認證與訓練要求"
           },
           {
-            "href": "https://www.nhc.gov.cn/qjjys/c100016/201601/d1d1b98e3b57484984af3e0bc459a25d.shtml",
+            "href": "https://www.mohw.gov.tw/dl-86775-0b391f56-7353-41a6-92da-8a910210025d.html",
             "id": "cn-exam",
-            "label": "國家衛生健康委員會 — 專科醫師規範化培訓指導意見",
-            "scope": "中國專科醫師培訓路徑與年限"
+            "label": "衛福部神經科專科醫師訓練基準",
+            "scope": "專科訓練按課程及合格訓練機構查核。"
           },
           {
             "href": "https://www.fsmb.org/guide-to-medical-regulation-in-the-united-states/about-physician-licensure",
             "id": "fsmb-current",
             "label": "FSMB州許可與認證區別",
-            "scope": "美國許可、認證、機構許可權分開"
+            "scope": "美國許可、認證、機構權限分開"
           }
         ],
         "tracks": [
@@ -13547,30 +13134,30 @@
               {
                 "credentials": "醫學院校在讀或實習身份",
                 "next_moves": "進入住院醫師訓練",
-                "readiness_evidence": "帶教評價與病歷樣本",
-                "responsibility": "在帶教下完成病史採集、神經系統查體與病歷書寫",
+                "readiness_evidence": "指導新人評價與病歷樣本",
+                "responsibility": "在指導新人下完成病史採集、神經系統查體與病歷書寫",
                 "role": "醫學生與實習階段"
               },
               {
                 "credentials": "訓練許可與專案註冊",
                 "next_moves": "申請執照與專科認證",
-                "readiness_evidence": "輪轉評價與臨床技能評估記錄",
-                "responsibility": "處理常見神經系統疾病並在閾值處升級或轉科",
+                "readiness_evidence": "輪轉評價與臨床技能評估紀錄",
+                "responsibility": "處理常見神經系統疾病並在閾值處通報上級或轉科",
                 "role": "住院醫師"
               },
               {
                 "credentials": "州級執照與機構授權；專科認證按要求另核",
-                "next_moves": "承擔亞專科方向與帶教",
-                "readiness_evidence": "病例記錄與併發症複核",
-                "responsibility": "獨立承擔門診與病房診療、判讀與隨訪閉環",
+                "next_moves": "承擔亞專科方向與指導新人",
+                "readiness_evidence": "病例紀錄與併發症複查",
+                "responsibility": "獨立承擔門診與病房診療、判讀與追蹤閉環",
                 "role": "主治醫師"
               },
               {
                 "credentials": "機構任命",
                 "next_moves": "參與機構治理",
-                "readiness_evidence": "專案檔案與質控指標",
-                "responsibility": "主持亞專科方向、質量改進與培訓",
-                "role": "亞專科或質量負責人"
+                "readiness_evidence": "專案檔案與品管指標",
+                "responsibility": "主持亞專科方向、品質改進與訓練",
+                "role": "亞專科或品質負責人"
               }
             ],
             "title": "神經內科臨床方向"
@@ -13581,30 +13168,30 @@
               {
                 "credentials": "住院醫師身份",
                 "next_moves": "承擔常規判讀",
-                "readiness_evidence": "輪轉評價與判讀記錄",
+                "readiness_evidence": "輪轉評價與判讀紀錄",
                 "responsibility": "學習腦電圖、肌電圖、神經傳導與誘發電位的判讀基礎",
                 "role": "輪轉學習"
               },
               {
                 "credentials": "執照與機構授權",
                 "next_moves": "承擔複雜或術中判讀",
-                "readiness_evidence": "判讀記錄與複核意見",
+                "readiness_evidence": "判讀紀錄與複查意見",
                 "responsibility": "獨立判讀常規電生理與影像檢查並結合臨床作出結論",
                 "role": "常規判讀醫師"
               },
               {
                 "credentials": "臨床神經生理等亞專科認證",
-                "next_moves": "參與標準與質量改進",
-                "readiness_evidence": "疑難病例記錄與會診意見",
+                "next_moves": "參與標準與品質改進",
+                "readiness_evidence": "疑難病例紀錄與會診意見",
                 "responsibility": "承擔術中監測、長程監測與疑難病例判讀",
                 "role": "複雜判讀醫師"
               },
               {
                 "credentials": "機構任命",
                 "next_moves": "參與機構治理",
-                "readiness_evidence": "標準檔案與審計記錄",
-                "responsibility": "制定判讀標準、質控與培訓要求並審計執行",
-                "role": "判讀質量負責人"
+                "readiness_evidence": "標準檔案與審計紀錄",
+                "responsibility": "制定判讀標準、品管與訓練要求並審計執行",
+                "role": "判讀品質負責人"
               }
             ],
             "title": "檢查與電生理判讀方向"
@@ -13614,29 +13201,29 @@
             "stages": [
               {
                 "credentials": "住院醫師身份與專案安排",
-                "next_moves": "進入亞專科培訓",
-                "readiness_evidence": "專項訓練記錄與病例量",
+                "next_moves": "進入亞專科訓練",
+                "readiness_evidence": "專項訓練紀錄與病例量",
                 "responsibility": "在癲癇、腦血管病、神經肌肉或睡眠等方向接受專項訓練",
                 "role": "亞專科輪轉"
               },
               {
                 "credentials": "亞專科認證（如適用）",
                 "next_moves": "主持亞專科專案",
-                "readiness_evidence": "亞專科病例記錄與隨訪",
+                "readiness_evidence": "亞專科病例紀錄與追蹤",
                 "responsibility": "承擔亞專科門診、檢查與多學科協作",
                 "role": "亞專科醫師"
               },
               {
                 "credentials": "機構任命",
                 "next_moves": "參與臨床研究",
-                "readiness_evidence": "流程檔案與質控指標",
-                "responsibility": "負責亞專科流程、質量與團隊培訓",
+                "readiness_evidence": "流程檔案與品管指標",
+                "responsibility": "負責亞專科流程、品質與團隊訓練",
                 "role": "亞專科負責人"
               },
               {
                 "credentials": "學術任職與機構授權",
                 "next_moves": "參與政策與標準事務",
-                "readiness_evidence": "研究成果與倫理審查記錄",
+                "readiness_evidence": "研究成果與倫理審查紀錄",
                 "responsibility": "主持臨床研究、發表結果並參與標準制定",
                 "role": "學術與研究負責人"
               }
@@ -13647,152 +13234,64 @@
       },
       "career_quick_answers_block": {
         "availability": "published",
-        "heading": "神經科醫師的職業畫像與決策邊界",
+        "heading": "神經內科醫師的工作概況與決策邊界",
         "items": [
           {
             "answer": {
-              "$item": "neurologists.profile.definition-block.1",
+              "$item": "neurologists.profile.career-quick-answers-block.tw",
               "block": "profile",
-              "copy_key": "career.item.definition-block",
+              "copy_key": "career.item.career-quick-answers-block",
               "type": "prose"
             },
             "key": "qa3",
-            "question": "做神經科醫師需要怎樣的能力與工作方式？",
+            "question": "當班最先確認什麼？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "工作方式與情境",
-                  "secondary_value": {
-                    "$item": "neurologists.profile.work-context-block.5",
-                    "block": "profile",
-                    "copy_key": "career.item.work-context-block",
-                    "type": "prose"
-                  },
-                  "value": {
-                    "$item": "neurologists.profile.work-context-block.6",
-                    "block": "profile",
-                    "copy_key": "career.item.career-quick-answers-block",
-                    "type": "prose"
-                  }
-                },
-                {
-                  "alternate_value": null,
-                  "label": "能力重點",
-                  "secondary_value": {
-                    "$item": "neurologists.profile.career-quick-answers-block.7",
-                    "block": "profile",
-                    "copy_key": "career.item.onet-structured-fields-block",
-                    "type": "prose"
-                  },
-                  "value": {
-                    "$item": "neurologists.profile.onet-structured-fields-block.8",
-                    "block": "profile",
-                    "copy_key": "career.item.definition-block",
-                    "type": "prose"
-                  }
-                },
-                {
-                  "alternate_value": null,
-                  "label": "責任邊界",
+                  "label": "先看這一項",
                   "secondary_value": null,
-                  "value": "診療決策、處方、檢查與影像判讀以及報告簽發，須由取得資格並註冊的醫師在其執業範圍與機構授權內承擔；技術、研究與助理角色不獲得這些許可權。"
+                  "value": "問診並整理發生時間、病程及檢查資料，把關鍵變化寫入病歷。"
                 }
               ]
             }
           },
           {
-            "answer": "神經科醫師可以使用工具輔助資訊整理，但真實採用、許可權、結果放行和異常升級仍需由有責任的人核對。",
+            "answer": {
+              "$item": "neurologists.profile.career-quick-answers-block.tw-role",
+              "block": "profile",
+              "copy_key": "career.item.career-quick-answers-block",
+              "type": "prose"
+            },
             "key": "qa2",
-            "question": "這個職業的工作閉環與邊界是什麼？",
+            "question": "任用或分工怎麼看？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "第1步",
-                  "secondary_value": "採集",
-                  "value": "主訴、病程、既往史與家族史"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "第2步",
-                  "secondary_value": "查體",
-                  "value": "意識、顱神經、運動、感覺、反射與認知"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "第3步",
-                  "secondary_value": "檢查",
-                  "value": "實驗室、電生理與神經影像"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "第4步",
-                  "secondary_value": "診斷",
-                  "value": "形成診斷與鑑別並說明證據強度"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "第5步",
-                  "secondary_value": "治療",
-                  "value": "制定方案、處方並監測不良反應"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "第6步",
-                  "secondary_value": "溝通",
-                  "value": "與患者家屬共同決策並說明風險"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "第7步",
-                  "secondary_value": "交接",
-                  "value": "轉診、支援性照護與記錄隨訪"
+                  "label": "分工情境",
+                  "secondary_value": null,
+                  "value": "依臨床情況及院內機制回覆檢查和照護事項。"
                 }
               ]
             }
           },
           {
-            "answer": "神經科醫師可以使用工具輔助資訊整理，但真實採用、許可權、結果放行和異常升級仍需由有責任的人核對。",
+            "answer": {
+              "$item": "neurologists.profile.career-quick-answers-block.tw-entry",
+              "block": "profile",
+              "copy_key": "career.item.career-quick-answers-block",
+              "type": "prose"
+            },
             "key": "qa1",
-            "question": "責任如何劃分？",
+            "question": "入行先準備什麼？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "01",
-                  "secondary_value": "神經科醫師",
-                  "value": "在執業範圍內作出診斷、開具處方並記錄"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "02",
-                  "secondary_value": "上級或會診醫師",
-                  "value": "複雜病例與超出範圍的決策複核"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "03",
-                  "secondary_value": "影像與電生理團隊",
-                  "value": "提供並複核檢查與影像結果"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "04",
-                  "secondary_value": "護理與藥學團隊",
-                  "value": "用藥執行、不良反應觀察與隨訪聯絡"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "05",
-                  "secondary_value": "機構與執照委員會",
-                  "value": "授權、執業範圍與質量監管"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "06",
-                  "secondary_value": "患者與家屬",
-                  "value": "知情同意與共同決策參與"
+                  "label": "檢視公開職務資料",
+                  "secondary_value": null,
+                  "value": "衛福部｜神經科專科醫師訓練課程基準"
                 }
               ]
             }
@@ -13825,7 +13324,7 @@
           "copy_key": "career.item.career-risk-cards",
           "type": "prose"
         },
-        "heading": "神經科醫師的工作壓力、風險與職業邊界",
+        "heading": "神經內科醫師的工作壓力、風險與職業邊界",
         "risks": [
           {
             "affected_roles": {
@@ -13845,19 +13344,19 @@
               "abpn"
             ],
             "id": "cost-change",
-            "mitigation": "結構化鑑別、明確升級閾值、及時安排影像與電生理檢查並記錄推理",
-            "scenario": "證據不足時過早收斂結論，或紅旗未按閾值升級",
+            "mitigation": "結構化鑑別、明確通報上級閾值、及時安排影像與電生理檢查並紀錄推理",
+            "scenario": "證據不足時過早收斂結論，或紅旗未按閾值通報上級",
             "title": "診斷延誤或錯誤"
           },
           {
-            "affected_roles": "承擔檢查與影像判讀的神經科醫師",
+            "affected_roles": "承擔檢查與影像判讀的神經內科醫師",
             "consequence": "結論錯誤直接改變治療方向並延誤處置",
             "evidence_refs": [
               "onet",
               "abpn"
             ],
             "id": "record-version",
-            "mitigation": "回到原始影像與記錄複核，必要時申請複查與多學科會診",
+            "mitigation": "回到原始影像與紀錄複查，必要時申請複查與多學科會診",
             "scenario": "僅依據報告結論或單次檢查而未結合原始影像與臨床表現",
             "title": "影像與檢查判讀錯誤"
           },
@@ -13869,7 +13368,7 @@
               "china-law"
             ],
             "id": "personal-data",
-            "mitigation": "完整用藥清單核對、定期監測行為與認知反應並記錄",
+            "mitigation": "完整用藥清單核對、定期監測行為與認知反應並紀錄",
             "scenario": "抗癲癇等藥物與其他用藥並用而未被識別或監測",
             "title": "藥物不良反應與相互作用"
           },
@@ -13881,19 +13380,19 @@
               "onet"
             ],
             "id": "technical-boundary",
-            "mitigation": "說明收益、風險與替代方案並保留溝通記錄",
+            "mitigation": "說明收益、風險與替代方案並保留溝通紀錄",
             "scenario": "未向患者與家屬說明預後、替代方案與風險即進入治療",
             "title": "知情溝通不充分"
           },
           {
-            "affected_roles": "參與病房、會診與轉診交接的醫師與團隊",
+            "affected_roles": "參與病房、會診與轉介交接的醫師與團隊",
             "consequence": "重複檢查、延誤處置與責任無法追溯",
             "evidence_refs": [
               "onet",
               "abpn"
             ],
             "id": "single-coverage",
-            "mitigation": "標準化交班內容、閉環隨訪與記錄歸檔",
+            "mitigation": "標準化交班內容、閉環追蹤與紀錄歸檔",
             "scenario": "交班未包含關鍵影像、用藥與檢查時序資訊",
             "title": "跨專業交接資訊丟失"
           },
@@ -13905,7 +13404,7 @@
               "fsmb"
             ],
             "id": "delivery-acceptance",
-            "mitigation": "核對執照、註冊範圍與機構許可權，超出範圍時轉交相應專業人員",
+            "mitigation": "核對執照、註冊範圍與機構權限，超出範圍時轉交相應專業人員",
             "scenario": "在未取得相應執照、註冊或機構授權時執行診療行為",
             "title": "越權或超出執業範圍"
           }
@@ -13922,7 +13421,7 @@
             "href": "https://www.onetonline.org/link/localwages/29-1217.00",
             "id": "bls",
             "label": "O*NET National Wages 29-1217.00（2025 BLS OEWS）",
-            "scope": "美國工資與分位"
+            "scope": "美國薪資與分位"
           },
           {
             "href": "https://abpn.org/become-certified-2/neurology",
@@ -13937,10 +13436,10 @@
             "scope": "錯誤後果與精確性相關工作情境"
           },
           {
-            "href": "https://wjw.beijing.gov.cn/zwgk_20040/zcwj2022/flfg/202304/t20230407_2992842.html",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020001",
             "id": "china-law",
-            "label": "中華人民共和國醫師法",
-            "scope": "醫師資格、註冊與執業範圍"
+            "label": "臺灣醫師法",
+            "scope": "醫師證書、執業登記與醫師業務規範。"
           },
           {
             "href": "https://www.fsmb.org/guide-to-medical-regulation-in-the-united-states/about-physician-licensure",
@@ -13954,19 +13453,9 @@
         "salary": {
           "bls_table": [
             {
-              "指标": "中國職業工資資料",
-              "数值": "未提供精確職業值",
-              "说明": "未取得與 O*NET 29-1217.00 精確對應的全國職業工資分佈。"
-            },
-            {
-              "指标": "行業門類（衛生和社會工作，非私營單位）",
-              "数值": "146,266 元/年（2025 均值）",
-              "说明": "國家統計局 2025 年城鎮單位就業人員平均工資，行業門類均值，非本職業單列。"
-            },
-            {
-              "指标": "行業門類（衛生和社會工作，私營單位）",
-              "数值": "75,631 元/年（2025 均值）",
-              "说明": "同一次統計的私營單位口徑，不含個體工商戶與自由職業者。"
+              "指标": "主計口徑",
+              "数值": "全時受僱者統計",
+              "说明": "可分別看本薪、值班或績效項目及門診、病房工作配置。"
             }
           ],
           "china_ai_row": {
@@ -13983,63 +13472,62 @@
           },
           "china_edu_table": [
             {
-              "学历段": "臨床醫學本科及以上",
-              "岗位方向": "進入住院醫師規範化培訓與臨床崗位",
-              "说明": "學歷不替代醫師資格、執業註冊與機構授權。"
+              "学历段": "入門",
+              "岗位方向": "神經內科醫師",
+              "说明": "先核對職缺要求與工作內容。"
             },
             {
-              "学历段": "住院醫師規範化培訓",
-              "岗位方向": "培養能獨立規範承擔常見病診療的臨床醫師",
-              "说明": "依據國家住院醫師規範化培訓管理辦法實施。"
+              "学历段": "經驗",
+              "岗位方向": "負責範圍",
+              "说明": "以「和急診、影像、復健等團隊確認會診與追蹤分工」這類神經內科醫師任務觀察工作所需技能。"
             },
             {
-              "学历段": "專科醫師規範化培訓",
-              "岗位方向": "神經內科等專科方向的臨床實踐能力訓練",
-              "说明": "2016制度試點一般2—4年；本輪未核當前神經內科所有崗位統一必需，按現行專案/招收標準核。"
+              "学历段": "進階",
+              "岗位方向": "工作紀錄",
+              "说明": "以「依臨床情況及院內機制回覆檢查和照護事項」這類神經內科醫師任務觀察工作所需技能。"
             },
             {
-              "学历段": "中級及以上專業技術資格",
-              "岗位方向": "主治醫師及以上的職稱與崗位聘任",
-              "说明": "2026全國考試目錄含神經內科學308中級；不將中級考試製度外推所有高階職稱，按年度地方政策核。"
+              "学历段": "應徵",
+              "岗位方向": "任用條件",
+              "说明": "以「問診並整理發生時間、病程及檢查資料」這類神經內科醫師任務觀察工作所需技能。"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "三級醫院神經內科",
-              "需求": "需核對科室方向、值班、會診與教學科研要求。"
+              "行业": "醫療保健及社會工作服務業",
+              "需求": "交叉核對相關產業表"
             },
             {
-              "行业": "神經專科醫院與癲癇中心",
-              "需求": "需核對亞專科方向、檢查判讀與多學科協作要求。"
+              "行业": "全體工業及服務業",
+              "需求": "核對表 3 職類口徑"
             },
             {
-              "行业": "基層與區域醫療中心",
-              "需求": "需核對轉診網路、急診處置能力與人員配置。"
+              "行业": "公開徵才",
+              "需求": "區分任用條件及職責範圍"
             }
           ],
-          "china_intl": "O*NET National Wages 29-1217.00（2025 BLS OEWS，精確職業口徑）｜https://www.onetonline.org/link/localwages/29-1217.00",
+          "china_intl": "美國工作分類 https://www.onetonline.org/link/custom/29-1217.00",
           "china_name_row": {
             "$item": "neurologists.china-salary.career-snapshot-primary-locale.1",
             "block": "china-salary",
             "copy_key": "career.item.career-snapshot-primary-locale",
             "type": "prose"
           },
-          "china_open": "可用公開職責與培訓路徑資訊做職業探索，但不能據此推導中國大陸個人收入。",
-          "china_open_note": "如需收入判斷，應回到具體城市、醫院等級、科室與合同條件核對。",
-          "china_ref": "國家統計局：2025 年城鎮單位就業人員平均工資情況｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
-          "china_salary_note": "證據不足：本輪未取得中國同口徑職業工資；行業均值僅相關衛生社會工作行業僱主參考，不推個人或職業分位。",
+          "china_open": "神經內科醫師的薪資要連同職責與聘任條件一起看。",
+          "china_ref": "勞動部薪資調查原表 https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "china_salary_note": "以所列新臺幣口徑讀臺灣資料。美國薪資另見下一節。",
           "china_salary_table": [
             {
-              "城市/区间": "職業精確工資",
-              "月薪参考": "未取得，不代填"
+              "城市/区间": "醫師合併職類及神經科職缺",
+              "月薪参考": "全體職類口徑，見正式報告表 3"
             },
             {
-              "城市/区间": "行業門類（衛生和社會工作，非私營單位均值）",
-              "月薪参考": "146,266 元/年（2025）"
+              "城市/区间": "醫療保健及社會工作服務業",
+              "月薪参考": "核該產業欄，留意職類合併"
             },
             {
-              "城市/区间": "行業門類（衛生和社會工作，私營單位均值）",
-              "月薪参考": "75,631 元/年（2025）"
+              "城市/区间": "臺灣職缺",
+              "月薪参考": "可分別看本薪、值班或績效項目及門診、病房工作配置。"
             }
           ],
           "china_soc_row": {
@@ -14048,19 +13536,18 @@
             "copy_key": "career.item.career-snapshot-primary-locale",
             "type": "prose"
           },
-          "sources_note": "中國資料來自國家統計局 2025 年城鎮單位工資統計的衛生和社會工作行業門類均值與國家衛生健康委員會的住院醫師、專科醫師規範化培訓政策；美國資料來自 O*NET 展示的 2025 BLS OEWS 與 2025—2035 預測（29-1217.00 Neurologists 精確職業口徑）。",
           "ui": {
             "ai_heading": "工具與責任邊界",
             "driver_heading": "影響實際待遇的因素",
-            "official_heading": "中國大陸薪資參考與統計口徑",
-            "scenario_caption": "學歷與培訓路徑對照（編輯歸納，不是薪資區間）",
-            "scenario_heading": "學歷與培訓路徑對照",
+            "official_heading": "住院醫師、總醫師及主治醫師的給付方式不同。可分別看本薪、值班或績效專案及門診、病房工作配置。",
+            "scenario_caption": "學歷與訓練路徑對照（編輯歸納，不是薪資區間）",
+            "scenario_heading": "學歷與訓練路徑對照",
             "scenario_interpretation_label": "說明",
             "scenario_role_label": "學歷段",
-            "scenario_value_label": "崗位方向"
+            "scenario_value_label": "職務方向"
           },
-          "us_growth": "增长6.4%（2025—2035，精确职业口径）",
-          "us_median": "248,560 美元/年（2025，精确职业口径）"
+          "us_growth": "美國職缺變動另列。",
+          "us_median": "美國統計另見下節。"
         }
       },
       "career_snapshot_secondary_locale": {
@@ -14094,7 +13581,7 @@
           {
             "指标": "就業人數",
             "数值": "11,400 人（2025）",
-            "说明": "BLS2025就業存量非當前招聘數量｜https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+            "说明": "BLS2025就業存量非當前招募數量｜https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
           },
           {
             "指标": "就業變化 2025—2035",
@@ -14102,12 +13589,12 @@
             "说明": "2025—2035 SOC29-1217總體預測，O*NET分類顯示5%—6%與BLS精確6.4%分開｜https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
           },
           {
-            "指标": "年均崗位空缺（2025—2035）",
+            "指标": "年均職務空缺（2025—2035）",
             "数值": "約300個/年",
-            "说明": "增長與替換的年均空缺，非十年合計或錄用保證｜https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+            "说明": "增長與替換的年均空缺，非十年合計或錄取保證｜https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
           }
         ],
-        "boundary": "美國資料只適用於 O*NET 29-1217.00 精確職業口徑與所列期間；OEWS 為非農機構工資薪金僱員調查，不含自僱與合夥收入，也不能換算為中國大陸個人收入。",
+        "boundary": "本節採美國職類資料，臺灣任用及職缺條件請分開核對。",
         "direct_answer": {
           "$join": [
             "美國 O*NET 轉發的 BLS 口徑：2025 年精確職業 29-1217.00 中位年薪 248,560 美元、中位時薪 119.50 美元，分位年薪 83,370—450,780 美元",
@@ -14123,10 +13610,10 @@
         "factor_rows": [
           {
             "answer": "核對受僱、學術任職或合夥執業；自營需另算成本與所得結構。",
-            "factor": "執業形式與機構型別"
+            "factor": "執業形式與機構類型"
           },
           {
-            "answer": "核對是否完成亞專科培訓與認證，以及是否承擔檢查判讀或手術協作職責。",
+            "answer": "核對是否完成亞專科訓練與認證，以及是否承擔檢查判讀或手術協作職責。",
             "factor": "亞專科與認證"
           },
           {
@@ -14135,39 +13622,39 @@
           }
         ],
         "factors_heading": "影響實際報價的因素",
-        "growth": "增长6.4%（2025—2035，精确职业口径）",
-        "heading": "神經科醫師的美國薪資與就業資料邊界",
-        "industry_heading": "行業與崗位差異",
-        "industry_period": "2025（详情；独立子页未列年度）",
+        "growth": "增長6.4%（2025—2035，精確職業口徑）",
+        "heading": "神經內科醫師的美國薪資與就業資料邊界",
+        "industry_heading": "產業與職務差異",
+        "industry_period": "2025（詳情；獨立子頁未列年度）",
         "industry_rows": [
           {
             "industry": "醫療保健與社會援助",
-            "median": "需核對具體崗位",
-            "note": "詳情Top industries(2025)衛生與社會援助88%，獨立子頁88/12無年度；比例非工資。"
+            "median": "需核對具體職務",
+            "note": "詳情Top industries(2025)衛生與社會援助88%，獨立子頁88/12無年度；比例非薪資。"
           },
           {
             "industry": "學術醫療中心",
-            "median": "需核對具體崗位",
-            "note": "教學、科研與值班結構會影響崗位內容與報酬組成。"
+            "median": "需核對具體職務",
+            "note": "教學、科研與值班結構會影響職務內容與報酬組成。"
           },
           {
             "industry": "專科診所與私人執業",
-            "median": "需核對具體崗位",
-            "note": "自僱與合夥所得不屬於 OEWS 覆蓋範圍，不可與僱員工資直接比較。"
+            "median": "需核對具體職務",
+            "note": "自僱與合夥所得不屬於 OEWS 覆蓋範圍，不可與僱員薪資直接比較。"
           },
           {
-            "industry": "其他行業與地區",
-            "median": "需核對具體崗位",
-            "note": "O*NET 行業頁面顯示 12% 分佈於其他行業；地點與保險支付結構同樣影響條件。"
+            "industry": "其他產業與地區",
+            "median": "需核對具體職務",
+            "note": "O*NET 產業頁面顯示 12% 分佈於其他產業；地點與保險支付結構同樣影響條件。"
           }
         ],
-        "industry_value_label": "行業背景（非行業工資）",
+        "industry_value_label": "產業背景（非產業薪資）",
         "interpretation_heading": "如何解讀",
         "interpretation_rows": [
           {
             "answer": {
               "$join": [
-                "中位工資是分佈中心，不是起薪或個人收入承諾",
+                "中位薪資是分佈中心，不是起薪或個人收入承諾",
                 {
                   "$item": "neurologists.us-salary.career-snapshot-secondary-locale.5",
                   "block": "us-salary",
@@ -14177,12 +13664,12 @@
               ],
               "separator": "；"
             },
-            "question": "中位工資代表什麼？"
+            "question": "中位薪資代表什麼？"
           },
           {
             "answer": {
               "$join": [
-                "分位用於瞭解工資分佈範圍，不代表經驗或亞專科等級",
+                "分位用於瞭解薪資分佈範圍，不代表經驗或亞專科等級",
                 {
                   "$item": "neurologists.us-salary.career-snapshot-secondary-locale.6",
                   "block": "us-salary",
@@ -14195,11 +13682,11 @@
             "question": "分位數應該怎麼用？"
           },
           {
-            "answer": "它是 2025 年美國該精確職業的就業存量，不是當前招聘數量。",
+            "answer": "它是 2025 年美國該精確職業的就業存量，不是當前招募數量。",
             "question": "就業人數代表什麼？"
           },
           {
-            "answer": "就業變化和年均空缺分別解讀，非十年合計或個人錄用機率。",
+            "answer": "就業變化和年均空缺分別解讀，非十年合計或個人錄取機率。",
             "question": "就業變化與空缺如何使用？"
           }
         ],
@@ -14207,12 +13694,12 @@
         "outlook_heading": "就業前景",
         "outlook_period": "2025—2035",
         "wage_column_labels": [
-          "工資層級",
+          "薪資層級",
           "年薪參考",
           "時薪參考",
           "解釋"
         ],
-        "wage_heading": "工資資料",
+        "wage_heading": "薪資資料",
         "wage_tiers": [
           {
             "equivalent": "$119.50/小時",
@@ -14235,7 +13722,7 @@
             "equivalent": "$75.00—$172.11/小時",
             "interpretation": {
               "$join": [
-                "中間 50% 的工資落在該區間，僅描述分佈，不代表資歷或亞專科等級",
+                "中間 50% 的薪資落在該區間，僅描述分佈，不代表資歷或亞專科等級",
                 {
                   "$item": "neurologists.us-salary.career-snapshot-secondary-locale.3",
                   "block": "us-salary",
@@ -14252,7 +13739,7 @@
             "equivalent": "$40.08—$216.72/小時",
             "interpretation": {
               "$join": [
-                "兩端分位描述工資分佈範圍，低分位不是起薪，也不能推算個人到手工資",
+                "兩端分位描述薪資分佈範圍，低分位不是起薪，也不能推算個人到手薪資",
                 {
                   "$item": "neurologists.us-salary.career-snapshot-secondary-locale.4",
                   "block": "us-salary",
@@ -14267,7 +13754,12 @@
           }
         ]
       },
-      "definition_block": "神經科醫師（O*NET-SOC 29-1217.00）以非手術方式診斷、管理並治療腦、脊髓與周圍神經的疾病與病症，包括面談採集病史、完成神經系統檢查、開具並解讀實驗室與神經影像檢查、作出診斷、制定並調整治療方案並監測用藥反應；實際可執行範圍由醫師執照、執業註冊與機構授權決定。",
+      "definition_block": {
+        "$item": "neurologists.profile.definition-block.tw",
+        "block": "profile",
+        "copy_key": "career.item.definition-block",
+        "type": "prose"
+      },
       "faq_block": {
         "items": {
           "$item": "neurologists.sources.faq-block.1",
@@ -14283,8 +13775,8 @@
           "copy_key": "career.item.fit-decision-checklist",
           "type": "prose"
         },
-        "summary": "用虛構病例完成一次非臨床演練：整理主訴與病程時間軸、列出神經系統查體要點、寫出三項需要影像或電生理檢查的理由和兩個必須立即升級的紅旗，並寫一段風險溝通說明；演練不構成診斷、處方或執業授權。",
-        "title": "神經科醫師"
+        "summary": "同一週可能輪流門診、照護住院病人、處理急會診與值班。某些訓練單位設有中風或神經重症輪訓。",
+        "title": "神經內科、神經外科和復健各有訓練與臨床權責。臺灣需先具醫師資格，專科認定另按衛福部規定辦理。"
       },
       "fit_decision_checklist": {
         "boundary": {
@@ -14307,9 +13799,9 @@
         }
       },
       "hero": {
-        "h1": "神经科医师",
-        "quick_answer": "神经科医师以非手术方式诊断、管理并治疗脑、脊髓与周围神经的疾病与病症：采集病史与家族史、完成神经系统检查、开具并解读实验室与神经影像检查、作出诊断并制定与调整治疗方案，监测用药反应并协调支持性照护与转诊；适合能在证据不完整且后果严重的前提下保持结构化推理与记录习惯的人。",
-        "title": "神经科医师"
+        "h1": "神經科醫師",
+        "quick_answer": "神經科醫師以非手術方式診斷、管理並治療腦、脊髓與周圍神經的疾病與病症：採集病史與家族史、完成神經系統檢查、開具並解讀實驗室與神經影像檢查、作出診斷並制定與調整治療方案，監測用藥反應並協調支援性照護與轉介；適合能在證據不完整且後果嚴重的前提下保持結構化推理與紀錄習慣的人。",
+        "title": "神經科醫師"
       },
       "market_signal_card": {
         "context_links": [
@@ -14328,7 +13820,7 @@
           "copy_key": "career.item.market-signal-card",
           "type": "prose"
         },
-        "heading": "神經科醫師的職業前景與相關職業轉向",
+        "heading": "神經內科醫師的職業前景與相關職業轉向",
         "outlook_evidence": [
           {
             "geography": {
@@ -14362,23 +13854,23 @@
           },
           {
             "geography": "美國全國（精確職業口徑）",
-            "horizon": "2025 年工資資料",
-            "interpretation": "該頁以 29-1217.00 精確職業口徑給出中位與五分位工資。",
-            "limitation": "僱員工資不含自僱和合夥所得；具體補貼與學術任職須核統計口徑和僱主報價。",
-            "metric": "職業工資分佈（美國）",
+            "horizon": "2025 年薪資資料",
+            "interpretation": "該頁以 29-1217.00 精確職業口徑給出中位與五分位薪資。",
+            "limitation": "僱員薪資不含自僱和合夥所得；具體補貼與學術任職須核統計口徑和僱主報價。",
+            "metric": "職業薪資分佈（美國）",
             "occupation_scope": "O*NET National Wages 29-1217.00（2025 BLS OEWS）",
             "source_id": "bls",
             "value": "中位 248,560 美元/年；年薪分位 83,370—450,780 美元"
           },
           {
-            "geography": "中國大陸（行業門類口徑）",
-            "horizon": "2025 年資料（2026-05-15 釋出）",
-            "interpretation": "國家統計局按行業門類公佈平均工資，該門類覆蓋多種衛生技術崗位，未單列神經內科醫師。",
-            "limitation": "行業門類均值不單列本職業，且不含個體工商戶與自由職業者。",
-            "metric": "中國行業門類工資均值（代理值）",
-            "occupation_scope": "國家統計局 2025 年城鎮單位就業人員平均工資，衛生和社會工作行業門類",
-            "source_id": "nbs",
-            "value": "非私營 146,266 元/年、私營 75,631 元/年（2025）"
+            "geography": "臺灣",
+            "horizon": "115 年課程資料",
+            "interpretation": "適用於所列來源及樣本範圍。",
+            "limitation": "衛生福利部的這份原件提供神經內科醫師的工作背景，未提供整體職缺數預測。",
+            "metric": "工作分工與任用原件",
+            "occupation_scope": "醫師合併職類及神經科職缺",
+            "source_id": "tw-local-reference",
+            "value": "衛福部｜神經科專科醫師訓練課程基準"
           }
         ],
         "schema_version": "career.outlook_transitions.v1",
@@ -14387,7 +13879,7 @@
             "href": "https://www.onetonline.org/link/localwages/29-1217.00",
             "id": "bls",
             "label": "O*NET National Wages 29-1217.00（2025 BLS OEWS）",
-            "scope": "美國工資與分位"
+            "scope": "美國薪資與分位"
           },
           {
             "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
@@ -14396,23 +13888,29 @@
             "scope": "美國就業規模與 2025—2035 預測"
           },
           {
-            "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+            "href": "https://www.mohw.gov.tw/dl-86775-0b391f56-7353-41a6-92da-8a910210025d.html",
             "id": "nbs",
-            "label": "國家統計局：2025 年城鎮單位就業人員平均工資情況",
-            "scope": "中國衛生和社會工作行業門類工資均值（代理）"
+            "label": "臺灣工作條件",
+            "scope": "衛生福利部資料用於查看神經內科醫師的公開工作或資格內容。"
           },
           {
             "href": "https://www.onetonline.org/link/details/29-1217.00",
             "id": "onet",
             "label": "O*NET 29-1217.00 Neurologists",
             "scope": "職業定義、任務與工作情境"
+          },
+          {
+            "href": "https://www.mohw.gov.tw/dl-86775-0b391f56-7353-41a6-92da-8a910210025d.html",
+            "id": "tw-local-reference",
+            "label": "神經內科醫師｜醫師合併職類及神經科職缺",
+            "scope": "醫師合併職類及神經科職缺"
           }
         ],
         "transitions": [
           {
             "capability_gaps": "需補心理測量與標準化評估訓練",
             "shared_capabilities": "神經系統疾病知識與評估思維",
-            "target_href": "/zh/career/jobs/clinical-neuropsychologists",
+            "target_href": "/zh-TW/career/jobs/clinical-neuropsychologists",
             "target_slug": "clinical-neuropsychologists",
             "target_title": "臨床神經心理學家",
             "transition_distance": "相鄰"
@@ -14420,15 +13918,15 @@
           {
             "capability_gaps": "需補協作執業範圍與監督結構訓練",
             "shared_capabilities": "病史採集、查體與臨床協作",
-            "target_href": "/zh/career/jobs/physician-assistants",
+            "target_href": "/zh-TW/career/jobs/physician-assistants",
             "target_slug": "physician-assistants",
             "target_title": "醫師助理",
             "transition_distance": "較遠（需不同資格路徑）"
           },
           {
-            "capability_gaps": "需補護理體系教育與研究生訓練",
-            "shared_capabilities": "連續照護、患者教育與隨訪",
-            "target_href": "/zh/career/jobs/nurse-practitioners",
+            "capability_gaps": "需補護理制度教育與研究生訓練",
+            "shared_capabilities": "連續照護、患者教育與追蹤",
+            "target_href": "/zh-TW/career/jobs/nurse-practitioners",
             "target_slug": "nurse-practitioners",
             "target_title": "執業護士",
             "transition_distance": "較遠（需護理教育路徑）"
@@ -14436,7 +13934,7 @@
           {
             "capability_gaps": "需補精神科專科訓練與認證",
             "shared_capabilities": "神經系統與精神症狀評估、藥物治療監測",
-            "target_href": "/zh/career/jobs/psychiatrists",
+            "target_href": "/zh-TW/career/jobs/psychiatrists",
             "target_slug": "psychiatrists",
             "target_title": "精神科醫師",
             "transition_distance": "相鄰（同屬專科醫師路徑）"
@@ -14444,7 +13942,7 @@
           {
             "capability_gaps": "需補康復醫學專科訓練",
             "shared_capabilities": "神經功能評估與多學科協作",
-            "target_href": "/zh/career/jobs/physical-medicine-and-rehabilitation-physicians",
+            "target_href": "/zh-TW/career/jobs/physical-medicine-and-rehabilitation-physicians",
             "target_slug": "physical-medicine-and-rehabilitation-physicians",
             "target_title": "物理醫學與康復醫師",
             "transition_distance": "相鄰"
@@ -14452,7 +13950,7 @@
           {
             "capability_gaps": "需補急診醫學專科訓練與認證",
             "shared_capabilities": "急性神經系統疾病的識別與初始處置",
-            "target_href": "/zh/career/jobs/emergency-medicine-physicians",
+            "target_href": "/zh-TW/career/jobs/emergency-medicine-physicians",
             "target_slug": "emergency-medicine-physicians",
             "target_title": "急診醫學醫師",
             "transition_distance": "相鄰"
@@ -14460,7 +13958,7 @@
           {
             "capability_gaps": "需補內科住院醫師訓練與執業範圍差異",
             "shared_capabilities": "內科基礎與慢病管理",
-            "target_href": "/zh/career/jobs/general-internal-medicine-physicians",
+            "target_href": "/zh-TW/career/jobs/general-internal-medicine-physicians",
             "target_slug": "general-internal-medicine-physicians",
             "target_title": "普通內科醫師",
             "transition_distance": "相鄰"
@@ -14468,7 +13966,7 @@
           {
             "capability_gaps": "需補心理學教育與心理測量訓練",
             "shared_capabilities": "神經系統與認知功能理解",
-            "target_href": "/zh/career/jobs/neuropsychologists",
+            "target_href": "/zh-TW/career/jobs/neuropsychologists",
             "target_slug": "neuropsychologists",
             "target_title": "神經心理學家",
             "transition_distance": "較遠（需心理學教育路徑）"
@@ -14477,37 +13975,18 @@
       },
       "onet_structured_fields_block": {
         "availability": "published",
-        "heading": "神經科醫師的職業畫像與決策邊界",
+        "heading": "神經內科醫師的工作概況與決策邊界",
         "rows": [
           {
             "alternate_value": null,
-            "label": "職業程式碼",
+            "label": "職類資料與使用範圍",
             "secondary_value": null,
-            "value": "O*NET 29-1217.00（Neurologists）"
-          },
-          {
-            "alternate_value": null,
-            "label": "興趣程式碼",
-            "secondary_value": null,
-            "value": "IS（研究型、社會型）"
-          },
-          {
-            "alternate_value": null,
-            "label": "準備層級",
-            "secondary_value": null,
-            "value": "Job Zone 5：需要大量準備，SVP 8.0 及以上；教育調查顯示 64% 博士後、29% 博士、5% 碩士"
-          },
-          {
-            "alternate_value": null,
-            "label": "美國就業（2025）",
-            "secondary_value": null,
-            "value": "11,400 人（精確職業口徑）"
-          },
-          {
-            "alternate_value": null,
-            "label": "美國就業變化（2025—2035）",
-            "secondary_value": null,
-            "value": "BLS2025—2035增長6.4%，年均約300空缺（增長與替換）"
+            "value": {
+              "$item": "neurologists.profile.onet-structured-fields-block.tw",
+              "block": "profile",
+              "copy_key": "career.item.onet-structured-fields-block",
+              "type": "prose"
+            }
           }
         ],
         "schema_version": "career.onet_structured_fields.v1"
@@ -14521,7 +14000,7 @@
               "copy_key": "career.item.personality-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "檢視 RIASEC 興趣測評",
             "evidence_level": {
               "$item": "neurologists.fit.personality-fit-block.8",
@@ -14530,56 +14009,56 @@
               "type": "prose"
             },
             "id": "riasec",
-            "label": "RIASEC 興趣型別程式碼",
-            "question": "做神經科醫師需要怎樣的能力與工作方式？",
+            "label": "RIASEC 興趣類型程式碼",
+            "question": "做神經內科醫師需要怎樣的能力與工作方式？",
             "signals": {
               "$item": "neurologists.fit.riasec-fit-block.1",
               "block": "fit",
               "copy_key": "career.item.riasec-fit-block",
               "type": "list"
             },
-            "watchout": "興趣程式碼只描述活動偏好，不能決定臨床能力、執照或錄用結果。"
+            "watchout": "興趣代碼只描述活動偏好，不能決定臨床能力、執照或錄取結果。"
           },
           {
-            "answer": "你可以把它當作反思溝通與壓力偏好的參照，但不能替代對臨床推理、記錄紀律與值班要求的核對。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "answer": "你可以把它當作反思溝通與壓力偏好的參照，但不能替代對臨床推理、紀錄紀律與值班要求的核對。",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "檢視 RIASEC 興趣測評",
             "evidence_level": "探索性證據：人格維度為一般性描述，不是本職業的選拔標準。",
             "id": "big-five",
             "label": "大五人格五因素模型",
-            "question": "做神經科醫師需要怎樣的能力與工作方式？",
+            "question": "做神經內科醫師需要怎樣的能力與工作方式？",
             "signals": {
               "$item": "neurologists.fit.riasec-fit-block.2",
               "block": "fit",
               "copy_key": "career.item.riasec-fit-block",
               "type": "list"
             },
-            "watchout": "人格標籤不能決定臨床能力或錄用結果。"
+            "watchout": "人格標籤不能決定臨床能力或錄取結果。"
           },
           {
-            "answer": "測評結果只作自我探索，不構成執業授權、處方許可權或錄用證據。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "answer": "測評結果只作自我探索，不構成執業授權、處方權限或錄取證據。",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "檢視 RIASEC 興趣測評",
-            "evidence_level": "探索性證據：型別學用於自我反思，不作選拔依據。",
+            "evidence_level": "探索性證據：類型學用於自我反思，不作選拔依據。",
             "id": "mbti",
-            "label": "MBTI 十六型人格型別測驗",
-            "question": "做神經科醫師需要怎樣的能力與工作方式？",
+            "label": "MBTI 十六型人格類型測驗",
+            "question": "用什麼工作成果可以瞭解神經內科醫師的職務？",
             "signals": {
               "$item": "neurologists.fit.riasec-fit-block.3",
               "block": "fit",
               "copy_key": "career.item.riasec-fit-block",
               "type": "list"
             },
-            "watchout": "型別標籤不能決定臨床決策質量或錄用結果。"
+            "watchout": "類型標籤不能決定臨床決策品質或錄取結果。"
           },
           {
-            "answer": "測評結果只作自我探索，不構成執業授權、處方許可權或錄用證據。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "answer": "測評結果只作自我探索，不構成執業授權、處方權限或錄取證據。",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "檢視 RIASEC 興趣測評",
             "evidence_level": "探索性證據：九型人格為自我反思框架，不是職業標準。",
             "id": "enneagram",
-            "label": "九型人格型別測驗",
-            "question": "做神經科醫師需要怎樣的能力與工作方式？",
+            "label": "九型人格類型測驗",
+            "question": "用什麼工作成果可以瞭解神經內科醫師的職務？",
             "signals": {
               "$item": "neurologists.fit.riasec-fit-block.4",
               "block": "fit",
@@ -14589,29 +14068,29 @@
             "watchout": "標籤不能預測臨床判斷或風險溝通表現。"
           },
           {
-            "answer": "測評結果只作自我探索，不構成執業授權、處方許可權或錄用證據。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "answer": "職務若包含「問診並整理發生時間、病程及檢查資料」，神經內科醫師可用成果及交班記錄說明實際負責的範圍。",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "檢視 RIASEC 興趣測評",
-            "evidence_level": "有限證據：認知測驗與具體崗位表現的關係受任務與環境影響。",
+            "evidence_level": "有限證據：認知測驗與具體職務表現的關係受任務與環境影響。",
             "id": "iq",
             "label": "認知能力與推理測驗",
-            "question": "做神經科醫師需要怎樣的能力與工作方式？",
+            "question": "應徵神經內科醫師前，怎麼確認自己想做的工作方向？",
             "signals": {
               "$item": "neurologists.fit.personality-fit-block.5",
               "block": "fit",
               "copy_key": "career.item.riasec-fit-block",
               "type": "list"
             },
-            "watchout": "一次測驗不能推斷職業勝任或錄用結果。"
+            "watchout": "一次測驗不能推斷職業勝任或錄取結果。"
           },
           {
-            "answer": "測評結果只作自我探索，不構成執業授權、處方許可權或錄用證據。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "answer": "安排「問診並整理發生時間、病程及檢查資料」時，神經內科醫師在醫療機構評估和照護神經系統疾病，從問診、檢查及追蹤判讀線索，並和其他科別協作。",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "檢視 RIASEC 興趣測評",
             "evidence_level": "有限證據：情緒能力測驗為自我反思工具，不是職業標準。",
             "id": "eq",
             "label": "情緒與協作能力測驗",
-            "question": "做神經科醫師需要怎樣的能力與工作方式？",
+            "question": "應徵神經內科醫師前，怎麼確認自己想做的工作方向？",
             "signals": {
               "$item": "neurologists.fit.personality-fit-block.6",
               "block": "fit",
@@ -14621,14 +14100,14 @@
             "watchout": "測驗結果不能決定醫患溝通或團隊協作表現。"
           }
         ],
-        "boundary": "本頁的適配訊號與工具說明只用於自我探索，不構成能力測評、選拔標準、執業授權或錄用承諾；興趣與人格框架的證據定位見下方說明。",
-        "direct_answer": "適配本職業的關鍵訊號是：能在資訊不完整時建立結構化鑑別框架、願意完成系統而重複的神經系統查體、能把不確定性講清楚、願意記錄並接受同行複核，並能承擔錯誤後果嚴重帶來的值班與決策壓力。",
+        "boundary": "本頁的適合的工作習慣與工具說明只用於自我探索，不構成能力測評、選拔標準、執業授權或錄取承諾；興趣與人格框架的證據定位見下方說明。",
+        "direct_answer": "適合本職業的關鍵訊號是：能在資訊不完整時建立結構化鑑別框架、願意完成系統而重複的神經系統查體、能把不確定性講清楚、願意紀錄並接受同行複查，並能承擔錯誤後果嚴重帶來的值班與決策壓力。",
         "directions": [
           {
             "direction": "臨床神經心理學家",
             "fit_signals": "標準化評估與認知康復",
             "target": {
-              "href": "/zh/career/jobs/clinical-neuropsychologists",
+              "href": "/zh-TW/career/jobs/clinical-neuropsychologists",
               "slug": "clinical-neuropsychologists",
               "title": "臨床神經心理學家"
             },
@@ -14636,9 +14115,9 @@
           },
           {
             "direction": "醫師助理",
-            "fit_signals": "在協作體系內提供診療服務",
+            "fit_signals": "在協作制度內提供診療服務",
             "target": {
-              "href": "/zh/career/jobs/physician-assistants",
+              "href": "/zh-TW/career/jobs/physician-assistants",
               "slug": "physician-assistants",
               "title": "醫師助理"
             },
@@ -14648,17 +14127,17 @@
             "direction": "執業護士",
             "fit_signals": "連續照護與患者教育",
             "target": {
-              "href": "/zh/career/jobs/nurse-practitioners",
+              "href": "/zh-TW/career/jobs/nurse-practitioners",
               "slug": "nurse-practitioners",
               "title": "執業護士"
             },
-            "watchouts": "若你更偏好護理體系的連續照護與隨訪"
+            "watchouts": "若你更偏好護理制度的連續照護與追蹤"
           },
           {
             "direction": "精神科醫師",
             "fit_signals": "精神症狀評估與藥物治療",
             "target": {
-              "href": "/zh/career/jobs/psychiatrists",
+              "href": "/zh-TW/career/jobs/psychiatrists",
               "slug": "psychiatrists",
               "title": "精神科醫師"
             },
@@ -14668,7 +14147,7 @@
             "direction": "物理醫學與康復醫師",
             "fit_signals": "功能評估與康復方案",
             "target": {
-              "href": "/zh/career/jobs/physical-medicine-and-rehabilitation-physicians",
+              "href": "/zh-TW/career/jobs/physical-medicine-and-rehabilitation-physicians",
               "slug": "physical-medicine-and-rehabilitation-physicians",
               "title": "物理醫學與康復醫師"
             },
@@ -14678,33 +14157,33 @@
             "direction": "急診醫學醫師",
             "fit_signals": "急性期處置與快速分診",
             "target": {
-              "href": "/zh/career/jobs/emergency-medicine-physicians",
+              "href": "/zh-TW/career/jobs/emergency-medicine-physicians",
               "slug": "emergency-medicine-physicians",
               "title": "急診醫學醫師"
             },
             "watchouts": "若你更偏好急性期處置與快速決策"
           }
         ],
-        "heading": "神經科醫師的職業適配指南",
+        "heading": "神經內科醫師的職涯探索指南",
         "questions": [
           {
-            "answer": "病史結構化、神經系統查體、檢查與影像判讀、證據分級、用藥監測、風險溝通與交接記錄。",
+            "answer": "病史結構化、神經系統查體、檢查與影像判讀、證據分級、用藥監測、風險溝通與交接紀錄。",
             "question": "做這個職業主要靠什麼能力？"
           },
           {
-            "answer": "不能；興趣程式碼只描述活動偏好，適配應由受監督訓練表現、帶教反饋與考核結果判斷。",
-            "question": "興趣程式碼 IS 能決定我適不適合嗎？"
+            "answer": "不能；興趣代碼只描述活動偏好，適合應由受監督訓練表現、指導新人反饋與考核結果判斷。",
+            "question": "興趣代碼 IS 能決定我適不適合嗎？"
           },
           {
             "answer": "O*NET 將本職業列為 Job Zone 5，教育調查顯示 64% 博士後、29% 博士、5% 碩士；美國實際路徑為醫學院校學位、ACGME 認證住院醫師訓練與執照。",
             "question": "需要什麼學歷？"
           },
           {
-            "answer": "美國以州級醫師執照為法律前提，ABPN 神經內科專科認證為自願性專業憑證；中國大陸需醫師資格與執業註冊，並可參加住院醫師與專科醫師規範化培訓。",
+            "answer": "神經內科醫師在醫療機構評估和照護神經系統疾病，從問診、檢查及追蹤判讀線索，並和其他科別協作，面試時也可說明「問診並整理發生時間、病程及檢查資料」所需的資料。",
             "question": "需要哪些認證？"
           },
           {
-            "answer": "非醫學背景不能直接獨立診療；須滿足醫學教育、訓練與所在轄區許可，可重新完成所需教育路徑，不能斷言終身只能從事支援崗位。",
+            "answer": "非醫學背景不能直接獨立診療；須滿足醫學教育、訓練與所在轄區許可，可重新完成所需教育路徑，不能斷言終身只能從事支援職務。",
             "question": "非醫學專業能轉進來嗎？"
           },
           {
@@ -14713,18 +14192,18 @@
           },
           {
             "answer": "錯誤後果極其嚴重下的決策壓力、長時間面對面溝通、查體的重複性、持續學習與認證維護要求。",
-            "question": "工作中哪些因素對適配影響較大？"
+            "question": "工作中哪些因素對適合影響較大？"
           },
           {
-            "answer": "保留受監督訓練評價、臨床技能評估記錄、病例與併發症複核記錄、繼續教育與認證記錄。",
-            "question": "如何積累可複核的專業證據？"
+            "answer": "保留受監督訓練評價、臨床技能評估紀錄、病例與併發症複查紀錄、繼續教育與認證紀錄。",
+            "question": "如何積累可複查的專業證據？"
           },
           {
-            "answer": "不能；測評只作自我探索，不構成能力證明、執業授權或錄用證據。",
-            "question": "測評結果能作為錄用證據嗎？"
+            "answer": "不能；測評只作自我探索，不構成能力證明、執業授權或錄取證據。",
+            "question": "測評結果能作為錄取證據嗎？"
           },
           {
-            "answer": "用虛構病例完成一次病史結構化、鑑別診斷與風險溝通演練，並請有執照臨床人員反饋。",
+            "answer": "用情境病例完成一次病史結構化、鑑別診斷與風險溝通演練，並請有執照臨床人員反饋。",
             "question": "適合先做哪一類低成本試驗？"
           }
         ],
@@ -14733,7 +14212,7 @@
           {
             "body": "能在資訊不完整時先建立鑑別框架並寫明待驗證假設，願意完成系統而重複的神經系統查體。",
             "id": "fit",
-            "label": "適配訊號",
+            "label": "適合的工作習慣",
             "tone": "positive"
           },
           {
@@ -14743,7 +14222,7 @@
             "tone": "caution"
           },
           {
-            "body": "用虛構病例完成病史結構化、鑑別診斷與風險溝通演練，並接受有執照臨床人員評價。",
+            "body": "用情境病例完成病史結構化、鑑別診斷與風險溝通演練，並接受有執照臨床人員評價。",
             "id": "experiment",
             "label": "低成本試驗",
             "tone": "action"
@@ -14752,18 +14231,18 @@
         "source_links": [
           {
             "href": "https://www.onetonline.org/link/details/29-1217.00",
-            "label": "O*NET 29-1217.00 職業檔案",
+            "label": "美國職類任務資料",
             "usage": "職業定義、任務與工作情境"
           },
           {
             "href": "https://www.onetonline.org/link/summary/29-1217.00",
             "label": "O*NET 29-1217.00 概要",
-            "usage": "興趣程式碼 IS 與準備層級"
+            "usage": "興趣代碼 IS 與準備層級"
           },
           {
             "href": "https://www.onetonline.org/link/localwages/29-1217.00",
             "label": "O*NET National Wages 29-1217.00",
-            "usage": "2025 BLS OEWS 工資與分位"
+            "usage": "2025 BLS OEWS 薪資與分位"
           },
           {
             "href": "https://www.onetonline.org/link/hot_tech/29-1217.00",
@@ -14781,19 +14260,19 @@
             "usage": "美國專科認證與訓練要求"
           },
           {
-            "href": "https://www.nhc.gov.cn/qjjys/c100016/201601/d1d1b98e3b57484984af3e0bc459a25d.shtml",
-            "label": "國家衛生健康委員會 — 專科醫師規範化培訓指導意見",
-            "usage": "中國專科醫師培訓路徑與年限"
+            "href": "https://www.mohw.gov.tw/dl-86775-0b391f56-7353-41a6-92da-8a910210025d.html",
+            "label": "衛福部神經科專科醫師訓練基準",
+            "usage": "臺灣神經科專科課程與認定訓練方向。"
           },
           {
             "href": "https://www.onetonline.org/link/localtraining/29-1217.00",
             "label": "O*NET National Training 29-1217.00",
-            "usage": "培訓專案查詢入口"
+            "usage": "訓練專案查詢入口"
           }
         ]
       },
       "primary_cta": {
-        "entry_surface": "神经科医师围绕病史与查体、检查与影像判读、诊断与治疗决策、用药监测、沟通与转诊交接形成可检查的诊疗闭环。",
+        "entry_surface": "神經科醫師圍繞病史與查體、檢查與影像判讀、診斷與治療決策、用藥監測、溝通與轉介交接形成可檢查的診療閉環。",
         "href": {
           "$link": "neurologists.navigation.links.1",
           "block": "navigation",
@@ -14801,22 +14280,22 @@
           "entry": "navigation-1",
           "field": "url"
         },
-        "label": "測我的職業興趣是否適合神經科醫師",
-        "source_page_type": "官方职业档案、专科认证要求与工资统计",
+        "label": "測我的職業興趣是否適合神經內科醫師",
+        "source_page_type": "官方職業檔案、專科認證要求與薪資統計",
         "subject_key": "neurologists",
-        "subject_kind": "受监管医疗执业岗位",
-        "target_action": "用真实任务核对执照范围、专科认证与诊断处方责任边界",
+        "subject_kind": "受監管醫療執業職務",
+        "target_action": "用真實任務核對執照範圍、專科認證與診斷處方責任邊界",
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": {
-        "$item": "neurologists.profile.responsibilities-block.2",
+        "$item": "neurologists.profile.responsibilities-block.tw",
         "block": "profile",
         "copy_key": "career.item.responsibilities-block",
         "type": "list"
       },
       "riasec_fit_block": {
-        "fit_interest": "把興趣訊號與真實經歷對照：你是否願意長期記憶與推理神經解剖與疾病機制、在資訊不完整時寫作推理、並用清楚語言與患者及團隊溝通，而不是只看興趣分數或自我標籤。",
-        "interest": "O*NET 將本職業的興趣程式碼標為 IS：研究型偏好研究與理解疾病、人體與生命科學問題；社會型偏好幫助、建議、教學或為他人提供服務。興趣只說明你願意持續做哪類活動，不能預測臨床能力或錄用結果。",
+        "fit_interest": "把興趣訊號與真實經歷對照：你是否願意長期記憶與推理神經解剖與疾病機制、在資訊不完整時寫作推理、並用清楚語言與患者及團隊溝通，而不是隻考量興趣分數或自我標籤。",
+        "interest": "O*NET 將本職業的興趣代碼標為 IS：研究型偏好研究與理解疾病、人體與生命科學問題；社會型偏好幫助、建議、教學或為他人提供服務。興趣只說明你願意持續做哪類活動，不能預測臨床能力或錄取結果。",
         "riasec": "IS（研究型、社會型）",
         "riasec_short": "IS"
       },
@@ -14828,10 +14307,10 @@
             "copy_key": "career.item.boundary-notice",
             "type": "prose"
           },
-          "source": "區域性美國工資2025（全國五分位經州工資頁United States行核）、BLS預測2025—2035精確6.4%，O*NET分類5%—6%分開；行業詳情2025。ABPN為專業認證，FSMB州許可區別已核；中國專培2016制度試點不推所有崗位必需。快答與FAQ共享歷史事實/來源未全頁同步。",
-          "updated_at": "本轮查阅2026-10-11；局部工资行业2025、预测2025—2035、中国目录2026；共享旧版本保留。"
+          "source": "臺灣職務資料採 衛生福利部 原件；美國職務及統計採本頁列出的職類資料。",
+          "updated_at": "神經內科、神經外科和復健各有訓練與臨床權責。"
         },
-        "note": "證據只支援在標註市場、職業口徑與期間內的範圍性判斷，不構成個人收入、錄用或執業授權；診斷、處方、判讀與簽發須由取得資格並註冊的醫師在其執業範圍與機構授權內執行。",
+        "note": "證據只支援在標註市場、職業口徑與期間內的範圍性判斷，不構成個人收入、錄取或執業授權；診斷、處方、判讀與簽發須由取得資格並註冊的醫師在其執業範圍與機構授權內執行。",
         "secondary_links": [
           {
             "href": {
@@ -14875,17 +14354,23 @@
           }
         ]
       },
-      "work_context_block": "工作情境：以門診、病房與會診為主且幾乎全部在室內完成；O*NET 工作情境顯示 100% 每天需要面對面討論，98% 認為精確性或準確性極其重要，92% 每週工作超過 40 小時且 91% 為規律時間表，75% 認為錯誤的後果極其嚴重。質量以診斷推理可追溯、判讀有依據、不良反應被監測與交接記錄完整衡量。"
+      "work_context_block": {
+        "$item": "neurologists.profile.work-context-block.tw",
+        "block": "profile",
+        "copy_key": "career.item.work-context-block",
+        "type": "prose"
+      }
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
       "interface.fit.directions_heading": "相鄰方向與比較維度",
-      "interface.fit.interest_code_heading": "興趣程式碼與適配訊號",
-      "interface.us_salary.industry.industry_header": "行業",
+      "interface.fit.interest_code_heading": "興趣代碼與適合的工作習慣",
+      "interface.us_salary.industry.industry_header": "產業",
       "interface.us_salary.industry.interpretation_header": "說明",
       "interface.us_salary.section_label": "美國薪資與就業",
       "interface.us_salary.sources_label": "來源與口徑"
     },
+    "locale": "zh-TW",
     "native_items": [
       {
         "block": "path",
@@ -14921,6 +14406,20 @@
         "id": "neurologists.path.work-sample-draft-20261110.1",
         "location": "entry_decisions",
         "type": "notice"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "neurologists.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "notice"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "neurologists.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": {
@@ -14932,13 +14431,13 @@
     },
     "section_titles": {
       "ai-impact": "AI影響度",
-      "china-salary": "中國大陸薪資參考",
+      "china-salary": "臺灣薪資",
       "direction-comparison": "職業方向比較",
-      "fit": "職業適配指南",
+      "fit": "職涯探索指南",
       "market-signals": "職業前景與相關職業轉向",
-      "navigation": "下一步与相关入口",
+      "navigation": "下一步與相關入口",
       "path": "入行、資格與職業發展",
-      "profile": "職業畫像",
+      "profile": "工作概況",
       "quick-decision": "快速判斷",
       "risk": "工作壓力、風險與職業邊界",
       "source-register": "資料來源",
@@ -14952,46 +14451,46 @@
         "derivation": null,
         "display_value": "O*NET 29-1217.00",
         "fact_id": "occupation-identity",
-        "market": "美国",
-        "measure": "职业代码与身份",
-        "occupation_scope": "神经科医师（Neurologists，非手术方向）/ 29-1217.00",
-        "period": "O*NET 2026 职业档案；访问 2026-09-26",
+        "market": "美國",
+        "measure": "職業程式碼與身份",
+        "occupation_scope": "神經科醫師（Neurologists，非手術方向）/ 29-1217.00",
+        "period": "O*NET 2026 職業檔案；訪問 2026-09-26",
         "source_refs": [
           "source-pack-onet-summary"
         ]
       },
       {
         "derivation": null,
-        "display_value": "IS（研究型、社会型）",
+        "display_value": "IS（研究型、社會型）",
         "fact_id": "interest-code",
-        "market": "美国",
-        "measure": "RIASEC 兴趣代码",
-        "occupation_scope": "精确职业 29-1217.00",
-        "period": "O*NET 2026 职业档案；访问 2026-09-26",
+        "market": "美國",
+        "measure": "RIASEC 興趣代碼",
+        "occupation_scope": "精確職業 29-1217.00",
+        "period": "O*NET 2026 職業檔案；訪問 2026-09-26",
         "source_refs": [
           "source-pack-onet-summary"
         ]
       },
       {
         "derivation": null,
-        "display_value": "Job Zone 5：需要大量准备，SVP 8.0 及以上",
+        "display_value": "Job Zone 5：需要大量準備，SVP 8.0 及以上",
         "fact_id": "job-zone",
-        "market": "美国",
-        "measure": "典型入门准备",
-        "occupation_scope": "精确职业 29-1217.00",
-        "period": "O*NET 2026 职业档案；访问 2026-09-26",
+        "market": "美國",
+        "measure": "典型入門準備",
+        "occupation_scope": "精確職業 29-1217.00",
+        "period": "O*NET 2026 職業檔案；訪問 2026-09-26",
         "source_refs": [
           "source-pack-onet-summary"
         ]
       },
       {
         "derivation": null,
-        "display_value": "64% 博士后培训；29% 博士学位；5% 硕士学位",
+        "display_value": "64% 博士後訓練；29% 博士學位；5% 碩士學位",
         "fact_id": "education-profile",
-        "market": "美国",
-        "measure": "新入职教育需求调查",
-        "occupation_scope": "精确职业 29-1217.00",
-        "period": "O*NET 2026 教育调查；访问 2026-09-26",
+        "market": "美國",
+        "measure": "新入職教育需求調查",
+        "occupation_scope": "精確職業 29-1217.00",
+        "period": "O*NET 2026 教育調查；訪問 2026-09-26",
         "source_refs": [
           "source-pack-onet-summary"
         ]
@@ -15000,22 +14499,22 @@
         "derivation": null,
         "display_value": "248,560 美元/年",
         "fact_id": "us-wage-median",
-        "market": "美国",
-        "measure": "年薪中位数",
-        "occupation_scope": "精确职业 29-1217.00 Neurologists",
-        "period": "2025 BLS OEWS，经 O*NET 转发；访问 2026-09-26",
+        "market": "美國",
+        "measure": "年薪中位數",
+        "occupation_scope": "精確職業 29-1217.00 Neurologists",
+        "period": "2025 BLS OEWS，經 O*NET 轉發；訪問 2026-09-26",
         "source_refs": [
           "source-pack-onet-localwages"
         ]
       },
       {
         "derivation": null,
-        "display_value": "119.50 美元/小时",
+        "display_value": "119.50 美元/小時",
         "fact_id": "us-hourly-wage",
-        "market": "美国",
-        "measure": "时薪中位数",
-        "occupation_scope": "精确职业 29-1217.00",
-        "period": "2025 BLS OEWS，经 O*NET 转发；访问 2026-09-26",
+        "market": "美國",
+        "measure": "時薪中位數",
+        "occupation_scope": "精確職業 29-1217.00",
+        "period": "2025 BLS OEWS，經 O*NET 轉發；訪問 2026-09-26",
         "source_refs": [
           "source-pack-onet-localwages"
         ]
@@ -15024,10 +14523,10 @@
         "derivation": null,
         "display_value": "83,370 美元/年",
         "fact_id": "us-wage-p10",
-        "market": "美国",
+        "market": "美國",
         "measure": "年薪第 10 分位",
-        "occupation_scope": "精确职业 29-1217.00",
-        "period": "2025 BLS OEWS，经 O*NET 转发；访问 2026-09-26",
+        "occupation_scope": "精確職業 29-1217.00",
+        "period": "2025 BLS OEWS，經 O*NET 轉發；訪問 2026-09-26",
         "source_refs": [
           "source-pack-onet-localwages"
         ]
@@ -15036,10 +14535,10 @@
         "derivation": null,
         "display_value": "155,990 美元/年",
         "fact_id": "us-wage-p25",
-        "market": "美国",
+        "market": "美國",
         "measure": "年薪第 25 分位",
-        "occupation_scope": "精确职业 29-1217.00",
-        "period": "2025 BLS OEWS，经 O*NET 转发；访问 2026-09-26",
+        "occupation_scope": "精確職業 29-1217.00",
+        "period": "2025 BLS OEWS，經 O*NET 轉發；訪問 2026-09-26",
         "source_refs": [
           "source-pack-onet-localwages"
         ]
@@ -15048,10 +14547,10 @@
         "derivation": null,
         "display_value": "357,990 美元/年",
         "fact_id": "us-wage-p75",
-        "market": "美国",
+        "market": "美國",
         "measure": "年薪第 75 分位",
-        "occupation_scope": "精确职业 29-1217.00",
-        "period": "2025 BLS OEWS，经 O*NET 转发；访问 2026-09-26",
+        "occupation_scope": "精確職業 29-1217.00",
+        "period": "2025 BLS OEWS，經 O*NET 轉發；訪問 2026-09-26",
         "source_refs": [
           "source-pack-onet-localwages"
         ]
@@ -15060,10 +14559,10 @@
         "derivation": null,
         "display_value": "450,780 美元/年",
         "fact_id": "us-wage-p90",
-        "market": "美国",
+        "market": "美國",
         "measure": "年薪第 90 分位",
-        "occupation_scope": "精确职业 29-1217.00",
-        "period": "2025 BLS OEWS，经 O*NET 转发；访问 2026-09-26",
+        "occupation_scope": "精確職業 29-1217.00",
+        "period": "2025 BLS OEWS，經 O*NET 轉發；訪問 2026-09-26",
         "source_refs": [
           "source-pack-onet-localwages"
         ]
@@ -15072,10 +14571,10 @@
         "derivation": null,
         "display_value": "8,300 人（2024）",
         "fact_id": "us-employment",
-        "market": "美国",
-        "measure": "就业存量",
-        "occupation_scope": "精确职业 29-1217.00",
-        "period": "2024 年就业，经 O*NET 转发；访问 2026-09-26",
+        "market": "美國",
+        "measure": "就業存量",
+        "occupation_scope": "精確職業 29-1217.00",
+        "period": "2024 年就業，經 O*NET 轉發；訪問 2026-09-26",
         "source_refs": [
           "source-pack-onet-summary"
         ]
@@ -15084,10 +14583,10 @@
         "derivation": null,
         "display_value": "高於平均（5%—6%，2024—2034）",
         "fact_id": "us-growth",
-        "market": "美国",
-        "measure": "就业预测",
-        "occupation_scope": "精确职业 29-1217.00",
-        "period": "2024—2034 预测，BLS 经 O*NET 转发；访问 2026-09-26",
+        "market": "美國",
+        "measure": "就業預測",
+        "occupation_scope": "精確職業 29-1217.00",
+        "period": "2024—2034 預測，BLS 經 O*NET 轉發；訪問 2026-09-26",
         "source_refs": [
           "source-pack-onet-summary"
         ]
@@ -15096,46 +14595,22 @@
         "derivation": null,
         "display_value": "300 個（2024—2034）",
         "fact_id": "us-openings",
-        "market": "美国",
-        "measure": "预计职位空缺",
-        "occupation_scope": "精确职业 29-1217.00；含增长与替换需求",
-        "period": "2024—2034 预测，经 O*NET 转发；访问 2026-09-26",
+        "market": "美國",
+        "measure": "預計職位空缺",
+        "occupation_scope": "精確職業 29-1217.00；含增長與替換需求",
+        "period": "2024—2034 預測，經 O*NET 轉發；訪問 2026-09-26",
         "source_refs": [
           "source-pack-onet-summary"
         ]
       },
       {
         "derivation": null,
-        "display_value": "146,266 元/年（2025 非私營單位行業均值）",
-        "fact_id": "cn-wage-proxy",
-        "market": "中国大陆",
-        "measure": "行业门类年平均工资（代理值）",
-        "occupation_scope": "卫生和社会工作行业门类均值，非本职业精确口径",
-        "period": "2025 年数据，2026-05-15 发布；访问 2026-09-26",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "75,631 元/年（2025 私营单位行业均值）",
-        "fact_id": "cn-wage-private",
-        "market": "中国大陆",
-        "measure": "行业门类年平均工资（代理值）",
-        "occupation_scope": "卫生和社会工作行业门类均值，非本职业精确口径",
-        "period": "2025 年数据，2026-05-15 发布；访问 2026-09-26",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "州级医师执照 + ACGME 认证住院医师训练 + ABPN 专科认证",
+        "display_value": "州級醫師執照 + ACGME 認證住院醫師訓練 + ABPN 專科認證",
         "fact_id": "credential-us",
-        "market": "美国",
-        "measure": "美国资格与认证路径",
-        "occupation_scope": "精确职业 29-1217.00 相关的执业与认证",
-        "period": "ABPN 与 ACGME 现行要求；访问 2026-09-26",
+        "market": "美國",
+        "measure": "美國資格與認證路徑",
+        "occupation_scope": "精確職業 29-1217.00 相關的執業與認證",
+        "period": "ABPN 與 ACGME 現行要求；訪問 2026-09-26",
         "source_refs": [
           "abpn-neurology",
           "acgme-residency",
@@ -15144,37 +14619,12 @@
       },
       {
         "derivation": null,
-        "display_value": "医师资格与执业注册；住院医师规范化培训与专科医师规范化培训（专科标准一般 2—4 年）",
-        "fact_id": "credential-cn",
-        "market": "中国大陆",
-        "measure": "中国资格与培训路径",
-        "occupation_scope": "神经内科临床医师岗位",
-        "period": "《医师法》与国家卫健委培训政策；访问 2026-09-26",
-        "source_refs": [
-          "china-physician-law",
-          "nhc-specialist-training"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "诊断、处方与报告签发须由取得资格并注册的执业医师在注册范围内承担",
-        "fact_id": "credential-boundary",
-        "market": "中国大陆",
-        "measure": "职业权限边界",
-        "occupation_scope": "医师资格与执业注册要求",
-        "period": "现行法律；访问 2026-09-26",
-        "source_refs": [
-          "china-physician-law"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "OEWS 为精确职业口径但为雇员调查；工作情境为调查回应，需按机构范围裁剪",
+        "display_value": "OEWS 為精確職業口徑但為僱員調查；工作情境為調查回應，需按機構範圍裁剪",
         "fact_id": "data-boundary",
-        "market": "美国",
-        "measure": "数据与授权边界",
-        "occupation_scope": "29-1217.00 精确职业口径与 O*NET 工作情境",
-        "period": "2025 BLS OEWS 与 2026 O*NET 档案；访问 2026-09-26",
+        "market": "美國",
+        "measure": "資料與授權邊界",
+        "occupation_scope": "29-1217.00 精確職業口徑與 O*NET 工作情境",
+        "period": "2025 BLS OEWS 與 2026 O*NET 檔案；訪問 2026-09-26",
         "source_refs": [
           "source-pack-onet-localwages",
           "source-pack-onet-details"
@@ -15184,10 +14634,10 @@
         "derivation": "三項代表核心任務等權的模型影響指數，非實際工時佔比或失業機率。floor((25+75+50)/3+0.5)=50; fermatmind-ai-impact-v1; 2026-10-18.",
         "display_value": "50%",
         "fact_id": "fermatmind-ai-impact-estimate",
-        "market": "不限定单一地区；依赖具体组织场景",
-        "measure": "AI影响度（编辑估算）",
-        "occupation_scope": "神经科医师",
-        "period": "2026-10-18 评估；2026年前后工具能力边界",
+        "market": "不限定單一地區；依賴具體組織場景",
+        "measure": "AI影響度（編輯估算）",
+        "occupation_scope": "神經科醫師",
+        "period": "2026-10-18 評估；2026年前後工具能力邊界",
         "source_refs": [
           "source-fermatmind-ai-rubric"
         ]
@@ -15202,9 +14652,9 @@
       "label": "AI影響度"
     },
     "badges": [
-      "神經系統疾病的非手術診療",
-      "病史採集、神經系統檢查與影像判讀",
-      "醫師執照、專科認證與判讀簽發邊界"
+      "神經內科醫師",
+      "工作內容與入行",
+      "臺灣職缺與薪資"
     ],
     "metrics": [
       {
@@ -15223,7 +14673,7 @@
         "availability": "available",
         "fact_ref": "us-employment",
         "key": "us_employment",
-        "label": "美國在崗人數"
+        "label": "美國在職人數"
       },
       {
         "availability": "available",
@@ -15232,10 +14682,10 @@
         "label": "美國年均職位空缺"
       },
       {
-        "availability": "available",
-        "fact_ref": "cn-wage-proxy",
+        "availability": "missing",
+        "fact_ref": null,
         "key": "china_pay",
-        "label": "中國大陸薪資參考"
+        "label": "臺灣薪資見下方"
       }
     ]
   },
@@ -15243,17 +14693,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "神經科醫師（O*NET 29-1217.00）以非手術方式診斷、管理並治療腦、脊髓與周圍神經的疾病與病症：面談採集病史、完成神經系統檢查、開具並解讀實驗室與神經影像檢查、作出診斷、制定並調整治療方案、監測藥物不良反應、判定腦死亡、協調支援性照護與轉診並記錄溝通。本頁只用官方來源說明職業範圍、任務、準備要求、中美統計口徑與授權邊界。"
+      "text": "神經內科的日常如何在門診、病房及會診中切換？瞭解該科與神經外科的分工，並核對臺灣專科醫師訓練和不同職階待遇。神經內科醫師在「問診並整理發生時間、病程及檢查資料」時如何分工？"
     },
     "title": {
       "availability": "available",
-      "text": "神經科醫師"
+      "text": "神經內科醫師做什麼？診療、會診與訓練"
     }
   },
-  "source_content_sha256": "dccf355de4e1f86dad394b1c654532a7b0d61d2804a4a93164a6529afe261b8f",
+  "source_content_sha256": "bd006bc82a4df95f9a3b0fc96b66894244b7723fdd81639f3d1ad6338fcf2a53",
   "subject": {
     "canonical_slug": "neurologists",
-    "name": "神經科醫師",
-    "summary": "神經科醫師（O*NET-SOC 29-1217.00）以非手術方式診斷、管理並治療腦、脊髓與周圍神經的疾病與病症：採集病史與家族史、完成神經系統檢查、開具並解讀實驗室與神經影像檢查、作出鑑別診斷、制定並調整治療方案、監測藥物不良反應、判定腦死亡、安排支援性照護與轉診，並與多學科團隊溝通和記錄。本頁只用官方來源說明職業範圍、任務、準備要求、中美統計口徑與授權邊界。"
+    "name": "神經內科醫師",
+    "summary": "神經內科醫師在醫療機構評估和照護神經系統疾病，從問診、檢查及追蹤判讀線索，並和其他科別協作。"
   }
 }

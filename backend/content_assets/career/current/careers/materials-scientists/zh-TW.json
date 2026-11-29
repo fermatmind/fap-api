@@ -2,18 +2,6 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
-      "fact:cn-national-nonprivate-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-science-nonprivate-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-science-private-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:cn-wage-gap": {
-        "status": "pending_mapping"
-      },
       "fact:fermatmind-ai-impact-estimate": {
         "status": "pending_mapping"
       },
@@ -144,6 +132,12 @@
         "status": "pending_mapping"
       },
       "item:materials-scientists.path.career-path-block.8": {
+        "status": "pending_mapping"
+      },
+      "item:materials-scientists.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:materials-scientists.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
       "item:materials-scientists.profile.career-quick-answers-block.8": {
@@ -7208,7 +7202,7 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "以下判斷針對材料科學家的研究與開發方式，不預測錄用、資格、授權或科研結果。"
+              "同一配方兩批樣片表現不同。先核對乾燥條件和儀器校正，再決定哪個差異值得重跑。"
             ]
           },
           "id": "materials-scientists.quick-decision.fermat-decision-card.1",
@@ -7222,7 +7216,7 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "材料科學家的核心是理解並改進材料：研究金屬、合金、聚合物與陶瓷等材料的結構與性質以支援新產品或改進現有產品，測試金屬與材料的強度、強度重量比、延展性、磁電效能以及耐磨耐蝕耐冷熱等指標，測試樣品在拉伸壓縮與剪下下的表現以確定失效原因，確定強化或複合材料的方法或開發具有新特性的材料，規劃實驗室試驗驗證工藝可行性，制定測試方法並開展實驗與計算機建模研究材料結構與受力響應，撰寫報告與論文併為不同環境推薦可靠材料。"
+              "材料科學研究員研究材料的結構、性質和製作條件。工作從形成可驗證假設，到選擇量測方式，再把結果交給開發或製程團隊。"
             ]
           },
           "id": "materials-scientists.quick-decision.fermat-decision-card.2",
@@ -7236,7 +7230,7 @@
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "完全虛構的任務包：給出一份虛構的材料結構與效能資料（含 1 份應用與效能要求、1 組試驗與建模資料、1 個待解釋的失效或效能不達標現象），要求在 60 分鐘內寫出研究假設、試驗與建模方案、候選材料或強化思路、驗證方式以及侷限；不使用真實企業、產品或涉密資料。"
+              "一輪實驗可能包含乾燥或老化等待，儀器也常需排程。讀文獻、驗樣和跨單位討論穿插進行。"
             ]
           },
           "id": "materials-scientists.quick-decision.fermat-decision-card.3",
@@ -7250,7 +7244,7 @@
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "樣本輸出與反思：檢查是否先界定應用與效能要求、是否說明資料與試驗條件、是否區分觀察與假設、是否寫明驗證與侷限；再問自己能否長期投入試驗與文獻、能否在資料不足時如實說明，以及是否願意對研究結論與安全負責。"
+              "材料研究員著重機理驗證。例行量測、製程控制及量產放行，各由所屬團隊依制度分工。"
             ]
           },
           "id": "materials-scientists.quick-decision.fermat-decision-card.4",
@@ -7272,14 +7266,13 @@
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "材料科學研究人員研究材料成分、結構、加工過程和性質的聯絡，設計實驗、分析表徵資料，並說明觀察與推斷的界線。成果可能用於論文、配方或後續工程驗證。"
+              "用適合的表徵方法量測不同批號，留存原始資料、儀器條件與不確定性。"
             ]
           },
           "id": "materials-scientists.profile.definition-block.1",
           "source_refs": [
             "onet-summary",
-            "cn-cup-research",
-            "cn-sdu-scale"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -7288,7 +7281,7 @@
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "投入物件：應用與效能要求、材料體系與樣品、試驗與檢測裝置、建模與計算工具、文獻與標準、工藝與製造成本約束、安全與合規要求、客戶與資助方需求。"
+              "設計只改一項條件的比較實驗，安排對照組並註記量測前的樣品狀態。"
             ]
           },
           "id": "materials-scientists.profile.responsibilities-block.2",
@@ -7302,7 +7295,7 @@
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "可檢查產出：研究假設與試驗方案、結構與效能資料、失效與機理分析、強化或複合方案、新材料或新用途建議、論文與報告、測試方法、面向不同環境的選材建議。"
+              "用適合的表徵方法量測不同批號，留存原始資料、儀器條件與不確定性。"
             ]
           },
           "id": "materials-scientists.profile.responsibilities-block.3",
@@ -7316,7 +7309,7 @@
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "完整工作流程：界定應用與效能要求 → 查閱文獻並形成假設 → 規劃並開展試驗與建模 → 分析結構與效能資料 → 提出材料或工藝方案 → 驗證並撰寫成果的閉環。"
+              "把表現差異、限制和下一輪試驗優先順序交給研究與製程同仁。"
             ]
           },
           "id": "materials-scientists.profile.responsibilities-block.4",
@@ -7330,7 +7323,7 @@
           "copy_key": "career.item.work-context-block",
           "data": {
             "paragraphs": [
-              "關鍵判斷：應用與效能要求是否明確、試驗與建模條件是否可靠、結論是否有足夠資料支援、方案是否兼顧效能成本與安全，以及結論是否越出研究或授權邊界。"
+              "一輪實驗可能包含乾燥或老化等待，儀器也常需排程。讀文獻、驗樣和跨單位討論穿插進行。"
             ]
           },
           "id": "materials-scientists.profile.work-context-block.5",
@@ -7344,7 +7337,7 @@
           "copy_key": "career.item.work-context-block",
           "data": {
             "paragraphs": [
-              "环境与节奏：以受控室内实验室为主，每天使用邮件并频繁开会与讨论，强调精确与团队协作；以研究、试验与文档为主，多数一周工作 40 小时左右，可能接触污染物、危险条件与设备。"
+              "環境與節奏：以受控室內實驗室為主，每天使用郵件並頻繁開會與討論，強調精確與團隊協作；以研究、試驗與文件為主，多數一週工作 40 小時左右，可能接觸汙染物、危險條件與設備。"
             ]
           },
           "id": "materials-scientists.profile.work-context-block.6",
@@ -7359,7 +7352,7 @@
           "copy_key": "career.item.onet-structured-fields-block",
           "data": {
             "paragraphs": [
-              "研究輸入：O*NET 19-2032.00 的職業身份、任務、工作活動、工作情境、技能與知識、興趣程式碼、教育與 Job Zone；該頁工資、就業與行業資料為本職業口徑，研究結論不據此推定中國大陸的資格、工資或就業口徑。"
+              "O*NET 19-2032.00 提供美國職務與工作情境分類。臺灣分工、任用與薪資可分別對照本頁來源。"
             ]
           },
           "id": "materials-scientists.profile.onet-structured-fields-block.7",
@@ -7374,14 +7367,13 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "用公開或合成數據寫研究問題、比較組、測量條件、不確定性和下一步。國科超導樣本列粉體及帶材表徵任務，不代表所有材料科學崗位。"
+              "設計只改一項條件的比較實驗，安排對照組並註記量測前的樣品狀態。"
             ]
           },
           "id": "materials-scientists.profile.career-quick-answers-block.8",
           "source_refs": [
             "onet-summary",
-            "cn-cup-research",
-            "cn-sdu-scale"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -7390,13 +7382,13 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "研究給出結構、效能與變化的證據，工程需結合成本、製造及使用條件驗證能否採用。崗位可能合併，但兩種問題可分別說明。"
+              "把表現差異、限制和下一輪試驗優先順序交給研究與製程同仁。"
             ]
           },
           "id": "materials-scientists.profile.career-quick-answers-block.9",
           "source_refs": [
             "onet-summary",
-            "cn-cup-research"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -7405,7 +7397,7 @@
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "相邻职责边界：本页只覆盖材料科学家；生物医学工程师面向医疗工程、化学工程师负责化工过程、电气工程师与电子工程师负责电气与电子系统、工业工程师负责生产系统；各专业的判断与授权不得与本页互换。"
+              "相鄰職責邊界：本頁只覆蓋材料科學家；生物醫學工程師面向醫療工程、化學工程師負責化工過程、電氣工程師與電子工程師負責電氣與電子系統、工業工程師負責生產系統；各專業的判斷與授權不得與本頁互換。"
             ]
           },
           "id": "materials-scientists.profile.definition-block.10",
@@ -7432,31 +7424,31 @@
                 "entity": "biomedical-engineers",
                 "id": "materials-scientists.parity.adjacent.1",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/biomedical-engineers"
+                "url": "/zh-TW/career/jobs/biomedical-engineers"
               },
               {
                 "entity": "chemical-engineers",
                 "id": "materials-scientists.parity.adjacent.2",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/chemical-engineers"
+                "url": "/zh-TW/career/jobs/chemical-engineers"
               },
               {
                 "entity": "electrical-engineers",
                 "id": "materials-scientists.parity.adjacent.3",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/electrical-engineers"
+                "url": "/zh-TW/career/jobs/electrical-engineers"
               },
               {
                 "entity": "electronics-engineers-except-computer",
                 "id": "materials-scientists.parity.adjacent.4",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/electronics-engineers-except-computer"
+                "url": "/zh-TW/career/jobs/electronics-engineers-except-computer"
               },
               {
                 "entity": "industrial-engineers",
                 "id": "materials-scientists.parity.adjacent.5",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/industrial-engineers"
+                "url": "/zh-TW/career/jobs/industrial-engineers"
               }
             ]
           },
@@ -7485,7 +7477,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "化學工程師負責化工過程與裝置；材料科學家負責材料結構、效能與新材開發，目標與方法不同。"
+              "化學工程師負責化工過程與設備；材料科學家負責材料結構、效能與新材開發，目標與方法不同。"
             ]
           },
           "id": "materials-scientists.direction-comparison.adjacent-career-comparison-table.3",
@@ -7499,7 +7491,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "電氣工程師負責電氣系統與裝置；材料科學家負責材料本身，涉及電效能材料的結論須與電氣工程協同。"
+              "電氣工程師負責電氣系統與設備；材料科學家負責材料本身，涉及電效能材料的結論須與電氣工程協同。"
             ]
           },
           "id": "materials-scientists.direction-comparison.adjacent-career-comparison-table.4",
@@ -7550,7 +7542,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "編輯任務假設：材料模擬、譜圖演算法和效能預測模型與生成式AI分開；後者可能整理虛構文獻摘要或報告草稿，未取得本職業採用率或崗位結果。不能把生成譜圖/資料冒充實測，也不能把模型預測直接當機理證明；須查原文引用、原始資料和適用條件，未獲批准不上傳未發表成果/配方。 AI影響度 58% 為編輯估算。三項代表核心任務等權的模型影響指數，非實際工時佔比或失業機率。floor((50+75+50)/3+0.5)=58; fermatmind-ai-impact-v1; 2026-10-18. 三項任務、檔位和來源見本頁FermatMind方法來源記錄。"
+              "編輯任務假設：材料模擬、譜圖演算法和效能預測模型與生成式AI分開；後者可能整理情境文獻摘要或報告草稿，未取得本職業採用率或職務結果。不能把生成譜圖/資料冒充實測，也不能把模型預測直接當機理證明；須查原文引用、原始資料和適用條件，未獲批准不上傳未發表成果/配方。 AI影響度 58% 為編輯估算。三項代表核心任務等權的模型影響指數，非實際工時佔比或失業機率。floor((50+75+50)/3+0.5)=58; fermatmind-ai-impact-v1; 2026-10-18. 三項任務、檔位和來源見本頁FermatMind方法來源紀錄。"
             ]
           },
           "id": "materials-scientists.ai-impact.ai-impact-table.2",
@@ -7564,7 +7556,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "職業來源說明該職業實際處理的任務與物件（材料與樣品、試驗與建模、文獻與標準、報告與建議）；工具能力、機構採用與崗位結果分別記錄，不用工資或就業資料替代 AI 證據。"
+              "職業來源說明該職業實際處理的任務與物件（材料與樣品、試驗與建模、文獻與標準、報告與建議）；工具能力、機構採用與職務結果分別紀錄，不用薪資或就業資料替代 AI 證據。"
             ]
           },
           "id": "materials-scientists.ai-impact.ai-impact-table.3",
@@ -7578,7 +7570,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "編輯比較：草稿可能被輔助，未取得采用先後研究；傳統建模與專用預測不證明生成式AI採用，材料機理需試驗及可複核分析支援。"
+              "編輯比較：草稿可能被輔助，未取得采用先後研究；傳統建模與專用預測不證明生成式AI採用，材料機理需試驗及可複查分析支援。"
             ]
           },
           "id": "materials-scientists.ai-impact.ai-impact-table.4",
@@ -7606,7 +7598,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "先用完全虛構的材料結構與效能資料做一次離線演練，寫出研究假設、試驗與建模方案以及驗證邊界，不依賴未核實的自動分析替代研究判斷。"
+              "先用教學用材料結構與效能資料做一次離線演練，寫出研究假設、試驗與建模方案以及驗證邊界，不依賴未核實的自動分析替代研究判斷。"
             ]
           },
           "id": "materials-scientists.ai-impact.ai-impact-table.6",
@@ -7620,7 +7612,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "編輯假設：可能輔助文件與文獻整理，採用率/崗位替代未得。"
+              "編輯假設：可能輔助檔案與文獻整理，採用率/職務替代未得。"
             ]
           },
           "id": "materials-scientists.ai-impact.ai-impact-table.7",
@@ -7634,7 +7626,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "保留原始譜圖、樣品/批次和試驗條件，核引用與資料處理；虛構練習必須標識，不作為實驗結果發表或產品安全證明。"
+              "保留原始譜圖、樣品/批次和試驗條件，核引用與資料處理；情境練習必須標識，不作為實驗結果發表或產品安全證明。"
             ]
           },
           "id": "materials-scientists.ai-impact.ai-impact-table.8",
@@ -7656,12 +7648,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "證據不足：本次未取得與19-2032.00安全對應的中國職業工資分佈。科學研究和技術服務業單位均值僅對應該類僱主背景，製造/高校等僱主另核，不當本職業中位數或推斷公開資料不存在。"
+              "研發職缺的計薪常受學位要求、研究或工程職等、專案聘期及獎金影響。先辨別研究、材料檢測與製程工程的分工，再比薪資樣本。"
             ]
           },
           "id": "materials-scientists.china-salary.career-snapshot-primary-locale.1",
           "source_refs": [
-            "nbs-wages"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -7670,12 +7662,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "口徑說明：國家統計局 2025 年科學研究和技術服務業就業人員年平均工資，城鎮非私營單位為 {{fact:cn-science-nonprivate-wage}}、城鎮私營單位為 {{fact:cn-science-private-wage}}；全國城鎮非私營單位合計為 {{fact:cn-national-nonprivate-wage}}。均為行業口徑，不等於本職業中位數或起薪。"
+              "對照勞動部職類別薪資調查表 3 的相關職類，再看專業、科學及技術服務業與製造業產業表。"
             ]
           },
           "id": "materials-scientists.china-salary.career-snapshot-primary-locale.2",
           "source_refs": [
-            "nbs-wages"
+            "tw-mol-pay-survey"
           ],
           "type": "prose"
         },
@@ -7684,12 +7676,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "類別邊界：人力資源社會保障部企業薪酬調查資訊按職業/崗位分類釋出，可用於查詢科研與技術服務相關崗位薪酬，但本頁未取得與 O*NET 19-2032.00 精確對應的條目，不作為本職業全國中位數；具體以主管部門釋出為準。"
+              "比較職缺時先確認是否屬於化學、材料和機械相關職類，以及受僱、約聘或承攬等不同方式。"
             ]
           },
           "id": "materials-scientists.china-salary.career-snapshot-primary-locale.3",
           "source_refs": [
-            "mohrss-wage"
+            "tw-mol-pay-survey"
           ],
           "type": "prose"
         },
@@ -7698,12 +7690,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "證據不足：未取得中國大陸材料科學家對應的全國職業工資中位數、統計期與口徑；本頁僅展示行業代理並標明其為行業口徑，不使用代理數字或美國數字填補。"
+              "工研院材化所公開簡介用於理解研發分工，個別職缺職等與薪資須查聘任資料。"
             ]
           },
           "id": "materials-scientists.china-salary.career-snapshot-primary-locale.4",
           "source_refs": [
-            "nbs-wages"
+            "tw-local-reference"
           ],
           "type": "prose"
         }
@@ -7737,7 +7729,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "美國 BLS 表1.2：19-2032 2025 年就業約 8,600 人，預計 2035 年約 9,300 人，2025—2035 年變化 +8.3%，年均約 600 個空缺。人數為獨立取整，空缺包含替換，不是當前招聘。最新2025年8,600人、2025—2035增長8%、年均600，不與化學家或兩職業組資料混用。"
+              "美國 BLS 表1.2：19-2032 2025 年就業約 8,600 人，預計 2035 年約 9,300 人，2025—2035 年變化 +8.3%，年均約 600 個空缺。人數為獨立取整，空缺包含替換，不是當前招募。最新2025年8,600人、2025—2035增長8%、年均600，不與化學家或兩職業組資料混用。"
             ]
           },
           "fact_refs": [
@@ -7758,7 +7750,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "2025美國全國19-2032本職業工資，年薪與時薪分位按原表分別錄入，非個人工時換算或到手收入。"
+              "2025美國全國19-2032本職業薪資，年薪與時薪分位按原表分別錄入，非個人工時換算或到手收入。"
             ]
           },
           "fact_refs": [
@@ -7775,7 +7767,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "P10/25/50/75/90是工資分佈位置，不是新手/資深等級；就業規模、空缺與個人機會分開。"
+              "P10/25/50/75/90是薪資分佈位置，不是新手/資深等級；就業規模、空缺與個人機會分開。"
             ]
           },
           "fact_refs": [
@@ -7792,7 +7784,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "BLS材料科學家19-2032在2025年5月行業年薪中位：自然/工程/生命科學研發132,600、公司與企業管理130,330、化學制造107,190、建築/工程及相關服務98,540美元；同頁化學家行業表是另一職業，不混用。非行業整體均值或就業佔比。"
+              "BLS材料科學家19-2032在2025年5月產業年薪中位：自然/工程/生命科學研發132,600、公司與企業管理130,330、化學製造107,190、建築/工程及相關服務98,540美元；同頁化學家產業表是另一職業，不混用。非產業整體均值或就業佔比。"
             ]
           },
           "fact_refs": [
@@ -7809,7 +7801,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "美國 BLS 表1.2：19-2032 2025 年就業約 8,600 人，預計 2035 年約 9,300 人，2025—2035 年變化 +8.3%，年均約 600 個空缺。人數為獨立取整，空缺包含替換，不是當前招聘。"
+              "材料研究職務的薪資因素"
             ]
           },
           "fact_refs": [
@@ -7836,7 +7828,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "適配訊號：先看可觀察的工作行為"
+              "適合的工作習慣：先看可觀察的工作行為"
             ]
           },
           "id": "materials-scientists.fit.riasec-fit-block.1",
@@ -7892,7 +7884,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "試驗動作：用完全虛構的材料結構與效能資料，完成一次研究假設、試驗與建模方案的演練，請他人按記錄複核。"
+              "試驗動作：用教學用材料結構與效能資料，完成一次研究假設、試驗與建模方案的演練，請他人按紀錄複查。"
             ]
           },
           "id": "materials-scientists.fit.riasec-fit-block.5",
@@ -7906,7 +7898,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "O*NET 興趣程式碼為 IRC（研究型—現實型—常規型）：偏研究分析、動手試驗並按規程組織資訊；相關標籤只描述活動偏好，不能決定勝任或資格。"
+              "O*NET 興趣代碼為 IRC（研究型—現實型—常規型）：偏研究分析、動手試驗並按規程組織資訊；相關標籤只描述活動偏好，不能決定勝任或資格。"
             ]
           },
           "id": "materials-scientists.fit.riasec-fit-block.6",
@@ -7920,7 +7912,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "大五等通用人格量表不提供本職業的崗位證據，只能用於自我反思；應結合真實的材料試驗、資料分析與論文寫作體驗繼續核對。"
+              "大五等通用人格量表不提供本職業的職務證據，只能用於自我反思；應結合真實的材料試驗、資料分析與論文寫作體驗繼續核對。"
             ]
           },
           "id": "materials-scientists.fit.riasec-fit-block.7",
@@ -8049,13 +8041,12 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "ONet新聘學歷調查62%本科、14%博士、10%碩士，非每崗硬門檻；JobZone4數年準備是組描述。BLS化學/材料科學崗位通常相關本科，部分研究崗位碩博並可能要求工作經驗；不能把組準備年限當所有入門崗位的前置多年工作。"
+              "履歷可附條件清楚的實驗摘要，標出你負責的量測與判斷。工研院材化所公開的工作領域可用來比較材料開發、技術驗證與產學合作方向。"
             ]
           },
           "id": "materials-scientists.path.career-path-block.2",
           "source_refs": [
-            "onet-education",
-            "bls-ooh-scientists"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -8064,13 +8055,12 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "美國相關材料/化學/物理本科加實驗室實踐，部分研究崗位碩博；裝置培訓需按僱主真實裝置核。中國精確統一資格對應本次未建立，普通研究報告不一概等於法定檢測或安全鑑定；實際受監管的檢測/籤認另核機構與人員授權，學位不能自動授予。"
+              "臺灣任用資訊請對照工研院｜關於材料與化工研究所。可從一份公開資料練習整理工作成果。"
             ]
           },
           "id": "materials-scientists.path.career-path-block.3",
           "source_refs": [
-            "bls-ooh-scientists",
-            "onet-cert"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -8079,13 +8069,12 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "學歷、專業認證、僱主裝置培訓與受監管檢測/安全籤認許可權分開；並非所有研究結論都要求統一執照。發生法定檢測或對外籤認任務時，先核具體適用法規與機構授權，不由本頁或紙面作品授予。"
+              "材料研究員著重機理驗證。"
             ]
           },
           "id": "materials-scientists.path.career-path-block.4",
           "source_refs": [
-            "onet-cert",
-            "onet-education"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -8094,7 +8083,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "入口階段：在監督下練習材料製備與試驗、資料與譜圖分析、文獻閱讀與記錄、基礎建模與寫作，學習安全與科研倫理要求並保留過程記錄。"
+              "入口階段：在監督下練習材料製備與試驗、資料與譜圖分析、文獻閱讀與紀錄、基礎建模與寫作，學習安全與科研倫理要求並保留過程紀錄。"
             ]
           },
           "id": "materials-scientists.path.career-path-block.5",
@@ -8108,12 +8097,12 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "展示證據：用一份可複核的研究交付說明（含問題與假設、試驗與建模方法、資料結論與侷限），展示結構化研究並如實記錄的能力。"
+              "以下用紙筆整理資料與交接重點。"
             ]
           },
           "id": "materials-scientists.path.career-path-block.6",
           "source_refs": [
-            "onet-education"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -8122,12 +8111,12 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "下一步：核對目標僱主的材料方向與裝置條件、發表與智慧財產權要求、安全與合規約束，並在受監督的真實專案中驗證試驗、分析與寫作能力。"
+              "完成初稿後再對照本節的參考答案，補上原稿遺漏的欄位。"
             ]
           },
           "id": "materials-scientists.path.career-path-block.7",
           "source_refs": [
-            "onet-education"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -8136,7 +8125,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "向更高責任過渡：積累經驗後可負責獨立研究課題、帶教與團隊協作、形成專長方向，或轉向研發管理、工藝與檢測方向。"
+              "向更高責任過渡：積累經驗後可負責獨立研究課題、指導新人與團隊協作、形成專長方向，或轉向研發管理、工藝與檢測方向。"
             ]
           },
           "id": "materials-scientists.path.career-path-block.8",
@@ -8144,6 +8133,30 @@
             "onet-summary"
           ],
           "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "舊配方薄膜一批完整、一批有裂紋，兩批使用不同乾燥條件。列你要保留的量測條件、對照組及可支援的結論。變式：後來發現其中一批厚度也不同。"
+            ]
+          },
+          "id": "materials-scientists.path.entry-work-sample-data.1",
+          "title": "紙筆試做",
+          "type": "notice"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "先保留樣品批號、乾燥設定、厚度和表徵結果。在兩種變因同時改動時，只能紀錄裂紋和條件相伴，下一輪用相同厚度重比乾燥條件。"
+            ]
+          },
+          "id": "materials-scientists.path.entry-work-sample-data.2",
+          "title": "示範答案",
+          "type": "notice"
         }
       ]
     },
@@ -8172,7 +8185,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "美國 BLS 表1.2：19-2032 2025 年就業約 8,600 人，預計 2035 年約 9,300 人，2025—2035 年變化 +8.3%，年均約 600 個空缺。人數為獨立取整，空缺包含替換，不是當前招聘。"
+              "美國 BLS 表1.2：19-2032 2025 年就業約 8,600 人，預計 2035 年約 9,300 人，2025—2035 年變化 +8.3%，年均約 600 個空缺。人數為獨立取整，空缺包含替換，不是當前招募。"
             ]
           },
           "id": "materials-scientists.market-signals.market-signal-card.2",
@@ -8215,7 +8228,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "第一目標生物醫學工程師：須補工程設計與生物系統知識、醫療裝置/植入材料用途和安全有效性驗證、與臨床及製造團隊協作；BLS通常相關工程本科，部分崗位研究生。材料結構研究不能直接證明醫療器械開發勝任或臨床診療授權。"
+              "第一目標生物醫學工程師：須補工程設計與生物系統知識、醫療設備/植入材料用途和安全有效性驗證、與臨床及製造團隊協作；BLS通常相關工程本科，部分職務研究生。材料結構研究不能直接證明醫療器械開發勝任或臨床診療授權。"
             ]
           },
           "id": "materials-scientists.market-signals.market-signal-card.5",
@@ -8250,7 +8263,7 @@
               {
                 "answer": "生物醫學工程師面向醫療工程；化學工程師負責化工過程；電氣工程師與電子工程師負責電氣與電子系統；工業工程師負責生產系統。材料科學家負責材料結構與性質的研究與新材開發，區分應比較物件、目標與專業邊界。",
                 "id": "materials-scientists.faq.2",
-                "question": "這個職業與相鄰職業如何區分？",
+                "question": "這個職業與相近職務如何區分？",
                 "question_key": "career.faq.materials-scientists.role-comparison",
                 "source_refs": [
                   "onet-summary",
@@ -8258,7 +8271,7 @@
                 ]
               },
               {
-                "answer": "可觀察訊號：能提出可驗證假設、能嚴謹分析試驗與建模資料、能持續閱讀文獻並寫作、能誠實對待不確定、能與多方協作；O*NET 興趣程式碼 IRC 只描述活動偏好，不能決定勝任或資格。",
+                "answer": "可觀察訊號：能提出可驗證假設、能嚴謹分析試驗與建模資料、能持續閱讀文獻並寫作、能誠實對待不確定、能與多方協作；O*NET 興趣代碼 IRC 只描述活動偏好，不能決定勝任或資格。",
                 "id": "materials-scientists.faq.3",
                 "question": "什麼訊號說明我可能適合？",
                 "question_key": "career.faq.materials-scientists.fit",
@@ -8286,17 +8299,17 @@
                 ]
               },
               {
-                "answer": "國家統計局按行業門類釋出城鎮單位就業人員年平均工資，未單列本職業，因此無法建立可安全對映的全國職業工資中位數；頁面僅展示行業代理並標明其為行業口徑：2025 年科學研究和技術服務業城鎮非私營單位為 182,064 元/年、城鎮私營單位為 83,560 元/年，全國城鎮非私營單位合計為 129,441 元/年，均不等於本職業中位數或起薪，並使用人力資源和社會保障部企業薪酬調查資訊作為查詢入口。",
+                "answer": "研發職缺的計薪常受學位要求、研究或工程職等、專案聘期及獎金影響。先辨別研究、材料檢測與製程工程的分工，再比薪資樣本。",
                 "id": "materials-scientists.faq.6",
-                "question": "中國大陸薪資證據是什麼？",
+                "question": "臺灣薪資要看哪些條件？",
                 "question_key": "career.faq.materials-scientists.china-pay",
                 "source_refs": [
-                  "nbs-wages",
-                  "mohrss-wage"
+                  "tw-local-reference",
+                  "tw-mol-pay-survey"
                 ]
               },
               {
-                "answer": "O*NET 該頁顯示 2025 年 BLS OEWS 年薪中位數 117,790 美元（約 56.63 美元/小時），為該職業 19-2032.00 口徑；該頁未展示分位工資。這是美國全國統計口徑，不含個人到手收入或起薪。",
+                "answer": "美國職類的薪資統計為117,790 美元/年（2025 BLS OEWS；查閱 2026-09-25）。",
                 "id": "materials-scientists.faq.7",
                 "question": "美國薪資證據是什麼？",
                 "question_key": "career.faq.materials-scientists.us-pay",
@@ -8305,13 +8318,12 @@
                 ]
               },
               {
-                "answer": "美國側該職業屬 Job Zone 4，多數崗位要求四年制學士學位、部分要求碩博並通常需數年相關經驗；涉及檢測與安全類結論須由具備資格的人員出具。中國大陸：無與該 O*NET 精確對應的統一職業資格，按用人單位與行業要求核對。",
+                "answer": "履歷可附條件清楚的實驗摘要，標出你負責的量測與判斷。工研院材化所公開的工作領域可用來比較材料開發、技術驗證與產學合作方向。",
                 "id": "materials-scientists.faq.8",
-                "question": "入行和訓練路徑是什麼？",
+                "question": "臺灣入行如何準備？",
                 "question_key": "career.faq.materials-scientists.education-path",
                 "source_refs": [
-                  "onet-education",
-                  "onet-cert"
+                  "tw-local-reference"
                 ]
               },
               {
@@ -8325,7 +8337,7 @@
                 ]
               },
               {
-                "answer": "美國 BLS 表1.2：19-2032 2025 年就業約 8,600 人，預計 2035 年約 9,300 人，2025—2035 年變化 +8.3%，年均約 600 個空缺。人數為獨立取整，空缺包含替換，不是當前招聘。",
+                "answer": "材料科學研究員面試可用「設計只改一項條件的比較實驗」的工作例說明怎麼確認內容、記下差異並交接。",
                 "id": "materials-scientists.faq.10",
                 "question": "市場訊號應如何理解？",
                 "question_key": "career.faq.materials-scientists.outlook-transition",
@@ -8335,7 +8347,7 @@
                 ]
               },
               {
-                "answer": "若能把應用需求轉化為研究假設並嚴謹驗證，值得用一份完全虛構的材料結構與效能資料做一次低成本演練；轉向材料工程、化學工程或研發管理方向需要補足對應經驗與責任證據。",
+                "answer": "若能把應用需求轉化為研究假設並嚴謹驗證，值得用一份教學用材料結構與效能資料做一次低成本演練；轉向材料工程、化學工程或研發管理方向需要補足對應經驗與責任證據。",
                 "id": "materials-scientists.faq.11",
                 "question": "這個職業值得進一步試驗嗎？",
                 "question_key": "career.faq.materials-scientists.career-worth",
@@ -8344,10 +8356,14 @@
                 ]
               },
               {
-                "answer": "中國、美國與具體機構口徑的證據分別陳述：工資、就業、資格/資質、安全與 AI 結論不得跨範圍拼接。；材料科學家頁面提供職業判斷與研究演練資訊，不替代所在地法律、科研倫理、安全要求或其他專業意見。；任何「證據不足」只表示在有界檢索後未建立安全對應的資料，不使用代理或記憶偽造數字。",
+                "answer": "兩邊的薪資、聘任或資格要個別讀。",
                 "id": "materials-scientists.faq.boundary",
-                "question": "頁面使用邊界是什麼？",
-                "question_key": "career.faq.materials-scientists.boundary"
+                "question": "怎麼比對臺灣職缺和國外統計？",
+                "question_key": "career.faq.materials-scientists.boundary",
+                "source_refs": [
+                  "tw-local-reference",
+                  "tw-mol-pay-survey"
+                ]
               }
             ]
           },
@@ -8359,9 +8375,9 @@
           "copy_key": "career.item.boundary-notice",
           "data": {
             "entries": [
-              "中國、美國與具體機構口徑的證據分別陳述：工資、就業、資格/資質、安全與 AI 結論不得跨範圍拼接。",
+              "適用於所列來源及樣本範圍。",
               "材料科學家頁面提供職業判斷與研究演練資訊，不替代所在地法律、科研倫理、安全要求或其他專業意見。",
-              "任何「證據不足」只表示在有界檢索後未建立安全對應的資料，不使用代理或記憶偽造數字。"
+              "安排「設計只改一項條件的比較實驗」時，材料科學研究員研究材料的結構、性質和製作條件。"
             ]
           },
           "id": "materials-scientists.sources.boundary.1",
@@ -8381,67 +8397,67 @@
           "data": {
             "entries": [
               {
-                "entity": "材料科学家",
+                "entity": "材料科學家",
                 "id": "materials-scientists.navigation.1",
                 "relation": "career.section",
                 "url": "/zh/tests/holland-career-interest-test-riasec"
               },
               {
-                "entity": "材料科学家",
+                "entity": "材料科學家",
                 "id": "materials-scientists.navigation.2",
                 "relation": "career.section",
                 "url": "#career-content-profile"
               },
               {
-                "entity": "材料科学家",
+                "entity": "材料科學家",
                 "id": "materials-scientists.navigation.3",
                 "relation": "career.section",
                 "url": "#career-content-direction-comparison"
               },
               {
-                "entity": "材料科学家",
+                "entity": "材料科學家",
                 "id": "materials-scientists.navigation.4",
                 "relation": "career.section",
                 "url": "#career-content-ai-impact"
               },
               {
-                "entity": "材料科学家",
+                "entity": "材料科學家",
                 "id": "materials-scientists.navigation.5",
                 "relation": "career.section",
                 "url": "#career-content-china-salary"
               },
               {
-                "entity": "材料科学家",
+                "entity": "材料科學家",
                 "id": "materials-scientists.navigation.6",
                 "relation": "career.section",
                 "url": "#career-content-us-salary"
               },
               {
-                "entity": "材料科学家",
+                "entity": "材料科學家",
                 "id": "materials-scientists.navigation.7",
                 "relation": "career.section",
                 "url": "#career-content-fit"
               },
               {
-                "entity": "材料科学家",
+                "entity": "材料科學家",
                 "id": "materials-scientists.navigation.8",
                 "relation": "career.section",
                 "url": "#career-content-risk"
               },
               {
-                "entity": "材料科学家",
+                "entity": "材料科學家",
                 "id": "materials-scientists.navigation.9",
                 "relation": "career.section",
                 "url": "#career-content-path"
               },
               {
-                "entity": "材料科学家",
+                "entity": "材料科學家",
                 "id": "materials-scientists.navigation.10",
                 "relation": "career.section",
                 "url": "#career-content-market-signals"
               },
               {
-                "entity": "材料科学家",
+                "entity": "材料科學家",
                 "id": "materials-scientists.navigation.11",
                 "relation": "career.section",
                 "url": "#career-content-sources"
@@ -8467,12 +8483,12 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "提供 19-2032.00 的職業身份、官方描述、興趣程式碼、Job Zone、技能與知識。",
-                  "該頁工資與就業資料為本職業（19-2032.00）口徑。"
+                  "提供 19-2032.00 的職業身份、官方描述、興趣代碼、Job Zone、技能與知識。",
+                  "該頁薪資與就業資料為本職業（19-2032.00）口徑。"
                 ],
                 "evidence_type": "official occupation summary",
                 "id": "onet-summary",
-                "limitation": "僅用於 19-2032.00 與美國市場；不建立中國對映。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "美國",
                 "name": "O*NET 19-2032.00 材料科學家（摘要）",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
@@ -8483,12 +8499,11 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "提供研究材料結構與性質、測試金屬與材料樣品的力學與電學效能、確定強化或複合材料的方法、規劃實驗室試驗、撰寫報告與論文、推薦材料、監督生產工藝、用實驗與建模研究材料特性、制定測試方法、與客戶溝通選材等任務清單。",
-                  "任務樣本不代表每個崗位執行全部任務。"
+                  "提供研究材料結構與性質、測試金屬與材料樣品的力學與電學效能、確定強化或複合材料的方法、規劃實驗室試驗、撰寫報告與論文、推薦材料、監督生產工藝、用實驗與建模研究材料特性、制定測試方法、與客戶溝通選材等任務清單。"
                 ],
                 "evidence_type": "official occupation task list",
                 "id": "onet-tasks",
-                "limitation": "任務樣本不代表每個崗位執行全部任務；不建立中國對映。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "美國",
                 "name": "O*NET 19-2032.00 任務（Tasks）",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
@@ -8499,12 +8514,11 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "描述受控室內為主、每天郵件與會議溝通、強調精確與團隊協作、可能接觸汙染物與危險條件與裝置、以研究與文件為主等工作情境。",
-                  "美國工作情境不替代中國法律與僱主規程。"
+                  "描述受控室內為主、每天郵件與會議溝通、強調精確與團隊協作、可能接觸汙染物與危險條件與設備、以研究與檔案為主等工作情境。"
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "onet-context",
-                "limitation": "美國工作情境不替代中國法律與僱主規程。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "美國",
                 "name": "O*NET 19-2032.00 工作情境（Work Context）",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
@@ -8515,15 +8529,15 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "2025 BLS OEWS 中位工資；該頁為本職業（19-2032.00）口徑。",
-                  "本頁未展示分位工資；不以推斷值替代。"
+                  "2025 BLS OEWS 中位薪資；該頁為本職業（19-2032.00）口徑。",
+                  "本頁未展示分位薪資；不以推斷值替代。"
                 ],
                 "evidence_type": "O*NET display of BLS OEWS wage data",
                 "id": "onet-wages",
-                "limitation": "本頁未展示分位工資；中位數不代表起薪或個人到手收入。",
+                "limitation": "本頁未展示分位薪資；中位數不代表起薪或個人到手收入。",
                 "market": "美國",
-                "name": "O*NET 19-2032.00 全國工資（BLS OEWS 展示）",
-                "period": "2025 BLS OEWS 工資資料；查閱 2026-09-25",
+                "name": "O*NET 19-2032.00 全國薪資（BLS OEWS 展示）",
+                "period": "2025 BLS OEWS 薪資資料；查閱 2026-09-25",
                 "publisher": "O*NET OnLine using U.S. Bureau of Labor Statistics data",
                 "scope": "exact",
                 "url": "https://www.onetonline.org/link/localwages/19-2032.00"
@@ -8531,12 +8545,12 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "美國 BLS 表1.2：19-2032 2025 年就業約 8,600 人，預計 2035 年約 9,300 人，2025—2035 年變化 +8.3%，年均約 600 個空缺。人數為獨立取整，空缺包含替換，不是當前招聘。",
-                  "預測不是錄用保證。"
+                  "人數為獨立取整，空缺包含替換，不是當前招募。",
+                  "預測不是錄取保證。"
                 ],
                 "evidence_type": "official employment data",
                 "id": "onet-trends",
-                "limitation": "預測不是錄用保證；“高於平均”不等於個人機會必然增加。",
+                "limitation": "預測不是錄取保證；“高於平均”不等於個人機會必然增加。",
                 "market": "美國",
                 "name": "美國 BLS 表1.2：就業預測",
                 "period": "2025–2035",
@@ -8547,12 +8561,12 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "該頁 2024 年主要行業為 Professional, Scientific, and Technical Services 與 Manufacturing。",
-                  "行業分佈是僱主場景訊號，不是增長或需求預測。"
+                  "該頁 2024 年主要產業為 Professional, Scientific, and Technical Services 與 Manufacturing。",
+                  "產業分佈是僱主場景訊號，不是增長或需求預測。"
                 ],
                 "evidence_type": "official industry distribution",
                 "id": "onet-industry",
-                "limitation": "行業分佈是僱主場景訊號，不是增長或需求預測。",
+                "limitation": "產業分佈是僱主場景訊號，不是增長或需求預測。",
                 "market": "美國",
                 "name": "Industries: 19-2032.00",
                 "period": "O*NET industry data current 2026; accessed 2026-09-25",
@@ -8563,12 +8577,12 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "Job Zone 4（需要大量準備）：多數崗位要求四年制學士學位（約 62%），部分要求博士學位（約 14%）或碩士學位（約 10%）；通常需要數年相關工作或職業培訓。",
+                  "Job Zone 4（需要大量準備）：多數職務要求四年制學士學位（約 62%），部分要求博士學位（約 14%）或碩士學位（約 10%）；通常需要數年相關工作或職業訓練。",
                   "教育分佈不等於每個僱主的硬性要求。"
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "onet-education",
-                "limitation": "教育分佈不等於每個僱主的硬性要求；不建立中國對映。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "美國",
                 "name": "O*NET 19-2032.00 教育與職業準備",
                 "period": "O*NET 2026 職業檔案；查閱 2026-09-25",
@@ -8580,11 +8594,11 @@
                 "accessed_at": "2026-09-25",
                 "details": [
                   "O*NET 提供的美國州執照與全國認證查詢入口（如材料與檢測相關認證）。",
-                  "證書與培訓不等於執業授權或僱主錄用條件。"
+                  "證書與訓練不等於執業授權或僱主錄取條件。"
                 ],
                 "evidence_type": "official license and certification directory",
                 "id": "onet-cert",
-                "limitation": "認證與培訓不等於執業範圍或僱主錄用；按適用法域核對。",
+                "limitation": "認證與訓練不等於執業範圍或僱主錄取；按適用法域核對。",
                 "market": "美國",
                 "name": "Licenses & Certifications: 19-2032.00",
                 "period": "current page; accessed 2026-09-25",
@@ -8596,7 +8610,7 @@
                 "accessed_at": "2026-09-25",
                 "details": [
                   "按任務層面評估生成式 AI 的職業暴露，用於任務級討論。",
-                  "暴露指數不等於採用率、崗位結果或錄用機率。"
+                  "暴露指數不等於採用率、職務結果或錄取機率。"
                 ],
                 "evidence_type": "official research report",
                 "id": "ilo-genai",
@@ -8611,39 +8625,7 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "提供城鎮非私營與私營單位分行業門類年平均工資（含科學研究和技術服務業），用於核對中國工資公開口徑。",
-                  "行業平均不是職業中位數，且不含個體工商戶與自由職業者。"
-                ],
-                "evidence_type": "official industry wage statistics",
-                "id": "nbs-wages",
-                "limitation": "行業平均不是職業中位數，且不含個體工商戶與自由職業者；未建立與精確職業對應的全國工資分佈。",
-                "market": "中國大陸全國口徑",
-                "name": "2025年城鎮單位就業人員年平均工資情況",
-                "period": "2025 年度工資；釋出 2026-05-15；查閱 2026-09-25",
-                "publisher": "國家統計局",
-                "scope": "industry_proxy",
-                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
-              },
-              {
-                "accessed_at": "2026-09-25",
-                "details": [
-                  "人力資源和社會保障部企業薪酬調查資訊，按職業/崗位分類的薪酬查詢入口。",
-                  "覆蓋城鎮企業，不含機關事業單位；本頁未取得與 19-2032.00 精確對應的條目。"
-                ],
-                "evidence_type": "official enterprise wage survey",
-                "id": "mohrss-wage",
-                "limitation": "覆蓋城鎮企業，不含機關事業單位；本頁未取得與本職業精確對應的條目，不作為全國中位數。",
-                "market": "中國大陸城鎮企業",
-                "name": "企業薪酬調查資訊（2024年）",
-                "period": "2024 年度；釋出 2025-06；查閱 2026-09-25",
-                "publisher": "人力資源和社會保障部",
-                "scope": "parent_occupation_proxy",
-                "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/laodongguanxi_/fwyd/202506/t20250627_544623.html"
-              },
-              {
-                "accessed_at": "2026-09-25",
-                "details": [
-                  "整理可輔助任務與人工控制點，用於任務級 AI 與適配討論。",
+                  "整理可輔助任務與人工控制點，用於任務級 AI 與適合討論。",
                   "編輯量表不等於採用率、裁員、法規或證照證據。"
                 ],
                 "evidence_type": "internal task rubric",
@@ -8659,11 +8641,11 @@
               {
                 "accessed_at": "2026-10-11",
                 "details": [
-                  "19-2032工資與行業單獨表、就業單獨行；入門/研究學歷說明是兩職業共同敘述。"
+                  "19-2032薪資與產業單獨表、就業單獨行；入門/研究學歷說明是兩職業共同敘述。"
                 ],
                 "evidence_type": "primary source",
                 "id": "bls-ooh-scientists",
-                "limitation": "不混19-2031化學家工資或組空缺，中國資格另核。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "美國",
                 "name": "BLS化學家與材料科學家手冊",
                 "period": "現行頁面；查閱2026-10-11",
@@ -8674,11 +8656,11 @@
               {
                 "accessed_at": "2026-10-11",
                 "details": [
-                  "適用實驗室化學品使用的書面計劃、工程控制、防護裝置及培訓。"
+                  "適用實驗室化學品使用的書面計劃、工程控制、防護設備及訓練。"
                 ],
                 "evidence_type": "primary source",
                 "id": "osha-lab",
-                "limitation": "不覆蓋不符合實驗室使用定義的工業生產，不是中國法。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "美國",
                 "name": "OSHA實驗室危險化學品規範",
                 "period": "現行頁面；查閱2026-10-11",
@@ -8704,14 +8686,14 @@
               {
                 "details": [
                   "三項代表核心任務等權的模型影響指數，非實際工時佔比或失業機率。floor((50+75+50)/3+0.5)=58; fermatmind-ai-impact-v1; 2026-10-18.",
-                  "檔位：0幾乎無影響；25準備或記錄輔助；50實質輔助；75大部分資訊產出可由AI形成並複核；100所選任務近乎全可由AI完成且可獨立驗證。",
+                  "檔位：0幾乎無影響；25準備或紀錄輔助；50實質輔助；75大部分資訊產出可由AI形成並複查；100所選任務近乎全可由AI完成且可獨立驗證。",
                   "開展試驗並分析譜圖資料 — 50/100; weight=1/3; display.ai_impact_table.task_rows.0[0]",
                   "撰寫論文與研究報告 — 75/100; weight=1/3; display.ai_impact_table.task_rows.1[0]",
                   "建模並判斷機理 — 50/100; weight=1/3; display.ai_impact_table.task_rows.2[0]"
                 ],
                 "evidence_type": "編輯模型估算方法",
                 "id": "source-fermatmind-ai-rubric",
-                "limitation": "依據本頁既有職業職責與AI任務分析作檔位判斷；不代表採用率、實測效果、崗位消失或個人失業機率，也不是斯坦福或其他外部機構官方分數；未使用實際工時權重，不假定未來機器人部署。",
+                "limitation": "依據本頁既有職業職責與AI任務分析作檔位判斷；不代表採用率、實測效果、職務消失或個人失業機率，也不是斯坦福或其他外部機構官方分數；未使用實際工時權重，不假定未來機器人部署。",
                 "name": "FermatMind AI影響度估算方法 v1",
                 "period": "2026-10-18",
                 "publisher": "FermatMind / 費馬測試",
@@ -8721,35 +8703,7 @@
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "包括超導材料研究、表徵、資料與工程應用。"
-                ],
-                "id": "cn-cup-research",
-                "limitation": "是具體用人方向，不作為材料科學通用學歷。",
-                "market": "中國大陸",
-                "name": "北京國科超導研發招聘",
-                "period": "2026",
-                "publisher": "中國石油大學（北京）就業網",
-                "scope": "具名崗位或制度",
-                "url": "https://career.cup.edu.cn/news/view/aid/95964/tag/xwzp"
-              },
-              {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "分別列石墨烯研究、表徵與工程轉化。"
-                ],
-                "id": "cn-sdu-scale",
-                "limitation": "企業樣本，體現研究到工程交叉。",
-                "market": "中國大陸",
-                "name": "常州第六元素新材料崗位",
-                "period": "2026 查閱",
-                "publisher": "山東大學就業平臺",
-                "scope": "具名崗位或制度",
-                "url": "https://jobcareer.sdu.edu.cn/eweb/jygl/index.so?id=85w5tfnCTA51iPGoH9hNs8&modcode=jygl_zpxxck&subsyscode=zpfw&type=ssoViewZpxx"
-              },
-              {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "美國 BLS 表1.2：19-2032 2025 年就業約 8,600 人，預計 2035 年約 9,300 人，2025—2035 年變化 +8.3%，年均約 600 個空缺。人數為獨立取整，空缺包含替換，不是當前招聘。"
+                  "人數為獨立取整，空缺包含替換，不是當前招募。"
                 ],
                 "id": "bls-design-ep",
                 "market": "美國",
@@ -8757,6 +8711,36 @@
                 "period": "2025–2035",
                 "publisher": "U.S. Bureau of Labor Statistics",
                 "url": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+              },
+              {
+                "accessed_at": "2026-11-29",
+                "details": [
+                  "提供臺灣研究單位投入材料技術及驗證合作的例子。"
+                ],
+                "evidence_type": "公開資料",
+                "id": "tw-local-reference",
+                "limitation": "適用於所列來源及樣本範圍。",
+                "market": "臺灣",
+                "name": "工研院｜關於材料與化工研究所",
+                "period": "公開研發方向",
+                "publisher": "工業技術研究院",
+                "scope": "提供臺灣研究單位投入材料技術及驗證合作的例子。",
+                "url": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=32&MGID=1345441373141331762&MmmID=1345421407326047462&SiteID=1"
+              },
+              {
+                "accessed_at": "2026-11-29",
+                "details": [
+                  "表 3 是全體職類彙整，另核對專業、科學及技術服務業與製造業相關產業表。"
+                ],
+                "evidence_type": "公開資料",
+                "id": "tw-mol-pay-survey",
+                "limitation": "適用於所列來源及樣本範圍。",
+                "market": "臺灣",
+                "name": "勞動部｜114 年職類別薪資調查正式報告",
+                "period": "114 年 7 月經常性薪資及 113 年全年薪資所得",
+                "publisher": "勞動部統計處",
+                "scope": "表 3 是全體職類彙整，另核對專業、科學及技術服務業與製造業相關產業表。",
+                "url": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf"
               }
             ]
           },
@@ -8796,7 +8780,7 @@
     ],
     "components": {
       "adjacent_career_comparison_table": {
-        "conclusion": "先用可複核的研究交付說明驗證假設、試驗口徑與結論邊界，再判斷方向，不按收入或人格給唯一排名。",
+        "conclusion": "先用可複查的研究交付說明驗證假設、試驗口徑與結論邊界，再判斷方向，不按收入或人格給唯一排名。",
         "evidence_links": [
           {
             "href": {
@@ -8809,9 +8793,9 @@
             "label": "本職業來源"
           }
         ],
-        "evidence_note": "相鄰關係只用於方向比較，不代表自動轉崗或資格互認。",
-        "heading": "相鄰職業比較",
-        "intro": "以下按真實物件、核心交付與專業邊界比較材料科學家及其相鄰崗位，不按標題互換資格。",
+        "evidence_note": "材料科學研究員可把「設計只改一項條件的比較實驗」的原始資料與交付版本一起整理，方便接手者追查。",
+        "heading": "相近職務比較",
+        "intro": "以下按真實物件、核心交付與專業邊界比較材料科學家及其相鄰職務，不按標題互換資格。",
         "rows": [
           {
             "关键区别": "面向醫療與生物相關工程。",
@@ -8825,7 +8809,7 @@
             "职业方向": "生物醫學工程師"
           },
           {
-            "关键区别": "負責化工過程與裝置。",
+            "关键区别": "負責化工過程與設備。",
             "更适合什么选择": "偏好化工過程時比較。",
             "核心工作与产出": {
               "$item": "materials-scientists.direction-comparison.adjacent-career-comparison-table.3",
@@ -8836,7 +8820,7 @@
             "职业方向": "化學工程師"
           },
           {
-            "关键区别": "負責電氣系統與裝置。",
+            "关键区别": "負責電氣系統與設備。",
             "更适合什么选择": "偏好電氣系統時比較。",
             "核心工作与产出": {
               "$item": "materials-scientists.direction-comparison.adjacent-career-comparison-table.4",
@@ -8867,7 +8851,7 @@
             "应对重点": "練習試驗與資料分析。"
           },
           {
-            "人群": "在崗者",
+            "人群": "在職者",
             "应对重点": "保留資料與結論依據。"
           },
           {
@@ -8927,7 +8911,7 @@
               "item": "materials-scientists.source-register.published.1"
             },
             "类型": "官方或研究來源",
-            "适用范围": "本職業 19-2032.00 工資口徑",
+            "适用范围": "本職業 19-2032.00 薪資口徑",
             "链接": {
               "$source": "onet-wages",
               "block": "source-register",
@@ -8945,7 +8929,7 @@
         },
         "difference_rows": [
           {
-            "AI主要改变": "可能整理文獻/報告草稿；模擬、譜圖演算法與生成式文本分開。",
+            "AI主要改变": "可能整理文獻/報告草稿；模擬、譜圖演算法與生成式文字分開。",
             "仍由人负责": "條件判斷與機理",
             "方向": "試驗與資料"
           },
@@ -8963,7 +8947,7 @@
         },
         "evidence_rows": [
           {
-            "使用限制": "為本職業美國口徑；不含中國資料。",
+            "使用限制": "工業技術研究院資料用於查看材料科學研究員的公開工作或資格內容。",
             "来源": {
               "$source": "onet-summary",
               "block": "source-register",
@@ -9032,17 +9016,17 @@
             "概念": "技術能力"
           },
           {
-            "含义": "核對資料來源、系統可靠性與複核責任；本頁沒有單職業採用率。",
+            "含义": "核對資料來源、系統可靠性與複查責任；本頁沒有單職業採用率。",
             "概念": "採用條件"
           },
           {
-            "含义": "沒有職業級崗位結果研究就不推導裁員時間、編制變化或錄用機率。",
-            "概念": "崗位結果"
+            "含义": "沒有職業級職務結果研究就不推導裁員時間、編制變化或錄取機率。",
+            "概念": "職務結果"
           }
         ],
         "questions": [
           {
-            "回答": "任務暴露與採用、崗位結果是不同測量物件，不能據此推導裁撤日期。",
+            "回答": "任務暴露與採用、職務結果是不同測量物件，不能據此推導裁撤日期。",
             "来源": {
               "$source": "onet-tasks",
               "block": "source-register",
@@ -9060,7 +9044,7 @@
             "问题": "AI 會取代材料科學家嗎？"
           },
           {
-            "回答": "僅列任務假設，未取得采用先後或崗位結果研究；真實任務與授權需人員核驗。",
+            "回答": "僅列任務假設，未取得采用先後或職務結果研究；真實任務與授權需人員核對。",
             "来源": {
               "$source": "onet-tasks",
               "block": "source-register",
@@ -9093,7 +9077,7 @@
               "field": "url",
               "item": "materials-scientists.source-register.published.1"
             },
-            "问题": "本頁有采用率資料嗎？"
+            "问题": "本頁有採用率資料嗎？"
           }
         ],
         "responsibility_intro": {
@@ -9112,18 +9096,18 @@
             "说明": "只在安全與倫理邊界內研究。"
           },
           {
-            "步骤": "人工複核",
-            "说明": "複核假設、資料與結論。"
+            "步骤": "人工複查",
+            "说明": "複查假設、資料與結論。"
           },
           {
-            "步骤": "記錄升級",
+            "步骤": "紀錄升級",
             "说明": "安全與合規風險及時上報。"
           }
         ],
         "risk_rows": [
           {
             "为什么重要": "可能影響結論可靠。",
-            "控制方式": "明確條件並複核資料。",
+            "控制方式": "明確條件並複查資料。",
             "风险": "試驗與建模條件"
           },
           {
@@ -9308,12 +9292,12 @@
       },
       "career_ai_description_block": {
         "body": [
-          "編輯任務假設：材料模擬、譜圖演算法和效能預測模型與生成式AI分開；後者可能整理虛構文獻摘要或報告草稿，未取得本職業採用率或崗位結果。不能把生成譜圖/資料冒充實測，也不能把模型預測直接當機理證明；須查原文引用、原始資料和適用條件，未獲批准不上傳未發表成果/配方。"
+          "編輯任務假設：材料模擬、譜圖演算法和效能預測模型與生成式AI分開；後者可能整理情境文獻摘要或報告草稿，未取得本職業採用率或職務結果。不能把生成譜圖/資料冒充實測，也不能把模型預測直接當機理證明；須查原文引用、原始資料和適用條件，未獲批准不上傳未發表成果/配方。"
         ],
-        "heading": "材料科學家的工作物件與 AI 邊界"
+        "heading": "材料科學家的工作項目與 AI 邊界"
       },
       "career_path_block": {
-        "boundary": "檢測、安全與合規資格按具體法域與主管部門核驗；學位與認證不等於執業授權。",
+        "boundary": "檢測、安全與合規資格按具體法域與主管部門核對；學位與認證不等於執業授權。",
         "competence_ladder": [
           {
             "description": "確認要求、試驗條件與合規。",
@@ -9324,12 +9308,12 @@
             "stage": "過程控制"
           },
           {
-            "description": "形成可複核的資料與成果記錄。",
+            "description": "形成可複查的資料與成果紀錄。",
             "stage": "結果復盤"
           },
           {
-            "description": "在授權範圍內擴展課題與轉化職責。",
-            "stage": "責任擴展"
+            "description": "在授權範圍內擴充課題與轉化職責。",
+            "stage": "擴大負責範圍"
           }
         ],
         "direct_answer": {
@@ -9351,7 +9335,7 @@
             "copy_key": "career.item.career-path-block",
             "type": "prose"
           },
-          "jurisdiction": "美國本科/碩博與研究專案，檢測與安全資格按法域；中國大陸按用人單位與行業要求核對",
+          "jurisdiction": "臺灣",
           "summary": {
             "$item": "materials-scientists.path.career-path-block.3",
             "block": "path",
@@ -9377,7 +9361,7 @@
               "field": "name",
               "item": "materials-scientists.source-register.published.1"
             },
-            "scope": "身份與範圍；工資就業為本職業口徑。"
+            "scope": "身份與範圍；薪資就業為本職業口徑。"
           },
           {
             "href": {
@@ -9431,11 +9415,11 @@
               "field": "name",
               "item": "materials-scientists.source-register.published.1"
             },
-            "scope": "就業規模與預測；不含個人錄用機率。"
+            "scope": "就業規模與預測；不含個人錄取機率。"
           },
           {
             "href": {
-              "$source": "nbs-wages",
+              "$source": "tw-mol-pay-survey",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "url",
@@ -9443,19 +9427,19 @@
             },
             "id": "materials-scientists.display.source.nbs-wages",
             "label": {
-              "$source": "nbs-wages",
+              "$source": "tw-mol-pay-survey",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "name",
               "item": "materials-scientists.source-register.published.1"
             },
-            "scope": "中國行業工資口徑；不等於本職業精確工資。"
+            "scope": "工業技術研究院資料用於查看材料科學研究員的公開工作或資格內容。"
           },
           {
             "href": "https://www.bls.gov/ooh/life-physical-and-social-science/chemists-and-materials-scientists.htm",
             "id": "materials-scientists.display.source.bls-ooh-scientists",
             "label": "BLS材料科學家路徑",
-            "scope": "研究學歷與裝置培訓。"
+            "scope": "研究學歷與設備訓練。"
           }
         ],
         "tracks": [
@@ -9463,7 +9447,7 @@
             "id": "track-0",
             "stages": [
               {
-                "credentials": "按學歷與專案要求核驗。",
+                "credentials": "按學歷與專案要求核對。",
                 "next_moves": {
                   "$item": "materials-scientists.path.career-path-block.7",
                   "block": "path",
@@ -9485,28 +9469,28 @@
                 "role": "研究助理"
               },
               {
-                "credentials": "按僱主要求核驗。",
+                "credentials": "按僱主要求核對。",
                 "next_moves": {
                   "$item": "materials-scientists.path.career-path-block.8",
                   "block": "path",
                   "copy_key": "career.item.career-path-block",
                   "type": "prose"
                 },
-                "readiness_evidence": "保留資料與論文記錄。",
-                "responsibility": "獨立開展研究並接受複核。",
+                "readiness_evidence": "保留資料與論文紀錄。",
+                "responsibility": "獨立開展研究並接受複查。",
                 "role": "材料科學家"
               },
               {
-                "credentials": "按僱主要求核驗。",
-                "next_moves": "補足課題與帶教證據。",
-                "readiness_evidence": "保留複雜課題與成果記錄。",
+                "credentials": "按僱主要求核對。",
+                "next_moves": "補足課題與指導新人證據。",
+                "readiness_evidence": "保留複雜課題與成果紀錄。",
                 "responsibility": "負責複雜課題與方向。",
                 "role": "資深/主任研究員"
               },
               {
-                "credentials": "按僱主要求核驗。",
+                "credentials": "按僱主要求核對。",
                 "next_moves": "補足技術與管理證據。",
-                "readiness_evidence": "保留路線與團隊記錄。",
+                "readiness_evidence": "保留路線與團隊紀錄。",
                 "responsibility": "負責技術路線與團隊。",
                 "role": "研發負責人"
               }
@@ -9517,30 +9501,30 @@
             "id": "track-1",
             "stages": [
               {
-                "credentials": "按專案與資格要求核驗。",
+                "credentials": "按專案與資格要求核對。",
                 "next_moves": "補足工藝與檢測方法。",
-                "readiness_evidence": "保留工藝與檢測記錄。",
+                "readiness_evidence": "保留工藝與檢測紀錄。",
                 "responsibility": "在監督下參與工藝與檢測。",
                 "role": "工藝/檢測助理"
               },
               {
-                "credentials": "按資格要求核驗。",
+                "credentials": "按資格要求核對。",
                 "next_moves": "補足規範與合規證據。",
-                "readiness_evidence": "保留任務與記錄。",
+                "readiness_evidence": "保留任務與紀錄。",
                 "responsibility": "獨立負責工藝或檢測任務。",
                 "role": "工藝或檢測工程師"
               },
               {
-                "credentials": "按資格要求核驗。",
+                "credentials": "按資格要求核對。",
                 "next_moves": "補足體系與治理證據。",
-                "readiness_evidence": "保留標準與體系記錄。",
+                "readiness_evidence": "保留標準與體系紀錄。",
                 "responsibility": "負責標準與體系。",
                 "role": "高階工藝/檢測負責人"
               },
               {
-                "credentials": "按資格要求核驗。",
-                "next_moves": "補足管理與資質證據。",
-                "readiness_evidence": "保留實驗室與團隊記錄。",
+                "credentials": "按資格要求核對。",
+                "next_moves": "補足管理與資格證據。",
+                "readiness_evidence": "保留實驗室與團隊紀錄。",
                 "responsibility": "負責實驗室與團隊。",
                 "role": "實驗室負責人"
               }
@@ -9551,30 +9535,30 @@
             "id": "track-2",
             "stages": [
               {
-                "credentials": "按機構要求核驗。",
+                "credentials": "按機構要求核對。",
                 "next_moves": "補足教學與轉化基礎。",
-                "readiness_evidence": "保留教學與轉化記錄。",
+                "readiness_evidence": "保留教學與轉化紀錄。",
                 "responsibility": "在監督下參與教學或技術轉化。",
                 "role": "教學/轉化助理"
               },
               {
-                "credentials": "按機構要求核驗。",
+                "credentials": "按機構要求核對。",
                 "next_moves": "補足成果與證據。",
-                "readiness_evidence": "保留課程與轉化記錄。",
+                "readiness_evidence": "保留課程與轉化紀錄。",
                 "responsibility": "獨立承擔課程或轉化任務。",
                 "role": "講師或轉化專員"
               },
               {
-                "credentials": "按機構要求核驗。",
+                "credentials": "按機構要求核對。",
                 "next_moves": "補足治理與影響證據。",
-                "readiness_evidence": "保留體系與專案記錄。",
+                "readiness_evidence": "保留體系與專案紀錄。",
                 "responsibility": "負責課程體系或轉化專案。",
                 "role": "副教授或轉化負責人"
               },
               {
-                "credentials": "按機構要求核驗。",
+                "credentials": "按機構要求核對。",
                 "next_moves": "補足戰略與治理證據。",
-                "readiness_evidence": "保留學科與體系記錄。",
+                "readiness_evidence": "保留學科與體系紀錄。",
                 "responsibility": "負責學科或研發體系。",
                 "role": "教授或研發管理者"
               }
@@ -9614,7 +9598,7 @@
                   "alternate_value": null,
                   "label": "交付",
                   "secondary_value": null,
-                  "value": "可複核的研究與建議"
+                  "value": "可複查的研究與建議"
                 }
               ]
             }
@@ -9676,7 +9660,7 @@
             }
           },
           {
-            "answer": "美國側該職業屬 Job Zone 4，多數崗位要求四年制學士學位、部分要求碩博並通常需數年相關經驗；檢測與安全類結論須由具備資格的人員出具；本頁不判斷個人是否符合條件。",
+            "answer": "材料研究員著重機理驗證。例行量測、製程控制及量產放行，各由所屬團隊依制度分工。",
             "key": "qa1",
             "question": "資格邊界是什麼？",
             "table": {
@@ -9685,13 +9669,13 @@
                   "alternate_value": null,
                   "label": "邊界",
                   "secondary_value": null,
-                  "value": "按法域、僱主與科研規範核驗"
+                  "value": "按法域、僱主與科研規範核對"
                 },
                 {
                   "alternate_value": null,
                   "label": "法域",
                   "secondary_value": null,
-                  "value": "按所在國家或地區規定"
+                  "value": "按適用地區規定"
                 },
                 {
                   "alternate_value": null,
@@ -9703,7 +9687,7 @@
                   "alternate_value": null,
                   "label": "訓練",
                   "secondary_value": null,
-                  "value": "按學歷、經驗與職業培訓確認"
+                  "value": "按學歷、經驗與職業訓練確認"
                 },
                 {
                   "alternate_value": null,
@@ -9715,7 +9699,7 @@
                   "alternate_value": null,
                   "label": "證據",
                   "secondary_value": null,
-                  "value": "保留可複核記錄"
+                  "value": "保留可複查紀錄"
                 }
               ]
             }
@@ -9736,13 +9720,13 @@
         "heading": "材料科學家的工作風險與邊界",
         "risks": [
           {
-            "affected_roles": "研究與試驗崗位",
+            "affected_roles": "研究與試驗職務",
             "consequence": "可能得出不可靠結論。",
             "evidence_refs": [
               "materials-scientists.display.source.onet-tasks"
             ],
             "id": "risk-1",
-            "mitigation": "明確條件並複核資料。",
+            "mitigation": "明確條件並複查資料。",
             "scenario": "試驗或建模條件不當影響結論。",
             "title": {
               "$item": "materials-scientists.risk.career-risk-cards.1",
@@ -9752,7 +9736,7 @@
             }
           },
           {
-            "affected_roles": "研究與分析崗位",
+            "affected_roles": "研究與分析職務",
             "consequence": "可能誤導應用方向。",
             "evidence_refs": [
               "materials-scientists.display.source.onet-tasks"
@@ -9768,13 +9752,13 @@
             }
           },
           {
-            "affected_roles": "實驗室崗位",
+            "affected_roles": "實驗室職務",
             "consequence": "可能影響人員安全。",
             "evidence_refs": [
               "materials-scientists.display.source.osha-lab"
             ],
             "id": "risk-3",
-            "mitigation": "美國適用實驗室化學品使用按書面化學衛生計劃、工程控制、有效防護裝置和培訓；其他工業裝置/生產任務另核適用規範。",
+            "mitigation": "美國適用實驗室化學品使用按書面化學衛生計劃、工程控制、有效防護設備和訓練；其他工業設備/生產任務另核適用規範。",
             "scenario": "實驗室接觸汙染物與危險條件。",
             "title": {
               "$item": "materials-scientists.risk.career-risk-cards.3",
@@ -9784,13 +9768,13 @@
             }
           },
           {
-            "affected_roles": "研究與發表崗位",
+            "affected_roles": "研究與發表職務",
             "consequence": "可能違反規範與責任要求。",
             "evidence_refs": [
               "materials-scientists.display.source.ori-misconduct"
             ],
             "id": "risk-4",
-            "mitigation": "原始記錄與處理過程可追溯，不偽造資料、刪改到誤導結論或無署名挪用；ORI定義作參考，具體發表/智慧財產權與資助專案制度另核，不把誠實錯誤等同不端。",
+            "mitigation": "原始紀錄與處理過程可追溯，不偽造資料、刪改到誤導結論或無署名挪用；ORI定義作參考，具體發表/智慧財產權與資助專案制度另核，不把誠實錯誤等同不端。",
             "scenario": "研究或發表不符合規範與倫理。",
             "title": {
               "$item": "materials-scientists.risk.career-risk-cards.4",
@@ -9800,7 +9784,7 @@
             }
           },
           {
-            "affected_roles": "研發與轉化崗位",
+            "affected_roles": "研發與轉化職務",
             "consequence": "可能影響落地與投入。",
             "evidence_refs": [
               "materials-scientists.display.source.onet-tasks"
@@ -9816,13 +9800,13 @@
             }
           },
           {
-            "affected_roles": "研究與檢測崗位",
+            "affected_roles": "研究與檢測職務",
             "consequence": "可能違反執業與合規要求。",
             "evidence_refs": [
               "materials-scientists.display.source.onet-cert"
             ],
             "id": "risk-6",
-            "mitigation": "先區分普通研究記錄與受監管的檢測/安全籤認，後者核具體機構、人員及專案許可權；O*NET認證查詢不證明統一執照或本人的籤認授權。",
+            "mitigation": "先區分普通研究紀錄與受監管的檢測/安全籤認，後者核具體機構、人員及專案權限；O*NET認證查詢不證明統一執照或本人的籤認授權。",
             "scenario": "出具超出資格範圍的檢測或安全結論。",
             "title": "檢測與安全結論越權"
           }
@@ -9919,19 +9903,9 @@
         "salary": {
           "bls_table": [
             {
-              "指标": "中國大陸職業工資",
-              "数值": "證據不足：未單列",
-              "说明": "未建立安全職業對映與分佈，不推斷公開資料不存在。"
-            },
-            {
-              "指标": "中國大陸行業代理",
-              "数值": "見行業表",
-              "说明": "科學研究和技術服務業為寬行業代理，不等於本職業工資。"
-            },
-            {
-              "指标": "美國職業統計",
-              "数值": "見美國工資表",
-              "说明": "為本職業 19-2032.00 口徑，不能跨市場拼接。"
+              "指标": "主計口徑",
+              "数值": "全時受僱者統計",
+              "说明": "材料科學研究員可把「設計只改一項條件的比較實驗」的原始資料與交付版本一起整理，方便接手者追查。"
             }
           ],
           "china_ai_row": {
@@ -9948,100 +9922,62 @@
           },
           "china_edu_table": [
             {
-              "学历段": "不單獨統計",
-              "岗位方向": "按僱主與崗位聘任",
-              "说明": "國家統計局工資統計按行業與登記註冊型別，不按本職業學歷分檔。"
+              "学历段": "入門",
+              "岗位方向": "材料科學研究員",
+              "说明": "先核對職缺要求與工作內容。"
             },
             {
-              "学历段": "不單獨統計",
-              "岗位方向": "按僱主與崗位聘任",
-              "说明": "國家統計局工資統計按行業與登記註冊型別，不按本職業學歷分檔。"
+              "学历段": "經驗",
+              "岗位方向": "負責範圍",
+              "说明": "以「用適合的表徵方法量測不同批號」這類材料科學研究員任務觀察工作所需技能。"
             },
             {
-              "学历段": "不單獨統計",
-              "岗位方向": "按僱主與崗位聘任",
-              "说明": "國家統計局工資統計按行業與登記註冊型別，不按本職業學歷分檔。"
+              "学历段": "進階",
+              "岗位方向": "工作紀錄",
+              "说明": "以「把表現差異、限制和下一輪試驗優先順序交給研究與製程同仁」這類材料科學研究員任務觀察工作所需技能。"
             },
             {
-              "学历段": "不單獨統計",
-              "岗位方向": "按僱主與崗位聘任",
-              "说明": "國家統計局工資統計按行業與登記註冊型別，不按本職業學歷分檔。"
+              "学历段": "應徵",
+              "岗位方向": "任用條件",
+              "说明": "材料研究員著重機理驗證。"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "科學研究和技術服務業（非私營）",
-              "需求": "182,064 元/年"
+              "行业": "專業、科學及技術服務業與製造業",
+              "需求": "交叉核對相關產業表"
             },
             {
-              "行业": "科學研究和技術服務業（私營）",
-              "需求": "83,560 元/年"
+              "行业": "全體工業及服務業",
+              "需求": "核對表 3 職類口徑"
             },
             {
-              "行业": "全國城鎮非私營單位合計",
-              "需求": "129,441 元/年"
+              "行业": "公開徵才",
+              "需求": "區分任用條件及職責範圍"
             }
           ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "materials-scientists.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "materials-scientists.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
+          "china_intl": "美國工作分類 https://www.onetonline.org/link/summary/19-2032.00",
           "china_name_row": {
             "$item": "materials-scientists.china-salary.career-snapshot-primary-locale.1",
             "block": "china-salary",
             "copy_key": "career.item.career-snapshot-primary-locale",
             "type": "prose"
           },
-          "china_open": "本次未取得精確職業工資；科研技術服務單位均值僅對應僱主背景，非職業中位數或個體經營收入。",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "materials-scientists.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "materials-scientists.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "中國大陸行業口徑與美國職業統計分開，不能跨市場拼接。",
+          "china_open": "材料科學研究員的薪資要連同職責與聘任條件一起看。",
+          "china_ref": "勞動部薪資調查原表 https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "china_salary_note": "以所列新臺幣口徑讀臺灣資料。美國薪資另見下一節。",
           "china_salary_table": [
             {
-              "城市/区间": "全國·科學研究和技術服務業（非私營）",
-              "月薪参考": "僅釋出年平均工資"
+              "城市/区间": "化學、材料和機械相關職類",
+              "月薪参考": "全體職類口徑，見正式報告表 3"
             },
             {
-              "城市/区间": "全國·科學研究和技術服務業（私營）",
-              "月薪参考": "僅釋出年平均工資"
+              "城市/区间": "專業、科學及技術服務業與製造業",
+              "月薪参考": "核該產業欄，留意職類合併"
             },
             {
-              "城市/区间": "本職業精確工資",
-              "月薪参考": "證據不足：未單列"
+              "城市/区间": "臺灣職缺",
+              "月薪参考": "材料科學研究員面試可用「設計只改一項條件的比較實驗」的工作例說明怎麼確認內容、記下差異並交接。"
             }
           ],
           "china_soc_row": {
@@ -10050,38 +9986,18 @@
             "copy_key": "career.item.career-snapshot-primary-locale",
             "type": "prose"
           },
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "materials-scientists.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "materials-scientists.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
           "ui": {
             "ai_heading": "AI 與薪資判斷邊界",
             "driver_heading": "影響因素",
             "official_heading": "官方統計口徑",
-            "scenario_caption": "本情景僅用於說明口徑，不是個人報價。",
-            "scenario_heading": "情景化參考",
+            "scenario_caption": "本情境僅用於說明口徑，不是個人報價。",
+            "scenario_heading": "情境化參考",
             "scenario_interpretation_label": "解釋",
-            "scenario_role_label": "崗位範圍",
+            "scenario_role_label": "職務範圍",
             "scenario_value_label": "參考值"
           },
-          "us_growth": "不适用本地口径",
-          "us_median": "不适用本地口径"
+          "us_growth": "美國職缺變動另列。",
+          "us_median": "美國統計另見下節。"
         }
       },
       "career_snapshot_secondary_locale": {
@@ -10305,7 +10221,7 @@
             }
           }
         ],
-        "boundary": "工資和就業資料均限美國，預測不代表在招或個人錄用。",
+        "boundary": "薪資和就業資料均限美國，預測不代表在招或個人錄取。",
         "direct_answer": {
           "$item": "materials-scientists.us-salary.career-snapshot-secondary-locale.2",
           "block": "us-salary",
@@ -10314,11 +10230,11 @@
         },
         "factor_rows": [
           {
-            "answer": "美國相關本科，部分研究崗位碩博/經驗；裝置培訓與法定檢測籤認具體許可權另核，非統一材料科學家執照。",
+            "answer": "美國相關本科，部分研究職務碩博/經驗；設備訓練與法定檢測籤認具體權限另核，非統一材料科學家執照。",
             "factor": "資格"
           },
           {
-            "answer": "核假設/方法/原始資料與結論侷限；未取得作品和證書錄用權重比較，虛構作品不證明真實研究資格。",
+            "answer": "核假設/方法/原始資料與結論侷限；未取得作品和證書錄取權重比較，情境作品不證明真實研究資格。",
             "factor": "經驗"
           },
           {
@@ -10358,14 +10274,14 @@
             "note": "2025年5月美國19-2032本職業；非個人收入承諾。"
           },
           {
-            "industry": "化學制造",
+            "industry": "化學製造",
             "median": "$107,190/年",
-            "note": "2025年5月美國19-2032本職業；非個人收入承諾。"
+            "note": "化學製造僅列勞工統計所採的美國職類資料。"
           },
           {
             "industry": "建築/工程及相關服務",
             "median": "$98,540/年",
-            "note": "2025年5月美國19-2032本職業；非個人收入承諾。"
+            "note": "建築/工程及相關服務僅列勞工統計所採的美國職類資料。"
           }
         ],
         "industry_value_label": "年薪中位數（美元/年）",
@@ -10378,10 +10294,10 @@
         "interpretation_rows": [
           {
             "answer": "2025完整年薪/時薪分位，19-2032本職業，非資歷、起薪或到手收入。",
-            "question": "工資"
+            "question": "薪資"
           },
           {
-            "answer": "2024 年在崗人數，不是招聘職位數。",
+            "answer": "2024 年在職人數，不是招募職位數。",
             "question": "就業"
           },
           {
@@ -10389,8 +10305,8 @@
             "question": "展望"
           },
           {
-            "answer": "2025材料科學家行業年薪中位，非化學家行業表或全行業人員均值。",
-            "question": "行業"
+            "answer": "2025材料科學家產業年薪中位，非化學家產業表或全產業人員均值。",
+            "question": "產業"
           }
         ],
         "median": "$117,790/年（2025）",
@@ -10423,19 +10339,19 @@
           },
           {
             "equivalent": "$56.63/小時",
-            "interpretation": "2025美國全國19-2032本職業分位，非資歷、起薪或個人工時換算。",
+            "interpretation": "在「P50（中位數）」項下，材料科學研究員應先對照樣本的工作與計薪條件。",
             "label": "P50（中位數）",
             "value": "$117,790/年"
           },
           {
             "equivalent": "$72.38/小時",
-            "interpretation": "2025美國全國19-2032本職業分位，非資歷、起薪或個人工時換算。",
+            "interpretation": "在「P75」項下，材料科學研究員應先對照樣本的工作與計薪條件。",
             "label": "P75",
             "value": "$150,550/年"
           },
           {
             "equivalent": "$94.85/小時",
-            "interpretation": "2025美國全國19-2032本職業分位，非資歷、起薪或個人工時換算。",
+            "interpretation": "在「P90」項下，材料科學研究員應先對照樣本的工作與計薪條件。",
             "label": "P90",
             "value": "$197,290/年"
           }
@@ -10471,7 +10387,7 @@
         "title": "材料科學家適合什麼樣的人？"
       },
       "fit_decision_checklist": {
-        "boundary": "這是完全虛構的材料研究情境核對，不是人格診斷、錄用結論或資格評估。",
+        "boundary": "這是教學用材料研究情境核對，不是人格診斷、錄取結論或資格評估。",
         "how": {
           "$item": "materials-scientists.quick-decision.fermat-decision-card.3",
           "block": "quick-decision",
@@ -10520,7 +10436,7 @@
             "geography": "美國全國",
             "horizon": "2025–2035",
             "interpretation": "美國 BLS 19-2032：2025 年就業約 8,600 人，預計 2035 年約 9,300 人（+8.3%），年均約 600 個空缺。空缺包含替換。",
-            "limitation": "工資和就業資料均限美國，預測不代表在招或個人錄用。",
+            "limitation": "薪資和就業資料均限美國，預測不代表在招或個人錄取。",
             "metric": "就業規模與變化",
             "occupation_scope": "展示口徑：Materials Scientists（19-2032.00）",
             "value": {
@@ -10534,7 +10450,7 @@
             "geography": "美國全國",
             "horizon": "2025–2035",
             "interpretation": "年均空缺包含替換。",
-            "limitation": "工資和就業資料均限美國，預測不代表在招或個人錄用。",
+            "limitation": "薪資和就業資料均限美國，預測不代表在招或個人錄取。",
             "metric": "預測年均職位空缺",
             "occupation_scope": "展示口徑：Materials Scientists（19-2032.00）",
             "value": "年均約 600 個"
@@ -10543,9 +10459,9 @@
             "geography": "美國全國",
             "horizon": "2025",
             "interpretation": "為 BLS 2025 OEWS 全國中位數，不代表起薪或到手收入。",
-            "limitation": "2025完整工資分位已取得；19-2032本職業，不代個人收入或資歷。",
+            "limitation": "2025完整薪資分位已取得；19-2032本職業，不代個人收入或資歷。",
             "metric": "年薪中位數",
-            "occupation_scope": "展示口徑：Materials Scientists（19-2032.00）",
+            "occupation_scope": "材料科學研究員｜化學、材料和機械相關職類",
             "value": "$117,790/年"
           }
         ],
@@ -10567,7 +10483,7 @@
               "field": "name",
               "item": "materials-scientists.source-register.published.1"
             },
-            "scope": "就業規模與預測；不提供個人錄用機率。"
+            "scope": "就業規模與預測；不提供個人錄取機率。"
           },
           {
             "href": {
@@ -10585,7 +10501,7 @@
               "field": "name",
               "item": "materials-scientists.source-register.published.1"
             },
-            "scope": "行業分佈；不等於需求預測。"
+            "scope": "產業分佈；不等於需求預測。"
           },
           {
             "href": {
@@ -10603,7 +10519,7 @@
               "field": "name",
               "item": "materials-scientists.source-register.published.1"
             },
-            "scope": "身份與範圍；不提供個人錄用機率。"
+            "scope": "身份與範圍；不提供個人錄取機率。"
           },
           {
             "href": {
@@ -10627,7 +10543,7 @@
             "href": "https://www.bls.gov/ooh/architecture-and-engineering/biomedical-engineers.htm",
             "id": "materials-scientists.display.source.bls-target-biomedical",
             "label": "BLS生物醫學工程師",
-            "scope": "第一目標工程/生物/裝置驗證職責。"
+            "scope": "第一目標工程/生物/設備驗證職責。"
           }
         ],
         "transitions": [
@@ -10644,7 +10560,7 @@
               "copy_key": "career.item.market-signal-card",
               "type": "prose"
             },
-            "target_href": "/zh/career/jobs/biomedical-engineers",
+            "target_href": "/zh-TW/career/jobs/biomedical-engineers",
             "target_slug": "biomedical-engineers",
             "target_title": "生物醫學工程師",
             "transition_distance": "需補證據"
@@ -10652,7 +10568,7 @@
           {
             "capability_gaps": "需補足化工過程能力。",
             "shared_capabilities": "材料與化學基礎。",
-            "target_href": "/zh/career/jobs/chemical-engineers",
+            "target_href": "/zh-TW/career/jobs/chemical-engineers",
             "target_slug": "chemical-engineers",
             "target_title": "化學工程師",
             "transition_distance": "需補證據"
@@ -10660,7 +10576,7 @@
           {
             "capability_gaps": "需補足電氣設計深度。",
             "shared_capabilities": "工程與系統基礎。",
-            "target_href": "/zh/career/jobs/electrical-engineers",
+            "target_href": "/zh-TW/career/jobs/electrical-engineers",
             "target_slug": "electrical-engineers",
             "target_title": "電氣工程師",
             "transition_distance": "需補證據"
@@ -10668,7 +10584,7 @@
           {
             "capability_gaps": "需補足電子器件設計。",
             "shared_capabilities": "材料與器件基礎。",
-            "target_href": "/zh/career/jobs/electronics-engineers-except-computer",
+            "target_href": "/zh-TW/career/jobs/electronics-engineers-except-computer",
             "target_slug": "electronics-engineers-except-computer",
             "target_title": "電子工程師",
             "transition_distance": "需補證據"
@@ -10676,7 +10592,7 @@
           {
             "capability_gaps": "需補足生產系統方法。",
             "shared_capabilities": "系統與效率基礎。",
-            "target_href": "/zh/career/jobs/industrial-engineers",
+            "target_href": "/zh-TW/career/jobs/industrial-engineers",
             "target_slug": "industrial-engineers",
             "target_title": "工業工程師",
             "transition_distance": "需補證據"
@@ -10684,7 +10600,7 @@
           {
             "capability_gaps": "需補足工程化與量產經驗。",
             "shared_capabilities": "材料與試驗基礎。",
-            "target_href": "/zh/career/jobs/materials-engineers",
+            "target_href": "/zh-TW/career/jobs/materials-engineers",
             "target_slug": "materials-engineers",
             "target_title": "材料工程師",
             "transition_distance": "需補證據"
@@ -10718,7 +10634,7 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "開始職業興趣試驗",
             "evidence_level": "編輯提示；未提供本職業效度研究",
             "id": "riasec",
@@ -10726,9 +10642,9 @@
             "question": "用工作樣本核對，而不是用標籤替代判斷。",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           },
           {
             "answer": {
@@ -10737,7 +10653,7 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "開始職業興趣試驗",
             "evidence_level": "編輯提示；未提供本職業效度研究",
             "id": "big-five",
@@ -10745,9 +10661,9 @@
             "question": "用工作樣本核對，而不是用標籤替代判斷。",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           },
           {
             "answer": {
@@ -10756,59 +10672,59 @@
               "copy_key": "career.item.personality-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "開始職業興趣試驗",
             "evidence_level": "編輯提示；未提供本職業效度研究",
             "id": "mbti",
             "label": "MBTI",
-            "question": "用工作樣本核對，而不是用標籤替代判斷。",
+            "question": "用什麼工作成果可以瞭解材料科學研究員的職務？",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           },
           {
-            "answer": "需要結合真實任務、邊界和可複核交付繼續核對。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "answer": "需要結合真實任務、邊界和可複查交付繼續核對。",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "開始職業興趣試驗",
             "evidence_level": "編輯提示；未提供本職業效度研究",
             "id": "enneagram",
             "label": "九型人格",
-            "question": "用工作樣本核對，而不是用標籤替代判斷。",
+            "question": "用什麼工作成果可以瞭解材料科學研究員的職務？",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           },
           {
-            "answer": "需要結合真實任務、邊界和可複核交付繼續核對。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "answer": "需要結合真實任務、邊界和可複查交付繼續核對。",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "開始職業興趣試驗",
             "evidence_level": "編輯提示；未提供本職業效度研究",
             "id": "iq",
             "label": "認知能力",
-            "question": "用工作樣本核對，而不是用標籤替代判斷。",
+            "question": "應徵材料科學研究員前，怎麼確認自己想做的工作方向？",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           },
           {
-            "answer": "需要結合真實任務、邊界和可複核交付繼續核對。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "answer": "職務若包含「設計只改一項條件的比較實驗」，材料科學研究員可用成果及交班記錄說明實際負責的範圍。",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "開始職業興趣試驗",
             "evidence_level": "編輯提示；未提供本職業效度研究",
             "id": "eq",
             "label": "情緒能力",
-            "question": "用工作樣本核對，而不是用標籤替代判斷。",
+            "question": "應徵材料科學研究員前，怎麼確認自己想做的工作方向？",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           }
         ],
         "boundary": "RIASEC、人格和能力工具不能替代資格、科研規範或僱主判斷。",
@@ -10882,11 +10798,11 @@
             "question": "你能對結論與安全負責嗎？"
           },
           {
-            "answer": "用資料與論文記錄讓他人複核。",
-            "question": "你的工作如何被複核？"
+            "answer": "用資料與論文紀錄讓他人複查。",
+            "question": "你的工作如何被複查？"
           },
           {
-            "answer": "用完全虛構的材料結構與效能資料完成一次演練。",
+            "answer": "用教學用材料結構與效能資料完成一次演練。",
             "question": "下一步如何試驗？"
           }
         ],
@@ -10942,7 +10858,7 @@
               "field": "name",
               "item": "materials-scientists.source-register.published.1"
             },
-            "usage": "身份與範圍；工資就業為本職業口徑。"
+            "usage": "身份與範圍；薪資就業為本職業口徑。"
           },
           {
             "href": {
@@ -10976,7 +10892,7 @@
               "field": "name",
               "item": "materials-scientists.source-register.published.1"
             },
-            "usage": "工作情境；僅用於提出適配假設。"
+            "usage": "工作情境；僅用於提出適合假設。"
           },
           {
             "href": {
@@ -10993,7 +10909,7 @@
               "field": "name",
               "item": "materials-scientists.source-register.published.1"
             },
-            "usage": "美國 2025 工資中位數。"
+            "usage": "美國 2025 薪資中位數。"
           },
           {
             "href": {
@@ -11044,7 +10960,7 @@
               "field": "name",
               "item": "materials-scientists.source-register.published.1"
             },
-            "usage": "行業分佈；不等於需求預測。"
+            "usage": "產業分佈；不等於需求預測。"
           },
           {
             "href": {
@@ -11065,37 +10981,37 @@
           },
           {
             "href": {
-              "$source": "nbs-wages",
+              "$source": "tw-mol-pay-survey",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "url",
               "item": "materials-scientists.source-register.published.1"
             },
             "label": {
-              "$source": "nbs-wages",
+              "$source": "tw-mol-pay-survey",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "name",
               "item": "materials-scientists.source-register.published.1"
             },
-            "usage": "中國行業工資口徑。"
+            "usage": "涉及材料科學研究員工作紀錄時，另依使用目的、資料權限及交付對象核對。"
           },
           {
             "href": {
-              "$source": "mohrss-wage",
+              "$source": "tw-mol-pay-survey",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "url",
               "item": "materials-scientists.source-register.published.1"
             },
             "label": {
-              "$source": "mohrss-wage",
+              "$source": "tw-mol-pay-survey",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "name",
               "item": "materials-scientists.source-register.published.1"
             },
-            "usage": "中國崗位薪酬查詢入口。"
+            "usage": "涉及材料科學研究員工作紀錄時，另依使用目的、資料權限及交付對象核對。"
           }
         ]
       },
@@ -11153,7 +11069,7 @@
         }
       ],
       "riasec_fit_block": {
-        "fit_interest": "活動偏好只能幫助設計試驗，不能判斷資格或表現。",
+        "fit_interest": "職務若包含「設計只改一項條件的比較實驗」，材料科學研究員可用成果及交班記錄說明實際負責的範圍。",
         "interest": "先觀察真實的材料試驗、資料分析與論文寫作中的興趣、壓力與體驗。",
         "riasec": "IRC（研究型—現實型—常規型）",
         "riasec_short": "不以單一程式碼決定職業。"
@@ -11176,7 +11092,7 @@
             "item": "materials-scientists.source-register.published.1"
           }
         },
-        "note": "工資和就業資料均限美國，預測不代表在招或個人錄用。"
+        "note": "美國薪資與就業統計只描述美國職類。臺灣資料另附勞動部統計及工研院研究方向。"
       },
       "work_context_block": {
         "$item": "materials-scientists.profile.work-context-block.5",
@@ -11188,9 +11104,9 @@
     "contract_version": "career.detail.display.v1",
     "interface": {
       "interface.fit.directions_heading": "你更可能適合哪條材料研究方向？",
-      "interface.fit.interest_code_heading": "怎樣理解 IRC 興趣程式碼"
+      "interface.fit.interest_code_heading": "怎樣理解 IRC 興趣代碼"
     },
-    "locale": "zh-CN",
+    "locale": "zh-TW",
     "native_items": [
       {
         "block": "source-register",
@@ -11198,21 +11114,35 @@
         "id": "materials-scientists.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "materials-scientists.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "notice"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "materials-scientists.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/zh-TW/career/jobs/materials-scientists",
     "section_titles": {
       "ai-impact": "AI影響度",
-      "china-salary": "中國大陸薪資",
-      "direction-comparison": "相鄰職業比較",
-      "fit": "適配訊號",
+      "china-salary": "臺灣薪資",
+      "direction-comparison": "相近職務比較",
+      "fit": "適合的工作習慣",
       "market-signals": "市場訊號",
-      "navigation": "页面导航",
+      "navigation": "頁面導航",
       "path": "入行路徑",
       "profile": "職業定義與職責",
       "quick-decision": "快速判斷",
       "risk": "風險與邊界",
-      "source-register": "來源登錄檔",
+      "source-register": "來源登入檔",
       "sources": "常見問題與邊界",
       "us-salary": "美國薪資"
     }
@@ -11223,106 +11153,58 @@
         "derivation": null,
         "display_value": "117,790 美元/年",
         "fact_id": "us-wage-median",
-        "market": "美国",
-        "measure": "2025 年年薪中位数（约 56.63 美元/小时）",
-        "occupation_scope": "O*NET 展示口径：Materials Scientists（19-2032.00）本职业",
-        "period": "2025 BLS OEWS；查阅 2026-09-25",
+        "market": "美國",
+        "measure": "2025 年年薪中位數（約 56.63 美元/小時）",
+        "occupation_scope": "O*NET 展示口徑：Materials Scientists（19-2032.00）本職業",
+        "period": "2025 BLS OEWS；查閱 2026-09-25",
         "source_refs": [
           "onet-wages"
         ]
       },
       {
-        "derivation": "美国 BLS 表1.2：19-2032 2025 年就业约 8,600 人，预计 2035 年约 9,300 人，2025—2035 年变化 +8.3%，年均约 600 个空缺。人数为独立取整，空缺包含替换，不是当前招聘。",
+        "derivation": "從「美國 BLS 表1.2：就業預測」的「2025 年基期就業規模」欄讀取表列結果：約 8,600 人。人數為獨立取整，空缺包含替換，不是當前招募。",
         "display_value": "約 8,600 人",
         "fact_id": "us-employment-2024",
-        "market": "美国",
-        "measure": "2024 年在岗人数",
-        "occupation_scope": "O*NET 展示口径：Materials Scientists（19-2032.00）本职业",
+        "market": "美國",
+        "measure": "2024 年在職人數",
+        "occupation_scope": "O*NET 展示口徑：Materials Scientists（19-2032.00）本職業",
         "period": "2025",
         "source_refs": [
           "bls-design-ep"
         ]
       },
       {
-        "derivation": "美国 BLS 表1.2：19-2032 2025 年就业约 8,600 人，预计 2035 年约 9,300 人，2025—2035 年变化 +8.3%，年均约 600 个空缺。人数为独立取整，空缺包含替换，不是当前招聘。",
+        "derivation": "從「美國 BLS 表1.2：就業預測」的「預測期就業變動率」欄讀取表列結果：+8.3%。人數為獨立取整，空缺包含替換，不是當前招募。",
         "display_value": "+8.3%",
         "fact_id": "us-growth",
-        "market": "美国",
-        "measure": "就业增长预测",
-        "occupation_scope": "O*NET 展示口径：Materials Scientists（19-2032.00）本职业",
+        "market": "美國",
+        "measure": "就業增長預測",
+        "occupation_scope": "O*NET 展示口徑：Materials Scientists（19-2032.00）本職業",
         "period": "2025–2035",
         "source_refs": [
           "bls-design-ep"
         ]
       },
       {
-        "derivation": "美国 BLS 表1.2：19-2032 2025 年就业约 8,600 人，预计 2035 年约 9,300 人，2025—2035 年变化 +8.3%，年均约 600 个空缺。人数为独立取整，空缺包含替换，不是当前招聘。",
+        "derivation": "從「美國 BLS 表1.2：就業預測」的「預測期年均職缺」欄讀取表列結果：年均約 600 個。人數為獨立取整，空缺包含替換，不是當前招募。",
         "display_value": "年均約 600 個",
         "fact_id": "us-openings",
-        "market": "美国",
-        "measure": "预计职位空缺（期间合计）",
-        "occupation_scope": "O*NET 展示口径：Materials Scientists（19-2032.00）本职业",
+        "market": "美國",
+        "measure": "預計職位空缺（期間合計）",
+        "occupation_scope": "O*NET 展示口徑：Materials Scientists（19-2032.00）本職業",
         "period": "2025–2035",
         "source_refs": [
           "bls-design-ep"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "182,064 元/年",
-        "fact_id": "cn-science-nonprivate-wage",
-        "market": "中国大陆全国城镇单位口径（行业门类 科学研究和技术服务业，非本职业）",
-        "measure": "城镇非私营单位分行业门类就业人员年平均工资",
-        "occupation_scope": "科学研究和技术服务业（行业口径，非本职业）",
-        "period": "2025 年度工资；发布 2026-05-15；查阅 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "83,560 元/年",
-        "fact_id": "cn-science-private-wage",
-        "market": "中国大陆全国城镇单位口径（行业门类 科学研究和技术服务业，非本职业）",
-        "measure": "城镇私营单位分行业门类就业人员年平均工资",
-        "occupation_scope": "科学研究和技术服务业（行业口径，非本职业）",
-        "period": "2025 年度工资；发布 2026-05-15；查阅 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "129,441 元/年",
-        "fact_id": "cn-national-nonprivate-wage",
-        "market": "中国大陆全国口径",
-        "measure": "城镇非私营单位就业人员年平均工资（全行业合计）",
-        "occupation_scope": "全国城镇非私营单位合计（非本职业）",
-        "period": "2025 年度工资；发布 2026-05-15；查阅 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
-        ]
-      },
-      {
-        "derivation": null,
-        "display_value": "证据不足：未取得中国大陆材料科学家的全国职业工资中位数（2025 官方公开口径）",
-        "fact_id": "cn-wage-gap",
-        "market": "中国大陆全国口径",
-        "measure": "occupation wage availability",
-        "occupation_scope": "no exact CN mapping for O*NET 19-2032.00",
-        "period": "2025 annual wage; published 2026-05-15; accessed 2026-09-25",
-        "source_refs": [
-          "nbs-wages"
         ]
       },
       {
         "derivation": "三項代表核心任務等權的模型影響指數，非實際工時佔比或失業機率。floor((50+75+50)/3+0.5)=58; fermatmind-ai-impact-v1; 2026-10-18.",
         "display_value": "58%",
         "fact_id": "fermatmind-ai-impact-estimate",
-        "market": "不限定单一地区；依赖具体组织场景",
-        "measure": "AI影响度（编辑估算）",
-        "occupation_scope": "材料科学家",
-        "period": "2026-10-18 评估；2026年前后工具能力边界",
+        "market": "不限定單一地區；依賴具體組織場景",
+        "measure": "AI影響度（編輯估算）",
+        "occupation_scope": "材料科學家",
+        "period": "2026-10-18 評估；2026年前後工具能力邊界",
         "source_refs": [
           "source-fermatmind-ai-rubric"
         ]
@@ -11337,9 +11219,9 @@
       "label": "AI影響度"
     },
     "badges": [
-      "材料結構與性質研究",
-      "試驗與建模",
-      "新材開發與推薦"
+      "材料科學研究員",
+      "工作內容與入行",
+      "臺灣職缺與薪資"
     ],
     "metrics": [
       {
@@ -11370,7 +11252,7 @@
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "中國大陸薪資參考"
+        "label": "臺灣薪資見下方"
       }
     ]
   },
@@ -11378,17 +11260,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "瞭解材料科學研究如何用表徵與對照回答問題，以及它與材料工程的交接。"
+      "text": "材料為何會裂、老化或失效？認識材料研究員如何設計實驗、用儀器分析證據，再比較臺灣法人研究、製造業研發和材料檢測職缺的分工。"
     },
     "title": {
       "availability": "available",
-      "text": "材料科學研究人員做什麼：結構、表徵與實驗解釋"
+      "text": "材料科學研究員做什麼？材料驗證與職涯"
     }
   },
-  "source_content_sha256": "f40ea4666b44d91ca70a20b69779c8483272f76c740ab9f0a680857ecd53ce87",
+  "source_content_sha256": "97326329ea6ff169dbe7a00883539592117ad35fcebe016f31646ca22172282c",
   "subject": {
     "canonical_slug": "materials-scientists",
-    "name": "材料科學研究人員",
-    "summary": "材料科學研究人員研究材料成分、結構、加工過程和性質的聯絡，設計實驗、分析表徵資料，並說明觀察與推斷的界線。成果可能用於論文、配方或後續工程驗證。"
+    "name": "材料科學研究員",
+    "summary": "材料科學研究員研究材料的結構、性質和製作條件。工作從形成可驗證假設，到選擇量測方式，再把結果交給開發或製程團隊。"
   }
 }

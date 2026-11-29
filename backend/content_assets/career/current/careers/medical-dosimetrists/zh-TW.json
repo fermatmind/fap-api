@@ -140,7 +140,13 @@
       "item:medical-dosimetrists.path.career-path-block.8": {
         "status": "pending_mapping"
       },
+      "item:medical-dosimetrists.path.career-path-block.tw": {
+        "status": "pending_mapping"
+      },
       "item:medical-dosimetrists.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:medical-dosimetrists.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
       "item:medical-dosimetrists.path.recruitment-sample.1": {
@@ -152,13 +158,28 @@
       "item:medical-dosimetrists.profile.career-quick-answers-block.9": {
         "status": "pending_mapping"
       },
+      "item:medical-dosimetrists.profile.career-quick-answers-block.tw": {
+        "status": "pending_mapping"
+      },
+      "item:medical-dosimetrists.profile.career-quick-answers-block.tw-entry": {
+        "status": "pending_mapping"
+      },
+      "item:medical-dosimetrists.profile.career-quick-answers-block.tw-role": {
+        "status": "pending_mapping"
+      },
       "item:medical-dosimetrists.profile.definition-block.1": {
         "status": "pending_mapping"
       },
       "item:medical-dosimetrists.profile.definition-block.10": {
         "status": "pending_mapping"
       },
+      "item:medical-dosimetrists.profile.definition-block.tw": {
+        "status": "pending_mapping"
+      },
       "item:medical-dosimetrists.profile.onet-structured-fields-block.7": {
+        "status": "pending_mapping"
+      },
+      "item:medical-dosimetrists.profile.onet-structured-fields-block.tw": {
         "status": "pending_mapping"
       },
       "item:medical-dosimetrists.profile.responsibilities-block.2": {
@@ -170,10 +191,16 @@
       "item:medical-dosimetrists.profile.responsibilities-block.4": {
         "status": "pending_mapping"
       },
+      "item:medical-dosimetrists.profile.responsibilities-block.tw": {
+        "status": "pending_mapping"
+      },
       "item:medical-dosimetrists.profile.work-context-block.5": {
         "status": "pending_mapping"
       },
       "item:medical-dosimetrists.profile.work-context-block.6": {
+        "status": "pending_mapping"
+      },
+      "item:medical-dosimetrists.profile.work-context-block.tw": {
         "status": "pending_mapping"
       },
       "item:medical-dosimetrists.quick-decision.fermat-decision-card.1": {
@@ -7227,7 +7254,7 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "如果你願意在電腦前反覆核版本、把偏差寫清並讓同事複核，可先探索醫學劑量師。"
+              "如果你願意在電腦前反覆核版本、把偏差寫清並讓同事複查，可先探索放射治療劑量規劃人員。"
             ]
           },
           "id": "medical-dosimetrists.quick-decision.fermat-decision-card.1",
@@ -7242,7 +7269,7 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "放療醫師決定處方並複核批准計劃；劑量師據此準備計劃、核對記錄並交接；醫學物理師負責其許可權內的物理複核和質保，放射治療技師執行獲批計劃。任務可能有交集，簽署與升級按機構授權。"
+              "放療醫師決定處方並複查核準計劃；劑量師據此準備計劃、核對紀錄並交接；醫學物理師負責其權限內的物理複查和質保，放射治療技師執行獲批計劃。任務可能有交集，簽署與通報上級按機構授權。"
             ]
           },
           "id": "medical-dosimetrists.quick-decision.fermat-decision-card.2",
@@ -7257,7 +7284,7 @@
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "先到入行區做 D01：拿三份虛構文件，按版本、逐項記錄和批准狀態作紙面交接。"
+              "臺灣院所可由醫學物理師等職務分擔，名稱和美國 medical dosimetrist 的分類不同，面試時也可說明「確認影像及計畫檔案的識別資訊、處方版本和團隊交辦內容」所需的資料。"
             ]
           },
           "id": "medical-dosimetrists.quick-decision.fermat-decision-card.3",
@@ -7271,7 +7298,7 @@
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "練習觀察的是文件核驗與交接習慣。臨床計劃、質保與批准需要相應訓練和機構授權。"
+              "練習觀察的是檔案核對與交接習慣。臨床計劃、質保與核准需要相應訓練和機構授權。"
             ]
           },
           "id": "medical-dosimetrists.quick-decision.fermat-decision-card.4",
@@ -7293,7 +7320,7 @@
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "放療醫師決定處方並複核批准計劃；劑量師據此準備計劃、核對記錄並交接；醫學物理師負責其許可權內的物理複核和質保，放射治療技師執行獲批計劃。任務可能有交集，簽署與升級按機構授權。"
+              "放療醫師決定處方並複查核準計劃；劑量師據此準備計劃、核對紀錄並交接；醫學物理師負責其權限內的物理複查和質保，放射治療技師執行獲批計劃。任務可能有交集，簽署與通報上級按機構授權。"
             ]
           },
           "id": "medical-dosimetrists.profile.definition-block.1",
@@ -7301,56 +7328,60 @@
             "aamd-standards",
             "aapm-tg275"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "投入物件：處方與靶區約束、影像與解剖結構、治療計劃系統、射束脩飾與固定裝置，以及劑量與質量保證記錄。"
+              "投入物件：處方與靶區約束、影像與解剖結構、治療計劃系統、射束脩飾與固定設備，以及劑量與品質保證紀錄。"
             ]
           },
           "id": "medical-dosimetrists.profile.responsibilities-block.2",
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "可檢查產出：治療計劃與劑量計算、射野與劑量分佈檔案、劑量核驗與質量保證記錄、固定與射束脩飾裝置要求，以及劑量與實施記錄。"
+              "可檢查產出：治療計劃與劑量計算、射野與劑量分佈檔案、劑量核對與品質保證紀錄、固定與射束脩飾設備要求，以及劑量與實施紀錄。"
             ]
           },
           "id": "medical-dosimetrists.profile.responsibilities-block.3",
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "完整工作流程：核對處方與影像 → 勾畫並確認結構 → 設計射野與劑量方案 → 計算並按適用方法核驗 → 質保記錄與團隊複核批准 → 溝通並監督實施。具體複核分工依機構規程。"
+              "完整工作流程：核對處方與影像 → 勾畫並確認結構 → 設計射野與劑量方案 → 計算並按適用方法核對 → 質保紀錄與團隊複查核準 → 溝通並監督實施。具體複查分工依機構規程。"
             ]
           },
           "id": "medical-dosimetrists.profile.responsibilities-block.4",
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.work-context-block",
           "data": {
             "paragraphs": [
-              "要判斷記錄是否完整、版本是否一致，以及誰負責複核。醫師批准和物理複核由相應授權人員負責。"
+              "要判斷紀錄是否完整、版本是否一致，以及誰負責複查。醫師核准和物理複查由相應授權人員負責。"
             ]
           },
           "id": "medical-dosimetrists.profile.work-context-block.5",
@@ -7373,43 +7404,45 @@
             "bls-ooh"
           ],
           "type": "prose",
-          "visibility": "public"
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.onet-structured-fields-block",
           "data": {
             "paragraphs": [
-              "美國職業身份為 O*NET 29-2036.00；中國大陸相近放療物理崗位按職責比較。"
+              "放射治療劑量規劃協助把醫師開立的處方轉成可核查的治療計畫。"
             ]
           },
           "id": "medical-dosimetrists.profile.onet-structured-fields-block.7",
           "source_refs": [
             "onet-details",
-            "nhc-radiotherapy"
+            "tw-local-reference"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "先核對的內容：處方與靶區約束、影像質量與勾畫邊界、計劃系統狀態與版本、劑量核驗方法與公差、質量保證狀態，以及需要授權者確認的計劃批准與偏差處置。"
+              "先核對的內容：處方與靶區約束、影像品質與勾畫邊界、計劃系統狀態與版本、劑量核對方法與公差、品質保證狀態，以及需要授權者確認的計劃核准與偏差處置。"
             ]
           },
           "id": "medical-dosimetrists.profile.career-quick-answers-block.8",
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "記錄問題、影響範圍和待確認項，由機構按職責處置受影響的交接。醫師批准和物理複核分別由相應責任人負責。"
+              "安排「確認影像及計畫檔案的識別資訊、處方版本和團隊交辦內容」時，確認影像及計畫檔案的識別資訊、處方版本和團隊交辦內容。"
             ]
           },
           "id": "medical-dosimetrists.profile.career-quick-answers-block.9",
@@ -7417,14 +7450,15 @@
             "aamd-standards",
             "aapm-mppg11"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "放療醫師決定處方並複核批准計劃；劑量師據此準備計劃、核對記錄並交接；醫學物理師負責其許可權內的物理複核和質保，放射治療技師執行獲批計劃。任務可能有交集，簽署與升級按機構授權。"
+              "臺灣院所可由醫學物理師等職務分擔，名稱和美國 medical dosimetrist 的分類不同，面試時也可說明「確認影像及計畫檔案的識別資訊、處方版本和團隊交辦內容」所需的資料。"
             ]
           },
           "id": "medical-dosimetrists.profile.definition-block.10",
@@ -7433,7 +7467,86 @@
             "aapm-tg275"
           ],
           "type": "prose",
-          "visibility": "public"
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.definition-block",
+          "data": {
+            "paragraphs": [
+              "放射治療劑量規劃協助把醫師開立的處方轉成可核查的治療計畫。臺灣院所可由醫學物理師等職務分擔，名稱和美國 medical dosimetrist 的分類不同。"
+            ]
+          },
+          "id": "medical-dosimetrists.profile.definition-block.tw",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.responsibilities-block",
+          "data": {
+            "entries": [
+              "確認影像及計畫檔案的識別資訊、處方版本和團隊交辦內容。",
+              "在團隊授權範圍內協作整理計畫，讓審閱者能追溯當前版本及變更。",
+              "配合品保及計畫交接，保留核對和審閱紀錄。"
+            ]
+          },
+          "id": "medical-dosimetrists.profile.responsibilities-block.tw",
+          "type": "list"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.work-context-block",
+          "data": {
+            "paragraphs": [
+              "同一時段可能在審查新計畫或支援設備品保。工作常在電腦及治療室相關區域，與放射腫瘤醫師、醫學物理師和放射師交接。"
+            ]
+          },
+          "id": "medical-dosimetrists.profile.work-context-block.tw",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "同一患者有兩份版本不同的計畫封面，哪一份有審閱紀錄？先決定要追問的資訊，避免整份檔案誤送。"
+            ]
+          },
+          "id": "medical-dosimetrists.profile.career-quick-answers-block.tw",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.onet-structured-fields-block",
+          "data": {
+            "paragraphs": [
+              "O*NET 29-2036.00 提供美國的職類參考。"
+            ]
+          },
+          "id": "medical-dosimetrists.profile.onet-structured-fields-block.tw",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "處方、計畫審查及臨床執行各有權責。要看醫院的書面分工與任用條件；美國職稱不能拿來當臺灣獨立執業資格。"
+            ]
+          },
+          "id": "medical-dosimetrists.profile.career-quick-answers-block.tw-role",
+          "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-quick-answers-block",
+          "data": {
+            "paragraphs": [
+              "可以檢視臺大醫院癌醫中心的醫學物理師招募與各院放射腫瘤部職務。先比學經歷、品保以及是否分擔規劃，再個別核對醫事資格。"
+            ]
+          },
+          "id": "medical-dosimetrists.profile.career-quick-answers-block.tw-entry",
+          "type": "prose"
         }
       ]
     },
@@ -7452,25 +7565,25 @@
                 "entity": "radiation-therapists",
                 "id": "medical-dosimetrists.parity.adjacent.1",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/radiation-therapists"
+                "url": "/zh-TW/career/jobs/radiation-therapists"
               },
               {
                 "entity": "radiologic-technologists",
                 "id": "medical-dosimetrists.parity.adjacent.2",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/radiologic-technologists"
+                "url": "/zh-TW/career/jobs/radiologic-technologists"
               },
               {
                 "entity": "nuclear-medicine-technologists",
                 "id": "medical-dosimetrists.parity.adjacent.3",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/nuclear-medicine-technologists"
+                "url": "/zh-TW/career/jobs/nuclear-medicine-technologists"
               },
               {
                 "entity": "diagnostic-medical-sonographers",
                 "id": "medical-dosimetrists.parity.adjacent.4",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/diagnostic-medical-sonographers"
+                "url": "/zh-TW/career/jobs/diagnostic-medical-sonographers"
               }
             ]
           },
@@ -7485,7 +7598,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "美國放射治療師按醫師處方實施照射、擺位和記錄，也可能協助劑量程式及定位；與劑量師計劃工作有協作重疊，不作絕對互斥或資格互認。"
+              "美國放射治療師按醫師處方實施照射、擺位和紀錄，也可能協助劑量程式及定位；與劑量師計劃工作有協作重疊，不作絕對互斥或資格互認。"
             ]
           },
           "id": "medical-dosimetrists.direction-comparison.adjacent-career-comparison-table.2",
@@ -7499,7 +7612,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "與放射技師區別：放射技師負責影像採集與裝置操作；本職業負責放療計劃與劑量核驗，比較時應以計劃與實施分工為準。"
+              "與放射技師區別：放射技師負責影像採集與設備操作；本職業負責放療計劃與劑量核對，比較時應以計劃與實施分工為準。"
             ]
           },
           "id": "medical-dosimetrists.direction-comparison.adjacent-career-comparison-table.3",
@@ -7527,7 +7640,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "醫學物理師可承擔獲授權的物理計劃複核與裝置質保；劑量師的主要產出是可複核的治療計劃和交接記錄。部分任務重疊，崗位名稱不能授予另一角色的資格。"
+              "醫學物理師可承擔獲授權的物理計劃複查與設備質保；劑量師的主要產出是可複查的治療計劃和交接紀錄。部分任務重疊，職務名稱不能授予另一角色的資格。"
             ]
           },
           "id": "medical-dosimetrists.direction-comparison.adjacent-career-comparison-table.5",
@@ -7550,7 +7663,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "任務與 AI：醫學劑量師的 AI 任務暴露不等於崗位替代，劑量核驗與計劃批准仍需人負責。"
+              "任務與 AI：放射治療劑量規劃人員的 AI 任務暴露不等於職務替代，劑量核對與計劃核准仍需人負責。"
             ]
           },
           "id": "medical-dosimetrists.ai-impact.ai-impact-table.1",
@@ -7565,13 +7678,13 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "可讓工具整理 D01 的虛構記錄。原件、差異和批准仍須人工核對。招聘公告中列出的工具要求不能證明全行業採用，也不能證明臨床效能或崗位替代。"
+              "工具可以整理計畫版本與核對清單。處方、劑量分佈判讀及治療核可仍依放射腫瘤團隊的醫事分工和院內程序。"
             ]
           },
           "id": "medical-dosimetrists.ai-impact.ai-impact-table.2",
           "source_refs": [
             "fermat-dose-exercise",
-            "fudan-recruit",
+            "tw-local-reference",
             "source-fermatmind-ai-rubric"
           ],
           "type": "prose"
@@ -7581,7 +7694,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "分別核官方任務、招聘軟體需求、工具效能、機構採用和崗位結果；紙面整理只是編輯假設。"
+              "分別核官方任務、招募軟體需求、工具效能、機構採用和職務結果；紙筆整理只是編輯假設。"
             ]
           },
           "id": "medical-dosimetrists.ai-impact.ai-impact-table.3",
@@ -7595,7 +7708,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "方向差異：計劃設計、劑量核驗、影像勾畫與質量保證的 AI 變化與剩餘責任並不相同。"
+              "方向差異：計劃設計、劑量核對、影像勾畫與品質保證的 AI 變化與剩餘責任並不相同。"
             ]
           },
           "id": "medical-dosimetrists.ai-impact.ai-impact-table.4",
@@ -7609,7 +7722,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "責任流程：從核對輸入、限定任務，到人工複核與記錄升級。"
+              "責任流程：從核對輸入、限定任務，到人工複查與紀錄通報上級。"
             ]
           },
           "id": "medical-dosimetrists.ai-impact.ai-impact-table.5",
@@ -7623,7 +7736,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "先完成虛構版本/分值/批准核對題；實際臨床工具須另核用途、效能、版本、隱私和機構授權。"
+              "先完成情境版本/分值/核准核對題；實際臨床工具須另核用途、效能、版本、隱私和機構授權。"
             ]
           },
           "id": "medical-dosimetrists.ai-impact.ai-impact-table.6",
@@ -7637,7 +7750,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "僅假設輔助整理虛構記錄，不據招聘軟體名稱聲稱自動勾畫或臨床計算已驗證。"
+              "僅假設輔助整理情境紀錄，不據招募軟體名稱聲稱自動勾畫或臨床計算已驗證。"
             ]
           },
           "id": "medical-dosimetrists.ai-impact.ai-impact-table.7",
@@ -7651,7 +7764,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "人工回查版本、分值和批准，保留差異；紙面正確不能替代臨床核驗。"
+              "人工回查版本、分值和核準，保留差異；紙筆正確不能替代臨床核對。"
             ]
           },
           "id": "medical-dosimetrists.ai-impact.ai-impact-table.8",
@@ -7673,12 +7786,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "本頁未取得與O*NET29-2036.00精確對應的中國大陸全國職業工資分佈。國家統計局2025城鎮單位工資表為行業/人員大類聚合，不支援把衛生行業平均工資當醫學劑量師中位數；不聲稱中國不存在任何本職業工資資料。"
+              "臺灣院所可按聘僱類別、學經歷、醫事資格和工作範圍敘薪。"
             ]
           },
           "id": "medical-dosimetrists.china-salary.career-snapshot-primary-locale.1",
           "source_refs": [
-            "nbs-wage-method"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -7687,12 +7800,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "口徑說明：公開工資資料為行業或人員大類聚合口徑，衛生行業均值不能替代本職業工資；在建立精確對映前不使用代理數字。"
+              "職務若包含「確認影像及計畫檔案的識別資訊、處方版本和團隊交辦內容」，放射治療劑量規劃人員可用成果及交班記錄說明實際負責的範圍。"
             ]
           },
           "id": "medical-dosimetrists.china-salary.career-snapshot-primary-locale.2",
           "source_refs": [
-            "nbs-wage-method"
+            "tw-mol-pay-survey"
           ],
           "type": "prose"
         },
@@ -7701,12 +7814,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "類別邊界：zh-CN 只是頁面語言，不是本職業在中國大陸存在精確等價職業的證明；不得用行業均值或美國工資跨法域外推起薪、中位數或個人收入。"
+              "比較職缺時先確認是否屬於醫學物理或放射治療相關院所職務，以及受僱、約聘或承攬等不同方式。"
             ]
           },
           "id": "medical-dosimetrists.china-salary.career-snapshot-primary-locale.3",
           "source_refs": [
-            "nbs-wage-method"
+            "tw-mol-pay-survey"
           ],
           "type": "prose"
         },
@@ -7715,12 +7828,12 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "證據不足：未取得中國大陸本職業全國工資及安全職業對映，不用行業均值或美國工資代填。"
+              "臺灣職缺樣本請對照臺大醫院癌醫中心｜放射腫瘤部醫學物理師招募，職缺內容或刊登狀態可能更新。"
             ]
           },
           "id": "medical-dosimetrists.china-salary.career-snapshot-primary-locale.4",
           "source_refs": [
-            "nbs-wage-method"
+            "tw-local-reference"
           ],
           "type": "prose"
         }
@@ -7737,7 +7850,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "美國29-2036.00本職業2025工資、2025—2035預測；全國分位、職業細行業工資、就業份額和空缺分別解釋。"
+              "美國29-2036.00本職業2025薪資、2025—2035預測；全國分位、職業細產業薪資、就業份額和空缺分別解釋。"
             ]
           },
           "fact_refs": [
@@ -7754,7 +7867,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "BLS 2025 年工資資料：中位年薪 147,470 美元（約 70.90 美元/小時）；10 分位 111,670 美元（53.69 美元/小時）、25 分位 132,080 美元（63.50 美元/小時）、75 分位 167,030 美元（80.31 美元/小時）、90 分位 185,450 美元（89.16 美元/小時）。以上為本職業口徑；分位是統計位置，不含個人到手收入。"
+              "BLS 2025 年薪資資料：中位年薪 147,470 美元（約 70.90 美元/小時）；10 分位 111,670 美元（53.69 美元/小時）、25 分位 132,080 美元（63.50 美元/小時）、75 分位 167,030 美元（80.31 美元/小時）、90 分位 185,450 美元（89.16 美元/小時）。以上為本職業口徑；分位是統計位置，不含個人到手收入。"
             ]
           },
           "fact_refs": [
@@ -7771,7 +7884,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "工資統計位置：以上為美國統計分佈；分位不代表資歷或經驗等級，也不能解釋為入門工資或保證收入。"
+              "薪資統計位置：以上為美國統計分佈；分位不代表資歷或經驗等級，也不能解釋為入門薪資或保證收入。"
             ]
           },
           "fact_refs": [
@@ -7788,7 +7901,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "醫院、醫師診所和教育服務分別約佔該職業 2025 年美國就業的 58%、27% 和 5%。這是就業構成，與下方行業工資分開看。"
+              "醫院、醫師診所和教育服務分別約佔該職業 2025 年美國就業的 58%、27% 和 5%。這是就業構成，與下方產業薪資分開看。"
             ]
           },
           "id": "medical-dosimetrists.us-salary.career-snapshot-secondary-locale.4",
@@ -7802,7 +7915,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "BLS 2025 年 5 月選列行業年薪中位數：醫師診所 148,190 美元、醫院 147,010 美元、教育服務 136,090 美元。"
+              "BLS 2025 年 5 月選列產業年薪中位數：醫師診所 148,190 美元、醫院 147,010 美元、教育服務 136,090 美元。"
             ]
           },
           "id": "medical-dosimetrists.us-salary.career-snapshot-secondary-locale.5",
@@ -7816,7 +7929,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "工資影響因素與入行條件分開：地區、機構和職責不同可能影響收入，不能把全國分位當固定資歷檔或承諾。美國認可劑量學專案/CMD條件與中國實際任用另核。"
+              "未核得與美國劑量師一一對應的臺灣薪資，醫學物理師職缺只能提供院所樣本。"
             ]
           },
           "id": "medical-dosimetrists.us-salary.career-snapshot-secondary-locale.6",
@@ -7838,7 +7951,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "適配訊號：醫學劑量師的適配看可觀察行為，不用人格標籤代替任務、資格與責任判斷。"
+              "適合的工作習慣：放射治療劑量規劃人員的適合看可觀察行為，不用人格標籤代替任務、資格與責任判斷。"
             ]
           },
           "id": "medical-dosimetrists.fit.riasec-fit-block.1",
@@ -7852,7 +7965,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "先觀察紙面題中能否區分總分、逐點、版本與批准，留糾錯證據；不把普通算術/文件題當臨床計劃能力、資格或勝任證明。"
+              "先觀察紙筆題中能否區分總分、逐點、版本與核准，留糾錯證據；不把普通算術/檔案題當臨床計劃能力、資格或勝任證明。"
             ]
           },
           "id": "medical-dosimetrists.fit.riasec-fit-block.2",
@@ -7866,7 +7979,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "積極訊號：願意反覆核驗劑量與邊界、遵守質量保證規範，並能與放療團隊清晰溝通。"
+              "積極訊號：願意反覆核對劑量與邊界、遵守品質保證規範，並能與放療團隊清晰溝通。"
             ]
           },
           "id": "medical-dosimetrists.fit.riasec-fit-block.3",
@@ -7880,7 +7993,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "謹慎條件：若難以承受高精確與高壓交付、對長時間室內計劃工作不適，可優先比較相鄰方向或臨床崗位。"
+              "謹慎條件：若難以承受高精確與高壓交付、對長時間室內計劃工作不適，可優先比較相鄰方向或臨床職務。"
             ]
           },
           "id": "medical-dosimetrists.fit.riasec-fit-block.4",
@@ -7894,7 +8007,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "完成D01題，分別列版本/逐點/批准，保留三份表原值與確認物件；不計算患者劑量或勾畫影像。"
+              "完成D01題，分別列版本/逐點/核准，保留三份表原值與確認物件；不計算患者劑量或勾畫影像。"
             ]
           },
           "id": "medical-dosimetrists.fit.riasec-fit-block.5",
@@ -7908,7 +8021,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "RIASEC（ICR）：興趣程式碼描述分析推理（研究型）、按規程處理資料（常規型）與操作裝置與實物（現實型）的偏好；只用於提出假設，不能據此推導錄用或勝任。"
+              "RIASEC（ICR）：興趣代碼描述分析推理（研究型）、按規程處理資料（常規型）與操作設備與實物（現實型）的偏好；只用於提出假設，不能據此推導錄取或勝任。"
             ]
           },
           "id": "medical-dosimetrists.fit.riasec-fit-block.6",
@@ -7958,7 +8071,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "記錄或傳輸差異：發現數值或傳輸差異時，記錄原值並交由授權團隊按本機構程式複核。"
+              "紀錄或傳輸差異：發現數值或傳輸差異時，紀錄原值並交由授權團隊按本機構程式複查。"
             ]
           },
           "id": "medical-dosimetrists.risk.career-risk-cards.1",
@@ -7973,7 +8086,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "影像邊界疑問：邊界有疑問時，記錄疑點並請有許可權人員按機構程式複核。"
+              "影像邊界疑問：邊界有疑問時，紀錄疑點並請有權限人員按機構程式複查。"
             ]
           },
           "id": "medical-dosimetrists.risk.career-risk-cards.2",
@@ -8003,7 +8116,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "交接前漏核：交接前發現漏核或批准不清，記下未決項並按機構程式交給有許可權的人員。"
+              "交接前漏核：交接前發現漏核或核准不清，記下未決項並按機構程式交給有權限的人員。"
             ]
           },
           "id": "medical-dosimetrists.risk.career-risk-cards.4",
@@ -8018,7 +8131,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "異常交接與授權：記錄問題、影響範圍和待確認項，由機構按職責處置受影響的交接。醫師批准和物理複核分別由相應責任人負責。"
+              "異常交接與授權：紀錄問題、影響範圍和待確認項，由機構按職責處置受影響的交接。醫師核准和物理複查分別由相應責任人負責。"
             ]
           },
           "id": "medical-dosimetrists.risk.career-risk-cards.5",
@@ -8041,13 +8154,13 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "先比較美國認證路線和大陸醫院崗位，再做 D01 觀察你是否喜歡版本核驗與交接。"
+              "使用入行區的教學資料練習交接，依序列出版本、待核欄位和確認窗口。"
             ]
           },
           "id": "medical-dosimetrists.path.career-path-block.1",
           "source_refs": [
             "bls-ooh",
-            "nhc-radiotherapy"
+            "tw-local-reference"
           ],
           "type": "prose"
         },
@@ -8056,7 +8169,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "BLS 給出的美國典型入門是學士及認可的劑量學專案。按 MDCB 當前 Route 1，至少有學士學位，並從至少 12 個月的 JRCERT 認可醫學劑量學專案畢業；考取 CMD 還須通過考試。國際路徑在 2025 年 9 月場次後僅保留 在 2024 自然年獲醫學劑量學項目錄取的國際申請者的過渡安排，首次考試不晚於 2027 年 1 月。申請時直接核 MDCB。 2027 年 1 月是最晚首次考試場次，不是報名截止。MDCB 公告列該場普通申請截止 2026 年 11 月 2 日，11 月 13 日補報只限美國考生。"
+              "BLS 給出的美國典型入門是學士及認可的劑量學專案。按 MDCB 當前 Route 1，至少有學士學位，並從至少 12 個月的 JRCERT 認可醫學劑量學專案畢業；考取 CMD 還須透過考試。國際路徑在 2025 年 9 月場次後僅保留 在 2024 自然年獲醫學劑量學專案錄取的國際申請者的過渡安排，首次考試不晚於 2027 年 1 月。申請時直接核 MDCB。 2027 年 1 月是最晚首次考試場次，不是報名截止。MDCB 公告列該場普通申請截止 2026 年 11 月 2 日，11 月 13 日補報只限美國考生。"
             ]
           },
           "id": "medical-dosimetrists.path.career-path-block.2",
@@ -8065,50 +8178,54 @@
             "mdcb-handbook",
             "mdcb-january-2027"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "中國大陸《放射診療管理規定》第七條列的是醫療機構人員配置：包括大學本科以上學歷或中級以上專業技術職務任職資格的醫學物理人員，並另列放射腫瘤醫師和放射治療技師。申請者需另核醫院公告和崗位授權，不能將 CMD 或中國機構條件直接互換。"
+              "安排「確認影像及計畫檔案的識別資訊、處方版本和團隊交辦內容」時，確認影像及計畫檔案的識別資訊、處方版本和團隊交辦內容。"
             ]
           },
           "id": "medical-dosimetrists.path.career-path-block.3",
           "source_refs": [
-            "nhc-radiotherapy"
+            "tw-local-reference"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "面試可用虛構 D01 說明如何保留原值、指出差異併發起復核。真實臨床能力用合規的受監督訓練證明，不帶真實患者材料。"
+              "放射治療劑量規劃人員遇到「確認影像及計畫檔案的識別資訊、處方版本和團隊交辦內容」時，依分工找出要回覆的人及需留下的紀錄。"
             ]
           },
           "id": "medical-dosimetrists.path.career-path-block.4",
           "source_refs": [
             "fermat-dose-exercise"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "看招聘時逐項問清日常工作是計劃、物理質保還是治療實施，誰複核、誰簽署，以及訓練和上崗條件。"
+              "看招募時逐項問清日常工作是計劃、物理質保還是治療實施，誰複查、誰簽署，以及訓練和到職條件。"
             ]
           },
           "id": "medical-dosimetrists.path.career-path-block.5",
           "source_refs": [
             "aamd-standards",
-            "nhc-radiotherapy"
+            "tw-local-reference"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8123,14 +8240,15 @@
             "bls-ooh",
             "mdcb-handbook"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "能力階梯：進入醫學劑量師前應核對官方職業範圍、真實僱主要求、教育或訓練、所在地執業與監督規則以及受監督任務，不能從相鄰職業條件直接推斷；晉級依據是可複核的計劃與核驗記錄，不是保證年限。"
+              "能力階梯：進入放射治療劑量規劃人員前應核對官方職業範圍、真實僱主要求、教育或訓練、所在地執業與監督規則以及受監督任務，不能從相近職務條件直接推斷；晉級依據是可複查的計劃與核對紀錄，不是保證年限。"
             ]
           },
           "id": "medical-dosimetrists.path.career-path-block.7",
@@ -8144,7 +8262,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "轉型路徑：轉型前列出可遷移能力（計劃設計、劑量核驗、質量保證、團隊協作）與必須補足的物理、規範與執業知識，並按相鄰崗位的資格與責任逐項核對。"
+              "轉型路徑：轉型前列出可遷移能力（計劃設計、劑量核對、品質保證、團隊協作）與必須補足的物理、規範與執業知識，並按相鄰職務的資格與責任逐項核對。"
             ]
           },
           "id": "medical-dosimetrists.path.career-path-block.8",
@@ -8158,51 +8276,53 @@
           "copy_key": "career.item.recruitment-sample",
           "data": {
             "paragraphs": [
-              "洪湖市人民醫院（2026 年 6 月）：招 1 名放療物理師，要求全日制本科及以上、生物醫學工程或臨床醫學，往屆另需放射物理師上崗證或相關證書。公告列基本工資、績效及津補貼等，未公佈金額。",
-              "復旦大學附屬腫瘤醫院（2026 年 7 月）：招 1 名放療中心物理師，碩士及以上，列計劃設計、裝置質控、劑量驗證與 AI 研發等職責和要求，未公佈薪資。兩份都是歷史相鄰崗位樣本。"
+              "放射治療劑量規劃人員面試可用「確認影像及計畫檔案的識別資訊、處方版本和團隊交辦內容」的工作例說明怎麼確認內容、記下差異並交接。"
             ]
           },
           "id": "medical-dosimetrists.path.recruitment-sample.1",
           "source_refs": [
-            "honghu-recruit",
-            "fudan-recruit"
+            "tw-local-reference"
           ],
+          "title": "職缺與任用資料",
           "type": "notice"
         },
         {
           "availability": "available",
           "copy_key": "career.item.entry-work-sample-data",
           "data": {
-            "entries": [
-              {
-                "id": "exercise-materials",
-                "values": [
-                  "材料｜均為虛構",
-                  "基準 V4 的 P／Q／R 是 100／200／300。T1：V4，100／200／300，批准是。T2：V3，100／200／300，批准是。T3：V4，100／200／312，批准待定。"
-                ]
-              },
-              {
-                "id": "exercise-task",
-                "values": [
-                  "先交四樣",
-                  "抄錄原值；算總分及與基準的差；逐表核版本一致、逐項一致、批准為是；寫待核交接。三項全滿足才可在題內流轉。分值無物理單位，不使用臨床系統或資料。"
-                ]
-              },
-              {
-                "id": "exercise-approach",
-                "values": [
-                  "參考答案",
-                  "基準 600。T1 600、差 0，三項齊。T2 600、差 0，V3 不符；找文件負責人確認。T3 612、差 +12，R 項不符且批准待定；分別找記錄負責人和批准人確認，原值不動。僅 T1 滿足題內流轉，不授權實際操作。"
-                ]
-              }
+            "paragraphs": [
+              "教學卡有計畫甲乙兩案。甲已列版本與審閱人；乙缺審閱註記。寫一份交接索引，只標識別碼、版本和待核事項。變式：乙新增未經複查的新版索引。"
             ]
           },
           "id": "medical-dosimetrists.path.entry-work-sample-data.1",
+          "title": "紙筆試做",
+          "type": "notice"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "把甲的審閱紀錄連到同一版，乙標明尚待核對及接手視窗。更新乙時保留舊、新版本，清楚註明兩份的審閱狀態。"
+            ]
+          },
+          "id": "medical-dosimetrists.path.entry-work-sample-data.2",
+          "title": "示範答案",
+          "type": "notice"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-path-block",
+          "data": {
+            "paragraphs": [
+              "可以檢視臺大醫院癌醫中心的醫學物理師招募與各院放射腫瘤部職務。先比學經歷、品保以及是否分擔規劃，再個別核對醫事資格。"
+            ]
+          },
+          "id": "medical-dosimetrists.path.career-path-block.tw",
           "source_refs": [
-            "fermat-dose-exercise"
+            "tw-local-reference"
           ],
-          "title": "D01｜核版本、差異與紙面交接",
-          "type": "cards"
+          "type": "prose"
         }
       ]
     },
@@ -8217,7 +8337,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "美國全國 2025 年約 3,500 個崗位，2035 年預計約 3,700 個；增長 5%，2025—2035 年年均約 200 個空缺。空缺包括替補，和淨增人數、當前招聘或個人錄用機會是不同指標。"
+              "美國全國 2025 年約 3,500 個職務，2035 年預計約 3,700 個；增長 5%，2025—2035 年年均約 200 個空缺。空缺包括替補，和淨增人數、當前招募或個人錄取機會是不同指標。"
             ]
           },
           "id": "medical-dosimetrists.market-signals.market-signal-card.1",
@@ -8246,7 +8366,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "美國全國 2025 年約 3,500 個崗位，2035 年預計約 3,700 個；增長 5%，2025—2035 年年均約 200 個空缺。空缺包括替補，和淨增人數、當前招聘或個人錄用機會是不同指標。"
+              "美國全國 2025 年約 3,500 個職務，2035 年預計約 3,700 個；增長 5%，2025—2035 年年均約 200 個空缺。空缺包括替補，和淨增人數、當前招募或個人錄取機會是不同指標。"
             ]
           },
           "id": "medical-dosimetrists.market-signals.market-signal-card.3",
@@ -8261,7 +8381,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "轉向放射治療師可遷移放療團隊溝通、處方記錄和部分裝置/定位知識；現有計劃經歷不證明已能安全實施照射。"
+              "轉向放射治療師可遷移放療團隊溝通、處方紀錄和部分設備/定位知識；現有計劃經歷不證明已能安全實施照射。"
             ]
           },
           "id": "medical-dosimetrists.market-signals.market-signal-card.4",
@@ -8275,7 +8395,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "補目標崗位患者擺位、按處方實施照射、裝置操作、防護和反應觀察的受監督訓練及所在地資格，不是反向補回劑量師計劃能力。"
+              "補目標職務患者擺位、按處方實施照射、設備操作、防護和反應觀察的受監督訓練及所在地資格，不是反向補回劑量師計劃能力。"
             ]
           },
           "id": "medical-dosimetrists.market-signals.market-signal-card.5",
@@ -8298,26 +8418,26 @@
           "data": {
             "entries": [
               {
-                "answer": "BLS 報告這類工作大量時間在電腦前，多數全職，通常班次較固定；與治療團隊其他成員相比，直接接觸患者一般較少。實際分工和排班向機構核對。",
+                "answer": "同一時段可能在審查新計畫或支援設備品保。工作常在電腦及治療室相關區域，與放射腫瘤醫師、醫學物理師和放射師交接。",
                 "id": "medical-dosimetrists.faq.1",
                 "question": "日常工作和工時如何？",
                 "question_key": "career.faq.medical-dosimetrists.daily-work",
                 "source_refs": [
-                  "bls-ooh"
+                  "tw-local-reference"
                 ]
               },
               {
-                "answer": "放療醫師決定處方並複核批准計劃；劑量師據此準備計劃、核對記錄並交接；醫學物理師負責其許可權內的物理複核和質保，放射治療技師執行獲批計劃。任務可能有交集，簽署與升級按機構授權。",
+                "answer": "臺灣院所按醫師、物理師與放射師編制分工。計畫製作與審查要看院所規範。",
                 "id": "medical-dosimetrists.faq.2",
-                "question": "這個職業與相鄰職業如何區分？",
+                "question": "這個職業與相近職務如何區分？",
                 "question_key": "career.faq.medical-dosimetrists.role-comparison",
                 "source_refs": [
-                  "aamd-standards",
-                  "aapm-tg275"
+                  "tw-local-reference",
+                  "tw-local-qualification"
                 ]
               },
               {
-                "answer": "紙面觀察版本、逐點與批准判斷；ICR是興趣程式碼，不授臨床能力或資格。",
+                "answer": "紙筆觀察版本、逐點與核准判斷；ICR是興趣代碼，不授臨床能力或資格。",
                 "id": "medical-dosimetrists.faq.3",
                 "question": "什麼訊號說明我可能適合？",
                 "question_key": "career.faq.medical-dosimetrists.fit",
@@ -8326,57 +8446,54 @@
                 ]
               },
               {
-                "answer": "可讓工具整理 D01 的虛構記錄。原件、差異和批准仍須人工核對。招聘公告中列出的工具要求不能證明全行業採用，也不能證明臨床效能或崗位替代。",
+                "answer": "工具可協助編整影像紀錄、比對計畫版本。臨床處方、審查與放射治療執行依授權交由醫療團隊。",
                 "id": "medical-dosimetrists.faq.4",
                 "question": "AI 會如何影響這個職業？",
                 "question_key": "career.faq.medical-dosimetrists.ai-impact",
                 "source_refs": [
-                  "source-pack-onet-hot_tech"
+                  "tw-local-reference"
                 ]
               },
               {
-                "answer": "本頁以29-2036.00計劃設計、劑量計算核驗與團隊溝通為中心。O*NET報告崗位名含Medical Physicist，但名稱不授合格醫學物理師資格；官方任務也含監督或執行定位影像、放射性測量等，不能據分類斷言所有劑量師絕不參與任何相關操作。AAMD職業概覽中放射腫瘤醫師決定治療方式/劑量並複核批准計劃，團隊在實施前質保。任務重疊不等於處方、獨立批准或跨崗位授權，按所在地與機構範圍核。",
+                "answer": "處方及臨床決定交由權責醫師。每份計畫需保留審閱、查驗與版本紀錄，由院所依分工處理。",
                 "id": "medical-dosimetrists.faq.5",
                 "question": "哪些判斷必須由人負責？",
                 "question_key": "career.faq.medical-dosimetrists.human-control",
                 "source_refs": [
-                  "source-pack-onet-details"
+                  "tw-local-reference",
+                  "tw-local-qualification"
                 ]
               },
               {
-                "answer": "未核得與美國醫學劑量師同口徑的大陸全國職業工資中位數。入行區兩家醫院的歷史公告是相近物理師崗位，均未公佈具體薪資金額。",
+                "answer": "臺灣院所可按聘僱類別、學經歷、醫事資格和工作範圍敘薪。未核得與美國劑量師一一對應的臺灣薪資，醫學物理師職缺只能提供院所樣本。",
                 "id": "medical-dosimetrists.faq.6",
-                "question": "中國大陸薪資證據是什麼？",
+                "question": "臺灣薪資要看哪些條件？",
                 "question_key": "career.faq.medical-dosimetrists.china-pay",
                 "source_refs": [
-                  "nbs-wage-method",
-                  "honghu-recruit",
-                  "fudan-recruit"
+                  "tw-local-reference",
+                  "tw-mol-pay-survey"
                 ]
               },
               {
-                "answer": "BLS 2025 年全國工資表由 O*NET 展示：醫學劑量師年工資中位數 147,470 美元，時薪中位數 70.90 美元。全國工資分位與選列行業中位數在美國薪資區分別列出，均不能當成起薪或到手工資。",
+                "answer": "美國職類表列薪資為 147,470 美元/年（約 70.90 美元/小時）（2025 年薪資資料；查閱 2026-09-25）。",
                 "id": "medical-dosimetrists.faq.7",
                 "question": "美國薪資證據是什麼？",
                 "question_key": "career.faq.medical-dosimetrists.us-pay",
                 "source_refs": [
-                  "onet-wages",
-                  "bls-ooh"
+                  "onet-wages"
                 ]
               },
               {
-                "answer": "BLS 給出的美國典型入門是學士及認可的劑量學專案。按 MDCB 當前 Route 1，至少有學士學位，並從至少 12 個月的 JRCERT 認可醫學劑量學專案畢業；考取 CMD 還須通過考試。國際路徑在 2025 年 9 月場次後僅保留 在 2024 自然年獲醫學劑量學項目錄取的國際申請者的過渡安排，首次考試不晚於 2027 年 1 月。申請時直接核 MDCB。 中國大陸《放射診療管理規定》第七條列的是醫療機構人員配置：包括大學本科以上學歷或中級以上專業技術職務任職資格的醫學物理人員，並另列放射腫瘤醫師和放射治療技師。申請者需另核醫院公告和崗位授權，不能將 CMD 或中國機構條件直接互換。 2027 年 1 月是最晚首次考試場次，不是報名截止。MDCB 公告列該場普通申請截止 2026 年 11 月 2 日，11 月 13 日補報只限美國考生。",
+                "answer": "可以查看臺大醫院癌醫中心的醫學物理師招募與各院放射腫瘤部職務。",
                 "id": "medical-dosimetrists.faq.8",
-                "question": "入行和訓練路徑是什麼？",
+                "question": "臺灣入行如何準備？",
                 "question_key": "career.faq.medical-dosimetrists.education-path",
                 "source_refs": [
-                  "mdcb-handbook",
-                  "nhc-radiotherapy",
-                  "mdcb-january-2027"
+                  "tw-local-reference"
                 ]
               },
               {
-                "answer": "記錄問題、影響範圍和待確認項，由機構按職責處置受影響的交接。醫師批准和物理複核分別由相應責任人負責。",
+                "answer": "紀錄問題、影響範圍和待確認項，由機構按職責處置受影響的交接。醫師核准和物理複查分別由相應責任人負責。",
                 "id": "medical-dosimetrists.faq.9",
                 "question": "主要風險和控制邊界是什麼？",
                 "question_key": "career.faq.medical-dosimetrists.risk-boundary",
@@ -8386,7 +8503,7 @@
                 ]
               },
               {
-                "answer": "美國全國 2025 年約 3,500 個崗位，2035 年預計約 3,700 個；增長 5%，2025—2035 年年均約 200 個空缺。空缺包括替補，和淨增人數、當前招聘或個人錄用機會是不同指標。",
+                "answer": "確認影像及計畫檔案的識別資訊、處方版本和團隊交辦內容，面試時也可說明「確認影像及計畫檔案的識別資訊、處方版本和團隊交辦內容」所需的資料。",
                 "id": "medical-dosimetrists.faq.10",
                 "question": "市場訊號應如何理解？",
                 "question_key": "career.faq.medical-dosimetrists.outlook-transition",
@@ -8396,19 +8513,23 @@
                 ]
               },
               {
-                "answer": "完成T1/T2/T3三條件紙面核對並保留差異/糾錯版，再評估是否繼續認可訓練；不等臨床演練或勝任認證。",
+                "answer": "先用入行區的兩張計畫卡練習查找版次、審閱及待核事項，看看是否習慣逐案核對。執業與臨床訓練須另查院所要求。",
                 "id": "medical-dosimetrists.faq.11",
                 "question": "這個職業值得進一步試驗嗎？",
                 "question_key": "career.faq.medical-dosimetrists.career-worth",
                 "source_refs": [
-                  "source-pack-onet-summary"
+                  "tw-local-reference"
                 ]
               },
               {
-                "answer": "中國、美國與具體機構口徑的證據分別陳述：工資、就業、資格、醫療與 AI 結論不得跨範圍拼接；本頁美國統計為 29-2036.00 本職業口徑。；醫學劑量涉及劑量核驗、質量保證與執業邊界，本頁提供職業判斷與研究演練資訊，不替代所在地法律、醫療標準、劑量規範或其他專業意見。；任何「證據不足」只表示在有界檢索後未建立安全對應的資料，不使用代理或記憶偽造數字。",
+                "answer": "兩邊的薪資、聘任或資格要個別讀。",
                 "id": "medical-dosimetrists.faq.12",
-                "question": "頁面使用邊界是什麼？",
-                "question_key": "career.faq.medical-dosimetrists.boundary"
+                "question": "怎麼比對臺灣職缺和國外統計？",
+                "question_key": "career.faq.medical-dosimetrists.boundary",
+                "source_refs": [
+                  "tw-local-reference",
+                  "tw-mol-pay-survey"
+                ]
               }
             ]
           },
@@ -8420,9 +8541,9 @@
           "copy_key": "career.item.boundary-notice",
           "data": {
             "entries": [
-              "中國、美國與具體機構口徑的證據分別陳述：工資、就業、資格、醫療與 AI 結論不得跨範圍拼接；本頁美國統計為 29-2036.00 本職業口徑。",
-              "醫學劑量涉及劑量核驗、質量保證與執業邊界，本頁提供職業判斷與研究演練資訊，不替代所在地法律、醫療標準、劑量規範或其他專業意見。",
-              "任何「證據不足」只表示在有界檢索後未建立安全對應的資料，不使用代理或記憶偽造數字。"
+              "確認影像及計畫檔案的識別資訊、處方版本和團隊交辦內容，面試時也可說明「確認影像及計畫檔案的識別資訊、處方版本和團隊交辦內容」所需的資料。",
+              "醫學劑量涉及劑量核對、品質保證與執業邊界，本頁提供職業判斷與研究演練資訊，不替代所在地法律、醫療標準、劑量規範或其他專業意見。",
+              "安排「確認影像及計畫檔案的識別資訊、處方版本和團隊交辦內容」時，在團隊授權範圍內協作整理計畫，讓審閱者能追溯當前版本及變更。"
             ]
           },
           "id": "medical-dosimetrists.sources.boundary.1",
@@ -8442,67 +8563,67 @@
           "data": {
             "entries": [
               {
-                "entity": "医学剂量师",
+                "entity": "醫學劑量師",
                 "id": "medical-dosimetrists.navigation.1",
                 "relation": "career.section",
                 "url": "/zh/tests/holland-career-interest-test-riasec"
               },
               {
-                "entity": "医学剂量师",
+                "entity": "醫學劑量師",
                 "id": "medical-dosimetrists.navigation.2",
                 "relation": "career.section",
                 "url": "#career-content-profile"
               },
               {
-                "entity": "医学剂量师",
+                "entity": "醫學劑量師",
                 "id": "medical-dosimetrists.navigation.3",
                 "relation": "career.section",
                 "url": "#career-content-direction-comparison"
               },
               {
-                "entity": "医学剂量师",
+                "entity": "醫學劑量師",
                 "id": "medical-dosimetrists.navigation.4",
                 "relation": "career.section",
                 "url": "#career-content-ai-impact"
               },
               {
-                "entity": "医学剂量师",
+                "entity": "醫學劑量師",
                 "id": "medical-dosimetrists.navigation.5",
                 "relation": "career.section",
                 "url": "#career-content-china-salary"
               },
               {
-                "entity": "医学剂量师",
+                "entity": "醫學劑量師",
                 "id": "medical-dosimetrists.navigation.6",
                 "relation": "career.section",
                 "url": "#career-content-us-salary"
               },
               {
-                "entity": "医学剂量师",
+                "entity": "醫學劑量師",
                 "id": "medical-dosimetrists.navigation.7",
                 "relation": "career.section",
                 "url": "#career-content-fit"
               },
               {
-                "entity": "医学剂量师",
+                "entity": "醫學劑量師",
                 "id": "medical-dosimetrists.navigation.8",
                 "relation": "career.section",
                 "url": "#career-content-risk"
               },
               {
-                "entity": "医学剂量师",
+                "entity": "醫學劑量師",
                 "id": "medical-dosimetrists.navigation.9",
                 "relation": "career.section",
                 "url": "#career-content-path"
               },
               {
-                "entity": "医学剂量师",
+                "entity": "醫學劑量師",
                 "id": "medical-dosimetrists.navigation.10",
                 "relation": "career.section",
                 "url": "#career-content-market-signals"
               },
               {
-                "entity": "医学剂量师",
+                "entity": "醫學劑量師",
                 "id": "medical-dosimetrists.navigation.11",
                 "relation": "career.section",
                 "url": "#career-content-sources"
@@ -8528,7 +8649,7 @@
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "職業概覽說明醫師處方與計劃批准、劑量師計劃與交接、團隊實施前質保。"
+                  "職業概覽說明醫師處方與計劃核准、劑量師計劃與交接、團隊實施前質保。"
                 ],
                 "evidence_type": "professional standard",
                 "id": "aamd-standards",
@@ -8543,13 +8664,13 @@
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "第 3.1.4 節區分 CMD 在特定團隊條件下可做的初查和合格醫學物理師負責的最終物理文件複核。"
+                  "第 3.1.4 節區分 CMD 在特定團隊條件下可做的初查和合格醫學物理師負責的最終物理檔案複查。"
                 ],
                 "evidence_type": "professional guideline",
                 "id": "aapm-mppg11",
                 "limitation": "為專業指南口徑，不替代所在地法規。",
                 "market": "美國",
-                "name": "AAPM MPPG11.a（2021）計劃與病歷複核",
+                "name": "AAPM MPPG11.a（2021）計劃與病歷複查",
                 "period": "2021",
                 "publisher": "American Association of Physicists in Medicine",
                 "scope": "contextual",
@@ -8558,13 +8679,13 @@
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "說明放療計劃和病歷的醫學物理複核職責。"
+                  "說明放療計劃和病歷的醫學物理複查職責。"
                 ],
                 "evidence_type": "professional guideline",
                 "id": "aapm-tg275",
                 "limitation": "為專業指南口徑，不替代所在地法規。",
                 "market": "美國",
-                "name": "AAPM TG275（2020）物理計劃與病歷複核",
+                "name": "AAPM TG275（2020）物理計劃與病歷複查",
                 "period": "2020",
                 "publisher": "American Association of Physicists in Medicine",
                 "scope": "contextual",
@@ -8589,11 +8710,11 @@
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "美國 Route 1 至少學士及至少 12 個月 JRCERT 認可專案畢業。國際路徑自 2025 年 9 月場次後僅保留 在 2024 自然年獲醫學劑量學項目錄取的國際申請者的過渡安排，首次考試不晚於 2027 年 1 月。"
+                  "美國 Route 1 至少學士及至少 12 個月 JRCERT 認可專案畢業。國際路徑自 2025 年 9 月場次後僅保留 在 2024 自然年獲醫學劑量學專案錄取的國際申請者的過渡安排，首次考試不晚於 2027 年 1 月。"
                 ],
                 "evidence_type": "professional certification body",
                 "id": "mdcb-handbook",
-                "limitation": "認證不等於執照、批准權或最終責任。",
+                "limitation": "認證不等於執照、核准權或最終責任。",
                 "market": "美國",
                 "name": "MDCB CMD 考試資格：Route 1 與國際過渡",
                 "period": "2026-11-09 在用資格頁",
@@ -8604,26 +8725,11 @@
               {
                 "accessed_at": "2026-10-03",
                 "details": [
-                  "本輪核行業聚合工資，非本職業全國分位；未建立安全職業對映。"
-                ],
-                "evidence_type": "official statistics method",
-                "id": "nbs-wage-method",
-                "limitation": "行業或人員大類均值不是職業中位數。",
-                "market": "中國大陸全國口徑",
-                "name": "國家統計局2025城鎮單位平均工資",
-                "period": "2025行業統計，2026釋出",
-                "publisher": "國家統計局",
-                "scope": "contextual",
-                "url": "https://www.stats.gov.cn/english/PressRelease/202605/t20260518_1963740.html"
-              },
-              {
-                "accessed_at": "2026-10-03",
-                "details": [
-                  "本輪主張核summary任務、ICR、JobZone及情境；未聲稱details/custom全文重讀。"
+                  "這裡主張核summary任務、ICR、JobZone及情境；未聲稱details/custom全文重讀。"
                 ],
                 "evidence_type": "official occupational profile",
                 "id": "onet-details",
-                "limitation": "美國職業定義；不等於中國職稱、執業許可或僱主任用。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "美國",
                 "name": "O*NET 29-2036.00 Medical Dosimetrists",
                 "period": "O*NET2026摘要；查閱2026-10-03",
@@ -8634,26 +8740,24 @@
               {
                 "accessed_at": "2026-10-11",
                 "details": [
-                  "當前本職業行業份額醫療保健社會援助89%、其他含教育11%；是就業份額，不代工資或需求預測。"
+                  "當前本職業產業份額醫療保健社會援助89%、其他含教育11%；是就業份額，不代薪資或需求預測。"
                 ],
                 "evidence_type": "official workforce data",
                 "id": "onet-industry",
-                "limitation": "行業比例不等於招聘機率。",
+                "limitation": "產業比例不等於招募機率。",
                 "market": "美國",
                 "name": "O*NET Industries 29-2036.00",
-                "period": "當前就業行業份額；查閱2026-10-11",
+                "period": "當前就業產業份額；查閱2026-10-11",
                 "publisher": "O*NET OnLine / Bureau of Labor Statistics",
                 "scope": "exact",
                 "url": "https://www.onetonline.org/link/industry/29-2036.00"
               },
               {
                 "accessed_at": "2026-11-09",
-                "details": [
-                  "美國全國 2025 年約 3,500 個崗位，2035 年預計約 3,700 個；增長 5%，2025—2035 年年均約 200 個空缺。空缺包括替補，和淨增人數、當前招聘或個人錄用機會是不同指標。"
-                ],
+                "details": [],
                 "evidence_type": "official employment projection",
                 "id": "onet-trends",
-                "limitation": "含替換需求；不等於個人錄用機率。",
+                "limitation": "含替換需求；不等於個人錄取機率。",
                 "market": "美國",
                 "name": "BLS 就業預測表 1.2：29-2036",
                 "period": "2025–2035",
@@ -8664,7 +8768,7 @@
               {
                 "accessed_at": "2026-10-03",
                 "details": [
-                  "本輪不據此推所有欄位同期更新；身份與任務另核summary。"
+                  "這裡不據此推所有欄位同期更新；身份與任務另核summary。"
                 ],
                 "evidence_type": "official data update register",
                 "id": "onet-updates",
@@ -8685,8 +8789,8 @@
                 "id": "onet-wages",
                 "limitation": "全國分位不代表個人到手收入或起薪。",
                 "market": "美國",
-                "name": "O*NET 29-2036.00 全國工資（BLS 2025 年工資資料）",
-                "period": "2025 年全國 OEWS 工資",
+                "name": "O*NET 29-2036.00 全國薪資（BLS 2025 年薪資資料）",
+                "period": "2025 年全國 OEWS 薪資",
                 "publisher": "O*NET OnLine / Bureau of Labor Statistics",
                 "scope": "exact",
                 "url": "https://www.onetonline.org/link/localwages/29-2036.00"
@@ -8694,11 +8798,11 @@
               {
                 "accessed_at": "2026-10-03",
                 "details": [
-                  "本輪主張核summary任務、ICR、JobZone及情境；未聲稱details/custom全文重讀。"
+                  "這裡主張核summary任務、ICR、JobZone及情境；未聲稱details/custom全文重讀。"
                 ],
                 "evidence_type": "official custom occupation profile",
                 "id": "source-pack-onet-custom",
-                "limitation": "美國工作情境不替代中國法律與僱主要求。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "美國",
                 "name": "O*NET 29-2036.00 定製檔案（工作情境）",
                 "period": "O*NET2026摘要；查閱2026-10-03",
@@ -8708,12 +8812,10 @@
               },
               {
                 "accessed_at": "2026-10-03",
-                "details": [
-                  "本輪主張核summary任務、ICR、JobZone及情境；未聲稱details/custom全文重讀。"
-                ],
+                "details": [],
                 "evidence_type": "official occupation profile",
                 "id": "source-pack-onet-details",
-                "limitation": "為美國職業口徑，不推定中國大陸對應關係。",
+                "limitation": "各來源適用於其原有的地區、職類與用途。",
                 "market": "美國",
                 "name": "O*NET 29-2036.00 詳細檔案（任務、技能與情境）",
                 "period": "O*NET2026摘要；查閱2026-10-03",
@@ -8731,7 +8833,7 @@
                 "limitation": "工具出現不等於採用率、失業機率或替代日期。",
                 "market": "美國",
                 "name": "O*NET 29-2036.00 熱門技術（Hot Technologies）",
-                "period": "Lightcast美國2025招聘；查閱2026-10-03",
+                "period": "Lightcast美國2025招募；查閱2026-10-03",
                 "publisher": "O*NET OnLine",
                 "scope": "exact",
                 "url": "https://www.onetonline.org/link/hot_tech/29-2036.00"
@@ -8739,14 +8841,14 @@
               {
                 "accessed_at": "2026-10-11",
                 "details": [
-                  "當前本職業行業份額醫療保健社會援助89%、其他含教育11%；是就業份額，不代工資或需求預測。"
+                  "當前本職業產業份額醫療保健社會援助89%、其他含教育11%；是就業份額，不代薪資或需求預測。"
                 ],
                 "evidence_type": "official industry distribution",
                 "id": "source-pack-onet-industry",
-                "limitation": "行業分佈是僱主場景訊號，不是需求預測。",
+                "limitation": "產業分佈是僱主場景訊號，不是需求預測。",
                 "market": "美國",
-                "name": "O*NET 29-2036.00 行業分佈（Industries）",
-                "period": "當前就業行業份額；查閱2026-10-11",
+                "name": "O*NET 29-2036.00 產業分佈（Industries）",
+                "period": "當前就業產業份額；查閱2026-10-11",
                 "publisher": "O*NET OnLine",
                 "scope": "exact",
                 "url": "https://www.onetonline.org/link/industry/29-2036.00"
@@ -8758,7 +8860,7 @@
                 ],
                 "evidence_type": "official certification discovery",
                 "id": "source-pack-onet-localcert",
-                "limitation": "認證不等於執照、批准權或最終責任。",
+                "limitation": "認證不等於執照、核准權或最終責任。",
                 "market": "美國",
                 "name": "O*NET 29-2036.00 全國認證發現（National Certifications）",
                 "period": "查閱2026-10-03",
@@ -8773,9 +8875,9 @@
                 ],
                 "evidence_type": "official local training discovery",
                 "id": "source-pack-onet-localtraining",
-                "limitation": "準備程度不是統一錄用門檻。",
+                "limitation": "準備程度不是統一錄取門檻。",
                 "market": "美國",
-                "name": "O*NET 29-2036.00 全國培訓發現（National Training）",
+                "name": "O*NET 29-2036.00 全國訓練發現（National Training）",
                 "period": "IPEDS2025—26目錄/2024—25獎項；查閱2026-10-03",
                 "publisher": "O*NET OnLine",
                 "scope": "exact",
@@ -8791,16 +8893,14 @@
                 "limitation": "全國分位不代表個人到手收入或起薪。",
                 "market": "美國",
                 "name": "National Wages: 29-2036.00 - Medical Dosimetrists",
-                "period": "2025 年全國 OEWS 工資",
+                "period": "2025 年全國 OEWS 薪資",
                 "publisher": "O*NET / U.S. Bureau of Labor Statistics",
                 "scope": "exact",
                 "url": "https://www.onetonline.org/link/localwages/29-2036.00"
               },
               {
                 "accessed_at": "2026-10-03",
-                "details": [
-                  "本輪主張核summary任務、ICR、JobZone及情境；未聲稱details/custom全文重讀。"
-                ],
+                "details": [],
                 "evidence_type": "official occupation summary",
                 "id": "source-pack-onet-summary",
                 "limitation": "任務與情境樣本隨機構與技術棧而變。",
@@ -8814,13 +8914,13 @@
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "2025 年全國就業、選列行業就業及工資、典型入行和班次。"
+                  "2025 年全國就業、選列產業就業及薪資、典型入行和班次。"
                 ],
                 "evidence_type": "official occupation summary",
                 "id": "bls-ooh",
                 "limitation": "任務與情境樣本隨機構與技術棧而變。",
                 "market": "美國",
-                "name": "BLS醫學劑量師手冊",
+                "name": "BLS放射治療劑量規劃人員手冊",
                 "period": "查閱2026-10-03",
                 "publisher": "BLS",
                 "scope": "exact",
@@ -8829,7 +8929,7 @@
               {
                 "accessed_at": "2026-10-03",
                 "details": [
-                  "本輪讀現行政策與學歷/子領域認證/繼續教育；舊PP1-I已失效，未使用舊條款。"
+                  "這裡讀現行政策與學歷/子領域認證/繼續教育；舊PP1-I已失效，未使用舊條款。"
                 ],
                 "evidence_type": "official occupation summary",
                 "id": "aapm-qmp",
@@ -8844,7 +8944,7 @@
               {
                 "accessed_at": "2026-10-03",
                 "details": [
-                  "本輪讀目標定義支援出向能力比較，補能力為編輯歸納，不作互認。"
+                  "這裡讀目標定義支援出向能力比較，補能力為編輯歸納，不作互認。"
                 ],
                 "evidence_type": "official occupation summary",
                 "id": "adj-rt",
@@ -8859,7 +8959,7 @@
               {
                 "accessed_at": "2026-10-03",
                 "details": [
-                  "本輪讀目標定義支援出向能力比較，補能力為編輯歸納，不作互認。"
+                  "這裡讀目標定義支援出向能力比較，補能力為編輯歸納，不作互認。"
                 ],
                 "evidence_type": "official occupation summary",
                 "id": "adj-rad",
@@ -8873,9 +8973,7 @@
               },
               {
                 "accessed_at": "2026-10-03",
-                "details": [
-                  "本輪讀目標定義支援出向能力比較，補能力為編輯歸納，不作互認。"
-                ],
+                "details": [],
                 "evidence_type": "official occupation summary",
                 "id": "adj-nuclear",
                 "limitation": "任務與情境樣本隨機構與技術棧而變。",
@@ -8888,9 +8986,7 @@
               },
               {
                 "accessed_at": "2026-10-03",
-                "details": [
-                  "本輪讀目標定義支援出向能力比較，補能力為編輯歸納，不作互認。"
-                ],
+                "details": [],
                 "evidence_type": "official occupation summary",
                 "id": "adj-sonography",
                 "limitation": "任務與情境樣本隨機構與技術棧而變。",
@@ -8903,9 +8999,7 @@
               },
               {
                 "accessed_at": "2026-10-03",
-                "details": [
-                  "本輪讀目標定義支援出向能力比較，補能力為編輯歸納，不作互認。"
-                ],
+                "details": [],
                 "evidence_type": "official occupation summary",
                 "id": "adj-science",
                 "limitation": "任務與情境樣本隨機構與技術棧而變。",
@@ -8917,9 +9011,7 @@
                 "url": "https://www.onetonline.org/link/summary/19-1042.00"
               },
               {
-                "details": [
-                  "僅用 D01 虛構文件說明可能的整理輔助；臨床效能、採用比例、工作耗時和就業變化缺少可用證據。"
-                ],
+                "details": [],
                 "evidence_type": "編輯說明",
                 "id": "source-fermatmind-ai-rubric",
                 "limitation": "不提供職業影響評分，也不作臨床判斷。",
@@ -8932,54 +9024,12 @@
               {
                 "accessed_at": "2026-11-09",
                 "details": [
-                  "第七條列醫療機構開展放射治療所需人員。"
+                  "三份情境表，核版本、普通分值和核準狀態。"
                 ],
-                "evidence_type": "公開原始資料",
-                "id": "nhc-radiotherapy",
-                "limitation": "機構人員配置條款，不定義美中資格對應或獨立執業授權。",
-                "name": "國家衛健委《放射診療管理規定》第七條",
-                "period": "2026-11-09 查閱",
-                "publisher": "國家衛生健康委員會",
-                "scope": "contextual",
-                "url": "https://www.nhc.gov.cn/wjw/c100221/202201/c7a29190859c4bfeac3a057b0f1415bb/files/%E6%94%BE%E5%B0%84%E8%AF%8A%E7%96%97%E7%AE%A1%E7%90%86%E8%A7%84%E5%AE%9A.pdf"
-              },
-              {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "一名，全日制本科及以上，生物醫學工程或臨床醫學；往屆另有證書條件。"
-                ],
-                "evidence_type": "公開原始資料",
-                "id": "honghu-recruit",
-                "limitation": "歷史單院公告；列報酬構成，未公佈金額。",
-                "name": "洪湖市人民醫院：2026 年放療物理師招聘",
-                "period": "2026-06-10",
-                "publisher": "洪湖市人民醫院",
-                "scope": "recruitment_proxy",
-                "url": "https://www.hhrmyy.cn/show/845.html"
-              },
-              {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "一名，碩士及以上；列計劃、裝置質控、驗證及 AI 研發等職責與要求。"
-                ],
-                "evidence_type": "公開原始資料",
-                "id": "fudan-recruit",
-                "limitation": "歷史單院公告；未給薪資金額，軟體要求不證明行業採用率。",
-                "name": "復旦大學附屬腫瘤醫院：放射治療中心物理師招聘",
-                "period": "2026-07-01",
-                "publisher": "復旦大學附屬腫瘤醫院",
-                "scope": "recruitment_proxy",
-                "url": "https://www.shca.org.cn/Home/news/content/id/297/pid/27690"
-              },
-              {
-                "accessed_at": "2026-11-09",
-                "details": [
-                  "三份虛構表，核版本、普通分值和批准狀態。"
-                ],
-                "evidence_type": "編輯設計的虛構紙面練習",
+                "evidence_type": "編輯設計的情境紙筆練習",
                 "id": "fermat-dose-exercise",
-                "limitation": "紙面文件題，不用於臨床。",
-                "name": "費馬測試虛構交接練習 D01",
+                "limitation": "紙筆檔案題，不用於臨床。",
+                "name": "入行區紙筆試做",
                 "period": "2026-11-09",
                 "publisher": "FermatMind",
                 "scope": "editorial_synthesis",
@@ -8993,7 +9043,7 @@
                 "evidence_type": "專業機構原文",
                 "id": "aamd-scope",
                 "limitation": "美國專業職責說明；各機構授權須另核。",
-                "name": "AAMD 醫學劑量師職責範圍",
+                "name": "AAMD 放射治療劑量規劃人員職責範圍",
                 "period": "2026-11-09 查閱",
                 "publisher": "American Association of Medical Dosimetrists",
                 "scope": "contextual",
@@ -9012,6 +9062,49 @@
                 "publisher": "Medical Dosimetrist Certification Board",
                 "scope": "contextual",
                 "url": "https://www.mdcb.org/january-certification-exam-handbook-posted-0"
+              },
+              {
+                "accessed_at": "2026-11-29",
+                "details": [
+                  "醫院使用正、副醫學物理師職稱。"
+                ],
+                "evidence_type": "公開資料",
+                "id": "tw-local-reference",
+                "limitation": "適用於所列來源及樣本範圍。",
+                "market": "臺灣",
+                "name": "臺大醫院癌醫中心｜放射腫瘤部醫學物理師招募",
+                "period": "2026-11-18 公告",
+                "publisher": "臺大醫院癌醫中心分院",
+                "scope": "醫院使用正、副醫學物理師職稱。",
+                "url": "https://www.ntucc.gov.tw/ntucc/careers?tabsIndex=0"
+              },
+              {
+                "accessed_at": "2026-11-29",
+                "details": [],
+                "evidence_type": "公開資料",
+                "id": "tw-mol-pay-survey",
+                "limitation": "適用於所列來源及樣本範圍。",
+                "market": "臺灣",
+                "name": "勞動部｜114 年職類別薪資調查正式報告",
+                "period": "114 年 7 月經常性薪資及 113 年全年薪資所得",
+                "publisher": "勞動部統計處",
+                "scope": "適用於所列來源及樣本範圍",
+                "url": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf"
+              },
+              {
+                "accessed_at": "2026-11-29",
+                "details": [
+                  "說明放射治療計畫、設備品保及團隊分工。"
+                ],
+                "evidence_type": "公開資料",
+                "id": "tw-local-qualification",
+                "limitation": "適用於所列來源及樣本範圍。",
+                "market": "臺灣",
+                "name": "國軍高雄總醫院｜醫學物理師職務說明",
+                "period": "醫院出版資料",
+                "publisher": "國軍高雄總醫院",
+                "scope": "說明放射治療計畫、設備品保及團隊分工。",
+                "url": "https://802.mnd.gov.tw/files/uploads/2023/%E9%A3%9B%E8%BA%8D%E5%9B%9B%E5%8D%81V_compressed.pdf"
               }
             ]
           },
@@ -9051,7 +9144,7 @@
     ],
     "components": {
       "adjacent_career_comparison_table": {
-        "conclusion": "相鄰職業需分別補足工具、資格與責任證據。",
+        "conclusion": "相近職務需分別補足工具、資格與責任證據。",
         "evidence_links": [
           {
             "href": {
@@ -9084,8 +9177,8 @@
             "label": "O*NET目標定義：核醫學技術員"
           }
         ],
-        "evidence_note": "三類美國職業見下方 O*NET。醫學物理師的物理複核參見資料區 AAPM MPPG 11.a 和 TG-275。",
-        "heading": "相鄰職業比較",
+        "evidence_note": "三類美國職業見下方 O*NET。醫學物理師的物理複查參見資料區 AAPM MPPG 11.a 和 TG-275。",
+        "heading": "相近職務比較",
         "intro": "比較核心物件、交付責任、資格要求與工作模式，不按職位名稱互換。",
         "rows": [
           {
@@ -9100,7 +9193,7 @@
             "职业方向": "放射治療師"
           },
           {
-            "关键区别": "負責影像採集與裝置操作；本職業負責放療計劃與劑量核驗。",
+            "关键区别": "負責影像採集與設備操作；本職業負責放療計劃與劑量核對。",
             "更适合什么选择": "按成像與計劃比較。",
             "核心工作与产出": {
               "$item": "medical-dosimetrists.direction-comparison.adjacent-career-comparison-table.3",
@@ -9122,8 +9215,8 @@
             "职业方向": "核醫學技術員"
           },
           {
-            "关键区别": "看主要產出是計劃和交接，還是物理複核與質保。",
-            "更适合什么选择": "想走物理複核與質保，應單獨核訓練與授權。",
+            "关键区别": "看主要產出是計劃和交接，還是物理複查與質保。",
+            "更适合什么选择": "想走物理複查與質保，應單獨核訓練與授權。",
             "核心工作与产出": {
               "$item": "medical-dosimetrists.direction-comparison.adjacent-career-comparison-table.5",
               "block": "direction-comparison",
@@ -9139,15 +9232,15 @@
         "action_rows": [
           {
             "人群": "入行者",
-            "应对重点": "做T1/T2/T3紙面版本與分值題，不做臨床計劃或勾畫。"
+            "应对重点": "做T1/T2/T3紙筆版本與分值題，不做臨床計劃或勾畫。"
           },
           {
-            "人群": "在崗者",
-            "应对重点": "保留計劃、核驗與質量保證記錄。"
+            "人群": "在職者",
+            "应对重点": "保留計劃、核對與品質保證紀錄。"
           },
           {
             "人群": "管理者",
-            "应对重点": "先定核驗、責任與升級邊界。"
+            "应对重点": "先定核對、責任與通報上級邊界。"
           }
         ],
         "answer": {
@@ -9201,8 +9294,8 @@
               "field": "name",
               "item": "medical-dosimetrists.source-register.published.1"
             },
-            "类型": "招聘軟體需求統計",
-            "适用范围": "美國2025職業關聯招聘提及，非GenAI採用",
+            "类型": "招募軟體需求統計",
+            "适用范围": "美國2025職業關聯招募提及，非GenAI採用",
             "链接": {
               "$source": "source-pack-onet-hot_tech",
               "block": "source-register",
@@ -9220,14 +9313,14 @@
         },
         "difference_rows": [
           {
-            "AI主要改变": "編輯假設：虛構文件整理",
-            "仍由人负责": "計劃批准與約束判斷",
+            "AI主要改变": "編輯假設：情境檔案整理",
+            "仍由人负责": "計劃核准與約束判斷",
             "方向": "計劃設計"
           },
           {
-            "AI主要改变": "編輯假設：虛構文件整理",
-            "仍由人负责": "核驗結論與放行",
-            "方向": "劑量核驗"
+            "AI主要改变": "編輯假設：情境檔案整理",
+            "仍由人负责": "核對結論與核准使用",
+            "方向": "劑量核對"
           }
         ],
         "evidence_intro": {
@@ -9238,7 +9331,7 @@
         },
         "evidence_rows": [
           {
-            "使用限制": "招聘技能提及不是GenAI採用/機構比例/效能；同名產品身份需要另核。",
+            "使用限制": "招募技能提及不是GenAI採用/機構比例/效能；同名產品身份需要另核。",
             "来源": {
               "$source": "source-pack-onet-hot_tech",
               "block": "source-register",
@@ -9246,7 +9339,7 @@
               "field": "name",
               "item": "medical-dosimetrists.source-register.published.1"
             },
-            "研究对象": "Lightcast2025美國招聘軟體提及",
+            "研究对象": "Lightcast2025美國招募軟體提及",
             "结论": "O*NET原詞Eclipse IDE17%、Epic6%、MEDITECH未給百分比；按官網原名保留，不擅改為某治療計劃產品。",
             "链接": {
               "$source": "source-pack-onet-hot_tech",
@@ -9266,7 +9359,7 @@
               "item": "medical-dosimetrists.source-register.published.1"
             },
             "研究对象": "任務與工作情境（O*NET 29-2036.00）",
-            "结论": "計劃設計、劑量計算與質量保證為任務特徵",
+            "结论": "計劃設計、劑量計算與品質保證為任務特徵",
             "链接": {
               "$source": "source-pack-onet-details",
               "block": "source-register",
@@ -9276,7 +9369,7 @@
             }
           },
           {
-            "使用限制": "為美國職業口徑，不推定中國大陸對應關係。",
+            "使用限制": "臺大醫院癌醫中心分院資料用於查看放射治療劑量規劃人員的公開工作或資格內容。",
             "来源": {
               "$source": "source-pack-onet-summary",
               "block": "source-register",
@@ -9303,21 +9396,21 @@
         },
         "method_cards": [
           {
-            "含义": "可讓工具整理 D01 的虛構記錄。原件、差異和批准仍須人工核對。招聘公告中列出的工具要求不能證明全行業採用，也不能證明臨床效能或崗位替代。",
+            "含义": "工具可以整理計畫版本與核對清單。",
             "概念": "任務能力"
           },
           {
-            "含义": "未取得本職業GenAI效能、機構採用或崗位結果；Eclipse IDE17%、Epic6%為招聘原名提及，不確認某TPS產品或臨床自動功能。虛構題僅編輯自查。",
+            "含义": "未取得本職業GenAI效能、機構採用或職務結果；Eclipse IDE17%、Epic6%為招募原名提及，不確認某TPS產品或臨床自動功能。情境題僅編輯自查。",
             "概念": "採用條件"
           },
           {
             "含义": "任務暴露不等於採用率、失業機率或替代日期。",
-            "概念": "崗位結果"
+            "概念": "職務結果"
           }
         ],
         "questions": [
           {
-            "回答": "2025招聘軟體提及不能推GenAI普遍採用或裁員時間。",
+            "回答": "2025招募軟體提及不能推GenAI普遍採用或裁員時間。",
             "来源": {
               "$source": "source-pack-onet-hot_tech",
               "block": "source-register",
@@ -9332,10 +9425,10 @@
               "field": "url",
               "item": "medical-dosimetrists.source-register.published.1"
             },
-            "问题": "AI 會取代醫學劑量師嗎？"
+            "问题": "AI 會取代放射治療劑量規劃人員嗎？"
           },
           {
-            "回答": "計劃批准、劑量核驗與臨床責任仍由有許可權的人負責。",
+            "回答": "計劃核准、劑量核對與臨床責任仍由有權限的人負責。",
             "来源": {
               "$source": "source-pack-onet-details",
               "block": "source-register",
@@ -9350,10 +9443,10 @@
               "field": "url",
               "item": "medical-dosimetrists.source-register.published.1"
             },
-            "问题": "劑量計算能自動批准嗎？"
+            "问题": "劑量計算能自動核准嗎？"
           },
           {
-            "回答": "需區分任務能力、組織採用與崗位結果三類證據。",
+            "回答": "需區分任務能力、組織採用與職務結果三類證據。",
             "来源": {
               "$source": "source-pack-onet-summary",
               "block": "source-register",
@@ -9387,34 +9480,34 @@
             "说明": "只在已驗證的計劃系統與規程內輔助。"
           },
           {
-            "步骤": "人工複核",
-            "说明": "由有許可權者複核計劃、劑量與邊界。"
+            "步骤": "人工複查",
+            "说明": "由有權限者複查計劃、劑量與邊界。"
           },
           {
-            "步骤": "記錄升級",
-            "说明": "偏差與異常立即記錄並按流程升級。"
+            "步骤": "紀錄通報上級",
+            "说明": "偏差與異常立即紀錄並按流程通報上級。"
           }
         ],
         "risk_rows": [
           {
             "为什么重要": "可能影響治療安全與效果。",
-            "控制方式": "發現數值或傳輸差異時，記錄原值並交由授權團隊按本機構程式複核。",
+            "控制方式": "發現數值或傳輸差異時，紀錄原值並交由授權團隊按本機構程式複查。",
             "风险": "劑量計算或傳輸差錯"
           },
           {
             "为什么重要": "可能造成照射範圍偏差。",
-            "控制方式": "邊界有疑問時，記錄疑點並請有許可權人員按機構程式複核。",
+            "控制方式": "邊界有疑問時，紀錄疑點並請有權限人員按機構程式複查。",
             "风险": "輪廓勾畫或靶區偏差"
           },
           {
             "为什么重要": "可能改變醫療與法律責任。",
-            "控制方式": "記錄問題、影響範圍和待確認項，由機構按職責處置受影響的交接。醫師批准和物理複核分別由相應責任人負責。",
-            "风险": "越權批准或作出臨床結論"
+            "控制方式": "紀錄問題、影響範圍和待確認項，由機構按職責處置受影響的交接。",
+            "风险": "越權核准或作出臨床結論"
           }
         ],
         "task_rows": [
           {
-            "人的控制点": "核實輸入來源，有疑問交由有許可權的團隊複核。",
+            "人的控制点": "核實輸入來源，有疑問交由有權限的團隊複查。",
             "任务": "設計射野與劑量方案",
             "工作方向": "計劃設計",
             "当前变化": {
@@ -9431,21 +9524,21 @@
               "copy_key": "career.item.ai-impact-table",
               "type": "prose"
             },
-            "任务": "計算並核驗處方劑量",
-            "工作方向": "劑量計算與核驗",
-            "当前变化": "編輯假設僅整理虛構版本/分值表，不驗證臨床自動執行。"
+            "任务": "計算並核對處方劑量",
+            "工作方向": "劑量計算與核對",
+            "当前变化": "編輯假設僅整理情境版本/分值表，不驗證臨床自動執行。"
           },
           {
-            "人的控制点": "邊界有疑問時，記錄疑點並請有許可權人員按機構程式複核。",
+            "人的控制点": "邊界有疑問時，紀錄疑點並請有權限人員按機構程式複查。",
             "任务": "勾畫解剖結構並標記",
             "工作方向": "影像與勾畫",
-            "当前变化": "編輯假設僅整理虛構版本/分值表，不驗證臨床自動執行。"
+            "当前变化": "編輯假設僅整理情境版本/分值表，不驗證臨床自動執行。"
           },
           {
             "人的控制点": "校準或質保狀態未確認時，按機構程式交由負責的合格醫學物理師處理。劑量師只在授權和指導下執行或協助檢查。",
-            "任务": "執行計劃系統質量保證",
-            "工作方向": "質量保證",
-            "当前变化": "編輯假設僅整理虛構版本/分值表，不驗證臨床自動執行。"
+            "任务": "行車計畫系統品質保證",
+            "工作方向": "品質保證",
+            "当前变化": "處方、劑量分佈判讀及治療核可仍依放射腫瘤團隊的醫事分工和院內程序。"
           }
         ],
         "transition": {
@@ -9576,65 +9669,37 @@
       },
       "career_ai_description_block": {
         "body": [
-          "可讓工具整理 D01 的虛構記錄。原件、差異和批准仍須人工核對。招聘公告中列出的工具要求不能證明全行業採用，也不能證明臨床效能或崗位替代。"
+          "使用入行區的教學資料練習交接，依序列出版本、待核欄位和確認窗口。"
         ],
-        "heading": "醫學劑量師的工作物件與 AI 邊界"
+        "heading": "放射治療劑量規劃人員的工作項目與 AI 邊界"
       },
       "career_path_block": {
-        "boundary": "入口要求、執業與監督邊界由具體法域、機構或僱主核驗；證書與學位不等於處方權、批准權或最終責任。",
+        "boundary": "處方、計畫審查及臨床執行各有權責。要看醫院的書面分工與任用條件；美國職稱不能拿來當臺灣獨立執業資格。",
         "competence_ladder": [
           {
             "description": "確認處方、影像與解剖結構。",
             "stage": "核對輸入"
           },
           {
-            "description": "在受監督訓練及授權範圍內練習計劃和核驗。",
-            "stage": "計劃與核驗"
+            "description": "在受監督訓練及授權範圍內練習計劃和核對。",
+            "stage": "計劃與核對"
           },
           {
-            "description": "形成可複核的計劃與核驗記錄。",
-            "stage": "結果複核"
+            "description": "形成可複查的計劃與核對紀錄。",
+            "stage": "結果複查"
           },
           {
-            "description": "在授權範圍內擴展複核、帶教與規範職責。",
-            "stage": "責任擴展"
+            "description": "在授權範圍內擴充複查、指導新人與規範職責。",
+            "stage": "擴大負責範圍"
           }
         ],
         "direct_answer": {
-          "$join": [
-            {
-              "$item": "medical-dosimetrists.path.career-path-block.2",
-              "block": "path",
-              "copy_key": "career.item.career-path-block",
-              "type": "prose"
-            },
-            {
-              "$item": "medical-dosimetrists.path.career-path-block.3",
-              "block": "path",
-              "copy_key": "career.item.career-path-block",
-              "type": "prose"
-            },
-            {
-              "$item": "medical-dosimetrists.path.career-path-block.4",
-              "block": "path",
-              "copy_key": "career.item.career-path-block",
-              "type": "prose"
-            },
-            {
-              "$item": "medical-dosimetrists.path.career-path-block.5",
-              "block": "path",
-              "copy_key": "career.item.career-path-block",
-              "type": "prose"
-            },
-            {
-              "$item": "medical-dosimetrists.path.career-path-block.6",
-              "block": "path",
-              "copy_key": "career.item.career-path-block",
-              "type": "prose"
-            }
-          ],
-          "separator": "\n"
+          "$item": "medical-dosimetrists.path.career-path-block.tw",
+          "block": "path",
+          "copy_key": "career.item.career-path-block",
+          "type": "prose"
         },
+        "entry_heading": "入行與紙筆試做",
         "heading": {
           "$item": "medical-dosimetrists.path.career-path-block.1",
           "block": "path",
@@ -9642,9 +9707,9 @@
           "type": "prose"
         },
         "locale_requirements": {
-          "credential_boundary": "中國大陸《放射診療管理規定》第七條列的是醫療機構人員配置：包括大學本科以上學歷或中級以上專業技術職務任職資格的醫學物理人員，並另列放射腫瘤醫師和放射治療技師。申請者需另核醫院公告和崗位授權，不能將 CMD 或中國機構條件直接互換。",
-          "jurisdiction": "美國課程與CMD條件、中國機構授權分別核",
-          "summary": "BLS 給出的美國典型入門是學士及認可的劑量學專案。按 MDCB 當前 Route 1，至少有學士學位，並從至少 12 個月的 JRCERT 認可醫學劑量學專案畢業；考取 CMD 還須通過考試。國際路徑在 2025 年 9 月場次後僅保留 在 2024 自然年獲醫學劑量學項目錄取的國際申請者的過渡安排，首次考試不晚於 2027 年 1 月。申請時直接核 MDCB。 2027 年 1 月是最晚首次考試場次，不是報名截止。MDCB 公告列該場普通申請截止 2026 年 11 月 2 日，11 月 13 日補報只限美國考生。"
+          "credential_boundary": "放射治療劑量規劃人員遇到「確認影像及計畫檔案的識別資訊、處方版本和團隊交辦內容」時，依分工找出要回覆的人及需留下的紀錄。",
+          "jurisdiction": "臺灣",
+          "summary": "職務資料可對照臺大醫院癌醫中心｜放射腫瘤部醫學物理師招募。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
@@ -9686,7 +9751,7 @@
           },
           {
             "href": {
-              "$source": "nhc-radiotherapy",
+              "$source": "tw-local-reference",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "url",
@@ -9694,13 +9759,13 @@
             },
             "id": "nhc-radiotherapy",
             "label": {
-              "$source": "nhc-radiotherapy",
+              "$source": "tw-local-reference",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "name",
               "item": "medical-dosimetrists.source-register.published.1"
             },
-            "scope": "大陸機構放療人員配置"
+            "scope": "可以查看臺大醫院癌醫中心的醫學物理師招募與各院放射腫瘤部職務。"
           },
           {
             "href": {
@@ -9769,8 +9834,8 @@
                   "copy_key": "career.item.career-path-block",
                   "type": "prose"
                 },
-                "readiness_evidence": "總分差、逐點差、版本差和批准待定分別留記錄。",
-                "responsibility": "完成T1/T2/T3三條件紙面核對。",
+                "readiness_evidence": "總分差、逐點差、版本差和核準待定分別留紀錄。",
+                "responsibility": "完成T1/T2/T3三條件紙筆核對。",
                 "role": "計劃學習"
               },
               {
@@ -9781,23 +9846,23 @@
                   "copy_key": "career.item.career-path-block",
                   "type": "prose"
                 },
-                "readiness_evidence": "出示計劃與核驗記錄。",
-                "responsibility": "在授權範圍內準備常規計劃及記錄，提交團隊複核。",
+                "readiness_evidence": "出示計劃與核對紀錄。",
+                "responsibility": "在授權範圍內準備常規計劃及紀錄，提交團隊複查。",
                 "role": "授權範圍內的計劃工作"
               },
               {
-                "credentials": "編輯進階示意；真實職責依認可訓練、監督及機構授權，不保證年限或晉升。",
-                "next_moves": "擴展到方法改進。",
-                "readiness_evidence": "出示複雜計劃與核驗記錄。",
+                "credentials": "放射治療劑量規劃人員職缺若要求獨立處理「配合品保及計畫交接」，先核對所需訓練及任用權責。",
+                "next_moves": "擴充到方法改進。",
+                "readiness_evidence": "出示複雜計劃與核對紀錄。",
                 "responsibility": "負責複雜或特殊技術的計劃與劑量。",
                 "role": "複雜病例"
               },
               {
-                "credentials": "編輯進階示意；真實職責依認可訓練、監督及機構授權，不保證年限或晉升。",
-                "next_moves": "按機構與規則擴展授權。",
-                "readiness_evidence": "出示帶教與複核記錄。",
-                "responsibility": "在授權範圍內帶教並複核計劃。",
-                "role": "計劃帶教"
+                "credentials": "放射治療劑量規劃人員職缺若要求獨立處理「確認影像及計畫檔案的識別資訊、處方版本和團隊交辦內容」，先核對所需訓練及任用權責。",
+                "next_moves": "按機構與規則擴充授權。",
+                "readiness_evidence": "出示指導新人與複查紀錄。",
+                "responsibility": "在授權範圍內指導新人並複查計劃。",
+                "role": "計劃指導新人"
               }
             ],
             "title": "計劃與劑量"
@@ -9806,69 +9871,69 @@
             "id": "track-1",
             "stages": [
               {
-                "credentials": "編輯進階示意；真實職責依認可訓練、監督及機構授權，不保證年限或晉升。",
-                "next_moves": "在指導下練習並記錄經授權的檢查。",
-                "readiness_evidence": "保留質保練習記錄。",
-                "responsibility": "學習劑量核驗、校準與記錄流程。",
+                "credentials": "放射治療劑量規劃人員職缺若要求獨立處理「確認影像及計畫檔案的識別資訊、處方版本和團隊交辦內容」，先核對所需訓練及任用權責。",
+                "next_moves": "在指導下練習並紀錄經授權的檢查。",
+                "readiness_evidence": "保留質保練習紀錄。",
+                "responsibility": "學習劑量核對、校準與紀錄流程。",
                 "role": "質保學習"
               },
               {
-                "credentials": "編輯進階示意；真實職責依認可訓練、監督及機構授權，不保證年限或晉升。",
-                "next_moves": "擴展到體系評估。",
-                "readiness_evidence": "出示質保與糾正記錄。",
-                "responsibility": "校準或質保狀態未確認時，按機構程式交由負責的合格醫學物理師處理。劑量師只在授權和指導下執行或協助檢查。",
+                "credentials": "放射治療劑量規劃人員職缺若要求獨立處理「在團隊授權範圍內協作整理計畫」，先核對所需訓練及任用權責。",
+                "next_moves": "擴充到制度評估。",
+                "readiness_evidence": "出示質保與糾正紀錄。",
+                "responsibility": "放射治療劑量規劃人員遇到「在團隊授權範圍內協作整理計畫」時，依分工找出要回覆的人及需留下的紀錄。",
                 "role": "受指導的質保支援"
               },
               {
-                "credentials": "編輯進階示意；真實職責依認可訓練、監督及機構授權，不保證年限或晉升。",
-                "next_moves": "擴展到外部審計準備。",
-                "readiness_evidence": "出示評審與整改記錄。",
-                "responsibility": "參與質量體系與流程評審。",
-                "role": "體系評估"
+                "credentials": "放射治療劑量規劃人員職缺若要求獨立處理「配合品保及計畫交接」，先核對所需訓練及任用權責。",
+                "next_moves": "擴充到外部審計準備。",
+                "readiness_evidence": "出示評審與整改紀錄。",
+                "responsibility": "參與品質制度與流程評審。",
+                "role": "制度評估"
               },
               {
-                "credentials": "編輯進階示意；真實職責依認可訓練、監督及機構授權，不保證年限或晉升。",
-                "next_moves": "按機構與規則擴展授權。",
-                "readiness_evidence": "出示改進前後對比記錄。",
+                "credentials": "放射治療劑量規劃協助把醫師開立的處方轉成可核查的治療計畫，面試時也可說明「確認影像及計畫檔案的識別資訊、處方版本和團隊交辦內容」所需的資料。",
+                "next_moves": "按機構與規則擴充授權。",
+                "readiness_evidence": "出示改進前後對比紀錄。",
                 "responsibility": "在授權範圍內改進質保與流程。",
                 "role": "方法改進"
               }
             ],
-            "title": "質量保證"
+            "title": "品質保證"
           },
           {
             "id": "track-2",
             "stages": [
               {
-                "credentials": "編輯進階示意；真實職責依認可訓練、監督及機構授權，不保證年限或晉升。",
-                "next_moves": "擴展到獨立溝通。",
-                "readiness_evidence": "保留溝通與記錄練習。",
-                "responsibility": "學習團隊溝通、記錄與交接要求。",
+                "credentials": "放射治療劑量規劃協助把醫師開立的處方轉成可核查的治療計畫，面試時也可說明「確認影像及計畫檔案的識別資訊、處方版本和團隊交辦內容」所需的資料。",
+                "next_moves": "擴充到獨立溝通。",
+                "readiness_evidence": "保留溝通與紀錄練習。",
+                "responsibility": "學習團隊溝通、紀錄與交接要求。",
                 "role": "溝通學習"
               },
               {
-                "credentials": "編輯進階示意；真實職責依認可訓練、監督及機構授權，不保證年限或晉升。",
-                "next_moves": "擴展到複雜案例協調。",
-                "readiness_evidence": "出示溝通與複核記錄。",
+                "credentials": "放射治療劑量規劃人員職缺若要求獨立處理「在團隊授權範圍內協作整理計畫」，先核對所需訓練及任用權責。",
+                "next_moves": "擴充到複雜案例協調。",
+                "readiness_evidence": "出示溝通與複查紀錄。",
                 "responsibility": "向放療團隊解釋計劃與劑量依據。",
                 "role": "獨立溝通"
               },
               {
-                "credentials": "編輯進階示意；真實職責依認可訓練、監督及機構授權，不保證年限或晉升。",
-                "next_moves": "擴展到團隊質量職責。",
-                "readiness_evidence": "出示帶教與評估記錄。",
-                "responsibility": "負責帶教劑量師或學生。",
-                "role": "帶教指導"
+                "credentials": "安排「確認影像及計畫檔案的識別資訊、處方版本和團隊交辦內容」時，臺灣院所可由醫學物理師等職務分擔，名稱和美國 medical dosimetrist 的分類不同。",
+                "next_moves": "擴充到團隊品質職責。",
+                "readiness_evidence": "出示指導新人與評估紀錄。",
+                "responsibility": "負責指導新人劑量師或學生。",
+                "role": "指導新人指導"
               },
               {
-                "credentials": "編輯進階示意；真實職責依認可訓練、監督及機構授權，不保證年限或晉升。",
+                "credentials": "安排「確認影像及計畫檔案的識別資訊、處方版本和團隊交辦內容」時，臺灣院所可由醫學物理師等職務分擔，名稱和美國 medical dosimetrist 的分類不同。",
                 "next_moves": "按機構與規則取得授權。",
-                "readiness_evidence": "出示規範與培訓記錄。",
-                "responsibility": "在授權範圍內支援規範與培訓職責。",
-                "role": "責任擴展"
+                "readiness_evidence": "出示規範與訓練紀錄。",
+                "responsibility": "在授權範圍內支援規範與訓練職責。",
+                "role": "擴大負責範圍"
               }
             ],
-            "title": "協作與帶教"
+            "title": "協作與指導新人"
           }
         ]
       },
@@ -9878,133 +9943,60 @@
         "items": [
           {
             "answer": {
-              "$item": "medical-dosimetrists.profile.career-quick-answers-block.8",
+              "$item": "medical-dosimetrists.profile.career-quick-answers-block.tw",
               "block": "profile",
               "copy_key": "career.item.career-quick-answers-block",
               "type": "prose"
             },
             "key": "qa3",
-            "question": "這個職業先核對什麼？",
+            "question": "當班最先確認什麼？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "物件",
+                  "label": "先看這一項",
                   "secondary_value": null,
-                  "value": "放射治療計劃與劑量計算"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "輸入",
-                  "secondary_value": null,
-                  "value": "處方、影像與解剖結構"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "交付",
-                  "secondary_value": null,
-                  "value": "可複核的治療計劃與劑量記錄"
+                  "value": "確認影像及計畫檔案的識別資訊、處方版本和團隊交辦內容。"
                 }
               ]
             }
           },
           {
             "answer": {
-              "$item": "medical-dosimetrists.profile.career-quick-answers-block.9",
+              "$item": "medical-dosimetrists.profile.career-quick-answers-block.tw-role",
               "block": "profile",
               "copy_key": "career.item.career-quick-answers-block",
               "type": "prose"
             },
             "key": "qa2",
-            "question": "怎樣判斷工作閉環？",
+            "question": "任用或分工怎麼看？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "閉環",
+                  "label": "分工情境",
                   "secondary_value": null,
-                  "value": "勾畫、計劃、核驗與交付"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步驟一",
-                  "secondary_value": null,
-                  "value": "核對處方與影像"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步驟二",
-                  "secondary_value": null,
-                  "value": "勾畫並確認解剖結構"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步驟三",
-                  "secondary_value": null,
-                  "value": "設計射野與劑量方案"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步驟四",
-                  "secondary_value": null,
-                  "value": "計算並核驗劑量"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步驟五",
-                  "secondary_value": null,
-                  "value": "質量保證與記錄"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步驟六",
-                  "secondary_value": null,
-                  "value": "溝通並監督實施"
+                  "value": "配合品保及計畫交接，保留核對和審閱紀錄。"
                 }
               ]
             }
           },
           {
-            "answer": "美國O*NET Job Zone 4為職業群準備，通常四年制學士但有例外，相關經驗描述不是本職業統一年限。BLS本職業通常學士並須完成認可醫學劑量學專案，僱主通常要求/偏好CMD；課程含受監督臨床經驗。MDCB考試資格概覽要求至少學士（任一學科）及至少12個月JRCERT認可醫學劑量學專案畢業；本頁未聲稱完整申請手冊已讀。中國任用、訓練和授權另核，不能把美國條件當中國互認。 本頁以29-2036.00計劃設計、劑量計算核驗與團隊溝通為中心。O*NET報告崗位名含Medical Physicist，但名稱不授合格醫學物理師資格；官方任務也含監督或執行定位影像、放射性測量等，不能據分類斷言所有劑量師絕不參與任何相關操作。AAMD職業概覽中放射腫瘤醫師決定治療方式/劑量並複核批准計劃，團隊在實施前質保。任務重疊不等於處方、獨立批准或跨崗位授權，按所在地與機構範圍核。",
+            "answer": {
+              "$item": "medical-dosimetrists.profile.career-quick-answers-block.tw-entry",
+              "block": "profile",
+              "copy_key": "career.item.career-quick-answers-block",
+              "type": "prose"
+            },
             "key": "qa1",
-            "question": "資格邊界是什麼？",
+            "question": "入行先準備什麼？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "邊界",
+                  "label": "檢視公開職務資料",
                   "secondary_value": null,
-                  "value": "需獨立核驗"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "法域",
-                  "secondary_value": null,
-                  "value": "按適用規則確認"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "機構",
-                  "secondary_value": null,
-                  "value": "按授權鏈確認"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "訓練",
-                  "secondary_value": null,
-                  "value": "美國認可專案與CMD條件另核"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "責任",
-                  "secondary_value": null,
-                  "value": "由有許可權者承擔"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "證據",
-                  "secondary_value": null,
-                  "value": "計劃與劑量記錄"
+                  "value": "臺大醫院癌醫中心｜放射腫瘤部醫學物理師招募"
                 }
               ]
             }
@@ -10013,26 +10005,26 @@
         "schema_version": "career.quick_answers.v1"
       },
       "career_risk_cards": {
-        "boundary": "劑量核驗、質量保證與執業邊界的最終結論由醫療機構與主管部門按適用規則承擔；本頁不替代醫療標準或法律意見。",
+        "boundary": "劑量核對、品質保證與執業邊界的最終結論由醫療機構與主管部門按適用規則承擔；本頁不替代醫療標準或法律意見。",
         "context_links": [
           {
             "href": "#career-visual-group-risk",
             "label": "檢視風險模組"
           }
         ],
-        "direct_answer": "區分計劃記錄、物理複核和醫師批准。異常按機構授權處理。",
-        "evidence_scope": "O*NET支援任務與情境背景，風險後果/控制為編輯分析，非事故率；獨立核驗、校準、批准分工按機構規範，未建立完整指南或中國具體法條。原AAPM僅摘要登記不作完整臨床標準。",
-        "heading": "醫學劑量師的工作風險與邊界",
+        "direct_answer": "區分計劃紀錄、物理複查和醫師核准。異常按機構授權處理。",
+        "evidence_scope": "臺大醫院癌醫中心的招募資料可核對醫學物理師的任用及分工，臨床治療計畫仍由院內指定人員審查。",
+        "heading": "放射治療劑量規劃人員的工作風險與邊界",
         "risks": [
           {
-            "affected_roles": "計劃與劑量崗位",
+            "affected_roles": "計劃與劑量職務",
             "consequence": "可能影響治療安全與效果。",
             "evidence_refs": [
               "aapm-tg275",
               "aamd-standards"
             ],
             "id": "risk-1",
-            "mitigation": "發現數值或傳輸差異時，記錄原值並交由授權團隊按本機構程式複核。",
+            "mitigation": "發現數值或傳輸差異時，紀錄原值並交由授權團隊按本機構程式複查。",
             "scenario": "劑量計算或傳輸差錯。",
             "title": {
               "$item": "medical-dosimetrists.risk.career-risk-cards.1",
@@ -10042,14 +10034,14 @@
             }
           },
           {
-            "affected_roles": "影像與勾畫崗位",
+            "affected_roles": "影像與勾畫職務",
             "consequence": "可能造成照射範圍偏差。",
             "evidence_refs": [
               "aapm-mppg11",
               "aamd-standards"
             ],
             "id": "risk-2",
-            "mitigation": "邊界有疑問時，記錄疑點並請有許可權人員按機構程式複核。",
+            "mitigation": "處理「確認影像及計畫檔案的識別資訊、處方版本和團隊交辦內容」若遇資料不同步，責任人須在交接單標出版本和待確認欄。",
             "scenario": "輪廓勾畫或靶區偏差。",
             "title": {
               "$item": "medical-dosimetrists.risk.career-risk-cards.2",
@@ -10059,15 +10051,15 @@
             }
           },
           {
-            "affected_roles": "質量保證崗位",
+            "affected_roles": "品質保證職務",
             "consequence": "可能造成系統性誤差。",
             "evidence_refs": [
               "aamd-scope",
               "aapm-mppg11"
             ],
             "id": "risk-3",
-            "mitigation": "校準或質保狀態未確認時，按機構程式交由負責的合格醫學物理師處理。劑量師只在授權和指導下執行或協助檢查。",
-            "scenario": "計劃系統質量保證缺失。",
+            "mitigation": "校準或質保狀態未確認時，按機構程式交由負責的合格醫學物理師處理。",
+            "scenario": "計劃系統品質保證缺失。",
             "title": {
               "$item": "medical-dosimetrists.risk.career-risk-cards.3",
               "block": "risk",
@@ -10076,15 +10068,15 @@
             }
           },
           {
-            "affected_roles": "計劃交付崗位",
+            "affected_roles": "計劃交付職務",
             "consequence": "可能放大差錯。",
             "evidence_refs": [
               "aapm-tg275",
               "aapm-mppg11"
             ],
             "id": "risk-4",
-            "mitigation": "交接前發現漏核或批准不清，記下未決項並按機構程式交給有許可權的人員。",
-            "scenario": "時間壓力下跳過核驗步驟。",
+            "mitigation": "交接前發現漏核或核准不清，記下未決項並按機構程式交給有權限的人員。",
+            "scenario": "時間壓力下跳過核對步驟。",
             "title": {
               "$item": "medical-dosimetrists.risk.career-risk-cards.4",
               "block": "risk",
@@ -10093,15 +10085,15 @@
             }
           },
           {
-            "affected_roles": "計劃、核驗、質保與交付崗位",
+            "affected_roles": "計劃、核對、質保與交付職務",
             "consequence": "可能改變醫療與法律責任。",
             "evidence_refs": [
               "aamd-standards",
               "aapm-mppg11"
             ],
             "id": "risk-5",
-            "mitigation": "記錄問題、影響範圍和待確認項，由機構按職責處置受影響的交接。醫師批准和物理複核分別由相應責任人負責。",
-            "scenario": "處方、勾畫、劑量或系統狀態有未決疑問，或要求越權批准。",
+            "mitigation": "處理「確認影像及計畫檔案的識別資訊、處方版本和團隊交辦內容」若遇資料不同步，責任人須在交接單標出版本和待確認欄。",
+            "scenario": "處方、勾畫、劑量或系統狀態有未決疑問，或要求越權核准。",
             "title": {
               "$item": "medical-dosimetrists.risk.career-risk-cards.5",
               "block": "risk",
@@ -10110,16 +10102,16 @@
             }
           },
           {
-            "affected_roles": "放療與技術崗位",
+            "affected_roles": "放療與技術職務",
             "consequence": "可能導致授權與責任錯配。",
             "evidence_refs": [
               "medical-dosimetrists.display.source.0",
               "medical-dosimetrists.display.source.1"
             ],
             "id": "risk-6",
-            "mitigation": "按 O*NET 29-2036.00 的範圍區分相鄰崗位。",
+            "mitigation": "按 O*NET 29-2036.00 的範圍區分相鄰職務。",
             "scenario": "把本職業與放射治療師、放射技師或核醫學技術員混為一談。",
-            "title": "相鄰職業名稱混用"
+            "title": "相近職務名稱混用"
           }
         ],
         "schema_version": "career.work_risk.v1",
@@ -10158,7 +10150,7 @@
               "field": "name",
               "item": "medical-dosimetrists.source-register.published.1"
             },
-            "scope": "計劃設計、核驗、質保任務，不授崗位許可權"
+            "scope": "計劃設計、核對、質保任務，不授職務權限"
           },
           {
             "href": {
@@ -10176,7 +10168,7 @@
               "field": "name",
               "item": "medical-dosimetrists.source-register.published.1"
             },
-            "scope": "CMD考試資格概覽，不是臨床批准權"
+            "scope": "CMD考試資格概覽，不是臨床核准權"
           },
           {
             "href": {
@@ -10194,7 +10186,7 @@
               "field": "name",
               "item": "medical-dosimetrists.source-register.published.1"
             },
-            "scope": "美國計劃/治療團隊，非中國法律"
+            "scope": "臺大醫院癌醫中心分院資料用於查看放射治療劑量規劃人員的公開工作或資格內容。"
           },
           {
             "href": {
@@ -10212,7 +10204,7 @@
               "field": "name",
               "item": "medical-dosimetrists.source-register.published.1"
             },
-            "scope": "醫學物理計劃與病歷複核職責"
+            "scope": "醫學物理計劃與病歷複查職責"
           },
           {
             "href": {
@@ -10230,7 +10222,7 @@
               "field": "name",
               "item": "medical-dosimetrists.source-register.published.1"
             },
-            "scope": "處方、計劃批准與治療交接的分工"
+            "scope": "處方、計劃核准與治療交接的分工"
           },
           {
             "href": {
@@ -10266,7 +10258,7 @@
               "field": "name",
               "item": "medical-dosimetrists.source-register.published.1"
             },
-            "scope": "物理複核與初查的許可權分界"
+            "scope": "物理複查與初查的權限分界"
           }
         ]
       },
@@ -10274,19 +10266,9 @@
         "salary": {
           "bls_table": [
             {
-              "指标": "中國大陸職業工資",
-              "数值": "未取得安全數值",
-              "说明": "本頁未取得安全職業對映與中國全國職業工資，不聲稱全目錄檢索或不存在資料。"
-            },
-            {
-              "指标": "計發口徑",
-              "数值": "不適用",
-              "说明": "公開口徑為行業或人員大類聚合，未建立統一職業月薪。"
-            },
-            {
-              "指标": "代理風險",
-              "数值": "不使用代理數字",
-              "说明": "不以衛生行業均值或美國數字替代本職業中國工資。"
+              "指标": "主計口徑",
+              "数值": "全時受僱者統計",
+              "说明": "放射治療劑量規劃人員面試可用「確認影像及計畫檔案的識別資訊、處方版本和團隊交辦內容」的工作例說明怎麼確認內容、記下差異並交接。"
             }
           ],
           "china_ai_row": {
@@ -10303,100 +10285,62 @@
           },
           "china_edu_table": [
             {
-              "学历段": "中國實際崗位",
-              "岗位方向": "計劃/劑量職責",
-              "说明": "所在地、機構任用與授權逐項核，不作美國互認。"
+              "学历段": "入門",
+              "岗位方向": "放射治療劑量規劃人員",
+              "说明": "先核對職缺要求與工作內容。"
             },
             {
-              "学历段": "美國職業群準備",
-              "岗位方向": "JobZone4",
-              "说明": "通常學士但有例外，群組經驗描述不是統一本職業年限。"
+              "学历段": "經驗",
+              "岗位方向": "負責範圍",
+              "说明": "以「在團隊授權範圍內協作整理計畫」這類放射治療劑量規劃人員任務觀察工作所需技能。"
             },
             {
-              "学历段": "美國本職業課程",
-              "岗位方向": "認可劑量學專案",
-              "说明": "BLS描述認可課程及受監督臨床經驗；相鄰放療經歷不替代專案。"
+              "学历段": "進階",
+              "岗位方向": "工作紀錄",
+              "说明": "以「配合品保及計畫交接」這類放射治療劑量規劃人員任務觀察工作所需技能。"
             },
             {
-              "学历段": "CMD考試資格",
-              "岗位方向": "MDCB概覽",
-              "说明": "至少學士及至少12個月JRCERT認可劑量學專案畢業，認證不等於處方/獨立批准權。"
+              "学历段": "應徵",
+              "岗位方向": "任用條件",
+              "说明": "處方、計畫審查及臨床執行各有權責。要看醫院的書面分工與任用條件；美國職稱不能拿來當臺灣獨立執業資格。"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "衛生和社會工作",
-              "需求": "編輯探索場景，不提供中國行業份額、需求率或薪資。"
+              "行业": "醫療保健及社會工作服務業",
+              "需求": "交叉核對相關產業表"
             },
             {
-              "行业": "專業與技術服務",
-              "需求": "編輯探索場景，不提供中國行業份額、需求率或薪資。"
+              "行业": "全體工業及服務業",
+              "需求": "核對表 3 職類口徑"
             },
             {
-              "行业": "其他行業",
-              "需求": "編輯探索場景，不提供中國行業份額、需求率或薪資。"
+              "行业": "公開徵才",
+              "需求": "區分任用條件及職責範圍"
             }
           ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "nbs-wage-method",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "medical-dosimetrists.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wage-method",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "medical-dosimetrists.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
+          "china_intl": "美國工作分類 https://www.onetonline.org/link/details/29-2036.00",
           "china_name_row": {
             "$item": "medical-dosimetrists.china-salary.career-snapshot-primary-locale.1",
             "block": "china-salary",
             "copy_key": "career.item.career-snapshot-primary-locale",
             "type": "prose"
           },
-          "china_open": "未取得本職業全國職業工資；本項不是起薪、到手收入或個人報價。",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "nbs-wage-method",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "medical-dosimetrists.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wage-method",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "medical-dosimetrists.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "中國大陸口徑與美國、全球及具體單位分開，不能跨市場拼接。",
+          "china_open": "放射治療劑量規劃人員的薪資要連同職責與聘任條件一起看。",
+          "china_ref": "勞動部薪資調查原表 https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "china_salary_note": "以所列新臺幣口徑讀臺灣資料。美國薪資另見下一節。",
           "china_salary_table": [
             {
-              "城市/区间": "全國職業口徑",
-              "月薪参考": "未取得本職業資料"
+              "城市/区间": "醫學物理或放射治療相關院所職務",
+              "月薪参考": "全體職類口徑，見正式報告表 3"
             },
             {
-              "城市/区间": "地區差異",
-              "月薪参考": "未取得本職業資料"
+              "城市/区间": "醫療保健及社會工作服務業",
+              "月薪参考": "核該產業欄，留意職類合併"
             },
             {
-              "城市/区间": "機構差異",
-              "月薪参考": "未取得本職業資料"
+              "城市/区间": "臺灣職缺",
+              "月薪参考": "職務若包含「確認影像及計畫檔案的識別資訊、處方版本和團隊交辦內容」，放射治療劑量規劃人員可用成果及交班記錄說明實際負責的範圍。"
             }
           ],
           "china_soc_row": {
@@ -10405,38 +10349,18 @@
             "copy_key": "career.item.career-snapshot-primary-locale",
             "type": "prose"
           },
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "nbs-wage-method",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "medical-dosimetrists.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wage-method",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "medical-dosimetrists.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
           "ui": {
             "ai_heading": "AI 與薪資判斷邊界",
             "driver_heading": "影響因素",
             "official_heading": "官方統計口徑",
-            "scenario_caption": "本情景僅用於說明口徑，不是個人報價。",
-            "scenario_heading": "情景化參考",
+            "scenario_caption": "本情境僅用於說明口徑，不是個人報價。",
+            "scenario_heading": "情境化參考",
             "scenario_interpretation_label": "解釋",
-            "scenario_role_label": "崗位範圍",
+            "scenario_role_label": "職務範圍",
             "scenario_value_label": "參考值"
           },
-          "us_growth": "不适用本地口径",
-          "us_median": "不适用本地口径"
+          "us_growth": "美國職缺變動另列。",
+          "us_median": "美國統計另見下節。"
         }
       },
       "career_snapshot_secondary_locale": {
@@ -10724,7 +10648,7 @@
         },
         "factor_rows": [
           {
-            "answer": "美國O*NET Job Zone 4為職業群準備，通常四年制學士但有例外，相關經驗描述不是本職業統一年限。BLS本職業通常學士並須完成認可醫學劑量學專案，僱主通常要求/偏好CMD；課程含受監督臨床經驗。MDCB考試資格概覽要求至少學士（任一學科）及至少12個月JRCERT認可醫學劑量學專案畢業；本頁未聲稱完整申請手冊已讀。中國任用、訓練和授權另核，不能把美國條件當中國互認。",
+            "answer": "本節採美國職類資料，臺灣任用及職缺條件請分開核對。",
             "factor": "資格"
           },
           {
@@ -10736,39 +10660,39 @@
             "factor": "地區"
           }
         ],
-        "factors_heading": "資格與崗位差異",
-        "growth": "增长5%（2025—2035）",
+        "factors_heading": "資格與職務差異",
+        "growth": "增長5%（2025—2035）",
         "heading": {
           "$item": "medical-dosimetrists.us-salary.career-snapshot-secondary-locale.1",
           "block": "us-salary",
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "type": "prose"
         },
-        "industry_heading": "職業×行業工資",
+        "industry_heading": "職業×產業薪資",
         "industry_period": "2025 年 5 月",
         "industry_rows": [
           {
             "industry": "醫師診所",
             "median": "$148,190",
-            "note": "2025 年 5 月年工資中位數"
+            "note": "2025 年 5 月年薪資中位數"
           },
           {
             "industry": "醫院（州、地方及私營）",
             "median": "$147,010",
-            "note": "2025 年 5 月年工資中位數"
+            "note": "2025 年 5 月年薪資中位數"
           },
           {
             "industry": "教育服務（州、地方及私營）",
             "median": "$136,090",
-            "note": "2025 年 5 月年工資中位數"
+            "note": "2025 年 5 月年薪資中位數"
           },
           {
-            "industry": "其他行業",
+            "industry": "其他產業",
             "median": "該表未列",
-            "note": "BLS 手冊列出以上三項；不以全國工資或就業佔比補填。"
+            "note": "BLS 手冊列出以上三項；不以全國薪資或就業佔比補填。"
           }
         ],
-        "industry_value_label": "年工資中位數（美元）",
+        "industry_value_label": "年薪資中位數（美元）",
         "interpretation_heading": "統計位置與使用限制",
         "interpretation_rows": [
           {
@@ -10780,7 +10704,7 @@
             "question": "這是否覆蓋精確職業？"
           },
           {
-            "answer": "2025全國工資；2025—2035就業預測。",
+            "answer": "2025全國薪資；2025—2035就業預測。",
             "question": "時期是什麼？"
           },
           {
@@ -10797,7 +10721,7 @@
           "時薪參考",
           "解釋"
         ],
-        "wage_heading": "全國工資分位",
+        "wage_heading": "全國薪資分位",
         "wage_tiers": [
           {
             "equivalent": "約 53.69 美元/小時",
@@ -10807,7 +10731,7 @@
           },
           {
             "equivalent": "約 70.90 美元/小時",
-            "interpretation": "為 2025 年工資資料中位數。",
+            "interpretation": "為 2025 年薪資資料中位數。",
             "label": "中位數",
             "value": "147,470 美元/年"
           },
@@ -10820,21 +10744,10 @@
         ]
       },
       "definition_block": {
-        "$join": [
-          {
-            "$item": "medical-dosimetrists.profile.definition-block.1",
-            "block": "profile",
-            "copy_key": "career.item.definition-block",
-            "type": "prose"
-          },
-          {
-            "$item": "medical-dosimetrists.profile.definition-block.10",
-            "block": "profile",
-            "copy_key": "career.item.definition-block",
-            "type": "prose"
-          }
-        ],
-        "separator": "\n"
+        "$item": "medical-dosimetrists.profile.definition-block.tw",
+        "block": "profile",
+        "copy_key": "career.item.definition-block",
+        "type": "prose"
       },
       "faq_block": {
         "items": {
@@ -10868,10 +10781,10 @@
           ],
           "separator": "\n"
         },
-        "title": "醫學劑量師適合什麼樣的人？"
+        "title": "處方、計畫審查及臨床執行各有權責。要看醫院的書面分工與任用條件；美國職稱不能拿來當臺灣獨立執業資格。"
       },
       "fit_decision_checklist": {
-        "boundary": "僅紙面普通分值與文件狀態題；不計算患者劑量、勾畫影像、制定治療計劃或操作輻射裝置，不證明臨床勝任或資格。",
+        "boundary": "僅紙筆普通分值與檔案狀態題；不計算患者劑量、勾畫影像、制定治療計劃或操作輻射設備，不證明臨床勝任或資格。",
         "how": {
           "$join": [
             {
@@ -10889,7 +10802,7 @@
           ],
           "separator": "\n"
         },
-        "suit": "觀察你會不會分開核總分、逐項記錄、版本與批准，再準確交接。"
+        "suit": "觀察你會不會分開核總分、逐項紀錄、版本與核准，再準確交接。"
       },
       "hero": {
         "h1": {
@@ -10926,7 +10839,7 @@
             "geography": "美國全國",
             "horizon": "2025—2035",
             "interpretation": "就業規模、變化與職位空缺必須分別解釋。",
-            "limitation": "本職業統計預測，不是錄用保證；不以取整人數重算官方比例。",
+            "limitation": "本職業統計預測，不是錄取保證；不以取整人數重算官方比例。",
             "metric": "就業規模與變化",
             "occupation_scope": "展示口徑：Medical Dosimetrists（O*NET 29-2036.00）",
             "value": {
@@ -10940,7 +10853,7 @@
             "geography": "美國全國",
             "horizon": "2025—2035",
             "interpretation": "十年年均含增長與替換，非當前在招或淨增。",
-            "limitation": "不能作為個人錄用機率。",
+            "limitation": "不能作為個人錄取機率。",
             "metric": "職位空缺（年均）",
             "occupation_scope": "展示口徑：29-2036.00",
             "value": "200個/年（2025—2035）"
@@ -10948,7 +10861,7 @@
           {
             "geography": "美國全國",
             "horizon": "2025",
-            "interpretation": "為 BLS 2025 年工資資料中位數，不代表起薪或到手收入。",
+            "interpretation": "為 BLS 2025 年薪資資料中位數，不代表起薪或到手收入。",
             "limitation": "分位為統計位置。",
             "metric": "年薪中位數",
             "occupation_scope": "展示口徑：29-2036.00",
@@ -10959,7 +10872,7 @@
         "source_links": [
           {
             "href": {
-              "$source": "nbs-wage-method",
+              "$source": "tw-mol-pay-survey",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "url",
@@ -10967,13 +10880,13 @@
             },
             "id": "medical-dosimetrists.display.source.0",
             "label": {
-              "$source": "nbs-wage-method",
+              "$source": "tw-mol-pay-survey",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "name",
               "item": "medical-dosimetrists.source-register.published.1"
             },
-            "scope": "中國行業平均工資，非職業工資/許可權/AI採用"
+            "scope": "適用於所列來源及樣本範圍"
           },
           {
             "href": {
@@ -10991,7 +10904,7 @@
               "field": "name",
               "item": "medical-dosimetrists.source-register.published.1"
             },
-            "scope": "美國職責主張本輪核summary，非中國職業對映"
+            "scope": "適用於所列來源及樣本範圍"
           },
           {
             "href": {
@@ -11044,47 +10957,47 @@
               "copy_key": "career.item.market-signal-card",
               "type": "prose"
             },
-            "target_href": "/zh/career/jobs/radiation-therapists",
+            "target_href": "/zh-TW/career/jobs/radiation-therapists",
             "target_slug": "radiation-therapists",
             "target_title": "放射治療師",
             "transition_distance": "需補證據"
           },
           {
-            "capability_gaps": "補目標診斷成像採集、擺位、裝置操作和影像質量的合規訓練及資格。",
-            "shared_capabilities": "可能遷移解剖/影像辨識與記錄知識，不推已具影像採集能力。",
-            "target_href": "/zh/career/jobs/radiologic-technologists",
+            "capability_gaps": "補目標診斷成像採集、擺位、設備操作和影像品質的合規訓練及資格。",
+            "shared_capabilities": "可能遷移解剖/影像辨識與紀錄知識，不推已具影像採集能力。",
+            "target_href": "/zh-TW/career/jobs/radiologic-technologists",
             "target_slug": "radiologic-technologists",
             "target_title": "放射技師",
             "transition_distance": "需補證據"
           },
           {
             "capability_gaps": "補放射性同位素/藥物製備給用、顯像測量及相關防護的目標訓練與資格。",
-            "shared_capabilities": "可能遷移輻射防護和記錄習慣，不假定已有放射性藥物顯像經驗。",
-            "target_href": "/zh/career/jobs/nuclear-medicine-technologists",
+            "shared_capabilities": "可能遷移輻射防護和紀錄習慣，不假定已有放射性藥物顯像經驗。",
+            "target_href": "/zh-TW/career/jobs/nuclear-medicine-technologists",
             "target_slug": "nuclear-medicine-technologists",
             "target_title": "核醫學技術員",
             "transition_distance": "需補證據"
           },
           {
-            "capability_gaps": "補超聲掃查、記錄和影像質量的目標訓練/資格，不補回放射劑量計劃。",
+            "capability_gaps": "補超聲掃查、紀錄和影像品質的目標訓練/資格，不補回放射劑量計劃。",
             "shared_capabilities": "可能遷移解剖與團隊溝通，不推已有超聲掃查能力。",
-            "target_href": "/zh/career/jobs/diagnostic-medical-sonographers",
+            "target_href": "/zh-TW/career/jobs/diagnostic-medical-sonographers",
             "target_slug": "diagnostic-medical-sonographers",
             "target_title": "診斷醫學超聲技師",
             "transition_distance": "需補證據"
           },
           {
-            "capability_gaps": "AAPM現行PS7-A的QMP要求相關碩士或博士、相應子領域認證及繼續教育；補目標科學臨床訓練和許可權，不把劑量師title當QMP。",
-            "shared_capabilities": "可能遷移劑量學/質保與團隊溝通知識，崗位名稱不等QMP。",
-            "target_href": "/zh/career/jobs/medical-physicists",
+            "capability_gaps": "AAPM現行PS7-A的QMP要求相關碩士或博士、相應子領域認證及繼續教育；補目標科學臨床訓練和權限，不把劑量師title當QMP。",
+            "shared_capabilities": "可能遷移劑量學/質保與團隊溝通知識，職務名稱不等QMP。",
+            "target_href": "/zh-TW/career/jobs/medical-physicists",
             "target_slug": "medical-physicists",
             "target_title": "醫學物理師",
             "transition_distance": "需補證據"
           },
           {
-            "capability_gaps": "補人類疾病/健康研究設計、調查或研發、分析與可複核研究輸出及倫理條件；不反向補臨床劑量核驗。",
-            "shared_capabilities": "可能遷移研究問題、記錄與資料分析習慣，非已有獨立研究證據。",
-            "target_href": "/zh/career/jobs/medical-scientists-except-epidemiologists",
+            "capability_gaps": "補人類疾病/健康研究設計、調查或研發、分析與可複查研究輸出及倫理條件；不反向補臨床劑量核對。",
+            "shared_capabilities": "可能遷移研究問題、紀錄與資料分析習慣，非已有獨立研究證據。",
+            "target_href": "/zh-TW/career/jobs/medical-scientists-except-epidemiologists",
             "target_slug": "medical-scientists-except-epidemiologists",
             "target_title": "醫學科學家（不含流行病學家）",
             "transition_distance": "需補證據"
@@ -11097,10 +11010,10 @@
         "rows": [
           {
             "alternate_value": null,
-            "label": "研究輸入",
+            "label": "職類資料與使用範圍",
             "secondary_value": null,
             "value": {
-              "$item": "medical-dosimetrists.profile.onet-structured-fields-block.7",
+              "$item": "medical-dosimetrists.profile.onet-structured-fields-block.tw",
               "block": "profile",
               "copy_key": "career.item.onet-structured-fields-block",
               "type": "prose"
@@ -11118,17 +11031,17 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
             "cta_label": "檢視 RIASEC 職業興趣測評",
             "evidence_level": "編輯自查；非本職業效度證據",
             "id": "riasec",
             "label": "RIASEC",
-            "question": "ICR 興趣程式碼對應哪些可觀察行為？",
+            "question": "ICR 興趣代碼對應哪些可觀察行為？",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           },
           {
             "answer": {
@@ -11137,17 +11050,17 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/big-five-personality-test-ocean-model",
+            "cta_href": "/zh-TW/tests/big-five-personality-test-ocean-model",
             "cta_label": "檢視大五人格測評",
             "evidence_level": "編輯自查；非本職業效度證據",
             "id": "big-five",
             "label": "大五人格",
-            "question": "注重精確與核驗在哪些任務上體現？",
+            "question": "注重精確與核對在哪些任務上體現？",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           },
           {
             "answer": {
@@ -11156,35 +11069,35 @@
               "copy_key": "career.item.personality-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/mbti-personality-test-16-personality-types",
-            "cta_label": "檢視 MBTI 型別測評",
+            "cta_href": "/zh-TW/tests/mbti-personality-test-16-personality-types",
+            "cta_label": "檢視 MBTI 類型測評",
             "evidence_level": "編輯自查；非本職業效度證據",
             "id": "mbti",
             "label": "MBTI",
-            "question": "人格標籤能否判斷劑量崗位適配？",
+            "question": "人格標籤能否判斷劑量職務適合？",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           },
           {
-            "answer": "觀察你會不會分開核總分、逐項記錄、版本與批准，再準確交接。",
-            "cta_href": "/zh/tests/enneagram-personality-test-nine-types",
+            "answer": "觀察你會不會分開核總分、逐項紀錄、版本與核准，再準確交接。",
+            "cta_href": "/zh-TW/tests/enneagram-personality-test-nine-types",
             "cta_label": "檢視九型人格測評",
             "evidence_level": "編輯自查；非本職業效度證據",
             "id": "enneagram",
             "label": "九型人格",
-            "question": "如何記錄尚未確認的批准？",
+            "question": "如何紀錄尚未確認的核準？",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           },
           {
-            "answer": "觀察你會不會分開核總分、逐項記錄、版本與批准，再準確交接。",
-            "cta_href": "/zh/tests/iq-test-intelligence-quotient-assessment",
+            "answer": "在團隊授權範圍內協作整理計畫，讓審閱者能追溯當前版本及變更。",
+            "cta_href": "/zh-TW/tests/iq-test-intelligence-quotient-assessment",
             "cta_label": "檢視認知推理測評",
             "evidence_level": "編輯自查；非本職業效度證據",
             "id": "iq",
@@ -11192,13 +11105,13 @@
             "question": "總分相同夠不夠？",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           },
           {
-            "answer": "觀察你會不會分開核總分、逐項記錄、版本與批准，再準確交接。",
-            "cta_href": "/zh/tests/eq-test-emotional-intelligence-assessment",
+            "answer": "放射治療劑量規劃人員可把「確認影像及計畫檔案的識別資訊、處方版本和團隊交辦內容」的原始資料與交付版本一起整理，方便接手者追查。",
+            "cta_href": "/zh-TW/tests/eq-test-emotional-intelligence-assessment",
             "cta_label": "檢視情緒能力測評",
             "evidence_level": "編輯自查；非本職業效度證據",
             "id": "eq",
@@ -11206,12 +11119,12 @@
             "question": "如何說明待核事項？",
             "signals": [
               "可觀察任務",
-              "過程記錄"
+              "過程紀錄"
             ],
-            "watchout": "不能據此推導錄用、資格或表現。"
+            "watchout": "不能據此推導錄取、資格或表現。"
           }
         ],
-        "boundary": "RIASEC、人格和能力工具不能替代執業資格、劑量核驗規範、醫療標準或僱主判斷。",
+        "boundary": "RIASEC、人格和能力工具不能替代執業資格、劑量核對規範、醫療標準或僱主判斷。",
         "direct_answer": {
           "$item": "medical-dosimetrists.fit.riasec-fit-block.2",
           "block": "fit",
@@ -11222,22 +11135,22 @@
           {
             "direction": "治療計劃設計",
             "fit_signals": "能按處方與解剖約束設計射野與劑量方案。",
-            "watchouts": "計劃須經複核與批准。"
+            "watchouts": "計劃須經複查與核准。"
           },
           {
-            "direction": "劑量計算與核驗",
-            "fit_signals": "能獨立核驗並記錄劑量計算。",
-            "watchouts": "核驗結論須可複核。"
+            "direction": "劑量計算與核對",
+            "fit_signals": "能獨立核對並紀錄劑量計算。",
+            "watchouts": "核對結論須可複查。"
           },
           {
             "direction": "影像與勾畫",
             "fit_signals": "能基於影像勾畫並確認解剖結構。",
-            "watchouts": "勾畫須經團隊複核。"
+            "watchouts": "勾畫須經團隊複查。"
           },
           {
-            "direction": "質量保證",
-            "fit_signals": "能執行計劃系統質量保證與校準。",
-            "watchouts": "放行須經有許可權者確認。"
+            "direction": "品質保證",
+            "fit_signals": "能行車計畫系統品質保證與校準。",
+            "watchouts": "核准使用須經有權限者確認。"
           },
           {
             "direction": "近距離治療",
@@ -11245,8 +11158,8 @@
             "watchouts": "須按規程與授權執行。"
           },
           {
-            "direction": "帶教與協作",
-            "fit_signals": "能與放射腫瘤團隊協作並帶教。",
+            "direction": "指導新人與協作",
+            "fit_signals": "能與放射腫瘤團隊協作並指導新人。",
             "watchouts": "臨床結論不得越權。"
           }
         ],
@@ -11259,14 +11172,14 @@
         "questions": [
           {
             "answer": "用本頁工作樣本體驗核對。",
-            "question": "你願意為劑量核驗與計劃質量負責嗎？"
+            "question": "你願意為劑量核對與計劃品質負責嗎？"
           },
           {
-            "answer": "用虛構計劃任務核對。",
-            "question": "你能在時間壓力下保持精確核驗嗎？"
+            "answer": "用情境計劃任務核對。",
+            "question": "你能在時間壓力下保持精確核對嗎？"
           },
           {
-            "answer": "按溝通與複核流程核對。",
+            "answer": "按溝通與複查流程核對。",
             "question": "你能與放療團隊清晰溝通計劃嗎？"
           },
           {
@@ -11275,18 +11188,18 @@
           },
           {
             "answer": "按格式與可追溯要求核對。",
-            "question": "你能保留可複核的計劃與核驗記錄嗎？"
+            "question": "你能保留可複查的計劃與核對紀錄嗎？"
           },
           {
-            "answer": "按授權與團隊複核規則確認。",
-            "question": "你如何把握計劃批准與臨床結論的邊界？"
+            "answer": "按授權與團隊複查規則確認。",
+            "question": "你如何把握計劃核准與臨床結論的邊界？"
           },
           {
             "answer": "由醫學物理與授權鏈確認。",
-            "question": "你的判斷如何被複核與放行？"
+            "question": "你的判斷如何被複查與核准使用？"
           },
           {
-            "answer": "觀察你會不會分開核總分、逐項記錄、版本與批准，再準確交接。",
+            "answer": "放射治療劑量規劃人員可把「確認影像及計畫檔案的識別資訊、處方版本和團隊交辦內容」的原始資料與交付版本一起整理，方便接手者追查。",
             "question": "下一步如何試驗？"
           }
         ],
@@ -11359,7 +11272,7 @@
               "field": "name",
               "item": "medical-dosimetrists.source-register.published.1"
             },
-            "usage": "計劃/計算/核驗任務"
+            "usage": "計劃/計算/核對任務"
           },
           {
             "href": {
@@ -11376,7 +11289,7 @@
               "field": "name",
               "item": "medical-dosimetrists.source-register.published.1"
             },
-            "usage": "CMD考試資格概覽，非批准權"
+            "usage": "CMD考試資格概覽，非核準權"
           },
           {
             "href": {
@@ -11406,7 +11319,7 @@
           "entry": "medical-dosimetrists.navigation.1",
           "field": "url"
         },
-        "label": "測我的職業興趣是否適合醫學劑量師",
+        "label": "測我的職業興趣是否適合放射治療劑量規劃人員",
         "source_page_type": "career_job_detail",
         "subject_key": {
           "$subject": "canonical_slug"
@@ -11415,43 +11328,14 @@
         "target_action": "start_riasec_test",
         "test_slug": "holland-career-interest-test-riasec"
       },
-      "responsibilities_block": [
-        {
-          "$join": [
-            {
-              "$item": "medical-dosimetrists.profile.responsibilities-block.2",
-              "block": "profile",
-              "copy_key": "career.item.responsibilities-block",
-              "type": "list"
-            }
-          ],
-          "separator": "；"
-        },
-        {
-          "$join": [
-            {
-              "$item": "medical-dosimetrists.profile.responsibilities-block.3",
-              "block": "profile",
-              "copy_key": "career.item.responsibilities-block",
-              "type": "list"
-            }
-          ],
-          "separator": "；"
-        },
-        {
-          "$join": [
-            {
-              "$item": "medical-dosimetrists.profile.responsibilities-block.4",
-              "block": "profile",
-              "copy_key": "career.item.responsibilities-block",
-              "type": "list"
-            }
-          ],
-          "separator": "；"
-        }
-      ],
+      "responsibilities_block": {
+        "$item": "medical-dosimetrists.profile.responsibilities-block.tw",
+        "block": "profile",
+        "copy_key": "career.item.responsibilities-block",
+        "type": "list"
+      },
       "riasec_fit_block": {
-        "fit_interest": "活動偏好只能幫助設計試驗，不能判斷資格或表現。",
+        "fit_interest": "安排「確認影像及計畫檔案的識別資訊、處方版本和團隊交辦內容」時，放射治療劑量規劃協助把醫師開立的處方轉成可核查的治療計畫。",
         "interest": "先觀察真實任務中的興趣、壓力與協作體驗。",
         "riasec": "ICR（研究型 + 常規型 + 現實型）",
         "riasec_short": "ICR 只描述活動偏好，不能決定資格。"
@@ -11474,10 +11358,10 @@
             "item": "medical-dosimetrists.source-register.published.1"
           }
         },
-        "note": "美國全國工資、行業工資和就業預測各有口徑。大陸放療物理師招聘只用於比較任務和用人條件。D01 是虛構文件題，不用於臨床計劃、核驗或授權。"
+        "note": "安排「確認影像及計畫檔案的識別資訊、處方版本和團隊交辦內容」時，放射治療劑量規劃協助把醫師開立的處方轉成可核查的治療計畫。"
       },
       "work_context_block": {
-        "$item": "medical-dosimetrists.profile.work-context-block.6",
+        "$item": "medical-dosimetrists.profile.work-context-block.tw",
         "block": "profile",
         "copy_key": "career.item.work-context-block",
         "type": "prose"
@@ -11485,10 +11369,10 @@
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
-      "interface.fit.directions_heading": "你更可能適合哪類醫學劑量師任務？",
+      "interface.fit.directions_heading": "你更可能適合哪類放射治療劑量規劃人員任務？",
       "interface.fit.interest_code_heading": "怎樣理解 ICR"
     },
-    "locale": "zh-CN",
+    "locale": "zh-TW",
     "native_items": [
       {
         "block": "source-register",
@@ -11509,22 +11393,29 @@
         "copy_key": "career.item.entry-work-sample-data",
         "id": "medical-dosimetrists.path.entry-work-sample-data.1",
         "location": "entry_decisions",
-        "type": "cards"
+        "type": "notice"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "medical-dosimetrists.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/zh-TW/career/jobs/medical-dosimetrists",
     "section_titles": {
       "ai-impact": "AI影響度",
-      "china-salary": "中國大陸薪資",
-      "direction-comparison": "相鄰職業比較",
-      "fit": "適配訊號",
+      "china-salary": "臺灣薪資",
+      "direction-comparison": "相近職務比較",
+      "fit": "適合的工作習慣",
       "market-signals": "市場訊號",
-      "navigation": "页面导航",
+      "navigation": "頁面導航",
       "path": "入行路徑",
       "profile": "職業定義與職責",
       "quick-decision": "快速判斷",
       "risk": "風險與邊界",
-      "source-register": "來源登錄檔",
+      "source-register": "來源登入檔",
       "sources": "常見問題與邊界",
       "us-salary": "美國薪資"
     }
@@ -11535,9 +11426,9 @@
         "derivation": null,
         "display_value": "約 3,500 人（2025）",
         "fact_id": "employment",
-        "market": "美国",
-        "measure": "2025 年就业规模",
-        "occupation_scope": "O*NET 29-2036.00 本职业口径",
+        "market": "美國",
+        "measure": "2025 年就業規模",
+        "occupation_scope": "O*NET 29-2036.00 本職業口徑",
         "period": "2025",
         "source_refs": [
           "onet-trends"
@@ -11547,9 +11438,9 @@
         "derivation": null,
         "display_value": "預計增長 5%（2025—2035）",
         "fact_id": "growth",
-        "market": "美国",
-        "measure": "预测增长",
-        "occupation_scope": "O*NET 29-2036.00 本职业口径",
+        "market": "美國",
+        "measure": "預測增長",
+        "occupation_scope": "O*NET 29-2036.00 本職業口徑",
         "period": "2025–2035",
         "source_refs": [
           "onet-trends"
@@ -11559,58 +11450,58 @@
         "derivation": null,
         "display_value": "O*NET 29-2036.00",
         "fact_id": "occupation-code",
-        "market": "美国",
-        "measure": "职业代码",
+        "market": "美國",
+        "measure": "職業程式碼",
         "occupation_scope": "Medical Dosimetrists",
-        "period": "O*NET 2026 职业档案",
+        "period": "O*NET 2026 職業檔案",
         "source_refs": [
           "source-pack-onet-summary"
         ]
       },
       {
-        "derivation": "含替换需求。",
+        "derivation": "含替換需求。",
         "display_value": "年均約 200 個（2025—2035）",
         "fact_id": "openings",
-        "market": "美国",
-        "measure": "年均预测空缺",
-        "occupation_scope": "O*NET 29-2036.00 本职业口径",
+        "market": "美國",
+        "measure": "年均預測空缺",
+        "occupation_scope": "O*NET 29-2036.00 本職業口徑",
         "period": "2025–2035",
         "source_refs": [
           "onet-trends"
         ]
       },
       {
-        "derivation": "O*NET 全国工资页展示的 BLS 2025 年工资数据中位数。",
+        "derivation": "O*NET 全國薪資頁展示的 BLS 2025 年薪資資料中位數。",
         "display_value": "147,470 美元/年（約 70.90 美元/小時）",
         "fact_id": "us-median",
-        "market": "美国（Medical Dosimetrists 29-2036.00）",
-        "measure": "2025 年年薪中位数",
-        "occupation_scope": "Medical Dosimetrists（O*NET 29-2036.00，本职业口径）",
-        "period": "2025 年工资数据；查阅 2026-09-25",
+        "market": "美國（Medical Dosimetrists 29-2036.00）",
+        "measure": "2025 年年薪中位數",
+        "occupation_scope": "Medical Dosimetrists（O*NET 29-2036.00，本職業口徑）",
+        "period": "2025 年薪資資料；查閱 2026-09-25",
         "source_refs": [
           "onet-wages"
         ]
       },
       {
-        "derivation": "O*NET 全国工资页 10 分位。",
-        "display_value": "111,670 美元/年（约 53.69 美元/小时）",
+        "derivation": "O*NET 全國薪資頁 10 分位。",
+        "display_value": "111,670 美元/年（約 53.69 美元/小時）",
         "fact_id": "us-p10",
-        "market": "美国",
+        "market": "美國",
         "measure": "10 分位年薪",
-        "occupation_scope": "O*NET 29-2036.00 本职业口径",
-        "period": "2025 年工资数据；查阅 2026-09-25",
+        "occupation_scope": "O*NET 29-2036.00 本職業口徑",
+        "period": "2025 年薪資資料；查閱 2026-09-25",
         "source_refs": [
           "onet-wages"
         ]
       },
       {
-        "derivation": "O*NET 全国工资页 90 分位。",
-        "display_value": "185,450 美元/年（约 89.16 美元/小时）",
+        "derivation": "O*NET 全國薪資頁 90 分位。",
+        "display_value": "185,450 美元/年（約 89.16 美元/小時）",
         "fact_id": "us-p90",
-        "market": "美国",
+        "market": "美國",
         "measure": "90 分位年薪",
-        "occupation_scope": "O*NET 29-2036.00 本职业口径",
-        "period": "2025 年工资数据；查阅 2026-09-25",
+        "occupation_scope": "O*NET 29-2036.00 本職業口徑",
+        "period": "2025 年薪資資料；查閱 2026-09-25",
         "source_refs": [
           "onet-wages"
         ]
@@ -11625,9 +11516,9 @@
       "label": "AI 任務影響"
     },
     "badges": [
-      "治療計劃與劑量計算",
-      "劑量核驗與質量保證",
-      "影像勾畫與團隊協作"
+      "放射治療劑量規劃人員",
+      "工作內容與入行",
+      "臺灣職缺與薪資"
     ],
     "metrics": [
       {
@@ -11646,7 +11537,7 @@
         "availability": "available",
         "fact_ref": "employment",
         "key": "us_employment",
-        "label": "美國在崗人數"
+        "label": "美國在職人數"
       },
       {
         "availability": "available",
@@ -11658,7 +11549,7 @@
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "中國大陸薪資參考"
+        "label": "臺灣薪資見下方"
       }
     ]
   },
@@ -11666,17 +11557,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "醫學劑量師如何與放療醫師、物理師和治療技師協作？檢視美國 CMD 報考條件、美國薪資和中國大陸醫院招聘樣本，再做一份虛構交接練習。"
+      "text": "放射治療計畫由誰規劃、誰核可？從版本管理、劑量分佈和設備品保看臨床團隊分工，再對照臺灣醫院醫學物理師職缺與美國職類差異。"
     },
     "title": {
       "availability": "available",
-      "text": "醫學劑量師做什麼？放療分工、入行與美國薪資"
+      "text": "放射治療劑量規劃做什麼？臺灣職務分工"
     }
   },
-  "source_content_sha256": "226fa12e0c8d01f22e41416afaa2771f2d1e44482831b3a507cd0d8bbeeb7d9c",
+  "source_content_sha256": "51f2727467ae840fe3d84d606c153b3b9adc635f9b8aa28a52a323592362207d",
   "subject": {
     "canonical_slug": "medical-dosimetrists",
-    "name": "醫學劑量師",
-    "summary": "醫學劑量師根據放療醫師的處方準備可複核的治療計劃，並與醫學物理師和放射治療技師核對、交接。"
+    "name": "放射治療劑量規劃人員",
+    "summary": "放射治療劑量規劃協助把醫師開立的處方轉成可核查的治療計畫。臺灣院所可由醫學物理師等職務分擔，名稱和美國 medical dosimetrist 的分類不同。"
   }
 }

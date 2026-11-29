@@ -71,6 +71,12 @@
       "item:jewelers-and-precious-stone-and-metal-workers.direction-comparison.adjacent-career-comparison-table.5": {
         "status": "pending_mapping"
       },
+      "item:jewelers-and-precious-stone-and-metal-workers.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:jewelers-and-precious-stone-and-metal-workers.entry-work-sample-data.2": {
+        "status": "pending_mapping"
+      },
       "item:jewelers-and-precious-stone-and-metal-workers.fit.riasec-fit-block.1": {
         "status": "pending_mapping"
       },
@@ -7218,13 +7224,12 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "證據不足：已查國家統計局2025年行業工資公報，未建立中國大陸本精確職業全國工資分佈；行業均值、歷史崗位報價和美國工資均不代填。本頁對應美國O*NET-SOC 51-9071.00；以設計、規格、材料及記錄核製作或修復結果。職業任務含鑑定，不意味著每位工人都有鑑定、簽字或估值許可權。"
+              "對照珠寶金工工坊和貴金屬加工與珠寶製造的實際職責，再決定要補哪項能力。"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.quick-decision.fermat-decision-card.1",
           "source_refs": [
             "onet-details",
-            "nbs-wages",
             "gia-report-boundary"
           ],
           "type": "prose"
@@ -7284,12 +7289,13 @@
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "珠寶首飾及貴金屬加工人員製作、修整或修復首飾，按圖樣核對金屬件、鑲口、尺寸和表面。寶石切磨、鑑定和成品製作的交付物各有側重。"
+              "珠寶金工與貴金屬技術人員按製作、鑲嵌、改款或修理分工完成物件，保存物件和材料紀錄。委託和價值查核按店家與專業分工。"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.profile.definition-block.1",
           "source_refs": [
-            "onet-details"
+            "onet-summary",
+            "tw-local-occupation-evidence"
           ],
           "type": "prose"
         },
@@ -7298,12 +7304,13 @@
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "投入物件｜以貴金屬與寶石材料、設計與規格、珠寶匠工具與熱處理和電鍍裝置、客戶要求與交付期限為物件，在精度與安全邊界內執行業務。"
+              "投入物件｜以貴金屬與寶石材料、設計與規格、珠寶匠工具與熱處理和電鍍裝置、客戶要求與交付期限為物件，在精度與安全邊界內執產業務。"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.profile.responsibilities-block.2",
           "source_refs": [
-            "onet-details"
+            "onet-summary",
+            "tw-local-occupation-evidence"
           ],
           "type": "list"
         },
@@ -7317,7 +7324,8 @@
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.profile.responsibilities-block.3",
           "source_refs": [
-            "onet-details"
+            "onet-summary",
+            "tw-local-occupation-evidence"
           ],
           "type": "list"
         },
@@ -7326,12 +7334,13 @@
           "copy_key": "career.item.responsibilities-block",
           "data": {
             "entries": [
-              "編輯整理的工作流程｜確認設計與規格→選擇與核對材料→切割與成型→鑲嵌與裝配→拋光與檢驗→記錄與交接；具體工序按崗位核查。"
+              "編輯整理的工作流程｜確認設計與規格→選擇與核對材料→切割與成型→鑲嵌與裝配→拋光與檢驗→記錄與交接；具體工序按職務查核。"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.profile.responsibilities-block.4",
           "source_refs": [
-            "onet-details"
+            "onet-summary",
+            "tw-local-occupation-evidence"
           ],
           "type": "list"
         },
@@ -7345,7 +7354,8 @@
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.profile.work-context-block.5",
           "source_refs": [
-            "onet-details"
+            "onet-summary",
+            "tw-local-occupation-evidence"
           ],
           "type": "prose"
         },
@@ -7354,7 +7364,7 @@
           "copy_key": "career.item.work-context-block",
           "data": {
             "paragraphs": [
-              "环境与节奏｜工作以工作台精细作业与客户沟通为主：用手操作 62% 持续或几乎持续、久坐 66% 超过一半时间、与他人共同工作 66% 极其重要、他人工作成果责任 51% 责任非常高、工作周超过 40 小时 47%、竞争 48% 中等；接触污染物 34% 每周至少一次但非每日、暴露于轻微烧伤、割伤、咬伤或蜇伤风险的情境31%每天；这是情境回答，不是每天实际受伤的比例。"
+              "環境與節奏｜工作以工作臺精細作業與客戶溝通為主：用手操作 62% 持續或幾乎持續、久坐 66% 超過一半時間、與他人共同工作 66% 極其重要、他人工作成果責任 51% 責任非常高、工作周超過 40 小時 47%、競爭 48% 中等；接觸汙染物 34% 每週至少一次但非每日、暴露於輕微燒傷、割傷、咬傷或蜇傷風險的情境31%每天；這是情境回答，不是每天實際受傷的比例。"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.profile.work-context-block.6",
@@ -7369,7 +7379,7 @@
           "copy_key": "career.item.onet-structured-fields-block",
           "data": {
             "paragraphs": [
-              "O*NET 51-9071.00 說明本職業任務和工作情境。美國工資採用 OEWS，就業預測採用 BLS 表 1.2。"
+              "O*NET 51-9071.00 說明本職業任務和工作情境。美國薪資採用 OEWS，就業預測採用 BLS 表 1.2。"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.profile.onet-structured-fields-block.7",
@@ -7385,12 +7395,13 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "這份工作先核對的是：物件（貴金屬與寶石、設計與規格、工具與裝置）、輸入（設計與規格、材料與來源、克重與工時要求、作業安全要求）、交付（符合規格的作品、材料與克重記錄、檢驗與分級依據、交付記錄）。任何一項未核實都應按待核查處理，不能用經驗感覺替代規格與材料記錄。"
+              "先從臺灣珠寶金工職能基準理解製作、修整和交件。找金工、鑲嵌、修理或設計職缺時，各自看作品和技能要求。"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.profile.career-quick-answers-block.8",
           "source_refs": [
-            "onet-details"
+            "onet-summary",
+            "tw-local-occupation-evidence"
           ],
           "type": "prose"
         },
@@ -7399,7 +7410,7 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "判斷工作閉環看四步：輸入核對（確認設計與規格、材料與克重、安全條件）→任務限定（只在授權範圍內製作與鑑定）→執行並記錄（按標準完成工序與檢驗並留痕）→複核與升級（尺寸偏差、材料或真偽疑問、超授權結論立即停止並上報）。閉環成立的前提是規格、材料與授權可核驗，而不是只看外觀是否漂亮。"
+              "判斷工作流程看四步：輸入核對（確認設計與規格、材料與克重、安全條件）→任務限定（只在授權範圍內製作與鑑定）→執行並記錄（按標準完成工序與檢驗並留痕）→複查與升級（尺寸偏差、材料或真偽疑問、超授權結論立即停止並上報）。流程成立的前提是規格、材料與授權可核驗，而不是僅看外觀是否漂亮。"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.profile.career-quick-answers-block.9",
@@ -7413,7 +7424,7 @@
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "相邻职责边界｜本页只覆盖 O*NET-SOC 51-9071.00「Jewelers and Precious Stone and Metal Workers」这一精确职业。工艺艺术家、结构金属制造工、磨工、金属与塑料制模工、工具和模具制造工等相邻职业在工作对象、授权范围与责任边界上不同，不能只按职位名称互换，也不能用代理口径替代机构授权、资质与鉴定与估值责任。"
+              "相鄰職責邊界｜本頁只覆蓋 O*NET-SOC 51-9071.00「Jewelers and Precious Stone and Metal Workers」這一精確職業。工藝藝術家、結構金屬製造工、磨工、金屬與塑料制模工、工具和模具製造工等相鄰職業在工作對象、授權範圍與責任邊界上不同，不能只按職位名稱互換，也不能用代理口徑替代機構授權、資格與鑑定與估值責任。"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.profile.definition-block.10",
@@ -7437,34 +7448,34 @@
           "data": {
             "entries": [
               {
-                "entity": "工艺艺术家",
+                "entity": "製程藝術家",
                 "id": "jewelers-and-precious-stone-and-metal-workers.parity.adjacent.1",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/craft-artists"
+                "url": "/zh-TW/career/jobs/craft-artists"
               },
               {
-                "entity": "结构金属制造工",
+                "entity": "結構金屬製造工",
                 "id": "jewelers-and-precious-stone-and-metal-workers.parity.adjacent.2",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/structural-metal-fabricators-and-fitters"
+                "url": "/zh-TW/career/jobs/structural-metal-fabricators-and-fitters"
               },
               {
                 "entity": "磨工",
                 "id": "jewelers-and-precious-stone-and-metal-workers.parity.adjacent.3",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/grinding-lapping-polishing-and-buffing-machine-tool-setters-operators-and-tenders-metal-and-plastic"
+                "url": "/zh-TW/career/jobs/grinding-lapping-polishing-and-buffing-machine-tool-setters-operators-and-tenders-metal-and-plastic"
               },
               {
-                "entity": "金属与塑料制模工",
+                "entity": "金屬與塑料制模工",
                 "id": "jewelers-and-precious-stone-and-metal-workers.parity.adjacent.4",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/patternmakers-metal-and-plastic"
+                "url": "/zh-TW/career/jobs/patternmakers-metal-and-plastic"
               },
               {
-                "entity": "工具和模具制造工",
+                "entity": "工具和模具製造工",
                 "id": "jewelers-and-precious-stone-and-metal-workers.parity.adjacent.5",
                 "relation": "adjacent-career",
-                "url": "/zh/career/jobs/tool-and-die-makers"
+                "url": "/zh-TW/career/jobs/tool-and-die-makers"
               }
             ]
           },
@@ -7484,7 +7495,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "工藝藝術家方向｜核心產出是原創手工藝作品與造型表達。本職業以貴金屬與寶石的規格化製作與修復為主；材料價值與精度要求不同，共享手工技能不等於責任相同。"
+              "製程藝術家方向｜核心產出是原創手製程作品與造型表達。本職業以貴金屬與寶石的規格化製作與修復為主；材料價值與精度要求不同，共享手工技能不等於責任相同。"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.direction-comparison.adjacent-career-comparison-table.2",
@@ -7541,7 +7552,7 @@
           "copy_key": "career.item.adjacent-career-comparison-table",
           "data": {
             "paragraphs": [
-              "金屬與塑膠制模工方向｜O*NET 51-4062.00製作鑄造用模樣、芯盒和模板；並非泛指所有模型或珠寶設計。須補鑄造物件、機床和模樣檢驗能力，不憑珠寶作品直接互換崗位。"
+              "金屬與塑膠制模工方向｜O*NET 51-4062.00製作鑄造用模樣、芯盒和模板；並非泛指所有模型或珠寶設計。須補鑄造物件、機床和模樣檢驗能力，不憑珠寶作品直接互換職務。"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.direction-comparison.adjacent-career-comparison-table.5",
@@ -7563,7 +7574,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "珠寶與貴金屬加工人員的工作物件與 AI 邊界：哪些環節可能被輔助、哪些判斷必須由人承擔。"
+              "珠寶與貴金屬加工人員的服務對象與 AI 邊界：哪些環節可能被輔助、哪些判斷必須由人承擔。"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.ai-impact.ai-impact-table.1",
@@ -7578,7 +7589,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "直接回答｜費馬建議用虛構工單試驗草圖說明、克重複算和異常摘要輔助，逐項對照固定輸入；未測收益前不稱提效。BLS展望提及3D列印與機器人拋光可能提高生產率並壓低需求，這是行業預測，不是生成式AI採用實測。"
+              "直接回答｜費馬建議用模擬工單試驗草圖說明、克重複算和異常摘要輔助，逐項對照固定輸入；未測收益前不稱提效。BLS展望提及3D列印與機器人拋光可能提高生產率並壓低需求，這是產業預測，不是生成式AI採用實測。"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.ai-impact.ai-impact-table.2",
@@ -7594,7 +7605,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "證據說明｜O*NET熱門技術頁統計美國2025全年招聘軟體提及：Illustrator、Photoshop各3%，Excel 1%；不是AI採用率。BLS提供自動化展望，NIST提供通用生成式AI虛構輸出等風險；兩者都未測本頁紙面試驗的實際效果。"
+              "證據說明｜O*NET熱門技術頁統計美國2025全年徵才軟體提及：Illustrator、Photoshop各3%，Excel 1%；不是AI採用率。BLS提供自動化展望，NIST提供通用生成式AI模擬輸出等風險；兩者都未測本頁紙面試驗的實際效果。"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.ai-impact.ai-impact-table.3",
@@ -7610,7 +7621,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "差異說明｜草圖、規格與記錄可設計回核試驗；實際鑲嵌、精度檢驗和化學浴涉及實物、裝置及安全。文本草稿不能直接變成工藝引數、鑑定結論或估值，軟體提及比例也不能證明這些任務已經自動化。"
+              "差異說明｜草圖、規格與記錄可設計回核試驗；實際鑲嵌、精度檢驗和化學浴涉及實物、裝置及安全。文本草稿不能直接變成製程參數、鑑定結論或估值，軟體提及比例也不能證明這些任務已經自動化。"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.ai-impact.ai-impact-table.4",
@@ -7626,7 +7637,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "責任鏈｜從設計與規格確認、工具與裝置處理、人工複核、成品檢驗到記錄留痕，每一步都要明確由誰負責，並保留可追溯證據；鑑定與估值結論不得僅依賴模型。"
+              "責任鏈｜從設計與規格確認、工具與裝置處理、人工複查、成品檢驗到記錄留痕，每一步都要明確由誰負責，並保留可追溯證據；鑑定與估值結論不得僅依賴模型。"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.ai-impact.ai-impact-table.5",
@@ -7640,7 +7651,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "轉折｜先練規格讀表、材料復算和偏差交接，再比較人工與工具草稿的遺漏、算錯及耗時；按記錄判斷收益，不預先宣佈效率提高。實際工藝與安全放行仍按機構規則。"
+              "轉折｜先練規格讀表、材料復算和偏差交接，再比較人工與工具草稿的遺漏、算錯及耗時；按記錄判斷收益，不預先宣佈效率提高。實際製程與安全放行仍按機構規則。"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.ai-impact.ai-impact-table.6",
@@ -7655,7 +7666,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "編輯試驗建議｜輸入本頁虛構吊墜工單，要求工具整理規格、克重及異常清單；回核2.08毫米超差、0.10克未解釋和石號不一致。不得生成真實合金配方、熱處理引數或化學浴比例。"
+              "使用正文 J4 工單試做，並把兩版的尺寸和委託確認欄分開。"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.ai-impact.ai-impact-table.7",
@@ -7670,7 +7681,7 @@
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "人的控制點｜規格與實物、材料標識、裝置條件和檢驗結果分別核查；分級報告不等於估值，報告資料庫匹配不替代實物對應核驗。熱與化學工序須按機構培訓和產品安全資料執行。"
+              "人的控制點｜規格與實物、材料標識、裝置條件和檢驗結果分別查核；分級報告不等於估值，報告資料庫匹配不替代實物對應核驗。熱與化學工序須按機構培訓和產品安全資料執行。"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.ai-impact.ai-impact-table.8",
@@ -7695,13 +7706,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "中國大陸工資：行業參考"
+              "珠寶金工與貴金屬技術人員的臺灣薪資與聘用"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.china-salary.career-snapshot-primary-locale.1",
           "source_refs": [
-            "onet-details",
-            "nbs-wages"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet-summary"
           ],
           "type": "prose"
         },
@@ -7710,13 +7722,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "寬口徑參考｜珠寶與銀器製造職責與製造業相關。國家統計局表2/5：2025中國城鎮製造業單位就業人員平均年工資，非私營單位113,594元、私營單位76,055元。二者不是本職業工資區間、中位數或到手收入。依據：https://www.stats.gov.cn/zwfwck/sjfb/202605/t20260515_1963707.html。"
+              "美國 O*NET-SOC 51-9071.00 是此職業的國際參照。找臺灣職缺時，先看公告是否真的包含整理委託尺寸與材料。"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.china-salary.career-snapshot-primary-locale.2",
           "source_refs": [
-            "yantian-jewelry-202608",
-            "nbs-wages"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet-summary"
           ],
           "type": "prose"
         },
@@ -7725,12 +7738,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "證據不足：已查國家統計局2025年行業工資公報，未建立中國大陸本精確職業全國工資分佈；行業均值、歷史崗位報價和美國工資均不代填。"
+              "依職能基準及僱主判斷金工、鑲嵌與維修等範圍。"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.china-salary.career-snapshot-primary-locale.3",
           "source_refs": [
-            "nbs-wages"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet-summary"
           ],
           "type": "prose"
         },
@@ -7739,13 +7754,14 @@
           "copy_key": "career.item.career-snapshot-primary-locale",
           "data": {
             "paragraphs": [
-              "AI與薪資邊界｜本頁未建立AI對本職業工資變化的因果證據。軟體招聘提及、自動化展望及具體工資報價分別核查。"
+              "若職缺要聘用具整理整理委託尺寸與材料的資料，另外問清成果複查時間由誰負擔。"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.china-salary.career-snapshot-primary-locale.4",
           "source_refs": [
-            "source-pack-onet-hot_tech",
-            "bls-ooh-jewelers"
+            "tw-local-occupation-evidence",
+            "tw-mol-occupational-wage-114",
+            "onet-summary"
           ],
           "type": "prose"
         }
@@ -7762,7 +7778,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "美國工資（2025 年 5 月 OEWS）"
+              "美國薪資（2025 年 5 月 OEWS）"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.us-salary.career-snapshot-secondary-locale.1",
@@ -7790,7 +7806,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "薪資口徑｜OEWS統計受僱者正常工時稅前工資，包含佣金與生產獎金，排除加班溢價、非生產獎金及僱主福利成本，不覆蓋自僱收入；分位不是起薪。方法依據：https://www.bls.gov/oes/current/oes_tec.htm。"
+              "薪資口徑｜OEWS統計受僱者正常工時稅前薪資，包含佣金與生產獎金，排除加班溢價、非生產獎金及僱主福利成本，不覆蓋自僱收入；分位不是起薪。方法依據：https://www.bls.gov/oes/current/oes_tec.htm。"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.us-salary.career-snapshot-secondary-locale.3",
@@ -7805,7 +7821,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "解讀說明｜該口徑可用於理解本職業工資量級與需求方向，不能作為個人報價，也不能與中國大陸或任何其他市場直接比較；自僱或工作臺承包的收入結構可能與受僱工資統計不同。"
+              "此欄只對照美國職類及調查期間；美國 O*NET 職類原件｜https://www.onetonline.org/link/summary/51-9071.00"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.us-salary.career-snapshot-secondary-locale.4",
@@ -7819,7 +7835,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "行業口徑｜BLS OOH2025美國51-9071四類行業年工資中位數保持；O*NET當前2025人數行業佔比零售37%、製造16%，人數佔比不等於工資排名或需求增長。"
+              "產業口徑｜BLS OOH2025美國51-9071四類產業年薪資中位數保持；O*NET當前2025人數產業佔比零售37%、製造16%，人數佔比不等於薪資排名或需求增長。"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.us-salary.career-snapshot-secondary-locale.5",
@@ -7856,7 +7872,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "做珠寶與貴金屬加工人員，哪些興趣、能力與工作方式更重要？本頁只用工作樣本與責任邊界討論適配，不用人格標籤替代資格與表現判斷。"
+              "做珠寶與貴金屬加工人員，哪些興趣、能力與工作方式更重要？本頁只聘用作樣本與責任邊界討論適配，不用人格標籤替代資格與表現判斷。"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.fit.riasec-fit-block.1",
@@ -7884,7 +7900,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "積極訊號｜能按流程完成切割與成型、鑲嵌與裝配、拋光與檢驗；能核對材料與克重、識別尺寸與外觀偏差；能把工序與工時留成可複核記錄並在授權邊界內準確交接。"
+              "積極訊號｜能按流程完成切割與成型、鑲嵌與裝配、拋光與檢驗；能核對材料與克重、識別尺寸與外觀偏差；能把工序與工時留成可複查記錄並在授權邊界內準確交接。"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.fit.riasec-fit-block.3",
@@ -7912,7 +7928,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "試驗題面（費馬原創，全部紙面）｜虛構吊墜P要求孔徑2.00±0.05毫米、成品金屬記錄3.00±0.10克。輸入金屬4.00克，成品2.95克、回收餘料0.95克；檢驗記錄孔徑2.08毫米。石料標籤S，所附報告標識T，未建立對應關係。模擬成本僅用虛構單位：材料60單位，人工45分鐘×0.8單位/分鐘，其他成本設0。請算公差、克重差額、成本並列放行阻斷與交接；不得假定允許損耗率，不能憑報告作價格結論。不操作真實貴重物、熱裝置、化學品或切割工具。"
+              "使用正文 J4 工單試做，並把兩版的尺寸和委託確認欄分開。"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.fit.riasec-fit-block.5",
@@ -7927,7 +7943,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "結論｜活動偏好更接近動手製作、藝術設計與規程遵循的組合（O*NET 興趣程式碼 RAC）；但興趣程式碼只能幫助設計試驗，不能判斷錄用資格或表現。"
+              "結論｜活動偏好更接近動手製作、藝術設計與規程遵循的組合（O*NET 興趣代碼 RAC）；但興趣代碼只能幫助設計試驗，不能判斷錄用資格或表現。"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.fit.riasec-fit-block.6",
@@ -7941,7 +7957,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "結論｜本頁不依據單一人格標籤預測珠寶工作表現；觀察能否按規格復算、發現孔徑及標識偏差、如實交接未解釋克重。紙面理解、受訓手工表現、錄用和實際許可權分別核。"
+              "結論｜本頁不依據單一人格標籤預測珠寶工作表現；觀察能否按規格復算、發現孔徑及標識偏差、如實交接未解釋克重。紙面理解、受訓手工表現、錄用和實際權限分別核。"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.fit.riasec-fit-block.7",
@@ -7977,7 +7993,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "材料與資產記錄｜克重差額或交接漏項可能造成資產與責任爭議。控制建議：按機構規程清點、記錄去向與交接人；未解釋差額先核查，不虛構統一允許損耗率。"
+              "材料與資產記錄｜克重差額或交接漏項可能造成資產與責任爭議。控制建議：按機構規程清點、記錄去向與交接人；未解釋差額先查核，不模擬統一允許損耗率。"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.risk.career-risk-cards.1",
@@ -7991,7 +8007,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "工藝精度｜孔徑、尺寸或鑲嵌偏差可能導致返工與質量問題。控制建議：按明確規格和檢驗條件複核，記錄偏差；一項合格不覆蓋其他超差。"
+              "製程精度｜孔徑、尺寸或鑲嵌偏差可能導致返工與品質問題。控制建議：按明確規格和檢驗條件複查，記錄偏差；一項合格不覆蓋其他超差。"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.risk.career-risk-cards.2",
@@ -8005,7 +8021,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "熱與化學品｜焊接煙塵、紫外線及灼傷、眼傷、電擊和化學品暴露須控制。控制建議：核裝置規程、標籤/SDS和培訓；機構確認防護與安全條件，異常停止相關工序；本頁不提供引數或配方。"
+              "熱與化學品｜焊接煙塵、紫外線及灼傷、眼傷、電擊和化學品暴露須控制。控制建議：核裝置規程、標籤/SDS和培訓；機構確認防護與安全條件，異常停止相關工序；本頁不提供參數或配方。"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.risk.career-risk-cards.3",
@@ -8020,7 +8036,7 @@
           "copy_key": "career.item.career-risk-cards",
           "data": {
             "paragraphs": [
-              "分級與估值｜材料標識不一致或將分級報告當價格結論可造成錯誤交付。控制建議：GIA報告無估值；Report Check只核歸檔資訊。實物對應、簽字和估值許可權分別核，疑問交機構指定責任人。"
+              "分級與估值｜材料標識不一致或將分級報告當價格結論可造成錯誤交付。控制建議：GIA報告無估值；Report Check只核歸檔資訊。實物對應、簽字和估值權限分別核，疑問交機構指定責任人。"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.risk.career-risk-cards.4",
@@ -8072,14 +8088,11 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "在中國大陸，製作方向可對照貴金屬首飾製作工（6-09-03-15），與檢測、設計和寶石琢磨分開。中國地質大學（武漢）珠寶學院公佈的 2026 年初級課程包含鋸、銼、焊和鑄造，屬於單校非學歷課程。鹽田萬豐珠寶執模歷史崗位偏向倒模和油壓，同工種三年經驗優先，僅是該崗條件。應聘前分別核對製作、維修、鑲嵌及材料保管分工。美國 BLS 典型準備為高中或同等學歷及長期在崗訓練。"
+              "按在地公告確認整理委託尺寸與材料的分工。"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.path.career-path-block.2",
           "source_refs": [
-            "cn-beijing-jewelry-directory",
-            "cn-wuhan-gic-course",
-            "yantian-jewelry-202608",
             "bls-ep-2025-2035"
           ],
           "type": "prose"
@@ -8089,13 +8102,10 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "上海市人社局的珠寶加工賽項介紹列貴金屬和寶石特性、按圖製作原型及成品質量。比賽介紹說明技能應用場景。"
+              "依職能基準及僱主判斷金工、鑲嵌與維修等範圍。"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.path.career-path-block.3",
-          "source_refs": [
-            "cn-work-example"
-          ],
           "type": "prose"
         },
         {
@@ -8103,7 +8113,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "資格邊界｜課程、證書或培訓不自動授予鑑定資質、估值許可權或貴金屬交易許可權；學歷、證書、資質、崗位錄用、機構授權與簽字許可權是不同狀態，具體要求取決於崗位與適用規則。"
+              "資格邊界｜課程、證書或培訓不自動授予鑑定資格、估值權限或貴金屬交易權限；學歷、證書、資格、職務錄用、機構授權與簽字權限是不同狀態，具體要求取決於職務與適用規則。"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.path.career-path-block.4",
@@ -8117,7 +8127,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "階段責任｜入口與試驗階段在監督下完成基礎工序與記錄；後續階段按崗位授權獨立完成製作、修復與檢驗並對精度與材料記錄負責。"
+              "階段責任｜入口與試驗階段在監督下完成基礎工序與記錄；後續階段按職務授權獨立完成製作、修復與檢驗並對精度與材料記錄負責。"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.path.career-path-block.5",
@@ -8131,7 +8141,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "紙面練習《J 表：首飾工單與鑲口記錄》。 虛構工單要求鑲口直徑為 4.0±0.1 毫米，量測記錄還須對應當前工單。J1 為 4.08 且工單匹配，J2 為 4.12 且匹配，J3 為 4.00 但工單號衝突。寫尺寸判斷與交接。變式只把 J2 的複測改為 4.10 毫米。 題設中量測複核員核對超差，工單管理員核對工單號。"
+              "使用正文 J4 工單試做，並把兩版的尺寸和委託確認欄分開。"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.path.career-path-block.6",
@@ -8145,7 +8155,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "先做原題和變式，儲存第一稿。再到「常見問題與邊界」開啟「紙面練習參考解（完成後開啟）」。複核能否追溯原值、待核原因和交接物件。"
+              "使用正文 J4 工單試做，並把兩版的尺寸和委託確認欄分開。"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.path.career-path-block.7",
@@ -8159,7 +8169,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "相鄰方向｜轉型前先列出可遷移能力（金工與鑲嵌、精度與檢驗、材料與克重記錄、客戶溝通、安全與合規），再明確必須補齊的新崗位工具、資質與責任證據；轉向工藝藝術、結構金屬製造、磨削拋光或模具製作等方向，須補足各自的工藝尺度與安全證據。"
+              "相鄰方向｜轉型前先列出可遷移能力（金工與鑲嵌、精度與檢驗、材料與克重記錄、客戶溝通、安全與合規），再明確必須補齊的新職務工具、資格與責任證據；轉向製程藝術、結構金屬製造、磨削拋光或模具製作等方向，須補足各自的製程尺度與安全證據。"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.path.career-path-block.8",
@@ -8167,6 +8177,67 @@
             "onet-education"
           ],
           "type": "prose"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "entries": [
+              {
+                "id": "materials",
+                "title": "題目資料",
+                "values": [
+                  "J4 工作單 A 版記 16 號。",
+                  "B 版記 17 號，委託確認欄未簽。",
+                  "交件表仍標 A 版，由接單師傅回查。"
+                ]
+              },
+              {
+                "id": "steps",
+                "title": "交付方式",
+                "values": [
+                  "將兩版尺寸並列。",
+                  "在交件表標待核。",
+                  "保留委託回覆窗口。"
+                ]
+              },
+              {
+                "id": "quality",
+                "title": "檢查重點",
+                "values": [
+                  "能指回工作單。",
+                  "不擅自改作品。",
+                  "未核確認保留。"
+                ]
+              },
+              {
+                "id": "boundary",
+                "title": "練習範圍",
+                "values": [
+                  "用示例尺寸。",
+                  "不操作工具或接觸真實物件。",
+                  "不做鑑價。"
+                ]
+              }
+            ]
+          },
+          "id": "jewelers-and-precious-stone-and-metal-workers.entry-work-sample-data.1",
+          "title": "紙筆試做｜整理委託尺寸與材料",
+          "type": "cards",
+          "visibility": "public"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "將 J4 A 版 16 號和 B 版 17 號分列。交件表仍是 A 版，讓接單師傅查委託是否核准 B 版後再更新。"
+            ]
+          },
+          "id": "jewelers-and-precious-stone-and-metal-workers.entry-work-sample-data.2",
+          "title": "試做示範答案",
+          "type": "notice",
+          "visibility": "public"
         }
       ]
     },
@@ -8210,7 +8281,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "BLS 表 1.2 顯示，美國 51-9071 的就業人數從 2025 年約 32,800 個預計降至 2035 年約 31,800 個（−3.2%）。 BLS 職業展望預計，2025—2035 年美國 51-9071 年均約有 3,700 個替補空缺，全部來自從業人員轉入其他職業或退出勞動力市場。"
+              "從僱主公告看記錄製作或修整狀態的分工。"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.market-signals.market-signal-card.3",
@@ -8225,7 +8296,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "可遷移能力｜相鄰方向共享的基礎包括：金工與鑲嵌、精度與檢驗、材料與克重記錄、客戶溝通、安全與合規；但每條路徑都要補齊與新輸出和責任相對應的工具、資質與責任證據。"
+              "可遷移能力｜相鄰方向共享的基礎包括：金工與鑲嵌、精度與檢驗、材料與克重記錄、客戶溝通、安全與合規；但每條路徑都要補齊與新輸出和責任相對應的工具、資格與責任證據。"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.market-signals.market-signal-card.4",
@@ -8239,7 +8310,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "能力缺口｜轉向工藝藝術、結構金屬製造、磨削拋光、模具製作或工具與模具製造等相鄰方向，須補足各自的工藝尺度、材料與裝置或精度標準證據；相鄰關係只用於方向比較，不代表自動轉崗或資格互認。"
+              "能力缺口｜轉向製程藝術、結構金屬製造、磨削拋光、模具製作或工具與模具製造等相鄰方向，須補足各自的製程尺度、材料與裝置或精度標準證據；相鄰關係只用於方向比較，不代表自動轉崗或資格互認。"
             ]
           },
           "id": "jewelers-and-precious-stone-and-metal-workers.market-signals.market-signal-card.5",
@@ -8272,7 +8343,7 @@
                 ]
               },
               {
-                "answer": "本職業設計、製作、調整、修理或鑑定珠寶與貴金屬與寶石作品。工藝藝術家以原創手工藝表達為主，結構金屬製造工以結構金屬件為主，磨工按公差磨削拋光，金屬與塑膠制模工負責鑄造用模樣、芯盒和模板，工具和模具製造工負責工具與模具。應按核心產出、材料尺度與精度要求判斷，不能只按職位名稱互換。",
+                "answer": "本職業設計、製作、調整、修理或鑑定珠寶與貴金屬與寶石作品。製程藝術家以原創手製程表達為主，結構金屬製造工以結構金屬件為主，磨工按公差磨削拋光，金屬與塑膠制模工負責鑄造用模樣、芯盒和模板，工具和模具製造工負責工具與模具。應按核心產出、材料尺度與精度要求判斷，不能只按職位名稱互換。",
                 "id": "jewelers-and-precious-stone-and-metal-workers.faq.2",
                 "question": "這個職業與相鄰職業如何區分？",
                 "question_key": "career.faq.jewelers-and-precious-stone-and-metal-workers.role-comparison",
@@ -8286,28 +8357,25 @@
                 ]
               },
               {
-                "answer": "適配訊號是能長時間投入精細手工、對尺寸與外觀高度耐心、能按規格與材料記錄作業、並在鑑定或估值疑問時升級，而不是人格標籤。興趣與人格工具只能幫助設計試驗，不能判斷錄用資格或表現。",
+                "answer": "工作流程示例。數位繪圖工具可讓設計、尺寸和委託版本並列。材料與交件品質由金工師和委託窗口核對。",
                 "id": "jewelers-and-precious-stone-and-metal-workers.faq.3",
-                "question": "什麼訊號說明我可能適合？",
+                "question": "AI 可以協助哪些工作？",
                 "question_key": "career.faq.jewelers-and-precious-stone-and-metal-workers.fit",
                 "source_refs": [
-                  "onet-summary",
-                  "internal-ai-rubric"
+                  "onet-summary"
                 ]
               },
               {
-                "answer": "編輯建議用虛構工單試驗草稿、復算和異常摘要，尚無本頁提效實測。BLS預測3D列印與機器人拋光影響需求，非生成式AI採用測量；軟體招聘提及也不是AI採用率。本頁不提供裁撤日期。",
+                "answer": "金工的固定月薪、計件、材料與返工責任分開。自由接案須另外估工具、工時及交件成本。",
                 "id": "jewelers-and-precious-stone-and-metal-workers.faq.4",
-                "question": "AI 會如何影響這個職業？",
+                "question": "在臺灣怎麼比較這類職缺的薪資？",
                 "question_key": "career.faq.jewelers-and-precious-stone-and-metal-workers.ai-impact",
                 "source_refs": [
-                  "bls-ooh-jewelers",
-                  "nist-genai-profile",
-                  "source-pack-onet-hot_tech"
+                  "tw-local-occupation-evidence"
                 ]
               },
               {
-                "answer": "工具輸出不能替代工藝與鑑定判斷。人類必須回看材料與規格並複核關鍵判斷，並對工藝精度、熱處理與化學浴安全、寶石分級與鑑定結論承擔責任；超出授權的估值或真偽結論按資質與授權鏈轉交。",
+                "answer": "工具輸出不能替代製程與鑑定判斷。人類必須回看材料與規格並複查關鍵判斷，並對製程精度、熱處理與化學浴安全、寶石分級與鑑定結論承擔責任；超出授權的估值或真偽結論按資格與授權鏈轉交。",
                 "id": "jewelers-and-precious-stone-and-metal-workers.faq.5",
                 "question": "哪些判斷必須由人負責？",
                 "question_key": "career.faq.jewelers-and-precious-stone-and-metal-workers.human-control",
@@ -8317,82 +8385,57 @@
                 ]
               },
               {
-                "answer": "證據不足：已查國家統計局2025年行業工資公報，未建立中國大陸本精確職業全國工資分佈；行業均值、歷史崗位報價和美國工資均不代填。",
+                "answer": "核工具、材料、工期、責任和承攬計價方式。",
                 "id": "jewelers-and-precious-stone-and-metal-workers.faq.6",
-                "question": "中國大陸薪資證據是什麼？",
+                "question": "初次找這類職缺先問什麼？",
                 "question_key": "career.faq.jewelers-and-precious-stone-and-metal-workers.china-pay",
                 "source_refs": [
-                  "nbs-wages"
+                  "tw-local-occupation-evidence"
                 ]
               },
               {
-                "answer": "2025 年 5 月美國本職業 51-9071全國年薪中位數 52,540 美元，時薪中位數 25.26 美元。年薪第 10、25、50、75、90 分位依次為 35,580、39,520、52,540、69,810、87,540 美元。",
+                "answer": "準備可回查委託尺寸、用料及作品版本的作品集，說明返工由誰確認。",
                 "id": "jewelers-and-precious-stone-and-metal-workers.faq.7",
-                "question": "美國薪資證據是什麼？",
+                "question": "面談可以準備哪些工作資料？",
                 "question_key": "career.faq.jewelers-and-precious-stone-and-metal-workers.us-pay",
                 "source_refs": [
-                  "onet-wages"
+                  "tw-local-occupation-evidence"
                 ]
               },
               {
-                "answer": "美國 BLS 將高中或同等學歷及長期在崗訓練列為這一職業類別的典型準備。向僱主核對製作、維修、鑲嵌和材料保管的具體分工。 上海市人社局的珠寶加工賽項介紹列貴金屬和寶石特性、按圖製作原型及成品質量。比賽介紹說明技能應用場景。",
+                "answer": "珠寶金工人員職能基準列加工、鑲嵌或修整等專業分工。面談先備作品、尺寸紀錄、用料及允收條件，再按僱主問需要的技能。",
                 "id": "jewelers-and-precious-stone-and-metal-workers.faq.8",
-                "question": "入行和訓練路徑是什麼？",
+                "question": "工作資格與僱主要求怎麼分？",
                 "question_key": "career.faq.jewelers-and-precious-stone-and-metal-workers.education-path",
                 "source_refs": [
-                  "bls-ep-2025-2035",
-                  "cn-work-example"
+                  "tw-local-occupation-evidence"
                 ]
               },
               {
-                "answer": "材料差額、規格超差、熱與化學品及分級/估值邊界分別控制。按機構規程記錄、核標籤/SDS和培訓；GIA報告無估值，Report Check只核歸檔資訊，實物對應另核。不確定或超許可權時停止相關步驟並交接。",
+                "answer": "可在入行區查看練習資料與交件要求，對照正文中的完整示範。",
                 "id": "jewelers-and-precious-stone-and-metal-workers.faq.9",
-                "question": "主要風險和控制邊界是什麼？",
+                "question": "可以怎麼體驗這份工作？",
                 "question_key": "career.faq.jewelers-and-precious-stone-and-metal-workers.risk-boundary",
                 "source_refs": [
-                  "onet-details",
-                  "osha-hazcom",
-                  "gia-report-boundary",
-                  "gia-report-check"
+                  "tw-local-occupation-evidence"
                 ]
               },
               {
-                "answer": "BLS 表 1.2 顯示，美國 51-9071 的就業人數從 2025 年約 32,800 個預計降至 2035 年約 31,800 個（−3.2%）。 BLS 職業展望預計，2025—2035 年美國 51-9071 年均約有 3,700 個替補空缺，全部來自從業人員轉入其他職業或退出勞動力市場。",
+                "answer": "珠寶金工師職能基準無待遇資料。面談時將固定月薪、計件單價、材料及返工責任分開問。",
                 "id": "jewelers-and-precious-stone-and-metal-workers.faq.10",
-                "question": "市場訊號應如何理解？",
+                "question": "臺灣具名原件提供哪些待遇資訊？",
                 "question_key": "career.faq.jewelers-and-precious-stone-and-metal-workers.outlook-transition",
                 "source_refs": [
-                  "bls-ep-2025-2035",
-                  "bls-ooh-jewelers"
+                  "tw-local-occupation-evidence"
                 ]
               },
               {
-                "answer": "先做虛構吊墜P紙面練習，復算孔徑超上限0.03毫米、0.10克未解釋及96虛構單位成本；交四份作品、按七日計劃復盤三項阻斷。樣本不驗證真實手工熟練度或授予鑑定、估值與裝置許可權。",
-                "id": "jewelers-and-precious-stone-and-metal-workers.faq.11",
-                "question": "這個職業值得進一步試驗嗎？",
-                "question_key": "career.faq.jewelers-and-precious-stone-and-metal-workers.career-worth",
-                "source_refs": [
-                  "onet-details",
-                  "gia-report-boundary"
-                ]
-              },
-              {
-                "answer": "中國、美國、全球與具體法域證據分別陳述；工資、就業、資格、安全和 AI 結論不得跨範圍拼接。珠寶與貴金屬加工人員頁面提供職業決策與安全試驗資訊，不替代所在地法律、醫療、金融、安全、執業或其他專業意見。任何「證據不足」都只表示有界檢索後未建立安全資料，不允許用代理或模型記憶偽造數字。本頁只覆蓋 O*NET/SOC 51-9071.00「Jewelers and Precious Stone and Metal Workers」這一精確職業。",
+                "answer": "把珠寶金工工坊的計薪和輪班分開看。",
                 "id": "jewelers-and-precious-stone-and-metal-workers.faq.boundary",
                 "question": "頁面使用邊界是什麼？",
                 "question_key": "career.faq.jewelers-and-precious-stone-and-metal-workers.boundary",
                 "source_refs": [
-                  "onet-details",
-                  "nbs-wages"
-                ]
-              },
-              {
-                "answer": "原題只有 J1 同時滿足尺寸與工單條件。變式 J2 複測在上限，J1、J2 均滿足。J3 的工單衝突仍待核。保留原讀數與更正依據，不評價實物工藝。 交接例：原題將 J2 超差交量測複核員；變式保留原讀數及複測依據。J3 工單衝突兩題均交工單管理員。",
-                "id": "jewelers-and-precious-stone-and-metal-workers.faq.paper-exercise",
-                "question": "紙面練習參考解（完成後開啟）",
-                "question_key": "career.faq.jewelers-and-precious-stone-and-metal-workers.paper-exercise",
-                "source_refs": [
-                  "paper-exercise"
+                  "onet-details"
                 ]
               }
             ]
@@ -8405,7 +8448,7 @@
           "copy_key": "career.item.boundary-notice",
           "data": {
             "entries": [
-              "中國、美國、全球與具體法域證據分別陳述；工資、就業、資格、安全和 AI 結論不得跨範圍拼接。",
+              "把珠寶金工工坊的計薪和輪班分開看。",
               "珠寶與貴金屬加工人員頁面提供職業決策與安全試驗資訊，不替代所在地法律、醫療、金融、安全、執業或其他專業意見。",
               "任何「證據不足」都只表示有界檢索後未建立安全資料，不允許用代理或模型記憶偽造數字。"
             ]
@@ -8427,67 +8470,67 @@
           "data": {
             "entries": [
               {
-                "entity": "珠宝与贵金属加工人员",
+                "entity": "珠寶與貴金屬加工人員",
                 "id": "jewelers-and-precious-stone-and-metal-workers.navigation.1",
                 "relation": "career.section",
                 "url": "/zh/tests/holland-career-interest-test-riasec"
               },
               {
-                "entity": "珠宝与贵金属加工人员",
+                "entity": "珠寶與貴金屬加工人員",
                 "id": "jewelers-and-precious-stone-and-metal-workers.navigation.2",
                 "relation": "career.section",
                 "url": "#career-content-profile"
               },
               {
-                "entity": "珠宝与贵金属加工人员",
+                "entity": "珠寶與貴金屬加工人員",
                 "id": "jewelers-and-precious-stone-and-metal-workers.navigation.3",
                 "relation": "career.section",
                 "url": "#career-content-direction-comparison"
               },
               {
-                "entity": "珠宝与贵金属加工人员",
+                "entity": "珠寶與貴金屬加工人員",
                 "id": "jewelers-and-precious-stone-and-metal-workers.navigation.4",
                 "relation": "career.section",
                 "url": "#career-content-ai-impact"
               },
               {
-                "entity": "珠宝与贵金属加工人员",
+                "entity": "珠寶與貴金屬加工人員",
                 "id": "jewelers-and-precious-stone-and-metal-workers.navigation.5",
                 "relation": "career.section",
                 "url": "#career-content-china-salary"
               },
               {
-                "entity": "珠宝与贵金属加工人员",
+                "entity": "珠寶與貴金屬加工人員",
                 "id": "jewelers-and-precious-stone-and-metal-workers.navigation.6",
                 "relation": "career.section",
                 "url": "#career-content-us-salary"
               },
               {
-                "entity": "珠宝与贵金属加工人员",
+                "entity": "珠寶與貴金屬加工人員",
                 "id": "jewelers-and-precious-stone-and-metal-workers.navigation.7",
                 "relation": "career.section",
                 "url": "#career-content-fit"
               },
               {
-                "entity": "珠宝与贵金属加工人员",
+                "entity": "珠寶與貴金屬加工人員",
                 "id": "jewelers-and-precious-stone-and-metal-workers.navigation.8",
                 "relation": "career.section",
                 "url": "#career-content-risk"
               },
               {
-                "entity": "珠宝与贵金属加工人员",
+                "entity": "珠寶與貴金屬加工人員",
                 "id": "jewelers-and-precious-stone-and-metal-workers.navigation.9",
                 "relation": "career.section",
                 "url": "#career-content-path"
               },
               {
-                "entity": "珠宝与贵金属加工人员",
+                "entity": "珠寶與貴金屬加工人員",
                 "id": "jewelers-and-precious-stone-and-metal-workers.navigation.10",
                 "relation": "career.section",
                 "url": "#career-content-market-signals"
               },
               {
-                "entity": "珠宝与贵金属加工人员",
+                "entity": "珠寶與貴金屬加工人員",
                 "id": "jewelers-and-precious-stone-and-metal-workers.navigation.11",
                 "relation": "career.section",
                 "url": "#career-content-sources"
@@ -8513,14 +8556,14 @@
               {
                 "accessed_at": "2026-08-31",
                 "details": [
-                  "工具只能輔助整理記錄，關鍵內容須回到原件複核。",
-                  "工具只能輔助整理記錄，關鍵內容須回到原件複核。"
+                  "工具只能輔助整理記錄，關鍵內容須回到原件複查。",
+                  "工具只能輔助整理記錄，關鍵內容須回到原件複查。"
                 ],
                 "evidence_type": "編輯說明",
                 "id": "internal-ai-rubric",
                 "limitation": "本說明不證明採用率或工作結果。",
                 "market": "適用於本頁",
-                "name": "本站任務與人工複核說明",
+                "name": "本站任務與人工複查說明",
                 "period": "本頁",
                 "publisher": "FermatMind editorial",
                 "scope": "本頁任務",
@@ -8545,28 +8588,12 @@
               {
                 "accessed_at": "2026-08-31",
                 "details": [
-                  "行業和崗位大類平均工資口徑核查。",
-                  "已查本公報未建立珠寶與貴金屬加工人員的全國工資分佈。"
-                ],
-                "evidence_type": "official wage statistics",
-                "id": "nbs-wages",
-                "limitation": "已查本公報未建立珠寶與貴金屬加工人員的全國工資分佈。",
-                "market": "中國大陸",
-                "name": "2025年城鎮單位就業人員年平均工資情況",
-                "period": "2025 annual average wages; published 2026-05-15; accessed 2026-08-31",
-                "publisher": "國家統計局",
-                "scope": "industry_proxy",
-                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
-              },
-              {
-                "accessed_at": "2026-08-31",
-                "details": [
                   "準確性、協作、裝置和風險情境。",
-                  "美國工作情境不替代中國安全法規。"
+                  "臺灣職缺與工作分工"
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "onet-context",
-                "limitation": "美國工作情境不替代中國安全法規。",
+                "limitation": "境外資料依其原始調查及制度範圍閱讀。",
                 "market": "美國",
                 "name": "Jewelers And Precious Stone And Metal Workers work context",
                 "period": "O*NET 2026 occupational profile; accessed 2026-08-31",
@@ -8578,11 +8605,11 @@
                 "accessed_at": "2026-08-31",
                 "details": [
                   "職業身份、官方程式碼和職責範圍。",
-                  "美國職業定義不建立中國准入或工資口徑。"
+                  "臺灣職缺與工作分工"
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "onet-details",
-                "limitation": "美國職業定義不建立中國准入或工資口徑。",
+                "limitation": "境外資料依其原始調查及制度範圍閱讀。",
                 "market": "美國",
                 "name": "Jewelers And Precious Stone And Metal Workers 51-9071.00",
                 "period": "O*NET 2026 occupational profile; accessed 2026-08-31",
@@ -8642,11 +8669,11 @@
                 "accessed_at": "2026-08-31",
                 "details": [
                   "任務、物件、交付物和工作閉環。",
-                  "任務樣本不代表每個崗位執行全部任務。"
+                  "任務樣本不代表每個職務執行全部任務。"
                 ],
                 "evidence_type": "official occupation profile",
                 "id": "onet-tasks",
-                "limitation": "任務樣本不代表每個崗位執行全部任務。",
+                "limitation": "任務樣本不代表每個職務執行全部任務。",
                 "market": "美國",
                 "name": "Jewelers And Precious Stone And Metal Workers tasks",
                 "period": "O*NET 2026 occupational profile; accessed 2026-08-31",
@@ -8673,11 +8700,11 @@
                 "accessed_at": "2026-09-02",
                 "details": [
                   "用於核對 O*NET 51-9071.00 的職業範圍、任務、技能與工作情境。",
-                  "僅適用於該 O*NET 職業與美國市場；不建立中國對映、中國工資或法律授權。"
+                  "把珠寶金工工坊的計薪和輪班分開看。"
                 ],
                 "evidence_type": "official custom occupation profile",
                 "id": "source-pack-onet-custom",
-                "limitation": "僅適用於該 O*NET 職業與美國市場；不建立中國對映、中國工資或法律授權。",
+                "limitation": "境外資料依其原始調查及制度範圍閱讀。",
                 "market": "美國",
                 "name": "51-9071.00 - Jewelers and Precious Stone and Metal Workers",
                 "period": "current page; accessed 2026-09-02",
@@ -8689,11 +8716,11 @@
                 "accessed_at": "2026-09-02",
                 "details": [
                   "用於核對職業身份、任務、工作活動與工作情境。",
-                  "僅適用於該 O*NET 職業與美國市場；不建立中國對映、中國工資或法律授權。"
+                  "把珠寶金工工坊的計薪和輪班分開看。"
                 ],
                 "evidence_type": "official occupation details",
                 "id": "source-pack-onet-details",
-                "limitation": "僅適用於該 O*NET 職業與美國市場；不建立中國對映、中國工資或法律授權。",
+                "limitation": "境外資料依其原始調查及制度範圍閱讀。",
                 "market": "美國",
                 "name": "51-9071.00 - Jewelers and Precious Stone and Metal Workers",
                 "period": "current page; accessed 2026-09-02",
@@ -8704,7 +8731,7 @@
               {
                 "accessed_at": "2026-09-02",
                 "details": [
-                  "美國2025全年崗位廣告中Illustrator和Photoshop各3%、Excel 1%；統計為軟體技能提及。",
+                  "美國2025全年職務廣告中Illustrator和Photoshop各3%、Excel 1%；統計為軟體技能提及。",
                   "軟體技能提及比例不等於AI採用率、能力或替代率。"
                 ],
                 "evidence_type": "official technology profile",
@@ -8712,7 +8739,7 @@
                 "limitation": "軟體技能提及比例不等於AI採用率、能力或替代率。",
                 "market": "美國",
                 "name": "Hot Technologies: 51-9071.00 - Jewelers and Precious Stone and Metal Workers",
-                "period": "美國2025全年招聘；2026-10-03核查",
+                "period": "美國2025全年徵才；2026-10-03查核",
                 "publisher": "O*NET OnLine",
                 "scope": "exact",
                 "url": "https://www.onetonline.org/link/hot_tech/51-9071.00"
@@ -8720,12 +8747,12 @@
               {
                 "accessed_at": "2026-09-02",
                 "details": [
-                  "O*NET 顯示美國 SOC 51-9071 在 2025 年就業的行業佔比為零售 37%、製造 16%。",
-                  "O*NET 顯示美國 SOC 51-9071 在 2025 年就業的行業佔比為零售 37%、製造 16%。"
+                  "O*NET 顯示美國 SOC 51-9071 在 2025 年就業的產業佔比為零售 37%、製造 16%。",
+                  "O*NET 顯示美國 SOC 51-9071 在 2025 年就業的產業佔比為零售 37%、製造 16%。"
                 ],
                 "evidence_type": "official industry distribution",
                 "id": "source-pack-onet-industry",
-                "limitation": "僅適用於該 O*NET 職業與美國市場；不建立中國對映、中國工資或法律授權。",
+                "limitation": "境外資料依其原始調查及制度範圍閱讀。",
                 "market": "美國",
                 "name": "Industries: 51-9071.00 - Jewelers and Precious Stone and Metal Workers",
                 "period": "2025",
@@ -8737,11 +8764,11 @@
                 "accessed_at": "2026-09-02",
                 "details": [
                   "用於核對與本職業相關的國家證書檢索入口。",
-                  "證書或訓練不等同於鑑定資質或估值許可權。"
+                  "證書或訓練不等同於鑑定資格或估值權限。"
                 ],
                 "evidence_type": "official certification discovery",
                 "id": "source-pack-onet-localcert",
-                "limitation": "僅適用於該 O*NET 職業與美國市場；不建立中國對映、中國工資或法律授權。",
+                "limitation": "境外資料依其原始調查及制度範圍閱讀。",
                 "market": "美國",
                 "name": "National Certifications: 51-9071.00 - Jewelers and Precious Stone and Metal Workers",
                 "period": "current page; accessed 2026-09-02",
@@ -8753,11 +8780,11 @@
                 "accessed_at": "2026-09-02",
                 "details": [
                   "用於核對與本職業相關的培訓與學徒路徑。",
-                  "訓練不替代崗位錄用與機構授權。"
+                  "訓練不替代職務錄用與機構授權。"
                 ],
                 "evidence_type": "official local training discovery",
                 "id": "source-pack-onet-localtraining",
-                "limitation": "僅適用於該 O*NET 職業與美國市場；不建立中國對映、中國工資或法律授權。",
+                "limitation": "境外資料依其原始調查及制度範圍閱讀。",
                 "market": "美國",
                 "name": "National Training: 51-9071.00 - Jewelers and Precious Stone and Metal Workers",
                 "period": "current page; accessed 2026-09-02",
@@ -8768,12 +8795,12 @@
               {
                 "accessed_at": "2026-09-02",
                 "details": [
-                  "用於核對本頁美國工資口徑：51-9071.00 精確職業，2025 年中位時薪 25.26 美元、中位年薪 52,540 美元。",
+                  "用於核對本頁美國薪資口徑：51-9071.00 精確職業，2025 年中位時薪 25.26 美元、中位年薪 52,540 美元。",
                   "2026-10-03經O*NET details及BLS OOH交叉核實中位數；保留來源原單位。"
                 ],
                 "evidence_type": "O*NET display of BLS OEWS wage data",
                 "id": "source-pack-onet-localwages",
-                "limitation": "O*NET OnLine 呈現的 BLS OEWS 工資資料；保留期間、就業人群、地域與計量單位。",
+                "limitation": "O*NET OnLine 呈現的 BLS OEWS 薪資資料；保留期間、就業族群、地域與計量單位。",
                 "market": "美國",
                 "name": "National Wages: 51-9071.00 - Jewelers and Precious Stone and Metal Workers",
                 "period": "2025 BLS OEWS wage data displayed by O*NET OnLine",
@@ -8789,7 +8816,7 @@
                 ],
                 "evidence_type": "official occupation summary",
                 "id": "source-pack-onet-summary",
-                "limitation": "僅適用於該 O*NET 職業與美國市場；不建立中國對映、中國工資或法律授權。",
+                "limitation": "境外資料依其原始調查及制度範圍閱讀。",
                 "market": "美國",
                 "name": "51-9071.00 - Jewelers and Precious Stone and Metal Workers",
                 "period": "職業資料或動態查詢",
@@ -8800,16 +8827,16 @@
               {
                 "accessed_at": "2026-11-10",
                 "details": [
-                  "典型高中入口、按專業而異的在崗訓練、工資閾值和行業年薪；3D列印與機器人拋光為展望因素。",
-                  "美國51-9071精確職業；不證明生成式AI採用率或中國需求。",
+                  "典型高中入口、按專業而異的在崗訓練、薪資閾值和產業年薪；3D列印與機器人拋光為展望因素。",
+                  "臺灣職缺與工作分工",
                   "BLS 職業展望預計，2025—2035 年美國 51-9071 年均約有 3,700 個替補空缺，全部來自從業人員轉入其他職業或退出勞動力市場。"
                 ],
                 "evidence_type": "official source",
                 "id": "bls-ooh-jewelers",
-                "limitation": "美國51-9071精確職業；不證明生成式AI採用率或中國需求。",
+                "limitation": "境外資料依其原始調查及制度範圍閱讀。",
                 "market": "美國",
                 "name": "BLS OOH：珠寶與貴金屬加工人員",
-                "period": "2025工資、就業；2025—2035預測",
+                "period": "2025薪資、就業；2025—2035預測",
                 "publisher": "U.S. Bureau of Labor Statistics",
                 "scope": "exact",
                 "url": "https://www.bls.gov/ooh/production/jewelers-and-precious-stone-and-metal-workers.htm"
@@ -8817,14 +8844,14 @@
               {
                 "accessed_at": "2026-10-03",
                 "details": [
-                  "工資含符合定義的佣金、激勵工資和生產獎金；排除非生產獎金、加班溢價、利潤分享和僱主福利成本。",
-                  "方法說明，不是本職業工資數值。"
+                  "薪資含符合定義的佣金、激勵薪資和生產獎金；排除非生產獎金、加班溢價、利潤分享和僱主福利成本。",
+                  "方法說明，不是本職業薪資數值。"
                 ],
                 "evidence_type": "official source",
                 "id": "bls-oews-methods",
-                "limitation": "方法說明，不是本職業工資數值。",
+                "limitation": "方法說明，不是本職業薪資數值。",
                 "market": "美國",
-                "name": "BLS OEWS 工資定義 FAQ",
+                "name": "BLS OEWS 薪資定義 FAQ",
                 "period": "當前方法頁",
                 "publisher": "U.S. Bureau of Labor Statistics",
                 "scope": "contextual",
@@ -8834,11 +8861,11 @@
                 "accessed_at": "2026-10-03",
                 "details": [
                   "煙塵、紫外線、灼傷、眼損傷、電擊與割傷等危害。",
-                  "美國跨工種安全指導；不提供珠寶專用配方或中國作業許可。"
+                  "臺灣職缺與工作分工"
                 ],
                 "evidence_type": "official source",
                 "id": "osha-welding",
-                "limitation": "美國跨工種安全指導；不提供珠寶專用配方或中國作業許可。",
+                "limitation": "境外資料依其原始調查及制度範圍閱讀。",
                 "market": "美國",
                 "name": "OSHA：焊接、切割與釺焊危害",
                 "period": "當前職業安全指導",
@@ -8850,11 +8877,11 @@
                 "accessed_at": "2026-10-03",
                 "details": [
                   "化學品標籤、SDS與員工培訓。",
-                  "美國規則；具體化學浴控制按產品資訊、裝置和機構規程核查。"
+                  "美國規則；具體化學浴控制按產品資訊、裝置和機構規程查核。"
                 ],
                 "evidence_type": "official source",
                 "id": "osha-hazcom",
-                "limitation": "美國規則；具體化學浴控制按產品資訊、裝置和機構規程核查。",
+                "limitation": "美國規則；具體化學浴控制按產品資訊、裝置和機構規程查核。",
                 "market": "美國",
                 "name": "OSHA：危害溝通",
                 "period": "當前HCS概覽",
@@ -8866,11 +8893,11 @@
                 "accessed_at": "2026-10-03",
                 "details": [
                   "GIA不出具估值；報告記錄尺寸、質量及識別特徵，不含價格估值。",
-                  "GIA自身報告邊界，不建立所有機構或中國鑑定資格規則。"
+                  "臺灣職缺與工作分工"
                 ],
                 "evidence_type": "official source",
                 "id": "gia-report-boundary",
-                "limitation": "GIA自身報告邊界，不建立所有機構或中國鑑定資格規則。",
+                "limitation": "境外資料依其原始調查及制度範圍閱讀。",
                 "market": "全球",
                 "name": "GIA：分級報告與估值的區別",
                 "period": "當前FAQ",
@@ -8897,7 +8924,7 @@
               {
                 "accessed_at": "2026-10-03",
                 "details": [
-                  "跨領域虛構輸出、隱私及資訊完整性風險。",
+                  "跨領域模擬輸出、隱私及資訊完整性風險。",
                   "不是珠寶AI採用率、鑑定效度或機器人拋光效能研究。"
                 ],
                 "evidence_type": "official source",
@@ -8913,28 +8940,12 @@
               {
                 "accessed_at": "2026-10-03",
                 "details": [
-                  "萬豐珠寶執模師傅：倒模、油壓工藝，素金手環、戒指、項鍊、吊墜、耳飾；同工種三年經驗優先；單位在鹽田北山道146號北山工業區。",
-                  "歷史崗位樣本，當前是否在招未核；不計全國需求或職業工資分佈，報價單位未明確不換算。"
-                ],
-                "evidence_type": "official source",
-                "id": "yantian-jewelry-202608",
-                "limitation": "歷史崗位樣本，當前是否在招未核；不計全國需求或職業工資分佈，報價單位未明確不換算。",
-                "market": "中國大陸",
-                "name": "鹽田區企業招聘資訊（2026.8.8—2026.8.14）",
-                "period": "2026-08-14釋出；公告視窗2026-08-08—08-14",
-                "publisher": "深圳市鹽田區人力資源局",
-                "scope": "job_sample",
-                "url": "https://www.yantian.gov.cn/cn/service/ldjy/jyzpxx/content/post_12935440.html"
-              },
-              {
-                "accessed_at": "2026-10-03",
-                "details": [
-                  "對應工作物件和核心職責。",
-                  "美國相鄰或細分職業邊界；不證明自動轉崗、資格互認或中國招聘需求。"
+                  "對應服務對象和核心職責。",
+                  "臺灣職缺與工作分工"
                 ],
                 "evidence_type": "official source",
                 "id": "adj-craft-artists",
-                "limitation": "美國相鄰或細分職業邊界；不證明自動轉崗、資格互認或中國招聘需求。",
+                "limitation": "境外資料依其原始調查及制度範圍閱讀。",
                 "market": "美國",
                 "name": "O*NET 工藝藝術家 27-1012.00",
                 "period": "2026職業頁",
@@ -8945,12 +8956,12 @@
               {
                 "accessed_at": "2026-10-03",
                 "details": [
-                  "對應工作物件和核心職責。",
-                  "美國相鄰或細分職業邊界；不證明自動轉崗、資格互認或中國招聘需求。"
+                  "對應服務對象和核心職責。",
+                  "臺灣職缺與工作分工"
                 ],
                 "evidence_type": "official source",
                 "id": "adj-structural-metal-fabricators-and-fitters",
-                "limitation": "美國相鄰或細分職業邊界；不證明自動轉崗、資格互認或中國招聘需求。",
+                "limitation": "境外資料依其原始調查及制度範圍閱讀。",
                 "market": "美國",
                 "name": "O*NET 結構金屬製造工 51-2041.00",
                 "period": "2026職業頁",
@@ -8961,12 +8972,12 @@
               {
                 "accessed_at": "2026-10-03",
                 "details": [
-                  "對應工作物件和核心職責。",
-                  "美國相鄰或細分職業邊界；不證明自動轉崗、資格互認或中國招聘需求。"
+                  "對應服務對象和核心職責。",
+                  "臺灣職缺與工作分工"
                 ],
                 "evidence_type": "official source",
                 "id": "adj-grinding-lapping-polishing-and-buffing-machine-tool-setters-operators-and-tenders-metal-and-plastic",
-                "limitation": "美國相鄰或細分職業邊界；不證明自動轉崗、資格互認或中國招聘需求。",
+                "limitation": "境外資料依其原始調查及制度範圍閱讀。",
                 "market": "美國",
                 "name": "O*NET 磨工 51-4033.00",
                 "period": "2026職業頁",
@@ -8977,12 +8988,12 @@
               {
                 "accessed_at": "2026-10-03",
                 "details": [
-                  "對應工作物件和核心職責。",
-                  "美國相鄰或細分職業邊界；不證明自動轉崗、資格互認或中國招聘需求。"
+                  "對應服務對象和核心職責。",
+                  "臺灣職缺與工作分工"
                 ],
                 "evidence_type": "official source",
                 "id": "adj-patternmakers-metal-and-plastic",
-                "limitation": "美國相鄰或細分職業邊界；不證明自動轉崗、資格互認或中國招聘需求。",
+                "limitation": "境外資料依其原始調查及制度範圍閱讀。",
                 "market": "美國",
                 "name": "O*NET 金屬與塑膠制模工 51-4062.00",
                 "period": "2026職業頁",
@@ -8993,12 +9004,12 @@
               {
                 "accessed_at": "2026-10-03",
                 "details": [
-                  "對應工作物件和核心職責。",
-                  "美國相鄰或細分職業邊界；不證明自動轉崗、資格互認或中國招聘需求。"
+                  "對應服務對象和核心職責。",
+                  "臺灣職缺與工作分工"
                 ],
                 "evidence_type": "official source",
                 "id": "adj-tool-and-die-makers",
-                "limitation": "美國相鄰或細分職業邊界；不證明自動轉崗、資格互認或中國招聘需求。",
+                "limitation": "境外資料依其原始調查及制度範圍閱讀。",
                 "market": "美國",
                 "name": "O*NET 工具和模具製造工 51-4111.00",
                 "period": "2026職業頁",
@@ -9009,12 +9020,12 @@
               {
                 "accessed_at": "2026-10-03",
                 "details": [
-                  "對應工作物件和核心職責。",
-                  "美國相鄰或細分職業邊界；不證明自動轉崗、資格互認或中國招聘需求。"
+                  "對應服務對象和核心職責。",
+                  "臺灣職缺與工作分工"
                 ],
                 "evidence_type": "official source",
                 "id": "adj-gem-and-diamond-workers",
-                "limitation": "美國相鄰或細分職業邊界；不證明自動轉崗、資格互認或中國招聘需求。",
+                "limitation": "境外資料依其原始調查及制度範圍閱讀。",
                 "market": "美國",
                 "name": "O*NET 寶石琢磨工 51-9071.06",
                 "period": "2026職業頁",
@@ -9038,25 +9049,11 @@
                 "url": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
               },
               {
-                "accessed_at": "2026-11-09",
                 "details": [
-                  "上海市人社局的珠寶加工賽項介紹列貴金屬和寶石特性、按圖製作原型及成品質量。比賽介紹說明技能應用場景。"
-                ],
-                "id": "cn-work-example",
-                "limitation": "案例不代表全國職業工資、入行或招聘。",
-                "market": "中國大陸",
-                "name": "上海市人社局：珠寶加工賽項介紹",
-                "period": "2026-08",
-                "publisher": "上海市人力資源和社會保障局",
-                "scope": "具名工作例項",
-                "url": "https://rsj.sh.gov.cn/t02_17888/20260831/ecdce94c81e647c4946c033a794d7cc9.html"
-              },
-              {
-                "details": [
-                  "記錄與結果均為虛構。"
+                  "記錄與結果均為模擬。"
                 ],
                 "id": "paper-exercise",
-                "limitation": "用於複核紙面記錄。",
+                "limitation": "用於複查紙面記錄。",
                 "market": "適用於本頁",
                 "name": "J 表：首飾工單與鑲口記錄",
                 "period": "本頁",
@@ -9065,24 +9062,28 @@
                 "url": "#career-content-path"
               },
               {
-                "details": [
-                  "目錄分別列貴金屬首飾製作工 6-09-03-15、檢測、設計及寶石琢磨，僅作工種對照。"
-                ],
-                "id": "cn-beijing-jewelry-directory",
-                "market": "中國大陸",
-                "name": "北京人社職業技能評價目錄：貴金屬首飾製作工",
-                "publisher": "北京市人力資源和社會保障局",
-                "url": "https://rsj.beijing.gov.cn/ywsite/zyjd/zyjd_jnrd/zyjd_bjrs/zyjd_jgyx/202303/t20230320_2940052.html"
+                "accessed_at": "2026-11-29",
+                "details": [],
+                "evidence_type": "primary-reference",
+                "id": "tw-local-occupation-evidence",
+                "limitation": "適用於該公告所列時間、職責及任用條件。",
+                "market": "臺灣",
+                "name": "珠寶金工人員職能基準 AVA7313-003v4",
+                "period": "查閱時頁面所示資料",
+                "publisher": "勞動部勞動力發展署",
+                "scope": "臺灣珠寶金工人員職能標準。薪資需另查僱主。",
+                "url": "https://icap.wda.gov.tw/File/datum/104033001v4.pdf"
               },
               {
-                "details": [
-                  "2026 年武漢計劃班，介紹鋸、銼、焊及鑄造。屬單校非學歷課程及課程證書。"
-                ],
-                "id": "cn-wuhan-gic-course",
-                "market": "中國大陸",
-                "name": "中國地質大學（武漢）珠寶學院：GIC 首飾製作初級課程",
-                "publisher": "中國地質大學（武漢）",
-                "url": "https://cugaa.cug.edu.cn/info/1183/15847.htm"
+                "details": [],
+                "evidence_type": "official-statistics",
+                "id": "tw-mol-occupational-wage-114",
+                "limitation": "調查不含政府機關、小學以上各級公私立學校及自營作業者。須核職類、行業及受僱條件。",
+                "market": "臺灣",
+                "name": "勞動部 114 年職類別薪資調查",
+                "period": "114 年調查",
+                "scope": "工業及服務業全時受僱員工",
+                "url": "https://www.mol.gov.tw/1607/1632/1633/90814/post"
               }
             ]
           },
@@ -9230,7 +9231,7 @@
         "action_rows": [
           {
             "人群": "入行者",
-            "应对重点": "練習可複核工作樣本。"
+            "应对重点": "練習可複查工作樣本。"
           },
           {
             "人群": "在崗者",
@@ -9238,7 +9239,7 @@
           },
           {
             "人群": "管理者",
-            "应对重点": "先定許可權和停止條件。"
+            "应对重点": "先定權限和停止條件。"
           }
         ],
         "answer": {
@@ -9316,7 +9317,7 @@
             "方向": "草圖與資料"
           },
           {
-            "AI主要改变": "檢索與復盤",
+            "AI主要改变": "檢索與成效回顧",
             "仍由人负责": "原始記錄核對",
             "方向": "工藝與鑑定"
           }
@@ -9376,7 +9377,7 @@
               "item": "jewelers-and-precious-stone-and-metal-workers.source-register.published.1"
             },
             "研究对象": "跨領域生成式AI風險",
-            "结论": "須回核虛構輸出及資訊完整性",
+            "结论": "須回核模擬輸出及資訊完整性",
             "链接": {
               "$source": "nist-genai-profile",
               "block": "source-register",
@@ -9403,7 +9404,7 @@
           },
           {
             "含义": "不能從任務暴露推導裁撤時間。",
-            "概念": "崗位結果"
+            "概念": "職務結果"
           }
         ],
         "questions": [
@@ -9423,7 +9424,7 @@
               "field": "url",
               "item": "jewelers-and-precious-stone-and-metal-workers.source-register.published.1"
             },
-            "问题": "AI 會取代珠寶與貴金屬加工人員崗位嗎？"
+            "问题": "AI 會取代珠寶與貴金屬加工人員職務嗎？"
           },
           {
             "回答": "軟體提及、採用、輔助效果與就業數量分別測量；本頁不推導裁撤時間。",
@@ -9444,7 +9445,7 @@
             "问题": "任務暴露能推導裁撤時間嗎？"
           },
           {
-            "回答": "編輯建議：按NIST風險畫像回核虛構輸出與原始輸入；模型草稿不作工藝、安全或鑑定放行。具體報告/估值區別見本板塊人的控制點。",
+            "回答": "編輯建議：按NIST風險畫像回核模擬輸出與原始輸入；模型草稿不作工藝、安全或鑑定放行。具體報告/估值區別見本板塊人的控制點。",
             "来源": {
               "$source": "nist-genai-profile",
               "block": "source-register",
@@ -9471,15 +9472,15 @@
         "responsibility_steps": [
           {
             "步骤": "核對輸入",
-            "说明": "確認來源、許可權和版本。"
+            "说明": "確認來源、權限和版本。"
           },
           {
             "步骤": "限定任務",
             "说明": "只在已知範圍內輔助。"
           },
           {
-            "步骤": "人工複核",
-            "说明": "責任人複核輸出。"
+            "步骤": "人工複查",
+            "说明": "責任人複查輸出。"
           },
           {
             "步骤": "記錄升級",
@@ -9495,7 +9496,7 @@
           {
             "为什么重要": "會改變責任邊界。",
             "控制方式": "按授權鏈處理。",
-            "风险": "許可權越界"
+            "风险": "權限越界"
           },
           {
             "为什么重要": "可能遺漏例外。",
@@ -9506,7 +9507,7 @@
         "task_rows": [
           {
             "人的控制点": "核對原始記錄與失敗模式。",
-            "任务": "虛構工單和草圖說明",
+            "任务": "模擬工單和草圖說明",
             "工作方向": "草圖與估算",
             "当前变化": {
               "$item": "jewelers-and-precious-stone-and-metal-workers.ai-impact.ai-impact-table.7",
@@ -9533,7 +9534,7 @@
             "当前变化": "編輯試驗：對照固定題面"
           },
           {
-            "人的控制点": "鑑定、估值與處置許可權分別確認。",
+            "人的控制点": "鑑定、估值與處置權限分別確認。",
             "任务": "擬定異常交接摘要",
             "工作方向": "鑑定與升級",
             "当前变化": "編輯試驗：核漏項和錯誤"
@@ -9674,12 +9675,12 @@
       },
       "career_ai_description_block": {
         "body": [
-          "編輯試驗以虛構工單核草稿、算術和異常摘要；BLS自動化展望獨立說明，不等於本職業生成式AI採用實測。"
+          "編輯試驗以模擬工單核草稿、算術和異常摘要；BLS自動化展望獨立說明，不等於本職業生成式AI採用實測。"
         ],
-        "heading": "珠寶與貴金屬加工人員的工作物件與 AI 邊界"
+        "heading": "珠寶與貴金屬加工人員的服務對象與 AI 邊界"
       },
       "career_path_block": {
-        "boundary": "以下為編輯訓練與責任遞進建議，不是固定晉升年限；每一步按僱主、專業工藝和機構授權核查。",
+        "boundary": "以下為編輯訓練與責任遞進建議，不是固定晉升年限；每一步按僱主、專業工藝和機構授權查核。",
         "competence_ladder": [
           {
             "description": "核規格、材料標識、單位和來源。",
@@ -9691,10 +9692,10 @@
           },
           {
             "description": "追材料差額、返工和未放行項。",
-            "stage": "交接與復盤"
+            "stage": "交接與成效回顧"
           },
           {
-            "description": "補目標工種訓練，不憑資歷擴大鑒定許可權。",
+            "description": "補目標工種訓練，不憑資歷擴大鑒定權限。",
             "stage": "協調與拓展"
           }
         ],
@@ -9704,6 +9705,7 @@
           "copy_key": "career.item.career-path-block",
           "type": "prose"
         },
+        "entry_heading": "臺灣怎麼入行？",
         "heading": {
           "$item": "jewelers-and-precious-stone-and-metal-workers.path.career-path-block.1",
           "block": "path",
@@ -9717,7 +9719,7 @@
             "copy_key": "career.item.career-path-block",
             "type": "prose"
           },
-          "jurisdiction": "中國大陸 / 美國",
+          "jurisdiction": "臺灣職缺與資料適用範圍",
           "summary": {
             "$item": "jewelers-and-precious-stone-and-metal-workers.path.career-path-block.3",
             "block": "path",
@@ -9801,7 +9803,7 @@
           },
           {
             "href": {
-              "$source": "cn-beijing-jewelry-directory",
+              "$source": "tw-local-occupation-evidence",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "url",
@@ -9809,7 +9811,7 @@
             },
             "id": "cn-beijing-jewelry-directory",
             "label": {
-              "$source": "cn-beijing-jewelry-directory",
+              "$source": "tw-local-occupation-evidence",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "name",
@@ -9819,7 +9821,7 @@
           },
           {
             "href": {
-              "$source": "cn-wuhan-gic-course",
+              "$source": "tw-local-occupation-evidence",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "url",
@@ -9827,7 +9829,7 @@
             },
             "id": "cn-wuhan-gic-course",
             "label": {
-              "$source": "cn-wuhan-gic-course",
+              "$source": "tw-local-occupation-evidence",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "name",
@@ -9837,7 +9839,7 @@
           },
           {
             "href": {
-              "$source": "yantian-jewelry-202608",
+              "$source": "tw-local-occupation-evidence",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "url",
@@ -9845,7 +9847,7 @@
             },
             "id": "yantian-jewelry-202608",
             "label": {
-              "$source": "yantian-jewelry-202608",
+              "$source": "tw-local-occupation-evidence",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "name",
@@ -9859,7 +9861,7 @@
             "id": "entry-and-trial",
             "stages": [
               {
-                "credentials": "培訓、崗位任用和工藝/鑑定/估值許可權分別核查，不由本頁授予。",
+                "credentials": "培訓、職務任用和工藝/鑑定/估值權限分別查核，不由本頁授予。",
                 "next_moves": {
                   "$item": "jewelers-and-precious-stone-and-metal-workers.path.career-path-block.7",
                   "block": "path",
@@ -9881,7 +9883,7 @@
                 "role": "紙面規格與偏差試驗"
               },
               {
-                "credentials": "培訓、崗位任用和工藝/鑑定/估值許可權分別核查，不由本頁授予。",
+                "credentials": "培訓、職務任用和工藝/鑑定/估值權限分別查核，不由本頁授予。",
                 "next_moves": {
                   "$item": "jewelers-and-precious-stone-and-metal-workers.path.career-path-block.8",
                   "block": "path",
@@ -9893,15 +9895,15 @@
                 "role": "監督下材料核對"
               },
               {
-                "credentials": "培訓、崗位任用和工藝/鑑定/估值許可權分別核查，不由本頁授予。",
-                "next_moves": "按崗位補金工、鑲嵌或拋光技能，分別核裝置許可權。",
+                "credentials": "培訓、職務任用和工藝/鑑定/估值權限分別查核，不由本頁授予。",
+                "next_moves": "按職務補金工、鑲嵌或拋光技能，分別核裝置權限。",
                 "readiness_evidence": "受監督作品附規格、檢驗和返工記錄。",
                 "responsibility": "在合適訓練場景按指定工序與裝置規程操作。",
                 "role": "受訓單項工藝"
               },
               {
-                "credentials": "培訓、崗位任用和工藝/鑑定/估值許可權分別核查，不由本頁授予。",
-                "next_moves": "復盤一項返工及未放行原因。",
+                "credentials": "培訓、職務任用和工藝/鑑定/估值權限分別查核，不由本頁授予。",
+                "next_moves": "成效回顧一項返工及未放行原因。",
                 "readiness_evidence": "偏差單寫數值、單位、事實與接收責任人。",
                 "responsibility": "按規格核結果，不把外觀滿意當尺寸合格。",
                 "role": "檢驗與交接練習"
@@ -9913,29 +9915,29 @@
             "id": "independent-bench",
             "stages": [
               {
-                "credentials": "培訓、崗位任用和工藝/鑑定/估值許可權分別核查，不由本頁授予。",
+                "credentials": "培訓、職務任用和工藝/鑑定/估值權限分別查核，不由本頁授予。",
                 "next_moves": "由僱主確認可獨立承擔的工序。",
                 "readiness_evidence": "連續作品的尺寸、克重及檢驗記錄可追溯。",
                 "responsibility": "在已確認的工種範圍內完成製作或修復。",
                 "role": "授權工作臺作業"
               },
               {
-                "credentials": "培訓、崗位任用和工藝/鑑定/估值許可權分別核查，不由本頁授予。",
+                "credentials": "培訓、職務任用和工藝/鑑定/估值權限分別查核，不由本頁授予。",
                 "next_moves": "補機構庫存和工單成本口徑。",
-                "readiness_evidence": "材料去向及成本假設可復算，無虛構損耗率。",
+                "readiness_evidence": "材料去向及成本假設可復算，無模擬損耗率。",
                 "responsibility": "記錄投入、成品、餘料與工時；未解釋差額上報。",
-                "role": "材料與成本複核"
+                "role": "材料與成本複查"
               },
               {
-                "credentials": "培訓、崗位任用和工藝/鑑定/估值許可權分別核查，不由本頁授予。",
+                "credentials": "培訓、職務任用和工藝/鑑定/估值權限分別查核，不由本頁授予。",
                 "next_moves": "核不得返工或須升級的產品條件。",
                 "readiness_evidence": "返工前後記錄和複檢結果齊全。",
                 "responsibility": "分類規格、表面或標識問題並安排授權返工。",
                 "role": "質量偏差閉環"
               },
               {
-                "credentials": "培訓、崗位任用和工藝/鑑定/估值許可權分別核查，不由本頁授予。",
-                "next_moves": "學習本機構爭議和複核流程。",
+                "credentials": "培訓、職務任用和工藝/鑑定/估值權限分別查核，不由本頁授予。",
+                "next_moves": "學習本機構爭議和複查流程。",
                 "readiness_evidence": "客戶確認記錄不冒充鑑定或估值報告。",
                 "responsibility": "澄清規格、交期和未確認項，區分估算與承諾。",
                 "role": "客戶需求交接"
@@ -9947,30 +9949,30 @@
             "id": "expanded-responsibility",
             "stages": [
               {
-                "credentials": "培訓、崗位任用和工藝/鑑定/估值許可權分別核查，不由本頁授予。",
-                "next_moves": "補帶教觀察與工藝授權邊界。",
-                "readiness_evidence": "新人受監督交付中的漏檢得到具體反饋。",
+                "credentials": "培訓、職務任用和工藝/鑑定/估值權限分別查核，不由本頁授予。",
+                "next_moves": "補帶訓觀察與工藝授權邊界。",
+                "readiness_evidence": "新人受監督交付中的漏檢得到具體回饋。",
                 "responsibility": "示範讀圖、記錄與異常停止條件。",
-                "role": "帶教基礎檢驗"
+                "role": "帶訓基礎檢驗"
               },
               {
-                "credentials": "培訓、崗位任用和工藝/鑑定/估值許可權分別核查，不由本頁授予。",
-                "next_moves": "補庫存協調和質量管理能力。",
+                "credentials": "培訓、職務任用和工藝/鑑定/估值權限分別查核，不由本頁授予。",
+                "next_moves": "補庫存協調和品質管理能力。",
                 "readiness_evidence": "記錄可追到各工序及未放行狀態。",
                 "responsibility": "按人員技能分工，核材料流轉和檢驗節點。",
                 "role": "工單與資產協調"
               },
               {
-                "credentials": "培訓、崗位任用和工藝/鑑定/估值許可權分別核查，不由本頁授予。",
-                "next_moves": "核簽字和估值許可權，不自動擴大。",
+                "credentials": "培訓、職務任用和工藝/鑑定/估值權限分別查核，不由本頁授予。",
+                "next_moves": "核簽字和估值權限，不自動擴大。",
                 "readiness_evidence": "目標方向作品及相應儀器/工藝證據成立。",
                 "responsibility": "選擇金工、鑲嵌、修復或分級，分別補訓練。",
                 "role": "專業方向拓展"
               },
               {
-                "credentials": "培訓、崗位任用和工藝/鑑定/估值許可權分別核查，不由本頁授予。",
+                "credentials": "培訓、職務任用和工藝/鑑定/估值權限分別查核，不由本頁授予。",
                 "next_moves": "先補目標物件的訓練和作品，再求職。",
-                "readiness_evidence": "新崗位工具、規格與安全能力缺口明確。",
+                "readiness_evidence": "新職務工具、規格與安全能力缺口明確。",
                 "responsibility": "比較鑄造模樣、機床磨削、工具製造或寶石加工物件。",
                 "role": "相鄰職業準備"
               }
@@ -10072,7 +10074,7 @@
             }
           },
           {
-            "answer": "資質、鑑定與估值許可權仍由具體法域、機構或僱主核驗；培訓或證書不自動授予鑑定資質或估值許可權。",
+            "answer": "資格、鑑定與估值權限仍由具體法域、機構或僱主核驗；培訓或證書不自動授予鑑定資格或估值權限。",
             "key": "qa1",
             "question": "資格邊界是什麼？",
             "table": {
@@ -10099,7 +10101,7 @@
                   "alternate_value": null,
                   "label": "訓練",
                   "secondary_value": null,
-                  "value": "按崗位要求確認"
+                  "value": "按職務要求確認"
                 },
                 {
                   "alternate_value": null,
@@ -10111,7 +10113,7 @@
                   "alternate_value": null,
                   "label": "證據",
                   "secondary_value": null,
-                  "value": "保留可複核記錄"
+                  "value": "保留可複查記錄"
                 }
               ]
             }
@@ -10138,7 +10140,7 @@
               "jewelers-and-precious-stone-and-metal-workers.review.onet-details"
             ],
             "id": "risk-1",
-            "mitigation": "按機構規程清點、記錄去向與交接人；未解釋差額先核查，不虛構統一允許損耗率。",
+            "mitigation": "按機構規程清點、記錄去向與交接人；未解釋差額先查核，不模擬統一允許損耗率。",
             "scenario": {
               "$item": "jewelers-and-precious-stone-and-metal-workers.risk.career-risk-cards.1",
               "block": "risk",
@@ -10154,7 +10156,7 @@
               "jewelers-and-precious-stone-and-metal-workers.review.onet-details"
             ],
             "id": "risk-2",
-            "mitigation": "按明確規格和檢驗條件複核，記錄偏差；一項合格不覆蓋其他超差。",
+            "mitigation": "按明確規格和檢驗條件複查，記錄偏差；一項合格不覆蓋其他超差。",
             "scenario": {
               "$item": "jewelers-and-precious-stone-and-metal-workers.risk.career-risk-cards.2",
               "block": "risk",
@@ -10171,7 +10173,7 @@
               "jewelers-and-precious-stone-and-metal-workers.review.osha-hazcom"
             ],
             "id": "risk-3",
-            "mitigation": "核裝置規程、標籤/SDS和培訓；機構確認防護與安全條件，異常停止相關工序；本頁不提供引數或配方。",
+            "mitigation": "核裝置規程、標籤/SDS和培訓；機構確認防護與安全條件，異常停止相關工序；本頁不提供參數或配方。",
             "scenario": {
               "$item": "jewelers-and-precious-stone-and-metal-workers.risk.career-risk-cards.3",
               "block": "risk",
@@ -10188,7 +10190,7 @@
               "jewelers-and-precious-stone-and-metal-workers.review.gia-report-check"
             ],
             "id": "risk-4",
-            "mitigation": "GIA報告無估值；Report Check只核歸檔資訊。實物對應、簽字和估值許可權分別核，疑問交機構指定責任人。",
+            "mitigation": "GIA報告無估值；Report Check只核歸檔資訊。實物對應、簽字和估值權限分別核，疑問交機構指定責任人。",
             "scenario": {
               "$item": "jewelers-and-precious-stone-and-metal-workers.risk.career-risk-cards.4",
               "block": "risk",
@@ -10215,13 +10217,13 @@
           },
           {
             "affected_roles": "珠寶與貴金屬加工人員",
-            "consequence": "可能越過安全要求、專業資質或機構授權。",
+            "consequence": "可能越過安全要求、專業資格或機構授權。",
             "evidence_refs": [
               "jewelers-and-precious-stone-and-metal-workers.review.onet-details",
               "jewelers-and-precious-stone-and-metal-workers.review.gia-report-boundary"
             ],
             "id": "risk-6",
-            "mitigation": "先停止相關步驟，把事實、影響與待決問題交接給有許可權的責任人。",
+            "mitigation": "先停止相關步驟，把事實、影響與待決問題交接給有權限的責任人。",
             "scenario": "材料、工藝或授權條件不足時仍繼續推進。",
             "title": "授權與記錄風險"
           }
@@ -10324,19 +10326,19 @@
         "salary": {
           "bls_table": [
             {
-              "指标": "中國大陸薪資口徑",
-              "数值": "暫無安全數值",
-              "说明": "有界檢索未建立安全對映。"
+              "指标": "在地樣本",
+              "数值": "珠寶金工人員職能基準 AVA7313-003v4",
+              "说明": "臺灣珠寶金工師工作及職能基準，薪給須另核僱主。"
             },
             {
-              "指标": "中國大陸薪資口徑",
-              "数值": "暫無安全數值",
-              "说明": "有界檢索未建立安全對映。"
+              "指标": "勞動部調查",
+              "数值": "工業及服務業全時受僱員工",
+              "说明": "不含政府機關、小學以上各級公私立學校及自營作業者。"
             },
             {
-              "指标": "中國大陸薪資口徑",
-              "数值": "暫無安全數值",
-              "说明": "有界檢索未建立安全對映。"
+              "指标": "統計期間",
+              "数值": "114 年 7 月經常性薪資與 113 年全年所得",
+              "说明": "兩種數字涵蓋的期間不同，應以相同時間單位比對。"
             }
           ],
           "china_ai_row": {
@@ -10353,100 +10355,62 @@
           },
           "china_edu_table": [
             {
-              "学历段": "證據不足：未建立安全對映（高中/中專）",
-              "岗位方向": "按機構公告核驗",
-              "说明": "不使用代理數字。"
+              "学历段": "核心專業",
+              "岗位方向": "整理委託尺寸與材料",
+              "说明": "從珠寶金工工坊公告倒查要求的工作樣本或課程。"
             },
             {
-              "学历段": "證據不足：未建立安全對映（大專）",
-              "岗位方向": "按機構公告核驗",
-              "说明": "不使用代理數字。"
+              "学历段": "延伸能力",
+              "岗位方向": "記錄製作或修整狀態",
+              "说明": "找貴金屬加工與珠寶製造的徵才條件核對工作範圍。"
             },
             {
-              "学历段": "證據不足：未建立安全對映（本科）",
-              "岗位方向": "按機構公告核驗",
-              "说明": "不使用代理數字。"
+              "学历段": "交付紀錄",
+              "岗位方向": "按作品版次核驗交件",
+              "说明": "說明在交付前自己檢查了哪些項目。"
             },
             {
-              "学历段": "證據不足：未建立安全對映（其他）",
-              "岗位方向": "按具體法域核驗",
-              "说明": "不使用代理數字。"
+              "学历段": "任用規定",
+              "岗位方向": "珠寶門市或修理團隊",
+              "说明": "公告中的必備資格與加分條件應分開閱讀。"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "批發和零售業（行業門類）",
-              "需求": "暫無安全數值"
+              "行业": "珠寶金工工坊",
+              "需求": "整理委託尺寸與材料"
             },
             {
-              "行业": "製造業（行業門類）",
-              "需求": "暫無安全數值"
+              "行业": "貴金屬加工與珠寶製造",
+              "需求": "記錄製作或修整狀態"
             },
             {
-              "行业": "其他未單列行業",
-              "需求": "暫無安全數值"
+              "行业": "珠寶門市或修理團隊",
+              "需求": "按作品版次核驗交件"
             }
           ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "onet-context",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "jewelers-and-precious-stone-and-metal-workers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "onet-context",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "jewelers-and-precious-stone-and-metal-workers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
+          "china_intl": "美國 O*NET 職類原件｜https://www.onetonline.org/link/summary/51-9071.00",
           "china_name_row": {
             "$item": "jewelers-and-precious-stone-and-metal-workers.china-salary.career-snapshot-primary-locale.1",
             "block": "china-salary",
             "copy_key": "career.item.career-snapshot-primary-locale",
             "type": "prose"
           },
-          "china_open": "有界檢索未建立安全數值；本項不是起薪、到手收入或個人報價。",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "jewelers-and-precious-stone-and-metal-workers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "jewelers-and-precious-stone-and-metal-workers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "中國大陸口徑與美國、全球及具體單位分開，不能跨市場拼接。",
+          "china_open": "勞動力發展署珠寶金工師職能基準",
+          "china_ref": "勞動部 114 年職類別薪資調查｜https://www.mol.gov.tw/1607/1632/1633/90814/post",
+          "china_salary_note": "珠寶金工師職能基準無待遇資料。面談時將固定月薪、計件單價、材料及返工責任分開問。",
           "china_salary_table": [
             {
-              "城市/区间": "證據不足：未建立安全對映",
-              "月薪参考": "暫無安全數值"
+              "城市/区间": "全臺／同名職業",
+              "月薪参考": "本頁未核得可精確對照的全臺職業薪資。"
             },
             {
-              "城市/区间": "證據不足：未建立安全對映",
-              "月薪参考": "暫無安全數值"
+              "城市/区间": "具名公告",
+              "月薪参考": "珠寶金工師職能基準無待遇資料。面談時將固定月薪、計件單價、材料及返工責任分開問。"
             },
             {
-              "城市/区间": "證據不足：未建立安全對映",
-              "月薪参考": "暫無安全數值"
+              "城市/区间": "比較聘用條件",
+              "月薪参考": "核工具、材料、工期、責任和承攬計價方式。"
             }
           ],
           "china_soc_row": {
@@ -10455,26 +10419,7 @@
             "copy_key": "career.item.career-snapshot-primary-locale",
             "type": "prose"
           },
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "jewelers-and-precious-stone-and-metal-workers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "jewelers-and-precious-stone-and-metal-workers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
+          "sources_note": "珠寶金工人員職能基準 AVA7313-003v4｜https://icap.wda.gov.tw/File/datum/104033001v4.pdf",
           "ui": {
             "ai_heading": "AI 與薪資判斷邊界",
             "driver_heading": "影響因素",
@@ -10482,11 +10427,11 @@
             "scenario_caption": "本情景僅用於說明口徑，不是個人報價。",
             "scenario_heading": "情景化參考",
             "scenario_interpretation_label": "解釋",
-            "scenario_role_label": "崗位範圍",
+            "scenario_role_label": "職務範圍",
             "scenario_value_label": "參考值"
           },
-          "us_growth": "不适用本地口径",
-          "us_median": "不适用本地口径"
+          "us_growth": "不適用本地口徑",
+          "us_median": "不適用本地口徑"
         }
       },
       "career_snapshot_secondary_locale": {
@@ -10514,132 +10459,37 @@
           {
             "指标": "薪資 · 10 分位",
             "数值": "35,580 美元/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "source-pack-onet-localwages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "jewelers-and-precious-stone-and-metal-workers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "source-pack-onet-localwages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "jewelers-and-precious-stone-and-metal-workers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "第 10 百分位的年薪，不能作為新人底薪。"
           },
           {
             "指标": "薪資 · 25 分位",
             "数值": "39,520 美元/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "source-pack-onet-localwages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "jewelers-and-precious-stone-and-metal-workers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "source-pack-onet-localwages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "jewelers-and-precious-stone-and-metal-workers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "第 25 百分位約有四分之一低於此值。"
           },
           {
             "指标": "薪資 · 中位數",
             "数值": "52,540 美元/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "source-pack-onet-localwages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "jewelers-and-precious-stone-and-metal-workers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "source-pack-onet-localwages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "jewelers-and-precious-stone-and-metal-workers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "美國同職類年薪分佈的中間值。"
           },
           {
             "指标": "薪資 · 75 分位",
             "数值": "69,810 美元/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "source-pack-onet-localwages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "jewelers-and-precious-stone-and-metal-workers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "source-pack-onet-localwages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "jewelers-and-precious-stone-and-metal-workers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "第 75 百分位約有四分之三低於此值。"
           },
           {
             "指标": "薪資 · 90 分位",
             "数值": "87,540 美元/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "source-pack-onet-localwages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "jewelers-and-precious-stone-and-metal-workers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "source-pack-onet-localwages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "jewelers-and-precious-stone-and-metal-workers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "第 90 百分位仍低於部分受僱者的年薪。"
           },
           {
             "指标": "就業 · 規模",
-            "数值": "32,800 個崗位（2025，美國）",
-            "说明": "美國精確職業總體就業預測，非AI歸因；不代表即時招聘樣本或個人錄用機率。"
+            "数值": "32,800 個職務（2025，美國）",
+            "说明": "美國精確職業總體就業預測，非AI歸因；不代表即時徵才樣本或個人錄用機率。"
           },
           {
             "指标": "就業 · 增長",
             "数值": "−3.2%（2025—2035）",
-            "说明": "美國精確職業總體就業預測，非AI歸因；不代表即時招聘樣本或個人錄用機率。"
+            "说明": "美國精確職業總體就業預測，非AI歸因；不代表即時徵才樣本或個人錄用機率。"
           },
           {
             "指标": "就業預測 · 替補空缺",
@@ -10656,15 +10506,15 @@
         },
         "factor_rows": [
           {
-            "answer": "製作、維修、分級與估值許可權按崗位另核，證書不代表全部許可權。",
+            "answer": "製作、維修、分級與估值權限按職務另核，證書不代表全部權限。",
             "factor": "資格"
           },
           {
-            "answer": "核作品、精度、材料記錄和監督下訓練，不憑任職年限估算工資。",
+            "answer": "核作品、精度、材料記錄和監督下訓練，不憑任職年限估算薪資。",
             "factor": "經驗"
           },
           {
-            "answer": "城市、行業、工時及合同分別核，全國中位數不作地區個人報價。",
+            "answer": "城市、產業、工時及合約分別核，全國中位數不作地區個人報價。",
             "factor": "地區"
           }
         ],
@@ -10674,7 +10524,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "type": "prose"
         },
-        "growth": "−3.2%（2025—2035，总体就业预测，非AI归因）",
+        "growth": "−3.2%（2025—2035，總體就業預測，非AI歸因）",
         "heading": {
           "$item": "jewelers-and-precious-stone-and-metal-workers.us-salary.career-snapshot-secondary-locale.1",
           "block": "us-salary",
@@ -10687,27 +10537,27 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "type": "prose"
         },
-        "industry_period": "2025年美国51-9071行业年薪中位数（BLS OOH）",
+        "industry_period": "2025年美國51-9071產業年薪中位數（BLS OOH）",
         "industry_rows": [
           {
             "industry": "耐用品商貿批發",
             "median": "58,320美元/年",
-            "note": "2025年美國51-9071該行業年薪中位數，BLS OOH。"
+            "note": "2025年美國51-9071該產業年薪中位數，BLS OOH。"
           },
           {
             "industry": "珠寶、箱包和皮具零售",
             "median": "53,990美元/年",
-            "note": "2025年美國51-9071該行業年薪中位數，BLS OOH。"
+            "note": "2025年美國51-9071該產業年薪中位數，BLS OOH。"
           },
           {
             "industry": "珠寶與銀器製造",
             "median": "48,800美元/年",
-            "note": "2025年美國51-9071該行業年薪中位數，BLS OOH。"
+            "note": "2025年美國51-9071該產業年薪中位數，BLS OOH。"
           },
           {
             "industry": "個人與家庭用品維修",
             "median": "46,390美元/年",
-            "note": "2025年美國51-9071該行業年薪中位數，BLS OOH。"
+            "note": "2025年美國51-9071該產業年薪中位數，BLS OOH。"
           }
         ],
         "industry_value_label": "年薪中位數（美元，2025）",
@@ -10723,11 +10573,11 @@
             "question": "這是不是個人報價？"
           },
           {
-            "answer": "覆蓋美國51-9071，不建立中國工資對映。",
+            "answer": "臺灣職缺與資料適用範圍",
             "question": "這是否覆蓋精確職業？"
           },
           {
-            "answer": "工資2025；就業2025基期、預測2025—2035。當前O*NET已同步新期，舊期留在保護共享事實。",
+            "answer": "薪資2025；就業2025基期、預測2025—2035。當前O*NET已同步新期，舊期留在保護共享事實。",
             "question": "時期是什麼？"
           },
           {
@@ -10735,9 +10585,9 @@
             "question": "能否跨市場比較？"
           }
         ],
-        "median": "52,540 美元/年（2025，美国精确职业）",
+        "median": "52,540 美元/年（2025，美國精確職業）",
         "outlook_heading": "就業展望與職位空缺",
-        "outlook_period": "2025基期 / 2025—2035预测；2026-10-11核对",
+        "outlook_period": "2025基期 / 2025—2035預測；2026-10-11核對",
         "wage_column_labels": [
           "統計位置",
           "年度參考",
@@ -10753,19 +10603,19 @@
         "wage_tiers": [
           {
             "equivalent": "不推算個人月薪",
-            "interpretation": "2025美國全國工資分位，不等於個人報價或經驗等級。",
+            "interpretation": "2025美國全國薪資分位，不等於個人報價或經驗等級。",
             "label": "低分位",
             "value": "35,580 美元/年"
           },
           {
             "equivalent": "不推算個人月薪",
-            "interpretation": "2025美國全國工資分位，不等於個人報價或經驗等級。",
+            "interpretation": "2025美國全國薪資分位，不等於個人報價或經驗等級。",
             "label": "中位數",
             "value": "52,540 美元/年"
           },
           {
             "equivalent": "不推算個人月薪",
-            "interpretation": "2025美國全國工資分位，不等於個人報價或經驗等級。",
+            "interpretation": "2025美國全國薪資分位，不等於個人報價或經驗等級。",
             "label": "高分位",
             "value": "87,540 美元/年"
           }
@@ -10801,7 +10651,7 @@
         "title": "珠寶與貴金屬加工人員適合什麼樣的人？"
       },
       "fit_decision_checklist": {
-        "boundary": "若難以在反覆量測時保持專注，先問清工位照明、工具安全、粉塵防護和超差複核流程。",
+        "boundary": "若難以在反覆量測時保持專注，先問清工位照明、工具安全、粉塵防護和超差複查流程。",
         "how": {
           "$item": "jewelers-and-precious-stone-and-metal-workers.quick-decision.fermat-decision-card.3",
           "block": "quick-decision",
@@ -10850,7 +10700,7 @@
             "geography": "美國",
             "horizon": "2025—2035",
             "interpretation": "BLS 職業展望預計，2025—2035 年美國 51-9071 年均約有 3,700 個替補空缺，全部來自從業人員轉入其他職業或退出勞動力市場。",
-            "limitation": "不是即時招聘或個人錄用機率。",
+            "limitation": "不是即時徵才或個人錄用機率。",
             "metric": "增長及年均空缺",
             "occupation_scope": "51-9071精確職業",
             "value": {
@@ -10861,20 +10711,20 @@
             }
           },
           {
-            "geography": "中國大陸",
+            "geography": "臺灣職缺與資料適用範圍",
             "horizon": "截至2026-10-03",
-            "interpretation": "行業均值不能代填職業分佈。",
+            "interpretation": "產業均值不能代填職業分佈。",
             "limitation": "有界查閱未建立數值，不表示所有資料不存在。",
-            "metric": "全國職業工資",
+            "metric": "全國職業薪資",
             "occupation_scope": "珠寶與貴金屬加工人員",
-            "value": "證據不足：已查國家統計局2025年行業工資公報，未建立中國大陸本精確職業全國工資分佈；行業均值、歷史崗位報價和美國工資均不代填。"
+            "value": "臺灣職缺與資料適用範圍"
           },
           {
-            "geography": "中國大陸深圳鹽田",
-            "horizon": "2026-08-08—08-14；08-14釋出",
+            "geography": "臺灣職缺與資料適用範圍",
+            "horizon": "2026-08-08—08-14；08-14公佈",
             "interpretation": "按單位、任務和地點核對，計一條去重樣本；公告2名為當期職位名額。",
-            "limitation": "當前是否在招未核；不推算全國需求、工資分佈或錄用機率。",
-            "metric": "已核崗位樣本",
+            "limitation": "當前是否在招未核；不推算全國需求、薪資分佈或錄用機率。",
+            "metric": "已核職務樣本",
             "occupation_scope": "萬豐珠寶執模師傅歷史樣本",
             "value": "深圳市萬豐珠寶首飾有限公司：倒模、油壓工藝，素金手環、戒指、項鍊、吊墜、耳飾；同工種三年經驗優先。單位在鹽田北山道146號北山工業區。"
           }
@@ -10919,25 +10769,25 @@
           },
           {
             "href": {
-              "$source": "nbs-wages",
+              "$source": "tw-local-occupation-evidence",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "url",
               "item": "jewelers-and-precious-stone-and-metal-workers.source-register.published.1"
             },
-            "id": "jewelers-and-precious-stone-and-metal-workers.review.nbs-wages",
+            "id": "臺灣職缺與資料適用範圍",
             "label": {
-              "$source": "nbs-wages",
+              "$source": "tw-local-occupation-evidence",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "name",
               "item": "jewelers-and-precious-stone-and-metal-workers.source-register.published.1"
             },
-            "scope": "中國行業工資，非職業分佈。"
+            "scope": "臺灣職缺與資料適用範圍"
           },
           {
             "href": {
-              "$source": "yantian-jewelry-202608",
+              "$source": "tw-local-occupation-evidence",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "url",
@@ -10945,7 +10795,7 @@
             },
             "id": "jewelers-and-precious-stone-and-metal-workers.review.yantian-jewelry-202608",
             "label": {
-              "$source": "yantian-jewelry-202608",
+              "$source": "tw-local-occupation-evidence",
               "block": "source-register",
               "copy_key": "career.item.published-sources",
               "field": "name",
@@ -10986,7 +10836,7 @@
               "copy_key": "career.item.market-signal-card",
               "type": "prose"
             },
-            "target_href": "/zh/career/jobs/craft-artists",
+            "target_href": "/zh-TW/career/jobs/craft-artists",
             "target_slug": "craft-artists",
             "target_title": "工藝藝術家",
             "transition_distance": "編輯建議：須補原創作品與展示能力"
@@ -10994,7 +10844,7 @@
           {
             "capability_gaps": "結構件尺度、焊接與安裝安全",
             "shared_capabilities": "金屬加工與工具使用",
-            "target_href": "/zh/career/jobs/structural-metal-fabricators-and-fitters",
+            "target_href": "/zh-TW/career/jobs/structural-metal-fabricators-and-fitters",
             "target_slug": "structural-metal-fabricators-and-fitters",
             "target_title": "結構金屬製造工",
             "transition_distance": "中等，需補結構件與安全證據"
@@ -11002,7 +10852,7 @@
           {
             "capability_gaps": "公差控制與批次磨削工藝",
             "shared_capabilities": "磨削與拋光基礎",
-            "target_href": "/zh/career/jobs/grinding-lapping-polishing-and-buffing-machine-tool-setters-operators-and-tenders-metal-and-plastic",
+            "target_href": "/zh-TW/career/jobs/grinding-lapping-polishing-and-buffing-machine-tool-setters-operators-and-tenders-metal-and-plastic",
             "target_slug": "grinding-lapping-polishing-and-buffing-machine-tool-setters-operators-and-tenders-metal-and-plastic",
             "target_title": "磨工",
             "transition_distance": "較近，需補公差與批次證據"
@@ -11010,7 +10860,7 @@
           {
             "capability_gaps": "鑄造用模樣、芯盒、模板及機床檢驗技能",
             "shared_capabilities": "讀圖、材料與工具意識",
-            "target_href": "/zh/career/jobs/patternmakers-metal-and-plastic",
+            "target_href": "/zh-TW/career/jobs/patternmakers-metal-and-plastic",
             "target_slug": "patternmakers-metal-and-plastic",
             "target_title": "金屬與塑膠制模工",
             "transition_distance": "須補鑄造模樣物件的訓練與作品"
@@ -11018,7 +10868,7 @@
           {
             "capability_gaps": "工具與模具製造精度標準",
             "shared_capabilities": "精密加工與檢驗",
-            "target_href": "/zh/career/jobs/tool-and-die-makers",
+            "target_href": "/zh-TW/career/jobs/tool-and-die-makers",
             "target_slug": "tool-and-die-makers",
             "target_title": "工具和模具製造工",
             "transition_distance": "較遠，需補工具模具證據"
@@ -11026,7 +10876,7 @@
           {
             "capability_gaps": "寶石切磨拋光裝置、寶石評價方法與受訓實物操作",
             "shared_capabilities": "材料識別、精細加工與檢驗記錄",
-            "target_href": "/zh/career/jobs/gem-and-diamond-workers",
+            "target_href": "/zh-TW/career/jobs/gem-and-diamond-workers",
             "target_slug": "gem-and-diamond-workers",
             "target_title": "寶石琢磨工",
             "transition_distance": "相關細分方向，須補寶石工藝與儀器證據"
@@ -11060,8 +10910,8 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
-            "cta_label": "開始職業興趣試驗",
+            "cta_href": "/zh-TW/tests/holland-career-interest-test-riasec",
+            "cta_label": "霍蘭德職業興趣測驗",
             "evidence_level": "編輯工作樣本建議，非量表效度研究",
             "id": "riasec",
             "label": "RIASEC",
@@ -11070,7 +10920,7 @@
               "規格讀表",
               "造型與記錄選擇"
             ],
-            "watchout": "紙面樣本不授予裝置、鑑定或估值許可權。"
+            "watchout": "紙面樣本不授予裝置、鑑定或估值權限。"
           },
           {
             "answer": {
@@ -11079,8 +10929,8 @@
               "copy_key": "career.item.riasec-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
-            "cta_label": "開始職業興趣試驗",
+            "cta_href": "/zh-TW/tests/big-five-personality-test-ocean-model",
+            "cta_label": "大五人格測驗",
             "evidence_level": "編輯工作樣本建議，非量表效度研究",
             "id": "big-five",
             "label": "大五人格",
@@ -11089,7 +10939,7 @@
               "不漏孔徑偏差",
               "保留克重差額"
             ],
-            "watchout": "紙面樣本不授予裝置、鑑定或估值許可權。"
+            "watchout": "紙面樣本不授予裝置、鑑定或估值權限。"
           },
           {
             "answer": {
@@ -11098,8 +10948,8 @@
               "copy_key": "career.item.personality-fit-block",
               "type": "prose"
             },
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
-            "cta_label": "開始職業興趣試驗",
+            "cta_href": "/zh-TW/tests/mbti-personality-test-16-personality-types",
+            "cta_label": "MBTI 人格測驗",
             "evidence_level": "編輯工作樣本建議，非量表效度研究",
             "id": "mbti",
             "label": "MBTI",
@@ -11108,49 +10958,49 @@
               "描述S/T事實",
               "確認接收責任人"
             ],
-            "watchout": "紙面樣本不授予裝置、鑑定或估值許可權。"
+            "watchout": "紙面樣本不授予裝置、鑑定或估值權限。"
           },
           {
             "answer": "觀察如實交接，不按人格型別判斷誠信。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
-            "cta_label": "開始職業興趣試驗",
+            "cta_href": "/zh-TW/tests/enneagram-personality-test-nine-types",
+            "cta_label": "九型人格測驗",
             "evidence_level": "編輯工作樣本建議，非量表效度研究",
             "id": "enneagram",
             "label": "九型人格",
             "question": "面對材料差額怎樣處理？",
             "signals": [
               "承認未解釋項",
-              "不填虛構損耗"
+              "不填模擬損耗"
             ],
-            "watchout": "紙面樣本不授予裝置、鑑定或估值許可權。"
+            "watchout": "紙面樣本不授予裝置、鑑定或估值權限。"
           },
           {
             "answer": "固定輸入檢驗算術和理解；不憑標籤判斷鑑定能力。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
-            "cta_label": "開始職業興趣試驗",
+            "cta_href": "/zh-TW/tests/iq-test-intelligence-quotient-assessment",
+            "cta_label": "IQ 圖形推理測驗",
             "evidence_level": "編輯工作樣本建議，非量表效度研究",
             "id": "iq",
             "label": "認知能力",
             "question": "怎樣檢驗計算和讀表？",
             "signals": [
-              "復算0.10克和96單位",
+              "核對 J4 工作單的兩個版次。",
               "區分兩項公差"
             ],
-            "watchout": "紙面樣本不授予裝置、鑑定或估值許可權。"
+            "watchout": "紙面樣本不授予裝置、鑑定或估值權限。"
           },
           {
-            "answer": "模擬溝通過程可復盤；工具標籤不代替工作表現。",
-            "cta_href": "/zh/tests/holland-career-interest-test-riasec",
-            "cta_label": "開始職業興趣試驗",
+            "answer": "模擬溝通過程可成效回顧；工具標籤不代替工作表現。",
+            "cta_href": "/zh-TW/tests/eq-test-emotional-intelligence-assessment",
+            "cta_label": "EQ 情緒智力測驗",
             "evidence_level": "編輯工作樣本建議，非量表效度研究",
             "id": "eq",
             "label": "情緒能力",
             "question": "怎樣回應催促放行？",
             "signals": [
               "說明三項阻斷",
-              "交機構責任人複核"
+              "交機構責任人複查"
             ],
-            "watchout": "紙面樣本不授予裝置、鑑定或估值許可權。"
+            "watchout": "紙面樣本不授予裝置、鑑定或估值權限。"
           }
         ],
         "boundary": "RIASEC、人格和能力工具不能替代資格、醫療、安全或僱主判斷。",
@@ -11179,7 +11029,7 @@
           {
             "direction": "寶石分級與鑑定基礎",
             "fit_signals": "願意學習寶石等級與鑑定依據。",
-            "watchouts": "分級報告、實物對應及估值分別核；機構簽字許可權另查。"
+            "watchouts": "分級報告、實物對應及估值分別核；機構簽字權限另查。"
           },
           {
             "direction": "精度與檢驗",
@@ -11212,23 +11062,23 @@
             "question": "是否願意記錄過程？"
           },
           {
-            "answer": "發現0.10克未解釋或S/T不一致時寫事實及接收責任人，不自行補成確定結果。",
+            "answer": "看到 J4 尺寸標示不同時，分列兩版並請接單師傅確認。",
             "question": "能否在不確定時升級？"
           },
           {
-            "answer": "報告查詢、培訓證書、僱主任用和鑑定/估值許可權分別核，不能由一個推出全部。",
+            "answer": "報告查詢、培訓證書、僱主任用和鑑定/估值權限分別核，不能由一個推出全部。",
             "question": "是否理解授權邊界？"
           },
           {
-            "answer": "比較初稿與複核稿，解釋算錯、漏檢或不當放行如何改正。",
-            "question": "能否復盤失敗？"
+            "answer": "比較初稿與複查稿，解釋算錯、漏檢或不當放行如何改正。",
+            "question": "能否成效回顧失敗？"
           },
           {
-            "answer": "規格表、復算表、偏差單和交接單是虛構作品，不冒充真實客戶經歷。",
+            "answer": "規格表、復算表、偏差單和交接單是模擬作品，不冒充真實客戶經歷。",
             "question": "是否有可觀察交付？"
           },
           {
-            "answer": "從吊墜P固定輸入開始，按七日計劃修訂，再核目標工種的工具及監督要求。",
+            "answer": "從吊墜P固定輸入開始，按七日計畫修訂，再核目標工種的工具及監督要求。",
             "question": "下一步試驗是什麼？"
           }
         ],
@@ -11348,7 +11198,7 @@
           "entry": "jewelers-and-precious-stone-and-metal-workers.navigation.1",
           "field": "url"
         },
-        "label": "探索我的職業興趣",
+        "label": "測測我的職業興趣",
         "source_page_type": "career_job_detail",
         "subject_key": {
           "$subject": "canonical_slug"
@@ -11402,21 +11252,21 @@
         "eeat_signals": {
           "author": "FermatMind research workflow",
           "source": {
-            "$source": "nbs-wages",
+            "$source": "tw-local-occupation-evidence",
             "block": "source-register",
             "copy_key": "career.item.published-sources",
             "field": "name",
             "item": "jewelers-and-precious-stone-and-metal-workers.source-register.published.1"
           },
           "updated_at": {
-            "$source": "nbs-wages",
+            "$source": "tw-local-occupation-evidence",
             "block": "source-register",
             "copy_key": "career.item.published-sources",
             "field": "period",
             "item": "jewelers-and-precious-stone-and-metal-workers.source-register.published.1"
           }
         },
-        "note": "O*NET 提供任務資訊，OEWS 提供工資，BLS 表 1.2 提供就業預測。"
+        "note": "臺灣任用原件可用來核職稱、工作範圍及僱用條件。申請前，請核網站公告期間。"
       },
       "work_context_block": {
         "$item": "jewelers-and-precious-stone-and-metal-workers.profile.work-context-block.5",
@@ -11427,10 +11277,84 @@
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
+      "interface.ai_impact.actions.heading": "不同階段怎麼準備？",
+      "interface.ai_impact.differences.change_label": "AI 主要改變",
+      "interface.ai_impact.differences.heading": "不同工作方向受到的影響為什麼不同？",
+      "interface.ai_impact.differences.human_responsibility_label": "仍由人負責",
+      "interface.ai_impact.evidence.conclusion_label": "主要結論",
+      "interface.ai_impact.evidence.heading": "為什麼就業證據會得出不同結論？",
+      "interface.ai_impact.evidence.limitation_label": "使用限制",
+      "interface.ai_impact.evidence.source_link_label": "檢視來源 ↗",
+      "interface.ai_impact.evidence.study_scope_label": "研究對象",
+      "interface.ai_impact.heading": "AI 對職業的影響",
+      "interface.ai_impact.method_cards_label": "AI 影響判斷層次",
+      "interface.ai_impact.questions.heading": "關於 AI 與職業發展的常見問題",
+      "interface.ai_impact.questions.source_label": "來源：",
+      "interface.ai_impact.questions.source_link_label": "原始資料 ↗",
+      "interface.ai_impact.responsibility.heading": "AI 進入專業流程後，責任鏈不能斷",
+      "interface.ai_impact.risks.control_label": "控制方式：",
+      "interface.ai_impact.risks.heading": "使用 AI 的專業風險",
+      "interface.ai_impact.sources.heading": "權威來源與使用邊界",
+      "interface.ai_impact.tasks.caption": "職業任務受到人工智慧影響的比較",
+      "interface.ai_impact.tasks.change_header": "當前變化",
+      "interface.ai_impact.tasks.direction_header": "工作方向",
+      "interface.ai_impact.tasks.heading": "任務影響矩陣",
+      "interface.ai_impact.tasks.human_control_header": "人的控制點",
+      "interface.ai_impact.tasks.task_header": "任務",
+      "interface.china_salary.section_label": "臺灣薪資查詢",
+      "interface.china_salary.sources_label": "臺灣薪資查詢來源與口徑",
+      "interface.direction_comparison.conclusion_heading": "怎麼選",
+      "interface.direction_comparison.evidence_label": "職業方向比較依據",
+      "interface.direction_comparison.table.caption": "職業方向、工作產出與選擇條件比較",
+      "interface.direction_comparison.table.choice_header": "更適合什麼選擇",
+      "interface.direction_comparison.table.direction_header": "職業方向",
+      "interface.direction_comparison.table.distinction_header": "關鍵區別",
+      "interface.direction_comparison.table.work_output_header": "核心工作與產出",
+      "interface.fit.assessment_misuse_label": "別這樣用：",
+      "interface.fit.assessments_heading": "不要用一個測試替你決定職業",
+      "interface.fit.direction_caution_label": "注意：",
+      "interface.fit.direction_match_label": "較適合：",
       "interface.fit.directions_heading": "你更可能適合哪條珠寶加工方向？",
-      "interface.fit.interest_code_heading": "怎樣理解RAC"
+      "interface.fit.interest_baseline_label": "O*NET 職業興趣基線",
+      "interface.fit.interest_code_heading": "怎樣理解RAC",
+      "interface.fit.interest_experience_heading": "這類工作的興趣體驗",
+      "interface.fit.questions_heading": "選工作時的常見問題",
+      "interface.fit.related_career_label": "檢視相關職業：",
+      "interface.navigation.desktop_heading": "職涯資料",
+      "interface.navigation.mobile_heading": "目錄",
+      "interface.outlook.capability_gaps_label": "需補足",
+      "interface.outlook.detail_link_label": "檢視職業詳情",
+      "interface.outlook.evidence_heading": "三類資料，三種不同口徑",
+      "interface.outlook.evidence_limitation_label": "不能說明",
+      "interface.outlook.shared_capabilities_label": "可遷移",
+      "interface.outlook.transitions_heading": "現有能力可以遷移到哪裡？",
+      "interface.outlook.transitions_intro": "這些是能力鄰近關係，不代表自動晉升或無需補課。",
+      "interface.path.competence_ladder_heading": "能力階梯：晉升看什麼證據？",
+      "interface.path.credential_boundary_label": "資格邊界",
+      "interface.path.next_step_label": "下一步",
+      "interface.path.promotion_evidence_label": "晉升證據",
+      "interface.path.responsibilities_label": "典型職責",
+      "interface.profile.comparison.dimension_header": "維度",
+      "interface.profile.comparison.primary_header": "主要方向",
+      "interface.profile.comparison.secondary_header": "比較方向",
+      "interface.profile.responsibilities_heading": "核心工作",
+      "interface.quick_decision.caution_heading": "哪些情況應慎重考慮珠寶首飾及貴金屬加工人員？",
+      "interface.quick_decision.experiment_heading": "如何用紙筆試做評估自己是否適合？",
+      "interface.quick_decision.suit_heading": "哪些工作習慣有助於適應珠寶首飾及貴金屬加工人員？",
+      "interface.risk.affected_roles_label": "主要職務",
+      "interface.risk.consequence_label": "可能後果",
+      "interface.risk.evidence_label": "依據",
+      "interface.risk.mitigation_label": "降低風險",
+      "interface.risk.scenario_label": "典型場景",
+      "interface.sources.heading": "資料來源",
+      "interface.sources.limitation_label": "使用限制",
+      "interface.sources.original_source_link_label": "檢視原始資料",
+      "interface.us_salary.industry.industry_header": "產業",
+      "interface.us_salary.industry.interpretation_header": "怎麼理解",
+      "interface.us_salary.section_label": "美國薪資參考",
+      "interface.us_salary.sources_label": "美國薪資和就業資料來源"
     },
-    "locale": "zh-CN",
+    "locale": "zh-TW",
     "native_items": [
       {
         "block": "source-register",
@@ -11438,16 +11362,30 @@
         "id": "jewelers-and-precious-stone-and-metal-workers.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "jewelers-and-precious-stone-and-metal-workers.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "jewelers-and-precious-stone-and-metal-workers.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/zh-TW/career/jobs/jewelers-and-precious-stone-and-metal-workers",
     "section_titles": {
-      "ai-impact": "AI 與人工複核",
-      "china-salary": "中國大陸薪資",
+      "ai-impact": "AI 與人工複查",
+      "china-salary": "臺灣薪資與職缺",
       "direction-comparison": "相鄰職業比較",
       "fit": "適配訊號",
       "market-signals": "市場訊號",
-      "navigation": "页面导航",
+      "navigation": "頁面導航",
       "path": "入行與 J 表：首飾工單與鑲口記錄",
       "profile": "職業定義與職責",
       "quick-decision": "快速判斷",
@@ -11463,8 +11401,8 @@
         "derivation": null,
         "display_value": "51-9071.00",
         "fact_id": "official-code",
-        "market": "美国",
-        "measure": "O*NET-SOC 职业代码",
+        "market": "美國",
+        "measure": "O*NET-SOC 職業代碼",
         "occupation_scope": "O*NET 51-9071.00 Jewelers And Precious Stone And Metal Workers",
         "period": "O*NET 2026 occupational profile; accessed 2026-08-31",
         "source_refs": [
@@ -11473,10 +11411,10 @@
       },
       {
         "derivation": null,
-        "display_value": "官方范围：设计、制作、调整、修理或鉴定珠宝、金、银、其他贵金属或宝石",
+        "display_value": "官方範圍：設計、製作、調整、修理或鑑定珠寶、金、銀、其他貴金屬或寶石",
         "fact_id": "official-scope",
-        "market": "美国",
-        "measure": "职业身份范围",
+        "market": "美國",
+        "measure": "職業身份範圍",
         "occupation_scope": "O*NET 51-9071.00 Jewelers And Precious Stone And Metal Workers",
         "period": "O*NET 2026 occupational profile; accessed 2026-08-31",
         "source_refs": [
@@ -11487,8 +11425,8 @@
         "derivation": null,
         "display_value": "52,540 美元/年",
         "fact_id": "us-annual-2025",
-        "market": "美国",
-        "measure": "美国年薪中位数（2025 年 5 月）",
+        "market": "美國",
+        "measure": "美國年薪中位數（2025 年 5 月）",
         "occupation_scope": "51-9071",
         "period": "2025-05",
         "source_refs": [
@@ -11497,10 +11435,10 @@
       },
       {
         "derivation": null,
-        "display_value": "約 32,800 個崗位",
+        "display_value": "約 32,800 個職務",
         "fact_id": "us-employment-2024",
-        "market": "美国",
-        "measure": "美国就业岗位（2025）",
+        "market": "美國",
+        "measure": "美國就業職務（2025）",
         "occupation_scope": "51-9071",
         "period": "2025",
         "source_refs": [
@@ -11511,8 +11449,8 @@
         "derivation": null,
         "display_value": "−3.2%",
         "fact_id": "us-growth-2024-2034",
-        "market": "美国",
-        "measure": "美国预计就业变化（2025—2035）",
+        "market": "美國",
+        "measure": "美國預計就業變化（2025—2035）",
         "occupation_scope": "51-9071",
         "period": "2025–2035",
         "source_refs": [
@@ -11523,8 +11461,8 @@
         "derivation": null,
         "display_value": "年均約 3,700 個",
         "fact_id": "us-openings-2024-2034",
-        "market": "美国",
-        "measure": "美国预计年均替补空缺（2025—2035）",
+        "market": "美國",
+        "measure": "美國預計年均替補空缺（2025—2035）",
         "occupation_scope": "51-9071",
         "period": "2025–2035",
         "source_refs": [
@@ -11539,12 +11477,12 @@
       "availability": "missing",
       "fact_ref": null,
       "key": "ai",
-      "label": "AI 與人工複核"
+      "label": "AI 與人工複查"
     },
     "badges": [
       "珠寶首飾及貴金屬加工人員",
-      "工資與就業採用不同原表",
-      "中國大陸職業工資分佈缺證"
+      "薪資與就業採用不同原表",
+      "整理委託尺寸與材料．記錄製作或修整狀態"
     ],
     "metrics": [
       {
@@ -11563,7 +11501,7 @@
         "availability": "available",
         "fact_ref": "us-employment-2024",
         "key": "us_employment",
-        "label": "美國就業崗位（2025）"
+        "label": "美國就業職務（2025）"
       },
       {
         "availability": "available",
@@ -11575,7 +11513,7 @@
         "availability": "missing",
         "fact_ref": null,
         "key": "china_pay",
-        "label": "中國大陸精確職業工資（未取得）"
+        "label": "臺灣同職類薪資"
       }
     ]
   },
@@ -11583,17 +11521,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "瞭解珠寶首飾及貴金屬加工人員的日常交付、美國工資分位與就業預測，並用紙面練習核對原始記錄。"
+      "text": "珠寶金工人員需核尺寸、材料與製作交付，並和設計、鑲嵌或門市協作。本文用臺灣職能基準分辨入行準備，再練習比對兩張工作單。面談時可核對用人單位的分工。"
     },
     "title": {
       "availability": "available",
-      "text": "珠寶首飾及貴金屬加工人員做什麼：任務、工資與入行"
+      "text": "珠寶金工與貴金屬技術人員的臺灣工作"
     }
   },
-  "source_content_sha256": "829b8b2408d92dd36d1a282a00c9019e2137426b2cddf707ccdc4842bd06b543",
+  "source_content_sha256": "f7a220363196e262f1d729f4ac06f2b9e3b4b3194ae20f584dd745248639bf42",
   "subject": {
     "canonical_slug": "jewelers-and-precious-stone-and-metal-workers",
-    "name": "珠寶首飾及貴金屬加工人員",
-    "summary": "珠寶首飾及貴金屬加工人員製作、修整或修復首飾，按圖樣核對金屬件、鑲口、尺寸和表面。寶石切磨、鑑定和成品製作的交付物各有側重。"
+    "name": "珠寶金工與貴金屬技術人員",
+    "summary": "珠寶金工與貴金屬技術人員按製作、鑲嵌、改款或修理分工完成物件，保存物件和材料紀錄。委託和價值查核按店家與專業分工。"
   }
 }
