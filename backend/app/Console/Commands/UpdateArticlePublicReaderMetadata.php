@@ -315,7 +315,7 @@ final class UpdateArticlePublicReaderMetadata extends Command
             || ($oldMetadata['answer_surface_policy'] ?? null) !== ($newMetadata['answer_surface_policy'] ?? null)
             || ($oldMetadata['answer_surface_visibility'] ?? null) !== ($newMetadata['answer_surface_visibility'] ?? null)
             || ($newMetadata['answer_surface_policy'] ?? null) !== 'editor_supplied'
-            || ! in_array($newMetadata['answer_surface_visibility'] ?? null, ['visible', 'public'], true)
+            || ! in_array($newMetadata['answer_surface_visibility'] ?? null, ['visible', 'public', 'body_faq_section'], true)
             || count($items) < 1 || count($items) > 6) {
             throw new RuntimeException('article_fifteen_visible_faq_scope_invalid');
         }

@@ -378,7 +378,7 @@ final class UpdateArticlePublicReaderMetadataTest extends TestCase
         $revision->forceFill(['locale' => 'zh-CN', 'source_locale' => 'zh-CN', 'content_md' => $body,
             'revision_status' => 'published', 'published_at' => now()->subMinute()])->saveQuietly();
         $schema = $article->seoMeta->schema_json;
-        $schema['editorial_package_v1'] += ['answer_surface_policy' => 'editor_supplied', 'answer_surface_visibility' => 'public',
+        $schema['editorial_package_v1'] += ['answer_surface_policy' => 'editor_supplied', 'answer_surface_visibility' => 'body_faq_section',
             'answer_surface_v1' => ['faq_items' => [['question' => '旧问题？', 'answer' => '旧回答。']]]];
         $article->seoMeta->forceFill(['locale' => 'zh-CN', 'canonical_url' => 'https://fermatmind.com/zh/articles/'.$slug,
             'schema_json' => $schema])->saveQuietly();
