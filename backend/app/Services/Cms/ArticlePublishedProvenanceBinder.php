@@ -82,19 +82,34 @@ final class ArticlePublishedProvenanceBinder
                 $target = $nullTarget;
             }
         }
+        $attestationId = data_get($audit->meta_json, 'review_attestation_id');
+        $auditSecond = $audit->created_at->utc();
+        $reviewSecond = $revision->reviewed_at->utc();
+        $legacySeconds = [$auditSecond->format('Y-m-d H:i:s')];
+        // Older Ops approvals saved the attestation and its audit in one transaction,
+        // but each write obtained its own timestamp. Require the exact reviewed
+        // second when accepting an audit that crossed the next second.
+        if ($reviewSecond->copy()->addSecond()->equalTo($auditSecond)) {
+            $legacySeconds[] = $reviewSecond->format('Y-m-d H:i:s');
+        }
         $evidence = ReviewAttestationTargetEvidence::query()->with('attestation')
             ->where('target_identity', $target['target_identity'])->where('target_sha256', $target['target_sha256'])
             ->where('target_decision', 'approved')
-            ->whereHas('attestation', function ($q) use ($article, $revision, $audit): void {
+            ->whereHas('attestation', function ($q) use ($article, $revision, $attestationId, $legacySeconds): void {
                 $q->where('scope_type', 'cms_editorial_review')->where('scope_identity', 'like', 'article:'.$article->id.':workflow:%')
                     ->where('review_mode', 'solo_owner')->where('decision', 'approved_all')
                     ->where('review_source', (string) config('review_governance.attestation.review_source'))
-                    ->where('attested_by_admin_user_id', $revision->reviewed_by)
-                    ->where('attested_at', $audit->created_at->utc()->format('Y-m-d H:i:s'));
-            })->when($lock, fn ($q) => $q->lockForUpdate())->first();
-        if (! $evidence instanceof ReviewAttestationTargetEvidence) {
+                    ->where('attested_by_admin_user_id', $revision->reviewed_by);
+                if ($attestationId !== null) {
+                    $q->whereKey($attestationId);
+                } else {
+                    $q->whereIn('attested_at', $legacySeconds);
+                }
+            })->when($lock, fn ($q) => $q->lockForUpdate())->limit(2)->get();
+        if ($evidence->count() !== 1) {
             throw new RuntimeException('published_provenance_exact_review_evidence_missing');
         }
+        $evidence = $evidence->first();
         $citations = $input['citations'] ?? null;
         if (! is_array($citations) || ! array_is_list($citations) || count($citations) < 1 || count($citations) > 20) {
             throw new RuntimeException('published_provenance_citations_invalid');

@@ -654,6 +654,33 @@ final class UpdateArticlePublicReaderMetadataTest extends TestCase
         }
     }
 
+    public function test_published_provenance_resolves_a_legacy_approval_at_a_second_boundary(): void
+    {
+        [$article, , $package] = $this->provenanceFixture('zh-TW');
+        $audit = AuditLog::withoutGlobalScopes()->findOrFail($package['candidate']['published_provenance']['editorial_review_audit_id']);
+        $article->publishedRevision->update(['reviewed_at' => $audit->created_at, 'published_at' => $audit->created_at]);
+        $package['before_sha256'] = Hash::hash(Updater::state($article->fresh()));
+        $audit->update(['created_at' => $audit->created_at->addSecond()]);
+
+        $this->assertSame(0, $this->runPackage($package), Artisan::output());
+        $audit->update(['created_at' => $audit->created_at->addSecond()]);
+        $this->assertNotSame(0, $this->runPackage($package));
+        $this->assertSame('published_provenance_exact_review_evidence_missing', json_decode(Artisan::output(), true)['error']);
+    }
+
+    public function test_published_provenance_uses_the_explicit_audit_attestation_id(): void
+    {
+        [$article, , $package] = $this->provenanceFixture();
+        $audit = AuditLog::withoutGlobalScopes()->findOrFail($package['candidate']['published_provenance']['editorial_review_audit_id']);
+        $attestation = \App\Models\ReviewAttestation::query()->where('scope_identity', 'article:'.$article->id.':workflow:fixture')->firstOrFail();
+        $audit->update(['meta_json' => [...$audit->meta_json, 'review_attestation_id' => $attestation->id], 'created_at' => $audit->created_at->addSeconds(2)]);
+
+        $this->assertSame(0, $this->runPackage($package), Artisan::output());
+        $audit->update(['meta_json' => [...$audit->meta_json, 'review_attestation_id' => $attestation->id + 100]]);
+        $this->assertNotSame(0, $this->runPackage($package));
+        $this->assertSame('published_provenance_exact_review_evidence_missing', json_decode(Artisan::output(), true)['error']);
+    }
+
     private function provenanceFixture(string $locale = 'en', ?array $metadata = ['old_metadata' => true]): array
     {
         $this->travelTo(now()->startOfSecond());

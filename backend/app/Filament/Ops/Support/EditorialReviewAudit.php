@@ -144,6 +144,7 @@ final class EditorialReviewAudit
                 default => throw new \InvalidArgumentException('Unsupported review decision.'),
             };
 
+            $attestationId = null;
             if ($decision === self::STATE_APPROVED && $type === 'article' && self::usesSoloOwnerMode()) {
                 $resources = [
                     ['surface_id' => 'article', 'record' => $record],
@@ -160,13 +161,13 @@ final class EditorialReviewAudit
                     }
                 }
 
-                app(CmsEditorialReviewAttestationService::class)->bindOrCreateApproved(
+                $attestationId = app(CmsEditorialReviewAttestationService::class)->bindOrCreateApproved(
                     attestation: null,
                     scopeType: 'cms_editorial_review',
                     scopeIdentity: 'article:'.(int) data_get($record, 'id').':workflow:'.(string) $workflow->id,
                     resources: $resources,
                     actorAdminUserId: self::actorAdminId() ?? 0,
-                );
+                )->id;
             }
 
             $workflow->workflow_state = $decision;
@@ -182,6 +183,7 @@ final class EditorialReviewAudit
                 meta: [
                     'decision' => $decision,
                     'workflow_state' => $decision,
+                    ...($attestationId === null ? [] : ['review_attestation_id' => $attestationId]),
                 ],
             );
         });
