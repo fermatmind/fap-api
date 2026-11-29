@@ -61,6 +61,30 @@ final class ArticleReviewedCounterpartTest extends TestCase
         $this->assertSame(1, AuditLog::withoutGlobalScopes()->where('action', 'article_hreflang_pair_released')->count());
     }
 
+    public function test_existing_pair_can_be_reviewed_again_without_reassigning_its_traditional_edition(): void
+    {
+        [$en, $zh] = $this->pair();
+        $this->release($en, $zh);
+        $tw = $this->article('zh-TW');
+        $group = $zh->translation_group_id;
+        $tw->updateQuietly(['slug' => 'reviewed-traditional', 'translation_status' => 'published',
+            'translation_group_id' => $group, 'source_locale' => 'zh-CN', 'source_article_id' => $zh->id]);
+        $tw->publishedRevision->updateQuietly(['translation_group_id' => $group,
+            'source_locale' => 'zh-CN', 'source_article_id' => $zh->id]);
+        $tw->seoMeta->updateQuietly(['canonical_url' => '/zh-TW/articles/reviewed-traditional']);
+        $this->gatePatch($tw, $tw->seoMeta->schema_json, ['enabled' => true, 'policy' => 'reciprocal_counterparts_verified']);
+        $oldTw = NativeUpdater::state($tw->fresh());
+
+        $revision = $this->revision($zh, 2);
+        $zh->updateQuietly(['working_revision_id' => $revision->id, 'published_revision_id' => $revision->id]);
+        $this->assertSame([], app(ArticleReviewedCounterpartService::class)->resolveForSearch($en->fresh()));
+        $this->release($en->fresh(), $zh->fresh());
+        $this->assertCount(3, app(ArticleReviewedCounterpartService::class)->resolveForSearch($en->fresh()));
+        $this->assertSame($oldTw, NativeUpdater::state($tw->fresh()));
+        $this->assertNotSame($en->fresh()->translation_group_id, $zh->fresh()->translation_group_id);
+        $this->assertSame($group, $tw->fresh()->translation_group_id);
+    }
+
     #[DataProvider('driftCases')]
     public function test_any_public_pair_drift_disables_cross_links_in_both_readers(string $case): void
     {

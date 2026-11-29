@@ -156,7 +156,7 @@ final class ArticleHreflangWorkspace
             $ids = array_map(fn (Article $a): int => (int) $a->id, $pair);
             foreach ($pair as $member) {
                 $this->require($member->isSourceArticle() && filled($member->translation_group_id)
-                    && Article::withoutGlobalScopes()->where('org_id', 0)->where('translation_group_id', $member->translation_group_id)->count() === 1,
+                    && $this->preservedIndependentSource($member, $pair, $ids),
                     'article_counterpart_independent_source_required');
                 $resolver = app(ArticleReviewedCounterpartService::class);
                 $this->require($resolver->eligible($member), 'article_counterpart_not_eligible');
@@ -183,6 +183,41 @@ final class ArticleHreflangWorkspace
         }
 
         return $pair;
+    }
+
+    /** A previously reviewed pair can retain its one separately lineage-bound traditional edition. */
+    private function preservedIndependentSource(Article $source, array $pair, array $ids): bool
+    {
+        $members = Article::withoutGlobalScopes()->where('org_id', 0)
+            ->where('translation_group_id', $source->translation_group_id)
+            ->with(['publishedRevision', 'seoMeta'])->limit(3)->get();
+        if ($members->count() === 1) {
+            return true;
+        }
+        if ($source->locale !== 'zh-CN' || $members->count() !== 2) {
+            return false;
+        }
+
+        $resolver = app(ArticleReviewedCounterpartService::class);
+        foreach ($pair as $endpoint) {
+            $boundIds = array_column($resolver->binding($endpoint)['endpoints'] ?? [], 'article_id');
+            sort($boundIds);
+            if ($boundIds !== $ids) {
+                return false;
+            }
+        }
+
+        $traditional = $members->firstWhere('locale', 'zh-TW');
+        $revision = $traditional?->publishedRevision;
+
+        return $traditional !== null
+            && $resolver->eligible($traditional, includeTraditional: true)
+            && $resolver->binding($traditional) === null
+            && (int) $traditional->source_article_id === $source->id
+            && $traditional->source_locale === 'zh-CN'
+            && (int) $revision?->source_article_id === $source->id
+            && $revision?->source_locale === 'zh-CN'
+            && $revision?->translation_group_id === $source->translation_group_id;
     }
 
     private function options(array $pair): array
