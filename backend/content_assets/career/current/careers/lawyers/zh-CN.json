@@ -2,6 +2,12 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
+      "fact:batch10-nbs-private-2025": {
+        "status": "pending_mapping"
+      },
+      "fact:batch10-nbs-public-2025": {
+        "status": "pending_mapping"
+      },
       "fact:china-nonprivate-business-services-average-2025": {
         "status": "pending_mapping"
       },
@@ -27,9 +33,6 @@
         "status": "pending_mapping"
       },
       "fact:cn-business-private-2025-revision": {
-        "status": "pending_mapping"
-      },
-      "fact:fermatmind-ai-impact-estimate": {
         "status": "pending_mapping"
       },
       "fact:us-employment-2025": {
@@ -84,6 +87,15 @@
         "status": "pending_mapping"
       },
       "item:lawyers.direction-comparison.adjacent-career-comparison-table.5": {
+        "status": "pending_mapping"
+      },
+      "item:lawyers.display.ai_impact_table.registered": {
+        "status": "pending_mapping"
+      },
+      "item:lawyers.display.career_path_block.registered": {
+        "status": "pending_mapping"
+      },
+      "item:lawyers.display.career_risk_cards.registered": {
         "status": "pending_mapping"
       },
       "item:lawyers.fit.riasec-fit-block.1": {
@@ -348,6 +360,9 @@
         "status": "mapped"
       },
       "item:lawyers.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:lawyers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
       "item:lawyers.path.interview-probation.1": {
@@ -5737,144 +5752,48 @@
         "status": "mapped"
       },
       "entry_decisions.entry-work-sample-data.entries.01.description.01": {
-        "ref": {
-          "id": "lawyers.path.entry-work-sample-data.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "sample-1"
-            },
-            "values",
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-work-sample-data.entries.01.description.02": {
         "ref": null,
         "status": "unfilled"
       },
       "entry_decisions.entry-work-sample-data.entries.01.title": {
-        "ref": {
-          "id": "lawyers.path.entry-work-sample-data.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "sample-1"
-            },
-            "values",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-work-sample-data.entries.02.description.01": {
-        "ref": {
-          "id": "lawyers.path.entry-work-sample-data.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "sample-2"
-            },
-            "values",
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-work-sample-data.entries.02.description.02": {
         "ref": null,
         "status": "unfilled"
       },
       "entry_decisions.entry-work-sample-data.entries.02.title": {
-        "ref": {
-          "id": "lawyers.path.entry-work-sample-data.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "sample-2"
-            },
-            "values",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-work-sample-data.entries.03.description.01": {
-        "ref": {
-          "id": "lawyers.path.entry-work-sample-data.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "sample-3"
-            },
-            "values",
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-work-sample-data.entries.03.description.02": {
         "ref": null,
         "status": "unfilled"
       },
       "entry_decisions.entry-work-sample-data.entries.03.title": {
-        "ref": {
-          "id": "lawyers.path.entry-work-sample-data.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "sample-3"
-            },
-            "values",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-work-sample-data.entries.04.description.01": {
-        "ref": {
-          "id": "lawyers.path.entry-work-sample-data.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "sample-4"
-            },
-            "values",
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-work-sample-data.entries.04.title": {
-        "ref": {
-          "id": "lawyers.path.entry-work-sample-data.1",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "sample-4"
-            },
-            "values",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.entry-work-sample-data.title": {
         "ref": {
@@ -9376,7 +9295,8 @@
           "source_refs": [
             "occupational-tasks-checked"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -9390,7 +9310,8 @@
           "source_refs": [
             "occupational-tasks-checked"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -9404,7 +9325,8 @@
           "source_refs": [
             "paper-exercise"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -9418,7 +9340,8 @@
           "source_refs": [
             "paper-exercise"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -9440,7 +9363,8 @@
           "source_refs": [
             "occupational-tasks-checked"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -9455,7 +9379,8 @@
             "source-onet-lawyers-revision",
             "source-cn-lawyers-law-revision"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -9470,7 +9395,8 @@
             "source-onet-lawyers-revision",
             "source-cn-lawyers-law-revision"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -9485,7 +9411,8 @@
             "source-onet-lawyers-revision",
             "source-cn-lawyers-law-revision"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -9500,7 +9427,8 @@
             "source-onet-lawyers-revision",
             "source-cn-lawyers-law-revision"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -9544,7 +9472,8 @@
           "source_refs": [
             "occupational-tasks-checked"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -9558,7 +9487,8 @@
           "source_refs": [
             "occupational-tasks-checked"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -9639,7 +9569,8 @@
           "source_refs": [
             "onet-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -9653,7 +9584,8 @@
           "source_refs": [
             "onet-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -9667,7 +9599,8 @@
           "source_refs": [
             "onet-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -9681,7 +9614,8 @@
           "source_refs": [
             "onet-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -9703,6 +9637,18 @@
           "source_refs": [
             "occupational-tasks-checked"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.ai-impact-table",
+          "data": {
+            "paragraphs": [
+              "2026 年 AI 能接手哪些工序？"
+            ]
+          },
+          "id": "lawyers.display.ai_impact_table.registered",
           "type": "prose"
         }
       ]
@@ -9725,7 +9671,8 @@
           "source_refs": [
             "source-nbs-business-2025-revision"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -9739,7 +9686,8 @@
           "source_refs": [
             "cn-law-checked"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -9753,7 +9701,8 @@
           "source_refs": [
             "cn-law-checked"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -9768,7 +9717,8 @@
             "source-aba-512-revision",
             "source-nist-gai-revision"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -9918,7 +9868,8 @@
             "onet-lawyers",
             "cn-lawyers-law"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -9933,7 +9884,8 @@
             "onet-lawyers",
             "cn-lawyers-law"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -9948,7 +9900,8 @@
             "onet-lawyers",
             "cn-lawyers-law"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -9963,7 +9916,8 @@
             "paper-exercise",
             "paper-answer-key"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -10032,7 +9986,8 @@
             "onet-lawyers",
             "aba-formal-opinion-512"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -10048,7 +10003,8 @@
             "onet-lawyers",
             "aba-formal-opinion-512"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -10064,7 +10020,8 @@
             "onet-lawyers",
             "aba-formal-opinion-512"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -10080,7 +10037,8 @@
             "onet-lawyers",
             "aba-formal-opinion-512"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -10096,6 +10054,18 @@
             "onet-lawyers",
             "aba-formal-opinion-512"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-risk-cards",
+          "data": {
+            "paragraphs": [
+              "律师的工作风险与边界"
+            ]
+          },
+          "id": "lawyers.display.career_risk_cards.registered",
           "type": "prose"
         }
       ]
@@ -10119,7 +10089,8 @@
             "bls-table-1-2-checked",
             "cn-law-checked"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -10134,7 +10105,8 @@
             "bls-table-1-2-checked",
             "cn-law-checked"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -10149,7 +10121,8 @@
             "bls-table-1-2-checked",
             "cn-law-checked"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -10164,7 +10137,8 @@
             "bls-table-1-2-checked",
             "cn-law-checked"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -10230,7 +10204,8 @@
             "bls-ooh-2025-lawyers"
           ],
           "title": "常见入门任务与真实方向",
-          "type": "table"
+          "type": "table",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -10275,54 +10250,8 @@
             "bls-ooh-2025-lawyers"
           ],
           "title": "雇主或责任人会核对什么",
-          "type": "cards"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.entry-work-sample-data",
-          "data": {
-            "entries": [
-              {
-                "id": "sample-1",
-                "values": [
-                  "原题与变式",
-                  "虚构纸面题，核对委托材料版本与来源附件。目录编号和回执编号均为 V4，且回执在册，标记齐备。编号不符先交档案负责人。编号一致但缺回执，交受托律师。A1 为 V4／V4，有回执。A2 为 V4／V3，无回执。A3 为 V4／V4，无回执。变式只把 A2 的回执编号改为 V4。分别记原值、状态和下一复核人。",
-                  "完成原题和单项变式后，打开资料与问答的首条折叠解。"
-                ]
-              },
-              {
-                "id": "sample-2",
-                "values": [
-                  "保留原值",
-                  "完成原题和单项变式后，打开资料与问答的首条折叠解。",
-                  "页面用于职业了解和虚构资料练习。具体法定权限、程序和个人事项依适用制度核对。"
-                ]
-              },
-              {
-                "id": "sample-3",
-                "values": [
-                  "保留原值",
-                  "完成原题和单项变式后，打开资料与问答的首条折叠解。",
-                  "页面用于职业了解和虚构资料练习。具体法定权限、程序和个人事项依适用制度核对。"
-                ]
-              },
-              {
-                "id": "sample-4",
-                "values": [
-                  "保留原值",
-                  "完成原题和单项变式后，打开资料与问答的首条折叠解。",
-                  "页面用于职业了解和虚构资料练习。具体法定权限、程序和个人事项依适用制度核对。"
-                ]
-              }
-            ]
-          },
-          "id": "lawyers.path.entry-work-sample-data.1",
-          "source_refs": [
-            "paper-exercise",
-            "paper-answer-key"
-          ],
-          "title": "虚构纸面题",
-          "type": "cards"
+          "type": "cards",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -10365,7 +10294,8 @@
             "paper-answer-key"
           ],
           "title": "没有项目经验，可以准备什么作品",
-          "type": "cards"
+          "type": "cards",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -10418,7 +10348,8 @@
             "bls-ooh-2025-lawyers"
           ],
           "title": "试做、试用与交付前可能核对什么",
-          "type": "table"
+          "type": "table",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -10482,7 +10413,8 @@
             "paper-answer-key"
           ],
           "title": "七天低成本体验：复用同一套材料",
-          "type": "timeline"
+          "type": "timeline",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -10504,7 +10436,8 @@
             "paper-answer-key"
           ],
           "title": "第七天如何判断是否继续",
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -10561,7 +10494,7 @@
                 "需要展示问题树、时间线和内部草稿的人",
                 "说明分析过程与复核习惯。",
                 "不是法定资格。",
-                "使用原创虚构材料，标出法域假设和未决法源。",
+                "使用原创教学设定材料，标出法域假设和未决法源。",
                 "一份可复核作品优先于堆叠课程。",
                 "不能证明真实案件经验、客户结果或执业权限。"
               ],
@@ -10592,14 +10525,15 @@
             "ncbe-jurisdictions"
           ],
           "title": "训练、资格与材料怎么选择",
-          "type": "table"
+          "type": "table",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.credential-boundary",
           "data": {
             "paragraphs": [
-              "本练习条款、事实和日期完全虚构，法域假设仅用于训练；不联系真实当事人、不发送法律文件、不处理真实案件。",
+              "本练习条款、事实和日期完全教学设定，法域假设仅用于训练；不联系真实当事人、不发送法律文件、不处理真实案件。",
               "职业任务依据 O*NET；中国大陆法律要求依据本页列明的一手规则，具体适用仍须核当前法源、主管机关、机构制度和客户指示。",
               "学习、考试、监督实习、作品和执业授权分别核对；完成课程或考试不自动产生独立代理、签字或出庭权。",
               "当事实、法源、期限、保密或权限不清时，停止下结论，保留问题和来源，交由目标法域的合资格监督者确认。"
@@ -10613,7 +10547,8 @@
             "bls-ooh-2025-lawyers"
           ],
           "title": "训练、资格与授权边界",
-          "type": "notice"
+          "type": "notice",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -10628,7 +10563,8 @@
             "bls-table-1-2-checked",
             "cn-law-checked"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -10645,7 +10581,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -10662,7 +10599,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -10679,7 +10617,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -10696,7 +10635,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -10713,14 +10653,15 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "在虚构或授权材料上完成一次反馈修订。"
+              "在教学设定或授权材料上完成一次反馈修订。"
             ]
           },
           "id": "lawyers.path.display.career_path_block.tracks.01.stages.01.next_moves",
@@ -10730,7 +10671,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -10747,7 +10689,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -10764,7 +10707,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -10781,7 +10725,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -10798,7 +10743,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -10815,7 +10761,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -10832,7 +10779,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -10849,7 +10797,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -10866,7 +10815,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -10883,7 +10833,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -10900,7 +10851,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -10917,7 +10869,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -10934,7 +10887,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -10951,7 +10905,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -10968,7 +10923,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -10985,7 +10941,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -11002,7 +10959,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -11019,7 +10977,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -11036,7 +10995,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -11053,7 +11013,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -11070,14 +11031,15 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "在虚构合同上做一次问题树。"
+              "在教学设定合同上做一次问题树。"
             ]
           },
           "id": "lawyers.path.display.career_path_block.tracks.02.stages.01.next_moves",
@@ -11087,7 +11049,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -11104,7 +11067,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -11121,7 +11085,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -11138,7 +11103,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -11155,7 +11121,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -11172,7 +11139,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -11189,7 +11157,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -11206,7 +11175,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -11223,7 +11193,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -11240,7 +11211,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -11257,7 +11229,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -11274,7 +11247,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -11291,7 +11265,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -11308,7 +11283,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -11325,7 +11301,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -11342,7 +11319,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -11359,7 +11337,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -11376,7 +11355,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -11393,7 +11373,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -11410,7 +11391,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -11427,7 +11409,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -11444,7 +11427,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -11461,7 +11445,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -11478,7 +11463,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -11495,7 +11481,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -11512,7 +11499,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -11529,7 +11517,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -11546,7 +11535,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -11563,7 +11553,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -11580,7 +11571,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -11597,7 +11589,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -11614,7 +11607,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -11631,7 +11625,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -11648,7 +11643,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -11665,7 +11661,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -11682,7 +11679,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -11699,6 +11697,49 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "entries": [
+              {
+                "id": "exercise-materials",
+                "values": [
+                  "合成接案单。L01 双方身份齐，台账无冲突，待书面委托；L02 身份及委托草案齐，台账命中同案对方，相符及既有代理关系待核；L03 只给委托人姓名，缺对方和关联方。",
+                  "四项各 1 分：每条写材料来源、缺口和状态各一分，另写复核角色及未批准前边界一分。",
+                  "按现行律师法第26、28、42条核冲突、委托和代理限制，只交内部接案记录。"
+                ]
+              }
+            ]
+          },
+          "id": "lawyers.path.entry-work-sample-data.1",
+          "title": "纸面试做｜三条接案怎样排序和暂停",
+          "type": "cards"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "L01：接案单及台账齐，缺已签委托，送律所接案岗。L02：台账命中但未核关系，暂停，交冲突负责人核案件、身份及现有代理；确认属同一律师代理同案双方的，禁止该代理。L03：单据缺对方和关联方，交提交人补件后由接案岗再查。未获律所接受及授权不出正式意见。"
+            ]
+          },
+          "id": "lawyers.path.entry-work-sample-data.2",
+          "title": "纸面样答｜验收记录",
+          "type": "notice"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-path-block",
+          "data": {
+            "paragraphs": [
+              "从作品走到独立交付"
+            ]
+          },
+          "id": "lawyers.display.career_path_block.registered",
           "type": "prose"
         }
       ]
@@ -11793,16 +11834,16 @@
           "data": {
             "entries": [
               {
-                "answer": "原题仅 A1 齐备。A2 保留 V4／V3 和缺回执，先交档案负责人。A3 保留 V4／V4 和缺回执，交受托律师。变式中 A2 编号一致，仍缺回执，改交受托律师。其余状态不变。",
+                "answer": "入行区有三条接案记录和四项评分。样答单列在同一正文；先练冲突、委托及资料支持。",
                 "id": "lawyers.faq.paper-exercise",
-                "question": "A 表参考解",
+                "question": "入行区的练习需要交什么？",
                 "question_key": "career.faq.lawyers.paper-exercise",
                 "source_refs": [
                   "paper-exercise"
                 ]
               },
               {
-                "answer": "律师根据委托事项梳理事实、核对证据和法律来源，提供法律意见、起草文件，或在相应权限内代理当事人。",
+                "answer": "按委托核证、研究、写材料和沟通，庭审和交割前有明确交付期限。",
                 "id": "lawyers.faq.1",
                 "question": "日常工作和工时如何？",
                 "question_key": "career.faq.lawyers.1",
@@ -11811,7 +11852,7 @@
                 ]
               },
               {
-                "answer": "律师可在执业授权内提供法律意见和代理。法律助理可协助整理材料，裁判者依法处理争议。任务相邻，决定与签发权限不同。",
+                "answer": "律师有执业责任，助理和研究支持在监督下工作；企业内法务依职务组织交付。",
                 "id": "lawyers.faq.2",
                 "question": "这个职业与相邻职业如何区分？",
                 "question_key": "career.faq.lawyers.2",
@@ -11820,7 +11861,7 @@
                 ]
               },
               {
-                "answer": "留意自己是否愿意逐项核查资料并解释差异。",
+                "answer": "愿查相反证据、校版本、回客户真实问题并接受多轮稿件复核。",
                 "id": "lawyers.faq.3",
                 "question": "什么信号说明我可能适合？",
                 "question_key": "career.faq.lawyers.3",
@@ -11829,7 +11870,7 @@
                 ]
               },
               {
-                "answer": "工具可协助核对公开资料的版本和整理目录。阅读原件、审查来源和作出正式决定仍由有权限的人负责。",
+                "answer": "ChatGPT 可起摘要和问题清单，律师逐项验证证据与法源，批准后对外使用。",
                 "id": "lawyers.faq.4",
                 "question": "AI 会如何影响这个职业？",
                 "question_key": "career.faq.lawyers.4",
@@ -11838,7 +11879,7 @@
                 ]
               },
               {
-                "answer": "材料冲突或缺失时保存原版本，按授权转交。律师本人核查法律来源、利益冲突、保密要求和签发权限。练习只核纸面记录。",
+                "answer": "材料事实、规则适用、利益冲突、客户告知及正式签发需人工复核。",
                 "id": "lawyers.faq.5",
                 "question": "哪些判断必须由人负责？",
                 "question_key": "career.faq.lawyers.5",
@@ -11848,7 +11889,7 @@
                 ]
               },
               {
-                "answer": "本页所核资料未取得中国大陆与美国统计范围对应的全国职业工资分布和就业预测。 中国大陆 2026 年 9 月 1 日施行的新修《律师法》第八条列执业条件，包括取得法律职业资格、在律师事务所实习满一年等。第九条规定申请和颁证程序，第十六条规定未取得执业证书者不得以律师名义从事法律服务。",
+                "answer": "单位行业工资只作对应雇主参照。用固定薪乘保证月数，另看回款、案源归属和成本分摊。",
                 "id": "lawyers.faq.6",
                 "question": "中国大陆薪资证据是什么？",
                 "question_key": "career.faq.lawyers.6",
@@ -11857,7 +11898,7 @@
                 ]
               },
               {
-                "answer": "2025 年 5 月，美国 OEWS 律师全国年薪中位数为 159,670 美元，时薪中位数为 76.76 美元。表中分位描述受薪岗位，合伙利润和自雇收入需另外看。",
+                "answer": "美国 May 2025 OEWS 23-1011 的受雇年薪中位为 159,670 美元。独立从业与合伙分红另核。",
                 "id": "lawyers.faq.7",
                 "question": "美国薪资证据是什么？",
                 "question_key": "career.faq.lawyers.7",
@@ -11866,7 +11907,7 @@
                 ]
               },
               {
-                "answer": "美国 BLS 将博士或专业学位列为 23-1011 的典型入行学历。具体执业准入、考试和承认规则以适用司法辖区为准。 中国大陆 2026 年 9 月 1 日施行的新修《律师法》第八条列执业条件，包括取得法律职业资格、在律师事务所实习满一年等。第九条规定申请和颁证程序，第十六条规定未取得执业证书者不得以律师名义从事法律服务。",
+                "answer": "普通申请路径一般为取得法律职业资格，在事务所实习满一年后依法申领律师执业证书，另核法定条件。",
                 "id": "lawyers.faq.8",
                 "question": "入行和训练路径是什么？",
                 "question_key": "career.faq.lawyers.8",
@@ -11876,7 +11917,7 @@
                 ]
               },
               {
-                "answer": "材料冲突或缺失时保存原版本，按授权转交。律师本人核查法律来源、利益冲突、保密要求和签发权限。练习只核纸面记录。",
+                "answer": "先核冲突、公开材料真实性、条文效力及权限；无正式委托前不承诺服务结果。",
                 "id": "lawyers.faq.9",
                 "question": "主要风险和控制边界是什么？",
                 "question_key": "career.faq.lawyers.9",
@@ -11886,7 +11927,7 @@
                 ]
               },
               {
-                "answer": "BLS 表 1.2 的 23-1011 职业行显示，2025 年约 863,700 个岗位，2035 年预计约 904,300 个，变化 +4.7%，预计年均约 28,700 个空缺，含人员替补。",
+                "answer": "美国统计不作为中国招聘保证。转向看诉讼、交易或合规的实际交付。",
                 "id": "lawyers.faq.10",
                 "question": "市场信号应如何理解？",
                 "question_key": "career.faq.lawyers.10",
@@ -11895,7 +11936,7 @@
                 ]
               },
               {
-                "answer": "完成原题和单项变式后，打开资料与问答的首条折叠解。",
+                "answer": "做入行接案流程题，并对照是否愿高强度处理回执、材料及客户反馈。",
                 "id": "lawyers.faq.11",
                 "question": "这个职业值得进一步试验吗？",
                 "question_key": "career.faq.lawyers.11",
@@ -11905,7 +11946,7 @@
                 ]
               },
               {
-                "answer": "页面用于职业了解和虚构资料练习。具体法定权限、程序和个人事项依适用制度核对。",
+                "answer": "练习使用模拟资料，不属于真实代理，也不构成执业权限或承诺。",
                 "id": "lawyers.faq.boundary",
                 "question": "页面使用边界是什么？",
                 "question_key": "career.faq.lawyers.boundary",
@@ -11925,7 +11966,7 @@
           "data": {
             "entries": [
               "中国、美国和其他法域证据分别陈述；工资、就业、资格、风险和 AI 结论不跨范围拼接。",
-              "所有法律练习均使用虚构材料，不处理真实案件、不联系真实当事人、不提交真实文件，也不提供法律意见。",
+              "所有法律练习均使用教学设定材料，不处理真实案件、不联系真实当事人、不提交真实文件，也不提供法律意见。",
               "页面用于职业探索，不替代目标法域法律、执业规则、雇主授权或律师监督。"
             ]
           },
@@ -11934,7 +11975,8 @@
             "cn-lawyers-law",
             "bls-ooh-2025-lawyers"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         }
       ]
     },
@@ -12136,7 +12178,7 @@
                 ],
                 "evidence_type": "official labor and wage statistics",
                 "id": "nbs-wages-2025",
-                "limitation": "Broad industry averages include many occupations, exclude individual businesses and freelancers, and are not lawyer medians, entry salaries or partner distributions.",
+                "limitation": "含奖金津补贴等工资项目。行业均值按就业单位覆盖，不提供岗位分位。",
                 "market": "CN",
                 "name": "2025年城镇单位就业人员年平均工资情况",
                 "period": "2025; accessed 2026-08-29",
@@ -12375,7 +12417,7 @@
                 ],
                 "evidence_type": "官方行业工资统计",
                 "id": "source-nbs-business-2025-revision",
-                "limitation": "宽行业包含多种职业，不是律师工资分布、起薪或合伙人收入。",
+                "limitation": "含奖金津补贴等工资项目。行业均值按就业单位覆盖，不提供岗位分位。",
                 "market": "中国大陆",
                 "name": "国家统计局2025年城镇单位就业人员年平均工资",
                 "period": "2025；发布2026-05-15",
@@ -12432,7 +12474,7 @@
               {
                 "accessed_at": "2026-10-08",
                 "details": [
-                  "辨识虚构输出、数据隐私和人与AI配置等风险。"
+                  "辨识教学设定输出、数据隐私和人与AI配置等风险。"
                 ],
                 "evidence_type": "通用风险框架",
                 "id": "source-nist-gai-revision",
@@ -12507,20 +12549,16 @@
               },
               {
                 "details": [
-                  "本页逐项比较哪些信息整理和记录可尝试工具协助。",
-                  "职业活动用于说明工作范围。",
-                  "试用建议用虚构、脱敏或获批准的资料。",
-                  "原始记录、复核和实际授权由对应人员负责。",
-                  "本页未取得该职业的 AI 采用率、实测成效或失业概率。"
+                  "旧版编辑记录。现行公开正文按可复核任务分析。"
                 ],
                 "evidence_type": "编辑分析方法",
                 "id": "source-fermatmind-ai-rubric",
                 "limitation": "用于理解任务与复核边界。",
-                "name": "费马测试的 AI 任务分析说明",
+                "name": "历史 AI 编辑评分登记",
                 "period": "2026-11-10",
                 "publisher": "FermatMind / 费马测试",
-                "scope": "定性任务分析",
-                "url": "#career-visual-group-ai-impact"
+                "scope": "retired",
+                "url": null
               },
               {
                 "accessed_at": "2026-11-10",
@@ -12573,7 +12611,7 @@
                   "只核题设记录。"
                 ],
                 "id": "paper-exercise",
-                "name": "虚构纸面试做",
+                "name": "教学设定纸面试做",
                 "publisher": "FermatMind",
                 "url": "#career-content-path"
               },
@@ -12586,6 +12624,62 @@
                 "name": "到资料与问答展开首条参考解",
                 "publisher": "FermatMind",
                 "url": "#career-visual-group-sources"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "第8、26、28、41、42条规定资格、冲突审查、委托、保密及代理边界。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch10-lawyer",
+                "market": "技术文档／应用方法",
+                "name": "北京市司法局｜中华人民共和国律师法（2026年修订）",
+                "period": "2026-11-28 查阅",
+                "publisher": "司法部",
+                "scope": "第8、26、28、41、42条规定资格、冲突审查、委托、保密及代理边界。",
+                "url": "https://sfj.beijing.gov.cn/sfj/zwgk/2024zcwj/744120751/fl91/744123073/"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "普通执业申请材料、初审及许可流程。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch10-license",
+                "market": "技术文档／应用方法",
+                "name": "厦门市司法局｜律师执业管理办法",
+                "period": "2026-11-28 查阅",
+                "publisher": "厦门市司法局",
+                "scope": "普通执业申请材料、初审及许可流程。",
+                "url": "https://sf.xm.gov.cn/zwgk/fg/gz/202103/P020210331307381493582.pdf"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "个人信息的必要范围、保护和授权。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch10-privacy",
+                "market": "技术文档／应用方法",
+                "name": "中央网信办｜中华人民共和国个人信息保护法",
+                "period": "2026-11-28 查阅",
+                "publisher": "中央网信办",
+                "scope": "个人信息的必要范围、保护和授权。",
+                "url": "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "草拟与处理样例，工具输出需按原文验收。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch10-chatgpt",
+                "market": "技术文档／应用方法",
+                "name": "OpenAI｜ChatGPT 功能说明",
+                "period": "2026-11-28 查阅",
+                "publisher": "OpenAI",
+                "scope": "草拟与处理样例，工具输出需按原文验收。",
+                "url": "https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview"
               }
             ]
           },
@@ -12625,7 +12719,7 @@
     ],
     "components": {
       "adjacent_career_comparison_table": {
-        "conclusion": "先用一份可复核工作样本验证对象、方法、边界和交付，再判断方向。",
+        "conclusion": "把接案冲突和材料清单作为一份工作样本，看看你更喜欢执行、复核还是对接客户。",
         "evidence_links": [
           {
             "href": {
@@ -12660,576 +12754,223 @@
             }
           }
         ],
-        "evidence_note": "相邻关系只用于方向比较，不代表自动转岗、资格互认或执业授权。",
-        "heading": "相邻职业比较",
-        "intro": "以下按真实工作对象、核心交付和责任边界比较，不按标题互换资格。",
+        "evidence_note": "职业任务参照海外档案，方向名称按项目里的职责归纳。",
+        "heading": "同一职业的四条工作线",
+        "intro": "从不同团队交的文件和复核责任看方向。",
         "rows": [
           {
-            "关键区别": "不承担律师的受监管代理与法律意见责任。",
-            "更适合什么选择": "偏研究、文书与流程支持时比较。",
-            "核心工作与产出": {
-              "$item": "lawyers.direction-comparison.adjacent-career-comparison-table.2",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "律师助理与法律助理"
+            "关键区别": "时限和庭审会打断计划",
+            "更适合什么选择": "愿核细节并表达",
+            "核心工作与产出": "事实、证据与程序文件",
+            "职业方向": "争议解决"
           },
           {
-            "关键区别": "律师承担法源解释、代理或法律文件责任。",
-            "更适合什么选择": "偏组织控制或法律代理时比较。",
-            "核心工作与产出": {
-              "$item": "lawyers.direction-comparison.adjacent-career-comparison-table.3",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "合规专员"
+            "关键区别": "业务对合同版本敏感",
+            "更适合什么选择": "喜欢证据和协商",
+            "核心工作与产出": "尽调、条款和交割",
+            "职业方向": "交易与公司"
           },
           {
-            "关键区别": "律师通常代表一方利益并提供法律意见。",
-            "更适合什么选择": "偏中立促成或一方代理时比较。",
-            "核心工作与产出": {
-              "$item": "lawyers.direction-comparison.adjacent-career-comparison-table.4",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "仲裁与调解人员"
+            "关键区别": "跨业务追整改",
+            "更适合什么选择": "愿长期维护",
+            "核心工作与产出": "制度检视与培训",
+            "职业方向": "企业合规"
           },
           {
-            "关键区别": "律师判断法律风险、可执行性和授权边界。",
-            "更适合什么选择": "偏商业履约或法律判断时比较。",
-            "核心工作与产出": {
-              "$item": "lawyers.direction-comparison.adjacent-career-comparison-table.5",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "合同管理人员"
-          },
-          {
-            "关键区别": "劳动关系专员聚焦雇佣关系内的争议、协商与申诉程序；律师提供法源解释、代理与受监管法律意见。",
-            "更适合什么选择": "偏组织内劳动关系协商与争议预防时比较。",
-            "核心工作与产出": "处理劳动者与管理层之间的争议、协商集体谈判协议并协调申诉程序，形成可复核的处理与谈判记录。",
-            "职业方向": "劳动关系专员"
-          },
-          {
-            "关键区别": "平等机会岗位依据反歧视规则与组织政策作调查与合规判断；律师从法源、证据与代理责任角度提供意见。",
-            "更适合什么选择": "偏组织内投诉调查与反歧视政策执行时比较。",
-            "核心工作与产出": "受理并调查歧视投诉、访谈相关方、调解争议、制定并监督反歧视准则，并向管理者与员工提供培训与咨询。",
-            "职业方向": "平等机会代表与官员"
+            "关键区别": "待核事项会跨一段时间",
+            "更适合什么选择": "能管理多客户",
+            "核心工作与产出": "咨询、合同复核和定期回看",
+            "职业方向": "常年法律顾问"
           }
         ],
-        "transition": "下一步把比较结果转成小规模、可停止的练习。"
+        "transition": "选一个自己愿意反复修改的交付物。"
       },
       "ai_impact_table": {
         "action_rows": [
           {
-            "人群": "法学生/转行者",
-            "应对重点": "用虚构条款练习事实/条款/问题/法源分栏，不接触真实案件。"
+            "人群": "准备作品",
+            "应对重点": "核原件与保密范围"
           },
           {
-            "人群": "受监督律师",
-            "应对重点": "把 AI 输出当草稿，保留原始材料、引用、版本和指导反馈。"
+            "人群": "接手任务",
+            "应对重点": "看当期正式法源和适用事实"
           },
           {
-            "人群": "交易方向",
-            "应对重点": "用隔离合同比较验证定义、条件、责任和外发授权。"
-          },
-          {
-            "人群": "律所或法务管理者",
-            "应对重点": "先定保密、工具、监督、核验和停止条件，再评估是否采用。"
+            "人群": "负责验收",
+            "应对重点": "执业律师复核和权限人签发"
           }
         ],
-        "answer": {
-          "$item": "lawyers.ai-impact.ai-impact-table.1",
+        "answer": "ChatGPT 可起问题清单和合同摘要，法条条款、效力与风险判断由律师核原件并签审。",
+        "authority_links": [
+          {
+            "来源": "O*NET 职业任务档案",
+            "类型": "政府职业资料",
+            "适用范围": "美国职业职责与工作活动的对照。",
+            "链接": "https://www.onetonline.org/link/details/23-1011.00"
+          },
+          {
+            "来源": "NIST AI 600-1",
+            "类型": "风险框架",
+            "适用范围": "生成式 AI 可能给出貌似可信的错误；须用独立信息验收。",
+            "链接": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+          },
+          {
+            "来源": "国际劳工组织｜生成式 AI 职业暴露",
+            "类型": "职业暴露模型",
+            "适用范围": "按任务做职业暴露估计，不能作岗位实际替代比例。",
+            "链接": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
+          }
+        ],
+        "difference_intro": "案例只用公开、合成或批准的脱敏材料。客户秘密、案件权限和底稿按事务所规则留存。",
+        "difference_rows": [
+          {
+            "AI主要改变": "起事实清单",
+            "仍由人负责": "核原件与保密范围",
+            "方向": "收材料"
+          },
+          {
+            "AI主要改变": "汇整疑点和条文",
+            "仍由人负责": "看当期正式法源和适用事实",
+            "方向": "检索"
+          },
+          {
+            "AI主要改变": "草拟意见和版本对照",
+            "仍由人负责": "执业律师复核和权限人签发",
+            "方向": "交付"
+          },
+          {
+            "AI主要改变": "记录变更与审核状态",
+            "仍由人负责": "拿签审证据核接案冲突和材料清单的输出版本",
+            "方向": "交付记录"
+          }
+        ],
+        "evidence_intro": "工具当前能力和交付判断来自不同证据。技术原件可从入行区打开。",
+        "evidence_rows": [
+          {
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "O*NET 职业任务档案",
+            "研究对象": "政府职业资料",
+            "结论": "美国职业职责与工作活动的对照。",
+            "链接": "https://www.onetonline.org/link/details/23-1011.00"
+          },
+          {
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "NIST AI 600-1",
+            "研究对象": "风险框架",
+            "结论": "生成式 AI 可能给出貌似可信的错误；须用独立信息验收。",
+            "链接": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+          },
+          {
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "国际劳工组织｜生成式 AI 职业暴露",
+            "研究对象": "职业暴露模型",
+            "结论": "按任务做职业暴露估计，不能作岗位实际替代比例。",
+            "链接": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
+          }
+        ],
+        "heading": {
+          "$item": "lawyers.display.ai_impact_table.registered",
           "block": "ai-impact",
           "copy_key": "career.item.ai-impact-table",
           "type": "prose"
         },
-        "authority_links": [
-          {
-            "来源": {
-              "$source": "source-onet-lawyers-revision",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "lawyers.source-register.published.1"
-            },
-            "类型": "职业摘要与任务背景",
-            "适用范围": "用于认识美国律师对象与任务，不证明AI采用。",
-            "链接": {
-              "$source": "source-onet-lawyers-revision",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "lawyers.source-register.published.1"
-            }
-          },
-          {
-            "来源": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "lawyers.source-register.published.1"
-            },
-            "类型": "详细任务与工作活动",
-            "适用范围": "用于细化研究、文件和事实分析步骤，不授予执业资格。",
-            "链接": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "lawyers.source-register.published.1"
-            }
-          },
-          {
-            "来源": {
-              "$source": "nist-ai-risk",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "lawyers.source-register.published.1"
-            },
-            "类型": "生成式AI风险框架",
-            "适用范围": "用于风险识别、核验与人工控制，不替代律师职业责任规则。",
-            "链接": {
-              "$source": "nist-ai-risk",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "lawyers.source-register.published.1"
-            }
-          },
-          {
-            "来源": {
-              "$source": "lawyers-ilo-exposure-2025",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "lawyers.source-register.published.1"
-            },
-            "类型": "跨国任务暴露指数",
-            "适用范围": "潜在暴露研究，不是律所部署或就业因果调查。",
-            "链接": {
-              "$source": "lawyers-ilo-exposure-2025",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "lawyers.source-register.published.1"
-            }
-          },
-          {
-            "来源": {
-              "$source": "lawyers-gpts-exposure-2023",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "lawyers.source-register.published.1"
-            },
-            "类型": "LLM与配套软件潜在影响研究",
-            "适用范围": "用于区分工具能力与现实采用时间，不作本页律师任务实测。",
-            "链接": {
-              "$source": "lawyers-gpts-exposure-2023",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "lawyers.source-register.published.1"
-            }
-          },
-          {
-            "来源": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "lawyers.source-register.published.1"
-            },
-            "类型": "招聘软件技能资料",
-            "适用范围": "用于广告中工具技能背景；不得写成AI采用率。",
-            "链接": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "lawyers.source-register.published.1"
-            }
-          },
-          {
-            "来源": {
-              "$source": "source-bls-lawyers-2026-revision",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "lawyers.source-register.published.1"
-            },
-            "类型": "律师就业背景",
-            "适用范围": "预测是职业劳动力背景，不能归因于AI或推断个人裁员。",
-            "链接": {
-              "$source": "source-bls-lawyers-2026-revision",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "lawyers.source-register.published.1"
-            }
-          }
-        ],
-        "difference_intro": "不同工作方向受影响的步骤不同，不能把工具能力写成职位结果。",
-        "difference_rows": [
-          {
-            "AI主要改变": "可能减少检索、索引和初稿整理时间；不证明岗位结果",
-            "仍由人负责": "事实核对、法源适用、期限、策略和客户授权",
-            "方向": "争议解决与诉讼"
-          },
-          {
-            "AI主要改变": "可能辅助版本比较和条款问题清单",
-            "仍由人负责": "业务取舍、法域、谈判、文本批准和外发",
-            "方向": "交易与合同"
-          },
-          {
-            "AI主要改变": "可能辅助规则索引与流程分类",
-            "仍由人负责": "现行法源、例外、保密、审批和责任签发",
-            "方向": "合规与法律运营"
-          }
-        ],
-        "evidence_intro": "职业来源用于说明任务对象；AI 能力、组织采用和岗位结果分开记录，不以工资或就业表替代 AI 证据。",
-        "evidence_rows": [
-          {
-            "使用限制": "不是AI采用率、任务准确率或中国执业授权。",
-            "来源": {
-              "$source": "onet-lawyers",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "lawyers.source-register.published.1"
-            },
-            "研究对象": "美国律师任务与工作活动",
-            "结论": "支持研究、文件和事实分析的任务拆分",
-            "链接": {
-              "$source": "onet-lawyers",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "lawyers.source-register.published.1"
-            }
-          },
-          {
-            "使用限制": "通用框架不替代律师法域规则，不报告律师单职业效果。",
-            "来源": {
-              "$source": "nist-ai-risk",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "lawyers.source-register.published.1"
-            },
-            "研究对象": "跨行业生成式AI风险",
-            "结论": "支持核验引用、记录限制及隐私/监督等风险控制",
-            "链接": {
-              "$source": "nist-ai-risk",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "lawyers.source-register.published.1"
-            }
-          },
-          {
-            "使用限制": "2025跨职业研究不提供本页七方向的采用率、准确率或中国律师收入因果结论。",
-            "来源": {
-              "$source": "lawyers-ilo-exposure-2025",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "lawyers.source-register.published.1"
-            },
-            "研究对象": "跨国职业任务的生成式AI潜在暴露指数",
-            "结论": "区分任务潜在暴露与已实现岗位结果；指数不是律所部署调查",
-            "链接": {
-              "$source": "lawyers-ilo-exposure-2025",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "lawyers.source-register.published.1"
-            }
-          },
-          {
-            "使用限制": "2023研究不是当前某律所实测，不能据全职业比例代填律师任务或裁员比例。",
-            "来源": {
-              "$source": "lawyers-gpts-exposure-2023",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "lawyers.source-register.published.1"
-            },
-            "研究对象": "美国职业任务与LLM及其软件的潜在影响",
-            "结论": "研究区分LLM本身与配套软件的潜在任务影响，不预测采用时间线",
-            "链接": {
-              "$source": "lawyers-gpts-exposure-2023",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "lawyers.source-register.published.1"
-            }
-          },
-          {
-            "使用限制": "广告提及率不等于在岗使用、AI部署率、节时效果或岗位结果。",
-            "来源": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "lawyers.source-register.published.1"
-            },
-            "研究对象": "美国律师招聘广告的软件技能需求",
-            "结论": "提供2025广告所提软件背景，用于识别工具技能与实际AI采用不是同一指标",
-            "链接": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "lawyers.source-register.published.1"
-            }
-          }
-        ],
-        "heading": "律师的 AI 影响",
         "method_cards": [
           {
-            "含义": "ABA列出检索、合同审阅和初稿等辅助用途；证据不足：未取得本页七方向同一工具的律师任务级准确率或节时效应。",
-            "概念": "技术能力"
+            "含义": "ChatGPT 可列项",
+            "概念": "候选草稿"
           },
           {
-            "含义": "核对工具、保密、客户沟通和监督；证据不足：未取得中国律师按方向的机构采用率或具体律所部署验证。",
-            "概念": "采用条件"
+            "含义": "不能继续受委托",
+            "概念": "出错信号"
           },
           {
-            "含义": "证据不足：未取得律师职业级AI因果就业、收入或裁员时间研究。不能从任务辅助推导个人录用结果。",
-            "概念": "岗位结果"
+            "含义": "逐条打开原文",
+            "概念": "复核动作"
           }
         ],
         "questions": [
           {
-            "回答": "O*NET 支持把研究、文件和事实分析拆成任务；本页只把辅助写成任务假设，不写成自动法律判断。",
-            "来源": {
-              "$source": "onet-lawyers",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "lawyers.source-register.published.1"
-            },
-            "链接": {
-              "$source": "onet-lawyers",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "lawyers.source-register.published.1"
-            },
-            "问题": "哪些律师任务可能被工具辅助？"
+            "回答": "不能。工具说明和任务暴露研究无法估算国内本岗已经替代多少人。",
+            "来源": "本页任务复核",
+            "链接": null,
+            "问题": "能按工具说明估计国内本岗的替代份额吗？"
           },
           {
-            "回答": "使用者仍需逐项核对事实、法源、引用、版本和外发权限；工具输出不能替代人工复核。",
-            "来源": {
-              "$source": "nist-ai-risk",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "lawyers.source-register.published.1"
-            },
-            "链接": {
-              "$source": "nist-ai-risk",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "lawyers.source-register.published.1"
-            },
-            "问题": "AI 起草后谁负责核对？"
+            "回答": "ChatGPT 可列项。",
+            "来源": "工具原件及任务分析",
+            "链接": null,
+            "问题": "最早可以让工具做哪步？"
           },
           {
-            "回答": "不能仅凭工具可用性决定；先核对目标法域、机构政策、合同和数据处理边界，缺少授权就停止。",
-            "来源": {
-              "$source": "nist-ai-risk",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "lawyers.source-register.published.1"
-            },
-            "链接": {
-              "$source": "nist-ai-risk",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "lawyers.source-register.published.1"
-            },
-            "问题": "客户保密信息能否直接输入工具？"
-          },
-          {
-            "回答": "职业任务资料和工资/就业统计都不支持单独推导裁撤日期；本页没有单职业 AI 采用率或岗位结果研究。",
-            "来源": {
-              "$source": "onet-lawyers",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "lawyers.source-register.published.1"
-            },
-            "链接": {
-              "$source": "onet-lawyers",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "lawyers.source-register.published.1"
-            },
-            "问题": "AI 会取代律师岗位吗？"
-          },
-          {
-            "回答": "工具能力不等于法律授权；本栏依据NIST说明风险治理，具体中国法律职业资格、实习和执业证规则见本页路径的一手律师法。",
-            "来源": {
-              "$source": "source-nist-gai-revision",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "lawyers.source-register.published.1"
-            },
-            "链接": {
-              "$source": "source-nist-gai-revision",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "lawyers.source-register.published.1"
-            },
-            "问题": "工具能替代法域与资格核验吗？"
-          },
-          {
-            "回答": "只用本页虚构条款，在隔离环境生成问题清单或格式初稿；记录版本和错误，由有权人员复核，不接触真实客户资料。",
-            "来源": {
-              "$source": "nist-ai-risk",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "lawyers.source-register.published.1"
-            },
-            "链接": {
-              "$source": "nist-ai-risk",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "lawyers.source-register.published.1"
-            },
-            "问题": "如何做一个安全的法律 AI 试验？"
-          },
-          {
-            "回答": "NIST支持核对工具风险、数据隐私、验证与责任记录；具体律师监督及客户沟通要求另见风险栏ABA意见，并按目标法域规则核验。",
-            "来源": {
-              "$source": "source-nist-gai-revision",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "lawyers.source-register.published.1"
-            },
-            "链接": {
-              "$source": "source-nist-gai-revision",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "lawyers.source-register.published.1"
-            },
-            "问题": "下一步应验证什么？"
+            "回答": "不能继续受委托时要先暂停，完整查双方和关联方。",
+            "来源": "入行区交付边界",
+            "链接": null,
+            "问题": "什么情况下先暂停？"
           }
         ],
-        "responsibility_intro": "人的控制点是输入核验、保密/权限、原始证据复核、版本记录和异常升级。",
+        "responsibility_intro": "校时点、生效文本和证据范围，草稿记待核、审核人和权限后再对外发送。",
         "responsibility_steps": [
           {
-            "步骤": "核对输入",
-            "说明": "确认来源、版本、权限、法域或资产范围；缺项标为未知。"
+            "步骤": "检查输入",
+            "说明": "完整查双方和关联方"
           },
           {
-            "步骤": "限制任务",
-            "说明": "只把工具放在低风险、可回滚的整理或初稿步骤。"
+            "步骤": "验收产出",
+            "说明": "逐条打开原文"
           },
           {
-            "步骤": "人工复核",
-            "说明": "责任人逐项回看原始证据、引用、事实和异常。"
+            "步骤": "决定交付",
+            "说明": "按所内程序停下并升级"
           },
           {
-            "步骤": "保留记录",
-            "说明": "记录提示、版本、改动、复核人和未解决项。"
-          },
-          {
-            "步骤": "停止升级",
-            "说明": "遇到授权、保密、事实冲突或高影响动作时停止并升级。"
+            "步骤": "追踪版本",
+            "说明": "拿签审证据核接案冲突和材料清单的输出版本"
           }
         ],
         "risk_rows": [
           {
-            "为什么重要": "会把错误主张带入研究或文件",
-            "控制方式": "逐项回到原始材料和适用法源，保留引用版本",
-            "风险": "事实或法源幻觉"
+            "为什么重要": "不能继续受委托",
+            "控制方式": "完整查双方和关联方",
+            "风险": "案源冲突"
           },
           {
-            "为什么重要": "输入、日志和供应商处理可能超出授权",
-            "控制方式": "按法域、机构政策和合同核对数据边界，最小化输入",
-            "风险": "客户保密信息泄露"
+            "为什么重要": "错误意见进入文件",
+            "控制方式": "逐条打开原文",
+            "风险": "生成教学设定引证"
           },
           {
-            "为什么重要": "初稿可能被误当正式意见或承诺",
-            "控制方式": "明确监督人、草稿状态和外发批准",
-            "风险": "未经授权的法律沟通"
-          },
-          {
-            "为什么重要": "美国模型规则、O*NET 或中国法律不能互相替代",
-            "控制方式": "标出法域和时期，交由目标辖区合资格人员确认",
-            "风险": "跨法域误用"
-          },
-          {
-            "为什么重要": "无法解释为什么选择某种条款或策略",
-            "控制方式": "保留客户目标、假设、反馈、版本和未决问题",
-            "风险": "版本与客户指示缺失"
+            "为什么重要": "范围与责任不清",
+            "控制方式": "按所内程序停下并升级",
+            "风险": "没有正式受理"
           }
         ],
         "task_rows": [
           {
-            "人的控制点": "核对事实、法源、程序期限、客户指示和策略授权。",
-            "任务": "整理事实、证据和期限",
-            "工作方向": "争议解决与诉讼",
-            "当前变化": "编辑建议：工具可辅助索引和初稿，当前资料不证明普遍采用"
+            "人的控制点": "核原件与保密范围",
+            "任务": "起事实清单",
+            "工作方向": "收材料",
+            "当前变化": "ChatGPT 可列项"
           },
           {
-            "人的控制点": "确认业务目标、法域、定义、风险取舍和最终文本。",
-            "任务": "比较条款和交付条件",
-            "工作方向": "交易与合同",
-            "当前变化": "可能辅助版本比较和问题清单，不自动判断可执行性"
+            "人的控制点": "看当期正式法源和适用事实",
+            "任务": "汇整疑点和条文",
+            "工作方向": "检索",
+            "当前变化": "工具可提示关键词"
           },
           {
-            "人的控制点": "确认现行法源、范围、例外、责任人和升级。",
-            "任务": "维护规则、审批和证据流程",
-            "工作方向": "合规与法律运营",
-            "当前变化": "可能辅助检索与分类，但不形成合规结论"
+            "人的控制点": "执业律师复核和权限人签发",
+            "任务": "草拟意见和版本对照",
+            "工作方向": "交付",
+            "当前变化": "工具可起稿"
           },
           {
-            "人的控制点": "核对来源、授权、法域和客户指示。",
-            "任务": "整理权利链、许可和保密问题",
-            "工作方向": "知识产权与技术事项",
-            "当前变化": "可能辅助索引材料，但不能替代权利核验"
-          },
-          {
-            "人的控制点": "核对证据来源、程序期限、保密与代理授权。",
-            "任务": "整理案卷、证据与程序期限",
-            "工作方向": "刑事与监管应对",
-            "当前变化": "可能辅助案卷索引与时间线整理，不替代辩护或代理策略"
-          },
-          {
-            "人的控制点": "确认法域、当事人指示、隐私与情绪敏感边界。",
-            "任务": "整理事实、期限与当事人指示",
-            "工作方向": "家事与劳动事务",
-            "当前变化": "可能辅助文书草稿与要素提取，不自动形成法律结论"
-          },
-          {
-            "人的控制点": "确认版本、适用法域、复核人与更新责任。",
-            "任务": "维护模板、先例与流程记录",
-            "工作方向": "法律运营与知识管理",
-            "当前变化": "可能辅助检索、分类与版本比对，不替代适用性判断"
+            "人的控制点": "拿签审证据核接案冲突和材料清单的输出版本",
+            "任务": "记录变更与审核状态",
+            "工作方向": "交付记录",
+            "当前变化": "工具可整理版本与备注草稿"
           }
         ],
-        "transition": "先在本页虚构材料或隔离环境做可回滚练习，记录错误与人工复核结果，不接触真实客户、账户或生产系统。"
+        "transition": "如果要比较一道实际工序，先留一版可追溯的接案冲突和材料清单。"
       },
       "boundary_notice": [
         {
@@ -13353,167 +13094,63 @@
         "heading": "律师的工作对象与 AI 边界"
       },
       "career_path_block": {
-        "boundary": "页面用于职业了解和虚构资料练习。具体法定权限、程序和个人事项依适用制度核对。",
+        "boundary": "用题设和公开资料练习。雇主筛选、作品授权与对外交付按实际项目分别核对。",
         "competence_ladder": [
           {
-            "description": "确认来源、权限、版本和任务范围。",
-            "stage": "输入核对"
+            "description": "事实、证据与程序文件",
+            "stage": "理解交付物"
           },
           {
-            "description": "按清单执行，遇到异常停止并升级。",
-            "stage": "过程控制"
+            "description": "三条接案怎样排序和暂停",
+            "stage": "做一件可复核作品"
           },
           {
-            "description": "让事实、判断、限制和交接可复核。",
-            "stage": "结果复盘"
+            "description": "业务对合同版本敏感",
+            "stage": "参与跨方评审"
           },
           {
-            "description": "只在正式授权和能力证据支持时扩大范围。",
-            "stage": "责任扩展"
+            "description": "咨询、合同复核和定期回看",
+            "stage": "承担完整交付"
           }
         ],
-        "direct_answer": {
-          "$item": "lawyers.path.career-path-block.2",
-          "block": "path",
-          "copy_key": "career.item.career-path-block",
-          "type": "prose"
-        },
-        "entry_heading": {
-          "$item": "lawyers.path.entry-heading",
-          "block": "path",
-          "copy_key": "career.item.career-path-block",
-          "type": "prose"
-        },
+        "direct_answer": "大陆普通律师执业申请一般先取得「法律职业资格」，再在事务所实习满一年，按程序申请执业许可，法定其他条件同查。",
+        "entry_heading": "先做一次纸面验收",
         "heading": {
-          "$item": "lawyers.path.career-path-block.1",
+          "$item": "lawyers.display.career_path_block.registered",
           "block": "path",
           "copy_key": "career.item.career-path-block",
           "type": "prose"
         },
         "locale_requirements": {
-          "credential_boundary": {
-            "$item": "lawyers.path.career-path-block.4",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          },
-          "jurisdiction": "美国与中国大陆分别核对",
-          "summary": {
-            "$item": "lawyers.path.career-path-block.3",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          }
+          "credential_boundary": "学历、岗位授权和作品能力分开看。",
+          "jurisdiction": "中国大陆岗位。",
+          "summary": "一页接案冲突和材料清单足以开始，保留修改记录。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-lawyers",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "lawyers.source-register.published.1"
-            },
-            "id": "lawyers.display.source.0",
-            "label": {
-              "$source": "onet-lawyers",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "lawyers.source-register.published.1"
-            },
-            "scope": "职业任务、工作对象和职责边界"
+            "href": "https://sfj.beijing.gov.cn/sfj/zwgk/2024zcwj/744120751/fl91/744123073/",
+            "id": "b6-lawyer",
+            "label": "北京市司法局｜中华人民共和国律师法（2026年修订）",
+            "scope": "第8、26、28、41、42条规定资格、冲突审查、委托、保密及代理边界。"
           },
           {
-            "href": {
-              "$source": "aba-formal-opinion-512",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "lawyers.source-register.published.1"
-            },
-            "id": "lawyers.display.source.1",
-            "label": {
-              "$source": "aba-formal-opinion-512",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "lawyers.source-register.published.1"
-            },
-            "scope": "技术或专业方向资料，仅按原始范围使用"
+            "href": "https://sf.xm.gov.cn/zwgk/fg/gz/202103/P020210331307381493582.pdf",
+            "id": "b6-license",
+            "label": "厦门市司法局｜律师执业管理办法",
+            "scope": "普通执业申请材料、初审及许可流程。"
           },
           {
-            "href": {
-              "$source": "cn-lawyers-law",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "lawyers.source-register.published.1"
-            },
-            "id": "lawyers.display.source.2",
-            "label": {
-              "$source": "cn-lawyers-law",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "lawyers.source-register.published.1"
-            },
-            "scope": "入口或法域边界，不能外推为统一门槛"
+            "href": "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm",
+            "id": "b6-privacy",
+            "label": "中央网信办｜中华人民共和国个人信息保护法",
+            "scope": "个人信息的必要范围、保护和授权。"
           },
           {
-            "href": {
-              "$source": "bls-ooh-2025-lawyers",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "lawyers.source-register.published.1"
-            },
-            "id": "lawyers.display.source.3",
-            "label": {
-              "$source": "bls-ooh-2025-lawyers",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "lawyers.source-register.published.1"
-            },
-            "scope": "美国职业口径与预测，仅作统计背景"
-          },
-          {
-            "href": {
-              "$source": "cn-law-checked",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "lawyers.source-register.published.1"
-            },
-            "id": "cn-law-checked",
-            "label": {
-              "$source": "cn-law-checked",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "lawyers.source-register.published.1"
-            },
-            "scope": "中国大陆 2026 年 9 月 1 日施行的新修《律师法》第八条列执业条件，包括取得法律职业资格、在律师事务所实习满一年等。第九条规定申请和颁证程序，第十六条规定未取得执业证书者不得以律师名义从事法律服务。"
-          },
-          {
-            "href": {
-              "$source": "paper-answer-key",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "lawyers.source-register.published.1"
-            },
-            "id": "paper-answer-key",
-            "label": {
-              "$source": "paper-answer-key",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "lawyers.source-register.published.1"
-            },
-            "scope": "完成原题和单项变式后，打开资料与问答的首条折叠解。"
+            "href": "https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview",
+            "id": "b6-chatgpt",
+            "label": "OpenAI｜ChatGPT 功能说明",
+            "scope": "草拟与处理样例，工具输出需按原文验收。"
           }
         ],
         "tracks": [
@@ -13521,418 +13158,103 @@
             "id": "track-1",
             "stages": [
               {
-                "credentials": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.01.stages.01.credentials",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "next_moves": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.01.stages.01.next_moves",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "readiness_evidence": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.01.stages.01.readiness_evidence",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "responsibility": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.01.stages.01.responsibility",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "role": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.01.stages.01.role",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                }
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "事实、证据与程序文件",
+                "role": "理解交付物"
               },
               {
-                "credentials": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.01.stages.02.credentials",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "next_moves": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.01.stages.02.next_moves",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "readiness_evidence": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.01.stages.02.readiness_evidence",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "responsibility": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.01.stages.02.responsibility",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "role": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.01.stages.02.role",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                }
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "时限和庭审会打断计划",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.01.stages.03.credentials",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "next_moves": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.01.stages.03.next_moves",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "readiness_evidence": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.01.stages.03.readiness_evidence",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "responsibility": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.01.stages.03.responsibility",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "role": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.01.stages.03.role",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                }
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "愿核细节并表达",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.01.stages.04.credentials",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "next_moves": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.01.stages.04.next_moves",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "readiness_evidence": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.01.stages.04.readiness_evidence",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "responsibility": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.01.stages.04.responsibility",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "role": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.01.stages.04.role",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                }
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责争议解决交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": {
-              "$item": "lawyers.path.display.career_path_block.tracks.01.title",
-              "block": "path",
-              "copy_key": "career.item.career-path-block",
-              "type": "prose"
-            }
+            "title": "争议解决"
           },
           {
             "id": "track-2",
             "stages": [
               {
-                "credentials": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.02.stages.01.credentials",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "next_moves": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.02.stages.01.next_moves",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "readiness_evidence": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.02.stages.01.readiness_evidence",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "responsibility": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.02.stages.01.responsibility",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "role": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.02.stages.01.role",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                }
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "尽调、条款和交割",
+                "role": "理解交付物"
               },
               {
-                "credentials": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.02.stages.02.credentials",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "next_moves": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.02.stages.02.next_moves",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "readiness_evidence": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.02.stages.02.readiness_evidence",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "responsibility": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.02.stages.02.responsibility",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "role": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.02.stages.02.role",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                }
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "业务对合同版本敏感",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.02.stages.03.credentials",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "next_moves": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.02.stages.03.next_moves",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "readiness_evidence": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.02.stages.03.readiness_evidence",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "responsibility": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.02.stages.03.responsibility",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "role": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.02.stages.03.role",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                }
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "喜欢证据和协商",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.02.stages.04.credentials",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "next_moves": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.02.stages.04.next_moves",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "readiness_evidence": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.02.stages.04.readiness_evidence",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "responsibility": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.02.stages.04.responsibility",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "role": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.02.stages.04.role",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                }
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责交易与公司交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": {
-              "$item": "lawyers.path.display.career_path_block.tracks.02.title",
-              "block": "path",
-              "copy_key": "career.item.career-path-block",
-              "type": "prose"
-            }
+            "title": "交易与公司"
           },
           {
             "id": "track-3",
             "stages": [
               {
-                "credentials": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.03.stages.01.credentials",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "next_moves": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.03.stages.01.next_moves",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "readiness_evidence": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.03.stages.01.readiness_evidence",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "responsibility": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.03.stages.01.responsibility",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "role": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.03.stages.01.role",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                }
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "制度检视与培训",
+                "role": "理解交付物"
               },
               {
-                "credentials": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.03.stages.02.credentials",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "next_moves": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.03.stages.02.next_moves",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "readiness_evidence": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.03.stages.02.readiness_evidence",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "responsibility": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.03.stages.02.responsibility",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "role": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.03.stages.02.role",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                }
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "跨业务追整改",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.03.stages.03.credentials",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "next_moves": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.03.stages.03.next_moves",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "readiness_evidence": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.03.stages.03.readiness_evidence",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "responsibility": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.03.stages.03.responsibility",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "role": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.03.stages.03.role",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                }
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "愿长期维护",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.03.stages.04.credentials",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "next_moves": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.03.stages.04.next_moves",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "readiness_evidence": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.03.stages.04.readiness_evidence",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "responsibility": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.03.stages.04.responsibility",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "role": {
-                  "$item": "lawyers.path.display.career_path_block.tracks.03.stages.04.role",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                }
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责企业合规交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": {
-              "$item": "lawyers.path.display.career_path_block.tracks.03.title",
-              "block": "path",
-              "copy_key": "career.item.career-path-block",
-              "type": "prose"
-            }
+            "title": "企业合规"
           }
         ]
       },
@@ -13941,134 +13263,46 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": {
-              "$item": "lawyers.profile.career-quick-answers-block.8",
-              "block": "profile",
-              "copy_key": "career.item.career-quick-answers-block",
-              "type": "prose"
-            },
+            "answer": "主要交事实、证据与程序文件。",
             "key": "qa3",
-            "question": "研究和文件工作如何形成闭环？",
+            "question": "每天要交什么？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "法律研究",
-                  "secondary_value": "事实—法源—争点清单",
-                  "value": "核委托范围→列事实与未知→查适用法源→核引用版本→交指导复核→记录未决事项"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "文件支持",
-                  "secondary_value": "有版本和授权记录的草稿",
-                  "value": "核客户指示→标条款与日期→起草内部稿→核事实与引文→取得外发批准→归档版本反馈"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "共同基础",
+                  "label": "交接重点",
                   "secondary_value": null,
-                  "value": "事实、法源、期限、保密、利益冲突和委托范围逐项核对；以下流程是编辑练习建议，不代表统一律所制度。"
+                  "value": "时限和庭审会打断计划"
                 }
               ]
             }
           },
           {
-            "answer": {
-              "$item": "lawyers.profile.career-quick-answers-block.9",
-              "block": "profile",
-              "copy_key": "career.item.career-quick-answers-block",
-              "type": "prose"
-            },
+            "answer": "把绩效和保证合同款分开，查款项触发日期。",
             "key": "qa2",
-            "question": "律师与律师助理的职责边界怎样区分？",
+            "question": "怎样核一份录用报价？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "目的",
-                  "secondary_value": "在律师监督下提供研究、文件和流程支持。",
-                  "value": "在许可法域及委托范围内提供法律意见与代理。"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "对象",
-                  "secondary_value": "分配的资料、证据、文书和任务记录。",
-                  "value": "客户的法律事项、事实、法源及程序。"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "任务",
-                  "secondary_value": "整理材料、辅助研究、准备草稿与跟踪流程。",
-                  "value": "解释法源、评估法律问题并代表客户处理事项。"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "产出",
-                  "secondary_value": "提交律师复核的研究、文书草稿及记录。",
-                  "value": "经权限核验的意见、法律文件和代理记录。"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "责任",
-                  "secondary_value": "支持职责不等于独立法律意见或代理责任。",
-                  "value": "依法承担执业及代理责任，不超委托范围。"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "入口",
-                  "secondary_value": "教育和雇主要求另核；名称不自动授予律师资格。",
-                  "value": "目标法域法律职业资格、实习和执业许可分别核。"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "边界",
-                  "secondary_value": "内部草稿须监督复核，不能因工具训练推定独立执业。",
-                  "value": "美国任务资料不是中国许可；正式对外沟通核授权。"
+                  "label": "定级证据",
+                  "secondary_value": null,
+                  "value": "本人贡献、复核和交件记录"
                 }
               ]
             }
           },
           {
-            "answer": "美国 BLS 将博士或专业学位列为 23-1011 的典型入行学历。具体执业准入、考试和承认规则以适用司法辖区为准。 中国大陆 2026 年 9 月 1 日施行的新修《律师法》第八条列执业条件，包括取得法律职业资格、在律师事务所实习满一年等。第九条规定申请和颁证程序，第十六条规定未取得执业证书者不得以律师名义从事法律服务。",
+            "answer": "选一件小作品，把第一次未通过的原因写清。",
             "key": "qa1",
-            "question": "资格边界是什么？",
+            "question": "用什么看看能否继续？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "01",
-                  "secondary_value": "先确认拟执业国家、州或辖区，不能跨法域复用许可。",
-                  "value": "目标法域"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "02",
-                  "secondary_value": "中国按现行规则和当年考试公告核报名与取得资格；通过考试不等于执业证。",
-                  "value": "法律职业资格"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "03",
-                  "secondary_value": "中国大陆 2026 年 9 月 1 日施行的新修《律师法》第八条列执业条件，包括取得法律职业资格、在律师事务所实习满一年等。第九条规定申请和颁证程序，第十六条规定未取得执业证书者不得以律师名义从事法律服务。",
-                  "value": "律所实习"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "04",
-                  "secondary_value": "核接收律所、品行及司法行政审核，不能用课程作品代办证。",
-                  "value": "机构与办证"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "05",
-                  "secondary_value": "正式任务核律所统一委托、书面合同、利益冲突与保密。",
-                  "value": "委托和冲突"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "06",
-                  "secondary_value": "核当前委托范围、复核人和对外权限；未知事项交承办律师确认。",
-                  "value": "签发与监督"
+                  "label": "可保存的记录",
+                  "secondary_value": null,
+                  "value": "接案冲突和材料清单"
                 }
               ]
             }
@@ -14077,117 +13311,87 @@
         "schema_version": "career.quick_answers.v1"
       },
       "career_risk_cards": {
-        "boundary": {
-          "$join": [
-            {
-              "$item": "lawyers.sources.boundary.1",
-              "block": "sources",
-              "copy_key": "career.item.boundary-notice",
-              "type": "list"
-            }
-          ],
-          "separator": "；"
-        },
+        "boundary": "超出当前权限的变更交给责任人确认。",
         "context_links": [
           {
             "href": "#career-visual-group-risk",
             "label": "查看风险模块"
           }
         ],
-        "direct_answer": "每个风险都要写清触发条件、可能后果、控制动作和升级对象。",
-        "evidence_scope": "风险卡只绑定本职业的具体来源，不把工资表当作 AI 或风险证据。",
-        "heading": "律师的工作风险与边界",
+        "direct_answer": "不能继续受委托。",
+        "evidence_scope": "依据可见交付和复核记录判断风险。",
+        "heading": {
+          "$item": "lawyers.display.career_risk_cards.registered",
+          "block": "risk",
+          "copy_key": "career.item.career-risk-cards",
+          "type": "prose"
+        },
         "risks": [
           {
-            "affected_roles": "律师",
-            "consequence": "把主张当事实可能误判责任并污染文件。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "不能继续受委托",
             "evidence_refs": [
               "lawyers.display.source.3"
             ],
             "id": "risk-1",
-            "mitigation": "建事实/原话/未知分栏；逐项回指证据，交承办律师核查。",
-            "scenario": "题面邮件称组件延迟却无证明，或客户陈述与原件不同。",
-            "title": {
-              "$item": "lawyers.risk.career-risk-cards.1",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "完整查双方和关联方",
+            "scenario": "案源冲突发生时",
+            "title": "案源冲突"
           },
           {
-            "affected_roles": "律师",
-            "consequence": "错误法源可能使意见、文书或策略失去依据。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "错误意见进入文件",
             "evidence_refs": [
               "lawyers.display.source.3"
             ],
             "id": "risk-2",
-            "mitigation": "核一手法源、效力与适用范围；删除虚构引用，交承办律师复核。",
-            "scenario": "引用过期法条、AI虚构案例或未核辖区的规则。",
-            "title": {
-              "$item": "lawyers.risk.career-risk-cards.2",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "逐条打开原文",
+            "scenario": "生成教学设定引证发生时",
+            "title": "生成教学设定引证"
           },
           {
-            "affected_roles": "律师",
-            "consequence": "可能漏通知或错过程序期限；合同期限不等于诉讼期限。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "范围与责任不清",
             "evidence_refs": [
               "lawyers.display.source.1"
             ],
             "id": "risk-3",
-            "mitigation": "单列期限类型、基数和待核条件；接近截止时立即向承办负责人报告，不等工具答案。",
-            "scenario": "交付日期、通知起算或程序截止日未经确认。",
-            "title": {
-              "$item": "lawyers.risk.career-risk-cards.3",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "按所内程序停下并升级",
+            "scenario": "没有正式受理发生时",
+            "title": "没有正式受理"
           },
           {
-            "affected_roles": "律师",
-            "consequence": "可能泄露受保护信息或承接禁止代理事项。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "版本变化传不到下游",
             "evidence_refs": [
               "lawyers.display.source.3"
             ],
             "id": "risk-4",
-            "mitigation": "先核保密与冲突；停止未经核准的数据外发，报告承办律师及律所负责人。",
-            "scenario": "客户资料拟输入工具，或同案双方/亲属利益冲突未查。",
-            "title": {
-              "$item": "lawyers.risk.career-risk-cards.4",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "对照交件包、审签与最新版",
+            "scenario": "工序交接发生时",
+            "title": "工序交接"
           },
           {
-            "affected_roles": "律师",
-            "consequence": "虚构事实、引文或承诺会误导客户；自动化不能承担职业责任。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "修改工时或权限超过约定",
             "evidence_refs": [
               "lawyers.display.source.2"
             ],
             "id": "risk-5",
-            "mitigation": "标草稿，逐条核原件与引文；由获授权律师批准外发；美国伦理另核实际辖区规则。",
-            "scenario": "AI初稿被直接作为正式法律意见或未经批准发给客户。",
-            "title": {
-              "$item": "lawyers.risk.career-risk-cards.5",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "先计改动范围后找负责人批准",
+            "scenario": "范围追加发生时",
+            "title": "范围追加"
           },
           {
-            "affected_roles": "律师",
-            "consequence": "超范围承诺可能导致质量问题或未经许可执业。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "只能展示草稿，无法复核实际结果",
             "evidence_refs": [
               "lawyers.display.source.3"
             ],
             "id": "risk-6",
-            "mitigation": "核委托合同、机构接收与复核人，说明未完成项；必要时向承办律师申请缩小范围或转交。",
-            "scenario": "律所委托范围、监督人或当前交付能力不清。",
-            "title": "授权与记录风险"
+            "mitigation": "补原始记录才继续交付",
+            "scenario": "证据缺口发生时",
+            "title": "证据缺口"
           }
         ],
         "schema_version": "career.work_risk.v1",
@@ -14208,7 +13412,7 @@
               "field": "name",
               "item": "lawyers.source-register.published.1"
             },
-            "scope": "通用生成式AI风险，非中国执业规则。"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": {
@@ -14226,7 +13430,7 @@
               "field": "name",
               "item": "lawyers.source-register.published.1"
             },
-            "scope": "美国律师任务与工作环境；期限流程为编辑控制建议。"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": {
@@ -14244,7 +13448,7 @@
               "field": "name",
               "item": "lawyers.source-register.published.1"
             },
-            "scope": "美国模型规则伦理意见；不自动约束中国或全部美国辖区。"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": {
@@ -14262,169 +13466,100 @@
               "field": "name",
               "item": "lawyers.source-register.published.1"
             },
-            "scope": "中国律师法第25、30、38、39条的委托、范围、保密及冲突。"
+            "scope": "任务、风险或工作制度对照。"
           }
         ]
       },
       "career_snapshot_primary_locale": {
+        "callout": "比待遇时先锁劳动合同主体，再算保证收入、变量和兑现日期。",
         "salary": {
           "bls_table": [
             {
-              "指标": "年薪 · 第 10 分位",
-              "数值": "78,360 美元／年",
-              "说明": "工资原表｜https://www.onetonline.org/link/localwages/23-1011.00；BLS 就业预测表 1.2｜https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+              "指标": "单位行业",
+              "数值": "租赁和商务服务业",
+              "说明": "先核用人单位的登记主业，再选择可比统计行。"
             },
             {
-              "指标": "年薪 · 第 25 分位",
-              "数值": "102,990 美元／年",
-              "说明": "工资原表｜https://www.onetonline.org/link/localwages/23-1011.00；BLS 就业预测表 1.2｜https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+              "指标": "资料期",
+              "数值": "2025 年，2026 年 5 月 15 日发布。",
+              "说明": "用表 2 和表 5 区分城镇非私营与私营单位。"
             },
             {
-              "指标": "年薪 · 第 50 分位",
-              "数值": "159,670 美元／年",
-              "说明": "工资原表｜https://www.onetonline.org/link/localwages/23-1011.00；BLS 就业预测表 1.2｜https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+              "指标": "比较口径",
+              "数值": "税前工资总额，单位为元/年。",
+              "说明": "核发放月份、绩效与补贴，分开计算保底和变量。"
             }
           ],
-          "china_ai_row": {
-            "$item": "lawyers.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "lawyers.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
+          "china_ai_row": "工具能否提速由作品验收；实际报价由岗位职责和报酬条款决定。",
+          "china_class_row": "所属行业按用人单位主业归类",
           "china_edu_table": [
             {
-              "学历段": "报名条件核对",
-              "岗位方向": "法律职业资格考试",
-              "说明": "核司法部当年公告、入学时间及学历/专业条件；不能把“本科”当人人可报的承诺。"
+              "学历段": "按招聘要求",
+              "岗位方向": "争议解决",
+              "说明": "事实、证据与程序文件"
             },
             {
-              "学历段": "资格取得",
-              "岗位方向": "申请律师执业准备",
-              "说明": "律师法第5条要求法律职业资格，既有司法考试合格证书/律师资格凭证按该条规定具有同等效力。"
+              "学历段": "按招聘要求",
+              "岗位方向": "交易与公司",
+              "说明": "尽调、条款和交割"
             },
             {
-              "学历段": "律所实习",
-              "岗位方向": "实习与考核",
-              "说明": "中国大陆 2026 年 9 月 1 日施行的新修《律师法》第八条列执业条件，包括取得法律职业资格、在律师事务所实习满一年等。第九条规定申请和颁证程序，第十六条规定未取得执业证书者不得以律师名义从事法律服务。"
+              "学历段": "按招聘要求",
+              "岗位方向": "企业合规",
+              "说明": "制度检视与培训"
             },
             {
-              "学历段": "执业申请",
-              "岗位方向": "证书与机构",
-              "说明": "另需品行等条件、接收律所证明及司法行政审核；取得执业证后仍按委托范围办事。"
+              "学历段": "按招聘要求",
+              "岗位方向": "常年法律顾问",
+              "说明": "咨询、合同复核和定期回看"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "租赁和商务服务业·非私营",
-              "需求": "110,162元/年"
+              "行业": "租赁和商务服务业",
+              "需求": "受雇行业参照，依单位实际登记的主业核对。"
             },
             {
-              "行业": "租赁和商务服务业·私营",
-              "需求": "68,919元/年"
+              "行业": "绩效核定",
+              "需求": "问清回款、时点和书面条件，避免把上限加进保底。"
             },
             {
-              "行业": "律师职业个人分布",
-              "需求": "未取得律师精确需求"
+              "行业": "绩效与其他收入",
+              "需求": "按合同逐项核兑现条件。"
             }
           ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "source-bls-lawyers-2026-revision",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "lawyers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "source-bls-lawyers-2026-revision",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "lawyers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_name_row": {
-            "$item": "lawyers.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "本页所核资料未取得中国大陆与美国统计范围对应的全国职业工资分布和就业预测。",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "source-nbs-business-2025-revision",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "lawyers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "source-nbs-business-2025-revision",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "lawyers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "行业均值包含多种职业；不含个体工商户及自由职业者，不换算为律师月薪或美国收入。",
+          "china_intl": "美国区另列当地统计口径和数据期。",
+          "china_name_row": "大陆录用报价",
+          "china_open": "受雇律师可能有固定薪与奖金，提成或合伙收入依业务、费用分摊、回款和团队协议。另查保证月数和社保。",
+          "china_open_note": "比较所负责案源、交付、复核与签发权限，下一档用可公开脱敏的经验举证。收费额不等个人职业收入。",
+          "china_ref": "国家统计局表2、表5｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "china_salary_note": "2025 年我国租赁和商务服务业城镇非私营／私营单位税前年均 110,162／68,919 元。本岗全国工资分布待核。",
           "china_salary_table": [
             {
-              "城市/区间": "城镇非私营｜租赁和商务服务业",
-              "月薪参考": "110,162元/年（行业均值）"
+              "城市/区间": "城镇非私营单位行业均值",
+              "年工资参照（行业/岗位大类）": {
+                "$fact": "batch10-nbs-public-2025",
+                "field": "display_value"
+              }
             },
             {
-              "城市/区间": "城镇私营｜租赁和商务服务业",
-              "月薪参考": "68,919元/年（行业均值）"
+              "城市/区间": "城镇私营单位行业均值",
+              "年工资参照（行业/岗位大类）": {
+                "$fact": "batch10-nbs-private-2025",
+                "field": "display_value"
+              }
             },
             {
-              "城市/区间": "律师精确职业个人分布",
-              "月薪参考": "证据不足：全国分位未取得"
+              "城市/区间": "全国职业级工资",
+              "年工资参照（行业/岗位大类）": "缺统一可比的职业分位表"
             }
           ],
-          "china_soc_row": {
-            "$item": "lawyers.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "source-nbs-business-2025-revision",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "lawyers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "source-nbs-business-2025-revision",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "lawyers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
+          "china_soc_row": "全国职业分位待核",
+          "sources_note": "行业均值包括各类从业人员。稿费、项目收入及特定录用报价需单独取证。",
           "ui": {
-            "ai_heading": "AI 与薪资判断边界",
-            "driver_heading": "租赁和商务服务业行业参考",
-            "official_heading": "官方行业年均工资｜非律师工资分布",
+            "ai_heading": "自动化后的复核责任",
+            "driver_heading": "待遇与岗级怎么核",
+            "official_heading": "大陆行业工资参照",
             "scenario_caption": "中国大陆 2026 年 9 月 1 日施行的新修《律师法》第八条列执业条件，包括取得法律职业资格、在律师事务所实习满一年等。第九条规定申请和颁证程序，第十六条规定未取得执业证书者不得以律师名义从事法律服务。",
             "scenario_heading": "中国大陆资格准备｜非收入情景",
             "scenario_interpretation_label": "解释",
@@ -14441,42 +13576,42 @@
           {
             "指标": "年薪 · 第 10 分位",
             "数值": "78,360 美元／年",
-            "说明": "工资原表｜https://www.onetonline.org/link/localwages/23-1011.00；BLS 就业预测表 1.2｜https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+            "说明": "该行用于读受雇者工资分布。"
           },
           {
             "指标": "年薪 · 第 25 分位",
             "数值": "102,990 美元／年",
-            "说明": "工资原表｜https://www.onetonline.org/link/localwages/23-1011.00；BLS 就业预测表 1.2｜https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+            "说明": "低端分位是观察值。"
           },
           {
             "指标": "年薪 · 第 50 分位",
             "数值": "159,670 美元／年",
-            "说明": "工资原表｜https://www.onetonline.org/link/localwages/23-1011.00；BLS 就业预测表 1.2｜https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+            "说明": "分位来自当期发布。"
           },
           {
             "指标": "年薪 · 第 75 分位",
             "数值": "221,370 美元／年",
-            "说明": "工资原表｜https://www.onetonline.org/link/localwages/23-1011.00；BLS 就业预测表 1.2｜https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+            "说明": "分位须按统计群体理解。"
           },
           {
             "指标": "年薪 · 第 90 分位",
             "数值": "351,600 美元／年",
-            "说明": "工资原表｜https://www.onetonline.org/link/localwages/23-1011.00；BLS 就业预测表 1.2｜https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+            "说明": "高端分位不能替个人报价。"
           },
           {
             "指标": "就业 · 规模",
             "数值": "863,700",
-            "说明": "BLS 就业预测表 1.2｜https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm；工资原表｜https://www.onetonline.org/link/localwages/23-1011.00"
+            "说明": "就业人数和受雇工资分母不同。"
           },
           {
             "指标": "就业 · 增长",
             "数值": "+4.7%",
-            "说明": "BLS 就业预测表 1.2｜https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm；工资原表｜https://www.onetonline.org/link/localwages/23-1011.00"
+            "说明": "预测描述未来区间。"
           },
           {
             "指标": "就业 · 空缺",
             "数值": "28,700",
-            "说明": "BLS 就业预测表 1.2｜https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm；工资原表｜https://www.onetonline.org/link/localwages/23-1011.00"
+            "说明": "空缺包括替换需求。"
           }
         ],
         "boundary": "全国工资与就业分别由 OEWS 和 BLS 就业预测提供。",
@@ -14615,12 +13750,7 @@
           }
         ]
       },
-      "definition_block": {
-        "$item": "lawyers.profile.definition-block.1",
-        "block": "profile",
-        "copy_key": "career.item.definition-block",
-        "type": "prose"
-      },
+      "definition_block": "律师依法取得执业证书后，依律师事务所受理的委托或指定提供法律服务，核事实、规则、程序和利益冲突。",
       "faq_block": {
         "items": {
           "$item": "lawyers.sources.faq.1",
@@ -14630,34 +13760,14 @@
         }
       },
       "fermat_decision_card": {
-        "caveat": {
-          "$item": "lawyers.quick-decision.fermat-decision-card.1",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "summary": {
-          "$item": "lawyers.quick-decision.fermat-decision-card.2",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "title": "律师适合什么样的人？"
+        "caveat": "用实际工作习惯观察自己对这个岗位的兴趣。",
+        "summary": "读完后用纸笔交一次接案冲突和材料清单。",
+        "title": "先试一次再选方向"
       },
       "fit_decision_checklist": {
-        "boundary": "这是完全虚构的工作样本核对，不是人格诊断、执业意见或录用结论。",
-        "how": {
-          "$item": "lawyers.quick-decision.fermat-decision-card.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "lawyers.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "boundary": "日常会反复补材料、改稿和赶时限，客户未必采纳判断。如果只爱读法条、不想承担沟通和程序，可先看研究支持。",
+        "how": "做入行区三个接案状态题，按四项复核委托、冲突与待补。",
+        "suit": "喜欢把争点写成可核证据和限制，能在客户着急时说明时间、风险和下一步。"
       },
       "hero": {
         "h1": {
@@ -14666,9 +13776,7 @@
         "quick_answer": {
           "$subject": "summary"
         },
-        "title": {
-          "$subject": "name"
-        }
+        "title": "律师会被人工智能取代吗？接案、复核与签字责任"
       },
       "market_signal_card": {
         "context_links": [
@@ -14677,7 +13785,7 @@
             "label": "查看市场信号"
           }
         ],
-        "direct_answer": "BLS 表 1.2 的 23-1011 职业行显示，2025 年约 863,700 个岗位，2035 年预计约 904,300 个，变化 +4.7%，预计年均约 28,700 个空缺，含人员替补。",
+        "direct_answer": "待核事项会跨一段时间。",
         "heading": "就业展望与相邻转向",
         "outlook_evidence": [
           {
@@ -14976,7 +14084,7 @@
             "watchout": "测评帮助观察兴趣或答题体验。执业、任命和授权依适用制度。"
           },
           {
-            "answer": "检查虚构备忘录是否如实保留未决项；本页没有九型预测律师执业表现的验证，不按类型筛选。",
+            "answer": "检查教学设定备忘录是否如实保留未决项；本页没有九型预测律师执业表现的验证，不按类型筛选。",
             "cta_href": "/zh/tests/holland-career-interest-test-riasec",
             "cta_label": "探索我的职业兴趣",
             "evidence_level": "纸面练习观察",
@@ -14990,13 +14098,13 @@
             "watchout": "测评帮助观察兴趣或答题体验。执业、任命和授权依适用制度。"
           },
           {
-            "answer": "按题设逐项比对两列编号和回执，再单独复核变式。",
+            "answer": "逐案核接案单、冲突台账和书面委托，标出缺件。",
             "cta_href": "/zh/tests/iq-test-intelligence-quotient-assessment",
             "cta_label": "体验矩阵推理测评",
             "evidence_level": "纸面练习观察",
             "id": "iq",
             "label": "认知能力",
-            "question": "能否区分编号不一致与缺回执？",
+            "question": "能否区分已触发冲突复查与缺少委托？",
             "signals": [
               "记录原值",
               "写清下一位复核人"
@@ -15018,43 +14126,28 @@
             "watchout": "测评帮助观察兴趣或答题体验。执业、任命和授权依适用制度。"
           }
         ],
-        "boundary": "RIASEC、人格和能力工具不能替代资格、医疗、安全或雇主判断。",
-        "direct_answer": {
-          "$item": "lawyers.fit.riasec-fit-block.2",
-          "block": "fit",
-          "copy_key": "career.item.riasec-fit-block",
-          "type": "prose"
-        },
+        "boundary": "兴趣量表描述偏好。作品、岗位分工和招聘条件需要各自判断。",
+        "direct_answer": "从反复要做的工序判断自己愿不愿意继续。",
         "directions": [
           {
-            "direction": "诉讼与争议解决",
-            "fit_signals": "愿意建立争点、证据和程序时间线。",
-            "watchouts": "冲突、期限和代理责任必须严格受控。"
+            "direction": "争议解决",
+            "fit_signals": "愿核细节并表达",
+            "watchouts": "时限和庭审会打断计划"
           },
           {
-            "direction": "交易与合同",
-            "fit_signals": "喜欢逐条审阅条款、风险和履约机制。",
-            "watchouts": "商业目标不替代法律可执行性判断。"
+            "direction": "交易与公司",
+            "fit_signals": "喜欢证据和协商",
+            "watchouts": "业务对合同版本敏感"
           },
           {
-            "direction": "合规与监管",
-            "fit_signals": "擅长把规则转成控制、培训和记录。",
-            "watchouts": "政策文本不能替代具体法域意见。"
+            "direction": "企业合规",
+            "fit_signals": "愿长期维护",
+            "watchouts": "跨业务追整改"
           },
           {
-            "direction": "知识产权",
-            "fit_signals": "愿意处理权利范围、证据和技术事实。",
-            "watchouts": "需要补足专业法源与授权要求。"
-          },
-          {
-            "direction": "劳动与雇佣",
-            "fit_signals": "对劳动关系、谈判和程序公平有兴趣。",
-            "watchouts": "事实、证据和保密边界要分开。"
-          },
-          {
-            "direction": "法律运营",
-            "fit_signals": "喜欢流程、版本、知识库和质量控制。",
-            "watchouts": "运营支持不等于拥有法律意见权限。"
+            "direction": "常年法律顾问",
+            "fit_signals": "能管理多客户",
+            "watchouts": "待核事项会跨一段时间"
           }
         ],
         "heading": {
@@ -15065,69 +14158,54 @@
         },
         "questions": [
           {
-            "answer": "用本页工作样本核对你是否愿意持续处理这类输入。",
-            "question": "你愿意长期处理哪些输入？"
+            "answer": "事实、证据与程序文件。",
+            "question": "开工时最关心哪件事？"
           },
           {
-            "answer": "看是否能在期限或告警压力下保留依据、版本和复核点。",
-            "question": "你能否在压力下保留记录？"
+            "answer": "业务对合同版本敏感。",
+            "question": "第二条方向有什么不同？"
           },
           {
-            "answer": "先缩小结论、停止高风险动作，再按授权链升级。",
-            "question": "遇到不确定性会怎么做？"
+            "answer": "按入行区工单交一次验收单。",
+            "question": "怎么了解日常压力？"
           },
           {
-            "answer": "要求把事实、假设、判断和限制分开写出来。",
-            "question": "你能解释自己的判断吗？"
+            "answer": "喜欢证据和协商。",
+            "question": "什么人会喜欢第二条线？"
           },
           {
-            "answer": "重复核对不是附加项，而是本职业质量闭环的一部分。",
-            "question": "你能接受反复核验吗？"
+            "answer": "逐条打开原文。",
+            "question": "碰到差错先做什么？"
           },
           {
-            "answer": "使用清单、版本、证据链接和异常记录让他人复核。",
-            "question": "你的交付如何被复核？"
+            "answer": "纸面结果用于选择要不要继续练。",
+            "question": "纸面结果能说明什么？"
           },
           {
-            "answer": "只在真实授权和能力范围内承诺，不把工具输出当结论。",
-            "question": "你愿意承担什么边界？"
+            "answer": "整理一次制度检视与培训，写一项怎么复核。",
+            "question": "第三条方向适合怎样练？"
           },
           {
-            "answer": "使用完全虚构材料完成一次限时练习，不接触真实业务。",
-            "question": "下一步如何试验？"
+            "answer": "能管理多客户。",
+            "question": "什么人会喜欢第四条线？"
           }
         ],
         "schema_version": "career.fit_decision_center.v1",
         "signals": [
           {
-            "body": {
-              "$item": "lawyers.fit.riasec-fit-block.3",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            },
+            "body": "愿核细节并表达。",
             "id": "fit",
             "label": "积极信号",
             "tone": "positive"
           },
           {
-            "body": {
-              "$item": "lawyers.fit.riasec-fit-block.4",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            },
+            "body": "不能继续受委托。",
             "id": "caution",
             "label": "谨慎条件",
             "tone": "caution"
           },
           {
-            "body": {
-              "$item": "lawyers.fit.riasec-fit-block.5",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            },
+            "body": "完成纸面验收后挑一个工序继续练。",
             "id": "experiment",
             "label": "试验动作",
             "tone": "action"
@@ -15149,7 +14227,7 @@
               "field": "name",
               "item": "lawyers.source-register.published.1"
             },
-            "usage": "O*NET兴趣ECI、任务与工作环境；美国职业范围。"
+            "usage": "核工作任务。"
           },
           {
             "href": {
@@ -15166,7 +14244,7 @@
               "field": "name",
               "item": "lawyers.source-register.published.1"
             },
-            "usage": "来源范围另核；职业偏好及行为建议不等于法律准入。"
+            "usage": "核工作环境。"
           },
           {
             "href": {
@@ -15183,7 +14261,7 @@
               "field": "name",
               "item": "lawyers.source-register.published.1"
             },
-            "usage": "来源范围另核；职业偏好及行为建议不等于法律准入。"
+            "usage": "核雇主口径。"
           },
           {
             "href": {
@@ -15200,7 +14278,7 @@
               "field": "name",
               "item": "lawyers.source-register.published.1"
             },
-            "usage": "来源范围另核；职业偏好及行为建议不等于法律准入。"
+            "usage": "核技能训练。"
           },
           {
             "href": {
@@ -15217,7 +14295,7 @@
               "field": "name",
               "item": "lawyers.source-register.published.1"
             },
-            "usage": "来源范围另核；职业偏好及行为建议不等于法律准入。"
+            "usage": "核工作任务。"
           },
           {
             "href": {
@@ -15234,7 +14312,7 @@
               "field": "name",
               "item": "lawyers.source-register.published.1"
             },
-            "usage": "来源范围另核；职业偏好及行为建议不等于法律准入。"
+            "usage": "核工作环境。"
           },
           {
             "href": {
@@ -15251,7 +14329,7 @@
               "field": "name",
               "item": "lawyers.source-register.published.1"
             },
-            "usage": "来源范围另核；职业偏好及行为建议不等于法律准入。"
+            "usage": "核雇主口径。"
           },
           {
             "href": {
@@ -15268,7 +14346,7 @@
               "field": "name",
               "item": "lawyers.source-register.published.1"
             },
-            "usage": "来源范围另核；职业偏好及行为建议不等于法律准入。"
+            "usage": "核技能训练。"
           },
           {
             "href": {
@@ -15285,7 +14363,7 @@
               "field": "name",
               "item": "lawyers.source-register.published.1"
             },
-            "usage": "来源范围另核；职业偏好及行为建议不等于法律准入。"
+            "usage": "核工作任务。"
           },
           {
             "href": {
@@ -15302,7 +14380,7 @@
               "field": "name",
               "item": "lawyers.source-register.published.1"
             },
-            "usage": "来源范围另核；职业偏好及行为建议不等于法律准入。"
+            "usage": "核工作环境。"
           },
           {
             "href": {
@@ -15319,7 +14397,7 @@
               "field": "name",
               "item": "lawyers.source-register.published.1"
             },
-            "usage": "来源范围另核；职业偏好及行为建议不等于法律准入。"
+            "usage": "核雇主口径。"
           },
           {
             "href": {
@@ -15336,7 +14414,7 @@
               "field": "name",
               "item": "lawyers.source-register.published.1"
             },
-            "usage": "来源范围另核；职业偏好及行为建议不等于法律准入。"
+            "usage": "核技能训练。"
           },
           {
             "href": {
@@ -15353,7 +14431,7 @@
               "field": "name",
               "item": "lawyers.source-register.published.1"
             },
-            "usage": "来源范围另核；职业偏好及行为建议不等于法律准入。"
+            "usage": "核工作任务。"
           },
           {
             "href": {
@@ -15370,7 +14448,7 @@
               "field": "name",
               "item": "lawyers.source-register.published.1"
             },
-            "usage": "来源范围另核；职业偏好及行为建议不等于法律准入。"
+            "usage": "核工作环境。"
           },
           {
             "href": {
@@ -15387,7 +14465,7 @@
               "field": "name",
               "item": "lawyers.source-register.published.1"
             },
-            "usage": "来源范围另核；职业偏好及行为建议不等于法律准入。"
+            "usage": "核雇主口径。"
           },
           {
             "href": {
@@ -15404,7 +14482,7 @@
               "field": "name",
               "item": "lawyers.source-register.published.1"
             },
-            "usage": "来源范围另核；职业偏好及行为建议不等于法律准入。"
+            "usage": "核技能训练。"
           },
           {
             "href": {
@@ -15421,7 +14499,7 @@
               "field": "name",
               "item": "lawyers.source-register.published.1"
             },
-            "usage": "来源范围另核；职业偏好及行为建议不等于法律准入。"
+            "usage": "核工作任务。"
           },
           {
             "href": {
@@ -15438,20 +14516,14 @@
               "field": "name",
               "item": "lawyers.source-register.published.1"
             },
-            "usage": "来源范围另核；职业偏好及行为建议不等于法律准入。"
+            "usage": "核工作环境。"
           }
         ]
       },
       "primary_cta": {
         "entry_surface": "career_job_detail",
-        "href": {
-          "$link": "lawyers.navigation.links.1",
-          "block": "navigation",
-          "copy_key": "career.item.navigation-links",
-          "entry": "lawyers.navigation.1",
-          "field": "url"
-        },
-        "label": "探索我的职业兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec",
+        "label": "查看我的职业兴趣",
         "source_page_type": "career_job_detail",
         "subject_key": {
           "$subject": "canonical_slug"
@@ -15461,42 +14533,12 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        {
-          "$join": [
-            {
-              "$item": "lawyers.profile.responsibilities-block.2",
-              "block": "profile",
-              "copy_key": "career.item.responsibilities-block",
-              "type": "list"
-            }
-          ],
-          "separator": "；"
-        },
-        {
-          "$join": [
-            {
-              "$item": "lawyers.profile.responsibilities-block.3",
-              "block": "profile",
-              "copy_key": "career.item.responsibilities-block",
-              "type": "list"
-            }
-          ],
-          "separator": "；"
-        },
-        {
-          "$join": [
-            {
-              "$item": "lawyers.profile.responsibilities-block.4",
-              "block": "profile",
-              "copy_key": "career.item.responsibilities-block",
-              "type": "list"
-            }
-          ],
-          "separator": "；"
-        }
+        "按律师法、「委托协议」和「利益冲突检查」确认主体、服务范围及保密要求。保合同原件、签字盖章、版本和交件清单。",
+        "在「国家法律法规数据库」、「人民法院案例库」检索，逐条核公布机关、效力、时点及裁判关联。用「证据目录」、「争点清单」和「类案报告」留取证据链。",
+        "整理「法律意见书」、诉讼材料或「合同修订稿」，由执业律师按流程复核签发。未经确认不对外保证结果。"
       ],
       "riasec_fit_block": {
-        "fit_interest": "先用虚构合同完成时间线和问题树，观察是否愿意协商表达、逐条核对并持续研究。",
+        "fit_interest": "先用教学设定合同完成时间线和问题树，观察是否愿意协商表达、逐条核对并持续研究。",
         "interest": "O*NET当前美国律师兴趣代码ECI：协商与建议、按程序组织材料、研究问题。职业环境描述不能预测个人表现或中国准入。",
         "riasec": "ECI",
         "riasec_short": "企业型·常规型·研究型"
@@ -15504,23 +14546,42 @@
       "source_card": {
         "eeat_signals": {
           "author": "费马测试职业内容研究与编辑",
-          "source": {
-            "$source": "source-nbs-business-2025-revision",
-            "block": "source-register",
-            "copy_key": "career.item.published-sources",
-            "field": "name",
-            "item": "lawyers.source-register.published.1"
-          },
-          "updated_at": "2026-10-08（本轮核查）"
+          "source": "官方职业资料、国家统计局和方法原件",
+          "updated_at": "2026-11-28"
         },
-        "note": "来源按各自地域、时期、职业对象与限制解读。O*NET自定义页是选项入口，详情/摘要支持美国律师任务，招聘软件数据不等于AI采用，认证和培训目录不授予资格。NBS城镇单位工资及人社部企业薪酬调查是本页已查阅的行业/宽职业组参考；仍未取得精确匹配中国律师的全国工资分布或需求量，不据此断言官方从未发布。BLS/O*NET工资与就业覆盖不同。律师法支持中国执业责任；ABA为美国模型规则伦理资料，NIST为通用风险框架，NCBE是辖区准入查询入口；各来源不能互代。"
+        "note": {
+          "$join": [
+            "工作任务、方法原件和工资资料按各自市场使用。试做数据为教学设定。",
+            {
+              "$link": "lawyers.navigation.links.1",
+              "block": "navigation",
+              "copy_key": "career.item.navigation-links",
+              "entry": "lawyers.navigation.1",
+              "field": "url"
+            }
+          ],
+          "separator": "\n"
+        },
+        "secondary_links": [
+          {
+            "href": "/zh/tests/holland-career-interest-test-riasec",
+            "label": "霍兰德职业兴趣测试（60 题）"
+          },
+          {
+            "href": "/zh/tests/career-planning-and-work-style-test",
+            "label": "职业测试（94 题）"
+          },
+          {
+            "href": "/zh/career/compare",
+            "label": "对照另一份职业"
+          },
+          {
+            "href": "/zh/career/interest-worksheet",
+            "label": "记录我的职业探索"
+          }
+        ]
       },
-      "work_context_block": {
-        "$item": "lawyers.profile.work-context-block.5",
-        "block": "profile",
-        "copy_key": "career.item.work-context-block",
-        "type": "prose"
-      }
+      "work_context_block": "诉讼跟程序和举证，交易尽调重协作版本，合规咨询要查实施条件。不同团队可收费、计件或阶段结算。"
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -15533,18 +14594,11 @@
     "locale": "zh-CN",
     "native_items": [
       {
-        "block": "path",
-        "copy_key": "career.item.entry-role-comparison",
-        "id": "lawyers.path.entry-role-comparison.1",
-        "location": "entry_decisions",
-        "type": "table"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.employer-evidence",
-        "id": "lawyers.path.employer-evidence.1",
-        "location": "entry_decisions",
-        "type": "cards"
+        "block": "source-register",
+        "copy_key": "career.item.published-sources",
+        "id": "lawyers.source-register.published.1",
+        "location": "sources",
+        "type": "sources"
       },
       {
         "block": "path",
@@ -15555,52 +14609,10 @@
       },
       {
         "block": "path",
-        "copy_key": "career.item.entry-portfolio",
-        "id": "lawyers.path.entry-portfolio.1",
-        "location": "entry_decisions",
-        "type": "cards"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.interview-probation",
-        "id": "lawyers.path.interview-probation.1",
-        "location": "entry_decisions",
-        "type": "table"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.seven-day-trial",
-        "id": "lawyers.path.seven-day-trial.1",
-        "location": "entry_decisions",
-        "type": "timeline"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.seven-day-decision",
-        "id": "lawyers.path.seven-day-decision.1",
-        "location": "entry_decisions",
-        "type": "list"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.credential-decision",
-        "id": "lawyers.path.credential-decision.1",
-        "location": "entry_decisions",
-        "type": "table"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.credential-boundary",
-        "id": "lawyers.path.credential-boundary.1",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "lawyers.path.entry-work-sample-data.2",
         "location": "entry_decisions",
         "type": "notice"
-      },
-      {
-        "block": "source-register",
-        "copy_key": "career.item.published-sources",
-        "id": "lawyers.source-register.published.1",
-        "location": "sources",
-        "type": "sources"
       }
     ],
     "path": "/zh/career/jobs/lawyers",
@@ -15611,7 +14623,7 @@
       "fit": "适配信号",
       "market-signals": "市场信号",
       "navigation": "页面导航",
-      "path": "职业准备与 A 表纸面核对",
+      "path": "职业准备与三案接单核查",
       "profile": "职业定义与职责",
       "quick-decision": "快速判断",
       "risk": "风险与边界",
@@ -15827,15 +14839,27 @@
         ]
       },
       {
-        "derivation": "三项代表核心任务等权的模型影响指数，非实际工时占比或失业概率。floor((75+75+25)/3+0.5)=58; fermatmind-ai-impact-v1; 2026-10-18.",
-        "display_value": "未取得本职业实测采用率",
-        "fact_id": "fermatmind-ai-impact-estimate",
-        "market": "不限定单一地区；依赖具体组织场景",
-        "measure": "AI影响度（编辑估算）",
-        "occupation_scope": "律师",
-        "period": "2026-10-18 评估；2026年前后工具能力边界",
+        "derivation": null,
+        "display_value": "110,162元/年",
+        "fact_id": "batch10-nbs-public-2025",
+        "market": "中国大陆",
+        "measure": "城镇非私营单位就业人员税前年平均工资",
+        "occupation_scope": "租赁和商务服务业",
+        "period": "2025年统计，2026-05-15发布",
         "source_refs": [
-          "source-fermatmind-ai-rubric"
+          "nbs-wages-2025"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "68,919元/年",
+        "fact_id": "batch10-nbs-private-2025",
+        "market": "中国大陆",
+        "measure": "城镇私营单位就业人员税前年平均工资",
+        "occupation_scope": "租赁和商务服务业",
+        "period": "2025年统计，2026-05-15发布",
+        "source_refs": [
+          "nbs-wages-2025"
         ]
       }
     ]
@@ -15845,9 +14869,13 @@
       "availability": "missing",
       "fact_ref": null,
       "key": "ai",
-      "label": "AI 与人工核查"
+      "label": "AI 改变哪些工序"
     },
-    "badges": [],
+    "badges": [
+      "争议解决",
+      "交易与公司",
+      "企业合规"
+    ],
     "metrics": [
       {
         "availability": "available",
@@ -15885,17 +14913,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "了解律师的职责、美国工资与就业口径及中国大陆制度。用虚构纸面题核对记录。"
+      "text": "当事人要今天给结论，原合同和对方名称还缺一半。了解律师如何接案、核证与签发，比较诉讼、交易、企业合规及常法服务的执业门槛、收入和工作代价。"
     },
     "title": {
       "availability": "available",
-      "text": "律师：职责、工资与职业准备"
+      "text": "律师会被人工智能取代吗？接案、复核与签字责任"
     }
   },
-  "source_content_sha256": "f6aef1b458797782a8d35825a9d7ce00cccae1dc48b3deb2d82404f8c7d9d333",
+  "source_content_sha256": "8b998db69c38e5796a14d5ee84e75f85f8bb6da2f99b4ab765b8ad52937727db",
   "subject": {
     "canonical_slug": "lawyers",
     "name": "律师",
-    "summary": "律师根据委托事项梳理事实、核对证据和法律来源，提供法律意见、起草文件，或在相应权限内代理当事人。"
+    "summary": "对方催你先看合同并回个判断，团队发现客户和另一项目可能有关联。先核冲突和委托，再谈分析及签发。"
   }
 }

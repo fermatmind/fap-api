@@ -278,13 +278,18 @@ final class CareerPageProjectorTest extends TestCase
                 'audiologists',
                 'athletes-and-sports-competitors',
             ], true);
+            $hasWave2AuthoringReferences = in_array($slug, [
+                'audio-and-video-technicians',
+                'bioinformatics-scientists',
+                'billing-and-posting-clerks',
+            ], true);
             foreach (['suit' => '2', 'boundary' => '3', 'how' => '1'] as $key => $suffix) {
                 $slot = $source['authoring_structure']['slots']['fit_decision_checklist.'.$key];
                 $binding = $source['display']['components']['fit_decision_checklist'][$key];
                 $prefix = $slug.'.quick-decision.fit-decision-checklist.';
                 if (is_string($binding)) {
                     self::assertSame($binding, $fit[$key], $slug);
-                    if ($key === 'suit' && $boundaryUsesRetainedItem) {
+                    if ($hasWave2AuthoringReferences || ($key === 'suit' && $boundaryUsesRetainedItem)) {
                         self::assertSame('mapped', $slot['status'], $slug);
                         self::assertSame($prefix.$suffix, $slot['ref']['id'], $slug);
                     } else {

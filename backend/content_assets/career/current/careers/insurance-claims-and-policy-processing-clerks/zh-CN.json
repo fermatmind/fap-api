@@ -2,7 +2,10 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
-      "fact:fermatmind-ai-impact-estimate": {
+      "fact:batch8-nbs-private-2025": {
+        "status": "pending_mapping"
+      },
+      "fact:batch8-nbs-public-2025": {
         "status": "pending_mapping"
       },
       "fact:identity": {
@@ -80,6 +83,15 @@
       "item:insurance-claims-and-policy-processing-clerks.direction-comparison.adjacent-career-comparison-table.5": {
         "status": "pending_mapping"
       },
+      "item:insurance-claims-and-policy-processing-clerks.display.ai_impact_table.registered": {
+        "status": "pending_mapping"
+      },
+      "item:insurance-claims-and-policy-processing-clerks.display.career_path_block.registered": {
+        "status": "pending_mapping"
+      },
+      "item:insurance-claims-and-policy-processing-clerks.display.career_risk_cards.registered": {
+        "status": "pending_mapping"
+      },
       "item:insurance-claims-and-policy-processing-clerks.fit.riasec-fit-block.1": {
         "status": "pending_mapping"
       },
@@ -144,6 +156,12 @@
         "status": "pending_mapping"
       },
       "item:insurance-claims-and-policy-processing-clerks.path.career-path-block.8": {
+        "status": "pending_mapping"
+      },
+      "item:insurance-claims-and-policy-processing-clerks.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:insurance-claims-and-policy-processing-clerks.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
       "item:insurance-claims-and-policy-processing-clerks.profile.career-quick-answers-block.8": {
@@ -7216,35 +7234,38 @@
             "ftc-safeguards",
             "bls-insurance-ep"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "承担判断｜真正的适配来自能不能在同一项工作中同时完成三件事：把表单与记录做实（核对申请与理赔资料、核实信息准确性与完整性、按规则录入与更新、形成可追溯记录，产出可复核的表单与台账）；把规则与合规管住（承保范围与规则的适用范围、个人信息与金融信息的处理边界、付款与转交的授权，按机构与法规要求执行）；并承担可界定的岗位责任（对本人核实与记录负责，对承保结论、理赔决定与付款授权按流程请示或转交）。建议用一次可核验的体验（用完全虚构的保单与理赔资料完成一套表单核对与差异清单）来检验，而不是仅依据兴趣问卷的结论。"
+              "承担判断｜真正的适配来自能不能在同一项工作中同时完成三件事：把表单与记录做实（核对申请与理赔资料、核实信息准确性与完整性、按规则录入与更新、形成可追溯记录，产出可复核的表单与台账）；把规则与合规管住（承保范围与规则的适用范围、个人信息与金融信息的处理边界、付款与转交的授权，按机构与法规要求执行）；并承担可界定的岗位责任（对本人核实与记录负责，对承保结论、理赔决定与付款授权按流程请示或转交）。建议用一次可核验的体验（用完全教学设定的保单与理赔资料完成一套表单核对与差异清单）来检验，而不是仅依据兴趣问卷的结论。"
             ]
           },
           "id": "insurance-claims-and-policy-processing-clerks.quick-decision.fermat-decision-card.2",
           "source_refs": [
             "ftc-safeguards"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "判断是否适合保险理赔文员，先用公开或模拟材料做一次可核验的演练：设定一个完全虚构的保单变更与理赔情境，写出从核对申请与理赔资料、核实姓名地址与保额等信息、判断是否需要补件、按规则录入与更新记录、到提交或转交的流程，标注每一步的核对点与可能出现的问题（信息缺失或不一致、表单与记录不符、承保范围解释越权、个人信息与金融信息处理不当、付款或转交超授权）。完成后核对：是否把信息核实、规则适用范围、资料处理边界作为不可省略项；是否把超出个人权限的承保或理赔结论写成请示或转交；是否把过程留成可复核记录。全部材料须为虚构，不使用真实保单、理赔或客户信息。"
+              "判断是否适合保险理赔文员，先用公开或模拟材料做一次可核验的演练：设定一个完全教学设定的保单变更与理赔情境，写出从核对申请与理赔资料、核实姓名地址与保额等信息、判断是否需要补件、按规则录入与更新记录、到提交或转交的流程，标注每一步的核对点与可能出现的问题（信息缺失或不一致、表单与记录不符、承保范围解释越权、个人信息与金融信息处理不当、付款或转交超授权）。完成后核对：是否把信息核实、规则适用范围、资料处理边界作为不可省略项；是否把超出个人权限的承保或理赔结论写成请示或转交；是否把过程留成可复核记录。全部材料须为教学设定，不使用真实保单、理赔或客户信息。"
             ]
           },
           "id": "insurance-claims-and-policy-processing-clerks.quick-decision.fermat-decision-card.3",
           "source_refs": [
             "ftc-safeguards"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7258,7 +7279,8 @@
           "source_refs": [
             "ftc-safeguards"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -7282,7 +7304,8 @@
             "cn-insurance-taian",
             "cn-insurance-ac"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7296,7 +7319,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7310,7 +7334,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7324,7 +7349,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7338,7 +7364,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7374,7 +7401,7 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "用虚构的保单变更与理赔申请做两份材料清单，注明缺项、状态和升级对象。泰安一则寿险服务岗兼续期和理赔服务，具体职责以岗位说明为准。"
+              "用教学设定的保单变更与理赔申请做两份材料清单，注明缺项、状态和升级对象。泰安一则寿险服务岗兼续期和理赔服务，具体职责以岗位说明为准。"
             ]
           },
           "id": "insurance-claims-and-policy-processing-clerks.profile.career-quick-answers-block.8",
@@ -7383,7 +7410,8 @@
             "cn-insurance-taian",
             "cn-insurance-ac"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7398,7 +7426,8 @@
             "source-pack-onet-summary",
             "cn-insurance-taian"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7472,7 +7501,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7486,7 +7516,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7500,7 +7531,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7514,7 +7546,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -7536,7 +7569,8 @@
           "source_refs": [
             "ilo-genai"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7550,7 +7584,8 @@
           "source_refs": [
             "ilo-genai"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7564,7 +7599,8 @@
           "source_refs": [
             "ilo-genai"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7578,7 +7614,8 @@
           "source_refs": [
             "ilo-genai"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7592,7 +7629,8 @@
           "source_refs": [
             "ilo-genai"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7606,7 +7644,8 @@
           "source_refs": [
             "ilo-genai"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7620,7 +7659,8 @@
           "source_refs": [
             "ilo-genai"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7634,6 +7674,18 @@
           "source_refs": [
             "ilo-genai"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.ai-impact-table",
+          "data": {
+            "paragraphs": [
+              "2026 年 AI 能接手哪些工序？"
+            ]
+          },
+          "id": "insurance-claims-and-policy-processing-clerks.display.ai_impact_table.registered",
           "type": "prose"
         }
       ]
@@ -7657,7 +7709,8 @@
             "nbs-wage",
             "mohrss-wage"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7671,7 +7724,8 @@
           "source_refs": [
             "nbs-wage"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7685,7 +7739,8 @@
           "source_refs": [
             "nbs-wage"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7699,7 +7754,8 @@
           "source_refs": [
             "nbs-wage"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -7827,7 +7883,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7841,7 +7898,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7855,21 +7913,23 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "试验动作｜用完全虚构的保单与理赔资料做一次演练：完成表单核对、差异与补件清单、录入与更新记录；用可观察交付检验，而不是只凭兴趣问卷。"
+              "试验动作｜用完全教学设定的保单与理赔资料做一次演练：完成表单核对、差异与补件清单、录入与更新记录；用可观察交付检验，而不是只凭兴趣问卷。"
             ]
           },
           "id": "insurance-claims-and-policy-processing-clerks.fit.riasec-fit-block.5",
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7935,7 +7995,8 @@
             "ftc-safeguards",
             "nist-privacy"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7949,7 +8010,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7963,7 +8025,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7977,7 +8040,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7991,6 +8055,18 @@
           "source_refs": [
             "onet-details"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-risk-cards",
+          "data": {
+            "paragraphs": [
+              "保险理赔文员的工作风险与边界"
+            ]
+          },
+          "id": "insurance-claims-and-policy-processing-clerks.display.career_risk_cards.registered",
           "type": "prose"
         }
       ]
@@ -8013,7 +8089,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8027,7 +8104,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8041,7 +8119,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8055,7 +8134,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8069,35 +8149,38 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "可复核证据｜用完全虚构的保单与理赔资料展示能力：表单核对、差异与补件清单、录入与更新记录；不使用真实保单、理赔或客户信息，注明依据与假设。"
+              "可复核证据｜用完全教学设定的保单与理赔资料展示能力：表单核对、差异与补件清单、录入与更新记录；不使用真实保单、理赔或客户信息，注明依据与假设。"
             ]
           },
           "id": "insurance-claims-and-policy-processing-clerks.path.career-path-block.6",
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "下一步动作｜完成一次虚构保单与理赔处理任务包与复盘记录，请有经验者挑战你的核实判断、规则适用与升级路径，并据此判断是否继续投入该方向；用可观察交付而不是课程名称证明能力。"
+              "下一步动作｜完成一次教学设定保单与理赔处理任务包与复盘记录，请有经验者挑战你的核实判断、规则适用与升级路径，并据此判断是否继续投入该方向；用可观察交付而不是课程名称证明能力。"
             ]
           },
           "id": "insurance-claims-and-policy-processing-clerks.path.career-path-block.7",
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8111,6 +8194,52 @@
           "source_refs": [
             "onet-details"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "entries": [
+              {
+                "id": "exercise-materials",
+                "values": [
+                  "教学案 P31 需报案表、有效授权及照片组三项。08:00 系统已收报案表；09:10 邮件来两份同编号照片 P31-C，同为同一组；10:30 上传的授权写 P13。随后无其他资料。只提供收件记录，无正式受理回执。登记表列案号、收件渠道、时刻、材料类型、编号、状态、待补人。",
+                  "四项各 1 分：识别有效材料、计算齐备项数、列补件对象和检查点、给出当前状态与可外告的话。 0–2 分先补对应的基础工序；3–4 分且能解释暂缓条件，再试实际岗位的带教练习。",
+                  "两份同组照片只计一项，分开写当前收件状态、材料是否齐备、以及能否确认正式受理。"
+                ]
+              }
+            ]
+          },
+          "id": "insurance-claims-and-policy-processing-clerks.path.entry-work-sample-data.1",
+          "source_refs": [
+            "b8-claims-intake"
+          ],
+          "title": "纸面试做｜已收材料里哪份不能进本案",
+          "type": "cards"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "P31 有报案表、P31-C 照片组两项，09:10 重复照片只记一组，P13 授权不给 P31 使用。当前已收 2/3 项，正式受理未确认。联系提交人补 P31 有效授权并核申请人和签字。可回复：“报案表和照片已收，尚需本案有效授权，正式受理和核定状态请等复核通知。”"
+            ]
+          },
+          "id": "insurance-claims-and-policy-processing-clerks.path.entry-work-sample-data.2",
+          "title": "纸面样答｜验收记录",
+          "type": "notice"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-path-block",
+          "data": {
+            "paragraphs": [
+              "从作品走到独立交付"
+            ]
+          },
+          "id": "insurance-claims-and-policy-processing-clerks.display.career_path_block.registered",
           "type": "prose"
         }
       ]
@@ -8147,7 +8276,8 @@
           "source_refs": [
             "onet-trends"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8168,7 +8298,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "可迁移能力｜相邻方向共享的基础包括：表单与数据核对、信息系统操作、规则与流程理解、客户沟通、记录与留痕；但每条路径都要补齐与新输出和责任相对应的工具、资格与责任证据。"
+              "可迁移能力｜相邻方向共享的基础包括：表单、数据核对、信息系统操作、规则、流程理解、客户沟通、记录与留痕；但每条路径都要补齐与新输出和责任相对应的工具、资格与责任证据。"
             ]
           },
           "id": "insurance-claims-and-policy-processing-clerks.market-signals.market-signal-card.4",
@@ -8205,7 +8335,7 @@
           "data": {
             "entries": [
               {
-                "answer": "O*NET 43-9041.00 的工作以案头核对与录入为主：电子邮件 100% 每天、久坐 91% 持续或几乎持续、电话交谈 83% 每天、室内受控环境 85% 每天、精确或准确 65% 极其重要、重复相同任务 59% 极其重要；时间压力 48% 每天、决策自由 32% 有一定自由度。节奏受理赔与保单处理时限驱动。",
+                "answer": "接报案、登记或变更保单、追补件和更新状态。轮班持续时间按服务中心实际安排。",
                 "id": "insurance-claims-and-policy-processing-clerks.faq.1",
                 "question": "日常工作和工时如何？",
                 "question_key": "career.faq.insurance-claims-and-policy-processing-clerks.daily-work",
@@ -8215,7 +8345,7 @@
                 ]
               },
               {
-                "answer": "本职业按既有规则处理保单与理赔表单、核实资料并更新记录。账单过账文员以账款录入为主，簿记会计与审计文员以账簿与对账为主，理赔核损与调查人员作出责任认定与调查判定，核保师作出风险选择与承保条件判定。应按核心产出、授权范围与责任边界判断，不能只按职位名称互换。",
+                "answer": "核赔员判责任及支付，保单文员收整理和通知进度，复杂问题交授权人员。",
                 "id": "insurance-claims-and-policy-processing-clerks.faq.2",
                 "question": "这个职业与相邻职业如何区分？",
                 "question_key": "career.faq.insurance-claims-and-policy-processing-clerks.role-comparison",
@@ -8225,7 +8355,7 @@
                 ]
               },
               {
-                "answer": "适配信号是能否围绕表单、数据与规则稳定完成核对、录入与更新，并在时限与客户沟通压力下准确交接、在不确定或超授权时升级，而不是人格标签。兴趣与人格工具只能帮助设计试验，不能判断录用资格或表现。",
+                "answer": "愿意按保单号和收件时点查状态，再和客户说明待补材料。",
                 "id": "insurance-claims-and-policy-processing-clerks.faq.3",
                 "question": "什么信号说明我可能适合？",
                 "question_key": "career.faq.insurance-claims-and-policy-processing-clerks.fit",
@@ -8235,7 +8365,7 @@
                 ]
               },
               {
-                "answer": "生成式 AI 可辅助表单信息抽取、资料完整性与一致性初筛、差异清单与沟通草稿生成；但信息核实结论、承保范围解释、理赔与付款决定、个人信息与金融信息处理仍由人员按授权承担。任务暴露不等于岗位替代，也不等于已普遍采用，本页不给出替代概率或时间表。",
+                "answer": "资料分类和消息可先自动起草，案件归属、身份和授权由人员复核。",
                 "id": "insurance-claims-and-policy-processing-clerks.faq.4",
                 "question": "AI 会如何影响这个职业？",
                 "question_key": "career.faq.insurance-claims-and-policy-processing-clerks.ai-impact",
@@ -8245,7 +8375,7 @@
                 ]
               },
               {
-                "answer": "工具输出不能替代信息核实与规则判定。人类必须回看原始资料与记录并复核关键判断，并对核实结论、表单与记录一致性、付款授权与信息保护承担责任；承保与理赔结论按授权链由有权限人员作出。",
+                "answer": "保单批改、外发通知、授权及核定按角色审，收件或齐备不等到款。",
                 "id": "insurance-claims-and-policy-processing-clerks.faq.5",
                 "question": "哪些判断必须由人负责？",
                 "question_key": "career.faq.insurance-claims-and-policy-processing-clerks.human-control",
@@ -8255,7 +8385,7 @@
                 ]
               },
               {
-                "answer": "证据不足：中国统计表没有与 O*NET 43-9041.00 精确对应的保险理赔文员单职业工资，国家统计局按行业门类公布平均工资、人社部企业薪酬调查采用较宽职业口径，均不能冒充本职业全国中位数；本页展示缺失而不使用行业均值、大类分位数或美国数据代填。",
+                "answer": "金融业工资是单位行业参照。固定工资×保证月数后另问件量、轮班、质量绩效。",
                 "id": "insurance-claims-and-policy-processing-clerks.faq.6",
                 "question": "中国大陆薪资证据是什么？",
                 "question_key": "career.faq.insurance-claims-and-policy-processing-clerks.china-pay",
@@ -8265,7 +8395,7 @@
                 ]
               },
               {
-                "answer": "按 O*NET 呈现的 BLS 2025 年数据（43-9041.00 精确职业）：中位年薪 49,230 美元，第 10 分位 37,560 美元、第 90 分位 73,590 美元；O*NET 摘要页未列 25/75 分位，本页不发布。OEWS 为雇主报告的工资、不含福利与奖金，分位不等于起薪或个人实发收入。",
+                "answer": "美国 43-9041 May 2025 中位年薪 49,230 美元，适用于受雇工资分布。",
                 "id": "insurance-claims-and-policy-processing-clerks.faq.7",
                 "question": "美国薪资证据是什么？",
                 "question_key": "career.faq.insurance-claims-and-policy-processing-clerks.us-pay",
@@ -8275,7 +8405,7 @@
                 ]
               },
               {
-                "answer": "O*NET 准备信息显示该职业 Job Zone 第一至二级：通常要求高中文凭或同等学历（55% 回答高中文凭、21% 回答副学士或其他两年制学位、9% 部分大学无学位），训练从几天到一年在职培训，并有注册学徒路径。进入该职业应结合产品与系统训练与可验证作品；学历、证书、许可、岗位录用、机构授权与签字权限必须分别核对。",
+                "answer": "入行区用 P31 三份材料（同组照片重复）的纸面题练状态和补件。投岗再看保全、受理和核赔交接的实际权限。",
                 "id": "insurance-claims-and-policy-processing-clerks.faq.8",
                 "question": "入行和训练路径是什么？",
                 "question_key": "career.faq.insurance-claims-and-policy-processing-clerks.education-path",
@@ -8285,7 +8415,7 @@
                 ]
               },
               {
-                "answer": "主要风险包括信息核实、表单与记录一致性、越权结论、个人信息与金融信息安全四类。控制重点是把核实清单与差异记录、原始资料与变更线索、规则与授权链，以及最小必要与信息安全要求写清，并在资料、规则或授权条件不足时立即停止并上报。",
+                "answer": "状态回执、身份和保单资料要按受控渠道核对，避免跨案和提前确认。",
                 "id": "insurance-claims-and-policy-processing-clerks.faq.9",
                 "question": "主要风险和控制边界是什么？",
                 "question_key": "career.faq.insurance-claims-and-policy-processing-clerks.risk-boundary",
@@ -8295,7 +8425,7 @@
                 ]
               },
               {
-                "answer": "美国 BLS 表1.2：43-9041 2025 年就业约 239,100 人，预计 2035 年约 234,700 人，2025—2035 年变化 −1.9%，年均约 17,500 个空缺。人数为独立取整，空缺包含替换，不是当前招聘。",
+                "answer": "美国 43-9041 预计 2025—2035 降 1.9%，年均空缺 17,500。与大陆招录和行业工资分开。",
                 "id": "insurance-claims-and-policy-processing-clerks.faq.10",
                 "question": "市场信号应如何理解？",
                 "question_key": "career.faq.insurance-claims-and-policy-processing-clerks.outlook-transition",
@@ -8306,7 +8436,7 @@
                 ]
               },
               {
-                "answer": "本页不给出就业或录用结论，而是提供可核验的试验路径：用完全虚构的保单与理赔资料完成表单核对、差异与补件清单、录入与更新记录；用可观察交付判断是否继续，而不是只凭兴趣问卷或宣传。",
+                "answer": "愿把收件、缺件和核定写成可追溯状态，就试从受理或保单质检开始。",
                 "id": "insurance-claims-and-policy-processing-clerks.faq.11",
                 "question": "这个职业值得进一步试验吗？",
                 "question_key": "career.faq.insurance-claims-and-policy-processing-clerks.career-worth",
@@ -8316,7 +8446,7 @@
                 ]
               },
               {
-                "answer": "中国、美国、全球与具体法域证据分别陈述；工资、就业、资格、安全和 AI 结论不得跨范围拼接。；保险理赔文员页面提供职业决策与安全试验信息，不替代所在地法律、医疗、金融、安全、执业或其他专业意见。；任何「证据不足」都只表示有界检索后未建立安全数据，不允许用代理或模型记忆伪造数字。本页只覆盖 O*NET/SOC 43-9041.00「Insurance Claims and Policy Processing Clerks」这一精确职业。",
+                "answer": "正文教学工单只练保单与材料交接，正式处理应按实际合同规则和权限。",
                 "id": "insurance-claims-and-policy-processing-clerks.faq.boundary",
                 "question": "页面使用边界是什么？",
                 "question_key": "career.faq.insurance-claims-and-policy-processing-clerks.boundary",
@@ -8496,7 +8626,7 @@
                 ],
                 "evidence_type": "official wage statistics",
                 "id": "nbs-wage",
-                "limitation": "行业平均工资不能替代精确职业分布。",
+                "limitation": "含奖金津补贴等工资项目。行业均值按就业单位覆盖，不提供岗位分位。",
                 "market": "中国",
                 "name": "国家统计局：2025年城镇单位就业人员年平均工资情况",
                 "period": "2025 wage data",
@@ -8698,20 +8828,16 @@
               },
               {
                 "details": [
-                  "三项代表核心任务等权的模型影响指数，非实际工时占比或失业概率。floor((75+50+75)/3+0.5)=67; fermatmind-ai-impact-v1; 2026-10-18.",
-                  "档位：0几乎无影响；25准备或记录辅助；50实质辅助；75大部分信息产出可由AI形成并复核；100所选任务近乎全可由AI完成且可独立验证。",
-                  "核对申请理赔资料 — 75/100; weight=1/3; insurance-claims-and-policy-processing-clerks.profile.responsibilities-block.4[0]",
-                  "核实信息并判断补件 — 50/100; weight=1/3; insurance-claims-and-policy-processing-clerks.profile.responsibilities-block.4[0]",
-                  "按规则录入更新与转交 — 75/100; weight=1/3; insurance-claims-and-policy-processing-clerks.profile.responsibilities-block.4[0]"
+                  "旧版编辑记录。现行公开正文按可复核任务分析。"
                 ],
                 "evidence_type": "编辑模型估算方法",
                 "id": "source-fermatmind-ai-rubric",
                 "limitation": "依据本页既有职业职责与AI任务分析作档位判断；不代表采用率、实测效果、岗位消失或个人失业概率，也不是斯坦福或其他外部机构官方分数；未使用实际工时权重，不假定未来机器人部署。",
-                "name": "FermatMind AI影响度估算方法 v1",
+                "name": "历史 AI 编辑评分登记",
                 "period": "2026-10-18",
                 "publisher": "FermatMind / 费马测试",
-                "scope": "本职业三项代表核心任务",
-                "url": "#career-ai-assessment-method"
+                "scope": "retired",
+                "url": null
               },
               {
                 "accessed_at": "2026-11-09",
@@ -8752,6 +8878,61 @@
                 "period": "2025–2035",
                 "publisher": "U.S. Bureau of Labor Statistics",
                 "url": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "第 22 至 25 条涉及资料补充、核定及通知。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch8-insurance",
+                "market": "技术文档／应用方法",
+                "name": "市场监管总局｜中华人民共和国保险法",
+                "period": "2026-11-28 查阅",
+                "publisher": "市场监管总局",
+                "scope": "第 22 至 25 条涉及资料补充、核定及通知。",
+                "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_4c715a53f3d4402c89f62ae77809f638.html"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "个人信息处理边界、目的、必要范围及安全责任。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch8-privacy",
+                "market": "技术文档／应用方法",
+                "name": "中央网信办｜中华人民共和国个人信息保护法",
+                "period": "2026-11-28 查阅",
+                "publisher": "中央网信办",
+                "scope": "个人信息处理边界、目的、必要范围及安全责任。",
+                "url": "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "起草与分析材料，验收需核原证与权限。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch8-chatgpt",
+                "market": "技术文档／应用方法",
+                "name": "OpenAI｜ChatGPT 功能说明",
+                "period": "2026-11-28 查阅",
+                "publisher": "OpenAI",
+                "scope": "起草与分析材料，验收需核原证与权限。",
+                "url": "https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "第 22 条核材料补充环节；教学字段卡按案号、附件、收件和确认状态逐列填。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "b8-claims-intake",
+                "market": "中国大陆",
+                "name": "市场监管总局｜中华人民共和国保险法",
+                "publisher": "市场监管总局",
+                "scope": "第 22 条核材料补充环节；教学字段卡按案号、附件、收件和确认状态逐列填。",
+                "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_4c715a53f3d4402c89f62ae77809f638.html"
               }
             ]
           },
@@ -8791,7 +8972,7 @@
     ],
     "components": {
       "adjacent_career_comparison_table": {
-        "conclusion": "相邻职业需要分别补足工具、资格和责任证据。",
+        "conclusion": "把受理时间线和补件清单作为一份工作样本，看看你更喜欢执行、复核还是对接客户。",
         "evidence_links": [
           {
             "href": {
@@ -8804,376 +8985,223 @@
             "label": "本职业来源"
           }
         ],
-        "evidence_note": "相邻关系只用于方向比较，不代表自动转岗或资格互认。",
-        "heading": "相邻职业比较",
-        "intro": "比较核心产出、责任边界和工作模式，不按名称互换。",
+        "evidence_note": "职业任务参照海外档案，方向名称按项目里的职责归纳。",
+        "heading": "同一职业的四条工作线",
+        "intro": "从不同团队交的文件和复核责任看方向。",
         "rows": [
           {
-            "关键区别": "核心产出是账单与款项的录入与过账。",
-            "更适合什么选择": "愿意做账款录入与过账时比较。",
-            "核心工作与产出": {
-              "$item": "insurance-claims-and-policy-processing-clerks.direction-comparison.adjacent-career-comparison-table.2",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "账单过账文员"
+            "关键区别": "变更人资格及授权先审",
+            "更适合什么选择": "擅长核资料生命周期",
+            "核心工作与产出": "批改、变更与电子回执",
+            "职业方向": "保单保全"
           },
           {
-            "关键区别": "核心产出是账簿记录、对账与财务资料整理。",
-            "更适合什么选择": "愿意做账簿与对账时比较。",
-            "核心工作与产出": {
-              "$item": "insurance-claims-and-policy-processing-clerks.direction-comparison.adjacent-career-comparison-table.3",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "簿记、会计与审计文员"
+            "关键区别": "区分已收和已齐",
+            "更适合什么选择": "喜欢给客户路径",
+            "核心工作与产出": "保单、报案及材料进件",
+            "职业方向": "理赔受理"
           },
           {
-            "关键区别": "核心产出是理赔责任、保单条款与调查判定。",
-            "更适合什么选择": "愿意作责任认定与调查时比较。",
-            "核心工作与产出": {
-              "$item": "insurance-claims-and-policy-processing-clerks.direction-comparison.adjacent-career-comparison-table.4",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "理赔核损员、审查员与调查员"
+            "关键区别": "会被服务时限约束",
+            "更适合什么选择": "习惯按优先级管理",
+            "核心工作与产出": "队列、退件和积压追踪",
+            "职业方向": "共享运营"
           },
           {
-            "关键区别": "核心产出是风险选择与承保条件判定。",
-            "更适合什么选择": "愿意做风险评估与承保时比较。",
-            "核心工作与产出": {
-              "$item": "insurance-claims-and-policy-processing-clerks.direction-comparison.adjacent-career-comparison-table.5",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "保险核保师"
+            "关键区别": "错误不一定源于客服",
+            "更适合什么选择": "能回看系统日志",
+            "核心工作与产出": "抽核状态与材料完整",
+            "职业方向": "保单质检"
           }
         ],
-        "transition": "下一步用可观察交付验证方向。"
+        "transition": "选一个自己愿意反复修改的交付物。"
       },
       "ai_impact_table": {
         "action_rows": [
           {
-            "人群": "入行者",
-            "应对重点": "练习可复核工作样本。"
+            "人群": "准备作品",
+            "应对重点": "对原件和案件归属"
           },
           {
-            "人群": "在岗者",
-            "应对重点": "保留过程与失败记录。"
+            "人群": "接手任务",
+            "应对重点": "核状态和送达记录"
           },
           {
-            "人群": "管理者",
-            "应对重点": "先定权限和停止条件。"
+            "人群": "负责验收",
+            "应对重点": "有权人核对内容和发送范围"
           }
         ],
-        "answer": {
-          "$item": "insurance-claims-and-policy-processing-clerks.ai-impact.ai-impact-table.2",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "answer": "OCR 可先提保单号，ChatGPT 可起补件通知。归属、收件时间、告知状态和身份信息须经人复核。",
         "authority_links": [
           {
-            "来源": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
-            },
-            "类型": "官方或研究来源",
-            "适用范围": "仅按来源原始口径使用",
-            "链接": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
-            }
+            "来源": "O*NET 职业任务档案",
+            "类型": "政府职业资料",
+            "适用范围": "美国职业职责与工作活动的对照。",
+            "链接": "https://www.onetonline.org/link/details/43-9041.00"
           },
           {
-            "来源": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
-            },
-            "类型": "官方或研究来源",
-            "适用范围": "仅按来源原始口径使用",
-            "链接": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
-            }
+            "来源": "NIST AI 600-1",
+            "类型": "风险框架",
+            "适用范围": "生成式 AI 可能给出貌似可信的错误；须用独立信息验收。",
+            "链接": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
           },
           {
-            "来源": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
-            },
-            "类型": "官方或研究来源",
-            "适用范围": "仅按来源原始口径使用",
-            "链接": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
-            }
+            "来源": "国际劳工组织｜生成式 AI 职业暴露",
+            "类型": "职业暴露模型",
+            "适用范围": "按任务做职业暴露估计，不能作岗位实际替代比例。",
+            "链接": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
           }
         ],
-        "difference_intro": {
-          "$item": "insurance-claims-and-policy-processing-clerks.ai-impact.ai-impact-table.4",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "difference_intro": "允许工具分类经批准的样例，身份证件、健康记录、保单和联系方式的处理按必要范围及权限。",
         "difference_rows": [
           {
-            "AI主要改变": "编辑建议：可试用信息整理，实际效果待验证",
-            "仍由人负责": "责任与授权",
-            "方向": "资料抽取与初筛"
+            "AI主要改变": "登记证据进入队列",
+            "仍由人负责": "对原件和案件归属",
+            "方向": "收材料"
           },
           {
-            "AI主要改变": "编辑建议：可试用信息整理，实际效果待验证",
-            "仍由人负责": "原始记录核对",
-            "方向": "核实与记录"
+            "AI主要改变": "找重复和待办",
+            "仍由人负责": "核状态和送达记录",
+            "方向": "维状态"
+          },
+          {
+            "AI主要改变": "写补件或进度话术",
+            "仍由人负责": "有权人核对内容和发送范围",
+            "方向": "答复"
+          },
+          {
+            "AI主要改变": "记录变更与审核状态",
+            "仍由人负责": "拿签审证据核受理时间线和补件清单的输出版本",
+            "方向": "交付记录"
           }
         ],
-        "evidence_intro": {
-          "$item": "insurance-claims-and-policy-processing-clerks.ai-impact.ai-impact-table.3",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "evidence_intro": "工具当前能力和交付判断来自不同证据。技术原件可从入行区打开。",
         "evidence_rows": [
           {
-            "使用限制": "全球研究不能替代本职业本地因果预测。",
-            "来源": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
-            },
-            "研究对象": "来源覆盖范围",
-            "结论": "仅支持有界判断",
-            "链接": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
-            }
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "O*NET 职业任务档案",
+            "研究对象": "政府职业资料",
+            "结论": "美国职业职责与工作活动的对照。",
+            "链接": "https://www.onetonline.org/link/details/43-9041.00"
           },
           {
-            "使用限制": "美国职业定义不直接等同中国岗位。",
-            "来源": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
-            },
-            "研究对象": "来源覆盖范围",
-            "结论": "仅支持有界判断",
-            "链接": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
-            }
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "NIST AI 600-1",
+            "研究对象": "风险框架",
+            "结论": "生成式 AI 可能给出貌似可信的错误；须用独立信息验收。",
+            "链接": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
           },
           {
-            "使用限制": "预测不是个人就业保证。",
-            "来源": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
-            },
-            "研究对象": "来源覆盖范围",
-            "结论": "仅支持有界判断",
-            "链接": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
-            }
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "国际劳工组织｜生成式 AI 职业暴露",
+            "研究对象": "职业暴露模型",
+            "结论": "按任务做职业暴露估计，不能作岗位实际替代比例。",
+            "链接": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
           }
         ],
         "heading": {
-          "$item": "insurance-claims-and-policy-processing-clerks.ai-impact.ai-impact-table.1",
+          "$item": "insurance-claims-and-policy-processing-clerks.display.ai_impact_table.registered",
           "block": "ai-impact",
           "copy_key": "career.item.ai-impact-table",
           "type": "prose"
         },
         "method_cards": [
           {
-            "含义": "先区分可辅助任务与最终责任。",
-            "概念": "任务能力"
+            "含义": "OCR 可提候选字段",
+            "概念": "候选草稿"
           },
           {
-            "含义": "技术演示不等于组织采用。",
-            "概念": "采用条件"
+            "含义": "重复催同一资料",
+            "概念": "出错信号"
           },
           {
-            "含义": "不能从任务暴露推导裁撤时间。",
-            "概念": "岗位结果"
+            "含义": "分状态显示，授权核赔再确认",
+            "概念": "复核动作"
           }
         ],
         "questions": [
           {
-            "回答": "不能从任务暴露推导岗位裁撤日期；本页不给出替代概率或时间表。",
-            "来源": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
-            },
-            "链接": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
-            },
-            "问题": "AI 会取代保险理赔文员岗位吗？"
+            "回答": "不能。工具说明和任务暴露研究无法估算国内本岗已经替代多少人。",
+            "来源": "本页任务复核",
+            "链接": null,
+            "问题": "能按工具说明估计国内本岗的替代份额吗？"
           },
           {
-            "回答": "不能。任务暴露、组织采用、生产率变化与岗位数量是四个不同测量对象，不能互相推导。",
-            "来源": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
-            },
-            "链接": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
-            },
-            "问题": "任务暴露能推导裁撤时间吗？"
+            "回答": "OCR 可提候选字段。",
+            "来源": "工具原件及任务分析",
+            "链接": null,
+            "问题": "最早可以让工具做哪步？"
           },
           {
-            "回答": "不能。信息核实、承保与理赔判定、付款授权必须由有权限人员按流程负责。",
-            "来源": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
-            },
-            "链接": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
-            },
-            "问题": "工具输出能替代核实与承保理赔判断吗？"
+            "回答": "重复催同一资料时要先暂停，核到件渠道、时间和附件号。",
+            "来源": "入行区交付边界",
+            "链接": null,
+            "问题": "什么情况下先暂停？"
           }
         ],
-        "responsibility_intro": {
-          "$item": "insurance-claims-and-policy-processing-clerks.ai-impact.ai-impact-table.5",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "responsibility_intro": "状态逐步核收件、资料齐备及核定结果，缺一个身份或权利条件时暂停该事项流转并转接。",
         "responsibility_steps": [
           {
-            "步骤": "核对输入",
-            "说明": "确认来源、权限和版本。"
+            "步骤": "检查输入",
+            "说明": "核到件渠道、时间和附件号"
           },
           {
-            "步骤": "限定任务",
-            "说明": "只在已知范围内辅助。"
+            "步骤": "验收产出",
+            "说明": "分状态显示，授权核赔再确认"
           },
           {
-            "步骤": "人工复核",
-            "说明": "责任人复核输出。"
+            "步骤": "决定交付",
+            "说明": "核案号和保单号后才归档"
           },
           {
-            "步骤": "记录升级",
-            "说明": "异常立即停止并上报。"
+            "步骤": "追踪版本",
+            "说明": "拿签审证据核受理时间线和补件清单的输出版本"
           }
         ],
         "risk_rows": [
           {
-            "为什么重要": "会放大错误结论。",
-            "控制方式": "核对原始材料。",
-            "风险": "错误输入"
+            "为什么重要": "重复催同一资料",
+            "控制方式": "核到件渠道、时间和附件号",
+            "风险": "回执未落地"
           },
           {
-            "为什么重要": "会改变责任边界。",
-            "控制方式": "按授权链处理。",
-            "风险": "权限越界"
+            "为什么重要": "过早给客户结论",
+            "控制方式": "分状态显示，授权核赔再确认",
+            "风险": "已收当已核定"
           },
           {
-            "为什么重要": "可能遗漏例外。",
-            "控制方式": "保留人工判断。",
-            "风险": "自动化误读"
+            "为什么重要": "泄露或错付风险",
+            "控制方式": "核案号和保单号后才归档",
+            "风险": "资料归错案件"
           }
         ],
         "task_rows": [
           {
-            "人的控制点": "核对原始记录与失败模式。",
-            "任务": "整理记录",
-            "工作方向": "资料抽取",
-            "当前变化": {
-              "$item": "insurance-claims-and-policy-processing-clerks.ai-impact.ai-impact-table.7",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            }
+            "人的控制点": "对原件和案件归属",
+            "任务": "登记证据进入队列",
+            "工作方向": "收材料",
+            "当前变化": "OCR 可提候选字段"
           },
           {
-            "人的控制点": {
-              "$item": "insurance-claims-and-policy-processing-clerks.ai-impact.ai-impact-table.8",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            },
-            "任务": "执行核心任务",
-            "工作方向": "核实与补件",
-            "当前变化": "辅助信息汇总"
+            "人的控制点": "核状态和送达记录",
+            "任务": "找重复和待办",
+            "工作方向": "维状态",
+            "当前变化": "规则可生成提示"
           },
           {
-            "人的控制点": "按法定授权和指挥链升级。",
-            "任务": "关键判断",
-            "工作方向": "录入与记录",
-            "当前变化": "不作自动授权"
+            "人的控制点": "有权人核对内容和发送范围",
+            "任务": "写补件或进度话术",
+            "工作方向": "答复",
+            "当前变化": "ChatGPT 可草拟中性语言"
           },
           {
-            "人的控制点": "由责任人确认结论。",
-            "任务": "形成复盘记录",
-            "工作方向": "合规与升级",
-            "当前变化": "可能辅助整理"
+            "人的控制点": "拿签审证据核受理时间线和补件清单的输出版本",
+            "任务": "记录变更与审核状态",
+            "工作方向": "交付记录",
+            "当前变化": "工具可整理版本与备注草稿"
           }
         ],
-        "transition": {
-          "$item": "insurance-claims-and-policy-processing-clerks.ai-impact.ai-impact-table.6",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        }
+        "transition": "如果要比较一道实际工序，先留一版可追溯的受理时间线和补件清单。"
       },
       "boundary_notice": [
         {
@@ -9301,125 +9329,69 @@
         "heading": "保险理赔文员的工作对象与 AI 边界"
       },
       "career_path_block": {
-        "boundary": "入口要求、执照、训练和最终责任由具体法域、机构或雇主核验。",
+        "boundary": "用题设和公开资料练习。雇主筛选、作品授权与对外交付按实际项目分别核对。",
         "competence_ladder": [
           {
-            "description": "确认来源、权限和版本。",
-            "stage": "输入核对"
+            "description": "批改、变更与电子回执",
+            "stage": "理解交付物"
           },
           {
-            "description": "遵守停止和升级条件。",
-            "stage": "过程控制"
+            "description": "已收材料里哪份不能进本案",
+            "stage": "做一件可复核作品"
           },
           {
-            "description": "形成可复核记录。",
-            "stage": "结果复盘"
+            "description": "区分已收和已齐",
+            "stage": "参与跨方评审"
           },
           {
-            "description": "在授权范围内扩展。",
-            "stage": "责任扩展"
+            "description": "抽核状态与材料完整",
+            "stage": "承担完整交付"
           }
         ],
-        "direct_answer": {
-          "$item": "insurance-claims-and-policy-processing-clerks.path.career-path-block.2",
-          "block": "path",
-          "copy_key": "career.item.career-path-block",
-          "type": "prose"
-        },
+        "direct_answer": "准备一份受理日志，示范重复材料识别、缺件归因和升级通知。投前核班次、反馈职责、敏感数据访问。",
+        "entry_heading": "先做一次纸面验收",
         "heading": {
-          "$item": "insurance-claims-and-policy-processing-clerks.path.career-path-block.1",
+          "$item": "insurance-claims-and-policy-processing-clerks.display.career_path_block.registered",
           "block": "path",
           "copy_key": "career.item.career-path-block",
           "type": "prose"
         },
         "locale_requirements": {
-          "credential_boundary": {
-            "$item": "insurance-claims-and-policy-processing-clerks.path.career-path-block.4",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          },
-          "jurisdiction": "中国大陆 / 美国",
-          "summary": {
-            "$item": "insurance-claims-and-policy-processing-clerks.path.career-path-block.3",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          }
+          "credential_boundary": "学历、岗位授权和作品能力分开看。",
+          "jurisdiction": "中国大陆岗位。",
+          "summary": "一页受理时间线和补件清单足以开始，保留修改记录。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
-            },
-            "id": "insurance-claims-and-policy-processing-clerks.display.source.0",
-            "label": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
-            },
-            "scope": "O*NET 工作情境与任务为美国精确职业口径，不设定中国资格。"
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_4c715a53f3d4402c89f62ae77809f638.html",
+            "id": "b8-claims-intake",
+            "label": "市场监管总局｜中华人民共和国保险法",
+            "scope": "第 22 条核材料补充环节；教学字段卡按案号、附件、收件和确认状态逐列填。"
           },
           {
-            "href": {
-              "$source": "mohrss-wage",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
-            },
-            "id": "insurance-claims-and-policy-processing-clerks.display.source.1",
-            "label": {
-              "$source": "mohrss-wage",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
-            },
-            "scope": "生成式 AI 任务暴露与转型边界，不是自动化率或企业部署证据。"
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_4c715a53f3d4402c89f62ae77809f638.html",
+            "id": "b6-insurance",
+            "label": "市场监管总局｜中华人民共和国保险法",
+            "scope": "第 22 至 25 条涉及资料补充、核定及通知。 工单中的输入值为教学合成。"
           },
           {
-            "href": {
-              "$source": "nbs-wage",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
-            },
-            "id": "insurance-claims-and-policy-processing-clerks.display.source.2",
-            "label": {
-              "$source": "nbs-wage",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
-            },
-            "scope": "信息安全与隐私保护一般要求，不是职业准入规则。"
+            "href": "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm",
+            "id": "b6-privacy",
+            "label": "中央网信办｜中华人民共和国个人信息保护法",
+            "scope": "个人信息处理边界、目的、必要范围及安全责任。"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
-            },
-            "id": "insurance-claims-and-policy-processing-clerks.display.source.3",
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
-            },
-            "scope": "中国行业与企业薪酬调查采用较宽口径，不能替代本职业精确工资。"
+            "href": "https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview",
+            "id": "b6-chatgpt",
+            "label": "OpenAI｜ChatGPT 功能说明",
+            "scope": "起草与分析材料，验收需核原证与权限。"
+          },
+          {
+            "href": "https://www.onetonline.org/link/details/43-9041.00",
+            "id": "b4-role-evidence",
+            "label": "O*NET｜职业任务与工作环境",
+            "scope": "用于核对本岗日常工作与环境。"
           }
         ],
         "tracks": [
@@ -9427,123 +9399,103 @@
             "id": "entry-and-trial",
             "stages": [
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": {
-                  "$item": "insurance-claims-and-policy-processing-clerks.path.career-path-block.7",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "readiness_evidence": {
-                  "$item": "insurance-claims-and-policy-processing-clerks.path.career-path-block.6",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "responsibility": {
-                  "$item": "insurance-claims-and-policy-processing-clerks.path.career-path-block.5",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "role": "入口与试验阶段 1"
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "批改、变更与电子回执",
+                "role": "理解交付物"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": {
-                  "$item": "insurance-claims-and-policy-processing-clerks.path.career-path-block.8",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "readiness_evidence": "保留可复核交付。",
-                "responsibility": "按岗位授权完成职责。",
-                "role": "入口与试验阶段 2"
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "变更人资格及授权先审",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "补足工具、资格和责任证据。",
-                "readiness_evidence": "保留可复核交付。",
-                "responsibility": "按岗位授权完成职责。",
-                "role": "入口与试验阶段 3"
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "擅长核资料生命周期",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "补足工具、资格和责任证据。",
-                "readiness_evidence": "保留可复核交付。",
-                "responsibility": "按岗位授权完成职责。",
-                "role": "入口与试验阶段 4"
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责保单保全交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": "入口与试验"
+            "title": "保单保全"
           },
           {
             "id": "independent-processing",
             "stages": [
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "补足工具、资格和责任证据。",
-                "readiness_evidence": "保留可复核交付。",
-                "responsibility": "按岗位授权完成职责。",
-                "role": "独立交付阶段 1"
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "保单、报案及材料进件",
+                "role": "理解交付物"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "补足工具、资格和责任证据。",
-                "readiness_evidence": "保留可复核交付。",
-                "responsibility": "按岗位授权完成职责。",
-                "role": "独立交付阶段 2"
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "区分已收和已齐",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "补足工具、资格和责任证据。",
-                "readiness_evidence": "保留可复核交付。",
-                "responsibility": "按岗位授权完成职责。",
-                "role": "独立交付阶段 3"
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "喜欢给客户路径",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "补足工具、资格和责任证据。",
-                "readiness_evidence": "保留可复核交付。",
-                "responsibility": "按岗位授权完成职责。",
-                "role": "独立交付阶段 4"
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责理赔受理交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": "独立处理"
+            "title": "理赔受理"
           },
           {
             "id": "expanded-responsibility",
             "stages": [
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "补足工具、资格和责任证据。",
-                "readiness_evidence": "保留可复核交付。",
-                "responsibility": "按岗位授权完成职责。",
-                "role": "扩大责任阶段 1"
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "队列、退件和积压追踪",
+                "role": "理解交付物"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "补足工具、资格和责任证据。",
-                "readiness_evidence": "保留可复核交付。",
-                "responsibility": "按岗位授权完成职责。",
-                "role": "扩大责任阶段 2"
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "会被服务时限约束",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "补足工具、资格和责任证据。",
-                "readiness_evidence": "保留可复核交付。",
-                "responsibility": "按岗位授权完成职责。",
-                "role": "扩大责任阶段 3"
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "习惯按优先级管理",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "补足工具、资格和责任证据。",
-                "readiness_evidence": "保留可复核交付。",
-                "responsibility": "按岗位授权完成职责。",
-                "role": "扩大责任阶段 4"
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责共享运营交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": "扩大责任"
+            "title": "共享运营"
           }
         ]
       },
@@ -9552,134 +9504,46 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": {
-              "$item": "insurance-claims-and-policy-processing-clerks.profile.career-quick-answers-block.8",
-              "block": "profile",
-              "copy_key": "career.item.career-quick-answers-block",
-              "type": "prose"
-            },
+            "answer": "主要交批改、变更与电子回执。",
             "key": "qa3",
-            "question": "保险后台入门作品可以怎么做？",
+            "question": "每天要交什么？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "对象",
+                  "label": "交接重点",
                   "secondary_value": null,
-                  "value": "保单与理赔表单、投保人与代理人资料、规则"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "输入",
-                  "secondary_value": null,
-                  "value": "申请与理赔资料、规则版本、处理与付款授权"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "交付",
-                  "secondary_value": null,
-                  "value": "表单与录入记录、核实与差异清单、补件记录"
+                  "value": "变更人资格及授权先审"
                 }
               ]
             }
           },
           {
-            "answer": {
-              "$item": "insurance-claims-and-policy-processing-clerks.profile.career-quick-answers-block.9",
-              "block": "profile",
-              "copy_key": "career.item.career-quick-answers-block",
-              "type": "prose"
-            },
+            "answer": "把绩效和保证合同款分开，查款项触发日期。",
             "key": "qa2",
-            "question": "理赔文员和核赔、核保有什么区别？",
+            "question": "怎样核一份录用报价？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "闭环",
+                  "label": "定级证据",
                   "secondary_value": null,
-                  "value": "资料、核实、处理与复核"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤一",
-                  "secondary_value": null,
-                  "value": "核对申请与理赔资料"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤二",
-                  "secondary_value": null,
-                  "value": "核实信息"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤三",
-                  "secondary_value": null,
-                  "value": "判断补件"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤四",
-                  "secondary_value": null,
-                  "value": "按规则录入与更新"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤五",
-                  "secondary_value": null,
-                  "value": "提交或转交"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤六",
-                  "secondary_value": null,
-                  "value": "记录与复盘"
+                  "value": "本人贡献、复核和交件记录"
                 }
               ]
             }
           },
           {
-            "answer": "资格、授权和签字责任仍由具体法域、机构或雇主核验；培训或证书不自动授予承保与理赔决定权限。",
+            "answer": "选一件小作品，把第一次未通过的原因写清。",
             "key": "qa1",
-            "question": "资格边界是什么？",
+            "question": "用什么看看能否继续？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "边界",
+                  "label": "可保存的记录",
                   "secondary_value": null,
-                  "value": "需独立核验"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "法域",
-                  "secondary_value": null,
-                  "value": "按适用规则确认"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "机构",
-                  "secondary_value": null,
-                  "value": "按授权链确认"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "训练",
-                  "secondary_value": null,
-                  "value": "按岗位要求确认"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "责任",
-                  "secondary_value": null,
-                  "value": "由责任人确认"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "证据",
-                  "secondary_value": null,
-                  "value": "保留可复核记录"
+                  "value": "受理时间线和补件清单"
                 }
               ]
             }
@@ -9688,107 +9552,87 @@
         "schema_version": "career.quick_answers.v1"
       },
       "career_risk_cards": {
-        "boundary": "最终处置由适用法域、机构授权链和责任人确定。",
+        "boundary": "超出当前权限的变更交给责任人确认。",
         "context_links": [
           {
             "href": "#career-visual-group-risk",
             "label": "查看风险模块"
           }
         ],
-        "direct_answer": "风险必须按触发、后果、控制和升级边界处理。",
-        "evidence_scope": "风险情景为基于职业任务的编辑分析；来源支持任务背景，不证明事故率或法定许可。具体资格与授权须核所在地规则。",
-        "heading": "保险理赔文员的工作风险与边界",
+        "direct_answer": "重复催同一资料。",
+        "evidence_scope": "依据可见交付和复核记录判断风险。",
+        "heading": {
+          "$item": "insurance-claims-and-policy-processing-clerks.display.career_risk_cards.registered",
+          "block": "risk",
+          "copy_key": "career.item.career-risk-cards",
+          "type": "prose"
+        },
         "risks": [
           {
-            "affected_roles": "保险理赔文员",
-            "consequence": "可能造成错误处理与后续争议。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "重复催同一资料",
             "evidence_refs": [
               "insurance-claims-and-policy-processing-clerks.display.source.3"
             ],
             "id": "risk-1",
-            "mitigation": "按清单核实并记录差异与补件要求。",
-            "scenario": "投保人信息、保额或理赔资料缺失或不一致而未核实。",
-            "title": {
-              "$item": "insurance-claims-and-policy-processing-clerks.risk.career-risk-cards.1",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "核到件渠道、时间和附件号",
+            "scenario": "回执未落地发生时",
+            "title": "回执未落地"
           },
           {
-            "affected_roles": "保险理赔文员",
-            "consequence": "可能造成台账错误与追溯失效。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "过早给客户结论",
             "evidence_refs": [
               "insurance-claims-and-policy-processing-clerks.display.source.3"
             ],
             "id": "risk-2",
-            "mitigation": "双人复核或抽样复核、保留原始资料与变更线索。",
-            "scenario": "录入与原始资料不符、版本失控或更新未同步。",
-            "title": {
-              "$item": "insurance-claims-and-policy-processing-clerks.risk.career-risk-cards.2",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "分状态显示，授权核赔再确认",
+            "scenario": "已收当已核定发生时",
+            "title": "已收当已核定"
           },
           {
-            "affected_roles": "保险理赔文员",
-            "consequence": "可能造成合规风险与客户损失。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "泄露或错付风险",
             "evidence_refs": [
               "insurance-claims-and-policy-processing-clerks.display.source.3"
             ],
             "id": "risk-3",
-            "mitigation": "按规则与授权链处理、疑难项提交有权限人员。",
-            "scenario": "超出岗位权限解释承保范围、作出理赔或赔付结论。",
-            "title": {
-              "$item": "insurance-claims-and-policy-processing-clerks.risk.career-risk-cards.3",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "核案号和保单号后才归档",
+            "scenario": "资料归错案件发生时",
+            "title": "资料归错案件"
           },
           {
-            "affected_roles": "保险理赔文员",
-            "consequence": "可能造成合规风险与权益受损。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "版本变化传不到下游",
             "evidence_refs": [
               "insurance-claims-and-policy-processing-clerks.display.source.3"
             ],
             "id": "risk-4",
-            "mitigation": "按最小必要与授权范围处理、留存处理记录并遵守信息安全要求。",
-            "scenario": "投保人与理赔资料在未授权范围内处理、共享或外发。",
-            "title": {
-              "$item": "insurance-claims-and-policy-processing-clerks.risk.career-risk-cards.4",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "对照交件包、审签与最新版",
+            "scenario": "工序交接发生时",
+            "title": "工序交接"
           },
           {
-            "affected_roles": "保险理赔文员",
-            "consequence": "可能造成批量错误与返工。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "修改工时或权限超过约定",
             "evidence_refs": [
               "insurance-claims-and-policy-processing-clerks.display.source.3"
             ],
             "id": "risk-5",
-            "mitigation": "按流程分批处理并保留复核记录。",
-            "scenario": "处理时限压力下跳过核实或复核步骤。",
-            "title": {
-              "$item": "insurance-claims-and-policy-processing-clerks.risk.career-risk-cards.5",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "先计改动范围后找负责人批准",
+            "scenario": "范围追加发生时",
+            "title": "范围追加"
           },
           {
-            "affected_roles": "保险理赔文员",
-            "consequence": "可能越过保单条款、专业意见或组织授权。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "只能展示草稿，无法复核实际结果",
             "evidence_refs": [
               "insurance-claims-and-policy-processing-clerks.display.source.3"
             ],
             "id": "risk-6",
-            "mitigation": "先停止相关步骤，把事实、影响与待决问题交接给有权限的责任人。",
-            "scenario": "资料、规则或授权条件不足时仍继续推进。",
-            "title": "授权与记录风险"
+            "mitigation": "补原始记录才继续交付",
+            "scenario": "证据缺口发生时",
+            "title": "证据缺口"
           }
         ],
         "schema_version": "career.work_risk.v1",
@@ -9809,7 +9653,7 @@
               "field": "name",
               "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
             },
-            "scope": "O*NET 工作情境与任务为美国精确职业口径，不设定中国资格。"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": {
@@ -9827,7 +9671,7 @@
               "field": "name",
               "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
             },
-            "scope": "生成式 AI 任务暴露与转型边界，不是自动化率或企业部署证据。"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": {
@@ -9845,7 +9689,7 @@
               "field": "name",
               "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
             },
-            "scope": "信息安全与隐私保护一般要求，不是职业准入规则。"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": {
@@ -9863,169 +9707,100 @@
               "field": "name",
               "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
             },
-            "scope": "中国行业与企业薪酬调查采用较宽口径，不能替代本职业精确工资。"
+            "scope": "任务、风险或工作制度对照。"
           }
         ]
       },
       "career_snapshot_primary_locale": {
+        "callout": "比待遇时先锁劳动合同主体，再算保证收入、变量和兑现日期。",
         "salary": {
           "bls_table": [
             {
-              "指标": "中国大陆薪资口径",
-              "数值": "暂无安全数值",
-              "说明": "有界检索未建立安全映射。"
+              "指标": "单位行业",
+              "数值": "金融业",
+              "说明": "先核用人单位的登记主业，再选择可比统计行。"
             },
             {
-              "指标": "中国大陆薪资口径",
-              "数值": "暂无安全数值",
-              "说明": "有界检索未建立安全映射。"
+              "指标": "资料期",
+              "数值": "2025 年，2026 年 5 月 15 日发布。",
+              "说明": "用表 2 和表 5 区分城镇非私营与私营单位。"
             },
             {
-              "指标": "中国大陆薪资口径",
-              "数值": "暂无安全数值",
-              "说明": "有界检索未建立安全映射。"
+              "指标": "比较口径",
+              "数值": "税前工资总额，单位为元/年。",
+              "说明": "核发放月份、绩效与补贴，分开计算保底和变量。"
             }
           ],
-          "china_ai_row": {
-            "$item": "insurance-claims-and-policy-processing-clerks.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "insurance-claims-and-policy-processing-clerks.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
+          "china_ai_row": "工具能否提速由作品验收；实际报价由岗位职责和报酬条款决定。",
+          "china_class_row": "所属行业按用人单位主业归类",
           "china_edu_table": [
             {
-              "学历段": "证据不足：未建立安全映射（高中/中专）",
-              "岗位方向": "按机构公告核验",
-              "说明": "不使用代理数字。"
+              "学历段": "按招聘要求",
+              "岗位方向": "保单保全",
+              "说明": "批改、变更与电子回执"
             },
             {
-              "学历段": "证据不足：未建立安全映射（大专）",
-              "岗位方向": "按机构公告核验",
-              "说明": "不使用代理数字。"
+              "学历段": "按招聘要求",
+              "岗位方向": "理赔受理",
+              "说明": "保单、报案及材料进件"
             },
             {
-              "学历段": "证据不足：未建立安全映射（本科）",
-              "岗位方向": "按机构公告核验",
-              "说明": "不使用代理数字。"
+              "学历段": "按招聘要求",
+              "岗位方向": "共享运营",
+              "说明": "队列、退件和积压追踪"
             },
             {
-              "学历段": "证据不足：未建立安全映射（其他）",
-              "岗位方向": "按具体法域核验",
-              "说明": "不使用代理数字。"
+              "学历段": "按招聘要求",
+              "岗位方向": "保单质检",
+              "说明": "抽核状态与材料完整"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "金融业（行业门类）",
-              "需求": "暂无安全数值"
+              "行业": "金融业",
+              "需求": "受雇行业参照，依单位实际登记的主业核对。"
             },
             {
-              "行业": "信息传输、软件和信息技术服务业（行业门类）",
-              "需求": "暂无安全数值"
+              "行业": "保险运营团队",
+              "需求": "核件量、班次、质检和保证月数。"
             },
             {
-              "行业": "其他未单列行业",
-              "需求": "暂无安全数值"
+              "行业": "绩效与其他收入",
+              "需求": "按合同逐项核兑现条件。"
             }
           ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_name_row": {
-            "$item": "insurance-claims-and-policy-processing-clerks.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "有界检索未建立安全数值；本项不是起薪、到手收入或个人报价。",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "ilo-genai",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "ilo-genai",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "中国大陆口径与美国、全球及具体单位分开，不能跨市场拼接。",
+          "china_intl": "美国区另列当地统计口径和数据期。",
+          "china_name_row": "大陆录用报价",
+          "china_open": "看底薪、件量或服务质量奖金和轮班补贴。问质检扣分是否按可控错误，退件和跨期补件怎么算。",
+          "china_open_note": "把每月保底额和时段补贴分算。可用一次从收件到审批的异常关闭记录举证向质检或流程岗升级。",
+          "china_ref": "国家统计局表2、表5｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "china_salary_note": "2025 年我国金融业城镇非私营／私营单位税前年均 211,164／140,451 元。本岗全国工资分布待核。",
           "china_salary_table": [
             {
-              "城市/区间": "证据不足：未建立安全映射",
-              "月薪参考": "暂无安全数值"
+              "城市/区间": "城镇非私营单位行业均值",
+              "年工资参照（行业/岗位大类）": {
+                "$fact": "batch8-nbs-public-2025",
+                "field": "display_value"
+              }
             },
             {
-              "城市/区间": "证据不足：未建立安全映射",
-              "月薪参考": "暂无安全数值"
+              "城市/区间": "城镇私营单位行业均值",
+              "年工资参照（行业/岗位大类）": {
+                "$fact": "batch8-nbs-private-2025",
+                "field": "display_value"
+              }
             },
             {
-              "城市/区间": "证据不足：未建立安全映射",
-              "月薪参考": "暂无安全数值"
+              "城市/区间": "全国职业级工资",
+              "年工资参照（行业/岗位大类）": "缺统一可比的职业分位表"
             }
           ],
-          "china_soc_row": {
-            "$item": "insurance-claims-and-policy-processing-clerks.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "ilo-genai",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "ilo-genai",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
+          "china_soc_row": "全国职业分位待核",
+          "sources_note": "行业均值包括各类从业人员。稿费、项目收入及特定录用报价需单独取证。",
           "ui": {
-            "ai_heading": "AI 与薪资判断边界",
-            "driver_heading": "影响因素",
-            "official_heading": "官方统计口径",
+            "ai_heading": "自动化后的复核责任",
+            "driver_heading": "待遇与岗级怎么核",
+            "official_heading": "大陆行业工资参照",
             "scenario_caption": "本情景仅用于说明口径，不是个人报价。",
             "scenario_heading": "情景化参考",
             "scenario_interpretation_label": "解释",
@@ -10061,137 +9836,42 @@
           {
             "指标": "薪资 · 10 分位",
             "数值": "37,560 美元/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "该行用于读受雇者工资分布。"
           },
           {
             "指标": "薪资 · 25 分位",
             "数值": "44,270 美元/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "低端分位是观察值。"
           },
           {
             "指标": "薪资 · 中位数",
             "数值": "49,230 美元/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "分位来自当期发布。"
           },
           {
             "指标": "薪资 · 75 分位",
             "数值": "60,490 美元/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "分位须按统计群体理解。"
           },
           {
             "指标": "薪资 · 90 分位",
             "数值": "73,590 美元/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "高端分位不能替个人报价。"
           },
           {
             "指标": "就业 · 规模",
             "数值": "239,100 人（2025，美国）",
-            "说明": "美国精确职业总体就业预测，非AI归因；不代表实时招聘样本或个人录用概率。"
+            "说明": "就业人数和受雇工资分母不同。"
           },
           {
             "指标": "就业 · 增长",
             "数值": "下降（-1%或更低的分组标签）（2025—2035）",
-            "说明": "美国精确职业总体就业预测，非AI归因；不代表实时招聘样本或个人录用概率。"
+            "说明": "预测描述未来区间。"
           },
           {
             "指标": "就业 · 空缺",
             "数值": "17,500 个/年（2025—2035，含增长与替补）",
-            "说明": "美国精确职业总体就业预测，非AI归因；不代表实时招聘样本或个人录用概率。"
+            "说明": "空缺包括替换需求。"
           }
         ],
         "boundary": "美国精确职业与更宽组口径必须分开；具体统计范围以来源标注为准，未取得的分位不等于零。",
@@ -10318,12 +9998,7 @@
           }
         ]
       },
-      "definition_block": {
-        "$item": "insurance-claims-and-policy-processing-clerks.profile.definition-block.1",
-        "block": "profile",
-        "copy_key": "career.item.definition-block",
-        "type": "prose"
-      },
+      "definition_block": "保单和理赔处理文员接收报案、变更或赔付资料，校验后登记队列，跟踪补正并交有权限的理赔人员。",
       "faq_block": {
         "items": {
           "$item": "insurance-claims-and-policy-processing-clerks.sources.faq.1",
@@ -10333,34 +10008,14 @@
         }
       },
       "fermat_decision_card": {
-        "caveat": {
-          "$item": "insurance-claims-and-policy-processing-clerks.quick-decision.fermat-decision-card.1",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "summary": {
-          "$item": "insurance-claims-and-policy-processing-clerks.quick-decision.fermat-decision-card.2",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "title": "保险理赔文员适合什么样的人？"
+        "caveat": "用实际工作习惯观察自己对这个岗位的兴趣。",
+        "summary": "读完后用纸笔交一次受理时间线和补件清单。",
+        "title": "先试一次再选方向"
       },
       "fit_decision_checklist": {
-        "boundary": "这是工作样本核对，不是人格诊断或录用结论。",
-        "how": {
-          "$item": "insurance-claims-and-policy-processing-clerks.quick-decision.fermat-decision-card.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "insurance-claims-and-policy-processing-clerks.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "boundary": "日常多是进件、追授权、纠正状态和回访。若不想承接反复咨询，更适合查勘或后台数据工作。",
+        "how": "按入行区四项评分核 P31 的去重、齐备、补件和答复，正式受理缺证时标未确认。",
+        "suit": "愿按时间、主体和材料版本核受理状态，能给客户说清下一步和反馈时点。"
       },
       "hero": {
         "h1": {
@@ -10369,9 +10024,7 @@
         "quick_answer": {
           "$subject": "summary"
         },
-        "title": {
-          "$subject": "name"
-        }
+        "title": "保单理赔文员做什么？从收件到交接的真实日常"
       },
       "market_signal_card": {
         "context_links": [
@@ -10380,12 +10033,7 @@
             "label": "查看市场信号"
           }
         ],
-        "direct_answer": {
-          "$item": "insurance-claims-and-policy-processing-clerks.market-signals.market-signal-card.2",
-          "block": "market-signals",
-          "copy_key": "career.item.market-signal-card",
-          "type": "prose"
-        },
+        "direct_answer": "错误不一定源于客服。",
         "heading": {
           "$item": "insurance-claims-and-policy-processing-clerks.market-signals.market-signal-card.1",
           "block": "market-signals",
@@ -10682,43 +10330,28 @@
             "watchout": "不能据此推导录用、资格或表现。"
           }
         ],
-        "boundary": "RIASEC、人格和能力工具不能替代资格、医疗、安全或雇主判断。",
-        "direct_answer": {
-          "$item": "insurance-claims-and-policy-processing-clerks.fit.riasec-fit-block.2",
-          "block": "fit",
-          "copy_key": "career.item.riasec-fit-block",
-          "type": "prose"
-        },
+        "boundary": "兴趣量表描述偏好。作品、岗位分工和招聘条件需要各自判断。",
+        "direct_answer": "从反复要做的工序判断自己愿不愿意继续。",
         "directions": [
           {
-            "direction": "表单与资料核对",
-            "fit_signals": "喜欢按清单核对资料的完整性与一致性。",
-            "watchouts": "缺失与不一致必须记录并补件。"
+            "direction": "保单保全",
+            "fit_signals": "擅长核资料生命周期",
+            "watchouts": "变更人资格及授权先审"
           },
           {
-            "direction": "保单与理赔录入",
-            "fit_signals": "愿意按规则完成录入与更新并保留记录。",
-            "watchouts": "规则版本变化需重新核对。"
+            "direction": "理赔受理",
+            "fit_signals": "喜欢给客户路径",
+            "watchouts": "区分已收和已齐"
           },
           {
-            "direction": "信息核实与补件",
-            "fit_signals": "愿意联系投保人或代理人获取缺失信息。",
-            "watchouts": "沟通口径需按机构规范。"
+            "direction": "共享运营",
+            "fit_signals": "习惯按优先级管理",
+            "watchouts": "会被服务时限约束"
           },
           {
-            "direction": "付款与转交处理",
-            "fit_signals": "愿意按授权处理小额付款或转交调查。",
-            "watchouts": "付款与转交权限需明确。"
-          },
-          {
-            "direction": "客户沟通与服务",
-            "fit_signals": "擅长在时限压力下回应客户询问。",
-            "watchouts": "不得越权解释承保范围。"
-          },
-          {
-            "direction": "信息与合规保护",
-            "fit_signals": "愿意按最小必要处理个人与金融信息。",
-            "watchouts": "信息安全要求按法规与机构制度。"
+            "direction": "保单质检",
+            "fit_signals": "能回看系统日志",
+            "watchouts": "错误不一定源于客服"
           }
         ],
         "heading": {
@@ -10729,69 +10362,54 @@
         },
         "questions": [
           {
-            "answer": "用安全工作样本和责任边界继续核对。",
-            "question": "喜欢哪些任务？"
+            "answer": "批改、变更与电子回执。",
+            "question": "开工时最关心哪件事？"
           },
           {
-            "answer": "用安全工作样本和责任边界继续核对。",
-            "question": "能否承受工作节奏？"
+            "answer": "区分已收和已齐。",
+            "question": "第二条方向有什么不同？"
           },
           {
-            "answer": "用安全工作样本和责任边界继续核对。",
-            "question": "是否愿意记录过程？"
+            "answer": "按入行区工单交一次验收单。",
+            "question": "怎么了解日常压力？"
           },
           {
-            "answer": "用安全工作样本和责任边界继续核对。",
-            "question": "能否在不确定时升级？"
+            "answer": "喜欢给客户路径。",
+            "question": "什么人会喜欢第二条线？"
           },
           {
-            "answer": "用安全工作样本和责任边界继续核对。",
-            "question": "是否理解授权边界？"
+            "answer": "分状态显示，授权核赔再确认。",
+            "question": "碰到差错先做什么？"
           },
           {
-            "answer": "用安全工作样本和责任边界继续核对。",
-            "question": "能否复盘失败？"
+            "answer": "纸面结果用于选择要不要继续练。",
+            "question": "纸面结果能说明什么？"
           },
           {
-            "answer": "用安全工作样本和责任边界继续核对。",
-            "question": "是否有可观察交付？"
+            "answer": "整理一次队列、退件和积压追踪，写一项怎么复核。",
+            "question": "第三条方向适合怎样练？"
           },
           {
-            "answer": "用安全工作样本和责任边界继续核对。",
-            "question": "下一步试验是什么？"
+            "answer": "能回看系统日志。",
+            "question": "什么人会喜欢第四条线？"
           }
         ],
         "schema_version": "career.fit_decision_center.v1",
         "signals": [
           {
-            "body": {
-              "$item": "insurance-claims-and-policy-processing-clerks.fit.riasec-fit-block.3",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            },
+            "body": "擅长核资料生命周期。",
             "id": "fit",
             "label": "积极信号",
             "tone": "positive"
           },
           {
-            "body": {
-              "$item": "insurance-claims-and-policy-processing-clerks.fit.riasec-fit-block.4",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            },
+            "body": "重复催同一资料。",
             "id": "caution",
             "label": "谨慎条件",
             "tone": "caution"
           },
           {
-            "body": {
-              "$item": "insurance-claims-and-policy-processing-clerks.fit.riasec-fit-block.5",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            },
+            "body": "完成纸面验收后挑一个工序继续练。",
             "id": "experiment",
             "label": "试验动作",
             "tone": "action"
@@ -10813,7 +10431,7 @@
               "field": "name",
               "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核工作任务。"
           },
           {
             "href": {
@@ -10830,7 +10448,7 @@
               "field": "name",
               "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核工作环境。"
           },
           {
             "href": {
@@ -10847,7 +10465,7 @@
               "field": "name",
               "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核雇主口径。"
           },
           {
             "href": {
@@ -10864,7 +10482,7 @@
               "field": "name",
               "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核技能训练。"
           },
           {
             "href": {
@@ -10881,7 +10499,7 @@
               "field": "name",
               "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核工作任务。"
           },
           {
             "href": {
@@ -10898,7 +10516,7 @@
               "field": "name",
               "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核工作环境。"
           },
           {
             "href": {
@@ -10915,7 +10533,7 @@
               "field": "name",
               "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核雇主口径。"
           },
           {
             "href": {
@@ -10932,7 +10550,7 @@
               "field": "name",
               "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核技能训练。"
           },
           {
             "href": {
@@ -10949,7 +10567,7 @@
               "field": "name",
               "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核工作任务。"
           },
           {
             "href": {
@@ -10966,7 +10584,7 @@
               "field": "name",
               "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核工作环境。"
           },
           {
             "href": {
@@ -10983,7 +10601,7 @@
               "field": "name",
               "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核雇主口径。"
           },
           {
             "href": {
@@ -11000,7 +10618,7 @@
               "field": "name",
               "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核技能训练。"
           },
           {
             "href": {
@@ -11017,7 +10635,7 @@
               "field": "name",
               "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核工作任务。"
           },
           {
             "href": {
@@ -11034,7 +10652,7 @@
               "field": "name",
               "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核工作环境。"
           },
           {
             "href": {
@@ -11051,7 +10669,7 @@
               "field": "name",
               "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核雇主口径。"
           },
           {
             "href": {
@@ -11068,20 +10686,14 @@
               "field": "name",
               "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核技能训练。"
           }
         ]
       },
       "primary_cta": {
         "entry_surface": "career_job_detail",
-        "href": {
-          "$link": "insurance-claims-and-policy-processing-clerks.navigation.links.1",
-          "block": "navigation",
-          "copy_key": "career.item.navigation-links",
-          "entry": "insurance-claims-and-policy-processing-clerks.navigation.1",
-          "field": "url"
-        },
-        "label": "测职业兴趣，探索工作活动",
+        "href": "/zh/tests/holland-career-interest-test-riasec",
+        "label": "查看我的职业兴趣",
         "source_page_type": "career_job_detail",
         "subject_key": {
           "$subject": "canonical_slug"
@@ -11091,39 +10703,9 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        {
-          "$join": [
-            {
-              "$item": "insurance-claims-and-policy-processing-clerks.profile.responsibilities-block.2",
-              "block": "profile",
-              "copy_key": "career.item.responsibilities-block",
-              "type": "list"
-            }
-          ],
-          "separator": "；"
-        },
-        {
-          "$join": [
-            {
-              "$item": "insurance-claims-and-policy-processing-clerks.profile.responsibilities-block.3",
-              "block": "profile",
-              "copy_key": "career.item.responsibilities-block",
-              "type": "list"
-            }
-          ],
-          "separator": "；"
-        },
-        {
-          "$join": [
-            {
-              "$item": "insurance-claims-and-policy-processing-clerks.profile.responsibilities-block.4",
-              "block": "profile",
-              "copy_key": "career.item.responsibilities-block",
-              "type": "list"
-            }
-          ],
-          "separator": "；"
-        }
+        "以 CRM、报案编号、保单号、「受理时间」和证据目录核记录，按权限查「保单批单」及状态。",
+        "追一次补件通知、「工单时限」及收发回执，区分客户未交、系统未入和核赔未判。涉及原件需登记存放。",
+        "用 Excel、「保单管理系统」交资料清单、接案回执、「状态日志」和「异常升级单」；经授权流程回复客户。"
       ],
       "riasec_fit_block": {
         "fit_interest": "活动偏好只能帮助设计试验，不能判断资格或表现。",
@@ -11134,29 +10716,42 @@
       "source_card": {
         "eeat_signals": {
           "author": "FermatMind research workflow",
-          "source": {
-            "$source": "ilo-genai",
-            "block": "source-register",
-            "copy_key": "career.item.published-sources",
-            "field": "name",
-            "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
-          },
-          "updated_at": {
-            "$source": "ilo-genai",
-            "block": "source-register",
-            "copy_key": "career.item.published-sources",
-            "field": "period",
-            "item": "insurance-claims-and-policy-processing-clerks.source-register.published.1"
-          }
+          "source": "官方职业资料、国家统计局和方法原件",
+          "updated_at": "2026-11-28"
         },
-        "note": "2026-10-11作者核对｜O*NET 43-9041.00提供职业任务与准备背景，国家工资页的2025分位为37,560 / 44,270 / 49,230 / 60,490 / 73,590美元/年；就业为2025基期、2025—2035预测。NBS表2/5只支持中国金融业行业平均年工资，不能替代本职业。AI分析是任务级编辑判断。共享登记、Hero和FAQ保留原口径，未宣称全页一致。"
+        "note": {
+          "$join": [
+            "工作任务、方法原件和工资资料按各自市场使用。试做数据为教学设定。",
+            {
+              "$link": "insurance-claims-and-policy-processing-clerks.navigation.links.1",
+              "block": "navigation",
+              "copy_key": "career.item.navigation-links",
+              "entry": "insurance-claims-and-policy-processing-clerks.navigation.1",
+              "field": "url"
+            }
+          ],
+          "separator": "\n"
+        },
+        "secondary_links": [
+          {
+            "href": "/zh/tests/holland-career-interest-test-riasec",
+            "label": "霍兰德职业兴趣测试（60 题）"
+          },
+          {
+            "href": "/zh/tests/career-planning-and-work-style-test",
+            "label": "职业测试（94 题）"
+          },
+          {
+            "href": "/zh/career/compare",
+            "label": "对照另一份职业"
+          },
+          {
+            "href": "/zh/career/interest-worksheet",
+            "label": "记录我的职业探索"
+          }
+        ]
       },
-      "work_context_block": {
-        "$item": "insurance-claims-and-policy-processing-clerks.profile.work-context-block.5",
-        "block": "profile",
-        "copy_key": "career.item.work-context-block",
-        "type": "prose"
-      }
+      "work_context_block": "寿险保全、财险案件受理和中后台质检不同。问公司时核是否轮班、渠道量和复杂案件转办。"
     },
     "contract_version": "career.detail.display.v1",
     "locale": "zh-CN",
@@ -11167,6 +10762,20 @@
         "id": "insurance-claims-and-policy-processing-clerks.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "insurance-claims-and-policy-processing-clerks.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "insurance-claims-and-policy-processing-clerks.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/zh/career/jobs/insurance-claims-and-policy-processing-clerks",
@@ -11285,30 +10894,42 @@
         ]
       },
       {
-        "derivation": "三项代表核心任务等权的模型影响指数，非实际工时占比或失业概率。floor((75+50+75)/3+0.5)=67; fermatmind-ai-impact-v1; 2026-10-18.",
-        "display_value": "67%",
-        "fact_id": "fermatmind-ai-impact-estimate",
-        "market": "不限定单一地区；依赖具体组织场景",
-        "measure": "AI影响度（编辑估算）",
-        "occupation_scope": "保险理赔文员",
-        "period": "2026-10-18 评估；2026年前后工具能力边界",
+        "derivation": null,
+        "display_value": "211,164元/年",
+        "fact_id": "batch8-nbs-public-2025",
+        "market": "中国大陆",
+        "measure": "城镇非私营单位就业人员税前年平均工资",
+        "occupation_scope": "金融业",
+        "period": "2025年统计，2026-05-15发布",
         "source_refs": [
-          "source-fermatmind-ai-rubric"
+          "nbs-wage"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "140,451元/年",
+        "fact_id": "batch8-nbs-private-2025",
+        "market": "中国大陆",
+        "measure": "城镇私营单位就业人员税前年平均工资",
+        "occupation_scope": "金融业",
+        "period": "2025年统计，2026-05-15发布",
+        "source_refs": [
+          "nbs-wage"
         ]
       }
     ]
   },
   "hero": {
     "ai": {
-      "availability": "available",
-      "fact_ref": "fermatmind-ai-impact-estimate",
+      "availability": "missing",
+      "fact_ref": null,
       "key": "ai",
-      "label": "AI影响度"
+      "label": "AI 改变哪些工序"
     },
     "badges": [
-      "保险理赔文员 · 资料核实、记录一致性与合规边界",
-      "来源范围 · 统计口径 · 人工复核",
-      "中国大陆精确职业工资缺口按证据保留"
+      "保单保全",
+      "理赔受理",
+      "共享运营"
     ],
     "metrics": [
       {
@@ -11347,17 +10968,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "了解理赔和保单文员怎样核材料、记录状态并转交异常，以及与定损、核保的分工。"
+      "text": "客户已经补过一次材料，系统却仍显示未齐。看保险理赔与保单处理文员如何确认收件时点、批改记录和待办，再比较保全、受理、共享运营及团队待遇。"
     },
     "title": {
       "availability": "available",
-      "text": "保险理赔与保单处理做什么：材料、系统和案件流转"
+      "text": "保单理赔文员做什么？从收件到交接的真实日常"
     }
   },
-  "source_content_sha256": "1bf6ffd9bc859a66ab6be68c4cc8920520f1ccd11a0d244d7cc48b3b9b8f6ead",
+  "source_content_sha256": "0b1fd77736b4c5d5f4d5b06337714b311db676e9acfed5c5681d250862bb5d46",
   "subject": {
     "canonical_slug": "insurance-claims-and-policy-processing-clerks",
     "name": "保险理赔与保单处理文员",
-    "summary": "保险理赔与保单处理文员检查材料完整性、录入或更新保单和案件信息，并按流程把异常转交有权限的人员。主要交付是准确的记录和清晰的状态；不默认负责最终核赔或风险承保。"
+    "summary": "电话里客户说附件昨天发过，理赔台账还是待补。你要核邮件收件与保单关联，再把问题交理赔复核，不能把还没审的案件说成已核定。"
   }
 }

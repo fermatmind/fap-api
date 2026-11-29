@@ -2,7 +2,10 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
-      "fact:fermatmind-ai-impact-estimate": {
+      "fact:batch10-nbs-private-2025": {
+        "status": "pending_mapping"
+      },
+      "fact:batch10-nbs-public-2025": {
         "status": "pending_mapping"
       },
       "fact:official-code": {
@@ -74,6 +77,15 @@
       "item:instructional-coordinators.direction-comparison.adjacent-career-comparison-table.5": {
         "status": "pending_mapping"
       },
+      "item:instructional-coordinators.display.ai_impact_table.registered": {
+        "status": "pending_mapping"
+      },
+      "item:instructional-coordinators.display.career_path_block.registered": {
+        "status": "pending_mapping"
+      },
+      "item:instructional-coordinators.display.career_risk_cards.registered": {
+        "status": "pending_mapping"
+      },
       "item:instructional-coordinators.fit.riasec-fit-block.1": {
         "status": "pending_mapping"
       },
@@ -138,6 +150,12 @@
         "status": "pending_mapping"
       },
       "item:instructional-coordinators.path.career-path-block.8": {
+        "status": "pending_mapping"
+      },
+      "item:instructional-coordinators.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:instructional-coordinators.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
       "item:instructional-coordinators.profile.career-quick-answers-block.8": {
@@ -7236,35 +7254,38 @@
             "mynextmove",
             "bls-teaching-ep"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "承担判断｜真正的适配来自能不能在同一项工作中同时完成三件事：把课程与教学做实（分析课程与标准、设计教学材料与培训、观察与反馈、评估与迭代，产出可复核的课程方案与教学记录）；把规范与合规管住（课程标准与法规依据、教师评价证据与程序、教材采购与预算权限、学生数据与个人信息边界，按机构与法规执行）；并承担可界定的岗位责任（对本人课程方案与建议负责，对课程标准解释、评价结论与采购批准请示或转交）。建议用一次可核验的体验（完成一份完全虚构的课程改进方案与培训计划）来检验，而不是仅依据兴趣问卷的结论。"
+              "承担判断｜真正的适配来自能不能在同一项工作中同时完成三件事：把课程与教学做实（分析课程与标准、设计教学材料与培训、观察与反馈、评估与迭代，产出可复核的课程方案与教学记录）；把规范与合规管住（课程标准与法规依据、教师评价证据与程序、教材采购与预算权限、学生数据与个人信息边界，按机构与法规执行）；并承担可界定的岗位责任（对本人课程方案与建议负责，对课程标准解释、评价结论与采购批准请示或转交）。建议用一次可核验的体验（完成一份完全教学设定的课程改进方案与培训计划）来检验，而不是仅依据兴趣问卷的结论。"
             ]
           },
           "id": "instructional-coordinators.quick-decision.fermat-decision-card.2",
           "source_refs": [
             "mynextmove"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "判断是否适合教学协调员，先用公开或模拟材料做一次可核验的演练：设定一个完全虚构的教学改进情境（例如为一批虚构课程做单元设计），写出从分析课程标准与需求、设计教学材料与活动、计划教师培训、观察与反馈、评估学习效果、到迭代与复盘的流程，标注每一步的核对点与可能出现的问题（课程与标准依据不足、教师评价证据不完整或程序不当、教材采购越权、学生数据或个人信息处理不当、成果依赖他人执行导致落地偏差）。完成后核对：是否把课程标准、评价程序、采购权限与数据边界作为不可省略项；是否把超出个人权限的课程标准解释或评价结论写成请示或转交；是否把过程留成可复核记录。全部材料须为虚构，不使用真实学生或教师评价数据。"
+              "判断是否适合教学协调员，先用公开或模拟材料做一次可核验的演练：设定一个完全教学设定的教学改进情境（例如为一批教学设定课程做单元设计），写出从分析课程标准与需求、设计教学材料与活动、计划教师培训、观察与反馈、评估学习效果、到迭代与复盘的流程，标注每一步的核对点与可能出现的问题（课程与标准依据不足、教师评价证据不完整或程序不当、教材采购越权、学生数据或个人信息处理不当、成果依赖他人执行导致落地偏差）。完成后核对：是否把课程标准、评价程序、采购权限与数据边界作为不可省略项；是否把超出个人权限的课程标准解释或评价结论写成请示或转交；是否把过程留成可复核记录。全部材料须为教学设定，不使用真实学生或教师评价数据。"
             ]
           },
           "id": "instructional-coordinators.quick-decision.fermat-decision-card.3",
           "source_refs": [
             "mynextmove"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7278,7 +7299,8 @@
           "source_refs": [
             "mynextmove"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -7302,7 +7324,8 @@
             "cn-teacher-luohu",
             "cn-teacher-recruit-2026"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7319,7 +7342,8 @@
           "source_refs": [
             "batch52-onet-core"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7333,7 +7357,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7362,14 +7387,15 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "选一个虚构课程单元，列目标、教师使用难点、课堂观察指标与改版计划。罗湖公办幼儿园一则公告分列专职教研员与教师，样本不能推其他学段条件。"
+              "选一个教学设定课程单元，列目标、教师使用难点、课堂观察指标与改版计划。罗湖公办幼儿园一则公告分列专职教研员与教师，样本不能推其他学段条件。"
             ]
           },
           "id": "instructional-coordinators.profile.career-quick-answers-block.8",
@@ -7378,7 +7404,8 @@
             "cn-teacher-luohu",
             "cn-teacher-recruit-2026"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7393,7 +7420,8 @@
             "onet-summary",
             "cn-teacher-luohu"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7473,7 +7501,8 @@
           "source_refs": [
             "onet-summary"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7487,7 +7516,8 @@
           "source_refs": [
             "onet-summary"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7501,7 +7531,8 @@
           "source_refs": [
             "onet-summary"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7515,7 +7546,8 @@
           "source_refs": [
             "onet-summary"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -7538,7 +7570,8 @@
             "onet-context",
             "internal-ai-rubric"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7552,7 +7585,8 @@
           "source_refs": [
             "onet-context"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7566,7 +7600,8 @@
           "source_refs": [
             "onet-context"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7580,7 +7615,8 @@
           "source_refs": [
             "onet-context"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7594,7 +7630,8 @@
           "source_refs": [
             "onet-context"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7608,7 +7645,8 @@
           "source_refs": [
             "onet-context"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7622,7 +7660,8 @@
           "source_refs": [
             "onet-context"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7636,6 +7675,18 @@
           "source_refs": [
             "onet-context"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.ai-impact-table",
+          "data": {
+            "paragraphs": [
+              "2026 年 AI 能接手哪些工序？"
+            ]
+          },
+          "id": "instructional-coordinators.display.ai_impact_table.registered",
           "type": "prose"
         }
       ]
@@ -7658,7 +7709,8 @@
           "source_refs": [
             "nbs-wages"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7672,7 +7724,8 @@
           "source_refs": [
             "nbs-wages"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7686,7 +7739,8 @@
           "source_refs": [
             "nbs-wages"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7700,7 +7754,8 @@
           "source_refs": [
             "nbs-wages"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -7739,7 +7794,8 @@
           "source_refs": [
             "onet-wages"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7837,7 +7893,8 @@
           "source_refs": [
             "mynextmove"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7851,7 +7908,8 @@
           "source_refs": [
             "mynextmove"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7865,21 +7923,23 @@
           "source_refs": [
             "mynextmove"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "试验动作｜用完全虚构的教学改进情境做一次演练：写一份单元设计与教学材料、计划一次教师培训、设计观察与评估记录；用可观察交付检验，而不是只凭兴趣问卷。"
+              "试验动作｜用完全教学设定的教学改进情境做一次演练：写一份单元设计与教学材料、计划一次教师培训、设计观察与评估记录；用可观察交付检验，而不是只凭兴趣问卷。"
             ]
           },
           "id": "instructional-coordinators.fit.riasec-fit-block.5",
           "source_refs": [
             "mynextmove"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7943,7 +8003,8 @@
           "source_refs": [
             "onet-context"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7957,7 +8018,8 @@
           "source_refs": [
             "onet-context"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7971,7 +8033,8 @@
           "source_refs": [
             "onet-context"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7985,7 +8048,8 @@
           "source_refs": [
             "onet-context"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7999,6 +8063,18 @@
           "source_refs": [
             "onet-context"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-risk-cards",
+          "data": {
+            "paragraphs": [
+              "教学协调员的工作风险与边界"
+            ]
+          },
+          "id": "instructional-coordinators.display.career_risk_cards.registered",
           "type": "prose"
         }
       ]
@@ -8022,7 +8098,8 @@
             "onet-education",
             "onet-job-zone"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8036,7 +8113,8 @@
           "source_refs": [
             "onet-education"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8050,7 +8128,8 @@
           "source_refs": [
             "onet-education"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8064,7 +8143,8 @@
           "source_refs": [
             "onet-education"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8078,35 +8158,38 @@
           "source_refs": [
             "onet-education"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "可复核证据｜用完全虚构的教学改进情境展示能力：课程与单元方案、教学材料、教师培训计划、观察与评估记录；不使用真实学生或教师评价数据，注明依据与假设。"
+              "可复核证据｜用完全教学设定的教学改进情境展示能力：课程与单元方案、教学材料、教师培训计划、观察与评估记录；不使用真实学生或教师评价数据，注明依据与假设。"
             ]
           },
           "id": "instructional-coordinators.path.career-path-block.6",
           "source_refs": [
             "onet-education"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "下一步动作｜完成一次虚构课程方案与培训计划，请有经验者挑战你的课程标准判断、评价程序与数据边界，并据此判断是否继续投入该方向；用可观察交付而不是课程名称证明能力。"
+              "下一步动作｜完成一次教学设定课程方案与培训计划，请有经验者挑战你的课程标准判断、评价程序与数据边界，并据此判断是否继续投入该方向；用可观察交付而不是课程名称证明能力。"
             ]
           },
           "id": "instructional-coordinators.path.career-path-block.7",
           "source_refs": [
             "onet-education"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8120,6 +8203,49 @@
           "source_refs": [
             "onet-education"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "entries": [
+              {
+                "id": "exercise-materials",
+                "values": [
+                  "高中数学「数据分析」教学记录。目标甲从数据表读趋势，目标乙解释样本结论边界；各以75%为班级达标。改版前同班两次整卷均分70、76，第二次20人中甲16、乙11。课程改版后尚未测量，也无对照组。",
+                  "四项各 1 分：甲乙达标率各一分，判适用结论一分，补测及交接一分。写目标、人数及证据用途。 0–2 分先补对应的基础工序；3–4 分且能解释暂缓条件，再试实际岗位的带教练习。",
+                  "按课标数学学科核心素养「数据分析」定位，两题与人数来自教学卡。"
+                ]
+              }
+            ]
+          },
+          "id": "instructional-coordinators.path.entry-work-sample-data.1",
+          "title": "纸面试做｜总分提高能否证明新课有效",
+          "type": "cards"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "甲读趋势 16÷20＝80%，达到班级线；乙说明推断范围 11÷20＝55%，低20个百分点。改版前整卷上升6分，不能评估改版。教研组补两个目标的同标准测评，记录比较班或限制；教师复写乙题，证据齐后再审推广。"
+            ]
+          },
+          "id": "instructional-coordinators.path.entry-work-sample-data.2",
+          "title": "纸面样答｜验收记录",
+          "type": "notice"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-path-block",
+          "data": {
+            "paragraphs": [
+              "从作品走到独立交付"
+            ]
+          },
+          "id": "instructional-coordinators.display.career_path_block.registered",
           "type": "prose"
         }
       ]
@@ -8156,7 +8282,8 @@
           "source_refs": [
             "onet-wages"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8177,7 +8304,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "可迁移能力｜相邻方向共享的基础包括：课程与教学分析、教学设计与培训、观察与评估、多方协调与沟通、记录与留痕；但每条路径都要补齐与新输出和责任相对应的工具、资格与责任证据。"
+              "可迁移能力｜相邻方向共享的基础包括：课程、教学分析、教学设计、培训、观察、评估、多方协调、沟通、记录与留痕；但每条路径都要补齐与新输出和责任相对应的工具、资格与责任证据。"
             ]
           },
           "id": "instructional-coordinators.market-signals.market-signal-card.4",
@@ -8191,7 +8318,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "能力缺口｜转向培训与发展经理、中小学教育管理者、培训与发展专员、教育、指导与职业顾问或高等教育教师等相邻方向，须补足新岗位的管理、行政、执照或教学研究证据；相邻关系只用于方向比较，不代表自动转岗或资格互认。"
+              "能力缺口｜转向培训、发展经理、中小学教育管理者、培训、发展专员、教育、指导与职业顾问或高等教育教师等相邻方向，须补足新岗位的管理、行政、执照或教学研究证据；相邻关系只用于方向比较，不代表自动转岗或资格互认。"
             ]
           },
           "id": "instructional-coordinators.market-signals.market-signal-card.5",
@@ -8214,7 +8341,7 @@
           "data": {
             "entries": [
               {
-                "answer": "O*NET 25-9031.00 的工作以计划、沟通、培训与记录为主：电子邮件 100% 每天、室内受控环境 100% 每天、面对面讨论 95% 每天、与他人持续接触 83%、工作周超过 40 小时 94%、协调或领导他人 61% 极其重要；决策自由 50% 很大自由、他人工作结果责任 50% 高责任。节奏受学年与项目周期驱动，成果需要他人执行才能见效。",
+                "answer": "核课程、课堂证据和教师资源，设计复测，跟版本改进。学期安排影响观察与反馈。",
                 "id": "instructional-coordinators.faq.1",
                 "question": "日常工作和工时如何？",
                 "question_key": "career.faq.instructional-coordinators.daily-work",
@@ -8224,7 +8351,7 @@
                 ]
               },
               {
-                "answer": "本职业以课程标准、教学材料与教师发展为核心，交付课程与单元方案、培训与评估记录。培训与发展经理以组织培训体系与团队管理为主，中小学教育管理者以学校运营与行政为主，培训与发展专员以面向员工的培训交付为主，教育、指导与职业顾问以面向学习者的指导为主，高等教育教师以教学与学术研究为主。应按核心产出、授权范围与责任边界判断，不能只按职位名称互换。",
+                "answer": "教师承担实际课堂，教研协调整理共性问题及课程证据，企业培训回岗位表现。",
                 "id": "instructional-coordinators.faq.2",
                 "question": "这个职业与相邻职业如何区分？",
                 "question_key": "career.faq.instructional-coordinators.role-comparison",
@@ -8234,7 +8361,7 @@
                 ]
               },
               {
-                "answer": "适配信号是能否围绕课程标准与教学材料稳定完成设计、培训、观察与评估，并在依据不足或冲突时升级，而不是人格标签。兴趣与人格工具只能帮助设计试验，不能判断录用资格或表现。",
+                "answer": "观察是否愿为一个目标重读学生作业、听教师反馈并重新设计。",
                 "id": "instructional-coordinators.faq.3",
                 "question": "什么信号说明我可能适合？",
                 "question_key": "career.faq.instructional-coordinators.fit",
@@ -8244,7 +8371,7 @@
                 ]
               },
               {
-                "answer": "生成式 AI 可辅助整理课程标准要点、生成教学材料与活动草稿、设计练习题与评价草稿、归纳教师反馈；但课程标准解释、评价结论、教师辅导判断、采购与预算决定以及学生数据合规处理仍由人员承担。任务暴露不等于岗位替代，也不等于已普遍采用，本页不给出替代概率或时间表。",
+                "answer": "AI 可起活动、题目和教案。课程目标、测评质量和学生资料仍由人员核。",
                 "id": "instructional-coordinators.faq.4",
                 "question": "AI 会如何影响这个职业？",
                 "question_key": "career.faq.instructional-coordinators.ai-impact",
@@ -8254,7 +8381,7 @@
                 ]
               },
               {
-                "answer": "工具输出不能替代课程标准解释与评价判断。人类必须回看课程标准、依据与原始记录并复核关键判断，并对课程认定、评价结论、教师辅导与学生数据合规承担责任。",
+                "answer": "教学要求、评价、可用学生记录和最终推广均需确认来源与适用范围。",
                 "id": "instructional-coordinators.faq.5",
                 "question": "哪些判断必须由人负责？",
                 "question_key": "career.faq.instructional-coordinators.human-control",
@@ -8264,7 +8391,7 @@
                 ]
               },
               {
-                "answer": "证据不足：中国统计表没有与 O*NET 25-9031.00 精确对应的教学协调员单职业工资，行业均值不能冒充中位数；本页展示缺失而不使用行业均值、招聘报价或美国数据代填。",
+                "answer": "中国按学校或真正雇主主业看行业参照。固定待遇、课题、绩效和教研岗位责任分别核。",
                 "id": "instructional-coordinators.faq.6",
                 "question": "中国大陆薪资证据是什么？",
                 "question_key": "career.faq.instructional-coordinators.china-pay",
@@ -8273,7 +8400,7 @@
                 ]
               },
               {
-                "answer": "按 O*NET 呈现的 BLS 2025 年数据（25-9031.00 精确职业）：中位年薪 77,440 美元、时薪中位 37.23 美元；O*NET 摘要页未列出 10/25/75/90 分位，本页不发布。OEWS 为雇主报告的工资、不含福利与奖金，中位数不等于起薪或个人实发收入。",
+                "answer": "美国 May 2025 OEWS 25-9031 中位年薪 77,440 美元，覆盖美国受雇人员。",
                 "id": "instructional-coordinators.faq.7",
                 "question": "美国薪资证据是什么？",
                 "question_key": "career.faq.instructional-coordinators.us-pay",
@@ -8283,7 +8410,7 @@
                 ]
               },
               {
-                "answer": "O*NET 准备信息显示该职业 Job Zone 第五级：多数要求研究生学历（60% 硕士、25% 学士、11% 硕士后证书），通常需要数年相关经验。进入该职业应结合学历、教学经验与可验证的课程作品；学历、证书、执照、岗位录用、机构授权与评价权限必须分别核对。",
+                "answer": "基础教研可先积累任教与评估，咨询或平台岗位看课程迭代、样本和测评训练。",
                 "id": "instructional-coordinators.faq.8",
                 "question": "入行和训练路径是什么？",
                 "question_key": "career.faq.instructional-coordinators.education-path",
@@ -8293,7 +8420,7 @@
                 ]
               },
               {
-                "answer": "主要风险包括课程标准依据、教师评价与辅导、采购与预算、学生数据与隐私四类。控制重点是把课程标准与法规依据、评价证据与程序、采购与预算权限，以及学生数据处理的最小必要与授权范围写清，并在依据、程序或授权条件不足时立即停止并上报。",
+                "answer": "防用不同班或不同目标题推因果，学生信息按最小范围处理。",
                 "id": "instructional-coordinators.faq.9",
                 "question": "主要风险和控制边界是什么？",
                 "question_key": "career.faq.instructional-coordinators.risk-boundary",
@@ -8303,7 +8430,7 @@
                 ]
               },
               {
-                "answer": "美国 BLS 表1.2：25-9031 2025 年就业约 248,700 人，预计 2035 年约 252,800 人，2025—2035 年变化 +1.6%，年均约 23,100 个空缺。人数为独立取整，空缺包含替换，不是当前招聘。",
+                "answer": "美国职业预测用于美国岗位背景；中国教研体系及岗位不同。",
                 "id": "instructional-coordinators.faq.10",
                 "question": "市场信号应如何理解？",
                 "question_key": "career.faq.instructional-coordinators.outlook-transition",
@@ -8314,7 +8441,7 @@
                 ]
               },
               {
-                "answer": "本页不给出就业或录用结论，而是提供可核验的试验路径：用完全虚构的教学改进情境检验课程设计、培训计划、观察与评估记录；用可观察交付判断是否继续，而不是只凭兴趣问卷或宣传。",
+                "answer": "做入行区甲乙目标比例题，能否核错项及改课计划用作品判断。",
                 "id": "instructional-coordinators.faq.11",
                 "question": "这个职业值得进一步试验吗？",
                 "question_key": "career.faq.instructional-coordinators.career-worth",
@@ -8324,7 +8451,7 @@
                 ]
               },
               {
-                "answer": "中国、美国、全球与具体法域证据分别陈述；工资、就业、资格、安全和 AI 结论不得跨范围拼接。；教学协调员页面提供职业决策与安全试验信息，不替代所在地法律、医疗、金融、安全、执业或其他专业意见。；任何「证据不足」都只表示有界检索后未建立安全数据，不允许用代理或模型记忆伪造数字。本页只覆盖 O*NET/SOC 25-9031.00「教学协调员」这一精确职业。",
+                "answer": "本页课堂及人数为教学输入，真实推广需试用、制度和权限支持。",
                 "id": "instructional-coordinators.faq.boundary",
                 "question": "页面使用边界是什么？",
                 "question_key": "career.faq.instructional-coordinators.boundary",
@@ -8488,7 +8615,7 @@
                 ],
                 "evidence_type": "official wage statistics",
                 "id": "nbs-wages",
-                "limitation": "未发布教学协调员单一职业的全国工资分布。",
+                "limitation": "含奖金津补贴等工资项目。行业均值按就业单位覆盖，不提供岗位分位。",
                 "market": "中国大陆",
                 "name": "2025年城镇单位就业人员年平均工资情况",
                 "period": "2025 annual average wages; published 2026-05-15; accessed 2026-08-31",
@@ -8738,20 +8865,16 @@
               },
               {
                 "details": [
-                  "三项代表核心任务等权的模型影响指数，非实际工时占比或失业概率。floor((50+75+25)/3+0.5)=50; fermatmind-ai-impact-v1; 2026-10-18.",
-                  "档位：0几乎无影响；25准备或记录辅助；50实质辅助；75大部分信息产出可由AI形成并复核；100所选任务近乎全可由AI完成且可独立验证。",
-                  "分析课程标准与教学需求 — 50/100; weight=1/3; instructional-coordinators.profile.responsibilities-block.4[0]",
-                  "设计教学材料与教师培训 — 75/100; weight=1/3; instructional-coordinators.profile.responsibilities-block.4[0]",
-                  "观察反馈并评估迭代 — 25/100; weight=1/3; instructional-coordinators.profile.responsibilities-block.4[0]"
+                  "旧版编辑记录。现行公开正文按可复核任务分析。"
                 ],
                 "evidence_type": "编辑模型估算方法",
                 "id": "source-fermatmind-ai-rubric",
                 "limitation": "依据本页既有职业职责与AI任务分析作档位判断；不代表采用率、实测效果、岗位消失或个人失业概率，也不是斯坦福或其他外部机构官方分数；未使用实际工时权重，不假定未来机器人部署。",
-                "name": "FermatMind AI影响度估算方法 v1",
+                "name": "历史 AI 编辑评分登记",
                 "period": "2026-10-18",
                 "publisher": "FermatMind / 费马测试",
-                "scope": "本职业三项代表核心任务",
-                "url": "#career-ai-assessment-method"
+                "scope": "retired",
+                "url": null
               },
               {
                 "accessed_at": "2026-11-09",
@@ -8818,6 +8941,89 @@
                 "publisher": "美国劳工部就业与培训管理局",
                 "scope": "exact",
                 "url": "https://creativecommons.org/licenses/by/4.0/"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "学科目标和学业质量，题设数据独立。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch10-hscurriculum",
+                "market": "技术文档／应用方法",
+                "name": "教育部｜普通高中课程方案和学科课程标准",
+                "period": "2026-11-28 查阅",
+                "publisher": "教育部",
+                "scope": "学科目标和学业质量，题设数据独立。",
+                "url": "https://www.moe.gov.cn/srcsite/A26/s8001/202006/t20200603_462199.html"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "数字应用、社会责任及专业发展框架。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch10-digital",
+                "market": "技术文档／应用方法",
+                "name": "教育部｜教师数字素养",
+                "period": "2026-11-28 查阅",
+                "publisher": "教育部",
+                "scope": "数字应用、社会责任及专业发展框架。",
+                "url": "https://www.moe.gov.cn/srcsite/A16/s3342/202302/W020230214594527529113.pdf"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "政策目标、使用场景及教育应用安全。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch10-educateai",
+                "market": "技术文档／应用方法",
+                "name": "教育部｜人工智能加教育行动计划",
+                "period": "2026-11-28 查阅",
+                "publisher": "教育部",
+                "scope": "政策目标、使用场景及教育应用安全。",
+                "url": "https://hudong.moe.gov.cn/srcsite/A16/s3342/202604/t20260410_1433240.html"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "草拟与处理样例，工具输出需按原文验收。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch10-chatgpt",
+                "market": "技术文档／应用方法",
+                "name": "OpenAI｜ChatGPT 功能说明",
+                "period": "2026-11-28 查阅",
+                "publisher": "OpenAI",
+                "scope": "草拟与处理样例，工具输出需按原文验收。",
+                "url": "https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "按任务分析暴露程度。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch10-ilo-occupation-exposure",
+                "market": "国际任务研究",
+                "name": "国际劳工组织｜生成式 AI 的职业任务暴露",
+                "period": "2025",
+                "publisher": "国际劳工组织",
+                "scope": "对职业任务暴露建模，不能推出本地实际替代比例。",
+                "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "第9、10项涉及基本遴选要求、地方细化和专兼职人员。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "b10-basic-research",
+                "market": "中国大陆",
+                "name": "教育部｜关于加强和改进新时代基础教育教研工作的意见",
+                "publisher": "教育部",
+                "scope": "第9、10项涉及基本遴选要求、地方细化和专兼职人员。",
+                "url": "https://www.moe.gov.cn/srcsite/A06/s3321/201911/t20191128_409950.html"
               }
             ]
           },
@@ -8857,7 +9063,7 @@
     ],
     "components": {
       "adjacent_career_comparison_table": {
-        "conclusion": "相邻职业需要分别补足工具、资格和责任证据。",
+        "conclusion": "把课程目标及测评核验表作为一份工作样本，看看你更喜欢执行、复核还是对接客户。",
         "evidence_links": [
           {
             "href": {
@@ -8870,376 +9076,223 @@
             "label": "本职业来源"
           }
         ],
-        "evidence_note": "相邻关系只用于方向比较，不代表自动转岗或资格互认。",
-        "heading": "相邻职业比较",
-        "intro": "比较核心产出、责任边界和工作模式，不按名称互换。",
+        "evidence_note": "职业任务参照海外档案，方向名称按项目里的职责归纳。",
+        "heading": "同一职业的四条工作线",
+        "intro": "从不同团队交的文件和复核责任看方向。",
         "rows": [
           {
-            "关键区别": "核心产出是组织培训体系、预算与团队管理。",
-            "更适合什么选择": "愿意承担培训体系与团队管理时比较。",
-            "核心工作与产出": {
-              "$item": "instructional-coordinators.direction-comparison.adjacent-career-comparison-table.2",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "培训与发展经理"
+            "关键区别": "要进课堂和跟改",
+            "更适合什么选择": "能给可执行反馈",
+            "核心工作与产出": "课标对照、课例和备课",
+            "职业方向": "学校教研"
           },
           {
-            "关键区别": "核心产出是学校运营、教师管理与政策执行。",
-            "更适合什么选择": "愿意承担学校行政与运营责任时比较。",
-            "核心工作与产出": {
-              "$item": "instructional-coordinators.direction-comparison.adjacent-career-comparison-table.3",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "中小学教育管理者"
+            "关键区别": "样本不宜外推",
+            "更适合什么选择": "愿维护共同口径",
+            "核心工作与产出": "跨校观察及教师发展",
+            "职业方向": "区域教研"
           },
           {
-            "关键区别": "核心产出是面向员工的培训项目设计与交付。",
-            "更适合什么选择": "愿意做企业培训交付时比较。",
-            "核心工作与产出": {
-              "$item": "instructional-coordinators.direction-comparison.adjacent-career-comparison-table.4",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "培训与发展专员"
+            "关键区别": "教学审核和课程委员会分工",
+            "更适合什么选择": "擅长做证据映射",
+            "核心工作与产出": "课程目标、评估和资源",
+            "职业方向": "高校课程建设"
           },
           {
-            "关键区别": "核心产出是面向学习者的指导与升学就业建议。",
-            "更适合什么选择": "愿意做学习者指导与咨询时比较。",
-            "核心工作与产出": {
-              "$item": "instructional-coordinators.direction-comparison.adjacent-career-comparison-table.5",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "教育、指导与职业顾问"
+            "关键区别": "效果要回工作应用",
+            "更适合什么选择": "喜欢测任务表现",
+            "核心工作与产出": "岗位需求、课程和训后验证",
+            "职业方向": "企业培训设计"
           }
         ],
-        "transition": "下一步用可观察交付验证方向。"
+        "transition": "选一个自己愿意反复修改的交付物。"
       },
       "ai_impact_table": {
         "action_rows": [
           {
-            "人群": "入行者",
-            "应对重点": "练习可复核工作样本。"
+            "人群": "准备作品",
+            "应对重点": "核目标、版本及适龄性"
           },
           {
-            "人群": "在岗者",
-            "应对重点": "保留过程与失败记录。"
+            "人群": "接手任务",
+            "应对重点": "人工校分母、样本及判分"
           },
           {
-            "人群": "管理者",
-            "应对重点": "先定权限和停止条件。"
+            "人群": "负责验收",
+            "应对重点": "教研组核复测风险"
           }
         ],
-        "answer": {
-          "$item": "instructional-coordinators.ai-impact.ai-impact-table.2",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "answer": "ChatGPT 可起活动、题库和教案。教师或教研员回课堂证据核课程目标、判分标准与学生隐私。",
         "authority_links": [
           {
-            "来源": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "instructional-coordinators.source-register.published.1"
-            },
-            "类型": "官方或研究来源",
-            "适用范围": "仅按来源原始口径使用",
-            "链接": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "instructional-coordinators.source-register.published.1"
-            }
+            "来源": "O*NET 职业任务档案",
+            "类型": "政府职业资料",
+            "适用范围": "美国职业职责与工作活动的对照。",
+            "链接": "https://www.onetonline.org/link/details/25-9031.00"
           },
           {
-            "来源": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "instructional-coordinators.source-register.published.1"
-            },
-            "类型": "官方或研究来源",
-            "适用范围": "仅按来源原始口径使用",
-            "链接": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "instructional-coordinators.source-register.published.1"
-            }
+            "来源": "NIST AI 600-1",
+            "类型": "风险框架",
+            "适用范围": "生成式 AI 可能给出貌似可信的错误；须用独立信息验收。",
+            "链接": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
           },
           {
-            "来源": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "instructional-coordinators.source-register.published.1"
-            },
-            "类型": "官方或研究来源",
-            "适用范围": "仅按来源原始口径使用",
-            "链接": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "instructional-coordinators.source-register.published.1"
-            }
+            "来源": "国际劳工组织｜生成式 AI 职业暴露",
+            "类型": "职业暴露模型",
+            "适用范围": "按任务做职业暴露估计，不能作岗位实际替代比例。",
+            "链接": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
           }
         ],
-        "difference_intro": {
-          "$item": "instructional-coordinators.ai-impact.ai-impact-table.4",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "difference_intro": "只用公开或合成学生材料，避免从答卷猜学习动机或用隐私归类。",
         "difference_rows": [
           {
-            "AI主要改变": "编辑建议：可试用信息整理，实际效果待验证",
-            "仍由人负责": "责任与授权",
-            "方向": "课程与材料设计"
+            "AI主要改变": "起母题和活动",
+            "仍由人负责": "核目标、版本及适龄性",
+            "方向": "课程设计"
           },
           {
-            "AI主要改变": "编辑建议：可试用信息整理，实际效果待验证",
-            "仍由人负责": "原始记录核对",
-            "方向": "观察与评估记录"
+            "AI主要改变": "整理测评数据",
+            "仍由人负责": "人工校分母、样本及判分",
+            "方向": "评估"
+          },
+          {
+            "AI主要改变": "起培训及调整建议",
+            "仍由人负责": "教研组核复测风险",
+            "方向": "改进"
+          },
+          {
+            "AI主要改变": "记录变更与审核状态",
+            "仍由人负责": "拿签审证据核课程目标及测评核验表的输出版本",
+            "方向": "交付记录"
           }
         ],
-        "evidence_intro": {
-          "$item": "instructional-coordinators.ai-impact.ai-impact-table.3",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "evidence_intro": "工具当前能力和交付判断来自不同证据。技术原件可从入行区打开。",
         "evidence_rows": [
           {
-            "使用限制": "美国工作情境不替代中国安全法规。 不测量AI采用、效率或薪酬因果。",
-            "来源": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "instructional-coordinators.source-register.published.1"
-            },
-            "研究对象": "教学协调员职业任务与准备背景",
-            "结论": "支持任务背景；AI辅助判断由作者作条件分析",
-            "链接": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "instructional-coordinators.source-register.published.1"
-            }
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "O*NET 职业任务档案",
+            "研究对象": "政府职业资料",
+            "结论": "美国职业职责与工作活动的对照。",
+            "链接": "https://www.onetonline.org/link/details/25-9031.00"
           },
           {
-            "使用限制": "美国职业定义不建立中国准入或工资口径。 不测量AI采用、效率或薪酬因果。",
-            "来源": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "instructional-coordinators.source-register.published.1"
-            },
-            "研究对象": "教学协调员职业任务与准备背景",
-            "结论": "支持任务背景；AI辅助判断由作者作条件分析",
-            "链接": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "instructional-coordinators.source-register.published.1"
-            }
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "NIST AI 600-1",
+            "研究对象": "风险框架",
+            "结论": "生成式 AI 可能给出貌似可信的错误；须用独立信息验收。",
+            "链接": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
           },
           {
-            "使用限制": "教育分布不等于每个雇主的硬性要求。 不测量AI采用、效率或薪酬因果。",
-            "来源": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "instructional-coordinators.source-register.published.1"
-            },
-            "研究对象": "教学协调员职业任务与准备背景",
-            "结论": "支持任务背景；AI辅助判断由作者作条件分析",
-            "链接": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "instructional-coordinators.source-register.published.1"
-            }
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "国际劳工组织｜生成式 AI 职业暴露",
+            "研究对象": "职业暴露模型",
+            "结论": "按任务做职业暴露估计，不能作岗位实际替代比例。",
+            "链接": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
           }
         ],
         "heading": {
-          "$item": "instructional-coordinators.ai-impact.ai-impact-table.1",
+          "$item": "instructional-coordinators.display.ai_impact_table.registered",
           "block": "ai-impact",
           "copy_key": "career.item.ai-impact-table",
           "type": "prose"
         },
         "method_cards": [
           {
-            "含义": "先区分可辅助任务与最终责任。",
-            "概念": "任务能力"
+            "含义": "模型可拟初稿",
+            "概念": "候选草稿"
           },
           {
-            "含义": "技术演示不等于组织采用。",
-            "概念": "采用条件"
+            "含义": "掩盖关键目标",
+            "概念": "出错信号"
           },
           {
-            "含义": "不能从任务暴露推导裁撤时间。",
-            "概念": "岗位结果"
+            "含义": "保样本和同一标准",
+            "概念": "复核动作"
           }
         ],
         "questions": [
           {
-            "回答": "不能从任务暴露推导岗位裁撤日期；本页不给出替代概率或时间表。 属本页责任边界建议，来源不测量替代率。",
-            "来源": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "instructional-coordinators.source-register.published.1"
-            },
-            "链接": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "instructional-coordinators.source-register.published.1"
-            },
-            "问题": "AI 会取代教学协调员岗位吗？"
+            "回答": "不能。工具说明和任务暴露研究无法估算国内本岗已经替代多少人。",
+            "来源": "本页任务复核",
+            "链接": null,
+            "问题": "能按工具说明估计国内本岗的替代份额吗？"
           },
           {
-            "回答": "不能。任务暴露、组织采用、生产率变化与岗位数量是四个不同测量对象，不能互相推导。 属本页责任边界建议，来源不测量替代率。",
-            "来源": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "instructional-coordinators.source-register.published.1"
-            },
-            "链接": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "instructional-coordinators.source-register.published.1"
-            },
-            "问题": "任务暴露能推导裁撤时间吗？"
+            "回答": "模型可拟初稿。",
+            "来源": "工具原件及任务分析",
+            "链接": null,
+            "问题": "最早可以让工具做哪步？"
           },
           {
-            "回答": "不能。课程标准解释、评价结论与数据合规判断必须由人负责。 属本页责任边界建议，来源不测量替代率。",
-            "来源": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "instructional-coordinators.source-register.published.1"
-            },
-            "链接": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "instructional-coordinators.source-register.published.1"
-            },
-            "问题": "工具输出能替代课程标准与评价判断吗？"
+            "回答": "掩盖关键目标时要先暂停，分目标核达标。",
+            "来源": "入行区交付边界",
+            "链接": null,
+            "问题": "什么情况下先暂停？"
           }
         ],
-        "responsibility_intro": {
-          "$item": "instructional-coordinators.ai-impact.ai-impact-table.5",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "responsibility_intro": "把同一目标放进课堂任务和复测，按一致分母看达标变化。",
         "responsibility_steps": [
           {
-            "步骤": "核对输入",
-            "说明": "确认来源、权限和版本。"
+            "步骤": "检查输入",
+            "说明": "分目标核达标"
           },
           {
-            "步骤": "限定任务",
-            "说明": "只在已知范围内辅助。"
+            "步骤": "验收产出",
+            "说明": "保样本和同一标准"
           },
           {
-            "步骤": "人工复核",
-            "说明": "责任人复核输出。"
+            "步骤": "决定交付",
+            "说明": "使用最少数据及授权"
           },
           {
-            "步骤": "记录升级",
-            "说明": "异常立即停止并上报。"
+            "步骤": "追踪版本",
+            "说明": "拿签审证据核课程目标及测评核验表的输出版本"
           }
         ],
         "risk_rows": [
           {
-            "为什么重要": "会放大错误结论。",
-            "控制方式": "核对原始材料。",
-            "风险": "错误输入"
+            "为什么重要": "掩盖关键目标",
+            "控制方式": "分目标核达标",
+            "风险": "只看平均分"
           },
           {
-            "为什么重要": "会改变责任边界。",
-            "控制方式": "按授权链处理。",
-            "风险": "权限越界"
+            "为什么重要": "提高或降低看似真实",
+            "控制方式": "保样本和同一标准",
+            "风险": "不同班混统计"
           },
           {
-            "为什么重要": "可能遗漏例外。",
-            "控制方式": "保留人工判断。",
-            "风险": "自动化误读"
+            "为什么重要": "不必要暴露",
+            "控制方式": "使用最少数据及授权",
+            "风险": "越权处理学生数据"
           }
         ],
         "task_rows": [
           {
-            "人的控制点": "核对原始记录与失败模式。",
-            "任务": "整理记录",
-            "工作方向": "课程与材料",
-            "当前变化": {
-              "$item": "instructional-coordinators.ai-impact.ai-impact-table.7",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            }
+            "人的控制点": "核目标、版本及适龄性",
+            "任务": "起母题和活动",
+            "工作方向": "课程设计",
+            "当前变化": "模型可拟初稿"
           },
           {
-            "人的控制点": {
-              "$item": "instructional-coordinators.ai-impact.ai-impact-table.8",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            },
-            "任务": "执行核心任务",
-            "工作方向": "培训与辅导",
-            "当前变化": "辅助信息汇总"
+            "人的控制点": "人工校分母、样本及判分",
+            "任务": "整理测评数据",
+            "工作方向": "评估",
+            "当前变化": "表格可计算"
           },
           {
-            "人的控制点": "按法定授权和指挥链升级。",
-            "任务": "关键判断",
-            "工作方向": "观察与评估",
-            "当前变化": "不作自动授权"
+            "人的控制点": "教研组核复测风险",
+            "任务": "起培训及调整建议",
+            "工作方向": "改进",
+            "当前变化": "ChatGPT 可归纳"
           },
           {
-            "人的控制点": "由责任人确认结论。",
-            "任务": "形成复盘记录",
-            "工作方向": "复盘与记录",
-            "当前变化": "可能辅助整理"
+            "人的控制点": "拿签审证据核课程目标及测评核验表的输出版本",
+            "任务": "记录变更与审核状态",
+            "工作方向": "交付记录",
+            "当前变化": "工具可整理版本与备注草稿"
           }
         ],
-        "transition": {
-          "$item": "instructional-coordinators.ai-impact.ai-impact-table.6",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        }
+        "transition": "如果要比较一道实际工序，先留一版可追溯的课程目标及测评核验表。"
       },
       "boundary_notice": [
         {
@@ -9374,125 +9427,69 @@
         "heading": "教学协调员的工作对象与 AI 边界"
       },
       "career_path_block": {
-        "boundary": "入口要求、执照、训练和最终责任由具体法域、机构或雇主核验。",
+        "boundary": "用题设和公开资料练习。雇主筛选、作品授权与对外交付按实际项目分别核对。",
         "competence_ladder": [
           {
-            "description": "确认来源、权限和版本。",
-            "stage": "输入核对"
+            "description": "课标对照、课例和备课",
+            "stage": "理解交付物"
           },
           {
-            "description": "遵守停止和升级条件。",
-            "stage": "过程控制"
+            "description": "总分提高能否证明新课有效",
+            "stage": "做一件可复核作品"
           },
           {
-            "description": "形成可复核记录。",
-            "stage": "结果复盘"
+            "description": "样本不宜外推",
+            "stage": "参与跨方评审"
           },
           {
-            "description": "在授权范围内扩展。",
-            "stage": "责任扩展"
+            "description": "岗位需求、课程和训后验证",
+            "stage": "承担完整交付"
           }
         ],
-        "direct_answer": {
-          "$item": "instructional-coordinators.path.career-path-block.2",
-          "block": "path",
-          "copy_key": "career.item.career-path-block",
-          "type": "prose"
-        },
+        "direct_answer": "拿一份公开课程标准做目标、活动和评价蓝图，把课堂观察、结果证据和复测试做放在同一页。",
+        "entry_heading": "先做一次纸面验收",
         "heading": {
-          "$item": "instructional-coordinators.path.career-path-block.1",
+          "$item": "instructional-coordinators.display.career_path_block.registered",
           "block": "path",
           "copy_key": "career.item.career-path-block",
           "type": "prose"
         },
         "locale_requirements": {
-          "credential_boundary": {
-            "$item": "instructional-coordinators.path.career-path-block.4",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          },
-          "jurisdiction": "中国大陆 / 美国",
-          "summary": {
-            "$item": "instructional-coordinators.path.career-path-block.3",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          }
+          "credential_boundary": "学历、岗位授权和作品能力分开看。",
+          "jurisdiction": "中国大陆岗位。",
+          "summary": "一页课程目标及测评核验表足以开始，保留修改记录。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "instructional-coordinators.source-register.published.1"
-            },
-            "id": "instructional-coordinators.display.source.0",
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "instructional-coordinators.source-register.published.1"
-            },
-            "scope": "中国行业平均工资不能替代本职业精确工资。"
+            "href": "https://www.moe.gov.cn/srcsite/A26/s8001/202006/t20200603_462199.html",
+            "id": "b6-hscurriculum",
+            "label": "教育部｜普通高中课程方案和学科课程标准",
+            "scope": "学科目标和学业质量，题设数据独立。 工单中的输入值为教学合成。"
           },
           {
-            "href": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "instructional-coordinators.source-register.published.1"
-            },
-            "id": "instructional-coordinators.display.source.1",
-            "label": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "instructional-coordinators.source-register.published.1"
-            },
-            "scope": "O*NET 工作情境与技能为美国精确职业口径，不设定中国资格。"
+            "href": "https://www.moe.gov.cn/srcsite/A16/s3342/202302/W020230214594527529113.pdf",
+            "id": "b6-digital",
+            "label": "教育部｜教师数字素养",
+            "scope": "数字应用、社会责任及专业发展框架。"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "instructional-coordinators.source-register.published.1"
-            },
-            "id": "instructional-coordinators.display.source.2",
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "instructional-coordinators.source-register.published.1"
-            },
-            "scope": "O*NET 25-9031.00 精确职业范围，不建立中国映射。"
+            "href": "https://hudong.moe.gov.cn/srcsite/A16/s3342/202604/t20260410_1433240.html",
+            "id": "b6-educateai",
+            "label": "教育部｜人工智能加教育行动计划",
+            "scope": "政策目标、使用场景及教育应用安全。"
           },
           {
-            "href": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "instructional-coordinators.source-register.published.1"
-            },
-            "id": "instructional-coordinators.display.source.3",
-            "label": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "instructional-coordinators.source-register.published.1"
-            },
-            "scope": "O*NET 教育准备信息为美国典型路径，不替代任职审查或执照。"
+            "href": "https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview",
+            "id": "b6-chatgpt",
+            "label": "OpenAI｜ChatGPT 功能说明",
+            "scope": "草拟与处理样例，工具输出需按原文验收。"
+          },
+          {
+            "href": "https://www.moe.gov.cn/srcsite/A06/s3321/201911/t20191128_409950.html",
+            "id": "b10-basic-research",
+            "label": "教育部｜关于加强和改进新时代基础教育教研工作的意见",
+            "scope": "第9、10项涉及基本遴选要求、地方细化和专兼职人员。"
           }
         ],
         "tracks": [
@@ -9500,123 +9497,103 @@
             "id": "entry-and-trial",
             "stages": [
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": {
-                  "$item": "instructional-coordinators.path.career-path-block.7",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "readiness_evidence": {
-                  "$item": "instructional-coordinators.path.career-path-block.6",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "responsibility": {
-                  "$item": "instructional-coordinators.path.career-path-block.5",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "role": "入口与试验阶段 1"
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "课标对照、课例和备课",
+                "role": "理解交付物"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": {
-                  "$item": "instructional-coordinators.path.career-path-block.8",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "readiness_evidence": "保留可复核交付。",
-                "responsibility": "按岗位授权完成职责。",
-                "role": "入口与试验阶段 2"
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "要进课堂和跟改",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "补足工具、资格和责任证据。",
-                "readiness_evidence": "保留可复核交付。",
-                "responsibility": "按岗位授权完成职责。",
-                "role": "入口与试验阶段 3"
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "能给可执行反馈",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "补足工具、资格和责任证据。",
-                "readiness_evidence": "保留可复核交付。",
-                "responsibility": "按岗位授权完成职责。",
-                "role": "入口与试验阶段 4"
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责学校教研交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": "入口与试验"
+            "title": "学校教研"
           },
           {
             "id": "independent-design",
             "stages": [
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "补足工具、资格和责任证据。",
-                "readiness_evidence": "保留可复核交付。",
-                "responsibility": "按岗位授权完成职责。",
-                "role": "独立交付阶段 1"
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "跨校观察及教师发展",
+                "role": "理解交付物"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "补足工具、资格和责任证据。",
-                "readiness_evidence": "保留可复核交付。",
-                "responsibility": "按岗位授权完成职责。",
-                "role": "独立交付阶段 2"
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "样本不宜外推",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "补足工具、资格和责任证据。",
-                "readiness_evidence": "保留可复核交付。",
-                "responsibility": "按岗位授权完成职责。",
-                "role": "独立交付阶段 3"
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "愿维护共同口径",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "补足工具、资格和责任证据。",
-                "readiness_evidence": "保留可复核交付。",
-                "responsibility": "按岗位授权完成职责。",
-                "role": "独立交付阶段 4"
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责区域教研交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": "独立课程设计"
+            "title": "区域教研"
           },
           {
             "id": "expanded-responsibility",
             "stages": [
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "补足工具、资格和责任证据。",
-                "readiness_evidence": "保留可复核交付。",
-                "responsibility": "按岗位授权完成职责。",
-                "role": "扩大责任阶段 1"
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "课程目标、评估和资源",
+                "role": "理解交付物"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "补足工具、资格和责任证据。",
-                "readiness_evidence": "保留可复核交付。",
-                "responsibility": "按岗位授权完成职责。",
-                "role": "扩大责任阶段 2"
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "教学审核和课程委员会分工",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "补足工具、资格和责任证据。",
-                "readiness_evidence": "保留可复核交付。",
-                "responsibility": "按岗位授权完成职责。",
-                "role": "扩大责任阶段 3"
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "擅长做证据映射",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "补足工具、资格和责任证据。",
-                "readiness_evidence": "保留可复核交付。",
-                "responsibility": "按岗位授权完成职责。",
-                "role": "扩大责任阶段 4"
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责高校课程建设交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": "扩大责任"
+            "title": "高校课程建设"
           }
         ]
       },
@@ -9625,134 +9602,46 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": {
-              "$item": "instructional-coordinators.profile.career-quick-answers-block.8",
-              "block": "profile",
-              "copy_key": "career.item.career-quick-answers-block",
-              "type": "prose"
-            },
+            "answer": "主要交课标对照、课例和备课。",
             "key": "qa3",
-            "question": "应聘课程支持或教研岗，可以准备什么？",
+            "question": "每天要交什么？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "对象",
+                  "label": "交接重点",
                   "secondary_value": null,
-                  "value": "课程标准与教学材料、教师培训、评估与学生数据"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "输入",
-                  "secondary_value": null,
-                  "value": "课程标准与法规依据、需求与评价程序、采购与预算权限"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "交付",
-                  "secondary_value": null,
-                  "value": "课程与单元方案、培训与观察记录、评估结论"
+                  "value": "要进课堂和跟改"
                 }
               ]
             }
           },
           {
-            "answer": {
-              "$item": "instructional-coordinators.profile.career-quick-answers-block.9",
-              "block": "profile",
-              "copy_key": "career.item.career-quick-answers-block",
-              "type": "prose"
-            },
+            "answer": "把绩效和保证合同款分开，查款项触发日期。",
             "key": "qa2",
-            "question": "课程协调员和任课教师如何分工？",
+            "question": "怎样核一份录用报价？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "闭环",
+                  "label": "定级证据",
                   "secondary_value": null,
-                  "value": "依据、设计、评估与复盘"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤一",
-                  "secondary_value": null,
-                  "value": "分析课程标准与需求"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤二",
-                  "secondary_value": null,
-                  "value": "设计材料与培训"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤三",
-                  "secondary_value": null,
-                  "value": "观察与反馈"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤四",
-                  "secondary_value": null,
-                  "value": "评估与迭代"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤五",
-                  "secondary_value": null,
-                  "value": "记录与交接"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤六",
-                  "secondary_value": null,
-                  "value": "复盘与改进"
+                  "value": "本人贡献、复核和交件记录"
                 }
               ]
             }
           },
           {
-            "answer": "资格、授权和最终责任仍由具体法域、机构或雇主核验；课程或证书不自动授予执教、评价或管理权限。",
+            "answer": "选一件小作品，把第一次未通过的原因写清。",
             "key": "qa1",
-            "question": "资格边界是什么？",
+            "question": "用什么看看能否继续？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "边界",
+                  "label": "可保存的记录",
                   "secondary_value": null,
-                  "value": "需独立核验"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "法域",
-                  "secondary_value": null,
-                  "value": "按适用规则确认"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "机构",
-                  "secondary_value": null,
-                  "value": "按授权链确认"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "训练",
-                  "secondary_value": null,
-                  "value": "按岗位要求确认"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "责任",
-                  "secondary_value": null,
-                  "value": "由责任人确认"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "证据",
-                  "secondary_value": null,
-                  "value": "保留可复核记录"
+                  "value": "课程目标及测评核验表"
                 }
               ]
             }
@@ -9761,107 +9650,87 @@
         "schema_version": "career.quick_answers.v1"
       },
       "career_risk_cards": {
-        "boundary": "最终处置由适用法域、机构授权链和责任人确定。",
+        "boundary": "超出当前权限的变更交给责任人确认。",
         "context_links": [
           {
             "href": "#career-visual-group-risk",
             "label": "查看风险模块"
           }
         ],
-        "direct_answer": "风险必须按触发、后果、控制和升级边界处理。",
-        "evidence_scope": "风险情景为基于职业任务的编辑分析；来源支持任务背景，不证明事故率或法定许可。具体资格与授权须核所在地规则。",
-        "heading": "教学协调员的工作风险与边界",
+        "direct_answer": "掩盖关键目标。",
+        "evidence_scope": "依据可见交付和复核记录判断风险。",
+        "heading": {
+          "$item": "instructional-coordinators.display.career_risk_cards.registered",
+          "block": "risk",
+          "copy_key": "career.item.career-risk-cards",
+          "type": "prose"
+        },
         "risks": [
           {
-            "affected_roles": "教学协调员",
-            "consequence": "可能造成教学方向偏差与资源浪费。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "掩盖关键目标",
             "evidence_refs": [
               "instructional-coordinators.display.source.2"
             ],
             "id": "risk-1",
-            "mitigation": "核对课程标准与法规依据、保留依据与版本、异常时停止并升级。",
-            "scenario": "课程与标准依据不足、版本或适用对象不清。",
-            "title": {
-              "$item": "instructional-coordinators.risk.career-risk-cards.1",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "分目标核达标",
+            "scenario": "只看平均分发生时",
+            "title": "只看平均分"
           },
           {
-            "affected_roles": "教学协调员",
-            "consequence": "可能造成评价不公、劳动与人事风险。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "提高或降低看似真实",
             "evidence_refs": [
               "instructional-coordinators.display.source.2"
             ],
             "id": "risk-2",
-            "mitigation": "按程序采集证据、区分事实与推断、结论需经授权并留痕。",
-            "scenario": "评价证据不完整、程序不当或超出授权作出评价结论。",
-            "title": {
-              "$item": "instructional-coordinators.risk.career-risk-cards.2",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "保样本和同一标准",
+            "scenario": "不同班混统计发生时",
+            "title": "不同班混统计"
           },
           {
-            "affected_roles": "教学协调员",
-            "consequence": "可能造成合规风险与资源损失。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "不必要暴露",
             "evidence_refs": [
               "instructional-coordinators.display.source.2"
             ],
             "id": "risk-3",
-            "mitigation": "按采购与预算流程执行、保留比价与批准记录。",
-            "scenario": "教材、设备或服务采购超出授权或流程不合规。",
-            "title": {
-              "$item": "instructional-coordinators.risk.career-risk-cards.3",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "使用最少数据及授权",
+            "scenario": "越权处理学生数据发生时",
+            "title": "越权处理学生数据"
           },
           {
-            "affected_roles": "教学协调员",
-            "consequence": "可能造成合规风险与权益受损。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "版本变化传不到下游",
             "evidence_refs": [
               "instructional-coordinators.display.source.2"
             ],
             "id": "risk-4",
-            "mitigation": "按最小必要与授权范围处理、留存处理与共享记录。",
-            "scenario": "学生学习数据、评价记录或个人信息在未授权范围内处理或外发。",
-            "title": {
-              "$item": "instructional-coordinators.risk.career-risk-cards.4",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "对照交件包、审签与最新版",
+            "scenario": "工序交接发生时",
+            "title": "工序交接"
           },
           {
-            "affected_roles": "教学协调员",
-            "consequence": "可能造成效果不达预期与责任不清。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "修改工时或权限超过约定",
             "evidence_refs": [
               "instructional-coordinators.display.source.2"
             ],
             "id": "risk-5",
-            "mitigation": "明确执行责任与反馈机制、保留观察与迭代记录。",
-            "scenario": "培训与课程成果依赖他人执行，落地与设计出现偏差。",
-            "title": {
-              "$item": "instructional-coordinators.risk.career-risk-cards.5",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "先计改动范围后找负责人批准",
+            "scenario": "范围追加发生时",
+            "title": "范围追加"
           },
           {
-            "affected_roles": "教学协调员",
-            "consequence": "可能越过法规、专业意见或组织授权。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "只能展示草稿，无法复核实际结果",
             "evidence_refs": [
               "instructional-coordinators.display.source.2"
             ],
             "id": "risk-6",
-            "mitigation": "先停止相关步骤，把事实、影响与待决问题交接给有权限的责任人。",
-            "scenario": "课程标准、评价程序或授权条件不足时仍继续推进。",
-            "title": "授权与记录风险"
+            "mitigation": "补原始记录才继续交付",
+            "scenario": "证据缺口发生时",
+            "title": "证据缺口"
           }
         ],
         "schema_version": "career.work_risk.v1",
@@ -9882,7 +9751,7 @@
               "field": "name",
               "item": "instructional-coordinators.source-register.published.1"
             },
-            "scope": "中国行业平均工资不能替代本职业精确工资。"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": {
@@ -9900,7 +9769,7 @@
               "field": "name",
               "item": "instructional-coordinators.source-register.published.1"
             },
-            "scope": "O*NET 工作情境与技能为美国精确职业口径，不设定中国资格。"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": {
@@ -9918,7 +9787,7 @@
               "field": "name",
               "item": "instructional-coordinators.source-register.published.1"
             },
-            "scope": "O*NET 25-9031.00 精确职业范围，不建立中国映射。"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": {
@@ -9936,169 +9805,100 @@
               "field": "name",
               "item": "instructional-coordinators.source-register.published.1"
             },
-            "scope": "O*NET 教育准备信息为美国典型路径，不替代任职审查或执照。"
+            "scope": "任务、风险或工作制度对照。"
           }
         ]
       },
       "career_snapshot_primary_locale": {
+        "callout": "比待遇时先锁劳动合同主体，再算保证收入、变量和兑现日期。",
         "salary": {
           "bls_table": [
             {
-              "指标": "中国大陆薪资口径",
-              "数值": "暂无安全数值",
-              "说明": "有界检索未建立安全映射。"
+              "指标": "单位行业",
+              "数值": "教育",
+              "说明": "先核用人单位的登记主业，再选择可比统计行。"
             },
             {
-              "指标": "中国大陆薪资口径",
-              "数值": "暂无安全数值",
-              "说明": "有界检索未建立安全映射。"
+              "指标": "资料期",
+              "数值": "2025 年，2026 年 5 月 15 日发布。",
+              "说明": "用表 2 和表 5 区分城镇非私营与私营单位。"
             },
             {
-              "指标": "中国大陆薪资口径",
-              "数值": "暂无安全数值",
-              "说明": "有界检索未建立安全映射。"
+              "指标": "比较口径",
+              "数值": "税前工资总额，单位为元/年。",
+              "说明": "核发放月份、绩效与补贴，分开计算保底和变量。"
             }
           ],
-          "china_ai_row": {
-            "$item": "instructional-coordinators.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "instructional-coordinators.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
+          "china_ai_row": "工具能否提速由作品验收；实际报价由岗位职责和报酬条款决定。",
+          "china_class_row": "所属行业按用人单位主业归类",
           "china_edu_table": [
             {
-              "学历段": "证据不足：未建立安全映射（大专）",
-              "岗位方向": "按机构公告核验",
-              "说明": "不使用代理数字。"
+              "学历段": "按招聘要求",
+              "岗位方向": "学校教研",
+              "说明": "课标对照、课例和备课"
             },
             {
-              "学历段": "证据不足：未建立安全映射（本科）",
-              "岗位方向": "按机构公告核验",
-              "说明": "不使用代理数字。"
+              "学历段": "按招聘要求",
+              "岗位方向": "区域教研",
+              "说明": "跨校观察及教师发展"
             },
             {
-              "学历段": "证据不足：未建立安全映射（硕士）",
-              "岗位方向": "按机构公告核验",
-              "说明": "不使用代理数字。"
+              "学历段": "按招聘要求",
+              "岗位方向": "高校课程建设",
+              "说明": "课程目标、评估和资源"
             },
             {
-              "学历段": "证据不足：未建立安全映射（其他）",
-              "岗位方向": "按具体法域核验",
-              "说明": "不使用代理数字。"
+              "学历段": "按招聘要求",
+              "岗位方向": "企业培训设计",
+              "说明": "岗位需求、课程和训后验证"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "教育（行业门类）",
-              "需求": "暂无安全数值"
+              "行业": "教育",
+              "需求": "受雇行业参照，依单位实际登记的主业核对。"
             },
             {
-              "行业": "公共管理、社会保障和社会组织（行业门类）",
-              "需求": "暂无安全数值"
+              "行业": "绩效核定",
+              "需求": "问清回款、时点和书面条件，避免把上限加进保底。"
             },
             {
-              "行业": "其他未单列行业",
-              "需求": "暂无安全数值"
+              "行业": "绩效与其他收入",
+              "需求": "按合同逐项核兑现条件。"
             }
           ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "onet-context",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "instructional-coordinators.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "onet-context",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "instructional-coordinators.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_name_row": {
-            "$item": "instructional-coordinators.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "有界检索未建立安全数值；本项不是起薪、到手收入或个人报价。",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "instructional-coordinators.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "instructional-coordinators.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "中国大陆口径与美国、全球及具体单位分开，不能跨市场拼接。",
+          "china_intl": "美国区另列当地统计口径和数据期。",
+          "china_name_row": "大陆录用报价",
+          "china_open": "公办按招聘及岗位制度，民办和培训按固定薪、绩效及课题或项目计酬。核教师、教研、驻点和实际工时。",
+          "china_open_note": "比较负责学校或课程数量、可独立评估深度和资源使用证明，算清书面保证待遇再谈定级。",
+          "china_ref": "国家统计局表2、表5｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "china_salary_note": "2025 年我国教育城镇非私营／私营单位税前年均 133,539／63,908 元。本岗全国工资分布待核。",
           "china_salary_table": [
             {
-              "城市/区间": "证据不足：未建立安全映射",
-              "月薪参考": "暂无安全数值"
+              "城市/区间": "城镇非私营单位行业均值",
+              "年工资参照（行业/岗位大类）": {
+                "$fact": "batch10-nbs-public-2025",
+                "field": "display_value"
+              }
             },
             {
-              "城市/区间": "证据不足：未建立安全映射",
-              "月薪参考": "暂无安全数值"
+              "城市/区间": "城镇私营单位行业均值",
+              "年工资参照（行业/岗位大类）": {
+                "$fact": "batch10-nbs-private-2025",
+                "field": "display_value"
+              }
             },
             {
-              "城市/区间": "证据不足：未建立安全映射",
-              "月薪参考": "暂无安全数值"
+              "城市/区间": "全国职业级工资",
+              "年工资参照（行业/岗位大类）": "缺统一可比的职业分位表"
             }
           ],
-          "china_soc_row": {
-            "$item": "instructional-coordinators.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "instructional-coordinators.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "instructional-coordinators.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
+          "china_soc_row": "全国职业分位待核",
+          "sources_note": "行业均值包括各类从业人员。稿费、项目收入及特定录用报价需单独取证。",
           "ui": {
-            "ai_heading": "AI 与薪资判断边界",
-            "driver_heading": "影响因素",
-            "official_heading": "官方统计口径",
+            "ai_heading": "自动化后的复核责任",
+            "driver_heading": "待遇与岗级怎么核",
+            "official_heading": "大陆行业工资参照",
             "scenario_caption": "本情景仅用于说明口径，不是个人报价。",
             "scenario_heading": "情景化参考",
             "scenario_interpretation_label": "解释",
@@ -10134,146 +9934,46 @@
           {
             "指标": "薪资 · 10 分位",
             "数值": "47,980 美元/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "source-pack-onet-localwages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "instructional-coordinators.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "source-pack-onet-localwages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "instructional-coordinators.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "该行用于读受雇者工资分布。"
           },
           {
             "指标": "薪资 · 25 分位",
             "数值": "60,780 美元/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "source-pack-onet-localwages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "instructional-coordinators.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "source-pack-onet-localwages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "instructional-coordinators.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "低端分位是观察值。"
           },
           {
             "指标": "薪资 · 中位数",
             "数值": "77,440 美元/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "source-pack-onet-localwages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "instructional-coordinators.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "source-pack-onet-localwages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "instructional-coordinators.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "分位来自当期发布。"
           },
           {
             "指标": "薪资 · 75 分位",
             "数值": "98,820 美元/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "source-pack-onet-localwages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "instructional-coordinators.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "source-pack-onet-localwages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "instructional-coordinators.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "分位须按统计群体理解。"
           },
           {
             "指标": "薪资 · 90 分位",
             "数值": "121,670 美元/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "source-pack-onet-localwages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "instructional-coordinators.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "source-pack-onet-localwages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "instructional-coordinators.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "高端分位不能替个人报价。"
           },
           {
             "指标": "就业 · 规模",
             "数值": "约 248,700 人（2025 年）",
-            "说明": "美国就业预测统计；规模、增长与年均空缺分别解释，不能外推中国。"
+            "说明": "就业人数和受雇工资分母不同。"
           },
           {
             "指标": "就业 · 增长",
             "数值": "低于平均（1%—2%，2025—2035）",
-            "说明": "美国就业预测统计；规模、增长与年均空缺分别解释，不能外推中国。"
+            "说明": "预测描述未来区间。"
           },
           {
             "指标": "就业 · 空缺",
             "数值": "约 23,100 个/年（2025—2035）",
-            "说明": "美国就业预测统计；规模、增长与年均空缺分别解释，不能外推中国。"
+            "说明": "空缺包括替换需求。"
           }
         ],
-        "boundary": "美国精确职业、行业与代理口径必须分开；具体统计范围以来源标注为准，未取得的值不等于零。",
-        "direct_answer": {
-          "$item": "instructional-coordinators.us-salary.career-snapshot-secondary-locale.2",
-          "block": "us-salary",
-          "copy_key": "career.item.career-snapshot-secondary-locale",
-          "type": "prose"
-        },
+        "boundary": "美国工资调查覆盖 25-9031 的受雇人员。职业就业覆盖含自雇。",
+        "direct_answer": "美国教学协调员2025 年就业约 248,700 人，预计至 2035 年约 252,800 人。",
         "factor_rows": [
           {
             "answer": "按具体法域核验。",
@@ -10391,12 +10091,7 @@
           }
         ]
       },
-      "definition_block": {
-        "$item": "instructional-coordinators.profile.definition-block.1",
-        "block": "profile",
-        "copy_key": "career.item.definition-block",
-        "type": "prose"
-      },
+      "definition_block": "教学协调和教研人员把课程目标、教材、教师支持与学习评价对齐，以课堂观察和试用改进课程。",
       "faq_block": {
         "items": {
           "$item": "instructional-coordinators.sources.faq.1",
@@ -10406,34 +10101,14 @@
         }
       },
       "fermat_decision_card": {
-        "caveat": {
-          "$item": "instructional-coordinators.quick-decision.fermat-decision-card.1",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "summary": {
-          "$item": "instructional-coordinators.quick-decision.fermat-decision-card.2",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "title": "教学协调员适合什么样的人？"
+        "caveat": "用实际工作习惯观察自己对这个岗位的兴趣。",
+        "summary": "读完后用纸笔交一次课程目标及测评核验表。",
+        "title": "先试一次再选方向"
       },
       "fit_decision_checklist": {
-        "boundary": "这是工作样本核对，不是人格诊断或录用结论。",
-        "how": {
-          "$item": "instructional-coordinators.quick-decision.fermat-decision-card.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "instructional-coordinators.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "boundary": "教研并不只是开发课程，经常观察、磨课和跟复测。若不愿听反馈或到教室看真实应用，可看课件制作。",
+        "how": "先做入行区一份课程证据题的四项评分，四项评分核目标、通过率及补测。",
+        "suit": "愿对课、题和课堂观察做交叉核查，也能把改进建议讲给老师。"
       },
       "hero": {
         "h1": {
@@ -10442,9 +10117,7 @@
         "quick_answer": {
           "$subject": "summary"
         },
-        "title": {
-          "$subject": "name"
-        }
+        "title": "教研员和教师差在哪？从课堂证据到课程改进"
       },
       "market_signal_card": {
         "context_links": [
@@ -10453,12 +10126,7 @@
             "label": "查看市场信号"
           }
         ],
-        "direct_answer": {
-          "$item": "instructional-coordinators.market-signals.market-signal-card.2",
-          "block": "market-signals",
-          "copy_key": "career.item.market-signal-card",
-          "type": "prose"
-        },
+        "direct_answer": "效果要回工作应用。",
         "heading": {
           "$item": "instructional-coordinators.market-signals.market-signal-card.1",
           "block": "market-signals",
@@ -10641,14 +10309,9 @@
         "rows": [
           {
             "alternate_value": null,
-            "label": "研究输入",
+            "label": "美国 BLS 2025—2035 预测",
             "secondary_value": null,
-            "value": {
-              "$item": "instructional-coordinators.profile.onet-structured-fields-block.7",
-              "block": "profile",
-              "copy_key": "career.item.onet-structured-fields-block",
-              "type": "prose"
-            }
+            "value": "美国 BLS 统计 25-9031：2025 年 248,700 人，2035 年约 252,800 人；预计增长 1.6%。空缺含替换所需岗位。"
           }
         ],
         "schema_version": "career.onet_structured_fields.v1"
@@ -10755,43 +10418,28 @@
             "watchout": "不能据此推导录用、资格或表现。"
           }
         ],
-        "boundary": "RIASEC、人格和能力工具不能替代资格、医疗、安全或雇主判断。",
-        "direct_answer": {
-          "$item": "instructional-coordinators.fit.riasec-fit-block.2",
-          "block": "fit",
-          "copy_key": "career.item.riasec-fit-block",
-          "type": "prose"
-        },
+        "boundary": "兴趣量表描述偏好。作品、岗位分工和招聘条件需要各自判断。",
+        "direct_answer": "从反复要做的工序判断自己愿不愿意继续。",
         "directions": [
           {
-            "direction": "课程与教学设计",
-            "fit_signals": "喜欢把课程标准转成可执行的单元与材料。",
-            "watchouts": "课程标准解释需按机构要求确认。"
+            "direction": "学校教研",
+            "fit_signals": "能给可执行反馈",
+            "watchouts": "要进课堂和跟改"
           },
           {
-            "direction": "教师培训与辅导",
-            "fit_signals": "愿意设计培训并观察反馈教师实践。",
-            "watchouts": "评价与人事结论需按程序与授权作出。"
+            "direction": "区域教研",
+            "fit_signals": "愿维护共同口径",
+            "watchouts": "样本不宜外推"
           },
           {
-            "direction": "教学评估与数据",
-            "fit_signals": "愿意用评估数据检验教学效果。",
-            "watchouts": "学生数据需按最小必要与授权处理。"
+            "direction": "高校课程建设",
+            "fit_signals": "擅长做证据映射",
+            "watchouts": "教学审核和课程委员会分工"
           },
           {
-            "direction": "教育资源与采购协调",
-            "fit_signals": "愿意协调教材、设备与资源的选用。",
-            "watchouts": "采购与预算批准按机构制度执行。"
-          },
-          {
-            "direction": "跨部门与家校沟通",
-            "fit_signals": "擅长在教师、行政与家长之间对齐目标。",
-            "watchouts": "冲突升级需要明确决策人。"
-          },
-          {
-            "direction": "教育政策与合规",
-            "fit_signals": "愿意核对法规与政策依据并落成流程。",
-            "watchouts": "政策解释与合规结论由主管机构确定。"
+            "direction": "企业培训设计",
+            "fit_signals": "喜欢测任务表现",
+            "watchouts": "效果要回工作应用"
           }
         ],
         "heading": {
@@ -10802,77 +10450,54 @@
         },
         "questions": [
           {
-            "answer": "课程开发团队用学习目标组织教案、活动和评估，和学科专家反复审稿。实施支持团队更常安排教师培训、核对课堂反馈并提出调整。招聘描述里的「课程产出、教案与题目设计」指向开发，「教师培训、听课反馈」指向实施。问清固定协调会与个人修改材料的权限。",
-            "question": "课程与教学协调岗更偏写课程还是支持教师实施？"
+            "answer": "课标对照、课例和备课。",
+            "question": "开工时最关心哪件事？"
           },
           {
-            "answer": "一个单元试教效果不佳时，我主要修改教材，还是和教师一起试改教学方式？谁确认最终版本？",
-            "question": "面试时怎么核对工作重心？"
+            "answer": "样本不宜外推。",
+            "question": "第二条方向有什么不同？"
           },
           {
-            "answer": "用安全工作样本和责任边界继续核对。",
-            "question": "喜欢哪些任务？"
+            "answer": "按入行区工单交一次验收单。",
+            "question": "怎么了解日常压力？"
           },
           {
-            "answer": "用安全工作样本和责任边界继续核对。",
-            "question": "能否承受工作节奏？"
+            "answer": "愿维护共同口径。",
+            "question": "什么人会喜欢第二条线？"
           },
           {
-            "answer": "用安全工作样本和责任边界继续核对。",
-            "question": "是否愿意记录过程？"
+            "answer": "保样本和同一标准。",
+            "question": "碰到差错先做什么？"
           },
           {
-            "answer": "用安全工作样本和责任边界继续核对。",
-            "question": "能否在不确定时升级？"
+            "answer": "纸面结果用于选择要不要继续练。",
+            "question": "纸面结果能说明什么？"
           },
           {
-            "answer": "用安全工作样本和责任边界继续核对。",
-            "question": "是否理解授权边界？"
+            "answer": "整理一次课程目标、评估和资源，写一项怎么复核。",
+            "question": "第三条方向适合怎样练？"
           },
           {
-            "answer": "用安全工作样本和责任边界继续核对。",
-            "question": "能否复盘失败？"
-          },
-          {
-            "answer": "用安全工作样本和责任边界继续核对。",
-            "question": "是否有可观察交付？"
-          },
-          {
-            "answer": "用安全工作样本和责任边界继续核对。",
-            "question": "下一步试验是什么？"
+            "answer": "喜欢测任务表现。",
+            "question": "什么人会喜欢第四条线？"
           }
         ],
         "schema_version": "career.fit_decision_center.v1",
         "signals": [
           {
-            "body": {
-              "$item": "instructional-coordinators.fit.riasec-fit-block.3",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            },
+            "body": "能给可执行反馈。",
             "id": "fit",
             "label": "积极信号",
             "tone": "positive"
           },
           {
-            "body": {
-              "$item": "instructional-coordinators.fit.riasec-fit-block.4",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            },
+            "body": "掩盖关键目标。",
             "id": "caution",
             "label": "谨慎条件",
             "tone": "caution"
           },
           {
-            "body": {
-              "$item": "instructional-coordinators.fit.riasec-fit-block.5",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            },
+            "body": "完成纸面验收后挑一个工序继续练。",
             "id": "experiment",
             "label": "试验动作",
             "tone": "action"
@@ -10894,7 +10519,7 @@
               "field": "name",
               "item": "instructional-coordinators.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核工作任务。"
           },
           {
             "href": {
@@ -10911,7 +10536,7 @@
               "field": "name",
               "item": "instructional-coordinators.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核工作环境。"
           },
           {
             "href": {
@@ -10928,7 +10553,7 @@
               "field": "name",
               "item": "instructional-coordinators.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核雇主口径。"
           },
           {
             "href": {
@@ -10945,7 +10570,7 @@
               "field": "name",
               "item": "instructional-coordinators.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核技能训练。"
           },
           {
             "href": {
@@ -10962,7 +10587,7 @@
               "field": "name",
               "item": "instructional-coordinators.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核工作任务。"
           },
           {
             "href": {
@@ -10979,7 +10604,7 @@
               "field": "name",
               "item": "instructional-coordinators.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核工作环境。"
           },
           {
             "href": {
@@ -10996,7 +10621,7 @@
               "field": "name",
               "item": "instructional-coordinators.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核雇主口径。"
           },
           {
             "href": {
@@ -11013,7 +10638,7 @@
               "field": "name",
               "item": "instructional-coordinators.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核技能训练。"
           },
           {
             "href": {
@@ -11030,7 +10655,7 @@
               "field": "name",
               "item": "instructional-coordinators.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核工作任务。"
           },
           {
             "href": {
@@ -11047,7 +10672,7 @@
               "field": "name",
               "item": "instructional-coordinators.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核工作环境。"
           },
           {
             "href": {
@@ -11064,7 +10689,7 @@
               "field": "name",
               "item": "instructional-coordinators.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核雇主口径。"
           },
           {
             "href": {
@@ -11081,7 +10706,7 @@
               "field": "name",
               "item": "instructional-coordinators.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核技能训练。"
           },
           {
             "href": {
@@ -11098,7 +10723,7 @@
               "field": "name",
               "item": "instructional-coordinators.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核工作任务。"
           },
           {
             "href": {
@@ -11115,7 +10740,7 @@
               "field": "name",
               "item": "instructional-coordinators.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核工作环境。"
           },
           {
             "href": {
@@ -11132,7 +10757,7 @@
               "field": "name",
               "item": "instructional-coordinators.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核雇主口径。"
           },
           {
             "href": {
@@ -11149,7 +10774,7 @@
               "field": "name",
               "item": "instructional-coordinators.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核技能训练。"
           },
           {
             "href": {
@@ -11166,20 +10791,14 @@
               "field": "name",
               "item": "instructional-coordinators.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核工作任务。"
           }
         ]
       },
       "primary_cta": {
         "entry_surface": "career_job_detail",
-        "href": {
-          "$link": "instructional-coordinators.navigation.links.1",
-          "block": "navigation",
-          "copy_key": "career.item.navigation-links",
-          "entry": "instructional-coordinators.navigation.1",
-          "field": "url"
-        },
-        "label": "测职业兴趣，探索工作活动",
+        "href": "/zh/tests/holland-career-interest-test-riasec",
+        "label": "查看我的职业兴趣",
         "source_page_type": "career_job_detail",
         "subject_key": {
           "$subject": "canonical_slug"
@@ -11188,12 +10807,11 @@
         "target_action": "start_riasec_test",
         "test_slug": "holland-career-interest-test-riasec"
       },
-      "responsibilities_block": {
-        "$item": "instructional-coordinators.profile.responsibilities-block.2",
-        "block": "profile",
-        "copy_key": "career.item.responsibilities-block",
-        "type": "list"
-      },
+      "responsibilities_block": [
+        "按「课程标准」、「教案」和「学业质量」要求做「课程地图」、教学进度与内容目标，核目标覆盖及支持材料。",
+        "用「课堂观察表」、作业抽样、测评蓝图、「题项难度」及 LMS 记录读学习证据，分清完成率和达标率。",
+        "组织「集体备课」、「同课异构」及教师培训，交资源版本、反馈摘要与复测计划。学生数据须按必要权限处理。"
+      ],
       "riasec_fit_block": {
         "fit_interest": "活动偏好只能帮助设计试验，不能判断资格或表现。",
         "interest": "先观察真实任务中的兴趣、压力与协作体验。",
@@ -11203,29 +10821,42 @@
       "source_card": {
         "eeat_signals": {
           "author": "FermatMind research workflow",
-          "source": {
-            "$source": "nbs-wages",
-            "block": "source-register",
-            "copy_key": "career.item.published-sources",
-            "field": "name",
-            "item": "instructional-coordinators.source-register.published.1"
-          },
-          "updated_at": {
-            "$source": "nbs-wages",
-            "block": "source-register",
-            "copy_key": "career.item.published-sources",
-            "field": "period",
-            "item": "instructional-coordinators.source-register.published.1"
-          }
+          "source": "官方职业资料、国家统计局和方法原件",
+          "updated_at": "2026-11-28"
         },
-        "note": "美国统计按本页列明的职业和时期读取；中国大陆的资格、聘任与岗位条件以适用学段、地区和当期公告为准。"
+        "note": {
+          "$join": [
+            "工作任务、方法原件和工资资料按各自市场使用。试做数据为教学设定。",
+            {
+              "$link": "instructional-coordinators.navigation.links.1",
+              "block": "navigation",
+              "copy_key": "career.item.navigation-links",
+              "entry": "instructional-coordinators.navigation.1",
+              "field": "url"
+            }
+          ],
+          "separator": "\n"
+        },
+        "secondary_links": [
+          {
+            "href": "/zh/tests/holland-career-interest-test-riasec",
+            "label": "霍兰德职业兴趣测试（60 题）"
+          },
+          {
+            "href": "/zh/tests/career-planning-and-work-style-test",
+            "label": "职业测试（94 题）"
+          },
+          {
+            "href": "/zh/career/compare",
+            "label": "对照另一份职业"
+          },
+          {
+            "href": "/zh/career/interest-worksheet",
+            "label": "记录我的职业探索"
+          }
+        ]
       },
-      "work_context_block": {
-        "$item": "instructional-coordinators.profile.work-context-block.5",
-        "block": "profile",
-        "copy_key": "career.item.work-context-block",
-        "type": "prose"
-      }
+      "work_context_block": "基础教育教研看课标和教学实际，企业教培看工作能力和培训转化，高校课程建设另看专业培养环节。"
     },
     "contract_version": "career.detail.display.v1",
     "locale": "zh-CN",
@@ -11236,6 +10867,20 @@
         "id": "instructional-coordinators.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "instructional-coordinators.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "instructional-coordinators.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/zh/career/jobs/instructional-coordinators",
@@ -11295,65 +10940,77 @@
       },
       {
         "derivation": "美国 BLS 表1.2：25-9031 2025 年就业约 248,700 人，预计 2035 年约 252,800 人，2025—2035 年变化 +1.6%，年均约 23,100 个空缺。人数为独立取整，空缺包含替换，不是当前招聘。",
-        "display_value": "约 248,700 人",
+        "display_value": "248,700 人（2025 年就业基数）",
         "fact_id": "us-employment-2024",
         "market": "美国",
-        "measure": "2024 年就业基数",
+        "measure": "美国 SOC 25-9031 就业人数（2025年基数）",
         "occupation_scope": "O*NET 25-9031.00 Instructional Coordinators",
-        "period": "2025",
+        "period": "2025 年就业基数",
         "source_refs": [
-          "bls-teaching-ep"
+          "onet-wages"
         ]
       },
       {
         "derivation": "美国 BLS 表1.2：25-9031 2025 年就业约 248,700 人，预计 2035 年约 252,800 人，2025—2035 年变化 +1.6%，年均约 23,100 个空缺。人数为独立取整，空缺包含替换，不是当前招聘。",
-        "display_value": "+1.6%",
+        "display_value": "增长 1.6%",
         "fact_id": "us-growth-2024-2034",
         "market": "美国",
         "measure": "2025—2035 就业增长标签",
         "occupation_scope": "O*NET 25-9031.00 Instructional Coordinators",
-        "period": "2025–2035",
+        "period": "2025–2035 projection",
         "source_refs": [
-          "bls-teaching-ep"
+          "onet-wages"
         ]
       },
       {
         "derivation": "美国 BLS 表1.2：25-9031 2025 年就业约 248,700 人，预计 2035 年约 252,800 人，2025—2035 年变化 +1.6%，年均约 23,100 个空缺。人数为独立取整，空缺包含替换，不是当前招聘。",
-        "display_value": "年均约 23,100 个",
+        "display_value": "23,100 个/年",
         "fact_id": "us-openings-2024-2034",
         "market": "美国",
         "measure": "2025—2035 年均职位空缺",
         "occupation_scope": "O*NET 25-9031.00 Instructional Coordinators",
-        "period": "2025–2035",
+        "period": "2025–2035 projection",
         "source_refs": [
-          "bls-teaching-ep"
+          "onet-wages"
         ]
       },
       {
-        "derivation": "三项代表核心任务等权的模型影响指数，非实际工时占比或失业概率。floor((50+75+25)/3+0.5)=50; fermatmind-ai-impact-v1; 2026-10-18.",
-        "display_value": "50%",
-        "fact_id": "fermatmind-ai-impact-estimate",
-        "market": "不限定单一地区；依赖具体组织场景",
-        "measure": "AI影响度（编辑估算）",
-        "occupation_scope": "教学协调员",
-        "period": "2026-10-18 评估；2026年前后工具能力边界",
+        "derivation": null,
+        "display_value": "133,539元/年",
+        "fact_id": "batch10-nbs-public-2025",
+        "market": "中国大陆",
+        "measure": "城镇非私营单位就业人员税前年平均工资",
+        "occupation_scope": "教育",
+        "period": "2025年统计，2026-05-15发布",
         "source_refs": [
-          "source-fermatmind-ai-rubric"
+          "nbs-wages"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "63,908元/年",
+        "fact_id": "batch10-nbs-private-2025",
+        "market": "中国大陆",
+        "measure": "城镇私营单位就业人员税前年平均工资",
+        "occupation_scope": "教育",
+        "period": "2025年统计，2026-05-15发布",
+        "source_refs": [
+          "nbs-wages"
         ]
       }
     ]
   },
   "hero": {
     "ai": {
-      "availability": "available",
-      "fact_ref": "fermatmind-ai-impact-estimate",
+      "availability": "missing",
+      "fact_ref": null,
       "key": "ai",
-      "label": "AI影响度"
+      "label": "AI 改变哪些工序"
     },
     "badges": [
-      "教学协调员 · 课程标准、评价与数据边界",
-      "来源范围 · 统计口径 · 人工复核",
-      "中国大陆精确职业工资缺口按证据保留"
+      "学校教研",
+      "区域教研",
+      "高校课程建设"
     ],
     "metrics": [
       {
@@ -11372,13 +11029,13 @@
         "availability": "available",
         "fact_ref": "us-employment-2024",
         "key": "us_employment",
-        "label": "美国就业规模（2025）"
+        "label": "美国就业人数（2025 年基数）"
       },
       {
         "availability": "available",
         "fact_ref": "us-openings-2024-2034",
         "key": "us_openings",
-        "label": "美国年均空缺（2025—2035）"
+        "label": "美国年均岗位空缺（2025—2035）"
       },
       {
         "availability": "missing",
@@ -11392,17 +11049,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "了解课程与教学协调员怎样评估课程、支持教师和跟踪实施，以及与任课教师的区别。"
+      "text": "全班平均分上升，有一个课程目标仍没学会。看教研岗位怎样核课程目标、题目和课堂证据，比较学校教研、区域教研及企业教培的职责、待遇与入行作品。"
     },
     "title": {
       "availability": "available",
-      "text": "课程与教学协调员做什么：教研、教材与教师支持"
+      "text": "教研员和教师差在哪？从课堂证据到课程改进"
     }
   },
-  "source_content_sha256": "9a2454f8e928b5d2a1f57215644aaeac1cab3a65ec7c21bda296411b187bfaa9",
+  "source_content_sha256": "6efe7f29b781441ce15bab89c2c1494ce9c60560e4af98dbf4e568cd64bc6def",
   "subject": {
     "canonical_slug": "instructional-coordinators",
     "name": "课程与教学协调员",
-    "summary": "课程与教学协调员参与设计、评估和落实课程或教材，观察实施情况，为教师提供反馈与培训。大陆可比较教研员、课程支持等岗位，但不能用美国职业资格或工资推大陆条件。"
+    "summary": "校方催着推广新版课，测评只有总分。题目能不能覆盖原目标、教师用了哪版资源、哪个班需要复测，都得回证据。"
   }
 }

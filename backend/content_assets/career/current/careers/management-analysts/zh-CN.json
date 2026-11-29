@@ -2,6 +2,12 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
+      "fact:batch8-nbs-private-2025": {
+        "status": "pending_mapping"
+      },
+      "fact:batch8-nbs-public-2025": {
+        "status": "pending_mapping"
+      },
       "fact:cn-business-nonprivate-wage": {
         "status": "pending_mapping"
       },
@@ -77,6 +83,15 @@
       "item:management-analysts.direction-comparison.adjacent-career-comparison-table.5": {
         "status": "pending_mapping"
       },
+      "item:management-analysts.display.ai_impact_table.registered": {
+        "status": "pending_mapping"
+      },
+      "item:management-analysts.display.career_path_block.registered": {
+        "status": "pending_mapping"
+      },
+      "item:management-analysts.display.career_risk_cards.registered": {
+        "status": "pending_mapping"
+      },
       "item:management-analysts.fit.riasec-fit-block.1": {
         "status": "pending_mapping"
       },
@@ -141,6 +156,12 @@
         "status": "pending_mapping"
       },
       "item:management-analysts.path.career-path-block.8": {
+        "status": "pending_mapping"
+      },
+      "item:management-analysts.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:management-analysts.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
       "item:management-analysts.profile.career-quick-answers-block.8": {
@@ -7213,7 +7234,8 @@
             "onet-tasks",
             "paper-exercise"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7228,7 +7250,8 @@
             "onet-tasks",
             "onet-summary"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7242,7 +7265,8 @@
           "source_refs": [
             "paper-exercise"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7257,7 +7281,8 @@
             "onet-tasks",
             "paper-exercise"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -7280,7 +7305,8 @@
             "onet-summary",
             "cn-work-example"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7294,7 +7320,8 @@
           "source_refs": [
             "onet-tasks"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7308,7 +7335,8 @@
           "source_refs": [
             "onet-tasks"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7322,7 +7350,8 @@
           "source_refs": [
             "onet-tasks"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7336,7 +7365,8 @@
           "source_refs": [
             "onet-context"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7381,7 +7411,8 @@
           "source_refs": [
             "onet-tasks"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7395,7 +7426,8 @@
           "source_refs": [
             "onet-tasks"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7469,7 +7501,8 @@
           "source_refs": [
             "onet-summary"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7483,7 +7516,8 @@
           "source_refs": [
             "onet-summary"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7497,7 +7531,8 @@
           "source_refs": [
             "onet-summary"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7511,7 +7546,8 @@
           "source_refs": [
             "onet-summary"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -7534,21 +7570,23 @@
             "onet-summary",
             "internal-rubric"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "编辑任务假设：传统统计、流程挖掘和知识检索与生成式AI分开；后者可能起草虚构资料下的咨询文档。现有BCG/GPT-4实验支持特定任务试验，不证明所有模型或客户项目效果；原数据、问题前提、因果及方案取舍须核验，未获批准不上传客户机密。"
+              "编辑任务假设：传统统计、流程挖掘和知识检索与生成式AI分开；后者可能起草教学设定资料下的咨询文档。现有BCG/GPT-4实验支持特定任务试验，不证明所有模型或客户项目效果；原数据、问题前提、因果及方案取舍须核验，未获批准不上传客户机密。"
             ]
           },
           "id": "management-analysts.ai-impact.ai-impact-table.2",
           "source_refs": [
             "internal-rubric"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7562,7 +7600,8 @@
           "source_refs": [
             "internal-rubric"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7576,7 +7615,8 @@
           "source_refs": [
             "hbs-consulting-ai-experiment"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7590,35 +7630,38 @@
           "source_refs": [
             "internal-rubric"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "先用完全虚构的流程访谈记录与数据做离线演练，记录研究计划、分析框架与备选方案边界，不依赖未经核实的自动分析替代人工判断。"
+              "先用完全教学设定的流程访谈记录与数据做离线演练，记录研究计划、分析框架与备选方案边界，不依赖未经核实的自动分析替代人工判断。"
             ]
           },
           "id": "management-analysts.ai-impact.ai-impact-table.6",
           "source_refs": [
             "internal-rubric"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "编辑试用建议：仅虚构资料下的小样草稿；普通专用软件与生成式AI不同，未证明本职业机构普遍采用。"
+              "编辑试用建议：仅教学设定资料下的小样草稿；普通专用软件与生成式AI不同，未证明本职业机构普遍采用。"
             ]
           },
           "id": "management-analysts.ai-impact.ai-impact-table.7",
           "source_refs": [
             "internal-rubric"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7632,6 +7675,18 @@
           "source_refs": [
             "internal-rubric"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.ai-impact-table",
+          "data": {
+            "paragraphs": [
+              "2026 年 AI 能接手哪些工序？"
+            ]
+          },
+          "id": "management-analysts.display.ai_impact_table.registered",
           "type": "prose"
         }
       ]
@@ -7654,7 +7709,8 @@
           "source_refs": [
             "nbs-wages"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7668,7 +7724,8 @@
           "source_refs": [
             "nbs-wages"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7682,7 +7739,8 @@
           "source_refs": [
             "mohrss-wage"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7696,7 +7754,8 @@
           "source_refs": [
             "nbs-wages"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -7846,7 +7905,8 @@
           "source_refs": [
             "onet-summary"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7860,7 +7920,8 @@
           "source_refs": [
             "onet-context"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7874,21 +7935,23 @@
           "source_refs": [
             "onet-context"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "试验动作：用完全虚构的流程访谈记录与数据，完成一次问题界定、分析框架、备选方案与实施建议演练，请他人按记录复核。"
+              "试验动作：用完全教学设定的流程访谈记录与数据，完成一次问题界定、分析框架、备选方案与实施建议演练，请他人按记录复核。"
             ]
           },
           "id": "management-analysts.fit.riasec-fit-block.5",
           "source_refs": [
             "onet-tasks"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7952,7 +8015,8 @@
           "source_refs": [
             "onet-tasks"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7966,7 +8030,8 @@
           "source_refs": [
             "onet-tasks"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7980,7 +8045,8 @@
           "source_refs": [
             "onet-context"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7994,7 +8060,8 @@
           "source_refs": [
             "onet-summary"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8008,6 +8075,18 @@
           "source_refs": [
             "onet-context"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-risk-cards",
+          "data": {
+            "paragraphs": [
+              "管理分析师的工作风险与边界"
+            ]
+          },
+          "id": "management-analysts.display.career_risk_cards.registered",
           "type": "prose"
         }
       ]
@@ -8031,7 +8110,8 @@
             "onet-education",
             "onet-summary"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8046,7 +8126,8 @@
             "cn-campus-consulting-example",
             "cn-process-consulting-example"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8060,7 +8141,8 @@
           "source_refs": [
             "cn-work-example"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8075,7 +8157,8 @@
             "onet-cert",
             "onet-education"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8089,21 +8172,23 @@
           "source_refs": [
             "onet-education"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "纸面练习《P 表：可比流程记录》。 虚构项目只比较同一受理口径的耗时。P1 前 12 分钟、后 9 分钟，口径一致。P2 前 15 分钟，后 10 分钟但口径缺失。P3 前 8 分钟、后 6 分钟，口径不同。旧表把三条都写成提速。列可比项目、差值和待核项。变式只证实 P2 口径一致。 题设中受理口径负责人复核缺失定义，项目负责人收取口径不同的记录。"
+              "纸面练习《P 表：可比流程记录》。 教学设定项目只比较同一受理口径的耗时。P1 前 12 分钟、后 9 分钟，口径一致。P2 前 15 分钟，后 10 分钟但口径缺失。P3 前 8 分钟、后 6 分钟，口径不同。旧表把三条都写成提速。列可比项目、差值和待核项。变式只证实 P2 口径一致。 题设中受理口径负责人复核缺失定义，项目负责人收取口径不同的记录。"
             ]
           },
           "id": "management-analysts.path.career-path-block.6",
           "source_refs": [
             "paper-exercise"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8117,7 +8202,8 @@
           "source_refs": [
             "paper-exercise"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8131,6 +8217,52 @@
           "source_refs": [
             "onet-summary"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "entries": [
+              {
+                "id": "exercise-materials",
+                "values": [
+                  "同周 4 条同类教学工单，审批等待依次 2、2、3、3 小时，补录等待 0、0、6、8 小时。无其他环节数据；第 3、4 单同样需补同一字段。用全四条做基线。交件按表 E.1 的工作内容、成果、成果形式及交接签认填；两类等待时点为教学数据。",
+                  "各 1 分：两项总等待、两项均值、试点干预、对照及验收门槛。0–2 分先练事件时间；3–4 分且说明缺证条件再进下一步。",
+                  "别据四条推整个组织。判断以可观察的异常和可对照结果为先。"
+                ]
+              }
+            ]
+          },
+          "id": "management-analysts.path.entry-work-sample-data.1",
+          "source_refs": [
+            "b8-sz-management-consulting"
+          ],
+          "title": "纸面试做｜该减审批还是先修录入",
+          "type": "cards"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "审批共 10 小时、均 2.5；补录共 14、均 3.5。先对该字段试提交时校验，按同类单对照补录等待和退回数，另看是否增加初填耗时。没有稳定窗口或相同业务组合时继续收集，不能宣告整体收益。工作内容为同类单等待分析，成果形式为一页首填校验试点单；流程所有者看成组试验及返工指标后签接收，未证实前仅标拟议。"
+            ]
+          },
+          "id": "management-analysts.path.entry-work-sample-data.2",
+          "title": "纸面样答｜验收记录",
+          "type": "notice"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-path-block",
+          "data": {
+            "paragraphs": [
+              "从作品走到独立交付"
+            ]
+          },
+          "id": "management-analysts.display.career_path_block.registered",
           "type": "prose"
         }
       ]
@@ -8167,7 +8299,8 @@
           "source_refs": [
             "bls-ep-2025-2035"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8188,7 +8321,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "可迁移能力：问题结构化与假设驱动分析、访谈与调研、数据处理与可视化、报告与手册撰写、利益相关方沟通与项目管理。"
+              "可迁移能力：问题结构化、假设驱动分析、访谈、调研、数据处理、可视化、报告、手册撰写、利益相关方沟通与项目管理。"
             ]
           },
           "id": "management-analysts.market-signals.market-signal-card.4",
@@ -8225,7 +8358,7 @@
           "data": {
             "entries": [
               {
-                "answer": "本页管理分析师指 O*NET 13-1111.00：开展组织研究与评估、设计系统与程序、进行工作简化与测量研究、编写运营与程序手册，协助管理层更高效有效地运作；工作包括收集整理问题信息、规划工作研究、访谈与现场观察、分析数据并提出方案、记录发现与建议、编写手册并培训、审查表格报告与设计记录管理程序。工作以办公室与客户现场为主。它不等同于财务与投资分析师、市场研究分析师、项目管理专家或会计师与审计师。",
+                "answer": "跑访谈、查系统时间戳并画现状流程，通过试点验后续指标。",
                 "id": "management-analysts.faq.1",
                 "question": "日常工作包括哪些任务？",
                 "question_key": "career.faq.management-analysts.daily-work",
@@ -8235,7 +8368,7 @@
                 ]
               },
               {
-                "answer": "财务与投资分析师聚焦投资与财务绩效；市场研究分析师关注市场与营销；项目管理专家负责项目交付；会计师与审计师负责核算与审计。管理分析师聚焦组织、流程与运营改进并向管理层提供建议，区分应比较问题域、交付物与法定责任。",
+                "answer": "管理分析关注流程瓶颈、组织改动和落地。项目管理守时点和范围，运营负责人承担实际交付。",
                 "id": "management-analysts.faq.2",
                 "question": "这个职业与相邻职业如何区分？",
                 "question_key": "career.faq.management-analysts.role-comparison",
@@ -8245,7 +8378,7 @@
                 ]
               },
               {
-                "answer": "可观察信号：能结构化拆解问题、能客观分析与验证、能沟通推动多方、能对结论负责并持续学习；O*NET 兴趣代码 CIE 只描述活动偏好，不能决定胜任或资格。",
+                "answer": "先做入行区审批和补录的对照题，验是否愿重跑数据和确认改变。",
                 "id": "management-analysts.faq.3",
                 "question": "什么信号说明我可能适合？",
                 "question_key": "career.faq.management-analysts.fit",
@@ -8255,7 +8388,7 @@
                 ]
               },
               {
-                "answer": "数据分析、流程挖掘、文档生成与知识检索等工具可辅助分析数据、识别瓶颈并起草文档，但问题界定、访谈判断、方案取舍、利益相关方沟通与责任判断仍由人负责；本页只把工具用途写成任务假设，不代表机构普遍采用。",
+                "answer": "模型可起访谈结构和流程草图，SQL 可算时点。范围、分母和试点结果由人复核。",
                 "id": "management-analysts.faq.4",
                 "question": "AI 会如何影响这个职业？",
                 "question_key": "career.faq.management-analysts.ai-impact",
@@ -8264,7 +8397,7 @@
                 ]
               },
               {
-                "answer": "必须由人负责的包括：界定问题与范围、判断数据口径与证据强度、在多方诉求下做方案取舍、对建议与后果负责，以及遵守授权与专业边界。",
+                "answer": "结论需要截取窗、样本、可比组及失效条件，流程所有者签上线或回退。",
                 "id": "management-analysts.faq.5",
                 "question": "哪些判断必须由人负责？",
                 "question_key": "career.faq.management-analysts.human-control",
@@ -8273,7 +8406,7 @@
                 ]
               },
               {
-                "answer": "国家统计局这份工资公报未单列管理分析师的全国职业工资。2025 年租赁和商务服务业年平均工资为城镇非私营单位 110,162 元、城镇私营单位 68,919 元；另列全国各行业城镇非私营单位总体平均工资 129,441 元。这些数据均不能作为该职业的工资中位数或起薪。",
+                "answer": "租赁和商务服务业 2025 年城镇单位均值是咨询行业参照。按合同月份年化固定款，另核驻场和项目奖金。",
                 "id": "management-analysts.faq.6",
                 "question": "中国大陆薪资证据是什么？",
                 "question_key": "career.faq.management-analysts.china-pay",
@@ -8283,7 +8416,7 @@
                 ]
               },
               {
-                "answer": "2025 年 5 月美国本职业 13-1111全国年薪中位数 101,860 美元，时薪中位数 48.97 美元。年薪第 10、25、50、75、90 分位依次为 60,640、77,950、101,860、133,370、171,640 美元。",
+                "answer": "美国 13-1111 May 2025 受雇年薪中位 101,860 美元。",
                 "id": "management-analysts.faq.7",
                 "question": "美国薪资证据是什么？",
                 "question_key": "career.faq.management-analysts.us-pay",
@@ -8292,7 +8425,7 @@
                 ]
               },
               {
-                "answer": "大陆入行可比较两个具名样本：中智助理咨询顾问的 2027 届校招面向本科及以上，协助调研、诊断和分析。正略流程顾问岗位列出 MBA 或硕士及以上、2–3 年相关项目经验，并承担流程改进跟进。岗位是否开放及实际条件以雇主信息为准。 美国 BLS 将本科与相关经验列为典型准备，部分雇主偏好 MBA。",
+                "answer": "先练一段流程日志、RACI 和试点验收，决定走咨询、运营改善或内控。",
                 "id": "management-analysts.faq.8",
                 "question": "入行和训练路径是什么？",
                 "question_key": "career.faq.management-analysts.education-path",
@@ -8303,7 +8436,7 @@
                 ]
               },
               {
-                "answer": "主要风险包括结论证据不足、数据口径与来源偏差、利益相关方与实施阻力、授权与专业边界以及截止期限与项目范围；控制方式是明确数据来源与口径、区分事实与假设、评估实施风险并在超出专业能力时转交持证人员；具体规则按雇主与适用法规核对。",
+                "answer": "只按均值判断会错过少数积压。缺口径和对照先不宣告改善。",
                 "id": "management-analysts.faq.9",
                 "question": "主要风险和控制边界是什么？",
                 "question_key": "career.faq.management-analysts.risk-boundary",
@@ -8313,7 +8446,7 @@
                 ]
               },
               {
-                "answer": "BLS 表 1.2（美国本职业 13-1111）：2025 年约 1,077,100 个岗位，2035 年预计约 1,186,300 个，变化 10.1%，年均约 94,100 个职位空缺，含人员替补。人数分别取整。",
+                "answer": "美国预计 2025—2035 增 10.1%，年均空缺 94,100。国内看试点与实施责任是否真的在岗位内。",
                 "id": "management-analysts.faq.10",
                 "question": "市场信号应如何理解？",
                 "question_key": "career.faq.management-analysts.outlook-transition",
@@ -8322,7 +8455,7 @@
                 ]
               },
               {
-                "answer": "若能把模糊问题结构化、客观分析并推动多方，值得用一份完全虚构的流程访谈记录做一次低成本演练；转向内部战略、产品运营或管理岗位需要补足对应行业经验与责任证据。",
+                "answer": "想继续试，拿一条重复性流程，按合法授权查起止时间和异常。",
                 "id": "management-analysts.faq.11",
                 "question": "这个职业值得进一步试验吗？",
                 "question_key": "career.faq.management-analysts.career-worth",
@@ -8331,15 +8464,15 @@
                 ]
               },
               {
-                "answer": "中国、美国与具体机构口径的证据分别陈述：工资、就业、资格/资质、安全与 AI 结论不得跨范围拼接。；管理分析师页面提供职业判断与分析演练信息，不替代所在地法律、专业规范或其他专业意见。；任何「证据不足」只表示在有界检索后未建立安全对应的数据，不使用代理或记忆伪造数字。",
+                "answer": "合成工单适于练对照和回退，实际组织改动需要业务和授权人签。",
                 "id": "management-analysts.faq.boundary",
                 "question": "页面使用边界是什么？",
                 "question_key": "career.faq.management-analysts.boundary"
               },
               {
-                "answer": "原题只有 P1 可比，少 3 分钟。变式 P2 也可比，少 5 分钟，P3 仍排除。保留口径和原始读数。两个对比没有识别因果。 P2 原题交受理口径负责人核对缺失定义。P3 两次口径已知不同，单列并交项目负责人。",
+                "answer": "完成入行试做后按四项评分核总停留、均值、试点和验收。",
                 "id": "management-analysts.faq.paper-exercise",
-                "question": "纸面练习参考解（完成后打开）",
+                "question": "入行区的练习需要交什么？",
                 "question_key": "career.faq.management-analysts.paper-exercise",
                 "source_refs": [
                   "paper-exercise"
@@ -8610,7 +8743,7 @@
                 ],
                 "evidence_type": "official industry wage statistics",
                 "id": "nbs-wages",
-                "limitation": "行业平均不是职业中位数，且不含个体工商户与自由职业者；未建立与精确职业对应的全国工资分布。",
+                "limitation": "含奖金津补贴等工资项目。行业均值按就业单位覆盖，不提供岗位分位。",
                 "market": "中国大陆全国口径",
                 "name": "2025年城镇单位就业人员年平均工资情况",
                 "period": "2025 年度工资；发布 2026-05-15；查阅 2026-09-25",
@@ -8713,15 +8846,15 @@
               },
               {
                 "details": [
-                  "记录与结果均为虚构。"
+                  "见入行区审批与补录停留时间题。"
                 ],
                 "id": "paper-exercise",
                 "limitation": "用于复核纸面记录。",
                 "market": "适用于本页",
-                "name": "P 表：可比流程记录",
+                "name": "流程停留时间的教学材料",
                 "period": "本页",
                 "publisher": "FermatMind",
-                "scope": "纸面练习",
+                "scope": "四条合成工单与一页试点验收单。",
                 "url": "#career-content-path"
               },
               {
@@ -8745,6 +8878,75 @@
                 "name": "正略集团流程顾问岗位",
                 "scope": "单个有经验岗位",
                 "url": "https://www.adfaith.com/ContactStd_1055.html"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "美国职业任务对照，不作为中国录用频率。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch8-onet",
+                "market": "技术文档／应用方法",
+                "name": "O*NET｜职业任务",
+                "period": "2026-11-28 查阅",
+                "publisher": "O*NET",
+                "scope": "美国职业任务对照，不作为中国录用频率。",
+                "url": "https://www.onetonline.org/link/details/13-1111.00"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "核原始凭证、真实记录和会计职责。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch8-accountlaw",
+                "market": "技术文档／应用方法",
+                "name": "财政部｜中华人民共和国会计法",
+                "period": "2026-11-28 查阅",
+                "publisher": "财政部",
+                "scope": "核原始凭证、真实记录和会计职责。",
+                "url": "https://kjs.mof.gov.cn/zt/kjfxcgc/kjfqw/202408/t20240814_3941788.htm"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "个人信息处理边界、目的、必要范围及安全责任。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch8-privacy",
+                "market": "技术文档／应用方法",
+                "name": "中央网信办｜中华人民共和国个人信息保护法",
+                "period": "2026-11-28 查阅",
+                "publisher": "中央网信办",
+                "scope": "个人信息处理边界、目的、必要范围及安全责任。",
+                "url": "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "起草与分析材料，验收需核原证与权限。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch8-chatgpt",
+                "market": "技术文档／应用方法",
+                "name": "OpenAI｜ChatGPT 功能说明",
+                "period": "2026-11-28 查阅",
+                "publisher": "OpenAI",
+                "scope": "起草与分析材料，验收需核原证与权限。",
+                "url": "https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "DB4403/T 560—2024 附录 E 表 E.1 读取成果内容、形式及移交签认。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "b8-sz-management-consulting",
+                "market": "中国大陆",
+                "name": "深圳市市场监督管理局｜管理咨询服务操作指南",
+                "publisher": "深圳市市场监督管理局",
+                "scope": "DB4403/T 560—2024 附录 E 表 E.1 读取成果内容、形式及移交签认。",
+                "url": "https://www.sz.gov.cn/attachment/1/1527/1527142/11915921.pdf#page=27"
               }
             ]
           },
@@ -8784,7 +8986,7 @@
     ],
     "components": {
       "adjacent_career_comparison_table": {
-        "conclusion": "先用可复核的研究交付说明验证问题界定、数据口径与建议边界，再判断方向，不按收入或人格给唯一排名。",
+        "conclusion": "把流程停留分析和试点工单作为一份工作样本，看看你更喜欢执行、复核还是对接客户。",
         "evidence_links": [
           {
             "href": {
@@ -8797,389 +8999,223 @@
             "label": "本职业来源"
           }
         ],
-        "evidence_note": "相邻关系只用于方向比较，不代表自动转岗或资格互认。",
-        "heading": "相邻职业比较",
-        "intro": "以下按真实工作对象、核心交付与责任边界比较管理分析师及其相邻岗位，不按标题互换资格。",
+        "evidence_note": "职业任务参照海外档案，方向名称按项目里的职责归纳。",
+        "heading": "同一职业的四条工作线",
+        "intro": "从不同团队交的文件和复核责任看方向。",
         "rows": [
           {
-            "关键区别": "聚焦投资机会与财务绩效评估。",
-            "更适合什么选择": "偏好投资与财务分析时比较。",
-            "核心工作与产出": {
-              "$item": "management-analysts.direction-comparison.adjacent-career-comparison-table.2",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "财务与投资分析师"
+            "关键区别": "客户证据可见范围有限",
+            "更适合什么选择": "接受出差和更换议题",
+            "核心工作与产出": "访谈提纲、诊断报告和试点方案",
+            "职业方向": "管理咨询"
           },
           {
-            "关键区别": "关注市场、消费者与营销效果。",
-            "更适合什么选择": "偏好市场与营销研究时比较。",
-            "核心工作与产出": {
-              "$item": "management-analysts.direction-comparison.adjacent-career-comparison-table.3",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "市场研究分析师"
+            "关键区别": "需推动审批人采纳",
+            "更适合什么选择": "愿跟实施",
+            "核心工作与产出": "工时、例外和复盘",
+            "职业方向": "内部流程改进"
           },
           {
-            "关键区别": "负责按范围、进度与预算交付项目。",
-            "更适合什么选择": "偏好项目交付管理时比较。",
-            "核心工作与产出": {
-              "$item": "management-analysts.direction-comparison.adjacent-career-comparison-table.4",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "项目管理专家"
+            "关键区别": "量化停留不等定责",
+            "更适合什么选择": "擅长数据复算",
+            "核心工作与产出": "流程台账和效益看板",
+            "职业方向": "运营效率分析"
           },
           {
-            "关键区别": "负责核算与审计并对报告负责。",
-            "更适合什么选择": "偏好核算与审计时比较。",
-            "核心工作与产出": {
-              "$item": "management-analysts.direction-comparison.adjacent-career-comparison-table.5",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "会计师与审计师"
+            "关键区别": "需要和风控分策划及验收",
+            "更适合什么选择": "愿守制度取证",
+            "核心工作与产出": "权限图和抽样测试",
+            "职业方向": "内控改进"
           }
         ],
-        "transition": "下一步把比较结果转成小规模、可停止的分析演练。"
+        "transition": "选一个自己愿意反复修改的交付物。"
       },
       "ai_impact_table": {
         "action_rows": [
           {
-            "人群": "入行者",
-            "应对重点": "练习问题结构化与基础分析。"
+            "人群": "准备作品",
+            "应对重点": "控制抽样和问题偏差"
           },
           {
-            "人群": "在岗者",
-            "应对重点": "保留可复核研究依据；客户数据先核授权与保密范围，未获授权不用外部AI处理，练习用虚构资料。"
+            "人群": "接手任务",
+            "应对重点": "人工核样本周和权重"
           },
           {
-            "人群": "管理者",
-            "应对重点": "先定数据口径与授权边界。"
+            "人群": "负责验收",
+            "应对重点": "业务负责人签验收"
           }
         ],
-        "answer": {
-          "$item": "management-analysts.ai-impact.ai-impact-table.2",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "answer": "ChatGPT 可把脱敏访谈整理成主题，流程挖掘工具能找等待。分母、瓶颈原因和试点归因必须人工验证。",
         "authority_links": [
           {
-            "来源": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "management-analysts.source-register.published.1"
-            },
-            "类型": "官方或研究来源",
-            "适用范围": "仅按来源原始口径使用",
-            "链接": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "management-analysts.source-register.published.1"
-            }
+            "来源": "O*NET 职业任务档案",
+            "类型": "政府职业资料",
+            "适用范围": "美国职业职责与工作活动的对照。",
+            "链接": "https://www.onetonline.org/link/details/13-1111.00"
           },
           {
-            "来源": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "management-analysts.source-register.published.1"
-            },
-            "类型": "官方或研究来源",
-            "适用范围": "仅按来源原始口径使用",
-            "链接": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "management-analysts.source-register.published.1"
-            }
+            "来源": "NIST AI 600-1",
+            "类型": "风险框架",
+            "适用范围": "生成式 AI 可能给出貌似可信的错误；须用独立信息验收。",
+            "链接": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
           },
           {
-            "来源": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "management-analysts.source-register.published.1"
-            },
-            "类型": "官方或研究来源",
-            "适用范围": "本职业 13-1111.00 工资口径",
-            "链接": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "management-analysts.source-register.published.1"
-            }
-          },
-          {
-            "来源": "管理咨询AI随机实验（2026）",
-            "类型": "一手研究论文",
-            "适用范围": "BCG/GPT-4特定任务，非全行业采用率",
-            "链接": "https://www.hbs.edu/ris/Publication%20Files/dell-acqua-et-al-2026-navigating-the-jagged-technological-frontier_5c589c8c-fbb5-458f-b285-c944746cd717.pdf"
+            "来源": "国际劳工组织｜生成式 AI 职业暴露",
+            "类型": "职业暴露模型",
+            "适用范围": "按任务做职业暴露估计，不能作岗位实际替代比例。",
+            "链接": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
           }
         ],
-        "difference_intro": {
-          "$item": "management-analysts.ai-impact.ai-impact-table.4",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "difference_intro": "AI 整理按授权的访谈材料；客户数据和正式建议保留在受控工作域。",
         "difference_rows": [
           {
-            "AI主要改变": "可能起草咨询文档；统计/流程挖掘与生成式AI分开验证。",
-            "仍由人负责": "问题界定与结论判断",
-            "方向": "研究与分析"
+            "AI主要改变": "起访谈主题和流程候选",
+            "仍由人负责": "控制抽样和问题偏差",
+            "方向": "诊断"
           },
           {
-            "AI主要改变": "起草为编辑试用候选；复杂结论可能被误导，仍须验证证据、取舍和责任。",
-            "仍由人负责": "取舍与责任",
-            "方向": "方案与文档"
+            "AI主要改变": "发现停留和循环",
+            "仍由人负责": "人工核样本周和权重",
+            "方向": "复算"
+          },
+          {
+            "AI主要改变": "起验收或复盘",
+            "仍由人负责": "业务负责人签验收",
+            "方向": "试点"
+          },
+          {
+            "AI主要改变": "记录变更与审核状态",
+            "仍由人负责": "拿签审证据核流程停留分析和试点工单的输出版本",
+            "方向": "交付记录"
           }
         ],
-        "evidence_intro": {
-          "$item": "management-analysts.ai-impact.ai-impact-table.3",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "evidence_intro": "工具当前能力和交付判断来自不同证据。技术原件可从入行区打开。",
         "evidence_rows": [
           {
-            "使用限制": "为本职业美国口径；不含中国数据。",
-            "来源": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "management-analysts.source-register.published.1"
-            },
-            "研究对象": "13-1111.00 的身份与范围",
-            "结论": "支持身份与任务边界",
-            "链接": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "management-analysts.source-register.published.1"
-            }
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "O*NET 职业任务档案",
+            "研究对象": "政府职业资料",
+            "结论": "美国职业职责与工作活动的对照。",
+            "链接": "https://www.onetonline.org/link/details/13-1111.00"
           },
           {
-            "使用限制": "不替代所在地法律与专业规范。",
-            "来源": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "management-analysts.source-register.published.1"
-            },
-            "研究对象": "13-1111.00 的任务",
-            "结论": "支持任务拆分，不支持 AI 采用率",
-            "链接": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "management-analysts.source-register.published.1"
-            }
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "NIST AI 600-1",
+            "研究对象": "风险框架",
+            "结论": "生成式 AI 可能给出貌似可信的错误；须用独立信息验收。",
+            "链接": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
           },
           {
-            "使用限制": "不替代合规与保密要求。",
-            "来源": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "management-analysts.source-register.published.1"
-            },
-            "研究对象": "13-1111.00 的工作情境",
-            "结论": "支持环境与节奏判断",
-            "链接": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "management-analysts.source-register.published.1"
-            }
-          },
-          {
-            "使用限制": "特定样本、模型及任务，非全职业采用率、裁员或个人表现保证。",
-            "来源": "Dell’Acqua等（2026），Organization Science",
-            "研究对象": "758 名跨地区 BCG 顾问，两个任务分支，各设三种 AI 条件",
-            "结论": "在研究所选的能力范围内任务中，AI 组整体表现更好。在研究所选的一项范围外复杂管理任务中，AI 组更少答对。",
-            "链接": "https://www.hbs.edu/ris/Publication%20Files/dell-acqua-et-al-2026-navigating-the-jagged-technological-frontier_5c589c8c-fbb5-458f-b285-c944746cd717.pdf"
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "国际劳工组织｜生成式 AI 职业暴露",
+            "研究对象": "职业暴露模型",
+            "结论": "按任务做职业暴露估计，不能作岗位实际替代比例。",
+            "链接": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
           }
         ],
         "heading": {
-          "$item": "management-analysts.ai-impact.ai-impact-table.1",
+          "$item": "management-analysts.display.ai_impact_table.registered",
           "block": "ai-impact",
           "copy_key": "career.item.ai-impact-table",
           "type": "prose"
         },
         "method_cards": [
           {
-            "含义": "只写工具能辅助的具体步骤，不把演示当成机构采用。",
-            "概念": "技术能力"
+            "含义": "ChatGPT 可整理授权材料",
+            "概念": "候选草稿"
           },
           {
-            "含义": "核对数据来源、系统可靠性与复核责任；本页没有单职业采用率。",
-            "概念": "采用条件"
+            "含义": "范围遗漏导致结论偏",
+            "概念": "出错信号"
           },
           {
-            "含义": "没有职业级岗位结果研究就不推导裁员时间、编制变化或录用概率。",
-            "概念": "岗位结果"
+            "含义": "同时留分布和异常",
+            "概念": "复核动作"
           }
         ],
         "questions": [
           {
-            "回答": "任务暴露与采用、岗位结果是不同测量对象，不能据此推导裁撤日期。",
-            "来源": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "management-analysts.source-register.published.1"
-            },
-            "链接": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "management-analysts.source-register.published.1"
-            },
-            "问题": "AI 会取代管理分析师吗？"
+            "回答": "不能。工具说明和任务暴露研究无法估算国内本岗已经替代多少人。",
+            "来源": "本页任务复核",
+            "链接": null,
+            "问题": "能按工具说明估计国内本岗的替代份额吗？"
           },
           {
-            "回答": "目前只写到可辅助的数据处理、文档起草与检索汇总，问题界定、访谈判断与方案取舍仍由人承担。",
-            "来源": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "management-analysts.source-register.published.1"
-            },
-            "链接": {
-              "$source": "onet-tasks",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "management-analysts.source-register.published.1"
-            },
-            "问题": "自动化会先影响哪个环节？"
+            "回答": "ChatGPT 可整理授权材料。",
+            "来源": "工具原件及任务分析",
+            "链接": null,
+            "问题": "最早可以让工具做哪步？"
           },
           {
-            "回答": "没有职业级采用率来源，本页不提供这类数字。",
-            "来源": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "management-analysts.source-register.published.1"
-            },
-            "链接": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "management-analysts.source-register.published.1"
-            },
-            "问题": "本页有采用率数据吗？"
+            "回答": "范围遗漏导致结论偏时要先暂停，访谈并核系统轨迹。",
+            "来源": "入行区交付边界",
+            "链接": null,
+            "问题": "什么情况下先暂停？"
           }
         ],
-        "responsibility_intro": {
-          "$item": "management-analysts.ai-impact.ai-impact-table.5",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "responsibility_intro": "核事件起止和遗漏，区分排队与加工，试点前写清基线和可比较指标。",
         "responsibility_steps": [
           {
-            "步骤": "核对输入",
-            "说明": "确认问题、数据口径与授权范围。"
+            "步骤": "检查输入",
+            "说明": "访谈并核系统轨迹"
           },
           {
-            "步骤": "限定任务",
-            "说明": "只在专业与伦理边界内分析。"
+            "步骤": "验收产出",
+            "说明": "同时留分布和异常"
           },
           {
-            "步骤": "人工复核",
-            "说明": "复核假设、证据与结论强度。"
+            "步骤": "决定交付",
+            "说明": "定基线、对照和回退"
           },
           {
-            "步骤": "记录升级",
-            "说明": "越界与利益冲突及时上报。"
+            "步骤": "追踪版本",
+            "说明": "拿签审证据核流程停留分析和试点工单的输出版本"
           }
         ],
         "risk_rows": [
           {
-            "为什么重要": "可能导致错误决策与损失。",
-            "控制方式": "区分事实与假设并标注证据强度。",
-            "风险": "结论证据不足"
+            "为什么重要": "范围遗漏导致结论偏",
+            "控制方式": "访谈并核系统轨迹",
+            "风险": "先画错误路径"
           },
           {
-            "为什么重要": "可能得出误导性结论。",
-            "控制方式": "核对来源、口径与时效。",
-            "风险": "数据口径与来源偏差"
+            "为什么重要": "少数极端单掩盖结构",
+            "控制方式": "同时留分布和异常",
+            "风险": "只看平均"
           },
           {
-            "为什么重要": "可能违反专业与合规要求。",
-            "控制方式": "披露冲突并在越界时转交。",
-            "风险": "利益冲突与越界"
+            "为什么重要": "改善无法归因",
+            "控制方式": "定基线、对照和回退",
+            "风险": "试点对照缺失"
           }
         ],
         "task_rows": [
           {
-            "人的控制点": "核对问题界定与数据口径。",
-            "任务": "收集分析数据并验证假设",
-            "工作方向": "研究与分析",
-            "当前变化": {
-              "$item": "management-analysts.ai-impact.ai-impact-table.7",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            }
+            "人的控制点": "控制抽样和问题偏差",
+            "任务": "起访谈主题和流程候选",
+            "工作方向": "诊断",
+            "当前变化": "ChatGPT 可整理授权材料"
           },
           {
-            "人的控制点": {
-              "$item": "management-analysts.ai-impact.ai-impact-table.8",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            },
-            "任务": "形成方案并撰写手册",
-            "工作方向": "方案与文档",
-            "当前变化": "可能辅助起草"
+            "人的控制点": "人工核样本周和权重",
+            "任务": "发现停留和循环",
+            "工作方向": "复算",
+            "当前变化": "SQL 可聚合"
           },
           {
-            "人的控制点": "由分析师判断与沟通。",
-            "任务": "访谈并推动相关方",
-            "工作方向": "访谈与沟通",
-            "当前变化": "不作自动决定"
+            "人的控制点": "业务负责人签验收",
+            "任务": "起验收或复盘",
+            "工作方向": "试点",
+            "当前变化": "工具可排草稿"
           },
           {
-            "人的控制点": "由项目负责人确认。",
-            "任务": "跟进实施并复盘",
-            "工作方向": "实施与复盘",
-            "当前变化": "可能辅助汇总"
+            "人的控制点": "拿签审证据核流程停留分析和试点工单的输出版本",
+            "任务": "记录变更与审核状态",
+            "工作方向": "交付记录",
+            "当前变化": "工具可整理版本与备注草稿"
           }
         ],
-        "transition": {
-          "$item": "management-analysts.ai-impact.ai-impact-table.6",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        }
+        "transition": "如果要比较一道实际工序，先留一版可追溯的流程停留分析和试点工单。"
       },
       "boundary_notice": [
         {
@@ -9302,148 +9338,74 @@
       },
       "career_ai_description_block": {
         "body": [
-          "编辑任务假设：传统统计、流程挖掘和知识检索与生成式AI分开；后者可能起草虚构资料下的咨询文档。现有BCG/GPT-4实验支持特定任务试验，不证明所有模型或客户项目效果；原数据、问题前提、因果及方案取舍须核验，未获批准不上传客户机密。"
+          "编辑任务假设：传统统计、流程挖掘和知识检索与生成式AI分开；后者可能起草教学设定资料下的咨询文档。现有BCG/GPT-4实验支持特定任务试验，不证明所有模型或客户项目效果；原数据、问题前提、因果及方案取舍须核验，未获批准不上传客户机密。"
         ],
         "heading": "管理分析师的工作对象与 AI 边界"
       },
       "career_path_block": {
-        "boundary": "专业执业资格与合规责任由具体法域与具备资格的机构或人员核验；咨询认证不等于专业执业资格。",
+        "boundary": "用题设和公开资料练习。雇主筛选、作品授权与对外交付按实际项目分别核对。",
         "competence_ladder": [
           {
-            "description": "确认问题、数据口径与授权范围。",
-            "stage": "核对输入"
+            "description": "访谈提纲、诊断报告和试点方案",
+            "stage": "理解交付物"
           },
           {
-            "description": "按方法分析数据并形成备选方案。",
-            "stage": "过程控制"
+            "description": "该减审批还是先修录入",
+            "stage": "做一件可复核作品"
           },
           {
-            "description": "形成可复核的研究与建议记录。",
-            "stage": "结果复盘"
+            "description": "需推动审批人采纳",
+            "stage": "参与跨方评审"
           },
           {
-            "description": "在授权范围内扩展项目与客户职责。",
-            "stage": "责任扩展"
+            "description": "权限图和抽样测试",
+            "stage": "承担完整交付"
           }
         ],
-        "direct_answer": {
-          "$item": "management-analysts.path.career-path-block.2",
-          "block": "path",
-          "copy_key": "career.item.career-path-block",
-          "type": "prose"
-        },
+        "direct_answer": "交一张合成流程耗时图、试点验收项和回退条件。问雇主负责诊断、驻场实施或持续运营。",
+        "entry_heading": "先做一次纸面验收",
         "heading": {
-          "$item": "management-analysts.path.career-path-block.1",
+          "$item": "management-analysts.display.career_path_block.registered",
           "block": "path",
           "copy_key": "career.item.career-path-block",
           "type": "prose"
         },
         "locale_requirements": {
-          "credential_boundary": {
-            "$item": "management-analysts.path.career-path-block.4",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          },
-          "jurisdiction": "美国本科/硕士与项目实践；专业资质按法域；中国大陆按用人单位与行业要求核对",
-          "summary": {
-            "$item": "management-analysts.path.career-path-block.3",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          }
+          "credential_boundary": "学历、岗位授权和作品能力分开看。",
+          "jurisdiction": "中国大陆岗位。",
+          "summary": "一页流程停留分析和试点工单足以开始，保留修改记录。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "management-analysts.source-register.published.1"
-            },
-            "id": "management-analysts.display.source.onet-summary",
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "management-analysts.source-register.published.1"
-            },
-            "scope": "身份与范围；工资就业为本职业口径。"
+            "href": "https://www.sz.gov.cn/attachment/1/1527/1527142/11915921.pdf#page=27",
+            "id": "b8-sz-management-consulting",
+            "label": "深圳市市场监督管理局｜管理咨询服务操作指南",
+            "scope": "DB4403/T 560—2024 附录 E 表 E.1 读取成果内容、形式及移交签认。"
           },
           {
-            "href": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "management-analysts.source-register.published.1"
-            },
-            "id": "management-analysts.display.source.onet-education",
-            "label": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "management-analysts.source-register.published.1"
-            },
-            "scope": "教育与职业准备；不等于统一学历门槛。"
+            "href": "https://kjs.mof.gov.cn/zt/kjfxcgc/kjfqw/202408/t20240814_3941788.htm",
+            "id": "b6-accountlaw",
+            "label": "财政部｜中华人民共和国会计法",
+            "scope": "核原始凭证、真实记录和会计职责。 工单中的输入值为教学合成。"
           },
           {
-            "href": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "management-analysts.source-register.published.1"
-            },
-            "id": "management-analysts.display.source.onet-cert",
-            "label": {
-              "$source": "onet-cert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "management-analysts.source-register.published.1"
-            },
-            "scope": "认证查询入口；不等于专业执业资格。"
+            "href": "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm",
+            "id": "b6-privacy",
+            "label": "中央网信办｜中华人民共和国个人信息保护法",
+            "scope": "个人信息处理边界、目的、必要范围及安全责任。"
           },
           {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "management-analysts.source-register.published.1"
-            },
-            "id": "management-analysts.display.source.onet-trends",
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "management-analysts.source-register.published.1"
-            },
-            "scope": "就业规模与预测；不含个人录用概率。"
+            "href": "https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview",
+            "id": "b6-chatgpt",
+            "label": "OpenAI｜ChatGPT 功能说明",
+            "scope": "起草与分析材料，验收需核原证与权限。"
           },
           {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "management-analysts.source-register.published.1"
-            },
-            "id": "management-analysts.display.source.nbs-wages",
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "management-analysts.source-register.published.1"
-            },
-            "scope": "中国行业工资口径；不等于本职业精确工资。"
+            "href": "https://www.onetonline.org/link/details/13-1111.00",
+            "id": "b4-role-evidence",
+            "label": "O*NET｜职业任务与工作环境",
+            "scope": "用于核对本岗日常工作与环境。"
           }
         ],
         "tracks": [
@@ -9451,123 +9413,103 @@
             "id": "track-0",
             "stages": [
               {
-                "credentials": "按学历与实践要求核验。",
-                "next_moves": {
-                  "$item": "management-analysts.path.career-path-block.7",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "readiness_evidence": {
-                  "$item": "management-analysts.path.career-path-block.6",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "responsibility": {
-                  "$item": "management-analysts.path.career-path-block.5",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "role": "分析助理"
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "访谈提纲、诊断报告和试点方案",
+                "role": "理解交付物"
               },
               {
-                "credentials": "按雇主要求核验。",
-                "next_moves": {
-                  "$item": "management-analysts.path.career-path-block.8",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "readiness_evidence": "保留研究与结论依据。",
-                "responsibility": "独立完成研究与建议并接受复核。",
-                "role": "管理分析师"
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "客户证据可见范围有限",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": "按雇主要求核验。",
-                "next_moves": "补足项目管理与带教证据。",
-                "readiness_evidence": "保留项目与带教记录。",
-                "responsibility": "负责端到端项目与带教。",
-                "role": "项目经理/带教"
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "接受出差和更换议题",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": "按雇主要求核验。",
-                "next_moves": "补足业务与方法体系证据。",
-                "readiness_evidence": "保留客户与方法记录。",
-                "responsibility": "负责客户关系与方法体系。",
-                "role": "咨询经理/合伙人"
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责管理咨询交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": "咨询与组织改进"
+            "title": "管理咨询"
           },
           {
             "id": "track-1",
             "stages": [
               {
-                "credentials": "按雇主要求核验。",
-                "next_moves": "补足数据工具与统计基础。",
-                "readiness_evidence": "保留分析记录。",
-                "responsibility": "在监督下参与数据处理与分析。",
-                "role": "数据助理"
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "工时、例外和复盘",
+                "role": "理解交付物"
               },
               {
-                "credentials": "按雇主要求核验。",
-                "next_moves": "补足建模与业务知识。",
-                "readiness_evidence": "保留分析与模型记录。",
-                "responsibility": "独立完成数据分析与可视化。",
-                "role": "数据分析师"
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "需推动审批人采纳",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": "按雇主要求核验。",
-                "next_moves": "补足方法体系与协作知识。",
-                "readiness_evidence": "保留复杂分析与方案记录。",
-                "responsibility": "负责复杂分析与方案。",
-                "role": "高级分析师"
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "愿跟实施",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": "按雇主要求核验。",
-                "next_moves": "补足管理责任证据。",
-                "readiness_evidence": "保留团队与标准记录。",
-                "responsibility": "负责团队与方法标准。",
-                "role": "数据团队负责人"
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责内部流程改进交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": "转向数据与分析"
+            "title": "内部流程改进"
           },
           {
             "id": "track-2",
             "stages": [
               {
-                "credentials": "按雇主要求核验。",
-                "next_moves": "补足业务与流程知识。",
-                "readiness_evidence": "保留项目与记录。",
-                "responsibility": "在监督下参与战略与运营项目。",
-                "role": "战略/运营助理"
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "流程台账和效益看板",
+                "role": "理解交付物"
               },
               {
-                "credentials": "按雇主要求核验。",
-                "next_moves": "补足行业与项目管理知识。",
-                "readiness_evidence": "保留专项与改进记录。",
-                "responsibility": "独立负责专项改进。",
-                "role": "战略或运营专员"
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "量化停留不等定责",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": "按雇主要求核验。",
-                "next_moves": "补足治理与推动能力。",
-                "readiness_evidence": "保留体系与推进记录。",
-                "responsibility": "负责体系与跨部门推进。",
-                "role": "战略/运营经理"
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "擅长数据复算",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": "按雇主要求核验。",
-                "next_moves": "补足战略与治理证据。",
-                "readiness_evidence": "保留战略与团队记录。",
-                "responsibility": "负责组织战略与团队。",
-                "role": "总监"
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责运营效率分析交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": "转向内部战略与运营"
+            "title": "运营效率分析"
           }
         ]
       },
@@ -9576,134 +9518,46 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": {
-              "$item": "management-analysts.profile.career-quick-answers-block.8",
-              "block": "profile",
-              "copy_key": "career.item.career-quick-answers-block",
-              "type": "prose"
-            },
+            "answer": "主要交访谈提纲、诊断报告和试点方案。",
             "key": "qa3",
-            "question": "这份工作先核对什么？",
+            "question": "每天要交什么？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "对象",
+                  "label": "交接重点",
                   "secondary_value": null,
-                  "value": "问题与流程、数据与访谈资料"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "输入",
-                  "secondary_value": null,
-                  "value": "研究范围、数据口径与授权"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "交付",
-                  "secondary_value": null,
-                  "value": "可复核的分析与建议"
+                  "value": "客户证据可见范围有限"
                 }
               ]
             }
           },
           {
-            "answer": {
-              "$item": "management-analysts.profile.career-quick-answers-block.9",
-              "block": "profile",
-              "copy_key": "career.item.career-quick-answers-block",
-              "type": "prose"
-            },
+            "answer": "把绩效和保证合同款分开，查款项触发日期。",
             "key": "qa2",
-            "question": "怎样判断工作闭环？",
+            "question": "怎样核一份录用报价？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "闭环",
+                  "label": "定级证据",
                   "secondary_value": null,
-                  "value": "从界定问题到跟进实施"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤一",
-                  "secondary_value": null,
-                  "value": "界定问题与研究范围"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤二",
-                  "secondary_value": null,
-                  "value": "收集资料并访谈观察"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤三",
-                  "secondary_value": null,
-                  "value": "分析数据并验证假设"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤四",
-                  "secondary_value": null,
-                  "value": "形成备选方案与取舍"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤五",
-                  "secondary_value": null,
-                  "value": "输出建议与实施计划"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤六",
-                  "secondary_value": null,
-                  "value": "编写手册、培训并复盘"
+                  "value": "本人贡献、复核和交件记录"
                 }
               ]
             }
           },
           {
-            "answer": "O*NET 调查中，57% 的回答者认为新入职者需要学士学位，24% 选择硕士。美国 BLS 将学士和相关工作经历列为典型准备。",
+            "answer": "选一件小作品，把第一次未通过的原因写清。",
             "key": "qa1",
-            "question": "资格边界是什么？",
+            "question": "用什么看看能否继续？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "边界",
+                  "label": "可保存的记录",
                   "secondary_value": null,
-                  "value": "按法域、雇主与专业规范核验"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "法域",
-                  "secondary_value": null,
-                  "value": "按所在国家或地区规定"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "机构",
-                  "secondary_value": null,
-                  "value": "按用人单位与监管部门要求确认"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "训练",
-                  "secondary_value": null,
-                  "value": "按相关经验与职业培训确认"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "责任",
-                  "secondary_value": null,
-                  "value": "由项目负责人与决策方确认"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "证据",
-                  "secondary_value": null,
-                  "value": "保留可复核记录"
+                  "value": "流程停留分析和试点工单"
                 }
               ]
             }
@@ -9712,107 +9566,87 @@
         "schema_version": "career.quick_answers.v1"
       },
       "career_risk_cards": {
-        "boundary": "普通管理咨询建议不当然属于持证业务；专业资质、客户授权及最终决策责任按实际活动法域区分，本页不替代专业意见。",
+        "boundary": "超出当前权限的变更交给责任人确认。",
         "context_links": [
           {
             "href": "#career-visual-group-risk",
             "label": "查看风险模块"
           }
         ],
-        "direct_answer": "风险必须按触发、后果、控制和升级边界处理。",
-        "evidence_scope": "依据 O*NET 13-1111.00 的任务与工作情境，以及数据口径、证据强度、利益相关方与专业边界中的具体要求；具体规则按雇主与适用法规核对，不跨范围外推。",
-        "heading": "管理分析师的工作风险与边界",
+        "direct_answer": "范围遗漏导致结论偏。",
+        "evidence_scope": "依据可见交付和复核记录判断风险。",
+        "heading": {
+          "$item": "management-analysts.display.career_risk_cards.registered",
+          "block": "risk",
+          "copy_key": "career.item.career-risk-cards",
+          "type": "prose"
+        },
         "risks": [
           {
-            "affected_roles": "研究与分析岗位",
-            "consequence": "可能导致错误决策与损失。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "范围遗漏导致结论偏",
             "evidence_refs": [
               "management-analysts.display.source.onet-tasks"
             ],
             "id": "risk-1",
-            "mitigation": "区分事实与假设并标注证据强度。",
-            "scenario": "在证据不足时下结论。",
-            "title": {
-              "$item": "management-analysts.risk.career-risk-cards.1",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "访谈并核系统轨迹",
+            "scenario": "先画错误路径发生时",
+            "title": "先画错误路径"
           },
           {
-            "affected_roles": "研究与分析岗位",
-            "consequence": "可能得出误导性结论。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "少数极端单掩盖结构",
             "evidence_refs": [
               "management-analysts.display.source.onet-tasks"
             ],
             "id": "risk-2",
-            "mitigation": "核对来源、口径与时效并复核。",
-            "scenario": "未核对数据来源与口径。",
-            "title": {
-              "$item": "management-analysts.risk.career-risk-cards.2",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "同时留分布和异常",
+            "scenario": "只看平均发生时",
+            "title": "只看平均"
           },
           {
-            "affected_roles": "方案与推动岗位",
-            "consequence": "可能导致方案无法落地。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "改善无法归因",
             "evidence_refs": [
               "management-analysts.display.source.onet-context"
             ],
             "id": "risk-3",
-            "mitigation": "评估相关方与风险并制定实施计划。",
-            "scenario": "忽视利益相关方与实施阻力。",
-            "title": {
-              "$item": "management-analysts.risk.career-risk-cards.3",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "定基线、对照和回退",
+            "scenario": "试点对照缺失发生时",
+            "title": "试点对照缺失"
           },
           {
-            "affected_roles": "研究与建议岗位",
-            "consequence": "可能违反专业与合规要求。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "版本变化传不到下游",
             "evidence_refs": [
               "management-analysts.display.source.onet-summary"
             ],
             "id": "risk-4",
-            "mitigation": "核专业及客户授权；涉及需专业资格的判断即交适格人员，普通管理建议也由咨询者和决策者按各自职责负责，不能转交后免责。",
-            "scenario": "超出专业或授权边界出具结论。",
-            "title": {
-              "$item": "management-analysts.risk.career-risk-cards.4",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "对照交件包、审签与最新版",
+            "scenario": "工序交接发生时",
+            "title": "工序交接"
           },
           {
-            "affected_roles": "项目管理岗位",
-            "consequence": "可能影响交付质量与信誉。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "修改工时或权限超过约定",
             "evidence_refs": [
               "management-analysts.display.source.onet-context"
             ],
             "id": "risk-5",
-            "mitigation": "明确范围与优先级并管理期望。",
-            "scenario": "截止期限或范围失控。",
-            "title": {
-              "$item": "management-analysts.risk.career-risk-cards.5",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "先计改动范围后找负责人批准",
+            "scenario": "范围追加发生时",
+            "title": "范围追加"
           },
           {
-            "affected_roles": "咨询与建议岗位",
-            "consequence": "可能损害独立性与公信力。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "只能展示草稿，无法复核实际结果",
             "evidence_refs": [
               "management-analysts.display.source.onet-summary"
             ],
             "id": "risk-6",
-            "mitigation": "披露冲突并回避相关决策。",
-            "scenario": "与客户或供应商存在利益关系时。",
-            "title": "未披露利益冲突"
+            "mitigation": "补原始记录才继续交付",
+            "scenario": "证据缺口发生时",
+            "title": "证据缺口"
           }
         ],
         "schema_version": "career.work_risk.v1",
@@ -9833,7 +9667,7 @@
               "field": "name",
               "item": "management-analysts.source-register.published.1"
             },
-            "scope": "任务清单；仅用于提出风险假设。"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": {
@@ -9851,7 +9685,7 @@
               "field": "name",
               "item": "management-analysts.source-register.published.1"
             },
-            "scope": "工作情境；仅用于提出风险假设。"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": {
@@ -9869,7 +9703,7 @@
               "field": "name",
               "item": "management-analysts.source-register.published.1"
             },
-            "scope": "身份与范围；不替代专业规范。"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": {
@@ -9887,169 +9721,100 @@
               "field": "name",
               "item": "management-analysts.source-register.published.1"
             },
-            "scope": "认证入口；不替代专业执业资格。"
+            "scope": "任务、风险或工作制度对照。"
           }
         ]
       },
       "career_snapshot_primary_locale": {
+        "callout": "比待遇时先锁劳动合同主体，再算保证收入、变量和兑现日期。",
         "salary": {
           "bls_table": [
             {
-              "指标": "中国大陆职业工资",
-              "数值": "证据不足：未取得精确对应",
-              "说明": "未建立中国职业分类、统计期和13-1111.00的一对一映射，不断言未发布。"
+              "指标": "单位行业",
+              "数值": "租赁和商务服务业",
+              "说明": "先核用人单位的登记主业，再选择可比统计行。"
             },
             {
-              "指标": "中国大陆行业代理",
-              "数值": "见行业表",
-              "说明": "租赁和商务服务业为宽行业代理，不等于本职业工资。"
+              "指标": "资料期",
+              "数值": "2025 年，2026 年 5 月 15 日发布。",
+              "说明": "用表 2 和表 5 区分城镇非私营与私营单位。"
             },
             {
-              "指标": "美国职业统计",
-              "数值": "见美国工资表",
-              "说明": "为本职业 13-1111.00 口径，不能跨市场拼接。"
+              "指标": "比较口径",
+              "数值": "税前工资总额，单位为元/年。",
+              "说明": "核发放月份、绩效与补贴，分开计算保底和变量。"
             }
           ],
-          "china_ai_row": {
-            "$item": "management-analysts.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "management-analysts.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
+          "china_ai_row": "工具能否提速由作品验收；实际报价由岗位职责和报酬条款决定。",
+          "china_class_row": "所属行业按用人单位主业归类",
           "china_edu_table": [
             {
-              "学历段": "不单独统计",
-              "岗位方向": "按雇主与岗位聘任",
-              "说明": "国家统计局工资统计按行业与登记注册类型，不按本职业学历分档。"
+              "学历段": "按招聘要求",
+              "岗位方向": "管理咨询",
+              "说明": "访谈提纲、诊断报告和试点方案"
             },
             {
-              "学历段": "不单独统计",
-              "岗位方向": "按雇主与岗位聘任",
-              "说明": "国家统计局工资统计按行业与登记注册类型，不按本职业学历分档。"
+              "学历段": "按招聘要求",
+              "岗位方向": "内部流程改进",
+              "说明": "工时、例外和复盘"
             },
             {
-              "学历段": "不单独统计",
-              "岗位方向": "按雇主与岗位聘任",
-              "说明": "国家统计局工资统计按行业与登记注册类型，不按本职业学历分档。"
+              "学历段": "按招聘要求",
+              "岗位方向": "运营效率分析",
+              "说明": "流程台账和效益看板"
             },
             {
-              "学历段": "不单独统计",
-              "岗位方向": "按雇主与岗位聘任",
-              "说明": "国家统计局工资统计按行业与登记注册类型，不按本职业学历分档。"
+              "学历段": "按招聘要求",
+              "岗位方向": "内控改进",
+              "说明": "权限图和抽样测试"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "租赁和商务服务业（非私营）",
-              "需求": "110,162 元/年"
+              "行业": "租赁和商务服务业",
+              "需求": "受雇行业参照，依单位实际登记的主业核对。"
             },
             {
-              "行业": "租赁和商务服务业（私营）",
-              "需求": "68,919 元/年"
+              "行业": "绩效核定",
+              "需求": "问清回款、时点和书面条件，避免把上限加进保底。"
             },
             {
-              "行业": "全国各行业城镇非私营单位总体平均",
-              "需求": "129,441 元/年"
+              "行业": "绩效与其他收入",
+              "需求": "按合同逐项核兑现条件。"
             }
           ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "management-analysts.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "management-analysts.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_name_row": {
-            "$item": "management-analysts.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "未取得本职业精确中国工资；下列为对应商务服务雇主宽行业及全国背景，不是咨询项目收费、中位数或到手收入。",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "management-analysts.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "management-analysts.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "2025租赁商务服务业仅作对应雇主背景；税前年均、私营与非私营及全国人群分列，不拼个人工资区间，不折月薪或咨询项目收费。",
+          "china_intl": "美国区另列当地统计口径和数据期。",
+          "china_name_row": "大陆录用报价",
+          "china_open": "咨询问固定薪、驻场、年终和项目绩效，内部岗核职级、评议周期与绩效标准。个人接单还要单列调研和实施范围。",
+          "china_open_note": "定级看能否拿到真实过程证据、推动落地并回访效果。报价按固定薪和经书面承诺的部分比较。",
+          "china_ref": "国家统计局表2、表5｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "china_salary_note": "2025 年我国租赁和商务服务业城镇非私营／私营单位税前年均 110,162／68,919 元。本岗全国工资分布待核。",
           "china_salary_table": [
             {
-              "城市/区间": "全国·租赁和商务服务业（非私营）",
-              "月薪参考": "仅发布年平均工资"
+              "城市/区间": "城镇非私营单位行业均值",
+              "年工资参照（行业/岗位大类）": {
+                "$fact": "batch8-nbs-public-2025",
+                "field": "display_value"
+              }
             },
             {
-              "城市/区间": "全国·租赁和商务服务业（私营）",
-              "月薪参考": "仅发布年平均工资"
+              "城市/区间": "城镇私营单位行业均值",
+              "年工资参照（行业/岗位大类）": {
+                "$fact": "batch8-nbs-private-2025",
+                "field": "display_value"
+              }
             },
             {
-              "城市/区间": "本职业精确工资",
-              "月薪参考": "证据不足：未取得精确对应"
+              "城市/区间": "全国职业级工资",
+              "年工资参照（行业/岗位大类）": "缺统一可比的职业分位表"
             }
           ],
-          "china_soc_row": {
-            "$item": "management-analysts.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "management-analysts.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "management-analysts.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
+          "china_soc_row": "全国职业分位待核",
+          "sources_note": "行业均值包括各类从业人员。稿费、项目收入及特定录用报价需单独取证。",
           "ui": {
-            "ai_heading": "AI 与薪资判断边界",
-            "driver_heading": "影响因素",
-            "official_heading": "官方统计口径",
+            "ai_heading": "自动化后的复核责任",
+            "driver_heading": "待遇与岗级怎么核",
+            "official_heading": "大陆行业工资参照",
             "scenario_caption": "本情景仅用于说明口径，不是个人报价。",
             "scenario_heading": "情景化参考",
             "scenario_interpretation_label": "解释",
@@ -10091,194 +9856,42 @@
           {
             "指标": "薪资 · 中位数",
             "数值": "$101,860/年（2025）",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "management-analysts.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "management-analysts.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "该行用于读受雇者工资分布。"
           },
           {
             "指标": "薪资 · 小时中位",
             "数值": "$48.97/小时（2025）",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "management-analysts.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "management-analysts.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "低端分位是观察值。"
           },
           {
             "指标": "薪资 · 第10分位",
             "数值": "$60,640/年（2025）",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "management-analysts.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "management-analysts.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "分位来自当期发布。"
           },
           {
             "指标": "薪资 · 第90分位",
             "数值": "$171,640/年（2025）",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "management-analysts.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "management-analysts.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "分位须按统计群体理解。"
           },
           {
             "指标": "薪资 · 统计口径",
             "数值": "Management Analysts（13-1111.00）",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "management-analysts.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "management-analysts.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "高端分位不能替个人报价。"
           },
           {
             "指标": "就业 · 规模",
             "数值": "约 1,077,100 个岗位（2025）",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-trends",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "management-analysts.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-trends",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "management-analysts.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "就业人数和受雇工资分母不同。"
           },
           {
             "指标": "就业 · 变化",
             "数值": "10.1%（2025—2035）",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-trends",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "management-analysts.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-trends",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "management-analysts.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "预测描述未来区间。"
           },
           {
             "指标": "就业 · 空缺",
             "数值": "年均约 94,100 个职位空缺",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-trends",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "management-analysts.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-trends",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "management-analysts.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "空缺包括替换需求。"
           }
         ],
         "boundary": "BLS 表 1.2（美国本职业 13-1111）：2025 年约 1,077,100 个岗位，2035 年预计约 1,186,300 个，变化 10.1%，年均约 94,100 个职位空缺，含人员替补。人数分别取整。",
@@ -10417,12 +10030,7 @@
           }
         ]
       },
-      "definition_block": {
-        "$item": "management-analysts.profile.definition-block.1",
-        "block": "profile",
-        "copy_key": "career.item.definition-block",
-        "type": "prose"
-      },
+      "definition_block": "管理分析师用访谈、数据和流程记录找运作瓶颈，提出能量化验收的改进；「流程所有者」负责上线与按月跟踪。",
       "faq_block": {
         "items": {
           "$item": "management-analysts.sources.faq.1",
@@ -10432,34 +10040,14 @@
         }
       },
       "fermat_decision_card": {
-        "caveat": {
-          "$item": "management-analysts.quick-decision.fermat-decision-card.1",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "summary": {
-          "$item": "management-analysts.quick-decision.fermat-decision-card.2",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "title": "管理分析师做什么？"
+        "caveat": "用实际工作习惯观察自己对这个岗位的兴趣。",
+        "summary": "读完后用纸笔交一次流程停留分析和试点工单。",
+        "title": "先试一次再选方向"
       },
       "fit_decision_checklist": {
-        "boundary": "如果资料不全或团队意见不一致会让你难以说明口径和建议边界，先了解目标岗位的反馈与复核机制。",
-        "how": {
-          "$item": "management-analysts.quick-decision.fermat-decision-card.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "management-analysts.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "boundary": "项目最耗时间的是补数据、听相反版本和追试点结果。若只想给方案而不愿跟进实施，先评估偏研究岗位。",
+        "how": "按入行区四项评分核等待分母与试点资料，另判断是否愿跟流程实际实施。",
+        "suit": "能在访谈时不站队，愿把判断回到时间戳与流程记录。"
       },
       "hero": {
         "h1": {
@@ -10468,9 +10056,7 @@
         "quick_answer": {
           "$subject": "summary"
         },
-        "title": {
-          "$subject": "name"
-        }
+        "title": "管理咨询和内部运营怎么选？先看流程诊断做什么"
       },
       "market_signal_card": {
         "context_links": [
@@ -10479,12 +10065,7 @@
             "label": "查看市场信号"
           }
         ],
-        "direct_answer": {
-          "$item": "management-analysts.market-signals.market-signal-card.2",
-          "block": "market-signals",
-          "copy_key": "career.item.market-signal-card",
-          "type": "prose"
-        },
+        "direct_answer": "需要和风控分策划及验收。",
         "heading": {
           "$item": "management-analysts.market-signals.market-signal-card.1",
           "block": "market-signals",
@@ -10781,43 +10362,28 @@
             "watchout": "不能据此推导录用、资格或表现。"
           }
         ],
-        "boundary": "RIASEC、人格和能力工具不能替代资格、专业规范或雇主判断。",
-        "direct_answer": {
-          "$item": "management-analysts.fit.riasec-fit-block.2",
-          "block": "fit",
-          "copy_key": "career.item.riasec-fit-block",
-          "type": "prose"
-        },
+        "boundary": "兴趣量表描述偏好。作品、岗位分工和招聘条件需要各自判断。",
+        "direct_answer": "从反复要做的工序判断自己愿不愿意继续。",
         "directions": [
           {
-            "direction": "问题结构化",
-            "fit_signals": "能把模糊问题拆成可研究框架。",
-            "watchouts": "须核对目标与范围。"
+            "direction": "管理咨询",
+            "fit_signals": "接受出差和更换议题",
+            "watchouts": "客户证据可见范围有限"
           },
           {
-            "direction": "调研与访谈",
-            "fit_signals": "能访谈并现场观察取证。",
-            "watchouts": "须核对样本与口径。"
+            "direction": "内部流程改进",
+            "fit_signals": "愿跟实施",
+            "watchouts": "需推动审批人采纳"
           },
           {
-            "direction": "数据分析",
-            "fit_signals": "能分析数据并验证假设。",
-            "watchouts": "须标注证据强度。"
+            "direction": "运营效率分析",
+            "fit_signals": "擅长数据复算",
+            "watchouts": "量化停留不等定责"
           },
           {
-            "direction": "方案与建议",
-            "fit_signals": "能形成可比较的备选方案。",
-            "watchouts": "须评估实施与风险。"
-          },
-          {
-            "direction": "文档与培训",
-            "fit_signals": "能编写手册并培训。",
-            "watchouts": "须核对使用对象。"
-          },
-          {
-            "direction": "沟通与推动",
-            "fit_signals": "能与多方沟通推动落地。",
-            "watchouts": "须处理利益冲突。"
+            "direction": "内控改进",
+            "fit_signals": "愿守制度取证",
+            "watchouts": "需要和风控分策划及验收"
           }
         ],
         "heading": {
@@ -10828,69 +10394,54 @@
         },
         "questions": [
           {
-            "answer": "用本页工作样本核对问题拆解能力。",
-            "question": "你能把模糊问题结构化吗？"
+            "answer": "访谈提纲、诊断报告和试点方案。",
+            "question": "开工时最关心哪件事？"
           },
           {
-            "answer": "按方法要求核对假设与证据。",
-            "question": "你能客观分析并验证吗？"
+            "answer": "需推动审批人采纳。",
+            "question": "第二条方向有什么不同？"
           },
           {
-            "answer": "评估沟通与取舍能力。",
-            "question": "你能在多方诉求下做取舍吗？"
+            "answer": "按入行区工单交一次验收单。",
+            "question": "怎么了解日常压力？"
           },
           {
-            "answer": "先核对来源并标注不确定。",
-            "question": "发现数据口径存疑你会怎么做？"
+            "answer": "愿跟实施。",
+            "question": "什么人会喜欢第二条线？"
           },
           {
-            "answer": "评估责任与伦理意识。",
-            "question": "你能对建议后果负责吗？"
+            "answer": "同时留分布和异常。",
+            "question": "碰到差错先做什么？"
           },
           {
-            "answer": "评估项目节奏与优先级能力。",
-            "question": "你能在截止期限下推进吗？"
+            "answer": "纸面结果用于选择要不要继续练。",
+            "question": "纸面结果能说明什么？"
           },
           {
-            "answer": "用研究与结论记录让他人复核。",
-            "question": "你的工作如何被复核？"
+            "answer": "整理一次流程台账和效益看板，写一项怎么复核。",
+            "question": "第三条方向适合怎样练？"
           },
           {
-            "answer": "用完全虚构的流程访谈记录完成一次演练。",
-            "question": "下一步如何试验？"
+            "answer": "愿守制度取证。",
+            "question": "什么人会喜欢第四条线？"
           }
         ],
         "schema_version": "career.fit_decision_center.v1",
         "signals": [
           {
-            "body": {
-              "$item": "management-analysts.fit.riasec-fit-block.3",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            },
+            "body": "接受出差和更换议题。",
             "id": "fit",
             "label": "积极信号",
             "tone": "positive"
           },
           {
-            "body": {
-              "$item": "management-analysts.fit.riasec-fit-block.4",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            },
+            "body": "范围遗漏导致结论偏。",
             "id": "caution",
             "label": "谨慎条件",
             "tone": "caution"
           },
           {
-            "body": {
-              "$item": "management-analysts.fit.riasec-fit-block.5",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            },
+            "body": "完成纸面验收后挑一个工序继续练。",
             "id": "experiment",
             "label": "试验动作",
             "tone": "action"
@@ -10912,7 +10463,7 @@
               "field": "name",
               "item": "management-analysts.source-register.published.1"
             },
-            "usage": "身份与范围；工资就业为本职业口径。"
+            "usage": "核工作任务。"
           },
           {
             "href": {
@@ -10929,7 +10480,7 @@
               "field": "name",
               "item": "management-analysts.source-register.published.1"
             },
-            "usage": "任务清单。"
+            "usage": "核工作环境。"
           },
           {
             "href": {
@@ -10946,7 +10497,7 @@
               "field": "name",
               "item": "management-analysts.source-register.published.1"
             },
-            "usage": "工作情境；仅用于提出适配假设。"
+            "usage": "核雇主口径。"
           },
           {
             "href": {
@@ -10963,7 +10514,7 @@
               "field": "name",
               "item": "management-analysts.source-register.published.1"
             },
-            "usage": "美国 2025 工资中位数。"
+            "usage": "核技能训练。"
           },
           {
             "href": {
@@ -10980,7 +10531,7 @@
               "field": "name",
               "item": "management-analysts.source-register.published.1"
             },
-            "usage": "就业规模与预测。"
+            "usage": "核工作任务。"
           },
           {
             "href": {
@@ -10997,7 +10548,7 @@
               "field": "name",
               "item": "management-analysts.source-register.published.1"
             },
-            "usage": "教育与职业准备。"
+            "usage": "核工作环境。"
           },
           {
             "href": {
@@ -11014,7 +10565,7 @@
               "field": "name",
               "item": "management-analysts.source-register.published.1"
             },
-            "usage": "行业分布；不等于需求预测。"
+            "usage": "核雇主口径。"
           },
           {
             "href": {
@@ -11031,7 +10582,7 @@
               "field": "name",
               "item": "management-analysts.source-register.published.1"
             },
-            "usage": "认证查询入口；不等于专业执业资格。"
+            "usage": "核技能训练。"
           },
           {
             "href": {
@@ -11048,7 +10599,7 @@
               "field": "name",
               "item": "management-analysts.source-register.published.1"
             },
-            "usage": "中国行业工资口径。"
+            "usage": "核工作任务。"
           },
           {
             "href": {
@@ -11065,20 +10616,14 @@
               "field": "name",
               "item": "management-analysts.source-register.published.1"
             },
-            "usage": "中国岗位薪酬查询入口。"
+            "usage": "核工作环境。"
           }
         ]
       },
       "primary_cta": {
         "entry_surface": "career_job_detail",
-        "href": {
-          "$link": "management-analysts.navigation.links.1",
-          "block": "navigation",
-          "copy_key": "career.item.navigation-links",
-          "entry": "management-analysts.navigation.1",
-          "field": "url"
-        },
-        "label": "探索我的职业兴趣",
+        "href": "/zh/tests/holland-career-interest-test-riasec",
+        "label": "查看我的职业兴趣",
         "source_page_type": "career_job_detail",
         "subject_key": {
           "$subject": "canonical_slug"
@@ -11088,39 +10633,9 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        {
-          "$join": [
-            {
-              "$item": "management-analysts.profile.responsibilities-block.2",
-              "block": "profile",
-              "copy_key": "career.item.responsibilities-block",
-              "type": "list"
-            }
-          ],
-          "separator": "；"
-        },
-        {
-          "$join": [
-            {
-              "$item": "management-analysts.profile.responsibilities-block.3",
-              "block": "profile",
-              "copy_key": "career.item.responsibilities-block",
-              "type": "list"
-            }
-          ],
-          "separator": "；"
-        },
-        {
-          "$join": [
-            {
-              "$item": "management-analysts.profile.responsibilities-block.4",
-              "block": "profile",
-              "copy_key": "career.item.responsibilities-block",
-              "type": "list"
-            }
-          ],
-          "separator": "；"
-        }
+        "梳理 SIPOC、BPMN 和「流程图」，记录请求来源、SLA 与流程所有者，画当前路径和例外。",
+        "用「流程挖掘」、SQL、Power BI 或 Excel 看时间戳、排队、返工和异常值，访谈确认同一批次的交接口径。",
+        "交现状图、试点工单、RACI 责任矩阵和「效益台账」。用已写阈值验证真实改善，跨时段、样本规模和缺项单列。"
       ],
       "riasec_fit_block": {
         "fit_interest": "活动偏好只能帮助设计试验，不能判断资格或表现。",
@@ -11131,29 +10646,42 @@
       "source_card": {
         "eeat_signals": {
           "author": "FermatMind research workflow",
-          "source": {
-            "$source": "onet-wages",
-            "block": "source-register",
-            "copy_key": "career.item.published-sources",
-            "field": "name",
-            "item": "management-analysts.source-register.published.1"
-          },
-          "updated_at": {
-            "$source": "onet-wages",
-            "block": "source-register",
-            "copy_key": "career.item.published-sources",
-            "field": "period",
-            "item": "management-analysts.source-register.published.1"
-          }
+          "source": "官方职业资料、国家统计局和方法原件",
+          "updated_at": "2026-11-28"
         },
-        "note": "O*NET 提供任务信息，OEWS 提供工资，BLS 表 1.2 提供就业预测。"
+        "note": {
+          "$join": [
+            "工作任务、方法原件和工资资料按各自市场使用。试做数据为教学设定。",
+            {
+              "$link": "management-analysts.navigation.links.1",
+              "block": "navigation",
+              "copy_key": "career.item.navigation-links",
+              "entry": "management-analysts.navigation.1",
+              "field": "url"
+            }
+          ],
+          "separator": "\n"
+        },
+        "secondary_links": [
+          {
+            "href": "/zh/tests/holland-career-interest-test-riasec",
+            "label": "霍兰德职业兴趣测试（60 题）"
+          },
+          {
+            "href": "/zh/tests/career-planning-and-work-style-test",
+            "label": "职业测试（94 题）"
+          },
+          {
+            "href": "/zh/career/compare",
+            "label": "对照另一份职业"
+          },
+          {
+            "href": "/zh/career/interest-worksheet",
+            "label": "记录我的职业探索"
+          }
+        ]
       },
-      "work_context_block": {
-        "$item": "management-analysts.profile.work-context-block.5",
-        "block": "profile",
-        "copy_key": "career.item.work-context-block",
-        "type": "prose"
-      }
+      "work_context_block": "外部咨询更常在客户现场做诊断交付；内部改善可跟流程跑得更久；独立接单碰到授权材料和验收边界。"
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11172,6 +10700,20 @@
         "id": "management-analysts.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "management-analysts.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "management-analysts.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/zh/career/jobs/management-analysts",
@@ -11288,6 +10830,30 @@
         "source_refs": [
           "nbs-wages"
         ]
+      },
+      {
+        "derivation": null,
+        "display_value": "110,162元/年",
+        "fact_id": "batch8-nbs-public-2025",
+        "market": "中国大陆",
+        "measure": "城镇非私营单位就业人员税前年平均工资",
+        "occupation_scope": "租赁和商务服务业",
+        "period": "2025年统计，2026-05-15发布",
+        "source_refs": [
+          "nbs-wages"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "68,919元/年",
+        "fact_id": "batch8-nbs-private-2025",
+        "market": "中国大陆",
+        "measure": "城镇私营单位就业人员税前年平均工资",
+        "occupation_scope": "租赁和商务服务业",
+        "period": "2025年统计，2026-05-15发布",
+        "source_refs": [
+          "nbs-wages"
+        ]
       }
     ]
   },
@@ -11296,12 +10862,12 @@
       "availability": "missing",
       "fact_ref": null,
       "key": "ai",
-      "label": "AI 与人工复核"
+      "label": "AI 改变哪些工序"
     },
     "badges": [
-      "管理分析师",
-      "工资与就业采用不同原表",
-      "本页缺少中国大陆职业工资分布证据"
+      "管理咨询",
+      "内部流程改进",
+      "运营效率分析"
     ],
     "metrics": [
       {
@@ -11340,17 +10906,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "了解管理分析师的日常交付、美国工资分位与就业预测，并用纸面练习核对原始记录。"
+      "text": "老板觉得审批慢，流程数据却显示真正卡在资料补录。看管理分析师如何计时、找瓶颈和做试点，比较咨询、内控改进及运营效率岗位的薪资构成与准入。"
     },
     "title": {
       "availability": "available",
-      "text": "管理分析师做什么：任务、工资与入行"
+      "text": "管理咨询和内部运营怎么选？先看流程诊断做什么"
     }
   },
-  "source_content_sha256": "6d62f9262adefcbd7e85e1df073aeb89de7a21c0c14f7f63478dcfadf819fecb",
+  "source_content_sha256": "59e2b6bcda8e92b101087b306debe3980bf533f149263e8be777ff824870d9b9",
   "subject": {
     "canonical_slug": "management-analysts",
     "name": "管理分析师",
-    "summary": "管理分析师可以在企业内部做流程改进，也可以为客户做管理咨询。大陆招聘可分别查看管理咨询顾问、流程顾问和企业内部流程改进岗位，再核对客户对象、交付与项目责任。"
+    "summary": "客户点名要砍审批层，四张单的记录却说要补同一申请字段才最慢。分析师先核在哪堵，再问谁能验证改进。"
   }
 }

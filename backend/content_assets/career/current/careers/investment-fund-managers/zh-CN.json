@@ -2,6 +2,12 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
+      "fact:batch7-nbs-private-2025": {
+        "status": "pending_mapping"
+      },
+      "fact:batch7-nbs-public-2025": {
+        "status": "pending_mapping"
+      },
       "fact:fit": {
         "status": "pending_mapping"
       },
@@ -80,6 +86,15 @@
       "item:investment-fund-managers.direction-comparison.adjacent-career-comparison-table.5": {
         "status": "pending_mapping"
       },
+      "item:investment-fund-managers.display.ai_impact_table.registered": {
+        "status": "pending_mapping"
+      },
+      "item:investment-fund-managers.display.career_path_block.registered": {
+        "status": "pending_mapping"
+      },
+      "item:investment-fund-managers.display.career_risk_cards.registered": {
+        "status": "pending_mapping"
+      },
       "item:investment-fund-managers.fit.riasec-fit-block.1": {
         "status": "pending_mapping"
       },
@@ -144,6 +159,12 @@
         "status": "pending_mapping"
       },
       "item:investment-fund-managers.path.career-path-block.8": {
+        "status": "pending_mapping"
+      },
+      "item:investment-fund-managers.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:investment-fund-managers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
       "item:investment-fund-managers.profile.career-quick-answers-block.8": {
@@ -7260,7 +7281,8 @@
           "source_refs": [
             "bls-ep-2025-2035"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7274,7 +7296,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7288,7 +7311,8 @@
           "source_refs": [
             "paper-exercise"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7302,7 +7326,8 @@
           "source_refs": [
             "paper-exercise"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -7324,7 +7349,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7341,7 +7367,8 @@
           "source_refs": [
             "batch52-onet-core"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7355,7 +7382,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7400,7 +7428,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7414,7 +7443,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7502,7 +7532,8 @@
             "onet-adjacent-management",
             "onet-adjacent-compensation"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7520,7 +7551,8 @@
             "onet-adjacent-management",
             "onet-adjacent-compensation"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7538,7 +7570,8 @@
             "onet-adjacent-management",
             "onet-adjacent-compensation"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7556,7 +7589,8 @@
             "onet-adjacent-management",
             "onet-adjacent-compensation"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -7579,14 +7613,15 @@
             "source-pack-onet-hot_tech",
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "直接回答｜基于投资研究、估值、交易与披露任务，编辑建议先在虚构材料中试验数据整理、情景计算与摘要草稿辅助。生成式AI的错误、隐私和信息完整性风险须按NIST框架复核；这不是本职业效率提升或采用率的实证结论。基金决策仍按具体机构授权处理，本页不给出替代概率或时间表。"
+              "直接回答｜基于投资研究、估值、交易与披露任务，编辑建议先在教学设定材料中试验数据整理、情景计算与摘要草稿辅助。生成式AI的错误、隐私和信息完整性风险须按NIST框架复核；这不是本职业效率提升或采用率的实证结论。基金决策仍按具体机构授权处理，本页不给出替代概率或时间表。"
             ]
           },
           "id": "investment-fund-managers.ai-impact.ai-impact-table.2",
@@ -7594,7 +7629,8 @@
             "source-pack-onet-details",
             "nist-genai-profile"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7610,7 +7646,8 @@
             "nist-genai-profile",
             "iosco-ai-governance"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7625,7 +7662,8 @@
             "source-pack-onet-details",
             "nist-genai-profile"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7639,7 +7677,8 @@
           "source_refs": [
             "source-pack-onet-hot_tech"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7654,7 +7693,8 @@
             "source-pack-onet-details",
             "nist-genai-profile"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7668,7 +7708,8 @@
           "source_refs": [
             "source-pack-onet-hot_tech"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7682,6 +7723,18 @@
           "source_refs": [
             "source-pack-onet-hot_tech"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.ai-impact-table",
+          "data": {
+            "paragraphs": [
+              "2026 年 AI 能接手哪些工序？"
+            ]
+          },
+          "id": "investment-fund-managers.display.ai_impact_table.registered",
           "type": "prose"
         }
       ]
@@ -7704,7 +7757,8 @@
           "source_refs": [
             "cn-nbs-industry-wages"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7718,7 +7772,8 @@
           "source_refs": [
             "cn-nbs-industry-wages"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7732,7 +7787,8 @@
           "source_refs": [
             "cn-nbs-industry-wages"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7746,7 +7802,8 @@
           "source_refs": [
             "cn-nbs-industry-wages"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -7875,7 +7932,8 @@
           "source_refs": [
             "source-pack-onet-custom"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7889,7 +7947,8 @@
           "source_refs": [
             "source-pack-onet-custom"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7903,7 +7962,8 @@
           "source_refs": [
             "source-pack-onet-custom"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7917,7 +7977,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7982,7 +8043,8 @@
             "source-pack-onet-details",
             "sec-fiduciary-2019"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7997,7 +8059,8 @@
             "source-pack-onet-details",
             "sec-fiduciary-2019"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8012,7 +8075,8 @@
             "source-pack-onet-details",
             "sec-fiduciary-2019"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8027,7 +8091,8 @@
             "source-pack-onet-details",
             "sec-fiduciary-2019"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8042,6 +8107,18 @@
             "source-pack-onet-details",
             "sec-fiduciary-2019"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-risk-cards",
+          "data": {
+            "paragraphs": [
+              "投资基金经理的工作风险与边界"
+            ]
+          },
+          "id": "investment-fund-managers.display.career_risk_cards.registered",
           "type": "prose"
         }
       ]
@@ -8064,7 +8141,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8079,7 +8157,8 @@
             "cn-fund-campus-example",
             "amac-registration-2026"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8093,7 +8172,8 @@
           "source_refs": [
             "cn-work-example"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8108,7 +8188,8 @@
             "source-pack-onet-details",
             "amac-qualification-qa"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8123,21 +8204,23 @@
             "source-pack-onet-details",
             "cn-work-example"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "纸面练习《F 表：定期报告材料核对》。 虚构纸面练习。只有材料的报告期与清单相符、复核状态已确认，才标为资料齐全。F1 清单与材料均为第 1 季度，复核已确认。F2 两份均为第 2 季度，复核待确认。F3 清单第 3 季度，材料第 4 季度，复核已确认。复核状态交报告复核员，报告期不符交资料管理员。变式只把 F2 的复核改为已确认。逐项记录原值、状态和交接对象。 “资料齐全”仅用于内部交接，不能作为交易、估值裁决、报送或公开披露的批准。"
+              "纸面练习《F 表：定期报告材料核对》。 教学设定纸面练习。只有材料的报告期与清单相符、复核状态已确认，才标为资料齐全。F1 清单与材料均为第 1 季度，复核已确认。F2 两份均为第 2 季度，复核待确认。F3 清单第 3 季度，材料第 4 季度，复核已确认。复核状态交报告复核员，报告期不符交资料管理员。变式只把 F2 的复核改为已确认。逐项记录原值、状态和交接对象。 “资料齐全”仅用于内部交接，不能作为交易、估值裁决、报送或公开披露的批准。"
             ]
           },
           "id": "investment-fund-managers.path.career-path-block.6",
           "source_refs": [
             "paper-exercise"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8151,7 +8234,8 @@
           "source_refs": [
             "paper-exercise"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8165,6 +8249,49 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "entries": [
+              {
+                "id": "exercise-materials",
+                "values": [
+                  "教学组合净资产 100 万，A 类当前 22 万。题设该类别上限 25%，分母固定。团队拟由其他类别转入 5 万；待处理赎回状态未核，授权会议尚无书面纪要。只评纸面控制，不涉及真实资产。用合同字段卡核类别 A、净资产时点、占比、合同上限、申赎日期和复核人。运营补申赎，风控复算，获授权的组合审批人签。",
+                  "四项各 1 分：当前占比和余量、调整后占比、超限金额、补证及处置。0–2 分先练约束换算；3–4 分且写暂缓理由再练交接。",
+                  "以已批准约束作判断，缺两类资料都应单独标。"
+                ]
+              }
+            ]
+          },
+          "id": "investment-fund-managers.path.entry-work-sample-data.1",
+          "title": "纸面试做｜组合限制是否允许拟议变更",
+          "type": "cards"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "当前 22%，离上限余 3 万；转入后 27 万即 27%，超 2 万。退回拟议变更。运营核赎回和净资产有效时点，风控按合同重新计算，组合授权人签同版记录；没有确认不得执行。3 万是算术余量，仍不构成批准。"
+            ]
+          },
+          "id": "investment-fund-managers.path.entry-work-sample-data.2",
+          "title": "纸面样答｜验收记录",
+          "type": "notice"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-path-block",
+          "data": {
+            "paragraphs": [
+              "从作品走到独立交付"
+            ]
+          },
+          "id": "investment-fund-managers.display.career_path_block.registered",
           "type": "prose"
         }
       ]
@@ -8202,7 +8329,8 @@
           "source_refs": [
             "bls-ep-2025-2035"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8223,7 +8351,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "可迁移能力｜相邻方向共享的基础包括：投资研究与估值、组合与风险限额、合规与披露、沟通与团队管理、记录与留痕；但每条路径都要补齐与新输出和责任相对应的工具、资格与责任证据。"
+              "可迁移能力｜相邻方向共享的基础包括：投资研究、估值、组合、风险限额、合规、披露、沟通、团队管理、记录与留痕；但每条路径都要补齐与新输出和责任相对应的工具、资格与责任证据。"
             ]
           },
           "id": "investment-fund-managers.market-signals.market-signal-card.4",
@@ -8260,7 +8388,7 @@
           "data": {
             "entries": [
               {
-                "answer": "O*NET 11-3031.03 的工作以案头分析、交易时段与沟通为主：电子邮件 100% 每天、电话交谈 92% 每天、工作周超过 40 小时 87%、面对面讨论 83% 每天、决策频率 66% 每天、竞争 61% 极度竞争；室内受控环境 87% 每天、久坐 75% 持续或几乎持续。",
+                "answer": "交易时段要看组合敞口和申赎，季报或年报前会集中核估值、归因和披露材料。公募定期报告由基金管理人编制并披露，董事承担保证责任，托管人复核规定内容。",
                 "id": "investment-fund-managers.faq.1",
                 "question": "日常工作和工时如何？",
                 "question_key": "career.faq.investment-fund-managers.daily-work",
@@ -8270,7 +8398,7 @@
                 ]
               },
               {
-                "answer": "本职业为机构或个人投资者的流动资产池规划、指导或协调投资策略与运营。首席执行官负责组织整体战略，财务经理负责组织财务规划与资金管理，司库与财务控制员负责资金、流动性与内控，管理咨询分析师提供组织改进建议，薪酬福利分析专员负责薪酬与岗位分析。应按核心产出、授权范围与受托责任判断，不能只按职位名称互换。",
+                "answer": "基金经理为组合负责，财务经理管企业资金，研究员供策略输入。共享工具不能替代各方授权。",
                 "id": "investment-fund-managers.faq.2",
                 "question": "这个职业与相邻职业如何区分？",
                 "question_key": "career.faq.investment-fund-managers.role-comparison",
@@ -8283,7 +8411,7 @@
                 ]
               },
               {
-                "answer": "适配信号是能否按授权与制度处理投资决策、能在高强度与竞争环境下保持纪律、能把依据与假设准确记录并在不确定或超限时升级，而不是人格标签。兴趣与人格工具只能帮助设计试验，不能判断录用资格或表现。",
+                "answer": "愿在业绩压力下写出超限、暂缓和由谁复核，比单看收益率更接近实际工作。",
                 "id": "investment-fund-managers.faq.3",
                 "question": "什么信号说明我可能适合？",
                 "question_key": "career.faq.investment-fund-managers.fit",
@@ -8293,7 +8421,7 @@
                 ]
               },
               {
-                "answer": "编辑建议从虚构数据整理、情景计算和摘要草稿开始试验，记录输出错误并与人工结果对照。NIST通用风险框架不证明本职业采用率、提效或替代率；基金决策和披露仍按机构授权复核。",
+                "answer": "工具可整理公告、情景材料和归因说明。估值出处、合同限制及执行前决定仍须人工签核。",
                 "id": "investment-fund-managers.faq.4",
                 "question": "AI 会如何影响这个职业？",
                 "question_key": "career.faq.investment-fund-managers.ai-impact",
@@ -8303,7 +8431,7 @@
                 ]
               },
               {
-                "answer": "发现超限或授权不明时，先暂停相关操作，保留原始数据、适用限额与处置记录，并报风控或合规。内部例外只适用于制度允许的范围，法律、基金合同和产品约束仍须遵守。 估值裁决与正式披露分别交由获授权岗位和相应义务主体处理。",
+                "answer": "须按产品合同和机构制度复核限额、例外、交易权限和披露。资料冲突时保原值并升级。",
                 "id": "investment-fund-managers.faq.5",
                 "question": "哪些判断必须由人负责？",
                 "question_key": "career.faq.investment-fund-managers.human-control",
@@ -8313,7 +8441,7 @@
                 ]
               },
               {
-                "answer": "国家统计局公布的是金融业城镇单位年平均工资。基金经理的职业工资分布、起薪与个人报酬要分别核对。",
+                "answer": "大陆职业工资分位待核。把固定薪和书面保证奖金合计，绩效再列期限、递延、离任失效条件；看管理规模、独立权限和风险职责。",
                 "id": "investment-fund-managers.faq.6",
                 "question": "中国大陆薪资证据是什么？",
                 "question_key": "career.faq.investment-fund-managers.china-pay",
@@ -8322,7 +8450,7 @@
                 ]
               },
               {
-                "answer": "2025 年 5 月美国上位职业 11-3031全国年薪中位数 166,570 美元，时薪中位数 80.08 美元。年薪第 10、25、50、75、90 分位依次为 94,310、125,490、166,570、219,980、323,270 美元。",
+                "answer": "美国 11-3031 是上位职业，2025 年 5 月工资中位 166,570 美元，未细拆基金经理。",
                 "id": "investment-fund-managers.faq.7",
                 "question": "美国薪资证据是什么？",
                 "question_key": "career.faq.investment-fund-managers.us-pay",
@@ -8331,7 +8459,7 @@
                 ]
               },
               {
-                "answer": "在大陆可以先看基金公司的行业、固收或量化研究岗位。京管泰富基金校园招聘列出了行业及公司分析、量化策略研究等研究支持任务。向目标机构核对交付物、谁复核、资格登记要求，以及组合决策由谁授权。 中基协 2026 年规则对公募基金经理任职注册列有基金从业资格、相关业务经历和考试等条件，由公司办理。一般要求至少三年投管、投研等经历，且最近一年在金融机构从事相关工作，适用例外依规则核对。任职注册与公司授予的具体组合权限分别核对。 在中国大陆公募证券投资基金中，组合经理按岗位授权提供组合决策依据和报告材料。定期报告由基金管理人编制和披露，董事会及董事保证报告内容，基金托管人按准则复核包括投资组合报告在内的指定内容并出具意见。准则第三十条列明期末组合及相关证券明细。",
+                "answer": "研究或交易运营可练持仓分析。公募基金经理由公司办理任职注册，基金从业资格、法律知识考试和相关工作经历按协会规则核。",
                 "id": "investment-fund-managers.faq.8",
                 "question": "入行和训练路径是什么？",
                 "question_key": "career.faq.investment-fund-managers.education-path",
@@ -8342,7 +8470,7 @@
                 ]
               },
               {
-                "answer": "主要风险包括授权与限额、估值与定价、利益冲突与关联交易、信息披露与营销合规四类。控制重点是把授权与限额、估值政策与假设、利益冲突申报与回避、披露与营销审查要求写清，并在授权、估值或披露条件不足时立即停止并上报。",
+                "answer": "按组合约束、估值来源、合同版本和调仓授权建台账，并核披露要求。",
                 "id": "investment-fund-managers.faq.9",
                 "question": "主要风险和控制边界是什么？",
                 "question_key": "career.faq.investment-fund-managers.risk-boundary",
@@ -8352,7 +8480,7 @@
                 ]
               },
               {
-                "answer": "BLS 表 1.2（美国上位职业 11-3031）：2025 年约 879,700 个岗位，2035 年预计约 964,600 个，变化 9.7%，年均约 65,600 个职位空缺，含人员替补。人数分别取整。",
+                "answer": "美国就业预测和上位组薪资覆盖不等本地岗位需求。看目标机构基金类型、管理职责和研究支持体系。",
                 "id": "investment-fund-managers.faq.10",
                 "question": "市场信号应如何理解？",
                 "question_key": "career.faq.investment-fund-managers.outlook-transition",
@@ -8361,7 +8489,7 @@
                 ]
               },
               {
-                "answer": "用 F 表核对报告期和复核状态，保留两个冲突值并写明各自的交接对象。",
+                "answer": "先做入行区组合限额纸面题，交一份能复算、注明停手条件和权限的对照表。",
                 "id": "investment-fund-managers.faq.11",
                 "question": "这个职业值得进一步试验吗？",
                 "question_key": "career.faq.investment-fund-managers.career-worth",
@@ -8370,7 +8498,7 @@
                 ]
               },
               {
-                "answer": "中国、美国、全球与具体法域证据分别陈述；工资、就业、资格、安全和 AI 结论不得跨范围拼接。投资基金经理页面提供职业决策与安全试验信息，不构成投资建议，也不替代所在地法律、医疗、金融、安全、执业或其他专业意见。任何「证据不足」都只表示有界检索后未建立安全数据，不允许用代理或模型记忆伪造数字。本页只覆盖 O*NET/SOC 11-3031.03「Investment Fund Managers」这一精确美国职业。",
+                "answer": "公募、私募、保险与企业自营分别核适用制度。本文练习用合成数据核查限额流程。",
                 "id": "investment-fund-managers.faq.boundary",
                 "question": "页面使用边界是什么？",
                 "question_key": "career.faq.investment-fund-managers.boundary",
@@ -8380,9 +8508,9 @@
                 ]
               },
               {
-                "answer": "原题仅 F1 资料齐全。F2 交报告复核员，F3 交资料管理员，保留第 3、4 季度两个原值。变式 F1、F2 资料齐全，F3 仍待核。练习只核资料交接。 “资料齐全”仅用于内部交接，不能作为交易、估值裁决、报送或公开披露的批准。",
+                "answer": "回正文入行区用四项验收核占比、限额差、批准及申赎确认。把算术通过和有权批准分开记录。",
                 "id": "investment-fund-managers.faq.paper-exercise",
-                "question": "纸面练习参考解（完成后打开）",
+                "question": "完成组合限额试做后怎样核结果？",
                 "question_key": "career.faq.investment-fund-managers.paper-exercise",
                 "source_refs": [
                   "paper-exercise"
@@ -8664,7 +8792,7 @@
               {
                 "accessed_at": "2026-10-03",
                 "details": [
-                  "虚构输出、数据隐私、信息完整性与人工复核风险。",
+                  "教学设定输出、数据隐私、信息完整性与人工复核风险。",
                   "跨领域自愿风险框架；不是基金经理AI采用率、提效比例或替代率研究。"
                 ],
                 "evidence_type": "official source",
@@ -8820,15 +8948,15 @@
               },
               {
                 "details": [
-                  "记录与结果均为虚构。"
+                  "入行区工单及样答。"
                 ],
                 "id": "paper-exercise",
                 "limitation": "用于复核纸面记录。",
                 "market": "适用于本页",
-                "name": "F 表：定期报告材料核对",
+                "name": "组合限额教学工单",
                 "period": "本页",
                 "publisher": "FermatMind",
-                "scope": "纸面练习",
+                "scope": "合成净资产、类别上限、申赎和授权复核。",
                 "url": "#career-content-path"
               },
               {
@@ -8882,6 +9010,76 @@
                 "publisher": "美国劳工部就业与培训管理局",
                 "scope": "exact",
                 "url": "https://creativecommons.org/licenses/by/4.0/"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "核公募基金运作及合同文件，题设约束不作为实际规则。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch7-fundoperation",
+                "market": "技术文档／应用方法",
+                "name": "证监会｜公开募集证券投资基金运作管理办法",
+                "period": "2026-11-28 查阅",
+                "publisher": "证监会",
+                "scope": "核公募基金运作及合同文件，题设约束不作为实际规则。",
+                "url": "https://www.csrc.gov.cn/csrc/c106256/c1653978/content.shtml"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "区分机构及从业人员监管与岗位劳务条件。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch7-fundperson",
+                "market": "技术文档／应用方法",
+                "name": "证监会｜证券基金经营机构从业人员监督管理办法",
+                "period": "2026-11-28 查阅",
+                "publisher": "证监会",
+                "scope": "区分机构及从业人员监管与岗位劳务条件。",
+                "url": "https://www.csrc.gov.cn/csrc/c106256/c1942800/content.shtml"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "机构了解投资者、产品分级、风险揭示和适当性匹配。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch7-suitability",
+                "market": "技术文档／应用方法",
+                "name": "证监会｜证券期货投资者适当性管理办法",
+                "period": "2026-11-28 查阅",
+                "publisher": "证监会",
+                "scope": "机构了解投资者、产品分级、风险揭示和适当性匹配。",
+                "url": "https://www.csrc.gov.cn/csrc/c106256/c1653849/content.shtml"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "工具可起草和分析材料；真实数据、答案和发布由人员复核。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch7-chatgpt",
+                "market": "技术文档／应用方法",
+                "name": "OpenAI｜ChatGPT 功能说明",
+                "period": "2026-11-28 查阅",
+                "publisher": "OpenAI",
+                "scope": "工具可起草和分析材料；真实数据、答案和发布由人员复核。",
+                "url": "https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "按任务分析暴露程度。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch7-ilo-occupation-exposure",
+                "market": "国际任务研究",
+                "name": "国际劳工组织｜生成式 AI 的职业任务暴露",
+                "period": "2025",
+                "publisher": "国际劳工组织",
+                "scope": "对职业任务暴露建模，不能推出本地实际替代比例。",
+                "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
               }
             ]
           },
@@ -8921,419 +9119,234 @@
     ],
     "components": {
       "adjacent_career_comparison_table": {
-        "conclusion": "相邻职业需要分别补足工具、资格和责任证据。",
+        "conclusion": "权益经理交行业和持仓判断，固收经理解释久期信用，多资产经理维护再平衡，专户经理对照委托约束。",
         "evidence_links": [
           {
-            "href": {
-              "$source": "onet-adjacent-chief",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "investment-fund-managers.source-register.published.1"
-            },
-            "label": "美国相邻方向定义（首席执行官）"
+            "href": "https://www.onetonline.org/link/details/11-3031.03#Tasks",
+            "label": "O*NET｜基金经理核心任务"
           },
           {
-            "href": {
-              "$source": "onet-adjacent-treasurer",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "investment-fund-managers.source-register.published.1"
-            },
-            "label": "美国相邻方向定义（司库与控制员）"
-          },
-          {
-            "href": {
-              "$source": "onet-adjacent-management",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "investment-fund-managers.source-register.published.1"
-            },
-            "label": "美国相邻方向定义（管理分析师）"
-          },
-          {
-            "href": {
-              "$source": "onet-adjacent-compensation",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "investment-fund-managers.source-register.published.1"
-            },
-            "label": "美国相邻方向定义（薪酬福利分析）"
+            "href": "https://www.onetonline.org/link/summary/11-3031.03",
+            "label": "O*NET｜基金经理职业活动与准备"
           }
         ],
-        "evidence_note": "相邻关系只用于方向比较，不代表自动转岗或资格互认。",
-        "heading": "相邻职业比较",
-        "intro": "比较核心产出、责任边界和工作模式，不按名称互换。",
+        "evidence_note": "按国内合同约束与组合操作划分四线，任务对照基金经理职业档案。",
+        "heading": "同一职业的四条工作线",
+        "intro": "从不同团队交的文件和复核责任看方向。",
         "rows": [
           {
-            "关键区别": "核心产出是组织整体战略与经营结果。",
-            "更适合什么选择": "愿意承担组织整体责任时比较。",
-            "核心工作与产出": {
-              "$item": "investment-fund-managers.direction-comparison.adjacent-career-comparison-table.2",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "首席执行官"
+            "关键区别": "持有观点不能冲合同边界",
+            "更适合什么选择": "喜欢持续跟企业和组合",
+            "核心工作与产出": "持仓、归因表与研究备忘",
+            "职业方向": "权益组合"
           },
           {
-            "关键区别": "核心产出是组织财务规划、预算与资金管理。",
-            "更适合什么选择": "愿意做组织财务管理时比较。",
-            "核心工作与产出": {
-              "$item": "investment-fund-managers.direction-comparison.adjacent-career-comparison-table.3",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "财务经理"
+            "关键区别": "需核赎回和信用风险同窗",
+            "更适合什么选择": "喜欢读时点与价格变化",
+            "核心工作与产出": "久期、信用及流动性敞口",
+            "职业方向": "固收组合"
           },
           {
-            "关键区别": "核心产出是资金、流动性、融资与内部控制。",
-            "更适合什么选择": "愿意做资金与内控时比较。",
-            "核心工作与产出": {
-              "$item": "investment-fund-managers.direction-comparison.adjacent-career-comparison-table.4",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "司库与财务控制员"
+            "关键区别": "跨资产成本和风险不共尺度",
+            "更适合什么选择": "善于解释约束与取舍",
+            "核心工作与产出": "相关性、情景和组合再平衡",
+            "职业方向": "多资产配置"
           },
           {
-            "关键区别": "核心产出是组织问题分析与改进建议。",
-            "更适合什么选择": "愿意做管理咨询分析时比较。",
-            "核心工作与产出": {
-              "$item": "investment-fund-managers.direction-comparison.adjacent-career-comparison-table.5",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "管理咨询分析师"
+            "关键区别": "受托人职责和资产范围要明确",
+            "更适合什么选择": "愿持续留痕并会签",
+            "核心工作与产出": "投资授权、限额与运作回顾",
+            "职业方向": "机构受托管理"
           }
         ],
-        "transition": "下一步用可观察交付验证方向。"
+        "transition": "选一个自己愿意反复修改的交付物。"
       },
       "ai_impact_table": {
         "action_rows": [
           {
-            "人群": "入行者",
-            "应对重点": "练习可复核工作样本。"
+            "人群": "准备作品",
+            "应对重点": "核原披露、日期与观点"
           },
           {
-            "人群": "在岗者",
-            "应对重点": "保留过程与失败记录。"
+            "人群": "接手任务",
+            "应对重点": "复算真实头寸、费用和限额"
           },
           {
-            "人群": "管理者",
-            "应对重点": "先定权限和停止条件。"
+            "人群": "负责验收",
+            "应对重点": "由授权人签投资及限制"
           }
         ],
-        "answer": {
-          "$item": "investment-fund-managers.ai-impact.ai-impact-table.2",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "answer": "ChatGPT 可整理公开研究和会议纪要。基金合同、持仓限额、流动性、交易指令及投资决策须人工核并留痕。",
         "authority_links": [
           {
-            "来源": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "investment-fund-managers.source-register.published.1"
-            },
-            "类型": "职业任务或风险框架",
-            "适用范围": "不是AI采用、提效或替代率测量",
-            "链接": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "investment-fund-managers.source-register.published.1"
-            }
+            "来源": "O*NET 职业任务档案",
+            "类型": "政府职业资料",
+            "适用范围": "美国职业职责与工作活动的对照。",
+            "链接": "https://www.onetonline.org/link/details/11-3031.03"
           },
           {
-            "来源": {
-              "$source": "nist-genai-profile",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "investment-fund-managers.source-register.published.1"
-            },
-            "类型": "职业任务或风险框架",
-            "适用范围": "非基金经理职业实证；编辑控制建议须在本机构验证",
-            "链接": {
-              "$source": "nist-genai-profile",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "investment-fund-managers.source-register.published.1"
-            }
+            "来源": "NIST AI 600-1",
+            "类型": "风险框架",
+            "适用范围": "生成式 AI 可能给出貌似可信的错误；须用独立信息验收。",
+            "链接": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
           },
           {
-            "来源": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "investment-fund-managers.source-register.published.1"
-            },
-            "类型": "职业任务或风险框架",
-            "适用范围": "不证明软件性能、实际采用或AI替代率",
-            "链接": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "investment-fund-managers.source-register.published.1"
-            }
+            "来源": "国际劳工组织｜生成式 AI 职业暴露",
+            "类型": "职业暴露模型",
+            "适用范围": "按任务做职业暴露估计，不能作岗位实际替代比例。",
+            "链接": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
           }
         ],
-        "difference_intro": {
-          "$item": "investment-fund-managers.ai-impact.ai-impact-table.4",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "difference_intro": "模型可起材料整理和情景草稿，不能由摘要发出真实指令或授予权限。",
         "difference_rows": [
           {
-            "AI主要改变": "编辑建议：可试用信息整理，实际效果待验证",
-            "仍由人负责": "责任与授权",
-            "方向": "研究与文档辅助"
+            "AI主要改变": "归并公开研究",
+            "仍由人负责": "核原披露、日期与观点",
+            "方向": "投研"
           },
           {
-            "AI主要改变": "编辑建议：可试用信息整理，实际效果待验证",
-            "仍由人负责": "原始记录核对",
-            "方向": "决策与披露"
+            "AI主要改变": "草拟暴露和归因说明",
+            "仍由人负责": "复算真实头寸、费用和限额",
+            "方向": "组合"
+          },
+          {
+            "AI主要改变": "起拟变更记录",
+            "仍由人负责": "由授权人签投资及限制",
+            "方向": "会审"
+          },
+          {
+            "AI主要改变": "记录变更与审核状态",
+            "仍由人负责": "拿签审证据核组合限额与复核表的输出版本",
+            "方向": "交付记录"
           }
         ],
-        "evidence_intro": {
-          "$item": "investment-fund-managers.ai-impact.ai-impact-table.3",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "evidence_intro": "工具当前能力和交付判断来自不同证据。技术原件可从入行区打开。",
         "evidence_rows": [
           {
-            "使用限制": "不是AI采用、提效或替代率测量",
-            "来源": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "investment-fund-managers.source-register.published.1"
-            },
-            "研究对象": "美国11-3031.03职业任务",
-            "结论": "支持研究、估值、交易与披露任务边界",
-            "链接": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "investment-fund-managers.source-register.published.1"
-            }
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "O*NET 职业任务档案",
+            "研究对象": "政府职业资料",
+            "结论": "美国职业职责与工作活动的对照。",
+            "链接": "https://www.onetonline.org/link/details/11-3031.03"
           },
           {
-            "使用限制": "非基金经理职业实证；编辑控制建议须在本机构验证",
-            "来源": {
-              "$source": "nist-genai-profile",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "investment-fund-managers.source-register.published.1"
-            },
-            "研究对象": "跨领域生成式AI风险",
-            "结论": "核虚构输出、隐私和信息完整性",
-            "链接": {
-              "$source": "nist-genai-profile",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "investment-fund-managers.source-register.published.1"
-            }
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "NIST AI 600-1",
+            "研究对象": "风险框架",
+            "结论": "生成式 AI 可能给出貌似可信的错误；须用独立信息验收。",
+            "链接": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
           },
           {
-            "使用限制": "不证明软件性能、实际采用或AI替代率",
-            "来源": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "investment-fund-managers.source-register.published.1"
-            },
-            "研究对象": "招聘中软件技能提及",
-            "结论": "仅是技术需求线索",
-            "链接": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "investment-fund-managers.source-register.published.1"
-            }
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "国际劳工组织｜生成式 AI 职业暴露",
+            "研究对象": "职业暴露模型",
+            "结论": "按任务做职业暴露估计，不能作岗位实际替代比例。",
+            "链接": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
           }
         ],
         "heading": {
-          "$item": "investment-fund-managers.ai-impact.ai-impact-table.1",
+          "$item": "investment-fund-managers.display.ai_impact_table.registered",
           "block": "ai-impact",
           "copy_key": "career.item.ai-impact-table",
           "type": "prose"
         },
         "method_cards": [
           {
-            "含义": "先区分可辅助任务与最终责任。",
-            "概念": "任务能力"
+            "含义": "ChatGPT 能起摘要",
+            "概念": "候选草稿"
           },
           {
-            "含义": "技术演示不等于组织采用。",
-            "概念": "采用条件"
+            "含义": "增项使比例超合同",
+            "概念": "出错信号"
           },
           {
-            "含义": "不能从任务暴露推导裁撤时间。",
-            "概念": "岗位结果"
+            "含义": "按金额和估计现金流复测",
+            "概念": "复核动作"
           }
         ],
         "questions": [
           {
-            "回答": "编辑边界：不能由任务或一般风险框架推出岗位裁撤；授权决策须由具体机构核实。",
-            "来源": {
-              "$source": "nist-genai-profile",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "investment-fund-managers.source-register.published.1"
-            },
-            "链接": {
-              "$source": "nist-genai-profile",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "investment-fund-managers.source-register.published.1"
-            },
-            "问题": "AI 会取代投资基金经理岗位吗？"
+            "回答": "不能。工具说明和任务暴露研究无法估算国内本岗已经替代多少人。",
+            "来源": "本页任务复核",
+            "链接": null,
+            "问题": "能按工具说明估计国内本岗的替代份额吗？"
           },
           {
-            "回答": "编辑边界：不能由任务或一般风险框架推出岗位裁撤；授权决策须由具体机构核实。",
-            "来源": {
-              "$source": "nist-genai-profile",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "investment-fund-managers.source-register.published.1"
-            },
-            "链接": {
-              "$source": "nist-genai-profile",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "investment-fund-managers.source-register.published.1"
-            },
-            "问题": "任务暴露能推导裁撤时间吗？"
+            "回答": "ChatGPT 能起摘要。",
+            "来源": "工具原件及任务分析",
+            "链接": null,
+            "问题": "最早可以让工具做哪步？"
           },
           {
-            "回答": "编辑边界：不能由任务或一般风险框架推出岗位裁撤；授权决策须由具体机构核实。",
-            "来源": {
-              "$source": "nist-genai-profile",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "investment-fund-managers.source-register.published.1"
-            },
-            "链接": {
-              "$source": "nist-genai-profile",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "investment-fund-managers.source-register.published.1"
-            },
-            "问题": "模型输出能替代受托判断与披露决定吗？"
+            "回答": "增项使比例超合同时要先暂停，核真实净资产与分母。",
+            "来源": "入行区交付边界",
+            "链接": null,
+            "问题": "什么情况下先暂停？"
           }
         ],
-        "responsibility_intro": {
-          "$item": "investment-fund-managers.ai-impact.ai-impact-table.5",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "responsibility_intro": "复核投资范围和实际持仓，核赎回与集中度，保授权人意见和取消路径。",
         "responsibility_steps": [
           {
-            "步骤": "核对输入",
-            "说明": "确认来源、权限和版本。"
+            "步骤": "检查输入",
+            "说明": "核真实净资产与分母"
           },
           {
-            "步骤": "限定任务",
-            "说明": "只在已知范围内辅助。"
+            "步骤": "验收产出",
+            "说明": "按金额和估计现金流复测"
           },
           {
-            "步骤": "人工复核",
-            "说明": "责任人复核输出。"
+            "步骤": "决定交付",
+            "说明": "先登记并找授权链"
           },
           {
-            "步骤": "记录升级",
-            "说明": "异常立即停止并上报。"
+            "步骤": "追踪版本",
+            "说明": "拿签审证据核组合限额与复核表的输出版本"
           }
         ],
         "risk_rows": [
           {
-            "为什么重要": "会放大错误结论。",
-            "控制方式": "核对原始材料。",
-            "风险": "错误输入"
+            "为什么重要": "增项使比例超合同",
+            "控制方式": "核真实净资产与分母",
+            "风险": "集中超限"
           },
           {
-            "为什么重要": "会改变责任边界。",
-            "控制方式": "按授权链处理。",
-            "风险": "权限越界"
+            "为什么重要": "忽略退出时点与成交成本",
+            "控制方式": "按金额和估计现金流复测",
+            "风险": "赎回错估"
           },
           {
-            "为什么重要": "可能遗漏例外。",
-            "控制方式": "保留人工判断。",
-            "风险": "自动化误读"
+            "为什么重要": "无权人确认调仓",
+            "控制方式": "先登记并找授权链",
+            "风险": "签权不清"
           }
         ],
         "task_rows": [
           {
-            "人的控制点": "核对原始记录与失败模式。",
-            "任务": "整理记录",
-            "工作方向": "数据与研究",
-            "当前变化": {
-              "$item": "investment-fund-managers.ai-impact.ai-impact-table.7",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            }
+            "人的控制点": "核原披露、日期与观点",
+            "任务": "归并公开研究",
+            "工作方向": "投研",
+            "当前变化": "ChatGPT 能起摘要"
           },
           {
-            "人的控制点": {
-              "$item": "investment-fund-managers.ai-impact.ai-impact-table.8",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            },
-            "任务": "执行核心任务",
-            "工作方向": "组合与风险",
-            "当前变化": "辅助信息汇总"
+            "人的控制点": "复算真实头寸、费用和限额",
+            "任务": "草拟暴露和归因说明",
+            "工作方向": "组合",
+            "当前变化": "表格工具可做汇总"
           },
           {
-            "人的控制点": "按法定授权和指挥链升级。",
-            "任务": "关键判断",
-            "工作方向": "交易与执行",
-            "当前变化": "不作自动授权"
+            "人的控制点": "由授权人签投资及限制",
+            "任务": "起拟变更记录",
+            "工作方向": "会审",
+            "当前变化": "模型可整理假设"
           },
           {
-            "人的控制点": "由责任人确认结论。",
-            "任务": "形成复盘记录",
-            "工作方向": "披露与升级",
-            "当前变化": "可能辅助整理"
+            "人的控制点": "拿签审证据核组合限额与复核表的输出版本",
+            "任务": "记录变更与审核状态",
+            "工作方向": "交付记录",
+            "当前变化": "工具可整理版本与备注草稿"
           }
         ],
-        "transition": {
-          "$item": "investment-fund-managers.ai-impact.ai-impact-table.6",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        }
+        "transition": "如果要比较一道实际工序，先留一版可追溯的组合限额与复核表。"
       },
       "boundary_notice": [
         {
@@ -9463,166 +9476,74 @@
       },
       "career_ai_description_block": {
         "body": [
-          "编辑建议：在虚构记录中试验AI整理与摘要，逐项回查原始输入；不从任务描述推出采用比例或替代率。"
+          "编辑建议：在教学设定记录中试验AI整理与摘要，逐项回查原始输入；不从任务描述推出采用比例或替代率。"
         ],
         "heading": "投资基金经理的工作对象与 AI 边界"
       },
       "career_path_block": {
-        "boundary": "研究与组合管理承担不同职责。可先核对投研岗的带教和复核安排，再了解组合授权、资格登记和披露分工。",
+        "boundary": "用题设和公开资料练习。雇主筛选、作品授权与对外交付按实际项目分别核对。",
         "competence_ladder": [
           {
-            "description": "确认来源、权限和版本。",
-            "stage": "输入核对"
+            "description": "持仓、归因表与研究备忘",
+            "stage": "理解交付物"
           },
           {
-            "description": "遵守停止和升级条件。",
-            "stage": "过程控制"
+            "description": "组合限制是否允许拟议变更",
+            "stage": "做一件可复核作品"
           },
           {
-            "description": "形成可复核记录。",
-            "stage": "结果复盘"
+            "description": "需核赎回和信用风险同窗",
+            "stage": "参与跨方评审"
           },
           {
-            "description": "在授权范围内扩展。",
-            "stage": "责任扩展"
+            "description": "投资授权、限额与运作回顾",
+            "stage": "承担完整交付"
           }
         ],
-        "direct_answer": {
-          "$item": "investment-fund-managers.path.career-path-block.2",
-          "block": "path",
-          "copy_key": "career.item.career-path-block",
-          "type": "prose"
-        },
+        "direct_answer": "准备一份教学投资备忘录，标产品假设、限制、风险和缺信息停点。机构与个人任职分别按具体基金类型核。",
+        "entry_heading": "先做一次纸面验收",
         "heading": {
-          "$item": "investment-fund-managers.path.career-path-block.1",
+          "$item": "investment-fund-managers.display.career_path_block.registered",
           "block": "path",
           "copy_key": "career.item.career-path-block",
           "type": "prose"
         },
         "locale_requirements": {
-          "credential_boundary": {
-            "$item": "investment-fund-managers.path.career-path-block.4",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          },
-          "jurisdiction": "中国大陆公募证券投资基金",
-          "summary": {
-            "$item": "investment-fund-managers.path.career-path-block.3",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          }
+          "credential_boundary": "公募基金经理任职注册由公司办理。一般要求基金从业资格、法律知识考试和三年相关经历，其中最近一年在金融机构从事相关工作。",
+          "jurisdiction": "中国大陆岗位。",
+          "summary": "一页组合限额与复核表足以开始，保留修改记录。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "investment-fund-managers.source-register.published.1"
-            },
-            "id": "investment-fund-managers.review.source-pack-onet-details",
-            "label": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "investment-fund-managers.source-register.published.1"
-            },
-            "scope": "美国典型准备及职业任务；编辑阶段不代表统一职级。"
+            "href": "https://www.csrc.gov.cn/csrc/c106256/c1653978/content.shtml",
+            "id": "b6-fundoperation",
+            "label": "证监会｜公开募集证券投资基金运作管理办法",
+            "scope": "第 30–32 条支撑按投资组合及基金合同核限制，工单限额仅为题设。"
           },
           {
-            "href": {
-              "$source": "amac-qualification-qa",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "investment-fund-managers.source-register.published.1"
-            },
-            "id": "investment-fund-managers.review.amac-qualification-qa",
-            "label": {
-              "$source": "amac-qualification-qa",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "investment-fund-managers.source-register.published.1"
-            },
-            "scope": "中国大陆资格范围与注册说明，不授予投资授权。"
+            "href": "https://www.csrc.gov.cn/csrc/c106256/c1942800/content.shtml",
+            "id": "b6-fundperson",
+            "label": "证监会｜证券基金经营机构从业人员监督管理办法",
+            "scope": "区分机构及从业人员监管与岗位劳务条件。"
           },
           {
-            "href": {
-              "$source": "sec-fiduciary-2019",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "investment-fund-managers.source-register.published.1"
-            },
-            "id": "investment-fund-managers.review.sec-fiduciary-2019",
-            "label": {
-              "$source": "sec-fiduciary-2019",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "investment-fund-managers.source-register.published.1"
-            },
-            "scope": "美国投资顾问注意与忠实义务；按法律关系核适用。"
+            "href": "https://www.csrc.gov.cn/csrc/c106256/c1653849/content.shtml",
+            "id": "b6-suitability",
+            "label": "证监会｜证券期货投资者适当性管理办法",
+            "scope": "机构了解投资者、产品分级、风险揭示和适当性匹配。"
           },
           {
-            "href": {
-              "$source": "nist-genai-profile",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "investment-fund-managers.source-register.published.1"
-            },
-            "id": "investment-fund-managers.review.nist-genai-profile",
-            "label": {
-              "$source": "nist-genai-profile",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "investment-fund-managers.source-register.published.1"
-            },
-            "scope": "使用数字工具做模拟作品时的输出与数据核查边界。"
+            "href": "https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview",
+            "id": "b6-chatgpt",
+            "label": "OpenAI｜ChatGPT 功能说明",
+            "scope": "工具可起草和分析材料；真实数据、答案和发布由人员复核。"
           },
           {
-            "href": {
-              "$source": "cn-fund-campus-example",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "investment-fund-managers.source-register.published.1"
-            },
-            "id": "investment-fund-managers.review.cn-fund-campus-example",
-            "label": {
-              "$source": "cn-fund-campus-example",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "investment-fund-managers.source-register.published.1"
-            },
-            "scope": "公募基金投研岗位的具名入口实例。"
-          },
-          {
-            "href": {
-              "$source": "amac-registration-2026",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "investment-fund-managers.source-register.published.1"
-            },
-            "id": "investment-fund-managers.review.amac-registration-2026",
-            "label": {
-              "$source": "amac-registration-2026",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "investment-fund-managers.source-register.published.1"
-            },
-            "scope": "适用公募基金经理任职注册与机构办理条件。"
+            "href": "https://fg.amac.org.cn/governmentrules_3854/zcgz_zlgz/zlgz_cyry/zlgz_cyry_zzgl/202606/t20260617_27846.html",
+            "id": "b7-amac-pm",
+            "label": "中基协｜基金经理注册登记规则",
+            "scope": "第 3、5、7 条列办理主体及任职条件。"
           }
         ],
         "tracks": [
@@ -9630,123 +9551,103 @@
             "id": "entry-and-trial",
             "stages": [
               {
-                "credentials": "核具体雇主、法域及机构要求；训练作品不产生投资授权。",
-                "next_moves": {
-                  "$item": "investment-fund-managers.path.career-path-block.7",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "readiness_evidence": {
-                  "$item": "investment-fund-managers.path.career-path-block.6",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "responsibility": {
-                  "$item": "investment-fund-managers.path.career-path-block.5",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "role": "资料核对"
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "持仓、归因表与研究备忘",
+                "role": "理解交付物"
               },
               {
-                "credentials": "核具体雇主、法域及机构要求；训练作品不产生投资授权。",
-                "next_moves": {
-                  "$item": "investment-fund-managers.path.career-path-block.8",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "readiness_evidence": "可由同伴复算的公式表。",
-                "responsibility": "在监督下复算估值输入与情景假设。",
-                "role": "模型复算"
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "持有观点不能冲合同边界",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": "核具体雇主、法域及机构要求；训练作品不产生投资授权。",
-                "next_moves": "把研究意见交由有权限人员决策。",
-                "readiness_evidence": "假设、证据与反对意见并列。",
-                "responsibility": "比较情景与反例，形成有边界研究备忘。",
-                "role": "形成观点"
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "喜欢持续跟企业和组合",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": "核具体雇主、法域及机构要求；训练作品不产生投资授权。",
-                "next_moves": "补足团队协调与质量复核证据。",
-                "readiness_evidence": "复核记录与模型变更说明。",
-                "responsibility": "组织研究复核并跟踪假设失效。",
-                "role": "复核方法"
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责权益组合交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": "研究与估值"
+            "title": "权益组合"
           },
           {
             "id": "independent-portfolio",
             "stages": [
               {
-                "credentials": "核具体雇主、法域及机构要求；训练作品不产生投资授权。",
-                "next_moves": "向带教人要一份脱敏或虚构的授权清单及限额表，确认适用范围和版本。",
-                "readiness_evidence": "标有授权来源、版本和复核人的限额核对记录。",
-                "responsibility": "读取组合授权与风险限额，不下真实订单。",
-                "role": "限额观察"
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "久期、信用及流动性敞口",
+                "role": "理解交付物"
               },
               {
-                "credentials": "核具体雇主、法域及机构要求；训练作品不产生投资授权。",
-                "next_moves": "核对谁有权处理超限。报告材料的交接另见 F 表。",
-                "readiness_evidence": "原始数值、限额依据和待复核记录。",
-                "responsibility": "用带教人提供的虚构持仓和适用限额表核对是否超限。发现异常先记下原值和规则依据，再交带教人复核。",
-                "role": "受监督的限额核对"
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "需核赎回和信用风险同窗",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": "核具体雇主、法域及机构要求；训练作品不产生投资授权。",
-                "next_moves": "核对风险、流动性和升级机制。",
-                "readiness_evidence": "任务范围与复核人明确的记录。",
-                "responsibility": "在真实任职监督下跟踪授权组合表现。",
-                "role": "监督交付"
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "喜欢读时点与价格变化",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": "核具体雇主、法域及机构要求；训练作品不产生投资授权。",
-                "next_moves": "扩大责任前核任职、授权和治理要求。",
-                "readiness_evidence": "限制变更、复核和披露交接记录。",
-                "responsibility": "按机构授权协调风险目标与策略复盘。",
-                "role": "管理复核"
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责固收组合交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": "组合与风险"
+            "title": "固收组合"
           },
           {
             "id": "expanded-responsibility",
             "stages": [
               {
-                "credentials": "核具体雇主、法域及机构要求；训练作品不产生投资授权。",
-                "next_moves": "标记缺依据或利益冲突。",
-                "readiness_evidence": "每个展示主张对应一项输入。",
-                "responsibility": "整理虚构基金风险、费用和业绩口径。",
-                "role": "材料定位"
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "相关性、情景和组合再平衡",
+                "role": "理解交付物"
               },
               {
-                "credentials": "核具体雇主、法域及机构要求；训练作品不产生投资授权。",
-                "next_moves": "比较披露与底层计算。",
-                "readiness_evidence": "差异单与需合规确认事项。",
-                "responsibility": "在监督下检查披露草稿的一致性。",
-                "role": "草稿复核"
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "跨资产成本和风险不共尺度",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": "核具体雇主、法域及机构要求；训练作品不产生投资授权。",
-                "next_moves": "保留修改理由并核最终权限。",
-                "readiness_evidence": "版本、审阅意见和责任链。",
-                "responsibility": "按职责向合规和有权限批准人交接。",
-                "role": "交接确认"
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "善于解释约束与取舍",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": "核具体雇主、法域及机构要求；训练作品不产生投资授权。",
-                "next_moves": "核机构制度及适用法域，不自授豁免。",
-                "readiness_evidence": "问题、措施与后续验证记录。",
-                "responsibility": "复盘披露问题及材料形成流程。",
-                "role": "协同改善"
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责多资产配置交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": "披露与合规协同"
+            "title": "多资产配置"
           }
         ]
       },
@@ -9755,134 +9656,46 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": {
-              "$item": "investment-fund-managers.profile.career-quick-answers-block.8",
-              "block": "profile",
-              "copy_key": "career.item.career-quick-answers-block",
-              "type": "prose"
-            },
+            "answer": "主要交持仓、归因表与研究备忘。",
             "key": "qa3",
-            "question": "这份工作先核对什么？",
+            "question": "每天要交什么？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "对象",
+                  "label": "交接重点",
                   "secondary_value": null,
-                  "value": "基金资产与投资目标、授权与限额、研究与估值资料"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "输入",
-                  "secondary_value": null,
-                  "value": "授权与限额、数据来源、估值与披露要求"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "交付",
-                  "secondary_value": null,
-                  "value": "投资决策与依据、限额与交易记录、披露材料"
+                  "value": "持有观点不能冲合同边界"
                 }
               ]
             }
           },
           {
-            "answer": {
-              "$item": "investment-fund-managers.profile.career-quick-answers-block.9",
-              "block": "profile",
-              "copy_key": "career.item.career-quick-answers-block",
-              "type": "prose"
-            },
+            "answer": "把绩效和保证合同款分开，查款项触发日期。",
             "key": "qa2",
-            "question": "怎样判断工作闭环？",
+            "question": "怎样核一份录用报价？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "闭环",
+                  "label": "定级证据",
                   "secondary_value": null,
-                  "value": "授权、研究、执行与披露"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤一",
-                  "secondary_value": null,
-                  "value": "确认授权与投资目标"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤二",
-                  "secondary_value": null,
-                  "value": "研究与估值"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤三",
-                  "secondary_value": null,
-                  "value": "制定与执行策略"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤四",
-                  "secondary_value": null,
-                  "value": "交易与执行监控"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤五",
-                  "secondary_value": null,
-                  "value": "业绩与风险复核"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤六",
-                  "secondary_value": null,
-                  "value": "合规披露与复盘"
+                  "value": "本人贡献、复核和交件记录"
                 }
               ]
             }
           },
           {
-            "answer": "资格、授权与受托权限仍由具体法域、机构或雇主核验；培训或证书不自动授予投资授权或披露权限。",
+            "answer": "选一件小作品，把第一次未通过的原因写清。",
             "key": "qa1",
-            "question": "资格边界是什么？",
+            "question": "用什么看看能否继续？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "边界",
+                  "label": "可保存的记录",
                   "secondary_value": null,
-                  "value": "需独立核验"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "法域",
-                  "secondary_value": null,
-                  "value": "按适用规则确认"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "机构",
-                  "secondary_value": null,
-                  "value": "按授权链确认"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "训练",
-                  "secondary_value": null,
-                  "value": "按岗位要求确认"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "责任",
-                  "secondary_value": null,
-                  "value": "由责任人确认"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "证据",
-                  "secondary_value": null,
-                  "value": "保留可复核记录"
+                  "value": "组合限额与复核表"
                 }
               ]
             }
@@ -9891,110 +9704,90 @@
         "schema_version": "career.quick_answers.v1"
       },
       "career_risk_cards": {
-        "boundary": "最终处置由适用法域、机构授权链和责任人确定。",
+        "boundary": "超出当前权限的变更交给责任人确认。",
         "context_links": [
           {
             "href": "#career-visual-group-risk",
             "label": "查看风险模块"
           }
         ],
-        "direct_answer": "风险必须按触发、后果、控制和升级边界处理。",
-        "evidence_scope": "风险情景为基于职业任务的编辑分析；来源支持任务背景，不证明事故率或法定许可。具体资格与授权须核所在地规则。",
-        "heading": "投资基金经理的工作风险与边界",
+        "direct_answer": "增项使比例超合同。",
+        "evidence_scope": "依据可见交付和复核记录判断风险。",
+        "heading": {
+          "$item": "investment-fund-managers.display.career_risk_cards.registered",
+          "block": "risk",
+          "copy_key": "career.item.career-risk-cards",
+          "type": "prose"
+        },
         "risks": [
           {
-            "affected_roles": "投资基金经理",
-            "consequence": "可能造成受托违约与重大损失。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "增项使比例超合同",
             "evidence_refs": [
               "investment-fund-managers.review.source-pack-onet-details",
               "investment-fund-managers.review.sec-fiduciary-2019"
             ],
             "id": "risk-1",
-            "mitigation": "发现超限或授权不明时，先暂停相关操作，保留原始数据、适用限额与处置记录，并报风控或合规。内部例外只适用于制度允许的范围，法律、基金合同和产品约束仍须遵守。",
-            "scenario": {
-              "$item": "investment-fund-managers.risk.career-risk-cards.1",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            },
-            "title": "授权与限额"
+            "mitigation": "核真实净资产与分母",
+            "scenario": "集中超限发生时",
+            "title": "集中超限"
           },
           {
-            "affected_roles": "投资基金经理",
-            "consequence": "可能造成净值与业绩失真。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "忽略退出时点与成交成本",
             "evidence_refs": [
               "investment-fund-managers.review.source-pack-onet-details"
             ],
             "id": "risk-2",
-            "mitigation": "按估值政策执行、保留假设与来源、定期独立复核。",
-            "scenario": {
-              "$item": "investment-fund-managers.risk.career-risk-cards.2",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            },
-            "title": "估值与定价"
+            "mitigation": "按金额和估计现金流复测",
+            "scenario": "赎回错估发生时",
+            "title": "赎回错估"
           },
           {
-            "affected_roles": "投资基金经理",
-            "consequence": "可能造成合规风险与受托责任问题。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "无权人确认调仓",
             "evidence_refs": [
               "investment-fund-managers.review.source-pack-onet-details",
               "investment-fund-managers.review.sec-fiduciary-2019"
             ],
             "id": "risk-3",
-            "mitigation": "有未决利益冲突时暂停相关决定，申报并按程序回避或交合规复核，保存处理记录。适用法律、基金合同和产品约束继续有效。",
-            "scenario": {
-              "$item": "investment-fund-managers.risk.career-risk-cards.3",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            },
-            "title": "利益冲突"
+            "mitigation": "先登记并找授权链",
+            "scenario": "签权不清发生时",
+            "title": "签权不清"
           },
           {
-            "affected_roles": "投资基金经理",
-            "consequence": "可能造成监管处罚与投资者损失。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "版本变化传不到下游",
             "evidence_refs": [
               "investment-fund-managers.review.source-pack-onet-details",
               "investment-fund-managers.review.cn-work-example"
             ],
             "id": "risk-4",
-            "mitigation": "核对报告材料的版本与复核状态。发现重大缺项或冲突时暂停材料交接并报告。法定披露由适用义务主体按流程办理。",
-            "scenario": {
-              "$item": "investment-fund-managers.risk.career-risk-cards.4",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            },
-            "title": "披露与营销"
+            "mitigation": "对照交件包、审签与最新版",
+            "scenario": "工序交接发生时",
+            "title": "工序交接"
           },
           {
-            "affected_roles": "投资基金经理",
-            "consequence": "可能造成内控失效与合规风险。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "修改工时或权限超过约定",
             "evidence_refs": [
               "investment-fund-managers.review.source-pack-onet-details"
             ],
             "id": "risk-5",
-            "mitigation": "按制度完成复核与留痕、不以业绩目标替代流程。",
-            "scenario": {
-              "$item": "investment-fund-managers.risk.career-risk-cards.5",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            },
-            "title": "内控与复核"
+            "mitigation": "先计改动范围后找负责人批准",
+            "scenario": "范围追加发生时",
+            "title": "范围追加"
           },
           {
-            "affected_roles": "投资基金经理",
-            "consequence": "可能越过监管要求、受托责任或机构授权。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "只能展示草稿，无法复核实际结果",
             "evidence_refs": [
               "investment-fund-managers.review.source-pack-onet-details"
             ],
             "id": "risk-6",
-            "mitigation": "先停止相关步骤，把事实、影响与待决问题交接给有权限的责任人。",
-            "scenario": "授权、估值或披露条件不足时仍继续推进。",
-            "title": "授权与记录风险"
+            "mitigation": "补原始记录才继续交付",
+            "scenario": "证据缺口发生时",
+            "title": "证据缺口"
           }
         ],
         "schema_version": "career.work_risk.v1",
@@ -10015,7 +9808,7 @@
               "field": "name",
               "item": "investment-fund-managers.source-register.published.1"
             },
-            "scope": "美国职业任务；估值、策略、披露和监管应对。"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": {
@@ -10033,7 +9826,7 @@
               "field": "name",
               "item": "investment-fund-managers.source-register.published.1"
             },
-            "scope": "美国Advisers Act投资顾问责任；按法律关系核适用。"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": {
@@ -10051,7 +9844,7 @@
               "field": "name",
               "item": "investment-fund-managers.source-register.published.1"
             },
-            "scope": "资管机构AI/ML监督建议，非中国直接法律。"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": {
@@ -10069,7 +9862,7 @@
               "field": "name",
               "item": "investment-fund-managers.source-register.published.1"
             },
-            "scope": "生成式AI输出与信息风险框架，非基金岗位事故比例。"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": {
@@ -10087,169 +9880,100 @@
               "field": "name",
               "item": "investment-fund-managers.source-register.published.1"
             },
-            "scope": "大陆公募基金定期报告的角色分工。"
+            "scope": "任务、风险或工作制度对照。"
           }
         ]
       },
       "career_snapshot_primary_locale": {
+        "callout": "比待遇时先锁劳动合同主体，再算保证收入、变量和兑现日期。",
         "salary": {
           "bls_table": [
             {
-              "指标": "中国大陆薪资口径",
-              "数值": "暂无安全数值",
-              "说明": "有界检索未建立安全映射。"
+              "指标": "单位行业",
+              "数值": "金融业",
+              "说明": "先核用人单位的登记主业，再选择可比统计行。"
             },
             {
-              "指标": "中国大陆薪资口径",
-              "数值": "暂无安全数值",
-              "说明": "有界检索未建立安全映射。"
+              "指标": "资料期",
+              "数值": "2025 年，2026 年 5 月 15 日发布。",
+              "说明": "用表 2 和表 5 区分城镇非私营与私营单位。"
             },
             {
-              "指标": "中国大陆薪资口径",
-              "数值": "暂无安全数值",
-              "说明": "有界检索未建立安全映射。"
+              "指标": "比较口径",
+              "数值": "税前工资总额，单位为元/年。",
+              "说明": "核发放月份、绩效与补贴，分开计算保底和变量。"
             }
           ],
-          "china_ai_row": {
-            "$item": "investment-fund-managers.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "investment-fund-managers.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
+          "china_ai_row": "工具能否提速由作品验收；实际报价由岗位职责和报酬条款决定。",
+          "china_class_row": "所属行业按用人单位主业归类",
           "china_edu_table": [
             {
-              "学历段": "岗位责任",
-              "岗位方向": "核对组合授权",
-              "说明": "问是研究支持、组合决策还是报告复核。"
+              "学历段": "按招聘要求",
+              "岗位方向": "权益组合",
+              "说明": "持仓、归因表与研究备忘"
             },
             {
-              "学历段": "基本报酬",
-              "岗位方向": "核对计薪单位",
-              "说明": "分清固定月薪、年薪和试用期口径。"
+              "学历段": "按招聘要求",
+              "岗位方向": "固收组合",
+              "说明": "久期、信用及流动性敞口"
             },
             {
-              "学历段": "浮动报酬",
-              "岗位方向": "核对考核期",
-              "说明": "问绩效奖金按个人、团队还是公司指标确定。"
+              "学历段": "按招聘要求",
+              "岗位方向": "多资产配置",
+              "说明": "相关性、情景和组合再平衡"
             },
             {
-              "学历段": "支付条件",
-              "岗位方向": "核对递延",
-              "说明": "问发放时间及递延、追索条款。"
+              "学历段": "按招聘要求",
+              "岗位方向": "机构受托管理",
+              "说明": "投资授权、限额与运作回顾"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "金融业（行业门类）",
-              "需求": "暂无安全数值"
+              "行业": "金融业",
+              "需求": "受雇行业参照，依单位实际登记的主业核对。"
             },
             {
-              "行业": "租赁和商务服务业（行业门类）",
-              "需求": "暂无安全数值"
+              "行业": "绩效核定",
+              "需求": "问清回款、时点和书面条件，避免把上限加进保底。"
             },
             {
-              "行业": "其他未单列行业",
-              "需求": "暂无安全数值"
+              "行业": "绩效与其他收入",
+              "需求": "按合同逐项核兑现条件。"
             }
           ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "source-pack-onet-custom",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "investment-fund-managers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "source-pack-onet-custom",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "investment-fund-managers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_name_row": {
-            "$item": "investment-fund-managers.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "有界检索未建立安全数值；本项不是起薪、到手收入或个人报价。",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "cn-nbs-industry-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "investment-fund-managers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "cn-nbs-industry-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "investment-fund-managers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "中国大陆口径与美国、全球及具体单位分开，不能跨市场拼接。",
+          "china_intl": "美国区另列当地统计口径和数据期。",
+          "china_name_row": "大陆录用报价",
+          "china_open": "问固定年薪、业绩奖、合同合规考核、递延、离职和跟投约束；投研管理和组合签权对职级影响不同。",
+          "china_open_note": "不要用单期净值涨幅推收入。拿已确认的职责、连续复核和组合纪律证据，再对照保证与可能兑现部分。",
+          "china_ref": "国家统计局表2、表5｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "china_salary_note": "2025 年我国金融业城镇非私营／私营单位税前年均 211,164／140,451 元。本岗全国工资分布待核。",
           "china_salary_table": [
             {
-              "城市/区间": "城镇非私营单位 · 金融业",
-              "年工资参照（行业/岗位大类）": "211,164 元／年"
+              "城市/区间": "城镇非私营单位行业均值",
+              "年工资参照（行业/岗位大类）": {
+                "$fact": "batch7-nbs-public-2025",
+                "field": "display_value"
+              }
             },
             {
-              "城市/区间": "城镇私营单位 · 金融业",
-              "年工资参照（行业/岗位大类）": "140,451 元／年"
+              "城市/区间": "城镇私营单位行业均值",
+              "年工资参照（行业/岗位大类）": {
+                "$fact": "batch7-nbs-private-2025",
+                "field": "display_value"
+              }
             },
             {
-              "城市/区间": "全国城镇非私营单位 · 全行业",
-              "年工资参照（行业/岗位大类）": "129,441 元／年"
+              "城市/区间": "全国职业级工资",
+              "年工资参照（行业/岗位大类）": "缺统一可比的职业分位表"
             }
           ],
-          "china_soc_row": {
-            "$item": "investment-fund-managers.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "cn-nbs-industry-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "investment-fund-managers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "cn-nbs-industry-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "investment-fund-managers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
+          "china_soc_row": "全国职业分位待核",
+          "sources_note": "行业均值包括各类从业人员。稿费、项目收入及特定录用报价需单独取证。",
           "ui": {
-            "ai_heading": "AI 与薪资判断边界",
-            "driver_heading": "影响因素",
-            "official_heading": "2025 年城镇单位年平均工资背景",
+            "ai_heading": "自动化后的复核责任",
+            "driver_heading": "待遇与岗级怎么核",
+            "official_heading": "大陆行业工资参照",
             "scenario_caption": "岗位与报酬核对项",
             "scenario_heading": "看招聘时核对哪些条件？",
             "scenario_interpretation_label": "向用人单位确认",
@@ -10266,42 +9990,42 @@
           {
             "指标": "薪资 · 10 分位",
             "数值": "94,310 美元/年",
-            "说明": "Financial Managers（财务经理11-3031.00父职类代理，非基金经理精确统计）；工资依据O*NET 的美国金融经理 11-3031 工资表。"
+            "说明": "该行用于读受雇者工资分布。"
           },
           {
             "指标": "薪资 · 25 分位",
             "数值": "125,490 美元/年",
-            "说明": "Financial Managers（财务经理11-3031.00父职类代理，非基金经理精确统计）；工资依据O*NET 的美国金融经理 11-3031 工资表。"
+            "说明": "低端分位是观察值。"
           },
           {
             "指标": "薪资 · 中位数",
             "数值": "166,570 美元/年",
-            "说明": "Financial Managers（财务经理11-3031.00父职类代理，非基金经理精确统计）；工资依据O*NET 的美国金融经理 11-3031 工资表。"
+            "说明": "分位来自当期发布。"
           },
           {
             "指标": "薪资 · 75 分位",
             "数值": "219,980 美元/年",
-            "说明": "Financial Managers（财务经理11-3031.00父职类代理，非基金经理精确统计）；工资依据O*NET 的美国金融经理 11-3031 工资表。"
+            "说明": "分位须按统计群体理解。"
           },
           {
             "指标": "薪资 · 90 分位",
             "数值": "323,270 美元/年",
-            "说明": "Financial Managers（财务经理11-3031.00父职类代理，非基金经理精确统计）；工资依据O*NET 的美国金融经理 11-3031 工资表。"
+            "说明": "高端分位不能替个人报价。"
           },
           {
             "指标": "就业 · 规模",
             "数值": "约 879,700 个岗位（2025）",
-            "说明": "美国上位职业金融经理 11-3031，来源 BLS 就业预测表 1.2。"
+            "说明": "就业人数和受雇工资分母不同。"
           },
           {
             "指标": "就业 · 增长",
             "数值": "9.7%",
-            "说明": "美国上位职业金融经理 11-3031，来源 BLS 就业预测表 1.2。"
+            "说明": "预测描述未来区间。"
           },
           {
             "指标": "就业 · 空缺",
             "数值": "预计年均约 65,600 个",
-            "说明": "美国上位职业金融经理 11-3031，来源 BLS 就业预测表 1.2。"
+            "说明": "空缺包括替换需求。"
           }
         ],
         "boundary": "美国 11-3031 是金融经理上位职业。OEWS 工资包含部分激励报酬，排除非生产奖金及雇主福利成本。向雇主另核实际薪酬组成。 统计不覆盖自雇收入。",
@@ -10440,12 +10164,7 @@
           }
         ]
       },
-      "definition_block": {
-        "$item": "investment-fund-managers.profile.definition-block.1",
-        "block": "profile",
-        "copy_key": "career.item.definition-block",
-        "type": "prose"
-      },
+      "definition_block": "基金经理管理组合目标、仓位、流动性与风险。投资案按基金合同、「投委会」或授权链查限额，研究建议须留决策记录。",
       "faq_block": {
         "items": {
           "$item": "investment-fund-managers.sources.faq.1",
@@ -10455,34 +10174,14 @@
         }
       },
       "fermat_decision_card": {
-        "caveat": {
-          "$item": "investment-fund-managers.quick-decision.fermat-decision-card.1",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "summary": {
-          "$item": "investment-fund-managers.quick-decision.fermat-decision-card.2",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "title": "投资基金经理适合什么样的人？"
+        "caveat": "用实际工作习惯观察自己对这个岗位的兴趣。",
+        "summary": "读完后用纸笔交一次组合限额与复核表。",
+        "title": "先试一次再选方向"
       },
       "fit_decision_checklist": {
-        "boundary": "若更想做研究而少承担限额与组合决策责任，先区分研究支持岗与有组合授权的岗位。",
-        "how": {
-          "$item": "investment-fund-managers.quick-decision.fermat-decision-card.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "investment-fund-managers.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "boundary": "最磨是提前判断资金、和风控复核限制、在业绩压力下持续解释纪律。若只喜欢研究而不愿承担组合决策，先看研究岗。",
+        "how": "按同一入行工单核当前占比、调整后占比、超限金额及授权处置。",
+        "suit": "能把研究想法转为组合条件，愿对持仓、回撤及批准记录负责。"
       },
       "hero": {
         "h1": {
@@ -10491,9 +10190,7 @@
         "quick_answer": {
           "$subject": "summary"
         },
-        "title": {
-          "$subject": "name"
-        }
+        "title": "基金经理每天怎么决策？组合约束与回撤责任"
       },
       "market_signal_card": {
         "context_links": [
@@ -10502,12 +10199,7 @@
             "label": "查看市场信号"
           }
         ],
-        "direct_answer": {
-          "$item": "investment-fund-managers.market-signals.market-signal-card.2",
-          "block": "market-signals",
-          "copy_key": "career.item.market-signal-card",
-          "type": "prose"
-        },
+        "direct_answer": "受托人职责和资产范围要明确。",
         "heading": {
           "$item": "investment-fund-managers.market-signals.market-signal-card.1",
           "block": "market-signals",
@@ -10531,21 +10223,21 @@
           },
           {
             "geography": "中国大陆",
-            "horizon": "截至2026-10-03本页查阅",
-            "interpretation": "国家统计局行业工资不提供本精确职业分布。",
-            "limitation": "不从行业、父职类或美国数字代填。",
-            "metric": "精确职业工资",
-            "occupation_scope": "投资基金经理",
-            "value": "证据不足：本页未取得中国大陆精确职业全国工资分布"
+            "horizon": "2025 年",
+            "interpretation": "先核机构所属行业，项目报酬和个人工资另算。",
+            "limitation": "本职业全国工资分位待核。",
+            "metric": "金融业城镇单位平均工资",
+            "occupation_scope": "中国大陆金融业单位",
+            "value": "金融业城镇非私营 211,164 元、私营 140,451 元。"
           },
           {
             "geography": "中国大陆",
-            "horizon": "截至2026-10-03",
-            "interpretation": "不把职业或行业网页当作具体在招公告。",
-            "limitation": "不能推导招聘量或个人录用概率。",
-            "metric": "招聘样本",
-            "occupation_scope": "本页未建立招聘样本",
-            "value": "未建立带日期和岗位去重的招聘样本"
+            "horizon": "招聘原页样本",
+            "interpretation": "查看用人方研究职责、支持人员和作品要求。",
+            "limitation": "无该岗位全国薪资分布与需求估计。",
+            "metric": "基金研究起点样本",
+            "occupation_scope": "京管泰富校园招聘",
+            "value": "行业、信用及量化研究可作为投研入口，相邻招聘并非基金经理职位。"
           }
         ],
         "schema_version": "career.outlook_transitions.v1",
@@ -10621,6 +10313,12 @@
               "item": "investment-fund-managers.source-register.published.1"
             },
             "scope": "管理分析转向的职业任务，不代表招聘量或资格互认。"
+          },
+          {
+            "href": "https://bscomcfund.com/main/aboutus/recuritinfo/xyrecurit/index.html",
+            "id": "b7-fund-research",
+            "label": "京管泰富基金｜校园招聘",
+            "scope": "仅给出研究环节的雇主样本。"
           }
         ],
         "transitions": [
@@ -10804,43 +10502,28 @@
             "watchout": "不能据此推导录用、资格或表现。"
           }
         ],
-        "boundary": "RIASEC、人格和能力工具不能替代资格、医疗、安全或雇主判断。",
-        "direct_answer": {
-          "$item": "investment-fund-managers.fit.riasec-fit-block.2",
-          "block": "fit",
-          "copy_key": "career.item.riasec-fit-block",
-          "type": "prose"
-        },
+        "boundary": "兴趣量表描述偏好。作品、岗位分工和招聘条件需要各自判断。",
+        "direct_answer": "从反复要做的工序判断自己愿不愿意继续。",
         "directions": [
           {
-            "direction": "投资研究与估值",
-            "fit_signals": "愿意深入研究公司与行业并做估值判断。",
-            "watchouts": "依据与假设需要可复核。"
+            "direction": "权益组合",
+            "fit_signals": "喜欢持续跟企业和组合",
+            "watchouts": "持有观点不能冲合同边界"
           },
           {
-            "direction": "组合与限额管理",
-            "fit_signals": "愿意按授权与限额管理组合与风险。",
-            "watchouts": "发现超限或授权不明时，先暂停相关操作，保留原始数据、适用限额与处置记录，并报风控或合规。内部例外只适用于制度允许的范围，法律、基金合同和产品约束仍须遵守。"
+            "direction": "固收组合",
+            "fit_signals": "喜欢读时点与价格变化",
+            "watchouts": "需核赎回和信用风险同窗"
           },
           {
-            "direction": "交易与执行",
-            "fit_signals": "愿意在纪律下执行与监控交易。",
-            "watchouts": "执行异常需及时报告。"
+            "direction": "多资产配置",
+            "fit_signals": "善于解释约束与取舍",
+            "watchouts": "跨资产成本和风险不共尺度"
           },
           {
-            "direction": "合规与披露",
-            "fit_signals": "愿意按监管要求处理披露与营销材料。",
-            "watchouts": "披露不得误导。"
-          },
-          {
-            "direction": "利益冲突管理",
-            "fit_signals": "愿意申报与回避潜在冲突。",
-            "watchouts": "未决冲突先暂停、申报，并按程序交合规复核。"
-          },
-          {
-            "direction": "团队与沟通",
-            "fit_signals": "擅长与投资者、研究与运营团队沟通。",
-            "watchouts": "不得以业绩承诺替代受托责任。"
+            "direction": "机构受托管理",
+            "fit_signals": "愿持续留痕并会签",
+            "watchouts": "受托人职责和资产范围要明确"
           }
         ],
         "heading": {
@@ -10851,69 +10534,54 @@
         },
         "questions": [
           {
-            "answer": "在 F 表区分复核待确认与报告期不符，按题面交给对应角色。",
-            "question": "怎样交接记录差异？"
+            "answer": "持仓、归因表与研究备忘。",
+            "question": "开工时最关心哪件事？"
           },
           {
-            "answer": "完成首稿后，请同伴逐行对照报告期和复核状态。记下忙乱时最容易漏掉的一栏。",
-            "question": "怎样检查自己是否漏核？"
+            "answer": "需核赎回和信用风险同窗。",
+            "question": "第二条方向有什么不同？"
           },
           {
-            "answer": "在表里分列清单期次、材料期次和复核状态，原值留存，再写处置状态。",
-            "question": "怎样保留可复核的记录？"
+            "answer": "按入行区工单交一次验收单。",
+            "question": "怎么了解日常压力？"
           },
           {
-            "answer": "保留两条原记录，写下待核项和负责复核的人。在对方确认前让该条继续待核。",
-            "question": "遇到未决分歧怎么办？"
+            "answer": "喜欢读时点与价格变化。",
+            "question": "什么人会喜欢第二条线？"
           },
           {
-            "answer": "它表示本次虚构记录可交接。真实交易、估值裁决、报送与公开披露各有授权流程。",
-            "question": "资料齐全能授权什么？"
+            "answer": "按金额和估计现金流复测。",
+            "question": "碰到差错先做什么？"
           },
           {
-            "answer": "记下漏看的是报告期还是复核状态，补一个逐行核对项，再做变式。",
-            "question": "怎样复盘一处漏核？"
+            "answer": "纸面结果用于选择要不要继续练。",
+            "question": "纸面结果能说明什么？"
           },
           {
-            "answer": "提交逐项状态、两个冲突原值及各自的交接对象，留一份首稿供同伴复核。",
-            "question": "交接时提交什么？"
+            "answer": "整理一次相关性、情景和组合再平衡，写一项怎么复核。",
+            "question": "第三条方向适合怎样练？"
           },
           {
-            "answer": "先到「入行与 F 表：定期报告材料核对」做原题，再只改题面指定的一项，最后打开折叠参考解。",
-            "question": "现在从哪里开始？"
+            "answer": "愿持续留痕并会签。",
+            "question": "什么人会喜欢第四条线？"
           }
         ],
         "schema_version": "career.fit_decision_center.v1",
         "signals": [
           {
-            "body": {
-              "$item": "investment-fund-managers.fit.riasec-fit-block.3",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            },
+            "body": "喜欢持续跟企业和组合。",
             "id": "fit",
             "label": "积极信号",
             "tone": "positive"
           },
           {
-            "body": {
-              "$item": "investment-fund-managers.fit.riasec-fit-block.4",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            },
+            "body": "增项使比例超合同。",
             "id": "caution",
             "label": "谨慎条件",
             "tone": "caution"
           },
           {
-            "body": {
-              "$item": "investment-fund-managers.fit.riasec-fit-block.5",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            },
+            "body": "完成纸面验收后挑一个工序继续练。",
             "id": "experiment",
             "label": "试验动作",
             "tone": "action"
@@ -10935,7 +10603,7 @@
               "field": "name",
               "item": "investment-fund-managers.source-register.published.1"
             },
-            "usage": "美国职业任务与兴趣，编辑适配信号不等于心理测量或录用依据。"
+            "usage": "核工作任务。"
           },
           {
             "href": {
@@ -10952,7 +10620,7 @@
               "field": "name",
               "item": "investment-fund-managers.source-register.published.1"
             },
-            "usage": "中国从业资格注册，兴趣测验不能替代资格。"
+            "usage": "核工作环境。"
           },
           {
             "href": {
@@ -10969,7 +10637,7 @@
               "field": "name",
               "item": "investment-fund-managers.source-register.published.1"
             },
-            "usage": "美国顾问责任；编辑适配观察须与授权分开。"
+            "usage": "核雇主口径。"
           },
           {
             "href": {
@@ -10986,19 +10654,13 @@
               "field": "name",
               "item": "investment-fund-managers.source-register.published.1"
             },
-            "usage": "模拟工具试验须复核输出；非人格适配效度研究。"
+            "usage": "核技能训练。"
           }
         ]
       },
       "primary_cta": {
         "entry_surface": "career_job_detail",
-        "href": {
-          "$link": "investment-fund-managers.navigation.links.1",
-          "block": "navigation",
-          "copy_key": "career.item.navigation-links",
-          "entry": "investment-fund-managers.navigation.1",
-          "field": "url"
-        },
+        "href": "/zh/tests/holland-career-interest-test-riasec",
         "label": "测我的职业兴趣是否适合投资基金经理",
         "source_page_type": "career_job_detail",
         "subject_key": {
@@ -11008,12 +10670,11 @@
         "target_action": "start_riasec_test",
         "test_slug": "holland-career-interest-test-riasec"
       },
-      "responsibilities_block": {
-        "$item": "investment-fund-managers.profile.responsibilities-block.2",
-        "block": "profile",
-        "copy_key": "career.item.responsibilities-block",
-        "type": "list"
-      },
+      "responsibilities_block": [
+        "用 Wind、Excel 或投研系统核持仓、基准、回撤、资金流和资产敞口。用「归因表」区分配置、标的及费用影响。",
+        "按基金合同、「招募说明书」和投资授权核「集中度」、流动性、限额与赎回，记录调仓意见、投委会和实际执行。",
+        "和交易员、合规、风控及托管链路核指令、「净值」与异常，合规审查与投资选择留同版证据。"
+      ],
       "riasec_fit_block": {
         "fit_interest": "活动偏好只能帮助设计试验，不能判断资格或表现。",
         "interest": "先观察真实任务中的兴趣、压力与协作体验。",
@@ -11023,29 +10684,42 @@
       "source_card": {
         "eeat_signals": {
           "author": "FermatMind research workflow",
-          "source": {
-            "$source": "cn-nbs-industry-wages",
-            "block": "source-register",
-            "copy_key": "career.item.published-sources",
-            "field": "name",
-            "item": "investment-fund-managers.source-register.published.1"
-          },
-          "updated_at": {
-            "$source": "cn-nbs-industry-wages",
-            "block": "source-register",
-            "copy_key": "career.item.published-sources",
-            "field": "period",
-            "item": "investment-fund-managers.source-register.published.1"
-          }
+          "source": "官方职业资料、国家统计局和方法原件",
+          "updated_at": "2026-11-28"
         },
-        "note": "O*NET 提供任务信息，OEWS 提供工资，BLS 表 1.2 提供就业预测。"
+        "note": {
+          "$join": [
+            "工作任务、方法原件和工资资料按各自市场使用。试做数据为教学设定。",
+            {
+              "$link": "investment-fund-managers.navigation.links.1",
+              "block": "navigation",
+              "copy_key": "career.item.navigation-links",
+              "entry": "investment-fund-managers.navigation.1",
+              "field": "url"
+            }
+          ],
+          "separator": "\n"
+        },
+        "secondary_links": [
+          {
+            "href": "/zh/tests/holland-career-interest-test-riasec",
+            "label": "霍兰德职业兴趣测试（60 题）"
+          },
+          {
+            "href": "/zh/tests/career-planning-and-work-style-test",
+            "label": "职业测试（94 题）"
+          },
+          {
+            "href": "/zh/career/compare",
+            "label": "对照另一份职业"
+          },
+          {
+            "href": "/zh/career/interest-worksheet",
+            "label": "记录我的职业探索"
+          }
+        ]
       },
-      "work_context_block": {
-        "$item": "investment-fund-managers.profile.work-context-block.5",
-        "block": "profile",
-        "copy_key": "career.item.work-context-block",
-        "type": "prose"
-      }
+      "work_context_block": "公募、私募和机构委托各有投资范围、披露与授权要求。组合压力、赎回窗口和投委会安排决定工作节奏。"
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11061,6 +10735,20 @@
         "id": "investment-fund-managers.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "investment-fund-managers.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "investment-fund-managers.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/zh/career/jobs/investment-fund-managers",
@@ -11190,6 +10878,30 @@
         "source_refs": [
           "bls-ep-2025-2035"
         ]
+      },
+      {
+        "derivation": null,
+        "display_value": "211,164元/年",
+        "fact_id": "batch7-nbs-public-2025",
+        "market": "中国大陆",
+        "measure": "城镇非私营单位就业人员税前年平均工资",
+        "occupation_scope": "金融业",
+        "period": "2025年统计，2026-05-15发布",
+        "source_refs": [
+          "cn-nbs-industry-wages"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "140,451元/年",
+        "fact_id": "batch7-nbs-private-2025",
+        "market": "中国大陆",
+        "measure": "城镇私营单位就业人员税前年平均工资",
+        "occupation_scope": "金融业",
+        "period": "2025年统计，2026-05-15发布",
+        "source_refs": [
+          "cn-nbs-industry-wages"
+        ]
       }
     ]
   },
@@ -11198,12 +10910,12 @@
       "availability": "missing",
       "fact_ref": null,
       "key": "ai",
-      "label": "AI 与人工复核"
+      "label": "AI 改变哪些工序"
     },
     "badges": [
-      "投资基金经理",
-      "工资与就业采用不同原表",
-      "中国大陆职业工资分布缺证"
+      "权益组合",
+      "固收组合",
+      "多资产配置"
     ],
     "metrics": [
       {
@@ -11242,17 +10954,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "了解投资基金经理的日常交付、美国工资分位与就业预测，并用纸面练习核对原始记录。"
+      "text": "某个研究判断即使正确，交易也未必符合基金合同、流动性和限额。看基金经理如何处理组合约束、投委会和风险复核，拆薪资杠杆并做离线复算。"
     },
     "title": {
       "availability": "available",
-      "text": "投资基金经理做什么：任务、工资与入行"
+      "text": "基金经理每天怎么决策？组合约束与回撤责任"
     }
   },
-  "source_content_sha256": "ef6f1ac926869604973cc8a8da7f6cb594bf77c11940db006c0362db75dbc92f",
+  "source_content_sha256": "81084cb4fefda17e6c2dbc56e7bd3df8ec72d3f9e572858fc3df2e95b16248da",
   "subject": {
     "canonical_slug": "investment-fund-managers",
     "name": "投资基金经理",
-    "summary": "本页对应美国 O*NET 11-3031.03。投资基金经理按基金目标与授权组织投资研究、组合决策、风险监控和记录交接。美国工资和就业数字采用上位职业金融经理 11-3031。"
+    "summary": "研究组想加一项看好的资产，风险表提示再加就冲出组合限额。基金经理要在投资目标、赎回和合同限制之间作书面决定。"
   }
 }

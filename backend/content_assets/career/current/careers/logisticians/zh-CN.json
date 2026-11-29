@@ -2,6 +2,12 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
+      "fact:batch9-nbs-private-2025": {
+        "status": "pending_mapping"
+      },
+      "fact:batch9-nbs-public-2025": {
+        "status": "pending_mapping"
+      },
       "fact:cn-national-nonprivate-wage": {
         "status": "pending_mapping"
       },
@@ -12,9 +18,6 @@
         "status": "pending_mapping"
       },
       "fact:cn-wage-gap": {
-        "status": "pending_mapping"
-      },
-      "fact:fermatmind-ai-impact-estimate": {
         "status": "pending_mapping"
       },
       "fact:us-employment-2024": {
@@ -92,6 +95,15 @@
       "item:logisticians.direction-comparison.adjacent-career-comparison-table.5": {
         "status": "pending_mapping"
       },
+      "item:logisticians.display.ai_impact_table.registered": {
+        "status": "pending_mapping"
+      },
+      "item:logisticians.display.career_path_block.registered": {
+        "status": "pending_mapping"
+      },
+      "item:logisticians.display.career_risk_cards.registered": {
+        "status": "pending_mapping"
+      },
       "item:logisticians.fit.riasec-fit-block.1": {
         "status": "pending_mapping"
       },
@@ -156,6 +168,12 @@
         "status": "pending_mapping"
       },
       "item:logisticians.path.career-path-block.8": {
+        "status": "pending_mapping"
+      },
+      "item:logisticians.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:logisticians.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
       "item:logisticians.profile.career-quick-answers-block.8": {
@@ -7227,7 +7245,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7241,21 +7260,23 @@
           "source_refs": [
             "onet-tasks"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "完全虚构的物流方案样本：给出一份虚构的供应情境（含 1 张物料与库存摘要、1 条需优化的运输路线、1 处分包商延期与 1 项成本约束），要求在 60 分钟内写出需求分析、方案比较、分包与风险处置及向管理层汇报要点；不使用真实企业、供应商或合同数据。"
+              "完全教学设定的物流方案样本：给出一份教学设定的供应情境（含 1 张物料与库存摘要、1 条需优化的运输路线、1 处分包商延期与 1 项成本约束），要求在 60 分钟内写出需求分析、方案比较、分包与风险处置及向管理层汇报要点；不使用真实企业、供应商或合同数据。"
             ]
           },
           "id": "logisticians.quick-decision.fermat-decision-card.3",
           "source_refs": [
             "onet-tasks"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7269,7 +7290,8 @@
           "source_refs": [
             "onet-tasks"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -7293,7 +7315,8 @@
             "cn-logistics-roles",
             "cn-logistics-gx-job"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7307,7 +7330,8 @@
           "source_refs": [
             "onet-tasks"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7321,7 +7345,8 @@
           "source_refs": [
             "onet-tasks"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7335,7 +7360,8 @@
           "source_refs": [
             "onet-tasks"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7349,7 +7375,8 @@
           "source_refs": [
             "onet-context"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7385,7 +7412,7 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "用虚构订单做一张发运跟踪表：写清计划到货、实际状态、责任人和下一次确认时间。求职时比较物流专员、发运协调和仓储运营的职责，问清岗位是否轮班、使用哪套仓运系统，以及承运商和库存异常谁来处理。"
+              "用教学设定订单做一张发运跟踪表：写清计划到货、实际状态、责任人和下一次确认时间。求职时比较物流专员、发运协调和仓储运营的职责，问清岗位是否轮班、使用哪套仓运系统，以及承运商和库存异常谁来处理。"
             ]
           },
           "id": "logisticians.profile.career-quick-answers-block.8",
@@ -7395,7 +7422,8 @@
             "cn-logistics-gx-job",
             "bls-logisticians-ep"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7409,7 +7437,8 @@
           "source_refs": [
             "onet-summary"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7489,7 +7518,8 @@
           "source_refs": [
             "onet-summary"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7503,7 +7533,8 @@
           "source_refs": [
             "onet-summary"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7517,7 +7548,8 @@
           "source_refs": [
             "onet-summary"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7531,7 +7563,8 @@
           "source_refs": [
             "onet-summary"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -7554,21 +7587,23 @@
             "onet-details",
             "internal-rubric"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "编辑试验候选：用虚构需求、库存、成本与运输资料试验汇总、方案比较和绩效报告。优化算法、TMS或预测软件不是生成式AI采用率证据；假设、约束、分包合同与方案取舍由授权方复核。 AI影响度 67% 为编辑估算。三项代表核心任务等权的模型影响指数，非实际工时占比或失业概率。floor((75+75+50)/3+0.5)=67; fermatmind-ai-impact-v1; 2026-10-18. 三项任务、档位和来源见本页FermatMind方法来源记录。"
+              "编辑试验候选：用教学设定需求、库存、成本与运输资料试验汇总、方案比较和绩效报告。优化算法、TMS或预测软件不是生成式AI采用率证据；假设、约束、分包合同与方案取舍由授权方复核。 AI影响度 67% 为编辑估算。三项代表核心任务等权的模型影响指数，非实际工时占比或失业概率。floor((75+75+50)/3+0.5)=67; fermatmind-ai-impact-v1; 2026-10-18. 三项任务、档位和来源见本页FermatMind方法来源记录。"
             ]
           },
           "id": "logisticians.ai-impact.ai-impact-table.2",
           "source_refs": [
             "internal-rubric"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7582,7 +7617,8 @@
           "source_refs": [
             "internal-rubric"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7596,7 +7632,8 @@
           "source_refs": [
             "internal-rubric"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7610,21 +7647,23 @@
           "source_refs": [
             "internal-rubric"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "先用完全虚构的供应情境与数据摘要做离线方案演练，记录假设、比较与升级路径，不依赖未经核实的系统预测替代判断。"
+              "先用完全教学设定的供应情境与数据摘要做离线方案演练，记录假设、比较与升级路径，不依赖未经核实的系统预测替代判断。"
             ]
           },
           "id": "logisticians.ai-impact.ai-impact-table.6",
           "source_refs": [
             "internal-rubric"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7638,7 +7677,8 @@
           "source_refs": [
             "internal-rubric"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7652,6 +7692,18 @@
           "source_refs": [
             "internal-rubric"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.ai-impact-table",
+          "data": {
+            "paragraphs": [
+              "2026 年 AI 能接手哪些工序？"
+            ]
+          },
+          "id": "logisticians.display.ai_impact_table.registered",
           "type": "prose"
         }
       ]
@@ -7677,7 +7729,8 @@
           "source_refs": [
             "nbs-wages"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7694,7 +7747,8 @@
           "source_refs": [
             "nbs-wages"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7711,7 +7765,8 @@
           "source_refs": [
             "mohrss-wage"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7728,7 +7783,8 @@
           "source_refs": [
             "nbs-wages"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -7879,7 +7935,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7893,7 +7950,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7907,21 +7965,23 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "试验动作：用完全虚构的供应情境与数据摘要，完成一次需求分析、方案比较与风险说明演练，请他人按记录复核。"
+              "试验动作：用完全教学设定的供应情境与数据摘要，完成一次需求分析、方案比较与风险说明演练，请他人按记录复核。"
             ]
           },
           "id": "logisticians.fit.riasec-fit-block.5",
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7942,7 +8002,7 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "本轮未取得物流师人格预测效度研究；用虚构需求、成本和合同约束做方案比较，观察数据核验与协同记录，不以量表判断录用或预算权限。"
+              "本轮未取得物流师人格预测效度研究；用教学设定需求、成本和合同约束做方案比较，观察数据核验与协同记录，不以量表判断录用或预算权限。"
             ]
           },
           "id": "logisticians.fit.riasec-fit-block.7",
@@ -7985,7 +8045,8 @@
           "source_refs": [
             "onet-tasks"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7999,7 +8060,8 @@
           "source_refs": [
             "onet-tasks"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8013,7 +8075,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8027,7 +8090,8 @@
           "source_refs": [
             "onet-context"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8041,6 +8105,18 @@
           "source_refs": [
             "onet-context"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-risk-cards",
+          "data": {
+            "paragraphs": [
+              "物流师的工作风险与边界"
+            ]
+          },
+          "id": "logisticians.display.career_risk_cards.registered",
           "type": "prose"
         }
       ]
@@ -8064,7 +8140,8 @@
             "onet-education",
             "onet-summary"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8078,7 +8155,8 @@
           "source_refs": [
             "onet-education"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8093,7 +8171,8 @@
             "onet-education",
             "cn-logistics-skill-standard"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8107,7 +8186,8 @@
           "source_refs": [
             "onet-education"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8121,7 +8201,8 @@
           "source_refs": [
             "onet-education"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8135,7 +8216,8 @@
           "source_refs": [
             "onet-education"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8149,7 +8231,8 @@
           "source_refs": [
             "onet-education"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8163,6 +8246,52 @@
           "source_refs": [
             "onet-summary"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "entries": [
+              {
+                "id": "exercise-materials",
+                "values": [
+                  "合成普货订单 90 箱。库存可用 100，常规车辆可运 80，当前仓位预约可收 70；客户未批准拆批，额外车与预约未获确认。",
+                  "四项各 1 分：列三个约束的有效状态及当窗上限，核缺口，判断卡点，写拆批批准和补件对象。",
+                  "交三列状态加承诺栏：库存真实可用、承运能力已核、收货预约及确认时窗；另记客户同意与有权放行。"
+                ]
+              }
+            ]
+          },
+          "id": "logisticians.path.entry-work-sample-data.1",
+          "source_refs": [
+            "b9-road-freight-doc"
+          ],
+          "title": "纸面试做｜今天订单能按窗交多少",
+          "type": "cards"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "库存 100 可用；承运 80 已批准；当前预约 70 已确认。可运上限 70，缺 20，卡在可收容量。客户没批拆批前可承诺量为 0：申请当前 70、下窗 20，调度补车，仓库批新预约，客户与授权人确认才发。"
+            ]
+          },
+          "id": "logisticians.path.entry-work-sample-data.2",
+          "title": "纸面样答｜验收记录",
+          "type": "notice"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-path-block",
+          "data": {
+            "paragraphs": [
+              "从作品走到独立交付"
+            ]
+          },
+          "id": "logisticians.display.career_path_block.registered",
           "type": "prose"
         }
       ]
@@ -8199,7 +8328,8 @@
           "source_refs": [
             "onet-trends"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8213,7 +8343,8 @@
           "source_refs": [
             "onet-industry"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8257,7 +8388,7 @@
           "data": {
             "entries": [
               {
-                "answer": "本页物流师（Logisticians）指 O*NET 13-1081.00：分析与协调组织持续的物流职能，负责产品全生命周期的物流环节（采购、分销、内部调配、交付与资源处置），管理分包商与物流绩效、指导物料与成品分配并优化货流，通过提案与报告支持决策；工作以办公室与跨部门协同为主。它不等同于工业生产经理、生产计划催料文员、采购经理或供应链经理。",
+                "answer": "对库存、运单、到货、出库和客户承诺，异常时追现场时窗及车载容量。",
                 "id": "logisticians.faq.1",
                 "question": "日常工作和工时如何？",
                 "question_key": "career.faq.logisticians.daily-work",
@@ -8267,7 +8398,7 @@
                 ]
               },
               {
-                "answer": "工业生产经理负责生产现场与产能；生产计划催料文员按计划跟催物料；采购经理管理采购与供应商战略；供应链经理负责端到端战略与治理；运输仓储与配送经理负责设施运营。物流师聚焦物流环节的方案、执行协调与绩效改进，区分应比较权限与交付物。",
+                "answer": "调度管车、司机和路线；仓库管库存及入出；物流专员协调链路和订单承诺。",
                 "id": "logisticians.faq.2",
                 "question": "这个职业与相邻职业如何区分？",
                 "question_key": "career.faq.logisticians.role-comparison",
@@ -8277,7 +8408,7 @@
                 ]
               },
               {
-                "answer": "可观察信号：关注细节并能整理复杂数据、愿意与客户和跨部门沟通、以目标与标准衡量绩效、在压力下保持条理并如实记录假设；O*NET 兴趣代码 CEI 只描述活动偏好，不能决定胜任或资格授权。",
+                "answer": "用入行区三项约束题验能否算交付量、守责任及跟异常。",
                 "id": "logisticians.faq.3",
                 "question": "什么信号说明我可能适合？",
                 "question_key": "career.faq.logisticians.fit",
@@ -8286,7 +8417,7 @@
                 ]
               },
               {
-                "answer": "运输管理、需求预测与可视化系统可辅助路线优化、库存预测与绩效跟踪，但需求判断、方案取舍、分包商管理与风险决策仍由物流师与授权方承担；本页只把工具用途写成任务假设，不代表企业普遍采用。",
+                "answer": "工具可列候选计划、整理异常通知。实车、仓库时窗和客户承诺需复核。",
                 "id": "logisticians.faq.4",
                 "question": "AI 会如何影响这个职业？",
                 "question_key": "career.faq.logisticians.ai-impact",
@@ -8295,7 +8426,7 @@
                 ]
               },
               {
-                "answer": "必须由人负责的包括：核对数据口径与合同约束、判断方案取舍、管理分包商并处理异常、向管理层如实汇报假设与风险，以及保留可复核的绩效记录。",
+                "answer": "物流服务师技能等级用于训练评价。道路货运经营许可、站场备案和驾驶员资格分别核；普通货运中使用总质量 4,500 千克及以下车辆有规定例外。",
                 "id": "logisticians.faq.5",
                 "question": "哪些判断必须由人负责？",
                 "question_key": "career.faq.logisticians.human-control",
@@ -8304,7 +8435,7 @@
                 ]
               },
               {
-                "answer": "国家统计局按行业门类发布城镇单位就业人员年平均工资，未单列本职业，因此无法建立可安全映射的全国职业工资中位数；页面仅展示行业代理并标明其为行业口径：2025 年交通运输、仓储和邮政业城镇非私营单位为 133,981 元/年、城镇私营单位为 73,133 元/年，全国城镇非私营单位合计为 129,441 元/年，均不等于本职业中位数或起薪，并使用人力资源社会保障部企业薪酬调查信息作为查询入口。",
+                "answer": "交通运输、仓储和邮政业行业平均仅供对应雇主。保底月数、轮班及绩效分核。",
                 "id": "logisticians.faq.6",
                 "question": "中国大陆薪资证据是什么？",
                 "question_key": "career.faq.logisticians.china-pay",
@@ -8314,7 +8445,7 @@
                 ]
               },
               {
-                "answer": "2025 年美国 OEWS 显示物流师年薪中位数为 82,320 美元、时薪中位数约 39.58 美元；第10至90百分位为 50,890–133,160 美元。BLS 职业手册称多数全职。奖金与计算方式按雇主岗位说明或合同核对。",
+                "answer": "美国 May 2025 OEWS 13-1081 中位年薪 82,320 美元，覆盖受雇人员，不能套作国内报价。",
                 "id": "logisticians.faq.7",
                 "question": "美国薪资证据是什么？",
                 "question_key": "career.faq.logisticians.us-pay",
@@ -8323,7 +8454,7 @@
                 ]
               },
               {
-                "answer": "用虚构订单做一张发运跟踪表：写清计划到货、实际状态、责任人和下一次确认时间。求职时比较物流专员、发运协调和仓储运营的职责，问清岗位是否轮班、使用哪套仓运系统，以及承运商和库存异常谁来处理。",
+                "answer": "从 WMS/TMS、电子运单、签收及库存状态练一张交付异常表。",
                 "id": "logisticians.faq.8",
                 "question": "想做物流运营，先练什么？",
                 "question_key": "career.faq.logisticians.education-path",
@@ -8335,7 +8466,7 @@
                 ]
               },
               {
-                "answer": "主要风险包括成本与时效取舍、分包商履约与合同、数据口径与预测偏差、跨部门协同与沟通、合规与专有材料保护；控制方式是核对数据口径与合同、设定绩效标准并跟踪、保留假设与风险记录，异常时升级至管理层；法律与合同事项按适用法域核对。",
+                "answer": "警惕已拣当已装、车辆不合或供应商时点变化。短缺及时上报。",
                 "id": "logisticians.faq.9",
                 "question": "主要风险和控制边界是什么？",
                 "question_key": "career.faq.logisticians.risk-boundary",
@@ -8345,7 +8476,7 @@
                 ]
               },
               {
-                "answer": "美国 BLS 13-1081 Logisticians 职业行：2025 年约 255,100 人，预计 2035 年约 300,000 人，增长 17.6%，2025—2035 年均职位空缺约 26,600 个（含替换，并非实际招聘数）。",
+                "answer": "BLS 13-1081 的预测只描述美国。国内看产业、货量和企业选择。",
                 "id": "logisticians.faq.10",
                 "question": "市场信号应如何理解？",
                 "question_key": "career.faq.logisticians.outlook-transition",
@@ -8354,7 +8485,7 @@
                 ]
               },
               {
-                "answer": "若能在多方协同与时间压力下保持条理、愿意用数据支撑方案并如实记录假设与风险，值得用一份完全虚构的供应情境做一次低成本的方案与汇报演练；转向供应链管理、采购管理或运营管理需要补足对应的权限、合同与责任证据。",
+                "answer": "完成入行题并能说清谁批准拆批，再试仓配或供应链运营。",
                 "id": "logisticians.faq.11",
                 "question": "这个职业值得进一步试验吗？",
                 "question_key": "career.faq.logisticians.career-worth",
@@ -8363,7 +8494,7 @@
                 ]
               },
               {
-                "answer": "中国、美国与具体机构口径的证据分别陈述：工资、就业、资格、安全与 AI 结论不得跨范围拼接。；物流师页面提供职业判断与管理演练信息，不替代所在地法律、合同或其他专业意见。；任何「证据不足」只表示在有界检索后未建立安全对应的数据，不使用代理或记忆伪造数字。",
+                "answer": "本页按教学数据演练，不用于真实路线、载重审批或运输安全。",
                 "id": "logisticians.faq.boundary",
                 "question": "页面使用边界是什么？",
                 "question_key": "career.faq.logisticians.boundary"
@@ -8618,7 +8749,7 @@
                 ],
                 "evidence_type": "official industry wage statistics",
                 "id": "nbs-wages",
-                "limitation": "行业平均不是职业中位数，且不含个体工商户与自由职业者；未建立与精确职业对应的全国工资分布。",
+                "limitation": "含奖金津补贴等工资项目。行业均值按就业单位覆盖，不提供岗位分位。",
                 "market": "中国大陆全国口径",
                 "name": "2025年城镇单位就业人员年平均工资情况",
                 "period": "2025 年度工资；发布 2026-05-15；查阅 2026-09-25",
@@ -8675,20 +8806,16 @@
               },
               {
                 "details": [
-                  "三项代表核心任务等权的模型影响指数，非实际工时占比或失业概率。floor((75+75+50)/3+0.5)=67; fermatmind-ai-impact-v1; 2026-10-18.",
-                  "档位：0几乎无影响；25准备或记录辅助；50实质辅助；75大部分信息产出可由AI形成并复核；100所选任务近乎全可由AI完成且可独立验证。",
-                  "理解需求并整理数据 — 75/100; weight=1/3; display.ai_impact_table.task_rows.0[0]",
-                  "设计比较方案并管理分包 — 75/100; weight=1/3; display.ai_impact_table.task_rows.1[0]",
-                  "审查绩效并处理合规 — 50/100; weight=1/3; display.ai_impact_table.task_rows.2[0]"
+                  "旧版编辑记录。现行公开正文按可复核任务分析。"
                 ],
                 "evidence_type": "编辑模型估算方法",
                 "id": "source-fermatmind-ai-rubric",
                 "limitation": "依据本页既有职业职责与AI任务分析作档位判断；不代表采用率、实测效果、岗位消失或个人失业概率，也不是斯坦福或其他外部机构官方分数；未使用实际工时权重，不假定未来机器人部署。",
-                "name": "FermatMind AI影响度估算方法 v1",
+                "name": "历史 AI 编辑评分登记",
                 "period": "2026-10-18",
                 "publisher": "FermatMind / 费马测试",
-                "scope": "本职业三项代表核心任务",
-                "url": "#career-ai-assessment-method"
+                "scope": "retired",
+                "url": null
               },
               {
                 "accessed_at": "2026-11-09",
@@ -8731,6 +8858,75 @@
                 "publisher": "广西壮族自治区国资委网站",
                 "scope": "具名职业分类、培养或招聘证据",
                 "url": "https://gzw.gxzf.gov.cn/qyxx/qyzpxx/P020250819686521803674.pdf"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "道路货运经营、站场、托运资料及安全责任。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch9-waybill",
+                "market": "技术文档／应用方法",
+                "name": "交通运输部｜道路货物运输及站场管理规定",
+                "period": "2026-11-28 查阅",
+                "publisher": "交通运输部",
+                "scope": "道路货运经营、站场、托运资料及安全责任。",
+                "url": "https://xxgk.mot.gov.cn/2020/gz/202602/W020260213527764310138.pdf"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "处理个人资料的权限与必要性。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch9-privacy",
+                "market": "技术文档／应用方法",
+                "name": "中央网信办｜中华人民共和国个人信息保护法",
+                "period": "2026-11-28 查阅",
+                "publisher": "中央网信办",
+                "scope": "处理个人资料的权限与必要性。",
+                "url": "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "起草与分析能力及其工作边界，交付需人工对照原证。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch9-chatgpt",
+                "market": "技术文档／应用方法",
+                "name": "OpenAI｜ChatGPT 功能说明",
+                "period": "2026-11-28 查阅",
+                "publisher": "OpenAI",
+                "scope": "起草与分析能力及其工作边界，交付需人工对照原证。",
+                "url": "https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "按任务分析暴露程度。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch9-ilo-occupation-exposure",
+                "market": "国际任务研究",
+                "name": "国际劳工组织｜生成式 AI 的职业任务暴露",
+                "period": "2025",
+                "publisher": "国际劳工组织",
+                "scope": "对职业任务暴露建模，不能推出本地实际替代比例。",
+                "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "原件第 9–10 页核承运文件与运输记录，题中车量、预约及客户授权为教学字段。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "b9-road-freight-doc",
+                "market": "中国大陆",
+                "name": "交通运输部｜道路货物运输及站场管理规定",
+                "publisher": "交通运输部",
+                "scope": "原件第 9–10 页核承运文件与运输记录，题中车量、预约及客户授权为教学字段。",
+                "url": "https://xxgk.mot.gov.cn/2020/gz/202602/W020260213527764310138.pdf"
               }
             ]
           },
@@ -8770,7 +8966,7 @@
     ],
     "components": {
       "adjacent_career_comparison_table": {
-        "conclusion": "先用可复核的需求与方案比较说明、成本测算与绩效记录验证对象、方法与边界，再判断方向，不按收入或人格给唯一排名。",
+        "conclusion": "把仓配异常和履约复核表作为一份工作样本，看看你更喜欢执行、复核还是对接客户。",
         "evidence_links": [
           {
             "href": {
@@ -8783,376 +8979,223 @@
             "label": "本职业来源"
           }
         ],
-        "evidence_note": "相邻关系只用于方向比较，不代表自动转岗或资格互认。",
-        "heading": "相邻职业比较",
-        "intro": "以下按真实工作对象、核心交付与责任边界比较物流师及其相邻岗位，不按标题互换资格。",
+        "evidence_note": "职业任务参照海外档案，方向名称按项目里的职责归纳。",
+        "heading": "同一职业的四条工作线",
+        "intro": "从不同团队交的文件和复核责任看方向。",
         "rows": [
           {
-            "关键区别": "负责生产现场、产能与人员管理。",
-            "更适合什么选择": "偏好生产管理时比较。",
-            "核心工作与产出": {
-              "$item": "logisticians.direction-comparison.adjacent-career-comparison-table.2",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "工业生产经理"
+            "关键区别": "库位和门口排队影响时窗",
+            "更适合什么选择": "喜欢即时确认",
+            "核心工作与产出": "库存、预约及拣货批次",
+            "职业方向": "仓配协调"
           },
           {
-            "关键区别": "按计划跟催物料与交期，偏执行事务。",
-            "更适合什么选择": "偏好计划执行时比较。",
-            "核心工作与产出": {
-              "$item": "logisticians.direction-comparison.adjacent-career-comparison-table.3",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "生产计划与催料文员"
+            "关键区别": "司机与客户状态可能不一致",
+            "更适合什么选择": "愿高频沟通",
+            "核心工作与产出": "运单、车辆及签收",
+            "职业方向": "运输调度"
           },
           {
-            "关键区别": "管理采购职能与供应商战略。",
-            "更适合什么选择": "偏好采购管理时比较。",
-            "核心工作与产出": {
-              "$item": "logisticians.direction-comparison.adjacent-career-comparison-table.4",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "采购经理"
+            "关键区别": "预测误差必须看时点",
+            "更适合什么选择": "擅长归因",
+            "核心工作与产出": "补货、周转及库存报警",
+            "职业方向": "需求及库存计划"
           },
           {
-            "关键区别": "负责端到端供应链战略与跨职能治理。",
-            "更适合什么选择": "偏好战略治理时比较。",
-            "核心工作与产出": {
-              "$item": "logisticians.direction-comparison.adjacent-career-comparison-table.5",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "供应链经理"
+            "关键区别": "多一轮质量及退款交接",
+            "更适合什么选择": "能守证据链",
+            "核心工作与产出": "退货签收和处理决定",
+            "职业方向": "逆向物流"
           }
         ],
-        "transition": "下一步把比较结果转成小规模、可停止的方案演练与项目观察。"
+        "transition": "选一个自己愿意反复修改的交付物。"
       },
       "ai_impact_table": {
         "action_rows": [
           {
-            "人群": "入行者",
-            "应对重点": "练习数据整理与方案比较。"
+            "人群": "准备作品",
+            "应对重点": "核实实际可用"
           },
           {
-            "人群": "在岗者",
-            "应对重点": "保留假设与绩效记录。"
+            "人群": "接手任务",
+            "应对重点": "现场负责人确认安全及资格"
           },
           {
-            "人群": "管理者",
-            "应对重点": "先定数据与合同边界。"
+            "人群": "负责验收",
+            "应对重点": "核签收和客户批准"
           }
         ],
-        "answer": {
-          "$item": "logisticians.ai-impact.ai-impact-table.2",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "answer": "ChatGPT 可起延误通知，TMS 可给候选路由。运单真实性、仓库时窗和客户变更仍须实证。",
         "authority_links": [
           {
-            "来源": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logisticians.source-register.published.1"
-            },
-            "类型": "官方或研究来源",
-            "适用范围": "仅按来源原始口径使用",
-            "链接": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logisticians.source-register.published.1"
-            }
+            "来源": "O*NET 职业任务档案",
+            "类型": "政府职业资料",
+            "适用范围": "美国职业职责与工作活动的对照。",
+            "链接": "https://www.onetonline.org/link/details/13-1081.00"
           },
           {
-            "来源": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logisticians.source-register.published.1"
-            },
-            "类型": "官方或研究来源",
-            "适用范围": "仅按来源原始口径使用",
-            "链接": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logisticians.source-register.published.1"
-            }
+            "来源": "NIST AI 600-1",
+            "类型": "风险框架",
+            "适用范围": "生成式 AI 可能给出貌似可信的错误；须用独立信息验收。",
+            "链接": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
           },
           {
-            "来源": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logisticians.source-register.published.1"
-            },
-            "类型": "官方或研究来源",
-            "适用范围": "仅按来源原始口径使用",
-            "链接": {
-              "$source": "onet-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logisticians.source-register.published.1"
-            }
+            "来源": "国际劳工组织｜生成式 AI 职业暴露",
+            "类型": "职业暴露模型",
+            "适用范围": "按任务做职业暴露估计，不能作岗位实际替代比例。",
+            "链接": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
           }
         ],
-        "difference_intro": {
-          "$item": "logisticians.ai-impact.ai-impact-table.4",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "difference_intro": "真实收货人地址和电话按必要授权处理，路线演练只用合成表。",
         "difference_rows": [
           {
-            "AI主要改变": "编辑待验证候选：预测与路线优化",
-            "仍由人负责": "需求判断与取舍",
-            "方向": "需求与方案"
+            "AI主要改变": "核库存与预计到达",
+            "仍由人负责": "核实实际可用",
+            "方向": "收单"
           },
           {
-            "AI主要改变": "编辑待验证候选：报表与可视化",
-            "仍由人负责": "指标口径与复核",
-            "方向": "绩效与记录"
+            "AI主要改变": "按容量和受限时窗建议",
+            "仍由人负责": "现场负责人确认安全及资格",
+            "方向": "配载"
+          },
+          {
+            "AI主要改变": "起延误或少货通知",
+            "仍由人负责": "核签收和客户批准",
+            "方向": "签收处理"
+          },
+          {
+            "AI主要改变": "记录变更与审核状态",
+            "仍由人负责": "拿签审证据核仓配异常和履约复核表的输出版本",
+            "方向": "交付记录"
           }
         ],
-        "evidence_intro": {
-          "$item": "logisticians.ai-impact.ai-impact-table.3",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "evidence_intro": "工具当前能力和交付判断来自不同证据。技术原件可从入行区打开。",
         "evidence_rows": [
           {
-            "使用限制": "美国精确职业；不含中国执照或工资口径。",
-            "来源": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logisticians.source-register.published.1"
-            },
-            "研究对象": "13-1081.00 的身份与官方范围",
-            "结论": "支持身份与任务边界",
-            "链接": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logisticians.source-register.published.1"
-            }
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "O*NET 职业任务档案",
+            "研究对象": "政府职业资料",
+            "结论": "美国职业职责与工作活动的对照。",
+            "链接": "https://www.onetonline.org/link/details/13-1081.00"
           },
           {
-            "使用限制": "不替代所在地授权与组织规程。",
-            "来源": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logisticians.source-register.published.1"
-            },
-            "研究对象": "13-1081.00 的任务与工作情境",
-            "结论": "支持任务拆分，不支持 AI 采用率",
-            "链接": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logisticians.source-register.published.1"
-            }
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "NIST AI 600-1",
+            "研究对象": "风险框架",
+            "结论": "生成式 AI 可能给出貌似可信的错误；须用独立信息验收。",
+            "链接": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
           },
           {
-            "使用限制": "不含个人录用概率。",
-            "来源": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logisticians.source-register.published.1"
-            },
-            "研究对象": "美国精确职业就业预测",
-            "结论": "支持2025—2035职业就业预测，不证明AI因果",
-            "链接": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logisticians.source-register.published.1"
-            }
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "国际劳工组织｜生成式 AI 职业暴露",
+            "研究对象": "职业暴露模型",
+            "结论": "按任务做职业暴露估计，不能作岗位实际替代比例。",
+            "链接": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
           }
         ],
         "heading": {
-          "$item": "logisticians.ai-impact.ai-impact-table.1",
+          "$item": "logisticians.display.ai_impact_table.registered",
           "block": "ai-impact",
           "copy_key": "career.item.ai-impact-table",
           "type": "prose"
         },
         "method_cards": [
           {
-            "含义": "只写工具能辅助的具体步骤，不把演示当成机构采用。",
-            "概念": "技术能力"
+            "含义": "系统可排优先级",
+            "概念": "候选草稿"
           },
           {
-            "含义": "核对数据来源、系统可靠性与复核责任；本页没有单职业采用率。",
-            "概念": "采用条件"
+            "含义": "给客户错误承诺",
+            "概念": "出错信号"
           },
           {
-            "含义": "没有职业级岗位结果研究就不推导裁员时间、编制变化或录用概率。",
-            "概念": "岗位结果"
+            "含义": "拿预约并留变更",
+            "概念": "复核动作"
           }
         ],
         "questions": [
           {
-            "回答": "任务暴露与采用、岗位结果是不同测量对象，不能据此推导裁撤日期。",
-            "来源": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logisticians.source-register.published.1"
-            },
-            "链接": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logisticians.source-register.published.1"
-            },
-            "问题": "AI 会取代物流师吗？"
+            "回答": "不能。工具说明和任务暴露研究无法估算国内本岗已经替代多少人。",
+            "来源": "本页任务复核",
+            "链接": null,
+            "问题": "能按工具说明估计国内本岗的替代份额吗？"
           },
           {
-            "回答": "编辑试验候选：用虚构需求、库存、成本与运输资料试验汇总、方案比较和绩效报告。优化算法、TMS或预测软件不是生成式AI采用率证据；假设、约束、分包合同与方案取舍由授权方复核。",
-            "来源": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logisticians.source-register.published.1"
-            },
-            "链接": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logisticians.source-register.published.1"
-            },
-            "问题": "数字化工具可在哪些步骤做受控试验？"
+            "回答": "系统可排优先级。",
+            "来源": "工具原件及任务分析",
+            "链接": null,
+            "问题": "最早可以让工具做哪步？"
           },
           {
-            "回答": "证据不足：本轮未取得该职业AI采用率、节省工时或因果就业研究。",
-            "来源": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logisticians.source-register.published.1"
-            },
-            "链接": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logisticians.source-register.published.1"
-            },
-            "问题": "本页有采用率数据吗？"
+            "回答": "给客户错误承诺时要先暂停，核出库和承运人接货。",
+            "来源": "入行区交付边界",
+            "链接": null,
+            "问题": "什么情况下先暂停？"
           }
         ],
-        "responsibility_intro": {
-          "$item": "logisticians.ai-impact.ai-impact-table.5",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "responsibility_intro": "使用同一订单版本和有效发货时窗。先确认车辆、卸货预约和接受量，再对外通知。",
         "responsibility_steps": [
           {
-            "步骤": "核对输入",
-            "说明": "确认需求、数据口径与约束。"
+            "步骤": "检查输入",
+            "说明": "核出库和承运人接货"
           },
           {
-            "步骤": "限定任务",
-            "说明": "只在岗位与合同范围内处理。"
+            "步骤": "验收产出",
+            "说明": "拿预约并留变更"
           },
           {
-            "步骤": "人工复核",
-            "说明": "复核方案假设与风险。"
+            "步骤": "决定交付",
+            "说明": "以单号及最小范围核"
           },
           {
-            "步骤": "记录升级",
-            "说明": "异常立即上报。"
+            "步骤": "追踪版本",
+            "说明": "拿签审证据核仓配异常和履约复核表的输出版本"
           }
         ],
         "risk_rows": [
           {
-            "为什么重要": "会导致错误结论。",
-            "控制方式": "核对来源与口径并留痕。",
-            "风险": "数据口径不一致"
+            "为什么重要": "给客户错误承诺",
+            "控制方式": "核出库和承运人接货",
+            "风险": "已拣当已装"
           },
           {
-            "为什么重要": "影响时效与成本。",
-            "控制方式": "设定绩效标准并跟踪。",
-            "风险": "分包商履约不足"
+            "为什么重要": "到场排队和拒收",
+            "控制方式": "拿预约并留变更",
+            "风险": "忽略卸货时窗"
           },
           {
-            "为什么重要": "影响服务水平与费用。",
-            "控制方式": "用可比口径比较并汇报。",
-            "风险": "成本与时效失衡"
+            "为什么重要": "可能泄露地址和订单",
+            "控制方式": "以单号及最小范围核",
+            "风险": "客户数据错送"
           }
         ],
         "task_rows": [
           {
-            "人的控制点": "核对数据口径与约束。",
-            "任务": "理解需求并整理数据",
-            "工作方向": "需求与数据",
-            "当前变化": {
-              "$item": "logisticians.ai-impact.ai-impact-table.7",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            }
+            "人的控制点": "核实实际可用",
+            "任务": "核库存与预计到达",
+            "工作方向": "收单",
+            "当前变化": "系统可排优先级"
           },
           {
-            "人的控制点": {
-              "$item": "logisticians.ai-impact.ai-impact-table.8",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            },
-            "任务": "设计比较方案并管理分包",
-            "工作方向": "方案与分包",
-            "当前变化": "可能辅助路线与预测"
+            "人的控制点": "现场负责人确认安全及资格",
+            "任务": "按容量和受限时窗建议",
+            "工作方向": "配载",
+            "当前变化": "TMS 可列候选车"
           },
           {
-            "人的控制点": "按合同与管理层要求升级。",
-            "任务": "审查绩效并处理合规",
-            "工作方向": "绩效与合规",
-            "当前变化": "不作自动决策"
+            "人的控制点": "核签收和客户批准",
+            "任务": "起延误或少货通知",
+            "工作方向": "签收处理",
+            "当前变化": "ChatGPT 可起稿"
           },
           {
-            "人的控制点": "由管理层确认结论。",
-            "任务": "汇报项目并优化货流",
-            "工作方向": "汇报与改进",
-            "当前变化": "可能辅助报表与可视化"
+            "人的控制点": "拿签审证据核仓配异常和履约复核表的输出版本",
+            "任务": "记录变更与审核状态",
+            "工作方向": "交付记录",
+            "当前变化": "工具可整理版本与备注草稿"
           }
         ],
-        "transition": {
-          "$item": "logisticians.ai-impact.ai-impact-table.6",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        }
+        "transition": "如果要比较一道实际工序，先留一版可追溯的仓配异常和履约复核表。"
       },
       "boundary_notice": [
         {
@@ -9282,130 +9325,80 @@
       },
       "career_ai_description_block": {
         "body": [
-          "编辑试验候选：用虚构需求、库存、成本与运输资料试验汇总、方案比较和绩效报告。优化算法、TMS或预测软件不是生成式AI采用率证据；假设、约束、分包合同与方案取舍由授权方复核。"
+          "编辑试验候选：用教学设定需求、库存、成本与运输资料试验汇总、方案比较和绩效报告。优化算法、TMS或预测软件不是生成式AI采用率证据；假设、约束、分包合同与方案取舍由授权方复核。"
         ],
         "heading": "物流师的工作对象与 AI 边界"
       },
       "career_path_block": {
-        "boundary": "三路线是编辑目标，非固定晋升；物流方案、供应链计划和采购任用需各自补能力，合同预算权限分别授予。",
+        "boundary": "用题设和公开资料练习。雇主筛选、作品授权与对外交付按实际项目分别核对。",
         "competence_ladder": [
           {
-            "description": "确认需求、数据口径与合同约束。",
-            "stage": "核对输入"
+            "description": "库存、预约及拣货批次",
+            "stage": "理解交付物"
           },
           {
-            "description": "按方案执行并监控绩效与风险。",
-            "stage": "过程控制"
+            "description": "今天订单能按窗交多少",
+            "stage": "做一件可复核作品"
           },
           {
-            "description": "形成可复核的方案、绩效与汇报记录。",
-            "stage": "结果复盘"
+            "description": "司机与客户状态可能不一致",
+            "stage": "参与跨方评审"
           },
           {
-            "description": "在授权范围内扩展项目与团队职责。",
-            "stage": "责任扩展"
+            "description": "退货签收和处理决定",
+            "stage": "承担完整交付"
           }
         ],
-        "direct_answer": {
-          "$item": "logisticians.path.career-path-block.2",
-          "block": "path",
-          "copy_key": "career.item.career-path-block",
-          "type": "prose"
-        },
+        "direct_answer": "做合成时窗和库存题，交一张记录承诺、缺货、延迟及调整责任的交接表。核用人方实际值班。",
+        "entry_heading": "先做一次纸面验收",
         "heading": {
-          "$item": "logisticians.path.career-path-block.1",
+          "$item": "logisticians.display.career_path_block.registered",
           "block": "path",
           "copy_key": "career.item.career-path-block",
           "type": "prose"
         },
         "locale_requirements": {
-          "credential_boundary": {
-            "$item": "logisticians.path.career-path-block.4",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          },
-          "jurisdiction": "美国雇主与联邦规定；中国大陆按雇主与行业要求核对",
-          "summary": {
-            "$item": "logisticians.path.career-path-block.3",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          }
+          "credential_boundary": "学历、岗位授权和作品能力分开看。",
+          "jurisdiction": "中国大陆岗位。",
+          "summary": "一页仓配异常和履约复核表足以开始，保留修改记录。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logisticians.source-register.published.1"
-            },
-            "id": "logisticians.display.source.onet-summary",
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logisticians.source-register.published.1"
-            },
-            "scope": "身份与官方范围；不建立中国映射。"
+            "href": "https://xxgk.mot.gov.cn/2020/gz/202602/W020260213527764310138.pdf",
+            "id": "b9-road-freight-doc",
+            "label": "交通运输部｜道路货物运输及站场管理规定",
+            "scope": "原件第 9–10 页核承运文件与运输记录，题中车量、预约及客户授权为教学字段。"
           },
           {
-            "href": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logisticians.source-register.published.1"
-            },
-            "id": "logisticians.display.source.onet-education",
-            "label": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logisticians.source-register.published.1"
-            },
-            "scope": "教育与职业准备；不等于统一学历门槛。"
+            "href": "https://xxgk.mot.gov.cn/2020/gz/202602/W020260213527764310138.pdf",
+            "id": "b6-waybill",
+            "label": "交通运输部｜道路货物运输及站场管理规定",
+            "scope": "道路货运经营、站场、托运资料及安全责任。 工单中的输入值为教学合成。"
           },
           {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logisticians.source-register.published.1"
-            },
-            "id": "logisticians.display.source.onet-trends",
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logisticians.source-register.published.1"
-            },
-            "scope": "就业规模与预测；不含个人录用概率。"
+            "href": "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm",
+            "id": "b6-privacy",
+            "label": "中央网信办｜中华人民共和国个人信息保护法",
+            "scope": "处理个人资料的权限与必要性。"
           },
           {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "logisticians.source-register.published.1"
-            },
-            "id": "logisticians.display.source.nbs-wages",
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "logisticians.source-register.published.1"
-            },
-            "scope": "中国行业工资口径；不等于本职业精确工资。"
+            "href": "https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview",
+            "id": "b6-chatgpt",
+            "label": "OpenAI｜ChatGPT 功能说明",
+            "scope": "起草与分析能力及其工作边界，交付需人工对照原证。"
+          },
+          {
+            "href": "https://www.onetonline.org/link/details/13-1081.00",
+            "id": "b4-role-evidence",
+            "label": "O*NET｜职业任务与工作环境",
+            "scope": "用于核对本岗日常工作与环境。"
+          },
+          {
+            "href": "https://chinajob.mohrss.gov.cn/h5/c/2022-04-15/347809.shtml",
+            "id": "b9-logistics-skill",
+            "label": "中国就业网｜物流服务师职业画像",
+            "scope": "岗位任务和训练方向对照。"
           }
         ],
         "tracks": [
@@ -9413,123 +9406,103 @@
             "id": "track-0",
             "stages": [
               {
-                "credentials": "按雇主与培训要求核验。",
-                "next_moves": {
-                  "$item": "logisticians.path.career-path-block.7",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "readiness_evidence": {
-                  "$item": "logisticians.path.career-path-block.6",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "responsibility": {
-                  "$item": "logisticians.path.career-path-block.5",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "role": "物流/计划助理"
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "库存、预约及拣货批次",
+                "role": "理解交付物"
               },
               {
-                "credentials": "按岗位与行业要求核验。",
-                "next_moves": {
-                  "$item": "logisticians.path.career-path-block.8",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "readiness_evidence": "保留方案与绩效记录。",
-                "responsibility": "独立完成需求分析、方案比较与绩效跟踪。",
-                "role": "物流师"
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "库位和门口排队影响时窗",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": "按企业与岗位要求核验。",
-                "next_moves": "补足项目与合同管理证据。",
-                "readiness_evidence": "保留项目与优化记录。",
-                "responsibility": "负责复杂网络与跨部门项目。",
-                "role": "资深物流师/项目经理"
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "喜欢即时确认",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": "按企业与岗位要求核验。",
-                "next_moves": "补足管理责任证据。",
-                "readiness_evidence": "保留团队与绩效记录。",
-                "responsibility": "负责团队与物流绩效标准。",
-                "role": "物流/运营主管"
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责仓配协调交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": "物流方案与运营"
+            "title": "仓配协调"
           },
           {
             "id": "track-1",
             "stages": [
               {
-                "credentials": "按雇主要求核验。",
-                "next_moves": "补足供应链与计划知识。",
-                "readiness_evidence": "保留数据与报表记录。",
-                "responsibility": "在监督下整理端到端数据。",
-                "role": "供应链分析助理"
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "运单、车辆及签收",
+                "role": "理解交付物"
               },
               {
-                "credentials": "按岗位与雇主要求核验。",
-                "next_moves": "补足建模与协同知识。",
-                "readiness_evidence": "保留预测与计划记录。",
-                "responsibility": "负责预测与计划协同。",
-                "role": "供应链分析/计划员"
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "司机与客户状态可能不一致",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": "按企业要求核验。",
-                "next_moves": "补足流程与治理知识。",
-                "readiness_evidence": "保留优化与协同记录。",
-                "responsibility": "负责跨职能流程与网络优化。",
-                "role": "供应链骨干"
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "愿高频沟通",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": "按企业要求核验。",
-                "next_moves": "补足管理责任证据。",
-                "readiness_evidence": "保留战略与团队记录。",
-                "responsibility": "负责供应链战略与团队。",
-                "role": "供应链主管"
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责运输调度交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": "转向供应链管理"
+            "title": "运输调度"
           },
           {
             "id": "track-2",
             "stages": [
               {
-                "credentials": "按雇主要求核验。",
-                "next_moves": "补足采购与合同知识。",
-                "readiness_evidence": "保留询价与供应商记录。",
-                "responsibility": "在监督下整理询价与供应商资料。",
-                "role": "采购助理"
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "补货、周转及库存报警",
+                "role": "理解交付物"
               },
               {
-                "credentials": "按岗位与雇主要求核验。",
-                "next_moves": "补足谈判与合规知识。",
-                "readiness_evidence": "保留谈判与合同记录。",
-                "responsibility": "在岗位采购授权内完成询价谈判与合同跟踪，超预算或变更报批。",
-                "role": "采购专员"
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "预测误差必须看时点",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": "按企业要求核验。",
-                "next_moves": "补足品类与风险管理知识。",
-                "readiness_evidence": "保留品类与绩效记录。",
-                "responsibility": "负责品类策略与供应商绩效。",
-                "role": "采购骨干"
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "擅长归因",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": "按企业要求核验。",
-                "next_moves": "补足管理责任证据。",
-                "readiness_evidence": "保留团队与治理记录。",
-                "responsibility": "负责采购团队与供应商治理。",
-                "role": "采购主管"
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责需求及库存计划交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": "转向采购与供应商管理"
+            "title": "需求及库存计划"
           }
         ]
       },
@@ -9538,134 +9511,46 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": {
-              "$item": "logisticians.profile.career-quick-answers-block.8",
-              "block": "profile",
-              "copy_key": "career.item.career-quick-answers-block",
-              "type": "prose"
-            },
+            "answer": "主要交库存、预约及拣货批次。",
             "key": "qa3",
-            "question": "想做物流运营，先练什么？",
+            "question": "每天要交什么？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "对象",
+                  "label": "交接重点",
                   "secondary_value": null,
-                  "value": "客户需求与物流资源"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "输入",
-                  "secondary_value": null,
-                  "value": "库存运输数据、成本与合同约束"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "交付",
-                  "secondary_value": null,
-                  "value": "可复核的方案与绩效记录"
+                  "value": "库位和门口排队影响时窗"
                 }
               ]
             }
           },
           {
-            "answer": {
-              "$item": "logisticians.profile.career-quick-answers-block.9",
-              "block": "profile",
-              "copy_key": "career.item.career-quick-answers-block",
-              "type": "prose"
-            },
+            "answer": "把绩效和保证合同款分开，查款项触发日期。",
             "key": "qa2",
-            "question": "物流运营与物流分析、物流工程有什么区别？",
+            "question": "怎样核一份录用报价？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "闭环",
+                  "label": "定级证据",
                   "secondary_value": null,
-                  "value": "从需求理解到结果汇报"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤一",
-                  "secondary_value": null,
-                  "value": "理解需求与服务协议"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤二",
-                  "secondary_value": null,
-                  "value": "收集库存运输与成本数据"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤三",
-                  "secondary_value": null,
-                  "value": "设计并比较物流方案"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤四",
-                  "secondary_value": null,
-                  "value": "选择并管理分包商"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤五",
-                  "secondary_value": null,
-                  "value": "指导分配并监控绩效"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤六",
-                  "secondary_value": null,
-                  "value": "优化货流并汇报结果"
+                  "value": "本人贡献、复核和交件记录"
                 }
               ]
             }
           },
           {
-            "answer": "O*NET 的教育调查问受访者认为新聘人员需要什么学历。Job Zone 描述岗位通常需要的综合准备，不代表每个岗位都要求数年经历。美国 BLS 对物流师上位组列学士学位为典型入行学历，典型相关工作经验为无；具体雇主可另设要求。",
+            "answer": "选一件小作品，把第一次未通过的原因写清。",
             "key": "qa1",
-            "question": "资格边界是什么？",
+            "question": "用什么看看能否继续？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "边界",
+                  "label": "可保存的记录",
                   "secondary_value": null,
-                  "value": "按岗位与授权核验"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "法域",
-                  "secondary_value": null,
-                  "value": "按所在国家或地区规定"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "机构",
-                  "secondary_value": null,
-                  "value": "按雇主与行业协会确认"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "训练",
-                  "secondary_value": null,
-                  "value": "按雇主与培训要求确认"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "责任",
-                  "secondary_value": null,
-                  "value": "由授权管理层确认"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "证据",
-                  "secondary_value": null,
-                  "value": "保留可复核记录"
+                  "value": "仓配异常和履约复核表"
                 }
               ]
             }
@@ -9674,107 +9559,87 @@
         "schema_version": "career.quick_answers.v1"
       },
       "career_risk_cards": {
-        "boundary": "最终处置由适用法律、合同与雇主规程及授权链确定；本页不替代法律、合同或经营意见。",
+        "boundary": "超出当前权限的变更交给责任人确认。",
         "context_links": [
           {
             "href": "#career-visual-group-risk",
             "label": "查看风险模块"
           }
         ],
-        "direct_answer": "风险必须按触发、后果、控制和升级边界处理。",
-        "evidence_scope": "成本时效、履约、数据、沟通及专有资料保护任务形成的编辑风险情境，非违约率；按合同、访问权限与组织授权升级。",
-        "heading": "物流师的工作风险与边界",
+        "direct_answer": "给客户错误承诺。",
+        "evidence_scope": "依据可见交付和复核记录判断风险。",
+        "heading": {
+          "$item": "logisticians.display.career_risk_cards.registered",
+          "block": "risk",
+          "copy_key": "career.item.career-risk-cards",
+          "type": "prose"
+        },
         "risks": [
           {
-            "affected_roles": "物流方案与计划岗位",
-            "consequence": "可能影响服务水平或费用。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "给客户错误承诺",
             "evidence_refs": [
               "logisticians.display.source.onet-tasks"
             ],
             "id": "risk-1",
-            "mitigation": "用可比口径比较并明确取舍依据，重大取舍上报管理层。",
-            "scenario": "成本与时效目标冲突而未明确取舍时。",
-            "title": {
-              "$item": "logisticians.risk.career-risk-cards.1",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "核出库和承运人接货",
+            "scenario": "已拣当已装发生时",
+            "title": "已拣当已装"
           },
           {
-            "affected_roles": "分包与合同管理岗位",
-            "consequence": "可能影响交付时效与成本。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "到场排队和拒收",
             "evidence_refs": [
               "logisticians.display.source.onet-tasks"
             ],
             "id": "risk-2",
-            "mitigation": "按合同设绩效标准、跟踪并保留沟通记录。",
-            "scenario": "分包商延迟或未达绩效标准时。",
-            "title": {
-              "$item": "logisticians.risk.career-risk-cards.2",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "拿预约并留变更",
+            "scenario": "忽略卸货时窗发生时",
+            "title": "忽略卸货时窗"
           },
           {
-            "affected_roles": "数据与绩效分析岗位",
-            "consequence": "可能误导方案与决策。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "可能泄露地址和订单",
             "evidence_refs": [
               "logisticians.display.source.onet-details"
             ],
             "id": "risk-3",
-            "mitigation": "核对来源与口径并记录假设。",
-            "scenario": "数据口径不一致或预测偏差导致错误结论时。",
-            "title": {
-              "$item": "logisticians.risk.career-risk-cards.3",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "以单号及最小范围核",
+            "scenario": "客户数据错送发生时",
+            "title": "客户数据错送"
           },
           {
-            "affected_roles": "跨部门协同岗位",
-            "consequence": "可能延误项目并影响客户。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "版本变化传不到下游",
             "evidence_refs": [
               "logisticians.display.source.onet-context"
             ],
             "id": "risk-4",
-            "mitigation": "按节点沟通并升级冲突。",
-            "scenario": "跨部门需求冲突未及时协调时。",
-            "title": {
-              "$item": "logisticians.risk.career-risk-cards.4",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "对照交件包、审签与最新版",
+            "scenario": "工序交接发生时",
+            "title": "工序交接"
           },
           {
-            "affected_roles": "合规与信息管理岗位",
-            "consequence": "可能造成违约或信息泄露。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "修改工时或权限超过约定",
             "evidence_refs": [
               "logisticians.display.source.onet-tasks"
             ],
             "id": "risk-5",
-            "mitigation": "按合规要求访问与保护并保留记录。",
-            "scenario": "专有材料或合同信息未按权限管理时。",
-            "title": {
-              "$item": "logisticians.risk.career-risk-cards.5",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "先计改动范围后找负责人批准",
+            "scenario": "范围追加发生时",
+            "title": "范围追加"
           },
           {
-            "affected_roles": "方案与数据分析岗位",
-            "consequence": "可能在约束变化时作出错误判断。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "只能展示草稿，无法复核实际结果",
             "evidence_refs": [
               "logisticians.display.source.onet-details"
             ],
             "id": "risk-6",
-            "mitigation": "以数据口径、合同约束与人工判断为准，保留复核记录。",
-            "scenario": "把预测或优化建议未经核对当作决策依据时。",
-            "title": "系统预测或优化建议的直接采信"
+            "mitigation": "补原始记录才继续交付",
+            "scenario": "证据缺口发生时",
+            "title": "证据缺口"
           }
         ],
         "schema_version": "career.work_risk.v1",
@@ -9795,7 +9660,7 @@
               "field": "name",
               "item": "logisticians.source-register.published.1"
             },
-            "scope": "任务清单；仅用于提出风险假设。"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": {
@@ -9813,7 +9678,7 @@
               "field": "name",
               "item": "logisticians.source-register.published.1"
             },
-            "scope": "任务与工作情境；仅用于提出风险假设。"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": {
@@ -9831,7 +9696,7 @@
               "field": "name",
               "item": "logisticians.source-register.published.1"
             },
-            "scope": "工作情境；仅用于提出风险假设。"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": {
@@ -9849,169 +9714,100 @@
               "field": "name",
               "item": "logisticians.source-register.published.1"
             },
-            "scope": "身份与官方范围；不替代合同规程。"
+            "scope": "任务、风险或工作制度对照。"
           }
         ]
       },
       "career_snapshot_primary_locale": {
+        "callout": "比待遇时先锁劳动合同主体，再算保证收入、变量和兑现日期。",
         "salary": {
           "bls_table": [
             {
-              "指标": "中国大陆职业工资",
-              "数值": "证据不足：未单列",
-              "说明": "本轮国家统计局行业资料未建立本职业单列对应；不表示所有公开渠道均无数据。"
+              "指标": "单位行业",
+              "数值": "交通运输、仓储和邮政业",
+              "说明": "先核用人单位的登记主业，再选择可比统计行。"
             },
             {
-              "指标": "中国大陆行业代理",
-              "数值": "见行业表",
-              "说明": "交通运输、仓储和邮政业为宽行业代理，不等于本职业工资。"
+              "指标": "资料期",
+              "数值": "2025 年，2026 年 5 月 15 日发布。",
+              "说明": "用表 2 和表 5 区分城镇非私营与私营单位。"
             },
             {
-              "指标": "美国职业统计",
-              "数值": "见美国工资表",
-              "说明": "O*NET/BLS 另列，不能跨市场拼接。"
+              "指标": "比较口径",
+              "数值": "税前工资总额，单位为元/年。",
+              "说明": "核发放月份、绩效与补贴，分开计算保底和变量。"
             }
           ],
-          "china_ai_row": {
-            "$item": "logisticians.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "logisticians.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
+          "china_ai_row": "工具能否提速由作品验收；实际报价由岗位职责和报酬条款决定。",
+          "china_class_row": "所属行业按用人单位主业归类",
           "china_edu_table": [
             {
-              "学历段": "不单独统计",
-              "岗位方向": "按雇主与岗位聘任",
-              "说明": "国家统计局工资统计按行业与登记注册类型，不按本职业学历分档。"
+              "学历段": "按招聘要求",
+              "岗位方向": "仓配协调",
+              "说明": "库存、预约及拣货批次"
             },
             {
-              "学历段": "不单独统计",
-              "岗位方向": "按雇主与岗位聘任",
-              "说明": "国家统计局工资统计按行业与登记注册类型，不按本职业学历分档。"
+              "学历段": "按招聘要求",
+              "岗位方向": "运输调度",
+              "说明": "运单、车辆及签收"
             },
             {
-              "学历段": "不单独统计",
-              "岗位方向": "按雇主与岗位聘任",
-              "说明": "国家统计局工资统计按行业与登记注册类型，不按本职业学历分档。"
+              "学历段": "按招聘要求",
+              "岗位方向": "需求及库存计划",
+              "说明": "补货、周转及库存报警"
             },
             {
-              "学历段": "不单独统计",
-              "岗位方向": "按雇主与岗位聘任",
-              "说明": "国家统计局工资统计按行业与登记注册类型，不按本职业学历分档。"
+              "学历段": "按招聘要求",
+              "岗位方向": "逆向物流",
+              "说明": "退货签收和处理决定"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "交通运输、仓储和邮政业（非私营）",
-              "需求": "133,981 元/年"
+              "行业": "交通运输、仓储和邮政业",
+              "需求": "受雇行业参照，依单位实际登记的主业核对。"
             },
             {
-              "行业": "交通运输、仓储和邮政业（私营）",
-              "需求": "73,133 元/年"
+              "行业": "绩效核定",
+              "需求": "问清回款、时点和书面条件，避免把上限加进保底。"
             },
             {
-              "行业": "全国城镇非私营单位合计",
-              "需求": "129,441 元/年"
+              "行业": "绩效与其他收入",
+              "需求": "按合同逐项核兑现条件。"
             }
           ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "logisticians.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "logisticians.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_name_row": {
-            "$item": "logisticians.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "证据不足：本轮未建立本职业单列工资对应；下列行业平均仅作宽口径代理，非职业中位数、起薪或到手收入。",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "logisticians.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "logisticians.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "中国大陆行业口径与美国职业统计分开，不能跨市场拼接。",
+          "china_intl": "美国区另列当地统计口径和数据期。",
+          "china_name_row": "大陆录用报价",
+          "china_open": "核固定薪、夜班或驻场补贴及季度绩效。用仓储差错、签收时效与成本口径确认考核。",
+          "china_open_note": "用可核的总额、承诺及供应商数量比岗级，追问调整路线、客户和运费的权限所属。",
+          "china_ref": "国家统计局表2、表5｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "china_salary_note": "2025 年我国交通运输、仓储和邮政业城镇非私营／私营单位税前年均 133,981／73,133 元。本岗全国工资分布待核。",
           "china_salary_table": [
             {
-              "城市/区间": "全国·交通运输业（非私营）",
-              "月薪参考": "仅发布年平均工资"
+              "城市/区间": "城镇非私营单位行业均值",
+              "年工资参照（行业/岗位大类）": {
+                "$fact": "batch9-nbs-public-2025",
+                "field": "display_value"
+              }
             },
             {
-              "城市/区间": "全国·交通运输业（私营）",
-              "月薪参考": "仅发布年平均工资"
+              "城市/区间": "城镇私营单位行业均值",
+              "年工资参照（行业/岗位大类）": {
+                "$fact": "batch9-nbs-private-2025",
+                "field": "display_value"
+              }
             },
             {
-              "城市/区间": "本职业精确工资",
-              "月薪参考": "证据不足：未单列"
+              "城市/区间": "全国职业级工资",
+              "年工资参照（行业/岗位大类）": "缺统一可比的职业分位表"
             }
           ],
-          "china_soc_row": {
-            "$item": "logisticians.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "logisticians.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "logisticians.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
+          "china_soc_row": "全国职业分位待核",
+          "sources_note": "行业均值包括各类从业人员。稿费、项目收入及特定录用报价需单独取证。",
           "ui": {
-            "ai_heading": "AI 与薪资判断边界",
-            "driver_heading": "影响因素",
-            "official_heading": "官方统计口径",
+            "ai_heading": "自动化后的复核责任",
+            "driver_heading": "待遇与岗级怎么核",
+            "official_heading": "大陆行业工资参照",
             "scenario_caption": "本情景仅用于说明口径，不是个人报价。",
             "scenario_heading": "情景化参考",
             "scenario_interpretation_label": "解释",
@@ -10047,194 +9843,42 @@
           {
             "指标": "薪资 · 10 分位",
             "数值": "$50,890/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "logisticians.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "logisticians.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "该行用于读受雇者工资分布。"
           },
           {
             "指标": "薪资 · 25 分位",
             "数值": "$64,440/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "logisticians.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "logisticians.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "低端分位是观察值。"
           },
           {
             "指标": "薪资 · 中位数",
             "数值": "$82,320/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "logisticians.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "logisticians.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "分位来自当期发布。"
           },
           {
             "指标": "薪资 · 75 分位",
             "数值": "$106,190/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "logisticians.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "logisticians.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "分位须按统计群体理解。"
           },
           {
             "指标": "薪资 · 90 分位",
             "数值": "$133,160/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "logisticians.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "logisticians.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "高端分位不能替个人报价。"
           },
           {
             "指标": "就业 · 规模",
             "数值": "255,100人（2025）",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-trends",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "logisticians.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-trends",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "logisticians.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "就业人数和受雇工资分母不同。"
           },
           {
             "指标": "就业 · 增长",
             "数值": "17.6%（2025—2035）",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-trends",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "logisticians.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-trends",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "logisticians.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "预测描述未来区间。"
           },
           {
             "指标": "就业 · 空缺",
             "数值": "26,600个/年（2025—2035增长与替补）",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-trends",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "logisticians.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-trends",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "logisticians.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "空缺包括替换需求。"
           }
         ],
         "boundary": "美国全国：2025 OEWS工资与2025—2035就业预测分别解释，不跨职业/法域拼接，不作为个人报价。",
@@ -10361,12 +10005,7 @@
           }
         ]
       },
-      "definition_block": {
-        "$item": "logisticians.profile.definition-block.1",
-        "block": "profile",
-        "copy_key": "career.item.definition-block",
-        "type": "prose"
-      },
+      "definition_block": "物流专员协调仓储、运输、库存和签收，核运输时窗及交接单，控制经手成本、交付承诺和异常。",
       "faq_block": {
         "items": {
           "$item": "logisticians.sources.faq.1",
@@ -10376,34 +10015,14 @@
         }
       },
       "fermat_decision_card": {
-        "caveat": {
-          "$item": "logisticians.quick-decision.fermat-decision-card.1",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "summary": {
-          "$item": "logisticians.quick-decision.fermat-decision-card.2",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "title": "物流师适合什么样的人？"
+        "caveat": "用实际工作习惯观察自己对这个岗位的兴趣。",
+        "summary": "读完后用纸笔交一次仓配异常和履约复核表。",
+        "title": "先试一次再选方向"
       },
       "fit_decision_checklist": {
-        "boundary": "这是完全虚构的物流方案样本核对，不是人格诊断、录用结论或资格评估。",
-        "how": {
-          "$item": "logisticians.quick-decision.fermat-decision-card.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "logisticians.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "boundary": "卡车迟到和客户催货常一起出现，旺季还要接异常。若不愿不断查状态，可先看需求计划或库存分析。",
+        "how": "按入行区四项评分核窗内上限、缺口、卡点和拆批许可；上限不能直接承诺。",
+        "suit": "愿意把库位、件数、车辆及签收时间一项项查回，能和几家供应商保持短联络。"
       },
       "hero": {
         "h1": {
@@ -10412,9 +10031,7 @@
         "quick_answer": {
           "$subject": "summary"
         },
-        "title": {
-          "$subject": "name"
-        }
+        "title": "物流管理每天在追什么？库存、时效和异常签收"
       },
       "market_signal_card": {
         "context_links": [
@@ -10423,12 +10040,7 @@
             "label": "查看市场信号"
           }
         ],
-        "direct_answer": {
-          "$item": "logisticians.market-signals.market-signal-card.2",
-          "block": "market-signals",
-          "copy_key": "career.item.market-signal-card",
-          "type": "prose"
-        },
+        "direct_answer": "多一轮质量及退款交接。",
         "heading": {
           "$item": "logisticians.market-signals.market-signal-card.1",
           "block": "market-signals",
@@ -10439,16 +10051,11 @@
           {
             "geography": "美国全国",
             "horizon": "2025—2035",
-            "interpretation": "就业规模、增长率与职位空缺必须分别解释。",
-            "limitation": "不能作为个人就业保证。",
+            "interpretation": "美国同职业年均空缺约 26,600 个，含流动替补。",
+            "limitation": "该预测使用美国就业人口。",
             "metric": "就业规模与增长",
             "occupation_scope": "O*NET 13-1081.00（美国全国）",
-            "value": {
-              "$item": "logisticians.market-signals.market-signal-card.3",
-              "block": "market-signals",
-              "copy_key": "career.item.market-signal-card",
-              "type": "prose"
-            }
+            "value": "BLS 13-1081 从 2025 年 255,100 个岗位预计增至 2035 年 300,000，增 17.6%。"
           },
           {
             "geography": "美国全国",
@@ -10725,43 +10332,28 @@
             "watchout": "不能据此推导录用、资格或表现。"
           }
         ],
-        "boundary": "RIASEC、人格和能力工具不能替代资格、雇主判断或合同要求。",
-        "direct_answer": {
-          "$item": "logisticians.fit.riasec-fit-block.2",
-          "block": "fit",
-          "copy_key": "career.item.riasec-fit-block",
-          "type": "prose"
-        },
+        "boundary": "兴趣量表描述偏好。作品、岗位分工和招聘条件需要各自判断。",
+        "direct_answer": "从反复要做的工序判断自己愿不愿意继续。",
         "directions": [
           {
-            "direction": "需求与方案设计",
-            "fit_signals": "能用数据比较方案。",
-            "watchouts": "假设须如实记录。"
+            "direction": "仓配协调",
+            "fit_signals": "喜欢即时确认",
+            "watchouts": "库位和门口排队影响时窗"
           },
           {
-            "direction": "分包与合同管理",
-            "fit_signals": "能设定并跟踪绩效标准。",
-            "watchouts": "变更须按合同处理。"
+            "direction": "运输调度",
+            "fit_signals": "愿高频沟通",
+            "watchouts": "司机与客户状态可能不一致"
           },
           {
-            "direction": "货流优化",
-            "fit_signals": "能提出可执行的优化方案。",
-            "watchouts": "须评估对服务的影响。"
+            "direction": "需求及库存计划",
+            "fit_signals": "擅长归因",
+            "watchouts": "预测误差必须看时点"
           },
           {
-            "direction": "数据与绩效分析",
-            "fit_signals": "能维护并解释绩效指标。",
-            "watchouts": "口径须一致。"
-          },
-          {
-            "direction": "跨部门协同",
-            "fit_signals": "能推动多方达成一致。",
-            "watchouts": "越界事项须升级。"
-          },
-          {
-            "direction": "项目与汇报",
-            "fit_signals": "能按节点汇报进展与风险。",
-            "watchouts": "风险须如实上报。"
+            "direction": "逆向物流",
+            "fit_signals": "能守证据链",
+            "watchouts": "多一轮质量及退款交接"
           }
         ],
         "heading": {
@@ -10772,69 +10364,54 @@
         },
         "questions": [
           {
-            "answer": "用本页工作样本核对数据整理能力。",
-            "question": "你能处理大量数据与表格吗？"
+            "answer": "库存、预约及拣货批次。",
+            "question": "开工时最关心哪件事？"
           },
           {
-            "answer": "按岗位流程核对协同与记录要求。",
-            "question": "你能在多方协同中保持条理吗？"
+            "answer": "司机与客户状态可能不一致。",
+            "question": "第二条方向有什么不同？"
           },
           {
-            "answer": "如实评估是否用可比口径比较并汇报。",
-            "question": "面对成本与时效冲突你如何反应？"
+            "answer": "按入行区工单交一次验收单。",
+            "question": "怎么了解日常压力？"
           },
           {
-            "answer": "按合同跟踪并如实上报风险。",
-            "question": "遇到分包商延期会怎么做？"
+            "answer": "愿高频沟通。",
+            "question": "什么人会喜欢第二条线？"
           },
           {
-            "answer": "评估对节奏与多任务的适应度。",
-            "question": "你能承受项目节点压力吗？"
+            "answer": "拿预约并留变更。",
+            "question": "碰到差错先做什么？"
           },
           {
-            "answer": "评估对假设与结果的责任边界。",
-            "question": "你能承担方案责任吗？"
+            "answer": "纸面结果用于选择要不要继续练。",
+            "question": "纸面结果能说明什么？"
           },
           {
-            "answer": "用方案说明与绩效记录让他人复核。",
-            "question": "你的工作如何被复核？"
+            "answer": "整理一次补货、周转及库存报警，写一项怎么复核。",
+            "question": "第三条方向适合怎样练？"
           },
           {
-            "answer": "用完全虚构的供应情境完成一次方案与汇报练习。",
-            "question": "下一步如何试验？"
+            "answer": "能守证据链。",
+            "question": "什么人会喜欢第四条线？"
           }
         ],
         "schema_version": "career.fit_decision_center.v1",
         "signals": [
           {
-            "body": {
-              "$item": "logisticians.fit.riasec-fit-block.3",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            },
+            "body": "喜欢即时确认。",
             "id": "fit",
             "label": "积极信号",
             "tone": "positive"
           },
           {
-            "body": {
-              "$item": "logisticians.fit.riasec-fit-block.4",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            },
+            "body": "给客户错误承诺。",
             "id": "caution",
             "label": "谨慎条件",
             "tone": "caution"
           },
           {
-            "body": {
-              "$item": "logisticians.fit.riasec-fit-block.5",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            },
+            "body": "完成纸面验收后挑一个工序继续练。",
             "id": "experiment",
             "label": "试验动作",
             "tone": "action"
@@ -10856,7 +10433,7 @@
               "field": "name",
               "item": "logisticians.source-register.published.1"
             },
-            "usage": "身份与官方范围。"
+            "usage": "核工作任务。"
           },
           {
             "href": {
@@ -10873,7 +10450,7 @@
               "field": "name",
               "item": "logisticians.source-register.published.1"
             },
-            "usage": "任务与工作情境。"
+            "usage": "核工作环境。"
           },
           {
             "href": {
@@ -10890,7 +10467,7 @@
               "field": "name",
               "item": "logisticians.source-register.published.1"
             },
-            "usage": "任务清单。"
+            "usage": "核雇主口径。"
           },
           {
             "href": {
@@ -10907,7 +10484,7 @@
               "field": "name",
               "item": "logisticians.source-register.published.1"
             },
-            "usage": "工作情境；仅用于提出适配假设。"
+            "usage": "核技能训练。"
           },
           {
             "href": {
@@ -10924,7 +10501,7 @@
               "field": "name",
               "item": "logisticians.source-register.published.1"
             },
-            "usage": "美国 2025 工资分位。"
+            "usage": "核工作任务。"
           },
           {
             "href": {
@@ -10941,7 +10518,7 @@
               "field": "name",
               "item": "logisticians.source-register.published.1"
             },
-            "usage": "就业规模与预测。"
+            "usage": "核工作环境。"
           },
           {
             "href": {
@@ -10958,7 +10535,7 @@
               "field": "name",
               "item": "logisticians.source-register.published.1"
             },
-            "usage": "教育与职业准备。"
+            "usage": "核雇主口径。"
           },
           {
             "href": {
@@ -10975,7 +10552,7 @@
               "field": "name",
               "item": "logisticians.source-register.published.1"
             },
-            "usage": "行业分布；不等于需求预测。"
+            "usage": "核技能训练。"
           },
           {
             "href": {
@@ -10992,7 +10569,7 @@
               "field": "name",
               "item": "logisticians.source-register.published.1"
             },
-            "usage": "中国行业工资口径。"
+            "usage": "核工作任务。"
           },
           {
             "href": {
@@ -11009,20 +10586,14 @@
               "field": "name",
               "item": "logisticians.source-register.published.1"
             },
-            "usage": "中国岗位薪酬查询入口。"
+            "usage": "核工作环境。"
           }
         ]
       },
       "primary_cta": {
         "entry_surface": "career_job_detail",
-        "href": {
-          "$link": "logisticians.navigation.links.1",
-          "block": "navigation",
-          "copy_key": "career.item.navigation-links",
-          "entry": "logisticians.navigation.1",
-          "field": "url"
-        },
-        "label": "测我的职业兴趣是否适合物流分析师",
+        "href": "/zh/tests/holland-career-interest-test-riasec",
+        "label": "查看我的职业兴趣",
         "source_page_type": "career_job_detail",
         "subject_key": {
           "$subject": "canonical_slug"
@@ -11032,39 +10603,9 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        {
-          "$join": [
-            {
-              "$item": "logisticians.profile.responsibilities-block.2",
-              "block": "profile",
-              "copy_key": "career.item.responsibilities-block",
-              "type": "list"
-            }
-          ],
-          "separator": "；"
-        },
-        {
-          "$join": [
-            {
-              "$item": "logisticians.profile.responsibilities-block.3",
-              "block": "profile",
-              "copy_key": "career.item.responsibilities-block",
-              "type": "list"
-            }
-          ],
-          "separator": "；"
-        },
-        {
-          "$join": [
-            {
-              "$item": "logisticians.profile.responsibilities-block.4",
-              "block": "profile",
-              "copy_key": "career.item.responsibilities-block",
-              "type": "list"
-            }
-          ],
-          "separator": "；"
-        }
+        "用 WMS、TMS、ERP 及「电子运单」对库存、车辆容量、「收货预约」和放行状态。支持货运安排的证据按适用运输规则登记。",
+        "上手 Excel、条码和「电子签收」，核「拣货波次」、在途件和补货，优化 OTIF、「装载率」及「单位物流成本」。",
+        "交订单交付记录、异常单、到货时窗和供应商跟进表，将可确认签收和预计到达分开。"
       ],
       "riasec_fit_block": {
         "fit_interest": "活动偏好只能帮助设计试验，不能判断资格或表现。",
@@ -11075,29 +10616,42 @@
       "source_card": {
         "eeat_signals": {
           "author": "FermatMind research workflow",
-          "source": {
-            "$source": "nbs-wages",
-            "block": "source-register",
-            "copy_key": "career.item.published-sources",
-            "field": "name",
-            "item": "logisticians.source-register.published.1"
-          },
-          "updated_at": {
-            "$source": "nbs-wages",
-            "block": "source-register",
-            "copy_key": "career.item.published-sources",
-            "field": "period",
-            "item": "logisticians.source-register.published.1"
-          }
+          "source": "官方职业资料、国家统计局和方法原件",
+          "updated_at": "2026-11-28"
         },
-        "note": "美国工资与就业预测来自 BLS；大陆工资仅提供行业背景，具名招聘仅说明单个岗位。"
+        "note": {
+          "$join": [
+            "工作任务、方法原件和工资资料按各自市场使用。试做数据为教学设定。",
+            {
+              "$link": "logisticians.navigation.links.1",
+              "block": "navigation",
+              "copy_key": "career.item.navigation-links",
+              "entry": "logisticians.navigation.1",
+              "field": "url"
+            }
+          ],
+          "separator": "\n"
+        },
+        "secondary_links": [
+          {
+            "href": "/zh/tests/holland-career-interest-test-riasec",
+            "label": "霍兰德职业兴趣测试（60 题）"
+          },
+          {
+            "href": "/zh/tests/career-planning-and-work-style-test",
+            "label": "职业测试（94 题）"
+          },
+          {
+            "href": "/zh/career/compare",
+            "label": "对照另一份职业"
+          },
+          {
+            "href": "/zh/career/interest-worksheet",
+            "label": "记录我的职业探索"
+          }
+        ]
       },
-      "work_context_block": {
-        "$item": "logisticians.profile.work-context-block.5",
-        "block": "profile",
-        "copy_key": "career.item.work-context-block",
-        "type": "prose"
-      }
+      "work_context_block": "工厂、零售、第三方物流和电商各有时窗及峰值。办公室链路和站点现场责任及排班差异明显。"
     },
     "contract_version": "career.detail.display.v1",
     "locale": "zh-CN",
@@ -11108,6 +10662,20 @@
         "id": "logisticians.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "logisticians.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "logisticians.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/zh/career/jobs/logisticians",
@@ -11274,30 +10842,42 @@
         ]
       },
       {
-        "derivation": "三项代表核心任务等权的模型影响指数，非实际工时占比或失业概率。floor((75+75+50)/3+0.5)=67; fermatmind-ai-impact-v1; 2026-10-18.",
-        "display_value": "67%",
-        "fact_id": "fermatmind-ai-impact-estimate",
-        "market": "不限定单一地区；依赖具体组织场景",
-        "measure": "AI影响度（编辑估算）",
-        "occupation_scope": "物流分析师",
-        "period": "2026-10-18 评估；2026年前后工具能力边界",
+        "derivation": null,
+        "display_value": "133,981元/年",
+        "fact_id": "batch9-nbs-public-2025",
+        "market": "中国大陆",
+        "measure": "城镇非私营单位就业人员税前年平均工资",
+        "occupation_scope": "交通运输、仓储和邮政业",
+        "period": "2025年统计，2026-05-15发布",
         "source_refs": [
-          "source-fermatmind-ai-rubric"
+          "nbs-wages"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "73,133元/年",
+        "fact_id": "batch9-nbs-private-2025",
+        "market": "中国大陆",
+        "measure": "城镇私营单位就业人员税前年平均工资",
+        "occupation_scope": "交通运输、仓储和邮政业",
+        "period": "2025年统计，2026-05-15发布",
+        "source_refs": [
+          "nbs-wages"
         ]
       }
     ]
   },
   "hero": {
     "ai": {
-      "availability": "available",
-      "fact_ref": "fermatmind-ai-impact-estimate",
+      "availability": "missing",
+      "fact_ref": null,
       "key": "ai",
-      "label": "AI影响度"
+      "label": "AI 改变哪些工序"
     },
     "badges": [
-      "物流方案与货流设计",
-      "供应链协调与分包管理",
-      "数据与绩效分析"
+      "仓配协调",
+      "运输调度",
+      "需求及库存计划"
     ],
     "metrics": [
       {
@@ -11336,17 +10916,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "了解物流专员如何协调仓运和交付、和分析师及工程师有何不同、在大陆找哪些岗位。"
+      "text": "系统写车已发，收货仓却看不到可接时段。看物流协调人员如何核库存、运单与签收，比较仓配、运输、供应链计划和逆向物流的职责、薪资及入行练习。"
     },
     "title": {
       "availability": "available",
-      "text": "物流专员做什么：物流运营、入行准备与薪资口径"
+      "text": "物流管理每天在追什么？库存、时效和异常签收"
     }
   },
-  "source_content_sha256": "640c015a3d210b426ad170dfa158c8538b84401bc4fa2277d1ee9c9945250e1b",
+  "source_content_sha256": "b9620a18d4242c16ec4b0be69c0c31f2e951905af7f5a82e03d0ecfde50695fe",
   "subject": {
     "canonical_slug": "logisticians",
     "name": "物流专员（物流师）",
-    "summary": "物流专员把采购、库存、运输和交付衔接起来：跟踪哪些订单会延误，协调仓库和承运商，并确认异常由谁处理。中国就业网职业画像列出物流专员、物流助理等招聘名称；看是否要对运输与交付过程负责，比看职位名称更有用。"
+    "summary": "车空等一小时，仓库说还没约到卸货门。你先查的不是司机解释，而是货量、装载、到仓时窗和发货记录是不是同一版本。"
   }
 }

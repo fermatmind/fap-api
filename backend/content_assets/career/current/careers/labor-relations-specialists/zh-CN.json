@@ -2,6 +2,12 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
+      "fact:batch9-nbs-private-2025": {
+        "status": "pending_mapping"
+      },
+      "fact:batch9-nbs-public-2025": {
+        "status": "pending_mapping"
+      },
       "fact:cn-wage-nonprivate": {
         "status": "pending_mapping"
       },
@@ -12,9 +18,6 @@
         "status": "pending_mapping"
       },
       "fact:employment-projection": {
-        "status": "pending_mapping"
-      },
-      "fact:fermatmind-ai-impact-estimate": {
         "status": "pending_mapping"
       },
       "fact:occupation-identity": {
@@ -89,6 +92,15 @@
       "item:labor-relations-specialists.direction-comparison.adjacent-career-comparison-table.5": {
         "status": "pending_mapping"
       },
+      "item:labor-relations-specialists.display.ai_impact_table.registered": {
+        "status": "pending_mapping"
+      },
+      "item:labor-relations-specialists.display.career_path_block.registered": {
+        "status": "pending_mapping"
+      },
+      "item:labor-relations-specialists.display.career_risk_cards.registered": {
+        "status": "pending_mapping"
+      },
       "item:labor-relations-specialists.fit.riasec-fit-block.1": {
         "status": "pending_mapping"
       },
@@ -153,6 +165,12 @@
         "status": "pending_mapping"
       },
       "item:labor-relations-specialists.path.career-path-block.8": {
+        "status": "pending_mapping"
+      },
+      "item:labor-relations-specialists.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:labor-relations-specialists.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
       "item:labor-relations-specialists.profile.career-quick-answers-block.8": {
@@ -7248,7 +7266,8 @@
             "onet-wages",
             "bls-hr-current-ep"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7264,7 +7283,8 @@
             "bls-labor-relations",
             "cn-labor-contract-law"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7279,7 +7299,8 @@
             "onet-details",
             "cn-labor-contract-law"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7293,7 +7314,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -7317,7 +7339,8 @@
             "cn-labor-coordinator",
             "cn-labor-support"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7331,7 +7354,8 @@
           "source_refs": [
             "onet-summary"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7345,7 +7369,8 @@
           "source_refs": [
             "onet-summary"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7359,7 +7384,8 @@
           "source_refs": [
             "onet-summary"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7373,7 +7399,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7413,7 +7440,7 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "用虚构案例把当事人各自陈述和可验证事实分列，做一份时间线，再标注谁能沟通、谁有权作决定。鼓楼公益岗和苏州劳动保障辅助岗展示大陆公共服务方向；实际是否参与调解、仲裁辅助或其他事务按岗位核对。"
+              "用教学设定案例把当事人各自陈述和可验证事实分列，做一份时间线，再标注谁能沟通、谁有权作决定。鼓楼公益岗和苏州劳动保障辅助岗展示大陆公共服务方向；实际是否参与调解、仲裁辅助或其他事务按岗位核对。"
             ]
           },
           "id": "labor-relations-specialists.profile.career-quick-answers-block.8",
@@ -7423,7 +7450,8 @@
             "cn-labor-coordinator",
             "cn-labor-support"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7437,7 +7465,8 @@
           "source_refs": [
             "onet-summary"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7518,7 +7547,8 @@
             "adj-chief-executives",
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7533,7 +7563,8 @@
             "adj-public-relations-managers",
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7548,7 +7579,8 @@
             "adj-administrative-services-managers",
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7563,7 +7595,8 @@
             "adj-compensation-and-benefits-managers",
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -7586,14 +7619,15 @@
             "onet-details",
             "internal-rubric"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "AI可在获准的虚构材料中辅助检索、摘要与草稿，但输出必须回原记录、条款版本和期限核验；未建立本职业已普遍采用、提效或替代概率。谈判身份、处理决定和承诺由有权人员承担。 AI影响度 42% 为编辑估算。三项代表核心任务等权的模型影响指数，非实际工时占比或失业概率。floor((25+75+25)/3+0.5)=42; fermatmind-ai-impact-v1; 2026-10-18. 三项任务、档位和来源见本页FermatMind方法来源记录。"
+              "AI可在获准的教学设定材料中辅助检索、摘要与草稿，但输出必须回原记录、条款版本和期限核验；未建立本职业已普遍采用、提效或替代概率。谈判身份、处理决定和承诺由有权人员承担。 AI影响度 42% 为编辑估算。三项代表核心任务等权的模型影响指数，非实际工时占比或失业概率。floor((25+75+25)/3+0.5)=42; fermatmind-ai-impact-v1; 2026-10-18. 三项任务、档位和来源见本页FermatMind方法来源记录。"
             ]
           },
           "id": "labor-relations-specialists.ai-impact.ai-impact-table.2",
@@ -7602,14 +7636,15 @@
             "ilo-genai",
             "nist-genai-profile"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "证据说明｜ILO2025全球暴露研究不是劳动关系专员采用、流失或提效实测；NIST生成AI风险框架支持防虚构、隐私和人工核验。当前美国2025唯一招聘提及Office23%、Excel17%、PowerPoint12%、Outlook8%、Workday/ServiceNow各6%、Word4%、PeopleSoft/SharePoint/Access各1%；Kubernetes未列百分比非0。软件提及不等AI采用或必需。原内部量表只属编辑框架，不授法律或谈判权限。"
+              "证据说明｜ILO2025全球暴露研究不是劳动关系专员采用、流失或提效实测；NIST生成AI风险框架支持防教学设定、隐私和人工核验。当前美国2025唯一招聘提及Office23%、Excel17%、PowerPoint12%、Outlook8%、Workday/ServiceNow各6%、Word4%、PeopleSoft/SharePoint/Access各1%；Kubernetes未列百分比非0。软件提及不等AI采用或必需。原内部量表只属编辑框架，不授法律或谈判权限。"
             ]
           },
           "id": "labor-relations-specialists.ai-impact.ai-impact-table.3",
@@ -7619,7 +7654,8 @@
             "onet-hot",
             "internal-rubric"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7635,7 +7671,8 @@
             "ilo-genai",
             "nist-genai-profile"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7649,7 +7686,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7665,7 +7703,8 @@
             "ilo-genai",
             "nist-genai-profile"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7679,7 +7718,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7693,6 +7733,18 @@
           "source_refs": [
             "onet-details"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.ai-impact-table",
+          "data": {
+            "paragraphs": [
+              "2026 年 AI 能接手哪些工序？"
+            ]
+          },
+          "id": "labor-relations-specialists.display.ai_impact_table.registered",
           "type": "prose"
         }
       ]
@@ -7716,7 +7768,8 @@
             "onet-summary",
             "nbs-wages"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7733,7 +7786,8 @@
           "source_refs": [
             "nbs-wages"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7747,7 +7801,8 @@
           "source_refs": [
             "nbs-wages"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7762,7 +7817,8 @@
             "ilo-genai",
             "onet-hot"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -7855,7 +7911,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "影响因素｜行业与雇主类型（企业、政府、工会或协会）、是否承担谈判代表职责、地区与集体协议约定会影响实际收入水平与稳定性；本页分位是统计位置，不对应具体组织或具体岗位。"
+              "影响因素｜行业、雇主类型（企业、政府、工会或协会）、是否承担谈判代表职责、地区、集体协议约定会影响实际收入水平与稳定性；本页分位是统计位置，不对应具体组织或具体岗位。"
             ]
           },
           "id": "labor-relations-specialists.us-salary.career-snapshot-secondary-locale.6",
@@ -7898,7 +7954,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7912,7 +7969,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7927,7 +7985,8 @@
             "onet-details",
             "bls-labor-relations"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7942,7 +8001,8 @@
             "onet-details",
             "cn-labor-contract-law"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8008,7 +8068,8 @@
             "onet-details",
             "cn-labor-contract-law"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8022,7 +8083,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8036,7 +8098,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8050,7 +8113,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8064,6 +8128,18 @@
           "source_refs": [
             "onet-details"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-risk-cards",
+          "data": {
+            "paragraphs": [
+              "劳动关系专员的工作风险与边界"
+            ]
+          },
+          "id": "labor-relations-specialists.display.career_risk_cards.registered",
           "type": "prose"
         }
       ]
@@ -8087,7 +8163,8 @@
             "bls-labor-relations",
             "onet-summary"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8102,7 +8179,8 @@
             "bls-labor-relations",
             "suzhou-labor-aux-2026"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8117,7 +8195,8 @@
             "cn-labor-contract-law",
             "bls-labor-relations"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8132,7 +8211,8 @@
             "bls-labor-relations",
             "cn-labor-contract-law"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8147,14 +8227,15 @@
             "onet-details",
             "bls-labor-relations"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "纸面练习X｜全部虚构，无真实员工或雇主资料。你是管理层支持人员，可调查和草拟，不是中立仲裁员。固定模拟协议v2：A2每个已确认加班小时计10个模拟单位；A3申诉收件次日起3个连续模拟日内答复；A4你无签署或付款承诺权。旧v1的A2费率为8。申诉第2日收件；员工称8小时，考勤表记6小时，主管确认5小时，三份记录尚未互相核清。现有草稿第6日作成，引用v1计5×8=40，并写“保证支付80”。任务：分清记录与事实、列差异待核，按v2核暂算与模拟期限，改成权限内的回应草稿。"
+              "纸面练习X｜全部教学设定，无真实员工或雇主资料。你是管理层支持人员，可调查和草拟，不是中立仲裁员。固定模拟协议v2：A2每个已确认加班小时计10个模拟单位；A3申诉收件次日起3个连续模拟日内答复；A4你无签署或付款承诺权。旧v1的A2费率为8。申诉第2日收件；员工称8小时，考勤表记6小时，主管确认5小时，三份记录尚未互相核清。现有草稿第6日作成，引用v1计5×8=40，并写“保证支付80”。任务：分清记录与事实、列差异待核，按v2核暂算与模拟期限，改成权限内的回应草稿。"
             ]
           },
           "id": "labor-relations-specialists.path.career-path-block.6",
@@ -8162,14 +8243,15 @@
             "onet-details",
             "cn-labor-contract-law"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "参考交付｜三份材料的内容已给定，但实际加班事实未最终核定；考勤6与主管5差1小时、员工8与主管5差3小时，须查原始记录和批准/更正依据，不能自动判任何一方胜负。若仅以主管所确认5小时作明确假设，v2 A2暂算5×10=50模拟单位，旧v1的40少10；50不是付款决定，不能把争议8小时×10=80直接承诺。A3第3/4/5日依次计1/2/3，截止第5日，第6日草稿晚1日；按题面记录并升级逾期，不伪造第5日发出。A4支持人员可联络管理层调查，但不得签署或保证支付；回应注明三记录、版本、暂算假设、差异待核和有权审核人，不虚构已批准结果。四作品：事实差异表、版本算式与期限核对、权限内回应草稿、授权及待核清单。题面不是中国法定加班工资或仲裁期限，不作真实法律意见。七日计划｜每天20—30分钟：第1日读X建三记录表；第2日列1/3小时差异与核查问题；第3日核v1/v2和40→50；第4日逐日核3/4/5与逾期1日；第5日改80承诺为待核草稿；第6日互核四作品并留修订；第7日组合交付，另核目标岗位资格与代表授权。纸面作品不授谈判或仲裁权限。"
+              "参考交付｜三份材料的内容已给定，但实际加班事实未最终核定；考勤6与主管5差1小时、员工8与主管5差3小时，须查原始记录和批准/更正依据，不能自动判任何一方胜负。若仅以主管所确认5小时作明确假设，v2 A2暂算5×10=50模拟单位，旧v1的40少10；50不是付款决定，不能把争议8小时×10=80直接承诺。A3第3/4/5日依次计1/2/3，截止第5日，第6日草稿晚1日；按题面记录并升级逾期，不伪造第5日发出。A4支持人员可联络管理层调查，但不得签署或保证支付；回应注明三记录、版本、暂算假设、差异待核和有权审核人，不教学设定已批准结果。四作品：事实差异表、版本算式与期限核对、权限内回应草稿、授权及待核清单。题面不是中国法定加班工资或仲裁期限，不作真实法律意见。七日计划｜每天20—30分钟：第1日读X建三记录表；第2日列1/3小时差异与核查问题；第3日核v1/v2和40→50；第4日逐日核3/4/5与逾期1日；第5日改80承诺为待核草稿；第6日互核四作品并留修订；第7日组合交付，另核目标岗位资格与代表授权。纸面作品不授谈判或仲裁权限。"
             ]
           },
           "id": "labor-relations-specialists.path.career-path-block.7",
@@ -8177,7 +8259,8 @@
             "onet-details",
             "cn-labor-contract-law"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8196,6 +8279,52 @@
             "adj-compensation-and-benefits-managers",
             "adj-human-resources-managers"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "entries": [
+              {
+                "id": "exercise-materials",
+                "values": [
+                  "教学案 5 月 8 日主管短信提议调岗；5 月 9 日员工只回复收到；5 月 12 日系统存在单方登记，缺双方签署的变更文件。字段为日期、出处、支持事实和待补。分类栏：A 已记录的事实、B 提议、C 尚需补证。",
+                  "四项各一分：短信能证明、回复能证明、系统能证明、正式结论和交接条件。 0–2 分先补对应的基础工序；3–4 分且能解释暂缓条件，再试实际岗位的带教练习。",
+                  "按三条记录各填一行，可同时标已发生与仍待核。不能凭三天材料判已协商一致或实际履行超过一个月。"
+                ]
+              }
+            ]
+          },
+          "id": "labor-relations-specialists.path.entry-work-sample-data.1",
+          "source_refs": [
+            "b9-labor-contract-update"
+          ],
+          "title": "纸面试做｜口头调岗能不能记作双方同意",
+          "type": "cards"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "8 日的主管短信记 B，证明提出方案；9 日员工“收到”记 A，只能确认收悉；12 日系统单方登记记 A，证明内部登记。三条均不足以证明双方同意，C 补书面签署、双方确认及必要履行证据。把真实变更判断交法务或授权负责人。"
+            ]
+          },
+          "id": "labor-relations-specialists.path.entry-work-sample-data.2",
+          "title": "纸面样答｜验收记录",
+          "type": "notice"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-path-block",
+          "data": {
+            "paragraphs": [
+              "从作品走到独立交付"
+            ]
+          },
+          "id": "labor-relations-specialists.display.career_path_block.registered",
           "type": "prose"
         }
       ]
@@ -8234,7 +8363,8 @@
             "bls-labor-relations",
             "suzhou-labor-aux-2026"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8297,7 +8427,7 @@
           "data": {
             "entries": [
               {
-                "answer": "O*NET 13-1075.00 的工作以沟通、案头分析与协调为主：电子邮件 95% 每天、电话交谈 79% 每天、面对面讨论 63% 每天、与他人持续接触 62%、冲突情境 43% 每天、决策影响 71% 重要的结果；工作周 52% 超过 40 小时、时间压力 48% 每周至少一次但非每天、久坐 62% 超过一半时间。书面信件37%及愤怒不礼貌接触37%也是每周至少一次但非每天；均美国受访分布非中国统一条件。",
+                "answer": "核合同、员工申诉、争议双方陈述与证据；重大案件或沟通会影响工作时点。",
                 "id": "labor-relations-specialists.faq.1",
                 "question": "日常工作和工时如何？",
                 "question_key": "career.faq.labor-relations-specialists.daily-work",
@@ -8307,7 +8437,7 @@
                 ]
               },
               {
-                "answer": "本职业处理劳动者与管理层之间的争议、集体谈判与申诉程序。首席执行官负责组织整体战略与经营，公共关系经理负责对外传播，行政服务经理负责记录信息、邮件及办公室支持服务管理，薪酬与福利经理负责薪酬福利方案，人力资源经理负责整体人事管理。应按核心产出、决策层级与代表权限判断，不能只按职位名称互换。本页不构成法律意见。劳动关系专员可受托代表管理层或员工一方，也可能承担调解协调；须先说明身份与授权，客观核事实、申报利益冲突并遵守适用程序，不把一方代表或合法单方沟通一概视为违规。",
+                "answer": "员工关系支持沟通框架；人力资源经理统筹团队；仲裁与法院按各自权限处理。",
                 "id": "labor-relations-specialists.faq.2",
                 "question": "这个职业与相邻职业如何区分？",
                 "question_key": "career.faq.labor-relations-specialists.role-comparison",
@@ -8322,7 +8452,7 @@
                 ]
               },
               {
-                "answer": "适配信号是愿意围绕事实、合同条款与程序持续核对、能在冲突与多方立场下保持程序纪律与克制、能把处理与谈判写成可复核记录，并在事实存疑或超出授权时请示。兴趣与人格工具只能帮助设计试验，不能判断录用资格或表现。",
+                "answer": "能听双方意见、把原件和解释分开，还能等待授权形成结论。",
                 "id": "labor-relations-specialists.faq.3",
                 "question": "什么信号说明我可能适合？",
                 "question_key": "career.faq.labor-relations-specialists.fit",
@@ -8331,7 +8461,7 @@
                 ]
               },
               {
-                "answer": "生成式 AI 可辅助案例与条款检索、材料整理、谈判材料初稿与记录草拟；但不能独立确认事实认定、协议与法规解释、谈判立场与承诺，也不能替代处理决定与对外沟通。任务暴露不等于岗位替代，也不等于已普遍采用；本页不给出替代概率或时间表，也不构成法律意见。",
+                "answer": "ChatGPT 可整理合成时序与问答。适用规则、争点及正式结果由人员复核。",
                 "id": "labor-relations-specialists.faq.4",
                 "question": "AI 会如何影响这个职业？",
                 "question_key": "career.faq.labor-relations-specialists.ai-impact",
@@ -8341,7 +8471,7 @@
                 ]
               },
               {
-                "answer": "工具输出不能替代事实认定与法律判断。人类必须核对合同与协议原文、适用法律与事实材料，对事实认定、协议与法规解释、处理与谈判立场以及对外沟通承担责任；涉及利益冲突或超出授权的事项按程序请示或转交。",
+                "answer": "劳动合同版本、证据效力、处理程序和正式签发须机构对应角色确认。",
                 "id": "labor-relations-specialists.faq.5",
                 "question": "哪些判断必须由人负责？",
                 "question_key": "career.faq.labor-relations-specialists.human-control",
@@ -8351,7 +8481,7 @@
                 ]
               },
               {
-                "answer": "证据不足：本轮未建立中国大陆与 O*NET 13-1075.00 劳动关系专员精确对应的全国职业工资分布；国家统计局按行业门类公布城镇单位平均工资（如 2025 年租赁和商务服务业城镇非私营单位 110,162 元/年、城镇私营单位 68,919 元/年），但行业均值不能生成该职业的全国中位数、分位数或起薪，本页展示缺失而不使用代理数字代填该职业数值。",
+                "answer": "行业平均仅比较对应雇主。月薪乘保证月数，员工规模、值班与项目报酬分开。",
                 "id": "labor-relations-specialists.faq.6",
                 "question": "中国大陆薪资证据是什么？",
                 "question_key": "career.faq.labor-relations-specialists.china-pay",
@@ -8360,7 +8490,7 @@
                 ]
               },
               {
-                "answer": "2025美国年薪10/25/50/75/90分位为50,490、71,920、95,420、123,420、156,180美元；官方时薪依次24.27、34.58、45.87、59.34、75.09美元。OEWS为雇主报告的工资，含激励工资，排除加班费、非生产性奖金和雇主支付福利；分位不是起薪、税后或个人报价，时薪为来源单独披露。",
+                "answer": "美国 May 2025 OEWS 13-1075 中位年薪 95,420 美元，覆盖受雇人员；大陆另按单位行业。",
                 "id": "labor-relations-specialists.faq.7",
                 "question": "美国薪资证据是什么？",
                 "question_key": "career.faq.labor-relations-specialists.us-pay",
@@ -8370,7 +8500,7 @@
                 ]
               },
               {
-                "answer": "美国通常需劳动/产业关系、人力资源、商业或相关学士，许多岗位要求相关经验，可从HR或薪酬福利岗位积累。BLS列职业认证非统一必需但雇主可能偏好；Job Zone4通用准备不是每个岗位必须固定工龄或取得同一证书。中国劳动合同法第4条：直接涉及劳动者切身利益的制度须职代会或全体讨论，并与工会或职工代表平等协商；第51条集体草案须讨论通过，工会代表职工方，无工会时上级工会指导推举代表。第54条订立后报送劳动行政部门、收到文本15日内无异议生效；第55条不得低于当地最低标准，个体合同不低于集体标准。岗位录用、代表和承诺权限分别核，不由课程证书授予。",
+                "answer": "可按劳动关系协调员国家职业技能标准练劳动合同管理和争议协调。职业技能等级体现训练，不能代法定争议处理权限。",
                 "id": "labor-relations-specialists.faq.8",
                 "question": "入行和训练路径是什么？",
                 "question_key": "career.faq.labor-relations-specialists.education-path",
@@ -8380,7 +8510,7 @@
                 ]
               },
               {
-                "answer": "代表身份与冲突、保密、程序时限、条款版本和承诺权限分别核。劳动关系专员可受托代表管理层或员工一方，也可能承担调解协调；须先说明身份与授权，客观核事实、申报利益冲突并遵守适用程序，不把一方代表或合法单方沟通一概视为违规。存疑暂停受影响结论或承诺，继续获准调查与期限管理并升级。",
+                "answer": "注意材料隐私、越权承诺和把单方陈述写成共同确认。",
                 "id": "labor-relations-specialists.faq.9",
                 "question": "主要风险和控制边界是什么？",
                 "question_key": "career.faq.labor-relations-specialists.risk-boundary",
@@ -8391,7 +8521,7 @@
                 ]
               },
               {
-                "answer": "美国 BLS 13-1075：2025 年约 66,300 个岗位，预计 2035 年约 67,700 个，变化 +2.1%，2025—2035 年均空缺约 4,800 个（包括替补，不是实际招聘）。",
+                "answer": "当前美国就业展望是 BLS 职业行。国内岗位多从员工规模、区域及案源核。",
                 "id": "labor-relations-specialists.faq.10",
                 "question": "市场信号应如何理解？",
                 "question_key": "career.faq.labor-relations-specialists.outlook-transition",
@@ -8402,7 +8532,7 @@
                 ]
               },
               {
-                "answer": "纸面练习X｜全部虚构，无真实员工或雇主资料。你是管理层支持人员，可调查和草拟，不是中立仲裁员。固定模拟协议v2：A2每个已确认加班小时计10个模拟单位；A3申诉收件次日起3个连续模拟日内答复；A4你无签署或付款承诺权。旧v1的A2费率为8。申诉第2日收件；员工称8小时，考勤表记6小时，主管确认5小时，三份记录尚未互相核清。现有草稿第6日作成，引用v1计5×8=40，并写“保证支付80”。任务：分清记录与事实、列差异待核，按v2核暂算与模拟期限，改成权限内的回应草稿。参考交付｜三份材料的内容已给定，但实际加班事实未最终核定；考勤6与主管5差1小时、员工8与主管5差3小时，须查原始记录和批准/更正依据，不能自动判任何一方胜负。若仅以主管所确认5小时作明确假设，v2 A2暂算5×10=50模拟单位，旧v1的40少10；50不是付款决定，不能把争议8小时×10=80直接承诺。A3第3/4/5日依次计1/2/3，截止第5日，第6日草稿晚1日；按题面记录并升级逾期，不伪造第5日发出。A4支持人员可联络管理层调查，但不得签署或保证支付；回应注明三记录、版本、暂算假设、差异待核和有权审核人，不虚构已批准结果。四作品：事实差异表、版本算式与期限核对、权限内回应草稿、授权及待核清单。题面不是中国法定加班工资或仲裁期限，不作真实法律意见。七日计划｜每天20—30分钟：第1日读X建三记录表；第2日列1/3小时差异与核查问题；第3日核v1/v2和40→50；第4日逐日核3/4/5与逾期1日；第5日改80承诺为待核草稿；第6日互核四作品并留修订；第7日组合交付，另核目标岗位资格与代表授权。纸面作品不授谈判或仲裁权限。",
+                "answer": "先用新调岗题核事实与待补，再决定愿不愿长期做反复沟通。",
                 "id": "labor-relations-specialists.faq.11",
                 "question": "这个职业值得进一步试验吗？",
                 "question_key": "career.faq.labor-relations-specialists.career-worth",
@@ -8412,7 +8542,7 @@
                 ]
               },
               {
-                "answer": "中国、美国、全球与具体法域证据分别陈述；工资、就业、资格、安全和 AI 结论不得跨范围拼接。；劳动关系专员页面提供职业决策与安全试验信息，不构成法律意见，也不替代所在地法律、劳动监察、仲裁、安全或其他专业意见。；任何「证据不足」都只表示有界检索后未建立安全数据，不允许用代理或模型记忆伪造数字。本页只覆盖 O*NET-SOC 13-1075.00「Labor Relations Specialists」这一精确职业。",
+                "answer": "试做不使用真实纠纷、个人号码或企业档案，正式程序按适用规则。",
                 "id": "labor-relations-specialists.faq.boundary",
                 "question": "页面使用边界是什么？",
                 "question_key": "career.faq.labor-relations-specialists.boundary",
@@ -8560,7 +8690,7 @@
                 ],
                 "evidence_type": "official industry wage statistics",
                 "id": "nbs-wages",
-                "limitation": "Industry means are not occupation medians and exclude self-employed workers.",
+                "limitation": "含奖金津补贴等工资项目。行业均值按就业单位覆盖，不提供岗位分位。",
                 "market": "中国城镇单位租赁和商务服务业",
                 "name": "2025年城镇单位就业人员年平均工资情况",
                 "period": "2025工资；2026-05-16发布；本轮全文表2/5核",
@@ -8800,7 +8930,7 @@
                 ],
                 "evidence_type": "official source",
                 "id": "bls-oews-methods",
-                "limitation": "方法页不是组合或细分工资数值。",
+                "limitation": "美国受雇人员的正常工时税前工资，含佣金和生产奖金，排除非生产奖金及加班。",
                 "market": "美国",
                 "name": "BLS OEWS：工资定义 FAQ",
                 "period": "当前方法页",
@@ -8811,7 +8941,7 @@
               {
                 "accessed_at": "2026-10-03",
                 "details": [
-                  "跨领域虚构输出、隐私与信息完整性风险。",
+                  "跨领域教学设定输出、隐私与信息完整性风险。",
                   "不是司法采用率、司法裁判准确率或本页提效实测。"
                 ],
                 "evidence_type": "official source",
@@ -8970,20 +9100,16 @@
               },
               {
                 "details": [
-                  "三项代表核心任务等权的模型影响指数，非实际工时占比或失业概率。floor((25+75+25)/3+0.5)=42; fermatmind-ai-impact-v1; 2026-10-18.",
-                  "档位：0几乎无影响；25准备或记录辅助；50实质辅助；75大部分信息产出可由AI形成并复核；100所选任务近乎全可由AI完成且可独立验证。",
-                  "受理申诉并核实事实 — 25/100; weight=1/3; labor-relations-specialists.profile.responsibilities-block.4[0]",
-                  "核合同协议与法律时限 — 75/100; weight=1/3; labor-relations-specialists.profile.responsibilities-block.4[0]",
-                  "形成谈判方案并沟通 — 25/100; weight=1/3; labor-relations-specialists.profile.responsibilities-block.4[0]"
+                  "旧版编辑记录。现行公开正文按可复核任务分析。"
                 ],
                 "evidence_type": "编辑模型估算方法",
                 "id": "source-fermatmind-ai-rubric",
                 "limitation": "依据本页既有职业职责与AI任务分析作档位判断；不代表采用率、实测效果、岗位消失或个人失业概率，也不是斯坦福或其他外部机构官方分数；未使用实际工时权重，不假定未来机器人部署。",
-                "name": "FermatMind AI影响度估算方法 v1",
+                "name": "历史 AI 编辑评分登记",
                 "period": "2026-10-18",
                 "publisher": "FermatMind / 费马测试",
-                "scope": "本职业三项代表核心任务",
-                "url": "#career-ai-assessment-method"
+                "scope": "retired",
+                "url": null
               },
               {
                 "accessed_at": "2026-11-09",
@@ -9025,6 +9151,90 @@
                 "publisher": "苏州工业园区人力资源和社会保障局",
                 "scope": "具名招聘样本或技能/职称说明",
                 "url": "https://www.sipac.gov.cn/ldhshbzj/tzgg/202603/e18cab4d0ac14a5ebac283c0cecfae30.shtml"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "表2、表5分别列城镇非私营和私营单位行业税前年均，按雇主主业统计。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch9-nbs-2025",
+                "limitation": "含奖金津补贴等工资项目。行业均值按就业单位覆盖，不提供岗位分位。",
+                "market": "中国大陆",
+                "name": "国家统计局｜2025年城镇单位就业人员年平均工资情况",
+                "period": "2026-11-28 查阅",
+                "publisher": "国家统计局",
+                "scope": "表2、表5分别列城镇非私营和私营单位行业税前年均，按雇主主业统计。",
+                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "第 2、5 条说明争议与调解、仲裁等程序。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch9-arbitration",
+                "market": "技术文档／应用方法",
+                "name": "广州市人社局｜中华人民共和国劳动争议调解仲裁法",
+                "period": "2026-11-28 查阅",
+                "publisher": "广州市人社局",
+                "scope": "第 2、5 条说明争议与调解、仲裁等程序。",
+                "url": "https://rsj.gz.gov.cn/zcfg/flfg/content/post_7993971.html"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "工作时间、劳动报酬和争议处理基本条款。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch9-labor",
+                "market": "技术文档／应用方法",
+                "name": "市场监管总局｜中华人民共和国劳动法",
+                "period": "2026-11-28 查阅",
+                "publisher": "市场监管总局",
+                "scope": "工作时间、劳动报酬和争议处理基本条款。",
+                "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_d9aa750028b14b99a776cb93726a360d.html"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "处理个人资料的权限与必要性。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch9-privacy",
+                "market": "技术文档／应用方法",
+                "name": "中央网信办｜中华人民共和国个人信息保护法",
+                "period": "2026-11-28 查阅",
+                "publisher": "中央网信办",
+                "scope": "处理个人资料的权限与必要性。",
+                "url": "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "起草与分析能力及其工作边界，交付需人工对照原证。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch9-chatgpt",
+                "market": "技术文档／应用方法",
+                "name": "OpenAI｜ChatGPT 功能说明",
+                "period": "2026-11-28 查阅",
+                "publisher": "OpenAI",
+                "scope": "起草与分析能力及其工作边界，交付需人工对照原证。",
+                "url": "https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "第 35 条对照协商一致和书面变更。课堂案例无已证协商或履行。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "b9-labor-contract-update",
+                "market": "中国大陆",
+                "name": "市场监管总局｜中华人民共和国劳动合同法",
+                "publisher": "市场监管总局",
+                "scope": "第 35 条对照协商一致和书面变更。课堂案例无已证协商或履行。",
+                "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_0abfdd261c03417b949df19d869add8d.html"
               }
             ]
           },
@@ -9064,7 +9274,7 @@
     ],
     "components": {
       "adjacent_career_comparison_table": {
-        "conclusion": "相邻职业需要分别补足工具、资格和责任证据。",
+        "conclusion": "把劳动争议时序及证据单作为一份工作样本，看看你更喜欢执行、复核还是对接客户。",
         "evidence_links": [
           {
             "href": {
@@ -9163,376 +9373,223 @@
             }
           }
         ],
-        "evidence_note": "相邻关系只用于方向比较，不代表自动转岗或资格互认。",
-        "heading": "相邻职业比较",
-        "intro": "比较核心产出、责任边界和工作模式，不按名称互换。",
+        "evidence_note": "职业任务参照海外档案，方向名称按项目里的职责归纳。",
+        "heading": "同一职业的四条工作线",
+        "intro": "从不同团队交的文件和复核责任看方向。",
         "rows": [
           {
-            "关键区别": "核心产出是组织整体战略与经营结果。",
-            "更适合什么选择": "愿意承担组织整体责任时比较。",
-            "核心工作与产出": {
-              "$item": "labor-relations-specialists.direction-comparison.adjacent-career-comparison-table.2",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "首席执行官"
+            "关键区别": "情绪和处理时限并存",
+            "更适合什么选择": "愿长期协调",
+            "核心工作与产出": "争议受理、沟通和留痕",
+            "职业方向": "员工关系"
           },
           {
-            "关键区别": "核心产出是对外形象与传播。",
-            "更适合什么选择": "愿意做对外传播时比较。",
-            "核心工作与产出": {
-              "$item": "labor-relations-specialists.direction-comparison.adjacent-career-comparison-table.3",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "公共关系经理"
+            "关键区别": "不同地方案件适用条件",
+            "更适合什么选择": "会查法规和材料",
+            "核心工作与产出": "合同、规章制度和抽查",
+            "职业方向": "用工合规"
           },
           {
-            "关键区别": "核心产出是记录、信息、邮件等行政支持服务管理。",
-            "更适合什么选择": "愿意做行政运营管理时比较。",
-            "核心工作与产出": {
-              "$item": "labor-relations-specialists.direction-comparison.adjacent-career-comparison-table.4",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "行政服务经理"
+            "关键区别": "协调与正式判断分开",
+            "更适合什么选择": "擅长中立提问",
+            "核心工作与产出": "事实、争点和材料交接",
+            "职业方向": "调解支持"
           },
           {
-            "关键区别": "核心产出是薪酬与福利方案设计与治理。",
-            "更适合什么选择": "愿意做薪酬福利治理时比较。",
-            "核心工作与产出": {
-              "$item": "labor-relations-specialists.direction-comparison.adjacent-career-comparison-table.5",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "薪酬与福利经理"
+            "关键区别": "处理结果要和备料分开",
+            "更适合什么选择": "喜欢核版本",
+            "核心工作与产出": "台账、送达、劳动用工流程",
+            "职业方向": "劳动事务运营"
           }
         ],
-        "transition": "下一步用可观察交付验证方向。"
+        "transition": "选一个自己愿意反复修改的交付物。"
       },
       "ai_impact_table": {
         "action_rows": [
           {
-            "人群": "入行者",
-            "应对重点": "练习可复核工作样本。"
+            "人群": "准备作品",
+            "应对重点": "避免把口径写成事实"
           },
           {
-            "人群": "在岗者",
-            "应对重点": "保留过程与失败记录。"
+            "人群": "接手任务",
+            "应对重点": "保留版本而不覆盖"
           },
           {
-            "人群": "管理者",
-            "应对重点": "先定权限和停止条件。"
+            "人群": "负责验收",
+            "应对重点": "有权人员锁正式结论"
           }
         ],
-        "answer": {
-          "$item": "labor-relations-specialists.ai-impact.ai-impact-table.2",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "answer": "ChatGPT 可起脱敏时间线和访谈提纲。劳动文件版本、证据效力及正式处理仍由授权人员确认。",
         "authority_links": [
           {
-            "来源": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "labor-relations-specialists.source-register.published.1"
-            },
-            "类型": "实际官方/研究来源",
-            "适用范围": "全球暴露非精确职业提效",
-            "链接": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "labor-relations-specialists.source-register.published.1"
-            }
+            "来源": "O*NET 职业任务档案",
+            "类型": "政府职业资料",
+            "适用范围": "美国职业职责与工作活动的对照。",
+            "链接": "https://www.onetonline.org/link/details/13-1075.00"
           },
           {
-            "来源": {
-              "$source": "nist-genai-profile",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "labor-relations-specialists.source-register.published.1"
-            },
-            "类型": "实际官方/研究来源",
-            "适用范围": "通用生成AI风险",
-            "链接": {
-              "$source": "nist-genai-profile",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "labor-relations-specialists.source-register.published.1"
-            }
+            "来源": "NIST AI 600-1",
+            "类型": "风险框架",
+            "适用范围": "生成式 AI 可能给出貌似可信的错误；须用独立信息验收。",
+            "链接": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
           },
           {
-            "来源": {
-              "$source": "onet-hot",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "labor-relations-specialists.source-register.published.1"
-            },
-            "类型": "实际官方/研究来源",
-            "适用范围": "招聘软件提及非AI采用",
-            "链接": {
-              "$source": "onet-hot",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "labor-relations-specialists.source-register.published.1"
-            }
+            "来源": "国际劳工组织｜生成式 AI 职业暴露",
+            "类型": "职业暴露模型",
+            "适用范围": "按任务做职业暴露估计，不能作岗位实际替代比例。",
+            "链接": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
           }
         ],
-        "difference_intro": {
-          "$item": "labor-relations-specialists.ai-impact.ai-impact-table.4",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "difference_intro": "只给批准的合成或脱敏材料；纠纷涉及私人经历、薪资、医疗或纪律资料时尊重访问范围。",
         "difference_rows": [
           {
-            "AI主要改变": "可试用信息整理，效果未实测",
-            "仍由人负责": "责任与授权",
-            "方向": "检索与文书辅助"
+            "AI主要改变": "整理双方陈述",
+            "仍由人负责": "避免把口径写成事实",
+            "方向": "访谈"
           },
           {
-            "AI主要改变": "可辅助检索与复盘，效果未实测",
-            "仍由人负责": "原始记录核对",
-            "方向": "事实与谈判判断"
+            "AI主要改变": "补文件缺项提示",
+            "仍由人负责": "保留版本而不覆盖",
+            "方向": "核档"
+          },
+          {
+            "AI主要改变": "起争议记录",
+            "仍由人负责": "有权人员锁正式结论",
+            "方向": "交接"
+          },
+          {
+            "AI主要改变": "记录变更与审核状态",
+            "仍由人负责": "拿签审证据核劳动争议时序及证据单的输出版本",
+            "方向": "交付记录"
           }
         ],
-        "evidence_intro": {
-          "$item": "labor-relations-specialists.ai-impact.ai-impact-table.3",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "evidence_intro": "工具当前能力和交付判断来自不同证据。技术原件可从入行区打开。",
         "evidence_rows": [
           {
-            "使用限制": "不是本职业采用或提效实测",
-            "来源": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "labor-relations-specialists.source-register.published.1"
-            },
-            "研究对象": "2025全球任务暴露",
-            "结论": "暴露不等岗位替代",
-            "链接": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "labor-relations-specialists.source-register.published.1"
-            }
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "O*NET 职业任务档案",
+            "研究对象": "政府职业资料",
+            "结论": "美国职业职责与工作活动的对照。",
+            "链接": "https://www.onetonline.org/link/details/13-1075.00"
           },
           {
-            "使用限制": "不授谈判代表或法律权限",
-            "来源": {
-              "$source": "nist-genai-profile",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "labor-relations-specialists.source-register.published.1"
-            },
-            "研究对象": "2024跨领域生成AI风险",
-            "结论": "防虚构、隐私风险与核验",
-            "链接": {
-              "$source": "nist-genai-profile",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "labor-relations-specialists.source-register.published.1"
-            }
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "NIST AI 600-1",
+            "研究对象": "风险框架",
+            "结论": "生成式 AI 可能给出貌似可信的错误；须用独立信息验收。",
+            "链接": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
           },
           {
-            "使用限制": "不是AI采用或熟练度",
-            "来源": {
-              "$source": "onet-hot",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "labor-relations-specialists.source-register.published.1"
-            },
-            "研究对象": "2025美国招聘帖软件提及",
-            "结论": "核软件提及口径",
-            "链接": {
-              "$source": "onet-hot",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "labor-relations-specialists.source-register.published.1"
-            }
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "国际劳工组织｜生成式 AI 职业暴露",
+            "研究对象": "职业暴露模型",
+            "结论": "按任务做职业暴露估计，不能作岗位实际替代比例。",
+            "链接": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
           }
         ],
         "heading": {
-          "$item": "labor-relations-specialists.ai-impact.ai-impact-table.1",
+          "$item": "labor-relations-specialists.display.ai_impact_table.registered",
           "block": "ai-impact",
           "copy_key": "career.item.ai-impact-table",
           "type": "prose"
         },
         "method_cards": [
           {
-            "含义": "先区分可辅助任务与最终责任。",
-            "概念": "任务能力"
+            "含义": "ChatGPT 可拟归类",
+            "概念": "候选草稿"
           },
           {
-            "含义": "技术演示不等于组织采用。",
-            "概念": "采用条件"
+            "含义": "后续争议被误判",
+            "概念": "出错信号"
           },
           {
-            "含义": "不能从任务暴露推导裁撤时间。",
-            "概念": "岗位结果"
+            "含义": "核版本及告知记录",
+            "概念": "复核动作"
           }
         ],
         "questions": [
           {
-            "回答": "不能从任务暴露推导岗位裁撤日期；本页不给出替代概率或时间表。",
-            "来源": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "labor-relations-specialists.source-register.published.1"
-            },
-            "链接": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "labor-relations-specialists.source-register.published.1"
-            },
-            "问题": "AI 会取代劳动关系专员岗位吗？"
+            "回答": "不能。工具说明和任务暴露研究无法估算国内本岗已经替代多少人。",
+            "来源": "本页任务复核",
+            "链接": null,
+            "问题": "能按工具说明估计国内本岗的替代份额吗？"
           },
           {
-            "回答": "不能。任务暴露、组织采用、生产率变化与岗位数量是四个不同测量对象，不能互相推导。",
-            "来源": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "labor-relations-specialists.source-register.published.1"
-            },
-            "链接": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "labor-relations-specialists.source-register.published.1"
-            },
-            "问题": "任务暴露能推导裁撤时间吗？"
+            "回答": "ChatGPT 可拟归类。",
+            "来源": "工具原件及任务分析",
+            "链接": null,
+            "问题": "最早可以让工具做哪步？"
           },
           {
-            "回答": "不能。事实认定、协议与法规解释、处理与谈判立场、对外承诺必须由有权限的人员负责。",
-            "来源": {
-              "$source": "nist-genai-profile",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "labor-relations-specialists.source-register.published.1"
-            },
-            "链接": {
-              "$source": "nist-genai-profile",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "labor-relations-specialists.source-register.published.1"
-            },
-            "问题": "AI 能替代协议解释与谈判判断吗？"
+            "回答": "后续争议被误判时要先暂停，逐项标来源和陈述。",
+            "来源": "入行区交付边界",
+            "链接": null,
+            "问题": "什么情况下先暂停？"
           }
         ],
-        "responsibility_intro": {
-          "$item": "labor-relations-specialists.ai-impact.ai-impact-table.5",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "responsibility_intro": "按来源和时间标每项证据，合理通知、归档、升级并经法律或劳动规则复核。",
         "responsibility_steps": [
           {
-            "步骤": "核对输入",
-            "说明": "确认来源、权限和版本。"
+            "步骤": "检查输入",
+            "说明": "逐项标来源和陈述"
           },
           {
-            "步骤": "限定任务",
-            "说明": "只在已知范围内辅助。"
+            "步骤": "验收产出",
+            "说明": "核版本及告知记录"
           },
           {
-            "步骤": "人工复核",
-            "说明": "责任人复核输出。"
+            "步骤": "决定交付",
+            "说明": "提交流程负责人核"
           },
           {
-            "步骤": "记录升级",
-            "说明": "暂停受影响输出或承诺并升级，同时继续获准调查和期限管理。"
+            "步骤": "追踪版本",
+            "说明": "拿签审证据核劳动争议时序及证据单的输出版本"
           }
         ],
         "risk_rows": [
           {
-            "为什么重要": "会放大错误结论。",
-            "控制方式": "核对原始材料。",
-            "风险": "错误输入"
+            "为什么重要": "后续争议被误判",
+            "控制方式": "逐项标来源和陈述",
+            "风险": "转述变事实"
           },
           {
-            "为什么重要": "会改变责任边界。",
-            "控制方式": "按授权链处理。",
-            "风险": "权限越界"
+            "为什么重要": "误用旧规则",
+            "控制方式": "核版本及告知记录",
+            "风险": "拿错生效日期"
           },
           {
-            "为什么重要": "可能遗漏例外。",
-            "控制方式": "保留人工判断。",
-            "风险": "自动化误读"
+            "为什么重要": "影响当事人权益",
+            "控制方式": "提交流程负责人核",
+            "风险": "调解越权承诺"
           }
         ],
         "task_rows": [
           {
-            "人的控制点": "核对原始记录与失败模式。",
-            "任务": "整理记录",
-            "工作方向": "检索与条款",
-            "当前变化": {
-              "$item": "labor-relations-specialists.ai-impact.ai-impact-table.7",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            }
+            "人的控制点": "避免把口径写成事实",
+            "任务": "整理双方陈述",
+            "工作方向": "访谈",
+            "当前变化": "ChatGPT 可拟归类"
           },
           {
-            "人的控制点": {
-              "$item": "labor-relations-specialists.ai-impact.ai-impact-table.8",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            },
-            "任务": "执行核心任务",
-            "工作方向": "事实与证据",
-            "当前变化": "辅助信息汇总"
+            "人的控制点": "保留版本而不覆盖",
+            "任务": "补文件缺项提示",
+            "工作方向": "核档",
+            "当前变化": "工具可标遗漏"
           },
           {
-            "人的控制点": "按法定授权和指挥链升级。",
-            "任务": "关键判断",
-            "工作方向": "谈判与记录",
-            "当前变化": "不作自动授权"
+            "人的控制点": "有权人员锁正式结论",
+            "任务": "起争议记录",
+            "工作方向": "交接",
+            "当前变化": "工具可改写摘要"
           },
           {
-            "人的控制点": "由责任人确认结论。",
-            "任务": "形成复盘记录",
-            "工作方向": "保密与授权",
-            "当前变化": "可能辅助整理"
+            "人的控制点": "拿签审证据核劳动争议时序及证据单的输出版本",
+            "任务": "记录变更与审核状态",
+            "工作方向": "交付记录",
+            "当前变化": "工具可整理版本与备注草稿"
           }
         ],
-        "transition": {
-          "$item": "labor-relations-specialists.ai-impact.ai-impact-table.6",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        }
+        "transition": "如果要比较一道实际工序，先留一版可追溯的劳动争议时序及证据单。"
       },
       "boundary_notice": [
         {
@@ -9667,125 +9724,81 @@
         "heading": "劳动关系专员的工作对象与 AI 边界"
       },
       "career_path_block": {
-        "boundary": "入口要求、执照、训练和最终责任由具体法域、机构或雇主核验。",
+        "boundary": "用题设和公开资料练习。雇主筛选、作品授权与对外交付按实际项目分别核对。",
         "competence_ladder": [
           {
-            "description": "核X三记录与v2/A2—A4。",
-            "stage": "输入核对"
+            "description": "争议受理、沟通和留痕",
+            "stage": "理解交付物"
           },
           {
-            "description": "1/3小时差异待核，暂算50与第5日期限分开。",
-            "stage": "过程控制"
+            "description": "口头调岗能不能记作双方同意",
+            "stage": "做一件可复核作品"
           },
           {
-            "description": "复核旧v1/40和无权80承诺的修订。",
-            "stage": "结果复盘"
+            "description": "不同地方案件适用条件",
+            "stage": "参与跨方评审"
           },
           {
-            "description": "真实代表、重大让步和签署须另核授权。",
-            "stage": "责任扩展"
+            "description": "台账、送达、劳动用工流程",
+            "stage": "承担完整交付"
           }
         ],
-        "direct_answer": {
-          "$item": "labor-relations-specialists.path.career-path-block.2",
-          "block": "path",
-          "copy_key": "career.item.career-path-block",
-          "type": "prose"
-        },
+        "direct_answer": "做一张合成争议时序，区分事实、单方陈述和文件冲突。带问题去问用工形式和调解权限。",
+        "entry_heading": "先做一次纸面验收",
         "heading": {
-          "$item": "labor-relations-specialists.path.career-path-block.1",
+          "$item": "labor-relations-specialists.display.career_path_block.registered",
           "block": "path",
           "copy_key": "career.item.career-path-block",
           "type": "prose"
         },
         "locale_requirements": {
-          "credential_boundary": {
-            "$item": "labor-relations-specialists.path.career-path-block.4",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          },
-          "jurisdiction": "中国大陆 / 美国（联邦与州分层）",
-          "summary": {
-            "$item": "labor-relations-specialists.path.career-path-block.3",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          }
+          "credential_boundary": "学历、岗位授权和作品能力分开看。",
+          "jurisdiction": "中国大陆岗位。",
+          "summary": "一页劳动争议时序及证据单足以开始，保留修改记录。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "bls-labor-relations",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "labor-relations-specialists.source-register.published.1"
-            },
-            "id": "labor-relations-specialists.review.bls-labor-relations",
-            "label": {
-              "$source": "bls-labor-relations",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "labor-relations-specialists.source-register.published.1"
-            },
-            "scope": "美国教育经验及认证"
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_0abfdd261c03417b949df19d869add8d.html",
+            "id": "b9-labor-contract-update",
+            "label": "市场监管总局｜中华人民共和国劳动合同法",
+            "scope": "第 35 条对照协商一致和书面变更。课堂案例无已证协商或履行。"
           },
           {
-            "href": {
-              "$source": "cn-labor-contract-law",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "labor-relations-specialists.source-register.published.1"
-            },
-            "id": "labor-relations-specialists.review.cn-labor-contract-law",
-            "label": {
-              "$source": "cn-labor-contract-law",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "labor-relations-specialists.source-register.published.1"
-            },
-            "scope": "中国集体协商与生效程序"
+            "href": "https://rsj.gz.gov.cn/zcfg/flfg/content/post_7993971.html",
+            "id": "b6-arbitration",
+            "label": "广州市人社局｜中华人民共和国劳动争议调解仲裁法",
+            "scope": "第 2、5 条说明争议与调解、仲裁等程序。 工单中的输入值为教学合成。"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "labor-relations-specialists.source-register.published.1"
-            },
-            "id": "labor-relations-specialists.review.onet-details",
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "labor-relations-specialists.source-register.published.1"
-            },
-            "scope": "调查条款谈判与记录"
+            "href": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_d9aa750028b14b99a776cb93726a360d.html",
+            "id": "b6-labor",
+            "label": "市场监管总局｜中华人民共和国劳动法",
+            "scope": "工作时间、劳动报酬和争议处理基本条款。"
           },
           {
-            "href": {
-              "$source": "suzhou-labor-aux-2026",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "labor-relations-specialists.source-register.published.1"
-            },
-            "id": "labor-relations-specialists.review.suzhou-labor-aux-2026",
-            "label": {
-              "$source": "suzhou-labor-aux-2026",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "labor-relations-specialists.source-register.published.1"
-            },
-            "scope": "地区历史辅助岗非授权"
+            "href": "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm",
+            "id": "b6-privacy",
+            "label": "中央网信办｜中华人民共和国个人信息保护法",
+            "scope": "处理个人资料的权限与必要性。"
+          },
+          {
+            "href": "https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview",
+            "id": "b6-chatgpt",
+            "label": "OpenAI｜ChatGPT 功能说明",
+            "scope": "起草与分析能力及其工作边界，交付需人工对照原证。"
+          },
+          {
+            "href": "https://www.court.gov.cn/zixun/xiangqing/282121.html",
+            "id": "b9-labor-judicial-rule",
+            "label": "最高人民法院｜劳动争议司法解释（一）",
+            "scope": "第 43 条说明具有协商一致及超过一个月实际履行等条件时，不能仅因缺书面主张无效。"
+          },
+          {
+            "href": "https://www.mohrss.gov.cn/xxgk2020/fdzdgknr/rcrs_4225/jnrc/202112/W020211227626908327989.pdf",
+            "id": "b9-labor-professional-standard",
+            "label": "人社部｜劳动关系协调员国家职业技能标准",
+            "scope": "劳动标准、劳动合同管理、劳动争议处理的训练范围。"
           }
         ],
         "tracks": [
@@ -9793,123 +9806,103 @@
             "id": "entry-and-support",
             "stages": [
               {
-                "credentials": "按目标法域岗位与代表程序核，培训证书不授签署或付款权。",
-                "next_moves": {
-                  "$item": "labor-relations-specialists.path.career-path-block.7",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "readiness_evidence": {
-                  "$item": "labor-relations-specialists.path.career-path-block.6",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "responsibility": {
-                  "$item": "labor-relations-specialists.path.career-path-block.5",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "role": "X事实条款期限练习"
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "争议受理、沟通和留痕",
+                "role": "理解交付物"
               },
               {
-                "credentials": "按目标法域岗位与代表程序核，培训证书不授签署或付款权。",
-                "next_moves": {
-                  "$item": "labor-relations-specialists.path.career-path-block.8",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "readiness_evidence": "以X四作品说明事实、版本、期限与权限；真实经历用获准可核记录。",
-                "responsibility": "核目标岗位教育、经验与组织授权，监督下调查草拟。",
-                "role": "经历与入口核对"
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "情绪和处理时限并存",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": "按目标法域岗位与代表程序核，培训证书不授签署或付款权。",
-                "next_moves": "核具体岗位要求及受托范围，在批准后承担相应职责。",
-                "readiness_evidence": "以X四作品说明事实、版本、期限与权限；真实经历用获准可核记录。",
-                "responsibility": "核目标岗位教育、经验与组织授权，监督下调查草拟。",
-                "role": "监督下调查及草拟"
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "愿长期协调",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": "按目标法域岗位与代表程序核，培训证书不授签署或付款权。",
-                "next_moves": "核具体岗位要求及受托范围，在批准后承担相应职责。",
-                "readiness_evidence": "以X四作品说明事实、版本、期限与权限；真实经历用获准可核记录。",
-                "responsibility": "核目标岗位教育、经验与组织授权，监督下调查草拟。",
-                "role": "申请与授权核验"
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责员工关系交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": "入口与支持"
+            "title": "员工关系"
           },
           {
             "id": "independent-casework",
             "stages": [
               {
-                "credentials": "按目标法域岗位与代表程序核，培训证书不授签署或付款权。",
-                "next_moves": "核具体岗位要求及受托范围，在批准后承担相应职责。",
-                "readiness_evidence": "以X四作品说明事实、版本、期限与权限；真实经历用获准可核记录。",
-                "responsibility": "核三记录、版本与程序时限，履行具体岗位授权。",
-                "role": "申诉调查"
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "合同、规章制度和抽查",
+                "role": "理解交付物"
               },
               {
-                "credentials": "按目标法域岗位与代表程序核，培训证书不授签署或付款权。",
-                "next_moves": "核具体岗位要求及受托范围，在批准后承担相应职责。",
-                "readiness_evidence": "以X四作品说明事实、版本、期限与权限；真实经历用获准可核记录。",
-                "responsibility": "核三记录、版本与程序时限，履行具体岗位授权。",
-                "role": "协议解释与执行"
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "不同地方案件适用条件",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": "按目标法域岗位与代表程序核，培训证书不授签署或付款权。",
-                "next_moves": "核具体岗位要求及受托范围，在批准后承担相应职责。",
-                "readiness_evidence": "以X四作品说明事实、版本、期限与权限；真实经历用获准可核记录。",
-                "responsibility": "核三记录、版本与程序时限，履行具体岗位授权。",
-                "role": "谈判支持"
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "会查法规和材料",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": "按目标法域岗位与代表程序核，培训证书不授签署或付款权。",
-                "next_moves": "核具体岗位要求及受托范围，在批准后承担相应职责。",
-                "readiness_evidence": "以X四作品说明事实、版本、期限与权限；真实经历用获准可核记录。",
-                "responsibility": "核三记录、版本与程序时限，履行具体岗位授权。",
-                "role": "流程时限复核"
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责用工合规交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": "独立承办"
+            "title": "用工合规"
           },
           {
             "id": "expanded-representation",
             "stages": [
               {
-                "credentials": "按目标法域岗位与代表程序核，培训证书不授签署或付款权。",
-                "next_moves": "核具体岗位要求及受托范围，在批准后承担相应职责。",
-                "readiness_evidence": "以X四作品说明事实、版本、期限与权限；真实经历用获准可核记录。",
-                "responsibility": "扩大代表、让步及管理责任须另有授权与证据。",
-                "role": "受托代表范围"
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "事实、争点和材料交接",
+                "role": "理解交付物"
               },
               {
-                "credentials": "按目标法域岗位与代表程序核，培训证书不授签署或付款权。",
-                "next_moves": "核具体岗位要求及受托范围，在批准后承担相应职责。",
-                "readiness_evidence": "以X四作品说明事实、版本、期限与权限；真实经历用获准可核记录。",
-                "responsibility": "扩大代表、让步及管理责任须另有授权与证据。",
-                "role": "重大让步与审批"
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "协调与正式判断分开",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": "按目标法域岗位与代表程序核，培训证书不授签署或付款权。",
-                "next_moves": "核具体岗位要求及受托范围，在批准后承担相应职责。",
-                "readiness_evidence": "以X四作品说明事实、版本、期限与权限；真实经历用获准可核记录。",
-                "responsibility": "扩大代表、让步及管理责任须另有授权与证据。",
-                "role": "培训与团队协作"
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "擅长中立提问",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": "按目标法域岗位与代表程序核，培训证书不授签署或付款权。",
-                "next_moves": "核具体岗位要求及受托范围，在批准后承担相应职责。",
-                "readiness_evidence": "以X四作品说明事实、版本、期限与权限；真实经历用获准可核记录。",
-                "responsibility": "扩大代表、让步及管理责任须另有授权与证据。",
-                "role": "管理及治理准备"
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责调解支持交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": "扩大代表权限"
+            "title": "调解支持"
           }
         ]
       },
@@ -9918,134 +9911,46 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": {
-              "$item": "labor-relations-specialists.profile.career-quick-answers-block.8",
-              "block": "profile",
-              "copy_key": "career.item.career-quick-answers-block",
-              "type": "prose"
-            },
+            "answer": "主要交争议受理、沟通和留痕。",
             "key": "qa3",
-            "question": "怎样试做劳动关系协调工作？",
+            "question": "每天要交什么？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "对象",
+                  "label": "交接重点",
                   "secondary_value": null,
-                  "value": "员工申诉与争议、劳动合同与集体协议、劳动法规与程序规则"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "输入",
-                  "secondary_value": null,
-                  "value": "事实材料与证人陈述、合同与协议条款、适用法律与时限"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "交付",
-                  "secondary_value": null,
-                  "value": "受理与调查记录、条款分析、谈判与调解记录、处理说明"
+                  "value": "情绪和处理时限并存"
                 }
               ]
             }
           },
           {
-            "answer": {
-              "$item": "labor-relations-specialists.profile.career-quick-answers-block.9",
-              "block": "profile",
-              "copy_key": "career.item.career-quick-answers-block",
-              "type": "prose"
-            },
+            "answer": "把绩效和保证合同款分开，查款项触发日期。",
             "key": "qa2",
-            "question": "协调、代理和作出裁决有什么区别？",
+            "question": "怎样核一份录用报价？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "闭环",
+                  "label": "定级证据",
                   "secondary_value": null,
-                  "value": "事实、条款、程序与记录"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤一",
-                  "secondary_value": null,
-                  "value": "受理并核实事实"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤二",
-                  "secondary_value": null,
-                  "value": "核对合同与协议条款"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤三",
-                  "secondary_value": null,
-                  "value": "识别适用法律与时限"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤四",
-                  "secondary_value": null,
-                  "value": "形成处理或谈判方案"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤五",
-                  "secondary_value": null,
-                  "value": "记录并按授权沟通"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤六",
-                  "secondary_value": null,
-                  "value": "复核并升级"
+                  "value": "本人贡献、复核和交件记录"
                 }
               ]
             }
           },
           {
-            "answer": "岗位录用、代表权限与对外承诺权限仍由具体雇主与授权链核验；学历、证书、录用、组织授权与谈判权限是不同状态。",
+            "answer": "选一件小作品，把第一次未通过的原因写清。",
             "key": "qa1",
-            "question": "资格边界是什么？",
+            "question": "用什么看看能否继续？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "边界",
+                  "label": "可保存的记录",
                   "secondary_value": null,
-                  "value": "需独立核验"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "法域",
-                  "secondary_value": null,
-                  "value": "按适用规则确认"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "机构",
-                  "secondary_value": null,
-                  "value": "按组织制度确认"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "训练",
-                  "secondary_value": null,
-                  "value": "按岗位要求确认"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "责任",
-                  "secondary_value": null,
-                  "value": "由责任人确认"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "证据",
-                  "secondary_value": null,
-                  "value": "保留可复核记录"
+                  "value": "劳动争议时序及证据单"
                 }
               ]
             }
@@ -10054,113 +9959,93 @@
         "schema_version": "career.quick_answers.v1"
       },
       "career_risk_cards": {
-        "boundary": "最终处置由适用法域、机构授权链和责任人确定。",
+        "boundary": "超出当前权限的变更交给责任人确认。",
         "context_links": [
           {
             "href": "#career-visual-group-risk",
             "label": "查看风险模块"
           }
         ],
-        "direct_answer": "风险必须按触发、后果、控制和升级边界处理。",
-        "evidence_scope": "依据本职业研究输入和来源注册表，不能跨法域外推。",
-        "heading": "劳动关系专员的工作风险与边界",
+        "direct_answer": "后续争议被误判。",
+        "evidence_scope": "依据可见交付和复核记录判断风险。",
+        "heading": {
+          "$item": "labor-relations-specialists.display.career_risk_cards.registered",
+          "block": "risk",
+          "copy_key": "career.item.career-risk-cards",
+          "type": "prose"
+        },
         "risks": [
           {
-            "affected_roles": "劳动关系专员",
-            "consequence": "可能违背受托责任、损害程序及记录可信度。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "后续争议被误判",
             "evidence_refs": [
               "labor-relations-specialists.review.bls-labor-relations",
               "labor-relations-specialists.review.cn-labor-contract-law"
             ],
             "id": "risk-1",
-            "mitigation": "说明角色与权限，如实核事实，按制度申报并处理冲突；合法一方代表或单方联系不一概禁止。",
-            "scenario": "未说明管理层/员工代表或调解身份，未申报与当事人的利益冲突。",
-            "title": {
-              "$item": "labor-relations-specialists.risk.career-risk-cards.1",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "逐项标来源和陈述",
+            "scenario": "转述变事实发生时",
+            "title": "转述变事实"
           },
           {
-            "affected_roles": "劳动关系专员",
-            "consequence": "可能侵犯员工权益并违反保密约定。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "误用旧规则",
             "evidence_refs": [
               "labor-relations-specialists.review.onet-details",
               "labor-relations-specialists.review.cn-labor-contract-law"
             ],
             "id": "risk-2",
-            "mitigation": "按最小必要使用、限定系统与范围、留存处理记录。",
-            "scenario": "员工个人信息、申诉材料或谈判信息在未授权范围内处理、共享或外发。",
-            "title": {
-              "$item": "labor-relations-specialists.risk.career-risk-cards.2",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "核版本及告知记录",
+            "scenario": "拿错生效日期发生时",
+            "title": "拿错生效日期"
           },
           {
-            "affected_roles": "劳动关系专员",
-            "consequence": "可能造成程序瑕疵与权利受损。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "影响当事人权益",
             "evidence_refs": [
               "labor-relations-specialists.review.onet-details",
               "labor-relations-specialists.review.cn-labor-contract-law"
             ],
             "id": "risk-3",
-            "mitigation": "核对程序步骤与时限、保留送达与记录凭证、必要时请示或转交。",
-            "scenario": "申诉、调解或仲裁步骤缺失、时限计算错误或记录不完整。",
-            "title": {
-              "$item": "labor-relations-specialists.risk.career-risk-cards.3",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "提交流程负责人核",
+            "scenario": "调解越权承诺发生时",
+            "title": "调解越权承诺"
           },
           {
-            "affected_roles": "劳动关系专员",
-            "consequence": "可能造成处理错误与后续争议。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "版本变化传不到下游",
             "evidence_refs": [
               "labor-relations-specialists.review.onet-details",
               "labor-relations-specialists.review.cn-labor-contract-law"
             ],
             "id": "risk-4",
-            "mitigation": "核对合同与协议原文与最新版本、标注不确定之处、必要时请法律专业支持。",
-            "scenario": "引用过期条款、误读集体协议或劳动法规。",
-            "title": {
-              "$item": "labor-relations-specialists.risk.career-risk-cards.4",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "对照交件包、审签与最新版",
+            "scenario": "工序交接发生时",
+            "title": "工序交接"
           },
           {
-            "affected_roles": "劳动关系专员",
-            "consequence": "可能造成组织损失与责任不清。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "修改工时或权限超过约定",
             "evidence_refs": [
               "labor-relations-specialists.review.onet-details",
               "labor-relations-specialists.review.cn-labor-contract-law"
             ],
             "id": "risk-5",
-            "mitigation": "明确授权范围与审批流程、重大让步先取得批准、保留谈判记录。",
-            "scenario": "在谈判或沟通中作出超出授权的承诺或让步。",
-            "title": {
-              "$item": "labor-relations-specialists.risk.career-risk-cards.5",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "先计改动范围后找负责人批准",
+            "scenario": "范围追加发生时",
+            "title": "范围追加"
           },
           {
-            "affected_roles": "劳动关系专员",
-            "consequence": "可能越过程序与授权边界。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "只能展示草稿，无法复核实际结果",
             "evidence_refs": [
               "labor-relations-specialists.review.onet-details",
               "labor-relations-specialists.review.cn-labor-contract-law"
             ],
             "id": "risk-6",
-            "mitigation": "暂停受影响的结论或承诺、记录待核与授权问题并升级；继续获准调查和期限管理，不能以存疑为由放弃程序时限。",
-            "scenario": "事实存疑、涉及利益冲突或授权不清时仍继续推进。",
-            "title": "授权与记录风险"
+            "mitigation": "补原始记录才继续交付",
+            "scenario": "证据缺口发生时",
+            "title": "证据缺口"
           }
         ],
         "schema_version": "career.work_risk.v1",
@@ -10181,7 +10066,7 @@
               "field": "name",
               "item": "labor-relations-specialists.source-register.published.1"
             },
-            "scope": "代表一方与职责"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": {
@@ -10199,7 +10084,7 @@
               "field": "name",
               "item": "labor-relations-specialists.source-register.published.1"
             },
-            "scope": "调查条款谈判与记录"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": {
@@ -10217,7 +10102,7 @@
               "field": "name",
               "item": "labor-relations-specialists.source-register.published.1"
             },
-            "scope": "中国制度及集体合同程序"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": {
@@ -10235,185 +10120,100 @@
               "field": "name",
               "item": "labor-relations-specialists.source-register.published.1"
             },
-            "scope": "生成内容虚构与隐私风险"
+            "scope": "任务、风险或工作制度对照。"
           }
         ]
       },
       "career_snapshot_primary_locale": {
+        "callout": "比待遇时先锁劳动合同主体，再算保证收入、变量和兑现日期。",
         "salary": {
           "bls_table": [
             {
-              "指标": "中国大陆薪资口径",
-              "数值": "暂无安全数值",
-              "说明": "有界检索未建立安全映射。"
+              "指标": "单位行业",
+              "数值": "租赁和商务服务业",
+              "说明": "先核用人单位的登记主业，再选择可比统计行。"
             },
             {
-              "指标": "中国大陆薪资口径",
-              "数值": "暂无安全数值",
-              "说明": "有界检索未建立安全映射。"
+              "指标": "资料期",
+              "数值": "2025 年，2026 年 5 月 15 日发布。",
+              "说明": "用表 2 和表 5 区分城镇非私营与私营单位。"
             },
             {
-              "指标": "中国大陆薪资口径",
-              "数值": "暂无安全数值",
-              "说明": "有界检索未建立安全映射。"
+              "指标": "比较口径",
+              "数值": "税前工资总额，单位为元/年。",
+              "说明": "核发放月份、绩效与补贴，分开计算保底和变量。"
             }
           ],
-          "china_ai_row": {
-            "$item": "labor-relations-specialists.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "labor-relations-specialists.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
+          "china_ai_row": "工具能否提速由作品验收；实际报价由岗位职责和报酬条款决定。",
+          "china_class_row": "所属行业按用人单位主业归类",
           "china_edu_table": [
             {
-              "学历段": "证据不足：未建立安全映射（大专）",
-              "岗位方向": "按雇主与主管部门规定核验",
-              "说明": "不使用代理数字。"
+              "学历段": "按招聘要求",
+              "岗位方向": "员工关系",
+              "说明": "争议受理、沟通和留痕"
             },
             {
-              "学历段": "证据不足：未建立安全映射（本科）",
-              "岗位方向": "按雇主与主管部门规定核验",
-              "说明": "不使用代理数字。"
+              "学历段": "按招聘要求",
+              "岗位方向": "用工合规",
+              "说明": "合同、规章制度和抽查"
             },
             {
-              "学历段": "证据不足：未建立安全映射（硕士）",
-              "岗位方向": "按雇主与主管部门规定核验",
-              "说明": "不使用代理数字。"
+              "学历段": "按招聘要求",
+              "岗位方向": "调解支持",
+              "说明": "事实、争点和材料交接"
             },
             {
-              "学历段": "证据不足：未建立安全映射（其他）",
-              "岗位方向": "按具体雇主要求核验",
-              "说明": "不使用代理数字。"
+              "学历段": "按招聘要求",
+              "岗位方向": "劳动事务运营",
+              "说明": "台账、送达、劳动用工流程"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "租赁和商务服务业（行业门类，仅作为代理参考）",
-              "需求": "暂无安全数值"
+              "行业": "租赁和商务服务业",
+              "需求": "受雇行业参照，依单位实际登记的主业核对。"
             },
             {
-              "行业": "公共管理、社会保障和社会组织（行业门类，仅作代理参考）",
-              "需求": "暂无安全数值"
+              "行业": "绩效核定",
+              "需求": "问清回款、时点和书面条件，避免把上限加进保底。"
             },
             {
-              "行业": "其他未单列行业",
-              "需求": "暂无安全数值"
+              "行业": "绩效与其他收入",
+              "需求": "按合同逐项核兑现条件。"
             }
           ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "onet-summary",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "labor-relations-specialists.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "onet-summary",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "labor-relations-specialists.source-register.published.1"
-              },
-              "；",
-              {
-                "$source": "bls-labor-relations",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "labor-relations-specialists.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "bls-labor-relations",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "labor-relations-specialists.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_name_row": {
-            "$item": "labor-relations-specialists.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "有界检索未建立安全数值；本项不是起薪、到手收入或个人报价。",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "labor-relations-specialists.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "labor-relations-specialists.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "中国大陆口径与美国、全球及具体单位分开，不能跨市场拼接。",
+          "china_intl": "美国区另列当地统计口径和数据期。",
+          "china_name_row": "大陆录用报价",
+          "china_open": "企业岗核底薪、年终和跨区责任；服务机构另问项目工时、驻点和回款条件。专业资格或工作经验按雇主查。",
+          "china_open_note": "比较处理员工规模、重大争议参与、独立复核和政策维护职责，拿书面结案或复盘验最终级别。",
+          "china_ref": "国家统计局表2、表5｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "china_salary_note": "2025 年我国租赁和商务服务业城镇非私营／私营单位税前年均 110,162／68,919 元。本岗全国工资分布待核。",
           "china_salary_table": [
             {
-              "城市/区间": "证据不足：未建立安全映射",
-              "月薪参考": "暂无安全数值"
+              "城市/区间": "城镇非私营单位行业均值",
+              "年工资参照（行业/岗位大类）": {
+                "$fact": "batch9-nbs-public-2025",
+                "field": "display_value"
+              }
             },
             {
-              "城市/区间": "证据不足：未建立安全映射",
-              "月薪参考": "暂无安全数值"
+              "城市/区间": "城镇私营单位行业均值",
+              "年工资参照（行业/岗位大类）": {
+                "$fact": "batch9-nbs-private-2025",
+                "field": "display_value"
+              }
             },
             {
-              "城市/区间": "证据不足：未建立安全映射",
-              "月薪参考": "暂无安全数值"
+              "城市/区间": "全国职业级工资",
+              "年工资参照（行业/岗位大类）": "缺统一可比的职业分位表"
             }
           ],
-          "china_soc_row": {
-            "$item": "labor-relations-specialists.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "labor-relations-specialists.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "labor-relations-specialists.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
+          "china_soc_row": "全国职业分位待核",
+          "sources_note": "行业均值包括各类从业人员。稿费、项目收入及特定录用报价需单独取证。",
           "ui": {
-            "ai_heading": "AI 与薪资判断边界",
-            "driver_heading": "影响因素",
-            "official_heading": "官方统计口径",
+            "ai_heading": "自动化后的复核责任",
+            "driver_heading": "待遇与岗级怎么核",
+            "official_heading": "大陆行业工资参照",
             "scenario_caption": "本情景仅用于说明口径，不是个人报价。",
             "scenario_heading": "情景化参考",
             "scenario_interpretation_label": "解释",
@@ -10465,322 +10265,42 @@
           {
             "指标": "薪资 · 10 分位",
             "数值": "50,490 美元/年（第 10 分位）",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "labor-relations-specialists.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "labor-relations-specialists.source-register.published.1"
-                },
-                "；",
-                {
-                  "$source": "bls-oews-methods",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "labor-relations-specialists.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "bls-oews-methods",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "labor-relations-specialists.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "该行用于读受雇者工资分布。"
           },
           {
             "指标": "薪资 · 25 分位",
             "数值": "71,920 美元/年（第 25 分位）",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "labor-relations-specialists.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "labor-relations-specialists.source-register.published.1"
-                },
-                "；",
-                {
-                  "$source": "bls-oews-methods",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "labor-relations-specialists.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "bls-oews-methods",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "labor-relations-specialists.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "低端分位是观察值。"
           },
           {
             "指标": "薪资 · 中位数",
             "数值": "95,420 美元/年（中位数）",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "labor-relations-specialists.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "labor-relations-specialists.source-register.published.1"
-                },
-                "；",
-                {
-                  "$source": "bls-oews-methods",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "labor-relations-specialists.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "bls-oews-methods",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "labor-relations-specialists.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "分位来自当期发布。"
           },
           {
             "指标": "薪资 · 75 分位",
             "数值": "123,420 美元/年（第 75 分位）",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "labor-relations-specialists.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "labor-relations-specialists.source-register.published.1"
-                },
-                "；",
-                {
-                  "$source": "bls-oews-methods",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "labor-relations-specialists.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "bls-oews-methods",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "labor-relations-specialists.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "分位须按统计群体理解。"
           },
           {
             "指标": "薪资 · 90 分位",
             "数值": "156,180 美元/年（第 90 分位）",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "labor-relations-specialists.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "labor-relations-specialists.source-register.published.1"
-                },
-                "；",
-                {
-                  "$source": "bls-oews-methods",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "labor-relations-specialists.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "bls-oews-methods",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "labor-relations-specialists.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "高端分位不能替个人报价。"
           },
           {
             "指标": "就业 · 规模",
             "数值": "66,300人（2025年）",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-trends",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "labor-relations-specialists.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-trends",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "labor-relations-specialists.source-register.published.1"
-                },
-                "；",
-                {
-                  "$source": "bls-labor-relations",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "labor-relations-specialists.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "bls-labor-relations",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "labor-relations-specialists.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "就业人数和受雇工资分母不同。"
           },
           {
             "指标": "就业 · 增长",
             "数值": "+2.1%（2025—2035）",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-trends",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "labor-relations-specialists.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-trends",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "labor-relations-specialists.source-register.published.1"
-                },
-                "；",
-                {
-                  "$source": "bls-labor-relations",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "labor-relations-specialists.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "bls-labor-relations",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "labor-relations-specialists.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "预测描述未来区间。"
           },
           {
             "指标": "就业 · 空缺",
             "数值": "4,800个/年（2025—2035）",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-trends",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "labor-relations-specialists.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-trends",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "labor-relations-specialists.source-register.published.1"
-                },
-                "；",
-                {
-                  "$source": "bls-labor-relations",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "labor-relations-specialists.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "bls-labor-relations",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "labor-relations-specialists.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "空缺包括替换需求。"
           }
         ],
         "boundary": "美国精确职业与父级或代理口径必须分开；具体统计范围以来源标注为准，未取得的分位不等于零。",
@@ -10907,12 +10427,7 @@
           }
         ]
       },
-      "definition_block": {
-        "$item": "labor-relations-specialists.profile.definition-block.1",
-        "block": "profile",
-        "copy_key": "career.item.definition-block",
-        "type": "prose"
-      },
+      "definition_block": "劳动关系专员维护劳动用工台账、沟通记录与争议证据，协助调解或合规复核，判断权限由机构和程序决定。",
       "faq_block": {
         "items": {
           "$item": "labor-relations-specialists.sources.faq.1",
@@ -10922,34 +10437,14 @@
         }
       },
       "fermat_decision_card": {
-        "caveat": {
-          "$item": "labor-relations-specialists.quick-decision.fermat-decision-card.1",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "summary": {
-          "$item": "labor-relations-specialists.quick-decision.fermat-decision-card.2",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "title": "劳动关系专员适合什么样的人？"
+        "caveat": "用实际工作习惯观察自己对这个岗位的兴趣。",
+        "summary": "读完后用纸笔交一次劳动争议时序及证据单。",
+        "title": "先试一次再选方向"
       },
       "fit_decision_checklist": {
-        "boundary": "这是工作样本核对，不是人格诊断或录用结论。",
-        "how": {
-          "$item": "labor-relations-specialists.quick-decision.fermat-decision-card.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "labor-relations-specialists.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "boundary": "长期处理重回沟通、情绪和时点，一句话也可能改变理解。若不愿面对冲突、只想管系统，先看 HR 运营。",
+        "how": "按入行区四分表核三项证据能证明什么、争议交谁。",
+        "suit": "能听争议双方讲完，查当天的文件与告知记录，然后给清楚的待核答复。"
       },
       "hero": {
         "h1": {
@@ -10958,9 +10453,7 @@
         "quick_answer": {
           "$subject": "summary"
         },
-        "title": {
-          "$subject": "name"
-        }
+        "title": "劳动关系专员做什么？争议一来先查哪份证据"
       },
       "market_signal_card": {
         "context_links": [
@@ -10969,12 +10462,7 @@
             "label": "查看市场信号"
           }
         ],
-        "direct_answer": {
-          "$item": "labor-relations-specialists.market-signals.market-signal-card.2",
-          "block": "market-signals",
-          "copy_key": "career.item.market-signal-card",
-          "type": "prose"
-        },
+        "direct_answer": "处理结果要和备料分开。",
         "heading": {
           "$item": "labor-relations-specialists.market-signals.market-signal-card.1",
           "block": "market-signals",
@@ -11271,43 +10759,28 @@
             "watchout": "作品和测评不授资格、代表或付款权限。"
           }
         ],
-        "boundary": "RIASEC、人格和能力工具不能替代资格、医疗、安全或雇主判断。",
-        "direct_answer": {
-          "$item": "labor-relations-specialists.fit.riasec-fit-block.2",
-          "block": "fit",
-          "copy_key": "career.item.riasec-fit-block",
-          "type": "prose"
-        },
+        "boundary": "兴趣量表描述偏好。作品、岗位分工和招聘条件需要各自判断。",
+        "direct_answer": "从反复要做的工序判断自己愿不愿意继续。",
         "directions": [
           {
-            "direction": "事实调查与证据核对",
-            "fit_signals": "愿意按程序调查并记录事实依据。",
-            "watchouts": "依据不足须补充或升级。"
+            "direction": "员工关系",
+            "fit_signals": "愿长期协调",
+            "watchouts": "情绪和处理时限并存"
           },
           {
-            "direction": "合同与协议分析",
-            "fit_signals": "愿意核对合同与协议原文与最新版本。",
-            "watchouts": "过期条款不得沿用。"
+            "direction": "用工合规",
+            "fit_signals": "会查法规和材料",
+            "watchouts": "不同地方案件适用条件"
           },
           {
-            "direction": "冲突处理与沟通",
-            "fit_signals": "能在冲突情境下保持程序纪律与克制。",
-            "watchouts": "明确一方代表或调解身份，合法单方接触不一概禁止；不越权承诺。"
+            "direction": "调解支持",
+            "fit_signals": "擅长中立提问",
+            "watchouts": "协调与正式判断分开"
           },
           {
-            "direction": "程序与时限管理",
-            "fit_signals": "愿意核对申诉与仲裁步骤与时限。",
-            "watchouts": "时限错误会造成权利受损。"
-          },
-          {
-            "direction": "信息与保密",
-            "fit_signals": "愿意按最小必要处理员工与谈判信息。",
-            "watchouts": "信息保护要求按制度与法律。"
-          },
-          {
-            "direction": "授权与记录",
-            "fit_signals": "愿意在授权范围内处理并保留记录。",
-            "watchouts": "超出授权须先取得批准。"
+            "direction": "劳动事务运营",
+            "fit_signals": "喜欢核版本",
+            "watchouts": "处理结果要和备料分开"
           }
         ],
         "heading": {
@@ -11318,69 +10791,54 @@
         },
         "questions": [
           {
-            "answer": "比较X调查、条款、谈判草拟偏好。",
-            "question": "喜欢哪些任务？"
+            "answer": "争议受理、沟通和留痕。",
+            "question": "开工时最关心哪件事？"
           },
           {
-            "answer": "纸面不模拟真实冲突负荷，记录用时。",
-            "question": "能否承受工作节奏？"
+            "answer": "不同地方案件适用条件。",
+            "question": "第二条方向有什么不同？"
           },
           {
-            "answer": "三记录与版本、假设可追溯。",
-            "question": "是否愿意记录过程？"
+            "answer": "按入行区工单交一次验收单。",
+            "question": "怎么了解日常压力？"
           },
           {
-            "answer": "差异待核，保程序期限。",
-            "question": "能否在不确定时升级？"
+            "answer": "会查法规和材料。",
+            "question": "什么人会喜欢第二条线？"
           },
           {
-            "answer": "管理层支持可联系一方但无签/付款权。",
-            "question": "是否理解授权边界？"
+            "answer": "核版本及告知记录。",
+            "question": "碰到差错先做什么？"
           },
           {
-            "answer": "保留旧v1和80承诺修订。",
-            "question": "能否复盘失败？"
+            "answer": "纸面结果用于选择要不要继续练。",
+            "question": "纸面结果能说明什么？"
           },
           {
-            "answer": "交四作品且相互一致。",
-            "question": "是否有可观察交付？"
+            "answer": "整理一次事实、争点和材料交接，写一项怎么复核。",
+            "question": "第三条方向适合怎样练？"
           },
           {
-            "answer": "完成七日后核真实岗位资格和代表授权。",
-            "question": "下一步试验是什么？"
+            "answer": "喜欢核版本。",
+            "question": "什么人会喜欢第四条线？"
           }
         ],
         "schema_version": "career.fit_decision_center.v1",
         "signals": [
           {
-            "body": {
-              "$item": "labor-relations-specialists.fit.riasec-fit-block.3",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            },
+            "body": "愿长期协调。",
             "id": "fit",
             "label": "积极信号",
             "tone": "positive"
           },
           {
-            "body": {
-              "$item": "labor-relations-specialists.fit.riasec-fit-block.4",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            },
+            "body": "后续争议被误判。",
             "id": "caution",
             "label": "谨慎条件",
             "tone": "caution"
           },
           {
-            "body": {
-              "$item": "labor-relations-specialists.fit.riasec-fit-block.5",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            },
+            "body": "完成纸面验收后挑一个工序继续练。",
             "id": "experiment",
             "label": "试验动作",
             "tone": "action"
@@ -11402,7 +10860,7 @@
               "field": "name",
               "item": "labor-relations-specialists.source-register.published.1"
             },
-            "usage": "官方ECS"
+            "usage": "核工作任务。"
           },
           {
             "href": {
@@ -11419,7 +10877,7 @@
               "field": "name",
               "item": "labor-relations-specialists.source-register.published.1"
             },
-            "usage": "调查/谈判职责与工作情境"
+            "usage": "核工作环境。"
           },
           {
             "href": {
@@ -11436,7 +10894,7 @@
               "field": "name",
               "item": "labor-relations-specialists.source-register.published.1"
             },
-            "usage": "一方代表与美国入口"
+            "usage": "核雇主口径。"
           },
           {
             "href": {
@@ -11453,20 +10911,14 @@
               "field": "name",
               "item": "labor-relations-specialists.source-register.published.1"
             },
-            "usage": "中国集体程序及授权边界"
+            "usage": "核技能训练。"
           }
         ]
       },
       "primary_cta": {
         "entry_surface": "career_job_detail",
-        "href": {
-          "$link": "labor-relations-specialists.navigation.links.1",
-          "block": "navigation",
-          "copy_key": "career.item.navigation-links",
-          "entry": "labor-relations-specialists.navigation.1",
-          "field": "url"
-        },
-        "label": "测职业兴趣，探索工作活动",
+        "href": "/zh/tests/holland-career-interest-test-riasec",
+        "label": "查看我的职业兴趣",
         "source_page_type": "career_job_detail",
         "subject_key": {
           "$subject": "canonical_slug"
@@ -11476,39 +10928,9 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        {
-          "$join": [
-            {
-              "$item": "labor-relations-specialists.profile.responsibilities-block.2",
-              "block": "profile",
-              "copy_key": "career.item.responsibilities-block",
-              "type": "list"
-            }
-          ],
-          "separator": "；"
-        },
-        {
-          "$join": [
-            {
-              "$item": "labor-relations-specialists.profile.responsibilities-block.3",
-              "block": "profile",
-              "copy_key": "career.item.responsibilities-block",
-              "type": "list"
-            }
-          ],
-          "separator": "；"
-        },
-        {
-          "$join": [
-            {
-              "$item": "labor-relations-specialists.profile.responsibilities-block.4",
-              "block": "profile",
-              "copy_key": "career.item.responsibilities-block",
-              "type": "list"
-            }
-          ],
-          "separator": "；"
-        }
+        "核「劳动合同」、变更协议、员工手册、「工会」沟通及「送达记录」，听双方意见并保访问范围。",
+        "写「争议台账」、事实时间线、「证据目录」及「调解记录」，按劳动争议调解仲裁法识别「协商」、调解及仲裁的责任。",
+        "和人事、法务、工会及经办一起核处理时点，交需要补证的事项，不擅承诺仲裁结果。"
       ],
       "riasec_fit_block": {
         "fit_interest": "活动偏好只能帮助设计试验，不能判断资格或表现。",
@@ -11519,29 +10941,42 @@
       "source_card": {
         "eeat_signals": {
           "author": "FermatMind research workflow",
-          "source": {
-            "$source": "onet-details",
-            "block": "source-register",
-            "copy_key": "career.item.published-sources",
-            "field": "name",
-            "item": "labor-relations-specialists.source-register.published.1"
-          },
-          "updated_at": {
-            "$source": "onet-details",
-            "block": "source-register",
-            "copy_key": "career.item.published-sources",
-            "field": "period",
-            "item": "labor-relations-specialists.source-register.published.1"
-          }
+          "source": "官方职业资料、国家统计局和方法原件",
+          "updated_at": "2026-11-28"
         },
-        "note": "美国全国工资与分行业示例采用 BLS 和 O*NET；大陆具名材料用于核对岗位任务，行业工资仅供背景参考。"
+        "note": {
+          "$join": [
+            "工作任务、方法原件和工资资料按各自市场使用。试做数据为教学设定。",
+            {
+              "$link": "labor-relations-specialists.navigation.links.1",
+              "block": "navigation",
+              "copy_key": "career.item.navigation-links",
+              "entry": "labor-relations-specialists.navigation.1",
+              "field": "url"
+            }
+          ],
+          "separator": "\n"
+        },
+        "secondary_links": [
+          {
+            "href": "/zh/tests/holland-career-interest-test-riasec",
+            "label": "霍兰德职业兴趣测试（60 题）"
+          },
+          {
+            "href": "/zh/tests/career-planning-and-work-style-test",
+            "label": "职业测试（94 题）"
+          },
+          {
+            "href": "/zh/career/compare",
+            "label": "对照另一份职业"
+          },
+          {
+            "href": "/zh/career/interest-worksheet",
+            "label": "记录我的职业探索"
+          }
+        ]
       },
-      "work_context_block": {
-        "$item": "labor-relations-specialists.profile.work-context-block.5",
-        "block": "profile",
-        "copy_key": "career.item.work-context-block",
-        "type": "prose"
-      }
+      "work_context_block": "组织员工关系岗处理日常沟通和申诉，外部争议服务更多看交证与过程协调；法定调解仲裁有独立职责和程序。"
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11556,6 +10991,20 @@
         "id": "labor-relations-specialists.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "labor-relations-specialists.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "labor-relations-specialists.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/zh/career/jobs/labor-relations-specialists",
@@ -11710,30 +11159,42 @@
         ]
       },
       {
-        "derivation": "三项代表核心任务等权的模型影响指数，非实际工时占比或失业概率。floor((25+75+25)/3+0.5)=42; fermatmind-ai-impact-v1; 2026-10-18.",
-        "display_value": "42%",
-        "fact_id": "fermatmind-ai-impact-estimate",
-        "market": "不限定单一地区；依赖具体组织场景",
-        "measure": "AI影响度（编辑估算）",
-        "occupation_scope": "劳动关系专员",
-        "period": "2026-10-18 评估；2026年前后工具能力边界",
+        "derivation": null,
+        "display_value": "110,162元/年",
+        "fact_id": "batch9-nbs-public-2025",
+        "market": "中国大陆",
+        "measure": "城镇非私营单位就业人员税前年平均工资",
+        "occupation_scope": "租赁和商务服务业",
+        "period": "2025年统计，2026-05-15发布",
         "source_refs": [
-          "source-fermatmind-ai-rubric"
+          "batch9-nbs-2025"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "68,919元/年",
+        "fact_id": "batch9-nbs-private-2025",
+        "market": "中国大陆",
+        "measure": "城镇私营单位就业人员税前年平均工资",
+        "occupation_scope": "租赁和商务服务业",
+        "period": "2025年统计，2026-05-15发布",
+        "source_refs": [
+          "batch9-nbs-2025"
         ]
       }
     ]
   },
   "hero": {
     "ai": {
-      "availability": "available",
-      "fact_ref": "fermatmind-ai-impact-estimate",
+      "availability": "missing",
+      "fact_ref": null,
       "key": "ai",
-      "label": "AI影响度"
+      "label": "AI 改变哪些工序"
     },
     "badges": [
-      "劳动关系专员 · 争议处理、协议与授权边界",
-      "来源范围 · 统计口径 · 人工复核",
-      "中国大陆精确职业工资缺口按证据保留"
+      "员工关系",
+      "用工合规",
+      "调解支持"
     ],
     "metrics": [
       {
@@ -11772,17 +11233,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "了解劳动关系专员怎样梳理争议信息、与普通人事和仲裁工作如何分工，以及中国大陆可查哪些岗位。"
+      "text": "员工说口头答应过，主管拿出的却是另一个版本。看劳动关系专员怎样核劳动合同、听取双方和保存交接，比较企业员工关系、调解支持与用工合规岗位。"
     },
     "title": {
       "availability": "available",
-      "text": "劳动关系专员做什么：沟通协调、争议记录和入行"
+      "text": "劳动关系专员做什么？争议一来先查哪份证据"
     }
   },
-  "source_content_sha256": "46c02f1faef1af6a4439645ee59a1359231b5b50b7ceb57d6e88f3ef3fb9c34d",
+  "source_content_sha256": "52a03913815c71806e02b96110469cdc220edb89b76f81c7c655d9c2b70252ec",
   "subject": {
     "canonical_slug": "labor-relations-specialists",
     "name": "劳动关系专员",
-    "summary": "劳动关系专员处理用工沟通、申诉记录或劳资争议相关工作。美国职业还涵盖集体协议谈判；大陆可对照企业员工关系、基层劳动关系协调和劳动保障辅助岗位。协调、代理、调解、仲裁与执法的权限不能互换。"
+    "summary": "员工和部门对一段调岗沟通各有说法，双方都催你给结果。你要先保原件、标争点及权限，再把内部访谈、调解或其他处理路径讲清。"
   }
 }

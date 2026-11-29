@@ -2,6 +2,12 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
+      "fact:batch2-nbs-nonprivate": {
+        "status": "pending_mapping"
+      },
+      "fact:batch2-nbs-private": {
+        "status": "pending_mapping"
+      },
       "fact:cn-wage-nonprivate": {
         "status": "pending_mapping"
       },
@@ -92,6 +98,18 @@
       "item:multimedia-artists-and-animators.direction-comparison.adjacent-career-comparison-table.5": {
         "status": "pending_mapping"
       },
+      "item:multimedia-artists-and-animators.display.adjacent_career_comparison_table.registered": {
+        "status": "pending_mapping"
+      },
+      "item:multimedia-artists-and-animators.display.ai_impact_table.registered": {
+        "status": "pending_mapping"
+      },
+      "item:multimedia-artists-and-animators.display.career_path_block.registered": {
+        "status": "pending_mapping"
+      },
+      "item:multimedia-artists-and-animators.display.career_risk_cards.registered": {
+        "status": "pending_mapping"
+      },
       "item:multimedia-artists-and-animators.fit.personality-fit-block.2": {
         "status": "pending_mapping"
       },
@@ -146,19 +164,13 @@
       "item:multimedia-artists-and-animators.path.entry-role-comparison.3": {
         "status": "mapped"
       },
+      "item:multimedia-artists-and-animators.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
       "item:multimedia-artists-and-animators.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
-      "item:multimedia-artists-and-animators.path.interview-probation.5": {
-        "status": "mapped"
-      },
       "item:multimedia-artists-and-animators.path.recruitment-sample.1": {
-        "status": "pending_mapping"
-      },
-      "item:multimedia-artists-and-animators.path.seven-day-trial.6": {
-        "status": "mapped"
-      },
-      "item:multimedia-artists-and-animators.path.work-sample-draft-20261110.1": {
         "status": "pending_mapping"
       },
       "item:multimedia-artists-and-animators.profile.career-quick-answers-block.5": {
@@ -315,15 +327,8 @@
         "status": "unfilled"
       },
       "adjacent_career_comparison_table.heading": {
-        "ref": {
-          "path": [
-            "components",
-            "adjacent_career_comparison_table",
-            "heading"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "adjacent_career_comparison_table.intro": {
         "ref": null,
@@ -753,17 +758,8 @@
         "status": "unfilled"
       },
       "ai_impact_table.authority_links.04.type_label": {
-        "ref": {
-          "path": [
-            "components",
-            "ai_impact_table",
-            "authority_links",
-            3,
-            "类型"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "ai_impact_table.authority_links.05.headers.link": {
         "ref": null,
@@ -794,17 +790,8 @@
         "status": "unfilled"
       },
       "ai_impact_table.authority_links.05.type_label": {
-        "ref": {
-          "path": [
-            "components",
-            "ai_impact_table",
-            "authority_links",
-            4,
-            "类型"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "ai_impact_table.authority_links.06.headers.link": {
         "ref": null,
@@ -835,17 +822,8 @@
         "status": "unfilled"
       },
       "ai_impact_table.authority_links.06.type_label": {
-        "ref": {
-          "path": [
-            "components",
-            "ai_impact_table",
-            "authority_links",
-            5,
-            "类型"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "ai_impact_table.authority_links.07.headers.link": {
         "ref": null,
@@ -876,17 +854,8 @@
         "status": "unfilled"
       },
       "ai_impact_table.authority_links.07.type_label": {
-        "ref": {
-          "path": [
-            "components",
-            "ai_impact_table",
-            "authority_links",
-            6,
-            "类型"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "ai_impact_table.difference_intro": {
         "ref": null,
@@ -1196,15 +1165,8 @@
         "status": "unfilled"
       },
       "ai_impact_table.heading": {
-        "ref": {
-          "path": [
-            "components",
-            "ai_impact_table",
-            "heading"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "ai_impact_table.method_cards.01.concept": {
         "ref": {
@@ -1429,17 +1391,8 @@
         "status": "unfilled"
       },
       "ai_impact_table.questions.04.question": {
-        "ref": {
-          "path": [
-            "components",
-            "ai_impact_table",
-            "questions",
-            3,
-            "问题"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "ai_impact_table.questions.04.source": {
         "ref": null,
@@ -1470,17 +1423,8 @@
         "status": "unfilled"
       },
       "ai_impact_table.questions.05.question": {
-        "ref": {
-          "path": [
-            "components",
-            "ai_impact_table",
-            "questions",
-            4,
-            "问题"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "ai_impact_table.questions.05.source": {
         "ref": null,
@@ -1511,17 +1455,8 @@
         "status": "unfilled"
       },
       "ai_impact_table.questions.06.question": {
-        "ref": {
-          "path": [
-            "components",
-            "ai_impact_table",
-            "questions",
-            5,
-            "问题"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "ai_impact_table.questions.06.source": {
         "ref": null,
@@ -1552,17 +1487,8 @@
         "status": "unfilled"
       },
       "ai_impact_table.questions.07.question": {
-        "ref": {
-          "path": [
-            "components",
-            "ai_impact_table",
-            "questions",
-            6,
-            "问题"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "ai_impact_table.questions.07.source": {
         "ref": null,
@@ -1685,17 +1611,8 @@
         "status": "unfilled"
       },
       "ai_impact_table.responsibility_steps.05.step": {
-        "ref": {
-          "path": [
-            "components",
-            "ai_impact_table",
-            "responsibility_steps",
-            4,
-            "步骤"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "ai_impact_table.risk_rows.01.control": {
         "ref": null,
@@ -1817,17 +1734,8 @@
         "status": "unfilled"
       },
       "ai_impact_table.risk_rows.04.risk": {
-        "ref": {
-          "path": [
-            "components",
-            "ai_impact_table",
-            "risk_rows",
-            3,
-            "风险"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "ai_impact_table.risk_rows.05.control": {
         "ref": null,
@@ -1850,17 +1758,8 @@
         "status": "unfilled"
       },
       "ai_impact_table.risk_rows.05.risk": {
-        "ref": {
-          "path": [
-            "components",
-            "ai_impact_table",
-            "risk_rows",
-            4,
-            "风险"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "ai_impact_table.task_rows.01.current_change": {
         "ref": null,
@@ -2178,15 +2077,8 @@
         "status": "mapped"
       },
       "career_path_block.heading": {
-        "ref": {
-          "path": [
-            "components",
-            "career_path_block",
-            "heading"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_path_block.locale_requirements.credential_boundary": {
         "ref": null,
@@ -2627,20 +2519,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.01.table.rows.02.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            0,
-            "table",
-            "rows",
-            1,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.01.table.rows.02.secondary_value": {
         "ref": null,
@@ -2675,20 +2555,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.01.table.rows.03.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            0,
-            "table",
-            "rows",
-            2,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.01.table.rows.03.secondary_value": {
         "ref": null,
@@ -2748,20 +2616,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.02.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            1,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.02.secondary_value": {
         "ref": null,
@@ -2776,20 +2632,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.03.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            2,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.03.secondary_value": {
         "ref": null,
@@ -2804,20 +2648,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.04.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            3,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.04.secondary_value": {
         "ref": null,
@@ -2832,20 +2664,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.05.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            4,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.05.secondary_value": {
         "ref": null,
@@ -2860,20 +2680,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.06.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            5,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.06.secondary_value": {
         "ref": null,
@@ -2888,20 +2696,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.07.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            6,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.07.secondary_value": {
         "ref": null,
@@ -2961,20 +2757,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.02.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            1,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.02.secondary_value": {
         "ref": null,
@@ -2989,20 +2773,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.03.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            2,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.03.secondary_value": {
         "ref": null,
@@ -3017,20 +2789,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.04.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            3,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.04.secondary_value": {
         "ref": null,
@@ -3045,20 +2805,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.05.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            4,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.05.secondary_value": {
         "ref": null,
@@ -3073,20 +2821,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.06.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            5,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.06.secondary_value": {
         "ref": null,
@@ -3136,15 +2872,8 @@
         "status": "unfilled"
       },
       "career_risk_cards.heading": {
-        "ref": {
-          "path": [
-            "components",
-            "career_risk_cards",
-            "heading"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_risk_cards.risks.01.affected_roles": {
         "ref": null,
@@ -5843,212 +5572,68 @@
         "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.01.boundary": {
-        "ref": {
-          "id": "multimedia-artists-and-animators.path.interview-probation.5",
-          "path": [
-            "data",
-            "rows",
-            0,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.01.observed_evidence": {
-        "ref": {
-          "id": "multimedia-artists-and-animators.path.interview-probation.5",
-          "path": [
-            "data",
-            "rows",
-            0,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.01.possible_check": {
-        "ref": {
-          "id": "multimedia-artists-and-animators.path.interview-probation.5",
-          "path": [
-            "data",
-            "rows",
-            0,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.01.stage": {
-        "ref": {
-          "id": "multimedia-artists-and-animators.path.interview-probation.5",
-          "path": [
-            "data",
-            "rows",
-            0,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.02.boundary": {
-        "ref": {
-          "id": "multimedia-artists-and-animators.path.interview-probation.5",
-          "path": [
-            "data",
-            "rows",
-            1,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.02.observed_evidence": {
-        "ref": {
-          "id": "multimedia-artists-and-animators.path.interview-probation.5",
-          "path": [
-            "data",
-            "rows",
-            1,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.02.possible_check": {
-        "ref": {
-          "id": "multimedia-artists-and-animators.path.interview-probation.5",
-          "path": [
-            "data",
-            "rows",
-            1,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.02.stage": {
-        "ref": {
-          "id": "multimedia-artists-and-animators.path.interview-probation.5",
-          "path": [
-            "data",
-            "rows",
-            1,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.03.boundary": {
-        "ref": {
-          "id": "multimedia-artists-and-animators.path.interview-probation.5",
-          "path": [
-            "data",
-            "rows",
-            2,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.03.observed_evidence": {
-        "ref": {
-          "id": "multimedia-artists-and-animators.path.interview-probation.5",
-          "path": [
-            "data",
-            "rows",
-            2,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.03.possible_check": {
-        "ref": {
-          "id": "multimedia-artists-and-animators.path.interview-probation.5",
-          "path": [
-            "data",
-            "rows",
-            2,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.03.stage": {
-        "ref": {
-          "id": "multimedia-artists-and-animators.path.interview-probation.5",
-          "path": [
-            "data",
-            "rows",
-            2,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.04.boundary": {
-        "ref": {
-          "id": "multimedia-artists-and-animators.path.interview-probation.5",
-          "path": [
-            "data",
-            "rows",
-            3,
-            3
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.04.observed_evidence": {
-        "ref": {
-          "id": "multimedia-artists-and-animators.path.interview-probation.5",
-          "path": [
-            "data",
-            "rows",
-            3,
-            2
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.04.possible_check": {
-        "ref": {
-          "id": "multimedia-artists-and-animators.path.interview-probation.5",
-          "path": [
-            "data",
-            "rows",
-            3,
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.rows.04.stage": {
-        "ref": {
-          "id": "multimedia-artists-and-animators.path.interview-probation.5",
-          "path": [
-            "data",
-            "rows",
-            3,
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.interview-probation.title": {
         "ref": null,
@@ -6087,228 +5672,60 @@
         "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.01.description.01": {
-        "ref": {
-          "id": "multimedia-artists-and-animators.path.seven-day-trial.6",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "animator.path.day1"
-            },
-            "values",
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.01.title": {
-        "ref": {
-          "id": "multimedia-artists-and-animators.path.seven-day-trial.6",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "animator.path.day1"
-            },
-            "values",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.02.description.01": {
-        "ref": {
-          "id": "multimedia-artists-and-animators.path.seven-day-trial.6",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "animator.path.day2"
-            },
-            "values",
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.02.title": {
-        "ref": {
-          "id": "multimedia-artists-and-animators.path.seven-day-trial.6",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "animator.path.day2"
-            },
-            "values",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.03.description.01": {
-        "ref": {
-          "id": "multimedia-artists-and-animators.path.seven-day-trial.6",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "animator.path.day3"
-            },
-            "values",
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.03.title": {
-        "ref": {
-          "id": "multimedia-artists-and-animators.path.seven-day-trial.6",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "animator.path.day3"
-            },
-            "values",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.04.description.01": {
-        "ref": {
-          "id": "multimedia-artists-and-animators.path.seven-day-trial.6",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "animator.path.day4"
-            },
-            "values",
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.04.title": {
-        "ref": {
-          "id": "multimedia-artists-and-animators.path.seven-day-trial.6",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "animator.path.day4"
-            },
-            "values",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.05.description.01": {
-        "ref": {
-          "id": "multimedia-artists-and-animators.path.seven-day-trial.6",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "animator.path.day5"
-            },
-            "values",
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.05.title": {
-        "ref": {
-          "id": "multimedia-artists-and-animators.path.seven-day-trial.6",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "animator.path.day5"
-            },
-            "values",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.06.description.01": {
-        "ref": {
-          "id": "multimedia-artists-and-animators.path.seven-day-trial.6",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "animator.path.day6"
-            },
-            "values",
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.06.title": {
-        "ref": {
-          "id": "multimedia-artists-and-animators.path.seven-day-trial.6",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "animator.path.day6"
-            },
-            "values",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.07.description.01": {
-        "ref": {
-          "id": "multimedia-artists-and-animators.path.seven-day-trial.6",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "animator.path.day7"
-            },
-            "values",
-            1
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.entries.07.title": {
-        "ref": {
-          "id": "multimedia-artists-and-animators.path.seven-day-trial.6",
-          "path": [
-            "data",
-            "entries",
-            {
-              "id": "animator.path.day7"
-            },
-            "values",
-            0
-          ],
-          "source": "item"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "entry_decisions.seven-day-trial.title": {
         "ref": null,
@@ -8674,18 +8091,8 @@
         "status": "unfilled"
       },
       "personality_fit_block.directions.01.target.slug": {
-        "ref": {
-          "path": [
-            "components",
-            "personality_fit_block",
-            "directions",
-            0,
-            "target",
-            "slug"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "personality_fit_block.directions.01.target.title": {
         "ref": null,
@@ -8708,18 +8115,8 @@
         "status": "unfilled"
       },
       "personality_fit_block.directions.02.target.slug": {
-        "ref": {
-          "path": [
-            "components",
-            "personality_fit_block",
-            "directions",
-            1,
-            "target",
-            "slug"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "personality_fit_block.directions.02.target.title": {
         "ref": null,
@@ -8742,18 +8139,8 @@
         "status": "unfilled"
       },
       "personality_fit_block.directions.03.target.slug": {
-        "ref": {
-          "path": [
-            "components",
-            "personality_fit_block",
-            "directions",
-            2,
-            "target",
-            "slug"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "personality_fit_block.directions.03.target.title": {
         "ref": null,
@@ -8776,18 +8163,8 @@
         "status": "unfilled"
       },
       "personality_fit_block.directions.04.target.slug": {
-        "ref": {
-          "path": [
-            "components",
-            "personality_fit_block",
-            "directions",
-            3,
-            "target",
-            "slug"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "personality_fit_block.directions.04.target.title": {
         "ref": null,
@@ -8810,18 +8187,8 @@
         "status": "unfilled"
       },
       "personality_fit_block.directions.05.target.slug": {
-        "ref": {
-          "path": [
-            "components",
-            "personality_fit_block",
-            "directions",
-            4,
-            "target",
-            "slug"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "personality_fit_block.directions.05.target.title": {
         "ref": null,
@@ -8844,18 +8211,8 @@
         "status": "unfilled"
       },
       "personality_fit_block.directions.06.target.slug": {
-        "ref": {
-          "path": [
-            "components",
-            "personality_fit_block",
-            "directions",
-            5,
-            "target",
-            "slug"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "personality_fit_block.directions.06.target.title": {
         "ref": null,
@@ -9017,34 +8374,16 @@
         "status": "unfilled"
       },
       "personality_fit_block.questions.09.question": {
-        "ref": {
-          "path": [
-            "components",
-            "personality_fit_block",
-            "questions",
-            8,
-            "question"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "personality_fit_block.questions.10.answer": {
         "ref": null,
         "status": "unfilled"
       },
       "personality_fit_block.questions.10.question": {
-        "ref": {
-          "path": [
-            "components",
-            "personality_fit_block",
-            "questions",
-            9,
-            "question"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "personality_fit_block.schema_version": {
         "ref": {
@@ -12253,7 +11592,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12267,7 +11607,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12281,7 +11622,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12295,7 +11637,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -12317,7 +11660,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12331,7 +11675,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12350,7 +11695,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12364,7 +11710,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12379,7 +11726,8 @@
             "source-pack-onet-localtraining",
             "source-pack-onet-localcert"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12393,7 +11741,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12407,7 +11756,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12421,7 +11771,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -12443,7 +11794,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12458,7 +11810,8 @@
             "onet-details",
             "bls-ooh"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12472,7 +11825,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12486,7 +11840,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12500,6 +11855,18 @@
           "source_refs": [
             "onet-details"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.adjacent-career-comparison-table",
+          "data": {
+            "paragraphs": [
+              "同一职业的四条工作线"
+            ]
+          },
+          "id": "multimedia-artists-and-animators.display.adjacent_career_comparison_table.registered",
           "type": "prose"
         }
       ]
@@ -12522,7 +11889,8 @@
           "source_refs": [
             "source-pack-onet-hot_tech"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12536,7 +11904,8 @@
           "source_refs": [
             "source-pack-onet-hot_tech"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12550,7 +11919,8 @@
           "source_refs": [
             "source-pack-onet-hot_tech"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12564,7 +11934,8 @@
           "source_refs": [
             "usco-ai"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12578,7 +11949,8 @@
           "source_refs": [
             "source-pack-onet-hot_tech"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12592,7 +11964,8 @@
           "source_refs": [
             "source-pack-onet-hot_tech"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12606,7 +11979,8 @@
           "source_refs": [
             "source-pack-onet-hot_tech"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12620,6 +11994,18 @@
           "source_refs": [
             "ncac-copyright"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.ai-impact-table",
+          "data": {
+            "paragraphs": [
+              "2026 年哪些工作可以先交 AI？"
+            ]
+          },
+          "id": "multimedia-artists-and-animators.display.ai_impact_table.registered",
           "type": "prose"
         }
       ]
@@ -12642,7 +12028,8 @@
           "source_refs": [
             "nbs-wages"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12656,7 +12043,8 @@
           "source_refs": [
             "nbs-wages"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12670,7 +12058,8 @@
           "source_refs": [
             "nbs-wages"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12684,7 +12073,8 @@
           "source_refs": [
             "nbs-wages"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -12706,7 +12096,8 @@
           "source_refs": [
             "onet-wages"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12938,7 +12329,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12952,7 +12344,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12967,7 +12360,8 @@
             "onet-details",
             "bls-ooh"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12981,7 +12375,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12995,6 +12390,18 @@
           "source_refs": [
             "onet-details"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-risk-cards",
+          "data": {
+            "paragraphs": [
+              "特效艺术家与动画师的工作压力、风险与职业边界"
+            ]
+          },
+          "id": "multimedia-artists-and-animators.display.career_risk_cards.registered",
           "type": "prose"
         }
       ]
@@ -13017,21 +12424,8 @@
           "source_refs": [
             "source-pack-onet-hot_tech"
           ],
-          "type": "notice"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.entry-work-sample-data",
-          "data": {
-            "paragraphs": [
-              "可做一个 60—90 分钟的弹跳物体测试：用自建几何体制作 5—8 秒动画，交付故事板、关键帧截图、工程文件、两版导出与自评。只用自制或明确授权素材，不处理真实客户、未公开角色或他人肖像。"
-            ]
-          },
-          "id": "multimedia-artists-and-animators.path.entry-work-sample-data.2",
-          "source_refs": [
-            "source-pack-onet-localtraining"
-          ],
-          "type": "notice"
+          "type": "notice",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -13086,7 +12480,8 @@
           "source_refs": [
             "source-pack-onet-localtraining"
           ],
-          "type": "table"
+          "type": "table",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -13131,112 +12526,8 @@
           "source_refs": [
             "source-pack-onet-localtraining"
           ],
-          "type": "cards"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.interview-probation",
-          "data": {
-            "column_keys": [
-              "career.column.scenario",
-              "career.column.action",
-              "career.column.review",
-              "career.column.evidence"
-            ],
-            "rows": [
-              [
-                "作品讲解",
-                "拆解一个镜头的动作与视觉选择",
-                "能否把审美转成可检查依据",
-                "镜头拆解说明与参考帧"
-              ],
-              [
-                "限时测试",
-                "根据故事板制作短动作",
-                "是否先确认帧率、镜头与交付规格",
-                "测试产出与自评记录"
-              ],
-              [
-                "反馈轮",
-                "按批注修正角色动作或合成",
-                "是否保留版本并准确响应",
-                "修改前后版本与批注对应表"
-              ],
-              [
-                "交付轮",
-                "打包工程与预览文件",
-                "链接、命名、授权与规格是否完整",
-                "交付清单与工程文件"
-              ]
-            ]
-          },
-          "id": "multimedia-artists-and-animators.path.interview-probation.5",
-          "source_refs": [
-            "source-pack-onet-localtraining"
-          ],
-          "type": "table"
-        },
-        {
-          "availability": "available",
-          "copy_key": "career.item.seven-day-trial",
-          "data": {
-            "entries": [
-              {
-                "id": "animator.path.day1",
-                "values": [
-                  "第 1 天",
-                  "画故事板，确定帧率、画幅与镜头长度"
-                ]
-              },
-              {
-                "id": "animator.path.day2",
-                "values": [
-                  "第 2 天",
-                  "摆放关键姿势，标出运动时间点"
-                ]
-              },
-              {
-                "id": "animator.path.day3",
-                "values": [
-                  "第 3 天",
-                  "补中间动作，调整曲线与重量感"
-                ]
-              },
-              {
-                "id": "animator.path.day4",
-                "values": [
-                  "第 4 天",
-                  "设置简单光色与材质，输出低精度预览"
-                ]
-              },
-              {
-                "id": "animator.path.day5",
-                "values": [
-                  "第 5 天",
-                  "请他人按目标给反馈，记录批注"
-                ]
-              },
-              {
-                "id": "animator.path.day6",
-                "values": [
-                  "第 6 天",
-                  "按批注修订并整理工程版本与命名"
-                ]
-              },
-              {
-                "id": "animator.path.day7",
-                "values": [
-                  "第 7 天",
-                  "导出两版、核对素材来源与授权并复盘"
-                ]
-              }
-            ]
-          },
-          "id": "multimedia-artists-and-animators.path.seven-day-trial.6",
-          "source_refs": [
-            "source-pack-onet-localtraining"
-          ],
-          "type": "timeline"
+          "type": "cards",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -13313,7 +12604,8 @@
             "source-pack-onet-localcert",
             "ncac-copyright"
           ],
-          "type": "table"
+          "type": "table",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -13327,22 +12619,52 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "entries": [
+              {
+                "id": "exercise-materials",
+                "values": [
+                  "先看 Adobe After Effects 渲染与导出章节里图像序列的说明，理解用连续帧交镜头。以下数据为教学设定。25 FPS，A 镜第 1 至 75 帧，B 镜第 76 至 150 帧，首尾都计入。资产表规定右手持道具、使用蓝色衣领。",
+                  "实看记录，A 的第 69 至 75 帧仍是右手蓝领，B 的第 76 至 83 帧变成左手红领，其余符合。补渲每帧 3 分钟，合成复查另需 8 分钟。距离截交只有 30 分钟，缺 B 的资产版本清单。",
+                  "用纸写返修单。四项各一分：总帧及秒数、受影响帧数及返修耗时、两处连续性问题、能否交付及要补什么。完整交付必须过资产和接镜复查。",
+                  "先画一根时间线，把两镜的起止和返修范围用不同记号圈出。写给制作人时区分局部计算耗时和允许交付的时间，不用一句“镜头要重做”代替具体帧段。给合成人标素材版本列和复测位置，交接后对方应能按单找回对应帧。",
+                  "以交接为目标，先检查哪些帧可以原样保留，再找交接点是否会把错误留在下一镜。若制片提出缩短片段，先问剪辑有没有批准这条调整，别擅自裁掉八帧。交付单写清合成复查开始前要收到什么，目前能交的预览需要什么标记。最后用帧表向同事说明改哪些帧、两个接点都验什么。"
+                ]
+              }
+            ]
+          },
+          "id": "multimedia-artists-and-animators.path.entry-work-sample-data.1",
+          "title": "离线工单｜两个镜头如何接回去",
+          "type": "cards"
         },
         {
           "availability": "available",
           "copy_key": "career.item.entry-work-sample-data",
           "data": {
             "paragraphs": [
-              "只看虚构记录。镜头 S7 的分镜写近景，动画预览用了旧构图，音轨已同步新版。说明应保留哪项并请谁确认重做范围。"
+              "两个镜头共 150 帧，播放 6 秒。B 的 76—83 是 8 帧，渲染 24 分钟加复查 8 分钟，共 32 分钟，超过窗口 2 分钟。连续性问题是换手和换衣领。先暂停成片交付，补 B 的资产版本清单，按蓝领和右手回修 8 帧。复查 A75、B76 及 B83、B84 两个接点再报交付；未确认时只能发带明确标记的内部预览。"
             ]
           },
-          "id": "multimedia-artists-and-animators.path.work-sample-draft-20261110.1",
-          "source_refs": [
-            "onet-details"
-          ],
-          "title": "交接一个动画镜头的版本",
+          "id": "multimedia-artists-and-animators.path.entry-work-sample-data.2",
+          "title": "纸面样答｜验收记录",
           "type": "notice"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-path-block",
+          "data": {
+            "paragraphs": [
+              "从作品走到独立交付"
+            ]
+          },
+          "id": "multimedia-artists-and-animators.display.career_path_block.registered",
+          "type": "prose"
         }
       ]
     },
@@ -13364,7 +12686,8 @@
           "source_refs": [
             "bls-ooh"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -13437,45 +12760,47 @@
           "data": {
             "entries": [
               {
-                "answer": "把故事板、角色与镜头要求转为关键姿势、运动曲线、光色材质与可合成镜头，并在反馈中维护工程与版本；官方定义见 O*NET 27-1014.00。",
+                "answer": "把分镜交成连续可剪的镜头，可能负责角色表演、三维场景、实时预演或合成。所属管线决定交件格式和复核责任。",
                 "id": "multimedia-artists-and-animators.faq.1",
-                "question": "特效艺术家与动画师主要做什么？",
+                "question": "动画师主要做什么？",
                 "question_key": "career.faq.multimedia-artists-and-animators.1",
                 "source_refs": [
                   "onet-details"
                 ]
               },
               {
-                "answer": "艺术指导统筹整体视觉，电子游戏设计师定义规则与交互，商业与工业设计师解决实体产品，电影视频编辑组织既有素材；本职业对具体运动图像与特效镜头负责。",
+                "answer": "动画师处理具体镜头、动作及可交付版本。总监决定多组画面的视觉规则和改动优先级。",
                 "id": "multimedia-artists-and-animators.faq.2",
-                "question": "它和艺术指导、游戏设计有什么区别？",
+                "question": "动画师和艺术总监怎么分？",
                 "question_key": "career.faq.multimedia-artists-and-animators.2",
                 "source_refs": [
                   "onet-details"
                 ]
               },
               {
-                "answer": "更可靠的信号是愿意逐帧检查动作、光色与材质，能把模糊反馈转成可复核修改，并在团队约束下保持版本一致；兴趣代码 AR 只描述活动偏好。",
+                "answer": "用一条简短接镜练习看自己最愿意打磨动作、布光、合成还是调配镜头。把志趣放回实际工序。",
                 "id": "multimedia-artists-and-animators.faq.3",
-                "question": "什么信号说明我适合这个职业？",
+                "question": "怎么判断自己适合哪个方向？",
                 "question_key": "career.faq.multimedia-artists-and-animators.3",
                 "source_refs": [
                   "onet-details"
                 ]
               },
               {
-                "answer": "现有证据不支持统一替代结论：AI 可能先辅助概念变体、参考帧与部分重复制作，但角色一致性、镜头语义、合成质量、版权检查与最终交付仍需人类控制。",
+                "answer": "没有可复核的国内职业替代份额。可灵、Runway 可以试预演和短素材；核连贯性、资产版本、可编辑工程和来源后才放行。Sora 网页、App 和 API 已停服。",
                 "id": "multimedia-artists-and-animators.faq.4",
-                "question": "AI 会取代特效艺术家与动画师吗？",
+                "question": "AI 会取代动画师吗？",
                 "question_key": "career.faq.multimedia-artists-and-animators.4",
                 "source_refs": [
-                  "source-pack-onet-hot_tech"
+                  "batch2-runway",
+                  "batch2-kling",
+                  "batch2-sora"
                 ]
               },
               {
-                "answer": "美国版权局报告认为含 AI 材料的作品可保护范围取决于可识别的充分人类创作贡献，单纯提示词通常不足；中国项目应按著作权法与合同法律关系核实，并保存选择、编排与修改证据。",
+                "answer": "按工具条款、参考素材、人物肖像许可和客户授权核用途；公开传播时另查适用标识规则。接片前把证据交给项目审批方。",
                 "id": "multimedia-artists-and-animators.faq.5",
-                "question": "AI 生成内容的权利边界是什么？",
+                "question": "生成素材何时可以商用？",
                 "question_key": "career.faq.multimedia-artists-and-animators.5",
                 "source_refs": [
                   "usco-ai",
@@ -13483,27 +12808,27 @@
                 ]
               },
               {
-                "answer": "目前没有与 O*NET 27-1014.00 精确对应的中国大陆全国职业工资分布；本页以国家统计局 2025 年文化、体育和娱乐业行业门类作参照并标明边界，不生成全国中位数或统一起薪。",
+                "answer": "受雇看固定薪、节点奖的兑现日及加班。独立按镜头难度和可修改范围计，渲染另算。教学算例月薪一万六、固定十二个月，税前保底十九万二，项目奖金另列。",
                 "id": "multimedia-artists-and-animators.faq.6",
-                "question": "中国大陆的工资数据情况如何？",
+                "question": "国内动画岗位和接片怎样比较薪酬？",
                 "question_key": "career.faq.multimedia-artists-and-animators.6",
                 "source_refs": [
                   "nbs-wages"
                 ]
               },
               {
-                "answer": "2025 年 BLS OEWS 中位年薪 102,030 美元（时薪 49.06 美元），第 10 与第 90 分位分别为 58,600 与 177,110 美元/年；这些都不是保证起薪或项目报价。",
+                "answer": "美国页给的是当地群体和原表年份。国内报价要回到作品能力、岗位责任和书面条款。",
                 "id": "multimedia-artists-and-animators.faq.7",
-                "question": "美国工资是多少？",
+                "question": "美国统计可用来定本地薪资吗？",
                 "question_key": "career.faq.multimedia-artists-and-animators.7",
                 "source_refs": [
                   "onet-wages"
                 ]
               },
               {
-                "answer": "BLS 与本职业 O*NET 档案把计算机图形、艺术或相关领域学士学位列为典型路径，准备层级为 4（SVP 7.0 至不足 8.0）；作品集与技术能力仍是雇主实际审查的重要证据，O*NET 全国训练目录列出 2,180 个相关项目。",
+                "answer": "可以从双镜头出发，附分镜、关键帧、渲染分层和自己修的地方。多人项目说明贡献，以便复核。",
                 "id": "multimedia-artists-and-animators.faq.8",
-                "question": "入行通常需要什么学历与训练？",
+                "question": "入行作品要做多长？",
                 "question_key": "career.faq.multimedia-artists-and-animators.8",
                 "source_refs": [
                   "source-pack-onet-localtraining",
@@ -13842,14 +13167,14 @@
               {
                 "accessed_at": "2026-09-25",
                 "details": [
-                  "该页仍显示 2024—2034 周期（2024 年 57,100 人、2034 年 58,000 人、增长 2%、年均 5,000），与 BLS OOH 2025—2035 期间不同，不可与原预测混用。"
+                  "O*NET 采用 2025—2035 年就业预测。2025 年 51,900 人，2035 年 51,800 人，公开整数增长率为 0%，年均 4,200 个职位空缺。"
                 ],
                 "evidence_type": "official employment trends",
                 "id": "onet-trends",
-                "limitation": "该页仍显示 2024—2034 周期（2024 年 57,100 人、2034 年 58,000 人、增长 2%、年均 5,000），与 BLS OOH 2025—2035 期间不同，不可与原预测混用。",
+                "limitation": "预测覆盖美国本职业，年均空缺包含替补需求。",
                 "market": "US",
                 "name": "National Employment Trends: Special Effects Artists and Animators",
-                "period": "2024—2034 BLS 就业预测（该页当前周期）；查阅 2026-09-25",
+                "period": "2025—2035 年就业预测",
                 "publisher": "O*NET / U.S. Bureau of Labor Statistics",
                 "scope": "exact",
                 "url": "https://www.onetonline.org/link/localtrends/27-1014.00"
@@ -13864,7 +13189,7 @@
                 "limitation": "按行业门类公布（文化、体育和娱乐业非私营 129,447 元/年、私营 64,015 元/年；信息传输、软件和信息技术服务业非私营 248,752 元/年、私营 128,166 元/年），未单列动画与视效职业；范围不含个体工商户与自由职业者。",
                 "market": "CN",
                 "name": "2025年城镇单位就业人员平均工资情况",
-                "period": "2025年；发布于2026-05-16；查阅 2026-09-25",
+                "period": "2025年；发布于2026-05-15；查阅 2026-09-25",
                 "publisher": "国家统计局",
                 "scope": "industry_proxy",
                 "url": "https://www.stats.gov.cn/english/PressRelease/202605/t20260518_1963740.html"
@@ -13900,6 +13225,118 @@
                 "publisher": "FermatMind / 费马测试",
                 "scope": "本职业三项代表核心任务",
                 "url": "#career-ai-assessment-method"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "表2、表5分别列城镇非私营和私营单位行业税前年均，按雇主主业统计。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch2-nbs-2025",
+                "market": "中国大陆",
+                "name": "国家统计局｜2025年城镇单位就业人员年平均工资情况",
+                "period": "2026-11-28 查阅",
+                "publisher": "国家统计局",
+                "scope": "表2、表5分别列城镇非私营和私营单位行业税前年均，按雇主主业统计。",
+                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "图像序列渲染与输出；题中帧号为模拟。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch2-exr",
+                "market": "技术文档／应用方法",
+                "name": "Adobe After Effects｜渲染静止图像序列",
+                "period": "2026-11-28 查阅",
+                "publisher": "Adobe After Effects",
+                "scope": "图像序列渲染与输出；题中帧号为模拟。",
+                "url": "https://helpx.adobe.com/after-effects/desktop/render-and-export/render-and-export-images/rendering-exporting-still-images-still.html"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "使用获准图像、视频、音频或模型为素材生成提供参考。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch2-runway",
+                "market": "技术文档／应用方法",
+                "name": "Runway｜参考素材",
+                "period": "2026-11-28 查阅",
+                "publisher": "Runway",
+                "scope": "使用获准图像、视频、音频或模型为素材生成提供参考。",
+                "url": "https://help.runwayml.com/hc/en-us/articles/52963720640275-Using-reference-media-to-guide-your-generations"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "可灵在 Runway 的参考图、关键帧和视频生成能力。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch2-kling",
+                "market": "技术文档／应用方法",
+                "name": "Runway｜Kling",
+                "period": "2026-11-28 查阅",
+                "publisher": "Runway",
+                "scope": "可灵在 Runway 的参考图、关键帧和视频生成能力。",
+                "url": "https://runway.com/product/models/kling-4.0"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "网页和 App 于 2026-04-26 停止，API 于 2026-09-24 停止。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch2-sora",
+                "market": "技术文档／应用方法",
+                "name": "OpenAI｜Sora 停服",
+                "period": "2026-11-28 查阅",
+                "publisher": "OpenAI",
+                "scope": "网页和 App 于 2026-04-26 停止，API 于 2026-09-24 停止。",
+                "url": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "用于说明骨骼绑定。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch2-blender",
+                "market": "技术文档／应用方法",
+                "name": "Blender｜Armatures",
+                "period": "2026-11-28 查阅",
+                "publisher": "Blender",
+                "scope": "用于说明骨骼绑定。",
+                "url": "https://docs.blender.org/manual/en/latest/animation/armatures/index.html"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "用于说明实时镜头和时间线。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch2-unreal",
+                "market": "技术文档／应用方法",
+                "name": "Epic｜Sequencer",
+                "period": "2026-11-28 查阅",
+                "publisher": "Epic",
+                "scope": "用于说明实时镜头和时间线。",
+                "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-sequencer-movie-tool-overview"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "发布生成合成内容时核平台声明、标识规则及适用条件。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch2-labels",
+                "market": "技术文档／应用方法",
+                "name": "国家网信办｜人工智能生成合成内容标识办法",
+                "period": "2026-11-28 查阅",
+                "publisher": "国家网信办",
+                "scope": "发布生成合成内容时核平台声明、标识规则及适用条件。",
+                "url": "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm"
               }
             ]
           },
@@ -13937,12 +13374,7 @@
     ],
     "components": {
       "adjacent_career_comparison_table": {
-        "conclusion": {
-          "$item": "multimedia-artists-and-animators.direction-comparison.adjacent-career-comparison-table.1",
-          "block": "direction-comparison",
-          "copy_key": "career.item.adjacent-career-comparison-table",
-          "type": "prose"
-        },
+        "conclusion": "把双镜返修单作为一份工作样本，看看你更喜欢执行、复核还是对接客户。",
         "evidence_links": [
           {
             "href": "https://www.onetonline.org/link/details/27-1014.00",
@@ -13965,446 +13397,315 @@
             "label": "BLS OOH Special Effects Artists and Animators"
           }
         ],
-        "evidence_note": {
-          "$item": "multimedia-artists-and-animators.direction-comparison.adjacent-career-comparison-table.2",
+        "evidence_note": "职业任务参照海外档案，方向名称按项目里的职责归纳。",
+        "heading": {
+          "$item": "multimedia-artists-and-animators.display.adjacent_career_comparison_table.registered",
           "block": "direction-comparison",
           "copy_key": "career.item.adjacent-career-comparison-table",
           "type": "prose"
         },
-        "heading": "特效艺术家与动画师与相邻职业的区别",
-        "intro": {
-          "$item": "multimedia-artists-and-animators.direction-comparison.adjacent-career-comparison-table.3",
-          "block": "direction-comparison",
-          "copy_key": "career.item.adjacent-career-comparison-table",
-          "type": "prose"
-        },
+        "intro": "从不同团队交的文件和复核责任看方向。",
         "rows": [
           {
-            "关键区别": {
-              "$item": "multimedia-artists-and-animators.direction-comparison.adjacent-career-comparison-table.4",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "更适合什么选择": {
-              "$item": "multimedia-artists-and-animators.direction-comparison.adjacent-career-comparison-table.5",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "核心工作与产出": "定义整体视觉方向，协调摄影、美术、剪辑与视效团队",
-            "职业方向": "艺术总监"
+            "关键区别": "重心与变形可逐帧复核",
+            "更适合什么选择": "愿意打磨动作",
+            "核心工作与产出": "骨骼绑定、权重和表演镜头",
+            "职业方向": "角色动画"
           },
           {
-            "关键区别": "对象是实体产品与制造约束，不处理时间维度的动作、镜头与合成",
-            "更适合什么选择": "更愿意做产品造型与量产落地时比较该方向",
-            "核心工作与产出": "围绕实体产品的形态、制造与使用情境形成设计方案",
-            "职业方向": "商业与工业设计师"
+            "关键区别": "节奏与版式需适配活动规格",
+            "更适合什么选择": "喜欢风格和节奏",
+            "核心工作与产出": "Cinema 4D 和 After Effects 发布包",
+            "职业方向": "运动图形"
           },
           {
-            "关键区别": "以静态版面与信息层级为主，不承担动画时序与镜头连续性",
-            "更适合什么选择": "更愿意做品牌与版面视觉时比较该方向",
-            "核心工作与产出": "以平面媒介组织信息与品牌视觉，交付印刷或数字版面",
-            "职业方向": "平面设计师"
+            "关键区别": "依赖资产版本和实时限制",
+            "更适合什么选择": "乐于用技术节省重渲",
+            "核心工作与产出": "Unreal Sequencer 预演和镜头清单",
+            "职业方向": "实时预演"
           },
           {
-            "关键区别": "还要设计交互系统与玩家体验，动画只是其中一部分",
-            "更适合什么选择": "更关心交互系统与规则原型时比较该方向",
-            "核心工作与产出": "定义规则、关卡、反馈与玩家行为",
-            "职业方向": "电子游戏设计师"
-          },
-          {
-            "关键区别": "以既有素材的剪辑与结构为主，不创建动画与视觉效果",
-            "更适合什么选择": "更愿意做素材组织与叙事剪辑时比较该方向",
-            "核心工作与产出": "组织素材的叙事顺序、节奏与镜头衔接",
-            "职业方向": "电影视频编辑"
-          },
-          {
-            "关键区别": "承担流程与团队管理责任，不以逐镜头制作产出为主",
-            "更适合什么选择": "更愿意做技术统筹与流程管理时比较该方向",
-            "核心工作与产出": "统筹制作技术、流程与团队交付",
-            "职业方向": "媒体技术总监/经理"
+            "关键区别": "要修曝光、边缘和镜头接点",
+            "更适合什么选择": "耐心检查逐帧变化",
+            "核心工作与产出": "EXR、AOV、Nuke 合成工程",
+            "职业方向": "合成与特效"
           }
         ],
-        "transition": "选择相邻方向时，先比较你更愿意承担的责任类型（视觉统筹、规则与交互、实体产品、素材剪辑或流程管理），再补该方向的证据与资格。"
+        "transition": "选一个自己愿意反复修改的交付物。"
       },
       "ai_impact_table": {
         "action_rows": [
           {
-            "人群": {
-              "$item": "multimedia-artists-and-animators.ai-impact.ai-impact-table.1",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            },
-            "应对重点": {
-              "$item": "multimedia-artists-and-animators.ai-impact.ai-impact-table.2",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            }
+            "人群": "准备作品",
+            "应对重点": "对照分镜轴线和构图"
           },
           {
-            "人群": {
-              "$item": "multimedia-artists-and-animators.ai-impact.ai-impact-table.3",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            },
-            "应对重点": {
-              "$item": "multimedia-artists-and-animators.ai-impact.ai-impact-table.4",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            }
+            "人群": "接手任务",
+            "应对重点": "锁衣领、手部、道具和光位"
           },
           {
-            "人群": {
-              "$item": "multimedia-artists-and-animators.ai-impact.ai-impact-table.5",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            },
-            "应对重点": {
-              "$item": "multimedia-artists-and-animators.ai-impact.ai-impact-table.6",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            }
-          },
-          {
-            "人群": {
-              "$item": "multimedia-artists-and-animators.ai-impact.ai-impact-table.7",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            },
-            "应对重点": {
-              "$item": "multimedia-artists-and-animators.ai-impact.ai-impact-table.8",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            }
+            "人群": "负责验收",
+            "应对重点": "合成人核色彩、帧号和权利凭证"
           }
         ],
-        "answer": "特效艺术家与动画师可以用概念变体生成、参考帧与素材检索、遮罩与纹理辅助、版本与交付清单整理等形式获得辅助，但镜头语义判断、跨帧一致性、角色与素材权利确认、合成质量与最终交付仍需由有责任的人承担；技术暴露不等于岗位替代。 AI影响度 75% 为编辑估算。三项代表核心任务等权的模型影响指数，非实际工时占比或失业概率。floor((75+75+75)/3+0.5)=75; fermatmind-ai-impact-v1; 2026-10-18. 三项任务、档位和来源见本页FermatMind方法来源记录。",
+        "answer": "「可灵」和 Runway 可试镜头、动作与氛围，角色衣着和道具连续性仍要逐帧审。Sora 网页、App 及 API 均已在 2026 年停止服务。",
         "authority_links": [
           {
-            "来源": "O*NET 27-1014.00 职业档案",
-            "类型": "官方职业来源",
-            "适用范围": "仅按来源原始口径使用",
+            "来源": "O*NET 职业任务档案",
+            "类型": "政府职业资料",
+            "适用范围": "美国职业职责与工作活动的对照。",
             "链接": "https://www.onetonline.org/link/details/27-1014.00"
           },
           {
-            "来源": "O*NET 27-1014.00 概要",
-            "类型": "官方职业来源",
-            "适用范围": "仅按来源原始口径使用",
-            "链接": "https://www.onetonline.org/link/summary/27-1014.00"
+            "来源": "NIST AI 600-1",
+            "类型": "风险框架",
+            "适用范围": "生成式 AI 可能给出貌似可信的错误；须用独立信息验收。",
+            "链接": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
           },
           {
-            "来源": "BLS OOH Special Effects Artists and Animators",
-            "类型": "官方统计与预测来源",
-            "适用范围": "仅按来源原始口径使用",
-            "链接": "https://www.bls.gov/ooh/arts-and-design/multimedia-artists-and-animators.htm"
-          },
-          {
-            "来源": "National Wages 27-1014.00（2025 BLS OEWS）",
-            "类型": "官方统计来源",
-            "适用范围": "仅按来源原始口径使用",
-            "链接": "https://www.onetonline.org/link/localwages/27-1014.00"
-          },
-          {
-            "来源": "Hot Technologies 27-1014.00（Lightcast 职位发布信号）",
-            "类型": "雇主技术信号",
-            "适用范围": "仅按来源原始口径使用",
-            "链接": "https://www.onetonline.org/link/hot_tech/27-1014.00"
-          },
-          {
-            "来源": "National Certifications 27-1014.00（列出 8 项认证）",
-            "类型": "职业认证来源",
-            "适用范围": "仅按来源原始口径使用",
-            "链接": "https://www.onetonline.org/link/localcert/27-1014.00"
-          },
-          {
-            "来源": "NIST AI RMF 1.0（自愿性 AI 风险管理框架）",
-            "类型": "标准机构风险管理框架",
-            "适用范围": "仅按来源原始口径使用，不构成法律义务或合规认证",
-            "链接": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+            "来源": "国际劳工组织｜生成式 AI 职业暴露",
+            "类型": "职业暴露模型",
+            "适用范围": "按任务做职业暴露估计，不能作岗位实际替代比例。",
+            "链接": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
           }
         ],
-        "difference_intro": "不同工作方向对任务变化与剩余责任的处理不同，下表比较本职业内的真实方向。",
+        "difference_intro": "先交工具做氛围镜头和上镜方案，低风险 B-roll 可试图生视频。角色剧情镜头用版本化参考图和关键姿势锁外形，必要时切回可编辑的关键帧、三维资产和传统合成。",
         "difference_rows": [
           {
-            "AI主要改变": "编辑分析：参考帧检索、中间帧生成与重复调整可被辅助；未取得方向级实测",
-            "仍由人负责": "表演意图、重量与节奏判断、角色设定一致性",
-            "方向": "角色动画与表演"
+            "AI主要改变": "尝试运镜及景别",
+            "仍由人负责": "对照分镜轴线和构图",
+            "方向": "视觉预演"
           },
           {
-            "AI主要改变": "编辑分析：素材检索、遮罩与分层整理可被辅助；未取得方向级实测",
-            "仍由人负责": "现象可信度判断、渲染与合成接口控制、镜头整合",
-            "方向": "特效模拟与合成"
+            "AI主要改变": "从参考图试材质或备选氛围",
+            "仍由人负责": "锁衣领、手部、道具和光位",
+            "方向": "资产衍生"
           },
           {
-            "AI主要改变": "编辑分析：版式变体与图形元素生成可被辅助；未取得方向级实测",
-            "仍由人负责": "信息层级与节奏取舍、品牌与素材权利确认",
-            "方向": "动态图形与信息表达"
+            "AI主要改变": "起镜头日志或补背景",
+            "仍由人负责": "合成人核色彩、帧号和权利凭证",
+            "方向": "后期交付"
+          },
+          {
+            "AI主要改变": "记录变更与审核状态",
+            "仍由人负责": "拿签审证据核双镜返修单的输出版本",
+            "方向": "交付记录"
           }
         ],
-        "evidence_intro": "以下证据分别说明技术能力、实际采用与岗位结果，样本、指标与限制随条目写明。",
+        "evidence_intro": "工具当前能力和交付判断来自不同证据。技术原件可从入行区打开。",
         "evidence_rows": [
           {
-            "使用限制": "仅描述本职业口径，不证明采用或自动化程度",
-            "来源": "O*NET OnLine",
-            "研究对象": "O*NET 27-1014.00 任务与工作情境",
-            "结论": "定义本职业范围、13 项任务与工作情境调查口径",
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "O*NET 职业任务档案",
+            "研究对象": "政府职业资料",
+            "结论": "美国职业职责与工作活动的对照。",
             "链接": "https://www.onetonline.org/link/details/27-1014.00"
           },
           {
-            "使用限制": "概要口径为美国本职业，不外推到其他地区",
-            "来源": "O*NET OnLine",
-            "研究对象": "O*NET 27-1014.00 概要（含兴趣代码 AR）",
-            "结论": "记录职业标识、兴趣代码与工作活动",
-            "链接": "https://www.onetonline.org/link/summary/27-1014.00"
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "NIST AI 600-1",
+            "研究对象": "风险框架",
+            "结论": "生成式 AI 可能给出貌似可信的错误；须用独立信息验收。",
+            "链接": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
           },
           {
-            "使用限制": "全国总体预测与AI定性讨论，非实际采用/效率或AI净岗位因果估计；非个人机会。",
-            "来源": "U.S. Bureau of Labor Statistics",
-            "研究对象": "BLS OOH Special Effects Artists and Animators（2025—2035）",
-            "结论": "2025 年就业 51,900 人、2025—2035 年变化 0%（-100）、年均空缺 4,200，并说明 AI 可加快部分任务、可能抑制需求",
-            "链接": "https://www.bls.gov/ooh/arts-and-design/multimedia-artists-and-animators.htm"
-          },
-          {
-            "使用限制": "美国本职业雇员口径，不是自由职业报价或起薪",
-            "来源": "O*NET / U.S. Bureau of Labor Statistics",
-            "研究对象": "O*NET 展示的 2025 BLS OEWS 工资（27-1014.00）",
-            "结论": "2025 年中位年薪 102,030 美元（时薪 49.06 美元）",
-            "链接": "https://www.onetonline.org/link/localwages/27-1014.00"
-          },
-          {
-            "使用限制": "职位发布提及率不是采用率、能力标准或中国招聘要求",
-            "来源": "O*NET / Lightcast",
-            "研究对象": "O*NET 雇主技术信号（Lightcast 2025 职位发布）",
-            "结论": "列出 28 项软件技术，Photoshop 49%、Illustrator 43%、After Effects 32%",
-            "链接": "https://www.onetonline.org/link/hot_tech/27-1014.00"
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "国际劳工组织｜生成式 AI 职业暴露",
+            "研究对象": "职业暴露模型",
+            "结论": "按任务做职业暴露估计，不能作岗位实际替代比例。",
+            "链接": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
           }
         ],
-        "heading": "特效艺术家与动画师的任务与 AI 边界",
+        "heading": {
+          "$item": "multimedia-artists-and-animators.display.ai_impact_table.registered",
+          "block": "ai-impact",
+          "copy_key": "career.item.ai-impact-table",
+          "type": "prose"
+        },
         "method_cards": [
           {
-            "含义": "概念变体、参考帧、遮罩、纹理与重复性调整等可由工具辅助；能否交付可用镜头仍取决于运动设计、连续性与合成判断。",
-            "概念": "技术能力：工具能处理什么"
+            "含义": "Runway 生成片段草稿",
+            "概念": "候选草稿"
           },
           {
-            "含义": "O*NET 雇主技术信号显示美国 2025 年职位发布中最常提及 Photoshop（49%）、Illustrator（43%）、Creative Cloud（37%）与 After Effects（32%）；职位发布只说明雇主搜索的工具，不证明工作场所已自动运行或已替代人工。",
-            "概念": "采用证据：实际是否在用"
+            "含义": "接镜时衣色和手持物突然变化",
+            "概念": "出错信号"
           },
           {
-            "含义": "BLS当前总体预测2025—2035为0%（净-100），定性说明AI可加快部分任务并可能抑制需求；这是官方预测讨论，非职业采用率、实测效率或净就业因果估计，不能判断重组比取消更可能。",
-            "概念": "岗位结果：任务如何重组"
+            "含义": "锁帧率和连续帧范围后复测",
+            "概念": "复核动作"
           }
         ],
         "questions": [
           {
-            "回答": "无法据此预测个人失业。BLS当前0%总体预测并定性讨论AI可能抑制需求；没有本职业采用率或AI净岗位因果估计。镜头、权利与交付仍须人工核验。",
-            "来源": "U.S. Bureau of Labor Statistics",
-            "链接": "https://www.bls.gov/ooh/arts-and-design/multimedia-artists-and-animators.htm",
-            "问题": "AI 会取代特效艺术家与动画师吗？"
+            "回答": "没有可复核的数据能估算中国大陆本岗初级任务已被 AI 接管的比例。本页按可委派工序和人工验收分析。",
+            "来源": "本页任务复核",
+            "链接": null,
+            "问题": "能按工具说明估计国内本岗的替代份额吗？"
           },
           {
-            "回答": "概念变体、参考帧与素材检索、纹理与遮罩处理、中间帧与重复调整、版本与交付清单整理更易被辅助。",
-            "来源": "O*NET OnLine",
-            "链接": "https://www.onetonline.org/link/hot_tech/27-1014.00",
-            "问题": "哪些环节更可能被工具辅助？"
+            "回答": "Runway 生成片段草稿。输入范围先按项目授权核定。",
+            "来源": "工具原件及任务分析",
+            "链接": null,
+            "问题": "最早可以让工具做哪步？"
           },
           {
-            "回答": "镜头语义与表演判断、跨帧一致性、角色与品牌设定、素材权利确认、合成质量与最终交付放行。",
-            "来源": "O*NET OnLine",
-            "链接": "https://www.onetonline.org/link/details/27-1014.00",
-            "问题": "哪些环节必须由人负责？"
-          },
-          {
-            "回答": "只说明雇主搜索的工具偏好（Photoshop 49%、Illustrator 43%、After Effects 32%），不证明工作场所已自动化或已替代人工；本职业工作情境显示 72% 认为精确性极其重要、60% 每周工作超过 40 小时。",
-            "来源": "O*NET OnLine",
-            "链接": "https://www.onetonline.org/link/hot_tech/27-1014.00",
-            "问题": "招聘里的技术要求说明什么？"
-          },
-          {
-            "回答": "按任务拆分技术能力、采用门槛与人工控制点，不把工具可用当作岗位替代；O*NET 技术信号来自职位发布，不是采用率证据。",
-            "来源": "O*NET OnLine",
-            "链接": "https://www.onetonline.org/link/hot_tech/27-1014.00",
-            "问题": "如何使用本页的任务影响说明？"
-          },
-          {
-            "回答": "需要参考与训练素材可用、角色与品牌授权清楚、输出可重复且工程可编辑，并符合数据保密、算力与下游兼容要求。",
-            "来源": "O*NET OnLine",
-            "链接": "https://www.onetonline.org/link/details/27-1014.00",
-            "问题": "采用工具需要哪些条件？"
-          },
-          {
-            "回答": "跨帧一致性、镜头一次通过率、返工与修改轮次、交付规格符合率、素材权利记录完整性与下游可编辑性。",
-            "来源": "O*NET OnLine",
-            "链接": "https://www.onetonline.org/link/details/27-1014.00",
-            "问题": "质量指标应当关注哪些方面？"
+            "回答": "用镜头接点和资产版本表比对。必要证据缺失或条件不满足时暂停交付。",
+            "来源": "入行区交付边界",
+            "链接": null,
+            "问题": "什么情况下先暂停？"
           }
         ],
-        "responsibility_intro": "下列环节说明特效艺术家与动画师使用工具时的人工控制顺序：输入核对、使用条件、输出复核与记录。",
+        "responsibility_intro": "审片者第一遍看角色外形和方向，第二遍看剪接点、帧率和尾帧长度，再核可追溯的音画素材。能成片不表示可以代表真人，也不能凭生成素材交权属承诺。",
         "responsibility_steps": [
           {
-            "步骤": "核对输入",
-            "说明": "核对镜头目标、帧率与画幅、资产状态与参考素材，确认素材来源与使用许可。"
+            "步骤": "检查输入",
+            "说明": "用镜头接点和资产版本表比对"
           },
           {
-            "步骤": "使用条件",
-            "说明": "仅在参考与训练素材可用、工程可编辑、输出可重复并符合保密要求时使用工具。"
+            "步骤": "验收产出",
+            "说明": "锁帧率和连续帧范围后复测"
           },
           {
-            "步骤": "输出复核",
-            "说明": "由人确认跨帧一致性、角色比例与光色，逐帧检查变形、遮挡与穿插，不依赖单帧效果。"
+            "步骤": "决定交付",
+            "说明": "先核声画授权、保留生成记录和适用标识"
           },
           {
-            "步骤": "记录留痕",
-            "说明": "记录人类选择与修改、素材来源、版本号与导出规格，保留可回退版本。"
-          },
-          {
-            "步骤": "异常升级",
-            "说明": "遇到权利不清、来源不可核或输出无法进入下游管线时停止交付并上报。"
+            "步骤": "追踪版本",
+            "说明": "拿签审证据核双镜返修单的输出版本"
           }
         ],
         "risk_rows": [
           {
-            "为什么重要": "角色与光色漂移会在播放和合成时暴露",
-            "控制方式": "锁定参考与角色设定，分阶段预览并逐镜头检查",
-            "风险": "跨帧一致性失败"
+            "为什么重要": "接镜时衣色和手持物突然变化",
+            "控制方式": "用镜头接点和资产版本表比对",
+            "风险": "资产跳变"
           },
           {
-            "为什么重要": "使用他人角色、音乐或生成材料可能引发权属争议",
-            "控制方式": "保留来源清单与授权记录，按著作权法与合同关系核实",
-            "风险": "权利与来源不清"
+            "为什么重要": "混用帧率会让口型或动作错位",
+            "控制方式": "锁帧率和连续帧范围后复测",
+            "风险": "帧序错"
           },
           {
-            "为什么重要": "无法进入绑定、渲染与合成链会迫使返工",
-            "控制方式": "测试输出能否在现有管线继续编辑，保留分层工程",
-            "风险": "输出不可编辑"
-          },
-          {
-            "为什么重要": "覆盖文件会使下游无法复现",
-            "控制方式": "使用明确命名、依赖清单与增量版本，交付前技术核对",
-            "风险": "工程与版本覆盖"
-          },
-          {
-            "为什么重要": "单帧效果不代表能交付连续镜头",
-            "控制方式": "以可播放镜头和审批记录判断，而不是以生成速度判断",
-            "风险": "把演示当生产能力"
+            "为什么重要": "临时参考图可能混入输出",
+            "控制方式": "先核声画授权、保留生成记录和适用标识",
+            "风险": "商用证据缺失"
           }
         ],
         "task_rows": [
           {
-            "人的控制点": "创作方向与审美取舍由人负责",
-            "任务": "使用独立判断、创造力与计算机设备设计复杂图形和动画",
-            "工作方向": "图形与动画设计",
-            "当前变化": "编辑建议：概念变体可被辅助；本职业实际采用与效果未验证"
+            "人的控制点": "对照分镜轴线和构图",
+            "任务": "尝试运镜及景别",
+            "工作方向": "视觉预演",
+            "当前变化": "Runway 生成片段草稿"
           },
           {
-            "人的控制点": "运动表现与结构判断由人负责",
-            "任务": "用动画或建模程序创建表现物体运动或说明过程的二维、三维图像",
-            "工作方向": "二维与三维图像",
-            "当前变化": "编辑建议：参考帧与素材检索可被辅助；本职业实际采用与效果未验证"
+            "人的控制点": "锁衣领、手部、道具和光位",
+            "任务": "从参考图试材质或备选氛围",
+            "工作方向": "资产衍生",
+            "当前变化": "可灵生成短动效候选"
           },
           {
-            "人的控制点": "光色与材质可信度判断由人负责",
-            "任务": "操控光、色、纹理、阴影与透明度，使对象或角色显得真实，或让静态图像产生运动错觉",
-            "工作方向": "光色材质与真实感",
-            "当前变化": "编辑建议：纹理与材质变体可被辅助；本职业实际采用与效果未验证"
+            "人的控制点": "合成人核色彩、帧号和权利凭证",
+            "任务": "起镜头日志或补背景",
+            "工作方向": "后期交付",
+            "当前变化": "生成工具先给背景板"
           },
           {
-            "人的控制点": "叙事结构与镜头语言由人负责",
-            "任务": "应用故事发展、导演、摄影与剪辑方法制作故事板，标出关键场景与角色",
-            "工作方向": "故事板与叙事",
-            "当前变化": "编辑建议：分镜草稿生成可被辅助；本职业实际采用与效果未验证"
-          },
-          {
-            "人的控制点": "表演节奏与交付节奏由人负责",
-            "任务": "用计算机软件与手绘在紧迫期限下编写、规划并制作动画叙事序列",
-            "工作方向": "期限内的动画叙事",
-            "当前变化": "编辑建议：中间帧与重复动作可被辅助；本职业实际采用与效果未验证"
-          },
-          {
-            "人的控制点": "版本完整性与交接责任由人负责",
-            "任务": "实现并维护配置控制系统，与导演、技术美术和合成核对依赖项与截止时间",
-            "工作方向": "配置控制与协作",
-            "当前变化": "编辑建议：版本与依赖记录整理可被辅助；本职业实际采用与效果未验证"
-          },
-          {
-            "人的控制点": "权利确认与交付放行由人负责",
-            "任务": "按交付规格导出镜头与工程，核对素材、音乐与字体权利",
-            "工作方向": "交付与合规",
-            "当前变化": "编辑建议：交付清单与说明草拟可被辅助；本职业实际采用与效果未验证"
+            "人的控制点": "拿签审证据核双镜返修单的输出版本",
+            "任务": "记录变更与审核状态",
+            "工作方向": "交付记录",
+            "当前变化": "工具可整理版本与备注草稿"
           }
         ],
-        "transition": "转向相邻职业时先比较可迁移能力（运动与节奏设计、镜头语言、管线与版本管理、素材权利意识），再补目标岗位需要的规则设计、实体产品或统筹管理能力。"
+        "transition": "如果要比较一道实际工序，先留一版可追溯的双镜返修单。"
       },
       "breadcrumb": {
         "label": "特效艺术家与动画师",
         "slug": "multimedia-artists-and-animators"
       },
       "career_path_block": {
-        "boundary": {
-          "$item": "multimedia-artists-and-animators.path.career-path-block.8",
+        "boundary": "用题设和公开资料练习。雇主筛选、作品授权与对外交付按实际项目分别核对。",
+        "competence_ladder": [
+          {
+            "description": "骨骼绑定、权重和表演镜头",
+            "stage": "理解交付物"
+          },
+          {
+            "description": "两个镜头如何接回去",
+            "stage": "做一件可复核作品"
+          },
+          {
+            "description": "节奏与版式需适配活动规格",
+            "stage": "参与跨方评审"
+          },
+          {
+            "description": "EXR、AOV、Nuke 合成工程",
+            "stage": "承担完整交付"
+          }
+        ],
+        "direct_answer": "入行作品不必很长。交十几秒有连续动作的双镜头，附分镜、FPS、绑定或合成分层和返修单，招聘方才能核你实际负责的工序。",
+        "entry_heading": "先做一次纸面验收",
+        "heading": {
+          "$item": "multimedia-artists-and-animators.display.career_path_block.registered",
           "block": "path",
           "copy_key": "career.item.career-path-block",
           "type": "prose"
         },
-        "competence_ladder": [
-          {
-            "description": "能在带教下完成故事板整理、关键帧跟随与资产检查，并按清单记录版本与反馈。",
-            "stage": "协助与基础制作"
-          },
-          {
-            "description": "能独立完成单个短镜头的动作设计、光色材质与导出，说明每一处修改的依据。",
-            "stage": "独立镜头制作"
-          },
-          {
-            "description": "能处理角色连续性与跨镜头反馈，与绑定、材质和合成核对依赖并交付可分层的镜头。",
-            "stage": "连续性与合成协作"
-          },
-          {
-            "description": "能承担复杂资产、合成协调或小组监督，复核他人交付并确认素材权利，不替代项目与用人单位责任。",
-            "stage": "复杂资产与交付负责"
-          }
-        ],
-        "direct_answer": "BLS典型教育为相关学士，以作品集与技术能力满足雇主偏好；可自学练习镜头、连续性和管线。学历、认证、作品与素材/发布权限分别核，不断言作品是唯一实际审查证据。",
-        "entry_heading": "从自建作品与专业训练到独立承担镜头与交付",
-        "heading": "特效艺术家与动画师的入行、资格与职业发展路径",
         "locale_requirements": {
-          "credential_boundary": "学位、厂商/行业课程或认证、项目实习与交付权限分别核；目录8项含不同领域，不证明都适合目标岗位或有统一资格。作品使用及发布另看权利授权与合同。",
-          "jurisdiction": "本页采用美国 O*NET/BLS 口径说明职业事实；中国大陆的著作权、劳动与项目外包关系以《著作权法》等法律、主管部门规定与具体合同为准。",
-          "summary": "BLS相关学士为典型教育，分类相关经验/在岗训练为None不等于每个工作室无需训练；O*NETJobZone4职业组准备。当前2180教育项目含平面、数字艺术与动画、8目录认证关联方向不同，不是统一就业或许可条件。"
+          "credential_boundary": "学历、岗位授权和作品能力分开看。",
+          "jurisdiction": "中国大陆岗位。",
+          "summary": "一页双镜返修单足以开始，保留修改记录。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": "https://www.onetonline.org/link/details/27-1014.00",
-            "id": "onet-details",
-            "label": "O*NET 27-1014.00 职业档案",
-            "scope": "职业范围与准备要求"
+            "href": "https://helpx.adobe.com/after-effects/desktop/render-and-export/render-and-export-images/rendering-exporting-still-images-still.html",
+            "id": "b2-exr",
+            "label": "Adobe After Effects｜渲染静止图像序列",
+            "scope": "纸面工单参考原件"
           },
           {
-            "href": "https://www.onetonline.org/link/localtraining/27-1014.00",
-            "id": "source-pack-onet-localtraining",
-            "label": "O*NET National Training 27-1014.00",
-            "scope": "训练项目（2,180 个）"
+            "href": "https://help.runwayml.com/hc/en-us/articles/52963720640275-Using-reference-media-to-guide-your-generations",
+            "id": "b2-runway",
+            "label": "Runway｜参考素材",
+            "scope": "使用获准图像、视频、音频或模型为素材生成提供参考。"
           },
           {
-            "href": "https://www.onetonline.org/link/localcert/27-1014.00",
-            "id": "source-pack-onet-localcert",
-            "label": "O*NET National Certifications 27-1014.00",
-            "scope": "认证目录（8 项工具或厂商认证）"
+            "href": "https://runway.com/product/models/kling-4.0",
+            "id": "b2-kling",
+            "label": "Runway｜Kling",
+            "scope": "可灵在 Runway 的参考图、关键帧和视频生成能力。"
           },
           {
-            "href": "https://www.bls.gov/ooh/arts-and-design/multimedia-artists-and-animators.htm",
-            "id": "bls-ooh",
-            "label": "BLS OOH Special Effects Artists and Animators",
-            "scope": "学历与准备路径"
+            "href": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation",
+            "id": "b2-sora",
+            "label": "OpenAI｜Sora 停服",
+            "scope": "网页和 App 于 2026-04-26 停止，API 于 2026-09-24 停止。"
+          },
+          {
+            "href": "https://docs.blender.org/manual/en/latest/animation/armatures/index.html",
+            "id": "b2-blender",
+            "label": "Blender｜Armatures",
+            "scope": "用于说明骨骼绑定。"
+          },
+          {
+            "href": "https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-sequencer-movie-tool-overview",
+            "id": "b2-unreal",
+            "label": "Epic｜Sequencer",
+            "scope": "用于说明实时镜头和时间线。"
+          },
+          {
+            "href": "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
+            "id": "b2-labels",
+            "label": "国家网信办｜人工智能生成合成内容标识办法",
+            "scope": "发布生成合成内容时核平台声明、标识规则及适用条件。"
+          },
+          {
+            "href": "https://www.ncac.gov.cn/xxfb/flfg/flfg_532/202103/t20210309_50530.html",
+            "id": "b2-copyright",
+            "label": "国家版权局｜中华人民共和国著作权法",
+            "scope": "第十九条说明委托作品权属；第二十九条说明未明确许可的权利。"
           }
         ],
         "tracks": [
@@ -14412,103 +13713,103 @@
             "id": "character-animation",
             "stages": [
               {
-                "credentials": "在岗带教",
-                "next_moves": "扩展到独立镜头",
-                "readiness_evidence": "带教反馈与版本记录",
-                "responsibility": "在带教下完成关键帧跟随、清理与资产检查",
-                "role": "协助制作"
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "骨骼绑定、权重和表演镜头",
+                "role": "理解交付物"
               },
               {
-                "credentials": "专业训练与作品评审",
-                "next_moves": "扩展到连续性处理",
-                "readiness_evidence": "镜头与评审记录",
-                "responsibility": "独立完成单镜头动作与表演并交付可评审版本",
-                "role": "独立镜头制作"
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "重心与变形可逐帧复核",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": "项目经验",
-                "next_moves": "扩展到复杂镜次",
-                "readiness_evidence": "连续镜头与复盘记录",
-                "responsibility": "处理跨镜头角色比例、表演与服装一致性",
-                "role": "连续性与角色一致性"
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "愿意打磨动作",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": "项目负责人授权",
-                "next_moves": "按项目扩展授权范围",
-                "readiness_evidence": "审批记录与质量复盘",
-                "responsibility": "负责关键镜头的表演判断与交付确认",
-                "role": "表演与镜头负责"
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责角色动画交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": "角色动画与表演"
+            "title": "角色动画"
           },
           {
             "id": "effects-simulation",
             "stages": [
               {
-                "credentials": "在岗带教",
-                "next_moves": "扩展到独立模拟",
-                "readiness_evidence": "参数记录与带教反馈",
-                "responsibility": "在带教下配置简单模拟与缓存并检查结果",
-                "role": "协助模拟"
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "Cinema 4D 和 After Effects 发布包",
+                "role": "理解交付物"
               },
               {
-                "credentials": "专业训练与项目评审",
-                "next_moves": "扩展到复杂现象",
-                "readiness_evidence": "缓存与合成清单",
-                "responsibility": "独立完成烟、火、流体或破碎等模拟并输出可合成分层",
-                "role": "独立模拟与合成"
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "节奏与版式需适配活动规格",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": "项目经验",
-                "next_moves": "扩展到镜头整合",
-                "readiness_evidence": "分层工程与交付核对",
-                "responsibility": "控制渲染与合成接口，处理遮罩、通道与色彩空间",
-                "role": "渲染与合成整合"
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "喜欢风格和节奏",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": "项目负责人授权",
-                "next_moves": "按项目扩展授权范围",
-                "readiness_evidence": "审批记录与复盘",
-                "responsibility": "负责效果可信度与镜头整合的最终判断",
-                "role": "效果与整合负责"
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责运动图形交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": "特效模拟与合成"
+            "title": "运动图形"
           },
           {
             "id": "motion-graphics",
             "stages": [
               {
-                "credentials": "在岗带教",
-                "next_moves": "扩展到独立模块",
-                "readiness_evidence": "样片与带教反馈",
-                "responsibility": "在带教下制作标题、转场等短格式图形运动",
-                "role": "协助制作"
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "Unreal Sequencer 预演和镜头清单",
+                "role": "理解交付物"
               },
               {
-                "credentials": "专业训练与作品评审",
-                "next_moves": "扩展到信息节奏统筹",
-                "readiness_evidence": "模块样片与规格记录",
-                "responsibility": "独立完成信息图形与品牌动效模块并交付规格文件",
-                "role": "独立模块制作"
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "依赖资产版本和实时限制",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": "项目经验",
-                "next_moves": "扩展到实时管线",
-                "readiness_evidence": "品牌规范与评审记录",
-                "responsibility": "按品牌规范组织信息层级与运动节奏",
-                "role": "品牌与信息节奏"
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "乐于用技术节省重渲",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": "项目负责人授权",
-                "next_moves": "按项目扩展授权范围",
-                "readiness_evidence": "资产标准与质量复盘",
-                "responsibility": "维护实时管线与资产标准，复核交付质量",
-                "role": "技术美术与流程负责"
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责实时预演交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": "动态图形与实时管线"
+            "title": "实时预演"
           }
         ]
       },
@@ -14517,159 +13818,46 @@
         "heading": "特效艺术家与动画师的职业画像与决策边界",
         "items": [
           {
-            "answer": {
-              "$item": "multimedia-artists-and-animators.profile.definition-block.1",
-              "block": "profile",
-              "copy_key": "career.item.definition-block",
-              "type": "prose"
-            },
+            "answer": "重心与变形可逐帧复核。",
             "key": "qa3",
-            "question": "做特效艺术家与动画师需要怎样的能力与工作方式？",
+            "question": "每天要交什么？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "工作方式与情境",
-                  "secondary_value": {
-                    "$item": "multimedia-artists-and-animators.profile.definition-block.2",
-                    "block": "profile",
-                    "copy_key": "career.item.work-context-block",
-                    "type": "prose"
-                  },
-                  "value": {
-                    "$item": "multimedia-artists-and-animators.profile.work-context-block.4",
-                    "block": "profile",
-                    "copy_key": "career.item.career-quick-answers-block",
-                    "type": "prose"
-                  }
-                },
-                {
-                  "alternate_value": null,
-                  "label": "准备与判断",
-                  "secondary_value": {
-                    "$item": "multimedia-artists-and-animators.profile.career-quick-answers-block.5",
-                    "block": "profile",
-                    "copy_key": "career.item.onet-structured-fields-block",
-                    "type": "prose"
-                  },
-                  "value": {
-                    "$item": "multimedia-artists-and-animators.profile.onet-structured-fields-block.6",
-                    "block": "profile",
-                    "copy_key": "career.item.definition-block",
-                    "type": "prose"
-                  }
-                },
-                {
-                  "alternate_value": null,
-                  "label": "主要产出：",
+                  "label": "交付物",
                   "secondary_value": null,
-                  "value": {
-                    "$item": "multimedia-artists-and-animators.profile.work-context-block.7",
-                    "block": "profile",
-                    "copy_key": "career.item.definition-block",
-                    "type": "prose"
-                  }
+                  "value": "骨骼绑定、权重和表演镜头"
                 }
               ]
             }
           },
           {
-            "answer": {
-              "$item": "multimedia-artists-and-animators.profile.career-quick-answers-block.8",
-              "block": "profile",
-              "copy_key": "career.item.definition-block",
-              "type": "prose"
-            },
+            "answer": "把绩效和保证合同款分开，查款项触发日期。",
             "key": "qa2",
-            "question": "特效艺术家与动画师的工作闭环包含哪些可检查步骤？",
+            "question": "怎样核一份录用报价？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "第1步",
-                  "secondary_value": "接手",
-                  "value": "镜头要求与资产交接"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "第2步",
-                  "secondary_value": "分解",
-                  "value": "故事板与镜头分解"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "第3步",
-                  "secondary_value": "设计",
-                  "value": "关键姿势与运动曲线"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "第4步",
-                  "secondary_value": "制作",
-                  "value": "二维三维元素与光色材质"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "第5步",
-                  "secondary_value": "复核",
-                  "value": "跨帧一致性与合成接口检查"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "第6步",
-                  "secondary_value": "交付",
-                  "value": "工程、规格与权利核对"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "第7步",
-                  "secondary_value": "复盘",
-                  "value": "版本记录与反馈归档"
+                  "label": "定级证据",
+                  "secondary_value": null,
+                  "value": "本人贡献、复核和交件记录"
                 }
               ]
             }
           },
           {
-            "answer": "可以使用工具辅助概念变体与记录整理，但真实采用、素材授权、结果放行与异常升级仍需由有责任的人核对。",
+            "answer": "选一件小作品，把第一次未通过的原因写清。",
             "key": "qa1",
-            "question": "特效艺术家与动画师的责任如何划分？",
+            "question": "用什么看看能否继续？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "01",
-                  "secondary_value": "本人",
-                  "value": "镜头制作与版本维护"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "02",
-                  "secondary_value": "导演或艺术指导",
-                  "value": "镜头批准与表演方向"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "03",
-                  "secondary_value": "技术美术",
-                  "value": "资产标准与实时管线"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "04",
-                  "secondary_value": "合成",
-                  "value": "分层整合与交付接口"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "05",
-                  "secondary_value": "项目负责人",
-                  "value": "范围、工期与交付放行"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "06",
-                  "secondary_value": "权利人及用人单位",
-                  "value": "素材与生成内容权利确认"
+                  "label": "可保存的记录",
+                  "secondary_value": null,
+                  "value": "双镜返修单"
                 }
               ]
             }
@@ -14678,113 +13866,93 @@
         "schema_version": "career.quick_answers.v1"
       },
       "career_risk_cards": {
-        "boundary": {
-          "$item": "multimedia-artists-and-animators.risk.career-risk-cards.1",
-          "block": "risk",
-          "copy_key": "career.item.career-risk-cards",
-          "type": "prose"
-        },
+        "boundary": "超出当前权限的变更交给责任人确认。",
         "context_links": [
           {
             "href": "#career-visual-group-market-signals",
             "label": "职业前景与转岗参考"
           }
         ],
-        "direct_answer": {
-          "$item": "multimedia-artists-and-animators.risk.career-risk-cards.2",
+        "direct_answer": "镜头返工按帧号和资产版本判断。接镜前检查衣着和道具，复核帧率与渲染范围，紧急预览标明未验部分。",
+        "evidence_scope": "依据可见交付和复核记录判断风险。",
+        "heading": {
+          "$item": "multimedia-artists-and-animators.display.career_risk_cards.registered",
           "block": "risk",
           "copy_key": "career.item.career-risk-cards",
           "type": "prose"
         },
-        "evidence_scope": {
-          "$item": "multimedia-artists-and-animators.risk.career-risk-cards.3",
-          "block": "risk",
-          "copy_key": "career.item.career-risk-cards",
-          "type": "prose"
-        },
-        "heading": "特效艺术家与动画师的工作压力、风险与职业边界",
         "risks": [
           {
-            "affected_roles": {
-              "$item": "multimedia-artists-and-animators.risk.career-risk-cards.4",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            },
-            "consequence": {
-              "$item": "multimedia-artists-and-animators.risk.career-risk-cards.5",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            },
+            "affected_roles": "执行及复核人员",
+            "consequence": "接镜时衣色和手持物突然变化",
             "evidence_refs": [
               "onet-details",
               "bls-ooh"
             ],
             "id": "cost-change",
-            "mitigation": "锁定参考与角色设定，分阶段预览，逐镜头检查并保留批准版本与增量命名",
-            "scenario": "角色比例、服装、光向或材质在帧间漂移，或版本被覆盖",
-            "title": "镜头连续性与返工风险"
+            "mitigation": "用镜头接点和资产版本表比对",
+            "scenario": "资产跳变发生时",
+            "title": "资产跳变"
           },
           {
-            "affected_roles": "承担工程管理与交付的人员",
-            "consequence": "下游无法复现，交付延期或镜头作废",
+            "affected_roles": "执行及复核人员",
+            "consequence": "混用帧率会让口型或动作错位",
             "evidence_refs": [
               "onet-details",
               "onet-summary"
             ],
             "id": "record-version",
-            "mitigation": "使用明确命名、依赖清单、增量版本、低分辨率预检与交付前技术核对",
-            "scenario": "覆盖工程、丢失外链、帧率或色彩空间错误",
-            "title": "版本与管线风险"
+            "mitigation": "锁帧率和连续帧范围后复测",
+            "scenario": "帧序错发生时",
+            "title": "帧序错"
           },
           {
-            "affected_roles": "使用外部素材与生成内容的人员",
-            "consequence": "涉及复制、改编、信息网络传播与著作权归属争议",
+            "affected_roles": "执行及复核人员",
+            "consequence": "临时参考图可能混入输出",
             "evidence_refs": [
               "ncac-copyright",
               "usco-ai"
             ],
             "id": "personal-data",
-            "mitigation": "中国依据著作权法和具体授权/合同核复制、改编及传播；美国USCO Part2讨论人类创作贡献与可版权性，提示词单独不保证输出权利。两者非通用版权许可，保留来源和授权记录。",
-            "scenario": "使用他人角色、音乐、字体、动作参考或生成材料而未核实权利",
-            "title": "素材权利与合规风险"
+            "mitigation": "先核声画授权、保留生成记录和适用标识",
+            "scenario": "商用证据缺失发生时",
+            "title": "商用证据缺失"
           },
           {
-            "affected_roles": "使用生成工具的人员",
-            "consequence": "编辑分析：需实测跨帧、可编辑性、来源与返工工时；未取得返工成本必然高于节约时间的职业实测。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "版本变化传不到下游",
             "evidence_refs": [
               "onet-details",
               "onet-details"
             ],
             "id": "technical-boundary",
-            "mitigation": "把输出降级为候选材料，记录人类选择与修改，保留替换方案与可回退版本",
-            "scenario": "把单帧生成效果当作可交付镜头",
-            "title": "生成内容的可控性风险"
+            "mitigation": "对照交件包、审签与最新版",
+            "scenario": "工序交接发生时",
+            "title": "工序交接"
           },
           {
-            "affected_roles": "承担镜头交付的人员",
-            "consequence": "较长工时和截止期可能要求调整工作安排；未取得本职业疲劳导致判断/操作错误的实测因果。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "修改工时或权限超过约定",
             "evidence_refs": [
               "bls-ooh",
               "onet-details"
             ],
             "id": "single-coverage",
-            "mitigation": "缩小镜头范围、冻结资产并安排审片节点；不跳过素材授权、备份与安全检查",
-            "scenario": "临近截止期需要夜间与周末工作，60% 受访者每周工作超过 40 小时",
-            "title": "截止期与工时风险"
+            "mitigation": "先计改动范围后找负责人批准",
+            "scenario": "范围追加发生时",
+            "title": "范围追加"
           },
           {
-            "affected_roles": "接触项目素材与工程的人员",
-            "consequence": "项目外传需核保密/访问权限和合同约定；具体违约及赔偿取决事实和适用规则，不能用著作权法直接判所有泄露责任。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "只能展示草稿，无法复核实际结果",
             "evidence_refs": [
               "onet-details",
               "ncac-copyright"
             ],
             "id": "delivery-acceptance",
-            "mitigation": "按项目保密要求处理素材与工程，限制外发与协作范围并留存审批记录",
-            "scenario": "未公开角色、客户资料或未发布项目内容被外传",
-            "title": "数据与保密责任"
+            "mitigation": "补原始记录才继续交付",
+            "scenario": "证据缺口发生时",
+            "title": "证据缺口"
           }
         ],
         "schema_version": "career.work_risk.v1",
@@ -14793,35 +13961,36 @@
             "href": "https://www.onetonline.org/link/details/27-1014.00",
             "id": "onet-details",
             "label": "O*NET 27-1014.00 职业档案",
-            "scope": "职业范围、任务与工作情境"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": "https://www.onetonline.org/link/summary/27-1014.00",
             "id": "onet-summary",
             "label": "O*NET 27-1014.00 概要",
-            "scope": "职业标识与工作活动"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": "https://www.bls.gov/ooh/arts-and-design/multimedia-artists-and-animators.htm",
             "id": "bls-ooh",
             "label": "BLS OOH Special Effects Artists and Animators",
-            "scope": "自雇结构与工时说明"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": "https://www.ncac.gov.cn/xxfb/flfg/flfg_532/202103/t20210309_50530.html",
             "id": "ncac-copyright",
             "label": "中华人民共和国著作权法",
-            "scope": "中国著作权与权属边界"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf",
             "id": "usco-ai",
             "label": "Copyright and Artificial Intelligence, Part 2: Copyrightability Report",
-            "scope": "美国版权可版权性政策"
+            "scope": "任务、风险或工作制度对照。"
           }
         ]
       },
       "career_snapshot_primary_locale": {
+        "callout": "比待遇时先锁劳动合同主体，再算保证收入、变量和兑现日期。",
         "salary": {
           "bls_table": [
             {
@@ -14840,90 +14009,76 @@
               "说明": "同一门类的城镇私营单位平均，口径不同不可与非私营混用。"
             }
           ],
-          "china_ai_row": {
-            "$item": "multimedia-artists-and-animators.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "multimedia-artists-and-animators.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
+          "china_ai_row": "工具能否提速由作品验收；实际报价由岗位职责和报酬条款决定。",
+          "china_class_row": "所属行业按用人单位主业归类",
           "china_edu_table": [
             {
-              "学历段": "基础训练",
-              "岗位方向": "动画、影视或数字媒体相关专业在读或培训",
-              "说明": "学历不等同作品能力或发布授权。"
+              "学历段": "按招聘要求",
+              "岗位方向": "角色动画",
+              "说明": "骨骼绑定、权重和表演镜头"
             },
             {
-              "学历段": "相关专业",
-              "岗位方向": "动画、数字媒体艺术、影视制作或计算机图形相关专业",
-              "说明": "用作品集与带教反馈证明能力边界。"
+              "学历段": "按招聘要求",
+              "岗位方向": "运动图形",
+              "说明": "Cinema 4D 和 After Effects 发布包"
             },
             {
-              "学历段": "经验阶段",
-              "岗位方向": "独立承担镜头或模块制作",
-              "说明": "用可复核的镜头、版本与反馈记录证明能力。"
+              "学历段": "按招聘要求",
+              "岗位方向": "实时预演",
+              "说明": "Unreal Sequencer 预演和镜头清单"
             },
             {
-              "学历段": "进阶阶段",
-              "岗位方向": "视觉统筹、技术美术或流程负责",
-              "说明": "具体要求以用人单位流程与项目合同为准。"
+              "学历段": "按招聘要求",
+              "岗位方向": "合成与特效",
+              "说明": "EXR、AOV、Nuke 合成工程"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "影视与动画制作企业",
-              "需求": "需核对项目周期、加班安排与署名约定。"
+              "行业": "文化、体育和娱乐业",
+              "需求": "受雇行业参照，依单位实际登记的主业核对。"
             },
             {
-              "行业": "游戏与互联网企业",
-              "需求": "需核对岗位方向、引擎与实时管线要求。"
+              "行业": "按项目结算",
+              "需求": "把制作、修改和验收分别计入报价。"
             },
             {
-              "行业": "广告、媒体与自由职业",
-              "需求": "需核对合同范围、修改轮次与素材权利归属。"
+              "行业": "绩效与其他收入",
+              "需求": "按合同逐项核兑现条件。"
             }
           ],
-          "china_intl": "美国27-1014工资｜https://www.onetonline.org/link/localwages/27-1014.00",
-          "china_name_row": {
-            "$item": "multimedia-artists-and-animators.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "可用公开职责与技能信息做职业探索，但不能据此推导中国大陆个人薪资。",
-          "china_open_note": "如需薪资判断，应回到具体城市、雇主、岗位级别与公开合同条件核对。",
-          "china_ref": "NBS2025行业工资｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
-          "china_salary_note": "证据不足：未取得中国本职业全国工资，文化体育娱乐2025行业均值仅参考，不推个人报价或中位。",
+          "china_intl": "美国区另列当地统计口径和数据期。",
+          "china_name_row": "大陆录用报价",
+          "china_open": "工作室按镜头难度、职级和交付稳定性定固定薪，节点奖看审片和回款，影视或游戏项目奖金依条款。独立报价分镜头、渲染资源、配音与素材、版权期限和返修次数。",
+          "china_open_note": "升档时用帧号标明你修了哪种连续性，算出重渲范围和人力变化。签约核谁承担加班、渲染机和加急，项目奖别与合同保底合并。",
+          "china_ref": "国家统计局表2、表5｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "china_salary_note": "2025 年我国文化、体育和娱乐业城镇非私营／私营单位税前年均 129,447／64,015 元。本岗全国工资分布待核。",
           "china_salary_table": [
             {
-              "城市/区间": "职业精确工资",
-              "月薪参考": "未取得，不代填"
+              "城市/区间": "城镇非私营单位行业均值",
+              "年工资参照（行业/岗位大类）": {
+                "$fact": "batch2-nbs-nonprivate",
+                "field": "display_value"
+              }
             },
             {
-              "城市/区间": "行业代理（非私营文化、体育和娱乐业）",
-              "月薪参考": "129,447 元/年（2025，非私营）"
+              "城市/区间": "城镇私营单位行业均值",
+              "年工资参照（行业/岗位大类）": {
+                "$fact": "batch2-nbs-private",
+                "field": "display_value"
+              }
             },
             {
-              "城市/区间": "行业代理（私营文化、体育和娱乐业）",
-              "月薪参考": "64,015 元/年（2025，私营）"
+              "城市/区间": "全国职业级工资",
+              "年工资参照（行业/岗位大类）": "缺统一可比的职业分位表"
             }
           ],
-          "china_soc_row": {
-            "$item": "multimedia-artists-and-animators.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": "美国数据来自 O*NET 展示的 2025 BLS OEWS 与 BLS OOH 2025—2035 预测；中国数据来自国家统计局 2025 年分行业工资统计。",
+          "china_soc_row": "全国职业分位待核",
+          "sources_note": "行业均值包括各类从业人员。稿费、项目收入及特定录用报价需单独取证。",
           "ui": {
-            "ai_heading": "中国数据的使用边界",
-            "driver_heading": "影响实际报价的因素",
-            "official_heading": "官方口径与行业代理",
+            "ai_heading": "任务变化与接单判断",
+            "driver_heading": "报价与定级要拿什么证据",
+            "official_heading": "大陆行业工资参照",
             "scenario_caption": "准备与训练，非薪资预测",
             "scenario_heading": "岗位准备参考",
             "scenario_interpretation_label": "边界",
@@ -14990,18 +14145,7 @@
           ],
           "separator": "；"
         },
-        "direct_answer": {
-          "$join": [
-            "美国 BLS/O*NET 27-1014.00 口径：2025 年中位年薪 102,030 美元（时薪 49.06 美元）；",
-            {
-              "$item": "multimedia-artists-and-animators.us-salary.career-snapshot-secondary-locale.1",
-              "block": "us-salary",
-              "copy_key": "career.item.career-snapshot-secondary-locale",
-              "type": "prose"
-            }
-          ],
-          "separator": "；"
-        },
+        "direct_answer": "美国受雇工资按这里所列职业统计范围理解，增长和空缺按就业预测期读取。比较大陆报价时应另找岗位与书面条款。",
         "factor_rows": [
           {
             "answer": "核对是否雇员、是否按项目计价、工时与加班规则；O*NET 显示 60% 每周工作超过 40 小时。",
@@ -15149,7 +14293,7 @@
           }
         ]
       },
-      "definition_block": "特效艺术家与动画师（27-1014.00）用电影、视频、计算机及其他电子媒介制作动画或特效，供游戏、电影、音乐视频与广告使用。O*NET另设艺术指导、设计师、编辑和游戏设计师档案；本职Tasks也含标签插图、故事板和多媒体制作协作，不能断言相邻任务一律不含。",
+      "definition_block": "动画师把分镜变成可剪接的镜头，Blender 或 Cinema 4D 做绑定和场景，After Effects 做合成，最后交可追版本的帧序列和审片记录。",
       "faq_block": {
         "items": {
           "$item": "multimedia-artists-and-animators.sources.faq-block.1",
@@ -15159,39 +14303,23 @@
         }
       },
       "fermat_decision_card": {
-        "caveat": {
-          "$item": "multimedia-artists-and-animators.quick-decision.fit-decision-checklist.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "summary": "用自建的 5—8 秒弹跳物体测试做完整走查，核对故事板、关键姿势、运动曲线、光色材质、两版导出与自评；只用自制或明确授权素材，不处理真实客户、未公开角色或他人肖像，练习不构成客户项目或发布授权。",
-        "title": "特效艺术家与动画师"
+        "caveat": "用实际工作习惯观察自己对这个岗位的兴趣。",
+        "summary": "读完后用纸笔交一次双镜返修单。",
+        "title": "先试一次再选方向"
       },
       "fit_decision_checklist": {
-        "boundary": {
-          "$item": "multimedia-artists-and-animators.quick-decision.fermat-decision-card.1",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "how": {
-          "$item": "multimedia-artists-and-animators.quick-decision.fermat-decision-card.2",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "multimedia-artists-and-animators.quick-decision.fit-decision-checklist.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "boundary": "最磨人的是上游一张材质变更让多个镜头重渲。若你只喜欢生成首帧，不愿来回修穿插、关节、连续性和交付名单，先试概念设计或剪辑策划。",
+        "how": "用入行区的接镜返修单，核总帧、重渲工时、接点异常及停交依据。",
+        "suit": "你注意得到机位一切时手的方向和道具位置，也愿意把偏差写成别人能修的帧号，动画管线的反馈通常很明确。"
       },
       "hero": {
-        "h1": "特效艺术家与动画师",
-        "quick_answer": "特效艺术家与动画师（O*NET-SOC 27-1014.00）用电影、视频、计算机等电子媒介制作动画与视觉效果：把故事板与镜头要求转成关键姿势、运动曲线、光色材质与可合成镜头，并在反馈中维护工程与版本。",
-        "title": "特效艺术家与动画师"
+        "h1": {
+          "$subject": "name"
+        },
+        "quick_answer": {
+          "$subject": "summary"
+        },
+        "title": "动画师会被AI视频取代吗？拆开镜头制作和薪资"
       },
       "market_signal_card": {
         "context_links": [
@@ -15204,12 +14332,7 @@
             "label": "职业前景与转岗参考"
           }
         ],
-        "direct_answer": {
-          "$item": "multimedia-artists-and-animators.market-signals.market-signal-card.1",
-          "block": "market-signals",
-          "copy_key": "career.item.market-signal-card",
-          "type": "prose"
-        },
+        "direct_answer": "角色动画重动作与表演，合成重画面衔接和版本核对。想转实时预演，可从 Unreal Sequencer 的短镜头和资产清单开始。",
         "heading": "特效艺术家与动画师的前景与相关职业转向",
         "outlook_evidence": [
           {
@@ -15503,129 +14626,81 @@
             "watchout": "人格与兴趣标签不能决定创作胜任或交付授权。"
           }
         ],
-        "boundary": "本页仅用于职业探索；动画与视效作业、素材权利确认、数据保密与发布授权需按项目合同、用人单位流程与所在地法律核验。",
-        "direct_answer": "编辑建议观察故事板、镜头版本、批注和交付规格；未取得本职业工作样本相对人格工具预测效度，不能称强匹配。AR只描述活动偏好。",
+        "boundary": "兴趣量表描述偏好。作品、岗位分工和招聘条件需要各自判断。",
+        "direct_answer": "动画适配看是否愿意逐帧定位问题、核版本和跟进复测。偏动作则练表演，偏画面一致性则试合成，偏流程可练实时预演。",
         "directions": [
           {
-            "direction": "艺术总监",
-            "fit_signals": "偏好定义整体视觉方向并统筹多专业团队",
-            "target": {
-              "href": "/zh/career/jobs/art-directors",
-              "slug": "art-directors",
-              "title": "艺术总监"
-            },
-            "watchouts": "承担方向与管理责任，逐镜头制作时间减少"
+            "direction": "角色动画",
+            "fit_signals": "愿意打磨动作",
+            "watchouts": "重心与变形可逐帧复核"
           },
           {
-            "direction": "电子游戏设计师",
-            "fit_signals": "偏好设计规则、关卡与玩家体验",
-            "target": {
-              "href": "/zh/career/jobs/video-game-designers",
-              "slug": "video-game-designers",
-              "title": "电子游戏设计师"
-            },
-            "watchouts": "需要补规则设计与玩法验证能力"
+            "direction": "运动图形",
+            "fit_signals": "喜欢风格和节奏",
+            "watchouts": "节奏与版式需适配活动规格"
           },
           {
-            "direction": "商业与工业设计师",
-            "fit_signals": "偏好实体产品的形态、制造与使用情境",
-            "target": {
-              "href": "/zh/career/jobs/commercial-and-industrial-designers",
-              "slug": "commercial-and-industrial-designers",
-              "title": "商业与工业设计师"
-            },
-            "watchouts": "需要补制造约束与人因证据"
+            "direction": "实时预演",
+            "fit_signals": "乐于用技术节省重渲",
+            "watchouts": "依赖资产版本和实时限制"
           },
           {
-            "direction": "平面设计师",
-            "fit_signals": "偏好静态版面、信息层级与品牌视觉",
-            "target": {
-              "href": "/zh/career/jobs/graphic-designers",
-              "slug": "graphic-designers",
-              "title": "平面设计师"
-            },
-            "watchouts": "不涉及动画时序与镜头连续性"
-          },
-          {
-            "direction": "电影视频编辑",
-            "fit_signals": "偏好素材组织、叙事结构与节奏剪辑",
-            "target": {
-              "href": "/zh/career/jobs/film-and-video-editors",
-              "slug": "film-and-video-editors",
-              "title": "电影视频编辑"
-            },
-            "watchouts": "需要补剪辑素材组织、软件与输出流程；编辑任务可含效果整合，不按职业名称断言不创建动画或特效。"
-          },
-          {
-            "direction": "媒体技术总监/经理",
-            "fit_signals": "偏好统筹制作技术、流程与团队交付",
-            "target": {
-              "href": "/zh/career/jobs/media-technical-directors-managers",
-              "slug": "media-technical-directors-managers",
-              "title": "媒体技术总监/经理"
-            },
-            "watchouts": "责任转向流程与团队管理"
+            "direction": "合成与特效",
+            "fit_signals": "耐心检查逐帧变化",
+            "watchouts": "要修曝光、边缘和镜头接点"
           }
         ],
         "heading": "适配信号、人格工具边界与实际使用方法",
         "questions": [
           {
-            "answer": "把抽象意图转成可复核画面：控制关键姿势与运动曲线、判断光色材质与连续性、按反馈维护版本，并说明镜头能否进入下游管线。",
-            "question": "做特效艺术家与动画师主要靠什么能力？"
+            "answer": "骨骼绑定、权重和表演镜头。",
+            "question": "开工时最关心哪件事？"
           },
           {
-            "answer": "不能；AR 只描述活动偏好（艺术型、现实型），适配应由实际镜头测试、作品评审与带教反馈判断。",
-            "question": "兴趣代码 AR 能决定我适不适合吗？"
+            "answer": "节奏与版式需适配活动规格。",
+            "question": "第二条方向有什么不同？"
           },
           {
-            "answer": "BLS典型路径为相关学士并发展作品集和技术能力，自学也可完善作品；未取得多数人以自建包入行的分布。岗位要求须核真实雇主，不保证无项目经验录用。",
-            "question": "没有行业项目经验可以入行吗？"
+            "answer": "按入行区工单交一次验收单。",
+            "question": "怎么了解日常压力？"
           },
           {
-            "answer": "与内外向关系不大，关键在于长时间计算机作业与密集微调下的稳定性，以及能与导演、技术美术和合成清楚沟通并接受批注。",
-            "question": "性格外向还是内向更适合？"
+            "answer": "喜欢风格和节奏。",
+            "question": "什么人会喜欢第二条线？"
           },
           {
-            "answer": "BLS 把学士学位列为典型准备路径且无明确相关工作经历与岗位培训要求；O*NET 准备层级为 4（SVP 7.0 至不足 8.0），全国训练目录列出 2,180 个相关项目，国家认证目录列出 8 项工具或厂商认证。",
-            "question": "入行通常需要什么学历、训练和资格条件？"
+            "answer": "锁帧率和连续帧范围后复测。",
+            "question": "碰到差错先做什么？"
           },
           {
-            "answer": "不能；测评结果只作自我探索，不构成录用、资格或发布授权证据。",
-            "question": "测评结果能作为录用或交付授权证据吗？"
+            "answer": "纸面结果用于选择要不要继续练。",
+            "question": "纸面结果能说明什么？"
           },
           {
-            "answer": "当前8认证目录含Autodesk Moldflow、Unity Artist、Adobe Animate、Avid Pro Tools及WOW Web Designer，关联方向不同；目录不证明能缩短上手时间，更不等同执照、任命或素材许可。",
-            "question": "厂商或软件认证意味着什么？"
+            "answer": "乐于用技术节省重渲。",
+            "question": "第三条方向适合怎样练？"
           },
           {
-            "answer": "影响较大：O*NET 工作情境显示 69% 几乎持续坐着作业、60% 每周工作超过 40 小时，BLS 说明临近截止期可能需要夜间与周末工作。",
-            "question": "长时间计算机作业与截止期对适配影响大吗？"
-          },
-          {
-            "answer": "保留故事板、关键姿势、运动曲线、反馈前后版本与来源清单，并标注判断与遗留项；只用自制或明确授权素材。",
-            "question": "如何积累可复核的作品证据？"
-          },
-          {
-            "answer": "先做一个 5—8 秒弹跳物体测试：自建几何体、两版不同重量感的动作、导出与自评，观察自己是否愿意长期做逐帧判断。",
-            "question": "适合先做哪一类低成本试验？"
+            "answer": "耐心检查逐帧变化。",
+            "question": "什么人会喜欢第四条线？"
           }
         ],
         "schema_version": "career.fit_decision_center.v1",
         "signals": [
           {
-            "body": "愿意逐帧比较动作、光色与材质，能说明问题出在节奏、重量、比例还是连续性，并能按反馈维护版本一致。",
+            "body": "愿意打磨动作。",
             "id": "fit",
             "label": "适配信号",
             "tone": "positive"
           },
           {
-            "body": "倾向只凭直觉反复播放而不定位具体问题，或不愿保存中间版本与素材来源记录。",
+            "body": "接镜时衣色和手持物突然变化。",
             "id": "caution",
             "label": "需要谨慎的信号",
             "tone": "caution"
           },
           {
-            "body": "用自建几何体做一个 5—8 秒弹跳物体测试，交付故事板、关键帧截图、工程文件、两版导出与自评表。",
+            "body": "完成纸面验收后挑一个工序继续练。",
             "id": "experiment",
             "label": "低成本试验",
             "tone": "action"
@@ -15635,67 +14710,60 @@
           {
             "href": "https://www.onetonline.org/link/details/27-1014.00",
             "label": "O*NET 27-1014.00 职业档案",
-            "usage": "职业任务、工作情境与兴趣代码 AR"
+            "usage": "核工作任务。"
           },
           {
             "href": "https://www.onetonline.org/link/summary/27-1014.00",
             "label": "O*NET 27-1014.00 概要",
-            "usage": "职业标识、兴趣代码与工作活动"
+            "usage": "核工作环境。"
           },
           {
             "href": "https://www.bls.gov/ooh/arts-and-design/multimedia-artists-and-animators.htm",
             "label": "BLS OOH Special Effects Artists and Animators",
-            "usage": "美国就业、工资、自雇结构与工时"
+            "usage": "核雇主口径。"
           },
           {
             "href": "https://www.onetonline.org/link/localwages/27-1014.00",
             "label": "O*NET National Wages 27-1014.00",
-            "usage": "工资中位数与分位"
+            "usage": "核技能训练。"
           },
           {
             "href": "https://www.onetonline.org/link/hot_tech/27-1014.00",
             "label": "O*NET Hot Technologies 27-1014.00",
-            "usage": "雇主职位发布技术信号"
+            "usage": "核工作任务。"
           },
           {
             "href": "https://www.onetonline.org/link/localtraining/27-1014.00",
             "label": "O*NET National Training 27-1014.00",
-            "usage": "训练项目与准备层级"
+            "usage": "核工作环境。"
           },
           {
             "href": "https://www.onetonline.org/link/localcert/27-1014.00",
             "label": "O*NET National Certifications 27-1014.00",
-            "usage": "认证目录（8 项工具或厂商认证）"
+            "usage": "核雇主口径。"
           },
           {
             "href": "https://www.stats.gov.cn/english/PressRelease/202605/t20260518_1963740.html",
             "label": "国家统计局 2025 年城镇单位就业人员平均工资情况",
-            "usage": "中国行业代理工资口径"
+            "usage": "核技能训练。"
           }
         ]
       },
       "primary_cta": {
         "entry_surface": "特效艺术家与动画师围绕故事板与镜头分解、关键姿势与运动曲线、光色材质与合成接口、连续性复核与版本交付完成可检查的职业闭环。",
-        "href": {
-          "$link": "multimedia-artists-and-animators.navigation.links.1",
-          "block": "navigation",
-          "copy_key": "career.item.navigation-links",
-          "entry": "navigation-1",
-          "field": "url"
-        },
+        "href": "/zh/tests/holland-career-interest-test-riasec",
         "label": "测我的职业兴趣是否适合特效艺术家与动画师",
         "source_page_type": "官方职业任务、工作情境与工资统计档案",
         "subject_key": "multimedia-artists-and-animators",
         "subject_kind": "动画与视觉效果制作岗位",
-        "target_action": "用真实任务核对镜头制作、连续性与交付责任边界",
+        "target_action": "start_riasec_test",
         "test_slug": "holland-career-interest-test-riasec"
       },
-      "responsibilities_block": {
-        "$item": "multimedia-artists-and-animators.profile.responsibilities-block.3",
-        "block": "profile",
-        "copy_key": "career.item.responsibilities-block",
-        "type": "list"
-      },
+      "responsibilities_block": [
+        "分镜定机位和关键动作，Animatic 先跑节奏。Blender 骨骼绑定和权重处理关节变形，Cinema 4D 常用于动态包装；Unreal Sequencer 可预演场景与镜头。",
+        "镜头进入渲染要锁资产、机位、FPS 和帧范围。用 EXR 序列、AOV 分层和色彩管理把灯光、遮罩、色调带到 After Effects 或 Nuke。",
+        "审片要同时看单帧和上下镜头接点。帧号、镜头号、资产指纹及重渲范围写入交付单，防止混入旧版本。"
+      ],
       "riasec_fit_block": {
         "fit_interest": "兴趣代码 AR 描述活动偏好：偏好原创视觉创作与审美表达，也偏好动手使用设备与软件完成具体制作。",
         "interest": "艺术型（A）与现实型（R）",
@@ -15710,54 +14778,70 @@
             "copy_key": "career.item.boundary-notice",
             "type": "prose"
           },
-          "source": "O*NET27-1014定义13Tasks/情境/AR/JobZone4、2025工资、行业20/80、2025广告28软件、训练2180及8认证。BLS当前51900/0%净-100/4200与63%自雇、同职4行业工资；AI需求表述为定性讨论。中国NBS2025行业均值；中国著作权法和美国USCO Part2可版权性分别适用。",
-          "updated_at": "O*NET档案2026；工资2025/预测2025—2035；NBS2025数据发布2026-05-15；本次查阅2026-10-11。"
+          "source": "官方职业资料、国家统计局和方法原件",
+          "updated_at": "2026-11-28"
         },
-        "note": "证据只支持特效艺术家与动画师在标注市场与期间内的范围性判断，不构成个人收入、录用或交付授权保证。",
-        "secondary_links": [
-          {
-            "href": {
+        "note": {
+          "$join": [
+            "工作任务、方法原件和工资资料按各自市场使用。试做数据为教学设定。",
+            {
+              "$link": "multimedia-artists-and-animators.navigation.links.1",
+              "block": "navigation",
+              "copy_key": "career.item.navigation-links",
+              "entry": "navigation-1",
+              "field": "url"
+            },
+            {
               "$link": "multimedia-artists-and-animators.navigation.links.1",
               "block": "navigation",
               "copy_key": "career.item.navigation-links",
               "entry": "navigation-2",
               "field": "url"
             },
-            "label": "MBTI 人格测试（英文页）"
-          },
-          {
-            "href": {
+            {
               "$link": "multimedia-artists-and-animators.navigation.links.1",
               "block": "navigation",
               "copy_key": "career.item.navigation-links",
               "entry": "navigation-3",
               "field": "url"
             },
-            "label": "大五人格模型测试（英文页）"
-          },
-          {
-            "href": {
+            {
               "$link": "multimedia-artists-and-animators.navigation.links.1",
               "block": "navigation",
               "copy_key": "career.item.navigation-links",
               "entry": "navigation-4",
               "field": "url"
             },
-            "label": "MBTI 中文测评"
-          },
-          {
-            "href": {
+            {
               "$link": "multimedia-artists-and-animators.navigation.links.1",
               "block": "navigation",
               "copy_key": "career.item.navigation-links",
               "entry": "navigation-5",
               "field": "url"
-            },
-            "label": "大五人格测试（中文页）"
+            }
+          ],
+          "separator": "\n"
+        },
+        "secondary_links": [
+          {
+            "href": "/zh/tests/holland-career-interest-test-riasec",
+            "label": "霍兰德职业兴趣测试（60 题）"
+          },
+          {
+            "href": "/zh/tests/career-planning-and-work-style-test",
+            "label": "职业测试（94 题）"
+          },
+          {
+            "href": "/zh/career/compare",
+            "label": "对照另一份职业"
+          },
+          {
+            "href": "/zh/career/interest-worksheet",
+            "label": "记录我的职业探索"
           }
         ]
       },
-      "work_context_block": "工作情境（O*NET 工作情境调查）：100% 受访者每天使用电子邮件；73% 每天需要面对面讨论；69% 几乎持续坐着作业；87% 每天在受控室内环境工作；72% 认为精确性极其重要；28% 在无监督下有较大决策自由、71% 有一定自由；60% 每周工作超过 40 小时；58% 表示对他人的工作结果负有很高责任；58% 处于持续与他人接触状态；39% 每周需要电话沟通。"
+      "work_context_block": "工作室常交短节点，游戏过场还会等关卡和角色版本，乙方广告镜头围绕提案、初稿和客户签审。渲染资源紧时优先复测影响剪接的帧。"
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -15768,56 +14852,8 @@
       "interface.us_salary.section_label": "美国薪资与就业",
       "interface.us_salary.sources_label": "来源与口径"
     },
+    "locale": "zh-CN",
     "native_items": [
-      {
-        "block": "path",
-        "copy_key": "career.item.entry-role-comparison",
-        "id": "multimedia-artists-and-animators.path.entry-role-comparison.3",
-        "location": "entry_decisions",
-        "type": "table"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.employer-evidence",
-        "id": "multimedia-artists-and-animators.path.employer-evidence.4",
-        "location": "entry_decisions",
-        "type": "cards"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.entry-work-sample-data",
-        "id": "multimedia-artists-and-animators.path.entry-work-sample-data.2",
-        "location": "entry_decisions",
-        "type": "notice"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.interview-probation",
-        "id": "multimedia-artists-and-animators.path.interview-probation.5",
-        "location": "entry_decisions",
-        "type": "table"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.seven-day-trial",
-        "id": "multimedia-artists-and-animators.path.seven-day-trial.6",
-        "location": "entry_decisions",
-        "type": "timeline"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.credential-decision",
-        "id": "multimedia-artists-and-animators.path.credential-decision.7",
-        "location": "entry_decisions",
-        "type": "table"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.recruitment-sample",
-        "id": "multimedia-artists-and-animators.path.recruitment-sample.1",
-        "location": "entry_decisions",
-        "type": "notice"
-      },
       {
         "block": "source-register",
         "copy_key": "career.item.published-sources",
@@ -15828,7 +14864,14 @@
       {
         "block": "path",
         "copy_key": "career.item.entry-work-sample-data",
-        "id": "multimedia-artists-and-animators.path.work-sample-draft-20261110.1",
+        "id": "multimedia-artists-and-animators.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "multimedia-artists-and-animators.path.entry-work-sample-data.2",
         "location": "entry_decisions",
         "type": "notice"
       }
@@ -15973,7 +15016,7 @@
         "market": "中国大陆（文化、体育和娱乐业行业代理）",
         "measure": "城镇非私营单位年平均工资",
         "occupation_scope": "行业门类代理，非本职业精确口径",
-        "period": "2025年；发布于2026-05-16；查阅 2026-09-25",
+        "period": "2025年；发布于2026-05-15；查阅 2026-09-25",
         "source_refs": [
           "nbs-wages"
         ]
@@ -15985,7 +15028,7 @@
         "market": "中国大陆（文化、体育和娱乐业行业代理）",
         "measure": "城镇私营单位年平均工资",
         "occupation_scope": "行业门类代理，非本职业精确口径",
-        "period": "2025年；发布于2026-05-16；查阅 2026-09-25",
+        "period": "2025年；发布于2026-05-15；查阅 2026-09-25",
         "source_refs": [
           "nbs-wages"
         ]
@@ -16013,20 +15056,44 @@
         "source_refs": [
           "source-fermatmind-ai-rubric"
         ]
+      },
+      {
+        "derivation": null,
+        "display_value": "129,447元/年",
+        "fact_id": "batch2-nbs-nonprivate",
+        "market": "中国大陆",
+        "measure": "城镇非私营单位就业人员税前年平均工资",
+        "occupation_scope": "文化、体育和娱乐业",
+        "period": "2025年统计，2026-05-15发布",
+        "source_refs": [
+          "batch2-nbs-2025"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "64,015元/年",
+        "fact_id": "batch2-nbs-private",
+        "market": "中国大陆",
+        "measure": "城镇私营单位就业人员税前年平均工资",
+        "occupation_scope": "文化、体育和娱乐业",
+        "period": "2025年统计，2026-05-15发布",
+        "source_refs": [
+          "batch2-nbs-2025"
+        ]
       }
     ]
   },
   "hero": {
     "ai": {
-      "availability": "available",
-      "fact_ref": "fermatmind-ai-impact-estimate",
+      "availability": "missing",
+      "fact_ref": null,
       "key": "ai",
-      "label": "AI影响度"
+      "label": "AI 改变哪些工序"
     },
     "badges": [
-      "故事板与镜头分解",
-      "关键姿势与运动曲线",
-      "光色材质与合成交付"
+      "角色动画",
+      "运动图形",
+      "实时预演"
     ],
     "metrics": [
       {
@@ -16055,9 +15122,9 @@
       },
       {
         "availability": "available",
-        "fact_ref": "cn-wage-nonprivate",
+        "fact_ref": "batch2-nbs-nonprivate",
         "key": "china_pay",
-        "label": "中国大陆薪资参考"
+        "label": "大陆行业均值 · 城镇非私营"
       }
     ]
   },
@@ -16065,17 +15132,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "特效艺术家与动画师（O*NET 27-1014.00）制作动画与视觉效果：把故事板与镜头要求转成关键姿势、运动曲线、光色材质与可合成镜头。本页整理 O*NET 官方任务与工作情境、准备层级 4 与学士学位路径、美国 BLS 2025 年工资中位数 102,030 美元与 2025—2035 年就业变化 0%、中国大陆文化、体育和娱乐业行业代理工资、AI 任务边界、适配信号与入行路径。"
+      "text": "从分镜、绑定到合成渲染，看动画师怎样在改镜头时保住交付。用离线审片单算帧数和返修量，读懂工作室、游戏项目和商业短片的薪酬，以及可灵与 Runway 的使用边界。"
     },
     "title": {
       "availability": "available",
-      "text": "特效艺术家与动画师"
+      "text": "动画师会被AI视频取代吗？拆开镜头制作和薪资"
     }
   },
-  "source_content_sha256": "a930b563dd857dc33779665a48c2936962d247ee93b133eea2b337703e0a1aea",
+  "source_content_sha256": "0cadba5b68a24b7a9550ea6cd4ed68a3602957f71909b611f7d7836f1d4d0eef",
   "subject": {
     "canonical_slug": "multimedia-artists-and-animators",
     "name": "特效艺术家与动画师",
-    "summary": "特效艺术家与动画师（O*NET-SOC 27-1014.00，Special Effects Artists and Animators）使用电影、视频、计算机或其他电子媒介制作动画与视觉效果，服务于电子游戏、电影、音乐视频与广告等产品；工作以故事板与镜头分解、关键姿势与运动曲线、光色材质与合成接口、连续性复核与版本交付为主线。本页只用官方来源说明职业范围、任务、工作情境与统计口径。"
+    "summary": "第二镜接到第一镜时，角色突然换了手、衣领也变了色。导演想赶交预告，合成师先卡住剪辑，翻资产版本和帧号，定哪几帧重渲、哪些镜头必须重新走审片。"
   }
 }

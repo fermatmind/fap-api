@@ -2,13 +2,16 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
+      "fact:batch7-nbs-private-2025": {
+        "status": "pending_mapping"
+      },
+      "fact:batch7-nbs-public-2025": {
+        "status": "pending_mapping"
+      },
       "fact:employment": {
         "status": "pending_mapping"
       },
       "fact:entry-path": {
-        "status": "pending_mapping"
-      },
-      "fact:fermatmind-ai-impact-estimate": {
         "status": "pending_mapping"
       },
       "fact:growth": {
@@ -75,6 +78,15 @@
         "status": "pending_mapping"
       },
       "item:economists.direction-comparison.adjacent-career-comparison-table.5": {
+        "status": "pending_mapping"
+      },
+      "item:economists.display.ai_impact_table.registered": {
+        "status": "pending_mapping"
+      },
+      "item:economists.display.career_path_block.registered": {
+        "status": "pending_mapping"
+      },
+      "item:economists.display.career_risk_cards.registered": {
         "status": "pending_mapping"
       },
       "item:economists.fit.riasec-fit-block.1": {
@@ -147,6 +159,12 @@
         "status": "pending_mapping"
       },
       "item:economists.path.entry-role-comparison.current.v1": {
+        "status": "pending_mapping"
+      },
+      "item:economists.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:economists.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
       "item:economists.path.interview-probation.current.v1": {
@@ -7246,7 +7264,8 @@
           "source_refs": [
             "editorial"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7260,7 +7279,8 @@
           "source_refs": [
             "editorial"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7274,21 +7294,23 @@
           "source_refs": [
             "editorial"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "练习审三张虚构研究卡的七字段：问题、数据来源、样本/范围、时期、方法、结果、审阅安排（不确定性+升级对象）。A：问题=指标甲变化；来源=数据集甲；范围=样本甲；时期=时期甲；方法=未知；结果=估计甲；审阅安排=记录不确定性并将未知交研究负责人，缺1。B：问题=指标乙变化；来源=数据集乙；范围=样本乙；时期=时期乙；方法=未知；结果=估计乙；审阅安排=未知，缺2。C：问题=指标丙变化；来源=数据集丙；范围=样本丙；时期=时期丙；方法=描述比较；结果=估计丙；审阅安排=记录不确定性并将异常交指定审阅者，缺0。答案1、2、0。 纸面加练（使用虚构材料）：比较样本定义改变前后的虚构估计，记下哪条结论仍成立、哪个假设要做敏感性检验。"
+              "练习审三张教学设定研究卡的七字段：问题、数据来源、样本/范围、时期、方法、结果、审阅安排（不确定性+升级对象）。A：问题=指标甲变化；来源=数据集甲；范围=样本甲；时期=时期甲；方法=未知；结果=估计甲；审阅安排=记录不确定性并将未知交研究负责人，缺1。B：问题=指标乙变化；来源=数据集乙；范围=样本乙；时期=时期乙；方法=未知；结果=估计乙；审阅安排=未知，缺2。C：问题=指标丙变化；来源=数据集丙；范围=样本丙；时期=时期丙；方法=描述比较；结果=估计丙；审阅安排=记录不确定性并将异常交指定审阅者，缺0。答案1、2、0。 纸面加练（使用教学设定材料）：比较样本定义改变前后的教学设定估计，记下哪条结论仍成立、哪个假设要做敏感性检验。"
             ]
           },
           "id": "economists.quick-decision.fermat-decision-card.4",
           "source_refs": [
             "editorial"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -7310,7 +7332,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7326,7 +7349,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7342,7 +7366,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7359,7 +7384,8 @@
             "onet-details",
             "r5-editor"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7373,7 +7399,8 @@
           "source_refs": [
             "bls-duties"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7387,7 +7414,8 @@
           "source_refs": [
             "bls-duties"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7416,7 +7444,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7430,7 +7459,8 @@
           "source_refs": [
             "editorial"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7447,7 +7477,8 @@
             "onet-financial",
             "onet-market"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -7516,7 +7547,8 @@
             "onet-financial",
             "onet-market"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7532,7 +7564,8 @@
             "onet-financial",
             "onet-market"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7548,7 +7581,8 @@
             "onet-financial",
             "onet-market"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7564,7 +7598,8 @@
             "onet-financial",
             "onet-market"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -7586,7 +7621,8 @@
           "source_refs": [
             "onet-tech"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7602,7 +7638,8 @@
             "r5-nist-current",
             "r5-editor"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7618,7 +7655,8 @@
             "r5-nist-current",
             "r5-editor"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7635,7 +7673,8 @@
             "r5-nist-current",
             "r5-editor"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7652,7 +7691,8 @@
             "r5-nist-current",
             "r5-editor"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7666,7 +7706,8 @@
           "source_refs": [
             "editorial"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7680,7 +7721,8 @@
           "source_refs": [
             "editorial"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7696,6 +7738,18 @@
             "r5-nist-current",
             "r5-editor"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.ai-impact-table",
+          "data": {
+            "paragraphs": [
+              "2026 年 AI 能接手哪些工序？"
+            ]
+          },
+          "id": "economists.display.ai_impact_table.registered",
           "type": "prose"
         }
       ]
@@ -7718,7 +7772,8 @@
           "source_refs": [
             "r5-nbs-current"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7732,7 +7787,8 @@
           "source_refs": [
             "r5-nbs-current"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7746,7 +7802,8 @@
           "source_refs": [
             "nbs-wages"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7760,7 +7817,8 @@
           "source_refs": [
             "nbs-wages"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -7846,7 +7904,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "BLS部分主要行业2025年薪中位：联邦政府144,680、管理科学技术咨询141,010、科研开发139,880、地方政府100,370、州政府78,080美元（政府均相应排除项）。行业描述分布非学历/领域工资因果证据；具体合同另核。"
+              "美国职业手册 2025 年 5 月的行业表单列金融和保险业，经济学家中位年薪 173,990 美元。"
             ]
           },
           "id": "economists.us-salary.career-snapshot-secondary-locale.6",
@@ -7889,7 +7947,8 @@
           "source_refs": [
             "bls-path"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7903,7 +7962,8 @@
           "source_refs": [
             "bls-path"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7917,7 +7977,8 @@
           "source_refs": [
             "bls-path"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7931,7 +7992,8 @@
           "source_refs": [
             "editorial"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7997,7 +8059,8 @@
             "onet-details",
             "r5-editor"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8012,7 +8075,8 @@
             "onet-details",
             "r5-editor"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8027,7 +8091,8 @@
             "onet-details",
             "r5-editor"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8042,7 +8107,8 @@
             "onet-details",
             "r5-editor"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8057,6 +8123,18 @@
             "onet-details",
             "r5-editor"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-risk-cards",
+          "data": {
+            "paragraphs": [
+              "经济学家的风险与控制点"
+            ]
+          },
+          "id": "economists.display.career_risk_cards.registered",
           "type": "prose"
         }
       ]
@@ -8080,7 +8158,8 @@
             "bls-path",
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8094,7 +8173,8 @@
           "source_refs": [
             "bls-path"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8108,7 +8188,8 @@
           "source_refs": [
             "editorial"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8123,21 +8204,23 @@
             "onet-details",
             "r5-editor"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "七日练习只用公开或虚构数据：定问题、写数据字典、复现结果、做稳健性检查。"
+              "七日练习只用公开或教学设定数据：定问题、写数据字典、复现结果、做稳健性检查。"
             ]
           },
           "id": "economists.path.career-path-block.5",
           "source_refs": [
             "editorial"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8151,7 +8234,8 @@
           "source_refs": [
             "editorial"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8165,7 +8249,8 @@
           "source_refs": [
             "editorial"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8179,7 +8264,8 @@
           "source_refs": [
             "editorial"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8243,7 +8329,8 @@
             "bls-path",
             "r5-editor"
           ],
-          "type": "table"
+          "type": "table",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8283,7 +8370,8 @@
             ]
           },
           "id": "economists.path.interview-probation.current.v1",
-          "type": "table"
+          "type": "table",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8371,7 +8459,53 @@
             "onet-tech",
             "r5-editor"
           ],
-          "type": "table"
+          "type": "table",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "entries": [
+              {
+                "id": "exercise-materials",
+                "values": [
+                  "教学数据只有一种同质商品。去年单价 10 元，销量 100，今期单价 12 元，销量 90。以去年为固定价基期。没有促销成本、季节性或其他商户信息。用字段卡：期间／当期货币价格／实物量／固定价基期。核图表时记录原件的统计对象、数据期和是否修订；题中商品数据完全合成。",
+                  "四项各 1 分：名义金额及增长、固定价金额及增长、相反原因、市场扩张声明缺的口径与样本。0–2 分先练分母，3–4 分且写界限再练发布。",
+                  "写清同一分母，并把单个商品销售、真实销量和整个市场三层分开。"
+                ]
+              }
+            ]
+          },
+          "id": "economists.path.entry-work-sample-data.1",
+          "source_refs": [
+            "b7-nbs-econ-data"
+          ],
+          "title": "纸面试做｜销售额涨了，销量怎么变",
+          "type": "cards"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "按当期价为 1,000 和 1,080 元，名义增幅 80÷1,000=8%；去年固定价下为 1,000 和 900 元，实际减 10%。单价涨 20%，每件更贵抵过少卖的数量。缺其他商户、可比周期和市场覆盖证据，暂缓给市场扩张结论；也不能从该表断言涨价造成少卖。"
+            ]
+          },
+          "id": "economists.path.entry-work-sample-data.2",
+          "title": "纸面样答｜验收记录",
+          "type": "notice"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-path-block",
+          "data": {
+            "paragraphs": [
+              "从作品走到独立交付"
+            ]
+          },
+          "id": "economists.display.career_path_block.registered",
+          "type": "prose"
         }
       ]
     },
@@ -8407,7 +8541,8 @@
           "source_refs": [
             "bls-outlook"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8466,7 +8601,7 @@
           "data": {
             "entries": [
               {
-                "answer": "核心工作包括研究数据、用数学模型和统计技术解释现象与预测趋势、评估政策影响、提供咨询并形成报告或建议。",
+                "answer": "从原表取数据，分开价格和数量，再交给团队一张能按同口径重算的图或简报。",
                 "id": "economists.faq.1",
                 "question": "经济学家：日常工作如何形成闭环？",
                 "question_key": "career.faq.economists.daily-work",
@@ -8475,7 +8610,7 @@
                 ]
               },
               {
-                "answer": "经济学家解释经济现象与政策；市场研究分析师聚焦产品服务潜在销售和营销市场；金融投资分析师聚焦投资项目和机构金融数据及估值。",
+                "answer": "经济研究常解释宏观、产业或政策；市场研究聚焦用户和产品，投研关注估值或组合。",
                 "id": "economists.faq.2",
                 "question": "经济学家：它与相邻职业有什么区别？",
                 "question_key": "career.faq.economists.role-comparison",
@@ -8486,7 +8621,7 @@
                 ]
               },
               {
-                "answer": "BLS指出经济学家需分析数据、观察模式、解释研究、使用软件并以审慎推理解决复杂问题。",
+                "answer": "试算入行区两年销售额，分别写价格、销量和市场范围，检查是否能停下等待证据。",
                 "id": "economists.faq.3",
                 "question": "经济学家：什么行为信号可以帮助判断适配？",
                 "question_key": "career.faq.economists.fit",
@@ -8495,7 +8630,7 @@
                 ]
               },
               {
-                "answer": "数字工具可辅助数据清理、代码草稿、稳健性检查和图表初稿，但不能自动证明因果关系或承担政策建议责任。",
+                "answer": "Copilot 能试写计算脚本，大模型可起摘要。原表版本、政策假设和结论由研究人员核。",
                 "id": "economists.faq.4",
                 "question": "经济学家：AI 可以辅助哪些任务？",
                 "question_key": "career.faq.economists.ai-impact",
@@ -8504,7 +8639,7 @@
                 ]
               },
               {
-                "answer": "分析者须回看数据定义、样本、代码、假设、估计与不确定性，并由明确责任人审查对外结论。",
+                "answer": "研究员定比较口径、确认样本和识别逻辑，签发人决定能否把结果作为对外结论。",
                 "id": "economists.faq.5",
                 "question": "经济学家：哪些判断必须由人负责？",
                 "question_key": "career.faq.economists.human-control",
@@ -8513,7 +8648,7 @@
                 ]
               },
               {
-                "answer": "本页所核国家统计局工资资料按行业和人员大类聚合，未提供与19-3011.00一一对应的中国精确职业工资；该来源不能用于生成本职业精确分位。",
+                "answer": "科研雇主可把 2025 年科学研究和技术服务业工资作行业参照。求职按固定月薪×保证月数，另核课题报酬和绩效；交可重跑图表、修订日志和独立审稿案例谈岗级。",
                 "id": "economists.faq.6",
                 "question": "经济学家：中国大陆薪资应如何核对？",
                 "question_key": "career.faq.economists.china-pay",
@@ -8522,7 +8657,7 @@
                 ]
               },
               {
-                "answer": "2025年美国经济学家年薪10/25/50/75/90分位为67,360、89,330、124,720、174,720、238,060美元。",
+                "answer": "美国 2025 年 OEWS 经济学家年薪中位数是 124,720 美元，覆盖受雇人群。",
                 "id": "economists.faq.7",
                 "question": "经济学家：美国工资数据应如何解释？",
                 "question_key": "career.faq.economists.us-pay",
@@ -8531,7 +8666,7 @@
                 ]
               },
               {
-                "answer": "BLS称典型入行至少硕士学位；部分主要在政府的入门岗位可接受含足够经济学、统计或数学课程的学士学位，其他岗位需要博士。",
+                "answer": "发改委直属单位 2025 年招聘计划按岗位区分硕士及以上、博士等条件。政策研究积累识别设计，企业预测补经营数据。经济专业技术资格与招聘学历分开核。",
                 "id": "economists.faq.8",
                 "question": "经济学家：入行通常需要什么教育或训练？",
                 "question_key": "career.faq.economists.education-path",
@@ -8540,7 +8675,7 @@
                 ]
               },
               {
-                "answer": "经济分析须区分数据观察、模型假设、估计结果、因果解释和政策判断，并记录复核与升级责任。",
+                "answer": "来源版本变动或样本不支持结论时暂停结论更新，补证并说明影响。",
                 "id": "economists.faq.9",
                 "question": "经济学家：这份工作的主要风险和停止条件是什么？",
                 "question_key": "career.faq.economists.risk-boundary",
@@ -8549,7 +8684,7 @@
                 ]
               },
               {
-                "answer": "美国经济学家2025—2035预计增长5%，快于全职业3%。",
+                "answer": "美国就业预测仅描述该国职业。转产业研究可加强访谈，转企业研究可补数据管理。",
                 "id": "economists.faq.10",
                 "question": "经济学家：就业展望与相邻转向应如何理解？",
                 "question_key": "career.faq.economists.outlook-transition",
@@ -8558,7 +8693,7 @@
                 ]
               },
               {
-                "answer": "美国经济学家预计十年内年均约1,100个职位空缺，许多来自转岗或退出劳动力市场的替补。",
+                "answer": "如果愿意重跑图并更正报告，又能写清方法和版本，可以继续核目标机构的实际交付。",
                 "id": "economists.faq.11",
                 "question": "经济学家：如何判断这条职业路径是否值得继续验证？",
                 "question_key": "career.faq.economists.career-worth",
@@ -8593,7 +8728,8 @@
           "source_refs": [
             "r5-nbs-current"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8614,7 +8750,8 @@
             "r5-nist-current",
             "r5-editor"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8638,7 +8775,8 @@
             "onet-tech",
             "onet-wages"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -8800,12 +8938,12 @@
               {
                 "accessed_at": "2026-09-06",
                 "details": [
-                  "用于读者职业探索与虚构桌面练习。",
-                  "只支持虚构研究审阅，不替代机构审查、政策决定或专业责任。"
+                  "用于读者职业探索与教学设定桌面练习。",
+                  "只支持教学设定研究审阅，不替代机构审查、政策决定或专业责任。"
                 ],
                 "evidence_type": "editorial desktop exercise",
                 "id": "editorial",
-                "limitation": "只支持虚构研究审阅，不替代机构审查、政策决定或专业责任。",
+                "limitation": "只支持教学设定研究审阅，不替代机构审查、政策决定或专业责任。",
                 "market": "编辑设计",
                 "name": "FermatMind — 经济学家职业探索框架",
                 "period": "2026-09-06",
@@ -9072,20 +9210,71 @@
               },
               {
                 "details": [
-                  "三项代表核心任务等权的模型影响指数，非实际工时占比或失业概率。floor((75+75+50)/3+0.5)=67; fermatmind-ai-impact-v1; 2026-10-18.",
-                  "档位：0几乎无影响；25准备或记录辅助；50实质辅助；75大部分信息产出可由AI形成并复核；100所选任务近乎全可由AI完成且可独立验证。",
-                  "研究金融、劳动力、农业等领域数据。 — 75/100; weight=1/3; economists.profile.responsibilities-block.1[0]",
-                  "用数学模型和统计技术解释现象并预测趋势。 — 75/100; weight=1/3; economists.profile.responsibilities-block.1[1]",
-                  "评估政策影响并提供经济关系咨询。 — 50/100; weight=1/3; economists.profile.responsibilities-block.1[2]"
+                  "旧版编辑记录。现行公开正文按可复核任务分析。"
                 ],
                 "evidence_type": "编辑模型估算方法",
                 "id": "source-fermatmind-ai-rubric",
                 "limitation": "依据本页既有职业职责与AI任务分析作档位判断；不代表采用率、实测效果、岗位消失或个人失业概率，也不是斯坦福或其他外部机构官方分数；未使用实际工时权重，不假定未来机器人部署。",
-                "name": "FermatMind AI影响度估算方法 v1",
+                "name": "历史 AI 编辑评分登记",
                 "period": "2026-10-18",
                 "publisher": "FermatMind / 费马测试",
-                "scope": "本职业三项代表核心任务",
-                "url": "#career-ai-assessment-method"
+                "scope": "retired",
+                "url": null
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "说明初步、最终核算的发布时间和获取渠道。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch7-gdp",
+                "market": "技术文档／应用方法",
+                "name": "国家统计局｜数据发布时间、方式及社会公众获取渠道",
+                "period": "2026-11-28 查阅",
+                "publisher": "国家统计局",
+                "scope": "说明初步、最终核算的发布时间和获取渠道。",
+                "url": "https://www.stats.gov.cn/zs/tjws/zytjzbqs/gnsczz/202502/t20250226_1958798.html"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "按指标、统计范围、时间与数据版本查原表。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch7-gdpdata",
+                "market": "技术文档／应用方法",
+                "name": "国家统计局｜国家数据",
+                "period": "2026-11-28 查阅",
+                "publisher": "国家统计局",
+                "scope": "按指标、统计范围、时间与数据版本查原表。",
+                "url": "https://data.stats.gov.cn/"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "用于准备可人工验收的代码草稿及单测。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch7-copilot",
+                "market": "技术文档／应用方法",
+                "name": "GitHub｜Copilot 文档",
+                "period": "2026-11-28 查阅",
+                "publisher": "GitHub",
+                "scope": "用于准备可人工验收的代码草稿及单测。",
+                "url": "https://docs.github.com/en/copilot"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "操作示例：先选时间、指标及单位，再记录初步或最终发布；练习金额和销量为合成。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "b7-nbs-econ-data",
+                "market": "中国大陆",
+                "name": "国家统计局｜国家数据",
+                "publisher": "国家统计局",
+                "scope": "操作示例：先选时间、指标及单位，再记录初步或最终发布；练习金额和销量为合成。",
+                "url": "https://data.stats.gov.cn/"
               }
             ]
           },
@@ -9125,7 +9314,7 @@
     ],
     "components": {
       "adjacent_career_comparison_table": {
-        "conclusion": "相邻职业在研究对象、依据与授权上不同，需分别补足方法、资格与责任证据，不能因工具相同而互换。",
+        "conclusion": "把价格和数量口径说明作为一份工作样本，看看你更喜欢执行、复核还是对接客户。",
         "evidence_links": [
           {
             "href": {
@@ -9144,409 +9333,223 @@
             }
           }
         ],
-        "evidence_note": "相邻关系只用于方向比较，不代表自动转岗或资格互认。",
-        "heading": "相邻职业比较",
-        "intro": "比较研究对象、数据与模型依据、责任边界与建议用途，不按工具相同互换。",
+        "evidence_note": "职业任务参照海外档案，方向名称按项目里的职责归纳。",
+        "heading": "同一职业的四条工作线",
+        "intro": "从不同团队交的文件和复核责任看方向。",
         "rows": [
           {
-            "关键区别": "管理基金投资组合并对受托资金的投资决策负责。",
-            "更适合什么选择": "决策对象与受托责任不同，需补组合管理与合规要求。",
-            "核心工作与产出": {
-              "$item": "economists.direction-comparison.adjacent-career-comparison-table.2",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "投资基金经理（investment-fund-managers）"
+            "关键区别": "追初值和终值的版本差",
+            "更适合什么选择": "喜欢整理长期序列",
+            "核心工作与产出": "价格、增长与周期简报",
+            "职业方向": "宏观研究"
           },
           {
-            "关键区别": "研究消费者、竞争与营销条件以判断产品或服务潜在销售。",
-            "更适合什么选择": "面向商业决策，需补市场调研与营销分析。",
-            "核心工作与产出": {
-              "$item": "economists.direction-comparison.adjacent-career-comparison-table.3",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "市场研究分析师与营销专家（market-research-analysts-and-marketing-specialists）"
+            "关键区别": "企业口径要可比",
+            "更适合什么选择": "愿回到访谈原表",
+            "核心工作与产出": "景气监测、样本访谈和供需图",
+            "职业方向": "产业研究"
           },
           {
-            "关键区别": "分析投资项目或机构金融数据并做估值等量化判断。",
-            "更适合什么选择": "面向投资标的，需补估值与行业分析。",
-            "核心工作与产出": {
-              "$item": "economists.direction-comparison.adjacent-career-comparison-table.4",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "金融与投资分析师（financial-and-investment-analysts）"
+            "关键区别": "需要可辩护的比较对象",
+            "更适合什么选择": "能公开解释假设",
+            "核心工作与产出": "识别设计、结果表和稳健性检验",
+            "职业方向": "政策评估"
           },
           {
-            "关键区别": "面向个人客户提供财务规划与投资建议并受相应监管。",
-            "更适合什么选择": "面向个人客户并受监管，需补合规与客户责任。",
-            "核心工作与产出": {
-              "$item": "economists.direction-comparison.adjacent-career-comparison-table.5",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "个人财务顾问（personal-financial-advisors）"
-          },
-          {
-            "关键区别": "评估机构金融风险并设计风险控制与合规安排。",
-            "更适合什么选择": "面向机构风险，需补风险管理框架与合规。",
-            "核心工作与产出": "BLS称典型入行至少硕士学位，部分政府入门岗位可接受相关学士背景。",
-            "职业方向": "金融风险专家（financial-risk-specialists）"
-          },
-          {
-            "关键区别": "设计统计方法与实验并做推断与不确定性量化。",
-            "更适合什么选择": "方法相近但对象不同，需补统计理论与实验设计。",
-            "核心工作与产出": "商业、研究或国际组织岗位可能要求硕士或博士及工作经验。",
-            "职业方向": "统计师（statisticians）"
+            "关键区别": "预测误差会进经营计划",
+            "更适合什么选择": "想跟踪建议何时失效",
+            "核心工作与产出": "需求预测、情景计划及复盘",
+            "职业方向": "企业经营"
           }
         ],
-        "transition": "下一步用可复核的分析作品或跟岗观察验证方向。"
+        "transition": "选一个自己愿意反复修改的交付物。"
       },
       "ai_impact_table": {
         "action_rows": [
           {
-            "人群": "入行者",
-            "应对重点": "先用可复核的分析练习建立数据与复现习惯。"
+            "人群": "准备作品",
+            "应对重点": "核版本和分组边界"
           },
           {
-            "人群": "在岗者",
-            "应对重点": "把工具输出纳入既有的复核与审阅流程。"
+            "人群": "接手任务",
+            "应对重点": "跑已知解并核单位"
           },
           {
-            "人群": "管理者",
-            "应对重点": "先定数据权限、发布授权与停止条件。"
+            "人群": "负责验收",
+            "应对重点": "研究员核事实和推断"
           }
         ],
-        "answer": {
-          "$item": "economists.ai-impact.ai-impact-table.2",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "answer": "Copilot 可生成抓取草案和绘图代码，大模型可起摘要。原表版本、价格口径、因果假设和结论更正仍要研究员署名处理。",
         "authority_links": [
           {
-            "来源": {
-              "$source": "bls-duties",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "economists.source-register.published.1"
-            },
-            "类型": "官方或研究来源",
-            "适用范围": "仅按来源原始口径使用",
-            "链接": {
-              "$source": "bls-duties",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "economists.source-register.published.1"
-            }
+            "来源": "O*NET 职业任务档案",
+            "类型": "政府职业资料",
+            "适用范围": "美国职业职责与工作活动的对照。",
+            "链接": "https://www.onetonline.org/link/details/19-3011.00"
           },
           {
-            "来源": {
-              "$source": "bls-outlook",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "economists.source-register.published.1"
-            },
-            "类型": "官方或研究来源",
-            "适用范围": "仅按来源原始口径使用",
-            "链接": {
-              "$source": "bls-outlook",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "economists.source-register.published.1"
-            }
+            "来源": "NIST AI 600-1",
+            "类型": "风险框架",
+            "适用范围": "生成式 AI 可能给出貌似可信的错误；须用独立信息验收。",
+            "链接": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
           },
           {
-            "来源": {
-              "$source": "bls-path",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "economists.source-register.published.1"
-            },
-            "类型": "官方或研究来源",
-            "适用范围": "仅按来源原始口径使用",
-            "链接": {
-              "$source": "bls-path",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "economists.source-register.published.1"
-            }
+            "来源": "国际劳工组织｜生成式 AI 职业暴露",
+            "类型": "职业暴露模型",
+            "适用范围": "按任务做职业暴露估计，不能作岗位实际替代比例。",
+            "链接": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
           }
         ],
-        "difference_intro": {
-          "$item": "economists.ai-impact.ai-impact-table.4",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "difference_intro": "可以在公开数据上交给 GitHub Copilot 起试算代码。访谈录音、未发布的企业数据及审批材料须按机构要求管理。",
         "difference_rows": [
           {
-            "AI主要改变": "编辑候选，未核效果：数据整理与图表草稿",
-            "仍由人负责": "问题定义、识别策略与因果解释",
-            "方向": "研究对象"
+            "AI主要改变": "抄表注与时点",
+            "仍由人负责": "核版本和分组边界",
+            "方向": "数据交接"
           },
           {
-            "AI主要改变": "编辑候选，未核效果：检索与复现清单起草",
-            "仍由人负责": "原始数据核对与发布授权",
-            "方向": "工作流程"
+            "AI主要改变": "写同比及基期结果",
+            "仍由人负责": "跑已知解并核单位",
+            "方向": "计算变化"
+          },
+          {
+            "AI主要改变": "起一段给业务的解释",
+            "仍由人负责": "研究员核事实和推断",
+            "方向": "解释复核"
+          },
+          {
+            "AI主要改变": "记录变更与审核状态",
+            "仍由人负责": "拿签审证据核价格和数量口径说明的输出版本",
+            "方向": "交付记录"
           }
         ],
-        "evidence_intro": {
-          "$item": "economists.ai-impact.ai-impact-table.3",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "evidence_intro": "工具当前能力和交付判断来自不同证据。技术原件可从入行区打开。",
         "evidence_rows": [
           {
-            "source_ref": "onet-tech",
-            "使用限制": "软件提及比例不是AI采用或提效",
-            "来源": {
-              "$source": "onet-tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "economists.source-register.published.1"
-            },
-            "研究对象": "2025美国招聘软件技能",
-            "结论": "2025全年美国本职业唯一招聘中提及软件技能的比例：Excel/R/Python各27%、PowerPoint18%、SQL15%、SAS14%；分母为关联本O*NET职业的全部唯一招聘。24技能行含未给比例项，未给不等0；不代表GenAI采用、提效或替代率。",
-            "链接": {
-              "$source": "onet-tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "economists.source-register.published.1"
-            }
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "O*NET 职业任务档案",
+            "研究对象": "政府职业资料",
+            "结论": "美国职业职责与工作活动的对照。",
+            "链接": "https://www.onetonline.org/link/details/19-3011.00"
           },
           {
-            "source_ref": "r5-ilo-current",
-            "使用限制": "非中国本职业实测采用与效果",
-            "来源": {
-              "$source": "r5-ilo-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "economists.source-register.published.1"
-            },
-            "研究对象": "ILO任务暴露研究",
-            "结论": "任务暴露不是裁员率或替代日期",
-            "链接": {
-              "$source": "r5-ilo-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "economists.source-register.published.1"
-            }
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "NIST AI 600-1",
+            "研究对象": "风险框架",
+            "结论": "生成式 AI 可能给出貌似可信的错误；须用独立信息验收。",
+            "链接": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
           },
           {
-            "source_ref": "r5-nist-current",
-            "使用限制": "非本职业提效或替代预测",
-            "来源": {
-              "$source": "r5-nist-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "economists.source-register.published.1"
-            },
-            "研究对象": "NIST AI风险框架",
-            "结论": "治理参考，不授予机构权限",
-            "链接": {
-              "$source": "r5-nist-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "economists.source-register.published.1"
-            }
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "国际劳工组织｜生成式 AI 职业暴露",
+            "研究对象": "职业暴露模型",
+            "结论": "按任务做职业暴露估计，不能作岗位实际替代比例。",
+            "链接": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
           }
         ],
         "heading": {
-          "$item": "economists.ai-impact.ai-impact-table.1",
+          "$item": "economists.display.ai_impact_table.registered",
           "block": "ai-impact",
           "copy_key": "career.item.ai-impact-table",
           "type": "prose"
         },
         "method_cards": [
           {
-            "含义": "区分编辑辅助候选与研究者须复核的判断；不作永久不可替代预测。",
-            "概念": "任务能力"
+            "含义": "模型可起字段检查脚本",
+            "概念": "候选草稿"
           },
           {
-            "含义": "软件或模型演示不等于机构采用；需测试、验证与人工复核。",
-            "概念": "采用条件"
+            "含义": "结论不能复现",
+            "概念": "出错信号"
           },
           {
-            "含义": "不能从任务暴露推导裁撤时间或替代率。",
-            "概念": "岗位结果"
+            "含义": "并列价格、数量与金额",
+            "概念": "复核动作"
           }
         ],
         "questions": [
           {
-            "回答": "不能从任务暴露推导替代日期；问题定义、识别策略、因果解释与发布责任仍需人负责。",
-            "来源": {
-              "$source": "bls-duties",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "economists.source-register.published.1"
-            },
-            "链接": {
-              "$source": "bls-duties",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "economists.source-register.published.1"
-            },
-            "问题": "AI 会取代经济学家吗？"
+            "回答": "不能。工具说明和任务暴露研究无法估算国内本岗已经替代多少人。",
+            "来源": "本页任务复核",
+            "链接": null,
+            "问题": "能按工具说明估计国内本岗的替代份额吗？"
           },
           {
-            "回答": "编辑候选：在获准数据上试验清理、变量说明、检索、图表与草稿，再核错误和复核成本；未核部署率。",
-            "来源": {
-              "$source": "r5-nist-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "economists.source-register.published.1"
-            },
-            "链接": {
-              "$source": "r5-nist-current",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "economists.source-register.published.1"
-            },
-            "问题": "AI 应先辅助什么？"
+            "回答": "模型可起字段检查脚本。",
+            "来源": "工具原件及任务分析",
+            "链接": null,
+            "问题": "最早可以让工具做哪步？"
           },
           {
-            "回答": "数据权限、因果识别、对外发布、政策建议与签字责任。",
-            "来源": {
-              "$source": "bls-path",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "economists.source-register.published.1"
-            },
-            "链接": {
-              "$source": "bls-path",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "economists.source-register.published.1"
-            },
-            "问题": "什么不能自动授权？"
+            "回答": "结论不能复现时要先暂停，原表版本同冻并留更正时间。",
+            "来源": "入行区交付边界",
+            "链接": null,
+            "问题": "什么情况下先暂停？"
           }
         ],
-        "responsibility_intro": {
-          "$item": "economists.ai-impact.ai-impact-table.5",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "responsibility_intro": "提交原表版本、列公式和阈值，确认结果能以同一份数据复算，材料不足就保留待核项。",
         "responsibility_steps": [
           {
-            "步骤": "核对输入",
-            "说明": "确认数据来源、变量定义、时期与版本。"
+            "步骤": "检查输入",
+            "说明": "原表版本同冻并留更正时间"
           },
           {
-            "步骤": "限定任务",
-            "说明": "只在批准的范围内使用工具辅助。"
+            "步骤": "验收产出",
+            "说明": "并列价格、数量与金额"
           },
           {
-            "步骤": "人工复核",
-            "说明": "编辑建议由有权限研究者复核模型、估计与结论；实际责任岗位另核。"
+            "步骤": "决定交付",
+            "说明": "写识别条件并给替代解释"
           },
           {
-            "步骤": "记录升级",
-            "说明": "编辑建议标明异常并按实际制度报告，暂停/恢复条件和对象未取得，不设统一上报顺序。"
+            "步骤": "追踪版本",
+            "说明": "拿签审证据核价格和数量口径说明的输出版本"
           }
         ],
         "risk_rows": [
           {
-            "为什么重要": "会把错误口径或数据带入结论。",
-            "控制方式": "核对数据来源、变量定义与版本。",
-            "风险": "错误输入"
+            "为什么重要": "结论不能复现",
+            "控制方式": "原表版本同冻并留更正时间",
+            "风险": "修订后混表"
           },
           {
-            "为什么重要": "会改变数据与发布的责任边界。",
-            "控制方式": "按机构授权链处理。",
-            "风险": "权限越界"
+            "为什么重要": "部门误判需求",
+            "控制方式": "并列价格、数量与金额",
+            "风险": "名义值当实际增量"
           },
           {
-            "为什么重要": "可能把相关性当成因果并影响政策或投资判断。",
-            "控制方式": "保留识别假设与稳健性检查。",
-            "风险": "自动化误读"
+            "为什么重要": "给出失据建议",
+            "控制方式": "写识别条件并给替代解释",
+            "风险": "相关当因果"
           }
         ],
         "task_rows": [
           {
-            "人的控制点": "回到原始数据核对口径与版本。",
-            "任务": "整理数据字典与描述统计",
-            "工作方向": "数据与信息",
-            "当前变化": {
-              "$item": "economists.ai-impact.ai-impact-table.7",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            }
+            "人的控制点": "核版本和分组边界",
+            "任务": "抄表注与时点",
+            "工作方向": "数据交接",
+            "当前变化": "模型可起字段检查脚本"
           },
           {
-            "人的控制点": "识别策略、模型设定与稳健性由研究者负责。",
-            "任务": "执行建模与估计核心任务",
-            "工作方向": "执行与协同",
-            "当前变化": {
-              "$item": "economists.ai-impact.ai-impact-table.8",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            }
+            "人的控制点": "跑已知解并核单位",
+            "任务": "写同比及基期结果",
+            "工作方向": "计算变化",
+            "当前变化": "Copilot 可起测试"
           },
           {
-            "人的控制点": "按机构数据权限与发布授权升级。",
-            "任务": "对外发布与政策建议",
-            "工作方向": "安全与授权",
-            "当前变化": "不作自动授权"
+            "人的控制点": "研究员核事实和推断",
+            "任务": "起一段给业务的解释",
+            "工作方向": "解释复核",
+            "当前变化": "模型可转换读者语言"
           },
           {
-            "人的控制点": "编辑建议由有权限的研究或审阅人员复核，未取得统一审阅制度。",
-            "任务": "形成复现与审阅记录",
-            "工作方向": "复盘与改进",
-            "当前变化": "编辑候选，未核采用或效果：可能辅助整理"
-          },
-          {
-            "人的控制点": "回到原始数据与文档核对。",
-            "任务": "核对数据来源与变量定义",
-            "工作方向": "输入与版本",
-            "当前变化": "2025全年美国本职业唯一招聘中提及软件技能的比例：Excel/R/Python各27%、PowerPoint18%、SQL15%、SAS14%；分母为关联本O*NET职业的全部唯一招聘。24技能行含未给比例项，未给不等0；不代表GenAI采用、提效或替代率。"
-          },
-          {
-            "人的控制点": "编辑建议标明口径或权限异常，停止依赖未核结果；实际报告对象、暂停和恢复程序另核。",
-            "任务": "识别口径冲突与缺失",
-            "工作方向": "边界与异常",
-            "当前变化": "编辑候选，未核采用或效果：可辅助：数据清理代码、变量说明、图表和报告结构草稿。"
-          },
-          {
-            "人的控制点": "编辑建议核责任人、数据权限和发布条件，实际制度另核。",
-            "任务": "形成可追溯的分析交付",
-            "工作方向": "采用与责任",
-            "当前变化": "编辑候选，未核采用或效果：可辅助：列出替代模型、稳健性检查与复现清单。"
+            "人的控制点": "拿签审证据核价格和数量口径说明的输出版本",
+            "任务": "记录变更与审核状态",
+            "工作方向": "交付记录",
+            "当前变化": "工具可整理版本与备注草稿"
           }
         ],
-        "transition": {
-          "$item": "economists.ai-impact.ai-impact-table.6",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        }
+        "transition": "如果要比较一道实际工序，先留一版可追溯的价格和数量口径说明。"
       },
       "boundary_notice": [
         "使用边界已在职业内容与来源说明中呈现；美国与中国大陆口径分别标注，研究报告不等于针对个人的投资、税务、法律或财务建议。",
@@ -9643,125 +9646,81 @@
         "heading": "经济学家的工作对象与 AI 边界"
       },
       "career_path_block": {
-        "boundary": "学历典型条件来自美国BLS/O*NET，不等中国统一法定门槛；路径与岗位观察为编辑建议，实际数据、发布和责任制度未取得。",
+        "boundary": "用题设和公开资料练习。雇主筛选、作品授权与对外交付按实际项目分别核对。",
         "competence_ladder": [
           {
-            "description": "明确研究对象、指标与口径。",
-            "stage": "提出经济问题"
+            "description": "价格、增长与周期简报",
+            "stage": "理解交付物"
           },
           {
-            "description": "维护数据字典与可复现清洗。",
-            "stage": "数据处理"
+            "description": "销售额涨了，销量怎么变",
+            "stage": "做一件可复核作品"
           },
           {
-            "description": "完成估计、稳健性与误差说明。",
-            "stage": "建模与检验"
+            "description": "企业口径要可比",
+            "stage": "参与跨方评审"
           },
           {
-            "description": "在授权范围内对外解释并留痕。",
-            "stage": "解释与发布"
+            "description": "需求预测、情景计划及复盘",
+            "stage": "承担完整交付"
           }
         ],
-        "direct_answer": {
-          "$item": "economists.path.career-path-block.2",
-          "block": "path",
-          "copy_key": "career.item.career-path-block",
-          "type": "prose"
-        },
+        "direct_answer": "优先练国家数据取数、脚本复算和口径解释。投岗时带一张修订过的图，写清数据变更怎样影响结论。",
+        "entry_heading": "先做一次纸面验收",
         "heading": {
-          "$item": "economists.path.career-path-block.1",
+          "$item": "economists.display.career_path_block.registered",
           "block": "path",
           "copy_key": "career.item.career-path-block",
           "type": "prose"
         },
         "locale_requirements": {
-          "credential_boundary": {
-            "$item": "economists.path.career-path-block.4",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          },
-          "jurisdiction": "学位、数据权限、发布授权与最终责任按机构与岗位核验。",
-          "summary": {
-            "$item": "economists.path.career-path-block.3",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          }
+          "credential_boundary": "学历、岗位授权和作品能力分开看。",
+          "jurisdiction": "中国大陆岗位。",
+          "summary": "一页价格和数量口径说明足以开始，保留修改记录。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "bls-duties",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "economists.source-register.published.1"
-            },
-            "id": "bls-duties",
-            "label": {
-              "$source": "bls-duties",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "economists.source-register.published.1"
-            },
-            "scope": "仅按该来源明确陈述的对象、市场、时期和职业口径使用。"
+            "href": "https://data.stats.gov.cn/",
+            "id": "b7-nbs-econ-data",
+            "label": "国家统计局｜国家数据",
+            "scope": "操作示例：先选时间、指标及单位，再记录初步或最终发布；练习金额和销量为合成。"
           },
           {
-            "href": {
-              "$source": "bls-outlook",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "economists.source-register.published.1"
-            },
-            "id": "bls-outlook",
-            "label": {
-              "$source": "bls-outlook",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "economists.source-register.published.1"
-            },
-            "scope": "仅按该来源明确陈述的对象、市场、时期和职业口径使用。"
+            "href": "https://www.stats.gov.cn/zs/tjws/zytjzbqs/gnsczz/202502/t20250226_1958798.html",
+            "id": "b6-gdp",
+            "label": "国家统计局｜数据发布时间、方式及社会公众获取渠道",
+            "scope": "纸面工单参考原件"
           },
           {
-            "href": {
-              "$source": "bls-path",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "economists.source-register.published.1"
-            },
-            "id": "bls-path",
-            "label": {
-              "$source": "bls-path",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "economists.source-register.published.1"
-            },
-            "scope": "仅按该来源明确陈述的对象、市场、时期和职业口径使用。"
+            "href": "https://data.stats.gov.cn/",
+            "id": "b6-gdpdata",
+            "label": "国家统计局｜国家数据",
+            "scope": "按指标、统计范围、时间与数据版本查原表。"
           },
           {
-            "href": {
-              "$source": "bls-pay",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "economists.source-register.published.1"
-            },
-            "id": "bls-pay",
-            "label": {
-              "$source": "bls-pay",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "economists.source-register.published.1"
-            },
-            "scope": "仅按该来源明确陈述的对象、市场、时期和职业口径使用。"
+            "href": "https://docs.github.com/en/copilot",
+            "id": "b6-copilot",
+            "label": "GitHub｜Copilot 文档",
+            "scope": "用于准备可人工验收的代码草稿及单测。"
+          },
+          {
+            "href": "https://www.onetonline.org/link/details/19-3011.00",
+            "id": "b4-role-evidence",
+            "label": "O*NET｜职业任务与工作环境",
+            "scope": "用于核对本岗日常工作与环境。"
+          },
+          {
+            "href": "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/gxbyszpzl/202503/P020250310681226736265.pdf",
+            "id": "b7-ndrc-hire",
+            "label": "人社部｜国家发展改革委直属单位招聘计划",
+            "scope": "2025 年具名招聘，由岗位分别列硕士及以上或博士等要求。"
+          },
+          {
+            "href": "https://www.mohrss.gov.cn/SYrlzyhshbzb/dongtaixinwen/buneiyaowen/202001/t20200117_355842.html",
+            "id": "b7-economic-qualification",
+            "label": "人社部｜经济专业技术资格说明",
+            "scope": "经济专业技术资格与具体雇主招聘、进研究团队的学历门槛分别看。"
           }
         ],
         "tracks": [
@@ -9769,123 +9728,103 @@
             "id": "entry",
             "stages": [
               {
-                "credentials": "按机构与岗位规则核验。",
-                "next_moves": "补足方法与工具证据。",
-                "readiness_evidence": "保留可复核的分析作品与复现记录。",
-                "responsibility": {
-                  "$item": "economists.path.career-path-block.5",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "role": "基础执行"
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "价格、增长与周期简报",
+                "role": "理解交付物"
               },
               {
-                "credentials": "按机构与岗位规则核验。",
-                "next_moves": "练习异常识别与稳健性。",
-                "readiness_evidence": "依据原始数据复核并记录审阅意见。",
-                "responsibility": {
-                  "$item": "economists.path.career-path-block.6",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "role": "稳定交付"
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "追初值和终值的版本差",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": "按机构与岗位规则核验。",
-                "next_moves": "按授权链升级。",
-                "readiness_evidence": "保留版本与变更记录。",
-                "responsibility": {
-                  "$item": "economists.path.career-path-block.7",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "role": "独立复核"
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "喜欢整理长期序列",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": "按机构与岗位规则核验。",
-                "next_moves": "核对下一层级责任边界。",
-                "readiness_evidence": "用实际项目证明稳定交付。",
-                "responsibility": {
-                  "$item": "economists.path.career-path-block.8",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "role": "扩大责任"
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责宏观研究交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": "入门路径"
+            "title": "宏观研究"
           },
           {
             "id": "specialist",
             "stages": [
               {
-                "credentials": "按机构与岗位规则核验。",
-                "next_moves": "补足方法与数据证据。",
-                "readiness_evidence": "能说明输入与识别限制。",
-                "responsibility": "把经济问题转成可检验的研究设计。",
-                "role": "问题定义"
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "景气监测、样本访谈和供需图",
+                "role": "理解交付物"
               },
               {
-                "credentials": "按机构与岗位规则核验。",
-                "next_moves": "复核输出与稳健性。",
-                "readiness_evidence": "保留原始记录与版本。",
-                "responsibility": "按规程维护代码、数据字典与复现。",
-                "role": "工具与记录"
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "企业口径要可比",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": "按机构与岗位规则核验。",
-                "next_moves": "按实际岗位制度处理，未核统一授权链",
-                "readiness_evidence": "有升级与处理记录。",
-                "responsibility": "编辑建议识别口径和数据异常，标明限制；实际暂停程序另核",
-                "role": "异常处理"
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "愿回到访谈原表",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": "按机构与岗位规则核验。",
-                "next_moves": "扩大责任前重新核验。",
-                "readiness_evidence": "结论可追溯。",
-                "responsibility": "形成可复用的方法与结论复盘。",
-                "role": "证据复盘"
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责产业研究交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": "专业深化"
+            "title": "产业研究"
           },
           {
             "id": "management",
             "stages": [
               {
-                "credentials": "按机构与岗位规则核验。",
-                "next_moves": "检查交付与留痕。",
-                "readiness_evidence": "边界与责任人清楚。",
-                "responsibility": "在授权范围内安排分析与数据任务。",
-                "role": "任务分派"
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "识别设计、结果表和稳健性检验",
+                "role": "理解交付物"
               },
               {
-                "credentials": "按机构与岗位规则核验。",
-                "next_moves": "处理例外与争议。",
-                "readiness_evidence": "记录偏差与整改。",
-                "responsibility": "复核数据、方法与结论。",
-                "role": "质量控制"
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "需要可辩护的比较对象",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": "按机构与岗位规则核验。",
-                "next_moves": "保留决定依据。",
-                "readiness_evidence": "异常及时上报。",
-                "responsibility": "编辑建议核实际暂停、报告和恢复条件，非统一职业程序",
-                "role": "风险升级"
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "能公开解释假设",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": "按机构与岗位规则核验。",
-                "next_moves": "向研究或政策管理方向发展。",
-                "readiness_evidence": "证据链完整。",
-                "responsibility": "按制度承担数据与发布责任。",
-                "role": "责任治理"
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责政策评估交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": "协作与管理"
+            "title": "政策评估"
           }
         ]
       },
@@ -9894,134 +9833,46 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": {
-              "$item": "economists.profile.career-quick-answers-block.1",
-              "block": "profile",
-              "copy_key": "career.item.career-quick-answers-block",
-              "type": "prose"
-            },
+            "answer": "主要交价格、增长与周期简报。",
             "key": "qa3",
-            "question": "这份工作先核对什么？",
+            "question": "每天要交什么？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "对象",
+                  "label": "交接重点",
                   "secondary_value": null,
-                  "value": "经济学家"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "输入",
-                  "secondary_value": null,
-                  "value": "数据、口径、权限与版本"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "交付",
-                  "secondary_value": null,
-                  "value": "可复核的研究报告或分析结论"
+                  "value": "追初值和终值的版本差"
                 }
               ]
             }
           },
           {
-            "answer": {
-              "$item": "economists.profile.career-quick-answers-block.2",
-              "block": "profile",
-              "copy_key": "career.item.career-quick-answers-block",
-              "type": "prose"
-            },
+            "answer": "把绩效和保证合同款分开，查款项触发日期。",
             "key": "qa2",
-            "question": "怎样判断工作闭环？",
+            "question": "怎样核一份录用报价？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "闭环",
+                  "label": "定级证据",
                   "secondary_value": null,
-                  "value": "提出经济问题"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤一",
-                  "secondary_value": null,
-                  "value": "收集与处理数据"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤二",
-                  "secondary_value": null,
-                  "value": "建模与估计"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤三",
-                  "secondary_value": null,
-                  "value": "检验与稳健性"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤四",
-                  "secondary_value": null,
-                  "value": "解释与建议"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤五",
-                  "secondary_value": null,
-                  "value": "报告与复盘"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤六",
-                  "secondary_value": null,
-                  "value": "形成复盘"
+                  "value": "本人贡献、复核和交件记录"
                 }
               ]
             }
           },
           {
-            "answer": "美国通常至少硕士学位（部分政府入门岗位接受学士、部分岗位需博士）；数据权限、对外发布与政策签字按机构与岗位核验，研究报告不等于个人投资或法律建议。",
+            "answer": "选一件小作品，把第一次未通过的原因写清。",
             "key": "qa1",
-            "question": "资格边界是什么？",
+            "question": "用什么看看能否继续？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "边界",
+                  "label": "可保存的记录",
                   "secondary_value": null,
-                  "value": "通常至少硕士"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "法域",
-                  "secondary_value": null,
-                  "value": "部分政府岗接受学士"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "责任",
-                  "secondary_value": null,
-                  "value": "部分岗位需博士"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "法域",
-                  "secondary_value": null,
-                  "value": "按机构核验数据权限"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "机构",
-                  "secondary_value": null,
-                  "value": "按岗位核验发布授权"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "训练",
-                  "secondary_value": null,
-                  "value": "报告不等于个人投资建议"
+                  "value": "价格和数量口径说明"
                 }
               ]
             }
@@ -10030,108 +9881,88 @@
         "schema_version": "career.quick_answers.v1"
       },
       "career_risk_cards": {
-        "boundary": "不可用本页替代机构数据权限、发布或签字规则或适用法律。",
+        "boundary": "超出当前权限的变更交给责任人确认。",
         "context_links": [
           {
             "href": "#career-visual-group-risk",
             "label": "查看职业风险"
           }
         ],
-        "direct_answer": "先识别数据口径、样本与模型、因果表述、工具输出与授权边界五类风险。",
-        "evidence_scope": "BLS/O*NET支持任务背景；以下后果和控制为编辑风险分析，不是发生率、法定流程或统一责任岗位。",
-        "heading": "经济学家的风险与控制点",
+        "direct_answer": "结论不能复现。",
+        "evidence_scope": "依据可见交付和复核记录判断风险。",
+        "heading": {
+          "$item": "economists.display.career_risk_cards.registered",
+          "block": "risk",
+          "copy_key": "career.item.career-risk-cards",
+          "type": "prose"
+        },
         "risks": [
           {
-            "affected_roles": "经济学家",
-            "consequence": "可能使估计与结论不可比，影响下游决策。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "结论不能复现",
             "evidence_refs": [
               "r5-editor"
             ],
             "id": "risk-1",
-            "mitigation": "编辑建议核数据定义、时期和版本并说明差异，实际数据责任人和接受标准另核。",
-            "scenario": "数据口径或版本变更而未被记录。",
-            "title": {
-              "$item": "economists.risk.career-risk-cards.1",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "原表版本同冻并留更正时间",
+            "scenario": "修订后混表发生时",
+            "title": "修订后混表"
           },
           {
-            "affected_roles": "经济学家",
-            "consequence": "可能使结论无法外推或产生误导。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "部门误判需求",
             "evidence_refs": [
               "r5-editor"
             ],
             "id": "risk-2",
-            "mitigation": "编辑建议记录纳入排除规则、覆盖范围和关键缺口；是否继续分析由实际项目制度核定。",
-            "scenario": "样本选择偏差或覆盖范围不当。",
-            "title": {
-              "$item": "economists.risk.career-risk-cards.2",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "并列价格、数量与金额",
+            "scenario": "名义值当实际增量发生时",
+            "title": "名义值当实际增量"
           },
           {
-            "affected_roles": "经济学家",
-            "consequence": "可能使结论对设定高度敏感而不可靠。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "给出失据建议",
             "evidence_refs": [
               "r5-editor"
             ],
             "id": "risk-3",
-            "mitigation": "编辑建议比较替代设定与敏感性，结论不稳时标明限制并按实际制度审阅。",
-            "scenario": "模型设定不稳或稳健性检查缺失。",
-            "title": {
-              "$item": "economists.risk.career-risk-cards.3",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "写识别条件并给替代解释",
+            "scenario": "相关当因果发生时",
+            "title": "相关当因果"
           },
           {
-            "affected_roles": "经济学家",
-            "consequence": "可能误导政策或投资判断。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "版本变化传不到下游",
             "evidence_refs": [
               "r5-editor"
             ],
             "id": "risk-4",
-            "mitigation": "编辑建议核识别假设和证据强度，相关性不直接写成因果；实际发布人员另核。",
-            "scenario": "把相关性或预测写成因果。",
-            "title": {
-              "$item": "economists.risk.career-risk-cards.4",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "对照交件包、审签与最新版",
+            "scenario": "工序交接发生时",
+            "title": "工序交接"
           },
           {
-            "affected_roles": "经济学家",
-            "consequence": "可能产生不可复现或错误的结论。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "修改工时或权限超过约定",
             "evidence_refs": [
               "r5-editor"
             ],
             "id": "risk-5",
-            "mitigation": "编辑建议复现工具代码并核原始引用；工具不能自行取得发布或政策决定权。",
-            "scenario": "工具生成的错误代码或引用未被发现。",
-            "title": {
-              "$item": "economists.risk.career-risk-cards.5",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "先计改动范围后找负责人批准",
+            "scenario": "范围追加发生时",
+            "title": "范围追加"
           },
           {
-            "affected_roles": "经济学家",
-            "consequence": "可能产生不可逆的合规或声誉后果。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "只能展示草稿，无法复核实际结果",
             "evidence_refs": [
               "r5-editor",
               "r5-cn-pipl"
             ],
             "id": "risk-boundary",
-            "mitigation": "编辑建议先核数据与发布权限；具体报告对象、暂停/恢复程序另核。涉及可识别个人的调查、行政或客户数据时，按个人信息保护法核合法基础、目的、最小必要与安全措施；敏感信息另按28条类别及风险判断，经济数据不当然全部是敏感个人信息。编辑建议核工具接收方、用途、保留、权限和训练使用，机构批准不替代法律义务。",
-            "scenario": "遇到超出授权范围的数据或发布任务。",
-            "title": "责任边界"
+            "mitigation": "补原始记录才继续交付",
+            "scenario": "证据缺口发生时",
+            "title": "证据缺口"
           }
         ],
         "schema_version": "career.work_risk.v1",
@@ -10152,7 +9983,7 @@
               "field": "name",
               "item": "economists.source-register.published.1"
             },
-            "scope": "仅按该来源明确陈述的对象、市场、时期和职业口径使用。"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": {
@@ -10170,7 +10001,7 @@
               "field": "name",
               "item": "economists.source-register.published.1"
             },
-            "scope": "仅按该来源明确陈述的对象、市场、时期和职业口径使用。"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": {
@@ -10188,7 +10019,7 @@
               "field": "name",
               "item": "economists.source-register.published.1"
             },
-            "scope": "仅按该来源明确陈述的对象、市场、时期和职业口径使用。"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": {
@@ -10206,7 +10037,7 @@
               "field": "name",
               "item": "economists.source-register.published.1"
             },
-            "scope": "仅按该来源明确陈述的对象、市场、时期和职业口径使用。"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": null,
@@ -10218,7 +10049,7 @@
               "field": "name",
               "item": "economists.source-register.published.1"
             },
-            "scope": "编辑建议非统一制度"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": {
@@ -10236,143 +10067,100 @@
               "field": "name",
               "item": "economists.source-register.published.1"
             },
-            "scope": "涉及可识别个人的调查、行政或客户数据时，按个人信息保护法核合法基础、目的、最小必要与安全措施；敏感信息另按28条类别及风险判断，经济数据不当然全部是敏感个人信息。编辑建议核工具接收方、用途、保留、权限和训练使用，机构批准不替代法律义务。"
+            "scope": "任务、风险或工作制度对照。"
           }
         ]
       },
       "career_snapshot_primary_locale": {
+        "callout": "比待遇时先锁劳动合同主体，再算保证收入、变量和兑现日期。",
         "salary": {
           "bls_table": [
             {
-              "指标": "中国大陆薪资口径",
-              "数值": "精确职业缺口；科研技术行业代理",
-              "说明": "中国精确经济学家工资分布未取得。2025科学研究和技术服务业城镇非私营182,064元/年、私营83,560元/年，是匹配科研/咨询方向的行业税前均值，不覆盖所有政府或金融方向；5人及以上城镇法人单位口径，排除个体/自由职业。行业包含多职业，不能当经济学家中位数、分位、起薪或月薪。"
+              "指标": "单位行业",
+              "数值": "科学研究和技术服务业",
+              "说明": "先核用人单位的登记主业，再选择可比统计行。"
+            },
+            {
+              "指标": "资料期",
+              "数值": "2025 年，2026 年 5 月 15 日发布。",
+              "说明": "用表 2 和表 5 区分城镇非私营与私营单位。"
+            },
+            {
+              "指标": "比较口径",
+              "数值": "税前工资总额，单位为元/年。",
+              "说明": "核发放月份、绩效与补贴，分开计算保底和变量。"
             }
           ],
-          "china_ai_row": {
-            "$item": "economists.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "economists.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
+          "china_ai_row": "工具能否提速由作品验收；实际报价由岗位职责和报酬条款决定。",
+          "china_class_row": "所属行业按用人单位主业归类",
           "china_edu_table": [
             {
-              "学历段": "入口要求",
-              "岗位方向": "研究型岗位",
-              "说明": "中国目标岗位学历未采；美国BLS典型硕士和部分学士入口不能外推中国。"
+              "学历段": "按招聘要求",
+              "岗位方向": "宏观研究",
+              "说明": "价格、增长与周期简报"
             },
             {
-              "学历段": "在职训练",
-              "岗位方向": "方法与工具",
-              "说明": "统计与计量方法与 R／Python／SQL 等工具随岗位深化。"
+              "学历段": "按招聘要求",
+              "岗位方向": "产业研究",
+              "说明": "景气监测、样本访谈和供需图"
             },
             {
-              "学历段": "数据与发布",
-              "岗位方向": "机构授权",
-              "说明": "数据权限与对外发布授权按机构与岗位核验。"
+              "学历段": "按招聘要求",
+              "岗位方向": "政策评估",
+              "说明": "识别设计、结果表和稳健性检验"
             },
             {
-              "学历段": "职业级工资口径",
-              "岗位方向": "全国单职业",
-              "说明": "证据不足：未取得全国单职业口径。"
+              "学历段": "按招聘要求",
+              "岗位方向": "企业经营",
+              "说明": "需求预测、情景计划及复盘"
             }
           ],
           "china_industry_table": [
             {
-              "备注": "不以行业平均替代职业工资。",
-              "行业": "政府与公共部门",
-              "需求": "证据不足：未取得全国单职业口径"
+              "行业": "科学研究和技术服务业",
+              "需求": "受雇行业参照，依单位实际登记的主业核对。"
             },
             {
-              "备注": "中国精确经济学家工资分布未取得。2025科学研究和技术服务业城镇非私营182,064元/年、私营83,560元/年，是匹配科研/咨询方向的行业税前均值，不覆盖所有政府或金融方向；5人及以上城镇法人单位口径，排除个体/自由职业。行业包含多职业，不能当经济学家中位数、分位、起薪或月薪。",
-              "行业": "专业、科学与技术服务",
-              "需求": "2025行业年均182,064/83,560元"
+              "行业": "绩效核定",
+              "需求": "问清回款、时点和书面条件，避免把上限加进保底。"
             },
             {
-              "备注": "需按具体岗位核对。",
-              "行业": "金融与咨询机构",
-              "需求": "证据不足：未取得全国单职业口径"
+              "行业": "绩效与其他收入",
+              "需求": "按合同逐项核兑现条件。"
             }
           ],
-          "china_intl": "中国与美国职业口径不作自动等同。",
-          "china_name_row": {
-            "$item": "economists.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "证据不足：未取得全国单职业口径",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "r5-nbs-current",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "economists.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "r5-nbs-current",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "economists.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "中国精确经济学家工资分布未取得。2025科学研究和技术服务业城镇非私营182,064元/年、私营83,560元/年，是匹配科研/咨询方向的行业税前均值，不覆盖所有政府或金融方向；5人及以上城镇法人单位口径，排除个体/自由职业。行业包含多职业，不能当经济学家中位数、分位、起薪或月薪。",
+          "china_intl": "美国区另列当地统计口径和数据期。",
+          "china_name_row": "大陆录用报价",
+          "china_open": "科研机构可按岗位制度和聘期兑现，企业把固定薪、年度绩效和长期激励分开核。问清稿件计件、项目补贴、调研报销及奖金条件。",
+          "china_open_note": "拿同类团队固定部分比较，解释一次取数及审稿交付；展示可重复更新的研究，才好讨论能否独立负责一条序列。",
+          "china_ref": "国家统计局表2、表5｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "china_salary_note": "2025 年我国科学研究和技术服务业城镇非私营／私营单位税前年均 182,064／83,560 元。本岗全国工资分布待核。",
           "china_salary_table": [
             {
-              "城市/区间": "全国单职业",
-              "月薪参考": "证据不足：未取得全国单职业口径"
+              "城市/区间": "城镇非私营单位行业均值",
+              "年工资参照（行业/岗位大类）": {
+                "$fact": "batch7-nbs-public-2025",
+                "field": "display_value"
+              }
             },
             {
-              "城市/区间": "行业平均工资（不可替代）",
-              "月薪参考": "2025行业年均182,064/83,560元（非私营/私营）；不折算职业月薪"
+              "城市/区间": "城镇私营单位行业均值",
+              "年工资参照（行业/岗位大类）": {
+                "$fact": "batch7-nbs-private-2025",
+                "field": "display_value"
+              }
             },
             {
-              "城市/区间": "招聘报价（不可替代）",
-              "月薪参考": "证据不足：不以单条报价替代职业工资"
+              "城市/区间": "全国职业级工资",
+              "年工资参照（行业/岗位大类）": "缺统一可比的职业分位表"
             }
           ],
-          "china_soc_row": {
-            "$item": "economists.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "r5-nbs-current",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "economists.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "r5-nbs-current",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "economists.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
+          "china_soc_row": "全国职业分位待核",
+          "sources_note": "行业均值包括各类从业人员。稿费、项目收入及特定录用报价需单独取证。",
           "ui": {
-            "ai_heading": "AI 会直接改变本职业的收入吗？",
-            "driver_heading": "核对中国大陆同类岗位报酬时应看什么？",
-            "official_heading": "中国大陆公开口径与统计缺口",
+            "ai_heading": "自动化后的复核责任",
+            "driver_heading": "待遇与岗级怎么核",
+            "official_heading": "大陆行业工资参照",
             "scenario_caption": "未取得全国单职业精确工资，不以行业平均值或招聘报价替代。",
             "scenario_heading": "中国大陆同类岗位的口径能直接比较吗？",
             "scenario_interpretation_label": "适用范围与缺口",
@@ -10408,194 +10196,42 @@
           {
             "指标": "美国薪资中位数",
             "数值": "124,720 美元/年（59.96 美元/时，2025 年 5 月）",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "economists.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "economists.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "该行用于读受雇者工资分布。"
           },
           {
             "指标": "美国薪资低位",
             "数值": "67,360 美元/年（第 10 百分位，2025 年 5 月）",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "economists.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "economists.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "低端分位是观察值。"
           },
           {
             "指标": "美国薪资高位",
             "数值": "238,060 美元/年（第 90 百分位，2025 年 5 月）",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "economists.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "economists.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "分位来自当期发布。"
           },
           {
             "指标": "美国薪资单位",
             "数值": "美元/年；美元/时",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "economists.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "economists.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "分位须按统计群体理解。"
           },
           {
             "指标": "美国薪资时期",
             "数值": "2025 年 5 月",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "economists.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "economists.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "高端分位不能替个人报价。"
           },
           {
             "指标": "美国就业规模",
             "数值": "约 18,600 人（2025 年）",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "bls-outlook",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "economists.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "bls-outlook",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "economists.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "就业人数和受雇工资分母不同。"
           },
           {
             "指标": "美国就业增长（2025—2035）",
             "数值": "5%（快于平均）",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "bls-outlook",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "economists.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "bls-outlook",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "economists.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "预测描述未来区间。"
           },
           {
             "指标": "美国就业空缺（2025—2035）",
             "数值": "约 1,100 个/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "bls-outlook",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "economists.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "bls-outlook",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "economists.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "空缺包括替换需求。"
           }
         ],
         "boundary": "美国统计不代表中国职业工资或就业结果。",
@@ -10651,9 +10287,9 @@
             "note": "BLS2025部分主要行业工资中位，非中国咨询工资"
           },
           {
-            "industry": "科学研究与开发服务",
-            "median": "139,880美元/年",
-            "note": "BLS2025部分主要行业工资中位；合同权限另核"
+            "industry": "金融和保险业",
+            "median": "173,990 美元/年",
+            "note": "BLS OOH 的美国经济学家部分雇主行业，中位年薪，采用 2025 年 5 月资料。"
           },
           {
             "industry": "时期",
@@ -10722,23 +10358,7 @@
           }
         ]
       },
-      "definition_block": {
-        "$join": [
-          {
-            "$item": "economists.profile.definition-block.1",
-            "block": "profile",
-            "copy_key": "career.item.definition-block",
-            "type": "prose"
-          },
-          {
-            "$item": "economists.profile.definition-block.2",
-            "block": "profile",
-            "copy_key": "career.item.definition-block",
-            "type": "prose"
-          }
-        ],
-        "separator": "\n"
-      },
+      "definition_block": "经济研究员用统计序列和研究设计回答价格、需求或政策问题，交付可重算的简报、图表底稿及假设说明。",
       "faq_block": {
         "items": {
           "$item": "economists.sources.faq.1",
@@ -10748,34 +10368,14 @@
         }
       },
       "fermat_decision_card": {
-        "caveat": {
-          "$item": "economists.quick-decision.fermat-decision-card.1",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "summary": {
-          "$item": "economists.quick-decision.fermat-decision-card.2",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "title": "经济学家适合什么样的人？"
+        "caveat": "用实际工作习惯观察自己对这个岗位的兴趣。",
+        "summary": "读完后用纸笔交一次价格和数量口径说明。",
+        "title": "先试一次再选方向"
       },
       "fit_decision_checklist": {
-        "boundary": "这是工作样本与数据分析练习核对，不是人格诊断或录用结论。",
-        "how": {
-          "$item": "economists.quick-decision.fermat-decision-card.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "economists.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "boundary": "费劲的是搜出处、补口径和复算旧报告。若只想预测拐点，不愿标条件或更正已发图表，先试数据可视化执行。",
+        "how": "用入行区字段卡做四项评分，先分当期价格和固定价，最后写缺证时是否发布。",
+        "suit": "擅长识别数字用了哪个分母，愿意因为一次原表修订重跑图表并通知使用这张图的人。"
       },
       "hero": {
         "h1": {
@@ -10784,9 +10384,7 @@
         "quick_answer": {
           "$subject": "summary"
         },
-        "title": {
-          "$subject": "name"
-        }
+        "title": "经济研究员日常：怎样验出增长数字背后的故事"
       },
       "market_signal_card": {
         "context_links": [
@@ -10795,12 +10393,7 @@
             "label": "查看市场信号"
           }
         ],
-        "direct_answer": {
-          "$item": "economists.market-signals.market-signal-card.2",
-          "block": "market-signals",
-          "copy_key": "career.item.market-signal-card",
-          "type": "prose"
-        },
+        "direct_answer": "预测误差会进经营计划。",
         "heading": {
           "$item": "economists.market-signals.market-signal-card.1",
           "block": "market-signals",
@@ -11103,128 +10696,28 @@
             "watchout": "不作录用结论。"
           }
         ],
-        "boundary": "这是工作样本与数据分析练习核对，不是人格诊断或录用结论。",
-        "direct_answer": {
-          "$item": "economists.fit.riasec-fit-block.2",
-          "block": "fit",
-          "copy_key": "career.item.riasec-fit-block",
-          "type": "prose"
-        },
+        "boundary": "兴趣量表描述偏好。作品、岗位分工和招聘条件需要各自判断。",
+        "direct_answer": "从反复要做的工序判断自己愿不愿意继续。",
         "directions": [
           {
-            "direction": "研究设计",
-            "fit_signals": "能否把问题转成可检验的假设与识别策略。",
-            "target": {
-              "href": {
-                "$link": "economists.direction-comparison.adjacent-career-comparison-table.1",
-                "block": "direction-comparison",
-                "copy_key": "career.item.adjacent-career-comparison-table",
-                "entry": "economists.parity.adjacent.1",
-                "field": "url"
-              },
-              "slug": "investment-fund-managers",
-              "title": {
-                "$link": "economists.direction-comparison.adjacent-career-comparison-table.1",
-                "block": "direction-comparison",
-                "copy_key": "career.item.adjacent-career-comparison-table",
-                "entry": "economists.parity.adjacent.1",
-                "field": "entity"
-              }
-            },
-            "watchouts": "不把相关性当成因果。"
+            "direction": "宏观研究",
+            "fit_signals": "喜欢整理长期序列",
+            "watchouts": "追初值和终值的版本差"
           },
           {
-            "direction": "数据处理",
-            "fit_signals": "能否维护数据字典与可复现的清洗流程。",
-            "target": {
-              "href": {
-                "$link": "economists.direction-comparison.adjacent-career-comparison-table.1",
-                "block": "direction-comparison",
-                "copy_key": "career.item.adjacent-career-comparison-table",
-                "entry": "economists.parity.adjacent.2",
-                "field": "url"
-              },
-              "slug": "market-research-analysts-and-marketing-specialists",
-              "title": {
-                "$link": "economists.direction-comparison.adjacent-career-comparison-table.1",
-                "block": "direction-comparison",
-                "copy_key": "career.item.adjacent-career-comparison-table",
-                "entry": "economists.parity.adjacent.2",
-                "field": "entity"
-              }
-            },
-            "watchouts": "不跳过口径与版本核对。"
+            "direction": "产业研究",
+            "fit_signals": "愿回到访谈原表",
+            "watchouts": "企业口径要可比"
           },
           {
-            "direction": "建模与检验",
-            "fit_signals": "能否按方法与数据做估计与稳健性检查。",
-            "target": {
-              "href": {
-                "$link": "economists.direction-comparison.adjacent-career-comparison-table.1",
-                "block": "direction-comparison",
-                "copy_key": "career.item.adjacent-career-comparison-table",
-                "entry": "economists.parity.adjacent.3",
-                "field": "url"
-              },
-              "slug": "financial-and-investment-analysts",
-              "title": {
-                "$link": "economists.direction-comparison.adjacent-career-comparison-table.1",
-                "block": "direction-comparison",
-                "copy_key": "career.item.adjacent-career-comparison-table",
-                "entry": "economists.parity.adjacent.3",
-                "field": "entity"
-              }
-            },
-            "watchouts": "不隐瞒失败设定与限制。"
+            "direction": "政策评估",
+            "fit_signals": "能公开解释假设",
+            "watchouts": "需要可辩护的比较对象"
           },
           {
-            "direction": "解释与沟通",
-            "fit_signals": "能否向非专业读者解释估计与不确定性。",
-            "target": {
-              "href": {
-                "$link": "economists.direction-comparison.adjacent-career-comparison-table.1",
-                "block": "direction-comparison",
-                "copy_key": "career.item.adjacent-career-comparison-table",
-                "entry": "economists.parity.adjacent.4",
-                "field": "url"
-              },
-              "slug": "personal-financial-advisors",
-              "title": {
-                "$link": "economists.direction-comparison.adjacent-career-comparison-table.1",
-                "block": "direction-comparison",
-                "copy_key": "career.item.adjacent-career-comparison-table",
-                "entry": "economists.parity.adjacent.4",
-                "field": "entity"
-              }
-            },
-            "watchouts": "不用术语掩盖无法回答的问题。"
-          },
-          {
-            "direction": "发布与授权",
-            "fit_signals": "能否按机构权限与流程对外发布。",
-            "target": {
-              "href": {
-                "$link": "economists.direction-comparison.adjacent-career-comparison-table.1",
-                "block": "direction-comparison",
-                "copy_key": "career.item.adjacent-career-comparison-table",
-                "entry": "economists.parity.adjacent.5",
-                "field": "url"
-              },
-              "slug": "financial-risk-specialists",
-              "title": {
-                "$link": "economists.direction-comparison.adjacent-career-comparison-table.1",
-                "block": "direction-comparison",
-                "copy_key": "career.item.adjacent-career-comparison-table",
-                "entry": "economists.parity.adjacent.5",
-                "field": "entity"
-              }
-            },
-            "watchouts": "不越权发布或签字。"
-          },
-          {
-            "direction": "长期训练",
-            "fit_signals": "能否持续补足方法与领域与工具。",
-            "watchouts": "资格与授权按机构核验。"
+            "direction": "企业经营",
+            "fit_signals": "想跟踪建议何时失效",
+            "watchouts": "预测误差会进经营计划"
           }
         ],
         "heading": {
@@ -11235,69 +10728,54 @@
         },
         "questions": [
           {
-            "answer": "用可复现的数据分析练习验证。",
-            "question": "能否稳定完成可复核的分析工作？"
+            "answer": "价格、增长与周期简报。",
+            "question": "开工时最关心哪件事？"
           },
           {
-            "answer": "按流程保存并复现结果。",
-            "question": "能否保留原始数据与代码记录？"
+            "answer": "企业口径要可比。",
+            "question": "第二条方向有什么不同？"
           },
           {
-            "answer": "设置停止与升级条件。",
-            "question": "能否识别口径与数据异常？"
+            "answer": "按入行区工单交一次验收单。",
+            "question": "怎么了解日常压力？"
           },
           {
-            "answer": "说明数据来源、方法与限制。",
-            "question": "能否与数据与审阅方清楚交接？"
+            "answer": "愿回到访谈原表。",
+            "question": "什么人会喜欢第二条线？"
           },
           {
-            "answer": "按审阅意见修订并留痕。",
-            "question": "能否接受复核与修订？"
+            "answer": "并列价格、数量与金额。",
+            "question": "碰到差错先做什么？"
           },
           {
-            "answer": "按机构与岗位核验。",
-            "question": "能否补足机构数据与发布授权要求？"
+            "answer": "纸面结果用于选择要不要继续练。",
+            "question": "纸面结果能说明什么？"
           },
           {
-            "answer": "工具不能替代识别策略与发布责任。",
-            "question": "能否理解工具与 AI 的边界？"
+            "answer": "整理一次识别设计、结果表和稳健性检验，写一项怎么复核。",
+            "question": "第三条方向适合怎样练？"
           },
           {
-            "answer": "完成一次可复现的纸面或公开数据分析练习。",
-            "question": "如何继续验证？"
+            "answer": "想跟踪建议何时失效。",
+            "question": "什么人会喜欢第四条线？"
           }
         ],
         "schema_version": "career.fit_decision_center.v1",
         "signals": [
           {
-            "body": {
-              "$item": "economists.fit.riasec-fit-block.3",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            },
+            "body": "喜欢整理长期序列。",
             "id": "fit",
             "label": "适配信号",
             "tone": "positive"
           },
           {
-            "body": {
-              "$item": "economists.fit.riasec-fit-block.4",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            },
+            "body": "结论不能复现。",
             "id": "caution",
             "label": "注意信号",
             "tone": "caution"
           },
           {
-            "body": {
-              "$item": "economists.fit.riasec-fit-block.5",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            },
+            "body": "完成纸面验收后挑一个工序继续练。",
             "id": "experiment",
             "label": "验证动作",
             "tone": "action"
@@ -11319,7 +10797,7 @@
               "field": "name",
               "item": "economists.source-register.published.1"
             },
-            "usage": "仅支持该来源明确的职业、市场、时期和工作边界。"
+            "usage": "核工作任务。"
           },
           {
             "href": {
@@ -11336,7 +10814,7 @@
               "field": "name",
               "item": "economists.source-register.published.1"
             },
-            "usage": "仅支持该来源明确的职业、市场、时期和工作边界。"
+            "usage": "核工作环境。"
           },
           {
             "href": {
@@ -11353,7 +10831,7 @@
               "field": "name",
               "item": "economists.source-register.published.1"
             },
-            "usage": "仅支持该来源明确的职业、市场、时期和工作边界。"
+            "usage": "核雇主口径。"
           },
           {
             "href": {
@@ -11370,7 +10848,7 @@
               "field": "name",
               "item": "economists.source-register.published.1"
             },
-            "usage": "仅支持该来源明确的职业、市场、时期和工作边界。"
+            "usage": "核技能训练。"
           }
         ]
       },
@@ -11387,39 +10865,9 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        {
-          "$join": [
-            {
-              "$item": "economists.profile.responsibilities-block.1",
-              "block": "profile",
-              "copy_key": "career.item.responsibilities-block",
-              "type": "list"
-            }
-          ],
-          "separator": "；"
-        },
-        {
-          "$join": [
-            {
-              "$item": "economists.profile.responsibilities-block.2",
-              "block": "profile",
-              "copy_key": "career.item.responsibilities-block",
-              "type": "list"
-            }
-          ],
-          "separator": "；"
-        },
-        {
-          "$join": [
-            {
-              "$item": "economists.profile.responsibilities-block.3",
-              "block": "profile",
-              "copy_key": "career.item.responsibilities-block",
-              "type": "list"
-            }
-          ],
-          "separator": "；"
-        }
+        "从国家数据查 GDP、CPI、PPI 等原表，留频率、基期、值单位和初步或最终核算版本。",
+        "用 Stata、R 或 Python 复算环比和同比；季节调整、「回归分析」和「反事实」假设分别登记，可用替代口径做稳健性检验。",
+        "给团队交「数据字典」、可运行脚本、序列图和「修订日志」；企业销售代理变量和政策因果证据各自陈述。"
       ],
       "riasec_fit_block": {
         "fit_interest": "兴趣只提示探索方向；实际适配以可复核的分析作品与跟岗观察核验。",
@@ -11430,58 +10878,105 @@
       "source_card": {
         "eeat_signals": {
           "author": "FermatMind research workflow",
-          "source": {
-            "$source": "bls-duties",
-            "block": "source-register",
-            "copy_key": "career.item.published-sources",
-            "field": "name",
-            "item": "economists.source-register.published.1"
-          },
-          "updated_at": {
-            "$source": "bls-duties",
-            "block": "source-register",
-            "copy_key": "career.item.published-sources",
-            "field": "period",
-            "item": "economists.source-register.published.1"
-          }
+          "source": "官方职业资料、国家统计局和方法原件",
+          "updated_at": "2026-11-28"
         },
-        "note": "来源范围、限制与统计时期按原始证据分别核对；未取得的数据在相应位置可见标记。"
-      },
-      "work_context_block": {
-        "$join": [
+        "note": {
+          "$join": [
+            "工作任务、方法原件和工资资料按各自市场使用。试做数据为教学设定。",
+            {
+              "$link": "economists.direction-comparison.adjacent-career-comparison-table.1",
+              "block": "direction-comparison",
+              "copy_key": "career.item.adjacent-career-comparison-table",
+              "entry": "economists.parity.adjacent.1",
+              "field": "url"
+            },
+            {
+              "$link": "economists.direction-comparison.adjacent-career-comparison-table.1",
+              "block": "direction-comparison",
+              "copy_key": "career.item.adjacent-career-comparison-table",
+              "entry": "economists.parity.adjacent.1",
+              "field": "entity"
+            },
+            {
+              "$link": "economists.direction-comparison.adjacent-career-comparison-table.1",
+              "block": "direction-comparison",
+              "copy_key": "career.item.adjacent-career-comparison-table",
+              "entry": "economists.parity.adjacent.2",
+              "field": "url"
+            },
+            {
+              "$link": "economists.direction-comparison.adjacent-career-comparison-table.1",
+              "block": "direction-comparison",
+              "copy_key": "career.item.adjacent-career-comparison-table",
+              "entry": "economists.parity.adjacent.2",
+              "field": "entity"
+            },
+            {
+              "$link": "economists.direction-comparison.adjacent-career-comparison-table.1",
+              "block": "direction-comparison",
+              "copy_key": "career.item.adjacent-career-comparison-table",
+              "entry": "economists.parity.adjacent.3",
+              "field": "url"
+            },
+            {
+              "$link": "economists.direction-comparison.adjacent-career-comparison-table.1",
+              "block": "direction-comparison",
+              "copy_key": "career.item.adjacent-career-comparison-table",
+              "entry": "economists.parity.adjacent.3",
+              "field": "entity"
+            },
+            {
+              "$link": "economists.direction-comparison.adjacent-career-comparison-table.1",
+              "block": "direction-comparison",
+              "copy_key": "career.item.adjacent-career-comparison-table",
+              "entry": "economists.parity.adjacent.4",
+              "field": "url"
+            },
+            {
+              "$link": "economists.direction-comparison.adjacent-career-comparison-table.1",
+              "block": "direction-comparison",
+              "copy_key": "career.item.adjacent-career-comparison-table",
+              "entry": "economists.parity.adjacent.4",
+              "field": "entity"
+            },
+            {
+              "$link": "economists.direction-comparison.adjacent-career-comparison-table.1",
+              "block": "direction-comparison",
+              "copy_key": "career.item.adjacent-career-comparison-table",
+              "entry": "economists.parity.adjacent.5",
+              "field": "url"
+            },
+            {
+              "$link": "economists.direction-comparison.adjacent-career-comparison-table.1",
+              "block": "direction-comparison",
+              "copy_key": "career.item.adjacent-career-comparison-table",
+              "entry": "economists.parity.adjacent.5",
+              "field": "entity"
+            }
+          ],
+          "separator": "\n"
+        },
+        "secondary_links": [
           {
-            "$item": "economists.profile.work-context-block.1",
-            "block": "profile",
-            "copy_key": "career.item.work-context-block",
-            "type": "prose"
+            "href": "/zh/tests/holland-career-interest-test-riasec",
+            "label": "霍兰德职业兴趣测试（60 题）"
           },
           {
-            "$item": "economists.profile.work-context-block.2",
-            "block": "profile",
-            "copy_key": "career.item.work-context-block",
-            "type": "prose"
+            "href": "/zh/tests/career-planning-and-work-style-test",
+            "label": "职业测试（94 题）"
           },
           {
-            "$item": "economists.sources.boundary.1",
-            "block": "sources",
-            "copy_key": "career.item.boundary-notice",
-            "type": "prose"
+            "href": "/zh/career/compare",
+            "label": "对照另一份职业"
           },
           {
-            "$item": "economists.sources.boundary.1.2",
-            "block": "sources",
-            "copy_key": "career.item.boundary-notice",
-            "type": "prose"
-          },
-          {
-            "$item": "economists.sources.boundary.1.3",
-            "block": "sources",
-            "copy_key": "career.item.boundary-notice",
-            "type": "prose"
+            "href": "/zh/career/interest-worksheet",
+            "label": "记录我的职业探索"
           }
-        ],
-        "separator": "\n"
-      }
+        ]
+      },
+      "work_context_block": "高校、研究机构、券商和实业会使用不同数据。研究对象跨行业，用工条件要按实际团队和报酬制度核对。"
     },
     "contract_version": "career.detail.display.v1",
     "locale": "zh-CN",
@@ -11495,24 +10990,17 @@
       },
       {
         "block": "path",
-        "copy_key": "career.item.entry-role-comparison",
-        "id": "economists.path.entry-role-comparison.current.v1",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "economists.path.entry-work-sample-data.1",
         "location": "entry_decisions",
-        "type": "table"
+        "type": "cards"
       },
       {
         "block": "path",
-        "copy_key": "career.item.interview-probation",
-        "id": "economists.path.interview-probation.current.v1",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "economists.path.entry-work-sample-data.2",
         "location": "entry_decisions",
-        "type": "table"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.credential-decision",
-        "id": "economists.path.credential-decision.current.v1",
-        "location": "entry_decisions",
-        "type": "table"
+        "type": "notice"
       }
     ],
     "path": "/zh/career/jobs/economists",
@@ -11619,30 +11107,42 @@
         ]
       },
       {
-        "derivation": "三项代表核心任务等权的模型影响指数，非实际工时占比或失业概率。floor((75+75+50)/3+0.5)=67; fermatmind-ai-impact-v1; 2026-10-18.",
-        "display_value": "67%",
-        "fact_id": "fermatmind-ai-impact-estimate",
-        "market": "不限定单一地区；依赖具体组织场景",
-        "measure": "AI影响度（编辑估算）",
-        "occupation_scope": "经济学家",
-        "period": "2026-10-18 评估；2026年前后工具能力边界",
+        "derivation": null,
+        "display_value": "182,064元/年",
+        "fact_id": "batch7-nbs-public-2025",
+        "market": "中国大陆",
+        "measure": "城镇非私营单位就业人员税前年平均工资",
+        "occupation_scope": "科学研究和技术服务业",
+        "period": "2025年统计，2026-05-15发布",
         "source_refs": [
-          "source-fermatmind-ai-rubric"
+          "r5-nbs-current"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "83,560元/年",
+        "fact_id": "batch7-nbs-private-2025",
+        "market": "中国大陆",
+        "measure": "城镇私营单位就业人员税前年平均工资",
+        "occupation_scope": "科学研究和技术服务业",
+        "period": "2025年统计，2026-05-15发布",
+        "source_refs": [
+          "r5-nbs-current"
         ]
       }
     ]
   },
   "hero": {
     "ai": {
-      "availability": "available",
-      "fact_ref": "fermatmind-ai-impact-estimate",
+      "availability": "missing",
+      "fact_ref": null,
       "key": "ai",
-      "label": "AI影响度"
+      "label": "AI 改变哪些工序"
     },
     "badges": [
-      "经济研究与政策评估 · 统计与计量方法 · 报告与咨询",
-      "O*NET-SOC 19-3011.00 · 2025 年 5 月工资数据",
-      "Job Zone Five · 兴趣代码 ICE · 2025—2035 年增长 5%（快于平均）"
+      "宏观研究",
+      "产业研究",
+      "政策评估"
     ],
     "metrics": [
       {
@@ -11681,17 +11181,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "用数据、模型和经济理论解释现象、评估政策或市场问题，并把假设、不确定性与建议写成可审查报告。"
+      "text": "一张经济简报说市场扩张，原表却显示成交量下滑。看经济研究员怎样复算名义与实际增速、处理数据修订，了解政策研究和企业研判的职责、待遇及入行样稿。"
     },
     "title": {
       "availability": "available",
-      "text": "经济学家"
+      "text": "经济研究员日常：怎样验出增长数字背后的故事"
     }
   },
-  "source_content_sha256": "9e06fa9c87f6c05f9c17b724bb6d63bf4ef186bc1e54c1af66eb80d250d604dd",
+  "source_content_sha256": "bee6300599997c68fbcd086ca01e1223c7f6bd815854524b628052e3d6273eac",
   "subject": {
     "canonical_slug": "economists",
     "name": "经济学家",
-    "summary": "用数据、模型和经济理论解释现象、评估政策或市场问题，并把假设、不确定性与建议写成可审查报告。"
+    "summary": "会上引用销售额增长 8%，真正买到的量却少了。研究员要先拿回原始序列，把价格、数量和发布日期讲清，到底够不够证据改判断。"
   }
 }

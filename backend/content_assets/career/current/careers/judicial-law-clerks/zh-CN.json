@@ -2,6 +2,9 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
+      "fact:batch10-nbs-public-2025": {
+        "status": "pending_mapping"
+      },
       "fact:us-employment": {
         "status": "pending_mapping"
       },
@@ -74,6 +77,15 @@
       "item:judicial-law-clerks.direction-comparison.adjacent-career-comparison-table.5": {
         "status": "pending_mapping"
       },
+      "item:judicial-law-clerks.display.ai_impact_table.registered": {
+        "status": "pending_mapping"
+      },
+      "item:judicial-law-clerks.display.career_path_block.registered": {
+        "status": "pending_mapping"
+      },
+      "item:judicial-law-clerks.display.career_risk_cards.registered": {
+        "status": "pending_mapping"
+      },
       "item:judicial-law-clerks.fit.riasec-fit-block.1": {
         "status": "pending_mapping"
       },
@@ -138,6 +150,12 @@
         "status": "pending_mapping"
       },
       "item:judicial-law-clerks.path.career-path-block.8": {
+        "status": "pending_mapping"
+      },
+      "item:judicial-law-clerks.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:judicial-law-clerks.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
       "item:judicial-law-clerks.profile.career-quick-answers-block.8": {
@@ -7237,7 +7255,8 @@
             "us-courts-conduct",
             "mohrss-wage"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7252,7 +7271,8 @@
             "onet-details",
             "us-courts-conduct"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7266,7 +7286,8 @@
           "source_refs": [
             "paper-exercise"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7281,7 +7302,8 @@
             "onet-details",
             "us-courts-conduct"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -7303,7 +7325,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7320,7 +7343,8 @@
           "source_refs": [
             "batch52-onet-core"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7334,7 +7358,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7379,7 +7404,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7394,7 +7420,8 @@
             "onet-details",
             "us-courts-conduct"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7475,7 +7502,8 @@
             "adj-claims-adjusters-appraisers-examiners-and-investigators",
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7490,7 +7518,8 @@
             "adj-compliance-officers",
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7505,7 +7534,8 @@
             "adj-equal-opportunity-representatives-and-officers",
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7520,7 +7550,8 @@
             "adj-fraud-examiners-investigators-and-analysts",
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -7543,14 +7574,15 @@
             "ilo-genai",
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "直接回答｜可用U全虚构材料试验摘要、引证格式和初稿整理，但本页没有本职业采用率或提效实测。逐字回查规则页，不让工具补成已确认日期、虚构引语或代发裁判。正式使用另核法院授权及申请样本规则。"
+              "直接回答｜可用U全教学设定材料试验摘要、引证格式和初稿整理，但本页没有本职业采用率或提效实测。逐字回查规则页，不让工具补成已确认日期、教学设定引语或代发裁判。正式使用另核法院授权及申请样本规则。"
             ]
           },
           "id": "judicial-law-clerks.ai-impact.ai-impact-table.2",
@@ -7559,7 +7591,8 @@
             "nist-genai-profile",
             "cacd-term-26-66"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7577,7 +7610,8 @@
             "us-courts-conduct",
             "cacd-term-26-66"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7592,7 +7626,8 @@
             "onet-details",
             "nist-genai-profile"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7608,14 +7643,15 @@
             "nist-genai-profile",
             "us-courts-conduct"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "下一步｜先独立做U四作品，再按允许条件比较工具结果；保存虚构引用、漏项和修订。招聘用写作样本遵守具体公告，26-66要求证明没有AI参与起草任何部分，不能将本页练习直接冒充合规申请材料。"
+              "下一步｜先独立做U四作品，再按允许条件比较工具结果；保存教学设定引用、漏项和修订。招聘用写作样本遵守具体公告，26-66要求证明没有AI参与起草任何部分，不能将本页练习直接冒充合规申请材料。"
             ]
           },
           "id": "judicial-law-clerks.ai-impact.ai-impact-table.6",
@@ -7623,7 +7659,8 @@
             "cacd-term-26-66",
             "nist-genai-profile"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7639,7 +7676,8 @@
             "nist-genai-profile",
             "us-courts-conduct"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7655,6 +7693,18 @@
             "nist-genai-profile",
             "us-courts-conduct"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.ai-impact-table",
+          "data": {
+            "paragraphs": [
+              "2026 年 AI 能接手哪些工序？"
+            ]
+          },
+          "id": "judicial-law-clerks.display.ai_impact_table.registered",
           "type": "prose"
         }
       ]
@@ -7678,7 +7728,8 @@
             "mohrss-wage",
             "nbs-wages-2025"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7692,7 +7743,8 @@
           "source_refs": [
             "moj-judge-law"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7707,7 +7759,8 @@
             "mohrss-wage",
             "nbs-wages-2025"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7722,7 +7775,8 @@
             "nist-genai-profile",
             "oscar-qualifications"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -7780,7 +7834,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "解读说明｜该口径可用于理解本职业的工资分布与需求方向，不能作为个人报价，也不能与中国大陆或任何其他市场直接比较；美国联邦司法 clerkship 的等级与薪酬还与任用法官、毕业后法律工作经验、律师资格与地区调整相关，统计分位不代表具体岗位的实际待遇。"
+              "解读说明｜该口径可用于理解本职业的工资分布与需求方向，不能作为个人报价，也不能与中国大陆或任何其他市场直接比较；美国联邦司法 clerkship 的等级、薪酬还、任用法官、毕业后法律工作经验、律师资格与地区调整相关，统计分位不代表具体岗位的实际待遇。"
             ]
           },
           "id": "judicial-law-clerks.us-salary.career-snapshot-secondary-locale.4",
@@ -7853,7 +7907,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7867,7 +7922,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7882,7 +7938,8 @@
             "onet-details",
             "us-courts-conduct"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7896,7 +7953,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7960,7 +8018,8 @@
           "source_refs": [
             "us-courts-conduct"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7975,7 +8034,8 @@
             "onet-details",
             "us-courts-conduct"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7989,7 +8049,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8003,7 +8064,8 @@
           "source_refs": [
             "us-courts-conduct"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8018,6 +8080,18 @@
             "onet-details",
             "us-courts-conduct"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-risk-cards",
+          "data": {
+            "paragraphs": [
+              "司法法律文员的工作风险与边界"
+            ]
+          },
+          "id": "judicial-law-clerks.display.career_risk_cards.registered",
           "type": "prose"
         }
       ]
@@ -8040,7 +8114,8 @@
           "source_refs": [
             "oscar-qualifications"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8054,7 +8129,8 @@
           "source_refs": [
             "bls-ep-2025-2035"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8068,7 +8144,8 @@
           "source_refs": [
             "cn-work-example"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8082,35 +8159,38 @@
           "source_refs": [
             "oscar-qualifications"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "纸面练习U｜全虚构的文员引证核查，不是真实法律。固定规则：U1仅双方确认材料可标已确认；U2只用版本2，逐字引述并标段号；U3向法官提交分析草稿与待决问题，不自行发布裁判。三材料卡：A双方确认收件日为第2日；B甲声称提交日第5日，乙称第7日，原始提交记录缺失；C给法官的草稿写“提交第5日，适用甲案第1段的5日标准，乙案支持无须核日期”。两模拟规则页：版本1甲案第1段为“收到后5日内提交”；版本2甲案第2段改为“收到后3日内提交”，并明确模拟计数从次日起、不含收件日；版本2乙案第1段为“日期有争议应核原始记录”，不支持草稿引语。任务：核事实状态、版本/段号/引语，并写两种假设下的算术和交接，不自行解决争议。"
+              "纸面练习U｜全教学设定的文员引证核查，不是真实法律。固定规则：U1仅双方确认材料可标已确认；U2只用版本2，逐字引述并标段号；U3向法官提交分析草稿与待决问题，不自行发布裁判。三材料卡：A双方确认收件日为第2日；B甲声称提交日第5日，乙称第7日，原始提交记录缺失；C给法官的草稿写“提交第5日，适用甲案第1段的5日标准，乙案支持无须核日期”。两模拟规则页：版本1甲案第1段为“收到后5日内提交”；版本2甲案第2段改为“收到后3日内提交”，并明确模拟计数从次日起、不含收件日；版本2乙案第1段为“日期有争议应核原始记录”，不支持草稿引语。任务：核事实状态、版本/段号/引语，并写两种假设下的算术和交接，不自行解决争议。"
             ]
           },
           "id": "judicial-law-clerks.path.career-path-block.5",
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "纸面练习《M 稿：备忘录引文追溯》。 虚构备忘录 V2 中，M1 和 M2 各有已核原件，M3 只有二手摘要。旧稿把三条都列为已核原文。列出需要更正与待核项。变式只把 M3 改为已取得并核对原件。"
+              "纸面练习《M 稿：备忘录引文追溯》。 教学设定备忘录 V2 中，M1 和 M2 各有已核原件，M3 只有二手摘要。旧稿把三条都列为已核原文。列出需要更正与待核项。变式只把 M3 改为已取得并核对原件。"
             ]
           },
           "id": "judicial-law-clerks.path.career-path-block.6",
           "source_refs": [
             "paper-exercise"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8124,7 +8204,8 @@
           "source_refs": [
             "paper-exercise"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8143,6 +8224,49 @@
             "adj-fraud-examiners-investigators-and-analysts",
             "adj-probation-officers-and-correctional-treatment-specialists"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "entries": [
+              {
+                "id": "exercise-materials",
+                "values": [
+                  "合成卷宗 C01：页17 签署版 V2 标 4月10日；附件 S1 未签版标 4月12日；页21 回执 R01 标 4月11日收到，未列附件版本或签署时间。",
+                  "四项各 1 分：登记两版、交代回执证明范围、可说和待核、补件人和升级。交页码及条目。 0–2 分先补对应的基础工序；3–4 分且能解释暂缓条件，再试实际岗位的带教练习。",
+                  "用“材料显示”“尚需核”而不作裁判。"
+                ]
+              }
+            ]
+          },
+          "id": "judicial-law-clerks.path.entry-work-sample-data.1",
+          "title": "纸面试做｜一份卷宗材料有两版",
+          "type": "cards"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "C01 页17 V2 签署件标 4月10日，S1 草稿标 4月12日，页21 R01 仅支持 4月11日收件。三项按编号登记；附件版本和签署发生日待核，暂不算程序期限。经办人补发送清单和实际附件，有权审判人员核效力。"
+            ]
+          },
+          "id": "judicial-law-clerks.path.entry-work-sample-data.2",
+          "title": "纸面样答｜验收记录",
+          "type": "notice"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-path-block",
+          "data": {
+            "paragraphs": [
+              "从作品走到独立交付"
+            ]
+          },
+          "id": "judicial-law-clerks.display.career_path_block.registered",
           "type": "prose"
         }
       ]
@@ -8180,7 +8304,8 @@
           "source_refs": [
             "bls-ep-2025-2035"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8201,7 +8326,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "可迁移能力｜相邻方向共享的基础包括：法律检索与引证核对、事实与法律问题区分、写作与摘要、程序与截止期管理、保密与授权意识；但每条路径都要补齐与新职责和责任相对应的工具、资格与权限证据。"
+              "可迁移能力｜相邻方向共享的基础包括：法律检索、引证核对、事实、法律问题区分、写作、摘要、程序、截止期管理、保密与授权意识；但每条路径都要补齐与新职责和责任相对应的工具、资格与权限证据。"
             ]
           },
           "id": "judicial-law-clerks.market-signals.market-signal-card.4",
@@ -8248,7 +8373,7 @@
           "data": {
             "entries": [
               {
-                "answer": "O*NET 23-1012.00 的工作以案头研究与文书为主：室内受控环境 98% 每天、精确或准确 90% 极其重要、面对面讨论 75% 每天、决策影响 56% 非常重要的结果、久坐 60% 持续或几乎持续、决策频率 47% 每天；时间压力 51% 每周一次以上但不每天、工作周 65% 为 40 小时、竞争 32% 高度竞争。电话24%、信件/备忘录16%的受访频次为每月至少一次但非每周；这些是美国受访分布，不是所有法院固定工时。",
+                "answer": "核卷宗、形成证据和争点工作稿，按法官交办完成材料与时间线；开庭安排会影响节奏。",
                 "id": "judicial-law-clerks.faq.1",
                 "question": "日常工作和工时如何？",
                 "question_key": "career.faq.judicial-law-clerks.daily-work",
@@ -8257,7 +8382,7 @@
                 ]
               },
               {
-                "answer": "本职业协助法官研究及草稿；理赔保险评估含汽车损失估价组件，合规许可/规则检查、平等机会投诉调查、欺诈证据报告、矫正监督与支持分别有对象和授权，不自动互换。",
+                "answer": "法官助理做研究及文书支持，书记员主要庭前、记录与归档，裁判由审判组织作出。",
                 "id": "judicial-law-clerks.faq.2",
                 "question": "这个职业与相邻职业如何区分？",
                 "question_key": "career.faq.judicial-law-clerks.role-comparison",
@@ -8271,7 +8396,7 @@
                 ]
               },
               {
-                "answer": "适配信号是能从大量案卷材料中定位争点、区分事实与法律问题、核对引证、写出可复核分析，并在保密和截止期约束下接受法官反馈，而不是人格标签。兴趣与人格工具只能帮助设计试验，不能判断录用资格或表现。",
+                "answer": "能对长资料查版本及页码，仔细区分文件内容、证明和原件空缺。",
                 "id": "judicial-law-clerks.faq.3",
                 "question": "什么信号说明我可能适合？",
                 "question_key": "career.faq.judicial-law-clerks.fit",
@@ -8281,7 +8406,7 @@
                 ]
               },
               {
-                "answer": "直接回答｜可用U全虚构材料试验摘要、引证格式和初稿整理，但本页没有本职业采用率或提效实测。逐字回查规则页，不让工具补成已确认日期、虚构引语或代发裁判。正式使用另核法院授权及申请样本规则。",
+                "answer": "ChatGPT 可起公开材料提要，不负责卷宗真实性、法条效力、类案适用或文书签发。",
                 "id": "judicial-law-clerks.faq.4",
                 "question": "AI 会如何影响这个职业？",
                 "question_key": "career.faq.judicial-law-clerks.ai-impact",
@@ -8291,7 +8416,7 @@
                 ]
               },
               {
-                "answer": "人的控制点：必须回到权威法律文本与案卷材料复核关键判断，对法律适用、事实与法律问题区分、引证准确性与向法官的报告内容承担责任；内部意见草稿可提出建议，但不能冒充正式裁判。",
+                "answer": "法官检查最终事实判断与程序，助理提交可按页码复核的依据和待核项。",
                 "id": "judicial-law-clerks.faq.5",
                 "question": "哪些判断必须由人负责？",
                 "question_key": "career.faq.judicial-law-clerks.human-control",
@@ -8301,7 +8426,7 @@
                 ]
               },
               {
-                "answer": "证据不足：本轮查阅人社部2025企业薪酬调查与NBS2025行业工资，未建立中国大陆对应本职业的全国工资分布；企业宽组及行业均值不能代填法院人员工资。",
+                "answer": "按当期招录、岗位性质及所在地制度核待遇。书面固定收入和补贴分开列，本岗全国分位待核。",
                 "id": "judicial-law-clerks.faq.6",
                 "question": "中国大陆薪资证据是什么？",
                 "question_key": "career.faq.judicial-law-clerks.china-pay",
@@ -8311,7 +8436,7 @@
                 ]
               },
               {
-                "answer": "2025 年 5 月美国本职业 23-1012全国年薪中位数 64,920 美元，时薪中位数 31.21 美元。年薪第 10、25、50、75、90 分位依次为 46,180、52,870、64,920、80,420、113,140 美元。",
+                "answer": "美国 May 2025 OEWS 23-1012 中位年薪 64,920 美元，覆盖该职业受雇人员。",
                 "id": "judicial-law-clerks.faq.7",
                 "question": "美国薪资证据是什么？",
                 "question_key": "career.faq.judicial-law-clerks.us-pay",
@@ -8320,7 +8445,7 @@
                 ]
               },
               {
-                "answer": "美国 BLS 将博士或专业学位列为典型入门教育。具体法院的申请时间、写作样本和任期另查。 报道描述中国法官助理阅卷、研究问题及草拟文书，与书记员事务分工有别。该样本不能等同美国司法法律助理岗位。",
+                "answer": "用公开裁判练类案与规则匹配，从本地法院当期招录核教育、资格及工作条件。",
                 "id": "judicial-law-clerks.faq.8",
                 "question": "入行和训练路径是什么？",
                 "question_key": "career.faq.judicial-law-clerks.education-path",
@@ -8330,7 +8455,7 @@
                 ]
               },
               {
-                "answer": "控制引证、事实状态、冲突及截止期，草稿交法官核；未授权外传停受影响步骤。所列联邦雇员准则允许履职所需披露及举报例外，不把正常保密履职写成停工，也不套全部州或中国。",
+                "answer": "资料存疑先留待核，不改审判资料和原始附件；依法依授权查阅。",
                 "id": "judicial-law-clerks.faq.9",
                 "question": "主要风险和控制边界是什么？",
                 "question_key": "career.faq.judicial-law-clerks.risk-boundary",
@@ -8340,7 +8465,7 @@
                 ]
               },
               {
-                "answer": "BLS 表 1.2（美国本职业 23-1012）：2025 年约 14,000 个岗位，2035 年预计约 14,400 个，变化 2.8%，年均约 1,500 个职位空缺，含人员替补。人数分别取整。",
+                "answer": "美国职业就业预测不作为中国法院招录数据。转研究、庭务或司法行政需另核。",
                 "id": "judicial-law-clerks.faq.10",
                 "question": "市场信号应如何理解？",
                 "question_key": "career.faq.judicial-law-clerks.outlook-transition",
@@ -8349,7 +8474,7 @@
                 ]
               },
               {
-                "answer": "按U固定输入交四作品；截止第5日，第7日晚2日均是日期假设，实际提交仍缺记录。纠正版本/段号/引语三问题，按七日复核，不将练习或AI生成稿冒充原创申请样本。",
+                "answer": "做入行区版本冲突工单，观察是否愿日常做反复的文书及卷宗核查。",
                 "id": "judicial-law-clerks.faq.11",
                 "question": "这个职业值得进一步试验吗？",
                 "question_key": "career.faq.judicial-law-clerks.career-worth",
@@ -8359,7 +8484,7 @@
                 ]
               },
               {
-                "answer": "中国、美国、全球与具体法域证据分别陈述；工资、就业、资格、安全和 AI 结论不得跨范围拼接。司法法律文员页面提供职业决策与安全试验信息，不构成法律意见，也不替代所在地法律、医疗、金融、安全、执业或其他专业意见。任何「证据不足」都只表示有界检索后未建立安全数据，不允许用代理或模型记忆伪造数字。本页只覆盖 O*NET-SOC 23-1012.00「Judicial Law Clerks」这一精确职业。",
+                "answer": "用合成案件做练习，不代正式程序或裁判。",
                 "id": "judicial-law-clerks.faq.boundary",
                 "question": "页面使用边界是什么？",
                 "question_key": "career.faq.judicial-law-clerks.boundary",
@@ -8369,9 +8494,9 @@
                 ]
               },
               {
-                "answer": "原题可标原文已核 2 条，变式 3 条。保留旧稿和更正原因。纸面练习不提出真实法律意见。",
+                "answer": "入行区的版本核验题按同一份卷宗和送达材料作四项评分。",
                 "id": "judicial-law-clerks.faq.paper-exercise",
-                "question": "纸面练习参考解（完成后打开）",
+                "question": "入行区的练习需要交什么？",
                 "question_key": "career.faq.judicial-law-clerks.paper-exercise",
                 "source_refs": [
                   "paper-exercise"
@@ -8771,7 +8896,7 @@
                 ],
                 "evidence_type": "official source",
                 "id": "bls-oews-methods",
-                "limitation": "方法页不是组合或细分工资数值。",
+                "limitation": "美国受雇人员的正常工时税前工资，含佣金和生产奖金，排除非生产奖金及加班。",
                 "market": "美国",
                 "name": "BLS OEWS：工资定义 FAQ",
                 "period": "当前方法页",
@@ -8782,7 +8907,7 @@
               {
                 "accessed_at": "2026-10-03",
                 "details": [
-                  "跨领域虚构输出、隐私与信息完整性风险。",
+                  "跨领域教学设定输出、隐私与信息完整性风险。",
                   "不是司法采用率、司法裁判准确率或本页提效实测。"
                 ],
                 "evidence_type": "official source",
@@ -8803,7 +8928,7 @@
                 ],
                 "evidence_type": "official national wage statistics",
                 "id": "nbs-wages-2025",
-                "limitation": "公共管理行业或岗位大类不是法官精确工资。",
+                "limitation": "含奖金津补贴等工资项目。行业均值按就业单位覆盖，不提供岗位分位。",
                 "market": "中国大陆",
                 "name": "2025年城镇单位就业人员年平均工资情况",
                 "period": "2025 annual wages released 2026-05-15",
@@ -8910,18 +9035,17 @@
               {
                 "accessed_at": "2026-10-03",
                 "details": [
-                  "洛杉矶2个任期岗位，研究、文书及法官支持，具体学历、写作与申请要求。",
-                  "公告可随时撤回或填满；一条样本不代表全国需求、仍有空岗或统一资格。"
+                  "2026年6月8日起接收申请的岗位样本，可核对写作、法学学位和毕业届别。"
                 ],
                 "evidence_type": "official source",
                 "id": "cacd-term-26-66",
                 "limitation": "公告可随时撤回或填满；一条样本不代表全国需求、仍有空岗或统一资格。",
                 "market": "美国加州洛杉矶",
-                "name": "加州中区法院：Term Law Clerk 26-66",
+                "name": "美国加州中区法院｜联邦地区法官定期助理岗位",
                 "period": "2026-09-14发布；2026-10-03读取",
                 "publisher": "U.S. District Court, Central District of California",
-                "scope": "exact",
-                "url": "https://www.cacd.uscourts.gov/employment/term-law-clerk-0"
+                "scope": "2026年6月8日起接收申请的岗位样本，可核对写作、法学学位和毕业届别。",
+                "url": "https://www.cacd.uscourts.gov/employment/term-law-clerk-us-district-judge-2"
               },
               {
                 "accessed_at": "2026-11-09",
@@ -8954,7 +9078,7 @@
               },
               {
                 "details": [
-                  "记录与结果均为虚构。"
+                  "记录与结果均为教学设定。"
                 ],
                 "id": "paper-exercise",
                 "limitation": "用于复核纸面记录。",
@@ -8990,6 +9114,87 @@
                 "publisher": "美国劳工部就业与培训管理局",
                 "scope": "exact",
                 "url": "https://creativecommons.org/licenses/by/4.0/"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "法官助理、司法行政和聘用制书记员培养分工。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch10-courtreform",
+                "market": "技术文档／应用方法",
+                "name": "最高人民法院｜人民法院第六个五年改革纲要",
+                "period": "2026-11-28 查阅",
+                "publisher": "最高人民法院",
+                "scope": "法官助理、司法行政和聘用制书记员培养分工。",
+                "url": "https://www.court.gov.cn/zixun/xiangqing/451191.html"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "个人信息的必要范围、保护和授权。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch10-privacy",
+                "market": "技术文档／应用方法",
+                "name": "中央网信办｜中华人民共和国个人信息保护法",
+                "period": "2026-11-28 查阅",
+                "publisher": "中央网信办",
+                "scope": "个人信息的必要范围、保护和授权。",
+                "url": "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "草拟与处理样例，工具输出需按原文验收。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch10-chatgpt",
+                "market": "技术文档／应用方法",
+                "name": "OpenAI｜ChatGPT 功能说明",
+                "period": "2026-11-28 查阅",
+                "publisher": "OpenAI",
+                "scope": "草拟与处理样例，工具输出需按原文验收。",
+                "url": "https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "第48、49条分别规定法官助理和书记员职责。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "b10-court-org",
+                "market": "中国大陆",
+                "name": "司法部｜人民法院组织法",
+                "publisher": "司法部",
+                "scope": "第48、49条分别规定法官助理和书记员职责。",
+                "url": "https://xzfy.moj.gov.cn/c/2021-01-06/487594.shtml"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "区分法官助理和司法行政招录职位，资格按职位核。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "b10-yantai-hiring",
+                "market": "中国大陆",
+                "name": "烟台市政府｜山东法院 2027 年度招录简章",
+                "publisher": "烟台市政府",
+                "scope": "区分法官助理和司法行政招录职位，资格按职位核。",
+                "url": "https://www.yantai.gov.cn/col/col51398/art/2026/art_d457296a166c40178dea4a9cc2726930.html"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "司法 AI 定位辅助，裁判由有权审判人员负责。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "b10-judicial-ai",
+                "market": "中国大陆",
+                "name": "最高人民法院｜规范和加强人工智能司法应用的意见",
+                "publisher": "最高人民法院",
+                "scope": "司法 AI 定位辅助，裁判由有权审判人员负责。",
+                "url": "https://www.court.gov.cn/zixun/xiangqing/382461.html"
               }
             ]
           },
@@ -9029,429 +9234,230 @@
     ],
     "components": {
       "adjacent_career_comparison_table": {
-        "conclusion": "相邻职业需要分别补足工具、资格和责任证据。",
+        "conclusion": "把卷宗比对及研究备忘录作为一份工作样本，看看你更喜欢执行、复核还是对接客户。",
         "evidence_links": [
           {
-            "href": {
-              "$source": "adj-claims-adjusters-appraisers-examiners-and-investigators",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "judicial-law-clerks.source-register.published.1"
-            },
-            "label": "理赔核损员、审查员与调查员职责"
-          },
-          {
-            "href": {
-              "$source": "adj-compliance-officers",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "judicial-law-clerks.source-register.published.1"
-            },
-            "label": "合规专员职责"
-          },
-          {
-            "href": {
-              "$source": "adj-equal-opportunity-representatives-and-officers",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "judicial-law-clerks.source-register.published.1"
-            },
-            "label": "平等机会代表与官员职责"
-          },
-          {
-            "href": {
-              "$source": "adj-fraud-examiners-investigators-and-analysts",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "judicial-law-clerks.source-register.published.1"
-            },
-            "label": "欺诈审查员、调查员和分析师职责"
-          },
-          {
-            "href": {
-              "$source": "adj-probation-officers-and-correctional-treatment-specialists",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "judicial-law-clerks.source-register.published.1"
-            },
-            "label": "缓刑官与惩教治疗专员职责"
+            "href": "https://www.onetonline.org/link/details/23-1012.00",
+            "label": "O*NET｜美国法官助理职业任务对照"
           }
         ],
-        "evidence_note": "相邻关系只用于方向比较，不代表自动转岗或资格互认。",
-        "heading": "相邻职业比较",
-        "intro": "比较核心产出、责任边界和工作模式，不按名称互换。",
+        "evidence_note": "法官助理、书记员和司法行政各有工作职责，招录要求按职位核。",
+        "heading": "法官助理及相邻法院岗位",
+        "intro": "从不同团队交的文件和复核责任看方向。",
         "rows": [
           {
-            "关键区别": "核心产出是理赔责任核定与案件调查。",
-            "更适合什么选择": "愿意做理赔与调查时比较。",
-            "核心工作与产出": {
-              "$item": "judicial-law-clerks.direction-comparison.adjacent-career-comparison-table.2",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "理赔核损员、审查员与调查员"
+            "关键区别": "在主办法官指导下",
+            "更适合什么选择": "善梳理证据",
+            "核心工作与产出": "卷宗、争点和辅助文书",
+            "职业方向": "法官助理"
           },
           {
-            "关键区别": "许可、合同符合性及合规/执法检查分析，不限组织内部项目。",
-            "更适合什么选择": "愿意做组织合规时比较。",
-            "核心工作与产出": {
-              "$item": "judicial-law-clerks.direction-comparison.adjacent-career-comparison-table.3",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "合规专员"
+            "关键区别": "归纳和裁判决定分开",
+            "更适合什么选择": "愿读规范原件",
+            "核心工作与产出": "类案、制度与研究备忘录",
+            "职业方向": "审判研究"
           },
           {
-            "关键区别": "核心产出是反歧视政策执行、投诉调查与调解。",
-            "更适合什么选择": "愿意做投诉调查与调解时比较。",
-            "核心工作与产出": {
-              "$item": "judicial-law-clerks.direction-comparison.adjacent-career-comparison-table.4",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "平等机会代表与官员"
+            "关键区别": "交接状态频繁",
+            "更适合什么选择": "能守版本和日期",
+            "核心工作与产出": "排期、清单及送达支持",
+            "职业方向": "庭务协作"
           },
           {
-            "关键区别": "核心产出是欺诈线索识别、取证与报告。",
-            "更适合什么选择": "愿意做欺诈调查时比较。",
-            "核心工作与产出": {
-              "$item": "judicial-law-clerks.direction-comparison.adjacent-career-comparison-table.5",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "欺诈审查员、调查员和分析师"
+            "关键区别": "工作权由机关定",
+            "更适合什么选择": "愿核数据和保密",
+            "核心工作与产出": "政策材料和统计稿",
+            "职业方向": "司法行政研究"
           }
         ],
-        "transition": "下一步用可观察交付验证方向。"
+        "transition": "选一个自己愿意反复修改的交付物。"
       },
       "ai_impact_table": {
         "action_rows": [
           {
-            "人群": "入行者",
-            "应对重点": "练习可复核工作样本。"
+            "人群": "准备作品",
+            "应对重点": "核件号、签章和收件痕迹"
           },
           {
-            "人群": "在岗者",
-            "应对重点": "保留过程与失败记录。"
+            "人群": "接手任务",
+            "应对重点": "核适用法、审级及事实差异"
           },
           {
-            "人群": "管理者",
-            "应对重点": "先定权限和停止条件。"
+            "人群": "负责验收",
+            "应对重点": "主办及权限人核证后使用"
           }
         ],
-        "answer": {
-          "$item": "judicial-law-clerks.ai-impact.ai-impact-table.2",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "answer": "ChatGPT 可起公开材料摘要和问题目录。是否同案、法条效力、类案适配和文书签发由人核。",
         "authority_links": [
           {
-            "来源": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "judicial-law-clerks.source-register.published.1"
-            },
-            "类型": "官方或研究来源",
-            "适用范围": "全球暴露非替代率",
-            "链接": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "judicial-law-clerks.source-register.published.1"
-            }
+            "来源": "O*NET 职业任务档案",
+            "类型": "政府职业资料",
+            "适用范围": "美国职业职责与工作活动的对照。",
+            "链接": "https://www.onetonline.org/link/details/23-1012.00"
           },
           {
-            "来源": {
-              "$source": "nist-genai-profile",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "judicial-law-clerks.source-register.published.1"
-            },
-            "类型": "官方或研究来源",
-            "适用范围": "跨领域风险非法律授权",
-            "链接": {
-              "$source": "nist-genai-profile",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "judicial-law-clerks.source-register.published.1"
-            }
+            "来源": "NIST AI 600-1",
+            "类型": "风险框架",
+            "适用范围": "生成式 AI 可能给出貌似可信的错误；须用独立信息验收。",
+            "链接": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
           },
           {
-            "来源": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "judicial-law-clerks.source-register.published.1"
-            },
-            "类型": "官方或研究来源",
-            "适用范围": "招聘提及非AI采用",
-            "链接": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "judicial-law-clerks.source-register.published.1"
-            }
+            "来源": "国际劳工组织｜生成式 AI 职业暴露",
+            "类型": "职业暴露模型",
+            "适用范围": "按任务做职业暴露估计，不能作岗位实际替代比例。",
+            "链接": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
           }
         ],
-        "difference_intro": {
-          "$item": "judicial-law-clerks.ai-impact.ai-impact-table.4",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "difference_intro": "只用公开文本或经批准的教学匿名材料作练。卷宗内容和身份信息由获授权人员在安全环境处理。",
         "difference_rows": [
           {
-            "AI主要改变": "可测试整理，未测提效",
-            "仍由人负责": "责任与授权",
-            "方向": "检索与文书辅助"
+            "AI主要改变": "起目录和日期表",
+            "仍由人负责": "核件号、签章和收件痕迹",
+            "方向": "阅卷"
           },
           {
-            "AI主要改变": "可辅助检索，非自动判断",
-            "仍由人负责": "原始记录核对",
-            "方向": "法律适用与授权判断"
+            "AI主要改变": "起检索式",
+            "仍由人负责": "核适用法、审级及事实差异",
+            "方向": "找类案"
+          },
+          {
+            "AI主要改变": "起研究备忘录",
+            "仍由人负责": "主办及权限人核证后使用",
+            "方向": "文书准备"
+          },
+          {
+            "AI主要改变": "记录变更与审核状态",
+            "仍由人负责": "拿签审证据核卷宗比对及研究备忘录的输出版本",
+            "方向": "交付记录"
           }
         ],
-        "evidence_intro": {
-          "$item": "judicial-law-clerks.ai-impact.ai-impact-table.3",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "evidence_intro": "工具当前能力和交付判断来自不同证据。技术原件可从入行区打开。",
         "evidence_rows": [
           {
-            "使用限制": "非本职业替代率或效果",
-            "来源": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "judicial-law-clerks.source-register.published.1"
-            },
-            "研究对象": "全球GPT-4任务暴露",
-            "结论": "研究倾向任务增强，非实测采用",
-            "链接": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "judicial-law-clerks.source-register.published.1"
-            }
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "O*NET 职业任务档案",
+            "研究对象": "政府职业资料",
+            "结论": "美国职业职责与工作活动的对照。",
+            "链接": "https://www.onetonline.org/link/details/23-1012.00"
           },
           {
-            "使用限制": "非文员法律授权或采用率",
-            "来源": {
-              "$source": "nist-genai-profile",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "judicial-law-clerks.source-register.published.1"
-            },
-            "研究对象": "跨领域生成式AI风险",
-            "结论": "虚构输出、隐私等需控制",
-            "链接": {
-              "$source": "nist-genai-profile",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "judicial-law-clerks.source-register.published.1"
-            }
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "NIST AI 600-1",
+            "研究对象": "风险框架",
+            "结论": "生成式 AI 可能给出貌似可信的错误；须用独立信息验收。",
+            "链接": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
           },
           {
-            "使用限制": "未提供不是0；非AI采用率",
-            "来源": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "judicial-law-clerks.source-register.published.1"
-            },
-            "研究对象": "2025美国唯一招聘帖软件提及",
-            "结论": "Office10%、Excel7%、Outlook5%、PowerPoint3%、Word3%、Access<1%；Acrobat/Windows未提供",
-            "链接": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "judicial-law-clerks.source-register.published.1"
-            }
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "国际劳工组织｜生成式 AI 职业暴露",
+            "研究对象": "职业暴露模型",
+            "结论": "按任务做职业暴露估计，不能作岗位实际替代比例。",
+            "链接": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
           }
         ],
         "heading": {
-          "$item": "judicial-law-clerks.ai-impact.ai-impact-table.1",
+          "$item": "judicial-law-clerks.display.ai_impact_table.registered",
           "block": "ai-impact",
           "copy_key": "career.item.ai-impact-table",
           "type": "prose"
         },
         "method_cards": [
           {
-            "含义": "先区分可辅助任务与最终责任。",
-            "概念": "任务能力"
+            "含义": "模型可拟结构",
+            "概念": "候选草稿"
           },
           {
-            "含义": "技术演示不等于组织采用。",
-            "概念": "采用条件"
+            "含义": "版本和日期不匹配",
+            "概念": "出错信号"
           },
           {
-            "含义": "不能从任务暴露推导裁撤时间。",
-            "概念": "岗位结果"
+            "含义": "写事实与规则差异",
+            "概念": "复核动作"
           }
         ],
         "questions": [
           {
-            "回答": "不能从任务暴露推导岗位裁撤日期；本页不给出替代概率或时间表。",
-            "来源": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "judicial-law-clerks.source-register.published.1"
-            },
-            "链接": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "judicial-law-clerks.source-register.published.1"
-            },
-            "问题": "AI 会取代司法法律文员岗位吗？"
+            "回答": "不能。工具说明和任务暴露研究无法估算国内本岗已经替代多少人。",
+            "来源": "本页任务复核",
+            "链接": null,
+            "问题": "能按工具说明估计国内本岗的替代份额吗？"
           },
           {
-            "回答": "不能。任务暴露、组织采用、生产率变化与岗位数量是四个不同测量对象，不能互相推导。",
-            "来源": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "judicial-law-clerks.source-register.published.1"
-            },
-            "链接": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "judicial-law-clerks.source-register.published.1"
-            },
-            "问题": "任务暴露能推导裁撤时间吗？"
+            "回答": "模型可拟结构。",
+            "来源": "工具原件及任务分析",
+            "链接": null,
+            "问题": "最早可以让工具做哪步？"
           },
           {
-            "回答": "按NIST检查虚构引用、隐私和信息完整性；用U原文逐字核查，建议不代表已测司法效果或授权。",
-            "来源": {
-              "$source": "nist-genai-profile",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "judicial-law-clerks.source-register.published.1"
-            },
-            "链接": {
-              "$source": "nist-genai-profile",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "judicial-law-clerks.source-register.published.1"
-            },
-            "问题": "怎样核对工具输出风险？"
+            "回答": "版本和日期不匹配时要先暂停，逐页定位证明。",
+            "来源": "入行区交付边界",
+            "链接": null,
+            "问题": "什么情况下先暂停？"
           }
         ],
-        "responsibility_intro": {
-          "$item": "judicial-law-clerks.ai-impact.ai-impact-table.5",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "responsibility_intro": "原件、版次、事实陈述及待核事项分别列，未经审判组织确认不当正式结论。",
         "responsibility_steps": [
           {
-            "步骤": "核对输入",
-            "说明": "确认来源、权限和版本。"
+            "步骤": "检查输入",
+            "说明": "逐页定位证明"
           },
           {
-            "步骤": "限定任务",
-            "说明": "只在已知范围内辅助。"
+            "步骤": "验收产出",
+            "说明": "写事实与规则差异"
           },
           {
-            "步骤": "人工复核",
-            "说明": "责任人复核输出。"
+            "步骤": "决定交付",
+            "说明": "按案管理权限"
           },
           {
-            "步骤": "记录升级",
-            "说明": "异常立即停止并上报。"
+            "步骤": "追踪版本",
+            "说明": "拿签审证据核卷宗比对及研究备忘录的输出版本"
           }
         ],
         "risk_rows": [
           {
-            "为什么重要": "会放大错误结论。",
-            "控制方式": "核对原始材料。",
-            "风险": "错误输入"
+            "为什么重要": "版本和日期不匹配",
+            "控制方式": "逐页定位证明",
+            "风险": "把摘要等同原件"
           },
           {
-            "为什么重要": "会改变责任边界。",
-            "控制方式": "按授权链处理。",
-            "风险": "权限越界"
+            "为什么重要": "建议理由薄弱",
+            "控制方式": "写事实与规则差异",
+            "风险": "类案不相似"
           },
           {
-            "为什么重要": "可能遗漏例外。",
-            "控制方式": "保留人工判断。",
-            "风险": "自动化误读"
+            "为什么重要": "司法数据可能泄露",
+            "控制方式": "按案管理权限",
+            "风险": "越权查看卷宗"
           }
         ],
         "task_rows": [
           {
-            "人的控制点": "核对原始记录与失败模式。",
-            "任务": "整理记录",
-            "工作方向": "检索与引证",
-            "当前变化": {
-              "$item": "judicial-law-clerks.ai-impact.ai-impact-table.7",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            }
+            "人的控制点": "核件号、签章和收件痕迹",
+            "任务": "起目录和日期表",
+            "工作方向": "阅卷",
+            "当前变化": "模型可拟结构"
           },
           {
-            "人的控制点": {
-              "$item": "judicial-law-clerks.ai-impact.ai-impact-table.8",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            },
-            "任务": "执行核心任务",
-            "工作方向": "事实与争点",
-            "当前变化": "可试验信息汇总，未实测"
+            "人的控制点": "核适用法、审级及事实差异",
+            "任务": "起检索式",
+            "工作方向": "找类案",
+            "当前变化": "工具可扩词"
           },
           {
-            "人的控制点": "内部建议交法官复核，不自行发布裁判。",
-            "任务": "关键判断",
-            "工作方向": "分析与文书",
-            "当前变化": "不作自动授权"
+            "人的控制点": "主办及权限人核证后使用",
+            "任务": "起研究备忘录",
+            "工作方向": "文书准备",
+            "当前变化": "ChatGPT 可压缩公开材料"
           },
           {
-            "人的控制点": "由责任人确认结论。",
-            "任务": "形成复盘记录",
-            "工作方向": "保密与汇报",
-            "当前变化": "可能辅助整理"
+            "人的控制点": "拿签审证据核卷宗比对及研究备忘录的输出版本",
+            "任务": "记录变更与审核状态",
+            "工作方向": "交付记录",
+            "当前变化": "工具可整理版本与备注草稿"
           }
         ],
-        "transition": {
-          "$item": "judicial-law-clerks.ai-impact.ai-impact-table.6",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        }
+        "transition": "如果要比较一道实际工序，先留一版可追溯的卷宗比对及研究备忘录。"
       },
       "boundary_notice": [
         {
@@ -9581,148 +9587,80 @@
       },
       "career_ai_description_block": {
         "body": [
-          "U虚构材料可用于有界工具试验；本职业采用率与提效未实测，引证和事实状态须人工复核。"
+          "U教学设定材料可用于有界工具试验；本职业采用率与提效未实测，引证和事实状态须人工复核。"
         ],
         "heading": "司法法律文员的工作对象与 AI 边界"
       },
       "career_path_block": {
-        "boundary": "阶段是编辑准备与履职核查建议，非统一晋升线；term/career/temporary任期分别核，样本不授任用或发布权限。",
+        "boundary": "用题设和公开资料练习。雇主筛选、作品授权与对外交付按实际项目分别核对。",
         "competence_ladder": [
           {
-            "description": "事实、主张和缺项分列。",
-            "stage": "材料状态"
+            "description": "卷宗、争点和辅助文书",
+            "stage": "理解交付物"
           },
           {
-            "description": "原文、段号、版本及相反依据可追。",
-            "stage": "引证版本"
+            "description": "一份卷宗材料有两版",
+            "stage": "做一件可复核作品"
           },
           {
-            "description": "提出内部建议并保留待决交法官核。",
-            "stage": "草稿与沟通"
+            "description": "归纳和裁判决定分开",
+            "stage": "参与跨方评审"
           },
           {
-            "description": "学历、任期、申请原创及权限另核。",
-            "stage": "任用与职责"
+            "description": "政策材料和统计稿",
+            "stage": "承担完整交付"
           }
         ],
-        "direct_answer": {
-          "$item": "judicial-law-clerks.path.career-path-block.2",
-          "block": "path",
-          "copy_key": "career.item.career-path-block",
-          "type": "prose"
-        },
+        "direct_answer": "围绕公开裁判做一页类案比较和来源表。法官助理招录看法院当期公告、岗位条件及适用职业资格。",
+        "entry_heading": "先做一次纸面验收",
         "heading": {
-          "$item": "judicial-law-clerks.path.career-path-block.1",
+          "$item": "judicial-law-clerks.display.career_path_block.registered",
           "block": "path",
           "copy_key": "career.item.career-path-block",
           "type": "prose"
         },
         "locale_requirements": {
-          "credential_boundary": {
-            "$item": "judicial-law-clerks.path.career-path-block.4",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          },
-          "jurisdiction": "中国大陆 / 美国（联邦与州分层）",
-          "summary": {
-            "$item": "judicial-law-clerks.path.career-path-block.3",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          }
+          "credential_boundary": "学历、岗位授权和作品能力分开看。",
+          "jurisdiction": "中国大陆岗位。",
+          "summary": "一页卷宗比对及研究备忘录足以开始，保留修改记录。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "oscar-qualifications",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "judicial-law-clerks.source-register.published.1"
-            },
-            "id": "judicial-law-clerks.review.oscar-qualifications",
-            "label": {
-              "$source": "oscar-qualifications",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "judicial-law-clerks.source-register.published.1"
-            },
-            "scope": "所列联邦任用及JSP，不套州或中国"
+            "href": "https://xzfy.moj.gov.cn/c/2021-01-06/487594.shtml",
+            "id": "b10-court-org",
+            "label": "司法部｜人民法院组织法",
+            "scope": "第48、49条分别规定法官助理和书记员职责。"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "judicial-law-clerks.source-register.published.1"
-            },
-            "id": "judicial-law-clerks.review.onet-details",
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "judicial-law-clerks.source-register.published.1"
-            },
-            "scope": "研究、建议草稿及引证任务"
+            "href": "https://www.yantai.gov.cn/col/col51398/art/2026/art_d457296a166c40178dea4a9cc2726930.html",
+            "id": "b10-yantai-hiring",
+            "label": "烟台市政府｜山东法院 2027 年度招录简章",
+            "scope": "区分法官助理和司法行政招录职位，资格按职位核。"
           },
           {
-            "href": {
-              "$source": "us-courts-conduct",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "judicial-law-clerks.source-register.published.1"
-            },
-            "id": "judicial-law-clerks.review.us-courts-conduct",
-            "label": {
-              "$source": "us-courts-conduct",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "judicial-law-clerks.source-register.published.1"
-            },
-            "scope": "联邦雇员保密及冲突限制"
+            "href": "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm",
+            "id": "b6-privacy",
+            "label": "中央网信办｜中华人民共和国个人信息保护法",
+            "scope": "个人信息的必要范围、保护和授权。"
           },
           {
-            "href": {
-              "$source": "cacd-term-26-66",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "judicial-law-clerks.source-register.published.1"
-            },
-            "id": "judicial-law-clerks.review.cacd-term-26-66",
-            "label": {
-              "$source": "cacd-term-26-66",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "judicial-law-clerks.source-register.published.1"
-            },
-            "scope": "具体公告样本要求"
+            "href": "https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview",
+            "id": "b6-chatgpt",
+            "label": "OpenAI｜ChatGPT 功能说明",
+            "scope": "草拟与处理样例，工具输出需按原文验收。"
           },
           {
-            "href": {
-              "$source": "moj-judge-law",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "judicial-law-clerks.source-register.published.1"
-            },
-            "id": "judicial-law-clerks.review.moj-judge-law",
-            "label": {
-              "$source": "moj-judge-law",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "judicial-law-clerks.source-register.published.1"
-            },
-            "scope": "第67条中国辅助职责"
+            "href": "https://www.onetonline.org/link/details/23-1012.00",
+            "id": "b4-role-evidence",
+            "label": "O*NET｜职业任务与工作环境",
+            "scope": "用于核对本岗日常工作与环境。"
+          },
+          {
+            "href": "https://www.court.gov.cn/zixun/xiangqing/382461.html",
+            "id": "b10-judicial-ai",
+            "label": "最高人民法院｜规范和加强人工智能司法应用的意见",
+            "scope": "司法 AI 定位辅助，裁判由有权审判人员负责。"
           }
         ],
         "tracks": [
@@ -9730,123 +9668,103 @@
             "id": "entry-and-clerkship",
             "stages": [
               {
-                "credentials": "目标法院任用及岗位条件逐项核，作品不授权限。",
-                "next_moves": {
-                  "$item": "judicial-law-clerks.path.career-path-block.7",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "readiness_evidence": {
-                  "$item": "judicial-law-clerks.path.career-path-block.6",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "responsibility": {
-                  "$item": "judicial-law-clerks.path.career-path-block.5",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "role": "U引证核查练习"
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "卷宗、争点和辅助文书",
+                "role": "理解交付物"
               },
               {
-                "credentials": "目标法院任用及岗位条件逐项核，作品不授权限。",
-                "next_moves": {
-                  "$item": "judicial-law-clerks.path.career-path-block.8",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "readiness_evidence": "材料状态、引证版本、草稿及待决可追溯。",
-                "responsibility": "按本页迁移能力清单并查目标公告原创写作要求。",
-                "role": "四作品与申请核查"
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "在主办法官指导下",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": "目标法院任用及岗位条件逐项核，作品不授权限。",
-                "next_moves": "明确缺项与有权复核角色，按具体法院规则核。",
-                "readiness_evidence": "材料状态、引证版本、草稿及待决可追溯。",
-                "responsibility": "核学位、学业条件、具体JSP及背景核查。",
-                "role": "联邦任用条件"
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "善梳理证据",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": "目标法院任用及岗位条件逐项核，作品不授权限。",
-                "next_moves": "明确缺项与有权复核角色，按具体法院规则核。",
-                "readiness_evidence": "材料状态、引证版本、草稿及待决可追溯。",
-                "responsibility": "26-66要求两写作样本说明编辑情况并证明未用AI起草。",
-                "role": "具体法院申请"
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责法官助理交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": "入口与 clerkship"
+            "title": "法官助理"
           },
           {
             "id": "independent-research",
             "stages": [
               {
-                "credentials": "目标法院任用及岗位条件逐项核，作品不授权限。",
-                "next_moves": "明确缺项与有权复核角色，按具体法院规则核。",
-                "readiness_evidence": "材料状态、引证版本、草稿及待决可追溯。",
-                "responsibility": "将事实、主张与缺项分别记录。",
-                "role": "案卷与动议审阅"
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "类案、制度与研究备忘录",
+                "role": "理解交付物"
               },
               {
-                "credentials": "目标法院任用及岗位条件逐项核，作品不授权限。",
-                "next_moves": "明确缺项与有权复核角色，按具体法院规则核。",
-                "readiness_evidence": "材料状态、引证版本、草稿及待决可追溯。",
-                "responsibility": "逐字定位并保留版本与法律状态核查。",
-                "role": "规则及判例状态研究"
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "归纳和裁判决定分开",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": "目标法院任用及岗位条件逐项核，作品不授权限。",
-                "next_moves": "明确缺项与有权复核角色，按具体法院规则核。",
-                "readiness_evidence": "材料状态、引证版本、草稿及待决可追溯。",
-                "responsibility": "内部建议标草稿，核引证及不利材料。",
-                "role": "意见初稿与校对"
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "愿读规范原件",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": "目标法院任用及岗位条件逐项核，作品不授权限。",
-                "next_moves": "明确缺项与有权复核角色，按具体法院规则核。",
-                "readiness_evidence": "材料状态、引证版本、草稿及待决可追溯。",
-                "responsibility": "向法官报未决、保留反馈和修改。",
-                "role": "法官反馈及修订"
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责审判研究交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": "独立研究与文书"
+            "title": "审判研究"
           },
           {
             "id": "expanded-responsibility",
             "stages": [
               {
-                "credentials": "目标法院任用及岗位条件逐项核，作品不授权限。",
-                "next_moves": "明确缺项与有权复核角色，按具体法院规则核。",
-                "readiness_evidence": "材料状态、引证版本、草稿及待决可追溯。",
-                "responsibility": "限定问题及授权，分列相反依据。",
-                "role": "复杂争点准备"
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "排期、清单及送达支持",
+                "role": "理解交付物"
               },
               {
-                "credentials": "目标法院任用及岗位条件逐项核，作品不授权限。",
-                "next_moves": "明确缺项与有权复核角色，按具体法院规则核。",
-                "readiness_evidence": "材料状态、引证版本、草稿及待决可追溯。",
-                "responsibility": "记录截止期、材料缺项及法官指示。",
-                "role": "排期与案件管理"
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "交接状态频繁",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": "目标法院任用及岗位条件逐项核，作品不授权限。",
-                "next_moves": "明确缺项与有权复核角色，按具体法院规则核。",
-                "readiness_evidence": "材料状态、引证版本、草稿及待决可追溯。",
-                "responsibility": "任期及未来求职冲突按机关制度核。",
-                "role": "任期或后续岗位核查"
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "能守版本和日期",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": "目标法院任用及岗位条件逐项核，作品不授权限。",
-                "next_moves": "明确缺项与有权复核角色，按具体法院规则核。",
-                "readiness_evidence": "材料状态、引证版本、草稿及待决可追溯。",
-                "responsibility": "比较保险、合规、调查与矫正，不自动转岗。",
-                "role": "相邻方向职责比较"
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责庭务协作交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": "扩大职责"
+            "title": "庭务协作"
           }
         ]
       },
@@ -9855,134 +9773,46 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": {
-              "$item": "judicial-law-clerks.profile.career-quick-answers-block.8",
-              "block": "profile",
-              "copy_key": "career.item.career-quick-answers-block",
-              "type": "prose"
-            },
+            "answer": "主要交卷宗、争点和辅助文书。",
             "key": "qa3",
-            "question": "这份工作先核对什么？",
+            "question": "每天要交什么？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "对象",
+                  "label": "交接重点",
                   "secondary_value": null,
-                  "value": "诉状与动议、案卷与证据、法律与判例、程序规则"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "输入",
-                  "secondary_value": null,
-                  "value": "案卷材料、权威法律文本与引证、程序状态与截止期"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "交付",
-                  "secondary_value": null,
-                  "value": "法律备忘录与争点说明、引证核对表、意见初稿与校对记录"
+                  "value": "在主办法官指导下"
                 }
               ]
             }
           },
           {
-            "answer": {
-              "$item": "judicial-law-clerks.profile.career-quick-answers-block.9",
-              "block": "profile",
-              "copy_key": "career.item.career-quick-answers-block",
-              "type": "prose"
-            },
+            "answer": "把绩效和保证合同款分开，查款项触发日期。",
             "key": "qa2",
-            "question": "怎样判断工作闭环？",
+            "question": "怎样核一份录用报价？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "闭环",
+                  "label": "定级证据",
                   "secondary_value": null,
-                  "value": "材料、检索、分析、文书与复核"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤一",
-                  "secondary_value": null,
-                  "value": "审阅诉状与动议"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤二",
-                  "secondary_value": null,
-                  "value": "定位争点与关键事实"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤三",
-                  "secondary_value": null,
-                  "value": "检索法律与判例"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤四",
-                  "secondary_value": null,
-                  "value": "核对引证与法律状态"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤五",
-                  "secondary_value": null,
-                  "value": "撰写中立备忘录或初稿"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤六",
-                  "secondary_value": null,
-                  "value": "向法官汇报并复核"
+                  "value": "本人贡献、复核和交件记录"
                 }
               ]
             }
           },
           {
-            "answer": "任用资格与岗位授权仍由具体法院与任用法官核验；学历、资格、录用、任期类型与岗位授权是不同状态，本页不构成法律意见。",
+            "answer": "选一件小作品，把第一次未通过的原因写清。",
             "key": "qa1",
-            "question": "资格边界是什么？",
+            "question": "用什么看看能否继续？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "边界",
+                  "label": "可保存的记录",
                   "secondary_value": null,
-                  "value": "需独立核验"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "法域",
-                  "secondary_value": null,
-                  "value": "按适用规则确认"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "机关",
-                  "secondary_value": null,
-                  "value": "按法院制度确认"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "训练",
-                  "secondary_value": null,
-                  "value": "按岗位要求确认"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "责任",
-                  "secondary_value": null,
-                  "value": "由责任人确认"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "证据",
-                  "secondary_value": null,
-                  "value": "保留可复核记录"
+                  "value": "卷宗比对及研究备忘录"
                 }
               ]
             }
@@ -9991,113 +9821,93 @@
         "schema_version": "career.quick_answers.v1"
       },
       "career_risk_cards": {
-        "boundary": "联邦准则有具体适用范围及例外；中国或州岗位另核，不以文员申报代法官回避决定。",
+        "boundary": "超出当前权限的变更交给责任人确认。",
         "context_links": [
           {
             "href": "#career-visual-group-risk",
             "label": "查看风险模块"
           }
         ],
-        "direct_answer": "风险必须按触发、后果、控制和升级边界处理。",
-        "evidence_scope": "依据本职业研究输入和来源注册表，不能跨法域外推。",
-        "heading": "司法法律文员的工作风险与边界",
+        "direct_answer": "版本和日期不匹配。",
+        "evidence_scope": "依据可见交付和复核记录判断风险。",
+        "heading": {
+          "$item": "judicial-law-clerks.display.career_risk_cards.registered",
+          "block": "risk",
+          "copy_key": "career.item.career-risk-cards",
+          "type": "prose"
+        },
         "risks": [
           {
-            "affected_roles": "司法法律文员",
-            "consequence": "可能损害程序公正、当事人权益与法院公信力并触发纪律责任。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "版本和日期不匹配",
             "evidence_refs": [
               "judicial-law-clerks.review.us-courts-conduct",
               "judicial-law-clerks.review.onet-details"
             ],
             "id": "risk-1",
-            "mitigation": "履职范围按制度披露；未授权外传受限，举报不当行为例外分别核。",
-            "scenario": "职务中获得的非公开案件信息或审判工作秘密被外泄或不当使用。",
-            "title": {
-              "$item": "judicial-law-clerks.risk.career-risk-cards.1",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "逐页定位证明",
+            "scenario": "把摘要等同原件发生时",
+            "title": "把摘要等同原件"
           },
           {
-            "affected_roles": "司法法律文员",
-            "consequence": "可能造成越权与误导。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "建议理由薄弱",
             "evidence_refs": [
               "judicial-law-clerks.review.us-courts-conduct",
               "judicial-law-clerks.review.onet-details"
             ],
             "id": "risk-2",
-            "mitigation": "草稿及内部建议交法官核，不冒充发布裁判。",
-            "scenario": "把自己的分析表述为裁判，或向当事人提供个案法律意见。",
-            "title": {
-              "$item": "judicial-law-clerks.risk.career-risk-cards.2",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "写事实与规则差异",
+            "scenario": "类案不相似发生时",
+            "title": "类案不相似"
           },
           {
-            "affected_roles": "司法法律文员",
-            "consequence": "可能使研究与文书依据不可靠。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "司法数据可能泄露",
             "evidence_refs": [
               "judicial-law-clerks.review.us-courts-conduct",
               "judicial-law-clerks.review.onet-details"
             ],
             "id": "risk-3",
-            "mitigation": "核对原文与法律状态、保留检索路径与引证核对表、标注不确定之处。",
-            "scenario": "引用已失效或被推翻的法条与判例、引证错误或未核对原文。",
-            "title": {
-              "$item": "judicial-law-clerks.risk.career-risk-cards.3",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "按案管理权限",
+            "scenario": "越权查看卷宗发生时",
+            "title": "越权查看卷宗"
           },
           {
-            "affected_roles": "司法法律文员",
-            "consequence": "可能损害中立性与公信力。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "版本变化传不到下游",
             "evidence_refs": [
               "judicial-law-clerks.review.us-courts-conduct",
               "judicial-law-clerks.review.onet-details"
             ],
             "id": "risk-4",
-            "mitigation": "及时告知任用机关，遵守禁止参与及职责限制。",
-            "scenario": "与案件相关的私人关系、外部兼职或对未决案件的公开评论。",
-            "title": {
-              "$item": "judicial-law-clerks.risk.career-risk-cards.4",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "对照交件包、审签与最新版",
+            "scenario": "工序交接发生时",
+            "title": "工序交接"
           },
           {
-            "affected_roles": "司法法律文员",
-            "consequence": "可能造成分析缺失与引证错误。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "修改工时或权限超过约定",
             "evidence_refs": [
               "judicial-law-clerks.review.us-courts-conduct",
               "judicial-law-clerks.review.onet-details"
             ],
             "id": "risk-5",
-            "mitigation": "按优先级排期、保留关键核对步骤、必要时向法官报告进度与风险。",
-            "scenario": "庭审排期与截止期集中时压缩检索与核对步骤。",
-            "title": {
-              "$item": "judicial-law-clerks.risk.career-risk-cards.5",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "先计改动范围后找负责人批准",
+            "scenario": "范围追加发生时",
+            "title": "范围追加"
           },
           {
-            "affected_roles": "司法法律文员",
-            "consequence": "可能越过保密与授权边界。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "只能展示草稿，无法复核实际结果",
             "evidence_refs": [
               "judicial-law-clerks.review.us-courts-conduct",
               "judicial-law-clerks.review.onet-details"
             ],
             "id": "risk-6",
-            "mitigation": "停止受影响发布/共享步骤，保留依据及待决咨询主管；正常履职保密材料不全部停工。",
-            "scenario": "未授权披露、权限不清或引用状态存疑仍直接对外发布。",
-            "title": "授权与记录风险"
+            "mitigation": "补原始记录才继续交付",
+            "scenario": "证据缺口发生时",
+            "title": "证据缺口"
           }
         ],
         "schema_version": "career.work_risk.v1",
@@ -10118,7 +9928,7 @@
               "field": "name",
               "item": "judicial-law-clerks.source-register.published.1"
             },
-            "scope": "§310.10所列联邦雇员及3D/3F例外"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": {
@@ -10136,7 +9946,7 @@
               "field": "name",
               "item": "judicial-law-clerks.source-register.published.1"
             },
-            "scope": "本职业研究、草稿及引证任务"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": {
@@ -10154,7 +9964,7 @@
               "field": "name",
               "item": "judicial-law-clerks.source-register.published.1"
             },
-            "scope": "联邦任用及任期，不是全部州规则"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": {
@@ -10172,217 +9982,97 @@
               "field": "name",
               "item": "judicial-law-clerks.source-register.published.1"
             },
-            "scope": "中国第67条辅助职责对照"
+            "scope": "任务、风险或工作制度对照。"
           }
         ]
       },
       "career_snapshot_primary_locale": {
+        "callout": "比待遇时先锁劳动合同主体，再算保证收入、变量和兑现日期。",
         "salary": {
           "bls_table": [
             {
-              "指标": "中国大陆薪资口径",
-              "数值": "暂无安全数值",
-              "说明": "有界检索未建立安全映射。"
+              "指标": "单位行业",
+              "数值": "公共管理、社会保障和社会组织",
+              "说明": "先核用人单位的登记主业，再选择可比统计行。"
             },
             {
-              "指标": "中国大陆薪资口径",
-              "数值": "暂无安全数值",
-              "说明": "有界检索未建立安全映射。"
+              "指标": "资料期",
+              "数值": "2025 年，2026 年 5 月 15 日发布。",
+              "说明": "用表 2 和表 5 区分城镇非私营与私营单位。"
             },
             {
-              "指标": "中国大陆薪资口径",
-              "数值": "暂无安全数值",
-              "说明": "有界检索未建立安全映射。"
+              "指标": "比较口径",
+              "数值": "税前工资总额，单位为元/年。",
+              "说明": "核发放月份、绩效与补贴，分开计算保底和变量。"
             }
           ],
-          "china_ai_row": {
-            "$item": "judicial-law-clerks.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "judicial-law-clerks.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
+          "china_ai_row": "工具能否提速由作品验收；实际报价由岗位职责和报酬条款决定。",
+          "china_class_row": "所属行业按用人单位主业归类",
           "china_edu_table": [
             {
-              "学历段": "证据不足：未建立安全映射（本科）",
-              "岗位方向": "按法院制度核验",
-              "说明": "不使用代理数字。"
+              "学历段": "按招聘要求",
+              "岗位方向": "法官助理",
+              "说明": "卷宗、争点和辅助文书"
             },
             {
-              "学历段": "证据不足：未建立安全映射（硕士）",
-              "岗位方向": "按法院制度核验",
-              "说明": "不使用代理数字。"
+              "学历段": "按招聘要求",
+              "岗位方向": "审判研究",
+              "说明": "类案、制度与研究备忘录"
             },
             {
-              "学历段": "证据不足：未建立安全映射（博士）",
-              "岗位方向": "按法院制度核验",
-              "说明": "不使用代理数字。"
+              "学历段": "按招聘要求",
+              "岗位方向": "庭务协作",
+              "说明": "排期、清单及送达支持"
             },
             {
-              "学历段": "证据不足：未建立安全映射（其他）",
-              "岗位方向": "按具体法域核验",
-              "说明": "不使用代理数字。"
+              "学历段": "按招聘要求",
+              "岗位方向": "司法行政研究",
+              "说明": "政策材料和统计稿"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "公共管理、社会保障和社会组织（行业门类）",
-              "需求": "暂无安全数值"
+              "行业": "公共管理、社会保障和社会组织",
+              "需求": "受雇行业参照，依单位实际登记的主业核对。"
             },
             {
-              "行业": "其他未单列行业",
-              "需求": "暂无安全数值"
+              "行业": "绩效核定",
+              "需求": "问清回款、时点和书面条件，避免把上限加进保底。"
             },
             {
-              "行业": "其他未单列行业",
-              "需求": "暂无安全数值"
+              "行业": "绩效与其他收入",
+              "需求": "按合同逐项核兑现条件。"
             }
           ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "judicial-law-clerks.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "judicial-law-clerks.source-register.published.1"
-              },
-              "；",
-              {
-                "$source": "onet-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "judicial-law-clerks.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "onet-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "judicial-law-clerks.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_name_row": {
-            "$item": "judicial-law-clerks.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "证据不足：企业宽组及行业均值不能代填本职业工资、起薪或实发收入。",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "judicial-law-clerks.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "judicial-law-clerks.source-register.published.1"
-              },
-              "；",
-              {
-                "$source": "nbs-wages-2025",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "judicial-law-clerks.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages-2025",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "judicial-law-clerks.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "中国大陆口径与美国、全球及具体单位分开，不能跨市场拼接。",
+          "china_intl": "美国区另列当地统计口径和数据期。",
+          "china_name_row": "大陆录用报价",
+          "china_open": "国内法院和研究岗位按招录与用工性质、职级、见习、地方补贴等核，不以美国法院薪资推算。",
+          "china_open_note": "对比同城的聘任、聘用或编制岗位，列保证待遇、职责范围、考核和晋升条件；取证只用书面材料。",
+          "china_ref": "国家统计局表2、表5｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "china_salary_note": "2025 年公共管理、社会保障和社会组织城镇非私营单位年均 119,465 元，表 5 无对应私营行。法院职业分位待核。",
           "china_salary_table": [
             {
-              "城市/区间": "证据不足：未建立安全映射",
-              "月薪参考": "暂无安全数值"
+              "城市/区间": "城镇非私营单位行业均值",
+              "年工资参照（行业/岗位大类）": {
+                "$fact": "batch10-nbs-public-2025",
+                "field": "display_value"
+              }
             },
             {
-              "城市/区间": "证据不足：未建立安全映射",
-              "月薪参考": "暂无安全数值"
+              "城市/区间": "城镇私营单位行业均值",
+              "年工资参照（行业/岗位大类）": "国家统计局行业表未发布对应行"
             },
             {
-              "城市/区间": "证据不足：未建立安全映射",
-              "月薪参考": "暂无安全数值"
+              "城市/区间": "全国职业级工资",
+              "年工资参照（行业/岗位大类）": "缺统一可比的职业分位表"
             }
           ],
-          "china_soc_row": {
-            "$item": "judicial-law-clerks.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "judicial-law-clerks.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "judicial-law-clerks.source-register.published.1"
-              },
-              "；",
-              {
-                "$source": "nbs-wages-2025",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "judicial-law-clerks.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages-2025",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "judicial-law-clerks.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
+          "china_soc_row": "全国职业分位待核",
+          "sources_note": "行业均值包括各类从业人员。稿费、项目收入及特定录用报价需单独取证。",
           "ui": {
-            "ai_heading": "AI 与薪资判断边界",
-            "driver_heading": "影响因素",
-            "official_heading": "官方统计口径",
+            "ai_heading": "自动化后的复核责任",
+            "driver_heading": "待遇与岗级怎么核",
+            "official_heading": "大陆行业工资参照",
             "scenario_caption": "本情景仅用于说明口径，不是个人报价。",
             "scenario_heading": "情景化参考",
             "scenario_interpretation_label": "解释",
@@ -10418,137 +10108,42 @@
           {
             "指标": "薪资 · 10 分位",
             "数值": "46,180 美元/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "judicial-law-clerks.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "judicial-law-clerks.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "该行用于读受雇者工资分布。"
           },
           {
             "指标": "薪资 · 25 分位",
             "数值": "52,870 美元/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "judicial-law-clerks.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "judicial-law-clerks.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "低端分位是观察值。"
           },
           {
             "指标": "薪资 · 中位数",
             "数值": "64,920 美元/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "judicial-law-clerks.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "judicial-law-clerks.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "分位来自当期发布。"
           },
           {
             "指标": "薪资 · 75 分位",
             "数值": "80,420 美元/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "judicial-law-clerks.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "judicial-law-clerks.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "分位须按统计群体理解。"
           },
           {
             "指标": "薪资 · 90 分位",
             "数值": "113,140 美元/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "judicial-law-clerks.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "judicial-law-clerks.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "高端分位不能替个人报价。"
           },
           {
             "指标": "就业 · 规模",
             "数值": "14,000 人（2025，美国）",
-            "说明": "美国精确职业总体就业预测，非AI归因；不代表实时招聘样本或个人录用概率。"
+            "说明": "就业人数和受雇工资分母不同。"
           },
           {
             "指标": "就业 · 增长",
             "数值": "3%—4%（O*NET增长分类）（2025—2035）",
-            "说明": "美国精确职业总体就业预测，非AI归因；不代表实时招聘样本或个人录用概率。"
+            "说明": "预测描述未来区间。"
           },
           {
             "指标": "就业 · 空缺",
             "数值": "1,500 个/年（2025—2035，含增长与替补）",
-            "说明": "美国精确职业总体就业预测，非AI归因；不代表实时招聘样本或个人录用概率。"
+            "说明": "空缺包括替换需求。"
           }
         ],
         "boundary": "美国精确职业与更宽组或代理口径必须分开；具体统计范围以来源标注为准，未取得的分位不等于零。",
@@ -10675,12 +10270,7 @@
           }
         ]
       },
-      "definition_block": {
-        "$item": "judicial-law-clerks.profile.definition-block.1",
-        "block": "profile",
-        "copy_key": "career.item.definition-block",
-        "type": "prose"
-      },
+      "definition_block": "法官助理和审判研究辅助人员在法官指导下整理卷宗、核争点及类案并草拟材料，正式判断由审判组织作出。",
       "faq_block": {
         "items": {
           "$item": "judicial-law-clerks.sources.faq.1",
@@ -10690,34 +10280,14 @@
         }
       },
       "fermat_decision_card": {
-        "caveat": {
-          "$item": "judicial-law-clerks.quick-decision.fermat-decision-card.1",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "summary": {
-          "$item": "judicial-law-clerks.quick-decision.fermat-decision-card.2",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "title": "司法法律文员适合什么样的人？"
+        "caveat": "用实际工作习惯观察自己对这个岗位的兴趣。",
+        "summary": "读完后用纸笔交一次卷宗比对及研究备忘录。",
+        "title": "先试一次再选方向"
       },
       "fit_decision_checklist": {
-        "boundary": "这是工作样本核对，不是人格诊断或录用结论。",
-        "how": {
-          "$item": "judicial-law-clerks.quick-decision.fermat-decision-card.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "judicial-law-clerks.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "boundary": "最费力的是卷宗清点、版本比较和时限，很多草稿要多轮改。若希望自主出法律结论，先看律师或法律研究。",
+        "how": "做入行区两版材料核对，按四项评分看依据、待核和责任。",
+        "suit": "喜欢读长材料、核条文和日期，愿意在主办人指导下仔细标明事实与分析。"
       },
       "hero": {
         "h1": {
@@ -10726,9 +10296,7 @@
         "quick_answer": {
           "$subject": "summary"
         },
-        "title": {
-          "$subject": "name"
-        }
+        "title": "法官助理平时做什么？卷宗、类案和文书边界"
       },
       "market_signal_card": {
         "context_links": [
@@ -10737,12 +10305,7 @@
             "label": "查看市场信号"
           }
         ],
-        "direct_answer": {
-          "$item": "judicial-law-clerks.market-signals.market-signal-card.2",
-          "block": "market-signals",
-          "copy_key": "career.item.market-signal-card",
-          "type": "prose"
-        },
+        "direct_answer": "工作权由机关定。",
         "heading": {
           "$item": "judicial-law-clerks.market-signals.market-signal-card.1",
           "block": "market-signals",
@@ -10775,12 +10338,12 @@
           },
           {
             "geography": "美国加州洛杉矶",
-            "horizon": "2026-09-14发布；open until filled；任期2026-10至2027-09-30",
-            "interpretation": "岗位分别10-01/10-13开始，一公告计一条样本",
-            "limitation": "官网可随时撤回或填满；不保证仍空岗或推成统一门槛/全国需求",
+            "horizon": "2026 年 6 月起接受申请",
+            "interpretation": "法院与法官可设置不同写作和申请条件。",
+            "limitation": "仅一个法院岗位公告，不视为目前仍有空缺。",
             "metric": "一条去重官网公告",
-            "occupation_scope": "加州中区法院Term Law Clerk 26-66",
-            "value": "2个全职任期岗位，研究联邦/州法、起草意见备忘录、庭审及案件管理支持；任用时ABA法学院毕业、优秀学业及研究写作能力。申请两写作样本说明他人编辑并证明未用AI起草。"
+            "occupation_scope": "加州中区法院定期法官助理岗位样本",
+            "value": "原公告含写作样本及资格条目，接受特定届别学生申请。"
           }
         ],
         "schema_version": "career.outlook_transitions.v1",
@@ -11043,8 +10606,8 @@
             "label": "RIASEC",
             "question": "CEI偏好怎样观察？",
             "signals": [
-              "U原文逐字定位",
-              "日期两假设与修订"
+              "C01 回执页码定位",
+              "核材料版本并记录待核日期"
             ],
             "watchout": "作品及测评不授予录用或司法权限。"
           },
@@ -11062,8 +10625,8 @@
             "label": "大五人格",
             "question": "怎样观察细致及如实记录？",
             "signals": [
-              "U原文逐字定位",
-              "日期两假设与修订"
+              "C01 回执页码定位",
+              "核材料版本并记录待核日期"
             ],
             "watchout": "作品及测评不授予录用或司法权限。"
           },
@@ -11081,8 +10644,8 @@
             "label": "MBTI",
             "question": "沟通风格怎样区分草稿与决定？",
             "signals": [
-              "U原文逐字定位",
-              "日期两假设与修订"
+              "C01 回执页码定位",
+              "核材料版本并记录待核日期"
             ],
             "watchout": "作品及测评不授予录用或司法权限。"
           },
@@ -11095,13 +10658,13 @@
             "label": "九型人格",
             "question": "被催促时如何保留日期未决？",
             "signals": [
-              "U原文逐字定位",
-              "日期两假设与修订"
+              "C01 回执页码定位",
+              "核材料版本并记录待核日期"
             ],
             "watchout": "作品及测评不授予录用或司法权限。"
           },
           {
-            "answer": "截止第5日；第7日晚2日仍只是假设，删除乙案无据引语。",
+            "answer": "按 C01 的签署、草稿及回执判断证据范围，暂缓计算期限。",
             "cta_href": "/zh/tests/holland-career-interest-test-riasec",
             "cta_label": "开始职业兴趣试验",
             "evidence_level": "编辑工作样本建议，未核量表预测效度",
@@ -11109,8 +10672,8 @@
             "label": "认知能力",
             "question": "怎样复算并核引语？",
             "signals": [
-              "U原文逐字定位",
-              "日期两假设与修订"
+              "C01 回执页码定位",
+              "核材料版本并记录待核日期"
             ],
             "watchout": "作品及测评不授予录用或司法权限。"
           },
@@ -11123,49 +10686,34 @@
             "label": "情绪能力",
             "question": "怎样解释需补原始记录？",
             "signals": [
-              "U原文逐字定位",
-              "日期两假设与修订"
+              "C01 回执页码定位",
+              "核材料版本并记录待核日期"
             ],
             "watchout": "作品及测评不授予录用或司法权限。"
           }
         ],
-        "boundary": "RIASEC、人格和能力工具不能替代资格、医疗、安全或雇主判断。",
-        "direct_answer": {
-          "$item": "judicial-law-clerks.fit.riasec-fit-block.2",
-          "block": "fit",
-          "copy_key": "career.item.riasec-fit-block",
-          "type": "prose"
-        },
+        "boundary": "兴趣量表描述偏好。作品、岗位分工和招聘条件需要各自判断。",
+        "direct_answer": "从反复要做的工序判断自己愿不愿意继续。",
         "directions": [
           {
-            "direction": "案卷审阅与争点定位",
-            "fit_signals": "愿意从大量材料中定位争点与关键事实。",
-            "watchouts": "不能遗漏对立主张与相反证据。"
+            "direction": "法官助理",
+            "fit_signals": "善梳理证据",
+            "watchouts": "在主办法官指导下"
           },
           {
-            "direction": "法律检索与引证核对",
-            "fit_signals": "愿意核对原文与法律状态并保留检索路径。",
-            "watchouts": "失效或被推翻的法源不得沿用。"
+            "direction": "审判研究",
+            "fit_signals": "愿读规范原件",
+            "watchouts": "归纳和裁判决定分开"
           },
           {
-            "direction": "事实与法律问题区分",
-            "fit_signals": "能清楚区分事实问题与法律问题。",
-            "watchouts": "把事实问题当作法律问题会误导分析。"
+            "direction": "庭务协作",
+            "fit_signals": "能守版本和日期",
+            "watchouts": "交接状态频繁"
           },
           {
-            "direction": "分析与文书写作",
-            "fit_signals": "愿意写出可复核的中立分析与备忘录。",
-            "watchouts": "可作内部建议草稿，不冒充正式裁判。"
-          },
-          {
-            "direction": "保密与授权意识",
-            "fit_signals": "愿意按最小必要处理非公开信息。",
-            "watchouts": "不越权、不对外发表个案意见。"
-          },
-          {
-            "direction": "截止期与优先排序",
-            "fit_signals": "能在排期压力下保持关键核对步骤。",
-            "watchouts": "压缩步骤须报告风险。"
+            "direction": "司法行政研究",
+            "fit_signals": "愿核数据和保密",
+            "watchouts": "工作权由机关定"
           }
         ],
         "heading": {
@@ -11176,69 +10724,54 @@
         },
         "questions": [
           {
-            "answer": "比较U事实分类、引证校对、草稿沟通的兴趣及压力。",
-            "question": "喜欢哪些任务？"
+            "answer": "卷宗、争点和辅助文书。",
+            "question": "开工时最关心哪件事？"
           },
           {
-            "answer": "纸面练习不能模拟真实法院全部负荷；保留用时和漏项。",
-            "question": "能否承受工作节奏？"
+            "answer": "归纳和裁判决定分开。",
+            "question": "第二条方向有什么不同？"
           },
           {
-            "answer": "四作品可追到A—C卡及版本2两规则页。",
-            "question": "是否愿意记录过程？"
+            "answer": "按入行区工单交一次验收单。",
+            "question": "怎么了解日常压力？"
           },
           {
-            "answer": "提交日期仍待原始记录，不擅自选第5或7日。",
-            "question": "能否在不确定时升级？"
+            "answer": "愿读规范原件。",
+            "question": "什么人会喜欢第二条线？"
           },
           {
-            "answer": "草稿交法官核，不自行发布；申请材料另核原创规则。",
-            "question": "是否理解授权边界？"
+            "answer": "写事实与规则差异。",
+            "question": "碰到差错先做什么？"
           },
           {
-            "answer": "记录曾沿用版本1或虚构乙案引语的错误及修订。",
-            "question": "能否复盘失败？"
+            "answer": "纸面结果用于选择要不要继续练。",
+            "question": "纸面结果能说明什么？"
           },
           {
-            "answer": "提交状态表、引证表、两情形复算表和中立草稿。",
-            "question": "是否有可观察交付？"
+            "answer": "整理一次排期、清单及送达支持，写一项怎么复核。",
+            "question": "第三条方向适合怎样练？"
           },
           {
-            "answer": "按七日计划复核，再查目标法院现行要求。",
-            "question": "下一步试验是什么？"
+            "answer": "愿核数据和保密。",
+            "question": "什么人会喜欢第四条线？"
           }
         ],
         "schema_version": "career.fit_decision_center.v1",
         "signals": [
           {
-            "body": {
-              "$item": "judicial-law-clerks.fit.riasec-fit-block.3",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            },
+            "body": "善梳理证据。",
             "id": "fit",
             "label": "积极信号",
             "tone": "positive"
           },
           {
-            "body": {
-              "$item": "judicial-law-clerks.fit.riasec-fit-block.4",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            },
+            "body": "版本和日期不匹配。",
             "id": "caution",
             "label": "谨慎条件",
             "tone": "caution"
           },
           {
-            "body": {
-              "$item": "judicial-law-clerks.fit.riasec-fit-block.5",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            },
+            "body": "完成纸面验收后挑一个工序继续练。",
             "id": "experiment",
             "label": "试验动作",
             "tone": "action"
@@ -11260,7 +10793,7 @@
               "field": "name",
               "item": "judicial-law-clerks.source-register.published.1"
             },
-            "usage": "美国CEI及任务，非量表效度"
+            "usage": "核工作任务。"
           },
           {
             "href": {
@@ -11277,7 +10810,7 @@
               "field": "name",
               "item": "judicial-law-clerks.source-register.published.1"
             },
-            "usage": "所列联邦任用条件"
+            "usage": "核工作环境。"
           },
           {
             "href": {
@@ -11294,7 +10827,7 @@
               "field": "name",
               "item": "judicial-law-clerks.source-register.published.1"
             },
-            "usage": "所列联邦雇员操守"
+            "usage": "核雇主口径。"
           },
           {
             "href": {
@@ -11311,20 +10844,14 @@
               "field": "name",
               "item": "judicial-law-clerks.source-register.published.1"
             },
-            "usage": "一条公告具体写作样本要求"
+            "usage": "核技能训练。"
           }
         ]
       },
       "primary_cta": {
         "entry_surface": "career_job_detail",
-        "href": {
-          "$link": "judicial-law-clerks.navigation.links.1",
-          "block": "navigation",
-          "copy_key": "career.item.navigation-links",
-          "entry": "judicial-law-clerks.navigation.1",
-          "field": "url"
-        },
-        "label": "测我的职业兴趣是否适合司法法律文员",
+        "href": "/zh/tests/holland-career-interest-test-riasec",
+        "label": "查看我的职业兴趣",
         "source_page_type": "career_job_detail",
         "subject_key": {
           "$subject": "canonical_slug"
@@ -11333,12 +10860,11 @@
         "target_action": "start_riasec_test",
         "test_slug": "holland-career-interest-test-riasec"
       },
-      "responsibilities_block": {
-        "$item": "judicial-law-clerks.profile.responsibilities-block.2",
-        "block": "profile",
-        "copy_key": "career.item.responsibilities-block",
-        "type": "list"
-      },
+      "responsibilities_block": [
+        "按「卷宗目录」、证据清单、「案件时间线」和「阅卷权限」提要，核材料是否同一案、录入是否齐全。",
+        "使用「国家法律法规数据库」、「人民法院案例库」和「类案检索报告」，区分「裁判要旨」、法域、审级及相似事实。",
+        "给法官交「研究备忘录」、审查表、「文书草稿」和待核清单；未经授权不调阅真实案例材料或对外提供意见。"
+      ],
       "riasec_fit_block": {
         "fit_interest": "活动偏好只能帮助设计试验，不能判断资格或表现。",
         "interest": "先观察真实任务中的兴趣、压力与协作体验。",
@@ -11348,29 +10874,42 @@
       "source_card": {
         "eeat_signals": {
           "author": "FermatMind research workflow",
-          "source": {
-            "$source": "onet-details",
-            "block": "source-register",
-            "copy_key": "career.item.published-sources",
-            "field": "name",
-            "item": "judicial-law-clerks.source-register.published.1"
-          },
-          "updated_at": {
-            "$source": "onet-details",
-            "block": "source-register",
-            "copy_key": "career.item.published-sources",
-            "field": "period",
-            "item": "judicial-law-clerks.source-register.published.1"
-          }
+          "source": "官方职业资料、国家统计局和方法原件",
+          "updated_at": "2026-11-28"
         },
-        "note": "O*NET 提供任务信息，OEWS 提供工资，BLS 表 1.2 提供就业预测。"
+        "note": {
+          "$join": [
+            "工作任务、方法原件和工资资料按各自市场使用。试做数据为教学设定。",
+            {
+              "$link": "judicial-law-clerks.navigation.links.1",
+              "block": "navigation",
+              "copy_key": "career.item.navigation-links",
+              "entry": "judicial-law-clerks.navigation.1",
+              "field": "url"
+            }
+          ],
+          "separator": "\n"
+        },
+        "secondary_links": [
+          {
+            "href": "/zh/tests/holland-career-interest-test-riasec",
+            "label": "霍兰德职业兴趣测试（60 题）"
+          },
+          {
+            "href": "/zh/tests/career-planning-and-work-style-test",
+            "label": "职业测试（94 题）"
+          },
+          {
+            "href": "/zh/career/compare",
+            "label": "对照另一份职业"
+          },
+          {
+            "href": "/zh/career/interest-worksheet",
+            "label": "记录我的职业探索"
+          }
+        ]
       },
-      "work_context_block": {
-        "$item": "judicial-law-clerks.profile.work-context-block.5",
-        "block": "profile",
-        "copy_key": "career.item.work-context-block",
-        "type": "prose"
-      }
+      "work_context_block": "法院法官助理、专职研究和司法行政职责不同。美国司法法务助理有自己的任用路径，不直接套在中国招录上。"
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11385,6 +10924,20 @@
         "id": "judicial-law-clerks.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "judicial-law-clerks.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "judicial-law-clerks.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/zh/career/jobs/judicial-law-clerks",
@@ -11489,6 +11042,18 @@
         "source_refs": [
           "onet-wages"
         ]
+      },
+      {
+        "derivation": null,
+        "display_value": "119,465元/年",
+        "fact_id": "batch10-nbs-public-2025",
+        "market": "中国大陆",
+        "measure": "城镇非私营单位就业人员税前年平均工资",
+        "occupation_scope": "公共管理、社会保障和社会组织",
+        "period": "2025年统计，2026-05-15发布",
+        "source_refs": [
+          "nbs-wages-2025"
+        ]
       }
     ]
   },
@@ -11497,12 +11062,12 @@
       "availability": "missing",
       "fact_ref": null,
       "key": "ai",
-      "label": "AI 与人工复核"
+      "label": "AI 改变哪些工序"
     },
     "badges": [
-      "司法法律助理",
-      "工资与就业采用不同原表",
-      "中国大陆职业工资分布缺证"
+      "法官助理",
+      "审判研究",
+      "庭务协作"
     ],
     "metrics": [
       {
@@ -11541,17 +11106,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "了解司法法律助理的日常交付、美国工资分位与就业预测，并用纸面练习核对原始记录。"
+      "text": "两份合同页码一致，关键日期却不同。看法院研究辅助人员怎样对卷宗、找类案并留待核，比较法官助理、审判研究与庭务支持的职责、招录和待遇。"
     },
     "title": {
       "availability": "available",
-      "text": "司法法律助理做什么：任务、工资与入行"
+      "text": "法官助理平时做什么？卷宗、类案和文书边界"
     }
   },
-  "source_content_sha256": "2bc9d72cf6f858ff3d301202541d571a5290ef5df68e705fe3b583e1e409ddae",
+  "source_content_sha256": "3d264d032b51f97297d52380247fc759d9ebea4987e01148dc0a5c379f00d3b4",
   "subject": {
     "canonical_slug": "judicial-law-clerks",
     "name": "司法法律助理",
-    "summary": "司法法律助理为法官或法院提供法律检索、案卷梳理和文书草拟支持，把可复核的出处和未决问题交给负责审理的人。岗位本身不授予裁判权。"
+    "summary": "法官问合同到底是哪一版，卷宗里一份是扫描件，一份没签收。你要把哪份能使用、哪份有待核写成清楚的研究备忘录。"
   }
 }

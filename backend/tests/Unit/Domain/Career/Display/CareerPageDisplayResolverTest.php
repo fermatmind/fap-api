@@ -54,18 +54,23 @@ final class CareerPageDisplayResolverTest extends TestCase
     {
         $source = $this->source('actors');
         $page = $this->project($source);
-        $facts = array_column($source['fact_register']['facts'], null, 'fact_id');
         self::assertSame($source['source_content_sha256'], $page['source_content_sha256']);
         self::assertSame('actors', $page['subject']['canonical_slug']);
         self::assertSame('zh-CN', $page['locale']);
-        self::assertSame($source['blocks'], $page['content']['blocks']);
+        $publicBlocks = array_column($page['content']['blocks'], null, 'id');
+        self::assertSame(array_column($source['blocks'], 'id'), array_keys($publicBlocks));
+        foreach ($source['blocks'] as $block) {
+            $publicItems = $publicBlocks[$block['id']]['items'];
+            $expectedIds = array_column(array_filter($block['items'], static fn (array $item): bool => ($item['visibility'] ?? 'public') === 'public'), 'id');
+            self::assertSame($expectedIds, array_column($publicItems, 'id'));
+            foreach ($publicItems as $item) {
+                self::assertArrayNotHasKey('visibility', $item);
+            }
+        }
         self::assertCount(22, $page['display']['components']);
         self::assertCount(10, $page['display']['components']['faq_block']['items']);
-        self::assertSame('available', $source['hero']['ai']['availability']);
-        self::assertSame([
-            ...$source['hero']['ai'],
-            'fact' => $facts[$source['hero']['ai']['fact_ref']],
-        ], $page['hero']['ai']);
+        self::assertSame('missing', $source['hero']['ai']['availability']);
+        self::assertSame([...$source['hero']['ai'], 'fact' => null], $page['hero']['ai']);
         self::assertCount(3, $page['hero']['badges']);
         self::assertStringNotContainsString('authoring_structure', json_encode($page));
         self::assertStringNotContainsString('"$item"', json_encode($page['display']));
@@ -74,10 +79,11 @@ final class CareerPageDisplayResolverTest extends TestCase
 
     public function test_missing_ai_metric_does_not_expose_an_unselected_registered_fact(): void
     {
-        $source = $this->source('actors');
+        $source = $this->source('dancers');
         self::assertSame('available', $source['hero']['ai']['availability']);
         self::assertIsString($source['hero']['ai']['fact_ref']);
-        self::assertContains($source['hero']['ai']['fact_ref'], array_column($source['fact_register']['facts'], 'fact_id'));
+        $facts = array_column($source['fact_register']['facts'], null, 'fact_id');
+        self::assertSame($facts[$source['hero']['ai']['fact_ref']], $this->project($source)['hero']['ai']['fact']);
 
         $source['hero']['ai']['availability'] = 'missing';
         $source['hero']['ai']['fact_ref'] = null;
@@ -88,7 +94,7 @@ final class CareerPageDisplayResolverTest extends TestCase
 
     public function test_editing_one_formal_file_field_updates_display_without_database_or_frontend_copy(): void
     {
-        $source = $this->source('actors');
+        $source = $this->source('butchers-and-meat-cutters');
         $reference = $source['display']['components']['definition_block']['$item'];
         foreach ($source['blocks'] as &$block) {
             foreach ($block['items'] as &$item) {
@@ -109,7 +115,7 @@ final class CareerPageDisplayResolverTest extends TestCase
 
     public function test_same_file_composition_keeps_original_text_and_identity(): void
     {
-        $source = $this->source('actors');
+        $source = $this->source('butchers-and-meat-cutters');
         $before = $this->project($source)['display']['components']['definition_block'];
         $reference = $source['display']['components']['definition_block'];
         $source['display']['components']['definition_block'] = ['$join' => ['工作定义', $reference], 'separator' => '｜'];
@@ -120,7 +126,7 @@ final class CareerPageDisplayResolverTest extends TestCase
     public function test_composition_cannot_hide_missing_duplicate_or_non_text_content(): void
     {
         foreach (['missing', 'duplicate', 'non_text', 'unknown_key', 'separator'] as $case) {
-            $source = $this->source('actors');
+            $source = $this->source('butchers-and-meat-cutters');
             $ref = $source['display']['components']['definition_block'];
             $join = ['$join' => [$ref], 'separator' => ''];
             if ($case === 'missing') {
@@ -246,7 +252,7 @@ final class CareerPageDisplayResolverTest extends TestCase
 
     public function test_missing_reference_fails_instead_of_dropping_body(): void
     {
-        $source = $this->source('actors');
+        $source = $this->source('butchers-and-meat-cutters');
         $source['display']['components']['definition_block']['$item'] = 'unknown';
         $this->expectException(CareerCurrentAuthorityPackageFailure::class);
         $this->project($source);
@@ -254,7 +260,7 @@ final class CareerPageDisplayResolverTest extends TestCase
 
     public function test_duplicate_reference_fails_instead_of_repeating_body(): void
     {
-        $source = $this->source('actors');
+        $source = $this->source('butchers-and-meat-cutters');
         $source['display']['components']['hero']['quick_answer'] = $source['display']['components']['definition_block'];
         $this->expectException(CareerCurrentAuthorityPackageFailure::class);
         $this->project($source);

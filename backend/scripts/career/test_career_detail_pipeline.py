@@ -38,6 +38,12 @@ class CareerDetailPipelineTest(unittest.TestCase):
         self.assertEqual(result.returncode, expect, result.stdout + result.stderr)
         return result.stdout
 
+    def test_taiwan_script_retains_standard_forms_and_detects_simplified_copy(self):
+        converter = lint.taiwan_script_converter()
+        phrase = "由稽核人員核准臨床試驗，依尖峰流量和社群紀錄確認。"
+        self.assertEqual(phrase, converter.convert(phrase))
+        self.assertEqual(phrase, converter.convert("由稽核人员核准临床试验，依尖峰流量和社群纪录确认。"))
+
     def test_round_trip_three_locales(self):
         with tempfile.TemporaryDirectory() as temp:
             work = Path(temp)

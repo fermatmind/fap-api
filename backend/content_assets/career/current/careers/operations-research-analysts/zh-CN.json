@@ -2,9 +2,6 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
-      "fact:fermatmind-ai-impact-estimate": {
-        "status": "pending_mapping"
-      },
       "fact:or-cn-prof-wage": {
         "status": "mapped"
       },
@@ -24,6 +21,15 @@
         "status": "pending_mapping"
       },
       "fact:or-us-percentiles": {
+        "status": "pending_mapping"
+      },
+      "fact:wave2-cn-occupation-gap": {
+        "status": "pending_mapping"
+      },
+      "fact:wave2-nbs-private-2025": {
+        "status": "pending_mapping"
+      },
+      "fact:wave2-nbs-public-2025": {
         "status": "pending_mapping"
       },
       "item:operations-research-analysts.ai-impact.ai-impact-table.1": {
@@ -75,6 +81,18 @@
         "status": "pending_mapping"
       },
       "item:operations-research-analysts.direction-comparison.adjacent-career-comparison-table.5": {
+        "status": "pending_mapping"
+      },
+      "item:operations-research-analysts.display.adjacent_career_comparison_table.registered": {
+        "status": "pending_mapping"
+      },
+      "item:operations-research-analysts.display.ai_impact_table.registered": {
+        "status": "pending_mapping"
+      },
+      "item:operations-research-analysts.display.career_path_block.registered": {
+        "status": "pending_mapping"
+      },
+      "item:operations-research-analysts.display.career_risk_cards.registered": {
         "status": "pending_mapping"
       },
       "item:operations-research-analysts.fit.personality-fit-block.2": {
@@ -132,6 +150,12 @@
         "status": "mapped"
       },
       "item:operations-research-analysts.path.entry-role-comparison.4": {
+        "status": "pending_mapping"
+      },
+      "item:operations-research-analysts.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:operations-research-analysts.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
       "item:operations-research-analysts.path.entry-work-sample-data.3": {
@@ -198,7 +222,7 @@
         "status": "mapped"
       },
       "item:operations-research-analysts.risk.career-risk-cards.5": {
-        "status": "mapped"
+        "status": "pending_mapping"
       },
       "item:operations-research-analysts.source-register.published.1": {
         "status": "pending_mapping"
@@ -300,15 +324,8 @@
         "status": "unfilled"
       },
       "adjacent_career_comparison_table.heading": {
-        "ref": {
-          "path": [
-            "components",
-            "adjacent_career_comparison_table",
-            "heading"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "adjacent_career_comparison_table.intro": {
         "ref": null,
@@ -738,17 +755,8 @@
         "status": "unfilled"
       },
       "ai_impact_table.authority_links.04.type_label": {
-        "ref": {
-          "path": [
-            "components",
-            "ai_impact_table",
-            "authority_links",
-            3,
-            "类型"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "ai_impact_table.authority_links.05.headers.link": {
         "ref": null,
@@ -779,17 +787,8 @@
         "status": "unfilled"
       },
       "ai_impact_table.authority_links.05.type_label": {
-        "ref": {
-          "path": [
-            "components",
-            "ai_impact_table",
-            "authority_links",
-            4,
-            "类型"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "ai_impact_table.authority_links.06.headers.link": {
         "ref": null,
@@ -820,17 +819,8 @@
         "status": "unfilled"
       },
       "ai_impact_table.authority_links.06.type_label": {
-        "ref": {
-          "path": [
-            "components",
-            "ai_impact_table",
-            "authority_links",
-            5,
-            "类型"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "ai_impact_table.authority_links.07.headers.link": {
         "ref": null,
@@ -861,17 +851,8 @@
         "status": "unfilled"
       },
       "ai_impact_table.authority_links.07.type_label": {
-        "ref": {
-          "path": [
-            "components",
-            "ai_impact_table",
-            "authority_links",
-            6,
-            "类型"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "ai_impact_table.difference_intro": {
         "ref": null,
@@ -1181,15 +1162,8 @@
         "status": "unfilled"
       },
       "ai_impact_table.heading": {
-        "ref": {
-          "path": [
-            "components",
-            "ai_impact_table",
-            "heading"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "ai_impact_table.method_cards.01.concept": {
         "ref": {
@@ -1414,17 +1388,8 @@
         "status": "unfilled"
       },
       "ai_impact_table.questions.04.question": {
-        "ref": {
-          "path": [
-            "components",
-            "ai_impact_table",
-            "questions",
-            3,
-            "问题"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "ai_impact_table.questions.04.source": {
         "ref": null,
@@ -1455,17 +1420,8 @@
         "status": "unfilled"
       },
       "ai_impact_table.questions.05.question": {
-        "ref": {
-          "path": [
-            "components",
-            "ai_impact_table",
-            "questions",
-            4,
-            "问题"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "ai_impact_table.questions.05.source": {
         "ref": null,
@@ -1496,17 +1452,8 @@
         "status": "unfilled"
       },
       "ai_impact_table.questions.06.question": {
-        "ref": {
-          "path": [
-            "components",
-            "ai_impact_table",
-            "questions",
-            5,
-            "问题"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "ai_impact_table.questions.06.source": {
         "ref": null,
@@ -1537,17 +1484,8 @@
         "status": "unfilled"
       },
       "ai_impact_table.questions.07.question": {
-        "ref": {
-          "path": [
-            "components",
-            "ai_impact_table",
-            "questions",
-            6,
-            "问题"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "ai_impact_table.questions.07.source": {
         "ref": null,
@@ -1670,17 +1608,8 @@
         "status": "unfilled"
       },
       "ai_impact_table.responsibility_steps.05.step": {
-        "ref": {
-          "path": [
-            "components",
-            "ai_impact_table",
-            "responsibility_steps",
-            4,
-            "步骤"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "ai_impact_table.risk_rows.01.control": {
         "ref": null,
@@ -1802,17 +1731,8 @@
         "status": "unfilled"
       },
       "ai_impact_table.risk_rows.04.risk": {
-        "ref": {
-          "path": [
-            "components",
-            "ai_impact_table",
-            "risk_rows",
-            3,
-            "风险"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "ai_impact_table.risk_rows.05.control": {
         "ref": null,
@@ -1835,17 +1755,8 @@
         "status": "unfilled"
       },
       "ai_impact_table.risk_rows.05.risk": {
-        "ref": {
-          "path": [
-            "components",
-            "ai_impact_table",
-            "risk_rows",
-            4,
-            "风险"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "ai_impact_table.task_rows.01.current_change": {
         "ref": null,
@@ -2163,15 +2074,8 @@
         "status": "mapped"
       },
       "career_path_block.heading": {
-        "ref": {
-          "path": [
-            "components",
-            "career_path_block",
-            "heading"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_path_block.locale_requirements.credential_boundary": {
         "ref": null,
@@ -2612,20 +2516,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.01.table.rows.02.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            0,
-            "table",
-            "rows",
-            1,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.01.table.rows.02.secondary_value": {
         "ref": null,
@@ -2660,20 +2552,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.01.table.rows.03.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            0,
-            "table",
-            "rows",
-            2,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.01.table.rows.03.secondary_value": {
         "ref": null,
@@ -2733,20 +2613,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.02.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            1,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.02.secondary_value": {
         "ref": null,
@@ -2761,20 +2629,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.03.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            2,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.03.secondary_value": {
         "ref": null,
@@ -2789,20 +2645,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.04.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            3,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.04.secondary_value": {
         "ref": null,
@@ -2817,20 +2661,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.05.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            4,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.05.secondary_value": {
         "ref": null,
@@ -2845,20 +2677,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.06.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            5,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.06.secondary_value": {
         "ref": null,
@@ -2873,20 +2693,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.07.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            1,
-            "table",
-            "rows",
-            6,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.02.table.rows.07.secondary_value": {
         "ref": null,
@@ -2946,20 +2754,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.02.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            1,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.02.secondary_value": {
         "ref": null,
@@ -2974,20 +2770,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.03.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            2,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.03.secondary_value": {
         "ref": null,
@@ -3002,20 +2786,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.04.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            3,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.04.secondary_value": {
         "ref": null,
@@ -3030,20 +2802,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.05.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            4,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.05.secondary_value": {
         "ref": null,
@@ -3058,20 +2818,8 @@
         "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.06.label": {
-        "ref": {
-          "path": [
-            "components",
-            "career_quick_answers_block",
-            "items",
-            2,
-            "table",
-            "rows",
-            5,
-            "label"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_quick_answers_block.items.03.table.rows.06.secondary_value": {
         "ref": null,
@@ -3121,15 +2869,8 @@
         "status": "unfilled"
       },
       "career_risk_cards.heading": {
-        "ref": {
-          "path": [
-            "components",
-            "career_risk_cards",
-            "heading"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "career_risk_cards.risks.01.affected_roles": {
         "ref": {
@@ -8646,18 +8387,8 @@
         "status": "unfilled"
       },
       "personality_fit_block.directions.01.target.slug": {
-        "ref": {
-          "path": [
-            "components",
-            "personality_fit_block",
-            "directions",
-            0,
-            "target",
-            "slug"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "personality_fit_block.directions.01.target.title": {
         "ref": null,
@@ -8680,18 +8411,8 @@
         "status": "unfilled"
       },
       "personality_fit_block.directions.02.target.slug": {
-        "ref": {
-          "path": [
-            "components",
-            "personality_fit_block",
-            "directions",
-            1,
-            "target",
-            "slug"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "personality_fit_block.directions.02.target.title": {
         "ref": null,
@@ -8714,18 +8435,8 @@
         "status": "unfilled"
       },
       "personality_fit_block.directions.03.target.slug": {
-        "ref": {
-          "path": [
-            "components",
-            "personality_fit_block",
-            "directions",
-            2,
-            "target",
-            "slug"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "personality_fit_block.directions.03.target.title": {
         "ref": null,
@@ -8748,18 +8459,8 @@
         "status": "unfilled"
       },
       "personality_fit_block.directions.04.target.slug": {
-        "ref": {
-          "path": [
-            "components",
-            "personality_fit_block",
-            "directions",
-            3,
-            "target",
-            "slug"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "personality_fit_block.directions.04.target.title": {
         "ref": null,
@@ -8782,18 +8483,8 @@
         "status": "unfilled"
       },
       "personality_fit_block.directions.05.target.slug": {
-        "ref": {
-          "path": [
-            "components",
-            "personality_fit_block",
-            "directions",
-            4,
-            "target",
-            "slug"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "personality_fit_block.directions.05.target.title": {
         "ref": null,
@@ -8816,18 +8507,8 @@
         "status": "unfilled"
       },
       "personality_fit_block.directions.06.target.slug": {
-        "ref": {
-          "path": [
-            "components",
-            "personality_fit_block",
-            "directions",
-            5,
-            "target",
-            "slug"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "personality_fit_block.directions.06.target.title": {
         "ref": null,
@@ -8989,34 +8670,16 @@
         "status": "unfilled"
       },
       "personality_fit_block.questions.09.question": {
-        "ref": {
-          "path": [
-            "components",
-            "personality_fit_block",
-            "questions",
-            8,
-            "question"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "personality_fit_block.questions.10.answer": {
         "ref": null,
         "status": "unfilled"
       },
       "personality_fit_block.questions.10.question": {
-        "ref": {
-          "path": [
-            "components",
-            "personality_fit_block",
-            "questions",
-            9,
-            "question"
-          ],
-          "source": "display"
-        },
-        "status": "mapped"
+        "ref": null,
+        "status": "unfilled"
       },
       "personality_fit_block.schema_version": {
         "ref": {
@@ -12257,21 +11920,23 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "正向证据：能追问数据质量、假设和边界，并把优化结果讲给非技术决策者。"
+              "从入行区的纸面题开始。写下判断依据和需补证的事项，再核对样答。"
             ]
           },
           "id": "operations-research-analysts.quick-decision.fit-decision-checklist.2",
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12285,7 +11950,8 @@
           "source_refs": [
             "or-editorial"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12299,7 +11965,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -12321,7 +11988,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12340,7 +12008,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12355,7 +12024,8 @@
             "or-details",
             "or-editorial"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12369,7 +12039,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12383,7 +12054,8 @@
           "source_refs": [
             "or-hot-tech"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12398,14 +12070,15 @@
             "or-details",
             "or-editorial"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "对于虚构练习，可准备可复现模型、输入数据字典、情景比较和决策说明；这些是编辑学习示例，不是所有雇主的统一交付标准。"
+              "对于题设练习，可准备可复现模型、输入数据字典、情景比较和决策说明；这些是编辑学习示例，不是所有雇主的统一交付标准。"
             ]
           },
           "id": "operations-research-analysts.profile.career-quick-answers-block.7",
@@ -12413,7 +12086,8 @@
             "or-editorial",
             "or-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12429,7 +12103,8 @@
             "or-ooh",
             "or-editorial"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -12458,7 +12133,8 @@
             "or-neighbor-math",
             "or-neighbor-industrial"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12478,7 +12154,8 @@
             "or-neighbor-math",
             "or-neighbor-industrial"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12498,7 +12175,8 @@
             "or-neighbor-math",
             "or-neighbor-industrial"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12514,7 +12192,8 @@
             "or-neighbor-ds",
             "or-editorial"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12530,6 +12209,18 @@
             "or-neighbor-ds",
             "or-editorial"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.adjacent-career-comparison-table",
+          "data": {
+            "paragraphs": [
+              "同一职业的四条工作线"
+            ]
+          },
+          "id": "operations-research-analysts.display.adjacent_career_comparison_table.registered",
           "type": "prose"
         }
       ]
@@ -12553,14 +12244,15 @@
             "or-details",
             "or-editorial"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "用题定虚构班次案例练目标、约束及独立复算；练习用于学习，不是胜任考核。"
+              "用题定题设班次案例练目标、约束及独立复算；练习用于学习，不是胜任考核。"
             ]
           },
           "id": "operations-research-analysts.ai-impact.ai-impact-table.2",
@@ -12568,7 +12260,8 @@
             "or-details",
             "or-editorial"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12583,7 +12276,8 @@
             "or-details",
             "or-editorial"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12598,7 +12292,8 @@
             "or-details",
             "or-editorial"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12613,7 +12308,8 @@
             "or-details",
             "or-editorial"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12628,7 +12324,8 @@
             "or-details",
             "or-editorial"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12643,7 +12340,8 @@
             "or-details",
             "or-editorial"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12658,6 +12356,18 @@
             "or-details",
             "or-editorial"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.ai-impact-table",
+          "data": {
+            "paragraphs": [
+              "2026 年 AI 能接手哪些工序？"
+            ]
+          },
+          "id": "operations-research-analysts.display.ai_impact_table.registered",
           "type": "prose"
         }
       ]
@@ -12680,7 +12390,8 @@
           "source_refs": [
             "or-nbs"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12694,7 +12405,8 @@
           "source_refs": [
             "or-nbs"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12708,7 +12420,8 @@
           "source_refs": [
             "or-nbs"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12722,7 +12435,8 @@
           "source_refs": [
             "or-nbs"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -12973,7 +12687,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -12987,7 +12702,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -13002,7 +12718,8 @@
             "or-details",
             "or-editorial"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -13017,7 +12734,8 @@
             "or-details",
             "or-editorial"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -13032,6 +12750,18 @@
             "or-details",
             "or-editorial"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-risk-cards",
+          "data": {
+            "paragraphs": [
+              "运筹分析师的主要风险"
+            ]
+          },
+          "id": "operations-research-analysts.display.career_risk_cards.registered",
           "type": "prose"
         }
       ]
@@ -13047,15 +12777,16 @@
           "copy_key": "career.item.recruitment-sample",
           "data": {
             "paragraphs": [
-              "虚构纸面练习：比较题定班次组合，不处理真实客户、路线或运营。题面：一天必须送完20件；整班A容量12件、费用100元，整班B容量10件、费用90元，各最多2班，可少装，费用与装载量无关，班数非负整数。只在A+B、2A、2B三案比较总费用，列容量和未用容量，再把需求改为23件复核；不把三个候选最优称为真实业务全局最优。 未给出的路程、送达时窗、人员和公平要求不等于不存在，不能据此评价真实配送可行性或个人职业胜任。"
+              "题设纸面练习：比较题定班次组合，不处理真实客户、路线或运营。题面：一天必须送完20件；整班A容量12件、费用100元，整班B容量10件、费用90元，各最多2班，可少装，费用与装载量无关，班数非负整数。只在A+B、2A、2B三案比较总费用，列容量和未用容量，再把需求改为23件复核；不把三个候选最优称为真实业务全局最优。 未给出的路程、送达时窗、人员和公平要求不等于不存在，不能据此评价真实配送可行性或个人职业胜任。"
             ]
           },
           "id": "operations-research-analysts.path.recruitment-sample.1",
           "source_refs": [
             "or-editorial"
           ],
-          "title": "虚构班次比较题面",
-          "type": "notice"
+          "title": "题设班次比较题面",
+          "type": "notice",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -13070,7 +12801,8 @@
             "or-ooh",
             "or-editorial"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -13084,7 +12816,8 @@
           "source_refs": [
             "or-editorial"
           ],
-          "type": "notice"
+          "type": "notice",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -13148,7 +12881,8 @@
             "or-editorial"
           ],
           "title": "入门任务与可检查产物",
-          "type": "table"
+          "type": "table",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -13184,7 +12918,8 @@
             "or-editorial"
           ],
           "title": "任务练习核对点（编辑示例）",
-          "type": "cards"
+          "type": "cards",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -13218,7 +12953,8 @@
           "source_refs": [
             "or-editorial"
           ],
-          "type": "cards"
+          "type": "cards",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -13269,7 +13005,8 @@
             "or-details"
           ],
           "title": "可讨论的面试情境示例",
-          "type": "table"
+          "type": "table",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -13303,7 +13040,8 @@
           "source_refs": [
             "or-editorial"
           ],
-          "type": "timeline"
+          "type": "timeline",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -13318,7 +13056,8 @@
             "or-details",
             "or-editorial"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -13366,7 +13105,7 @@
                 "数据字典、模型修订和反馈",
                 "实际数据与工具使用条件",
                 "可访问数据、监督人及项目范围",
-                "不把虚构样例包装为真实经历",
+                "不把题设样例包装为真实经历",
                 "实践者",
                 "向项目方核范围并保留真实记录"
               ],
@@ -13406,7 +13145,50 @@
             "or-editorial"
           ],
           "title": "学习与任职条件核对示例",
-          "type": "table"
+          "type": "table",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "entries": [
+              {
+                "id": "exercise-materials",
+                "values": [
+                  "教学设定。早班和晚班各一人，同一人当天只能做一班。甲仅有早班资格，成本 180 元；乙两班均有资格，早班 200 元、晚班 240 元；丙仅有晚班资格，成本 260 元。现场偏好让乙留作处理临时故障，但该偏好未列入硬约束。",
+                  "四个评分项各一分：列可行组合和成本，给最低成本，算强制留乙的增量，写放行前的原证。次日排期另算，本题无需安装工具。OR-Tools 原件用于看排班约束的分层。",
+                  "作答交两个版本，标明应选哪套的责任人。若晚班资格未核，只能保留草案。"
+                ]
+              }
+            ]
+          },
+          "id": "operations-research-analysts.path.entry-work-sample-data.1",
+          "title": "纸面试做｜给两班找一份可上线排班",
+          "type": "cards"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "甲早乙晚 420 元；甲早丙晚 440 元；乙早丙晚 460 元。乙不能两班，丙不能早班。最低 420 元。若现场主管决定预留乙，仅有甲早丙晚，增加 20 元。排班主管确认乙待命规则和当期资格台账；资格或可用记录不足就暂缓下发。"
+            ]
+          },
+          "id": "operations-research-analysts.path.entry-work-sample-data.2",
+          "title": "纸面样答｜验收记录",
+          "type": "notice"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-path-block",
+          "data": {
+            "paragraphs": [
+              "从作品走到独立交付"
+            ]
+          },
+          "id": "operations-research-analysts.display.career_path_block.registered",
+          "type": "prose"
         }
       ]
     },
@@ -13428,7 +13210,8 @@
           "source_refs": [
             "bls-2025-35-15-2031"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -13501,7 +13284,7 @@
           "data": {
             "entries": [
               {
-                "answer": "用数学建模、优化、仿真和数据分析帮助机构在成本、时间、资源及物流等约束下比较方案，并向决策者解释假设和局限。",
+                "answer": "用约束模型做排班、路径或库存，把运营规则变成能验证的输入。重点是让结果能执行并可回退。",
                 "id": "operations-research-analysts.faq.1",
                 "question": "运筹分析师做什么？",
                 "question_key": "career.faq.operations-research-analysts.1",
@@ -13510,7 +13293,7 @@
                 ]
               },
               {
-                "answer": "与业务方确认目标和约束，核验数据，构建并测试模型，比较可行方案；解释假设与限制，再与执行团队复核实施结果。",
+                "answer": "核规则归属、记录求解状态和边界、比较可行方案，最后找班表或库存责任人签例外。",
                 "id": "operations-research-analysts.faq.2",
                 "question": "关键任务有哪些？",
                 "question_key": "career.faq.operations-research-analysts.2",
@@ -13519,7 +13302,7 @@
                 ]
               },
               {
-                "answer": "BLS描述美国典型入职要求为至少本科，部分雇主要求或偏好硕士；相关数学与编程准备重要，具体岗位要求有别。 数学、编程、行业知识及实际任职条件分别核；学历不授予数据访问或方案批准权。",
+                "answer": "可从同一组数据的手算排班开始，再用 OR-Tools 或 Gurobi 复现，保留不可行例和规则解释。",
                 "id": "operations-research-analysts.faq.3",
                 "question": "入行需要什么？",
                 "question_key": "career.faq.operations-research-analysts.3",
@@ -13529,7 +13312,7 @@
                 ]
               },
               {
-                "answer": "目标可能遗漏服务、公平或其他重要条件，使数学上看似有利的结果在实际中无法接受；应向实际利益相关方核目标与约束。这是编辑示例，不是风险发生率或严重程度排名。",
+                "answer": "弹性偏好若写成硬约束，模型可能没有解。资格或工时是硬约束时不得靠降权放行。",
                 "id": "operations-research-analysts.faq.4",
                 "question": "一项重要建模风险是什么？",
                 "question_key": "career.faq.operations-research-analysts.4",
@@ -13539,7 +13322,7 @@
                 ]
               },
               {
-                "answer": "不能由本页给所有系统下统一结论。限定的代码或表格任务可设自动执行，真实模型须核输入、测试、适用范围及决策程序；自动执行不等于免除组织责任。",
+                "answer": "Copilot 可起代码。数据、规则来源与放行仍由运营和算法人员复核。模型写出一组数不表明获得可行解。",
                 "id": "operations-research-analysts.faq.5",
                 "question": "AI能独立完成吗？",
                 "question_key": "career.faq.operations-research-analysts.5",
@@ -13549,16 +13332,17 @@
                 ]
               },
               {
-                "answer": "2025年规模以上企业专业技术人员税前年平均155491元，其中科学研究和技术服务业该岗位均值172877元。统计包含多种专业职业；本页将其作为宽岗位及特定行业背景，不是运筹分析师样本、中位数、起薪或个人收入区间，不覆盖个体工商户和自由职业者，不能自动套用于政府机关。",
+                "answer": "科学研究和技术服务业的 2025 工资仅是主业背景，本岗全国职业分位待核。实际报价拆算法定级、客户验收奖及固定薪。",
                 "id": "operations-research-analysts.faq.6",
                 "question": "中国工资是多少？",
                 "question_key": "career.faq.operations-research-analysts.6",
                 "source_refs": [
-                  "or-nbs"
+                  "or-nbs",
+                  "wave2-nbs-2025"
                 ]
               },
               {
-                "answer": "2025年美国年薪中位数为88,940美元；BLS预测就业从2025年113,100人至2035年126,600人，增长11.9%、净增13,500人。年均7,500个空缺含增长和替代需要，不是当前招聘、AI效果或个人录用概率。",
+                "answer": "美国区按对应职业、数据期和受雇范围看工资，预测另看职业组规模和空缺性质。",
                 "id": "operations-research-analysts.faq.7",
                 "question": "美国工资和前景？",
                 "question_key": "career.faq.operations-research-analysts.7",
@@ -13568,7 +13352,7 @@
                 ]
               },
               {
-                "answer": "用本页题定的A+B、2A、2B三种班次组合，比较20件需求下的容量、费用与未用容量，再将需求改为23件复核。记录目标、约束、失效条件和未建模限制，不设计未知路线或执行真实排程。",
+                "answer": "用没有真实雇员、订单和地址的纸面数据练队列与排班；待补证先记录，避免发布到真实现场。",
                 "id": "operations-research-analysts.faq.8",
                 "question": "如何安全探索？",
                 "question_key": "career.faq.operations-research-analysts.8",
@@ -13596,7 +13380,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -13938,28 +13723,24 @@
               },
               {
                 "details": [
-                  "本页编辑情景指数，三个限定信息产出等权，floor((50+75+75)/3+0.5)=67，不是代表职业全任务的实测比例。",
-                  "50档假设实质辅助，需较多问题澄清和修订；75档假设在完整给定输入与规则时，多数信息草稿可由工具形成并接受核对。档位是编辑判断假设，未做本职业效果测量。",
-                  "50/100：把业务方已确认的目标、容量、成本与服务要求整理为候选目标和约束清单。工具不替业务方决定价值取舍或补造限制；对应task_rows[0]。",
-                  "75/100：只针对本页完整题定的A/B整数班次问题，形成变量、容量约束和枚举代码草稿，须用参考算式及可行、不可行案例核对；不是任意真实优化模型的能力比例，对应task_rows[2]。",
-                  "75/100：只针对本页三案与20/23件需求，形成可行性、成本比较及说明草稿；逐数复算，不扩称未知路线或真实业务全局最优，对应task_rows[3]。"
+                  "旧版编辑记录。现行公开正文按可复核任务分析。"
                 ],
                 "evidence_type": "编辑模型估算方法",
                 "id": "source-fermatmind-ai-rubric",
                 "limitation": "67是预设情景档位的编辑汇总，尚未验证评分可靠性、职业代表性、实际节时或输出质量。O*NET提供任务背景，ILO提供暴露方法边界，均未验证本分数；真实数据、模型上线和方案采纳依实际机构的验证、访问和决策程序。",
-                "name": "FermatMind AI影响度估算方法 v1",
+                "name": "历史 AI 编辑评分登记",
                 "period": "估算规则v1日期2026-10-18；2026-11-08明确情景范围，未开展能力实验。",
                 "publisher": "FermatMind / 费马测试",
-                "scope": "运筹分析中三个选定信息产出的假设情景，未验证职业代表性。",
-                "url": "#career-ai-assessment-method"
+                "scope": "retired",
+                "url": null
               },
               {
                 "accessed_at": "2026-11-08",
                 "details": [
                   "编辑建议与外部职业事实分别标明。",
-                  "虚构案例或任务清单不认证胜任，也不授予实际运营权限。"
+                  "题设案例或任务清单不认证胜任，也不授予实际运营权限。"
                 ],
-                "evidence_type": "编辑综合及虚构教学示例",
+                "evidence_type": "编辑综合及题设教学示例",
                 "id": "or-editorial",
                 "limitation": "仅支持所述范围，不证明转岗资格、工具实测效果或经验证招聘标准。",
                 "market": "编辑说明",
@@ -14080,6 +13861,92 @@
                 "publisher": "O*NET OnLine",
                 "scope": "contextual",
                 "url": "https://www.onetonline.org/link/summary/17-2112.00"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "表2和表5分别覆盖城镇非私营与私营单位。统计到行业门类，含多种职业。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "wave2-nbs-2025",
+                "limitation": "表2和表5分别覆盖城镇非私营与私营单位。统计到行业门类，含多种职业。",
+                "market": "中国大陆",
+                "name": "国家统计局：2025年城镇单位就业人员年平均工资情况",
+                "period": "截至2026年11月28日",
+                "publisher": "国家统计局",
+                "scope": "表2和表5分别覆盖城镇非私营与私营单位。统计到行业门类，含多种职业。",
+                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "自报调查，不能据此推算任何中国职业的替代率。"
+                ],
+                "evidence_type": "primary_research",
+                "id": "wave2-metr-2026",
+                "limitation": "自报调查，不能据此推算任何中国职业的替代率。",
+                "market": "技术工作者调查样本",
+                "name": "METR：2026年初技术工作者 AI 使用调查",
+                "period": "截至2026年11月28日",
+                "publisher": "METR",
+                "scope": "自报调查，不能据此推算任何中国职业的替代率。",
+                "url": "https://metr.org/blog/2026-05-11-ai-usage-survey/"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "说明按班次、单人每日与偏好建立排班约束。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch4-ortools",
+                "market": "技术文档／应用方法",
+                "name": "Google｜OR-Tools 排班案例",
+                "period": "2026-11-28 查阅",
+                "publisher": "Google",
+                "scope": "说明按班次、单人每日与偏好建立排班约束。",
+                "url": "https://developers.google.com/optimization/scheduling/employee_scheduling"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "根据求解状态与 MIPGap 解读界和可行方案。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch4-gurobi",
+                "market": "技术文档／应用方法",
+                "name": "Gurobi｜参数手册",
+                "period": "2026-11-28 查阅",
+                "publisher": "Gurobi",
+                "scope": "根据求解状态与 MIPGap 解读界和可行方案。",
+                "url": "https://docs.gurobi.com/projects/optimizer/en/current/reference/parameters.html"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "代码辅助范围与组织使用边界。示例能力须用具体成果复核。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch4-copilot",
+                "market": "技术文档／应用方法",
+                "name": "GitHub｜Copilot 使用说明",
+                "period": "2026-11-28 查阅",
+                "publisher": "GitHub",
+                "scope": "代码辅助范围与组织使用边界。示例能力须用具体成果复核。",
+                "url": "https://docs.github.com/en/copilot"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "按任务分析暴露程度。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch4-ilo-occupation-exposure",
+                "market": "国际任务研究",
+                "name": "国际劳工组织｜生成式 AI 的职业任务暴露",
+                "period": "2025",
+                "publisher": "国际劳工组织",
+                "scope": "对职业任务暴露建模，不能推出本地实际替代比例。",
+                "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
               }
             ]
           },
@@ -14117,12 +13984,7 @@
     ],
     "components": {
       "adjacent_career_comparison_table": {
-        "conclusion": {
-          "$item": "operations-research-analysts.direction-comparison.adjacent-career-comparison-table.1",
-          "block": "direction-comparison",
-          "copy_key": "career.item.adjacent-career-comparison-table",
-          "type": "prose"
-        },
+        "conclusion": "把约束及排班验收单作为一份工作样本，看看你更喜欢执行、复核还是对接客户。",
         "evidence_links": [
           {
             "href": "https://www.onetonline.org/link/summary/15-2051.00",
@@ -14149,452 +14011,291 @@
             "label": "工业工程师：官方定义"
           }
         ],
-        "evidence_note": {
-          "$item": "operations-research-analysts.direction-comparison.adjacent-career-comparison-table.2",
+        "evidence_note": "职业任务参照海外档案，方向名称按项目里的职责归纳。",
+        "heading": {
+          "$item": "operations-research-analysts.display.adjacent_career_comparison_table.registered",
           "block": "direction-comparison",
           "copy_key": "career.item.adjacent-career-comparison-table",
           "type": "prose"
         },
-        "heading": "运筹分析师与相邻职业",
-        "intro": {
-          "$item": "operations-research-analysts.direction-comparison.adjacent-career-comparison-table.3",
-          "block": "direction-comparison",
-          "copy_key": "career.item.adjacent-career-comparison-table",
-          "type": "prose"
-        },
+        "intro": "从不同团队交的文件和复核责任看方向。",
         "rows": [
           {
-            "关键区别": {
-              "$item": "operations-research-analysts.direction-comparison.adjacent-career-comparison-table.4",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "更适合什么选择": {
-              "$item": "operations-research-analysts.direction-comparison.adjacent-career-comparison-table.5",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "核心工作与产出": "从结构化或非结构化数据提取、解释并报告信息，可用数据挖掘和机器学习。",
-            "职业方向": "数据科学家"
+            "关键区别": "员工可上线和班次覆盖要同时通过",
+            "更适合什么选择": "愿意逐条确认排班限制",
+            "核心工作与产出": "资格矩阵、排班交付及规则优先级",
+            "职业方向": "班表调度"
           },
           {
-            "关键区别": "统计工作可支持决策，应比较其数据收集与推断问题和运筹的方案求解，不划排他边界。",
-            "更适合什么选择": "若更关注研究设计、估计与不确定性，可考察统计任务。",
-            "核心工作与产出": "开发或应用统计方法收集、整理、解释数值数据。",
-            "职业方向": "统计学家"
+            "关键区别": "最短公里不一定最省时，限高、卸货和等待各自计入",
+            "更适合什么选择": "喜欢拿路线反馈修模型",
+            "核心工作与产出": "VRP、装车清单、送达时间窗",
+            "职业方向": "物流路径"
           },
           {
-            "关键区别": "管理分析也分析数据并协作实施，区别在项目问题和产物，不是是否做报表。",
-            "更适合什么选择": "若更关注访谈、流程评估和组织改进，可考察管理分析。",
-            "核心工作与产出": "研究组织与程序，提出系统、流程或组织改进建议。",
-            "职业方向": "管理分析师"
+            "关键区别": "高服务水平会占现金及仓位",
+            "更适合什么选择": "善于辨别品类需求不确定性",
+            "核心工作与产出": "再订货阈值、缺货成本和情景报告",
+            "职业方向": "库存计划"
           },
           {
-            "关键区别": "物流师也可重新设计物流流动，应比较持续协调与数学模型求解的侧重，实际任务可重叠。",
-            "更适合什么选择": "若更关注物料流动、客户和供应方协调，可考察物流任务。",
-            "核心工作与产出": "分析并协调采购、分配、交付等持续物流活动。",
-            "职业方向": "物流师"
-          },
-          {
-            "关键区别": "数学家既有理论也有应用工作，不能等同纯理论；应比较具体数学问题与运营方案产物。",
-            "更适合什么选择": "若更关注数学方法本身及跨领域应用，可考察数学家任务。",
-            "核心工作与产出": "研究数学基础或将数学方法应用于科学、管理等问题。",
-            "职业方向": "数学家"
-          },
-          {
-            "关键区别": "工业工程也使用优化与统计，应比较生产系统设计评价和运筹项目的具体对象，不由职名判断是否现场或实施。",
-            "更适合什么选择": "若更关注生产系统、人机因素和工程评价，可考察工业工程任务。",
-            "核心工作与产出": "设计、测试和评价含人员、质量、库存、物流与成本的生产系统。",
-            "职业方向": "工业工程师"
+            "关键区别": "模型不可行或超时须保留备用方案",
+            "更适合什么选择": "愿意做接口和复核边界",
+            "核心工作与产出": "离线求解记录、监测面板、回退排班",
+            "职业方向": "优化工程"
           }
         ],
-        "transition": "比较最终产出、训练与责任，再选目标职业。"
+        "transition": "选一个自己愿意反复修改的交付物。"
       },
       "ai_impact_table": {
         "action_rows": [
           {
-            "人群": {
-              "$item": "operations-research-analysts.ai-impact.ai-impact-table.1",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            },
-            "应对重点": {
-              "$item": "operations-research-analysts.ai-impact.ai-impact-table.2",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            }
+            "人群": "准备作品",
+            "应对重点": "逐个核硬约束的归属和跨日定义"
           },
           {
-            "人群": {
-              "$item": "operations-research-analysts.ai-impact.ai-impact-table.3",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            },
-            "应对重点": {
-              "$item": "operations-research-analysts.ai-impact.ai-impact-table.4",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            }
+            "人群": "接手任务",
+            "应对重点": "查求解状态、边界和最大允许时间"
           },
           {
-            "人群": {
-              "$item": "operations-research-analysts.ai-impact.ai-impact-table.5",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            },
-            "应对重点": {
-              "$item": "operations-research-analysts.ai-impact.ai-impact-table.6",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            }
-          },
-          {
-            "人群": {
-              "$item": "operations-research-analysts.ai-impact.ai-impact-table.7",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            },
-            "应对重点": {
-              "$item": "operations-research-analysts.ai-impact.ai-impact-table.8",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            }
+            "人群": "负责验收",
+            "应对重点": "让现场复核资格、工时和可执行性"
           }
         ],
-        "answer": "代码、数据核对与方案说明可作为工具试用对象。这里的67%是三项限定信息产出的编辑情景指数，按预设50/75/75等权计算，不是实际自动化、节时或失业比例。输入和规则须先明确，输出须用独立算式或测试核对；目标取舍、真实上线和方案采纳按组织程序负责。",
+        "answer": "Copilot 可起约束代码、求解日志摘要和测试表。硬规则来源、求解状态与运营回退由人核；缺工名单和带身份的排班不得进公共工具。",
         "authority_links": [
           {
-            "来源": "职业任务",
-            "类型": "官方职业资料",
-            "适用范围": "美国15-2031.00精确职业；不含AI替代率",
+            "来源": "O*NET 职业任务档案",
+            "类型": "政府职业资料",
+            "适用范围": "美国职业职责与工作活动的对照。",
             "链接": "https://www.onetonline.org/link/details/15-2031.00"
           },
           {
-            "来源": "工资就业",
-            "类型": "官方职业资料",
-            "适用范围": "美国15-2031.00精确职业；不含AI替代率",
-            "链接": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+            "来源": "NIST AI 600-1",
+            "类型": "风险框架",
+            "适用范围": "生成式 AI 可能给出貌似可信的错误；须用独立信息验收。",
+            "链接": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
           },
           {
-            "来源": "工作环境",
-            "类型": "官方职业资料",
-            "适用范围": "美国15-2031.00精确职业；不含AI替代率",
-            "链接": "https://www.onetonline.org/link/details/15-2031.00"
-          },
-          {
-            "来源": "资格",
-            "类型": "官方职业资料",
-            "适用范围": "美国15-2031.00精确职业；不含AI替代率",
-            "链接": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
-          },
-          {
-            "来源": "职业预测",
-            "类型": "官方职业资料",
-            "适用范围": "美国15-2031.00精确职业；不含AI替代率",
-            "链接": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
-          },
-          {
-            "来源": "技能任务",
-            "类型": "官方职业资料",
-            "适用范围": "美国15-2031.00精确职业；不含AI替代率",
-            "链接": "https://www.onetonline.org/link/details/15-2031.00"
-          },
-          {
-            "来源": "工作边界",
-            "类型": "官方职业资料",
-            "适用范围": "美国15-2031.00精确职业；不含AI替代率",
-            "链接": "https://www.onetonline.org/link/details/15-2031.00"
+            "来源": "国际劳工组织｜生成式 AI 职业暴露",
+            "类型": "职业暴露模型",
+            "适用范围": "按任务做职业暴露估计，不能作岗位实际替代比例。",
+            "链接": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
           }
         ],
-        "difference_intro": "下列为按任务拆分的编辑试用建议，辅助能力取决于输入、系统和核对方式，未测本职业实际效率或替代率。",
+        "difference_intro": "可以先让模型把已确定的规则抄成草稿，再拿小实例反证一人同刻被排两处的漏约束。",
         "difference_rows": [
           {
-            "AI主要改变": "将已确认需求整理成目标和约束候选清单。",
-            "仍由人负责": "向业务方确认何者是硬约束、何者可权衡，不让生成内容补造公平或服务要求。",
-            "方向": "问题定义"
+            "AI主要改变": "编覆盖和工时约束草案",
+            "仍由人负责": "逐个核硬约束的归属和跨日定义",
+            "方向": "建模"
           },
           {
-            "AI主要改变": "草拟数据字典、缺失值检查或单位核对代码。",
-            "仍由人负责": "回到数据来源核时间窗、单位、连接键和缺失机制，记录不能解决的问题。",
-            "方向": "数据核验"
+            "AI主要改变": "整理本轮搜索摘要",
+            "仍由人负责": "查求解状态、边界和最大允许时间",
+            "方向": "求解"
           },
           {
-            "AI主要改变": "为明确给定的小问题草拟变量、模型和求解代码。",
-            "仍由人负责": "核目标方向、变量取值、约束和结果可行性，用独立已知案例测试，不以代码能运行当模型正确。",
-            "方向": "模型构建"
+            "AI主要改变": "起经理汇报表",
+            "仍由人负责": "让现场复核资格、工时和可执行性",
+            "方向": "交付"
+          },
+          {
+            "AI主要改变": "记录变更与审核状态",
+            "仍由人负责": "拿签审证据核约束及排班验收单的输出版本",
+            "方向": "交付记录"
           }
         ],
-        "evidence_intro": "O*NET列15-2031.00任务；BLS就业表不测单项AI效果。",
+        "evidence_intro": "工具当前能力和交付判断来自不同证据。技术原件可从入行区打开。",
         "evidence_rows": [
           {
-            "使用限制": "描述职业任务，不测AI效果。",
-            "来源": "官方职业任务",
-            "研究对象": "运筹分析师",
-            "结论": "美国15-2031.00精确职业",
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "O*NET 职业任务档案",
+            "研究对象": "政府职业资料",
+            "结论": "美国职业职责与工作活动的对照。",
             "链接": "https://www.onetonline.org/link/details/15-2031.00"
           },
           {
-            "使用限制": "统计范围和期间须保留。",
-            "来源": "官方工资就业",
-            "研究对象": "运筹分析师",
-            "结论": "2025中位年薪88,940美元、2025—2035就业增长11.9%。",
-            "链接": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "NIST AI 600-1",
+            "研究对象": "风险框架",
+            "结论": "生成式 AI 可能给出貌似可信的错误；须用独立信息验收。",
+            "链接": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
           },
           {
-            "使用限制": "工作环境因机构而异。",
-            "来源": "任务与工作环境",
-            "研究对象": "运筹分析师",
-            "结论": "多在办公室与跨职能团队合作，围绕供应链、公共服务、金融或运营计划使用数据。",
-            "链接": "https://www.onetonline.org/link/details/15-2031.00"
-          },
-          {
-            "使用限制": "美国典型教育不等于中国法律要求或组织的数据、决策权限。",
-            "来源": "BLS职业展望手册：教育",
-            "研究对象": "运筹分析师",
-            "结论": "美国典型入职要求为至少本科，部分雇主要求或偏好硕士。",
-            "链接": "https://www.bls.gov/ooh/math/operations-research-analysts.htm"
-          },
-          {
-            "source_ref": "bls-2025-35-15-2031",
-            "使用限制": "年均空缺不等于十年净增、当前招聘、AI采用、个人岗位流失或中国需求。",
-            "来源": "BLS精确职业总体预测",
-            "研究对象": "美国15-2031；2025—2035年",
-            "结论": "总体增长11.9%，年均7500空缺含替补。",
-            "链接": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "国际劳工组织｜生成式 AI 职业暴露",
+            "研究对象": "职业暴露模型",
+            "结论": "按任务做职业暴露估计，不能作岗位实际替代比例。",
+            "链接": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
           }
         ],
-        "heading": "AI辅助：情景与验证",
+        "heading": {
+          "$item": "operations-research-analysts.display.ai_impact_table.registered",
+          "block": "ai-impact",
+          "copy_key": "career.item.ai-impact-table",
+          "type": "prose"
+        },
         "method_cards": [
           {
-            "含义": "建议试用针对限定信息产出；67%情景指数是预设，不是已验证工具表现或职业自动化比例。",
-            "概念": "任务辅助"
+            "含义": "Copilot 可起变量和数据检查草稿",
+            "概念": "候选草稿"
           },
           {
-            "含义": "须先核权限、可靠性、复核人和失败处理。",
-            "概念": "机构采用"
+            "含义": "漏掉同人两班或资格",
+            "概念": "出错信号"
           },
           {
-            "含义": "已有资料未给本职业实际替代比例，BLS总体就业预测不是AI因果估计，67%的编辑情景指数不能换算岗位数量。",
-            "概念": "就业影响"
+            "含义": "对同一班量逐项核成本和偏好",
+            "概念": "复核动作"
           }
         ],
         "questions": [
           {
-            "回答": "不能由本页给所有系统下统一结论。限定的代码或表格任务可设自动执行，真实模型须核输入、测试、适用范围及决策程序；自动执行不等于免除组织责任。",
-            "来源": "费马测试编辑核对建议，非统一操作规程",
-            "链接": "#career-ai-assessment-method",
-            "问题": "AI可独立操作吗？"
+            "回答": "不能。工具说明和任务暴露研究无法估算国内本岗已经替代多少人。",
+            "来源": "本页任务复核",
+            "链接": null,
+            "问题": "能按工具说明估计国内本岗的替代份额吗？"
           },
           {
-            "回答": "标记受影响输入与输出，回查来源、单位、时间窗和变换，修正后重算。是否停止实际运营由真实风险和程序决定，本页不授予停运权。",
-            "来源": "费马测试编辑核对建议，非统一操作规程",
-            "链接": "#career-ai-assessment-method",
-            "问题": "输入错误怎么办？"
+            "回答": "Copilot 可起变量和数据检查草稿。",
+            "来源": "工具原件及任务分析",
+            "链接": null,
+            "问题": "最早可以让工具做哪步？"
           },
           {
-            "回答": "先核组织允许的数据、工具、保留和访问条件，不把客户或个人明细上传到未经批准的系统；纸面练习只用题定虚构数据。",
-            "来源": "费马测试编辑核对建议，非统一操作规程",
-            "链接": "#career-ai-assessment-method",
-            "问题": "可上传真实数据吗？"
-          },
-          {
-            "回答": "检查目标、变量、约束、单位和数据版本，独立复算样例，并测试不可行和参数变化；能运行或格式完整不证明正确。",
-            "来源": "费马测试编辑核对建议，非统一操作规程",
-            "链接": "#career-ai-assessment-method",
-            "问题": "如何检查输出？"
-          },
-          {
-            "回答": "已有资料未给本职业实际替代比例，BLS总体就业预测不是AI因果估计，67%的编辑情景指数不能换算岗位数量。",
-            "来源": "ILO任务暴露方法，非本职业替代率",
-            "链接": "https://www.ilo.org/sites/default/files/2025-05/WP140_web.pdf",
-            "问题": "AI会替代多少岗位？"
-          },
-          {
-            "回答": "核实际项目的目标确认、数据提供、模型验证、部署和采纳分别由谁负责，工具输出不改变既有合同或组织分工。",
-            "来源": "费马测试编辑核对建议，非统一操作规程",
-            "链接": "#career-ai-assessment-method",
-            "问题": "谁承担结果责任？"
-          },
-          {
-            "回答": "关键数据无法核实、模型不可行、约束或目标存在争议、结果超出验证范围时，记录问题并交实际责任人决定下一步。",
-            "来源": "费马测试编辑核对建议，非统一操作规程",
-            "链接": "#career-ai-assessment-method",
-            "问题": "何时升级？"
+            "回答": "漏掉同人两班或资格时要先暂停，先用手算反例和实际班表核。",
+            "来源": "入行区交付边界",
+            "链接": null,
+            "问题": "什么情况下先暂停？"
           }
         ],
-        "responsibility_intro": "只用虚构样本试工具，真实业务核数据权限、模型验证、可复现性与公平性。",
+        "responsibility_intro": "核规则来源、试算业务代价、在求解超时或数据晚到时保留人工班表。签字人确认哪些例外可放行。",
         "responsibility_steps": [
           {
-            "步骤": "明确决策与输入",
-            "说明": "与业务方确认目标、约束和可用输入。"
+            "步骤": "检查输入",
+            "说明": "先用手算反例和实际班表核"
           },
           {
-            "步骤": "核数据与版本",
-            "说明": "核单位、来源、时间窗、缺值和输入版本。"
+            "步骤": "验收产出",
+            "说明": "对同一班量逐项核成本和偏好"
           },
           {
-            "步骤": "独立复算与反例测试",
-            "说明": "复算样例，测试不可行和反例情景。"
+            "步骤": "决定交付",
+            "说明": "冻结输入版本，由现场主管核后再下发"
           },
           {
-            "步骤": "核适用范围与异常",
-            "说明": "记录验证范围、变化条件和未解决异常。"
-          },
-          {
-            "步骤": "确认实际责任人",
-            "说明": "确认数据、模型发布和真实方案采纳分别由谁负责。"
+            "步骤": "追踪版本",
+            "说明": "拿签审证据核约束及排班验收单的输出版本"
           }
         ],
         "risk_rows": [
           {
-            "为什么重要": "方案在现实中不可接受。",
-            "控制方式": "与业务方复核目标和限制。",
-            "风险": "目标错设"
+            "为什么重要": "漏掉同人两班或资格",
+            "控制方式": "先用手算反例和实际班表核",
+            "风险": "假可行"
           },
           {
-            "为什么重要": "模型输出误导决策。",
-            "控制方式": "做质量检查和敏感性分析。",
-            "风险": "数据偏差"
+            "为什么重要": "把达标项当成目标降幅",
+            "控制方式": "对同一班量逐项核成本和偏好",
+            "风险": "乱读改善"
           },
           {
-            "为什么重要": "方案不可执行。",
-            "控制方式": "让执行方审模型。",
-            "风险": "约束遗漏"
-          },
-          {
-            "为什么重要": "方案可能在新条件下不可行或成本失真。",
-            "控制方式": "保留输入版本和基准结果，测试需求与容量变化，标明失效条件及未建模限制。",
-            "风险": "情景与参数失配"
-          },
-          {
-            "为什么重要": "管理者误用结果。",
-            "控制方式": "记录假设和边际影响。",
-            "风险": "黑箱解释"
+            "为什么重要": "人员名单和资格刚有变化",
+            "控制方式": "冻结输入版本，由现场主管核后再下发",
+            "风险": "将旧数据投产"
           }
         ],
         "task_rows": [
           {
-            "人的控制点": "向业务方确认何者是硬约束、何者可权衡，不让生成内容补造公平或服务要求。",
-            "任务": "与利益相关方确认目标、约束和评价指标。",
-            "工作方向": "问题定义",
-            "当前变化": "将已确认需求整理成目标和约束候选清单。"
+            "人的控制点": "逐个核「硬约束」的归属和跨日定义",
+            "任务": "编覆盖和工时约束草案",
+            "工作方向": "建模",
+            "当前变化": "Copilot 可起变量和数据检查草稿"
           },
           {
-            "人的控制点": "回到数据来源核时间窗、单位、连接键和缺失机制，记录不能解决的问题。",
-            "任务": "收集运营数据并查缺失、偏差和时间口径。",
-            "工作方向": "数据核验",
-            "当前变化": "草拟数据字典、缺失值检查或单位核对代码。"
+            "人的控制点": "查求解状态、边界和最大允许时间",
+            "任务": "整理本轮搜索摘要",
+            "工作方向": "求解",
+            "当前变化": "工具可归纳状态与时限"
           },
           {
-            "人的控制点": "核目标方向、变量取值、约束和结果可行性，用独立已知案例测试，不以代码能运行当模型正确。",
-            "任务": "建立优化、预测或仿真模型。",
-            "工作方向": "模型构建",
-            "当前变化": "为明确给定的小问题草拟变量、模型和求解代码。"
+            "人的控制点": "让现场复核资格、工时和可执行性",
+            "任务": "起经理汇报表",
+            "工作方向": "交付",
+            "当前变化": "模型可把版本差异写成清单"
           },
           {
-            "人的控制点": "逐项复算容量成本，区分给定候选中最优、模型最优与真实业务可用。",
-            "任务": "比较成本、时间、资源与服务水平的取舍。",
-            "工作方向": "情景求解",
-            "当前变化": "按题定参数生成候选方案比较表及摘要。"
-          },
-          {
-            "人的控制点": "核变化范围及业务含义，识别不可行、方案切换及未建模限制。",
-            "任务": "改变需求或约束，检查方案稳健性。",
-            "工作方向": "敏感性测试",
-            "当前变化": "草拟需求或成本变化情景并批量重算。"
-          },
-          {
-            "人的控制点": "回查数字、假设和不确定性是否保留，不把可能性或条件改成承诺。",
-            "任务": "向决策者解释假设、限制和备选方案。",
-            "工作方向": "结果沟通",
-            "当前变化": "起草面向非技术读者的图表说明和方案摘要。"
-          },
-          {
-            "人的控制点": "核数据是否可比及哪些假设已改变，模型变更和实际执行按真实批准与回退程序。",
-            "任务": "跟踪实际结果并更新模型与参数。",
-            "工作方向": "部署复盘",
-            "当前变化": "整理预测与实际结果的差异、版本和更新建议。"
+            "人的控制点": "拿签审证据核约束及排班验收单的输出版本",
+            "任务": "记录变更与审核状态",
+            "工作方向": "交付记录",
+            "当前变化": "工具可整理版本与备注草稿"
           }
         ],
-        "transition": "转相邻岗位需补目标职业训练和资格。"
+        "transition": "如果要比较一道实际工序，先留一版可追溯的约束及排班验收单。"
       },
       "breadcrumb": {
         "label": "运筹分析师",
         "slug": "operations-research-analysts"
       },
       "career_path_block": {
-        "boundary": {
-          "$item": "operations-research-analysts.path.recruitment-signals.2",
-          "block": "path",
-          "copy_key": "career.item.recruitment-signals",
-          "type": "prose"
-        },
+        "boundary": "用题设和公开资料练习。雇主筛选、作品授权与对外交付按实际项目分别核对。",
         "competence_ladder": [
           {
-            "description": {
-              "$item": "operations-research-analysts.path.career-path-block.9",
-              "block": "path",
-              "copy_key": "career.item.career-path-block",
-              "type": "prose"
-            },
-            "stage": "识别问题"
+            "description": "资格矩阵、排班交付及规则优先级",
+            "stage": "理解交付物"
           },
           {
-            "description": "复现小模型，记录核对和修改。",
-            "stage": "受监督复现"
+            "description": "给两班找一份可上线排班",
+            "stage": "做一件可复核作品"
           },
           {
-            "description": "按项目分工维护界定的模型模块、测试及已知限制。",
-            "stage": "承担界定任务"
+            "description": "最短公里不一定最省时，限高、卸货和等待各自计入",
+            "stage": "参与跨方评审"
           },
           {
-            "description": "交清假设、变化条件及下一责任人仍须核实的事项。",
-            "stage": "复核交接"
+            "description": "离线求解记录、监测面板、回退排班",
+            "stage": "承担完整交付"
           }
         ],
-        "direct_answer": "BLS描述美国典型入职要求为至少本科，部分雇主要求或偏好硕士；数学、编程和行业知识仍须实践积累。应核具体岗位，不把课程或学历当作数据访问、发布或方案批准权。",
-        "entry_heading": "先探索任务，再积累学习反馈",
-        "heading": "学习路径与任职条件核对",
+        "direct_answer": "带一份约束字典和 3 个可手算的小例投岗位。按同一数据比较旧方案与模型方案，再解释哪些节省会被夜间班次或履约缺口抵消。",
+        "entry_heading": "先做一次纸面验收",
+        "heading": {
+          "$item": "operations-research-analysts.display.career_path_block.registered",
+          "block": "path",
+          "copy_key": "career.item.career-path-block",
+          "type": "prose"
+        },
         "locale_requirements": {
-          "credential_boundary": "课程或兴趣分数不自动授独立工作权限。",
-          "jurisdiction": "美国15-2031.00与中国岗位资格分别核。",
-          "summary": "BLS描述美国典型入职要求为至少本科，部分雇主要求或偏好硕士；数学、编程和行业知识仍须实践积累。应核具体岗位，不把课程或学历当作数据访问、发布或方案批准权。"
+          "credential_boundary": "学历、岗位授权和作品能力分开看。",
+          "jurisdiction": "中国大陆岗位。",
+          "summary": "一页约束及排班验收单足以开始，保留修改记录。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": "https://www.bls.gov/ooh/math/operations-research-analysts.htm",
-            "id": "bls",
-            "label": "BLS典型教育与工作要求",
-            "scope": "仅为美国典型准备，中国岗位与组织责任另核。"
+            "href": "https://developers.google.com/optimization/scheduling/employee_scheduling",
+            "id": "b4-ortools",
+            "label": "Google｜OR-Tools 排班案例",
+            "scope": "纸面工单参考原件"
+          },
+          {
+            "href": "https://docs.gurobi.com/projects/optimizer/en/current/reference/parameters.html",
+            "id": "b4-gurobi",
+            "label": "Gurobi｜参数手册",
+            "scope": "根据求解状态与 MIPGap 解读界和可行方案。"
+          },
+          {
+            "href": "https://docs.github.com/en/copilot",
+            "id": "b4-copilot",
+            "label": "GitHub｜Copilot 使用说明",
+            "scope": "代码辅助范围与组织使用边界。示例能力须用具体成果复核。"
           },
           {
             "href": "https://www.onetonline.org/link/details/15-2031.00",
-            "id": "nasa",
-            "label": "职业任务",
-            "scope": "美国15-2031.00精确职业"
-          },
-          {
-            "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
-            "id": "onet-training",
-            "label": "职业预测",
-            "scope": "美国15-2031.00精确职业"
-          },
-          {
-            "href": "https://www.onetonline.org/link/details/15-2031.00",
-            "id": "faa",
-            "label": "工作活动",
-            "scope": "美国15-2031.00精确职业"
+            "id": "b4-role-evidence",
+            "label": "O*NET｜职业任务与工作环境",
+            "scope": "用于核对本岗日常工作与环境。"
           }
         ],
         "tracks": [
@@ -14602,103 +14303,103 @@
             "id": "office-support",
             "stages": [
               {
-                "credentials": "核目标岗位的数学与业务基础要求",
-                "next_moves": "请业务方指出遗漏目标",
-                "readiness_evidence": "一页问题陈述与待访谈清单",
-                "responsibility": "辨认谁作决定、要比较什么及目标冲突",
-                "role": "理解问题"
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "资格矩阵、排班交付及规则优先级",
+                "role": "理解交付物"
               },
               {
-                "credentials": "数据和访谈访问依实际许可",
-                "next_moves": "与执行方核可行条件",
-                "readiness_evidence": "带来源的目标与约束清单及修订记录",
-                "responsibility": "区分硬约束、可权衡目标与尚未证实假设",
-                "role": "受监督澄清"
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "员工可上线和班次覆盖要同时通过",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": "任务承担不等于方案批准权",
-                "next_moves": "检查模型是否仍对应原决策",
-                "readiness_evidence": "经团队复核的问题定义与变更说明",
-                "responsibility": "维护约定范围，记录需求变更及影响",
-                "role": "承担已界定任务"
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "愿意逐条确认排班限制",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": "复杂项目所需行业训练另核",
-                "next_moves": "向实际决策者交清取舍和限制",
-                "readiness_evidence": "目标权衡说明、备选方案及未决事项",
-                "responsibility": "比较多个利益相关方目标并说明未解决冲突",
-                "role": "复核复杂取舍"
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责班表调度交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": "问题定义"
+            "title": "班表调度"
           },
           {
             "id": "supplier-cost",
             "stages": [
               {
-                "credentials": "学习相关数学与基础编程",
-                "next_moves": "解释每条约束为何存在",
-                "readiness_evidence": "本页班次模型与手算表",
-                "responsibility": "标明变量、单位、目标和约束",
-                "role": "读懂小模型"
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "VRP、装车清单、送达时间窗",
+                "role": "理解交付物"
               },
               {
-                "credentials": "核工具和数据使用条件",
-                "next_moves": "增加不可行或边界案例",
-                "readiness_evidence": "代码、输入、预期结果及错误修订",
-                "responsibility": "在获准环境复现模型并测试反例",
-                "role": "复现与测试"
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "最短公里不一定最省时，限高、卸货和等待各自计入",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": "模型发布遵守项目审查程序",
-                "next_moves": "请同伴独立核变量和约束",
-                "readiness_evidence": "可复现模型、测试及已知限制",
-                "responsibility": "将已确认业务规则转成模型并记录求解设置",
-                "role": "承担模型模块"
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "喜欢拿路线反馈修模型",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": "复杂方法训练按职责另核",
-                "next_moves": "跟踪实施反馈并提出更新建议",
-                "readiness_evidence": "模型比较、版本和交接文档",
-                "responsibility": "检查替代建模方法、数值结果及适用范围",
-                "role": "复核与交接"
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责物流路径交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": "模型构建"
+            "title": "物流路径"
           },
           {
             "id": "records-information",
             "stages": [
               {
-                "credentials": "理解单位和基本模型",
-                "next_moves": "选择一个有意义的变化情景",
-                "readiness_evidence": "输入表与变化理由",
-                "responsibility": "列需求、成本、容量等可能变化输入",
-                "role": "识别变化"
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "再订货阈值、缺货成本和情景报告",
+                "role": "理解交付物"
               },
               {
-                "credentials": "参数范围须有题定或业务依据",
-                "next_moves": "解释方案何时失效",
-                "readiness_evidence": "基准与变化结果、可行性和费用差异",
-                "responsibility": "一次改变指定参数并保留基准",
-                "role": "受监督重算"
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "高服务水平会占现金及仓位",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": "不把压力情景当预测概率",
-                "next_moves": "请执行方核变化是否现实",
-                "readiness_evidence": "情景矩阵、失效条件及未建模限制",
-                "responsibility": "核多个变化组合，区分不可行和较贵方案",
-                "role": "组织情景比较"
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "善于辨别品类需求不确定性",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": "实际监控和变更权限另核",
-                "next_moves": "与责任人约定复核方式",
-                "readiness_evidence": "决策说明、重评触发条件及未决问题",
-                "responsibility": "说明推荐对哪些假设敏感、何时需要重评",
-                "role": "交付决策边界"
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责库存计划交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": "敏感性测试"
+            "title": "库存计划"
           }
         ]
       },
@@ -14707,159 +14408,46 @@
         "heading": "运筹分析师：任务、能力与资格",
         "items": [
           {
-            "answer": {
-              "$item": "operations-research-analysts.profile.definition-block.1",
-              "block": "profile",
-              "copy_key": "career.item.definition-block",
-              "type": "prose"
-            },
+            "answer": "先交约束字典和可执行班表，注明资格、硬规则和未满足的偏好，再由现场责任人签验收单。",
             "key": "qa3",
-            "question": "每天做什么？",
+            "question": "每天要交什么？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "工作场景与流程",
-                  "secondary_value": {
-                    "$item": "operations-research-analysts.profile.work-context-block.3",
-                    "block": "profile",
-                    "copy_key": "career.item.work-context-block",
-                    "type": "prose"
-                  },
-                  "value": {
-                    "$item": "operations-research-analysts.profile.career-quick-answers-block.4",
-                    "block": "profile",
-                    "copy_key": "career.item.career-quick-answers-block",
-                    "type": "prose"
-                  }
-                },
-                {
-                  "alternate_value": null,
-                  "label": "工具与职责边界",
-                  "secondary_value": {
-                    "$item": "operations-research-analysts.profile.onet-structured-fields-block.5",
-                    "block": "profile",
-                    "copy_key": "career.item.onet-structured-fields-block",
-                    "type": "prose"
-                  },
-                  "value": {
-                    "$item": "operations-research-analysts.profile.work-context-block.6",
-                    "block": "profile",
-                    "copy_key": "career.item.definition-block",
-                    "type": "prose"
-                  }
-                },
-                {
-                  "alternate_value": null,
-                  "label": "可检查的分析产物",
+                  "label": "交付物",
                   "secondary_value": null,
-                  "value": {
-                    "$item": "operations-research-analysts.profile.career-quick-answers-block.7",
-                    "block": "profile",
-                    "copy_key": "career.item.definition-block",
-                    "type": "prose"
-                  }
+                  "value": "资格矩阵、排班交付及规则优先级"
                 }
               ]
             }
           },
           {
-            "answer": {
-              "$item": "operations-research-analysts.profile.definition-block.8",
-              "block": "profile",
-              "copy_key": "career.item.definition-block",
-              "type": "prose"
-            },
+            "answer": "把绩效和保证合同款分开，查款项触发日期。",
             "key": "qa2",
-            "question": "需要哪些能力？",
+            "question": "怎样核一份录用报价？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "问题定义",
-                  "secondary_value": "向业务方确认何者是硬约束、何者可权衡，不让生成内容补造公平或服务要求。",
-                  "value": "与利益相关方确认目标、约束和评价指标。"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "数据核验",
-                  "secondary_value": "回到数据来源核时间窗、单位、连接键和缺失机制，记录不能解决的问题。",
-                  "value": "收集运营数据并查缺失、偏差和时间口径。"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "模型构建",
-                  "secondary_value": "核目标方向、变量取值、约束和结果可行性，用独立已知案例测试，不以代码能运行当模型正确。",
-                  "value": "建立优化、预测或仿真模型。"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "情景求解",
-                  "secondary_value": "逐项复算容量成本，区分给定候选中最优、模型最优与真实业务可用。",
-                  "value": "比较成本、时间、资源与服务水平的取舍。"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "敏感性测试",
-                  "secondary_value": "核变化范围及业务含义，识别不可行、方案切换及未建模限制。",
-                  "value": "改变需求或约束，检查方案稳健性。"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "结果沟通",
-                  "secondary_value": "回查数字、假设和不确定性是否保留，不把可能性或条件改成承诺。",
-                  "value": "向决策者解释假设、限制和备选方案。"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "部署复盘",
-                  "secondary_value": "核数据是否可比及哪些假设已改变，模型变更和实际执行按真实批准与回退程序。",
-                  "value": "跟踪实际结果并更新模型与参数。"
+                  "label": "定级证据",
+                  "secondary_value": null,
+                  "value": "本人贡献、复核和交件记录"
                 }
               ]
             }
           },
           {
-            "answer": "BLS描述美国典型入职要求为至少本科，部分雇主要求或偏好硕士；相关数学与编程准备重要，具体岗位要求有别。",
+            "answer": "选一件小作品，把第一次未通过的原因写清。",
             "key": "qa1",
-            "question": "怎样入行？",
+            "question": "用什么看看能否继续？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "基础教育",
-                  "secondary_value": "核招聘",
-                  "value": "BLS描述美国典型入职要求为至少本科，部分雇主要求或偏好硕士；相关数学与编程准备重要，具体岗位要求有别。"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "技能训练",
-                  "secondary_value": "核岗位",
-                  "value": "从代数、概率、统计及编程出发，用小模型练变量、单位、约束与测试；具体软件按岗位核。"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "受监督实践",
-                  "secondary_value": "核反馈",
-                  "value": "在获准数据和环境下复现已有模型，记录错误、反馈及修改；纸面样例不替代实习或正式项目。"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "职业资格",
-                  "secondary_value": "核地区",
-                  "value": "未核得中国全部岗位的统一个人许可要求；核具体职位、法域及可能适用的行业条件，不由学历推出许可。"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "机构授权",
-                  "secondary_value": "核实际责任分工",
-                  "value": "向雇主确认数据访问、模型上线、排程执行及方案批准分别由谁负责；不设全行业统一有效期。"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "中国岗位",
-                  "secondary_value": "核本地规则",
-                  "value": "中国职位需按实际任务、行业、地点和招聘要求比较；美国典型学历不是中国统一准入。"
+                  "label": "可保存的记录",
+                  "secondary_value": null,
+                  "value": "约束及排班验收单"
                 }
               ]
             }
@@ -14868,119 +14456,93 @@
         "schema_version": "career.quick_answers.v1"
       },
       "career_risk_cards": {
-        "boundary": {
-          "$item": "operations-research-analysts.risk.career-risk-cards.1",
-          "block": "risk",
-          "copy_key": "career.item.career-risk-cards",
-          "type": "prose"
-        },
+        "boundary": "超出当前权限的变更交给责任人确认。",
         "context_links": [
           {
             "href": "#career-visual-group-market-signals",
             "label": "#career-visual-group-market-signals"
           }
         ],
-        "direct_answer": {
-          "$item": "operations-research-analysts.risk.career-risk-cards.2",
+        "direct_answer": "漏掉同人两班或资格。",
+        "evidence_scope": "依据可见交付和复核记录判断风险。",
+        "heading": {
+          "$item": "operations-research-analysts.display.career_risk_cards.registered",
           "block": "risk",
           "copy_key": "career.item.career-risk-cards",
           "type": "prose"
         },
-        "evidence_scope": {
-          "$item": "operations-research-analysts.risk.career-risk-cards.3",
-          "block": "risk",
-          "copy_key": "career.item.career-risk-cards",
-          "type": "prose"
-        },
-        "heading": "运筹分析师的主要风险",
         "risks": [
           {
-            "affected_roles": "分析师、目标设定者及受资源配置影响的团队。",
-            "consequence": "遗漏服务或公平目标，可能使方案无法被接受或使受影响群体受损。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "漏掉同人两班或资格",
             "evidence_refs": [
               "or-details",
               "or-editorial"
             ],
             "id": "cost-change",
-            "mitigation": {
-              "$join": [
-                "与业务方复核目标和限制。",
-                {
-                  "$item": "operations-research-analysts.risk.career-risk-cards.5",
-                  "block": "risk",
-                  "copy_key": "career.item.career-risk-cards",
-                  "type": "prose"
-                }
-              ],
-              "separator": "\n"
-            },
-            "scenario": "只优化单一成本而漏服务或公平约束。",
-            "title": "目标错设"
+            "mitigation": "先用手算反例和实际班表核",
+            "scenario": "假可行发生时",
+            "title": "假可行"
           },
           {
-            "affected_roles": "分析师、数据提供者及使用模型的决策者。",
-            "consequence": "可能让估计与方案偏离真实需求。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "把达标项当成目标降幅",
             "evidence_refs": [
               "or-details",
               "or-editorial"
             ],
             "id": "record-version",
-            "mitigation": "做质量检查和敏感性分析。",
-            "scenario": "样本过时或缺失。",
-            "title": "数据偏差"
+            "mitigation": "对同一班量逐项核成本和偏好",
+            "scenario": "乱读改善发生时",
+            "title": "乱读改善"
           },
           {
-            "affected_roles": "分析师、业务执行方及决策者。",
-            "consequence": "可能得到违反产能或业务条件的不可执行方案。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "人员名单和资格刚有变化",
             "evidence_refs": [
               "or-details",
               "or-editorial"
             ],
             "id": "personal-data",
-            "mitigation": "让执行方审模型。",
-            "scenario": "未计产能、法规或人工规则。",
-            "title": "约束遗漏"
+            "mitigation": "冻结输入版本，由现场主管核后再下发",
+            "scenario": "将旧数据投产发生时",
+            "title": "将旧数据投产"
           },
           {
-            "affected_roles": "模型开发者、运营团队及方案使用者。",
-            "consequence": "方案可能在新条件下不可行或成本失真。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "版本变化传不到下游",
             "evidence_refs": [
               "or-details",
               "or-editorial"
             ],
             "id": "technical-boundary",
-            "mitigation": "保留输入版本和基准结果，测试需求与容量变化，标明失效条件及未建模限制。",
-            "scenario": {
-              "$item": "operations-research-analysts.risk.career-risk-cards.4",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            },
-            "title": "情景与参数失配"
+            "mitigation": "对照交件包、审签与最新版",
+            "scenario": "工序交接发生时",
+            "title": "工序交接"
           },
           {
-            "affected_roles": "分析师、管理者及执行方案的团队。",
-            "consequence": "可能误解模型条件或将结果用于超范围决策。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "修改工时或权限超过约定",
             "evidence_refs": [
               "or-details",
               "or-editorial"
             ],
             "id": "single-coverage",
-            "mitigation": "记录假设和边际影响。",
-            "scenario": "不能说明方案为何改变。",
-            "title": "黑箱解释"
+            "mitigation": "先计改动范围后找负责人批准",
+            "scenario": "范围追加发生时",
+            "title": "范围追加"
           },
           {
-            "affected_roles": "分析师、客户、数据主体和数据管理员。",
-            "consequence": "可能暴露受限明细并违反适用合同或数据规则。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "只能展示草稿，无法复核实际结果",
             "evidence_refs": [
               "or-details",
               "or-editorial"
             ],
             "id": "delivery-acceptance",
-            "mitigation": "用获准环境与脱敏样本。",
-            "scenario": "客户或运营明细被上传。",
-            "title": "数据泄露"
+            "mitigation": "补原始记录才继续交付",
+            "scenario": "证据缺口发生时",
+            "title": "证据缺口"
           }
         ],
         "schema_version": "career.work_risk.v1",
@@ -14989,47 +14551,48 @@
             "href": "https://www.onetonline.org/link/details/15-2031.00",
             "id": "onet",
             "label": "任务",
-            "scope": "O*NET支持15-2031任务、模型验证与沟通背景；BLS仅工资、预测与典型学历。风险为编辑提示，非数据法条或发生频率。"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": "https://www.bls.gov/ooh/math/operations-research-analysts.htm",
             "id": "bls",
             "label": "BLS典型教育",
-            "scope": "美国典型教育，不证明数据访问、批准权或统一风险规程。"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": "https://www.onetonline.org/link/details/15-2031.00",
             "id": "facilities",
             "label": "工作环境",
-            "scope": "O*NET支持15-2031任务、模型验证与沟通背景；BLS仅工资、预测与典型学历。风险为编辑提示，非数据法条或发生频率。"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
             "id": "privacy",
             "label": "就业资料",
-            "scope": "O*NET支持15-2031任务、模型验证与沟通背景；BLS仅工资、预测与典型学历。风险为编辑提示，非数据法条或发生频率。"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": "https://www.onetonline.org/link/details/15-2031.00",
             "id": "onet",
             "label": "职业活动",
-            "scope": "O*NET支持15-2031任务、模型验证与沟通背景；BLS仅工资、预测与典型学历。风险为编辑提示，非数据法条或发生频率。"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": "https://www.onetonline.org/link/details/15-2031.00",
             "id": "or-details",
             "label": "O*NET任务与模型验证",
-            "scope": "仅为职业任务背景，场景是编辑示例，不是官方操作程序。"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": null,
             "id": "or-editorial",
             "label": "本页编辑风险示例",
-            "scope": "明确标示的编辑问题，不是外部实证、法律或发生率。"
+            "scope": "任务、风险或工作制度对照。"
           }
         ]
       },
       "career_snapshot_primary_locale": {
+        "callout": "比待遇时先锁劳动合同主体，再算保证收入、变量和兑现日期。",
         "salary": {
           "bls_table": [
             {
@@ -15058,90 +14621,76 @@
               "说明": "该行业内相应专业技术宽岗位子群，不是全部运筹分析师或政府机关；不含个体工商户和自由职业者。"
             }
           ],
-          "china_ai_row": {
-            "$item": "operations-research-analysts.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "operations-research-analysts.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
+          "china_ai_row": "工具能否提速由作品验收；实际报价由岗位职责和报酬条款决定。",
+          "china_class_row": "所属行业按用人单位主业归类",
           "china_edu_table": [
             {
-              "学历段": "本科基础",
-              "岗位方向": "数学与统计",
-              "说明": "核岗位要求。"
+              "学历段": "按招聘要求",
+              "岗位方向": "班表调度",
+              "说明": "资格矩阵、排班交付及规则优先级"
             },
             {
-              "学历段": "编程训练",
-              "岗位方向": "Python、SQL和优化",
-              "说明": "做可复现样本。"
+              "学历段": "按招聘要求",
+              "岗位方向": "物流路径",
+              "说明": "VRP、装车清单、送达时间窗"
             },
             {
-              "学历段": "行业实践",
-              "岗位方向": "业务约束与数据",
-              "说明": "与执行方核。"
+              "学历段": "按招聘要求",
+              "岗位方向": "库存计划",
+              "说明": "再订货阈值、缺货成本和情景报告"
             },
             {
-              "学历段": "进阶研究",
-              "岗位方向": "仿真和高级优化",
-              "说明": "按职责。"
+              "学历段": "按招聘要求",
+              "岗位方向": "优化工程",
+              "说明": "离线求解记录、监测面板、回退排班"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "物流供应链",
-              "需求": "路径、库存和排程。"
+              "行业": "科学研究和技术服务业",
+              "需求": "受雇行业参照，依单位实际登记的主业核对。"
             },
             {
-              "行业": "制造运营",
-              "需求": "产能与生产计划。"
+              "行业": "按项目结算",
+              "需求": "把制作、修改和验收分别计入报价。"
             },
             {
-              "行业": "公共服务",
-              "需求": "资源与服务配置。"
+              "行业": "绩效与其他收入",
+              "需求": "按合同逐项核兑现条件。"
             }
           ],
-          "china_intl": "O*NET美国职业任务｜https://www.onetonline.org/link/details/15-2031.00",
-          "china_name_row": "中国工资：专业技术宽岗位参考",
-          "china_open": "中国岗位与美国15-2031.00不一一映射。",
-          "china_open_note": "核地区、雇主、资格、工时与福利。",
-          "china_ref": "2025年城镇单位就业人员年平均工资情况｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
-          "china_salary_note": "2025年规模以上企业专业技术人员税前年平均155491元，其中科学研究和技术服务业该岗位均值172877元。统计包含多种专业职业；本页将其作为宽岗位及特定行业背景，不是运筹分析师样本、中位数、起薪或个人收入区间，不覆盖个体工商户和自由职业者，不能自动套用于政府机关。",
+          "china_intl": "美国区另列当地统计口径和数据期。",
+          "china_name_row": "大陆录用报价",
+          "china_open": "问清公司把你定为算法岗、计划岗还是实施顾问：前者常看求解规模和长期效果，后两者更多承担经营执行或客户交付。",
+          "china_open_note": "核底薪、绩效基数、客户验收奖和驻场周期。展示一项在同一订单窗口下的成本变化，并写清缺货率和班表稽核，避免把转移给现场的成本计成节省。",
+          "china_ref": "国家统计局表2、表5｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "china_salary_note": "2025 年我国科学研究和技术服务业城镇非私营／私营单位税前年均 182,064／83,560 元。本岗全国工资分布待核。",
           "china_salary_table": [
             {
-              "城市/区间": "中国数据状态",
-              "月薪参考": {
-                "$item": "operations-research-analysts.china-salary.career-snapshot-primary-locale.1",
-                "block": "china-salary",
-                "copy_key": "career.item.career-snapshot-primary-locale",
-                "type": "prose"
+              "城市/区间": "城镇非私营单位行业均值",
+              "年工资参照（行业/岗位大类）": {
+                "$fact": "wave2-nbs-public-2025",
+                "field": "display_value"
               }
             },
             {
-              "城市/区间": "公开来源覆盖",
-              "月薪参考": "不足以支持该职业的精确工资"
+              "城市/区间": "城镇私营单位行业均值",
+              "年工资参照（行业/岗位大类）": {
+                "$fact": "wave2-nbs-private-2025",
+                "field": "display_value"
+              }
             },
             {
-              "城市/区间": "使用边界",
-              "月薪参考": "不得用其他职业或泛岗位数字替代"
+              "城市/区间": "全国职业级工资",
+              "年工资参照（行业/岗位大类）": "缺统一可比的职业分位表"
             }
           ],
-          "china_soc_row": {
-            "$item": "operations-research-analysts.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": "2025年城镇单位就业人员年平均工资情况｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "china_soc_row": "全国职业分位待核",
+          "sources_note": "行业均值包括各类从业人员。稿费、项目收入及特定录用报价需单独取证。",
           "ui": {
-            "ai_heading": "工具与责任边界",
-            "driver_heading": "影响因素",
-            "official_heading": "中国工资数据状态",
+            "ai_heading": "任务变化与接单判断",
+            "driver_heading": "报价与定级要拿什么证据",
+            "official_heading": "大陆行业工资参照",
             "scenario_caption": "不以不可得的精确数字替代证据。",
             "scenario_heading": "场景化判断",
             "scenario_interpretation_label": "说明",
@@ -15158,42 +14707,42 @@
           {
             "指标": "薪资第10百分位",
             "数值": "$57,060",
-            "说明": "2025美国15-2031精确工资分位，非起薪或个人报价。"
+            "说明": "该行用于读受雇者工资分布。"
           },
           {
             "指标": "薪资第25百分位",
             "数值": "$68,360",
-            "说明": "2025美国15-2031精确工资分位，非起薪或个人报价。"
+            "说明": "低端分位是观察值。"
           },
           {
             "指标": "薪资中位数",
             "数值": "$88,940",
-            "说明": "2025美国15-2031精确工资分位，非起薪或个人报价。"
+            "说明": "分位来自当期发布。"
           },
           {
             "指标": "薪资第75百分位",
             "数值": "$125,990",
-            "说明": "2025美国15-2031精确工资分位，非起薪或个人报价。"
+            "说明": "分位须按统计群体理解。"
           },
           {
             "指标": "薪资第90百分位",
             "数值": "$159,910",
-            "说明": "2025美国15-2031精确工资分位，非起薪或个人报价。"
+            "说明": "高端分位不能替个人报价。"
           },
           {
             "指标": "就业人数",
             "数值": "2025年约113,100人",
-            "说明": "BLS 15-2031.00精确职业。"
+            "说明": "就业人数和受雇工资分母不同。"
           },
           {
             "指标": "就业前景 2025—2035",
             "数值": "11.9%",
-            "说明": "预测从2025年113,100人至2035年126,600人，官方净增13,500人；这是总体就业变化，不是AI效果。"
+            "说明": "预测描述未来区间。"
           },
           {
             "指标": "就业岗位空缺（平均年度）",
             "数值": "年均约7,500个空缺",
-            "说明": "2025—2035年均值含增长和替代需要，不是当前空缺或个人录用概率。"
+            "说明": "空缺包括替换需求。"
           }
         ],
         "boundary": "仅适用美国15-2031.00；不能跨国换算、代替个人报价或混用父类统计。",
@@ -15350,7 +14899,7 @@
           }
         ]
       },
-      "definition_block": "用数学建模、优化、仿真和数据分析帮助机构在成本、时间、资源及物流等约束下比较方案，并向决策者解释假设和局限。",
+      "definition_block": "运筹分析师把业务限制写成可求解模型。排班常用 CP-SAT，配送可建整数规划；交件时要列可行方案、目标值和不能推掉的约束。",
       "faq_block": {
         "items": {
           "$item": "operations-research-analysts.sources.faq-block.1",
@@ -15360,39 +14909,23 @@
         }
       },
       "fermat_decision_card": {
-        "caveat": {
-          "$item": "operations-research-analysts.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "summary": "愿把复杂运营问题转成可检验的目标、约束与数据模型，并解释方案取舍，可探索运筹分析；可用虚构样本核可复现模型、输入数据字典、情景比较和决策说明。",
-        "title": "运筹分析师"
+        "caveat": "用实际工作习惯观察自己对这个岗位的兴趣。",
+        "summary": "读完后用纸笔交一次约束及排班验收单。",
+        "title": "先试一次再选方向"
       },
       "fit_decision_checklist": {
-        "boundary": {
-          "$item": "operations-research-analysts.quick-decision.fermat-decision-card.1",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "how": {
-          "$item": "operations-research-analysts.quick-decision.fit-decision-checklist.2",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "operations-research-analysts.quick-decision.fit-decision-checklist.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "boundary": "最累的是业务一遍遍改约束，而优化结果又要让现场愿意接。若你只想调参数，不愿拿不可行例回现场确认，先比较数据分析岗位。",
+        "how": "用纸笔完成入行区排班工单，把成本最小与两班能否覆盖分开。",
+        "suit": "喜欢追问规则为何存在，愿意告诉负责人哪些偏好无法同时满足，也能对照手算情况复核模型。"
       },
       "hero": {
-        "h1": "运筹分析师",
-        "quick_answer": "用数学建模、优化、仿真和数据分析帮助机构在成本、时间、资源及物流等约束下比较方案，并向决策者解释假设和局限。",
-        "title": "运筹分析师"
+        "h1": {
+          "$subject": "name"
+        },
+        "quick_answer": {
+          "$subject": "summary"
+        },
+        "title": "运筹分析师每天都在算什么？排班优化与落地"
       },
       "market_signal_card": {
         "context_links": [
@@ -15405,12 +14938,7 @@
             "label": "#career-visual-group-market-signals"
           }
         ],
-        "direct_answer": {
-          "$item": "operations-research-analysts.market-signals.market-signal-card.1",
-          "block": "market-signals",
-          "copy_key": "career.item.market-signal-card",
-          "type": "prose"
-        },
+        "direct_answer": "模型不可行或超时须保留备用方案。",
         "heading": "美国15-2031.00就业展望",
         "outlook_evidence": [
           {
@@ -15713,129 +15241,81 @@
             "watchout": "不把一次讨论或情绪分数当作胜任、诚信或领导能力结论。"
           }
         ],
-        "boundary": "六类工具讨论的对象不同，兴趣、特质、偏好、动机或测评表现都不自动证明数学训练、模型质量或组织权限，应结合具体任务、学习进步和项目反馈核对。",
-        "direct_answer": "可探索自己对建模、证据核查和解释取舍的兴趣，再观察实际学习及反馈回应，不以单次测评证明职业胜任。",
+        "boundary": "兴趣量表描述偏好。作品、岗位分工和招聘条件需要各自判断。",
+        "direct_answer": "从反复要做的工序判断自己愿不愿意继续。",
         "directions": [
           {
-            "direction": "数据科学家",
-            "fit_signals": "若更关注数据特征、预测或分析应用，可考察数据科学任务。",
-            "target": {
-              "href": "/zh/career/jobs/data-scientists",
-              "slug": "data-scientists",
-              "title": "数据科学家"
-            },
-            "watchouts": "目标职业教育、资格和责任范围另核。"
+            "direction": "班表调度",
+            "fit_signals": "愿意逐条确认排班限制",
+            "watchouts": "员工可上线和班次覆盖要同时通过"
           },
           {
-            "direction": "统计学家",
-            "fit_signals": "若更关注研究设计、估计与不确定性，可考察统计任务。",
-            "target": {
-              "href": "/zh/career/jobs/statisticians",
-              "slug": "statisticians",
-              "title": "统计学家"
-            },
-            "watchouts": "目标职业教育、资格和责任范围另核。"
+            "direction": "物流路径",
+            "fit_signals": "喜欢拿路线反馈修模型",
+            "watchouts": "最短公里不一定最省时，限高、卸货和等待各自计入"
           },
           {
-            "direction": "管理分析师",
-            "fit_signals": "若更关注访谈、流程评估和组织改进，可考察管理分析。",
-            "target": {
-              "href": "/zh/career/jobs/management-analysts",
-              "slug": "management-analysts",
-              "title": "管理分析师"
-            },
-            "watchouts": "目标职业教育、资格和责任范围另核。"
+            "direction": "库存计划",
+            "fit_signals": "善于辨别品类需求不确定性",
+            "watchouts": "高服务水平会占现金及仓位"
           },
           {
-            "direction": "物流师",
-            "fit_signals": "若更关注物料流动、客户和供应方协调，可考察物流任务。",
-            "target": {
-              "href": "/zh/career/jobs/logisticians",
-              "slug": "logisticians",
-              "title": "物流师"
-            },
-            "watchouts": "目标职业教育、资格和责任范围另核。"
-          },
-          {
-            "direction": "数学家",
-            "fit_signals": "若更关注数学方法本身及跨领域应用，可考察数学家任务。",
-            "target": {
-              "href": "/zh/career/jobs/mathematicians",
-              "slug": "mathematicians",
-              "title": "数学家"
-            },
-            "watchouts": "目标职业教育、资格和责任范围另核。"
-          },
-          {
-            "direction": "工业工程师",
-            "fit_signals": "若更关注生产系统、人机因素和工程评价，可考察工业工程任务。",
-            "target": {
-              "href": "/zh/career/jobs/industrial-engineers",
-              "slug": "industrial-engineers",
-              "title": "工业工程师"
-            },
-            "watchouts": "目标职业教育、资格和责任范围另核。"
+            "direction": "优化工程",
+            "fit_signals": "愿意做接口和复核边界",
+            "watchouts": "模型不可行或超时须保留备用方案"
           }
         ],
         "heading": "谁适合运筹分析师？",
         "questions": [
           {
-            "answer": "先用一句话写决策对象，再区分目标与硬约束，说不清之处列为待访谈问题。",
-            "question": "我愿执行问题定义吗？"
+            "answer": "资格矩阵、排班交付及规则优先级。",
+            "question": "开工时最关心哪件事？"
           },
           {
-            "answer": "给每个输入写单位、来源和时间窗，记录缺值是否影响方案。",
-            "question": "我愿执行数据核验吗？"
+            "answer": "最短公里不一定最省时，限高、卸货和等待各自计入。",
+            "question": "第二条方向有什么不同？"
           },
           {
-            "answer": "从本页整数班次模型开始，检查变量和约束；运行成功不等于模型正确。",
-            "question": "我愿执行模型构建吗？"
+            "answer": "按入行区工单交一次验收单。",
+            "question": "怎么了解日常压力？"
           },
           {
-            "answer": "把可行性与费用分列，再说明给定三案中为何选择某案。",
-            "question": "我愿执行情景求解吗？"
+            "answer": "喜欢拿路线反馈修模型。",
+            "question": "什么人会喜欢第二条线？"
           },
           {
-            "answer": "将需求从20改为23，解释哪些方案失效，不只报新答案。",
-            "question": "我愿执行敏感性测试吗？"
+            "answer": "对同一班量逐项核成本和偏好。",
+            "question": "碰到差错先做什么？"
           },
           {
-            "answer": "用不含求解术语的一段话解释假设、推荐和未解决限制。",
-            "question": "我愿执行结果沟通吗？"
+            "answer": "纸面结果用于选择要不要继续练。",
+            "question": "纸面结果能说明什么？"
           },
           {
-            "answer": "若没有真实项目，只写将来希望比较哪些预测与实际指标，不伪造实施结果。",
-            "question": "我愿执行部署复盘吗？"
+            "answer": "用同一需求表做两种库存阈值，分别算缺货和资金占用，给盘点负责人一条补数条件。",
+            "question": "第三条方向适合怎样练？"
           },
           {
-            "answer": "记录成本、服务与公平目标的冲突，交实际目标确认者讨论取舍。",
-            "question": "我能处理目标错设吗？"
-          },
-          {
-            "answer": "先查时间窗、缺失和来源差异，再决定哪些结论需要重算或暂缓使用。",
-            "question": "我能处理数据偏差吗？"
-          },
-          {
-            "answer": "请执行方核产能、时间和业务规则，本页未给的限制不能假定不存在。",
-            "question": "我能处理约束遗漏吗？"
+            "answer": "愿意做接口和复核边界。",
+            "question": "什么人会喜欢第四条线？"
           }
         ],
         "schema_version": "career.fit_decision_center.v1",
         "signals": [
           {
-            "body": "与利益相关方确认目标、约束和评价指标。",
+            "body": "愿意逐条确认排班限制。",
             "id": "fit",
             "label": "问题定义",
             "tone": "positive"
           },
           {
-            "body": "收集运营数据并查缺失、偏差和时间口径。",
+            "body": "漏掉同人两班或资格。",
             "id": "caution",
             "label": "数据核验",
             "tone": "caution"
           },
           {
-            "body": "建立优化、预测或仿真模型。",
+            "body": "完成纸面验收后挑一个工序继续练。",
             "id": "experiment",
             "label": "模型构建",
             "tone": "action"
@@ -15845,67 +15325,62 @@
           {
             "href": "https://www.onetonline.org/link/summary/15-2031.00",
             "label": "O*NET职业摘要",
-            "usage": "IC兴趣与职业背景，不作测评分数筛选。"
+            "usage": "核工作任务。"
           },
           {
             "href": "https://www.onetonline.org/link/details/15-2031.00",
             "label": "O*NET任务与工作情境",
-            "usage": "任务与群体工作情境回答，不是个人能力分数。"
+            "usage": "核工作环境。"
           },
           {
             "href": "https://www.bls.gov/ooh/math/operations-research-analysts.htm",
             "label": "BLS教育与工作要求",
-            "usage": "美国典型准备，不是中国法律或测评效度。"
+            "usage": "核雇主口径。"
           },
           {
             "href": "https://www.onetonline.org/link/localwages/15-2031.00",
             "label": "O*NET工资分位",
-            "usage": "美国2025职业工资分位，不是个人报价。"
+            "usage": "核技能训练。"
           },
           {
             "href": "https://www.onetonline.org/link/hot_tech/15-2031.00",
             "label": "O*NET招聘技能提及",
-            "usage": "美国2025唯一招聘技能提及，不是部署或胜任。"
+            "usage": "核工作任务。"
           },
           {
             "href": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
             "label": "国家统计局宽口径工资",
-            "usage": "专业技术宽岗位与行业均值，不是运筹分析师样本。"
+            "usage": "核工作环境。"
           },
           {
             "href": "https://www.ilo.org/sites/default/files/2025-05/WP140_web.pdf",
             "label": "ILO任务暴露方法",
-            "usage": "暴露方法背景，不验证本页评分。"
+            "usage": "核雇主口径。"
           },
           {
             "href": "https://www.onetonline.org/link/summary/17-2112.00",
             "label": "O*NET工业工程定义",
-            "usage": "相邻职业定义，不保证转岗。"
+            "usage": "核技能训练。"
           }
         ]
       },
       "primary_cta": {
-        "entry_surface": "职业资料与兴趣测评入口",
-        "href": {
-          "$link": "operations-research-analysts.navigation.links.1",
-          "block": "navigation",
-          "copy_key": "career.item.navigation-links",
-          "entry": "navigation-1",
-          "field": "url"
+        "entry_surface": "career_job_detail",
+        "href": "/zh/tests/holland-career-interest-test-riasec",
+        "label": "测一测我的职业兴趣",
+        "source_page_type": "career_job_detail",
+        "subject_key": {
+          "$subject": "canonical_slug"
         },
-        "label": "用职业兴趣测评探索方向",
-        "source_page_type": "职业资料页",
-        "subject_key": "operations-research-analysts",
-        "subject_kind": "运筹分析师",
-        "target_action": "将兴趣结果作为讨论线索，再比较本页任务与纸面案例；测评不运行排程模型或证明胜任。",
+        "subject_kind": "career_job",
+        "target_action": "start_riasec_test",
         "test_slug": "holland-career-interest-test-riasec"
       },
-      "responsibilities_block": {
-        "$item": "operations-research-analysts.profile.responsibilities-block.2",
-        "block": "profile",
-        "copy_key": "career.item.responsibilities-block",
-        "type": "list"
-      },
+      "responsibilities_block": [
+        "手写硬约束和「软约束」，对齐工时、资格与覆盖。用 OR-Tools 的 CP-SAT 或 Gurobi 的 MIP 解模型；在 CP-SAT 中记录状态、目标值和界；Gurobi MIP 另读 MIPGap。",
+        "需求不稳先跑情景对照。线性规划中才按适用条件解读「影子价格」；整数模型用重新求解比较增减一项限制。",
+        "交付约束字典、不可行分析 IIS、运营班表及业务例外审批。路径组还要复核实际卸货和服务时窗。"
+      ],
       "riasec_fit_block": {
         "fit_interest": "反思自己是否喜欢数学问题探索和有序的数据工作，实际学习进步与项目反馈另核。",
         "interest": "O*NET给本职业的兴趣代码为IC。研究型线索可联系数学问题探索，常规型线索可联系按程序整理数据与信息；它们描述职业活动，不表示个人必须有某种分数，也不能证明建模或决策能力。",
@@ -15915,59 +15390,70 @@
       "source_card": {
         "eeat_signals": {
           "author": "费马测试编辑部",
-          "source": "BLS美国15-2031工资与就业；O*NET任务与工资分位；NBS2025专业技术宽岗位与科研技术服务企业子组。",
-          "updated_at": "2026-11-08"
+          "source": "官方职业资料、国家统计局和方法原件",
+          "updated_at": "2026-11-28"
         },
         "note": {
-          "$item": "operations-research-analysts.sources.boundary-notice.2",
-          "block": "sources",
-          "copy_key": "career.item.boundary-notice",
-          "type": "prose"
-        },
-        "secondary_links": [
-          {
-            "href": {
+          "$join": [
+            "工作任务、方法原件和工资资料按各自市场使用。试做数据为教学设定。",
+            {
+              "$link": "operations-research-analysts.navigation.links.1",
+              "block": "navigation",
+              "copy_key": "career.item.navigation-links",
+              "entry": "navigation-1",
+              "field": "url"
+            },
+            {
               "$link": "operations-research-analysts.navigation.links.1",
               "block": "navigation",
               "copy_key": "career.item.navigation-links",
               "entry": "navigation-2",
               "field": "url"
             },
-            "label": "MBTI（英文）"
-          },
-          {
-            "href": {
+            {
               "$link": "operations-research-analysts.navigation.links.1",
               "block": "navigation",
               "copy_key": "career.item.navigation-links",
               "entry": "navigation-3",
               "field": "url"
             },
-            "label": "大五人格（英文）"
-          },
-          {
-            "href": {
+            {
               "$link": "operations-research-analysts.navigation.links.1",
               "block": "navigation",
               "copy_key": "career.item.navigation-links",
               "entry": "navigation-4",
               "field": "url"
             },
-            "label": "MBTI（中文）"
-          },
-          {
-            "href": {
+            {
               "$link": "operations-research-analysts.navigation.links.1",
               "block": "navigation",
               "copy_key": "career.item.navigation-links",
               "entry": "navigation-5",
               "field": "url"
-            },
-            "label": "大五人格（中文）"
+            }
+          ],
+          "separator": "\n"
+        },
+        "secondary_links": [
+          {
+            "href": "/zh/tests/holland-career-interest-test-riasec",
+            "label": "霍兰德职业兴趣测试（60 题）"
+          },
+          {
+            "href": "/zh/tests/career-planning-and-work-style-test",
+            "label": "职业测试（94 题）"
+          },
+          {
+            "href": "/zh/career/compare",
+            "label": "对照另一份职业"
+          },
+          {
+            "href": "/zh/career/interest-worksheet",
+            "label": "记录我的职业探索"
           }
         ]
       },
-      "work_context_block": "多在办公室与跨职能团队合作，围绕供应链、公共服务、金融或运营计划使用数据。"
+      "work_context_block": "零售配送催的是履约时效，工厂关心换线及原料，运营部门希望班表能解释。顾问往往跨多个现场，方案签署前须明确修改权归属。"
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -15978,69 +15464,28 @@
       "interface.us_salary.section_label": "美国工资",
       "interface.us_salary.sources_label": "数据来源"
     },
+    "locale": "zh-CN",
     "native_items": [
-      {
-        "block": "path",
-        "copy_key": "career.item.entry-role-comparison",
-        "id": "operations-research-analysts.path.entry-role-comparison.4",
-        "location": "entry_decisions",
-        "type": "table"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.employer-evidence",
-        "id": "operations-research-analysts.path.employer-evidence.5",
-        "location": "entry_decisions",
-        "type": "cards"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.entry-work-sample-data",
-        "id": "operations-research-analysts.path.entry-work-sample-data.3",
-        "location": "entry_decisions",
-        "type": "notice"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.entry-portfolio",
-        "id": "operations-research-analysts.path.entry-portfolio.6",
-        "location": "entry_decisions",
-        "type": "cards"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.interview-probation",
-        "id": "operations-research-analysts.path.interview-probation.7",
-        "location": "entry_decisions",
-        "type": "table"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.seven-day-trial",
-        "id": "operations-research-analysts.path.seven-day-trial.8",
-        "location": "entry_decisions",
-        "type": "timeline"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.credential-decision",
-        "id": "operations-research-analysts.path.credential-decision.10",
-        "location": "entry_decisions",
-        "type": "table"
-      },
-      {
-        "block": "path",
-        "copy_key": "career.item.recruitment-sample",
-        "id": "operations-research-analysts.path.recruitment-sample.1",
-        "location": "entry_decisions",
-        "type": "notice"
-      },
       {
         "block": "source-register",
         "copy_key": "career.item.published-sources",
         "id": "operations-research-analysts.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "operations-research-analysts.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "operations-research-analysts.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": {
@@ -16153,30 +15598,54 @@
         ]
       },
       {
-        "derivation": "预设三项信息产出档位50/75/75并等权，floor((50+75+75)/3+0.5)=67。评分对象和条件见方法记录，不是全职业工时、实测质量、采用率或岗位流失比例。",
-        "display_value": "67%",
-        "fact_id": "fermatmind-ai-impact-estimate",
-        "market": "不限定单一地区；依赖具体组织场景",
-        "measure": "AI辅助情景指数（编辑估算）",
-        "occupation_scope": "运筹分析中三个选定信息产出的假设情景，未验证职业代表性。",
-        "period": "估算规则v1日期2026-10-18；2026-11-08明确情景范围，未开展能力实验。",
+        "derivation": null,
+        "display_value": "182,064元/年",
+        "fact_id": "wave2-nbs-public-2025",
+        "market": "中国大陆",
+        "measure": "城镇非私营单位就业人员税前年平均工资",
+        "occupation_scope": "科学研究和技术服务业",
+        "period": "2025年统计，2026-05-15发布",
         "source_refs": [
-          "source-fermatmind-ai-rubric"
+          "wave2-nbs-2025"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "83,560元/年",
+        "fact_id": "wave2-nbs-private-2025",
+        "market": "中国大陆",
+        "measure": "城镇私营单位就业人员税前年平均工资",
+        "occupation_scope": "科学研究和技术服务业",
+        "period": "2025年统计，2026-05-15发布",
+        "source_refs": [
+          "wave2-nbs-2025"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "本页未核得中国大陆运筹与算法优化分析师全国职业级工资分布。",
+        "fact_id": "wave2-cn-occupation-gap",
+        "market": "中国大陆",
+        "measure": "职业工资证据说明",
+        "occupation_scope": "运筹与算法优化分析师",
+        "period": "2025年统计，2026-05-15发布",
+        "source_refs": [
+          "wave2-nbs-2025"
         ]
       }
     ]
   },
   "hero": {
     "ai": {
-      "availability": "available",
-      "fact_ref": "fermatmind-ai-impact-estimate",
+      "availability": "missing",
+      "fact_ref": null,
       "key": "ai",
-      "label": "AI辅助情景指数（编辑估算）"
+      "label": "AI 改变哪些工序"
     },
     "badges": [
-      "运筹分析师 · O*NET 15-2031.00",
-      "模型、约束、方案与决策",
-      "美国15-2031单项统计"
+      "班表调度",
+      "物流路径",
+      "库存计划"
     ],
     "metrics": [
       {
@@ -16215,17 +15684,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "了解运筹分析师的真实任务、美国2025职业工资与2025—2035就业预测，以及中国工资证据边界。"
+      "text": "运筹分析师的难点常在求解之前：业务说“最好轮休”，系统却需要知道哪些规则不可违反。用排班、配送和库存区分工作方向，拆清薪资定级，附一道手算排班取舍的工单。"
     },
     "title": {
       "availability": "available",
-      "text": "运筹分析师：工作、工资与入行路径"
+      "text": "运筹分析师每天都在算什么？排班优化与落地"
     }
   },
-  "source_content_sha256": "adf9350f525125ff5cfd19ee64c9540d20e21a26beba669848a25af0673713a5",
+  "source_content_sha256": "1282bf6b3abdbbf3d58db7aa2a0126e1b3b76683a3a12f319b89bf0342f31f70",
   "subject": {
     "canonical_slug": "operations-research-analysts",
-    "name": "运筹分析师",
-    "summary": "用数学建模、优化、仿真和数据分析帮助机构在成本、时间、资源及物流等约束下比较方案，并向决策者解释假设和局限。"
+    "name": "运筹与算法优化分析师",
+    "summary": "求解器刚给出低成本班表，现场却说两名新人不能同夜班。你得判断这是否是硬约束，再找出比昨天多排一人的真实代价。"
   }
 }

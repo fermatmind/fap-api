@@ -65,7 +65,7 @@ final class CareerAuthoringStructureTest extends TestCase
 
     public function test_composed_display_reference_covers_its_exact_source_items(): void
     {
-        $page = $this->page('actors');
+        $page = $this->page('cooks');
         $ref = ['source' => 'display', 'path' => ['components', 'fermat_decision_card', 'summary']];
         $composition = $page['display']['components']['fermat_decision_card']['summary'];
         $ids = array_column($composition['$join'], '$item');
@@ -81,7 +81,7 @@ final class CareerAuthoringStructureTest extends TestCase
 
     public function test_partial_composed_field_does_not_claim_all_inputs_are_mapped(): void
     {
-        $page = $this->page('actors');
+        $page = $this->page('cooks');
         $page['display']['components']['fermat_decision_card']['summary']['separator'] = "\n";
         $ref = ['source' => 'display', 'path' => ['components', 'fermat_decision_card', 'summary'], 'parts' => [["\n", 0, 2]]];
         $slots = [['status' => 'mapped', 'ref' => $ref]];
@@ -100,7 +100,7 @@ final class CareerAuthoringStructureTest extends TestCase
 
     public function test_composed_authoring_reference_rejects_invalid_display_input(): void
     {
-        $page = $this->page('actors');
+        $page = $this->page('cooks');
         $page['display']['components']['fermat_decision_card']['summary']['$join'][0]['$item'] = 'missing-item';
         $this->expectException(CareerCurrentAuthorityPackageFailure::class);
         CareerAuthoringStructure::reference($page, ['source' => 'display', 'path' => ['components', 'fermat_decision_card', 'summary']]);
@@ -204,7 +204,7 @@ final class CareerAuthoringStructureTest extends TestCase
 
     public function test_available_ai_metric_is_bound_to_its_exact_source_fact(): void
     {
-        $original = $this->page('actors');
+        $original = $this->page('dancers');
         unset($original['authoring_structure']);
         self::assertSame('available', $original['hero']['ai']['availability']);
         $page = $this->migrate($original);

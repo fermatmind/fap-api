@@ -2,6 +2,12 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
+      "fact:batch6-nbs-private-2025": {
+        "status": "pending_mapping"
+      },
+      "fact:batch6-nbs-public-2025": {
+        "status": "pending_mapping"
+      },
       "fact:us-employment-2024": {
         "status": "pending_mapping"
       },
@@ -68,6 +74,18 @@
       "item:media-technical-directors-managers.direction-comparison.adjacent-career-comparison-table.5": {
         "status": "pending_mapping"
       },
+      "item:media-technical-directors-managers.display.ai_impact_table.registered": {
+        "status": "pending_mapping"
+      },
+      "item:media-technical-directors-managers.display.career_path_block.registered": {
+        "status": "pending_mapping"
+      },
+      "item:media-technical-directors-managers.display.career_risk_cards.registered": {
+        "status": "pending_mapping"
+      },
+      "item:media-technical-directors-managers.display.market_signal_card.registered": {
+        "status": "pending_mapping"
+      },
       "item:media-technical-directors-managers.fit.riasec-fit-block.1": {
         "status": "pending_mapping"
       },
@@ -132,6 +150,12 @@
         "status": "pending_mapping"
       },
       "item:media-technical-directors-managers.path.career-path-block.8": {
+        "status": "pending_mapping"
+      },
+      "item:media-technical-directors-managers.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:media-technical-directors-managers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
       "item:media-technical-directors-managers.profile.career-quick-answers-block.8": {
@@ -7204,7 +7228,8 @@
             "source-pack-onet-details",
             "source-pack-onet-summary"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7220,7 +7245,8 @@
             "source-pack-onet-details",
             "source-pack-onet-custom"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7234,7 +7260,8 @@
           "source_refs": [
             "paper-exercise"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7249,7 +7276,8 @@
             "source-pack-onet-details",
             "source-pack-onet-custom"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -7271,7 +7299,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7285,7 +7314,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7299,7 +7329,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7313,7 +7344,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7328,7 +7360,8 @@
             "source-pack-onet-details",
             "source-pack-onet-custom"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7373,7 +7406,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7387,7 +7421,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7467,7 +7502,8 @@
           "source_refs": [
             "source-pack-onet-summary"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7481,7 +7517,8 @@
           "source_refs": [
             "source-pack-onet-summary"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7495,7 +7532,8 @@
           "source_refs": [
             "source-pack-onet-summary"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7509,7 +7547,8 @@
           "source_refs": [
             "source-pack-onet-summary"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -7532,21 +7571,23 @@
             "source-pack-onet-details",
             "source-pack-onet-hot_tech"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "编辑试验建议：仅用虚构脚本和状态记录尝试AI整理日志、草拟切换表及检索线索，逐项核时长、真实状态与许可；O*NET招聘技术目录不证明这些GenAI任务已采用。工具不能签发许可、修好设备或代替机构授权。"
+              "编辑试验建议：仅用教学设定脚本和状态记录尝试AI整理日志、草拟切换表及检索线索，逐项核时长、真实状态与许可；O*NET招聘技术目录不证明这些GenAI任务已采用。工具不能签发许可、修好设备或代替机构授权。"
             ]
           },
           "id": "media-technical-directors-managers.ai-impact.ai-impact-table.2",
           "source_refs": [
             "source-pack-onet-custom"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7560,7 +7601,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7574,7 +7616,8 @@
           "source_refs": [
             "source-pack-onet-custom"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7588,7 +7631,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7602,21 +7646,23 @@
           "source_refs": [
             "source-pack-onet-custom"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "编辑假设：用虚构状态试验日志整理与切换表草拟，结果须按题面复算；非本职业采用率或效果实测。"
+              "编辑假设：用教学设定状态试验日志整理与切换表草拟，结果须按题面复算；非本职业采用率或效果实测。"
             ]
           },
           "id": "media-technical-directors-managers.ai-impact.ai-impact-table.7",
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7630,6 +7676,18 @@
           "source_refs": [
             "source-pack-onet-custom"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.ai-impact-table",
+          "data": {
+            "paragraphs": [
+              "2026 年 AI 能接手哪些工序？"
+            ]
+          },
+          "id": "media-technical-directors-managers.display.ai_impact_table.registered",
           "type": "prose"
         }
       ]
@@ -7652,7 +7710,8 @@
           "source_refs": [
             "nbs"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7666,7 +7725,8 @@
           "source_refs": [
             "nbs"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7680,7 +7740,8 @@
           "source_refs": [
             "employment"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7694,7 +7755,8 @@
           "source_refs": [
             "nbs"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -7817,7 +7879,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7831,7 +7894,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7845,7 +7909,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7859,28 +7924,30 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "试验动作：用完全虚构的演播切换完成一次技术控制、测试与合规演练，再决定是否继续。"
+              "试验动作：用完全教学设定的演播切换完成一次技术控制、测试与合规演练，再决定是否继续。"
             ]
           },
           "id": "media-technical-directors-managers.fit.riasec-fit-block.5",
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "RIASEC（ECR）：兴趣代码描述领导与决策（企业型）、按规程处理设备与记录（常规型）与操作实物设备（现实型）的偏好；只用于提出假设，不能据此推导录用或胜任。"
+              "RIASEC（ECR）：兴趣代码描述领导、决策（企业型）、按规程处理设备、记录（常规型）与操作实物设备（现实型）的偏好；只用于提出假设，不能据此推导录用或胜任。"
             ]
           },
           "id": "media-technical-directors-managers.fit.riasec-fit-block.6",
@@ -7937,7 +8004,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7951,7 +8019,8 @@
           "source_refs": [
             "source-pack-onet-custom"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7965,7 +8034,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7979,7 +8049,8 @@
           "source_refs": [
             "source-pack-onet-custom"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7993,6 +8064,18 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-risk-cards",
+          "data": {
+            "paragraphs": [
+              "媒体技术总监/经理的工作风险与边界"
+            ]
+          },
+          "id": "media-technical-directors-managers.display.career_risk_cards.registered",
           "type": "prose"
         }
       ]
@@ -8008,7 +8091,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "现实入口：媒体技术总监/经理入门样本只用公开或虚构数据，展示设备测试、切换与合规判断；先确认岗位的第一年任务与评审方式。"
+              "现实入口：媒体技术总监/经理入门样本只用公开或教学设定数据，展示设备测试、切换与合规判断；先确认岗位的第一年任务与评审方式。"
             ]
           },
           "id": "media-technical-directors-managers.path.career-path-block.1",
@@ -8016,7 +8099,8 @@
             "source-pack-onet-details",
             "source-pack-onet-localtraining"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8030,7 +8114,8 @@
           "source_refs": [
             "bls-ep-2025-2035"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8044,7 +8129,8 @@
           "source_refs": [
             "cn-work-example"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8058,7 +8144,8 @@
           "source_refs": [
             "source-pack-onet-localcert"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8072,21 +8159,23 @@
           "source_refs": [
             "source-pack-onet-localcert"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "纸面练习《S 单：信号核对与交接》。 虚构演播表 V2 中，S1 和 S2 的信号记录已核，S3 待复核。旧日志把 S3 写为可用。列出已核和待核输入并交接。变式只把 S3 改为信号已核。"
+              "纸面练习《S 单：信号核对与交接》。 教学设定演播表 V2 中，S1 和 S2 的信号记录已核，S3 待复核。旧日志把 S3 写为可用。列出已核和待核输入并交接。变式只把 S3 改为信号已核。"
             ]
           },
           "id": "media-technical-directors-managers.path.career-path-block.6",
           "source_refs": [
             "paper-exercise"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8100,7 +8189,8 @@
           "source_refs": [
             "paper-exercise"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8114,6 +8204,49 @@
           "source_refs": [
             "source-pack-onet-localcert"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "entries": [
+              {
+                "id": "exercise-materials",
+                "values": [
+                  "教学切换限从口令到观众端恢复 4 秒。A 检测 1.2 秒、切换 1.1、确认 1.3，三步串行。B 耗时 0.9、1.3、1.0，同样串行，但 B 尚无备用声道校验。A 已有同日同版校验。最终放行仍须总监授权。",
+                  "四项各一分：两条合计、余量、选彩排通路、追加的同步和授权证据。参照《广播电视安全播出管理规定》第 32–33 条，核应急预案、演练及记录职责，阈值以项目给定。",
+                  "区分先选哪条彩排和正式切换。"
+                ]
+              }
+            ]
+          },
+          "id": "media-technical-directors-managers.path.entry-work-sample-data.1",
+          "title": "纸面试做｜两条备用链路按哪条彩排",
+          "type": "cards"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "A 3.6 秒，余 0.4；B 3.2 秒，余 0.8。先用有同版校验的 A 彩排，不能以 B 更快代声道证据。由音频负责人补 B 逐轨及观众端同步检查，导播记录时间，总监签完才正式放行。"
+            ]
+          },
+          "id": "media-technical-directors-managers.path.entry-work-sample-data.2",
+          "title": "纸面样答｜验收记录",
+          "type": "notice"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-path-block",
+          "data": {
+            "paragraphs": [
+              "从作品走到独立交付"
+            ]
+          },
+          "id": "media-technical-directors-managers.display.career_path_block.registered",
           "type": "prose"
         }
       ]
@@ -8137,7 +8270,8 @@
             "outlook",
             "source-pack-onet-hot_tech"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8151,7 +8285,8 @@
           "source_refs": [
             "bls-ep-2025-2035"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8165,7 +8300,8 @@
           "source_refs": [
             "employment"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8179,7 +8315,8 @@
           "source_refs": [
             "employment"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8193,6 +8330,18 @@
           "source_refs": [
             "source-pack-onet-summary"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.market-signal-card",
+          "data": {
+            "paragraphs": [
+              "就业信号与相邻能力探索"
+            ]
+          },
+          "id": "media-technical-directors-managers.display.market_signal_card.registered",
           "type": "prose"
         }
       ]
@@ -8209,7 +8358,7 @@
           "data": {
             "entries": [
               {
-                "answer": "美国O*NET调查：100%每日邮件、94%与他人持续接触、86%每日时间压力、81%认为精确极其重要、81%每日受控室内、94%每日电话、79%每日面对面讨论、77%通常每周超过40小时。均为受访者回答比例，不是中国工时或雇主保证。",
+                "answer": "协调导播、调音、摄像、字幕和输出技术。现场常跟彩排、直播、拆场或轮值，实际要查项目。",
                 "id": "media-technical-directors-managers.faq.1",
                 "question": "日常工作和工时如何？",
                 "question_key": "career.faq.media-technical-directors-managers.daily-work",
@@ -8218,7 +8367,7 @@
                 ]
               },
               {
-                "answer": "项目管理专员面向项目进度与风险；计算机系统分析师面向信息系统方案；网络与计算机系统管理员面向系统运维；媒体技术总监/经理面向广播/电视技术控制与播出执行。",
+                "answer": "节目编排决定播什么；技术总监定切换、安全和恢复；音视频技术员负责指定链路和反馈。",
                 "id": "media-technical-directors-managers.faq.2",
                 "question": "这个职业与相邻职业如何区分？",
                 "question_key": "career.faq.media-technical-directors-managers.role-comparison",
@@ -8227,7 +8376,7 @@
                 ]
               },
               {
-                "answer": "看可观察行为：能否按流程测试与切换、能否按政策监控播出、能否留下可复核记录、能否在设备或安全不明时先停下并升级；ECR 兴趣代码只描述活动偏好，不能决定胜任或资格。",
+                "answer": "能做多岗位口令协同、旧配置回退，并愿对恢复时长和同版证据负责。",
                 "id": "media-technical-directors-managers.faq.3",
                 "question": "什么信号说明我可能适合？",
                 "question_key": "career.faq.media-technical-directors-managers.fit",
@@ -8236,7 +8385,7 @@
                 ]
               },
               {
-                "answer": "编辑试验建议：仅虚构输入尝试状态整理、切换表草拟，再核真实状态、时长与许可。HotTech仅招聘技能线索，不证明生成式AI采用率、效果或替代。",
+                "answer": "工具可整理彩排、设备清单和语音转写。现场真实而且同版本的切换、信号和授权要复核。",
                 "id": "media-technical-directors-managers.faq.4",
                 "question": "AI 会如何影响这个职业？",
                 "question_key": "career.faq.media-technical-directors-managers.ai-impact",
@@ -8245,7 +8394,7 @@
                 ]
               },
               {
-                "answer": "播出切换与内容合规、设备测试与安全判断、现场作业安全，以及涉及未成年人或嘉宾合同的承诺，必须由有权限的人按职责负责。",
+                "answer": "人核口令到输出、声音与画面的同步、A/B 链路持续稳定及有权批准。",
                 "id": "media-technical-directors-managers.faq.5",
                 "question": "哪些判断必须由人负责？",
                 "question_key": "career.faq.media-technical-directors-managers.human-control",
@@ -8254,7 +8403,7 @@
                 ]
               },
               {
-                "answer": "本页未取得与O*NET27-2012.05精确对应的中国全国职业工资分布，统计类别映射尚未建立；公开缺口保留，不用代理或美国数字补齐。",
+                "answer": "全国职业分位待核。保底月薪年化，夜班、跟场、设备包与超时的兑现分别问。",
                 "id": "media-technical-directors-managers.faq.6",
                 "question": "中国大陆薪资证据是什么？",
                 "question_key": "career.faq.media-technical-directors-managers.china-pay",
@@ -8263,7 +8412,7 @@
                 ]
               },
               {
-                "answer": "2025 年 5 月美国上位职业 27-2012全国年薪中位数 90,360 美元，时薪中位数 43.44 美元。年薪第 10、25、50、75、90 分位依次为 45,780、62,670、90,360、134,800、198,540 美元。",
+                "answer": "美国 90,360 美元为制作人与导演父组 May 2025 OEWS 中位年薪，4.0% 为父组十年预测，不是技术导演单列。",
                 "id": "media-technical-directors-managers.faq.7",
                 "question": "美国薪资证据是什么？",
                 "question_key": "career.faq.media-technical-directors-managers.us-pay",
@@ -8272,7 +8421,7 @@
                 ]
               },
               {
-                "answer": "美国上位职业的 BLS 典型入门学历为学士学位。实际导播岗位另核切换台、演播流程、带教和播出权限。 该历史招聘的具名视频导播岗位包含摄像、导播经验和会议直播保障，覆盖会议场景。",
+                "answer": "练机位编号、传输拓扑、cue、主备与回退。实际权限与雇主训练分开。",
                 "id": "media-technical-directors-managers.faq.8",
                 "question": "入行和训练路径是什么？",
                 "question_key": "career.faq.media-technical-directors-managers.education-path",
@@ -8282,7 +8431,7 @@
                 ]
               },
               {
-                "answer": "主要风险为切换或信号差错、设备未测试即投用、内容不符合政策或法规、现场作业安全、越权承诺；应对为按流程复核、按规程测试、按政策监控、按安全规程作业、在授权范围内沟通。",
+                "answer": "一条备路未实测、时钟缺同步或口令权限不明都不正式切，留节目窗口和事故记录。",
                 "id": "media-technical-directors-managers.faq.9",
                 "question": "主要风险和控制边界是什么？",
                 "question_key": "career.faq.media-technical-directors-managers.risk-boundary",
@@ -8291,7 +8440,7 @@
                 ]
               },
               {
-                "answer": "BLS 表 1.2（美国上位职业 27-2012）：2025 年约 181,000 个岗位，2035 年预计约 188,300 个，变化 4.0%，年均约 12,100 个职位空缺，含人员替补。人数分别取整。",
+                "answer": "看招聘的信号责任、团队规模及直播权，只有设备型号无法判断定级。",
                 "id": "media-technical-directors-managers.faq.10",
                 "question": "市场信号应如何理解？",
                 "question_key": "career.faq.media-technical-directors-managers.outlook-transition",
@@ -8300,7 +8449,7 @@
                 ]
               },
               {
-                "answer": "先完成本页30分钟三段切换纸面计划，正确标出C2无信号和P1许可待确认，再复核与升级；可探索工作兴趣，不证明设备操作能力或播出授权。",
+                "answer": "愿统筹多个工位、长时彩排和事后复盘的人可以练一套纸面主备。",
                 "id": "media-technical-directors-managers.faq.11",
                 "question": "这个职业值得进一步试验吗？",
                 "question_key": "career.faq.media-technical-directors-managers.career-worth",
@@ -8309,15 +8458,15 @@
                 ]
               },
               {
-                "answer": "中国、美国与具体机构口径的证据分别陈述：工资、就业、资格、版权与 AI 结论不得跨范围拼接；本页美国统计为 Producers and Directors（27-2012）组合口径，不替代单列本职业。；媒体技术控制涉及播出政策、设备与现场安全及合同边界，本页提供职业判断与研究演练信息，不替代所在地法律、播出政策、安全标准或其他专业意见。；任何「证据不足」只表示在有界检索后未建立安全对应的数据，不使用代理或记忆伪造数字。",
+                "answer": "题用已知时长及角色做离线决定，无需接入真实信号或进行实际切换。",
                 "id": "media-technical-directors-managers.faq.12",
                 "question": "页面使用边界是什么？",
                 "question_key": "career.faq.media-technical-directors-managers.boundary"
               },
               {
-                "answer": "原题 2 路记录已核，变式 3 路。保留原日志，待核不能计入，纸面核对不代表播出批准。",
+                "answer": "备用信号有画面还要核声道、节目同步、还原条件和技术批准。",
                 "id": "media-technical-directors-managers.faq.paper-exercise",
-                "question": "纸面练习参考解（完成后打开）",
+                "question": "怎样确认备用路径在此时段可用？",
                 "question_key": "career.faq.media-technical-directors-managers.paper-exercise",
                 "source_refs": [
                   "paper-exercise"
@@ -8788,16 +8937,86 @@
               },
               {
                 "details": [
-                  "记录与结果均为虚构。"
+                  "入行区新工单按三段串行时间、同版声道及授权复核。"
                 ],
                 "id": "paper-exercise",
                 "limitation": "用于复核纸面记录。",
                 "market": "适用于本页",
-                "name": "S 单：信号核对与交接",
+                "name": "两条备用链路的彩排验收工单",
                 "period": "本页",
                 "publisher": "FermatMind",
                 "scope": "纸面练习",
-                "url": "#career-content-path"
+                "url": null
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "表2、表5分别列城镇非私营和私营单位行业税前年均，按雇主主业统计。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch6-nbs-2025",
+                "market": "中国大陆",
+                "name": "国家统计局｜2025年城镇单位就业人员年平均工资情况",
+                "period": "2026-11-28 查阅",
+                "publisher": "国家统计局",
+                "scope": "表2、表5分别列城镇非私营和私营单位行业税前年均，按雇主主业统计。",
+                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "明确广播电视单位的技术维护、应急处置与播出责任。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch6-safebroadcast",
+                "market": "技术文档／应用方法",
+                "name": "广电总局｜广播电视安全播出管理规定",
+                "period": "2026-11-28 查阅",
+                "publisher": "广电总局",
+                "scope": "明确广播电视单位的技术维护、应急处置与播出责任。",
+                "url": "https://www.nrta.gov.cn/attach/0/9f97f10ec95642de9839d6440ae08af3.pdf"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "核机构、节目内容和审查责任。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch6-broadcast",
+                "market": "技术文档／应用方法",
+                "name": "广电总局｜广播电视管理条例",
+                "period": "2026-11-28 查阅",
+                "publisher": "广电总局",
+                "scope": "核机构、节目内容和审查责任。",
+                "url": "https://www.nrta.gov.cn/art/2022/2/11/art_2060_59538.html"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "节目响度与真峰测量，题设阈值另定。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch6-loudness",
+                "market": "技术文档／应用方法",
+                "name": "ITU-R｜BS.1770-5",
+                "period": "2026-11-28 查阅",
+                "publisher": "ITU-R",
+                "scope": "节目响度与真峰测量，题设阈值另定。",
+                "url": "https://www.itu.int/rec/R-REC-BS.1770-5-202311-I"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "按任务分析暴露程度。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch6-ilo-occupation-exposure",
+                "market": "国际任务研究",
+                "name": "国际劳工组织｜生成式 AI 的职业任务暴露",
+                "period": "2025",
+                "publisher": "国际劳工组织",
+                "scope": "对职业任务暴露建模，不能推出本地实际替代比例。",
+                "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
               }
             ]
           },
@@ -8837,7 +9056,7 @@
     ],
     "components": {
       "adjacent_career_comparison_table": {
-        "conclusion": "相邻职业需分别补足工具、资格与责任证据。",
+        "conclusion": "把导播口令与切换验收表作为一份工作样本，看看你更喜欢执行、复核还是对接客户。",
         "evidence_links": [
           {
             "href": {
@@ -8866,376 +9085,223 @@
             "label": "系统管理员"
           }
         ],
-        "evidence_note": "相邻关系只用于方向比较，不代表自动转岗或资格互认。",
-        "heading": "相邻职业比较",
-        "intro": "比较核心对象、交付责任、授权范围与工作模式，不按职位名称互换。",
+        "evidence_note": "职业任务参照海外档案，方向名称按项目里的职责归纳。",
+        "heading": "同一职业的四条工作线",
+        "intro": "从不同团队交的文件和复核责任看方向。",
         "rows": [
           {
-            "关键区别": "面向项目进度、预算与风险协调；本职业面向广播/电视技术控制与制作的现场执行与切换。",
-            "更适合什么选择": "按项目交付与技术执行比较。",
-            "核心工作与产出": {
-              "$item": "media-technical-directors-managers.direction-comparison.adjacent-career-comparison-table.2",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "项目管理专员"
+            "关键区别": "口令和实际输出必须同版",
+            "更适合什么选择": "擅长多人实时协作",
+            "核心工作与产出": "切换预设、机位表与 cue",
+            "职业方向": "演播室技术导演"
           },
           {
-            "关键区别": "面向信息系统需求与方案设计；本职业面向演播与播出的技术控制设备与信号处理。",
-            "更适合什么选择": "按系统对象与播出场景比较。",
-            "核心工作与产出": {
-              "$item": "media-technical-directors-managers.direction-comparison.adjacent-career-comparison-table.3",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "计算机系统分析师"
+            "关键区别": "端到端延迟和音画差分开核",
+            "更适合什么选择": "愿守开场和应急",
+            "核心工作与产出": "推流主备、返送和平台监看",
+            "职业方向": "直播技术统筹"
           },
           {
-            "关键区别": "面向网络与终端故障支持；本职业面向摄像、切换、监视与播出信号链路。",
-            "更适合什么选择": "按支持对象与现场责任比较。",
-            "核心工作与产出": {
-              "$item": "media-technical-directors-managers.direction-comparison.adjacent-career-comparison-table.4",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "计算机网络支持专员"
+            "关键区别": "要掌握跨场地链路恢复",
+            "更适合什么选择": "喜欢复杂台架和故障复盘",
+            "核心工作与产出": "SDI/IP 路由、时钟与切换验收",
+            "职业方向": "转播系统负责人"
           },
           {
-            "关键区别": "面向服务器、网络与账户运维；本职业面向演播室技术控制与直播制作的设备与信号。",
-            "更适合什么选择": "按运维对象与播出责任比较。",
-            "核心工作与产出": {
-              "$item": "media-technical-directors-managers.direction-comparison.adjacent-career-comparison-table.5",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "网络与计算机系统管理员"
+            "关键区别": "项目成本和技术线要共同达标",
+            "更适合什么选择": "善于沟通技术取舍",
+            "核心工作与产出": "人员矩阵、设备表及签发",
+            "职业方向": "技术制作管理"
           }
         ],
-        "transition": "下一步用可观察交付验证方向。"
+        "transition": "选一个自己愿意反复修改的交付物。"
       },
       "ai_impact_table": {
         "action_rows": [
           {
-            "人群": "入行者",
-            "应对重点": "练习可复核的切换与设备测试样本。"
+            "人群": "准备作品",
+            "应对重点": "核真实拓扑与声画条件"
           },
           {
-            "人群": "在岗者",
-            "应对重点": "保留测试、切换与播出记录。"
+            "人群": "接手任务",
+            "应对重点": "由导演、音频及字幕实际走台"
           },
           {
-            "人群": "管理者",
-            "应对重点": "先定内容、安全与授权边界。"
+            "人群": "负责验收",
+            "应对重点": "责任人核原始记录和恢复结果"
           }
         ],
-        "answer": {
-          "$item": "media-technical-directors-managers.ai-impact.ai-impact-table.2",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "answer": "工具可归纳彩排和设备连接记录，Premiere 可起转写。实际口令、切换时点、信号质量和事故处置须现场复演。",
         "authority_links": [
           {
-            "来源": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "media-technical-directors-managers.source-register.published.1"
-            },
-            "类型": "官方职业来源",
-            "适用范围": "仅按来源原始口径使用",
-            "链接": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "media-technical-directors-managers.source-register.published.1"
-            }
+            "来源": "O*NET 职业任务档案",
+            "类型": "政府职业资料",
+            "适用范围": "美国职业职责与工作活动的对照。",
+            "链接": "https://www.onetonline.org/link/details/27-2012.05"
           },
           {
-            "来源": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "media-technical-directors-managers.source-register.published.1"
-            },
-            "类型": "官方职业来源",
-            "适用范围": "仅按来源原始口径使用",
-            "链接": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "media-technical-directors-managers.source-register.published.1"
-            }
+            "来源": "NIST AI 600-1",
+            "类型": "风险框架",
+            "适用范围": "生成式 AI 可能给出貌似可信的错误；须用独立信息验收。",
+            "链接": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
           },
           {
-            "来源": {
-              "$source": "source-pack-onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "media-technical-directors-managers.source-register.published.1"
-            },
-            "类型": "官方职业来源",
-            "适用范围": "仅按来源原始口径使用",
-            "链接": {
-              "$source": "source-pack-onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "media-technical-directors-managers.source-register.published.1"
-            }
+            "来源": "国际劳工组织｜生成式 AI 职业暴露",
+            "类型": "职业暴露模型",
+            "适用范围": "按任务做职业暴露估计，不能作岗位实际替代比例。",
+            "链接": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
           }
         ],
-        "difference_intro": {
-          "$item": "media-technical-directors-managers.ai-impact.ai-impact-table.4",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "difference_intro": "整理常见节点和场记可交工具；当前信号、人员权限及风险不能从摘要里推断。",
         "difference_rows": [
           {
-            "AI主要改变": "编辑试用假设：整理/草拟/比对，非已核采用",
-            "仍由人负责": "切换与播出决策",
-            "方向": "技术控制与切换"
+            "AI主要改变": "起技术彩排清单",
+            "仍由人负责": "核真实拓扑与声画条件",
+            "方向": "准备"
           },
           {
-            "AI主要改变": "编辑试用假设：整理/草拟/比对，非已核采用",
-            "仍由人负责": "安全判断与责任",
-            "方向": "设备监控与测试"
+            "AI主要改变": "整理口令草稿",
+            "仍由人负责": "由导演、音频及字幕实际走台",
+            "方向": "导播"
+          },
+          {
+            "AI主要改变": "汇总播控日志",
+            "仍由人负责": "责任人核原始记录和恢复结果",
+            "方向": "复盘"
+          },
+          {
+            "AI主要改变": "记录变更与审核状态",
+            "仍由人负责": "拿签审证据核导播口令与切换验收表的输出版本",
+            "方向": "交付记录"
           }
         ],
-        "evidence_intro": {
-          "$item": "media-technical-directors-managers.ai-impact.ai-impact-table.3",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "evidence_intro": "工具当前能力和交付判断来自不同证据。技术原件可从入行区打开。",
         "evidence_rows": [
           {
-            "使用限制": "不等于生成式 AI 已被普遍采用或岗位消失概率。",
-            "来源": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "media-technical-directors-managers.source-register.published.1"
-            },
-            "研究对象": "2025美国招聘信息中的软件技能提及",
-            "结论": "Office提及约7%，其余列示技能比例不可用；这是岗位广告线索，不是AI能力或采用实测。",
-            "链接": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "media-technical-directors-managers.source-register.published.1"
-            }
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "O*NET 职业任务档案",
+            "研究对象": "政府职业资料",
+            "结论": "美国职业职责与工作活动的对照。",
+            "链接": "https://www.onetonline.org/link/details/27-2012.05"
           },
           {
-            "使用限制": "不等于统一录用或考核标准。",
-            "来源": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "media-technical-directors-managers.source-register.published.1"
-            },
-            "研究对象": "任务与工作情境（O*NET 27-2012.05）",
-            "结论": "任务与工作情境清单随雇主与节目类型而变",
-            "链接": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "media-technical-directors-managers.source-register.published.1"
-            }
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "NIST AI 600-1",
+            "研究对象": "风险框架",
+            "结论": "生成式 AI 可能给出貌似可信的错误；须用独立信息验收。",
+            "链接": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
           },
           {
-            "使用限制": "为美国职业口径，不推定中国大陆对应关系。",
-            "来源": {
-              "$source": "source-pack-onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "media-technical-directors-managers.source-register.published.1"
-            },
-            "研究对象": "职业身份与职责范围（O*NET 27-2012.05）",
-            "结论": "职责围绕技术部门的协调与播出技术控制",
-            "链接": {
-              "$source": "source-pack-onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "media-technical-directors-managers.source-register.published.1"
-            }
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "国际劳工组织｜生成式 AI 职业暴露",
+            "研究对象": "职业暴露模型",
+            "结论": "按任务做职业暴露估计，不能作岗位实际替代比例。",
+            "链接": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
           }
         ],
         "heading": {
-          "$item": "media-technical-directors-managers.ai-impact.ai-impact-table.1",
+          "$item": "media-technical-directors-managers.display.ai_impact_table.registered",
           "block": "ai-impact",
           "copy_key": "career.item.ai-impact-table",
           "type": "prose"
         },
         "method_cards": [
           {
-            "含义": "编辑试验假设：可用虚构输入尝试整理和草拟，再核原脚本、状态及许可；目录不测量GenAI效果。",
-            "概念": "任务能力"
+            "含义": "助手可归并设备与资源",
+            "概念": "候选草稿"
           },
           {
-            "含义": "未取得本职业生成式工具实测、组织采用率或岗位结果；核许可、数据权限、版本与播出规则。",
-            "概念": "采用条件"
+            "含义": "切到机位却音频不接",
+            "概念": "出错信号"
           },
           {
-            "含义": "任务暴露不等于采用率、失业概率或替代日期。",
-            "概念": "岗位结果"
+            "含义": "核端到端及记录",
+            "概念": "复核动作"
           }
         ],
         "questions": [
           {
-            "回答": "招聘广告软件技能不证明生成式AI辅助效果、采用或岗位结果；本页试用建议不推裁撤时间表。",
-            "来源": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "media-technical-directors-managers.source-register.published.1"
-            },
-            "链接": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "media-technical-directors-managers.source-register.published.1"
-            },
-            "问题": "AI 会取代媒体技术总监/经理吗？"
+            "回答": "不能。工具说明和任务暴露研究无法估算国内本岗已经替代多少人。",
+            "来源": "本页任务复核",
+            "链接": null,
+            "问题": "能按工具说明估计国内本岗的替代份额吗？"
           },
           {
-            "回答": "官方任务含设备切换与特效操作；是否能自动化需真实系统验证，目录不证明AI可执行。本页只提供纸面试验建议。",
-            "来源": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "media-technical-directors-managers.source-register.published.1"
-            },
-            "链接": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "media-technical-directors-managers.source-register.published.1"
-            },
-            "问题": "切换与特效能自动完成吗？"
+            "回答": "助手可归并设备与资源。",
+            "来源": "工具原件及任务分析",
+            "链接": null,
+            "问题": "最早可以让工具做哪步？"
           },
           {
-            "回答": "需区分任务能力、组织采用与岗位结果三类证据。",
-            "来源": {
-              "$source": "source-pack-onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "media-technical-directors-managers.source-register.published.1"
-            },
-            "链接": {
-              "$source": "source-pack-onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "media-technical-directors-managers.source-register.published.1"
-            },
-            "问题": "该用哪些证据判断影响？"
+            "回答": "切到机位却音频不接时要先暂停，同场景双岗位走台。",
+            "来源": "入行区交付边界",
+            "链接": null,
+            "问题": "什么情况下先暂停？"
           }
         ],
-        "responsibility_intro": {
-          "$item": "media-technical-directors-managers.ai-impact.ai-impact-table.5",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "responsibility_intro": "技术人现场核同一节目窗口、两条原始通路和批准人，复位阶段保留旧配置。",
         "responsibility_steps": [
           {
-            "步骤": "核对输入",
-            "说明": "确认节目政策、制作指令与设备状态。"
+            "步骤": "检查输入",
+            "说明": "同场景双岗位走台"
           },
           {
-            "步骤": "限定任务",
-            "说明": "只在已知条件与规程内辅助。"
+            "步骤": "验收产出",
+            "说明": "核端到端及记录"
           },
           {
-            "步骤": "人工复核",
-            "说明": "由责任人确认切换、内容与安全判断。"
+            "步骤": "决定交付",
+            "说明": "报安全播出责任人并留台账"
           },
           {
-            "步骤": "记录升级",
-            "说明": "异常与故障立即记录并按流程升级。"
+            "步骤": "追踪版本",
+            "说明": "拿签审证据核导播口令与切换验收表的输出版本"
           }
         ],
         "risk_rows": [
           {
-            "为什么重要": "可能导致播出事故与观众投诉。",
-            "控制方式": "按切换流程复核并保留记录。",
-            "风险": "播出切换或信号差错"
+            "为什么重要": "切到机位却音频不接",
+            "控制方式": "同场景双岗位走台",
+            "风险": "口令错位"
           },
           {
-            "为什么重要": "可能造成停机或安全问题。",
-            "控制方式": "按规程测试并确认状态。",
-            "风险": "设备未测试即投用"
+            "为什么重要": "没验证监看和恢复",
+            "控制方式": "核端到端及记录",
+            "风险": "误切备用"
           },
           {
-            "为什么重要": "可能违反播出合规要求。",
-            "控制方式": "按政策与法规监控播出。",
-            "风险": "内容不符合政策或法规"
+            "为什么重要": "应急变更无记录",
+            "控制方式": "报安全播出责任人并留台账",
+            "风险": "权限不清"
           }
         ],
         "task_rows": [
           {
-            "人的控制点": "核对节目政策、切换指令与信号状态。",
-            "任务": "视频源切换与特效执行",
-            "工作方向": "技术控制与切换",
-            "当前变化": {
-              "$item": "media-technical-directors-managers.ai-impact.ai-impact-table.7",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            }
+            "人的控制点": "核真实拓扑与声画条件",
+            "任务": "起技术彩排清单",
+            "工作方向": "准备",
+            "当前变化": "助手可归并设备与资源"
           },
           {
-            "人的控制点": {
-              "$item": "media-technical-directors-managers.ai-impact.ai-impact-table.8",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            },
-            "任务": "测试设备与监控播出",
-            "工作方向": "设备测试与监控",
-            "当前变化": "编辑假设：整理虚构状态与异常清单"
+            "人的控制点": "由导演、音频及字幕实际走台",
+            "任务": "整理口令草稿",
+            "工作方向": "导播",
+            "当前变化": "工具可提取时间和描述"
           },
           {
-            "人的控制点": "由责任人决定技术方案与优先级。",
-            "任务": "充当工程与制作之间的联络",
-            "工作方向": "部门协调",
-            "当前变化": "编辑假设：整理跨部门信息"
+            "人的控制点": "责任人核原始记录和恢复结果",
+            "任务": "汇总播控日志",
+            "工作方向": "复盘",
+            "当前变化": "模型可聚类问题"
           },
           {
-            "人的控制点": "由责任人确认安全与授权。",
-            "任务": "培训人员并安排设施使用",
-            "工作方向": "培训与排班",
-            "当前变化": "编辑假设：草拟排期与记录"
+            "人的控制点": "拿签审证据核导播口令与切换验收表的输出版本",
+            "任务": "记录变更与审核状态",
+            "工作方向": "交付记录",
+            "当前变化": "工具可整理版本与备注草稿"
           }
         ],
-        "transition": {
-          "$item": "media-technical-directors-managers.ai-impact.ai-impact-table.6",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        }
+        "transition": "如果要比较一道实际工序，先留一版可追溯的导播口令与切换验收表。"
       },
       "boundary_notice": [
         {
@@ -9365,173 +9431,74 @@
       },
       "career_ai_description_block": {
         "body": [
-          "编辑试验假设：可用虚构状态草拟切换表或整理日志，再核脚本、状态与许可；招聘技术目录不证明GenAI采用率或效果，具体技术、内容与安全责任由机构授权人确认。"
+          "编辑试验假设：可用教学设定状态草拟切换表或整理日志，再核脚本、状态与许可；招聘技术目录不证明GenAI采用率或效果，具体技术、内容与安全责任由机构授权人确认。"
         ],
         "heading": "媒体技术总监/经理的工作对象与 AI 边界"
       },
       "career_path_block": {
-        "boundary": "三轨四阶为编辑成长示例，不保证晋升或广播/制作许可；纸面不证明设备操作能力、真实播出胜任或授权。",
+        "boundary": "用题设和公开资料练习。雇主筛选、作品授权与对外交付按实际项目分别核对。",
         "competence_ladder": [
           {
-            "description": "确认节目政策、制作指令与设备状态。",
-            "stage": "核对输入"
+            "description": "切换预设、机位表与 cue",
+            "stage": "理解交付物"
           },
           {
-            "description": "完成切换、测试与部门协调。",
-            "stage": "执行与协调"
+            "description": "两条备用链路按哪条彩排",
+            "stage": "做一件可复核作品"
           },
           {
-            "description": "形成可复核的切换、测试与播出记录。",
-            "stage": "结果复核"
+            "description": "端到端延迟和音画差分开核",
+            "stage": "参与跨方评审"
           },
           {
-            "description": "在授权范围内扩展技术与项目职责。",
-            "stage": "责任扩展"
+            "description": "人员矩阵、设备表及签发",
+            "stage": "承担完整交付"
           }
         ],
-        "direct_answer": {
-          "$join": [
-            {
-              "$join": [
-                {
-                  "$item": "media-technical-directors-managers.path.career-path-block.2",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                {
-                  "$item": "media-technical-directors-managers.path.career-path-block.3",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                {
-                  "$item": "media-technical-directors-managers.path.career-path-block.4",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                {
-                  "$item": "media-technical-directors-managers.path.career-path-block.5",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                {
-                  "$item": "media-technical-directors-managers.path.career-path-block.6",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                }
-              ],
-              "separator": "\n"
-            },
-            {
-              "$item": "media-technical-directors-managers.path.career-path-block.1",
-              "block": "path",
-              "copy_key": "career.item.career-path-block",
-              "type": "prose"
-            }
-          ],
-          "separator": "\n"
+        "direct_answer": "给作品留一个实际可复演的三机位切换表。自己主持一次纸面走台，明确转场口令、承接人员和停点。",
+        "entry_heading": "先做一次纸面验收",
+        "heading": {
+          "$item": "media-technical-directors-managers.display.career_path_block.registered",
+          "block": "path",
+          "copy_key": "career.item.career-path-block",
+          "type": "prose"
         },
-        "heading": "媒体技术总监的入行探索",
         "locale_requirements": {
-          "credential_boundary": "中国2025修订制作经营规定第二/四条为机构业务许可，第十一条依法设立电台电视台无需另领该证；非个人技术总监证、播出台设立许可或素材版权。",
-          "jurisdiction": "美国 Job Zone 4：通常要求四年制学士学位并需相当的工作经验；中国大陆按用人单位、播出许可与相关规则核验",
-          "summary": "编辑入行探索：先核真实岗位要求与监督条件，用本页纸面样本整理待确认问题。"
+          "credential_boundary": "学历、岗位授权和作品能力分开看。",
+          "jurisdiction": "中国大陆岗位。",
+          "summary": "一页导播口令与切换验收表足以开始，保留修改记录。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "source-pack-onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "media-technical-directors-managers.source-register.published.1"
-            },
-            "id": "media-technical-directors-managers.career_path_block.0",
-            "label": {
-              "$source": "source-pack-onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "media-technical-directors-managers.source-register.published.1"
-            },
-            "scope": "美国Job Zone，非中国统一门槛。"
+            "href": "https://www.nrta.gov.cn/art/2015/5/21/art_1588_43826.html",
+            "id": "b5-broadcast-safety-html",
+            "label": "广电总局｜广播电视安全播出管理规定正文",
+            "scope": "定位第 32–33 条，题设四秒和签批角色只适用本题。"
           },
           {
-            "href": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "media-technical-directors-managers.source-register.published.1"
-            },
-            "id": "media-technical-directors-managers.career_path_block.1",
-            "label": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "media-technical-directors-managers.source-register.published.1"
-            },
-            "scope": "任务背景，路径为编辑设计。"
+            "href": "https://www.nrta.gov.cn/attach/0/9f97f10ec95642de9839d6440ae08af3.pdf",
+            "id": "b6-safebroadcast",
+            "label": "广电总局｜广播电视安全播出管理规定",
+            "scope": "安全播出规定 PDF，可对照官方同名正文。"
           },
           {
-            "href": {
-              "$source": "source-pack-onet-localcert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "media-technical-directors-managers.source-register.published.1"
-            },
-            "id": "media-technical-directors-managers.career_path_block.2",
-            "label": {
-              "$source": "source-pack-onet-localcert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "media-technical-directors-managers.source-register.published.1"
-            },
-            "scope": "认证发现，非许可。"
+            "href": "https://www.nrta.gov.cn/art/2022/2/11/art_2060_59538.html",
+            "id": "b6-broadcast",
+            "label": "广电总局｜广播电视管理条例",
+            "scope": "核机构、节目内容和审查责任。"
           },
           {
-            "href": {
-              "$source": "source-pack-onet-localtraining",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "media-technical-directors-managers.source-register.published.1"
-            },
-            "id": "media-technical-directors-managers.career_path_block.3",
-            "label": {
-              "$source": "source-pack-onet-localtraining",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "media-technical-directors-managers.source-register.published.1"
-            },
-            "scope": "历史培训发现入口，本轮未成功读取，不新增要求。"
+            "href": "https://www.itu.int/rec/R-REC-BS.1770-5-202311-I",
+            "id": "b6-loudness",
+            "label": "ITU-R｜BS.1770-5",
+            "scope": "节目响度与真峰测量，题设阈值另定。"
           },
           {
-            "href": {
-              "$source": "nrta-production-2025",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "media-technical-directors-managers.source-register.published.1"
-            },
-            "id": "media-technical-directors-managers.career_path_block.nrta",
-            "label": {
-              "$source": "nrta-production-2025",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "media-technical-directors-managers.source-register.published.1"
-            },
-            "scope": "中国制作经营机构/业务许可，非个人证照或素材版权。"
+            "href": "https://www.onetonline.org/link/details/27-2012.05",
+            "id": "b4-role-evidence",
+            "label": "O*NET｜职业任务与工作环境",
+            "scope": "用于核对本岗日常工作与环境。"
           }
         ],
         "tracks": [
@@ -9539,113 +9506,103 @@
             "id": "track-0",
             "stages": [
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": {
-                  "$item": "media-technical-directors-managers.path.career-path-block.7",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "readiness_evidence": "形成纸面计划、预检状态与异常升级记录；不证明已获授权。",
-                "responsibility": "编辑学习阶段：先核脚本、设备状态和授权流程。",
-                "role": "控制学习"
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "切换预设、机位表与 cue",
+                "role": "理解交付物"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": {
-                  "$item": "media-technical-directors-managers.path.career-path-block.8",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "readiness_evidence": "出示可复核的切换与播出记录。",
-                "responsibility": "独立完成演播与直播的技术控制。",
-                "role": "独立控制"
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "口令和实际输出必须同版",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "扩展到大型活动与多频道。",
-                "readiness_evidence": "出示远程制作与故障处理记录。",
-                "responsibility": "负责远程直播与多机位切换。",
-                "role": "直播与远程"
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "擅长多人实时协作",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "按雇主与规则扩展授权。",
-                "readiness_evidence": "出示带教与复核记录。",
-                "responsibility": "在授权范围内带教并复核技术控制。",
-                "role": "控制带教"
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责演播室技术导演交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": "技术控制"
+            "title": "演播室技术导演"
           },
           {
             "id": "track-1",
             "stages": [
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "扩展到独立测试。",
-                "readiness_evidence": "保留测试与维护练习记录。",
-                "responsibility": "学习设备测试、信号与维护流程。",
-                "role": "测试学习"
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "推流主备、返送和平台监看",
+                "role": "理解交付物"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "扩展到系统与安全验证。",
-                "readiness_evidence": "出示测试与故障处置记录。",
-                "responsibility": "独立测试设备并诊断常见故障。",
-                "role": "独立测试"
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "端到端延迟和音画差分开核",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "扩展到系统规划。",
-                "readiness_evidence": "出示维护与变更记录。",
-                "responsibility": "负责演播与播出系统的维护与升级。",
-                "role": "系统维护"
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "愿守开场和应急",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "按雇主与规则扩展授权。",
-                "readiness_evidence": "出示改进前后对比记录。",
-                "responsibility": "在授权范围内改进测试与维护流程。",
-                "role": "方法改进"
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责直播技术统筹交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": "设备与工程"
+            "title": "直播技术统筹"
           },
           {
             "id": "track-2",
             "stages": [
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "扩展到独立协调。",
-                "readiness_evidence": "保留协调与沟通记录。",
-                "responsibility": "学习工程与制作的协作流程。",
-                "role": "协调学习"
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "SDI/IP 路由、时钟与切换验收",
+                "role": "理解交付物"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "扩展到项目与预算。",
-                "readiness_evidence": "出示排期与协作记录。",
-                "responsibility": "独立协调设施使用与人员分工。",
-                "role": "独立协调"
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "要掌握跨场地链路恢复",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "扩展到跨部门协作。",
-                "readiness_evidence": "出示项目交付与评审记录。",
-                "responsibility": "负责技术项目的进度与资源协调。",
-                "role": "项目管理"
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "喜欢复杂台架和故障复盘",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "按雇主与规则取得授权。",
-                "readiness_evidence": "出示政策与评审准备记录。",
-                "responsibility": "在授权范围内支持技术政策制定。",
-                "role": "授权扩展"
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责转播系统负责人交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": "制作协调"
+            "title": "转播系统负责人"
           }
         ]
       },
@@ -9654,134 +9611,46 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": {
-              "$item": "media-technical-directors-managers.profile.career-quick-answers-block.8",
-              "block": "profile",
-              "copy_key": "career.item.career-quick-answers-block",
-              "type": "prose"
-            },
+            "answer": "主要交切换预设、机位表与 cue。",
             "key": "qa3",
-            "question": "这个职业先核对什么？",
+            "question": "每天要交什么？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "对象",
+                  "label": "交接重点",
                   "secondary_value": null,
-                  "value": "广播/电视技术控制与制作"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "输入",
-                  "secondary_value": null,
-                  "value": "设备状态、节目政策与制作指令"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "交付",
-                  "secondary_value": null,
-                  "value": "可运行的技术控制、切换与播出"
+                  "value": "口令和实际输出必须同版"
                 }
               ]
             }
           },
           {
-            "answer": {
-              "$item": "media-technical-directors-managers.profile.career-quick-answers-block.9",
-              "block": "profile",
-              "copy_key": "career.item.career-quick-answers-block",
-              "type": "prose"
-            },
+            "answer": "把绩效和保证合同款分开，查款项触发日期。",
             "key": "qa2",
-            "question": "怎样判断工作闭环？",
+            "question": "怎样核一份录用报价？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "闭环",
+                  "label": "定级证据",
                   "secondary_value": null,
-                  "value": "测试、切换、监控与复盘"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤一",
-                  "secondary_value": null,
-                  "value": "测试设备与检查信号"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤二",
-                  "secondary_value": null,
-                  "value": "按制作指令切换视频源"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤三",
-                  "secondary_value": null,
-                  "value": "监控播出并核对政策合规"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤四",
-                  "secondary_value": null,
-                  "value": "协调工程与制作部门"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤五",
-                  "secondary_value": null,
-                  "value": "处理切换与特效"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤六",
-                  "secondary_value": null,
-                  "value": "记录并交接技术状态"
+                  "value": "本人贡献、复核和交件记录"
                 }
               ]
             }
           },
           {
-            "answer": "美国 O*NET 将本职业列为 Job Zone 4：通常要求四年制学士学位并需相当的工作经验；中国大陆的学历、资质、播出许可与最终责任由用人单位与主管部门按所在地规则核验，证书与学位不等于授权。",
+            "answer": "选一件小作品，把第一次未通过的原因写清。",
             "key": "qa1",
-            "question": "资格边界是什么？",
+            "question": "用什么看看能否继续？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "边界",
+                  "label": "可保存的记录",
                   "secondary_value": null,
-                  "value": "需独立核验"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "法域",
-                  "secondary_value": null,
-                  "value": "按适用规则确认"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "机构",
-                  "secondary_value": null,
-                  "value": "按授权链确认"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "训练",
-                  "secondary_value": null,
-                  "value": "四年制学士为主"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "责任",
-                  "secondary_value": null,
-                  "value": "由责任人承担"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "证据",
-                  "secondary_value": null,
-                  "value": "测试与切换记录"
+                  "value": "导播口令与切换验收表"
                 }
               ]
             }
@@ -9790,107 +9659,87 @@
         "schema_version": "career.quick_answers.v1"
       },
       "career_risk_cards": {
-        "boundary": "播出政策、设备安全与合同边界的最终结论由雇主与责任人按适用规则承担；本页不替代播出政策或法律意见。",
+        "boundary": "超出当前权限的变更交给责任人确认。",
         "context_links": [
           {
             "href": "#career-visual-group-risk",
             "label": "查看风险模块"
           }
         ],
-        "direct_answer": "风险必须按触发、后果、控制和升级边界处理，不以编辑归纳代替播出政策与设备安全要求。",
-        "evidence_scope": "O*NET本子职业支持设备测试、切换、播出监控及协调任务；风险后果与控制为编辑分析，非事故率或完整法律。版权来源只为美国知识产权，未成年人/合同及设备安全规则需具体资料，不能据任务目录认定。",
-        "heading": "媒体技术总监/经理的工作风险与边界",
+        "direct_answer": "切到机位却音频不接。",
+        "evidence_scope": "依据可见交付和复核记录判断风险。",
+        "heading": {
+          "$item": "media-technical-directors-managers.display.career_risk_cards.registered",
+          "block": "risk",
+          "copy_key": "career.item.career-risk-cards",
+          "type": "prose"
+        },
         "risks": [
           {
-            "affected_roles": "技术控制岗位",
-            "consequence": "可能导致播出中断与观众投诉。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "切到机位却音频不接",
             "evidence_refs": [
               "media-technical-directors-managers.career_risk_cards.1"
             ],
             "id": "risk-1",
-            "mitigation": "按切换流程复核并保留记录。",
-            "scenario": "切换或信号差错导致播出事故。",
-            "title": {
-              "$item": "media-technical-directors-managers.risk.career-risk-cards.1",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "同场景双岗位走台",
+            "scenario": "口令错位发生时",
+            "title": "口令错位"
           },
           {
-            "affected_roles": "设备与工程岗位",
-            "consequence": "可能造成停机或安全问题。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "没验证监看和恢复",
             "evidence_refs": [
               "media-technical-directors-managers.career_risk_cards.1"
             ],
             "id": "risk-2",
-            "mitigation": "按规程测试设备并确认状态。",
-            "scenario": "设备未测试即投用。",
-            "title": {
-              "$item": "media-technical-directors-managers.risk.career-risk-cards.2",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "核端到端及记录",
+            "scenario": "误切备用发生时",
+            "title": "误切备用"
           },
           {
-            "affected_roles": "监控与合规岗位",
-            "consequence": "可能违反播出合规要求。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "应急变更无记录",
             "evidence_refs": [
               "media-technical-directors-managers.career_risk_cards.1"
             ],
             "id": "risk-3",
-            "mitigation": "按政策与法规监控播出并记录。",
-            "scenario": "播出内容不符合政策或法规。",
-            "title": {
-              "$item": "media-technical-directors-managers.risk.career-risk-cards.3",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "报安全播出责任人并留台账",
+            "scenario": "权限不清发生时",
+            "title": "权限不清"
           },
           {
-            "affected_roles": "直播与远程制作岗位",
-            "consequence": "可能造成人员或设备伤害。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "版本变化传不到下游",
             "evidence_refs": [
               "media-technical-directors-managers.career_risk_cards.1"
             ],
             "id": "risk-4",
-            "mitigation": "按现场安全规程确认后作业。",
-            "scenario": "远程直播现场条件未确认即作业。",
-            "title": {
-              "$item": "media-technical-directors-managers.risk.career-risk-cards.4",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "对照交件包、审签与最新版",
+            "scenario": "工序交接发生时",
+            "title": "工序交接"
           },
           {
-            "affected_roles": "制作与合作岗位",
-            "consequence": "可能造成合同与法律风险。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "修改工时或权限超过约定",
             "evidence_refs": [
               "media-technical-directors-managers.career_risk_cards.1"
             ],
             "id": "risk-5",
-            "mitigation": "在授权范围内行事并留下书面确认。",
-            "scenario": "涉及未成年人或嘉宾合同时越过授权作出承诺。",
-            "title": {
-              "$item": "media-technical-directors-managers.risk.career-risk-cards.5",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "先计改动范围后找负责人批准",
+            "scenario": "范围追加发生时",
+            "title": "范围追加"
           },
           {
-            "affected_roles": "技术与制作岗位",
-            "consequence": "可能导致授权与责任错配。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "只能展示草稿，无法复核实际结果",
             "evidence_refs": [
               "media-technical-directors-managers.career_risk_cards.0"
             ],
             "id": "risk-6",
-            "mitigation": "按 O*NET 27-2012.05 的范围区分相邻岗位。",
-            "scenario": "把本职业与项目管理专员、计算机系统分析师或网络与计算机系统管理员混为一谈。",
-            "title": "相邻职业名称混用"
+            "mitigation": "补原始记录才继续交付",
+            "scenario": "证据缺口发生时",
+            "title": "证据缺口"
           }
         ],
         "schema_version": "career.work_risk.v1",
@@ -9911,7 +9760,7 @@
               "field": "name",
               "item": "media-technical-directors-managers.source-register.published.1"
             },
-            "scope": "任务背景，非完整安全标准。"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": {
@@ -9929,7 +9778,7 @@
               "field": "name",
               "item": "media-technical-directors-managers.source-register.published.1"
             },
-            "scope": "操作任务背景，风险为编辑情境。"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": {
@@ -9947,7 +9796,7 @@
               "field": "name",
               "item": "media-technical-directors-managers.source-register.published.1"
             },
-            "scope": "美国版权概览，非设备安全或中国规则。"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": {
@@ -9965,11 +9814,12 @@
               "field": "name",
               "item": "media-technical-directors-managers.source-register.published.1"
             },
-            "scope": "发现入口不豁免风险。"
+            "scope": "任务、风险或工作制度对照。"
           }
         ]
       },
       "career_snapshot_primary_locale": {
+        "callout": "比待遇时先锁劳动合同主体，再算保证收入、变量和兑现日期。",
         "salary": {
           "bls_table": [
             {
@@ -9988,127 +9838,76 @@
               "说明": "不以行业均值或美国数字替代本职业中国工资。"
             }
           ],
-          "china_ai_row": {
-            "$item": "media-technical-directors-managers.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "media-technical-directors-managers.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
+          "china_ai_row": "工具能否提速由作品验收；实际报价由岗位职责和报酬条款决定。",
+          "china_class_row": "所属行业按用人单位主业归类",
           "china_edu_table": [
             {
-              "学历段": "四年制学士学位",
-              "岗位方向": "技术控制与制作管理",
-              "说明": "美国JobZone组一般准备；本子项92%本科/4%高中/1%中学后证书是受访反馈，非中国门槛。"
+              "学历段": "按招聘要求",
+              "岗位方向": "演播室技术导演",
+              "说明": "切换预设、机位表与 cue"
             },
             {
-              "学历段": "相关专业训练",
-              "岗位方向": "广播/影视/工程技术方向",
-              "说明": "按雇主与岗位要求核验。"
+              "学历段": "按招聘要求",
+              "岗位方向": "直播技术统筹",
+              "说明": "推流主备、返送和平台监看"
             },
             {
-              "学历段": "在职经验",
-              "岗位方向": "切换、摄像与播出经验",
-              "说明": "编辑探索方向；经验类型与学历要求按实际岗位核验。"
+              "学历段": "按招聘要求",
+              "岗位方向": "转播系统负责人",
+              "说明": "SDI/IP 路由、时钟与切换验收"
             },
             {
-              "学历段": "认证或培训",
-              "岗位方向": "按岗位要求",
-              "说明": "是否必需按法域和实际岗位核验；目录列出不等于强制或豁免。"
+              "学历段": "按招聘要求",
+              "岗位方向": "技术制作管理",
+              "说明": "人员矩阵、设备表及签发"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "信息传输、软件和信息技术服务业",
-              "需求": "编辑选取的岗位检索场景，不代表中国本职业行业占比；需核具体机构任务与授权。"
-            },
-            {
               "行业": "文化、体育和娱乐业",
-              "需求": "编辑选取的岗位检索场景，不代表中国本职业行业占比；需核具体机构任务与授权。"
+              "需求": "受雇行业参照，依单位实际登记的主业核对。"
             },
             {
-              "行业": "教育与其他",
-              "需求": "编辑选取的岗位检索场景，不代表中国本职业行业占比；需核具体机构任务与授权。"
+              "行业": "按项目结算",
+              "需求": "把制作、修改和验收分别计入报价。"
+            },
+            {
+              "行业": "绩效与其他收入",
+              "需求": "按合同逐项核兑现条件。"
             }
           ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "nbs",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "media-technical-directors-managers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "media-technical-directors-managers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_name_row": {
-            "$item": "media-technical-directors-managers.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "未取得本职业全国职业工资；本项不是起薪、到手收入或个人报价。",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "nbs",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "media-technical-directors-managers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "media-technical-directors-managers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "中国大陆口径与美国、全球及具体单位分开，不能跨市场拼接。",
+          "china_intl": "美国区另列当地统计口径和数据期。",
+          "china_name_row": "大陆录用报价",
+          "china_open": "台内合同问固定、轮值和事故班，外包按场地、设备包、跟场职责和超时；总监定级看签发和调人权。",
+          "china_open_note": "拆保证、场次奖和设备加成。用一次复盘说明你守住的指标、技术边界和出错后恢复速度。",
+          "china_ref": "国家统计局表2、表5｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "china_salary_note": "2025 年我国文化、体育和娱乐业城镇非私营／私营单位税前年均 129,447／64,015 元。本岗全国工资分布待核。",
           "china_salary_table": [
             {
-              "城市/区间": "全国职业口径",
-              "月薪参考": "未取得本职业数据"
+              "城市/区间": "城镇非私营单位行业均值",
+              "年工资参照（行业/岗位大类）": {
+                "$fact": "batch6-nbs-public-2025",
+                "field": "display_value"
+              }
             },
             {
-              "城市/区间": "地区差异",
-              "月薪参考": "未取得本职业数据"
+              "城市/区间": "城镇私营单位行业均值",
+              "年工资参照（行业/岗位大类）": {
+                "$fact": "batch6-nbs-private-2025",
+                "field": "display_value"
+              }
             },
             {
-              "城市/区间": "项目制报价",
-              "月薪参考": "未取得本职业数据"
+              "城市/区间": "全国职业级工资",
+              "年工资参照（行业/岗位大类）": "缺统一可比的职业分位表"
             }
           ],
-          "china_soc_row": {
-            "$item": "media-technical-directors-managers.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": "国家统计局城镇单位行业均值仅作中国背景，不是本职业中位数或中国职业对应；本页未取得精确全国职业分布。",
+          "china_soc_row": "全国职业分位待核",
+          "sources_note": "行业均值包括各类从业人员。稿费、项目收入及特定录用报价需单独取证。",
           "ui": {
-            "ai_heading": "AI 与薪资判断边界",
-            "driver_heading": "影响因素",
-            "official_heading": "官方统计口径",
+            "ai_heading": "任务变化与接单判断",
+            "driver_heading": "报价与定级要拿什么证据",
+            "official_heading": "大陆行业工资参照",
             "scenario_caption": "本情景仅用于说明口径，不是个人报价。",
             "scenario_heading": "情景化参考",
             "scenario_interpretation_label": "解释",
@@ -10170,194 +9969,42 @@
           {
             "指标": "薪资 · 10 分位",
             "数值": "45,780 美元/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "media-technical-directors-managers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "media-technical-directors-managers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "该行用于读受雇者工资分布。"
           },
           {
             "指标": "薪资 · 25 分位",
             "数值": "62,670 美元/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "media-technical-directors-managers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "media-technical-directors-managers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "低端分位是观察值。"
           },
           {
             "指标": "薪资 · 中位数",
             "数值": "90,360 美元/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "media-technical-directors-managers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "media-technical-directors-managers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "分位来自当期发布。"
           },
           {
             "指标": "薪资 · 75 分位",
             "数值": "134,800 美元/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "media-technical-directors-managers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "media-technical-directors-managers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "分位须按统计群体理解。"
           },
           {
             "指标": "薪资 · 90 分位",
             "数值": "198,540 美元/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "media-technical-directors-managers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "media-technical-directors-managers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "高端分位不能替个人报价。"
           },
           {
             "指标": "就业 · 规模",
             "数值": "父职业181,000人（2025）；预计188,300（2035）",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "bls-producers-directors-ooh",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "media-technical-directors-managers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "bls-producers-directors-ooh",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "media-technical-directors-managers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "就业人数和受雇工资分母不同。"
           },
           {
             "指标": "就业 · 增长",
             "数值": "父职业增长4%；净增7,300（2025—2035）",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "bls-producers-directors-ooh",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "media-technical-directors-managers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "bls-producers-directors-ooh",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "media-technical-directors-managers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "预测描述未来区间。"
           },
           {
             "指标": "就业 · 空缺",
             "数值": "父职业12,100个/年（2025—2035）",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "bls-producers-directors-ooh",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "media-technical-directors-managers.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "bls-producers-directors-ooh",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "media-technical-directors-managers.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "空缺包括替换需求。"
           }
         ],
         "boundary": "美国数据为 O*NET 展示的 Producers and Directors（27-2012 组合口径），非单列 27-2012.05；分位为统计位置，不等于个人到手收入。",
@@ -10493,12 +10140,7 @@
           }
         ]
       },
-      "definition_block": {
-        "$item": "media-technical-directors-managers.profile.definition-block.1",
-        "block": "profile",
-        "copy_key": "career.item.definition-block",
-        "type": "prose"
-      },
+      "definition_block": "媒体技术总监统筹摄像、音频、「切换台」和输出链路。核心交件是获批的技术方案、彩排日志及主备恢复证据。",
       "faq_block": {
         "items": {
           "$item": "media-technical-directors-managers.sources.faq.1",
@@ -10508,51 +10150,14 @@
         }
       },
       "fermat_decision_card": {
-        "caveat": {
-          "$item": "media-technical-directors-managers.quick-decision.fermat-decision-card.1",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "summary": {
-          "$join": [
-            {
-              "$item": "media-technical-directors-managers.quick-decision.fermat-decision-card.2",
-              "block": "quick-decision",
-              "copy_key": "career.item.fermat-decision-card",
-              "type": "prose"
-            },
-            {
-              "$item": "media-technical-directors-managers.profile.work-context-block.5",
-              "block": "profile",
-              "copy_key": "career.item.work-context-block",
-              "type": "prose"
-            }
-          ],
-          "separator": "\n"
-        },
-        "title": "媒体技术总监/经理适合什么样的人？"
+        "caveat": "用实际工作习惯观察自己对这个岗位的兴趣。",
+        "summary": "读完后用纸笔交一次导播口令与切换验收表。",
+        "title": "先试一次再选方向"
       },
       "fit_decision_checklist": {
-        "boundary": "若倾向把无信号设备当可用、或默认许可已确认，应先练习记录与升级；纸面样本不是人格诊断、录用或播出授权。",
-        "how": {
-          "$join": [
-            {
-              "$item": "media-technical-directors-managers.quick-decision.fermat-decision-card.3",
-              "block": "quick-decision",
-              "copy_key": "career.item.fit-decision-checklist",
-              "type": "prose"
-            },
-            {
-              "$item": "media-technical-directors-managers.quick-decision.fermat-decision-card.4",
-              "block": "quick-decision",
-              "copy_key": "career.item.fit-decision-checklist",
-              "type": "prose"
-            }
-          ],
-          "separator": "\n"
-        },
-        "suit": "编辑探索信号：愿意核对信号与许可，把计划和预检状态分开，并向制作负责人提出可复核问题。可先用本页纸面样本探索精确与协作兴趣。"
+        "boundary": "最累是长时彩排和短时高压，出错后的复盘要认口令、版本和责任。若希望只在台后剪辑，先看后期技术。",
+        "how": "用纸面演练计算链路时间，确定哪套能进下一轮彩排。",
+        "suit": "能一边听口令一边看全流程，愿把切换、复位和签字安排到每个岗位。"
       },
       "hero": {
         "h1": {
@@ -10561,9 +10166,7 @@
         "quick_answer": {
           "$subject": "summary"
         },
-        "title": {
-          "$subject": "name"
-        }
+        "title": "直播技术总监管哪几道关？导播、主备和权限"
       },
       "market_signal_card": {
         "context_links": [
@@ -10572,42 +10175,13 @@
             "label": "查看市场信号"
           }
         ],
-        "direct_answer": {
-          "$join": [
-            {
-              "$item": "media-technical-directors-managers.market-signals.market-signal-card.2",
-              "block": "market-signals",
-              "copy_key": "career.item.market-signal-card",
-              "type": "prose"
-            },
-            {
-              "$item": "media-technical-directors-managers.market-signals.market-signal-card.1",
-              "block": "market-signals",
-              "copy_key": "career.item.market-signal-card",
-              "type": "prose"
-            },
-            {
-              "$item": "media-technical-directors-managers.market-signals.market-signal-card.3",
-              "block": "market-signals",
-              "copy_key": "career.item.market-signal-card",
-              "type": "prose"
-            },
-            {
-              "$item": "media-technical-directors-managers.market-signals.market-signal-card.4",
-              "block": "market-signals",
-              "copy_key": "career.item.market-signal-card",
-              "type": "prose"
-            },
-            {
-              "$item": "media-technical-directors-managers.market-signals.market-signal-card.5",
-              "block": "market-signals",
-              "copy_key": "career.item.market-signal-card",
-              "type": "prose"
-            }
-          ],
-          "separator": "\n"
+        "direct_answer": "项目成本和技术线要共同达标。",
+        "heading": {
+          "$item": "media-technical-directors-managers.display.market_signal_card.registered",
+          "block": "market-signals",
+          "copy_key": "career.item.market-signal-card",
+          "type": "prose"
         },
-        "heading": "就业信号与相邻能力探索",
         "outlook_evidence": [
           {
             "geography": "美国全国",
@@ -10901,122 +10475,81 @@
             "watchout": "不能据此推导录用、资格或表现。"
           }
         ],
-        "boundary": "RIASEC、人格和能力工具不能替代播出政策、设备安全或雇主判断。",
-        "direct_answer": {
-          "$join": [
-            {
-              "$item": "media-technical-directors-managers.fit.riasec-fit-block.2",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            },
-            {
-              "$item": "media-technical-directors-managers.fit.riasec-fit-block.1",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            }
-          ],
-          "separator": "\n"
-        },
+        "boundary": "兴趣量表描述偏好。作品、岗位分工和招聘条件需要各自判断。",
+        "direct_answer": "从反复要做的工序判断自己愿不愿意继续。",
         "directions": [
           {
-            "direction": "技术控制与切换",
-            "fit_signals": "能按指令切换视频源并处理切换与特效。",
-            "watchouts": "须核对节目政策与信号状态。"
+            "direction": "演播室技术导演",
+            "fit_signals": "擅长多人实时协作",
+            "watchouts": "口令和实际输出必须同版"
           },
           {
-            "direction": "设备测试与监控",
-            "fit_signals": "能测试设备并监控播出状态。",
-            "watchouts": "须按规程确认安全与合规。"
+            "direction": "直播技术统筹",
+            "fit_signals": "愿守开场和应急",
+            "watchouts": "端到端延迟和音画差分开核"
           },
           {
-            "direction": "部门协调",
-            "fit_signals": "能充当工程与制作之间的联络。",
-            "watchouts": "须明确技术方案与责任归属。"
+            "direction": "转播系统负责人",
+            "fit_signals": "喜欢复杂台架和故障复盘",
+            "watchouts": "要掌握跨场地链路恢复"
           },
           {
-            "direction": "设施与排班",
-            "fit_signals": "能安排演播室与编辑设施的使用。",
-            "watchouts": "须核对可用性与冲突。"
-          },
-          {
-            "direction": "培训与带教",
-            "fit_signals": "能培训人员使用切换、摄像与音频设备。",
-            "watchouts": "授权与安全要求须逐项确认。"
-          },
-          {
-            "direction": "直播与远程制作",
-            "fit_signals": "能在远程直播中操作设备并协调切换。",
-            "watchouts": "现场条件须事先确认。"
+            "direction": "技术制作管理",
+            "fit_signals": "善于沟通技术取舍",
+            "watchouts": "项目成本和技术线要共同达标"
           }
         ],
         "heading": "如何试验媒体技术适配",
         "questions": [
           {
-            "answer": "用本页工作样本体验核对。",
-            "question": "你愿意在直播压力下按指令切换吗？"
+            "answer": "切换预设、机位表与 cue。",
+            "question": "开工时最关心哪件事？"
           },
           {
-            "answer": "用虚构设备清单核对。",
-            "question": "你能按规程测试并监控设备吗？"
+            "answer": "端到端延迟和音画差分开核。",
+            "question": "第二条方向有什么不同？"
           },
           {
-            "answer": "按联络与分工核对。",
-            "question": "你能在工程与制作之间协调吗？"
+            "answer": "按入行区工单交一次验收单。",
+            "question": "怎么了解日常压力？"
           },
           {
-            "answer": "先停止或隔离、记录并升级。",
-            "question": "遇到信号或设备异常你会怎么处理？"
+            "answer": "愿守开场和应急。",
+            "question": "什么人会喜欢第二条线？"
           },
           {
-            "answer": "按格式与可追溯要求核对。",
-            "question": "你能保留可复核的测试与切换记录吗？"
+            "answer": "核端到端及记录。",
+            "question": "碰到差错先做什么？"
           },
           {
-            "answer": "按政策与法规监控并复核。",
-            "question": "你如何处理播出政策与法规要求？"
+            "answer": "纸面结果用于选择要不要继续练。",
+            "question": "纸面结果能说明什么？"
           },
           {
-            "answer": "由组织授权链与责任人确认。",
-            "question": "你的判断如何被复核与授权？"
+            "answer": "整理一次SDI/IP 路由、时钟与切换验收，写一项怎么复核。",
+            "question": "第三条方向适合怎样练？"
           },
           {
-            "answer": "按本页输入独立制30分钟计划，列五设备预检、C2故障和P1许可问题，再比参考；不真实操作或播出。",
-            "question": "下一步如何试验？"
+            "answer": "善于沟通技术取舍。",
+            "question": "什么人会喜欢第四条线？"
           }
         ],
         "schema_version": "career.fit_decision_center.v1",
         "signals": [
           {
-            "body": {
-              "$item": "media-technical-directors-managers.fit.riasec-fit-block.3",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            },
+            "body": "擅长多人实时协作。",
             "id": "fit",
             "label": "积极信号",
             "tone": "positive"
           },
           {
-            "body": {
-              "$item": "media-technical-directors-managers.fit.riasec-fit-block.4",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            },
+            "body": "切到机位却音频不接。",
             "id": "caution",
             "label": "谨慎条件",
             "tone": "caution"
           },
           {
-            "body": {
-              "$item": "media-technical-directors-managers.fit.riasec-fit-block.5",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            },
+            "body": "完成纸面验收后挑一个工序继续练。",
             "id": "experiment",
             "label": "试验动作",
             "tone": "action"
@@ -11038,7 +10571,7 @@
               "field": "name",
               "item": "media-technical-directors-managers.source-register.published.1"
             },
-            "usage": "ECR与准备背景；行为为编辑探索。"
+            "usage": "核工作任务。"
           },
           {
             "href": {
@@ -11055,7 +10588,7 @@
               "field": "name",
               "item": "media-technical-directors-managers.source-register.published.1"
             },
-            "usage": "任务与技能，不预测人格表现。"
+            "usage": "核工作环境。"
           },
           {
             "href": {
@@ -11072,7 +10605,7 @@
               "field": "name",
               "item": "media-technical-directors-managers.source-register.published.1"
             },
-            "usage": "招聘技能线索，不是人格研究。"
+            "usage": "核雇主口径。"
           },
           {
             "href": {
@@ -11089,19 +10622,13 @@
               "field": "name",
               "item": "media-technical-directors-managers.source-register.published.1"
             },
-            "usage": "认证发现，不授予任命。"
+            "usage": "核技能训练。"
           }
         ]
       },
       "primary_cta": {
         "entry_surface": "career_job_detail",
-        "href": {
-          "$link": "media-technical-directors-managers.navigation.links.1",
-          "block": "navigation",
-          "copy_key": "career.item.navigation-links",
-          "entry": "media-technical-directors-managers.navigation.1",
-          "field": "url"
-        },
+        "href": "/zh/tests/holland-career-interest-test-riasec",
         "label": "测我的职业兴趣是否适合媒体技术总监/经理",
         "source_page_type": "career_job_detail",
         "subject_key": {
@@ -11112,39 +10639,9 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        {
-          "$join": [
-            {
-              "$item": "media-technical-directors-managers.profile.responsibilities-block.2",
-              "block": "profile",
-              "copy_key": "career.item.responsibilities-block",
-              "type": "list"
-            }
-          ],
-          "separator": "；"
-        },
-        {
-          "$join": [
-            {
-              "$item": "media-technical-directors-managers.profile.responsibilities-block.3",
-              "block": "profile",
-              "copy_key": "career.item.responsibilities-block",
-              "type": "list"
-            }
-          ],
-          "separator": "；"
-        },
-        {
-          "$join": [
-            {
-              "$item": "media-technical-directors-managers.profile.responsibilities-block.4",
-              "block": "profile",
-              "copy_key": "career.item.responsibilities-block",
-              "type": "list"
-            }
-          ],
-          "separator": "；"
-        }
+        "从 Rundown 和 cue 表映射机位、音频路由与字幕，接 SDI、Dante 或 IP 后核「返送」、「时钟」和同步。",
+        "导播台用切换台、多画面监看、「波形监视器」与联络通话，先演主备，再记对点和延迟。",
+        "复核播出权限与事故通知，按适用《广播电视「安全播出」管理规定》留预案、切换执行和复位的时间线。"
       ],
       "riasec_fit_block": {
         "fit_interest": "活动偏好只能帮助设计试验，不能判断资格或表现。",
@@ -11155,24 +10652,42 @@
       "source_card": {
         "eeat_signals": {
           "author": "FermatMind research workflow",
-          "source": {
-            "$source": "profile",
-            "block": "source-register",
-            "copy_key": "career.item.published-sources",
-            "field": "name",
-            "item": "media-technical-directors-managers.source-register.published.1"
-          },
-          "updated_at": {
-            "$source": "profile",
-            "block": "source-register",
-            "copy_key": "career.item.published-sources",
-            "field": "period",
-            "item": "media-technical-directors-managers.source-register.published.1"
-          }
+          "source": "官方职业资料、国家统计局和方法原件",
+          "updated_at": "2026-11-28"
         },
-        "note": "O*NET 提供任务信息，OEWS 提供工资，BLS 表 1.2 提供就业预测。"
+        "note": {
+          "$join": [
+            "工作任务、方法原件和工资资料按各自市场使用。试做数据为教学设定。",
+            {
+              "$link": "media-technical-directors-managers.navigation.links.1",
+              "block": "navigation",
+              "copy_key": "career.item.navigation-links",
+              "entry": "media-technical-directors-managers.navigation.1",
+              "field": "url"
+            }
+          ],
+          "separator": "\n"
+        },
+        "secondary_links": [
+          {
+            "href": "/zh/tests/holland-career-interest-test-riasec",
+            "label": "霍兰德职业兴趣测试（60 题）"
+          },
+          {
+            "href": "/zh/tests/career-planning-and-work-style-test",
+            "label": "职业测试（94 题）"
+          },
+          {
+            "href": "/zh/career/compare",
+            "label": "对照另一份职业"
+          },
+          {
+            "href": "/zh/career/interest-worksheet",
+            "label": "记录我的职业探索"
+          }
+        ]
       },
-      "work_context_block": "美国O*NET调查：100%每日邮件、94%与他人持续接触、86%每日时间压力、81%认为精确极其重要、81%每日受控室内、94%每日电话、79%每日面对面讨论、77%通常每周超过40小时。均为受访者回答比例，不是中国工时或雇主保证。"
+      "work_context_block": "台内要守安全播出，商业活动要守合同及现场进度，直播服务商须协调平台与客户的责任分界。"
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11187,6 +10702,20 @@
         "id": "media-technical-directors-managers.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "media-technical-directors-managers.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "media-technical-directors-managers.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/zh/career/jobs/media-technical-directors-managers",
@@ -11267,6 +10796,30 @@
         "source_refs": [
           "wages"
         ]
+      },
+      {
+        "derivation": null,
+        "display_value": "129,447元/年",
+        "fact_id": "batch6-nbs-public-2025",
+        "market": "中国大陆",
+        "measure": "城镇非私营单位就业人员税前年平均工资",
+        "occupation_scope": "文化、体育和娱乐业",
+        "period": "2025年统计，2026-05-15发布",
+        "source_refs": [
+          "batch6-nbs-2025"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "64,015元/年",
+        "fact_id": "batch6-nbs-private-2025",
+        "market": "中国大陆",
+        "measure": "城镇私营单位就业人员税前年平均工资",
+        "occupation_scope": "文化、体育和娱乐业",
+        "period": "2025年统计，2026-05-15发布",
+        "source_refs": [
+          "batch6-nbs-2025"
+        ]
       }
     ]
   },
@@ -11275,12 +10828,12 @@
       "availability": "missing",
       "fact_ref": null,
       "key": "ai",
-      "label": "AI 与人工复核"
+      "label": "AI 改变哪些工序"
     },
     "badges": [
-      "媒体技术导播与主管",
-      "工资与就业采用不同原表",
-      "中国大陆职业工资分布缺证"
+      "演播室技术导演",
+      "直播技术统筹",
+      "转播系统负责人"
     ],
     "metrics": [
       {
@@ -11319,17 +10872,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "了解媒体技术导播与主管的日常交付、美国工资分位与就业预测，并用纸面练习核对原始记录。"
+      "text": "直播前所有信号绿灯，切备用画面却晚了好几秒。看技术总监如何协调导播、音频、推流和复盘，比较台内、外包与活动技术定级，附纸面切换题。"
     },
     "title": {
       "availability": "available",
-      "text": "媒体技术导播与主管做什么：任务、工资与入行"
+      "text": "直播技术总监管哪几道关？导播、主备和权限"
     }
   },
-  "source_content_sha256": "e47b4b5213aa3dea169e8e435fb1ae1dd9fa469d3746ea6c4b27fae9943c2094",
+  "source_content_sha256": "aa025ec4ef039192c23826b5482833316b8c0402b4d918384fbae0dcfb5576bc",
   "subject": {
     "canonical_slug": "media-technical-directors-managers",
     "name": "媒体技术导播与主管",
-    "summary": "媒体技术导播与主管协调摄像、音视频及技术人员，核对输入信号、切换安排和播出状态，交接异常。美国工资和就业采用制片人与导演上位职业数据。"
+    "summary": "导播喊切机位，音频还留着上一段，备用链路也未做彩排。技术总监得在几秒内决定能不能切、谁动哪个设备。"
   }
 }

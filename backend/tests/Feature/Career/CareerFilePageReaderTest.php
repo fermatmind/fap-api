@@ -316,7 +316,7 @@ final class CareerFilePageReaderTest extends TestCase
         $page = app(CareerPageProjector::class)->read('actors', 'en');
         $key = CareerFilePageReader::cacheKey($page);
         PublicProjectionCache::forever($key, $page);
-        self::assertSame($page, app(CareerFilePageReader::class)->read('actors', 'en')['career_page']);
+        self::assertSame($this->publicEnglishActorPage($page), app(CareerFilePageReader::class)->read('actors', 'en')['career_page']);
         self::assertSame($page, PublicProjectionCache::get($key));
     }
 
@@ -331,7 +331,7 @@ final class CareerFilePageReaderTest extends TestCase
         $codec = app(CareerJobDetailCanonicalCacheReader::class);
         foreach ([$old, $codec->encode($old)] as $stored) {
             PublicProjectionCache::forever($key, $stored);
-            self::assertSame($page, app(CareerFilePageReader::class)->read('actors', 'en')['career_page']);
+            self::assertSame($this->publicEnglishActorPage($page), app(CareerFilePageReader::class)->read('actors', 'en')['career_page']);
             self::assertSame($stored, PublicProjectionCache::get($key));
         }
     }
@@ -354,9 +354,22 @@ final class CareerFilePageReaderTest extends TestCase
             $codec->encode($wrongHash),
         ] as $invalid) {
             PublicProjectionCache::forever($key, $invalid);
-            self::assertSame($page, app(CareerFilePageReader::class)->read('actors', 'en')['career_page']);
+            self::assertSame($this->publicEnglishActorPage($page), app(CareerFilePageReader::class)->read('actors', 'en')['career_page']);
             self::assertSame($page, $codec->decode(PublicProjectionCache::get($key)));
         }
+    }
+
+    private function publicEnglishActorPage(array $filePage): array
+    {
+        $component = 'career_snapshot_primary_locale';
+        self::assertSame([
+            'availability' => 'unavailable',
+            'reason_code' => 'source_locale_unavailable',
+        ], $filePage['display']['components'][$component]);
+        unset($filePage['display']['components'][$component]);
+        $filePage['display']['component_order'] = array_values(array_diff($filePage['display']['component_order'], [$component]));
+
+        return $filePage;
     }
 
     public function test_presence_projection_is_small_and_skips_full_detail_queries_and_cache(): void

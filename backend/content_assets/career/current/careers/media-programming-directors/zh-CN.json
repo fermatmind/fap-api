@@ -2,6 +2,12 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
+      "fact:batch6-nbs-private-2025": {
+        "status": "pending_mapping"
+      },
+      "fact:batch6-nbs-public-2025": {
+        "status": "pending_mapping"
+      },
       "fact:us-employment-2024": {
         "status": "pending_mapping"
       },
@@ -63,6 +69,18 @@
         "status": "pending_mapping"
       },
       "item:media-programming-directors.direction-comparison.adjacent-career-comparison-table.5": {
+        "status": "pending_mapping"
+      },
+      "item:media-programming-directors.display.ai_impact_table.registered": {
+        "status": "pending_mapping"
+      },
+      "item:media-programming-directors.display.career_path_block.registered": {
+        "status": "pending_mapping"
+      },
+      "item:media-programming-directors.display.career_risk_cards.registered": {
+        "status": "pending_mapping"
+      },
+      "item:media-programming-directors.display.market_signal_card.registered": {
         "status": "pending_mapping"
       },
       "item:media-programming-directors.fit.riasec-fit-block.1": {
@@ -129,6 +147,12 @@
         "status": "pending_mapping"
       },
       "item:media-programming-directors.path.career-path-block.8": {
+        "status": "pending_mapping"
+      },
+      "item:media-programming-directors.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:media-programming-directors.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
       "item:media-programming-directors.profile.career-quick-answers-block.8": {
@@ -7201,7 +7225,8 @@
             "source-pack-onet-details",
             "source-pack-onet-summary"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7217,7 +7242,8 @@
             "source-pack-onet-details",
             "source-pack-onet-custom"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7231,7 +7257,8 @@
           "source_refs": [
             "paper-exercise"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7246,7 +7273,8 @@
             "source-pack-onet-details",
             "source-pack-onet-custom"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -7268,7 +7296,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7282,7 +7311,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7296,7 +7326,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7310,7 +7341,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7325,7 +7357,8 @@
             "source-pack-onet-details",
             "source-pack-onet-custom"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7370,7 +7403,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7384,7 +7418,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7464,7 +7499,8 @@
           "source_refs": [
             "source-pack-onet-summary"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7478,7 +7514,8 @@
           "source_refs": [
             "source-pack-onet-summary"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7492,7 +7529,8 @@
           "source_refs": [
             "source-pack-onet-summary"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7506,7 +7544,8 @@
           "source_refs": [
             "source-pack-onet-summary"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -7529,21 +7568,23 @@
             "source-pack-onet-details",
             "source-pack-onet-hot_tech"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "编辑试验建议：可在虚构资料上尝试AI整理反馈、草拟排期和检索线索，再逐项核对时长、真实来源与许可。O*NET热门技术是招聘技能线索，不证明这些生成式AI任务已普遍采用；工具不能签发素材许可或代替机构授权。"
+              "编辑试验建议：可在教学设定资料上尝试AI整理反馈、草拟排期和检索线索，再逐项核对时长、真实来源与许可。O*NET热门技术是招聘技能线索，不证明这些生成式AI任务已普遍采用；工具不能签发素材许可或代替机构授权。"
             ]
           },
           "id": "media-programming-directors.ai-impact.ai-impact-table.2",
           "source_refs": [
             "source-pack-onet-custom"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7557,7 +7598,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7571,7 +7613,8 @@
           "source_refs": [
             "source-pack-onet-custom"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7585,7 +7628,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7599,21 +7643,23 @@
           "source_refs": [
             "source-pack-onet-custom"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "编辑假设：用虚构反馈和已许可素材试验数据整理或草拟，不表示已测量本职业采用率。"
+              "编辑假设：用教学设定反馈和已许可素材试验数据整理或草拟，不表示已测量本职业采用率。"
             ]
           },
           "id": "media-programming-directors.ai-impact.ai-impact-table.7",
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7627,6 +7673,18 @@
           "source_refs": [
             "source-pack-onet-custom"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.ai-impact-table",
+          "data": {
+            "paragraphs": [
+              "2026 年 AI 能接手哪些工序？"
+            ]
+          },
+          "id": "media-programming-directors.display.ai_impact_table.registered",
           "type": "prose"
         }
       ]
@@ -7649,7 +7707,8 @@
           "source_refs": [
             "mohrss-wage"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7663,7 +7722,8 @@
           "source_refs": [
             "mohrss-wage"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7677,7 +7737,8 @@
           "source_refs": [
             "mohrss-wage"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7691,7 +7752,8 @@
           "source_refs": [
             "mohrss-wage"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -7805,7 +7867,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7819,7 +7882,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7833,7 +7897,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7847,28 +7912,30 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "试验动作：用完全虚构的播出周完成一次排期、内容与合规演练，再决定是否继续。"
+              "试验动作：用完全教学设定的播出周完成一次排期、内容与合规演练，再决定是否继续。"
             ]
           },
           "id": "media-programming-directors.fit.riasec-fit-block.5",
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "RIASEC（ECA）：兴趣代码描述领导与决策（企业型）、按规程处理记录与数据（常规型）与创意表达（艺术型）的偏好；只用于提出假设，不能据此推导录用或胜任。"
+              "RIASEC（ECA）：兴趣代码描述领导、决策（企业型）、按规程处理记录、数据（常规型）与创意表达（艺术型）的偏好；只用于提出假设，不能据此推导录用或胜任。"
             ]
           },
           "id": "media-programming-directors.fit.riasec-fit-block.6",
@@ -7925,7 +7992,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7939,7 +8007,8 @@
           "source_refs": [
             "source-pack-onet-custom"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7953,7 +8022,8 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7967,7 +8037,8 @@
           "source_refs": [
             "source-pack-onet-custom"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7981,6 +8052,18 @@
           "source_refs": [
             "source-pack-onet-details"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-risk-cards",
+          "data": {
+            "paragraphs": [
+              "媒体节目编排总监的工作风险与边界"
+            ]
+          },
+          "id": "media-programming-directors.display.career_risk_cards.registered",
           "type": "prose"
         }
       ]
@@ -7996,7 +8079,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "现实入口：媒体节目编排总监入门样本只用公开或虚构数据，展示排期理解、内容与合规判断；先确认岗位的第一年任务与评审方式。"
+              "现实入口：媒体节目编排总监入门样本只用公开或教学设定数据，展示排期理解、内容与合规判断；先确认岗位的第一年任务与评审方式。"
             ]
           },
           "id": "media-programming-directors.path.career-path-block.1",
@@ -8004,7 +8087,8 @@
             "source-pack-onet-details",
             "source-pack-onet-localtraining"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8018,7 +8102,8 @@
           "source_refs": [
             "bls-ep-2025-2035"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8032,7 +8117,8 @@
           "source_refs": [
             "cn-work-example"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8046,7 +8132,8 @@
           "source_refs": [
             "source-pack-onet-localcert"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8060,21 +8147,23 @@
           "source_refs": [
             "source-pack-onet-localcert"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "纸面练习《P 表：节目单版本与缺项》。 虚构节目单 V2 把 P1 排在 18:00，P2 排在 18:30，P3 的播出审查未完成。旧表把 P2 写为 18:15。记录更正和待审项。变式只把 P2 改成 18:45。"
+              "纸面练习《P 表：节目单版本与缺项》。 教学设定节目单 V2 把 P1 排在 18:00，P2 排在 18:30，P3 的播出审查未完成。旧表把 P2 写为 18:15。记录更正和待审项。变式只把 P2 改成 18:45。"
             ]
           },
           "id": "media-programming-directors.path.career-path-block.6",
           "source_refs": [
             "paper-exercise"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8088,7 +8177,8 @@
           "source_refs": [
             "paper-exercise"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8102,6 +8192,49 @@
           "source_refs": [
             "source-pack-onet-localcert"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "entries": [
+              {
+                "id": "exercise-materials",
+                "values": [
+                  "教学 60 分钟档期含 42 分钟正式节目、6 分钟广告、4 分钟交接，剩余必须由一段内容完整填满。X 8 分钟但授权只含其他平台，Y 8 分钟、版本 V2，本频道当日该时段授权有效，同版审查号 S-02；播控尚未签收，Z 10 分钟且通过审查。此时段不允许剪片或挪广告。",
+                  "四项各一分：空档、三段适配、发布选择、版本与审批记录。条例只作台内节目审查背景，题设为模拟排片。",
+                  "逐段说明时长与权限，不能以授权通过自动放行。"
+                ]
+              }
+            ]
+          },
+          "id": "media-programming-directors.path.entry-work-sample-data.1",
+          "title": "纸面试做｜这一小时该用哪段替播",
+          "type": "cards"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "60−42−6−4＝8 分钟。X 时长够但渠道权限不合，Z 多 2 分钟且不可剪。Y 的 8 分钟、频道权利与 V2 审查 S-02 匹配，可提交签收。记录版本 V2、授权窗口及审查号，播控签收前不播。编排人核 Y 文件及权益原件，有权播控按最终编播表签收；缺同版文件就用另行批准方案。"
+            ]
+          },
+          "id": "media-programming-directors.path.entry-work-sample-data.2",
+          "title": "纸面样答｜验收记录",
+          "type": "notice"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-path-block",
+          "data": {
+            "paragraphs": [
+              "从作品走到独立交付"
+            ]
+          },
+          "id": "media-programming-directors.display.career_path_block.registered",
           "type": "prose"
         }
       ]
@@ -8125,7 +8258,8 @@
             "source-pack-onet-localtrends",
             "source-pack-onet-hot_tech"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8139,7 +8273,8 @@
           "source_refs": [
             "bls-ep-2025-2035"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8153,7 +8288,8 @@
           "source_refs": [
             "source-pack-onet-localtrends"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8167,7 +8303,8 @@
           "source_refs": [
             "source-pack-onet-hot_tech"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8181,6 +8318,18 @@
           "source_refs": [
             "source-pack-onet-summary"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.market-signal-card",
+          "data": {
+            "paragraphs": [
+              "就业信号与相邻转型"
+            ]
+          },
+          "id": "media-programming-directors.display.market_signal_card.registered",
           "type": "prose"
         }
       ]
@@ -8197,7 +8346,7 @@
           "data": {
             "entries": [
               {
-                "answer": "美国O*NET调查：100%每日用邮件、78%每日面对面讨论、82%每日在受控室内工作；57%通常每周超过40小时，49%每日有时间压力，56%认为精确极其重要。它们是受访者回答比例，不是中国工时或岗位保证。",
+                "answer": "定栏目位置、片单和备用，确认权益与审签。播出岗位随档期、审查或突发替播值班，合同先核轮次。",
                 "id": "media-programming-directors.faq.1",
                 "question": "日常工作和工时如何？",
                 "question_key": "career.faq.media-programming-directors.daily-work",
@@ -8206,7 +8355,7 @@
                 ]
               },
               {
-                "answer": "首席执行官面向组织整体战略与最终责任；总经理与运营经理负责组织日常运营；公关经理面向对外沟通；媒体节目编排总监负责广播/电视节目排期、内容取舍与播出合规。",
+                "answer": "编导制作一档节目，编排负责频道或平台组合，导播或播控负责当下切换与输出。",
                 "id": "media-programming-directors.faq.2",
                 "question": "这个职业与相邻职业如何区分？",
                 "question_key": "career.faq.media-programming-directors.role-comparison",
@@ -8215,7 +8364,7 @@
                 ]
               },
               {
-                "answer": "看可观察行为：能否根据时段与收视数据做可解释的排期、能否按准则审查内容与节目日志、能否留下可复核记录、能否在版权或安全不明时先停下并升级；ECA 兴趣代码只描述活动偏好，不能决定胜任或资格。",
+                "answer": "能按时长、权利和受众目标同时裁决，且能在缺证时保持临时预案的人贴近。",
                 "id": "media-programming-directors.faq.3",
                 "question": "什么信号说明我可能适合？",
                 "question_key": "career.faq.media-programming-directors.fit",
@@ -8224,7 +8373,7 @@
                 ]
               },
               {
-                "answer": "编辑探索建议：在虚构数据上尝试整理反馈、草拟排期，再核对时长与许可。Hot Technologies只显示招聘软件技能提及，不能证明生成式AI采用率、替代概率或许可判断能力。",
+                "answer": "ChatGPT 可起排播表及标签，但现版、区域、渠道与能否播出须独立核。",
                 "id": "media-programming-directors.faq.4",
                 "question": "AI 会如何影响这个职业？",
                 "question_key": "career.faq.media-programming-directors.ai-impact",
@@ -8233,7 +8382,7 @@
                 ]
               },
               {
-                "answer": "内容取舍与编辑判断、版权许可范围、节目日志与 FCC 等规则合规、现场与设备安全，以及涉及未成年人或嘉宾合同的承诺，必须由有权限的人按职责负责。",
+                "answer": "查节目、版权和时点，按台内流程复审，签报替播由责任人承担。",
                 "id": "media-programming-directors.faq.5",
                 "question": "哪些判断必须由人负责？",
                 "question_key": "career.faq.media-programming-directors.human-control",
@@ -8242,7 +8391,7 @@
                 ]
               },
               {
-                "answer": "本轮未取得与 O*NET 27-2012.03 精确对应的中国大陆全国职业工资分布；企业薪酬调查信息按职业/岗位分类发布，但未建立精确映射，因此本页标注缺失，不使用代理数字或美国数字填补。",
+                "answer": "全国职业分位待核，文化行业值只供雇主主业参考。固定月薪乘保证月数，夜班与栏目奖按条款另列。",
                 "id": "media-programming-directors.faq.6",
                 "question": "中国大陆薪资证据是什么？",
                 "question_key": "career.faq.media-programming-directors.china-pay",
@@ -8251,7 +8400,7 @@
                 ]
               },
               {
-                "answer": "2025 年 5 月美国上位职业 27-2012全国年薪中位数 90,360 美元，时薪中位数 43.44 美元。年薪第 10、25、50、75、90 分位依次为 45,780、62,670、90,360、134,800、198,540 美元。",
+                "answer": "美国 90,360 美元是制作人和导演职业组 May 2025 OEWS 中位年薪，无法拆出编排细岗；父组 2025—2035 预计增加 4.0%。",
                 "id": "media-programming-directors.faq.7",
                 "question": "美国薪资证据是什么？",
                 "question_key": "career.faq.media-programming-directors.us-pay",
@@ -8260,7 +8409,7 @@
                 ]
               },
               {
-                "answer": "美国上位职业的 BLS 典型入门学历为学士学位。节目编排岗位的内容、排期经验和授权以实际雇主为准。 密云区融媒体中心职责列有广播节目策划、录制、编排和安全播出。该例描述机构职责，个人分工须向单位核对。",
+                "answer": "从一天的编播表开始，做时段、片单、渠道权限和替播方案，再按目标招聘核训练。",
                 "id": "media-programming-directors.faq.8",
                 "question": "入行和训练路径是什么？",
                 "question_key": "career.faq.media-programming-directors.education-path",
@@ -8270,7 +8419,7 @@
                 ]
               },
               {
-                "answer": "主要风险为内容失实、版权许可不足、节目日志或排期差错、现场与设备安全、越权承诺；应对为按编辑准则复核、使用前确认许可、按规则核对日志、按安全规程作业、在授权范围内沟通。",
+                "answer": "没权限、没审签、时段超限都要停。核同版节目、合同和播控责任再换片。",
                 "id": "media-programming-directors.faq.9",
                 "question": "主要风险和控制边界是什么？",
                 "question_key": "career.faq.media-programming-directors.risk-boundary",
@@ -8279,7 +8428,7 @@
                 ]
               },
               {
-                "answer": "BLS 表 1.2（美国上位职业 27-2012）：2025 年约 181,000 个岗位，2035 年预计约 188,300 个，变化 4.0%，年均约 12,100 个职位空缺，含人员替补。人数分别取整。",
+                "answer": "电视、网络平台和片库的角色划分不同，先看频道数据、权限与实际排班。",
                 "id": "media-programming-directors.faq.10",
                 "question": "市场信号应如何理解？",
                 "question_key": "career.faq.media-programming-directors.outlook-transition",
@@ -8288,7 +8437,7 @@
                 ]
               },
               {
-                "answer": "先完成本页五天30分钟虚构排期和周二日志差异，查看能否核时长、许可、保留真实记录并解释修正；再核实际岗位要求。纸面练习不授予播出许可或证明胜任。",
+                "answer": "喜欢基于明确约束做排程并处理临时换档，可以先做入行题。",
                 "id": "media-programming-directors.faq.11",
                 "question": "这个职业值得进一步试验吗？",
                 "question_key": "career.faq.media-programming-directors.career-worth",
@@ -8297,15 +8446,15 @@
                 ]
               },
               {
-                "answer": "中国、美国与具体机构口径的证据分别陈述：工资、就业、资格、版权与 AI 结论不得跨范围拼接；本页美国统计为 Producers and Directors（27-2012）组合口径，不替代单列本职业。；媒体节目编排涉及播出准则、版权与现场安全及合同边界，本页提供职业判断与研究演练信息，不替代所在地法律、播出准则、安全标准或其他专业意见。；任何「证据不足」只表示在有界检索后未建立安全对应的数据，不使用代理或记忆伪造数字。",
+                "answer": "只用模拟片单，真实权利和审查按主管机构及项目流程核。",
                 "id": "media-programming-directors.faq.12",
                 "question": "页面使用边界是什么？",
                 "question_key": "career.faq.media-programming-directors.boundary"
               },
               {
-                "answer": "原题 P2 为 18:30，变式 18:45，均保留原表。P3 仍待审，节目单不等于批准播出。",
+                "answer": "替播应先核时长、传播渠道、授权有效期、同版审签和播控回执。",
                 "id": "media-programming-directors.faq.paper-exercise",
-                "question": "纸面练习参考解（完成后打开）",
+                "question": "替播前先查什么？",
                 "question_key": "career.faq.media-programming-directors.paper-exercise",
                 "source_refs": [
                   "paper-exercise"
@@ -8648,7 +8797,7 @@
               },
               {
                 "details": [
-                  "记录与结果均为虚构。"
+                  "记录与结果均为教学设定。"
                 ],
                 "id": "paper-exercise",
                 "limitation": "用于复核纸面记录。",
@@ -8658,6 +8807,76 @@
                 "publisher": "FermatMind",
                 "scope": "纸面练习",
                 "url": "#career-content-path"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "表2、表5分别列城镇非私营和私营单位行业税前年均，按雇主主业统计。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch6-nbs-2025",
+                "market": "中国大陆",
+                "name": "国家统计局｜2025年城镇单位就业人员年平均工资情况",
+                "period": "2026-11-28 查阅",
+                "publisher": "国家统计局",
+                "scope": "表2、表5分别列城镇非私营和私营单位行业税前年均，按雇主主业统计。",
+                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "核机构、节目内容和审查责任。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch6-broadcast",
+                "market": "技术文档／应用方法",
+                "name": "广电总局｜广播电视管理条例",
+                "period": "2026-11-28 查阅",
+                "publisher": "广电总局",
+                "scope": "核机构、节目内容和审查责任。",
+                "url": "https://www.nrta.gov.cn/art/2022/2/11/art_2060_59538.html"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "区分许可用途、播出传播、复制和委托作品。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch6-copyright",
+                "market": "技术文档／应用方法",
+                "name": "国家版权局｜中华人民共和国著作权法",
+                "period": "2026-11-28 查阅",
+                "publisher": "国家版权局",
+                "scope": "区分许可用途、播出传播、复制和委托作品。",
+                "url": "https://www.ncac.gov.cn/xxfb/flfg/flfg_532/202103/t20210309_50530.html"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "可辅助文档及数据草稿，事实与交付依原证验收。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch6-chatgpt",
+                "market": "技术文档／应用方法",
+                "name": "OpenAI｜ChatGPT 能力说明",
+                "period": "2026-11-28 查阅",
+                "publisher": "OpenAI",
+                "scope": "可辅助文档及数据草稿，事实与交付依原证验收。",
+                "url": "https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "按任务分析暴露程度。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch6-ilo-occupation-exposure",
+                "market": "国际任务研究",
+                "name": "国际劳工组织｜生成式 AI 的职业任务暴露",
+                "period": "2025",
+                "publisher": "国际劳工组织",
+                "scope": "对职业任务暴露建模，不能推出本地实际替代比例。",
+                "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
               }
             ]
           },
@@ -8697,7 +8916,7 @@
     ],
     "components": {
       "adjacent_career_comparison_table": {
-        "conclusion": "相邻职业需分别补足工具、资格与责任证据。",
+        "conclusion": "把编播表和时段授权检查单作为一份工作样本，看看你更喜欢执行、复核还是对接客户。",
         "evidence_links": [
           {
             "href": {
@@ -8726,376 +8945,223 @@
             "label": "培训与发展经理官方定义"
           }
         ],
-        "evidence_note": "相邻关系只用于方向比较，不代表自动转岗或资格互认。",
-        "heading": "相邻职业比较",
-        "intro": "比较核心对象、交付责任、授权范围与工作模式，不按职位名称互换。",
+        "evidence_note": "职业任务参照海外档案，方向名称按项目里的职责归纳。",
+        "heading": "同一职业的四条工作线",
+        "intro": "从不同团队交的文件和复核责任看方向。",
         "rows": [
           {
-            "关键区别": "面向组织整体战略与最终责任；本职业面向广播/电视节目排期、内容与播出执行。",
-            "更适合什么选择": "按组织授权层级与经营责任比较。",
-            "核心工作与产出": {
-              "$item": "media-programming-directors.direction-comparison.adjacent-career-comparison-table.2",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "首席执行官（Chief Executives）"
+            "关键区别": "时段精确及同版审查要同步",
+            "更适合什么选择": "喜欢按日多工序协调",
+            "核心工作与产出": "EPG、编播表与替播片单",
+            "职业方向": "频道编排"
           },
           {
-            "关键区别": "负责组织日常运营与资源调配；本职业负责具体节目排期、内容取舍与播出合规。",
-            "更适合什么选择": "按运营范围与节目产出比较。",
-            "核心工作与产出": {
-              "$item": "media-programming-directors.direction-comparison.adjacent-career-comparison-table.3",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "总经理与运营经理"
+            "关键区别": "推荐可发榜，授权未签不能上线",
+            "更适合什么选择": "擅长数据和权限并看",
+            "核心工作与产出": "片库、点播窗口与留存",
+            "职业方向": "平台内容运营"
           },
           {
-            "关键区别": "面向对外沟通与品牌信息；本职业面向节目内容规划与播出排期。",
-            "更适合什么选择": "按传播对象与交付物比较。",
-            "核心工作与产出": {
-              "$item": "media-programming-directors.direction-comparison.adjacent-career-comparison-table.4",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "公关经理"
+            "关键区别": "首播与重播、IPTV与网络权利分开",
+            "更适合什么选择": "喜欢查合同与结算",
+            "核心工作与产出": "授权台账、地区和期数",
+            "职业方向": "节目采购"
           },
           {
-            "关键区别": "面向员工学习与能力发展；本职业面向节目与活动报道的编排与制作协调。",
-            "更适合什么选择": "按对象与产出比较。",
-            "核心工作与产出": {
-              "$item": "media-programming-directors.direction-comparison.adjacent-career-comparison-table.5",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "培训与发展经理"
+            "关键区别": "交付既看节目气质也看商业约束",
+            "更适合什么选择": "愿跨编导、商务与播控",
+            "核心工作与产出": "受众反馈、广告库存与复盘",
+            "职业方向": "栏目经营"
           }
         ],
-        "transition": "下一步用可观察交付验证方向。"
+        "transition": "选一个自己愿意反复修改的交付物。"
       },
       "ai_impact_table": {
         "action_rows": [
           {
-            "人群": "入行者",
-            "应对重点": "练习可复核的排期与内容方案。"
+            "人群": "准备作品",
+            "应对重点": "核现实库存、受众与版号"
           },
           {
-            "人群": "在岗者",
-            "应对重点": "保留排期、节目日志与许可记录。"
+            "人群": "接手任务",
+            "应对重点": "查审查、时长和版权已签"
           },
           {
-            "人群": "管理者",
-            "应对重点": "先定内容、版权与安全边界。"
+            "人群": "负责验收",
+            "应对重点": "按统一窗口和人群核指标"
           }
         ],
-        "answer": {
-          "$item": "media-programming-directors.ai-impact.ai-impact-table.2",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "answer": "ChatGPT 可整理片单和节目标签，模型也能起备选排期。可播权利、最终时长、审查和突发替播须以原件和签审决定。",
         "authority_links": [
           {
-            "来源": {
-              "$source": "source-pack-onet-custom",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "media-programming-directors.source-register.published.1"
-            },
-            "类型": "官方职业来源",
-            "适用范围": "仅按来源原始口径使用",
-            "链接": {
-              "$source": "source-pack-onet-custom",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "media-programming-directors.source-register.published.1"
-            }
+            "来源": "O*NET 职业任务档案",
+            "类型": "政府职业资料",
+            "适用范围": "美国职业职责与工作活动的对照。",
+            "链接": "https://www.onetonline.org/link/details/27-2012.03"
           },
           {
-            "来源": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "media-programming-directors.source-register.published.1"
-            },
-            "类型": "官方职业来源",
-            "适用范围": "仅按来源原始口径使用",
-            "链接": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "media-programming-directors.source-register.published.1"
-            }
+            "来源": "NIST AI 600-1",
+            "类型": "风险框架",
+            "适用范围": "生成式 AI 可能给出貌似可信的错误；须用独立信息验收。",
+            "链接": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
           },
           {
-            "来源": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "media-programming-directors.source-register.published.1"
-            },
-            "类型": "官方职业来源",
-            "适用范围": "仅按来源原始口径使用",
-            "链接": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "media-programming-directors.source-register.published.1"
-            }
+            "来源": "国际劳工组织｜生成式 AI 职业暴露",
+            "类型": "职业暴露模型",
+            "适用范围": "按任务做职业暴露估计，不能作岗位实际替代比例。",
+            "链接": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
           }
         ],
-        "difference_intro": {
-          "$item": "media-programming-directors.ai-impact.ai-impact-table.4",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "difference_intro": "先让助手按已确认的时间和权益排表，审核人从合同、节目现版及审查记录独立核。",
         "difference_rows": [
           {
-            "AI主要改变": "编辑试用假设：整理/草拟/比对，非已核采用",
-            "仍由人负责": "节目取舍与播出决策",
-            "方向": "排期与内容规划"
+            "AI主要改变": "草拟档期和主题",
+            "仍由人负责": "核现实库存、受众与版号",
+            "方向": "栏目规划"
           },
           {
-            "AI主要改变": "编辑试用假设：整理/草拟/比对，非已核采用",
-            "仍由人负责": "合规判断与责任",
-            "方向": "审查与合规"
+            "AI主要改变": "分类片段和关键字",
+            "仍由人负责": "查审查、时长和版权已签",
+            "方向": "节目入库"
+          },
+          {
+            "AI主要改变": "起同档时段比较",
+            "仍由人负责": "按统一窗口和人群核指标",
+            "方向": "排播复盘"
+          },
+          {
+            "AI主要改变": "记录变更与审核状态",
+            "仍由人负责": "拿签审证据核编播表和时段授权检查单的输出版本",
+            "方向": "交付记录"
           }
         ],
-        "evidence_intro": {
-          "$item": "media-programming-directors.ai-impact.ai-impact-table.3",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "evidence_intro": "工具当前能力和交付判断来自不同证据。技术原件可从入行区打开。",
         "evidence_rows": [
           {
-            "使用限制": "不等于生成式 AI 已被普遍采用或岗位消失概率。",
-            "来源": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "media-programming-directors.source-register.published.1"
-            },
-            "研究对象": "美国2025年招聘广告中的软件技能提及",
-            "结论": "列出Excel、PowerPoint等技能提及比例，不测生成式AI产出质量。",
-            "链接": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "media-programming-directors.source-register.published.1"
-            }
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "O*NET 职业任务档案",
+            "研究对象": "政府职业资料",
+            "结论": "美国职业职责与工作活动的对照。",
+            "链接": "https://www.onetonline.org/link/details/27-2012.03"
           },
           {
-            "使用限制": "不等于统一录用或考核标准。",
-            "来源": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "media-programming-directors.source-register.published.1"
-            },
-            "研究对象": "任务与工作情境（O*NET 27-2012.03）",
-            "结论": "任务与工作情境清单随雇主与节目类型而变",
-            "链接": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "media-programming-directors.source-register.published.1"
-            }
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "NIST AI 600-1",
+            "研究对象": "风险框架",
+            "结论": "生成式 AI 可能给出貌似可信的错误；须用独立信息验收。",
+            "链接": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
           },
           {
-            "使用限制": "为美国职业口径，不推定中国大陆对应关系。",
-            "来源": {
-              "$source": "source-pack-onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "media-programming-directors.source-register.published.1"
-            },
-            "研究对象": "职业身份与职责范围（O*NET 27-2012.03）",
-            "结论": "职责围绕广播/电视节目排期与制作协调",
-            "链接": {
-              "$source": "source-pack-onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "media-programming-directors.source-register.published.1"
-            }
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "国际劳工组织｜生成式 AI 职业暴露",
+            "研究对象": "职业暴露模型",
+            "结论": "按任务做职业暴露估计，不能作岗位实际替代比例。",
+            "链接": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
           }
         ],
         "heading": {
-          "$item": "media-programming-directors.ai-impact.ai-impact-table.1",
+          "$item": "media-programming-directors.display.ai_impact_table.registered",
           "block": "ai-impact",
           "copy_key": "career.item.ai-impact-table",
           "type": "prose"
         },
         "method_cards": [
           {
-            "含义": "编辑建议在虚构数据上试验整理与草拟；是否能满足排期与许可条件需实际核验，不把技术目录当作生成式AI能力测评。",
-            "概念": "任务能力"
+            "含义": "ChatGPT 可组合列表",
+            "概念": "候选草稿"
           },
           {
-            "含义": "未取得本职业生成式工具实测、组织采用率或岗位结果；核许可、数据权限、版本与播出规则。",
-            "概念": "采用条件"
+            "含义": "换时段后与许可不符",
+            "概念": "出错信号"
           },
           {
-            "含义": "任务暴露不等于采用率、失业概率或替代日期。",
-            "概念": "岗位结果"
+            "含义": "按播放实际情况走相应检查",
+            "概念": "复核动作"
           }
         ],
         "questions": [
           {
-            "回答": "招聘广告软件技能不证明生成式AI辅助效果、采用或岗位结果；本页试用建议不推裁撤时间表。",
-            "来源": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "media-programming-directors.source-register.published.1"
-            },
-            "链接": {
-              "$source": "source-pack-onet-hot_tech",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "media-programming-directors.source-register.published.1"
-            },
-            "问题": "AI 会取代媒体节目编排总监吗？"
+            "回答": "不能。工具说明和任务暴露研究无法估算国内本岗已经替代多少人。",
+            "来源": "本页任务复核",
+            "链接": null,
+            "问题": "能按工具说明估计国内本岗的替代份额吗？"
           },
           {
-            "回答": "编辑建议先在虚构周排期试验草拟，再独立核时长、许可与日志；任务清单不证明工具可自动满足播出规则或已被普遍采用。",
-            "来源": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "media-programming-directors.source-register.published.1"
-            },
-            "链接": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "media-programming-directors.source-register.published.1"
-            },
-            "问题": "节目排期能自动生成吗？"
+            "回答": "ChatGPT 可组合列表。",
+            "来源": "工具原件及任务分析",
+            "链接": null,
+            "问题": "最早可以让工具做哪步？"
           },
           {
-            "回答": "需区分任务能力、组织采用与岗位结果三类证据。",
-            "来源": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "media-programming-directors.source-register.published.1"
-            },
-            "链接": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "media-programming-directors.source-register.published.1"
-            },
-            "问题": "该用哪些证据判断影响？"
+            "回答": "换时段后与许可不符时要先暂停，查合同区域、渠道与周期。",
+            "来源": "入行区交付边界",
+            "链接": null,
+            "问题": "什么情况下先暂停？"
           }
         ],
-        "responsibility_intro": {
-          "$item": "media-programming-directors.ai-impact.ai-impact-table.5",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "responsibility_intro": "留同期受众、适用渠道和播出权限，批准人逐条查时段、内容与可替播素材。",
         "responsibility_steps": [
           {
-            "步骤": "核对输入",
-            "说明": "确认时段、时长、收视与观众需求。"
+            "步骤": "检查输入",
+            "说明": "查合同区域、渠道与周期"
           },
           {
-            "步骤": "限定任务",
-            "说明": "只在已知条件与准则内辅助。"
+            "步骤": "验收产出",
+            "说明": "按播放实际情况走相应检查"
           },
           {
-            "步骤": "人工复核",
-            "说明": "由责任人确认内容、版权与播出判断。"
+            "步骤": "决定交付",
+            "说明": "预排占位并核广告时点"
           },
           {
-            "步骤": "记录升级",
-            "说明": "异常与投诉立即记录并按流程升级。"
+            "步骤": "追踪版本",
+            "说明": "拿签审证据核编播表和时段授权检查单的输出版本"
           }
         ],
         "risk_rows": [
           {
-            "为什么重要": "可能损害公信力并引发更正。",
-            "控制方式": "按编辑准则复核并记录来源。",
-            "风险": "内容或表述失实"
+            "为什么重要": "换时段后与许可不符",
+            "控制方式": "查合同区域、渠道与周期",
+            "风险": "授权超窗"
           },
           {
-            "为什么重要": "可能引发法律与授权纠纷。",
-            "控制方式": "在使用前确认许可范围与期限。",
-            "风险": "版权许可不足"
+            "为什么重要": "旧节目看似已审可复用",
+            "控制方式": "按播放实际情况走相应检查",
+            "风险": "重播漏审"
           },
           {
-            "为什么重要": "可能导致播出事故与合规问题。",
-            "控制方式": "按 FCC 等规则复核节目日志。",
-            "风险": "排期或日志差错"
+            "为什么重要": "主片延迟影响后一档",
+            "控制方式": "预排占位并核广告时点",
+            "风险": "超时挤占"
           }
         ],
         "task_rows": [
           {
-            "人的控制点": "核对播出时长、时段与社区/观众需求。",
-            "任务": "编排节目与活动报道",
-            "工作方向": "排期与内容规划",
-            "当前变化": {
-              "$item": "media-programming-directors.ai-impact.ai-impact-table.7",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            }
+            "人的控制点": "核现实库存、受众与版号",
+            "任务": "草拟档期和主题",
+            "工作方向": "栏目规划",
+            "当前变化": "ChatGPT 可组合列表"
           },
           {
-            "人的控制点": {
-              "$item": "media-programming-directors.ai-impact.ai-impact-table.8",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            },
-            "任务": "监控排期、节目质量与日志",
-            "工作方向": "节目审查与合规",
-            "当前变化": "编辑试验假设：辅助比对与提醒"
+            "人的控制点": "查审查、时长和版权已签",
+            "任务": "分类片段和关键字",
+            "工作方向": "节目入库",
+            "当前变化": "助手可做信息草稿"
           },
           {
-            "人的控制点": "由责任人确认许可范围与期限。",
-            "任务": "选择、采购素材并取得许可",
-            "工作方向": "版权与素材",
-            "当前变化": "编辑试验假设：辅助检索与目录整理"
+            "人的控制点": "按统一窗口和人群核指标",
+            "任务": "起同档时段比较",
+            "工作方向": "排播复盘",
+            "当前变化": "模型可摘要数据"
           },
           {
-            "人的控制点": "由有权限的人决定内容与播出。",
-            "任务": "指导协调制作人员与播出",
-            "工作方向": "新闻/体育制作协调",
-            "当前变化": "编辑试验假设：辅助信息整理"
+            "人的控制点": "拿签审证据核编播表和时段授权检查单的输出版本",
+            "任务": "记录变更与审核状态",
+            "工作方向": "交付记录",
+            "当前变化": "工具可整理版本与备注草稿"
           }
         ],
-        "transition": {
-          "$item": "media-programming-directors.ai-impact.ai-impact-table.6",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        }
+        "transition": "如果要比较一道实际工序，先留一版可追溯的编播表和时段授权检查单。"
       },
       "boundary_notice": [
         {
@@ -9225,154 +9291,68 @@
       },
       "career_ai_description_block": {
         "body": [
-          "AI 可辅助整理收视与反馈数据、草拟节目介绍与宣传文案、检索排期与版权线索；但节目取舍、新闻与体育内容判断、版权许可、现场与播出安全以及对外承诺仍由有权限的人负责。"
+          "AI 可辅助整理收视、反馈数据、草拟节目介绍、宣传文案、检索排期与版权线索；但节目取舍、新闻与体育内容判断、版权许可、现场与播出安全以及对外承诺仍由有权限的人负责。"
         ],
         "heading": "媒体节目编排总监的工作对象与 AI 边界"
       },
       "career_path_block": {
-        "boundary": "三轨四阶为编辑成长示例，不保证晋升或播出/制作许可；原作品/七日保留，纸面不证明真实播出胜任或授权。",
+        "boundary": "用题设和公开资料练习。雇主筛选、作品授权与对外交付按实际项目分别核对。",
         "competence_ladder": [
           {
-            "description": "确认时段、时长、收视与观众需求。",
-            "stage": "核对输入"
+            "description": "EPG、编播表与替播片单",
+            "stage": "理解交付物"
           },
           {
-            "description": "完成排期并按准则协调制作与播出。",
-            "stage": "规划与协调"
+            "description": "这一小时该用哪段替播",
+            "stage": "做一件可复核作品"
           },
           {
-            "description": "形成可复核的排期、日志与许可记录。",
-            "stage": "结果复核"
+            "description": "推荐可发榜，授权未签不能上线",
+            "stage": "参与跨方评审"
           },
           {
-            "description": "在授权范围内扩展内容与播出职责。",
-            "stage": "责任扩展"
+            "description": "受众反馈、广告库存与复盘",
+            "stage": "承担完整交付"
           }
         ],
-        "direct_answer": {
-          "$join": [
-            {
-              "$item": "media-programming-directors.path.career-path-block.2",
-              "block": "path",
-              "copy_key": "career.item.career-path-block",
-              "type": "prose"
-            },
-            {
-              "$item": "media-programming-directors.path.career-path-block.1",
-              "block": "path",
-              "copy_key": "career.item.career-path-block",
-              "type": "prose"
-            }
-          ],
-          "separator": "\n"
+        "direct_answer": "做一天频道的编播表，给节目写版次、时长、权利和备用选项。空一段时说明由谁签替播，交实际截图或公开样稿。",
+        "entry_heading": "先做一次纸面验收",
+        "heading": {
+          "$item": "media-programming-directors.display.career_path_block.registered",
+          "block": "path",
+          "copy_key": "career.item.career-path-block",
+          "type": "prose"
         },
-        "heading": "媒体节目编排总监的入行路径",
         "locale_requirements": {
-          "credential_boundary": {
-            "$item": "media-programming-directors.path.career-path-block.4",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          },
-          "jurisdiction": "美国子职业准备与中国机构业务许可分开；实际任命和素材版权另核。",
-          "summary": {
-            "$item": "media-programming-directors.path.career-path-block.6",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          }
+          "credential_boundary": "学历、岗位授权和作品能力分开看。",
+          "jurisdiction": "中国大陆岗位。",
+          "summary": "一页编播表和时段授权检查单足以开始，保留修改记录。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "source-pack-onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "media-programming-directors.source-register.published.1"
-            },
-            "id": "media-programming-directors.career_path_block.0",
-            "label": {
-              "$source": "source-pack-onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "media-programming-directors.source-register.published.1"
-            },
-            "scope": "美国Job Zone4与教育调查，非中国统一要求。"
+            "href": "https://www.nrta.gov.cn/art/2022/2/11/art_2060_59538.html",
+            "id": "b6-broadcast",
+            "label": "广电总局｜广播电视管理条例",
+            "scope": "纸面工单参考原件"
           },
           {
-            "href": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "media-programming-directors.source-register.published.1"
-            },
-            "id": "media-programming-directors.career_path_block.1",
-            "label": {
-              "$source": "source-pack-onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "media-programming-directors.source-register.published.1"
-            },
-            "scope": "任务与准备内容，路径是编辑设计。"
+            "href": "https://www.ncac.gov.cn/xxfb/flfg/flfg_532/202103/t20210309_50530.html",
+            "id": "b6-copyright",
+            "label": "国家版权局｜中华人民共和国著作权法",
+            "scope": "区分许可用途、播出传播、复制和委托作品。"
           },
           {
-            "href": {
-              "$source": "source-pack-onet-localcert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "media-programming-directors.source-register.published.1"
-            },
-            "id": "media-programming-directors.career_path_block.2",
-            "label": {
-              "$source": "source-pack-onet-localcert",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "media-programming-directors.source-register.published.1"
-            },
-            "scope": "认证发现，非播出授权。"
+            "href": "https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview",
+            "id": "b6-chatgpt",
+            "label": "OpenAI｜ChatGPT 能力说明",
+            "scope": "可辅助文档及数据草稿，事实与交付依原证验收。"
           },
           {
-            "href": {
-              "$source": "source-pack-onet-localtraining",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "media-programming-directors.source-register.published.1"
-            },
-            "id": "media-programming-directors.career_path_block.3",
-            "label": {
-              "$source": "source-pack-onet-localtraining",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "media-programming-directors.source-register.published.1"
-            },
-            "scope": "培训发现入口；本轮链接未成功读取，不据此补新课程要求。"
-          },
-          {
-            "href": {
-              "$source": "nrta-production-2025",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "media-programming-directors.source-register.published.1"
-            },
-            "id": "media-programming-directors.career_path_block.nrta",
-            "label": {
-              "$source": "nrta-production-2025",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "media-programming-directors.source-register.published.1"
-            },
-            "scope": "中国制作经营机构/业务许可，非个人证照或素材版权。"
+            "href": "https://www.onetonline.org/link/details/27-2012.03",
+            "id": "b4-role-evidence",
+            "label": "O*NET｜职业任务与工作环境",
+            "scope": "用于核对本岗日常工作与环境。"
           }
         ],
         "tracks": [
@@ -9380,123 +9360,103 @@
             "id": "track-0",
             "stages": [
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": {
-                  "$item": "media-programming-directors.path.career-path-block.5",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "readiness_evidence": {
-                  "$item": "media-programming-directors.path.career-path-block.3",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "responsibility": {
-                  "$item": "media-programming-directors.path.career-path-block.7",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "role": "编排学习"
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "EPG、编播表与替播片单",
+                "role": "理解交付物"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": {
-                  "$item": "media-programming-directors.path.career-path-block.8",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "readiness_evidence": "出示可复核的排期与依据。",
-                "responsibility": "独立完成节目与活动报道的排期。",
-                "role": "独立编排"
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "时段精确及同版审查要同步",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "扩展到播出责任范围。",
-                "readiness_evidence": "出示合规检查与更正记录。",
-                "responsibility": "负责内容审查与节目日志合规核对。",
-                "role": "内容与合规"
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "喜欢按日多工序协调",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "按雇主与规则扩展授权。",
-                "readiness_evidence": "出示带教与复核记录。",
-                "responsibility": "在授权范围内带教并复核排期方案。",
-                "role": "编排带教"
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责频道编排交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": "节目编排"
+            "title": "频道编排"
           },
           {
             "id": "track-1",
             "stages": [
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "扩展到独立协调。",
-                "readiness_evidence": "保留协调与沟通记录。",
-                "responsibility": "学习跨部门协调与播出流程。",
-                "role": "协调学习"
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "片库、点播窗口与留存",
+                "role": "理解交付物"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "扩展到大型活动与直播。",
-                "readiness_evidence": "出示排期达成与问题处理记录。",
-                "responsibility": "独立协调新闻、体育与制作部门。",
-                "role": "独立协调"
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "推荐可发榜，授权未签不能上线",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "扩展到多频道与外部合作。",
-                "readiness_evidence": "出示活动方案与复盘记录。",
-                "responsibility": "负责活动报道与直播的制作协调。",
-                "role": "活动与直播"
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "擅长数据和权限并看",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "按雇主与规则扩展授权。",
-                "readiness_evidence": "出示改进前后对比记录。",
-                "responsibility": "在授权范围内改进协调与应急流程。",
-                "role": "方法改进"
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责平台内容运营交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": "制作协调"
+            "title": "平台内容运营"
           },
           {
             "id": "track-2",
             "stages": [
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "扩展到独立核对。",
-                "readiness_evidence": "保留许可核对练习记录。",
-                "responsibility": "学习素材采购与许可核对流程。",
-                "role": "许可学习"
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "授权台账、地区和期数",
+                "role": "理解交付物"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "扩展到合同与授权谈判。",
-                "readiness_evidence": "出示许可文件与到期提醒记录。",
-                "responsibility": "独立完成素材选择与许可范围核对。",
-                "role": "独立核对"
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "首播与重播、IPTV与网络权利分开",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "扩展到跨平台使用规则。",
-                "readiness_evidence": "出示版权台账与合规记录。",
-                "responsibility": "负责节目素材版权与合规管理。",
-                "role": "版权管理"
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "喜欢查合同与结算",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "按雇主与规则取得授权。",
-                "readiness_evidence": "出示授权准备与复核记录。",
-                "responsibility": "在授权范围内支持合同与授权准备。",
-                "role": "授权扩展"
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责节目采购交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": "版权与素材"
+            "title": "节目采购"
           }
         ]
       },
@@ -9505,145 +9465,46 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": {
-              "$join": [
-                {
-                  "$item": "media-programming-directors.profile.career-quick-answers-block.8",
-                  "block": "profile",
-                  "copy_key": "career.item.career-quick-answers-block",
-                  "type": "prose"
-                },
-                {
-                  "$item": "media-programming-directors.profile.work-context-block.5",
-                  "block": "profile",
-                  "copy_key": "career.item.work-context-block",
-                  "type": "prose"
-                }
-              ],
-              "separator": "\n"
-            },
+            "answer": "主要交EPG、编播表与替播片单。",
             "key": "qa3",
-            "question": "这个职业先核对什么？",
+            "question": "每天要交什么？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "对象",
+                  "label": "交接重点",
                   "secondary_value": null,
-                  "value": "广播/电视节目排期与活动报道"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "输入",
-                  "secondary_value": null,
-                  "value": "播出时长、时段、收视与观众数据"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "交付",
-                  "secondary_value": null,
-                  "value": "可执行的排期、节目与合规记录"
+                  "value": "时段精确及同版审查要同步"
                 }
               ]
             }
           },
           {
-            "answer": {
-              "$item": "media-programming-directors.profile.career-quick-answers-block.9",
-              "block": "profile",
-              "copy_key": "career.item.career-quick-answers-block",
-              "type": "prose"
-            },
+            "answer": "把绩效和保证合同款分开，查款项触发日期。",
             "key": "qa2",
-            "question": "怎样判断工作闭环？",
+            "question": "怎样核一份录用报价？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "闭环",
+                  "label": "定级证据",
                   "secondary_value": null,
-                  "value": "规划排期、协调制作、审查合规与复盘"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤一",
-                  "secondary_value": null,
-                  "value": "核对播出时段与时长"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤二",
-                  "secondary_value": null,
-                  "value": "规划节目与活动报道"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤三",
-                  "secondary_value": null,
-                  "value": "协调新闻、体育与制作部门"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤四",
-                  "secondary_value": null,
-                  "value": "监控排期与节目质量"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤五",
-                  "secondary_value": null,
-                  "value": "检查节目日志与 FCC 合规"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤六",
-                  "secondary_value": null,
-                  "value": "评估反馈并调整节目"
+                  "value": "本人贡献、复核和交件记录"
                 }
               ]
             }
           },
           {
-            "answer": "美国 O*NET 将本职业列为 Job Zone 4：通常要求四年制学士学位并需相当的工作经验；中国大陆的学历、资质、播出许可与最终责任由用人单位与主管部门按所在地规则核验，证书与学位不等于授权。",
+            "answer": "选一件小作品，把第一次未通过的原因写清。",
             "key": "qa1",
-            "question": "资格边界是什么？",
+            "question": "用什么看看能否继续？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "边界",
+                  "label": "可保存的记录",
                   "secondary_value": null,
-                  "value": "需独立核验"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "法域",
-                  "secondary_value": null,
-                  "value": "按适用规则确认"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "机构",
-                  "secondary_value": null,
-                  "value": "按授权链确认"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "训练",
-                  "secondary_value": null,
-                  "value": "四年制学士为主"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "责任",
-                  "secondary_value": null,
-                  "value": "由责任人承担"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "证据",
-                  "secondary_value": null,
-                  "value": "排期与合规记录"
+                  "value": "编播表和时段授权检查单"
                 }
               ]
             }
@@ -9652,107 +9513,87 @@
         "schema_version": "career.quick_answers.v1"
       },
       "career_risk_cards": {
-        "boundary": "版权许可、现场安全与合同边界的最终结论由雇主与责任人按适用规则承担；本页不替代播出准则或法律意见。",
+        "boundary": "超出当前权限的变更交给责任人确认。",
         "context_links": [
           {
             "href": "#career-visual-group-risk",
             "label": "查看风险模块"
           }
         ],
-        "direct_answer": "风险必须按触发、后果、控制和升级边界处理，不以编辑归纳代替播出准则与法律要求。",
-        "evidence_scope": "O*NET本子职业支持排期、许可与日志任务；风险后果与控制为编辑分析，非事故率或完整法律。FCC是美国任务背景，未成年人/合同规则需具体资料，不能据任务目录认定。",
-        "heading": "媒体节目编排总监的工作风险与边界",
+        "direct_answer": "换时段后与许可不符。",
+        "evidence_scope": "依据可见交付和复核记录判断风险。",
+        "heading": {
+          "$item": "media-programming-directors.display.career_risk_cards.registered",
+          "block": "risk",
+          "copy_key": "career.item.career-risk-cards",
+          "type": "prose"
+        },
         "risks": [
           {
-            "affected_roles": "节目编排与审查岗位",
-            "consequence": "可能损害公信力并引发更正或投诉。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "换时段后与许可不符",
             "evidence_refs": [
               "media-programming-directors.career_risk_cards.1"
             ],
             "id": "risk-1",
-            "mitigation": "按编辑准则复核来源并记录更正流程。",
-            "scenario": "内容或表述失实、未能核实来源即播出。",
-            "title": {
-              "$item": "media-programming-directors.risk.career-risk-cards.1",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "查合同区域、渠道与周期",
+            "scenario": "授权超窗发生时",
+            "title": "授权超窗"
           },
           {
-            "affected_roles": "版权与素材管理岗位",
-            "consequence": "可能引发法律与授权纠纷。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "旧节目看似已审可复用",
             "evidence_refs": [
               "media-programming-directors.career_risk_cards.1"
             ],
             "id": "risk-2",
-            "mitigation": "在使用前确认许可范围、期限与地域。",
-            "scenario": "版权许可不足或期限届满仍使用素材。",
-            "title": {
-              "$item": "media-programming-directors.risk.career-risk-cards.2",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "按播放实际情况走相应检查",
+            "scenario": "重播漏审发生时",
+            "title": "重播漏审"
           },
           {
-            "affected_roles": "排期与合规岗位",
-            "consequence": "可能导致播出事故与合规问题。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "主片延迟影响后一档",
             "evidence_refs": [
               "media-programming-directors.career_risk_cards.1"
             ],
             "id": "risk-3",
-            "mitigation": "保留真实日志，查差异并按适用机构及当地规则授权纠正。",
-            "scenario": "节目日志或排期与实际播出不符。",
-            "title": {
-              "$item": "media-programming-directors.risk.career-risk-cards.3",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "预排占位并核广告时点",
+            "scenario": "超时挤占发生时",
+            "title": "超时挤占"
           },
           {
-            "affected_roles": "制作与播出协调岗位",
-            "consequence": "可能造成人员或设备伤害。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "版本变化传不到下游",
             "evidence_refs": [
               "media-programming-directors.career_risk_cards.1"
             ],
             "id": "risk-4",
-            "mitigation": "按现场安全规程确认后作业。",
-            "scenario": "远程设施或现场设备未确认安全条件即搭建。",
-            "title": {
-              "$item": "media-programming-directors.risk.career-risk-cards.4",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "对照交件包、审签与最新版",
+            "scenario": "工序交接发生时",
+            "title": "工序交接"
           },
           {
-            "affected_roles": "内容、合作与制作协调岗位",
-            "consequence": "可能造成合同与法律风险。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "修改工时或权限超过约定",
             "evidence_refs": [
               "media-programming-directors.career_risk_cards.1"
             ],
             "id": "risk-5",
-            "mitigation": "先停止或隔离相关环节，记录未决条件并交有权限者确认。",
-            "scenario": "内容、版权、现场安全或合同适用不明确。",
-            "title": {
-              "$item": "media-programming-directors.risk.career-risk-cards.5",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "先计改动范围后找负责人批准",
+            "scenario": "范围追加发生时",
+            "title": "范围追加"
           },
           {
-            "affected_roles": "管理与内容岗位",
-            "consequence": "可能导致授权与责任错配。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "只能展示草稿，无法复核实际结果",
             "evidence_refs": [
               "media-programming-directors.career_risk_cards.0"
             ],
             "id": "risk-6",
-            "mitigation": "按 O*NET 27-2012.03 的范围区分相邻岗位。",
-            "scenario": "把本职业与首席执行官、总经理与运营经理或公关经理混为一谈。",
-            "title": "相邻职业名称混用"
+            "mitigation": "补原始记录才继续交付",
+            "scenario": "证据缺口发生时",
+            "title": "证据缺口"
           }
         ],
         "schema_version": "career.work_risk.v1",
@@ -9773,7 +9614,7 @@
               "field": "name",
               "item": "media-programming-directors.source-register.published.1"
             },
-            "scope": "任务背景，非完整法律或安全标准。"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": {
@@ -9791,7 +9632,7 @@
               "field": "name",
               "item": "media-programming-directors.source-register.published.1"
             },
-            "scope": "许可与日志任务，情境为编辑判断。"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": {
@@ -9809,7 +9650,7 @@
               "field": "name",
               "item": "media-programming-directors.source-register.published.1"
             },
-            "scope": "招聘技能目录不决定风险或授权。"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": {
@@ -9827,11 +9668,12 @@
               "field": "name",
               "item": "media-programming-directors.source-register.published.1"
             },
-            "scope": "发现入口不证明风险豁免或许可。"
+            "scope": "任务、风险或工作制度对照。"
           }
         ]
       },
       "career_snapshot_primary_locale": {
+        "callout": "比待遇时先锁劳动合同主体，再算保证收入、变量和兑现日期。",
         "salary": {
           "bls_table": [
             {
@@ -9850,146 +9692,76 @@
               "说明": "不以行业均值或美国数字替代本职业中国工资。"
             }
           ],
-          "china_ai_row": {
-            "$item": "media-programming-directors.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "media-programming-directors.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
+          "china_ai_row": "工具能否提速由作品验收；实际报价由岗位职责和报酬条款决定。",
+          "china_class_row": "所属行业按用人单位主业归类",
           "china_edu_table": [
             {
-              "学历段": "四年制学士学位",
-              "岗位方向": "节目编排与制作管理",
-              "说明": "美国JobZone组一般准备；本子项52%本科/31%高中/15%部分大学是受访反馈，非中国门槛。"
+              "学历段": "按招聘要求",
+              "岗位方向": "频道编排",
+              "说明": "EPG、编播表与替播片单"
             },
             {
-              "学历段": "相关专业训练",
-              "岗位方向": "广播/影视/传播方向",
-              "说明": "按雇主与岗位要求核验。"
+              "学历段": "按招聘要求",
+              "岗位方向": "平台内容运营",
+              "说明": "片库、点播窗口与留存"
             },
             {
-              "学历段": "在职经验",
-              "岗位方向": "制作、编辑与排期经验",
-              "说明": "编辑探索方向；经验类型与学历要求按实际岗位核验。"
+              "学历段": "按招聘要求",
+              "岗位方向": "节目采购",
+              "说明": "授权台账、地区和期数"
             },
             {
-              "学历段": "认证或培训",
-              "岗位方向": "按岗位要求",
-              "说明": "是否必需按所在地规则和实际岗位核验；目录列出不等于强制或豁免。"
+              "学历段": "按招聘要求",
+              "岗位方向": "栏目经营",
+              "说明": "受众反馈、广告库存与复盘"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "信息传输、软件和信息技术服务业",
-              "需求": "编辑选取的岗位检索场景，未核中国本职业行业占比。"
-            },
-            {
               "行业": "文化、体育和娱乐业",
-              "需求": "编辑选取节目制作岗位场景，不代表全国行业分布。"
+              "需求": "受雇行业参照，依单位实际登记的主业核对。"
             },
             {
-              "行业": "教育与其他",
-              "需求": "编辑检索场景，需核具体机构任务与授权。"
+              "行业": "按项目结算",
+              "需求": "把制作、修改和验收分别计入报价。"
+            },
+            {
+              "行业": "绩效与其他收入",
+              "需求": "按合同逐项核兑现条件。"
             }
           ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "media-programming-directors.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "media-programming-directors.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_name_row": {
-            "$item": "media-programming-directors.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "未取得本职业全国职业工资；本项不是起薪、到手收入或个人报价。",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "media-programming-directors.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "media-programming-directors.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "中国大陆口径与美国、全球及具体单位分开，不能跨市场拼接。",
+          "china_intl": "美国区另列当地统计口径和数据期。",
+          "china_name_row": "大陆录用报价",
+          "china_open": "台内岗位先看固定薪、绩效与值班；平台另核内容成本、会员或留存目标，外包按栏目和渠道结算。",
+          "china_open_note": "把保证月数和季度、栏目奖金拆。定级问能否采购、下线与签替播，复盘用同一时段和权利窗口。",
+          "china_ref": "国家统计局表2、表5｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "china_salary_note": "2025 年我国文化、体育和娱乐业城镇非私营／私营单位税前年均 129,447／64,015 元。本岗全国工资分布待核。",
           "china_salary_table": [
             {
-              "城市/区间": "全国职业口径",
-              "月薪参考": "未取得本职业数据"
+              "城市/区间": "城镇非私营单位行业均值",
+              "年工资参照（行业/岗位大类）": {
+                "$fact": "batch6-nbs-public-2025",
+                "field": "display_value"
+              }
             },
             {
-              "城市/区间": "地区差异",
-              "月薪参考": "未取得本职业数据"
+              "城市/区间": "城镇私营单位行业均值",
+              "年工资参照（行业/岗位大类）": {
+                "$fact": "batch6-nbs-private-2025",
+                "field": "display_value"
+              }
             },
             {
-              "城市/区间": "项目制报价",
-              "月薪参考": "未取得本职业数据"
+              "城市/区间": "全国职业级工资",
+              "年工资参照（行业/岗位大类）": "缺统一可比的职业分位表"
             }
           ],
-          "china_soc_row": {
-            "$item": "media-programming-directors.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "media-programming-directors.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "media-programming-directors.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
+          "china_soc_row": "全国职业分位待核",
+          "sources_note": "行业均值包括各类从业人员。稿费、项目收入及特定录用报价需单独取证。",
           "ui": {
-            "ai_heading": "AI 与薪资判断边界",
-            "driver_heading": "影响因素",
-            "official_heading": "官方统计口径",
+            "ai_heading": "任务变化与接单判断",
+            "driver_heading": "报价与定级要拿什么证据",
+            "official_heading": "大陆行业工资参照",
             "scenario_caption": "本情景仅用于说明口径，不是个人报价。",
             "scenario_heading": "情景化参考",
             "scenario_interpretation_label": "解释",
@@ -10051,194 +9823,42 @@
           {
             "指标": "薪资 · 10 分位",
             "数值": "45,780 美元/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "source-pack-onet-localwages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "media-programming-directors.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "source-pack-onet-localwages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "media-programming-directors.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "该行用于读受雇者工资分布。"
           },
           {
             "指标": "薪资 · 25 分位",
             "数值": "62,670 美元/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "source-pack-onet-localwages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "media-programming-directors.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "source-pack-onet-localwages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "media-programming-directors.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "低端分位是观察值。"
           },
           {
             "指标": "薪资 · 中位数",
             "数值": "90,360 美元/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "source-pack-onet-localwages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "media-programming-directors.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "source-pack-onet-localwages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "media-programming-directors.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "分位来自当期发布。"
           },
           {
             "指标": "薪资 · 75 分位",
             "数值": "134,800 美元/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "source-pack-onet-localwages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "media-programming-directors.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "source-pack-onet-localwages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "media-programming-directors.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "分位须按统计群体理解。"
           },
           {
             "指标": "薪资 · 90 分位",
             "数值": "198,540 美元/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "source-pack-onet-localwages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "media-programming-directors.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "source-pack-onet-localwages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "media-programming-directors.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "高端分位不能替个人报价。"
           },
           {
             "指标": "就业 · 规模",
             "数值": "父职业181,000人（2025）；预计188,300（2035）",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "bls-producers-directors-ooh",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "media-programming-directors.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "bls-producers-directors-ooh",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "media-programming-directors.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "就业人数和受雇工资分母不同。"
           },
           {
             "指标": "就业 · 增长",
             "数值": "父职业增长4%；净增7,300（2025—2035）",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "bls-producers-directors-ooh",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "media-programming-directors.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "bls-producers-directors-ooh",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "media-programming-directors.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "预测描述未来区间。"
           },
           {
             "指标": "就业 · 空缺",
             "数值": "父职业12,100个/年（2025—2035）",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "bls-producers-directors-ooh",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "media-programming-directors.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "bls-producers-directors-ooh",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "media-programming-directors.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "空缺包括替换需求。"
           }
         ],
         "boundary": "美国数据为 O*NET 展示的 Producers and Directors（27-2012 组合口径），非单列 27-2012.03；分位为统计位置，不等于个人到手收入。",
@@ -10374,12 +9994,7 @@
           }
         ]
       },
-      "definition_block": {
-        "$item": "media-programming-directors.profile.definition-block.1",
-        "block": "profile",
-        "copy_key": "career.item.definition-block",
-        "type": "prose"
-      },
+      "definition_block": "节目编排负责人决定播什么、何时播及留何备用。编播表需同时满足时段、节目审查、发行窗口和各端播放权益。",
       "faq_block": {
         "items": {
           "$item": "media-programming-directors.sources.faq.1",
@@ -10389,40 +10004,14 @@
         }
       },
       "fermat_decision_card": {
-        "caveat": {
-          "$item": "media-programming-directors.quick-decision.fermat-decision-card.1",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "summary": {
-          "$item": "media-programming-directors.quick-decision.fermat-decision-card.2",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "title": "媒体节目编排总监适合什么样的人？"
+        "caveat": "用实际工作习惯观察自己对这个岗位的兴趣。",
+        "summary": "读完后用纸笔交一次编播表和时段授权检查单。",
+        "title": "先试一次再选方向"
       },
       "fit_decision_checklist": {
-        "boundary": "若习惯在许可不明时直接使用素材，或为了符合草案而改写实际日志，应先练习核对与升级。纸面作品不是人格诊断、录用或播出许可。",
-        "how": {
-          "$join": [
-            {
-              "$item": "media-programming-directors.quick-decision.fermat-decision-card.3",
-              "block": "quick-decision",
-              "copy_key": "career.item.fit-decision-checklist",
-              "type": "prose"
-            },
-            {
-              "$item": "media-programming-directors.quick-decision.fermat-decision-card.4",
-              "block": "quick-decision",
-              "copy_key": "career.item.fit-decision-checklist",
-              "type": "prose"
-            }
-          ],
-          "separator": "\n"
-        },
-        "suit": "编辑探索信号：愿意核对时长与许可，解释排序并记录异常；可先用本页五天虚构排期观察推理与协作兴趣，不把试验结果当作录用或授权。"
+        "boundary": "最累是临近上线还在协调版权、制作、广告时点和上级审批。若只想做一档内容，先看编导或策划。",
+        "how": "从教学节目单找缺口，按时长与合法授权选替播。",
+        "suit": "喜欢做频道级取舍，能把节目库、观众反馈和审核流程对齐，也愿背节目下线决定。"
       },
       "hero": {
         "h1": {
@@ -10431,9 +10020,7 @@
         "quick_answer": {
           "$subject": "summary"
         },
-        "title": {
-          "$subject": "name"
-        }
+        "title": "节目编排总监的一天：时段、内容权利与指标"
       },
       "market_signal_card": {
         "context_links": [
@@ -10442,52 +10029,13 @@
             "label": "查看市场信号"
           }
         ],
-        "direct_answer": {
-          "$join": [
-            {
-              "$join": [
-                {
-                  "$join": [
-                    {
-                      "$item": "media-programming-directors.market-signals.market-signal-card.2",
-                      "block": "market-signals",
-                      "copy_key": "career.item.market-signal-card",
-                      "type": "prose"
-                    },
-                    {
-                      "$item": "media-programming-directors.market-signals.market-signal-card.3",
-                      "block": "market-signals",
-                      "copy_key": "career.item.market-signal-card",
-                      "type": "prose"
-                    },
-                    {
-                      "$item": "media-programming-directors.market-signals.market-signal-card.4",
-                      "block": "market-signals",
-                      "copy_key": "career.item.market-signal-card",
-                      "type": "prose"
-                    }
-                  ],
-                  "separator": "\n"
-                },
-                {
-                  "$item": "media-programming-directors.market-signals.market-signal-card.1",
-                  "block": "market-signals",
-                  "copy_key": "career.item.market-signal-card",
-                  "type": "prose"
-                }
-              ],
-              "separator": "\n"
-            },
-            {
-              "$item": "media-programming-directors.market-signals.market-signal-card.5",
-              "block": "market-signals",
-              "copy_key": "career.item.market-signal-card",
-              "type": "prose"
-            }
-          ],
-          "separator": "\n"
+        "direct_answer": "交付既看节目气质也看商业约束。",
+        "heading": {
+          "$item": "media-programming-directors.display.market_signal_card.registered",
+          "block": "market-signals",
+          "copy_key": "career.item.market-signal-card",
+          "type": "prose"
         },
-        "heading": "就业信号与相邻转型",
         "outlook_evidence": [
           {
             "geography": "美国全国",
@@ -10739,7 +10287,7 @@
             "watchout": "不能据此推导录用、资格或表现。"
           },
           {
-            "answer": "用C许可待确认反例说明暂不使用并记录需负责人确认的问题；这是编辑自查，不以九型预测表现。",
+            "answer": "先把渠道权限缺失的候选标为暂缓，说明须向发行负责人取哪个时间段及平台许可。",
             "cta_href": "/zh/tests/holland-career-interest-test-riasec",
             "cta_label": "前往职业兴趣试验，设计观察",
             "evidence_level": "编辑自查；非本职业效度证据",
@@ -10753,7 +10301,7 @@
             "watchout": "不能据此推导录用、资格或表现。"
           },
           {
-            "answer": "先遮住参考核算五天30分钟和周二31分钟，再说明为何不能改写实际记录；不是标准化智力测验。",
+            "answer": "用入行区的时段表重算空档，另拿版本、有效期与同版审查确认可选节目。",
             "cta_href": "/zh/tests/holland-career-interest-test-riasec",
             "cta_label": "前往职业兴趣试验，设计观察",
             "evidence_level": "编辑自查；非本职业效度证据",
@@ -10781,122 +10329,81 @@
             "watchout": "不能据此推导录用、资格或表现。"
           }
         ],
-        "boundary": "RIASEC、人格和能力工具不能替代播出准则、版权要求、现场安全或雇主判断。",
-        "direct_answer": {
-          "$join": [
-            {
-              "$item": "media-programming-directors.fit.riasec-fit-block.2",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            },
-            {
-              "$item": "media-programming-directors.fit.riasec-fit-block.1",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            }
-          ],
-          "separator": "\n"
-        },
+        "boundary": "兴趣量表描述偏好。作品、岗位分工和招聘条件需要各自判断。",
+        "direct_answer": "从反复要做的工序判断自己愿不愿意继续。",
         "directions": [
           {
-            "direction": "节目排期与编排",
-            "fit_signals": "能把播出时长、时段与观众需求转成可执行排期。",
-            "watchouts": "须核对数据口径与播出规则。"
+            "direction": "频道编排",
+            "fit_signals": "喜欢按日多工序协调",
+            "watchouts": "时段精确及同版审查要同步"
           },
           {
-            "direction": "内容审查与合规",
-            "fit_signals": "能按准则审查节目与节目日志。",
-            "watchouts": "美国FCC任务背景与中国播出规则分开；内部准则另核，纸面练习不证明法规合格。"
+            "direction": "平台内容运营",
+            "fit_signals": "擅长数据和权限并看",
+            "watchouts": "推荐可发榜，授权未签不能上线"
           },
           {
-            "direction": "节目与活动规划",
-            "fit_signals": "能规划节目与活动报道并协调资源。",
-            "watchouts": "须核对预算、许可与现场条件。"
+            "direction": "节目采购",
+            "fit_signals": "喜欢查合同与结算",
+            "watchouts": "首播与重播、IPTV与网络权利分开"
           },
           {
-            "direction": "版权与素材管理",
-            "fit_signals": "能选择、采购素材并确认使用许可。",
-            "watchouts": "许可范围与期限须逐项核对。"
-          },
-          {
-            "direction": "制作与播出协调",
-            "fit_signals": "能协调新闻、体育与制作部门按排期播出。",
-            "watchouts": "须明确签署与最终责任。"
-          },
-          {
-            "direction": "宣传与观众反馈",
-            "fit_signals": "能为节目做推广并用反馈调整内容。",
-            "watchouts": "不以单一指标代替专业判断。"
+            "direction": "栏目经营",
+            "fit_signals": "愿跨编导、商务与播控",
+            "watchouts": "交付既看节目气质也看商业约束"
           }
         ],
         "heading": "如何试验媒体节目编排适配",
         "questions": [
           {
-            "answer": "用本页工作样本体验核对。",
-            "question": "你愿意在时段与收视压力下做内容取舍吗？"
+            "answer": "EPG、编播表与替播片单。",
+            "question": "开工时最关心哪件事？"
           },
           {
-            "answer": "用虚构节目日志核对。",
-            "question": "你能按准则审查节目与节目日志吗？"
+            "answer": "推荐可发榜，授权未签不能上线。",
+            "question": "第二条方向有什么不同？"
           },
           {
-            "answer": "按排期与分工核对。",
-            "question": "你能协调跨部门按排期完成播出吗？"
+            "answer": "按入行区工单交一次验收单。",
+            "question": "怎么了解日常压力？"
           },
           {
-            "answer": "先停止或隔离、记录并升级。",
-            "question": "遇到版权或现场安全疑问你会怎么处理？"
+            "answer": "擅长数据和权限并看。",
+            "question": "什么人会喜欢第二条线？"
           },
           {
-            "answer": "按格式与可追溯要求核对。",
-            "question": "你能保留可复核的排期与合规记录吗？"
+            "answer": "按播放实际情况走相应检查。",
+            "question": "碰到差错先做什么？"
           },
           {
-            "answer": "按编辑准则记录并复核。",
-            "question": "你如何处理观众投诉与更正？"
+            "answer": "纸面结果用于选择要不要继续练。",
+            "question": "纸面结果能说明什么？"
           },
           {
-            "answer": "由组织授权链与责任人确认。",
-            "question": "你的判断如何被复核与授权？"
+            "answer": "整理一次授权台账、地区和期数，写一项怎么复核。",
+            "question": "第三条方向适合怎样练？"
           },
           {
-            "answer": "按本页输入先独立排五天30分钟，再核周二日志差异与许可待确认项，记录一次纠错；不真实播出。",
-            "question": "下一步如何试验？"
+            "answer": "愿跨编导、商务与播控。",
+            "question": "什么人会喜欢第四条线？"
           }
         ],
         "schema_version": "career.fit_decision_center.v1",
         "signals": [
           {
-            "body": {
-              "$item": "media-programming-directors.fit.riasec-fit-block.3",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            },
+            "body": "喜欢按日多工序协调。",
             "id": "fit",
             "label": "积极信号",
             "tone": "positive"
           },
           {
-            "body": {
-              "$item": "media-programming-directors.fit.riasec-fit-block.4",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            },
+            "body": "换时段后与许可不符。",
             "id": "caution",
             "label": "谨慎条件",
             "tone": "caution"
           },
           {
-            "body": {
-              "$item": "media-programming-directors.fit.riasec-fit-block.5",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            },
+            "body": "完成纸面验收后挑一个工序继续练。",
             "id": "experiment",
             "label": "试验动作",
             "tone": "action"
@@ -10918,7 +10425,7 @@
               "field": "name",
               "item": "media-programming-directors.source-register.published.1"
             },
-            "usage": "ECA与美国准备背景，不测评录用。"
+            "usage": "核工作任务。"
           },
           {
             "href": {
@@ -10935,7 +10442,7 @@
               "field": "name",
               "item": "media-programming-directors.source-register.published.1"
             },
-            "usage": "任务、兴趣与技能，行为探索为编辑建议。"
+            "usage": "核工作环境。"
           },
           {
             "href": {
@@ -10952,7 +10459,7 @@
               "field": "name",
               "item": "media-programming-directors.source-register.published.1"
             },
-            "usage": "2025美国招聘技能线索，不是人格表现研究。"
+            "usage": "核雇主口径。"
           },
           {
             "href": {
@@ -10969,19 +10476,13 @@
               "field": "name",
               "item": "media-programming-directors.source-register.published.1"
             },
-            "usage": "资格发现入口，不授予任命或许可。"
+            "usage": "核技能训练。"
           }
         ]
       },
       "primary_cta": {
         "entry_surface": "career_job_detail",
-        "href": {
-          "$link": "media-programming-directors.navigation.links.1",
-          "block": "navigation",
-          "copy_key": "career.item.navigation-links",
-          "entry": "media-programming-directors.navigation.1",
-          "field": "url"
-        },
+        "href": "/zh/tests/holland-career-interest-test-riasec",
         "label": "测我的职业兴趣是否适合媒体节目编排总监",
         "source_page_type": "career_job_detail",
         "subject_key": {
@@ -10992,39 +10493,9 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        {
-          "$join": [
-            {
-              "$item": "media-programming-directors.profile.responsibilities-block.2",
-              "block": "profile",
-              "copy_key": "career.item.responsibilities-block",
-              "type": "list"
-            }
-          ],
-          "separator": "；"
-        },
-        {
-          "$join": [
-            {
-              "$item": "media-programming-directors.profile.responsibilities-block.3",
-              "block": "profile",
-              "copy_key": "career.item.responsibilities-block",
-              "type": "list"
-            }
-          ],
-          "separator": "；"
-        },
-        {
-          "$join": [
-            {
-              "$item": "media-programming-directors.profile.responsibilities-block.4",
-              "block": "profile",
-              "copy_key": "career.item.responsibilities-block",
-              "type": "list"
-            }
-          ],
-          "separator": "；"
-        }
+        "用「节目库」、EPG、编播表、时段标签和观众数据定主次节目，按 台内「媒资管理系统」追版、时长和期数。",
+        "核首播、重播、「点播」和区域权益，在合同台账里定可播范围。广播电视台按适用法规执行播前查审和「重播重审」。",
+        "制作「替播」、应急口径与频道回看。比较「完播」、留存、覆盖与「广告库存」，交同口径复盘，不用一条指标通判所有时段。"
       ],
       "riasec_fit_block": {
         "fit_interest": "活动偏好只能帮助设计试验，不能判断资格或表现。",
@@ -11035,24 +10506,42 @@
       "source_card": {
         "eeat_signals": {
           "author": "FermatMind research workflow",
-          "source": {
-            "$source": "source-pack-onet-details",
-            "block": "source-register",
-            "copy_key": "career.item.published-sources",
-            "field": "name",
-            "item": "media-programming-directors.source-register.published.1"
-          },
-          "updated_at": {
-            "$source": "source-pack-onet-details",
-            "block": "source-register",
-            "copy_key": "career.item.published-sources",
-            "field": "period",
-            "item": "media-programming-directors.source-register.published.1"
-          }
+          "source": "官方职业资料、国家统计局和方法原件",
+          "updated_at": "2026-11-28"
         },
-        "note": "O*NET 提供任务信息，OEWS 提供工资，BLS 表 1.2 提供就业预测。"
+        "note": {
+          "$join": [
+            "工作任务、方法原件和工资资料按各自市场使用。试做数据为教学设定。",
+            {
+              "$link": "media-programming-directors.navigation.links.1",
+              "block": "navigation",
+              "copy_key": "career.item.navigation-links",
+              "entry": "media-programming-directors.navigation.1",
+              "field": "url"
+            }
+          ],
+          "separator": "\n"
+        },
+        "secondary_links": [
+          {
+            "href": "/zh/tests/holland-career-interest-test-riasec",
+            "label": "霍兰德职业兴趣测试（60 题）"
+          },
+          {
+            "href": "/zh/tests/career-planning-and-work-style-test",
+            "label": "职业测试（94 题）"
+          },
+          {
+            "href": "/zh/career/compare",
+            "label": "对照另一份职业"
+          },
+          {
+            "href": "/zh/career/interest-worksheet",
+            "label": "记录我的职业探索"
+          }
+        ]
       },
-      "work_context_block": "美国O*NET调查：100%每日用邮件、78%每日面对面讨论、82%每日在受控室内工作；57%通常每周超过40小时，49%每日有时间压力，56%认为精确极其重要。它们是受访者回答比例，不是中国工时或岗位保证。"
+      "work_context_block": "广播电视编排受时段与内容审查，网络产品偏点播供给和推荐，制作方参与栏目定位但未必能批准发行。"
     },
     "contract_version": "career.detail.display.v1",
     "interface": {
@@ -11067,6 +10556,20 @@
         "id": "media-programming-directors.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "media-programming-directors.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "media-programming-directors.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/zh/career/jobs/media-programming-directors",
@@ -11135,6 +10638,30 @@
         "source_refs": [
           "bls-ep-2025-2035"
         ]
+      },
+      {
+        "derivation": null,
+        "display_value": "129,447元/年",
+        "fact_id": "batch6-nbs-public-2025",
+        "market": "中国大陆",
+        "measure": "城镇非私营单位就业人员税前年平均工资",
+        "occupation_scope": "文化、体育和娱乐业",
+        "period": "2025年统计，2026-05-15发布",
+        "source_refs": [
+          "batch6-nbs-2025"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "64,015元/年",
+        "fact_id": "batch6-nbs-private-2025",
+        "market": "中国大陆",
+        "measure": "城镇私营单位就业人员税前年平均工资",
+        "occupation_scope": "文化、体育和娱乐业",
+        "period": "2025年统计，2026-05-15发布",
+        "source_refs": [
+          "batch6-nbs-2025"
+        ]
       }
     ]
   },
@@ -11143,12 +10670,12 @@
       "availability": "missing",
       "fact_ref": null,
       "key": "ai",
-      "label": "AI 与人工复核"
+      "label": "AI 改变哪些工序"
     },
     "badges": [
-      "媒体节目编排主管",
-      "工资与就业采用不同原表",
-      "中国大陆职业工资分布缺证"
+      "频道编排",
+      "平台内容运营",
+      "节目采购"
     ],
     "metrics": [
       {
@@ -11187,17 +10714,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "了解媒体节目编排主管的日常交付、美国工资分位与就业预测，并用纸面练习核对原始记录。"
+      "text": "节目播放超时，直播审批没到，备用片的授权又只含另一个平台。看编排负责人怎样守时段和上线规则，和内容制作及导播如何分工，手算一份替播工单。"
     },
     "title": {
       "availability": "available",
-      "text": "媒体节目编排主管做什么：任务、工资与入行"
+      "text": "节目编排总监的一天：时段、内容权利与指标"
     }
   },
-  "source_content_sha256": "f2d338c9f3d3ebd5cc0abe1b4759de16a5470b79303e75f7365ea7cb6fb50b00",
+  "source_content_sha256": "cd34027133f2118ad58ae45fde3e7f2fd5847cab8fff9a89a95b7f0ef17e1e1f",
   "subject": {
     "canonical_slug": "media-programming-directors",
     "name": "媒体节目编排主管",
-    "summary": "媒体节目编排主管协调广播、电视等节目的排期与制作人员，核对播出时间、版本和内容待审事项。美国工资和就业数据采用制片人与导演上位职业。"
+    "summary": "晚八点时段临时多一段直播，备选录播片却没有重播批准。编排总监要把时长、内容定位与发布权益放进同一张表。"
   }
 }

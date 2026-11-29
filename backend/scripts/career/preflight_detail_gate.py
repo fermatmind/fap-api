@@ -533,13 +533,11 @@ def git_baseline(path):
 
 def cohort_findings(root, paths):
     """Run strict page and display checks against an exact installed selection."""
-    from opencc import OpenCC
-
     paths = tuple(paths)
     if not paths or len(set(paths)) != len(paths):
         raise ValueError("the cohort must contain distinct page paths")
     manifest = {entry["path"]: entry for entry in read_json((root / "manifest.json").read_bytes())["files"]}
-    converter = OpenCC("s2t") if any(path.endswith("/zh-TW.json") for path in paths) else None
+    converter = lint.taiwan_script_converter() if any(path.endswith("/zh-TW.json") for path in paths) else None
     for relative in paths:
         entry = manifest.get(relative)
         if entry is None or relative != relative_page(entry["canonical_slug"], entry["locale"]).as_posix():
@@ -591,10 +589,9 @@ def main():
         converter = None
         if not full_package and "zh-TW" in locales:
             try:
-                from opencc import OpenCC
+                converter = lint.taiwan_script_converter()
             except ImportError as error:
                 raise ValueError("strict TW scan requires OpenCC (opencc-python-reimplemented)") from error
-            converter = OpenCC("s2t")
         if full_package:
             with tempfile.TemporaryDirectory(prefix="career-preflight-") as work:
                 slug_file = Path(work) / "slugs.txt"

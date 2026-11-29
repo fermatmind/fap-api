@@ -2,9 +2,6 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
-      "fact:fermatmind-ai-impact-estimate": {
-        "status": "pending_mapping"
-      },
       "fact:fit": {
         "status": "pending_mapping"
       },
@@ -27,6 +24,15 @@
         "status": "pending_mapping"
       },
       "fact:us-wage-median": {
+        "status": "pending_mapping"
+      },
+      "fact:wave2-cn-occupation-gap": {
+        "status": "pending_mapping"
+      },
+      "fact:wave2-nbs-private-2025": {
+        "status": "pending_mapping"
+      },
+      "fact:wave2-nbs-public-2025": {
         "status": "pending_mapping"
       },
       "fact:workflow": {
@@ -81,6 +87,15 @@
         "status": "pending_mapping"
       },
       "item:information-technology-project-managers.direction-comparison.adjacent-career-comparison-table.5": {
+        "status": "pending_mapping"
+      },
+      "item:information-technology-project-managers.display.ai_impact_table.registered": {
+        "status": "pending_mapping"
+      },
+      "item:information-technology-project-managers.display.career_path_block.registered": {
+        "status": "pending_mapping"
+      },
+      "item:information-technology-project-managers.display.career_risk_cards.registered": {
         "status": "pending_mapping"
       },
       "item:information-technology-project-managers.fit.riasec-fit-block.1": {
@@ -147,6 +162,12 @@
         "status": "pending_mapping"
       },
       "item:information-technology-project-managers.path.career-path-block.8": {
+        "status": "pending_mapping"
+      },
+      "item:information-technology-project-managers.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:information-technology-project-managers.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
       "item:information-technology-project-managers.profile.career-quick-answers-block.8": {
@@ -7211,7 +7232,7 @@
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "谨慎信号｜本页对应 O*NET-SOC 15-1299.09「Information Technology Project Managers」。官方范围为：规划、启动和管理信息技术（IT）项目；领导并指导技术人员；充当业务与技术之间的联络人；规划项目阶段并评估各阶段的业务影响；监控进度以确保满足截止日期、标准和成本目标。该职业标注 Bright Outlook。核心难点不在画甘特图，而在范围、进度、成本与质量之间的取舍，以及跨业务与技术团队的冲突协调。风险来自范围蔓延与需求错判、进度与成本承诺缺乏依据、交付未达质量标准、以及把工具输出当作授权或验收结论。美国 BLS 表1.2 上位职业 Computer Occupations, All Other：15-1299 2025 年就业约 471,200 人，预计 2035 年约 495,300 人，2025—2035 年变化 +5.1%，年均约 27,000 个空缺。人数为独立取整，空缺包含替换，不是当前招聘。若你难以承受多方协调、时限压力与结果责任，应把这些作为需要认真权衡的现实成本。"
+              "比较岗位时，向用人单位确认职责、用工条件和验收人。"
             ]
           },
           "id": "information-technology-project-managers.quick-decision.fermat-decision-card.1",
@@ -7219,35 +7240,38 @@
             "nbs-wages",
             "bls-design-ep"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.fermat-decision-card",
           "data": {
             "paragraphs": [
-              "承担判断｜真正的适配来自能不能在同一项工作中同时完成三件事：把项目交付做实（定义范围与里程碑、编排阶段与资源、监控进度与质量、处理问题与变更，产出可复核的项目计划、状态与验收记录）；把协同与规范管住（需求与优先级确认、变更评审与批准、成本与进度基准、风险与问题升级，按机构与合同要求执行）；并承担可界定的岗位责任（对本人计划与结论负责，对超出授权的范围承诺、预算调整或验收结论按流程请示或转交）。建议用一次可核验的体验（完成一份完全虚构的 IT 项目计划与状态复盘）来检验，而不是仅依据兴趣问卷的结论。"
+              "项目经理要把接口依赖和安全验收变成有负责人的任务，推动业务签署取舍并明确何时延期。"
             ]
           },
           "id": "information-technology-project-managers.quick-decision.fermat-decision-card.2",
           "source_refs": [
             "nbs-wages"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "判断是否适合信息技术项目经理，先用公开或模拟材料做一次可核验的演练：设定一个完全虚构的 IT 项目情境（例如为一批虚构系统上线做项目计划），写出从确认目标与范围、识别干系人与需求、编排阶段与里程碑、分配资源与排期、监控进度与质量、到变更评审与复盘的流程，标注每一步的核对点与可能出现的问题（需求或范围蔓延、进度与成本承诺缺依据、质量或验收标准不清、跨团队口径不一致、变更未评审就实施）。完成后核对：是否把范围、变更、基准与验收标准作为不可省略项；是否把超出个人权限的预算调整或验收结论写成请示或转交；是否把过程留成可复核记录。全部材料须为虚构，不使用真实客户或合同信息。"
+              "从入行区的纸面题开始。写下判断依据和需补证的事项，再核对样答。"
             ]
           },
           "id": "information-technology-project-managers.quick-decision.fermat-decision-card.3",
           "source_refs": [
             "nbs-wages"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7261,7 +7285,8 @@
           "source_refs": [
             "nbs-wages"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -7276,7 +7301,7 @@
           "copy_key": "career.item.definition-block",
           "data": {
             "paragraphs": [
-              "IT项目经理组织技术项目的需求澄清、范围与进度管理、风险跟踪及交付验收，并协调工程、业务和供应方。技术架构与业务优先级应分别确认谁负责。"
+              "中国计算机技术职业资格网 提供软考信息，信息系统项目管理师 与 中国国际人才交流基金会 提供的 PMP 考试信息分别核对。用 腾讯 TAPD、飞书项目、禅道 或 阿里云云效 管 WBS 与迭代，企业微信 同步经业务确认的变更。"
             ]
           },
           "id": "information-technology-project-managers.profile.definition-block.1",
@@ -7285,7 +7310,8 @@
             "cn-jlu-delivery",
             "cn-nk-pmo"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7299,7 +7325,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7313,7 +7340,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7327,7 +7355,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7341,7 +7370,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7377,7 +7407,7 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "用一个虚构系统迁移写清范围、依赖、风险、验收标准和需要决策的问题。中国联通湖南一则ICT交付样本列进度、质量、变更和验收；管培或 PMO 样本只作近邻。"
+              "用一个题设系统迁移写清范围、依赖、风险、验收标准和需要决策的问题。中国联通湖南一则ICT交付样本列进度、质量、变更和验收；管培或 PMO 样本只作近邻。"
             ]
           },
           "id": "information-technology-project-managers.profile.career-quick-answers-block.8",
@@ -7386,7 +7416,8 @@
             "cn-jlu-delivery",
             "cn-nk-pmo"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7401,7 +7432,8 @@
             "onet-summary",
             "cn-jlu-delivery"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7481,7 +7513,8 @@
           "source_refs": [
             "onet-taxonomy"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7495,7 +7528,8 @@
           "source_refs": [
             "onet-taxonomy"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7509,7 +7543,8 @@
           "source_refs": [
             "onet-taxonomy"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7523,7 +7558,8 @@
           "source_refs": [
             "onet-taxonomy"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -7546,21 +7582,23 @@
             "editorial-ai",
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.ai-impact-table",
           "data": {
             "paragraphs": [
-              "未取得本精确职业生成式AI采用率、生产率或净岗位效果实测；范围、计划、进度、成本和跨团队协调的资料归纳、对比和草拟为编辑试用候选，须核原始证据、权限及实际效果，不给替代概率或时间表。 AI影响度 58% 为编辑估算。三项代表核心任务等权的模型影响指数，非实际工时占比或失业概率。floor((50+75+50)/3+0.5)=58; fermatmind-ai-impact-v1; 2026-10-18. 三项任务、档位和来源见本页FermatMind方法来源记录。"
+              "生成式 AI 可以整理会议纪要和甘特图草稿；项目经理要把接口依赖和安全验收变成有负责人的任务，推动业务签署取舍并明确何时延期。 以2026年工具能力作任务判断；没有可推及本岗的替代比例。"
             ]
           },
           "id": "information-technology-project-managers.ai-impact.ai-impact-table.2",
           "source_refs": [
             "editorial-ai"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7574,7 +7612,8 @@
           "source_refs": [
             "editorial-ai"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7588,7 +7627,8 @@
           "source_refs": [
             "editorial-ai"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7602,7 +7642,8 @@
           "source_refs": [
             "editorial-ai"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7616,7 +7657,8 @@
           "source_refs": [
             "editorial-ai"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7630,7 +7672,8 @@
           "source_refs": [
             "editorial-ai"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7644,6 +7687,18 @@
           "source_refs": [
             "editorial-ai"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.ai-impact-table",
+          "data": {
+            "paragraphs": [
+              "2026 年 AI 能接手哪些工序？"
+            ]
+          },
+          "id": "information-technology-project-managers.display.ai_impact_table.registered",
           "type": "prose"
         }
       ]
@@ -7666,7 +7721,8 @@
           "source_refs": [
             "nbs-wages"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7680,7 +7736,8 @@
           "source_refs": [
             "nbs-wages"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7694,7 +7751,8 @@
           "source_refs": [
             "nbs-wages"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7708,7 +7766,8 @@
           "source_refs": [
             "nbs-wages"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -7737,7 +7796,7 @@
           "copy_key": "career.item.career-snapshot-secondary-locale",
           "data": {
             "paragraphs": [
-              "2025父组全国年度工资10/25/50/75/90分位55,940/79,370/116,580/157,500/188,470美元，时薪中位56.05美元；非精确15-1299.09工资。 O*NET官方展示Computer Occupations, All Other（SOC15-1299）父组：2025就业471,200至2035预计495,300人，增长5%，2025—2035年均空缺27,000个（含增长与替换）；非精确IT项目经理预测。"
+              "非精确15-1299.09工资。非精确IT项目经理预测。"
             ]
           },
           "id": "information-technology-project-managers.us-salary.career-snapshot-secondary-locale.2",
@@ -7836,7 +7895,8 @@
           "source_refs": [
             "onet-summary"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7850,7 +7910,8 @@
           "source_refs": [
             "onet-summary"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7864,21 +7925,23 @@
           "source_refs": [
             "onet-summary"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "试验动作｜用完全虚构的 IT 项目情境做一次演练：定义目标与范围、编排阶段与里程碑、给出状态与风险记录、写一份变更评审与复盘；用可观察交付检验，而不是只凭兴趣问卷。"
+              "试验动作｜用完全题设的 IT 项目情境做一次演练：定义目标与范围、编排阶段与里程碑、给出状态与风险记录、写一份变更评审与复盘；用可观察交付检验，而不是只凭兴趣问卷。"
             ]
           },
           "id": "information-technology-project-managers.fit.riasec-fit-block.5",
           "source_refs": [
             "onet-summary"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7942,7 +8005,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7956,7 +8020,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7970,7 +8035,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7984,7 +8050,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7998,6 +8065,18 @@
           "source_refs": [
             "onet-details"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-risk-cards",
+          "data": {
+            "paragraphs": [
+              "信息技术项目经理的工作风险与边界"
+            ]
+          },
+          "id": "information-technology-project-managers.display.career_risk_cards.registered",
           "type": "prose"
         }
       ]
@@ -8021,7 +8100,8 @@
             "onet-database",
             "onet-summary"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8035,7 +8115,8 @@
           "source_refs": [
             "onet-database"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8049,7 +8130,8 @@
           "source_refs": [
             "onet-database"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8063,7 +8145,8 @@
           "source_refs": [
             "onet-database"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8077,35 +8160,38 @@
           "source_refs": [
             "onet-database"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "可复核证据｜用完全虚构的 IT 项目情境展示能力：范围与里程碑计划、资源与排期、状态与风险记录、变更评审与复盘；不使用真实客户、合同或个人数据，注明依据与假设。"
+              "可复核证据｜用完全题设的 IT 项目情境展示能力：范围与里程碑计划、资源与排期、状态与风险记录、变更评审与复盘；不使用真实客户、合同或个人数据，注明依据与假设。"
             ]
           },
           "id": "information-technology-project-managers.path.career-path-block.6",
           "source_refs": [
             "onet-database"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "下一步动作｜完成一次虚构项目计划与复盘记录，请有经验者挑战你的范围判断、基准控制与升级路径，并据此判断是否继续投入该方向；用可观察交付而不是课程名称证明能力。"
+              "下一步动作｜完成一次题设项目计划与复盘记录，请有经验者挑战你的范围判断、基准控制与升级路径，并据此判断是否继续投入该方向；用可观察交付而不是课程名称证明能力。"
             ]
           },
           "id": "information-technology-project-managers.path.career-path-block.7",
           "source_refs": [
             "onet-database"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8119,6 +8205,49 @@
           "source_refs": [
             "onet-database"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "entries": [
+              {
+                "id": "exercise-materials",
+                "values": [
+                  "教学项目在第 0 天开工，接口用 4 天，界面 3 天，二者可并行。联调需等两项完成，耗时 2 天；联调后做 UAT，耗时 2 天，通过即具备上线条件。固定上线为第 8 天结束，变更预算上限是 3 万。客户新增审计页使界面增加 3 天，采购报价 3.6 万，未给业务与合同书面批准。",
+                  "四项各一分，核基线与变更完工日、交期差、预算差、变更放行及补证。评论用一行基线一行变更；Scrum 指南仅支持把待办和计划分开，本题工期独立设定。假设工时不可压缩，联调和 UAT 不并行。",
+                  "写清哪些方案可交决策人，不能把任何备选写成已经批准。补 UAT 的新验收对象、负责人及需改写的合同范围。"
+                ]
+              }
+            ]
+          },
+          "id": "information-technology-project-managers.path.entry-work-sample-data.1",
+          "title": "离线工单｜验收前插单要不要接",
+          "type": "cards"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "基线 max(4,3)+2+2＝8 天，满足原日；变更 max(4,6)+2+2＝10 天，晚 2 天。报价 3.6 万超过 0.6 万。暂缓插单，提交保原版本或改发布日期及预算两案。工程确认依赖与排期，业务确认补审计页的 UAT 用例和签收人，合同授权人批准差额和范围，拿齐前维持已批准基线。"
+            ]
+          },
+          "id": "information-technology-project-managers.path.entry-work-sample-data.2",
+          "title": "纸面样答｜验收记录",
+          "type": "notice"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-path-block",
+          "data": {
+            "paragraphs": [
+              "从作品走到独立交付"
+            ]
+          },
+          "id": "information-technology-project-managers.display.career_path_block.registered",
           "type": "prose"
         }
       ]
@@ -8150,14 +8279,15 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "O*NET官方展示Computer Occupations, All Other（SOC15-1299）父组：2025就业471,200至2035预计495,300人，增长5%，2025—2035年均空缺27,000个（含增长与替换）；非精确IT项目经理预测。 中国精确需求未取得；编辑转岗比较不保证资格互认或录用。"
+              "非精确IT项目经理预测。中国精确需求未取得；编辑转岗比较不保证资格互认或录用。"
             ]
           },
           "id": "information-technology-project-managers.market-signals.market-signal-card.2",
           "source_refs": [
             "editorial-market"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8178,7 +8308,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "可迁移能力｜相邻方向共享的基础包括：范围与需求管理、进度与成本控制、干系人协调与沟通、风险与变更管理、记录与状态跟踪；但每条路径都要补齐与新输出和责任相对应的工具、资格与责任证据。"
+              "可迁移能力｜相邻方向共享的基础包括：范围、需求管理、进度、成本控制、干系人协调、沟通、风险、变更管理、记录与状态跟踪；但每条路径都要补齐与新输出和责任相对应的工具、资格与责任证据。"
             ]
           },
           "id": "information-technology-project-managers.market-signals.market-signal-card.4",
@@ -8192,7 +8322,7 @@
           "copy_key": "career.item.market-signal-card",
           "data": {
             "paragraphs": [
-              "能力缺口｜转向综合与运营经理、行政服务经理、计算机与信息系统经理、建筑与工程经理或物流工程师等相邻方向，须补足新岗位的领域知识、治理范围、合规要求或工程方法；相邻关系只用于方向比较，不代表自动转岗或资格互认。"
+              "能力缺口｜转向综合、运营经理、行政服务经理、计算机、信息系统经理、建筑与工程经理或物流工程师等相邻方向，须补足新岗位的领域知识、治理范围、合规要求或工程方法；相邻关系只用于方向比较，不代表自动转岗或资格互认。"
             ]
           },
           "id": "information-technology-project-managers.market-signals.market-signal-card.5",
@@ -8215,9 +8345,9 @@
           "data": {
             "entries": [
               {
-                "answer": "O*NET 15-1299.09 的工作以协调、沟通、计划与记录为主：电子邮件 95% 每天、电话交谈 80% 每天、与他人共同工作 75% 极其重要、面对面讨论 60% 每天、时间压力 52% 每天、工作周超过 40 小时 60%；久坐 50% 持续或几乎持续、竞争 57% 高度。节奏受项目节点与跨团队依赖驱动，需要同时承受时限压力与多方冲突。",
+                "answer": "同时看关键路径、团队可用容量和验收。线上切换是否加班，取决于合同窗口、值班安排与回退负责人。",
                 "id": "information-technology-project-managers.faq.1",
-                "question": "日常工作和工时如何？",
+                "question": "项目经理日常关心工时还是交付？",
                 "question_key": "career.faq.information-technology-project-managers.daily-work",
                 "source_refs": [
                   "source-pack-onet-details",
@@ -8225,9 +8355,9 @@
                 ]
               },
               {
-                "answer": "本职业以单个 IT 项目的范围、进度、成本与质量为目标，交付项目计划、状态与验收记录。综合与运营经理以组织整体运营为目标，行政服务经理以办公与行政服务为目标，计算机与信息系统经理以组织级 IT 资源与项目组合治理为主，建筑与工程经理以工程项目设计与施工协调为主，物流工程师以物流系统与流程设计为主。应按核心产出、授权范围与责任边界判断，不能只按职位名称互换。",
+                "answer": "产品经理给需求优先级和用户结果；项目经理核资源、里程碑及变更；交付经理可能还承担上线和客户沟通，按组织分工确认。",
                 "id": "information-technology-project-managers.faq.2",
-                "question": "这个职业与相邻职业如何区分？",
+                "question": "和产品经理、交付经理怎样分工？",
                 "question_key": "career.faq.information-technology-project-managers.role-comparison",
                 "source_refs": [
                   "onet-taxonomy",
@@ -8235,9 +8365,9 @@
                 ]
               },
               {
-                "answer": "适配信号是能否按程序完成目标与范围定义、编排与协调、进度与质量核对，准确处理数据与记录并在不确定时升级，而不是人格标签。兴趣与人格工具只能帮助设计试验，不能判断录用资格或表现。",
+                "answer": "能把含混口头要求变成有范围、日期和验收人的事项，也敢在证据不够时调整承诺。",
                 "id": "information-technology-project-managers.faq.3",
-                "question": "什么信号说明我可能适合？",
+                "question": "哪些习惯最贴合这份工作？",
                 "question_key": "career.faq.information-technology-project-managers.fit",
                 "source_refs": [
                   "source-pack-onet-summary",
@@ -8245,19 +8375,20 @@
                 ]
               },
               {
-                "answer": "生成式 AI 可辅助整理会议与需求记录、生成计划与状态草稿、清单检查、进度偏差比对、风险与问题归纳；但目标与范围确认、变更与验收批准、预算与进度承诺以及结果责任仍由人员承担。任务暴露不等于岗位替代，也不等于已普遍采用，本页不给出替代概率或时间表。",
+                "answer": "模型能整理纪要、草拟 WBS 或风险清单。此前先去掉客户机密，再由责任人确认关键依赖、决策与承诺。",
                 "id": "information-technology-project-managers.faq.4",
-                "question": "AI 会如何影响这个职业？",
+                "question": "AI 能让项目经理更少开会吗？",
                 "question_key": "career.faq.information-technology-project-managers.ai-impact",
                 "source_refs": [
                   "editorial-ai",
-                  "source-pack-onet-hot_tech"
+                  "source-pack-onet-hot_tech",
+                  "wave2-metr-2026"
                 ]
               },
               {
-                "answer": "工具输出不能替代授权范围、变更与验收判断。人类必须回看原始需求、基准与批准记录并复核关键判断，并对目标与范围、进度与预算承诺、变更与验收结论承担责任。",
+                "answer": "范围增加后，谁提供预算、什么东西从本期移出、哪日谁签验收，都要有拥有权的责任人书面确认。",
                 "id": "information-technology-project-managers.faq.5",
-                "question": "哪些判断必须由人负责？",
+                "question": "哪种判断必须由人签字？",
                 "question_key": "career.faq.information-technology-project-managers.human-control",
                 "source_refs": [
                   "editorial-ai",
@@ -8265,18 +8396,19 @@
                 ]
               },
               {
-                "answer": "证据不足：中国统计表没有与 O*NET 15-1299.09 精确对应的信息技术项目经理单职业工资，行业均值不能冒充中位数；本页展示缺失而不使用行业均值、招聘报价或美国数据代填。",
+                "answer": "全国职业分位待核。把固定薪资、绩效包、项目毛利奖和验收回款奖逐项问清，核离职或延期后能否兑现。",
                 "id": "information-technology-project-managers.faq.6",
-                "question": "中国大陆薪资证据是什么？",
+                "question": "IT 项目经理工资怎样核查？",
                 "question_key": "career.faq.information-technology-project-managers.china-pay",
                 "source_refs": [
-                  "nbs-wages"
+                  "nbs-wages",
+                  "wave2-nbs-2025"
                 ]
               },
               {
-                "answer": "按 O*NET 呈现的 BLS 2025 年 5 月数据：工资中位 116,580 美元（时薪中位 56.05 美元），10/25/75/90 分位为 55,940 / 79,370 / 157,500 / 188,470 美元。该数值官方以更宽父组 Computer Occupations, All Other 呈现，不是本职业精确值；OEWS 不含福利与奖金，分位不等于起薪或个人实发收入。",
+                "answer": "按美国职业或职业组、数据期和受雇范围阅读，注意覆盖范围可能比 IT 项目经理更广。",
                 "id": "information-technology-project-managers.faq.7",
-                "question": "美国薪资证据是什么？",
+                "question": "美国薪资资料怎么理解？",
                 "question_key": "career.faq.information-technology-project-managers.us-pay",
                 "source_refs": [
                   "source-pack-onet-localwages",
@@ -8284,9 +8416,9 @@
                 ]
               },
               {
-                "answer": "O*NET 准备信息显示该职业 Job Zone 第四级：多数要求四年制学士学位（38%），亦有 24% 要求副学士或其他两年制学位、19% 要求学士后证书，并需要相当量的工作相关技能与经验。进入该职业应结合基础学习、岗位训练和可验证的项目作品；学历、证书、许可、岗位录用、机构授权与签字权限必须分别核对。",
+                "answer": "挑一个真实可披露的迭代练需求预审、依赖约定和验收。面试把你真实作的取舍与结果分开呈现。",
                 "id": "information-technology-project-managers.faq.8",
-                "question": "入行和训练路径是什么？",
+                "question": "从业务或开发怎么转岗？",
                 "question_key": "career.faq.information-technology-project-managers.education-path",
                 "source_refs": [
                   "onet-database",
@@ -8294,9 +8426,9 @@
                 ]
               },
               {
-                "answer": "主要风险包括范围与基准、交付质量、干系人与沟通、信息与合规四类。控制重点是把范围与基准、变更评审与批准、质量标准与验收依据，以及信息处理的最小必要与授权范围写清，并在范围、基准或授权条件不足时立即停止并上报。",
+                "answer": "记录新增范围、容量、验收与发布日期冲突，拉有决策权的人选延期、换范围或加资源。",
                 "id": "information-technology-project-managers.faq.9",
-                "question": "主要风险和控制边界是什么？",
+                "question": "遇到口头插单先处理什么？",
                 "question_key": "career.faq.information-technology-project-managers.risk-boundary",
                 "source_refs": [
                   "editorial-market",
@@ -8304,9 +8436,9 @@
                 ]
               },
               {
-                "answer": "美国 BLS 表1.2 上位职业 Computer Occupations, All Other：15-1299 2025 年就业约 471,200 人，预计 2035 年约 495,300 人，2025—2035 年变化 +5.1%，年均约 27,000 个空缺。人数为独立取整，空缺包含替换，不是当前招聘。空缺含增长与替换需求，不等于净新增岗位，也不能直接转换为招聘规模或个人录用概率。",
+                "answer": "甲方项目、外包项目和实施项目的责任差别很大。先看采购和验收权限，再对照岗位名称。",
                 "id": "information-technology-project-managers.faq.10",
-                "question": "市场信号应如何理解？",
+                "question": "招聘信号怎样读？",
                 "question_key": "career.faq.information-technology-project-managers.outlook-transition",
                 "source_refs": [
                   "onet-trends",
@@ -8315,9 +8447,9 @@
                 ]
               },
               {
-                "answer": "本页不给出就业或录用结论，而是提供可核验的试验路径：用完全虚构的 IT 项目情境检验范围定义、阶段编排、状态与风险记录、变更与复盘；用可观察交付判断是否继续，而不是只凭兴趣问卷或宣传。",
+                "answer": "试着把一次变更谈成可写进纪要的取舍，并分配复核。若不愿当面确认延期，先比较产品或分析方向。",
                 "id": "information-technology-project-managers.faq.11",
-                "question": "这个职业值得进一步试验吗？",
+                "question": "怎样检验自己会不会喜欢？",
                 "question_key": "career.faq.information-technology-project-managers.career-worth",
                 "source_refs": [
                   "editorial-market",
@@ -8325,9 +8457,9 @@
                 ]
               },
               {
-                "answer": "中国、美国、全球与具体法域证据分别陈述；工资、就业、资格、安全和 AI 结论不得跨范围拼接。；信息技术项目经理页面提供职业决策与安全试验信息，不替代所在地法律、医疗、金融、安全、执业或其他专业意见。；任何「证据不足」都只表示有界检索后未建立安全数据，不允许用代理或模型记忆伪造数字。本页只覆盖 O*NET/SOC 15-1299.09「信息技术项目经理」这一精确职业。",
+                "answer": "作品可展示依赖与验收逻辑。真实经历部分单独说明做过哪些事、哪位责任人作决定。",
                 "id": "information-technology-project-managers.faq.boundary",
-                "question": "页面使用边界是什么？",
+                "question": "纸面工单可以当实际项目经验吗？",
                 "question_key": "career.faq.information-technology-project-managers.boundary",
                 "source_refs": [
                   "onet-details",
@@ -8723,20 +8855,16 @@
               },
               {
                 "details": [
-                  "三项代表核心任务等权的模型影响指数，非实际工时占比或失业概率。floor((50+75+50)/3+0.5)=58; fermatmind-ai-impact-v1; 2026-10-18.",
-                  "档位：0几乎无影响；25准备或记录辅助；50实质辅助；75大部分信息产出可由AI形成并复核；100所选任务近乎全可由AI完成且可独立验证。",
-                  "识别干系人与需求范围 — 50/100; weight=1/3; information-technology-project-managers.profile.responsibilities-block.4[0]",
-                  "编排项目阶段里程碑及资源 — 75/100; weight=1/3; information-technology-project-managers.profile.responsibilities-block.4[0]",
-                  "监控质量并协调变更评审 — 50/100; weight=1/3; information-technology-project-managers.profile.responsibilities-block.4[0]"
+                  "旧版编辑记录。现行公开正文按可复核任务分析。"
                 ],
                 "evidence_type": "编辑模型估算方法",
                 "id": "source-fermatmind-ai-rubric",
                 "limitation": "依据本页既有职业职责与AI任务分析作档位判断；不代表采用率、实测效果、岗位消失或个人失业概率，也不是斯坦福或其他外部机构官方分数；未使用实际工时权重，不假定未来机器人部署。",
-                "name": "FermatMind AI影响度估算方法 v1",
+                "name": "历史 AI 编辑评分登记",
                 "period": "2026-10-18",
                 "publisher": "FermatMind / 费马测试",
-                "scope": "本职业三项代表核心任务",
-                "url": "#career-ai-assessment-method"
+                "scope": "retired",
+                "url": null
               },
               {
                 "accessed_at": "2026-11-09",
@@ -8777,6 +8905,135 @@
                 "period": "2025–2035",
                 "publisher": "U.S. Bureau of Labor Statistics",
                 "url": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "表2和表5分别覆盖城镇非私营与私营单位。统计到行业门类，含多种职业。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "wave2-nbs-2025",
+                "limitation": "表2和表5分别覆盖城镇非私营与私营单位。统计到行业门类，含多种职业。",
+                "market": "中国大陆",
+                "name": "国家统计局：2025年城镇单位就业人员年平均工资情况",
+                "period": "截至2026年11月28日",
+                "publisher": "国家统计局",
+                "scope": "表2和表5分别覆盖城镇非私营与私营单位。统计到行业门类，含多种职业。",
+                "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "自报调查，不能据此推算任何中国职业的替代率。"
+                ],
+                "evidence_type": "primary_research",
+                "id": "wave2-metr-2026",
+                "limitation": "自报调查，不能据此推算任何中国职业的替代率。",
+                "market": "技术工作者调查样本",
+                "name": "METR：2026年初技术工作者 AI 使用调查",
+                "period": "截至2026年11月28日",
+                "publisher": "METR",
+                "scope": "自报调查，不能据此推算任何中国职业的替代率。",
+                "url": "https://metr.org/blog/2026-05-11-ai-usage-survey/"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "用于核对信息系统项目管理师考试，具体考务依报考地通知。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "wave2-cn-boundary",
+                "limitation": "用于核对信息系统项目管理师考试，具体考务依报考地通知。",
+                "market": "中国大陆",
+                "name": "深圳市考试院：2026年度软考通知",
+                "period": "截至2026年11月28日",
+                "publisher": "深圳市考试院",
+                "scope": "用于核对信息系统项目管理师考试，具体考务依报考地通知。",
+                "url": "https://hrss.sz.gov.cn/szksy/zwgk/bmxx/content/post_12693780.html"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "产品待办、冲刺计划和检查调整机制。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch3-scrum",
+                "market": "技术文档／应用方法",
+                "name": "Scrum Guides｜Scrum 指南",
+                "period": "2026-11-28 查阅",
+                "publisher": "Scrum Guides",
+                "scope": "产品待办、冲刺计划和检查调整机制。",
+                "url": "https://scrumguides.org/scrum-guide.html"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "报考、经验与续证由 PMI 公示，合同或机构另有要求。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch3-pmp",
+                "market": "技术文档／应用方法",
+                "name": "PMI｜PMP 认证",
+                "period": "2026-11-28 查阅",
+                "publisher": "PMI",
+                "scope": "报考、经验与续证由 PMI 公示，合同或机构另有要求。",
+                "url": "https://www.pmi.org/certifications/project-management-pmp"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "考试合格可按单位需要择优聘任相应专业技术职务。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch3-soft",
+                "market": "技术文档／应用方法",
+                "name": "工信部｜计算机技术与软件专业技术资格考试规定",
+                "period": "2026-11-28 查阅",
+                "publisher": "工信部",
+                "scope": "考试合格可按单位需要择优聘任相应专业技术职务。",
+                "url": "https://www.miit.gov.cn/jgsj/rjj/rcgz/art/2020/art_9697b8faa3894e4ba1b27b641970bc62.html"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "文稿和代码辅助编辑的功能说明。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch3-openai",
+                "market": "技术文档／应用方法",
+                "name": "OpenAI｜Canvas",
+                "period": "2026-11-28 查阅",
+                "publisher": "OpenAI",
+                "scope": "文稿和代码辅助编辑的功能说明。",
+                "url": "https://openai.com/index/introducing-canvas/"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "示例、说明和改动初稿可被辅助；真实项目验收另核。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch3-copilot",
+                "market": "技术文档／应用方法",
+                "name": "GitHub｜Copilot 文档",
+                "period": "2026-11-28 查阅",
+                "publisher": "GitHub",
+                "scope": "示例、说明和改动初稿可被辅助；真实项目验收另核。",
+                "url": "https://docs.github.com/en/copilot"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "按任务分析暴露程度。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch3-ilo-occupation-exposure",
+                "market": "国际任务研究",
+                "name": "国际劳工组织｜生成式 AI 的职业任务暴露",
+                "period": "2025",
+                "publisher": "国际劳工组织",
+                "scope": "对职业任务暴露建模，不能推出本地实际替代比例。",
+                "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
               }
             ]
           },
@@ -8816,7 +9073,7 @@
     ],
     "components": {
       "adjacent_career_comparison_table": {
-        "conclusion": "相邻职业需要分别补足工具、资格和责任证据。",
+        "conclusion": "把变更与验收评审单作为一份工作样本，看看你更喜欢执行、复核还是对接客户。",
         "evidence_links": [
           {
             "href": {
@@ -8829,340 +9086,223 @@
             "label": "本职业来源"
           }
         ],
-        "evidence_note": "相邻关系只用于方向比较，不代表自动转岗或资格互认。",
-        "heading": "相邻职业比较",
-        "intro": "比较核心产出、责任边界和工作模式，不按名称互换。",
+        "evidence_note": "职业任务参照海外档案，方向名称按项目里的职责归纳。",
+        "heading": "同一职业的四条工作线",
+        "intro": "从不同团队交的文件和复核责任看方向。",
         "rows": [
           {
-            "关键区别": "核心产出是组织整体运营效率、成本与人员配置。",
-            "更适合什么选择": "愿意承担组织级运营与治理时比较。",
-            "核心工作与产出": {
-              "$item": "information-technology-project-managers.direction-comparison.adjacent-career-comparison-table.2",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "综合与运营经理"
+            "关键区别": "跨部门推动验收",
+            "更适合什么选择": "愿意追责任与合意",
+            "核心工作与产出": "WBS、甘特图、RACI 与 UAT",
+            "职业方向": "甲方业务项目"
           },
           {
-            "关键区别": "核心产出是办公与行政服务的流程、预算与人员。",
-            "更适合什么选择": "愿意做行政流程与团队管理时比较。",
-            "核心工作与产出": {
-              "$item": "information-technology-project-managers.direction-comparison.adjacent-career-comparison-table.3",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "行政服务经理"
+            "关键区别": "时间、验收和付款关联",
+            "更适合什么选择": "能向客户解释取舍",
+            "核心工作与产出": "合同范围、「变更单」和签收",
+            "职业方向": "乙方实施"
           },
           {
-            "关键区别": "核心产出是组织级 IT 资源、系统与项目组合的协调与治理。",
-            "更适合什么选择": "愿意从单项目管理扩大到项目组合治理时比较。",
-            "核心工作与产出": {
-              "$item": "information-technology-project-managers.direction-comparison.adjacent-career-comparison-table.4",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "计算机与信息系统经理"
+            "关键区别": "要使依赖和目标透明",
+            "更适合什么选择": "喜欢短周期对齐",
+            "核心工作与产出": "Scrum、Jira、版本看板",
+            "职业方向": "敏捷交付"
           },
           {
-            "关键区别": "核心产出是工程项目的设计、施工与验收协调。",
-            "更适合什么选择": "比较 IT 项目与工程项目领域差异后选择。",
-            "核心工作与产出": {
-              "$item": "information-technology-project-managers.direction-comparison.adjacent-career-comparison-table.5",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "建筑与工程经理"
+            "关键区别": "分清项目经理和业务批准人",
+            "更适合什么选择": "擅长资源协调",
+            "核心工作与产出": "组合风险台账、复盘与预算",
+            "职业方向": "项目治理"
           }
         ],
-        "transition": "下一步用可观察交付验证方向。"
+        "transition": "选一个自己愿意反复修改的交付物。"
       },
       "ai_impact_table": {
         "action_rows": [
           {
-            "人群": "入行者",
-            "应对重点": "练习可复核工作样本。"
+            "人群": "准备作品",
+            "应对重点": "工程方核先后与实际工时"
           },
           {
-            "人群": "在岗者",
-            "应对重点": "保留过程与失败记录。"
+            "人群": "接手任务",
+            "应对重点": "核原文、责任人及承诺"
           },
           {
-            "人群": "管理者",
-            "应对重点": "先定权限和停止条件。"
+            "人群": "负责验收",
+            "应对重点": "测试、业务和项目经理逐条审"
           }
         ],
-        "answer": {
-          "$item": "information-technology-project-managers.ai-impact.ai-impact-table.2",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "answer": "ChatGPT 可起 WBS、会议纪要和风险表。依赖先后、合同验收与发布批准必须由项目成员核证，不能从聊天摘要推断承诺。",
         "authority_links": [
           {
-            "来源": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "information-technology-project-managers.source-register.published.1"
-            },
-            "类型": "官方或研究来源",
-            "适用范围": "职业定义/统计或暴露研究各限原始对象；不提供本精确职业AI采用效果或自动授权。",
-            "链接": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "information-technology-project-managers.source-register.published.1"
-            }
+            "来源": "O*NET 职业任务档案",
+            "类型": "政府职业资料",
+            "适用范围": "美国职业职责与工作活动的对照。",
+            "链接": "https://www.onetonline.org/link/details/15-1299.09"
           },
           {
-            "来源": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "information-technology-project-managers.source-register.published.1"
-            },
-            "类型": "官方或研究来源",
-            "适用范围": "职业定义/统计或暴露研究各限原始对象；不提供本精确职业AI采用效果或自动授权。",
-            "链接": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "information-technology-project-managers.source-register.published.1"
-            }
+            "来源": "NIST AI 600-1",
+            "类型": "风险框架",
+            "适用范围": "生成式 AI 可能给出貌似可信的错误；须用独立信息验收。",
+            "链接": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
           },
           {
-            "来源": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "information-technology-project-managers.source-register.published.1"
-            },
-            "类型": "官方或研究来源",
-            "适用范围": "职业定义/统计或暴露研究各限原始对象；不提供本精确职业AI采用效果或自动授权。",
-            "链接": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "information-technology-project-managers.source-register.published.1"
-            }
+            "来源": "国际劳工组织｜生成式 AI 职业暴露",
+            "类型": "职业暴露模型",
+            "适用范围": "按任务做职业暴露估计，不能作岗位实际替代比例。",
+            "链接": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
           }
         ],
-        "difference_intro": {
-          "$item": "information-technology-project-managers.ai-impact.ai-impact-table.4",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "difference_intro": "只把允许的会议纪要和范围说明交给工具，先生成草案。工具容易漏 UAT 的前置条件，也可能从“考虑”幻写为“批准”。",
         "difference_rows": [
           {
-            "AI主要改变": "信息整理",
-            "仍由人负责": "责任与授权",
-            "方向": "范围与计划协调"
+            "AI主要改变": "拆分 WBS 草案",
+            "仍由人负责": "工程方核先后与实际工时",
+            "方向": "计划"
           },
           {
-            "AI主要改变": "检索与复盘",
-            "仍由人负责": "原始记录核对",
-            "方向": "进度与质量跟踪"
+            "AI主要改变": "把事项分成决策与待定",
+            "仍由人负责": "核原文、责任人及承诺",
+            "方向": "纪要"
+          },
+          {
+            "AI主要改变": "汇总 UAT 和风险报告",
+            "仍由人负责": "测试、业务和项目经理逐条审",
+            "方向": "交付"
+          },
+          {
+            "AI主要改变": "记录变更与审核状态",
+            "仍由人负责": "拿签审证据核变更与验收评审单的输出版本",
+            "方向": "交付记录"
           }
         ],
-        "evidence_intro": {
-          "$item": "information-technology-project-managers.ai-impact.ai-impact-table.3",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "evidence_intro": "工具当前能力和交付判断来自不同证据。技术原件可从入行区打开。",
         "evidence_rows": [
           {
-            "使用限制": "父组统计非精确职业；任务不测AI效果。",
-            "来源": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "information-technology-project-managers.source-register.published.1"
-            },
-            "研究对象": "精确项目任务，或15-1299父组统计；各按链接原始对象",
-            "结论": "不能证明AI采用、提效或授权；候选为编辑任务分析。",
-            "链接": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "information-technology-project-managers.source-register.published.1"
-            }
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "O*NET 职业任务档案",
+            "研究对象": "政府职业资料",
+            "结论": "美国职业职责与工作活动的对照。",
+            "链接": "https://www.onetonline.org/link/details/15-1299.09"
           },
           {
-            "使用限制": "父组统计非精确职业；任务不测AI效果。",
-            "来源": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "information-technology-project-managers.source-register.published.1"
-            },
-            "研究对象": "精确项目任务，或15-1299父组统计；各按链接原始对象",
-            "结论": "不能证明AI采用、提效或授权；候选为编辑任务分析。",
-            "链接": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "information-technology-project-managers.source-register.published.1"
-            }
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "NIST AI 600-1",
+            "研究对象": "风险框架",
+            "结论": "生成式 AI 可能给出貌似可信的错误；须用独立信息验收。",
+            "链接": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
           },
           {
-            "使用限制": "父组统计非精确职业；任务不测AI效果。",
-            "来源": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "information-technology-project-managers.source-register.published.1"
-            },
-            "研究对象": "精确项目任务，或15-1299父组统计；各按链接原始对象",
-            "结论": "不能证明AI采用、提效或授权；候选为编辑任务分析。",
-            "链接": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "information-technology-project-managers.source-register.published.1"
-            }
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "国际劳工组织｜生成式 AI 职业暴露",
+            "研究对象": "职业暴露模型",
+            "结论": "按任务做职业暴露估计，不能作岗位实际替代比例。",
+            "链接": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
           }
         ],
         "heading": {
-          "$item": "information-technology-project-managers.ai-impact.ai-impact-table.1",
+          "$item": "information-technology-project-managers.display.ai_impact_table.registered",
           "block": "ai-impact",
           "copy_key": "career.item.ai-impact-table",
           "type": "prose"
         },
         "method_cards": [
           {
-            "含义": "先区分可辅助任务与最终责任。",
-            "概念": "任务能力"
+            "含义": "ChatGPT 整理产出",
+            "概念": "候选草稿"
           },
           {
-            "含义": "技术演示不等于组织采用。",
-            "概念": "采用条件"
+            "含义": "误把供应商口头答应当承诺",
+            "概念": "出错信号"
           },
           {
-            "含义": "不能从任务暴露推导裁撤时间。",
-            "概念": "岗位结果"
+            "含义": "重画「关键路径」",
+            "概念": "复核动作"
           }
         ],
         "questions": [
           {
-            "回答": "未取得本精确职业采用、效果、替代概率或时间表；任务描述、暴露与治理建议不等于岗位因果，输出须按实际权限核验。",
-            "来源": "NIST AI RMF与编辑任务分析",
-            "链接": "https://www.nist.gov/itl/ai-risk-management-framework",
-            "问题": "AI 会取代信息技术项目经理岗位吗？"
+            "回答": "不能。工具说明与 ILO 的任务暴露研究都无法估算国内本岗位的实际替代比例。",
+            "来源": "本页任务复核",
+            "链接": null,
+            "问题": "能按工具说明估计国内本岗的替代份额吗？"
           },
           {
-            "回答": "未取得本精确职业采用、效果、替代概率或时间表；任务描述、暴露与治理建议不等于岗位因果，输出须按实际权限核验。",
-            "来源": "NIST AI RMF与编辑任务分析",
-            "链接": "https://www.nist.gov/itl/ai-risk-management-framework",
-            "问题": "任务暴露能推导裁撤时间吗？"
+            "回答": "先用 ChatGPT 按已脱敏的交付范围草拟 WBS，工程负责人逐项核依赖、工时和验收人。",
+            "来源": "工具原件及任务分析",
+            "链接": null,
+            "问题": "最早可以让工具做哪步？"
           },
           {
-            "回答": "未取得本精确职业采用、效果、替代概率或时间表；任务描述、暴露与治理建议不等于岗位因果，输出须按实际权限核验。",
-            "来源": "NIST AI RMF与编辑任务分析",
-            "链接": "https://www.nist.gov/itl/ai-risk-management-framework",
-            "问题": "工具输出能替代变更与验收判断吗？"
+            "回答": "误把供应商口头答应当承诺时暂停，先对齐合同及批准人。",
+            "来源": "入行区交付边界",
+            "链接": null,
+            "问题": "什么情况下先暂停？"
           }
         ],
-        "responsibility_intro": {
-          "$item": "information-technology-project-managers.ai-impact.ai-impact-table.5",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "responsibility_intro": "项目经理核依赖、时间和预算，工程负责人核能否交付，业务评 UAT，签字由具备权限者完成。证据不齐就保持原计划或书面暂停。",
         "responsibility_steps": [
           {
-            "步骤": "核对输入",
-            "说明": "确认来源、权限和版本。"
+            "步骤": "检查输入",
+            "说明": "对齐合同及批准人"
           },
           {
-            "步骤": "限定任务",
-            "说明": "只在已知范围内辅助。"
+            "步骤": "验收产出",
+            "说明": "重画关键路径"
           },
           {
-            "步骤": "人工复核",
-            "说明": "责任人复核输出。"
+            "步骤": "决定交付",
+            "说明": "明确变更前后 UAT"
           },
           {
-            "步骤": "记录升级",
-            "说明": "异常立即停止并上报。"
+            "步骤": "追踪版本",
+            "说明": "拿签审证据核变更与验收评审单的输出版本"
           }
         ],
         "risk_rows": [
           {
-            "为什么重要": "会放大错误结论。",
-            "控制方式": "核对原始材料。",
-            "风险": "错误输入"
+            "为什么重要": "误把供应商口头答应当承诺",
+            "控制方式": "对齐合同及批准人",
+            "风险": "把待讨论写成批准"
           },
           {
-            "为什么重要": "会改变责任边界。",
-            "控制方式": "按授权链处理。",
-            "风险": "权限越界"
+            "为什么重要": "延期在联调后才显现",
+            "控制方式": "重画关键路径",
+            "风险": "忽略验收依赖"
           },
           {
-            "为什么重要": "可能遗漏例外。",
-            "控制方式": "保留人工判断。",
-            "风险": "自动化误读"
+            "为什么重要": "原有用例没有新需求",
+            "控制方式": "明确变更前后 UAT",
+            "风险": "验收遗漏"
           }
         ],
         "task_rows": [
           {
-            "人的控制点": "核对原始记录与失败模式。",
-            "任务": "整理记录",
-            "工作方向": "范围与计划",
-            "当前变化": {
-              "$item": "information-technology-project-managers.ai-impact.ai-impact-table.7",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            }
+            "人的控制点": "工程方核先后与实际工时",
+            "任务": "拆分 WBS 草案",
+            "工作方向": "计划",
+            "当前变化": "ChatGPT 整理产出"
           },
           {
-            "人的控制点": {
-              "$item": "information-technology-project-managers.ai-impact.ai-impact-table.8",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            },
-            "任务": "执行核心任务",
-            "工作方向": "协调与沟通",
-            "当前变化": "编辑试用候选：资料整理、比较或草拟，未取得本职业采用和效果实测。"
+            "人的控制点": "核原文、责任人及承诺",
+            "任务": "把事项分成决策与待定",
+            "工作方向": "纪要",
+            "当前变化": "模型起会议摘要"
           },
           {
-            "人的控制点": "核机构实际决定、批准与执行职责，遇例外交责任人；不套用军事指挥链。",
-            "任务": "关键判断",
-            "工作方向": "进度与质量",
-            "当前变化": "编辑试用候选：资料整理、比较或草拟，未取得本职业采用和效果实测。"
+            "人的控制点": "测试、业务和项目经理逐条审",
+            "任务": "汇总 UAT 和风险报告",
+            "工作方向": "交付",
+            "当前变化": "工具预写清单"
           },
           {
-            "人的控制点": "由责任人确认结论。",
-            "任务": "形成复盘记录",
-            "工作方向": "复盘与改进",
-            "当前变化": "编辑试用候选：资料整理、比较或草拟，未取得本职业采用和效果实测。"
+            "人的控制点": "拿签审证据核变更与验收评审单的输出版本",
+            "任务": "记录变更与审核状态",
+            "工作方向": "交付记录",
+            "当前变化": "工具可整理版本与备注草稿"
           }
         ],
-        "transition": {
-          "$item": "information-technology-project-managers.ai-impact.ai-impact-table.6",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        }
+        "transition": "如果要比较一道实际工序，先留一版可追溯的变更与验收评审单。"
       },
       "boundary_notice": [
         {
@@ -9297,125 +9437,69 @@
         "heading": "信息技术项目经理的工作对象与 AI 边界"
       },
       "career_path_block": {
-        "boundary": "入口要求、执照、训练和最终责任由具体法域、机构或雇主核验。",
+        "boundary": "用题设和公开资料练习。雇主筛选、作品授权与对外交付按实际项目分别核对。",
         "competence_ladder": [
           {
-            "description": "确认来源、权限和版本。",
-            "stage": "输入核对"
+            "description": "WBS、甘特图、RACI 与 UAT",
+            "stage": "理解交付物"
           },
           {
-            "description": "遵守停止和升级条件。",
-            "stage": "过程控制"
+            "description": "验收前插单要不要接",
+            "stage": "做一件可复核作品"
           },
           {
-            "description": "形成可复核记录。",
-            "stage": "结果复盘"
+            "description": "时间、验收和付款关联",
+            "stage": "参与跨方评审"
           },
           {
-            "description": "在授权范围内扩展。",
-            "stage": "责任扩展"
+            "description": "组合风险台账、复盘与预算",
+            "stage": "承担完整交付"
           }
         ],
-        "direct_answer": {
-          "$item": "information-technology-project-managers.path.career-path-block.2",
-          "block": "path",
-          "copy_key": "career.item.career-path-block",
-          "type": "prose"
-        },
+        "direct_answer": "先拿一次变更后的排期、成本和验收记录作作品。软考高级信息系统项目管理师与 PMP 各按授予方规则与岗位要求核。",
+        "entry_heading": "先做一次纸面验收",
         "heading": {
-          "$item": "information-technology-project-managers.path.career-path-block.1",
+          "$item": "information-technology-project-managers.display.career_path_block.registered",
           "block": "path",
           "copy_key": "career.item.career-path-block",
           "type": "prose"
         },
         "locale_requirements": {
-          "credential_boundary": {
-            "$item": "information-technology-project-managers.path.career-path-block.4",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          },
-          "jurisdiction": "中国大陆 / 美国",
-          "summary": {
-            "$item": "information-technology-project-managers.path.career-path-block.3",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          }
+          "credential_boundary": "学历、岗位授权和作品能力分开看。",
+          "jurisdiction": "中国大陆岗位。",
+          "summary": "一页变更与验收评审单足以开始，保留修改记录。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "information-technology-project-managers.source-register.published.1"
-            },
-            "id": "information-technology-project-managers.display.source.0",
-            "label": {
-              "$source": "nbs-wages",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "information-technology-project-managers.source-register.published.1"
-            },
-            "scope": "职业任务/准备各按O*NET页面范围；行业工资与父组趋势不提供中国准入或项目批准条件。"
+            "href": "https://scrumguides.org/scrum-guide.html",
+            "id": "b3-scrum",
+            "label": "Scrum Guides｜Scrum 指南",
+            "scope": "纸面工单参考原件"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "information-technology-project-managers.source-register.published.1"
-            },
-            "id": "information-technology-project-managers.display.source.1",
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "information-technology-project-managers.source-register.published.1"
-            },
-            "scope": "职业任务/准备各按O*NET页面范围；行业工资与父组趋势不提供中国准入或项目批准条件。"
+            "href": "https://www.pmi.org/certifications/project-management-pmp",
+            "id": "b3-pmp",
+            "label": "PMI｜PMP 认证",
+            "scope": "报考、经验与续证由 PMI 公示，合同或机构另有要求。"
           },
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "information-technology-project-managers.source-register.published.1"
-            },
-            "id": "information-technology-project-managers.display.source.2",
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "information-technology-project-managers.source-register.published.1"
-            },
-            "scope": "职业任务/准备各按O*NET页面范围；行业工资与父组趋势不提供中国准入或项目批准条件。"
+            "href": "https://www.miit.gov.cn/jgsj/rjj/rcgz/art/2020/art_9697b8faa3894e4ba1b27b641970bc62.html",
+            "id": "b3-soft",
+            "label": "工信部｜计算机技术与软件专业技术资格考试规定",
+            "scope": "考试合格可按单位需要择优聘任相应专业技术职务。"
           },
           {
-            "href": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "information-technology-project-managers.source-register.published.1"
-            },
-            "id": "information-technology-project-managers.display.source.3",
-            "label": {
-              "$source": "onet-trends",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "information-technology-project-managers.source-register.published.1"
-            },
-            "scope": "职业任务/准备各按O*NET页面范围；行业工资与父组趋势不提供中国准入或项目批准条件。"
+            "href": "https://openai.com/index/introducing-canvas/",
+            "id": "b3-openai",
+            "label": "OpenAI｜Canvas",
+            "scope": "文稿和代码辅助编辑的功能说明。"
+          },
+          {
+            "href": "https://docs.github.com/en/copilot",
+            "id": "b3-copilot",
+            "label": "GitHub｜Copilot 文档",
+            "scope": "示例、说明和改动初稿可被辅助；真实项目验收另核。"
           }
         ],
         "tracks": [
@@ -9423,123 +9507,103 @@
             "id": "entry-and-trial",
             "stages": [
               {
-                "credentials": "核目标岗位教育、经历、训练与实际职责；证书、录用、批准及执行权限分别核。",
-                "next_moves": {
-                  "$item": "information-technology-project-managers.path.career-path-block.7",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "readiness_evidence": {
-                  "$item": "information-technology-project-managers.path.career-path-block.6",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "responsibility": {
-                  "$item": "information-technology-project-managers.path.career-path-block.5",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "role": "理解目标范围"
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "WBS、甘特图、RACI 与 UAT",
+                "role": "理解交付物"
               },
               {
-                "credentials": "核目标岗位教育、经历、训练与实际职责；证书、录用、批准及执行权限分别核。",
-                "next_moves": {
-                  "$item": "information-technology-project-managers.path.career-path-block.8",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "readiness_evidence": "保留可复核交付。",
-                "responsibility": "编辑责任范围：核需求与验收须按具体岗位任务与授权，阶段名称不代表统一职级或自动批准权。",
-                "role": "核需求与验收"
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "跨部门推动验收",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": "核目标岗位教育、经历、训练与实际职责；证书、录用、批准及执行权限分别核。",
-                "next_moves": "补足工具、资格和责任证据。",
-                "readiness_evidence": "保留可复核交付。",
-                "responsibility": "编辑责任范围：监督下编排计划须按具体岗位任务与授权，阶段名称不代表统一职级或自动批准权。",
-                "role": "监督下编排计划"
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "愿意追责任与合意",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": "核目标岗位教育、经历、训练与实际职责；证书、录用、批准及执行权限分别核。",
-                "next_moves": "补足工具、资格和责任证据。",
-                "readiness_evidence": "保留可复核交付。",
-                "responsibility": "编辑责任范围：确认资源与批准人须按具体岗位任务与授权，阶段名称不代表统一职级或自动批准权。",
-                "role": "确认资源与批准人"
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责甲方业务项目交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": "入口与试验"
+            "title": "甲方业务项目"
           },
           {
             "id": "independent-delivery",
             "stages": [
               {
-                "credentials": "核目标岗位教育、经历、训练与实际职责；证书、录用、批准及执行权限分别核。",
-                "next_moves": "补足工具、资格和责任证据。",
-                "readiness_evidence": "保留可复核交付。",
-                "responsibility": "编辑责任范围：维护基准须按具体岗位任务与授权，阶段名称不代表统一职级或自动批准权。",
-                "role": "维护基准"
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "合同范围、变更单和签收",
+                "role": "理解交付物"
               },
               {
-                "credentials": "核目标岗位教育、经历、训练与实际职责；证书、录用、批准及执行权限分别核。",
-                "next_moves": "补足工具、资格和责任证据。",
-                "readiness_evidence": "保留可复核交付。",
-                "responsibility": "编辑责任范围：跟踪里程碑须按具体岗位任务与授权，阶段名称不代表统一职级或自动批准权。",
-                "role": "跟踪里程碑"
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "时间、验收和付款关联",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": "核目标岗位教育、经历、训练与实际职责；证书、录用、批准及执行权限分别核。",
-                "next_moves": "补足工具、资格和责任证据。",
-                "readiness_evidence": "保留可复核交付。",
-                "responsibility": "编辑责任范围：评估变更影响须按具体岗位任务与授权，阶段名称不代表统一职级或自动批准权。",
-                "role": "评估变更影响"
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "能向客户解释取舍",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": "核目标岗位教育、经历、训练与实际职责；证书、录用、批准及执行权限分别核。",
-                "next_moves": "补足工具、资格和责任证据。",
-                "readiness_evidence": "保留可复核交付。",
-                "responsibility": "编辑责任范围：组织验收交接须按具体岗位任务与授权，阶段名称不代表统一职级或自动批准权。",
-                "role": "组织验收交接"
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责乙方实施交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": "独立交付"
+            "title": "乙方实施"
           },
           {
             "id": "expanded-responsibility",
             "stages": [
               {
-                "credentials": "核目标岗位教育、经历、训练与实际职责；证书、录用、批准及执行权限分别核。",
-                "next_moves": "补足工具、资格和责任证据。",
-                "readiness_evidence": "保留可复核交付。",
-                "responsibility": "编辑责任范围：协调多团队依赖须按具体岗位任务与授权，阶段名称不代表统一职级或自动批准权。",
-                "role": "协调多团队依赖"
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "Scrum、Jira、版本看板",
+                "role": "理解交付物"
               },
               {
-                "credentials": "核目标岗位教育、经历、训练与实际职责；证书、录用、批准及执行权限分别核。",
-                "next_moves": "补足工具、资格和责任证据。",
-                "readiness_evidence": "保留可复核交付。",
-                "responsibility": "编辑责任范围：管理资源冲突须按具体岗位任务与授权，阶段名称不代表统一职级或自动批准权。",
-                "role": "管理资源冲突"
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "要使依赖和目标透明",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": "核目标岗位教育、经历、训练与实际职责；证书、录用、批准及执行权限分别核。",
-                "next_moves": "补足工具、资格和责任证据。",
-                "readiness_evidence": "保留可复核交付。",
-                "responsibility": "编辑责任范围：沟通风险取舍须按具体岗位任务与授权，阶段名称不代表统一职级或自动批准权。",
-                "role": "沟通风险取舍"
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "喜欢短周期对齐",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": "核目标岗位教育、经历、训练与实际职责；证书、录用、批准及执行权限分别核。",
-                "next_moves": "补足工具、资格和责任证据。",
-                "readiness_evidence": "保留可复核交付。",
-                "responsibility": "编辑责任范围：复盘治理与结果须按具体岗位任务与授权，阶段名称不代表统一职级或自动批准权。",
-                "role": "复盘治理与结果"
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责敏捷交付交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": "扩大责任"
+            "title": "敏捷交付"
           }
         ]
       },
@@ -9548,134 +9612,46 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": {
-              "$item": "information-technology-project-managers.profile.career-quick-answers-block.8",
-              "block": "profile",
-              "copy_key": "career.item.career-quick-answers-block",
-              "type": "prose"
-            },
+            "answer": "跨部门推动验收。",
             "key": "qa3",
-            "question": "IT项目经理入门可以展示什么？",
+            "question": "每天要交什么？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "对象",
+                  "label": "交付物",
                   "secondary_value": null,
-                  "value": "IT 项目、范围与基准、资源与团队"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "输入",
-                  "secondary_value": null,
-                  "value": "目标与授权、需求与优先级、基准与合同条款"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "交付",
-                  "secondary_value": null,
-                  "value": "项目计划、状态与风险记录、验收与复盘"
+                  "value": "WBS、甘特图、RACI 与 UAT"
                 }
               ]
             }
           },
           {
-            "answer": {
-              "$item": "information-technology-project-managers.profile.career-quick-answers-block.9",
-              "block": "profile",
-              "copy_key": "career.item.career-quick-answers-block",
-              "type": "prose"
-            },
+            "answer": "把绩效和保证合同款分开，查款项触发日期。",
             "key": "qa2",
-            "question": "IT项目经理与产品经理如何区分？",
+            "question": "怎样核一份录用报价？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "闭环",
+                  "label": "定级证据",
                   "secondary_value": null,
-                  "value": "授权、编排、监控与复盘"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤一",
-                  "secondary_value": null,
-                  "value": "确认目标与范围"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤二",
-                  "secondary_value": null,
-                  "value": "识别干系人与需求"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤三",
-                  "secondary_value": null,
-                  "value": "编排阶段与里程碑"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤四",
-                  "secondary_value": null,
-                  "value": "分配资源与排期"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤五",
-                  "secondary_value": null,
-                  "value": "监控进度与质量"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤六",
-                  "secondary_value": null,
-                  "value": "变更评审与复盘"
+                  "value": "本人贡献、复核和交件记录"
                 }
               ]
             }
           },
           {
-            "answer": "资格、授权和最终责任仍由具体法域、机构或雇主核验；课程或证书不自动授予许可或签字权限。",
+            "answer": "选一件小作品，把第一次未通过的原因写清。",
             "key": "qa1",
-            "question": "资格边界是什么？",
+            "question": "用什么看看能否继续？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "边界",
+                  "label": "可保存的记录",
                   "secondary_value": null,
-                  "value": "需独立核验"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "法域",
-                  "secondary_value": null,
-                  "value": "按适用规则确认"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "机构",
-                  "secondary_value": null,
-                  "value": "按授权链确认"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "训练",
-                  "secondary_value": null,
-                  "value": "按岗位要求确认"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "责任",
-                  "secondary_value": null,
-                  "value": "由责任人确认"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "证据",
-                  "secondary_value": null,
-                  "value": "保留可复核记录"
+                  "value": "变更与验收评审单"
                 }
               ]
             }
@@ -9684,107 +9660,87 @@
         "schema_version": "career.quick_answers.v1"
       },
       "career_risk_cards": {
-        "boundary": "最终处置由适用法域、机构授权链和责任人确定。",
+        "boundary": "超出当前权限的变更交给责任人确认。",
         "context_links": [
           {
             "href": "#career-visual-group-risk",
             "label": "查看风险模块"
           }
         ],
-        "direct_answer": "风险必须按触发、后果、控制和升级边界处理。",
-        "evidence_scope": "项目风险与控制为编辑分析，职业任务支持对象；个人信息法支持中国处理边界，NIST支持AI治理。工资、就业趋势和数据库入口不作项目控制规范。",
-        "heading": "信息技术项目经理的工作风险与边界",
+        "direct_answer": "误把供应商口头答应当承诺。",
+        "evidence_scope": "依据可见交付和复核记录判断风险。",
+        "heading": {
+          "$item": "information-technology-project-managers.display.career_risk_cards.registered",
+          "block": "risk",
+          "copy_key": "career.item.career-risk-cards",
+          "type": "prose"
+        },
         "risks": [
           {
-            "affected_roles": "信息技术项目经理",
-            "consequence": "可能造成超期超支与多方争议。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "误把供应商口头答应当承诺",
             "evidence_refs": [
               "information-technology-project-managers.display.source.0"
             ],
             "id": "risk-1",
-            "mitigation": "编辑核对建议：明确范围与基准、变更需评审与批准、偏差按阈值升级。 实际批准与处置职责按机构/合同及适用法域核。",
-            "scenario": "需求或范围蔓延、进度与成本承诺缺乏依据、基准未经批准即变更。",
-            "title": {
-              "$item": "information-technology-project-managers.risk.career-risk-cards.1",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "对齐合同及批准人",
+            "scenario": "把待讨论写成批准发生时",
+            "title": "把待讨论写成批准"
           },
           {
-            "affected_roles": "信息技术项目经理",
-            "consequence": "可能造成返工、质量事故或验收失败。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "延期在联调后才显现",
             "evidence_refs": [
               "information-technology-project-managers.display.source.0"
             ],
             "id": "risk-2",
-            "mitigation": "编辑核对建议：按质量标准执行评审与验证、保留验收依据与版本。 实际批准与处置职责按机构/合同及适用法域核。",
-            "scenario": "为赶节点跳过评审或测试、验收标准不清。",
-            "title": {
-              "$item": "information-technology-project-managers.risk.career-risk-cards.2",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "重画关键路径",
+            "scenario": "忽略验收依赖发生时",
+            "title": "忽略验收依赖"
           },
           {
-            "affected_roles": "信息技术项目经理",
-            "consequence": "可能造成返工、信任受损或决策停滞。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "原有用例没有新需求",
             "evidence_refs": [
               "information-technology-project-managers.display.source.0"
             ],
             "id": "risk-3",
-            "mitigation": "编辑核对建议：明确决策人与升级路径、保留会议与决定记录。 实际批准与处置职责按机构/合同及适用法域核。",
-            "scenario": "需求方与技术团队口径不一致、优先级冲突未升级。",
-            "title": {
-              "$item": "information-technology-project-managers.risk.career-risk-cards.3",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "明确变更前后 UAT",
+            "scenario": "验收遗漏发生时",
+            "title": "验收遗漏"
           },
           {
-            "affected_roles": "信息技术项目经理",
-            "consequence": "可能造成合规风险与权益受损。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "版本变化传不到下游",
             "evidence_refs": [
               "information-technology-project-managers.display.source.3"
             ],
             "id": "risk-4",
-            "mitigation": "编辑核对建议：按最小必要与授权范围处理、留存处理与共享记录。 实际批准与处置职责按机构/合同及适用法域核。",
-            "scenario": "客户或业务资料、个人信息在未授权范围内处理或外发。",
-            "title": {
-              "$item": "information-technology-project-managers.risk.career-risk-cards.4",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "对照交件包、审签与最新版",
+            "scenario": "工序交接发生时",
+            "title": "工序交接"
           },
           {
-            "affected_roles": "信息技术项目经理",
-            "consequence": "可能造成状态失真与决策延误。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "修改工时或权限超过约定",
             "evidence_refs": [
               "information-technology-project-managers.display.source.0"
             ],
             "id": "risk-5",
-            "mitigation": "编辑核对建议：统一状态口径与更新节奏、保留版本与依据。 实际批准与处置职责按机构/合同及适用法域核。",
-            "scenario": "项目节点与跨团队依赖导致信息不同步。",
-            "title": {
-              "$item": "information-technology-project-managers.risk.career-risk-cards.5",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "先计改动范围后找负责人批准",
+            "scenario": "范围追加发生时",
+            "title": "范围追加"
           },
           {
-            "affected_roles": "信息技术项目经理",
-            "consequence": "可能越过合同、专业意见或组织授权。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "只能展示草稿，无法复核实际结果",
             "evidence_refs": [
               "information-technology-project-managers.display.source.0"
             ],
             "id": "risk-6",
-            "mitigation": "编辑核对建议：先停止相关步骤，把事实、影响与待决问题交接给有权限的责任人。 实际批准与处置职责按机构/合同及适用法域核。",
-            "scenario": "范围、基准或授权条件不足时仍继续推进。",
-            "title": "授权与记录风险"
+            "mitigation": "补原始记录才继续交付",
+            "scenario": "证据缺口发生时",
+            "title": "证据缺口"
           }
         ],
         "schema_version": "career.work_risk.v1",
@@ -9793,29 +9749,30 @@
             "href": "https://fermatmind.com",
             "id": "information-technology-project-managers.display.source.0",
             "label": "FermatMind项目风险编辑分析",
-            "scope": "本页任务情景/控制建议，非外部权威项目规范。"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": "https://www.onetonline.org/link/details/15-1299.09",
             "id": "information-technology-project-managers.display.source.1",
             "label": "O*NET15-1299.09任务",
-            "scope": "精确项目职责，非全部控制规则。"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": "https://www.nist.gov/itl/ai-risk-management-framework",
             "id": "information-technology-project-managers.display.source.2",
             "label": "NIST AI RMF",
-            "scope": "自愿AI治理，非项目批准权。"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm",
             "id": "information-technology-project-managers.display.source.3",
             "label": "中国个人信息保护法",
-            "scope": "中国个人信息处理目的/必要性/法律条件；非项目工资。"
+            "scope": "任务、风险或工作制度对照。"
           }
         ]
       },
       "career_snapshot_primary_locale": {
+        "callout": "比待遇时先锁劳动合同主体，再算保证收入、变量和兑现日期。",
         "salary": {
           "bls_table": [
             {
@@ -9834,127 +9791,76 @@
               "说明": "有界检索未建立安全映射。"
             }
           ],
-          "china_ai_row": {
-            "$item": "information-technology-project-managers.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "information-technology-project-managers.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
+          "china_ai_row": "工具能否提速由作品验收；实际报价由岗位职责和报酬条款决定。",
+          "china_class_row": "所属行业按用人单位主业归类",
           "china_edu_table": [
             {
-              "学历段": "证据不足：未建立安全映射（高中/中专）",
-              "岗位方向": "按机构公告核验",
-              "说明": "不使用代理数字。"
+              "学历段": "按招聘要求",
+              "岗位方向": "甲方业务项目",
+              "说明": "WBS、甘特图、RACI 与 UAT"
             },
             {
-              "学历段": "证据不足：未建立安全映射（大专）",
-              "岗位方向": "按机构公告核验",
-              "说明": "不使用代理数字。"
+              "学历段": "按招聘要求",
+              "岗位方向": "乙方实施",
+              "说明": "合同范围、变更单和签收"
             },
             {
-              "学历段": "证据不足：未建立安全映射（本科）",
-              "岗位方向": "按机构公告核验",
-              "说明": "不使用代理数字。"
+              "学历段": "按招聘要求",
+              "岗位方向": "敏捷交付",
+              "说明": "Scrum、Jira、版本看板"
             },
             {
-              "学历段": "证据不足：未建立安全映射（其他）",
-              "岗位方向": "按具体法域核验",
-              "说明": "不使用代理数字。"
+              "学历段": "按招聘要求",
+              "岗位方向": "项目治理",
+              "说明": "组合风险台账、复盘与预算"
             }
           ],
           "china_industry_table": [
             {
-              "行业": "信息传输、软件和信息技术服务业（行业门类）",
-              "需求": "暂无安全数值"
+              "行业": "信息传输、软件和信息技术服务业",
+              "需求": "受雇行业参照，依单位实际登记的主业核对。"
             },
             {
-              "行业": "科学研究和技术服务业（中国NBS门类）",
-              "需求": "暂无安全数值"
+              "行业": "按项目结算",
+              "需求": "把制作、修改和验收分别计入报价。"
             },
             {
-              "行业": "公共管理、社会保障和社会组织（行业门类）",
-              "需求": "暂无安全数值"
+              "行业": "绩效与其他收入",
+              "需求": "按合同逐项核兑现条件。"
             }
           ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "onet-details",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "information-technology-project-managers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "onet-details",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "information-technology-project-managers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_name_row": {
-            "$item": "information-technology-project-managers.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "中国精确职业工资未取得。仅当雇主属信息传输软件IT服务业时，NBS2025非私营/私营平均年工资248,752/128,166元；科研技术服务业182,064/83,560元。分列全国行业全职业税前年均，非本职业中位/起薪/到手或需求。",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "information-technology-project-managers.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "information-technology-project-managers.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "中国大陆口径与美国、全球及具体单位分开，不能跨市场拼接。",
+          "china_intl": "美国区另列当地统计口径和数据期。",
+          "china_name_row": "大陆录用报价",
+          "china_open": "甲方定级看负责项目范围、预算与跨部门影响，拆固定薪、绩效和权益。乙方兼看驻场、验收奖金和项目回款条件。",
+          "china_open_note": "谈涨薪证明你能让变更可见并减少验收反复。月薪两万四、书面保底十三个月，固定税前三十一万二；差旅及绩效单列。",
+          "china_ref": "国家统计局表2、表5｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "china_salary_note": "2025 年我国信息传输、软件和信息技术服务业城镇非私营／私营单位税前年均 248,752／128,166 元。本岗全国工资分布待核。",
           "china_salary_table": [
             {
-              "城市/区间": "证据不足：未建立安全映射",
-              "月薪参考": "暂无安全数值"
+              "城市/区间": "城镇非私营单位行业均值",
+              "年工资参照（行业/岗位大类）": {
+                "$fact": "wave2-nbs-public-2025",
+                "field": "display_value"
+              }
             },
             {
-              "城市/区间": "证据不足：未建立安全映射",
-              "月薪参考": "暂无安全数值"
+              "城市/区间": "城镇私营单位行业均值",
+              "年工资参照（行业/岗位大类）": {
+                "$fact": "wave2-nbs-private-2025",
+                "field": "display_value"
+              }
             },
             {
-              "城市/区间": "证据不足：未建立安全映射",
-              "月薪参考": "暂无安全数值"
+              "城市/区间": "全国职业级工资",
+              "年工资参照（行业/岗位大类）": "缺统一可比的职业分位表"
             }
           ],
-          "china_soc_row": {
-            "$item": "information-technology-project-managers.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": "仅当雇主属信息传输软件IT服务业时，NBS2025非私营/私营平均年工资248,752/128,166元；科研技术服务业182,064/83,560元。分列全国行业全职业税前年均，非本职业中位/起薪/到手或需求。 来源：https://www.stats.gov.cn/english/PressRelease/202605/t20260518_1963740.html",
+          "china_soc_row": "全国职业分位待核",
+          "sources_note": "行业均值包括各类从业人员。稿费、项目收入及特定录用报价需单独取证。",
           "ui": {
-            "ai_heading": "AI 与薪资判断边界",
-            "driver_heading": "影响因素",
-            "official_heading": "官方统计口径",
+            "ai_heading": "任务变化与接单判断",
+            "driver_heading": "报价与定级要拿什么证据",
+            "official_heading": "大陆行业工资参照",
             "scenario_caption": "本情景仅用于说明口径，不是个人报价。",
             "scenario_heading": "情景化参考",
             "scenario_interpretation_label": "解释",
@@ -9971,42 +9877,42 @@
           {
             "指标": "薪资 · 10 分位",
             "数值": "55,940美元/年（父组）",
-            "说明": "Computer Occupations, All Other，非精确IT项目经理；来源：https://www.onetonline.org/link/localwages/15-1299.09"
+            "说明": "该行用于读受雇者工资分布。"
           },
           {
             "指标": "薪资 · 25 分位",
             "数值": "79,370美元/年（父组）",
-            "说明": "Computer Occupations, All Other，非精确IT项目经理；来源：https://www.onetonline.org/link/localwages/15-1299.09"
+            "说明": "低端分位是观察值。"
           },
           {
             "指标": "薪资 · 中位数",
             "数值": "116,580美元/年（父组）",
-            "说明": "Computer Occupations, All Other，非精确IT项目经理；来源：https://www.onetonline.org/link/localwages/15-1299.09"
+            "说明": "分位来自当期发布。"
           },
           {
             "指标": "薪资 · 75 分位",
             "数值": "157,500美元/年（父组）",
-            "说明": "Computer Occupations, All Other，非精确IT项目经理；来源：https://www.onetonline.org/link/localwages/15-1299.09"
+            "说明": "分位须按统计群体理解。"
           },
           {
             "指标": "薪资 · 90 分位",
             "数值": "188,470美元/年（父组）",
-            "说明": "Computer Occupations, All Other，非精确IT项目经理；来源：https://www.onetonline.org/link/localwages/15-1299.09"
+            "说明": "高端分位不能替个人报价。"
           },
           {
             "指标": "就业 · 规模",
             "数值": "471,200至495,300人（2025—2035）（父组）",
-            "说明": "Computer Occupations, All Other，非精确IT项目经理；来源：https://www.onetonline.org/link/localtrends/15-1299.09"
+            "说明": "就业人数和受雇工资分母不同。"
           },
           {
             "指标": "就业 · 增长",
             "数值": "5%（2025—2035）（父组）",
-            "说明": "Computer Occupations, All Other，非精确IT项目经理；来源：https://www.onetonline.org/link/localtrends/15-1299.09"
+            "说明": "预测描述未来区间。"
           },
           {
             "指标": "就业 · 空缺",
             "数值": "27,000个/年（2025—2035）（父组）",
-            "说明": "Computer Occupations, All Other，非精确IT项目经理；来源：https://www.onetonline.org/link/localtrends/15-1299.09"
+            "说明": "空缺包括替换需求。"
           }
         ],
         "boundary": "美国精确职业、更宽父组与行业口径必须分开；具体统计范围以来源标注为准，未取得的值不等于零。",
@@ -10133,12 +10039,7 @@
           }
         ]
       },
-      "definition_block": {
-        "$item": "information-technology-project-managers.profile.definition-block.1",
-        "block": "profile",
-        "copy_key": "career.item.definition-block",
-        "type": "prose"
-      },
+      "definition_block": "IT 项目经理用 WBS、甘特图、「风险台账」和验收书组织交付。范围或日期变更须经相关业务、工程及合同责任人审定。",
       "faq_block": {
         "items": {
           "$item": "information-technology-project-managers.sources.faq.1",
@@ -10148,34 +10049,14 @@
         }
       },
       "fermat_decision_card": {
-        "caveat": {
-          "$item": "information-technology-project-managers.quick-decision.fermat-decision-card.1",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "summary": {
-          "$item": "information-technology-project-managers.quick-decision.fermat-decision-card.2",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "title": "信息技术项目经理适合什么样的人？"
+        "caveat": "用实际工作习惯观察自己对这个岗位的兴趣。",
+        "summary": "读完后用纸笔交一次变更与验收评审单。",
+        "title": "先试一次再选方向"
       },
       "fit_decision_checklist": {
-        "boundary": "这是工作样本核对，不是人格诊断或录用结论。",
-        "how": {
-          "$item": "information-technology-project-managers.quick-decision.fermat-decision-card.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "information-technology-project-managers.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "boundary": "最费脑的是反复谈变更、追未决项和替不同团队留证。如果更喜欢亲手实现，碰到协调与审批会持续内耗，从交付协调或工程带组试起。",
+        "how": "按工单核基线和变更后的关键路径、预算差、签字人及放行决定。",
+        "suit": "你愿意把大家口头答应的事写成范围、依赖和验收样例，也敢说明三件事无法同时达成，可以试 IT 项目管理。"
       },
       "hero": {
         "h1": {
@@ -10184,9 +10065,7 @@
         "quick_answer": {
           "$subject": "summary"
         },
-        "title": {
-          "$subject": "name"
-        }
+        "title": "做IT项目经理累在哪里？需求变更和验收的代价"
       },
       "market_signal_card": {
         "context_links": [
@@ -10195,12 +10074,7 @@
             "label": "查看市场信号"
           }
         ],
-        "direct_answer": {
-          "$item": "information-technology-project-managers.market-signals.market-signal-card.2",
-          "block": "market-signals",
-          "copy_key": "career.item.market-signal-card",
-          "type": "prose"
-        },
+        "direct_answer": "分清项目经理和业务批准人。",
         "heading": {
           "$item": "information-technology-project-managers.market-signals.market-signal-card.1",
           "block": "market-signals",
@@ -10497,43 +10371,28 @@
             "watchout": "不能据此推导录用、资格或表现。"
           }
         ],
-        "boundary": "RIASEC、人格和能力工具不能替代资格、医疗、安全或雇主判断。",
-        "direct_answer": {
-          "$item": "information-technology-project-managers.fit.riasec-fit-block.2",
-          "block": "fit",
-          "copy_key": "career.item.riasec-fit-block",
-          "type": "prose"
-        },
+        "boundary": "兴趣量表描述偏好。作品、岗位分工和招聘条件需要各自判断。",
+        "direct_answer": "从反复要做的工序判断自己愿不愿意继续。",
         "directions": [
           {
-            "direction": "范围与需求管理",
-            "fit_signals": "喜欢把目标、范围与验收标准理清楚。",
-            "watchouts": "需求变更必须走评审与批准。"
+            "direction": "甲方业务项目",
+            "fit_signals": "愿意追责任与合意",
+            "watchouts": "跨部门推动验收"
           },
           {
-            "direction": "进度与成本控制",
-            "fit_signals": "愿意跟踪里程碑、偏差与资源使用。",
-            "watchouts": "承诺与基准调整需要授权。"
+            "direction": "乙方实施",
+            "fit_signals": "能向客户解释取舍",
+            "watchouts": "时间、验收和付款关联"
           },
           {
-            "direction": "干系人协调与沟通",
-            "fit_signals": "擅长在多团队之间对齐口径与优先级。",
-            "watchouts": "冲突升级需要明确决策人。"
+            "direction": "敏捷交付",
+            "fit_signals": "喜欢短周期对齐",
+            "watchouts": "要使依赖和目标透明"
           },
           {
-            "direction": "风险与变更管理",
-            "fit_signals": "愿意识别风险并管理变更影响。",
-            "watchouts": "不能把工具输出当作批准。"
-          },
-          {
-            "direction": "技术交付协调",
-            "fit_signals": "喜欢衔接业务需求与技术实现。",
-            "watchouts": "需要补足技术方案与依赖管理证据。"
-          },
-          {
-            "direction": "质量与验收管理",
-            "fit_signals": "愿意核对质量标准与验收依据。",
-            "watchouts": "验收结论按合同与授权链确定。"
+            "direction": "项目治理",
+            "fit_signals": "擅长资源协调",
+            "watchouts": "分清项目经理和业务批准人"
           }
         ],
         "heading": {
@@ -10544,69 +10403,54 @@
         },
         "questions": [
           {
-            "answer": "核是否愿意持续处理范围、计划、进度、成本和跨团队协调及相关证据。",
-            "question": "喜欢哪些任务？"
+            "answer": "WBS、甘特图、RACI 与 UAT。",
+            "question": "开工时最关心哪件事？"
           },
           {
-            "answer": "核具体单位的截止日、轮值、冲突和异常节奏，不作全职业统一假设。",
-            "question": "能否承受工作节奏？"
+            "answer": "时间、验收和付款关联。",
+            "question": "第二条方向有什么不同？"
           },
           {
-            "answer": "是否愿意记录来源、假设、版本和未决问题。",
-            "question": "是否愿意记录过程？"
+            "answer": "按入行区工单交一次验收单。",
+            "question": "怎么了解日常压力？"
           },
           {
-            "answer": "证据不足时能否说明限制，交有权限责任人判断。",
-            "question": "能否在不确定时升级？"
+            "answer": "能向客户解释取舍。",
+            "question": "什么人会喜欢第二条线？"
           },
           {
-            "answer": "区分任务能力、批准权限、执行权限和法定要求。",
-            "question": "是否理解授权边界？"
+            "answer": "重画关键路径。",
+            "question": "碰到差错先做什么？"
           },
           {
-            "answer": "能否说明偏差来源、影响与改进点。",
-            "question": "能否复盘失败？"
+            "answer": "纸面结果用于选择要不要继续练。",
+            "question": "纸面结果能说明什么？"
           },
           {
-            "answer": "观察实际交付和核验沟通，不用问卷代资格。",
-            "question": "是否有可观察交付？"
+            "answer": "喜欢短周期对齐。",
+            "question": "第三条方向适合怎样练？"
           },
           {
-            "answer": "先核目标岗位任务、教育和权限；作品和试验内容按原保护范围保留。",
-            "question": "下一步试验是什么？"
+            "answer": "擅长资源协调。",
+            "question": "什么人会喜欢第四条线？"
           }
         ],
         "schema_version": "career.fit_decision_center.v1",
         "signals": [
           {
-            "body": {
-              "$item": "information-technology-project-managers.fit.riasec-fit-block.3",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            },
+            "body": "愿意追责任与合意。",
             "id": "fit",
             "label": "积极信号",
             "tone": "positive"
           },
           {
-            "body": {
-              "$item": "information-technology-project-managers.fit.riasec-fit-block.4",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            },
+            "body": "误把供应商口头答应当承诺。",
             "id": "caution",
             "label": "谨慎条件",
             "tone": "caution"
           },
           {
-            "body": {
-              "$item": "information-technology-project-managers.fit.riasec-fit-block.5",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            },
+            "body": "完成纸面验收后挑一个工序继续练。",
             "id": "experiment",
             "label": "试验动作",
             "tone": "action"
@@ -10628,7 +10472,7 @@
               "field": "name",
               "item": "information-technology-project-managers.source-register.published.1"
             },
-            "usage": "仅按实际文档对象核职业/工资/治理/法律；均不建立本页人格量表职业绩效效度。"
+            "usage": "核工作任务。"
           },
           {
             "href": {
@@ -10645,7 +10489,7 @@
               "field": "name",
               "item": "information-technology-project-managers.source-register.published.1"
             },
-            "usage": "仅按实际文档对象核职业/工资/治理/法律；均不建立本页人格量表职业绩效效度。"
+            "usage": "核工作环境。"
           },
           {
             "href": {
@@ -10662,7 +10506,7 @@
               "field": "name",
               "item": "information-technology-project-managers.source-register.published.1"
             },
-            "usage": "仅按实际文档对象核职业/工资/治理/法律；均不建立本页人格量表职业绩效效度。"
+            "usage": "核雇主口径。"
           },
           {
             "href": {
@@ -10679,7 +10523,7 @@
               "field": "name",
               "item": "information-technology-project-managers.source-register.published.1"
             },
-            "usage": "仅按实际文档对象核职业/工资/治理/法律；均不建立本页人格量表职业绩效效度。"
+            "usage": "核技能训练。"
           },
           {
             "href": {
@@ -10696,7 +10540,7 @@
               "field": "name",
               "item": "information-technology-project-managers.source-register.published.1"
             },
-            "usage": "仅按实际文档对象核职业/工资/治理/法律；均不建立本页人格量表职业绩效效度。"
+            "usage": "核工作任务。"
           },
           {
             "href": {
@@ -10713,7 +10557,7 @@
               "field": "name",
               "item": "information-technology-project-managers.source-register.published.1"
             },
-            "usage": "仅按实际文档对象核职业/工资/治理/法律；均不建立本页人格量表职业绩效效度。"
+            "usage": "核工作环境。"
           },
           {
             "href": {
@@ -10730,7 +10574,7 @@
               "field": "name",
               "item": "information-technology-project-managers.source-register.published.1"
             },
-            "usage": "仅按实际文档对象核职业/工资/治理/法律；均不建立本页人格量表职业绩效效度。"
+            "usage": "核雇主口径。"
           },
           {
             "href": {
@@ -10747,7 +10591,7 @@
               "field": "name",
               "item": "information-technology-project-managers.source-register.published.1"
             },
-            "usage": "仅按实际文档对象核职业/工资/治理/法律；均不建立本页人格量表职业绩效效度。"
+            "usage": "核技能训练。"
           },
           {
             "href": {
@@ -10764,7 +10608,7 @@
               "field": "name",
               "item": "information-technology-project-managers.source-register.published.1"
             },
-            "usage": "仅按实际文档对象核职业/工资/治理/法律；均不建立本页人格量表职业绩效效度。"
+            "usage": "核工作任务。"
           },
           {
             "href": {
@@ -10781,7 +10625,7 @@
               "field": "name",
               "item": "information-technology-project-managers.source-register.published.1"
             },
-            "usage": "仅按实际文档对象核职业/工资/治理/法律；均不建立本页人格量表职业绩效效度。"
+            "usage": "核工作环境。"
           },
           {
             "href": {
@@ -10798,7 +10642,7 @@
               "field": "name",
               "item": "information-technology-project-managers.source-register.published.1"
             },
-            "usage": "仅按实际文档对象核职业/工资/治理/法律；均不建立本页人格量表职业绩效效度。"
+            "usage": "核雇主口径。"
           },
           {
             "href": {
@@ -10815,7 +10659,7 @@
               "field": "name",
               "item": "information-technology-project-managers.source-register.published.1"
             },
-            "usage": "仅按实际文档对象核职业/工资/治理/法律；均不建立本页人格量表职业绩效效度。"
+            "usage": "核技能训练。"
           },
           {
             "href": {
@@ -10832,7 +10676,7 @@
               "field": "name",
               "item": "information-technology-project-managers.source-register.published.1"
             },
-            "usage": "仅按实际文档对象核职业/工资/治理/法律；均不建立本页人格量表职业绩效效度。"
+            "usage": "核工作任务。"
           },
           {
             "href": {
@@ -10849,20 +10693,14 @@
               "field": "name",
               "item": "information-technology-project-managers.source-register.published.1"
             },
-            "usage": "仅按实际文档对象核职业/工资/治理/法律；均不建立本页人格量表职业绩效效度。"
+            "usage": "核工作环境。"
           }
         ]
       },
       "primary_cta": {
         "entry_surface": "career_job_detail",
-        "href": {
-          "$link": "information-technology-project-managers.navigation.links.1",
-          "block": "navigation",
-          "copy_key": "career.item.navigation-links",
-          "entry": "information-technology-project-managers.navigation.1",
-          "field": "url"
-        },
-        "label": "测职业兴趣，探索工作活动",
+        "href": "/zh/tests/holland-career-interest-test-riasec",
+        "label": "测一测我的职业兴趣",
         "source_page_type": "career_job_detail",
         "subject_key": {
           "$subject": "canonical_slug"
@@ -10872,39 +10710,8 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        {
-          "$join": [
-            {
-              "$item": "information-technology-project-managers.profile.responsibilities-block.2",
-              "block": "profile",
-              "copy_key": "career.item.responsibilities-block",
-              "type": "list"
-            }
-          ],
-          "separator": "；"
-        },
-        {
-          "$join": [
-            {
-              "$item": "information-technology-project-managers.profile.responsibilities-block.3",
-              "block": "profile",
-              "copy_key": "career.item.responsibilities-block",
-              "type": "list"
-            }
-          ],
-          "separator": "；"
-        },
-        {
-          "$join": [
-            {
-              "$item": "information-technology-project-managers.profile.responsibilities-block.4",
-              "block": "profile",
-              "copy_key": "career.item.responsibilities-block",
-              "type": "list"
-            }
-          ],
-          "separator": "；"
-        }
+        "启动时厘清交付目标、RACI 和硬依赖，用 WBS 与甘特图形成基线。敏捷迭代用 Scrum 待办、Jira 或看板把未确认项留出来。",
+        "风险和变更先核成本、工期、测试范围及验收。对外实施将 UAT、交付件、付款和责任方并列，软考高级「信息系统项目管理师」或 PMP 与批准权限分开。"
       ],
       "riasec_fit_block": {
         "fit_interest": "活动偏好只能帮助设计试验，不能判断资格或表现。",
@@ -10915,17 +10722,42 @@
       "source_card": {
         "eeat_signals": {
           "author": "FermatMind research workflow",
-          "source": "https://www.onetonline.org/link/details/15-1299.09；https://www.onetonline.org/link/localwages/15-1299.09；https://www.onetonline.org/link/localtrends/15-1299.09；NBS行业背景",
-          "updated_at": "2026-10-11核；工资2025、预测2025—2035"
+          "source": "官方职业资料、国家统计局和方法原件",
+          "updated_at": "2026-11-28"
         },
-        "note": "O*NET 15-1299.09 用于解释 IT 项目经理的职责。美国工资与就业预测属于 15-1299 上位组；中国大陆资料为具名招聘样本。"
+        "note": {
+          "$join": [
+            "工作任务、方法原件和工资资料按各自市场使用。试做数据为教学设定。",
+            {
+              "$link": "information-technology-project-managers.navigation.links.1",
+              "block": "navigation",
+              "copy_key": "career.item.navigation-links",
+              "entry": "information-technology-project-managers.navigation.1",
+              "field": "url"
+            }
+          ],
+          "separator": "\n"
+        },
+        "secondary_links": [
+          {
+            "href": "/zh/tests/holland-career-interest-test-riasec",
+            "label": "霍兰德职业兴趣测试（60 题）"
+          },
+          {
+            "href": "/zh/tests/career-planning-and-work-style-test",
+            "label": "职业测试（94 题）"
+          },
+          {
+            "href": "/zh/career/compare",
+            "label": "对照另一份职业"
+          },
+          {
+            "href": "/zh/career/interest-worksheet",
+            "label": "记录我的职业探索"
+          }
+        ]
       },
-      "work_context_block": {
-        "$item": "information-technology-project-managers.profile.work-context-block.5",
-        "block": "profile",
-        "copy_key": "career.item.work-context-block",
-        "type": "prose"
-      }
+      "work_context_block": "甲方项目偏跨部门资源和经营上线，乙方实施重客户验收和合同变更，平台项目更看依赖排期。关键是能联系到真实决策人。"
     },
     "contract_version": "career.detail.display.v1",
     "locale": "zh-CN",
@@ -10936,6 +10768,20 @@
         "id": "information-technology-project-managers.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "information-technology-project-managers.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "information-technology-project-managers.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/zh/career/jobs/information-technology-project-managers",
@@ -11066,30 +10912,54 @@
         ]
       },
       {
-        "derivation": "三项代表核心任务等权的模型影响指数，非实际工时占比或失业概率。floor((50+75+50)/3+0.5)=58; fermatmind-ai-impact-v1; 2026-10-18.",
-        "display_value": "58%",
-        "fact_id": "fermatmind-ai-impact-estimate",
-        "market": "不限定单一地区；依赖具体组织场景",
-        "measure": "AI影响度（编辑估算）",
-        "occupation_scope": "信息技术项目经理",
-        "period": "2026-10-18 评估；2026年前后工具能力边界",
+        "derivation": null,
+        "display_value": "248,752元/年",
+        "fact_id": "wave2-nbs-public-2025",
+        "market": "中国大陆",
+        "measure": "城镇非私营单位就业人员税前年平均工资",
+        "occupation_scope": "信息传输、软件和信息技术服务业",
+        "period": "2025年统计，2026-05-15发布",
         "source_refs": [
-          "source-fermatmind-ai-rubric"
+          "wave2-nbs-2025"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "128,166元/年",
+        "fact_id": "wave2-nbs-private-2025",
+        "market": "中国大陆",
+        "measure": "城镇私营单位就业人员税前年平均工资",
+        "occupation_scope": "信息传输、软件和信息技术服务业",
+        "period": "2025年统计，2026-05-15发布",
+        "source_refs": [
+          "wave2-nbs-2025"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "本页未核得中国大陆IT项目经理全国职业级工资分布。",
+        "fact_id": "wave2-cn-occupation-gap",
+        "market": "中国大陆",
+        "measure": "职业工资证据说明",
+        "occupation_scope": "IT项目经理",
+        "period": "2025年统计，2026-05-15发布",
+        "source_refs": [
+          "wave2-nbs-2025"
         ]
       }
     ]
   },
   "hero": {
     "ai": {
-      "availability": "available",
-      "fact_ref": "fermatmind-ai-impact-estimate",
+      "availability": "missing",
+      "fact_ref": null,
       "key": "ai",
-      "label": "AI影响度"
+      "label": "AI 改变哪些工序"
     },
     "badges": [
-      "信息技术项目经理 · 范围、授权与交付边界",
-      "来源范围 · 统计口径 · 人工复核",
-      "美国数值为更宽父组口径 · 中国大陆缺口按证据保留"
+      "甲方业务项目",
+      "乙方实施",
+      "敏捷交付"
     ],
     "metrics": [
       {
@@ -11128,17 +10998,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "了解IT项目经理如何管依赖、变更和验收，及其与产品经理或 PMO 的区别。"
+      "text": "看 IT 项目经理如何用 WBS、甘特图和敏捷待办处理临时改需求，练一次成本与排期验收。比较甲方、实施、驻场的定级和工资，分清软考高级与 PMP。"
     },
     "title": {
       "availability": "available",
-      "text": "IT项目经理做什么：范围、技术交付与验收"
+      "text": "做IT项目经理累在哪里？需求变更和验收的代价"
     }
   },
-  "source_content_sha256": "837bc4678cd6b78a3a6507c4bd8fadfb107dd2affbcd0716c8429ae1d672e140",
+  "source_content_sha256": "897e9d6c76066021c8d3a06250c2c53a7ae63217e1866264001ac526b48f4f37",
   "subject": {
     "canonical_slug": "information-technology-project-managers",
     "name": "IT项目经理",
-    "summary": "IT项目经理组织技术项目的需求澄清、范围与进度管理、风险跟踪及交付验收，并协调工程、业务和供应方。技术架构与业务优先级应分别确认谁负责。"
+    "summary": "客户在验收前临时要两项功能，工程说会推迟上线，商务却已答应日期。项目经理先打出范围和排期差异，请真正能批准预算、风险和验收的人坐到一起。"
   }
 }

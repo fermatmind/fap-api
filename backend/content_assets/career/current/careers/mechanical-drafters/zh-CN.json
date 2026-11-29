@@ -2,6 +2,12 @@
   "authoring_structure": {
     "contract_version": "career.authoring_structure.v1",
     "inventory": {
+      "fact:batch4-nbs-private-2025": {
+        "status": "pending_mapping"
+      },
+      "fact:batch4-nbs-public-2025": {
+        "status": "pending_mapping"
+      },
       "fact:cn-manufacturing-nonprivate-wage": {
         "status": "pending_mapping"
       },
@@ -9,9 +15,6 @@
         "status": "pending_mapping"
       },
       "fact:cn-national-nonprivate-wage": {
-        "status": "pending_mapping"
-      },
-      "fact:fermatmind-ai-impact-estimate": {
         "status": "pending_mapping"
       },
       "fact:us-employment-2024": {
@@ -75,6 +78,15 @@
         "status": "pending_mapping"
       },
       "item:mechanical-drafters.direction-comparison.adjacent-career-comparison-table.5": {
+        "status": "pending_mapping"
+      },
+      "item:mechanical-drafters.display.ai_impact_table.registered": {
+        "status": "pending_mapping"
+      },
+      "item:mechanical-drafters.display.career_path_block.registered": {
+        "status": "pending_mapping"
+      },
+      "item:mechanical-drafters.display.career_risk_cards.registered": {
         "status": "pending_mapping"
       },
       "item:mechanical-drafters.fit.riasec-fit-block.1": {
@@ -141,6 +153,12 @@
         "status": "pending_mapping"
       },
       "item:mechanical-drafters.path.career-path-block.8": {
+        "status": "pending_mapping"
+      },
+      "item:mechanical-drafters.path.entry-work-sample-data.1": {
+        "status": "pending_mapping"
+      },
+      "item:mechanical-drafters.path.entry-work-sample-data.2": {
         "status": "pending_mapping"
       },
       "item:mechanical-drafters.profile.career-quick-answers-block.8": {
@@ -7212,7 +7230,8 @@
           "source_refs": [
             "mohrss-wage"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7226,21 +7245,23 @@
           "source_refs": [
             "mohrss-wage"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.fit-decision-checklist",
           "data": {
             "paragraphs": [
-              "完全虚构的任务包：给出一份虚构的机械零件设计输入（含 1 份功能与装配要求、1 组虚构尺寸与公差范围、1 个待判断的紧固与配合示例），要求在 60 分钟内写出建模与出图步骤、需要标注的尺寸与公差、物料清单要点，以及需要向工程师确认的情形；不使用真实客户、企业数据或他人未公开图纸。"
+              "完全教学设定的任务包：给出一份教学设定的机械零件设计输入（含 1 份功能与装配要求、1 组教学设定尺寸与公差范围、1 个待判断的紧固与配合示例），要求在 60 分钟内写出建模与出图步骤、需要标注的尺寸与公差、物料清单要点，以及需要向工程师确认的情形；不使用真实客户、企业数据或他人未公开图纸。"
             ]
           },
           "id": "mechanical-drafters.quick-decision.fermat-decision-card.3",
           "source_refs": [
             "mohrss-wage"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7254,7 +7275,8 @@
           "source_refs": [
             "mohrss-wage"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -7278,7 +7300,8 @@
             "cn-haut-draw",
             "cn-nk-mecheng"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7292,7 +7315,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7306,7 +7330,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7320,7 +7345,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "list"
+          "type": "list",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7334,7 +7360,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7370,7 +7397,7 @@
           "copy_key": "career.item.career-quick-answers-block",
           "data": {
             "paragraphs": [
-              "选一个虚构组件，给出零件图、装配关系和版本说明，标出待工程师复核的尺寸。中原内配一则机械设计岗位提到图纸会签，可用于理解协作。"
+              "选一个教学设定组件，给出零件图、装配关系和版本说明，标出待工程师复核的尺寸。中原内配一则机械设计岗位提到图纸会签，可用于理解协作。"
             ]
           },
           "id": "mechanical-drafters.profile.career-quick-answers-block.8",
@@ -7379,7 +7406,8 @@
             "cn-haut-draw",
             "cn-nk-mecheng"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7394,7 +7422,8 @@
             "onet-summary",
             "cn-haut-draw"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7474,7 +7503,8 @@
           "source_refs": [
             "onet-summary"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7488,7 +7518,8 @@
           "source_refs": [
             "onet-summary"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7502,7 +7533,8 @@
           "source_refs": [
             "onet-summary"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7516,7 +7548,8 @@
           "source_refs": [
             "onet-summary"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -7539,7 +7572,8 @@
             "onet-details",
             "ilo-genai"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7553,7 +7587,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7567,7 +7602,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7581,7 +7617,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7595,7 +7632,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7609,7 +7647,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7623,7 +7662,8 @@
           "source_refs": [
             "onet-details"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7637,6 +7677,18 @@
           "source_refs": [
             "onet-details"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.ai-impact-table",
+          "data": {
+            "paragraphs": [
+              "2026 年 AI 能接手哪些工序？"
+            ]
+          },
+          "id": "mechanical-drafters.display.ai_impact_table.registered",
           "type": "prose"
         }
       ]
@@ -7659,7 +7711,8 @@
           "source_refs": [
             "mohrss-wage"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7673,7 +7726,8 @@
           "source_refs": [
             "mohrss-wage"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7687,7 +7741,8 @@
           "source_refs": [
             "mohrss-wage"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7701,7 +7756,8 @@
           "source_refs": [
             "mohrss-wage"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         }
       ]
     },
@@ -7829,7 +7885,8 @@
           "source_refs": [
             "onet-context"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7843,7 +7900,8 @@
           "source_refs": [
             "onet-context"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7871,7 +7929,8 @@
           "source_refs": [
             "onet-context"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7892,14 +7951,15 @@
           "copy_key": "career.item.riasec-fit-block",
           "data": {
             "paragraphs": [
-              "试验动作：用完全虚构的零件设计输入完成一次建模、出图与 BOM 演练，并请他人复核尺寸与公差。"
+              "试验动作：用完全教学设定的零件设计输入完成一次建模、出图与 BOM 演练，并请他人复核尺寸与公差。"
             ]
           },
           "id": "mechanical-drafters.fit.riasec-fit-block.7",
           "source_refs": [
             "onet-context"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7935,7 +7995,8 @@
           "source_refs": [
             "onet-context"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7949,7 +8010,8 @@
           "source_refs": [
             "onet-context"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7963,7 +8025,8 @@
           "source_refs": [
             "onet-context"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7977,7 +8040,8 @@
           "source_refs": [
             "onet-context"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -7991,6 +8055,18 @@
           "source_refs": [
             "onet-context"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-risk-cards",
+          "data": {
+            "paragraphs": [
+              "机械制图员的工作风险与边界"
+            ]
+          },
+          "id": "mechanical-drafters.display.career_risk_cards.registered",
           "type": "prose"
         }
       ]
@@ -8006,7 +8082,7 @@
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "现实入口：机械制图员入门样本只用公开或虚构数据，展示建模、出图、标注与 BOM 记录；先确认岗位的第一年任务与工程评审方式。"
+              "现实入口：机械制图员入门样本只用公开或教学设定数据，展示建模、出图、标注与 BOM 记录；先确认岗位的第一年任务与工程评审方式。"
             ]
           },
           "id": "mechanical-drafters.path.career-path-block.1",
@@ -8014,7 +8090,8 @@
             "onet-education",
             "onet-tasks"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8028,21 +8105,23 @@
           "source_refs": [
             "onet-education"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "无经验作品：一份完全虚构的零件设计输入；在 60 分钟内写出建模与出图步骤、尺寸与公差依据、BOM 要点，以及需向工程师确认的情形，且不使用真实客户与企业数据。"
+              "无经验作品：一份完全教学设定的零件设计输入；在 60 分钟内写出建模与出图步骤、尺寸与公差依据、BOM 要点，以及需向工程师确认的情形，且不使用真实客户与企业数据。"
             ]
           },
           "id": "mechanical-drafters.path.career-path-block.3",
           "source_refs": [
             "onet-education"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8056,21 +8135,23 @@
           "source_refs": [
             "onet-education"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
           "copy_key": "career.item.career-path-block",
           "data": {
             "paragraphs": [
-              "七天试验：前两天理解功能要求与制图标准，中间三天完成一次虚构零件建模与出图演练，第六天请他人挑战尺寸与公差，第七天写继续/停止/换方向的证据。"
+              "七天试验：前两天理解功能要求与制图标准，中间三天完成一次教学设定零件建模与出图演练，第六天请他人挑战尺寸与公差，第七天写继续/停止/换方向的证据。"
             ]
           },
           "id": "mechanical-drafters.path.career-path-block.5",
           "source_refs": [
             "onet-education"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8084,7 +8165,8 @@
           "source_refs": [
             "onet-education"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8098,7 +8180,8 @@
           "source_refs": [
             "onet-education"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8112,6 +8195,49 @@
           "source_refs": [
             "onet-education"
           ],
+          "type": "prose",
+          "visibility": "internal"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "entries": [
+              {
+                "id": "exercise-materials",
+                "values": [
+                  "教学尺寸。孔 20.00±0.04 毫米，轴 19.96±0.03 毫米。要求全组合间隙至少 0.02 毫米。设计提案改轴为 19.92±0.02 毫米，孔不变。提案未给检测记录或工程变更签审。",
+                  "四项各一分：列原孔轴上下限、算原最小间隙、算提案最小间隙、决定发图前核什么。参考 Autodesk Limits and Fits 的 Clearance 段，先指出判断最小间隙用哪两个极限。",
+                  "交原版和提案两行，别把提案计算通过写成已改生产版本。"
+                ]
+              }
+            ]
+          },
+          "id": "mechanical-drafters.path.entry-work-sample-data.1",
+          "title": "纸面试做｜孔轴配合能否冻结",
+          "type": "cards"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.entry-work-sample-data",
+          "data": {
+            "paragraphs": [
+              "按 Autodesk 配合原件，比较最小孔与最大轴。孔 19.96–20.04，原轴 19.93–19.99 毫米，最小间隙 19.96−19.99＝−0.03，和门槛差 0.05。提案轴 19.90–19.94，最小 0.02，正好过线。暂缓发布，工程负责人核功能及公差，质量核检测器具和记录，配置人员办 ECO、BOM 同步和下游签收。"
+            ]
+          },
+          "id": "mechanical-drafters.path.entry-work-sample-data.2",
+          "title": "纸面样答｜验收记录",
+          "type": "notice"
+        },
+        {
+          "availability": "available",
+          "copy_key": "career.item.career-path-block",
+          "data": {
+            "paragraphs": [
+              "从作品走到独立交付"
+            ]
+          },
+          "id": "mechanical-drafters.display.career_path_block.registered",
           "type": "prose"
         }
       ]
@@ -8149,7 +8275,8 @@
           "source_refs": [
             "onet-trends"
           ],
-          "type": "prose"
+          "type": "prose",
+          "visibility": "internal"
         },
         {
           "availability": "available",
@@ -8207,7 +8334,7 @@
           "data": {
             "entries": [
               {
-                "answer": "以室内受控环境为主（约 100% 每天室内），长时间坐姿（约 47% 持续或几乎持续）与重复电脑操作（约 42%），日常以电子邮件（约 78%）与面对面讨论（约 65%）协作；约 56% 报告标准工作周为 40 小时。",
+                "answer": "整理零件图、装配图、物料和版本。试制常有反复改图，工时前置问清夜班、加急改版及是否跟产；具体班表由雇主安排。",
                 "id": "mechanical-drafters.faq.1",
                 "question": "日常工作和工时如何？",
                 "question_key": "career.faq.mechanical-drafters.daily-work",
@@ -8216,7 +8343,7 @@
                 ]
               },
               {
-                "answer": "建筑与土木制图员面向建筑与土木结构；电气与电子制图员面向电气与电子系统；商业与工业设计师负责外观构想；机械制图员专注机械与机械装置的尺寸、公差与紧固图纸。",
+                "answer": "工程师定功能和方案，制图员依批准要求出图，质量核尺寸与工装。ECO 负责传下游。",
                 "id": "mechanical-drafters.faq.2",
                 "question": "这个职业与相邻职业如何区分？",
                 "question_key": "career.faq.mechanical-drafters.role-comparison",
@@ -8225,7 +8352,7 @@
                 ]
               },
               {
-                "answer": "看可观察行为：能否长时间专注电脑绘图、能否把功能要求转成视图与标注、能否按标准核对尺寸与公差、能否管理 BOM 与版本、能否在工程不确定时先确认；RIASEC 兴趣代码 RCI 只描述活动偏好，不能决定胜任或资格。",
+                "answer": "愿花时间复算极限尺寸、查标准和量具，并能处理反复改版。",
                 "id": "mechanical-drafters.faq.3",
                 "question": "什么信号说明我可能适合？",
                 "question_key": "career.faq.mechanical-drafters.fit",
@@ -8235,7 +8362,7 @@
                 ]
               },
               {
-                "answer": "建模、出图初稿、版本比对与检索更易被软件辅助；工程意图判断、公差与紧固决策、评审签核与最终交付仍以人工为主，现有资料不证明机构普遍以自动化替代制图决策。",
+                "answer": "AI 能辅助整理 ECO 草稿、BOM 和图纸索引。工程公差、现场加工和来料检验仍需回到原件。",
                 "id": "mechanical-drafters.faq.4",
                 "question": "AI 会如何影响这个职业？",
                 "question_key": "career.faq.mechanical-drafters.ai-impact",
@@ -8245,7 +8372,7 @@
                 ]
               },
               {
-                "answer": "尺寸与公差、配合与紧固、是否可制造、BOM 与版本一致性以及图纸签核，必须由制图员与工程师按职责负责。",
+                "answer": "由工程负责人核功能和公差，检验人员核实际测量，配置负责发图及作废旧版。",
                 "id": "mechanical-drafters.faq.5",
                 "question": "哪些判断必须由人负责？",
                 "question_key": "career.faq.mechanical-drafters.human-control",
@@ -8255,7 +8382,7 @@
                 ]
               },
               {
-                "answer": "国家统计局 2025 年制造业行业门类年平均工资：城镇非私营 113,594 元/年、私营 76,055 元/年，全国非私营合计 129,441 元/年；为行业口径，未取得本职业全国职业中位数。",
+                "answer": "全国职业分位待核。固定月薪 1.2 万、书面保底 13 个月，固定税前 15.6 万。计图、加班和驻厂条件另核；资深定级看公差审查、BOM 改版与跟产证据。",
                 "id": "mechanical-drafters.faq.6",
                 "question": "中国大陆薪资证据是什么？",
                 "question_key": "career.faq.mechanical-drafters.china-pay",
@@ -8264,7 +8391,7 @@
                 ]
               },
               {
-                "answer": "BLS 2025 年工资数据：中位 71,550 美元/年（34.40 美元/小时），10 分位 48,360、25 分位 58,080、75 分位 86,120、90 分位 106,580 美元/年；分位是统计位置，不含个人到手收入。",
+                "answer": "美国 May 2025 OEWS 受雇人员中位年薪 71,550 美元。美国区按受雇工资与职业范围解释，工作方式和行业分类不能替代大陆报价。",
                 "id": "mechanical-drafters.faq.7",
                 "question": "美国薪资证据是什么？",
                 "question_key": "career.faq.mechanical-drafters.us-pay",
@@ -8273,7 +8400,7 @@
                 ]
               },
               {
-                "answer": "美国 Job Zone 3：通常要求职业学校培训、相关在职经验或副学士学位（受访者中 44% 为高中、23% 副学士、19% 学士）；存在注册学徒机会，部分岗位以教育替代经验；中国大陆按用人单位与相关职业资格要求确定。",
+                "answer": "先准备一个零件的工程图、装配关系与公差复算。想跟产可加料号变更或检验回单。",
                 "id": "mechanical-drafters.faq.8",
                 "question": "入行和训练路径是什么？",
                 "question_key": "career.faq.mechanical-drafters.education-path",
@@ -8283,7 +8410,7 @@
                 ]
               },
               {
-                "answer": "主要风险为尺寸与公差错误、视图与标注不完整、图纸与物料清单不一致、版本与变更未同步；应对为按标准复核、按清单检查视图、交叉核对 BOM、按变更流程发布并回收旧版本。",
+                "answer": "未确认基准、公差、料号或当前版号时先暂停。旧图仅留档并核下游版本。",
                 "id": "mechanical-drafters.faq.9",
                 "question": "主要风险和控制边界是什么？",
                 "question_key": "career.faq.mechanical-drafters.risk-boundary",
@@ -8293,7 +8420,7 @@
                 ]
               },
               {
-                "answer": "美国 BLS 表1.2：17-3013 2025 年就业约 42,100 人，预计 2035 年约 39,600 人，2025—2035 年变化 −6.0%，年均约 2,900 个空缺。人数为独立取整，空缺包含替换，不是当前招聘。",
+                "answer": "看企业做工装、整机或工艺，转岗方向和职级跨度取决于你能交哪些成果。",
                 "id": "mechanical-drafters.faq.10",
                 "question": "市场信号应如何理解？",
                 "question_key": "career.faq.mechanical-drafters.outlook-transition",
@@ -8303,7 +8430,7 @@
                 ]
               },
               {
-                "answer": "若能用完全虚构的零件设计输入完成一次建模、出图与 BOM 演练，并能遵守制图标准与版本规则，值得进一步试验；具体岗位要求以雇主与主管部门为准。",
+                "answer": "如果喜欢发现名义尺寸隐藏的干涉并能解释如何核查，可用入行工单进一步验证兴趣。",
                 "id": "mechanical-drafters.faq.11",
                 "question": "这个职业值得进一步试验吗？",
                 "question_key": "career.faq.mechanical-drafters.career-worth",
@@ -8312,7 +8439,7 @@
                 ]
               },
               {
-                "answer": "中国、美国与具体机构口径的证据分别陈述：工资、就业、资格/资质、标准与 AI 结论不得跨范围拼接；本页美国统计为 17-3013.00 口径，不替代相邻岗位。；机械制图涉及工程与制造标准，本页提供职业判断与研究演练信息，不替代所在地法律、雇主要求、工程标准或其他专业意见。；任何「证据不足」只表示在有界检索后未建立安全对应的数据，不使用代理或记忆伪造数字。",
+                "answer": "纸面试做按给定尺寸和门槛判断，无需加工零件，发布由获准角色办。",
                 "id": "mechanical-drafters.faq.12",
                 "question": "页面使用边界是什么？",
                 "question_key": "career.faq.mechanical-drafters.boundary"
@@ -8587,7 +8714,7 @@
                 "limitation": "行业平均不是职业中位数，且不含个体工商户与自由职业者。",
                 "market": "中国大陆全国口径",
                 "name": "2025年城镇单位就业人员年平均工资情况",
-                "period": "2025 年度工资；发布 2026-05-16；查阅 2026-09-25",
+                "period": "2025 年度工资；发布 2026-05-15；查阅 2026-09-25",
                 "publisher": "国家统计局",
                 "scope": "industry_proxy",
                 "url": "https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html"
@@ -8658,20 +8785,16 @@
               },
               {
                 "details": [
-                  "三项代表核心任务等权的模型影响指数，非实际工时占比或失业概率。floor((75+75+50)/3+0.5)=67; fermatmind-ai-impact-v1; 2026-10-18.",
-                  "档位：0几乎无影响；25准备或记录辅助；50实质辅助；75大部分信息产出可由AI形成并复核；100所选任务近乎全可由AI完成且可独立验证。",
-                  "建立模型与视图 — 75/100; weight=1/3; display.ai_impact_table.task_rows.0[0]",
-                  "编制 BOM 与版本 — 75/100; weight=1/3; display.ai_impact_table.task_rows.1[0]",
-                  "公差与紧固决策 — 50/100; weight=1/3; display.ai_impact_table.task_rows.2[0]"
+                  "旧版编辑记录。现行公开正文按可复核任务分析。"
                 ],
                 "evidence_type": "编辑模型估算方法",
                 "id": "source-fermatmind-ai-rubric",
                 "limitation": "依据本页既有职业职责与AI任务分析作档位判断；不代表采用率、实测效果、岗位消失或个人失业概率，也不是斯坦福或其他外部机构官方分数；未使用实际工时权重，不假定未来机器人部署。",
-                "name": "FermatMind AI影响度估算方法 v1",
+                "name": "历史 AI 编辑评分登记",
                 "period": "2026-10-18",
                 "publisher": "FermatMind / 费马测试",
-                "scope": "本职业三项代表核心任务",
-                "url": "#career-ai-assessment-method"
+                "scope": "retired",
+                "url": null
               },
               {
                 "accessed_at": "2026-11-09",
@@ -8712,6 +8835,62 @@
                 "period": "2025–2035",
                 "publisher": "U.S. Bureau of Labor Statistics",
                 "url": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "对三维实体做干涉定位；加工公差及现场条件需独立签核。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch4-interference",
+                "market": "技术文档／应用方法",
+                "name": "Autodesk｜3D 模型干涉核查",
+                "period": "2026-11-28 查阅",
+                "publisher": "Autodesk",
+                "scope": "对三维实体做干涉定位；加工公差及现场条件需独立签核。",
+                "url": "https://help.autodesk.com/cloudhelp/2022/ENU/AutoCAD-Core/files/GUID-BA248DFE-AFA6-4CC4-8862-9E9AC197EEF5.htm"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "区分外部引用、更新路径和归档交件。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch4-xref",
+                "market": "技术文档／应用方法",
+                "name": "Autodesk｜AutoCAD 外部引用",
+                "period": "2026-11-28 查阅",
+                "publisher": "Autodesk",
+                "scope": "区分外部引用、更新路径和归档交件。",
+                "url": "https://help.autodesk.com/cloudhelp/2026/ENU/AutoCAD-Core/files/GUID-A987D2FF-45BD-474E-99C1-E6316A42F667.htm"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "列明 AutoCAD 网页端可生成可编辑图块等功能及范围。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch4-autodesk-ai",
+                "market": "技术文档／应用方法",
+                "name": "Autodesk｜AI 功能透明度",
+                "period": "2026-11-28 查阅",
+                "publisher": "Autodesk",
+                "scope": "列明 AutoCAD 网页端可生成可编辑图块等功能及范围。",
+                "url": "https://www.autodesk.com/trust/trusted-ai/ai-transparency-cards"
+              },
+              {
+                "accessed_at": "2026-11-28",
+                "details": [
+                  "代码辅助范围与组织使用边界。示例能力须用具体成果复核。"
+                ],
+                "evidence_type": "official_public_document",
+                "id": "batch4-copilot",
+                "market": "技术文档／应用方法",
+                "name": "GitHub｜Copilot 使用说明",
+                "period": "2026-11-28 查阅",
+                "publisher": "GitHub",
+                "scope": "代码辅助范围与组织使用边界。示例能力须用具体成果复核。",
+                "url": "https://docs.github.com/en/copilot"
               }
             ]
           },
@@ -8751,7 +8930,7 @@
     ],
     "components": {
       "adjacent_career_comparison_table": {
-        "conclusion": "相邻职业需分别补足工具、标准与资格证据。",
+        "conclusion": "把零部件工程变更单作为一份工作样本，看看你更喜欢执行、复核还是对接客户。",
         "evidence_links": [
           {
             "href": {
@@ -8764,376 +8943,223 @@
             "label": "本职业来源"
           }
         ],
-        "evidence_note": "相邻关系只用于方向比较，不代表自动转岗或资格互认。",
-        "heading": "相邻职业比较",
-        "intro": "比较核心产出、责任边界与工作模式，不按名称互换。",
+        "evidence_note": "职业任务参照海外档案，方向名称按项目里的职责归纳。",
+        "heading": "同一职业的四条工作线",
+        "intro": "从不同团队交的文件和复核责任看方向。",
         "rows": [
           {
-            "关键区别": "面向建筑与土木结构图纸；本职业面向机械与装置图纸。",
-            "更适合什么选择": "按结构与机械对象比较。",
-            "核心工作与产出": {
-              "$item": "mechanical-drafters.direction-comparison.adjacent-career-comparison-table.2",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "建筑与土木制图员（17-3011.00）"
+            "关键区别": "加工价与检验条件需一同核",
+            "更适合什么选择": "喜欢从实物核尺寸",
+            "核心工作与产出": "工程图、基准和「公差链」",
+            "职业方向": "零件图深化"
           },
           {
-            "关键区别": "面向电气与电子原理与布线图纸；本职业面向机械尺寸与紧固。",
-            "更适合什么选择": "按电气与机械对象比较。",
-            "核心工作与产出": {
-              "$item": "mechanical-drafters.direction-comparison.adjacent-career-comparison-table.3",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "电气与电子制图员（17-3012.00）"
+            "关键区别": "设计间隙与真实极限都要考虑",
+            "更适合什么选择": "愿从装配反馈查根因",
+            "核心工作与产出": "剖视图、爆炸图、BOM 与干涉记录",
+            "职业方向": "装配图"
           },
           {
-            "关键区别": "负责外观与可用性构想；本职业把构想转成可制造图纸。",
-            "更适合什么选择": "按构想与出图分工比较。",
-            "核心工作与产出": {
-              "$item": "mechanical-drafters.direction-comparison.adjacent-career-comparison-table.4",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "商业与工业设计师（27-1021.00）"
+            "关键区别": "某些尺寸供应商能做却难测",
+            "更适合什么选择": "喜欢问车间和质量",
+            "核心工作与产出": "工艺卡、加工夹具和检验要求",
+            "职业方向": "工艺配合"
           },
           {
-            "关键区别": "按图纸加工零件；本职业负责出图与建模。",
-            "更适合什么选择": "按出图与加工分工比较。",
-            "核心工作与产出": {
-              "$item": "mechanical-drafters.direction-comparison.adjacent-career-comparison-table.5",
-              "block": "direction-comparison",
-              "copy_key": "career.item.adjacent-career-comparison-table",
-              "type": "prose"
-            },
-            "职业方向": "机械师（Machinists）"
+            "关键区别": "新旧版同时流通会造成错装",
+            "更适合什么选择": "擅长版本与物料交接",
+            "核心工作与产出": "PDM、ECO 以及替代料记录",
+            "职业方向": "配置管理"
           }
         ],
-        "transition": "下一步用可观察交付验证方向。"
+        "transition": "选一个自己愿意反复修改的交付物。"
       },
       "ai_impact_table": {
         "action_rows": [
           {
-            "人群": "入行者",
-            "应对重点": "练习可复核的出图与标注样本。"
+            "人群": "准备作品",
+            "应对重点": "逐项核图纸、批准材料和版本"
           },
           {
-            "人群": "在岗者",
-            "应对重点": "保留图纸、BOM 与版本记录。"
+            "人群": "接手任务",
+            "应对重点": "核尺度、视向和标注缺漏"
           },
           {
-            "人群": "管理者",
-            "应对重点": "先定标准与签核条件。"
+            "人群": "负责验收",
+            "应对重点": "核 PDM 和下游受控版本"
           }
         ],
-        "answer": {
-          "$item": "mechanical-drafters.ai-impact.ai-impact-table.2",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "answer": "Copilot 可起尺寸表比对或 ECO 摘要，CAD 工具可加快视图生成。公差叠加、加工可达性和质量验收要人读原图复核。",
         "authority_links": [
           {
-            "来源": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-drafters.source-register.published.1"
-            },
-            "类型": "官方或研究来源",
-            "适用范围": "仅按来源原始口径使用",
-            "链接": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-drafters.source-register.published.1"
-            }
+            "来源": "O*NET 职业任务档案",
+            "类型": "政府职业资料",
+            "适用范围": "美国职业职责与工作活动的对照。",
+            "链接": "https://www.onetonline.org/link/details/17-3013.00"
           },
           {
-            "来源": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-drafters.source-register.published.1"
-            },
-            "类型": "官方或研究来源",
-            "适用范围": "仅按来源原始口径使用",
-            "链接": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-drafters.source-register.published.1"
-            }
+            "来源": "NIST AI 600-1",
+            "类型": "风险框架",
+            "适用范围": "生成式 AI 可能给出貌似可信的错误；须用独立信息验收。",
+            "链接": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
           },
           {
-            "来源": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-drafters.source-register.published.1"
-            },
-            "类型": "官方或研究来源",
-            "适用范围": "仅按来源原始口径使用",
-            "链接": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-drafters.source-register.published.1"
-            }
+            "来源": "国际劳工组织｜生成式 AI 职业暴露",
+            "类型": "职业暴露模型",
+            "适用范围": "按任务做职业暴露估计，不能作岗位实际替代比例。",
+            "链接": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
           }
         ],
-        "difference_intro": {
-          "$item": "mechanical-drafters.ai-impact.ai-impact-table.4",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "difference_intro": "归档前可用工具列外部文件和材料字段差异，实际数值回读已批准的工程图与检验记录。",
         "difference_rows": [
           {
-            "AI主要改变": "编辑建议：评估草拟与检索辅助",
-            "仍由人负责": "工程判断与签核",
-            "方向": "建模与出图"
+            "AI主要改变": "转录 BOM 及材料",
+            "仍由人负责": "逐项核图纸、批准材料和版本",
+            "方向": "表格"
           },
           {
-            "AI主要改变": "编辑建议：评估一致性比对辅助",
-            "仍由人负责": "一致性核对",
-            "方向": "BOM 与版本管理"
+            "AI主要改变": "起二维交付布局",
+            "仍由人负责": "核尺度、视向和标注缺漏",
+            "方向": "视图"
+          },
+          {
+            "AI主要改变": "整理 ECO 草稿",
+            "仍由人负责": "核 PDM 和下游受控版本",
+            "方向": "改版"
+          },
+          {
+            "AI主要改变": "记录变更与审核状态",
+            "仍由人负责": "拿签审证据核零部件工程变更单的输出版本",
+            "方向": "交付记录"
           }
         ],
-        "evidence_intro": {
-          "$item": "mechanical-drafters.ai-impact.ai-impact-table.3",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "evidence_intro": "工具当前能力和交付判断来自不同证据。技术原件可从入行区打开。",
         "evidence_rows": [
           {
-            "使用限制": "不提供该职业采用率、失业概率或替代日期。",
-            "来源": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-drafters.source-register.published.1"
-            },
-            "研究对象": "生成式 AI 职业暴露（全球，任务层面）",
-            "结论": "按任务评估暴露，未测采用或岗位结果",
-            "链接": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-drafters.source-register.published.1"
-            }
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "O*NET 职业任务档案",
+            "研究对象": "政府职业资料",
+            "结论": "美国职业职责与工作活动的对照。",
+            "链接": "https://www.onetonline.org/link/details/17-3013.00"
           },
           {
-            "使用限制": "非认证、学徒目录、签核权或AI采用证据。",
-            "来源": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-drafters.source-register.published.1"
-            },
-            "研究对象": "机械制图员美国工作情境",
-            "结论": "描述室内、坐姿、电脑操作与协作",
-            "链接": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-drafters.source-register.published.1"
-            }
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "NIST AI 600-1",
+            "研究对象": "风险框架",
+            "结论": "生成式 AI 可能给出貌似可信的错误；须用独立信息验收。",
+            "链接": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
           },
           {
-            "使用限制": "17-3013精确美国档案，不称父职业代理；不证明中国资格或AI采用。",
-            "来源": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-drafters.source-register.published.1"
-            },
-            "研究对象": "职业任务与工作情境（O*NET 17-3013.00）",
-            "结论": "任务与情境随雇主与地区而变",
-            "链接": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-drafters.source-register.published.1"
-            }
+            "使用限制": "用于界定工作与验收方法。",
+            "来源": "国际劳工组织｜生成式 AI 职业暴露",
+            "研究对象": "职业暴露模型",
+            "结论": "按任务做职业暴露估计，不能作岗位实际替代比例。",
+            "链接": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
           }
         ],
         "heading": {
-          "$item": "mechanical-drafters.ai-impact.ai-impact-table.1",
+          "$item": "mechanical-drafters.display.ai_impact_table.registered",
           "block": "ai-impact",
           "copy_key": "career.item.ai-impact-table",
           "type": "prose"
         },
         "method_cards": [
           {
-            "含义": "初步建模、版本比对与检索可辅助；工程判断与签核仍需人负责。",
-            "概念": "任务能力"
+            "含义": "模型可整理料号差异",
+            "概念": "候选草稿"
           },
           {
-            "含义": "证据不足：未取得本职业生成式AI采用率、试验效果或岗位结果；核数据权限与复核成本。",
-            "概念": "采用条件"
+            "含义": "名义尺寸配合掩盖极限干涉",
+            "概念": "出错信号"
           },
           {
-            "含义": "任务暴露不等于采用率或岗位裁撤时间表。",
-            "概念": "岗位结果"
+            "含义": "开启文件后核基准与尺寸",
+            "概念": "复核动作"
           }
         ],
         "questions": [
           {
-            "回答": "现有资料只支持任务层面的暴露判断，不能推导岗位裁撤时间表。",
-            "来源": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-drafters.source-register.published.1"
-            },
-            "链接": {
-              "$source": "ilo-genai",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-drafters.source-register.published.1"
-            },
-            "问题": "AI 会取代机械制图员吗？"
+            "回答": "不能。工具说明和任务暴露研究无法估算国内本岗已经替代多少人。",
+            "来源": "本页任务复核",
+            "链接": null,
+            "问题": "能按工具说明估计国内本岗的替代份额吗？"
           },
           {
-            "回答": "自动生成不能自动发布；按机构职责复核尺寸、公差与版本。职业情境描述不证明采用或设计签核制度。",
-            "来源": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-drafters.source-register.published.1"
-            },
-            "链接": {
-              "$source": "onet-context",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-drafters.source-register.published.1"
-            },
-            "问题": "出图能被自动化替代吗？"
+            "回答": "模型可整理料号差异。",
+            "来源": "工具原件及任务分析",
+            "链接": null,
+            "问题": "最早可以让工具做哪步？"
           },
           {
-            "回答": "需区分任务暴露、组织采用与岗位结果三类证据。",
-            "来源": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-drafters.source-register.published.1"
-            },
-            "链接": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-drafters.source-register.published.1"
-            },
-            "问题": "该用哪些证据判断影响？"
+            "回答": "名义尺寸配合掩盖极限干涉时要先暂停，先按上下限计算并核装配要求。",
+            "来源": "入行区交付边界",
+            "链接": null,
+            "问题": "什么情况下先暂停？"
           }
         ],
-        "responsibility_intro": {
-          "$item": "mechanical-drafters.ai-impact.ai-impact-table.5",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        },
+        "responsibility_intro": "人工计算最差配合、核几何标注按哪个标准，确认 ECO 已发到采购、工艺、外协及质检。",
         "responsibility_steps": [
           {
-            "步骤": "核对输入",
-            "说明": "确认功能、草图、标准与版本。"
+            "步骤": "检查输入",
+            "说明": "先按上下限计算并核装配要求"
           },
           {
-            "步骤": "限定任务",
-            "说明": "只在已知范围与标准内辅助。"
+            "步骤": "验收产出",
+            "说明": "开启文件后核基准与尺寸"
           },
           {
-            "步骤": "工程复核",
-            "说明": "由工程师复核尺寸、公差与签核。"
+            "步骤": "决定交付",
+            "说明": "按 ECO 核下发清单和签收"
           },
           {
-            "步骤": "记录升级",
-            "说明": "异常立即停止并按变更流程上报。"
+            "步骤": "追踪版本",
+            "说明": "拿签审证据核零部件工程变更单的输出版本"
           }
         ],
         "risk_rows": [
           {
-            "为什么重要": "会导致零件报废或装配失败。",
-            "控制方式": "按标准复核并交工程师确认。",
-            "风险": "尺寸或公差错误"
+            "为什么重要": "名义尺寸配合掩盖极限干涉",
+            "控制方式": "先按上下限计算并核装配要求",
+            "风险": "最小间隙不足"
           },
           {
-            "为什么重要": "会造成采购与生产错误。",
-            "控制方式": "交叉核对图纸与 BOM。",
-            "风险": "图纸与 BOM 不一致"
+            "为什么重要": "导出格式或参照可能改变尺度",
+            "控制方式": "开启文件后核基准与尺寸",
+            "风险": "单位混写"
           },
           {
-            "为什么重要": "可能按旧图施工。",
-            "控制方式": "按变更流程发布并回收旧版。",
-            "风险": "版本与变更未同步"
+            "为什么重要": "机加工可能按旧工艺交件",
+            "控制方式": "按 ECO 核下发清单和签收",
+            "风险": "旧版在下游"
           }
         ],
         "task_rows": [
           {
-            "人的控制点": "核对功能、公差与标准。",
-            "任务": "建立模型与视图",
-            "工作方向": "建模与出图",
-            "当前变化": {
-              "$item": "mechanical-drafters.ai-impact.ai-impact-table.7",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            }
+            "人的控制点": "逐项核图纸、批准材料和版本",
+            "任务": "转录 BOM 及材料",
+            "工作方向": "表格",
+            "当前变化": "模型可整理料号差异"
           },
           {
-            "人的控制点": {
-              "$item": "mechanical-drafters.ai-impact.ai-impact-table.8",
-              "block": "ai-impact",
-              "copy_key": "career.item.ai-impact-table",
-              "type": "prose"
-            },
-            "任务": "编制 BOM 与版本",
-            "工作方向": "物料与版本管理",
-            "当前变化": "辅助比对与提取"
+            "人的控制点": "核尺度、视向和标注缺漏",
+            "任务": "起二维交付布局",
+            "工作方向": "视图",
+            "当前变化": "CAD 可生成基础投影视图"
           },
           {
-            "人的控制点": "由工程师按职责确认。",
-            "任务": "公差与紧固决策",
-            "工作方向": "工程判断与签核",
-            "当前变化": "不作自动签核"
+            "人的控制点": "核 PDM 和下游受控版本",
+            "任务": "整理 ECO 草稿",
+            "工作方向": "改版",
+            "当前变化": "助手能归纳需换的资料"
           },
           {
-            "人的控制点": "由工程师或主管确认。",
-            "任务": "形成设计变更记录",
-            "工作方向": "记录与复盘",
-            "当前变化": "可能辅助整理"
+            "人的控制点": "拿签审证据核零部件工程变更单的输出版本",
+            "任务": "记录变更与审核状态",
+            "工作方向": "交付记录",
+            "当前变化": "工具可整理版本与备注草稿"
           }
         ],
-        "transition": {
-          "$item": "mechanical-drafters.ai-impact.ai-impact-table.6",
-          "block": "ai-impact",
-          "copy_key": "career.item.ai-impact-table",
-          "type": "prose"
-        }
+        "transition": "如果要比较一道实际工序，先留一版可追溯的零部件工程变更单。"
       },
       "boundary_notice": [
         {
@@ -9268,143 +9294,69 @@
         "heading": "机械制图员的工作对象与 AI 边界"
       },
       "career_path_block": {
-        "boundary": "三轨四阶段为编辑准备示例，非自动晋升或设计签核权；课程、认证和机构授权分开，作品与七日纸面材料不证明岗位权限。",
+        "boundary": "用题设和公开资料练习。雇主筛选、作品授权与对外交付按实际项目分别核对。",
         "competence_ladder": [
           {
-            "description": "确认功能、草图、标准与版本。",
-            "stage": "核对输入"
+            "description": "工程图、基准和公差链",
+            "stage": "理解交付物"
           },
           {
-            "description": "按标准建模、出图并标注。",
-            "stage": "建模与出图"
+            "description": "孔轴配合能否冻结",
+            "stage": "做一件可复核作品"
           },
           {
-            "description": "形成可复核的图纸与 BOM 记录。",
-            "stage": "结果复核"
+            "description": "设计间隙与真实极限都要考虑",
+            "stage": "参与跨方评审"
           },
           {
-            "description": "在授权范围内扩展评审与带教职责。",
-            "stage": "责任扩展"
+            "description": "PDM、ECO 以及替代料记录",
+            "stage": "承担完整交付"
           }
         ],
-        "direct_answer": {
-          "$item": "mechanical-drafters.path.career-path-block.2",
-          "block": "path",
-          "copy_key": "career.item.career-path-block",
-          "type": "prose"
-        },
+        "direct_answer": "准备用同一个零件展示 3D、工程图和复核单。让一位同伴按图复算公差并指出加工和检验还需哪些信息。",
+        "entry_heading": "先做一次纸面验收",
         "heading": {
-          "$item": "mechanical-drafters.path.career-path-block.1",
+          "$item": "mechanical-drafters.display.career_path_block.registered",
           "block": "path",
           "copy_key": "career.item.career-path-block",
           "type": "prose"
         },
         "locale_requirements": {
-          "credential_boundary": {
-            "$item": "mechanical-drafters.path.career-path-block.4",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          },
-          "jurisdiction": "美国 Job Zone 3：通常要求职业学校培训、相关在职经验或副学士学位；中国大陆按用人单位与相关职业资格要求核对",
-          "summary": {
-            "$item": "mechanical-drafters.path.career-path-block.6",
-            "block": "path",
-            "copy_key": "career.item.career-path-block",
-            "type": "prose"
-          }
+          "credential_boundary": "学历、岗位授权和作品能力分开看。",
+          "jurisdiction": "中国大陆岗位。",
+          "summary": "一页零部件工程变更单足以开始，保留修改记录。"
         },
         "schema_version": "career.career_progression.v1",
         "source_links": [
           {
-            "href": {
-              "$source": "onet-jobzone",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-drafters.source-register.published.1"
-            },
-            "id": "mechanical-drafters.display.source.0",
-            "label": {
-              "$source": "onet-jobzone",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-drafters.source-register.published.1"
-            },
-            "scope": "一般准备分类，非本职业培训期限。"
+            "href": "https://help.autodesk.com/cloudhelp/2026/ENU/Inventor-Help/files/GUID-1EF0D439-A1C2-4073-A5F8-0154A5C4677A.htm",
+            "id": "b4-limits-and-fits",
+            "label": "Autodesk｜Limits and Fits",
+            "scope": "核 Clearance 段中最大轴与最小孔的关系；题中尺寸为教学数。"
           },
           {
-            "href": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-drafters.source-register.published.1"
-            },
-            "id": "mechanical-drafters.display.source.1",
-            "label": {
-              "$source": "onet-education",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-drafters.source-register.published.1"
-            },
-            "scope": "本子项受访教育反馈，非中国门槛。"
+            "href": "https://help.autodesk.com/cloudhelp/2022/ENU/AutoCAD-Core/files/GUID-BA248DFE-AFA6-4CC4-8862-9E9AC197EEF5.htm",
+            "id": "b4-interference",
+            "label": "Autodesk｜3D 模型干涉核查",
+            "scope": "纸面工单参考原件"
           },
           {
-            "href": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-drafters.source-register.published.1"
-            },
-            "id": "mechanical-drafters.display.source.2",
-            "label": {
-              "$source": "onet-summary",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-drafters.source-register.published.1"
-            },
-            "scope": "职业身份与训练入口，非设计签核。"
+            "href": "https://help.autodesk.com/cloudhelp/2026/ENU/AutoCAD-Core/files/GUID-A987D2FF-45BD-474E-99C1-E6316A42F667.htm",
+            "id": "b4-xref",
+            "label": "Autodesk｜AutoCAD 外部引用",
+            "scope": "区分外部引用、更新路径和归档交件。"
           },
           {
-            "href": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-drafters.source-register.published.1"
-            },
-            "id": "mechanical-drafters.display.source.3",
-            "label": {
-              "$source": "onet-details",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-drafters.source-register.published.1"
-            },
-            "scope": "制图技能与知识，非普遍法规。"
+            "href": "https://www.autodesk.com/trust/trusted-ai/ai-transparency-cards",
+            "id": "b4-autodesk-ai",
+            "label": "Autodesk｜AI 功能透明度",
+            "scope": "列明 AutoCAD 网页端可生成可编辑图块等功能及范围。"
           },
           {
-            "href": {
-              "$source": "bls-drafters-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "url",
-              "item": "mechanical-drafters.source-register.published.1"
-            },
-            "id": "mechanical-drafters.display.source.bls-drafters-ooh",
-            "label": {
-              "$source": "bls-drafters-ooh",
-              "block": "source-register",
-              "copy_key": "career.item.published-sources",
-              "field": "name",
-              "item": "mechanical-drafters.source-register.published.1"
-            },
-            "scope": "机械制图就业子行，制图组教育/认证说明分别使用。"
+            "href": "https://docs.github.com/en/copilot",
+            "id": "b4-copilot",
+            "label": "GitHub｜Copilot 使用说明",
+            "scope": "代码辅助范围与组织使用边界。示例能力须用具体成果复核。"
           }
         ],
         "tracks": [
@@ -9412,123 +9364,103 @@
             "id": "track-0",
             "stages": [
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": {
-                  "$item": "mechanical-drafters.path.career-path-block.5",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "readiness_evidence": {
-                  "$item": "mechanical-drafters.path.career-path-block.3",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "responsibility": {
-                  "$item": "mechanical-drafters.path.career-path-block.7",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "role": "见习制图"
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "工程图、基准和公差链",
+                "role": "理解交付物"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": {
-                  "$item": "mechanical-drafters.path.career-path-block.8",
-                  "block": "path",
-                  "copy_key": "career.item.career-path-block",
-                  "type": "prose"
-                },
-                "readiness_evidence": "保留受监督的图纸与评审记录。",
-                "responsibility": "在监督下完成零件建模与出图。",
-                "role": "例行制图"
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "加工价与检验条件需一同核",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "扩展到复杂装配与公差链。",
-                "readiness_evidence": "出示可复核的图纸与签核记录。",
-                "responsibility": "独立完成建模、出图与 BOM 并送评。",
-                "role": "独立制图"
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "喜欢从实物核尺寸",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "扩展到设计变更与标准制定。",
-                "readiness_evidence": "出示带教记录与复核结果。",
-                "responsibility": "在授权范围内带教并复核他人图纸。",
-                "role": "制图带教"
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责零件图深化交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": "制图与建模"
+            "title": "零件图深化"
           },
           {
             "id": "track-1",
             "stages": [
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "扩展三维建模与装配。",
-                "readiness_evidence": "保留练习模型与出图记录。",
-                "responsibility": "学习 CAD/CAM 软件与制图标准。",
-                "role": "CAD 学习"
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "剖视图、爆炸图、BOM 与干涉记录",
+                "role": "理解交付物"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "扩展到 CAM 与工装设计。",
-                "readiness_evidence": "出示可复核的复杂模型与图纸。",
-                "responsibility": "独立完成复杂建模与出图。",
-                "role": "CAD 制图"
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "设计间隙与真实极限都要考虑",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "扩展到工艺与制造协作。",
-                "readiness_evidence": "出示加工支持的图纸与记录。",
-                "responsibility": "支持加工与工装设计与出图。",
-                "role": "CAM 与工装"
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "愿从装配反馈查根因",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "扩展责任范围与授权。",
-                "readiness_evidence": "出示带教与复核记录。",
-                "responsibility": "在授权范围内带教并复核关键图纸。",
-                "role": "技术带教"
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责装配图交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": "CAD/CAM 与技术"
+            "title": "装配图"
           },
           {
             "id": "track-2",
             "stages": [
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "取得必要的标准与软件培训。",
-                "readiness_evidence": "保留标准培训与检查记录。",
-                "responsibility": "学习并执行制图与制造标准。",
-                "role": "标准学习"
+                "credentials": "理解交件范围",
+                "next_moves": "先列验收条件",
+                "readiness_evidence": "任务说明",
+                "responsibility": "工艺卡、加工夹具和检验要求",
+                "role": "理解交付物"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "扩展到变更与版本管理。",
-                "readiness_evidence": "出示检查与更正记录。",
-                "responsibility": "按清单检查视图、标注与 BOM 一致性。",
-                "role": "质量检查"
+                "credentials": "查岗位筛选",
+                "next_moves": "做一个可回放失败例",
+                "readiness_evidence": "一件独立作品",
+                "responsibility": "某些尺寸供应商能做却难测",
+                "role": "做一件可复核作品"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "扩展至评审与签核支持。",
-                "readiness_evidence": "出示变更与版本记录。",
-                "responsibility": "按流程发布变更并回收旧版本。",
-                "role": "变更与版本"
+                "credentials": "具备项目许可",
+                "next_moves": "与下游对齐改动",
+                "readiness_evidence": "版本和复核记录",
+                "responsibility": "喜欢问车间和质量",
+                "role": "参与跨方评审"
               },
               {
-                "credentials": "按具体法域和雇主规则核验。",
-                "next_moves": "按雇主与工程责任人扩展授权。",
-                "readiness_evidence": "出示评审与签核准备记录。",
-                "responsibility": "在授权范围内支持评审与签核准备。",
-                "role": "评审支持"
+                "credentials": "明确审批权限",
+                "next_moves": "存档发布和回退",
+                "readiness_evidence": "一次交付验收",
+                "responsibility": "负责工艺配合交接与错件复核",
+                "role": "承担完整交付"
               }
             ],
-            "title": "质量与变更责任"
+            "title": "工艺配合"
           }
         ]
       },
@@ -9537,134 +9469,46 @@
         "heading": "职业速答",
         "items": [
           {
-            "answer": {
-              "$item": "mechanical-drafters.profile.career-quick-answers-block.8",
-              "block": "profile",
-              "copy_key": "career.item.career-quick-answers-block",
-              "type": "prose"
-            },
+            "answer": "每天交更改后的零件图、装配图和 BOM，核 PDM 版次和缺防错资料的地方，交工程或质量负责人。",
             "key": "qa3",
-            "question": "制图作品集可以展示什么？",
+            "question": "每天要交什么？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "对象",
+                  "label": "交付物",
                   "secondary_value": null,
-                  "value": "功能与装配要求"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "输入",
-                  "secondary_value": null,
-                  "value": "草图、图纸与标准"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "交付",
-                  "secondary_value": null,
-                  "value": "可制造的图纸与 BOM"
+                  "value": "工程图、基准和公差链"
                 }
               ]
             }
           },
           {
-            "answer": {
-              "$item": "mechanical-drafters.profile.career-quick-answers-block.9",
-              "block": "profile",
-              "copy_key": "career.item.career-quick-answers-block",
-              "type": "prose"
-            },
+            "answer": "把绩效和保证合同款分开，查款项触发日期。",
             "key": "qa2",
-            "question": "制图与机械设计有什么区别？",
+            "question": "怎样核一份录用报价？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "闭环",
+                  "label": "定级证据",
                   "secondary_value": null,
-                  "value": "核对、建模、出图与修订"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤一",
-                  "secondary_value": null,
-                  "value": "核对功能与装配要求"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤二",
-                  "secondary_value": null,
-                  "value": "建立三维模型"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤三",
-                  "secondary_value": null,
-                  "value": "绘制视图并标注尺寸公差"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤四",
-                  "secondary_value": null,
-                  "value": "编制物料清单"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤五",
-                  "secondary_value": null,
-                  "value": "复核与工程确认"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "步骤六",
-                  "secondary_value": null,
-                  "value": "修订并归档版本"
+                  "value": "本人贡献、复核和交件记录"
                 }
               ]
             }
           },
           {
-            "answer": "认证与雇主任命仍由具体法域、机构或雇主核验；美国 Job Zone 3 通常要求职业培训、副学士或相关经验，认证不等于设计签核权。",
+            "answer": "选一件小作品，把第一次未通过的原因写清。",
             "key": "qa1",
-            "question": "资格边界是什么？",
+            "question": "用什么看看能否继续？",
             "table": {
               "rows": [
                 {
                   "alternate_value": null,
-                  "label": "边界",
+                  "label": "可保存的记录",
                   "secondary_value": null,
-                  "value": "需独立核验"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "法域",
-                  "secondary_value": null,
-                  "value": "按适用规则确认"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "机构",
-                  "secondary_value": null,
-                  "value": "按授权链确认"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "训练",
-                  "secondary_value": null,
-                  "value": "职业培训或副学士"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "责任",
-                  "secondary_value": null,
-                  "value": "由责任人确认"
-                },
-                {
-                  "alternate_value": null,
-                  "label": "证据",
-                  "secondary_value": null,
-                  "value": "图纸与 BOM 版本记录"
+                  "value": "零部件工程变更单"
                 }
               ]
             }
@@ -9673,107 +9517,87 @@
         "schema_version": "career.quick_answers.v1"
       },
       "career_risk_cards": {
-        "boundary": "制图员、评审人分别按法域与雇主职责核对图纸、变更与发布；本页不替代具体制图标准、机构流程或工程责任。",
+        "boundary": "超出当前权限的变更交给责任人确认。",
         "context_links": [
           {
             "href": "#career-visual-group-risk",
             "label": "查看风险模块"
           }
         ],
-        "direct_answer": "风险必须按触发、后果、控制和升级边界处理，不以编辑归纳代替工程与制造标准。",
-        "evidence_scope": "编辑风险分析：O*NET机械制图任务支持尺寸、视图、BOM和修改核查；后果与控制是工程任务假设，非事故率或法定签核。ILO和工资调查不支撑这些错误后果。",
-        "heading": "机械制图员的工作风险与边界",
+        "direct_answer": "名义尺寸配合掩盖极限干涉。",
+        "evidence_scope": "依据可见交付和复核记录判断风险。",
+        "heading": {
+          "$item": "mechanical-drafters.display.career_risk_cards.registered",
+          "block": "risk",
+          "copy_key": "career.item.career-risk-cards",
+          "type": "prose"
+        },
         "risks": [
           {
-            "affected_roles": "建模与出图岗位",
-            "consequence": "可能导致零件报废或装配失败。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "名义尺寸配合掩盖极限干涉",
             "evidence_refs": [
               "mechanical-drafters.display.source.0"
             ],
             "id": "risk-1",
-            "mitigation": "按标准复核公差与配合并交工程师确认。",
-            "scenario": "未核对功能与装配要求即标注关键尺寸或公差。",
-            "title": {
-              "$item": "mechanical-drafters.risk.career-risk-cards.1",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "先按上下限计算并核装配要求",
+            "scenario": "最小间隙不足发生时",
+            "title": "最小间隙不足"
           },
           {
-            "affected_roles": "图纸绘制岗位",
-            "consequence": "可能造成制造歧义或返工。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "导出格式或参照可能改变尺度",
             "evidence_refs": [
               "mechanical-drafters.display.source.0"
             ],
             "id": "risk-2",
-            "mitigation": "按标准清单检查视图与标注完整性。",
-            "scenario": "出图时遗漏必要视图、剖视或标注。",
-            "title": {
-              "$item": "mechanical-drafters.risk.career-risk-cards.2",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "开启文件后核基准与尺寸",
+            "scenario": "单位混写发生时",
+            "title": "单位混写"
           },
           {
-            "affected_roles": "物料与数据岗位",
-            "consequence": "可能导致采购与生产错误。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "机加工可能按旧工艺交件",
             "evidence_refs": [
               "mechanical-drafters.display.source.0"
             ],
             "id": "risk-3",
-            "mitigation": "交叉核对图纸与 BOM 并记录版本。",
-            "scenario": "编制物料清单时编号、数量或规格与图纸不符。",
-            "title": {
-              "$item": "mechanical-drafters.risk.career-risk-cards.3",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "按 ECO 核下发清单和签收",
+            "scenario": "旧版在下游发生时",
+            "title": "旧版在下游"
           },
           {
-            "affected_roles": "版本与变更岗位",
-            "consequence": "可能按旧图施工造成损失。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "版本变化传不到下游",
             "evidence_refs": [
               "mechanical-drafters.display.source.0"
             ],
             "id": "risk-4",
-            "mitigation": "按变更流程发布新版本并回收旧版本。",
-            "scenario": "设计变更时旧版本仍在流转或变更未记录。",
-            "title": {
-              "$item": "mechanical-drafters.risk.career-risk-cards.4",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "对照交件包、审签与最新版",
+            "scenario": "工序交接发生时",
+            "title": "工序交接"
           },
           {
-            "affected_roles": "出图与评审岗位",
-            "consequence": "可能导致错误出图或延误交付。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "修改工时或权限超过约定",
             "evidence_refs": [
               "mechanical-drafters.display.source.0"
             ],
             "id": "risk-5",
-            "mitigation": "先停止出图并交工程负责人确认。",
-            "scenario": "工程意图、标准适用或版本归属不明确。",
-            "title": {
-              "$item": "mechanical-drafters.risk.career-risk-cards.5",
-              "block": "risk",
-              "copy_key": "career.item.career-risk-cards",
-              "type": "prose"
-            }
+            "mitigation": "先计改动范围后找负责人批准",
+            "scenario": "范围追加发生时",
+            "title": "范围追加"
           },
           {
-            "affected_roles": "制图与出图岗位",
-            "consequence": "可能导致标准与责任错配。",
+            "affected_roles": "执行及复核人员",
+            "consequence": "只能展示草稿，无法复核实际结果",
             "evidence_refs": [
               "mechanical-drafters.display.source.1"
             ],
             "id": "risk-6",
-            "mitigation": "按 O*NET 范围区分相邻岗位。",
-            "scenario": "把本职业与建筑制图员、电气制图员或机械师混为一谈。",
-            "title": "合并岗位名称误用"
+            "mitigation": "补原始记录才继续交付",
+            "scenario": "证据缺口发生时",
+            "title": "证据缺口"
           }
         ],
         "schema_version": "career.work_risk.v1",
@@ -9794,7 +9618,7 @@
               "field": "name",
               "item": "mechanical-drafters.source-register.published.1"
             },
-            "scope": "机械制图任务支持尺寸、视图、BOM与修改控制点；非事故率。"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": {
@@ -9812,7 +9636,7 @@
               "field": "name",
               "item": "mechanical-drafters.source-register.published.1"
             },
-            "scope": "职业身份与相邻对象边界；非执照。"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": {
@@ -9830,7 +9654,7 @@
               "field": "name",
               "item": "mechanical-drafters.source-register.published.1"
             },
-            "scope": "精确17-3013美国受访情境；非中国适任或法定责任。"
+            "scope": "任务、风险或工作制度对照。"
           },
           {
             "href": {
@@ -9848,11 +9672,12 @@
               "field": "name",
               "item": "mechanical-drafters.source-register.published.1"
             },
-            "scope": "职业技能与知识，非签核制度或风险发生率。"
+            "scope": "任务、风险或工作制度对照。"
           }
         ]
       },
       "career_snapshot_primary_locale": {
+        "callout": "比待遇时先锁劳动合同主体，再算保证收入、变量和兑现日期。",
         "salary": {
           "bls_table": [
             {
@@ -9871,146 +9696,76 @@
               "说明": "非本职业中位数。"
             }
           ],
-          "china_ai_row": {
-            "$item": "mechanical-drafters.china-salary.career-snapshot-primary-locale.4",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_class_row": {
-            "$item": "mechanical-drafters.china-salary.career-snapshot-primary-locale.3",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
+          "china_ai_row": "工具能否提速由作品验收；实际报价由岗位职责和报酬条款决定。",
+          "china_class_row": "所属行业按用人单位主业归类",
           "china_edu_table": [
             {
-              "学历段": "高中或同等学历",
-              "岗位方向": "制图与技术岗位",
-              "说明": "O*NET美国受访教育反馈44%高中，非中国学历门槛或招聘份额。"
+              "学历段": "按招聘要求",
+              "岗位方向": "零件图深化",
+              "说明": "工程图、基准和公差链"
             },
             {
-              "学历段": "副学士（两年制）",
-              "岗位方向": "CAD 制图岗位",
-              "说明": "O*NET美国受访教育反馈23%两年制，非中国学历门槛或招聘份额。"
+              "学历段": "按招聘要求",
+              "岗位方向": "装配图",
+              "说明": "剖视图、爆炸图、BOM 与干涉记录"
             },
             {
-              "学历段": "学士学位",
-              "岗位方向": "工程辅助与设计岗位",
-              "说明": "O*NET美国受访教育反馈19%学士，非中国学历门槛或招聘份额。"
+              "学历段": "按招聘要求",
+              "岗位方向": "工艺配合",
+              "说明": "工艺卡、加工夹具和检验要求"
             },
             {
-              "学历段": "在职培训或学徒",
-              "岗位方向": "制图与建模",
-              "说明": "JobZone一般培训1—2年非该职业典型期限；具体按教育课程与雇主。"
+              "学历段": "按招聘要求",
+              "岗位方向": "配置管理",
+              "说明": "PDM、ECO 以及替代料记录"
             }
           ],
           "china_industry_table": [
             {
               "行业": "制造业",
-              "需求": "编辑雇主场景；未取得中国本职业行业份额或需求量。"
+              "需求": "受雇行业参照，依单位实际登记的主业核对。"
             },
             {
-              "行业": "专业技术服务",
-              "需求": "编辑雇主场景；未取得中国本职业行业份额或需求量。"
+              "行业": "按项目结算",
+              "需求": "把制作、修改和验收分别计入报价。"
             },
             {
-              "行业": "建筑业",
-              "需求": "编辑雇主场景；未取得中国本职业行业份额或需求量。"
+              "行业": "绩效与其他收入",
+              "需求": "按合同逐项核兑现条件。"
             }
           ],
-          "china_intl": {
-            "$join": [
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "mechanical-drafters.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "mohrss-wage",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "mechanical-drafters.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_name_row": {
-            "$item": "mechanical-drafters.china-salary.career-snapshot-primary-locale.1",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "china_open": "未取得本职业全国职业工资；本项不是起薪、到手收入或个人报价。",
-          "china_ref": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "mechanical-drafters.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "mechanical-drafters.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
-          "china_salary_note": "中国大陆口径与美国、全球及具体单位分开，不能跨市场拼接。",
+          "china_intl": "美国区另列当地统计口径和数据期。",
+          "china_name_row": "大陆录用报价",
+          "china_open": "设备厂看装配复杂度和加工接口，代工或外协看出图精度、改版速度与可追溯性。",
+          "china_open_note": "核底薪、项目奖、计图或计时、晚班及驻厂。证明自己减少返工时带用过的图纸版次、一次尺寸争议和已签复测。",
+          "china_ref": "国家统计局表2、表5｜https://www.stats.gov.cn/sj/zxfb/202605/t20260515_1963707.html",
+          "china_salary_note": "2025 年我国制造业城镇非私营／私营单位税前年均 113,594／76,055 元。本岗全国工资分布待核。",
           "china_salary_table": [
             {
-              "城市/区间": "全国行业口径",
-              "月薪参考": "见官方行业统计"
+              "城市/区间": "城镇非私营单位行业均值",
+              "年工资参照（行业/岗位大类）": {
+                "$fact": "batch4-nbs-public-2025",
+                "field": "display_value"
+              }
             },
             {
-              "城市/区间": "地区差异",
-              "月薪参考": "未取得本职业数据"
+              "城市/区间": "城镇私营单位行业均值",
+              "年工资参照（行业/岗位大类）": {
+                "$fact": "batch4-nbs-private-2025",
+                "field": "display_value"
+              }
             },
             {
-              "城市/区间": "单项目报价",
-              "月薪参考": "未取得本职业数据"
+              "城市/区间": "全国职业级工资",
+              "年工资参照（行业/岗位大类）": "缺统一可比的职业分位表"
             }
           ],
-          "china_soc_row": {
-            "$item": "mechanical-drafters.china-salary.career-snapshot-primary-locale.2",
-            "block": "china-salary",
-            "copy_key": "career.item.career-snapshot-primary-locale",
-            "type": "prose"
-          },
-          "sources_note": {
-            "$join": [
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "name",
-                "item": "mechanical-drafters.source-register.published.1"
-              },
-              "｜",
-              {
-                "$source": "nbs-wages",
-                "block": "source-register",
-                "copy_key": "career.item.published-sources",
-                "field": "url",
-                "item": "mechanical-drafters.source-register.published.1"
-              }
-            ],
-            "separator": ""
-          },
+          "china_soc_row": "全国职业分位待核",
+          "sources_note": "行业均值包括各类从业人员。稿费、项目收入及特定录用报价需单独取证。",
           "ui": {
-            "ai_heading": "AI 与薪资判断边界",
-            "driver_heading": "影响因素",
-            "official_heading": "官方统计口径",
+            "ai_heading": "任务变化与接单判断",
+            "driver_heading": "报价与定级要拿什么证据",
+            "official_heading": "大陆行业工资参照",
             "scenario_caption": "本情景仅用于说明口径，不是个人报价。",
             "scenario_heading": "情景化参考",
             "scenario_interpretation_label": "解释",
@@ -10046,194 +9801,42 @@
           {
             "指标": "薪资 · 10 分位",
             "数值": "48,360 美元/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "mechanical-drafters.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "mechanical-drafters.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "该行用于读受雇者工资分布。"
           },
           {
             "指标": "薪资 · 25 分位",
             "数值": "58,080 美元/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "mechanical-drafters.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "mechanical-drafters.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "低端分位是观察值。"
           },
           {
             "指标": "薪资 · 中位数",
             "数值": "71,550 美元/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "mechanical-drafters.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "mechanical-drafters.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "分位来自当期发布。"
           },
           {
             "指标": "薪资 · 75 分位",
             "数值": "86,120 美元/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "mechanical-drafters.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "mechanical-drafters.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "分位须按统计群体理解。"
           },
           {
             "指标": "薪资 · 90 分位",
             "数值": "106,580 美元/年",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "mechanical-drafters.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-wages",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "mechanical-drafters.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "高端分位不能替个人报价。"
           },
           {
             "指标": "就业 · 规模",
             "数值": "42,100人（2025）；预计39,600人（2035）",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "bls-drafters-ooh",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "mechanical-drafters.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "bls-drafters-ooh",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "mechanical-drafters.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "就业人数和受雇工资分母不同。"
           },
           {
             "指标": "就业 · 增长",
             "数值": "下降6%（2025—2035）；净减2,500人",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "bls-drafters-ooh",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "mechanical-drafters.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "bls-drafters-ooh",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "mechanical-drafters.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "预测描述未来区间。"
           },
           {
             "指标": "就业 · 空缺",
             "数值": "2,900个/年（2025—2035）",
-            "说明": {
-              "$join": [
-                {
-                  "$source": "onet-trends",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "name",
-                  "item": "mechanical-drafters.source-register.published.1"
-                },
-                "｜",
-                {
-                  "$source": "onet-trends",
-                  "block": "source-register",
-                  "copy_key": "career.item.published-sources",
-                  "field": "url",
-                  "item": "mechanical-drafters.source-register.published.1"
-                }
-              ],
-              "separator": ""
-            }
+            "说明": "空缺包括替换需求。"
           }
         ],
         "boundary": "美国精确职业与相邻职业范围必须分开；分位为统计位置，不等于个人到手收入。",
@@ -10360,12 +9963,7 @@
           }
         ]
       },
-      "definition_block": {
-        "$item": "mechanical-drafters.profile.definition-block.1",
-        "block": "profile",
-        "copy_key": "career.item.definition-block",
-        "type": "prose"
-      },
+      "definition_block": "机械制图员把工程方案转成可加工的工程图。SolidWorks 或 Inventor 能出视图，尺寸链、GD&T 和改版仍要按工程及质量证据核。",
       "faq_block": {
         "items": {
           "$item": "mechanical-drafters.sources.faq.1",
@@ -10375,34 +9973,14 @@
         }
       },
       "fermat_decision_card": {
-        "caveat": {
-          "$item": "mechanical-drafters.quick-decision.fermat-decision-card.1",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "summary": {
-          "$item": "mechanical-drafters.quick-decision.fermat-decision-card.2",
-          "block": "quick-decision",
-          "copy_key": "career.item.fermat-decision-card",
-          "type": "prose"
-        },
-        "title": "机械制图员适合什么样的人？"
+        "caveat": "用实际工作习惯观察自己对这个岗位的兴趣。",
+        "summary": "读完后用纸笔交一次零部件工程变更单。",
+        "title": "先试一次再选方向"
       },
       "fit_decision_checklist": {
-        "boundary": "这是工作样本核对，不是人格诊断或录用结论。",
-        "how": {
-          "$item": "mechanical-drafters.quick-decision.fermat-decision-card.3",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        },
-        "suit": {
-          "$item": "mechanical-drafters.quick-decision.fermat-decision-card.4",
-          "block": "quick-decision",
-          "copy_key": "career.item.fit-decision-checklist",
-          "type": "prose"
-        }
+        "boundary": "最消耗精力的是改图后同步零件、装配、BOM 和供应商。若不想读标准和实测回单，先比较机械概念设计或工业外观。",
+        "how": "拿纸面配合尺寸算最小间隙，写出与工程师交接的停点。",
+        "suit": "愿看两版工程图的尺寸、公差、表面要求与材料，能站在机加工和质量的交接点解释差异。"
       },
       "hero": {
         "h1": {
@@ -10411,9 +9989,7 @@
         "quick_answer": {
           "$subject": "summary"
         },
-        "title": {
-          "$subject": "name"
-        }
+        "title": "机械制图员入门难在哪？用公差与变更单说话"
       },
       "market_signal_card": {
         "context_links": [
@@ -10422,12 +9998,7 @@
             "label": "查看市场信号"
           }
         ],
-        "direct_answer": {
-          "$item": "mechanical-drafters.market-signals.market-signal-card.2",
-          "block": "market-signals",
-          "copy_key": "career.item.market-signal-card",
-          "type": "prose"
-        },
+        "direct_answer": "新旧版同时流通会造成错装。",
         "heading": {
           "$item": "mechanical-drafters.market-signals.market-signal-card.1",
           "block": "market-signals",
@@ -10742,43 +10313,28 @@
             "watchout": "不能据此推导录用、资格或表现。"
           }
         ],
-        "boundary": "RIASEC、人格和能力工具不能替代工程标准、雇主要求或设计签核责任。",
-        "direct_answer": {
-          "$item": "mechanical-drafters.fit.riasec-fit-block.2",
-          "block": "fit",
-          "copy_key": "career.item.riasec-fit-block",
-          "type": "prose"
-        },
+        "boundary": "兴趣量表描述偏好。作品、岗位分工和招聘条件需要各自判断。",
+        "direct_answer": "从反复要做的工序判断自己愿不愿意继续。",
         "directions": [
           {
-            "direction": "建模与出图",
-            "fit_signals": "能按功能要求建立三维模型并出图。",
-            "watchouts": "须核对外观与制造视图。"
+            "direction": "零件图深化",
+            "fit_signals": "喜欢从实物核尺寸",
+            "watchouts": "加工价与检验条件需一同核"
           },
           {
-            "direction": "尺寸与公差",
-            "fit_signals": "能按标准标注尺寸、公差与配合。",
-            "watchouts": "须与工程意图一致。"
+            "direction": "装配图",
+            "fit_signals": "愿从装配反馈查根因",
+            "watchouts": "设计间隙与真实极限都要考虑"
           },
           {
-            "direction": "物料清单",
-            "fit_signals": "能编制并核对零件编号与数量。",
-            "watchouts": "须与图纸一致。"
+            "direction": "工艺配合",
+            "fit_signals": "喜欢问车间和质量",
+            "watchouts": "某些尺寸供应商能做却难测"
           },
           {
-            "direction": "版本与变更",
-            "fit_signals": "能按流程发布与回收版本。",
-            "watchouts": "须核对变更记录。"
-          },
-          {
-            "direction": "标准与规范",
-            "fit_signals": "能引用并遵守制图与制造标准。",
-            "watchouts": "须按雇主与行业标准核对。"
-          },
-          {
-            "direction": "工程协作",
-            "fit_signals": "能与工程师确认意图与问题。",
-            "watchouts": "须明确确认与签核责任。"
+            "direction": "配置管理",
+            "fit_signals": "擅长版本与物料交接",
+            "watchouts": "新旧版同时流通会造成错装"
           }
         ],
         "heading": {
@@ -10789,69 +10345,54 @@
         },
         "questions": [
           {
-            "answer": "短时虚构样本可观察细节核对与修订反应，不能证明长期专注、实际CAD熟练或岗位绩效。",
-            "question": "你能长时间专注电脑绘图吗？"
+            "answer": "工程图、基准和公差链。",
+            "question": "开工时最关心哪件事？"
           },
           {
-            "answer": "用虚构零件演练核对。",
-            "question": "你能把功能要求转成视图与标注吗？"
+            "answer": "设计间隙与真实极限都要考虑。",
+            "question": "第二条方向有什么不同？"
           },
           {
-            "answer": "按标准与工程意图核对。",
-            "question": "你能按标准核对尺寸与公差吗？"
+            "answer": "按入行区工单交一次验收单。",
+            "question": "怎么了解日常压力？"
           },
           {
-            "answer": "先核对并记录再更新版本。",
-            "question": "发现图纸与 BOM 不一致你会怎么处理？"
+            "answer": "愿从装配反馈查根因。",
+            "question": "什么人会喜欢第二条线？"
           },
           {
-            "answer": "按标准清单核对。",
-            "question": "你能遵守制图与制造标准吗？"
+            "answer": "开启文件后核基准与尺寸。",
+            "question": "碰到差错先做什么？"
           },
           {
-            "answer": "评估记录与追溯意识。",
-            "question": "你能保留版本与变更记录吗？"
+            "answer": "纸面结果用于选择要不要继续练。",
+            "question": "纸面结果能说明什么？"
           },
           {
-            "answer": "用评审与签核记录让他人复核。",
-            "question": "你的图纸如何被复核？"
+            "answer": "喜欢问车间和质量。",
+            "question": "第三条方向适合怎样练？"
           },
           {
-            "answer": "用完全虚构的零件设计输入完成一次建模与出图演练。",
-            "question": "下一步如何试验？"
+            "answer": "擅长版本与物料交接。",
+            "question": "什么人会喜欢第四条线？"
           }
         ],
         "schema_version": "career.fit_decision_center.v1",
         "signals": [
           {
-            "body": {
-              "$item": "mechanical-drafters.fit.riasec-fit-block.3",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            },
+            "body": "喜欢从实物核尺寸。",
             "id": "fit",
             "label": "积极信号",
             "tone": "positive"
           },
           {
-            "body": {
-              "$item": "mechanical-drafters.fit.riasec-fit-block.5",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            },
+            "body": "名义尺寸配合掩盖极限干涉。",
             "id": "caution",
             "label": "谨慎条件",
             "tone": "caution"
           },
           {
-            "body": {
-              "$item": "mechanical-drafters.fit.riasec-fit-block.7",
-              "block": "fit",
-              "copy_key": "career.item.riasec-fit-block",
-              "type": "prose"
-            },
+            "body": "完成纸面验收后挑一个工序继续练。",
             "id": "experiment",
             "label": "试验动作",
             "tone": "action"
@@ -10873,7 +10414,7 @@
               "field": "name",
               "item": "mechanical-drafters.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核工作任务。"
           },
           {
             "href": {
@@ -10890,7 +10431,7 @@
               "field": "name",
               "item": "mechanical-drafters.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核工作环境。"
           },
           {
             "href": {
@@ -10907,7 +10448,7 @@
               "field": "name",
               "item": "mechanical-drafters.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核雇主口径。"
           },
           {
             "href": {
@@ -10924,7 +10465,7 @@
               "field": "name",
               "item": "mechanical-drafters.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核技能训练。"
           },
           {
             "href": {
@@ -10941,7 +10482,7 @@
               "field": "name",
               "item": "mechanical-drafters.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核工作任务。"
           },
           {
             "href": {
@@ -10958,7 +10499,7 @@
               "field": "name",
               "item": "mechanical-drafters.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核工作环境。"
           },
           {
             "href": {
@@ -10975,7 +10516,7 @@
               "field": "name",
               "item": "mechanical-drafters.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核雇主口径。"
           },
           {
             "href": {
@@ -10992,7 +10533,7 @@
               "field": "name",
               "item": "mechanical-drafters.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核技能训练。"
           },
           {
             "href": {
@@ -11009,7 +10550,7 @@
               "field": "name",
               "item": "mechanical-drafters.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核工作任务。"
           },
           {
             "href": {
@@ -11026,7 +10567,7 @@
               "field": "name",
               "item": "mechanical-drafters.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核工作环境。"
           },
           {
             "href": {
@@ -11043,7 +10584,7 @@
               "field": "name",
               "item": "mechanical-drafters.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核雇主口径。"
           },
           {
             "href": {
@@ -11060,7 +10601,7 @@
               "field": "name",
               "item": "mechanical-drafters.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核技能训练。"
           },
           {
             "href": {
@@ -11077,7 +10618,7 @@
               "field": "name",
               "item": "mechanical-drafters.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核工作任务。"
           },
           {
             "href": {
@@ -11094,7 +10635,7 @@
               "field": "name",
               "item": "mechanical-drafters.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核工作环境。"
           },
           {
             "href": {
@@ -11111,7 +10652,7 @@
               "field": "name",
               "item": "mechanical-drafters.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核雇主口径。"
           },
           {
             "href": {
@@ -11128,7 +10669,7 @@
               "field": "name",
               "item": "mechanical-drafters.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核技能训练。"
           },
           {
             "href": {
@@ -11145,19 +10686,13 @@
               "field": "name",
               "item": "mechanical-drafters.source-register.published.1"
             },
-            "usage": "来源范围与限制"
+            "usage": "核工作任务。"
           }
         ]
       },
       "primary_cta": {
         "entry_surface": "career_job_detail",
-        "href": {
-          "$link": "mechanical-drafters.navigation.links.1",
-          "block": "navigation",
-          "copy_key": "career.item.navigation-links",
-          "entry": "mechanical-drafters.navigation.1",
-          "field": "url"
-        },
+        "href": "/zh/tests/holland-career-interest-test-riasec",
         "label": "测职业兴趣，探索工作活动",
         "source_page_type": "career_job_detail",
         "subject_key": {
@@ -11168,39 +10703,9 @@
         "test_slug": "holland-career-interest-test-riasec"
       },
       "responsibilities_block": [
-        {
-          "$join": [
-            {
-              "$item": "mechanical-drafters.profile.responsibilities-block.2",
-              "block": "profile",
-              "copy_key": "career.item.responsibilities-block",
-              "type": "list"
-            }
-          ],
-          "separator": "；"
-        },
-        {
-          "$join": [
-            {
-              "$item": "mechanical-drafters.profile.responsibilities-block.3",
-              "block": "profile",
-              "copy_key": "career.item.responsibilities-block",
-              "type": "list"
-            }
-          ],
-          "separator": "；"
-        },
-        {
-          "$join": [
-            {
-              "$item": "mechanical-drafters.profile.responsibilities-block.4",
-              "block": "profile",
-              "copy_key": "career.item.responsibilities-block",
-              "type": "list"
-            }
-          ],
-          "separator": "；"
-        }
+        "按 AutoCAD、SolidWorks 或 Inventor 出零件图、装配图、剖视图和 BOM；交换 STEP 或 DWG 要核「基准」、坐标和材料。",
+        "复核极限尺寸、表面粗糙度、「配合」与 GD&T，尤其盯标准件、攻丝和加工可达性。用干涉检查定位模型交叠。",
+        "工程更改用 ECO 传到 PDM、工艺卡和检验规范；将旧图作废，按用途向采购、生产和外协发新版本。"
       ],
       "riasec_fit_block": {
         "fit_interest": "活动偏好只能帮助设计试验，不能判断资格或表现。",
@@ -11211,29 +10716,42 @@
       "source_card": {
         "eeat_signals": {
           "author": "FermatMind research workflow",
-          "source": {
-            "$source": "ilo-genai",
-            "block": "source-register",
-            "copy_key": "career.item.published-sources",
-            "field": "name",
-            "item": "mechanical-drafters.source-register.published.1"
-          },
-          "updated_at": {
-            "$source": "ilo-genai",
-            "block": "source-register",
-            "copy_key": "career.item.published-sources",
-            "field": "period",
-            "item": "mechanical-drafters.source-register.published.1"
-          }
+          "source": "官方职业资料、国家统计局和方法原件",
+          "updated_at": "2026-11-28"
         },
-        "note": "O*NET17-3013任务、情境、RCI和2025五分位已核保留，子项当前就业42100至39600、下降6%、年均2900；BLS同页合并组行业值/分位不代填。官网行业当前50/22/10/18。NBS2025表2/5制造113594/76055及全非私营129441正确；工资引用撤回ILO/人社错配。职业情境不是认证目录，精确美国子项不称父代理。保护FAQ/Hero旧预测与共享登记旧份额及NBS发布5月16仍在，当前局部依据不签全页统一。"
+        "note": {
+          "$join": [
+            "工作任务、方法原件和工资资料按各自市场使用。试做数据为教学设定。",
+            {
+              "$link": "mechanical-drafters.navigation.links.1",
+              "block": "navigation",
+              "copy_key": "career.item.navigation-links",
+              "entry": "mechanical-drafters.navigation.1",
+              "field": "url"
+            }
+          ],
+          "separator": "\n"
+        },
+        "secondary_links": [
+          {
+            "href": "/zh/tests/holland-career-interest-test-riasec",
+            "label": "霍兰德职业兴趣测试（60 题）"
+          },
+          {
+            "href": "/zh/tests/career-planning-and-work-style-test",
+            "label": "职业测试（94 题）"
+          },
+          {
+            "href": "/zh/career/compare",
+            "label": "对照另一份职业"
+          },
+          {
+            "href": "/zh/career/interest-worksheet",
+            "label": "记录我的职业探索"
+          }
+        ]
       },
-      "work_context_block": {
-        "$item": "mechanical-drafters.profile.work-context-block.5",
-        "block": "profile",
-        "copy_key": "career.item.work-context-block",
-        "type": "prose"
-      }
+      "work_context_block": "工装夹具节奏快，整机装配更关注接口，外协跟单常守尺寸和质检回件。图样能否批准由配置授权与专业审签决定。"
     },
     "contract_version": "career.detail.display.v1",
     "locale": "zh-CN",
@@ -11244,6 +10762,20 @@
         "id": "mechanical-drafters.source-register.published.1",
         "location": "sources",
         "type": "sources"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "mechanical-drafters.path.entry-work-sample-data.1",
+        "location": "entry_decisions",
+        "type": "cards"
+      },
+      {
+        "block": "path",
+        "copy_key": "career.item.entry-work-sample-data",
+        "id": "mechanical-drafters.path.entry-work-sample-data.2",
+        "location": "entry_decisions",
+        "type": "notice"
       }
     ],
     "path": "/zh/career/jobs/mechanical-drafters",
@@ -11320,7 +10852,7 @@
         "market": "中国大陆全国城镇单位口径（行业门类 制造业，非本职业）",
         "measure": "制造业城镇非私营单位就业人员年平均工资",
         "occupation_scope": "行业门类代理，非本职业中位数",
-        "period": "2025 年度工资；发布 2026-05-16；查阅 2026-09-25",
+        "period": "2025 年度工资；发布 2026-05-15；查阅 2026-09-25",
         "source_refs": [
           "nbs-wages"
         ]
@@ -11332,7 +10864,7 @@
         "market": "中国大陆全国城镇单位口径（行业门类 制造业，非本职业）",
         "measure": "制造业城镇私营单位就业人员年平均工资",
         "occupation_scope": "行业门类代理，非本职业中位数",
-        "period": "2025 年度工资；发布 2026-05-16；查阅 2026-09-25",
+        "period": "2025 年度工资；发布 2026-05-15；查阅 2026-09-25",
         "source_refs": [
           "nbs-wages"
         ]
@@ -11344,36 +10876,48 @@
         "market": "中国大陆全国城镇单位口径（全国合计，非本职业）",
         "measure": "全国城镇非私营单位就业人员年平均工资",
         "occupation_scope": "全国合计代理，非本职业中位数",
-        "period": "2025 年度工资；发布 2026-05-16；查阅 2026-09-25",
+        "period": "2025 年度工资；发布 2026-05-15；查阅 2026-09-25",
         "source_refs": [
           "nbs-wages"
         ]
       },
       {
-        "derivation": "三项代表核心任务等权的模型影响指数，非实际工时占比或失业概率。floor((75+75+50)/3+0.5)=67; fermatmind-ai-impact-v1; 2026-10-18.",
-        "display_value": "67%",
-        "fact_id": "fermatmind-ai-impact-estimate",
-        "market": "不限定单一地区；依赖具体组织场景",
-        "measure": "AI影响度（编辑估算）",
-        "occupation_scope": "机械制图员",
-        "period": "2026-10-18 评估；2026年前后工具能力边界",
+        "derivation": null,
+        "display_value": "113,594元/年",
+        "fact_id": "batch4-nbs-public-2025",
+        "market": "中国大陆",
+        "measure": "城镇非私营单位就业人员税前年平均工资",
+        "occupation_scope": "制造业",
+        "period": "2025年统计，2026-05-15发布",
         "source_refs": [
-          "source-fermatmind-ai-rubric"
+          "nbs-wages"
+        ]
+      },
+      {
+        "derivation": null,
+        "display_value": "76,055元/年",
+        "fact_id": "batch4-nbs-private-2025",
+        "market": "中国大陆",
+        "measure": "城镇私营单位就业人员税前年平均工资",
+        "occupation_scope": "制造业",
+        "period": "2025年统计，2026-05-15发布",
+        "source_refs": [
+          "nbs-wages"
         ]
       }
     ]
   },
   "hero": {
     "ai": {
-      "availability": "available",
-      "fact_ref": "fermatmind-ai-impact-estimate",
+      "availability": "missing",
+      "fact_ref": null,
       "key": "ai",
-      "label": "AI影响度"
+      "label": "AI 改变哪些工序"
     },
     "badges": [
-      "CAD 三维建模",
-      "机械图纸与公差",
-      "物料清单与设计变更"
+      "零件图深化",
+      "装配图",
+      "工艺配合"
     ],
     "metrics": [
       {
@@ -11412,17 +10956,17 @@
   "seo": {
     "description": {
       "availability": "available",
-      "text": "了解机械制图员如何交接图纸、核对尺寸和版本，并与机械设计或试验岗位区分。"
+      "text": "机械图画得像，不代表零件做得出来。看机械制图员如何核基准、公差、物料清单和改版，比较加工、装配和文控方向，再手算一个零件极限尺寸工单。"
     },
     "title": {
       "availability": "available",
-      "text": "机械制图员做什么：零件图、装配图与版本管理"
+      "text": "机械制图员入门难在哪？用公差与变更单说话"
     }
   },
-  "source_content_sha256": "5b8794730af1f154cf351d7636aeec8cac7df4fa2a1548e4337212c044314603",
+  "source_content_sha256": "ef4a17e1f127c3e8c2882063209d576d02fc4d29a5fcf9019f6c3350516fdd4e",
   "subject": {
     "canonical_slug": "mechanical-drafters",
     "name": "机械制图员",
-    "summary": "机械制图员把设计输入变成可交接的零件图和装配图，记录尺寸、公差、材料或版本要求，处理核对意见。图纸反映设计决策，签审和放行另按项目规定。"
+    "summary": "装配在 CAD 里看着能过，按极限尺寸下料却可能互相干涉。你要及时指出公差链，而工程师会问改哪处才能稳住装配和成本。"
   }
 }

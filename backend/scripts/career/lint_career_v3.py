@@ -287,6 +287,13 @@ def strict_page_issues(page):
             yield "strict-disclaimer-heading", path, text
 
 
+def taiwan_script_converter():
+    from opencc import OpenCC
+
+    # Match Taiwanese standard forms (核准、臨床、尖峰) instead of older character variants.
+    return OpenCC("s2tw")
+
+
 def page_issues(page, raw, strict_converter=None, *, strict=False):
     slug = page["subject"]["canonical_slug"]
     locale = page["locale"]
@@ -338,13 +345,8 @@ def page_issues(page, raw, strict_converter=None, *, strict=False):
                     yield "strict-tw-overconversion", path, overconversion.group()
                 if TW_MAINLAND_WAGE.search(text):
                     yield "strict-tw-mainland-wage", path, text
-                # These are valid Taiwan forms that OpenCC s2t maps to older variants.
-                converted = strict_converter.convert(text)
-                for current, older in (("只看", "隻看"), ("校核", "校覈"), ("族群", "族羣")):
-                    if current in text:
-                        converted = converted.replace(older, current)
-                if converted != text:
-                    yield "strict-tw-script", path, "contains text converted by OpenCC s2t"
+                if strict_converter.convert(text) != text:
+                    yield "strict-tw-script", path, "contains text converted by OpenCC s2tw"
 
 
 def main():
@@ -371,10 +373,9 @@ def main():
     converter = None
     if strict_tw or any(path.endswith("/zh-TW.json") for path in strict_pages):
         try:
-            from opencc import OpenCC
+            converter = taiwan_script_converter()
         except ImportError:
             parser.error("strict TW scan requires OpenCC (opencc-python-reimplemented)")
-        converter = OpenCC("s2t")
 
     manifest = json.loads((args.root / "manifest.json").read_bytes())
     entries = manifest["files"]
