@@ -411,7 +411,7 @@ final class UpdateArticlePublicReaderMetadataTest extends TestCase
         $this->assertSame($before, Updater::state($article->fresh()));
         $this->assertSame(0, $this->runPackage($package, $actor, $hash), Artisan::output());
         $after = Updater::state($article->fresh());
-        $this->assertSame($candidate, $article->fresh()->seoMeta->schema_json);
+        $this->assertTrue(Hash::sameValue($candidate, $article->fresh()->seoMeta->schema_json));
         $this->assertSame($before['history'], $after['history']);
         $this->assertSame($before['article']['published_revision_id'], $after['article']['published_revision_id']);
     }
